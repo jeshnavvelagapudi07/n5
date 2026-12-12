@@ -20,7 +20,9 @@ It follows the lesson order of *Minna no Nihongo*. In each lesson you learn the
 | [data/n5/grammar/](data/n5/grammar/) | 134 grammar points: pattern, how to form it, explanation, notes, and original example sentences (kanji / kana / English) |
 | [data/n5/kanji.json](data/n5/kanji.json) | 120 N5 kanji with readings, meanings, strokes, lesson, which list each comes from, and 1–3 example words |
 | [data/n5/tests/](data/n5/tests/) | 266 hand-written JLPT-style questions (grammar, ★ sentence order, vocabulary in context), at least one for every grammar point |
-| [docs/tests.md](docs/tests.md) | Test question format, plus the question types the site generates from the vocab and kanji data |
+| [data/n5/reading/](data/n5/reading/) | Original reading passages for checkpoints 1–5 and the N5 mock exam (text grammar, short, mid and information passages, 61 questions) |
+| [data/n5/listening/](data/n5/listening/) | Original listening scripts for checkpoints 1–5 and the mock exam (task, point, expression and quick-response; 69 items) |
+| [docs/tests.md](docs/tests.md) | Test formats: lesson tests, generated questions, checkpoints, and how the N5 mock exam is put together and scored |
 | [tools/](tools/) | Scripts that regenerate the data (`build_vocab.py` → `vocab_finalize.py` → `build_n5.py`) |
 
 ## Decisions
@@ -31,13 +33,14 @@ It follows the lesson order of *Minna no Nihongo*. In each lesson you learn the
 ## Next
 
 - The website itself
-- Reading passages and listening questions for the checkpoint tests and the N5 mock exam
+- Audio for the listening scripts (text-to-speech)
 
 ## Checking the data
 
 ```bash
 python3 tools/check_grammar.py
 python3 tools/check_tests.py
+python3 -I tools/check_sets.py
 ```
 
 See [ATTRIBUTION.md](ATTRIBUTION.md) for data sources and licences.

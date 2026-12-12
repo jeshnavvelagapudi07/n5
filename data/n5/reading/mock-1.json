@@ -1,0 +1,302 @@
+{
+ "set": "mock-1",
+ "uptoLesson": 25,
+ "passages": [
+  {
+   "id": "n5-mock1-r1",
+   "type": "text-grammar",
+   "title": "わたしの 町",
+   "text": [
+    "わたしは 今 さくら市［１］ 住んで います。",
+    "さくら市は 東京［２］ 電車で 1時間ぐらいです。",
+    "町は 静か［３］、とても きれいです。",
+    "週末は 友達と 公園で サッカーを ［４］、本を 読んだり します。",
+    "来月、国の 友達が 遊び［５］ 来ます。"
+   ],
+   "kana": [
+    "わたしは いま さくらし［１］ すんで います。",
+    "さくらしは とうきょう［２］ でんしゃで いちじかんぐらいです。",
+    "まちは しずか［３］、とても きれいです。",
+    "しゅうまつは ともだちと こうえんで サッカーを ［４］、ほんを よんだり します。",
+    "らいげつ、くにの ともだちが あそび［５］ きます。"
+   ],
+   "en": [
+    "I now live in Sakura City.",
+    "Sakura City is about an hour from Tokyo by train.",
+    "The town is quiet and very pretty.",
+    "On weekends I play soccer in the park with friends, read, and so on.",
+    "Next month a friend from home is coming to visit."
+   ],
+   "questions": [
+    {
+     "id": "n5-mock1-r1-q1",
+     "q": "［１］",
+     "choices": [
+      "で",
+      "に",
+      "が",
+      "を"
+     ],
+     "answer": 1,
+     "why": "住んで います takes に for the place.",
+     "shuffled": true
+    },
+    {
+     "id": "n5-mock1-r1-q2",
+     "q": "［２］",
+     "choices": [
+      "まで",
+      "で",
+      "から",
+      "より"
+     ],
+     "answer": 2,
+     "why": "Distance from Tokyo: 東京から 1時間.",
+     "shuffled": true
+    },
+    {
+     "id": "n5-mock1-r1-q3",
+     "q": "［３］",
+     "choices": [
+      "で",
+      "に",
+      "な",
+      "と"
+     ],
+     "answer": 0,
+     "why": "Linking a な-adjective: 静かで、～.",
+     "shuffled": true
+    },
+    {
+     "id": "n5-mock1-r1-q4",
+     "q": "［４］",
+     "choices": [
+      "する",
+      "しない",
+      "したり",
+      "して"
+     ],
+     "answer": 2,
+     "why": "V たり、V たり します.",
+     "shuffled": true
+    },
+    {
+     "id": "n5-mock1-r1-q5",
+     "q": "［５］",
+     "choices": [
+      "で",
+      "を",
+      "へ",
+      "に"
+     ],
+     "answer": 3,
+     "why": "Purpose: ます-stem + に 来ます.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n5-mock1-r2",
+   "type": "short",
+   "title": "ごみの 日",
+   "text": [
+    "マンションの みなさんへ",
+    "燃える ごみは 月曜日と 木曜日です。朝 8時までに 出して ください。",
+    "びんや 缶は 水曜日です。",
+    "夜は ごみを 出さないで ください。"
+   ],
+   "kana": [
+    "マンションの みなさんへ",
+    "もえる ごみは げつようびと もくようびです。あさ はちじまでに だして ください。",
+    "びんや かんは すいようびです。",
+    "よるは ごみを ださないで ください。"
+   ],
+   "en": [
+    "To all residents",
+    "Burnable garbage is Monday and Thursday. Put it out by 8 a.m.",
+    "Bottles and cans are Wednesday.",
+    "Please don't put garbage out at night."
+   ],
+   "questions": [
+    {
+     "id": "n5-mock1-r2-q1",
+     "q": "水曜日の 朝、何を 出しますか。",
+     "choices": [
+      "燃える ごみ",
+      "びんや 缶",
+      "古い 紙",
+      "何も 出しません"
+     ],
+     "answer": 1,
+     "why": "びんや 缶は 水曜日です.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n5-mock1-r3",
+   "type": "short",
+   "title": "先生からの メール",
+   "text": [
+    "学生の みなさん",
+    "あしたの 日本語の 授業は 302教室では ありません。4階の 405教室です。時間は 同じです。",
+    "教科書と 辞書を 持って 来て ください。",
+    "山本"
+   ],
+   "kana": [
+    "がくせいの みなさん",
+    "あしたの にほんごの じゅぎょうは さんまるに きょうしつでは ありません。よんかいの よんまるご きょうしつです。じかんは おなじです。",
+    "きょうかしょと じしょを もって きて ください。",
+    "やまもと"
+   ],
+   "en": [
+    "Dear students,",
+    "Tomorrow's Japanese class is not in room 302. It's in room 405 on the 4th floor. The time is the same.",
+    "Please bring your textbook and dictionary.",
+    "Yamamoto"
+   ],
+   "questions": [
+    {
+     "id": "n5-mock1-r3-q1",
+     "q": "あした 学生は どこへ 行きますか。",
+     "choices": [
+      "4階の 302教室",
+      "3階の 405教室",
+      "4階の 405教室",
+      "3階の 302教室"
+     ],
+     "answer": 2,
+     "why": "4階の 405教室です.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n5-mock1-r4",
+   "type": "short",
+   "title": "弟の 誕生日",
+   "text": [
+    "きのうは 弟の 誕生日でした。",
+    "わたしは 弟に シャツを あげました。母は ケーキを 作りました。",
+    "父は 仕事で 遅く 帰りましたが、弟に 新しい 自転車を あげました。弟は とても 喜びました。"
+   ],
+   "kana": [
+    "きのうは おとうとの たんじょうびでした。",
+    "わたしは おとうとに シャツを あげました。ははは ケーキを つくりました。",
+    "ちちは しごとで おそく かえりましたが、おとうとに あたらしい じてんしゃを あげました。おとうとは とても よろこびました。"
+   ],
+   "en": [
+    "Yesterday was my younger brother's birthday.",
+    "I gave him a shirt. My mother made a cake.",
+    "My father came home late from work, but he gave my brother a new bicycle. My brother was very happy."
+   ],
+   "questions": [
+    {
+     "id": "n5-mock1-r4-q1",
+     "q": "弟は だれに 自転車を もらいましたか。",
+     "choices": [
+      "わたし",
+      "お父さん",
+      "お母さん",
+      "友達"
+     ],
+     "answer": 1,
+     "why": "父は 弟に 新しい 自転車を あげました.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n5-mock1-r5",
+   "type": "mid",
+   "title": "日本の 電車",
+   "text": [
+    "わたしは 日本へ 来る まえに、日本の 電車は 速くて きれいだと 聞きました。",
+    "本当に そうでした。でも、朝の 電車は 人が とても 多くて、大変です。",
+    "それで、今は 朝 7時に うちを 出ます。7時の 電車は あまり 込んで いません。",
+    "電車の 中で 日本語の 本を 読んだり、音楽を 聞いたり します。",
+    "8時ごろ 大学に 着きますから、授業の まえに 図書館で 勉強する ことが できます。"
+   ],
+   "kana": [
+    "わたしは にほんへ くる まえに、にほんの でんしゃは はやくて きれいだと ききました。",
+    "ほんとうに そうでした。でも、あさの でんしゃは ひとが とても おおくて、たいへんです。",
+    "それで、いまは あさ しちじに うちを でます。しちじの でんしゃは あまり こんで いません。",
+    "でんしゃの なかで にほんごの ほんを よんだり、おんがくを きいたり します。",
+    "はちじごろ だいがくに つきますから、じゅぎょうの まえに としょかんで べんきょうする ことが できます。"
+   ],
+   "en": [
+    "Before coming to Japan, I heard that Japanese trains are fast and clean.",
+    "That was true. But the morning trains are very crowded, which is hard.",
+    "So now I leave home at 7. The 7 o'clock train isn't very crowded.",
+    "On the train I read Japanese books, listen to music and so on.",
+    "I arrive at university around 8, so I can study in the library before class."
+   ],
+   "questions": [
+    {
+     "id": "n5-mock1-r5-q1",
+     "q": "どうして この 人は 7時に うちを 出ますか。",
+     "choices": [
+      "授業が 8時からですから",
+      "図書館が 7時に 開きますから",
+      "7時の 電車は あまり 込んで いませんから",
+      "日本の 電車は 速いですから"
+     ],
+     "answer": 2,
+     "why": "7時の 電車は あまり 込んで いません.",
+     "shuffled": true
+    },
+    {
+     "id": "n5-mock1-r5-q2",
+     "q": "この 人は 大学に 着いてから、何を しますか。",
+     "choices": [
+      "音楽を 聞きます。",
+      "すぐ 授業に 出ます。",
+      "図書館で 勉強します。",
+      "日本語の 本を 買います。"
+     ],
+     "answer": 2,
+     "why": "授業の まえに 図書館で 勉強する ことが できます.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n5-mock1-r6",
+   "type": "info",
+   "title": "さくら映画館",
+   "text": [
+    "さくら映画館　今週の 映画",
+    "「青い 海」　10:00　13:00　16:00（2時間）",
+    "「山の 家」　11:00　14:30　18:00（1時間半）",
+    "「ねこの 一日」　9:30　12:00（1時間）"
+   ],
+   "kana": [
+    "さくらえいがかん　こんしゅうの えいが",
+    "「あおい うみ」　じゅうじ　じゅうさんじ　じゅうろくじ（にじかん）",
+    "「やまの いえ」　じゅういちじ　じゅうよじはん　じゅうはちじ（いちじかんはん）",
+    "「ねこの いちにち」　くじはん　じゅうにじ（いちじかん）"
+   ],
+   "en": [
+    "Sakura Cinema — this week's films",
+    "\"Blue Sea\" 10:00, 13:00, 16:00 (2 hours)",
+    "\"House in the Mountains\" 11:00, 14:30, 18:00 (1.5 hours)",
+    "\"A Cat's Day\" 9:30, 12:00 (1 hour)"
+   ],
+   "questions": [
+    {
+     "id": "n5-mock1-r6-q1",
+     "q": "リーさんは 午後 1時に 映画館に 着きます。4時までに うちへ 帰りたいです。映画館から うちまで 30分 かかります。どの 映画を 見ますか。",
+     "choices": [
+      "「山の 家」の 2時半",
+      "「ねこの 一日」の 12時",
+      "「青い 海」の 1時",
+      "「青い 海」の 4時"
+     ],
+     "answer": 2,
+     "why": "13:00 + 2 h = 15:00, home by 15:30. 山の家 ends 16:00; 12時 is before he arrives.",
+     "shuffled": true
+    }
+   ]
+  }
+ ]
+}

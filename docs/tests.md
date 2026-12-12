@@ -46,4 +46,28 @@ A lesson test uses about 10 generated questions plus the 10 hand-written ones.
 
 `grammar` lists the grammar point ids each question tests, so a wrong answer can link straight back to the explanation.
 
-Checkpoint tests (every 5 lessons) draw questions from all five lessons' files plus generated ones. The N5 mock exam adds reading passages and listening, which come later.
+## Checkpoint tests and the N5 mock exam
+
+| Test | When | Vocabulary (generated + `vocab`) | Grammar (`grammar` + `order`) | Reading | Listening |
+|---|---|---|---|---|---|
+| Checkpoint 1–5 | after lessons 5, 10, 15, 20, 25 | 10 questions, mostly from the last 5 lessons | 10 questions from the last 5 lessons' test files | `data/n5/reading/checkpoint-N.json` (10 questions) | `data/n5/listening/checkpoint-N.json` (9 items) |
+| N5 mock exam | after lesson 25 | 文字・語彙 20 min: 問題1 kanji reading ×7, 問題2 orthography ×5, 問題3 context ×6, 問題4 paraphrase ×3 | 文法・読解 40 min: 問題1 grammar ×9 and 問題2 ★ order ×4 from all 25 lessons | the same section: `reading/mock-1.json` (text grammar ×5, 3 short, 1 mid with 2 questions, 1 info) | 30 min: `listening/mock-1.json` (task ×7, point ×6, expression ×5, response ×6) |
+
+Checkpoint and mock reading and listening only use grammar up to the lesson in `uptoLesson`. Pick vocab and grammar questions at random, but never two that test the same word or grammar point.
+
+Mock exam scoring, like the real N5: 文字・語彙 + 文法・読解 is worth 120 points and 聴解 is worth 60 points. Each section's points are split evenly across its questions. Pass with 80/180 overall, at least 38/120 in the first part and at least 19/60 in listening. Checkpoints pass at 70%, like lesson tests.
+
+### Reading (`data/n5/reading/*.json`)
+
+`passages[]`: `id`, `type` (`text-grammar` | `short` | `mid` | `info`), `title`, and `text` / `kana` / `en` as matching arrays of lines. `text-grammar` passages mark blanks ［１］… in the text. `questions[]`: `id`, `q`, 4 `choices`, `answer`, `why`. Show `kana` as furigana help or a hint, and `en` only after the learner answers.
+
+### Listening (`data/n5/listening/*.json`)
+
+`items[]`: `id`, `type`, `script[]` of `{speaker: M|F|N, ja, kana}`, `choices`, `answer`, `why`.
+- `task` / `point` (4 choices): `intro` is read first, then the `script`, then the `question` is read again. `en` gives a short summary to show after the learner answers.
+- `expression` (3 choices): `situation` {ja, kana, en}; `script` is empty. The choices themselves are spoken.
+- `response` (3 choices): one spoken line, then the choices are spoken.
+
+Audio is planned as text-to-speech from `ja`, with one voice per speaker. Until audio exists, the site can play the script line by line as text.
+
+Check the sets with `python3 -I tools/check_sets.py`, and cross-check kana readings with `python3 tools/check_set_readings.py 'data/n5/*/*.json'`.
