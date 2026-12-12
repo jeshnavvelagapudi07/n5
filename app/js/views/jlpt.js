@@ -18,7 +18,7 @@ import { choicePanel, scene } from "../pictures.js";
 
 export const EXAMS = 5;
 /** Mock exams 1..OWN_SETS have reading and listening written just for them (data/n5/reading/mock-N.json and data/n5/listening/mock-N.json). */
-const OWN_SETS = 4;
+const OWN_SETS = 5;
 const CIRCLED = ["①", "②", "③", "④"];
 
 /* Points per もんだい. The JLPT uses scaled scores and doesn't publish per-question points;

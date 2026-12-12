@@ -172,7 +172,7 @@ function umbrella(color, long, handle) {
 
 const NOUN = { ジュース: "cup-with-straw", ワイン: "wine-glass", ビール: "beer-mug", 鉛筆: "pencil", ボールペン: "pen", 消しゴム: "eraser", 辞書: "blue-book", お弁当: "bento-box",
   水: "bottle", 帽子: "billed-cap", 傘: "closed-umbrella", 花: "bouquet", ケーキ: "shortcake", 本: "open-book", 牛乳: "glass-of-milk", 卵: "egg", サンドイッチ: "sandwich",
-  そば: "steaming-bowl", カレー: "curry-rice", りんご: "red-apple", かばん: "handbag" };
+  そば: "steaming-bowl", カレー: "curry-rice", りんご: "red-apple", かばん: "handbag", かぎ: "key", 財布: "purse", 携帯電話: "mobile-phone" };
 const PLACE = { 入り口: "door", 駅の前: "station" };
 // Activities and weather: the words → one or two illustrations.
 const SCENE_CHOICE = {
@@ -202,6 +202,9 @@ const IDEA = {
   頭が痛かったですから: [["face-with-head-bandage"]],
   駅の前のレストラン: [["station"], ["fork-and-knife-with-plate"]], 会社の食堂: [["office-building"], ["fork-and-knife-with-plate"]], 公園: [["national-park"]], うち: [["house"]],
   電話をかけます: [["mobile-phone"]],
+  日本の会社で働きたいですから: [["office-building"], ["man-office-worker"]], 日本人の友達がいますから: [["busts-in-silhouette"], ["red-heart"]],
+  日本のアニメが好きですから: [["television"], ["red-heart"]], 日本へ旅行に行きますから: [["airplane"], ["luggage"]],
+  図書館: [["books"]], 病院: [["hospital"]], 郵便局: [["japanese-post-office"]],
   傘を電車に忘れましたから: [["closed-umbrella"], ["train"]], 古い傘が壊れましたから: [["closed-umbrella", "no"]], 安かったですから: [["yen-banknote"], ["down-arrow"]],
   きれいでしたから: [["closed-umbrella"], ["sparkles"]],
   温泉に入りました: [["hot-springs"]], 山に登りました: [["mountain"], ["person-walking-light"]], 海で泳ぎました: [["person-swimming-light"]], 買い物をしました: [["shopping-bags"]],
@@ -305,6 +308,10 @@ export function choicePanel(choices, question = "") {
 const M = "man-standing-light", F = "woman-standing-light", F2 = "woman-standing-medium-light";
 // me speaks (the arrow); other is who they speak to, with a short label; prop is the thing; mark is a small sign over me.
 const SCENES = [
+  [/プレゼントを もらい/, { place: "house", me: F, other: M, label: "友達", prop: "wrapped-gift", at: "hand-b" }],
+  [/寝る 前/, { place: "house", me: F, other: M, label: "家族", prop: "bed", at: "shelf" }],
+  [/遅れて/, { place: "school", me: M, other: F, label: "先生", prop: "alarm-clock", at: "sky" }],
+  [/初めて 会った/, { place: "office-building", me: M, other: F, prop: "handshake", at: "between" }],
   [/人の 前を 通/, { place: "train", me: F, other: M, prop: "chair", at: "between" }],
   [/会社の 人より 先に/, { place: "office-building", me: M, other: F, label: "会社の人", prop: "briefcase", at: "hand" }],
   [/家を 出/, { place: "house", me: M, other: F2, label: "母", prop: "backpack", at: "hand" }],

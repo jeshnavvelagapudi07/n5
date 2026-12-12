@@ -1,0 +1,299 @@
+{
+ "set": "mock-5",
+ "uptoLesson": 25,
+ "passages": [
+  {
+   "id": "n5-mock5-r1",
+   "type": "text-grammar",
+   "title": "わたしの 趣味",
+   "text": [
+    "わたしの 趣味は 料理［１］ 作る ことです。",
+    "毎週 日曜日に 母［２］ 料理を 習って います。",
+    "先週は カレーを 作りました。少し 辛かった［３］、おいしかったです。",
+    "来週は 友達を 家に 呼んで、ケーキを ［４］ つもりです。",
+    "料理は 楽しい［５］、毎週 がんばります。"
+   ],
+   "kana": [
+    "わたしの しゅみは りょうり［１］ つくる ことです。",
+    "まいしゅう にちようびに はは［２］ りょうりを ならって います。",
+    "せんしゅうは カレーを つくりました。すこし からかった［３］、おいしかったです。",
+    "らいしゅうは ともだちを いえに よんで、ケーキを ［４］ つもりです。",
+    "りょうりは たのしい［５］、まいしゅう がんばります。"
+   ],
+   "en": [
+    "My hobby is cooking.",
+    "Every Sunday I learn cooking from my mother.",
+    "Last week I made curry. It was a little spicy, but tasty.",
+    "Next week I plan to invite friends home and make a cake.",
+    "Cooking is fun, so I'll keep at it every week."
+   ],
+   "questions": [
+    {
+     "id": "n5-mock5-r1-q1",
+     "q": "［１］",
+     "choices": [
+      "が",
+      "に",
+      "で",
+      "を"
+     ],
+     "answer": 3,
+     "why": "Object of 作る: 料理を 作る こと.",
+     "shuffled": true
+    },
+    {
+     "id": "n5-mock5-r1-q2",
+     "q": "［２］",
+     "choices": [
+      "で",
+      "に",
+      "を",
+      "へ"
+     ],
+     "answer": 1,
+     "why": "Learning from someone: 母に 習います.",
+     "shuffled": true
+    },
+    {
+     "id": "n5-mock5-r1-q3",
+     "q": "［３］",
+     "choices": [
+      "ですし",
+      "ですから",
+      "でして",
+      "ですが"
+     ],
+     "answer": 3,
+     "why": "But: 辛かったですが、おいしかったです.",
+     "shuffled": true
+    },
+    {
+     "id": "n5-mock5-r1-q4",
+     "q": "［４］",
+     "choices": [
+      "作る",
+      "作って",
+      "作りました",
+      "作った"
+     ],
+     "answer": 0,
+     "why": "Dictionary form before つもり.",
+     "shuffled": true
+    },
+    {
+     "id": "n5-mock5-r1-q5",
+     "q": "［５］",
+     "choices": [
+      "ですから",
+      "ですが",
+      "のに",
+      "でも"
+     ],
+     "answer": 0,
+     "why": "Reason: 楽しいですから.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n5-mock5-r2",
+   "type": "short",
+   "title": "マンションの お知らせ",
+   "text": [
+    "3月10日（土）9:00〜12:00",
+    "エレベーターを 調べますから、使う ことが できません。",
+    "階段を 使って ください。"
+   ],
+   "kana": [
+    "さんがつ とおか（ど）くじ〜じゅうにじ",
+    "エレベーターを しらべますから、つかう ことが できません。",
+    "かいだんを つかって ください。"
+   ],
+   "en": [
+    "Saturday 10 March, 9:00–12:00",
+    "The lift will be inspected and can't be used.",
+    "Please use the stairs."
+   ],
+   "questions": [
+    {
+     "id": "n5-mock5-r2-q1",
+     "q": "3月10日の 10時に、何を 使いますか。",
+     "choices": [
+      "エレベーター",
+      "階段",
+      "車",
+      "自転車"
+     ],
+     "answer": 1,
+     "why": "9時から 12時まで エレベーターは 使えません → 階段.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n5-mock5-r3",
+   "type": "short",
+   "title": "友達への メモ",
+   "text": [
+    "ケンさん",
+    "さっき 電話を しましたが、出ませんでしたから、メモを 書きます。",
+    "あしたの 授業の 教科書を 貸して ください。わたしのは 学校に あります。",
+    "夜 8時ごろ 取りに 来ます。リー"
+   ],
+   "kana": [
+    "ケンさん",
+    "さっき でんわを しましたが、でませんでしたから、メモを かきます。",
+    "あしたの じゅぎょうの きょうかしょを かして ください。わたしのは がっこうに あります。",
+    "よる はちじごろ とりに きます。リー"
+   ],
+   "en": [
+    "Ken,",
+    "I called earlier but you didn't answer, so I'm writing a note.",
+    "Please lend me the textbook for tomorrow's class. Mine is at school.",
+    "I'll come to get it around 8 tonight. Lee"
+   ],
+   "questions": [
+    {
+     "id": "n5-mock5-r3-q1",
+     "q": "リーさんは どうして ケンさんの 教科書が 要りますか。",
+     "choices": [
+      "自分の 教科書が 学校に ありますから",
+      "教科書を なくしましたから",
+      "ケンさんが 電話に 出ませんでしたから",
+      "教科書を 買いたいですから"
+     ],
+     "answer": 0,
+     "why": "わたしのは 学校に あります.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n5-mock5-r4",
+   "type": "short",
+   "title": "わたしの 朝",
+   "text": [
+    "わたしは 毎朝 6時に 起きて、30分 走ります。",
+    "それから シャワーを 浴びて、朝ご飯を 食べます。",
+    "8時に 家を 出ます。"
+   ],
+   "kana": [
+    "わたしは まいあさ ろくじに おきて、さんじゅっぷん はしります。",
+    "それから シャワーを あびて、あさごはんを たべます。",
+    "はちじに いえを でます。"
+   ],
+   "en": [
+    "Every morning I get up at 6 and run for 30 minutes.",
+    "Then I take a shower and eat breakfast.",
+    "I leave home at 8."
+   ],
+   "questions": [
+    {
+     "id": "n5-mock5-r4-q1",
+     "q": "この 人は 朝ご飯の 前に 何を しますか。",
+     "choices": [
+      "家を 出ます",
+      "シャワーだけ 浴びます",
+      "何も しません",
+      "走って、シャワーを 浴びます"
+     ],
+     "answer": 3,
+     "why": "6時に 起きて 走ります。それから シャワー、それから 朝ご飯.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n5-mock5-r5",
+   "type": "mid",
+   "title": "初めての アルバイト",
+   "text": [
+    "わたしは 先月から レストランで アルバイトを して います。",
+    "初めは 日本語が よく わかりませんでしたから、とても 大変でした。",
+    "でも、店の 人が いつも ゆっくり 話しましたから、少しずつ わかりました。",
+    "今は お客さんと 話す ことも できます。",
+    "アルバイトで 日本語が 上手に なりましたから、とても うれしいです。"
+   ],
+   "kana": [
+    "わたしは せんげつから レストランで アルバイトを して います。",
+    "はじめは にほんごが よく わかりませんでしたから、とても たいへんでした。",
+    "でも、みせの ひとが いつも ゆっくり はなしましたから、すこしずつ わかりました。",
+    "いまは おきゃくさんと はなす ことも できます。",
+    "アルバイトで にほんごが じょうずに なりましたから、とても うれしいです。"
+   ],
+   "en": [
+    "Since last month I've been working part-time at a restaurant.",
+    "At first I didn't understand Japanese well, so it was very hard.",
+    "But the staff always spoke slowly, so little by little I understood.",
+    "Now I can even talk with customers.",
+    "My Japanese has got better through the job, so I'm very happy."
+   ],
+   "questions": [
+    {
+     "id": "n5-mock5-r5-q1",
+     "q": "どうして 初めは 大変でしたか。",
+     "choices": [
+      "日本語が よく わかりませんでしたから",
+      "店の 人が 速く 話しましたから",
+      "仕事が 長かったですから",
+      "お客さんが 多かったですから"
+     ],
+     "answer": 0,
+     "why": "日本語が よく わかりませんでしたから、大変でした.",
+     "shuffled": true
+    },
+    {
+     "id": "n5-mock5-r5-q2",
+     "q": "この 人は 今 どうですか。",
+     "choices": [
+      "まだ 日本語が わかりません",
+      "アルバイトを やめたいです",
+      "お客さんと 話す ことが できます",
+      "店の 人と 話しません"
+     ],
+     "answer": 2,
+     "why": "今は お客さんと 話す ことも できます.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n5-mock5-r6",
+   "type": "info",
+   "title": "さくら美術館",
+   "text": [
+    "さくら美術館",
+    "開いて いる 時間：9:30〜17:00（金曜日は 20:00まで）",
+    "休み：月曜日",
+    "入館料：大人 800円　学生 500円　小学生 無料"
+   ],
+   "kana": [
+    "さくらびじゅつかん",
+    "あいて いる じかん：くじはん〜ごご ごじ（きんようびは ごご はちじまで）",
+    "やすみ：げつようび",
+    "にゅうかんりょう：おとな はっぴゃくえん　がくせい ごひゃくえん　しょうがくせい むりょう"
+   ],
+   "en": [
+    "Sakura Art Museum",
+    "Opening hours: 9:30–17:00 (Fridays until 20:00)",
+    "Closed: Mondays",
+    "Admission: adults 800 yen, students 500 yen, primary school children free"
+   ],
+   "questions": [
+    {
+     "id": "n5-mock5-r6-q1",
+     "q": "会社員の アンナさんは 仕事の あとで 美術館へ 行きたいです。仕事は 6時に 終わります。何曜日に 行きますか。",
+     "choices": [
+      "水曜日",
+      "月曜日",
+      "日曜日",
+      "金曜日"
+     ],
+     "answer": 3,
+     "why": "After 6 p.m. it's open only on Friday (until 20:00).",
+     "shuffled": true
+    }
+   ]
+  }
+ ]
+}
