@@ -1,5 +1,331 @@
 {
  "lesson": 23,
  "about": "Original fill-in-the-blank sentences, one per word. choices[answer] is right; shuffle when shown.",
- "questions": []
+ "questions": [
+  {
+   "id": "s-n5-l23-v1",
+   "word": "n5-l23-v1",
+   "q": "わからない とき、せんせいに （　） ください。",
+   "choices": [
+    "きいて",
+    "まわして",
+    "ひいて",
+    "さわって"
+   ],
+   "answer": 0,
+   "en": "When you don't understand, please ask the teacher."
+  },
+  {
+   "id": "s-n5-l23-v2",
+   "word": "n5-l23-v2",
+   "q": "この つまみを みぎへ （　）と、おとが おおきく なります。",
+   "choices": [
+    "まわす",
+    "ひく",
+    "かえる",
+    "わたる"
+   ],
+   "answer": 0,
+   "en": "If you turn this knob to the right, the sound gets louder."
+  },
+  {
+   "id": "s-n5-l23-v3",
+   "word": "n5-l23-v3",
+   "q": "この ドアは おさないで、（　） ください。",
+   "choices": [
+    "ひいて",
+    "まわして",
+    "さわって",
+    "わたって"
+   ],
+   "answer": 0,
+   "en": "Don't push this door; please pull it."
+  },
+  {
+   "id": "s-n5-l23-v4",
+   "word": "n5-l23-v4",
+   "q": "サイズが ちいさいです。おおきいのに （　） ください。",
+   "choices": [
+    "かえて",
+    "まがって",
+    "わたって",
+    "さわって"
+   ],
+   "answer": 0,
+   "en": "The size is small. Please change it to a bigger one."
+  },
+  {
+   "id": "s-n5-l23-v5",
+   "word": "n5-l23-v5",
+   "q": "あぶないですから、さわらないで ください。…はい、（　）。",
+   "choices": [
+    "さわりません",
+    "でません",
+    "あるきません",
+    "まがりません"
+   ],
+   "answer": 0,
+   "en": "It's dangerous, so please don't touch it. – OK, I won't touch it."
+  },
+  {
+   "id": "s-n5-l23-v6",
+   "word": "n5-l23-v6",
+   "q": "この ボタンを おすと、おつりが （　）。",
+   "choices": [
+    "でます",
+    "まわします",
+    "ひきます",
+    "わたります"
+   ],
+   "answer": 0,
+   "en": "When you press this button, the change comes out."
+  },
+  {
+   "id": "s-n5-l23-v7",
+   "word": "n5-l23-v7",
+   "q": "えきまで （　） １０ぷんです。",
+   "choices": [
+    "あるいて",
+    "まがって",
+    "わたって",
+    "ひいて"
+   ],
+   "answer": 0,
+   "en": "It's 10 minutes to the station on foot."
+  },
+  {
+   "id": "s-n5-l23-v8",
+   "word": "n5-l23-v8",
+   "q": "この はしを （　）と、こうえんが あります。",
+   "choices": [
+    "わたる",
+    "まわす",
+    "ひく",
+    "さわる"
+   ],
+   "answer": 0,
+   "en": "When you cross this bridge, there's a park."
+  },
+  {
+   "id": "s-n5-l23-v9",
+   "word": "n5-l23-v9",
+   "q": "つぎの かどを みぎへ （　） ください。",
+   "choices": [
+    "まがって",
+    "わたって",
+    "まわして",
+    "ひいて"
+   ],
+   "answer": 0,
+   "en": "Please turn right at the next corner."
+  },
+  {
+   "id": "s-n5-l23-v10",
+   "word": "n5-l23-v10",
+   "q": "かぞくが いませんから、（　）です。",
+   "choices": [
+    "さびしい",
+    "つよい",
+    "あまい",
+    "おもい"
+   ],
+   "answer": 0,
+   "en": "My family isn't here, so I'm lonely."
+  },
+  {
+   "id": "s-n5-l23-v11",
+   "word": "n5-l23-v11",
+   "q": "この ボタンを おすと、（　）が でます。あついですから きを つけて。",
+   "choices": [
+    "おゆ",
+    "おと",
+    "みち",
+    "かど"
+   ],
+   "answer": 0,
+   "en": "Press this button and hot water comes out. It's hot, so be careful."
+  },
+  {
+   "id": "s-n5-l23-v12",
+   "word": "n5-l23-v12",
+   "q": "ラジオの （　）が ちいさいです。",
+   "choices": [
+    "おと",
+    "おゆ",
+    "サイズ",
+    "かど"
+   ],
+   "answer": 0,
+   "en": "The radio's sound is quiet."
+  },
+  {
+   "id": "s-n5-l23-v13",
+   "word": "n5-l23-v13",
+   "q": "この シャツの （　）は ちょっと おおきいです。",
+   "choices": [
+    "サイズ",
+    "こしょう",
+    "おと",
+    "みち"
+   ],
+   "answer": 0,
+   "en": "The size of this shirt is a little big."
+  },
+  {
+   "id": "s-n5-l23-v14",
+   "word": "n5-l23-v14",
+   "q": "エアコンが （　）です。しゅうりして ください。",
+   "choices": [
+    "こしょう",
+    "サイズ",
+    "おゆ",
+    "おと"
+   ],
+   "answer": 0,
+   "en": "The air conditioner is broken. Please repair it."
+  },
+  {
+   "id": "s-n5-l23-v15",
+   "word": "n5-l23-v15",
+   "q": "えきへ いく （　）を おしえて ください。",
+   "choices": [
+    "みち",
+    "おと",
+    "おゆ",
+    "サイズ"
+   ],
+   "answer": 0,
+   "en": "Please tell me the way to the station."
+  },
+  {
+   "id": "s-n5-l23-v16",
+   "word": "n5-l23-v16",
+   "q": "つぎの （　）を ひだりへ まがって ください。しんごうが あります。",
+   "choices": [
+    "こうさてん",
+    "ちゅうしゃじょう",
+    "たてもの",
+    "おゆ"
+   ],
+   "answer": 0,
+   "en": "Please turn left at the next intersection. There's a traffic light."
+  },
+  {
+   "id": "s-n5-l23-v17",
+   "word": "n5-l23-v17",
+   "q": "（　）が あかですから、わたっては いけません。",
+   "choices": [
+    "しんごう",
+    "はし",
+    "かど",
+    "たてもの"
+   ],
+   "answer": 0,
+   "en": "The light is red, so you mustn't cross."
+  },
+  {
+   "id": "s-n5-l23-v18",
+   "word": "n5-l23-v18",
+   "q": "あの （　）を みぎへ まがると、ぎんこうが あります。",
+   "choices": [
+    "かど",
+    "おゆ",
+    "おと",
+    "サイズ"
+   ],
+   "answer": 0,
+   "en": "Turn right at that corner and there's a bank."
+  },
+  {
+   "id": "s-n5-l23-v19",
+   "word": "n5-l23-v19",
+   "q": "かわの うえに ふるい （　）が あります。",
+   "choices": [
+    "はし",
+    "かど",
+    "みち",
+    "しんごう"
+   ],
+   "answer": 0,
+   "en": "There's an old bridge over the river."
+  },
+  {
+   "id": "s-n5-l23-v20",
+   "word": "n5-l23-v20",
+   "q": "くるまで きましたから、（　）に とめました。",
+   "choices": [
+    "ちゅうしゃじょう",
+    "こうさてん",
+    "しんごう",
+    "はし"
+   ],
+   "answer": 0,
+   "en": "I came by car, so I parked in the parking lot."
+  },
+  {
+   "id": "s-n5-l23-v21",
+   "word": "n5-l23-v21",
+   "q": "あの しろい （　）は びょういんです。",
+   "choices": [
+    "たてもの",
+    "みち",
+    "かど",
+    "はし"
+   ],
+   "answer": 0,
+   "en": "That white building is a hospital."
+  },
+  {
+   "id": "s-n5-l23-v22",
+   "word": "n5-l23-v22",
+   "q": "この ことばは （　） れんしゅうしました。",
+   "choices": [
+    "なんかいも",
+    "いちども",
+    "もうすぐ",
+    "だんだん"
+   ],
+   "answer": 0,
+   "en": "I practiced this word many times."
+  },
+  {
+   "id": "s-n5-l23-v23",
+   "word": "n5-l23-v23",
+   "q": "みぎから ２ばん（　）の ひとが わたしの あにです。",
+   "choices": [
+    "め",
+    "まい",
+    "だい",
+    "かい"
+   ],
+   "answer": 0,
+   "en": "The second person from the right is my older brother."
+  },
+  {
+   "id": "s-n5-l23-v24",
+   "word": "n5-l23-v24",
+   "q": "（　）は ほうりゅうじを つくりました。",
+   "choices": [
+    "しょうとくたいし",
+    "かぐやひめ",
+    "ガリレオ",
+    "かつしかほくさい"
+   ],
+   "answer": 0,
+   "en": "Prince Shotoku built Horyuji."
+  },
+  {
+   "id": "s-n5-l23-v25",
+   "word": "n5-l23-v25",
+   "q": "ならの （　）は せかいで いちばん ふるい きの たてものです。",
+   "choices": [
+    "ほうりゅうじ",
+    "きんかくじ",
+    "ばんりの ちょうじょう",
+    "とうきょうスカイツリー"
+   ],
+   "answer": 0,
+   "en": "Horyuji in Nara is the oldest wooden building in the world."
+  }
+ ]
 }

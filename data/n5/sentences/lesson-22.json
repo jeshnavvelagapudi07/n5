@@ -1,5 +1,396 @@
 {
  "lesson": 22,
  "about": "Original fill-in-the-blank sentences, one per word. choices[answer] is right; shuffle when shown.",
- "questions": []
+ "questions": [
+  {
+   "id": "s-n5-l22-v1",
+   "word": "n5-l22-v1",
+   "q": "しろい シャツを （　） ひとが たなかさんです。",
+   "choices": [
+    "きて いる",
+    "はいて いる",
+    "かぶって いる",
+    "かけて いる"
+   ],
+   "answer": 0,
+   "en": "The person wearing a white shirt is Mr. Tanaka."
+  },
+  {
+   "id": "s-n5-l22-v2",
+   "word": "n5-l22-v2",
+   "q": "くろい くつを （　） ひとは だれですか。",
+   "choices": [
+    "はいて いる",
+    "きて いる",
+    "かぶって いる",
+    "かけて いる"
+   ],
+   "answer": 0,
+   "en": "Who is the person wearing black shoes?"
+  },
+  {
+   "id": "s-n5-l22-v3",
+   "word": "n5-l22-v3",
+   "q": "あかい ぼうしを （　） こどもが いますね。",
+   "choices": [
+    "かぶって いる",
+    "はいて いる",
+    "きて いる",
+    "して いる"
+   ],
+   "answer": 0,
+   "en": "There's a child wearing a red hat."
+  },
+  {
+   "id": "s-n5-l22-v4",
+   "word": "n5-l22-v4",
+   "q": "めがねを （　） ひとが やまださんです。",
+   "choices": [
+    "かけて いる",
+    "かぶって いる",
+    "はいて いる",
+    "きて いる"
+   ],
+   "answer": 0,
+   "en": "The person wearing glasses is Mr. Yamada."
+  },
+  {
+   "id": "s-n5-l22-v5",
+   "word": "n5-l22-v5",
+   "q": "あおい ネクタイを （　） ひとが ぶちょうです。",
+   "choices": [
+    "して いる",
+    "はいて いる",
+    "かぶって いる",
+    "かけて いる"
+   ],
+   "answer": 0,
+   "en": "The person wearing a blue tie is the department head."
+  },
+  {
+   "id": "s-n5-l22-v6",
+   "word": "n5-l22-v6",
+   "q": "わたしは １９９９ねんに とうきょうで （　）。",
+   "choices": [
+    "うまれました",
+    "すみました",
+    "あるきました",
+    "つきました"
+   ],
+   "answer": 0,
+   "en": "I was born in Tokyo in 1999."
+  },
+  {
+   "id": "s-n5-l22-v7",
+   "word": "n5-l22-v7",
+   "q": "これは （　）の いえです。かぞく ４にんで すんで います。",
+   "choices": [
+    "わたしたち",
+    "ぼく",
+    "きみ",
+    "みなさん"
+   ],
+   "answer": 0,
+   "en": "This is our house. The four of us live here."
+  },
+  {
+   "id": "s-n5-l22-v8",
+   "word": "n5-l22-v8",
+   "q": "さむいですから、（　）を きて いきます。",
+   "choices": [
+    "コート",
+    "ケーキ",
+    "ロボット",
+    "ユーモア"
+   ],
+   "answer": 0,
+   "en": "It's cold, so I'll wear a coat."
+  },
+  {
+   "id": "s-n5-l22-v9",
+   "word": "n5-l22-v9",
+   "q": "ははが あんだ （　）は あたたかいです。",
+   "choices": [
+    "セーター",
+    "ケーキ",
+    "ロボット",
+    "べんとう"
+   ],
+   "answer": 0,
+   "en": "The sweater my mother knitted is warm."
+  },
+  {
+   "id": "s-n5-l22-v10",
+   "word": "n5-l22-v10",
+   "q": "かいしゃへ （　）を きて いきます。ネクタイも します。",
+   "choices": [
+    "スーツ",
+    "ふとん",
+    "ケーキ",
+    "ロボット"
+   ],
+   "answer": 0,
+   "en": "I wear a suit to work. I wear a tie too."
+  },
+  {
+   "id": "s-n5-l22-v11",
+   "word": "n5-l22-v11",
+   "q": "なつは あついですから、（　）を かぶって ください。",
+   "choices": [
+    "ぼうし",
+    "めがね",
+    "コート",
+    "セーター"
+   ],
+   "answer": 0,
+   "en": "It's hot in summer, so please wear a hat."
+  },
+  {
+   "id": "s-n5-l22-v12",
+   "word": "n5-l22-v12",
+   "q": "め が わるいですから、（　）を かけます。",
+   "choices": [
+    "めがね",
+    "ぼうし",
+    "スーツ",
+    "ふとん"
+   ],
+   "answer": 0,
+   "en": "My eyes are bad, so I wear glasses."
+  },
+  {
+   "id": "s-n5-l22-v13",
+   "word": "n5-l22-v13",
+   "q": "たんじょうびに いちごの （　）を たべました。",
+   "choices": [
+    "ケーキ",
+    "コート",
+    "めがね",
+    "ふとん"
+   ],
+   "answer": 0,
+   "en": "I ate a strawberry cake on my birthday."
+  },
+  {
+   "id": "s-n5-l22-v14",
+   "word": "n5-l22-v14",
+   "q": "ははが つくった （　）を もって がっこうへ いきます。",
+   "choices": [
+    "おべんとう",
+    "おしいれ",
+    "やちん",
+    "わしつ"
+   ],
+   "answer": 0,
+   "en": "I take the lunch box my mother made to school."
+  },
+  {
+   "id": "s-n5-l22-v15",
+   "word": "n5-l22-v15",
+   "q": "この （　）は ひとと はなす ことが できます。",
+   "choices": [
+    "ロボット",
+    "ユーモア",
+    "ふとん",
+    "わしつ"
+   ],
+   "answer": 0,
+   "en": "This robot can talk with people."
+  },
+  {
+   "id": "s-n5-l22-v16",
+   "word": "n5-l22-v16",
+   "q": "やまださんは （　）が ありますから、いっしょに いると たのしいです。",
+   "choices": [
+    "ユーモア",
+    "ロボット",
+    "やちん",
+    "おしいれ"
+   ],
+   "answer": 0,
+   "en": "Mr. Yamada has a sense of humor, so it's fun to be with him."
+  },
+  {
+   "id": "s-n5-l22-v17",
+   "word": "n5-l22-v17",
+   "q": "あしたは （　）が わるいです。ほかの ひは どうですか。",
+   "choices": [
+    "つごう",
+    "ユーモア",
+    "やちん",
+    "わしつ"
+   ],
+   "answer": 0,
+   "en": "Tomorrow doesn't suit me. How about another day?"
+  },
+  {
+   "id": "s-n5-l22-v18",
+   "word": "n5-l22-v18",
+   "q": "わたしは （　） この みせで ほんを かいます。",
+   "choices": [
+    "よく",
+    "えーと",
+    "では",
+    "こちら"
+   ],
+   "answer": 0,
+   "en": "I often buy books at this shop."
+  },
+  {
+   "id": "s-n5-l22-v19",
+   "word": "n5-l22-v19",
+   "q": "アパートは なんにんで すみますか。…（　）、３にんです。",
+   "choices": [
+    "えーと",
+    "では",
+    "よく",
+    "おめでとう"
+   ],
+   "answer": 0,
+   "en": "How many people will live in the apartment? – Let me see, three."
+  },
+  {
+   "id": "s-n5-l22-v20",
+   "word": "n5-l22-v20",
+   "q": "けっこんしました。…（　）。",
+   "choices": [
+    "おめでとう ございます",
+    "おさがしですか",
+    "では",
+    "えーと"
+   ],
+   "answer": 0,
+   "en": "I got married. – Congratulations!"
+  },
+  {
+   "id": "s-n5-l22-v21",
+   "word": "n5-l22-v21",
+   "q": "いらっしゃいませ。アパートを （　）。…はい、えきの ちかくが いいです。",
+   "choices": [
+    "おさがしですか",
+    "おめでとう ございます",
+    "えーと",
+    "では"
+   ],
+   "answer": 0,
+   "en": "Welcome. Are you looking for an apartment? – Yes, near the station would be good."
+  },
+  {
+   "id": "s-n5-l22-v22",
+   "word": "n5-l22-v22",
+   "q": "この へやが いいです。…（　）、あした みに いきましょう。",
+   "choices": [
+    "では",
+    "えーと",
+    "よく",
+    "こちら"
+   ],
+   "answer": 0,
+   "en": "I like this room. – Then let's go and see it tomorrow."
+  },
+  {
+   "id": "s-n5-l22-v23",
+   "word": "n5-l22-v23",
+   "q": "（　）は いかがですか。ひろくて、あかるいですよ。",
+   "choices": [
+    "こちら",
+    "えーと",
+    "よく",
+    "では"
+   ],
+   "answer": 0,
+   "en": "How about this one? It's spacious and bright."
+  },
+  {
+   "id": "s-n5-l22-v24",
+   "word": "n5-l22-v24",
+   "q": "この アパートの （　）は ７まんえんです。",
+   "choices": [
+    "やちん",
+    "つごう",
+    "ユーモア",
+    "ふとん"
+   ],
+   "answer": 0,
+   "en": "The rent for this apartment is 70,000 yen."
+  },
+  {
+   "id": "s-n5-l22-v25",
+   "word": "n5-l22-v25",
+   "q": "（　）で ごはんを つくって、たべます。",
+   "choices": [
+    "ダイニングキッチン",
+    "おしいれ",
+    "ふとん",
+    "ぼうし"
+   ],
+   "answer": 0,
+   "en": "I cook and eat in the eat-in kitchen."
+  },
+  {
+   "id": "s-n5-l22-v26",
+   "word": "n5-l22-v26",
+   "q": "たたみの へやを （　）と いいます。",
+   "choices": [
+    "わしつ",
+    "おしいれ",
+    "やちん",
+    "コート"
+   ],
+   "answer": 0,
+   "en": "A tatami room is called a washitsu."
+  },
+  {
+   "id": "s-n5-l22-v27",
+   "word": "n5-l22-v27",
+   "q": "ふとんは （　）に いれます。",
+   "choices": [
+    "おしいれ",
+    "わしつ",
+    "やちん",
+    "ぼうし"
+   ],
+   "answer": 0,
+   "en": "Futons are put in the closet."
+  },
+  {
+   "id": "s-n5-l22-v28",
+   "word": "n5-l22-v28",
+   "q": "わしつで （　）を しいて ねます。",
+   "choices": [
+    "ふとん",
+    "やちん",
+    "ユーモア",
+    "ケーキ"
+   ],
+   "answer": 0,
+   "en": "In a Japanese room you lay out a futon and sleep."
+  },
+  {
+   "id": "s-n5-l22-v29",
+   "word": "n5-l22-v29",
+   "q": "エッフェルとうは （　）に あります。",
+   "choices": [
+    "パリ",
+    "ベトナム",
+    "シンガポール",
+    "ホンコン"
+   ],
+   "answer": 0,
+   "en": "The Eiffel Tower is in Paris."
+  },
+  {
+   "id": "s-n5-l22-v30",
+   "word": "n5-l22-v30",
+   "q": "ちゅうごくの （　）は とても ながいです。",
+   "choices": [
+    "ばんりの ちょうじょう",
+    "ほうりゅうじ",
+    "よしのやま",
+    "きんかくじ"
+   ],
+   "answer": 0,
+   "en": "The Great Wall of China is very long."
+  }
+ ]
 }

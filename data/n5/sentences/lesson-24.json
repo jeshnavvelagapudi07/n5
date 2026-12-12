@@ -1,5 +1,240 @@
 {
  "lesson": 24,
  "about": "Original fill-in-the-blank sentences, one per word. choices[answer] is right; shuffle when shown.",
- "questions": []
+ "questions": [
+  {
+   "id": "s-n5-l24-v1",
+   "word": "n5-l24-v1",
+   "q": "ともだちが わたしに はなを （　）。",
+   "choices": [
+    "くれました",
+    "あげました",
+    "かしました",
+    "おくりました"
+   ],
+   "answer": 0,
+   "en": "My friend gave me flowers."
+  },
+  {
+   "id": "s-n5-l24-v2",
+   "word": "n5-l24-v2",
+   "q": "ちちが じてんしゃを （　） くれました。",
+   "choices": [
+    "なおして",
+    "しょうかいして",
+    "つれて きて",
+    "あんないして"
+   ],
+   "answer": 0,
+   "en": "My father fixed my bicycle for me."
+  },
+  {
+   "id": "s-n5-l24-v3",
+   "word": "n5-l24-v3",
+   "q": "にちようび こどもを こうえんへ （　）。",
+   "choices": [
+    "つれて いきます",
+    "つれて きます",
+    "なおします",
+    "せつめいします"
+   ],
+   "answer": 0,
+   "en": "On Sunday I'll take my child to the park."
+  },
+  {
+   "id": "s-n5-l24-v4",
+   "word": "n5-l24-v4",
+   "q": "あした ともだちを うちへ （　） いいですか。",
+   "choices": [
+    "つれて きても",
+    "つれて いっても",
+    "なおしても",
+    "せつめいしても"
+   ],
+   "answer": 0,
+   "en": "May I bring a friend home tomorrow?"
+  },
+  {
+   "id": "s-n5-l24-v5",
+   "word": "n5-l24-v5",
+   "q": "もう おそいですから、えきまで （　）。",
+   "choices": [
+    "おくりましょう",
+    "しょうかいしましょう",
+    "せつめいしましょう",
+    "なおしましょう"
+   ],
+   "answer": 0,
+   "en": "It's already late, so I'll see you off to the station."
+  },
+  {
+   "id": "s-n5-l24-v6",
+   "word": "n5-l24-v6",
+   "q": "やまださんが いい せんせいを （　） くれました。",
+   "choices": [
+    "しょうかいして",
+    "なおして",
+    "つれて きて",
+    "おくって"
+   ],
+   "answer": 0,
+   "en": "Mr. Yamada introduced a good teacher to me."
+  },
+  {
+   "id": "s-n5-l24-v7",
+   "word": "n5-l24-v7",
+   "q": "ともだちが きょうとを （　） くれました。",
+   "choices": [
+    "あんないして",
+    "なおして",
+    "せつめいして",
+    "しょうかいして"
+   ],
+   "answer": 0,
+   "en": "My friend showed me around Kyoto."
+  },
+  {
+   "id": "s-n5-l24-v8",
+   "word": "n5-l24-v8",
+   "q": "せんせいが ぶんぽうを わかりやすく （　） くれました。",
+   "choices": [
+    "せつめいして",
+    "あんないして",
+    "おくって",
+    "なおして"
+   ],
+   "answer": 0,
+   "en": "The teacher explained the grammar clearly for me."
+  },
+  {
+   "id": "s-n5-l24-v9",
+   "word": "n5-l24-v9",
+   "q": "（　）は ８０さいですが、まいにち さんぽします。",
+   "choices": [
+    "おじいさん",
+    "おばあさん",
+    "わたしたち",
+    "ホームステイ"
+   ],
+   "answer": 0,
+   "en": "Grandpa is 80, but he takes a walk every day."
+  },
+  {
+   "id": "s-n5-l24-v10",
+   "word": "n5-l24-v10",
+   "q": "（　）が おかしを つくって くれました。",
+   "choices": [
+    "おばあさん",
+    "おじいさん",
+    "ぜんぶ",
+    "じゅんび"
+   ],
+   "answer": 0,
+   "en": "Grandma made sweets for me."
+  },
+  {
+   "id": "s-n5-l24-v11",
+   "word": "n5-l24-v11",
+   "q": "パーティーの （　）は もう できましたか。",
+   "choices": [
+    "じゅんび",
+    "ひっこし",
+    "ホームステイ",
+    "おかし"
+   ],
+   "answer": 0,
+   "en": "Are the preparations for the party done yet?"
+  },
+  {
+   "id": "s-n5-l24-v12",
+   "word": "n5-l24-v12",
+   "q": "あした （　）を します。ともだちが てつだって くれます。",
+   "choices": [
+    "ひっこし",
+    "おかし",
+    "ぜんぶ",
+    "ははの ひ"
+   ],
+   "answer": 0,
+   "en": "I'm moving house tomorrow. A friend will help me."
+  },
+  {
+   "id": "s-n5-l24-v13",
+   "word": "n5-l24-v13",
+   "q": "こどもに あまい （　）を あげました。",
+   "choices": [
+    "おかし",
+    "ひっこし",
+    "じゅんび",
+    "ホームステイ"
+   ],
+   "answer": 0,
+   "en": "I gave the children some sweets."
+  },
+  {
+   "id": "s-n5-l24-v14",
+   "word": "n5-l24-v14",
+   "q": "なつやすみに にほんじんの うちで （　）を しました。",
+   "choices": [
+    "ホームステイ",
+    "ひっこし",
+    "おかし",
+    "じぶんで"
+   ],
+   "answer": 0,
+   "en": "In the summer holidays I did a homestay with a Japanese family."
+  },
+  {
+   "id": "s-n5-l24-v15",
+   "word": "n5-l24-v15",
+   "q": "ケーキは （　） たべました。もう ありません。",
+   "choices": [
+    "ぜんぶ",
+    "じぶんで",
+    "ほかに",
+    "すぐ"
+   ],
+   "answer": 0,
+   "en": "I ate all the cake. There's none left."
+  },
+  {
+   "id": "s-n5-l24-v16",
+   "word": "n5-l24-v16",
+   "q": "この セーターは （　） つくりました。",
+   "choices": [
+    "じぶんで",
+    "ぜんぶ",
+    "ほかに",
+    "すぐ"
+   ],
+   "answer": 0,
+   "en": "I made this sweater myself."
+  },
+  {
+   "id": "s-n5-l24-v17",
+   "word": "n5-l24-v17",
+   "q": "（　） なにか いりますか。…いいえ、これで だいじょうぶです。",
+   "choices": [
+    "ほかに",
+    "ぜんぶ",
+    "じぶんで",
+    "すぐ"
+   ],
+   "answer": 0,
+   "en": "Do you need anything else? – No, this is fine."
+  },
+  {
+   "id": "s-n5-l24-v18",
+   "word": "n5-l24-v18",
+   "q": "５がつの （　）に ははに はなを あげました。",
+   "choices": [
+    "ははの ひ",
+    "おしょうがつ",
+    "クリスマス",
+    "ひっこし"
+   ],
+   "answer": 0,
+   "en": "I gave my mother flowers on Mother's Day in May."
+  }
+ ]
 }

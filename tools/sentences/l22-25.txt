@@ -1,0 +1,91 @@
+# id | sentence with （　） | answer | wrong1 | wrong2 | wrong3 | English
+n5-l22-v1|しろい シャツを （　） ひとが たなかさんです。|きて いる|はいて いる|かぶって いる|かけて いる|The person wearing a white shirt is Mr. Tanaka.
+n5-l22-v2|くろい くつを （　） ひとは だれですか。|はいて いる|きて いる|かぶって いる|かけて いる|Who is the person wearing black shoes?
+n5-l22-v3|あかい ぼうしを （　） こどもが いますね。|かぶって いる|はいて いる|きて いる|して いる|There's a child wearing a red hat.
+n5-l22-v4|めがねを （　） ひとが やまださんです。|かけて いる|かぶって いる|はいて いる|きて いる|The person wearing glasses is Mr. Yamada.
+n5-l22-v5|あおい ネクタイを （　） ひとが ぶちょうです。|して いる|はいて いる|かぶって いる|かけて いる|The person wearing a blue tie is the department head.
+n5-l22-v6|わたしは １９９９ねんに とうきょうで （　）。|うまれました|すみました|あるきました|つきました|I was born in Tokyo in 1999.
+n5-l22-v7|これは （　）の いえです。かぞく ４にんで すんで います。|わたしたち|ぼく|きみ|みなさん|This is our house. The four of us live here.
+n5-l22-v8|さむいですから、（　）を きて いきます。|コート|ケーキ|ロボット|ユーモア|It's cold, so I'll wear a coat.
+n5-l22-v9|ははが あんだ （　）は あたたかいです。|セーター|ケーキ|ロボット|べんとう|The sweater my mother knitted is warm.
+n5-l22-v10|かいしゃへ （　）を きて いきます。ネクタイも します。|スーツ|ふとん|ケーキ|ロボット|I wear a suit to work. I wear a tie too.
+n5-l22-v11|なつは あついですから、（　）を かぶって ください。|ぼうし|めがね|コート|セーター|It's hot in summer, so please wear a hat.
+n5-l22-v12|め が わるいですから、（　）を かけます。|めがね|ぼうし|スーツ|ふとん|My eyes are bad, so I wear glasses.
+n5-l22-v13|たんじょうびに いちごの （　）を たべました。|ケーキ|コート|めがね|ふとん|I ate a strawberry cake on my birthday.
+n5-l22-v14|ははが つくった （　）を もって がっこうへ いきます。|おべんとう|おしいれ|やちん|わしつ|I take the lunch box my mother made to school.
+n5-l22-v15|この （　）は ひとと はなす ことが できます。|ロボット|ユーモア|ふとん|わしつ|This robot can talk with people.
+n5-l22-v16|やまださんは （　）が ありますから、いっしょに いると たのしいです。|ユーモア|ロボット|やちん|おしいれ|Mr. Yamada has a sense of humor, so it's fun to be with him.
+n5-l22-v17|あしたは （　）が わるいです。ほかの ひは どうですか。|つごう|ユーモア|やちん|わしつ|Tomorrow doesn't suit me. How about another day?
+n5-l22-v18|わたしは （　） この みせで ほんを かいます。|よく|えーと|では|こちら|I often buy books at this shop.
+n5-l22-v19|アパートは なんにんで すみますか。…（　）、３にんです。|えーと|では|よく|おめでとう|How many people will live in the apartment? – Let me see, three.
+n5-l22-v20|けっこんしました。…（　）。|おめでとう ございます|おさがしですか|では|えーと|I got married. – Congratulations!
+n5-l22-v21|いらっしゃいませ。アパートを （　）。…はい、えきの ちかくが いいです。|おさがしですか|おめでとう ございます|えーと|では|Welcome. Are you looking for an apartment? – Yes, near the station would be good.
+n5-l22-v22|この へやが いいです。…（　）、あした みに いきましょう。|では|えーと|よく|こちら|I like this room. – Then let's go and see it tomorrow.
+n5-l22-v23|（　）は いかがですか。ひろくて、あかるいですよ。|こちら|えーと|よく|では|How about this one? It's spacious and bright.
+n5-l22-v24|この アパートの （　）は ７まんえんです。|やちん|つごう|ユーモア|ふとん|The rent for this apartment is 70,000 yen.
+n5-l22-v25|（　）で ごはんを つくって、たべます。|ダイニングキッチン|おしいれ|ふとん|ぼうし|I cook and eat in the eat-in kitchen.
+n5-l22-v26|たたみの へやを （　）と いいます。|わしつ|おしいれ|やちん|コート|A tatami room is called a washitsu.
+n5-l22-v27|ふとんは （　）に いれます。|おしいれ|わしつ|やちん|ぼうし|Futons are put in the closet.
+n5-l22-v28|わしつで （　）を しいて ねます。|ふとん|やちん|ユーモア|ケーキ|In a Japanese room you lay out a futon and sleep.
+n5-l22-v29|エッフェルとうは （　）に あります。|パリ|ベトナム|シンガポール|ホンコン|The Eiffel Tower is in Paris.
+n5-l22-v30|ちゅうごくの （　）は とても ながいです。|ばんりの ちょうじょう|ほうりゅうじ|よしのやま|きんかくじ|The Great Wall of China is very long.
+n5-l23-v1|わからない とき、せんせいに （　） ください。|きいて|まわして|ひいて|さわって|When you don't understand, please ask the teacher.
+n5-l23-v2|この つまみを みぎへ （　）と、おとが おおきく なります。|まわす|ひく|かえる|わたる|If you turn this knob to the right, the sound gets louder.
+n5-l23-v3|この ドアは おさないで、（　） ください。|ひいて|まわして|さわって|わたって|Don't push this door; please pull it.
+n5-l23-v4|サイズが ちいさいです。おおきいのに （　） ください。|かえて|まがって|わたって|さわって|The size is small. Please change it to a bigger one.
+n5-l23-v5|あぶないですから、さわらないで ください。…はい、（　）。|さわりません|でません|あるきません|まがりません|It's dangerous, so please don't touch it. – OK, I won't touch it.
+n5-l23-v6|この ボタンを おすと、おつりが （　）。|でます|まわします|ひきます|わたります|When you press this button, the change comes out.
+n5-l23-v7|えきまで （　） １０ぷんです。|あるいて|まがって|わたって|ひいて|It's 10 minutes to the station on foot.
+n5-l23-v8|この はしを （　）と、こうえんが あります。|わたる|まわす|ひく|さわる|When you cross this bridge, there's a park.
+n5-l23-v9|つぎの かどを みぎへ （　） ください。|まがって|わたって|まわして|ひいて|Please turn right at the next corner.
+n5-l23-v10|かぞくが いませんから、（　）です。|さびしい|つよい|あまい|おもい|My family isn't here, so I'm lonely.
+n5-l23-v11|この ボタンを おすと、（　）が でます。あついですから きを つけて。|おゆ|おと|みち|かど|Press this button and hot water comes out. It's hot, so be careful.
+n5-l23-v12|ラジオの （　）が ちいさいです。|おと|おゆ|サイズ|かど|The radio's sound is quiet.
+n5-l23-v13|この シャツの （　）は ちょっと おおきいです。|サイズ|こしょう|おと|みち|The size of this shirt is a little big.
+n5-l23-v14|エアコンが （　）です。しゅうりして ください。|こしょう|サイズ|おゆ|おと|The air conditioner is broken. Please repair it.
+n5-l23-v15|えきへ いく （　）を おしえて ください。|みち|おと|おゆ|サイズ|Please tell me the way to the station.
+n5-l23-v16|つぎの （　）を ひだりへ まがって ください。しんごうが あります。|こうさてん|ちゅうしゃじょう|たてもの|おゆ|Please turn left at the next intersection. There's a traffic light.
+n5-l23-v17|（　）が あかですから、わたっては いけません。|しんごう|はし|かど|たてもの|The light is red, so you mustn't cross.
+n5-l23-v18|あの （　）を みぎへ まがると、ぎんこうが あります。|かど|おゆ|おと|サイズ|Turn right at that corner and there's a bank.
+n5-l23-v19|かわの うえに ふるい （　）が あります。|はし|かど|みち|しんごう|There's an old bridge over the river.
+n5-l23-v20|くるまで きましたから、（　）に とめました。|ちゅうしゃじょう|こうさてん|しんごう|はし|I came by car, so I parked in the parking lot.
+n5-l23-v21|あの しろい （　）は びょういんです。|たてもの|みち|かど|はし|That white building is a hospital.
+n5-l23-v22|この ことばは （　） れんしゅうしました。|なんかいも|いちども|もうすぐ|だんだん|I practiced this word many times.
+n5-l23-v23|みぎから ２ばん（　）の ひとが わたしの あにです。|め|まい|だい|かい|The second person from the right is my older brother.
+n5-l23-v24|（　）は ほうりゅうじを つくりました。|しょうとくたいし|かぐやひめ|ガリレオ|かつしかほくさい|Prince Shotoku built Horyuji.
+n5-l23-v25|ならの （　）は せかいで いちばん ふるい きの たてものです。|ほうりゅうじ|きんかくじ|ばんりの ちょうじょう|とうきょうスカイツリー|Horyuji in Nara is the oldest wooden building in the world.
+n5-l24-v1|ともだちが わたしに はなを （　）。|くれました|あげました|かしました|おくりました|My friend gave me flowers.
+n5-l24-v2|ちちが じてんしゃを （　） くれました。|なおして|しょうかいして|つれて きて|あんないして|My father fixed my bicycle for me.
+n5-l24-v3|にちようび こどもを こうえんへ （　）。|つれて いきます|つれて きます|なおします|せつめいします|On Sunday I'll take my child to the park.
+n5-l24-v4|あした ともだちを うちへ （　） いいですか。|つれて きても|つれて いっても|なおしても|せつめいしても|May I bring a friend home tomorrow?
+n5-l24-v5|もう おそいですから、えきまで （　）。|おくりましょう|しょうかいしましょう|せつめいしましょう|なおしましょう|It's already late, so I'll see you off to the station.
+n5-l24-v6|やまださんが いい せんせいを （　） くれました。|しょうかいして|なおして|つれて きて|おくって|Mr. Yamada introduced a good teacher to me.
+n5-l24-v7|ともだちが きょうとを （　） くれました。|あんないして|なおして|せつめいして|しょうかいして|My friend showed me around Kyoto.
+n5-l24-v8|せんせいが ぶんぽうを わかりやすく （　） くれました。|せつめいして|あんないして|おくって|なおして|The teacher explained the grammar clearly for me.
+n5-l24-v9|（　）は ８０さいですが、まいにち さんぽします。|おじいさん|おばあさん|わたしたち|ホームステイ|Grandpa is 80, but he takes a walk every day.
+n5-l24-v10|（　）が おかしを つくって くれました。|おばあさん|おじいさん|ぜんぶ|じゅんび|Grandma made sweets for me.
+n5-l24-v11|パーティーの （　）は もう できましたか。|じゅんび|ひっこし|ホームステイ|おかし|Are the preparations for the party done yet?
+n5-l24-v12|あした （　）を します。ともだちが てつだって くれます。|ひっこし|おかし|ぜんぶ|ははの ひ|I'm moving house tomorrow. A friend will help me.
+n5-l24-v13|こどもに あまい （　）を あげました。|おかし|ひっこし|じゅんび|ホームステイ|I gave the children some sweets.
+n5-l24-v14|なつやすみに にほんじんの うちで （　）を しました。|ホームステイ|ひっこし|おかし|じぶんで|In the summer holidays I did a homestay with a Japanese family.
+n5-l24-v15|ケーキは （　） たべました。もう ありません。|ぜんぶ|じぶんで|ほかに|すぐ|I ate all the cake. There's none left.
+n5-l24-v16|この セーターは （　） つくりました。|じぶんで|ぜんぶ|ほかに|すぐ|I made this sweater myself.
+n5-l24-v17|（　） なにか いりますか。…いいえ、これで だいじょうぶです。|ほかに|ぜんぶ|じぶんで|すぐ|Do you need anything else? – No, this is fine.
+n5-l24-v18|５がつの （　）に ははに はなを あげました。|ははの ひ|おしょうがつ|クリスマス|ひっこし|I gave my mother flowers on Mother's Day in May.
+n5-l25-v1|これから どう するか よく （　） ください。|かんがえて|つきます|たりて|とって|Please think carefully about what you'll do from now on.
+n5-l25-v2|えきに （　）ら、でんわして ください。|ついた|かんがえた|たりた|とった|Please call me when you arrive at the station.
+n5-l25-v3|としを （　）ら、いなかに すみたいです。|とった|ついた|たりた|かんがえた|When I get old, I want to live in the countryside.
+n5-l25-v4|おかねが （　）から、かう ことが できません。|たりません|つきません|とりません|かんがえません|I don't have enough money, so I can't buy it.
+n5-l25-v5|わたしの うまれた ところは （　）です。やまと かわが あります。|いなか|チャンス|おく|てんきん|The place I was born is in the countryside. There are mountains and rivers.
+n5-l25-v6|がいこくで はたらく （　）が あったら、いきたいです。|チャンス|いなか|おく|いみ|If I get a chance to work abroad, I want to go.
+n5-l25-v7|１（　）えん あったら、なにを しますか。|おく|いみ|こと|ひま|If you had 100 million yen, what would you do?
+n5-l25-v8|（　） あめが ふったら、いきません。|もし|もしもし|こと|いみ|If it rains, I won't go.
+n5-l25-v9|この ことばの （　）が わかりません。|いみ|いなか|おく|てんきん|I don't understand the meaning of this word.
+n5-l25-v10|（　）、やまださんですか。…はい、やまだです。|もしもし|もし|いみ|こと|Hello, is this Mr. Yamada? – Yes, this is Yamada.
+n5-l25-v11|らいげつ おおさかへ （　）に なりました。|てんきん|いなか|おく|チャンス|I'm being transferred to Osaka next month.
+n5-l25-v12|にほんで いろいろな （　）を べんきょうしました。|こと|おく|もし|いなか|I learned many things in Japan.
+n5-l25-v13|（　）が あったら、あそびに きて ください。|ひま|いみ|おく|てんきん|If you have free time, please come and visit.
+n5-l25-v14|くにへ かえります。いろいろ （　）。|おせわに なりました|がんばります|どうぞ おげんきで|もしもし|I'm going back to my country. Thank you for everything.
+n5-l25-v15|あたらしい しごとを （　）。|がんばります|おせわに なりました|どうぞ おげんきで|もしもし|I'll do my best at my new job.
+n5-l25-v16|では、（　）。…みなさんも おげんきで。|どうぞ おげんきで|がんばります|もしもし|いただきます|Well then, take care. – You too, everyone.
+n5-l25-v17|フォーは （　）の りょうりです。|ベトナム|パリ|メキシコ|スペイン|Pho is a Vietnamese dish.

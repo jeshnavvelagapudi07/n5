@@ -1,5 +1,227 @@
 {
  "lesson": 25,
  "about": "Original fill-in-the-blank sentences, one per word. choices[answer] is right; shuffle when shown.",
- "questions": []
+ "questions": [
+  {
+   "id": "s-n5-l25-v1",
+   "word": "n5-l25-v1",
+   "q": "これから どう するか よく （　） ください。",
+   "choices": [
+    "かんがえて",
+    "つきます",
+    "たりて",
+    "とって"
+   ],
+   "answer": 0,
+   "en": "Please think carefully about what you'll do from now on."
+  },
+  {
+   "id": "s-n5-l25-v2",
+   "word": "n5-l25-v2",
+   "q": "えきに （　）ら、でんわして ください。",
+   "choices": [
+    "ついた",
+    "かんがえた",
+    "たりた",
+    "とった"
+   ],
+   "answer": 0,
+   "en": "Please call me when you arrive at the station."
+  },
+  {
+   "id": "s-n5-l25-v3",
+   "word": "n5-l25-v3",
+   "q": "としを （　）ら、いなかに すみたいです。",
+   "choices": [
+    "とった",
+    "ついた",
+    "たりた",
+    "かんがえた"
+   ],
+   "answer": 0,
+   "en": "When I get old, I want to live in the countryside."
+  },
+  {
+   "id": "s-n5-l25-v4",
+   "word": "n5-l25-v4",
+   "q": "おかねが （　）から、かう ことが できません。",
+   "choices": [
+    "たりません",
+    "つきません",
+    "とりません",
+    "かんがえません"
+   ],
+   "answer": 0,
+   "en": "I don't have enough money, so I can't buy it."
+  },
+  {
+   "id": "s-n5-l25-v5",
+   "word": "n5-l25-v5",
+   "q": "わたしの うまれた ところは （　）です。やまと かわが あります。",
+   "choices": [
+    "いなか",
+    "チャンス",
+    "おく",
+    "てんきん"
+   ],
+   "answer": 0,
+   "en": "The place I was born is in the countryside. There are mountains and rivers."
+  },
+  {
+   "id": "s-n5-l25-v6",
+   "word": "n5-l25-v6",
+   "q": "がいこくで はたらく （　）が あったら、いきたいです。",
+   "choices": [
+    "チャンス",
+    "いなか",
+    "おく",
+    "いみ"
+   ],
+   "answer": 0,
+   "en": "If I get a chance to work abroad, I want to go."
+  },
+  {
+   "id": "s-n5-l25-v7",
+   "word": "n5-l25-v7",
+   "q": "１（　）えん あったら、なにを しますか。",
+   "choices": [
+    "おく",
+    "いみ",
+    "こと",
+    "ひま"
+   ],
+   "answer": 0,
+   "en": "If you had 100 million yen, what would you do?"
+  },
+  {
+   "id": "s-n5-l25-v8",
+   "word": "n5-l25-v8",
+   "q": "（　） あめが ふったら、いきません。",
+   "choices": [
+    "もし",
+    "もしもし",
+    "こと",
+    "いみ"
+   ],
+   "answer": 0,
+   "en": "If it rains, I won't go."
+  },
+  {
+   "id": "s-n5-l25-v9",
+   "word": "n5-l25-v9",
+   "q": "この ことばの （　）が わかりません。",
+   "choices": [
+    "いみ",
+    "いなか",
+    "おく",
+    "てんきん"
+   ],
+   "answer": 0,
+   "en": "I don't understand the meaning of this word."
+  },
+  {
+   "id": "s-n5-l25-v10",
+   "word": "n5-l25-v10",
+   "q": "（　）、やまださんですか。…はい、やまだです。",
+   "choices": [
+    "もしもし",
+    "もし",
+    "いみ",
+    "こと"
+   ],
+   "answer": 0,
+   "en": "Hello, is this Mr. Yamada? – Yes, this is Yamada."
+  },
+  {
+   "id": "s-n5-l25-v11",
+   "word": "n5-l25-v11",
+   "q": "らいげつ おおさかへ （　）に なりました。",
+   "choices": [
+    "てんきん",
+    "いなか",
+    "おく",
+    "チャンス"
+   ],
+   "answer": 0,
+   "en": "I'm being transferred to Osaka next month."
+  },
+  {
+   "id": "s-n5-l25-v12",
+   "word": "n5-l25-v12",
+   "q": "にほんで いろいろな （　）を べんきょうしました。",
+   "choices": [
+    "こと",
+    "おく",
+    "もし",
+    "いなか"
+   ],
+   "answer": 0,
+   "en": "I learned many things in Japan."
+  },
+  {
+   "id": "s-n5-l25-v13",
+   "word": "n5-l25-v13",
+   "q": "（　）が あったら、あそびに きて ください。",
+   "choices": [
+    "ひま",
+    "いみ",
+    "おく",
+    "てんきん"
+   ],
+   "answer": 0,
+   "en": "If you have free time, please come and visit."
+  },
+  {
+   "id": "s-n5-l25-v14",
+   "word": "n5-l25-v14",
+   "q": "くにへ かえります。いろいろ （　）。",
+   "choices": [
+    "おせわに なりました",
+    "がんばります",
+    "どうぞ おげんきで",
+    "もしもし"
+   ],
+   "answer": 0,
+   "en": "I'm going back to my country. Thank you for everything."
+  },
+  {
+   "id": "s-n5-l25-v15",
+   "word": "n5-l25-v15",
+   "q": "あたらしい しごとを （　）。",
+   "choices": [
+    "がんばります",
+    "おせわに なりました",
+    "どうぞ おげんきで",
+    "もしもし"
+   ],
+   "answer": 0,
+   "en": "I'll do my best at my new job."
+  },
+  {
+   "id": "s-n5-l25-v16",
+   "word": "n5-l25-v16",
+   "q": "では、（　）。…みなさんも おげんきで。",
+   "choices": [
+    "どうぞ おげんきで",
+    "がんばります",
+    "もしもし",
+    "いただきます"
+   ],
+   "answer": 0,
+   "en": "Well then, take care. – You too, everyone."
+  },
+  {
+   "id": "s-n5-l25-v17",
+   "word": "n5-l25-v17",
+   "q": "フォーは （　）の りょうりです。",
+   "choices": [
+    "ベトナム",
+    "パリ",
+    "メキシコ",
+    "スペイン"
+   ],
+   "answer": 0,
+   "en": "Pho is a Vietnamese dish."
+  }
+ ]
 }
