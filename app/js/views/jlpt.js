@@ -1,0 +1,421 @@
+// JLPT N5 mock exams, run like the paper test at an exam centre:
+// three timed sections, a question booklet grouped by もんだい, a separate answer sheet,
+// listening played once, and a score report in the format of the official result notice.
+import { h, add, fill, page, crumbs, btn, btnLink, chip, notFound } from "../ui.js";
+import * as D from "../data.js";
+import * as G from "../gen.js";
+import * as store from "../store.js";
+import * as auth from "../auth.js";
+import * as tts from "../tts.js";
+import * as kana from "../kana.js";
+import { accountsEnabled } from "../config.js";
+import { rng, sample, shuffle, hash } from "../util.js";
+import { setGuard } from "../router.js";
+import { studyLink } from "../quiz.js";
+
+export const EXAMS = 5;
+const CIRCLED = ["①", "②", "③", "④"];
+
+/* Points per もんだい. The JLPT uses scaled scores and doesn't publish per-question points;
+   these weights give 120 for language knowledge + reading and 60 for listening, like the real scale. */
+const SECTIONS = [
+  { key: "s1", jp: "言語知識（文字・語彙）", en: "Language knowledge: vocabulary", minutes: 20, mondai: [
+    { no: 1, kind: "kreading", count: 7, points: 14, area: "vocab", jp: "＿＿＿の ことばは ひらがなで どう かきますか。１・２・３・４から いちばん いい ものを ひとつ えらんで ください。", en: "How is the underlined word written in hiragana?" },
+    { no: 2, kind: "ortho", count: 5, points: 10, area: "vocab", jp: "＿＿＿の ことばは どう かきますか。１・２・３・４から いちばん いい ものを ひとつ えらんで ください。", en: "How is the underlined word written?" },
+    { no: 3, kind: "context", count: 6, points: 12, area: "vocab", jp: "（　　）に なにを いれますか。１・２・３・４から いちばん いい ものを ひとつ えらんで ください。", en: "What goes in the brackets?" },
+    { no: 4, kind: "paraphrase", count: 3, points: 9, area: "vocab", jp: "＿＿＿の ぶんと だいたい おなじ いみの ぶんが あります。１・２・３・４から いちばん いい ものを ひとつ えらんで ください。", en: "Which sentence means about the same as the underlined part?" },
+  ] },
+  { key: "s2", jp: "言語知識（文法）・読解", en: "Language knowledge: grammar · Reading", minutes: 40, mondai: [
+    { no: 1, kind: "grammar", count: 9, points: 18, area: "grammar", jp: "（　　）に 何を 入れますか。１・２・３・４から いちばん いい ものを 一つ えらんで ください。", en: "Choose what goes in the brackets." },
+    { no: 2, kind: "order", count: 4, points: 12, area: "grammar", jp: "＿★＿に 入る ものは どれですか。１・２・３・４から いちばん いい ものを 一つ えらんで ください。", en: "Put the pieces in order. Which one goes in ★?" },
+    { no: 3, kind: "text-grammar", count: 5, points: 12, area: "grammar", jp: "（１）から（５）に 何を 入れますか。ぶんしょうの いみを かんがえて、１・２・３・４から いちばん いい ものを 一つ えらんで ください。", en: "Read the text and choose what goes in each numbered gap." },
+    { no: 4, kind: "short", count: 3, points: 12, area: "reading", jp: "つぎの ぶんしょうを 読んで、しつもんに こたえて ください。こたえは、１・２・３・４から いちばん いい ものを 一つ えらんで ください。", en: "Short passages: read and answer." },
+    { no: 5, kind: "mid", count: 2, points: 12, area: "reading", jp: "つぎの ぶんしょうを 読んで、しつもんに こたえて ください。こたえは、１・２・３・４から いちばん いい ものを 一つ えらんで ください。", en: "Mid-length passage: read and answer." },
+    { no: 6, kind: "info", count: 1, points: 9, area: "reading", jp: "右の ページを 見て、下の しつもんに こたえて ください。こたえは、１・２・３・４から いちばん いい ものを 一つ えらんで ください。", en: "Information search: find the answer in the notice." },
+  ] },
+  { key: "s3", jp: "聴解", en: "Listening", minutes: 30, mondai: [
+    { no: 1, kind: "task", count: 7, points: 21, area: "listening", jp: "もんだい１では、はじめに しつもんを きいて ください。それから はなしを きいて、もんだいようしの １から４の なかから、いちばん いい ものを 一つ えらんで ください。", en: "Task: listen, then choose what the person will do." },
+    { no: 2, kind: "point", count: 6, points: 12, area: "listening", jp: "もんだい２では、はじめに しつもんを きいて ください。それから はなしを きいて、もんだいようしの １から４の なかから、いちばん いい ものを 一つ えらんで ください。", en: "Point: listen for the key information." },
+    { no: 3, kind: "expression", count: 5, points: 15, area: "listening", jp: "もんだい３では、えを みながら しつもんを きいて ください。→（やじるし）の 人は 何と いいますか。１から３の なかから、いちばん いい ものを 一つ えらんで ください。", en: "Expressions: what does the person say? (The situation is written instead of a picture.)" },
+    { no: 4, kind: "response", count: 6, points: 12, area: "listening", jp: "もんだい４は、えなどが ありません。ぶんを きいて、１から３の なかから、いちばん いい ものを 一つ えらんで ください。", en: "Quick response: choose the best reply." },
+  ] },
+];
+const PASS = { total: 80, lang: 38, listen: 19 };
+
+/* ---------- building an exam ---------- */
+
+const examSeed = (n) => (n === "random" ? Date.now() : `jlpt-n5-${n}`);
+
+async function buildExam(n) {
+  const r = rng(examSeed(n));
+  const prevMode = kana.getMode();
+  kana.setMode("kanji"); // like the real test: kanji are used, not kana-only
+  try {
+    const sets = ["mock-1", ...[1, 2, 3, 4, 5].map((k) => `checkpoint-${k}`)];
+    const [words, tests, ks, grammar, para, reads, listens] = await Promise.all([
+      D.vocabRange(1, 25), D.testsRange(1, 25), D.kanjiSet(), D.grammarRange(1, 25), D.json("paraphrase.json"),
+      Promise.all(sets.map((s) => D.reading(s))), Promise.all(sets.map((s) => D.listening(s)))]);
+    const learned = G.learnedKanji(ks.list, 25);
+    const eligible = G.wordsWithLearnedKanji(words, learned).filter((w) => !/[～〜…－]/.test(w.kanji));
+    const examples = grammar.flatMap((g) => g.examples.map((e) => e.ja));
+    const sentenceFor = (w) => sample(examples.filter((s) => s.includes(w.kanji) && s.length <= 40), 1, r)[0] || null;
+    // Prefer words that appear in an example sentence, so the word is underlined in context like the real test.
+    const withSentence = shuffle(eligible, r).map((w) => ({ w, s: sentenceFor(w) })).sort((a, b) => !!b.s - !!a.s);
+    const kr = withSentence.slice(0, 7), or = withSentence.slice(7, 12);
+
+    // Reading and listening: exam 1 is the mock set; exams 2–5 take a checkpoint set each, plus a mix.
+    const k = n === "random" ? 1 + Math.floor(r() * 6) : Number(n) === 1 ? 0 : Number(n);
+    const passagesOf = (type, i) => reads[i].passages.filter((p) => p.type === type).map((p) => ({ set: reads[i], p }));
+    const allPassages = (type) => reads.flatMap((_, i) => passagesOf(type, i));
+    const pickP = (type, count) => {
+      const own = passagesOf(type, k);
+      const extra = shuffle(allPassages(type).filter((x) => !own.includes(x)), r);
+      return [...own, ...extra].slice(0, count);
+    };
+    const listenPool = (type) => {
+      const own = listens[k].items.filter((i) => i.type === type).map((it) => ({ set: listens[k], it }));
+      const extra = shuffle(listens.flatMap((s, i) => (i === k ? [] : s.items.filter((x) => x.type === type).map((it) => ({ set: s, it })))), r);
+      return [...own, ...extra];
+    };
+
+    const q = {
+      kreading: kr.map(({ w, s }) => ({ ...G.readingQ(w, eligible, r), sentence: s || w.kanji, underline: w.kanji })),
+      ortho: or.map(({ w, s }) => ({ ...G.orthographyQ(w, [...learned], r), sentence: s ? s.replace(w.kanji, w.kana) : w.kana, underline: w.kana })),
+      context: sample(tests.filter((t) => t.type === "vocab"), 6, r).map((t) => G.fromTest(t, r)),
+      paraphrase: sample(para.questions, 3, r).map((p) => { const ch = shuffle(p.choices, r); return { id: p.id, type: "paraphrase", section: "vocab", prompt: p.q, sentence: p.q, underline: p.u, choices: ch, answer: ch.indexOf(p.choices[p.answer]), why: p.why }; }),
+      grammar: pickTests(tests.filter((t) => t.type === "grammar"), 9, r),
+      order: pickTests(tests.filter((t) => t.type === "order"), 4, r),
+      "text-grammar": pickP("text-grammar", 1).flatMap(({ set, p }) => p.questions.map((x) => G.fromReading(set, p, x, r))),
+      short: pickP("short", 3).flatMap(({ set, p }) => p.questions.map((x) => G.fromReading(set, p, x, r))),
+      mid: pickP("mid", 1).flatMap(({ set, p }) => p.questions.map((x) => G.fromReading(set, p, x, r))),
+      info: pickP("info", 1).flatMap(({ set, p }) => p.questions.map((x) => G.fromReading(set, p, x, r))),
+    };
+    for (const kind of ["task", "point", "expression", "response"]) {
+      const m = SECTIONS[2].mondai.find((x) => x.kind === kind);
+      q[kind] = listenPool(kind).slice(0, m.count).map(({ set, it }) => G.fromListening(set, it));
+    }
+    return SECTIONS.map((s) => ({ ...s, mondai: s.mondai.map((m) => ({ ...m, qs: q[m.kind] })) }));
+  } finally {
+    kana.setMode(prevMode);
+  }
+}
+
+function pickTests(list, n, r) {
+  const seen = new Set(), out = [];
+  for (const t of shuffle(list, r)) {
+    if (out.length === n) break;
+    if (t.grammar.some((g) => seen.has(g)) && list.length > n * 2) continue;
+    t.grammar.forEach((g) => seen.add(g));
+    out.push(G.fromTest(t, r));
+  }
+  return out;
+}
+
+/* ---------- scoring ---------- */
+
+/** answers: { "s1-1-0": choiceIndex, ... } → scores like the official notice. */
+export function scoreExam(sections, answers) {
+  const rows = [];
+  let lang = 0, listen = 0;
+  const area = {};
+  for (const s of sections) for (const m of s.mondai) {
+    const each = m.qs.length ? m.points / m.qs.length : 0;
+    let ok = 0;
+    m.qs.forEach((q, i) => { if (answers[`${s.key}-${m.no}-${i}`] === q.answer) ok++; });
+    const pts = ok * each;
+    if (s.key === "s3") listen += pts; else lang += pts;
+    (area[m.area] ||= { ok: 0, total: 0 });
+    area[m.area].ok += ok; area[m.area].total += m.qs.length;
+    rows.push({ section: s.key, no: m.no, kind: m.kind, en: m.en, ok, total: m.qs.length, points: Math.round(pts * 10) / 10, max: m.points });
+  }
+  lang = Math.round(lang); listen = Math.round(listen);
+  const total = lang + listen;
+  const grade = (a) => (a && a.total ? (a.ok / a.total >= 0.67 ? "A" : a.ok / a.total >= 0.34 ? "B" : "C") : "—");
+  const vocab = area.vocab, gram = area.grammar;
+  return { lang, listen, total, rows, area,
+    passed: total >= PASS.total && lang >= PASS.lang && listen >= PASS.listen,
+    reference: { vocab: grade(vocab), grammar: grade(gram) } };
+}
+
+/** Best result across all mock exams (for the home page). */
+export function bestMock() {
+  const all = Object.entries(store.get().tests).filter(([k]) => /^jlpt-n5-/.test(k) || k === "mock1").map(([, t]) => t);
+  if (!all.length) return null;
+  return { best: Math.max(...all.map((t) => t.best)), passed: all.some((t) => t.passed) };
+}
+
+/* ---------- pages ---------- */
+
+export function examList() {
+  const row = (n, title, sub) => {
+    const t = store.testInfo(`jlpt-n5-${n}`);
+    return h("li", { class: `node test ${t?.passed ? "passed" : ""}` }, h("a", { href: `#/mock/${n}` },
+      h("span", { class: "num" }, n === "random" ? "🎲" : n),
+      h("span", { class: "info" }, h("span", { class: "t" }, title), h("span", { class: "sub" }, sub)),
+      h("span", { class: "state" }, t ? chip(`Best ${t.best}/180 ${t.passed ? "合格" : ""}`, t.passed ? "passed" : "started") : chip("Not taken", "new"))));
+  };
+  return page("JLPT N5 mock exams",
+    crumbs(["#/", "Home"], ["#/n5", "N5"], "Mock exams"),
+    h("p", { class: "lead" }, "Full practice exams in the real JLPT N5 format, timing and scoring. Take one when you've finished the 25 lessons."),
+    h("table", { class: "breakdown" }, h("thead", {}, h("tr", {}, h("th", {}, "Section"), h("th", {}, "Time"), h("th", {}, "Questions"))),
+      h("tbody", {}, SECTIONS.map((s) => h("tr", {}, h("td", {}, h("span", { lang: "ja" }, s.jp), h("br"), h("span", { class: "sub" }, s.en)), h("td", {}, `${s.minutes} min`),
+        h("td", {}, s.mondai.map((m) => `もんだい${m.no}: ${m.count}`).join(" · ")))))),
+    h("p", {}, "Scored on the JLPT scale: language knowledge and reading 0–120, listening 0–60, total 0–180. You pass with 80 or more, as long as you also reach 38 and 19 in the two parts."),
+    h("ol", { class: "path" },
+      Array.from({ length: EXAMS }, (_, i) => row(i + 1, `Mock exam ${i + 1}`, i === 0 ? "The original mock set" : "Fixed questions: retake it to see your progress")),
+      row("random", "Random exam", "New questions every time, drawn from all the material")));
+}
+
+export function exam({ n }) {
+  if (!(n === "random" || (Number(n) >= 1 && Number(n) <= EXAMS))) throw notFound(`There are mock exams 1 to ${EXAMS}.`);
+  const root = h("div", { class: "exam-root" });
+  const key = `jlpt-n5-${n}`;
+  const title = n === "random" ? "Random mock exam" : `Mock exam ${n}`;
+  const candidate = { name: (accountsEnabled() && auth.user()?.name) || "", no: `N5-${String(Math.abs(hash(`${Date.now()}`)) % 1e8).padStart(8, "0")}` };
+
+  // 受験票 + rules
+  const nameInput = h("input", { type: "text", class: "answer-input", value: candidate.name, placeholder: "Your name", "aria-label": "Your name", maxlength: 40 });
+  const voice = h("p", { class: "sub" }, "Checking audio…");
+  tts.ready().then((ok) => fill(voice, ok ? "🔊 Japanese audio works. " : "⚠ No Japanese voice on this device: listening will show the script instead (install a Japanese voice in your system's speech settings for the real experience). ",
+    ok ? btn("Test the sound", () => tts.say("これから 日本語能力試験 N5 を はじめます。"), "small") : null));
+  const info = store.testInfo(key);
+  root.replaceChildren(
+    h("div", { class: "card ticket" },
+      h("p", { class: "eyebrow" }, "受験票 · Admission ticket"),
+      h("p", { class: "big-title", lang: "ja" }, "日本語能力試験 N5 （模擬試験）"),
+      h("dl", { class: "account" }, h("dt", {}, "Exam"), h("dd", {}, title), h("dt", {}, "No."), h("dd", {}, candidate.no), h("dt", {}, "Name"), h("dd", {}, nameInput))),
+    h("h2", {}, "受験上の注意 · Rules"),
+    h("ul", {},
+      h("li", {}, "Three sections, each with its own timer: vocabulary 20 min, grammar & reading 40 min, listening 30 min. When time runs out, the section is handed in automatically."),
+      h("li", {}, "Mark your answers on the answer sheet (解答用紙) on the right, or by clicking a choice. You can change answers and mark questions 見直し (to check) until you hand the section in."),
+      h("li", {}, "Once a section is handed in you can't go back to it, just like the real exam."),
+      h("li", {}, "Listening: each item plays once only. Listen carefully."),
+      h("li", {}, "No dictionaries or notes. Find a quiet place for about 1 hour 40 minutes, with short breaks between sections."),
+      h("li", {}, "The questions use kanji like the real test. Turn on ふりがな in each section if you need help reading them.")),
+    voice,
+    info ? h("p", {}, "Your best on this exam: ", h("strong", {}, `${info.best} / 180`), info.passed ? " 合格 ✓" : "") : null,
+    h("div", { class: "row" }, btn("I'm ready — start section 1 →", () => { candidate.name = nameInput.value.trim(); begin(); }, "primary")));
+
+  let sections = null;
+  const answers = {}, flags = new Set();
+  const startedAt = Date.now();
+
+  async function begin() {
+    root.replaceChildren(h("p", { class: "loading-text", role: "status" }, "Preparing your question booklet…"));
+    try { sections = await buildExam(n); } catch (e) { root.replaceChildren(h("p", { class: "notice error" }, `Couldn't prepare the exam: ${e.message}`)); return; }
+    document.body.classList.add("in-exam");
+    setGuard(() => "Leave the exam? Your answers will be lost.");
+    window.addEventListener("hashchange", function off() { if (!document.body.contains(root)) { document.body.classList.remove("in-exam"); tts.stop(); window.removeEventListener("hashchange", off); } });
+    runSection(0);
+  }
+
+  function runSection(si) {
+    const s = sections[si];
+    const ids = s.mondai.flatMap((m) => m.qs.map((_, i) => `${s.key}-${m.no}-${i}`));
+    const endsAt = Date.now() + s.minutes * 60 * 1000;
+    const played = new Set();
+    let furigana = false, timer = null;
+
+    const clock = h("span", { class: "timer", role: "timer" });
+    const count = h("span", { class: "sub" });
+    const tick = () => {
+      const left = Math.max(0, (endsAt - Date.now()) / 1000);
+      clock.textContent = `⏱ ${Math.floor(left / 60)}:${String(Math.floor(left % 60)).padStart(2, "0")}`;
+      clock.classList.toggle("low", left < 120);
+      if (left <= 0) handIn(true);
+    };
+    const updateCount = () => { count.textContent = `${ids.filter((id) => answers[id] != null).length}/${ids.length} answered`; };
+
+    // Numbered like the paper: 1, 2, 3… across the section.
+    let no = 0;
+    const numberOf = {};
+    for (const id of ids) numberOf[id] = ++no;
+
+    const sheet = h("aside", { class: "sheet", "aria-label": "Answer sheet" });
+    const drawSheet = () => fill(sheet,
+      h("p", { class: "eyebrow" }, "解答用紙 · Answer sheet"),
+      s.mondai.map((m) => [h("p", { class: "sheet-m", lang: "ja" }, `もんだい${m.no}`),
+        m.qs.map((q, i) => {
+          const id = `${s.key}-${m.no}-${i}`;
+          return h("div", { class: `sheet-row ${flags.has(id) ? "flag" : ""}` },
+            h("a", { href: `#${id}`, class: "sheet-no", onclick: (e) => { e.preventDefault(); document.getElementById(id)?.scrollIntoView({ behavior: "smooth", block: "center" }); } }, numberOf[id]),
+            q.choices.map((_, c) => h("button", { type: "button", class: `bubble ${answers[id] === c ? "on" : ""}`, "aria-label": `Question ${numberOf[id]}: answer ${c + 1}`, "aria-pressed": String(answers[id] === c), onclick: () => mark(id, c) }, c + 1)),
+            flags.has(id) ? h("span", { class: "flag-mark", title: "見直し" }, "●") : null);
+        })]));
+
+    const mark = (id, c) => {
+      answers[id] = answers[id] === c ? null : c;
+      document.querySelectorAll(`[data-q="${id}"] .opt`).forEach((b, k) => { b.classList.toggle("on", answers[id] === k); b.setAttribute("aria-pressed", String(answers[id] === k)); });
+      drawSheet(); updateCount();
+    };
+    const flag = (id, b) => { flags.has(id) ? flags.delete(id) : flags.add(id); b.classList.toggle("on", flags.has(id)); drawSheet(); };
+
+    const underline = (text, u) => {
+      if (!u || !text.includes(u)) return text;
+      const i = text.indexOf(u);
+      return [text.slice(0, i), h("u", { class: "ul" }, u), text.slice(i + u.length)];
+    };
+    const passageOnce = new Set();
+    const qBlock = (m, q, i) => {
+      const id = `${s.key}-${m.no}-${i}`;
+      const isListen = s.key === "s3";
+      const showChoiceText = !isListen || !["expression", "response"].includes(m.kind) || !tts.available();
+      return h("div", { class: "eq", id, "data-q": id },
+        q.passage && !passageOnce.has(q.passage) ? (passageOnce.add(q.passage), passage(q.passage)) : null,
+        isListen ? listenBox(q, id) : null,
+        h("div", { class: "eq-head" },
+          h("span", { class: "eq-no" }, numberOf[id]),
+          h("div", { class: "eq-prompt", lang: "ja" },
+            q.sentence ? underline(q.sentence, q.underline) : q.type === "order" ? q.prompt : isListen ? (m.kind === "expression" ? q.listening.situation?.ja || "" : "") : q.prompt),
+          h("button", { type: "button", class: `flag-btn ${flags.has(id) ? "on" : ""}`, title: "Mark to check later (見直し)", onclick: (e) => flag(id, e.currentTarget) }, "見直し")),
+        h("div", { class: "eq-opts", role: "group", "aria-label": `Question ${numberOf[id]} choices` },
+          q.choices.map((c, k) => h("button", { type: "button", class: `opt ${answers[id] === k ? "on" : ""}`, lang: "ja", "aria-pressed": String(answers[id] === k),
+            "data-correct": globalThis.__N5_TEST__ && k === q.answer ? "1" : null, onclick: () => mark(id, k) },
+            h("span", { class: "c" }, CIRCLED[k]), " ", showChoiceText ? c : ""))));
+    };
+    const passage = (p) => h("article", { class: `passage exam-passage ${p.type}` },
+      p.title ? h("h3", { lang: "ja" }, p.title) : null,
+      p.text.map((t, k) => h("div", { class: "jp" }, h("p", { lang: "ja", class: "ja" }, t), h("p", { lang: "ja", class: "kana furi" }, p.kana[k]))));
+    const listenBox = (q, id) => {
+      const it = q.listening;
+      const noVoice = !tts.available();
+      const status = h("span", { class: "sub" });
+      const b = btn(played.has(id) ? "Played" : "▶ Play (once)", () => {
+        if (played.has(id)) return;
+        played.add(id); b.disabled = true; b.textContent = "Playing…";
+        tts.play(listenLines(it), (k) => { if (k < 0) { b.textContent = "Played"; status.textContent = ""; } });
+      }, "primary small");
+      if (played.has(id)) b.disabled = true;
+      return h("div", { class: "listen-box" },
+        noVoice ? h("details", { open: true }, h("summary", {}, "Script (no Japanese voice on this device)"),
+          listenLines(it).map((l) => h("p", { lang: "ja" }, l.text))) : h("div", { class: "row" }, b, status));
+    };
+
+    const handIn = (timeUp = false) => {
+      if (!timeUp) {
+        const blank = ids.filter((id) => answers[id] == null).length;
+        const fl = ids.filter((id) => flags.has(id)).length;
+        const msg = [blank ? `${blank} unanswered` : null, fl ? `${fl} marked 見直し` : null].filter(Boolean).join(", ");
+        if (!confirm(`Hand in this section${msg ? ` (${msg})` : ""}? You can't come back to it.`)) return;
+      }
+      clearInterval(timer); tts.stop();
+      if (si < sections.length - 1) breakScreen(si, timeUp); else finish();
+    };
+
+    const booklet = h("div", { class: "booklet" },
+      s.mondai.map((m) => h("section", { class: "mondai" },
+        h("h3", { class: "m-title", lang: "ja" }, `もんだい${m.no}`),
+        h("p", { class: "m-inst", lang: "ja" }, m.jp), h("p", { class: "m-en sub" }, m.en),
+        m.qs.map((q, i) => qBlock(m, q, i)))),
+      h("div", { class: "row" }, btn("Hand in this section →", () => handIn(false), "primary")));
+
+    const furiBtn = h("label", { class: "check small" }, h("input", { type: "checkbox", onchange: (e) => { furigana = e.target.checked; root.classList.toggle("show-furi", furigana); } }), " ふりがな");
+    root.classList.remove("show-furi");
+    root.replaceChildren(
+      h("div", { class: "exam-bar" },
+        h("div", { class: "exam-title" }, h("span", { class: "eyebrow" }, `${title} · Section ${si + 1}/3`), h("span", { lang: "ja", class: "t" }, s.jp)),
+        count, s.key !== "s3" ? furiBtn : null, clock,
+        btn("Hand in", () => handIn(false), "small")),
+      h("div", { class: "exam-layout" }, booklet, sheet));
+    drawSheet(); updateCount(); tick();
+    timer = setInterval(tick, 500);
+    window.addEventListener("hashchange", () => clearInterval(timer), { once: true });
+    root.scrollIntoView();
+  }
+
+  function breakScreen(si, timeUp) {
+    const nx = sections[si + 1];
+    const s = sections[si];
+    const answered = s.mondai.reduce((a, m) => a + m.qs.filter((_, i) => answers[`${s.key}-${m.no}-${i}`] != null).length, 0);
+    const total = s.mondai.reduce((a, m) => a + m.qs.length, 0);
+    root.replaceChildren(h("div", { class: "card break" },
+      h("p", { class: "eyebrow" }, "休憩 · Break"),
+      h("h2", { tabindex: "-1" }, `Section ${si + 1} handed in`),
+      timeUp ? h("p", { class: "notice" }, "Time ran out, so the section was handed in automatically.") : null,
+      h("p", {}, `You answered ${answered} of ${total} questions.`),
+      h("p", {}, "Next: ", h("strong", { lang: "ja" }, nx.jp), ` (${nx.en}) — ${nx.minutes} minutes.`),
+      nx.key === "s3" ? h("p", { class: "sub" }, "Put on headphones and check the volume. Each item plays once.") : null,
+      h("p", { class: "sub" }, "Take a short break. The timer starts when you press the button."),
+      btn(`Start section ${si + 2} →`, () => runSection(si + 1), "primary")));
+    root.querySelector("h2").focus();
+  }
+
+  function finish() {
+    setGuard(null);
+    document.body.classList.remove("in-exam");
+    const sc = scoreExam(sections, answers);
+    store.recordTest(key, { score: sc.total, passed: sc.passed, lang: sc.lang, listen: sc.listen, minutes: Math.round((Date.now() - startedAt) / 60000) });
+    root.replaceChildren(report(sc));
+    root.querySelector("h2")?.focus();
+  }
+
+  function report(sc) {
+    const hist = (store.testInfo(key)?.history || []).slice(-6);
+    const weak = sc.rows.filter((r) => r.total && r.ok / r.total < 0.6).sort((a, b) => a.ok / a.total - b.ok / b.total).slice(0, 3);
+    return h("div", { class: "results report" },
+      h("div", { class: "card notice-card" },
+        h("p", { class: "eyebrow" }, "合否結果通知書 · Score report (practice)"),
+        h("div", { class: "report-head" },
+          h("dl", { class: "account" }, h("dt", {}, "Name"), h("dd", {}, candidate.name || "—"), h("dt", {}, "No."), h("dd", {}, candidate.no),
+            h("dt", {}, "Exam"), h("dd", {}, `${title} · N5`), h("dt", {}, "Date"), h("dd", {}, new Date().toLocaleDateString())),
+          h("div", { class: `stamp ${sc.passed ? "pass" : "fail"}`, lang: "ja" }, sc.passed ? "合格" : "不合格", h("span", {}, sc.passed ? "PASSED" : "NOT PASSED"))),
+        h("h2", { tabindex: "-1" }, `総合得点 Total: ${sc.total} / 180`),
+        h("table", { class: "breakdown score-table" },
+          h("thead", {}, h("tr", {}, h("th", {}, "得点区分 Section"), h("th", {}, "得点 Score"), h("th", {}, "基準点 Minimum"))),
+          h("tbody", {},
+            h("tr", {}, h("td", { lang: "ja" }, "言語知識（文字・語彙・文法）・読解", h("br"), h("span", { class: "sub" }, "Language knowledge (vocabulary, grammar) · Reading")),
+              h("td", {}, h("strong", {}, `${sc.lang} / 120`)), h("td", {}, `${PASS.lang} `, sc.lang >= PASS.lang ? "✓" : "✗")),
+            h("tr", {}, h("td", { lang: "ja" }, "聴解", h("br"), h("span", { class: "sub" }, "Listening")),
+              h("td", {}, h("strong", {}, `${sc.listen} / 60`)), h("td", {}, `${PASS.listen} `, sc.listen >= PASS.listen ? "✓" : "✗")),
+            h("tr", {}, h("th", {}, "総合得点 Total"), h("th", {}, `${sc.total} / 180`), h("th", {}, `合格点 ${PASS.total} `, sc.total >= PASS.total ? "✓" : "✗")))),
+        h("p", { class: "eyebrow" }, "参考情報 · Reference information"),
+        h("div", { class: "ref-grades" },
+          h("div", {}, h("span", { lang: "ja" }, "文字・語彙"), h("span", { class: `grade g${sc.reference.vocab}` }, sc.reference.vocab)),
+          h("div", {}, h("span", { lang: "ja" }, "文法"), h("span", { class: `grade g${sc.reference.grammar}` }, sc.reference.grammar))),
+        h("p", { class: "sub" }, "A: 67% or more correct · B: 34–66% · C: under 34% (the same bands as the official notice)."),
+        h("p", {}, sc.passed ? "合格 — at this level you are ready for the real JLPT N5. 🎉"
+          : `Not a pass yet. You need ${PASS.total}/180 in total, at least ${PASS.lang} in language knowledge & reading and at least ${PASS.listen} in listening.`)),
+      h("h3", {}, "Score by もんだい"),
+      h("table", { class: "breakdown" }, h("thead", {}, h("tr", {}, h("th", {}, "Part"), h("th", {}, "Correct"), h("th", {}, "Points"))),
+        h("tbody", {}, sc.rows.map((r) => h("tr", {}, h("td", {}, h("span", { lang: "ja" }, `${r.section === "s1" ? "文字・語彙" : r.section === "s2" ? "文法・読解" : "聴解"} もんだい${r.no}`), h("br"), h("span", { class: "sub" }, r.en)),
+          h("td", {}, `${r.ok}/${r.total}`), h("td", {}, `${r.points} / ${r.max}`))))),
+      weak.length ? [h("h3", {}, "Focus next on"), h("ul", {}, weak.map((r) => h("li", {}, `${r.en} — ${r.ok}/${r.total} correct`)))] : null,
+      hist.length > 1 ? [h("h3", {}, "Your attempts at this exam"), h("ul", {}, hist.map((x) => h("li", {}, `${new Date(x.date).toLocaleDateString()}: ${x.score}/180 (${x.lang ?? "?"} + ${x.listen ?? "?"}) ${x.passed ? "合格" : ""}`)))] : null,
+      h("h3", {}, "Answers and explanations"),
+      reviewList(),
+      h("div", { class: "row no-print" },
+        btn("🖨 Print / save as PDF", () => window.print()),
+        btnLink(`#/mock/${n}`, "Retake", ""),
+        btnLink("#/mock", "All mock exams", "primary")));
+  }
+
+  function reviewList() {
+    return sections.map((s) => h("details", { class: "review-sec" },
+      h("summary", {}, h("span", { lang: "ja" }, s.jp), ` — ${s.en}`),
+      s.mondai.map((m) => h("div", {}, h("p", { class: "sheet-m", lang: "ja" }, `もんだい${m.no}`),
+        h("ol", { class: "mistakes" }, m.qs.map((q, i) => {
+          const a = answers[`${s.key}-${m.no}-${i}`];
+          const ok = a === q.answer;
+          const study = studyLink(q.ref);
+          return h("li", { class: ok ? "ok" : "bad" },
+            q.listening ? h("details", {}, h("summary", {}, "Script"), listenLines(q.listening).map((l) => h("p", { lang: "ja" }, l.text))) : null,
+            h("p", { lang: "ja", class: "ja" }, q.sentence || q.prompt || (q.passage ? `「${q.passage.title}」` : "")),
+            h("p", {}, ok ? "✓ " : "✗ ", "Your answer: ", a == null ? "—" : `${CIRCLED[a]} ${q.choices[a]}`, " · Correct: ", h("strong", {}, `${CIRCLED[q.answer]} ${q.choices[q.answer]}`)),
+            q.why ? h("p", { class: "why" }, q.why) : null,
+            !ok && study ? h("p", {}, h("a", { href: study[0] }, study[1])) : null);
+        }))))));
+  }
+
+  return page(title, crumbs(["#/", "Home"], ["#/n5", "N5"], ["#/mock", "Mock exams"], title), root);
+}
+
+/** What is spoken for a listening item: intro, conversation, question, and (for some types) the choices. */
+function listenLines(it) {
+  const lines = [];
+  if (it.intro) lines.push({ speaker: "N", text: it.intro.ja });
+  if (it.situation) lines.push({ speaker: "N", text: it.situation.ja });
+  it.script.forEach((l) => lines.push({ speaker: l.speaker, text: l.ja }));
+  if (it.question) lines.push({ speaker: "N", text: it.question.ja });
+  if (it.type === "expression" || it.type === "response") it.choices.forEach((c, n) => lines.push({ speaker: "N", text: `${n + 1}。${c}` }));
+  return lines;
+}

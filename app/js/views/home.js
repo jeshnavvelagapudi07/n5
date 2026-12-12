@@ -5,6 +5,7 @@ import { steps, nextStep } from "./lesson.js";
 import { fmtDuration, pct } from "../util.js";
 import { nextDue } from "../srs.js";
 import { kanaProgress } from "./kana.js";
+import { bestMock } from "./jlpt.js";
 import { crumbs } from "../ui.js";
 
 const TOTAL = { vocab: 1027, kanji: 120, grammar: 134 };
@@ -21,7 +22,7 @@ export function recommend(lessons) {
       return { href: `#/checkpoint/${l.id / 5}`, title: `Checkpoint test ${l.id / 5}`, sub: `Lessons ${l.id - 4}–${l.id}` };
     }
   }
-  if (!store.testInfo("mock1")?.passed) return { href: "#/mock", title: "N5 mock exam", sub: "The full JLPT N5 format" };
+  if (!bestMock()?.passed) return { href: "#/mock", title: "JLPT N5 mock exam", sub: "The full exam format, timing and scoring" };
   return { href: "#/reviews", title: "Keep reviewing", sub: "N5 complete — N4 is coming" };
 }
 
@@ -83,9 +84,9 @@ function checkpointNode(k) {
 }
 
 function mockNode() {
-  const t = store.testInfo("mock1");
+  const t = bestMock();
   return h("li", { class: `node test mock ${t?.passed ? "passed" : ""}` }, h("a", { href: "#/mock" },
-    h("span", { class: "num" }, "🎓"), h("span", { class: "info" }, h("span", { class: "t" }, "N5 mock exam"), h("span", { class: "sub" }, "Full JLPT N5 format and timing")),
+    h("span", { class: "num" }, "🎓"), h("span", { class: "info" }, h("span", { class: "t" }, "JLPT N5 mock exams"), h("span", { class: "sub" }, "5 full exams + random: real format, timing and scoring")),
     h("span", { class: "state" }, t ? chip(`Best ${t.best}/180`, t.passed ? "passed" : "started") : chip("Not taken", "new"))));
 }
 

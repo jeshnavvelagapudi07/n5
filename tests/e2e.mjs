@@ -242,24 +242,51 @@ await t("checkpoint 1: all sections, listening falls back to script without a vo
   await p.close();
 });
 
-await t("mock exam: three timed sections and JLPT scoring", async () => {
+await t("JLPT mock exam: booklet, answer sheet, sections, official-style score report", async () => {
   const p = await newPage();
   await go(p, "#/mock");
-  await p.click("text=Start the mock exam");
+  assert.equal(await p.locator(".path .node").count(), 6, "5 fixed exams + random");
+  await p.click("a[href='#/mock/1']");
+  await p.fill(".ticket input", "Test Candidate");
+  await p.click("text=I'm ready");
   const counts = [];
   for (let s = 0; s < 3; s++) {
-    await p.locator(".count").waitFor();
-    counts.push(Number((await p.locator(".count").innerText()).split("/")[1]));
-    await answerAll(p, s === 2 ? 0.5 : true);
-    if (s < 2) await p.click(`text=Start section ${s + 2}`);
+    await p.locator(".eq").first().waitFor();
+    counts.push(await p.locator(".eq").count());
+    const opts = p.locator(".opt[data-correct]");
+    const n = await opts.count();
+    // all right in sections 1–2; half right in listening
+    for (let i = 0; i < n; i++) if (s < 2 || i % 2 === 0) await opts.nth(i).click();
+    if (s === 0) {
+      // the answer sheet mirrors the booklet, and 見直し flags show on it
+      assert.equal(await p.locator(".sheet .bubble.on").count(), n);
+      await p.locator(".eq .flag-btn").first().click();
+      assert.equal(await p.locator(".sheet .flag-mark").count(), 1);
+    }
+    await p.click(".exam-bar button:has-text('Hand in')");
+    if (s < 2) { await p.locator(".break h2").waitFor(); await p.click(`text=Start section ${s + 2}`); }
   }
-  assert.deepEqual(counts, [21, 24, 24]);
-  const txt = await p.locator(".results").innerText();
-  assert.match(txt, /\/ 180/);
+  assert.deepEqual(counts, [21, 24, 24], "real N5 question counts");
+  const txt = await p.locator(".report").innerText();
   assert.match(txt, /120 \/ 120/);
-  const st = await p.evaluate(() => JSON.parse(localStorage.getItem("n5-progress")).tests.mock1);
+  assert.match(txt, /合格/);
+  assert.match(txt, /Test Candidate/);
+  assert.match(txt, /文字・語彙\s*A/);
+  const st = await p.evaluate(() => JSON.parse(localStorage.getItem("n5-progress")).tests["jlpt-n5-1"]);
   assert.equal(st.history.at(-1).lang, 120);
+  assert.ok(st.history.at(-1).listen >= 25 && st.history.at(-1).listen <= 35, `listening about half: ${st.history.at(-1).listen}`);
   assert.equal(st.passed, true);
+  // the same exam number gives the same questions
+  await p.reload();
+  await p.locator("main h1").waitFor();
+  await p.click("text=I'm ready");
+  await p.locator(".eq").first().waitFor();
+  const first = await p.locator(".eq").first().innerText();
+  await p.reload();
+  await p.locator("main h1").waitFor();
+  await p.click("text=I'm ready");
+  await p.locator(".eq").first().waitFor();
+  assert.equal(await p.locator(".eq").first().innerText(), first);
   await p.close();
 });
 
