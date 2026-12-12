@@ -175,3 +175,4 @@
 .card.drill .t { font-weight: 700; }
 .card.drill .chip { margin-top: var(--s-2); }
 .drill-intro .m-inst { font-family: var(--font-mincho); }
+.pic.scene .pic-name { fill: #fff; stroke: #1c1a17; stroke-width: 1.2; }

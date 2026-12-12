@@ -37,9 +37,19 @@ def loose(s):
     """Pronunciation with the differences that don't matter removed (は/わ, long vowels, accent marks…)."""
     s = re.sub(r"[\s　、。，,．.！!？?「」『』…・〜～（）()\-ー'/_]", "", kata(s))
     s = s.replace("ヲ", "オ").replace("ヅ", "ズ").replace("ヂ", "ジ").replace("ハ", "ワ").replace("ヘ", "エ")
-    s = re.sub(r"(?<=[オコソトノホモヨロゴゾドボポョ])ウ", "", s)
-    s = re.sub(r"(?<=[エケセテネヘメレゲゼデベペ])イ", "", s)
+    s = re.sub(r"(?<=[オコソトノホモヨロゴゾドボポョ])[ウオ]", "", s)  # どう／どお
+    s = re.sub(r"(?<=[エケセテネヘメレゲゼデベペ])[イエ]", "", s)  # せい／せえ
     return s.replace("ワ", "").replace("エ", "").replace("ウ", "").replace("イ", "")
+
+def same_reading(engine_kana, kana):
+    """Numbers are written as digits in our kana (10じ), so a digit run matches any reading."""
+    want = re.sub(r"^\d+。", "", kana)
+    got = loose(engine_kana)
+    parts = re.split(r"\d+", loose(want))
+    pattern = ".+?".join(re.escape(p) for p in parts)
+    if re.match(r"^\d+。", kana):  # "1。…" — the choice number is read as イチ, ニ…
+        pattern = ".+?" + pattern
+    return re.fullmatch(pattern, got) is not None
 
 misread = []
 
@@ -53,7 +63,7 @@ def query(ja, kana, who):
     Use it when its reading matches the stored kana; otherwise read the kana."""
     ja, kana = tight(ja), tight(kana)
     q = syn.create_audio_query(ja, STYLE[who])
-    if kana and loose(q.kana) != loose(kana):
+    if kana and not same_reading(q.kana, kana):
         misread.append((ja, q.kana, kana))
         q = syn.create_audio_query(kana, STYLE[who])
     q.speed_scale = SPEED[who]

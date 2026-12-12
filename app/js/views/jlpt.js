@@ -356,7 +356,7 @@ export function exam({ n, drill: dr = null }) {
       const L = isListen ? q.listening : null;
       const panel = L && ["task", "point"].includes(m.kind) ? choicePanel(L.choices, L.question?.ja) : null;
       const pic = panel || (L && m.kind === "expression"
-        ? h("figure", { class: "scene-box" }, scene(L.situation?.ja), h("figcaption", { lang: "ja" }, R(L.situation?.ja)))
+        ? h("figure", { class: "scene-box" }, scene(L.situation?.ja))
         : null);
       const showChoiceText = !isListen || (!panel && !["expression", "response"].includes(m.kind));
       return h("div", { class: `eq${isListen ? " listen" : ""}`, id, "data-q": id },

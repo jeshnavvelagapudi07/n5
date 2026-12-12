@@ -234,31 +234,38 @@ export function choicePanel(choices, question = "") {
 /* ---------- もんだい3: a scene ---------- */
 
 // [pattern, { place, me, other, prop, at }]: me is the speaker (with the arrow), other is who they talk to.
+const M = "man-standing-light", F = "woman-standing-light", F2 = "woman-standing-medium-light";
+// me speaks (the arrow); other is who they speak to, with a short label; prop is the thing; mark is a small sign over me.
 const SCENES = [
-  [/朝、会社/, { place: "office-building", me: "man-standing-light", other: "woman-standing-light", prop: "sun", at: "sky" }],
-  [/お土産|プレゼント/, { place: "house", me: "woman-standing-light", other: "man-standing-light", prop: "wrapped-gift", at: "hand" }],
-  [/昼ご飯/, { place: "school", me: "woman-standing-light", other: "man-standing-light", prop: "bento-box", at: "hand" }],
-  [/電車で、?隣の 席/, { place: "train", me: "woman-standing-light", other: "man-standing-light", prop: "chair", at: "between" }],
-  [/足を 踏み/, { place: "train", me: "man-standing-light", other: "woman-standing-medium-light", prop: null }],
-  [/店で/, { place: "department-store", me: "woman-standing-light", other: "man-standing-light", prop: "handbag", at: "shelf" }],
-  [/写真/, { place: "house", me: "man-standing-light", other: "woman-standing-medium-light", prop: "camera", at: "hand" }],
-  [/先生の 話/, { place: "school", me: "man-standing-light", other: "man-standing-light", prop: "books", at: "between" }],
-  [/先生の 部屋/, { place: "door", me: "woman-standing-light", other: "man-standing-light", prop: null }],
-  [/荷物/, { place: "station", me: "woman-standing-light", other: "man-standing-light", prop: "luggage", at: "hand-b" }],
-  [/機械/, { place: "office-building", me: "woman-standing-light", other: "man-standing-light", prop: "printer", at: "between" }],
-  [/学校から うちへ/, { place: "house", me: "man-standing-light", other: "woman-standing-medium-light", prop: "school", at: "sky" }],
-  [/晩ご飯/, { place: "house", me: "man-standing-light", other: "woman-standing-medium-light", prop: "fork-and-knife-with-plate", at: "between" }],
-  [/病気/, { place: "house", me: "woman-standing-light", other: "person-in-bed-light", prop: "face-with-thermometer", at: "sky-b" }],
+  [/朝、会社/, { place: "office-building", me: M, other: F, label: "会社の人", prop: "sun", at: "sky" }],
+  [/お土産|プレゼント/, { place: "house", me: F, other: M, label: "友達", prop: "wrapped-gift", at: "hand" }],
+  [/昼ご飯/, { place: "school", me: F, other: M, label: "友達", prop: "bento-box", at: "hand" }],
+  [/電車で、?隣の 席/, { place: "train", me: F, other: M, prop: "chair", at: "between" }],
+  [/足を 踏み/, { place: "train", me: M, other: F2, prop: "collision", at: "feet" }],
+  [/店で/, { place: "department-store", me: F, other: M, label: "店の人", prop: "handbag", at: "shelf" }],
+  [/写真/, { place: "house", me: M, other: F2, label: "友達", prop: "camera", at: "hand" }],
+  [/先生の 話/, { place: "school", me: M, other: M, label: "先生", prop: "books", at: "between", mark: "red-question-mark" }],
+  [/先生の 部屋/, { place: "door", me: F, other: M, label: "先生", prop: null }],
+  [/荷物/, { place: "station", me: F, other: M, label: "友達", prop: "luggage", at: "hand-b" }],
+  [/機械/, { place: "office-building", me: F, other: M, label: "会社の人", prop: "printer", at: "between", mark: "red-question-mark" }],
+  [/学校から うちへ/, { place: "house", me: M, other: F2, label: "母", prop: "school", at: "sky" }],
+  [/晩ご飯/, { place: "house", me: M, other: F2, label: "家族", prop: "fork-and-knife-with-plate", at: "between" }],
+  [/病気/, { place: "house", me: F, other: "person-in-bed-light", label: "友達", prop: "face-with-thermometer", at: "sky-b" }],
 ];
 
 /** The situation as a picture: the place, the two people, a thing, and an arrow at the speaker. */
 export function scene(situation = "") {
-  const sp = (SCENES.find(([re]) => re.test(situation)) || [null, { place: null, me: "woman-standing-light", other: "man-standing-light", prop: null }])[1];
+  const sp = (SCENES.find(([re]) => re.test(situation)) || [null, { place: null, me: F, other: M, prop: null }])[1];
+  const bed = sp.other.includes("bed");
+  const AT = { hand: [104, 104], "hand-b": [182, 112], between: [109, 108], sky: [120, 28], "sky-b": [150, 36], shelf: [190, 102], feet: [108, 126] };
   const g = s("svg", { viewBox: "0 0 240 150", class: "pic scene", "aria-hidden": "true" },
     s("rect", { x: 0, y: 0, width: 240, height: 120, class: "pic-wall" }), s("rect", { x: 0, y: 120, width: 240, height: 30, class: "pic-floorband" }),
     sp.place ? img(sp.place, 200, 54, 70, { opacity: 0.55 }) : null,
-    img(sp.me, 70, 88, 92), sp.other.includes("bed") ? img(sp.other, 150, 100, 70) : img(sp.other, 150, 88, 92),
-    sp.prop ? img(sp.prop, ...({ hand: [104, 104], "hand-b": [182, 112], between: [109, 108], sky: [120, 28], "sky-b": [150, 36], shelf: [190, 102] }[sp.at] || [109, 108]), 34) : null,
+    img(sp.me, 70, 88, 92), bed ? img(sp.other, 150, 100, 70) : img(sp.other, 150, 88, 92),
+    sp.prop ? img(sp.prop, ...(AT[sp.at] || AT.between), sp.at === "feet" ? 26 : 34) : null,
+    sp.mark ? img(sp.mark, 92, 40, 22) : null,
+    sp.label ? s("g", {}, s("rect", { x: 150 - sp.label.length * 6 - 6, y: bed ? 60 : 28, width: sp.label.length * 12 + 12, height: 18, rx: 9, class: "pic-name" }),
+      text(150, (bed ? 60 : 28) + 13.5, sp.label, 11, { "font-weight": 700 })) : null,
     s("path", { d: "M40 4 L58 32", class: "pic-arrow" }), s("path", { d: "M50 31 L61 38 L63 26 z", class: "pic-arrow-head" }));
   return g;
 }

@@ -240,8 +240,9 @@ export function listeningView(it, showScript) {
       btn("Stop", () => { audio.stop(); status.textContent = ""; }, "ghost", "square"), status),
     ["task", "point"].includes(it.type) ? choicePanel(it.choices, it.question?.ja) : null,
     it.type === "expression" ? h("figure", { class: "scene-box" }, scene(it.situation?.ja)) : null,
-    it.situation ? jp(it.situation.ja, it.situation.kana) : null,
-    it.situation?.en ? h("p", { class: "sub" }, it.situation.en) : null,
+    // The situation is in the picture and the recording; its words only after answering.
+    showScript && it.situation ? jp(it.situation.ja, it.situation.kana) : null,
+    showScript && it.situation?.en ? h("p", { class: "sub" }, it.situation.en) : null,
     // The script only after answering: reading it first would turn listening into reading.
     showScript && it.script.length ? h("details", { class: "script-box" }, h("summary", {}, "Script"), scriptEl,
       it.en ? h("p", { class: "sub" }, it.en) : null) : null);
