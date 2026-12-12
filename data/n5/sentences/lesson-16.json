@@ -1,5 +1,747 @@
 {
  "lesson": 16,
  "about": "Original fill-in-the-blank sentences, one per word. choices[answer] is right; shuffle when shown.",
- "questions": []
+ "questions": [
+  {
+   "id": "s-n5-l16-v1",
+   "word": "n5-l16-v1",
+   "q": "えきで でんしゃに （　）。",
+   "choices": [
+    "のります",
+    "おります",
+    "だします",
+    "おします"
+   ],
+   "answer": 0,
+   "en": "I get on the train at the station."
+  },
+  {
+   "id": "s-n5-l16-v2",
+   "word": "n5-l16-v2",
+   "q": "つぎの えきで でんしゃを （　）。",
+   "choices": [
+    "おります",
+    "のります",
+    "いれます",
+    "はじめます"
+   ],
+   "answer": 0,
+   "en": "I get off the train at the next station."
+  },
+  {
+   "id": "s-n5-l16-v3",
+   "word": "n5-l16-v3",
+   "q": "とうきょうえきで しんかんせんに （　）。",
+   "choices": [
+    "のりかえます",
+    "おろします",
+    "いれます",
+    "あびます"
+   ],
+   "answer": 0,
+   "en": "I change to the bullet train at Tokyo Station."
+  },
+  {
+   "id": "s-n5-l16-v4",
+   "word": "n5-l16-v4",
+   "q": "ジョギングを して、シャワーを （　）。",
+   "choices": [
+    "あびます",
+    "のります",
+    "おします",
+    "だします"
+   ],
+   "answer": 0,
+   "en": "I go jogging and then take a shower."
+  },
+  {
+   "id": "s-n5-l16-v5",
+   "word": "n5-l16-v5",
+   "q": "コーヒーに さとうを （　）。",
+   "choices": [
+    "いれます",
+    "だします",
+    "おります",
+    "おします"
+   ],
+   "answer": 0,
+   "en": "I put sugar in my coffee."
+  },
+  {
+   "id": "s-n5-l16-v6",
+   "word": "n5-l16-v6",
+   "q": "ゆうびんきょくで てがみを （　）。",
+   "choices": [
+    "だします",
+    "いれます",
+    "のります",
+    "あびます"
+   ],
+   "answer": 0,
+   "en": "I mail a letter at the post office."
+  },
+  {
+   "id": "s-n5-l16-v7",
+   "word": "n5-l16-v7",
+   "q": "ATMで おかねを （　）。",
+   "choices": [
+    "おろします",
+    "のります",
+    "あびます",
+    "おります"
+   ],
+   "answer": 0,
+   "en": "I withdraw money from the ATM."
+  },
+  {
+   "id": "s-n5-l16-v8",
+   "word": "n5-l16-v8",
+   "q": "２０２０ねんに だいがくに （　）。",
+   "choices": [
+    "はいりました",
+    "でました",
+    "おりました",
+    "おしました"
+   ],
+   "answer": 0,
+   "en": "I entered university in 2020."
+  },
+  {
+   "id": "s-n5-l16-v9",
+   "word": "n5-l16-v9",
+   "q": "あには きょねん だいがくを （　）。いまは かいしゃいんです。",
+   "choices": [
+    "でました",
+    "はいりました",
+    "のりました",
+    "はじめました"
+   ],
+   "answer": 0,
+   "en": "My brother graduated from university last year. Now he's an office worker."
+  },
+  {
+   "id": "s-n5-l16-v10",
+   "word": "n5-l16-v10",
+   "q": "この ボタンを （　） ください。きっぷが でます。",
+   "choices": [
+    "おして",
+    "いれて",
+    "あびて",
+    "のって"
+   ],
+   "answer": 0,
+   "en": "Please press this button. The ticket will come out."
+  },
+  {
+   "id": "s-n5-l16-v11",
+   "word": "n5-l16-v11",
+   "q": "くすりを （　）、ねて ください。",
+   "choices": [
+    "のんで",
+    "あびて",
+    "おして",
+    "おりて"
+   ],
+   "answer": 0,
+   "en": "Take the medicine and go to sleep."
+  },
+  {
+   "id": "s-n5-l16-v12",
+   "word": "n5-l16-v12",
+   "q": "９じに しごとを （　）。",
+   "choices": [
+    "はじめます",
+    "おります",
+    "おろします",
+    "あびます"
+   ],
+   "answer": 0,
+   "en": "I start work at 9."
+  },
+  {
+   "id": "s-n5-l16-v13",
+   "word": "n5-l16-v13",
+   "q": "きょうは じどうしゃの こうじょうを （　）。",
+   "choices": [
+    "けんがくします",
+    "でんわします",
+    "はじめます",
+    "のりかえます"
+   ],
+   "answer": 0,
+   "en": "Today I'll tour a car factory."
+  },
+  {
+   "id": "s-n5-l16-v14",
+   "word": "n5-l16-v14",
+   "q": "よる ははに （　）。",
+   "choices": [
+    "でんわします",
+    "けんがくします",
+    "のりかえます",
+    "あびます"
+   ],
+   "answer": 0,
+   "en": "I phone my mother at night."
+  },
+  {
+   "id": "s-n5-l16-v15",
+   "word": "n5-l16-v15",
+   "q": "あの せんせいは （　）ですね。２５さいです。",
+   "choices": [
+    "わかい",
+    "ながい",
+    "みじかい",
+    "くらい"
+   ],
+   "answer": 0,
+   "en": "That teacher is young, isn't he. He's 25."
+  },
+  {
+   "id": "s-n5-l16-v16",
+   "word": "n5-l16-v16",
+   "q": "マリアさんは かみが （　）です。",
+   "choices": [
+    "ながい",
+    "わかい",
+    "あかるい",
+    "くらい"
+   ],
+   "answer": 0,
+   "en": "Maria has long hair."
+  },
+  {
+   "id": "s-n5-l16-v17",
+   "word": "n5-l16-v17",
+   "q": "なつは かみを （　） きります。",
+   "choices": [
+    "みじかく",
+    "ながく",
+    "わかく",
+    "くらく"
+   ],
+   "answer": 0,
+   "en": "In summer I cut my hair short."
+  },
+  {
+   "id": "s-n5-l16-v18",
+   "word": "n5-l16-v18",
+   "q": "この へやは まどが おおきいですから、（　）です。",
+   "choices": [
+    "あかるい",
+    "くらい",
+    "わかい",
+    "みじかい"
+   ],
+   "answer": 0,
+   "en": "This room has big windows, so it's bright."
+  },
+  {
+   "id": "s-n5-l16-v19",
+   "word": "n5-l16-v19",
+   "q": "よるは そとが （　）です。",
+   "choices": [
+    "くらい",
+    "あかるい",
+    "わかい",
+    "ながい"
+   ],
+   "answer": 0,
+   "en": "It's dark outside at night."
+  },
+  {
+   "id": "s-n5-l16-v20",
+   "word": "n5-l16-v20",
+   "q": "まいにち ジョギングを しますから、（　）が げんきです。",
+   "choices": [
+    "からだ",
+    "みみ",
+    "は",
+    "め"
+   ],
+   "answer": 0,
+   "en": "I jog every day, so my body is healthy."
+  },
+  {
+   "id": "s-n5-l16-v21",
+   "word": "n5-l16-v21",
+   "q": "かぜで （　）が いたいです。",
+   "choices": [
+    "あたま",
+    "せ",
+    "サービス",
+    "みどり"
+   ],
+   "answer": 0,
+   "en": "I have a cold and my head hurts."
+  },
+  {
+   "id": "s-n5-l16-v22",
+   "word": "n5-l16-v22",
+   "q": "マリアさんは （　）が ながくて、きれいです。",
+   "choices": [
+    "かみ",
+    "みみ",
+    "は",
+    "あし"
+   ],
+   "answer": 0,
+   "en": "Maria's hair is long and beautiful."
+  },
+  {
+   "id": "s-n5-l16-v23",
+   "word": "n5-l16-v23",
+   "q": "あさ おきて、（　）を あらいます。",
+   "choices": [
+    "かお",
+    "あし",
+    "せ",
+    "みみ"
+   ],
+   "answer": 0,
+   "en": "I get up in the morning and wash my face."
+  },
+  {
+   "id": "s-n5-l16-v24",
+   "word": "n5-l16-v24",
+   "q": "ねこの （　）は あおいです。",
+   "choices": [
+    "め",
+    "は",
+    "せ",
+    "あし"
+   ],
+   "answer": 0,
+   "en": "The cat's eyes are blue."
+  },
+  {
+   "id": "s-n5-l16-v25",
+   "word": "n5-l16-v25",
+   "q": "うさぎは （　）が ながいです。",
+   "choices": [
+    "みみ",
+    "は",
+    "くち",
+    "せ"
+   ],
+   "answer": 0,
+   "en": "Rabbits have long ears."
+  },
+  {
+   "id": "s-n5-l16-v26",
+   "word": "n5-l16-v26",
+   "q": "ぞうは （　）が ながいです。",
+   "choices": [
+    "はな",
+    "みみ",
+    "せ",
+    "は"
+   ],
+   "answer": 0,
+   "en": "Elephants have long noses."
+  },
+  {
+   "id": "s-n5-l16-v27",
+   "word": "n5-l16-v27",
+   "q": "ごはんを たべる まえに、（　）を あけて ください。",
+   "choices": [
+    "くち",
+    "みみ",
+    "せ",
+    "あし"
+   ],
+   "answer": 0,
+   "en": "Please open your mouth before eating."
+  },
+  {
+   "id": "s-n5-l16-v28",
+   "word": "n5-l16-v28",
+   "q": "まいばん ねる まえに （　）を みがきます。",
+   "choices": [
+    "は",
+    "め",
+    "みみ",
+    "せ"
+   ],
+   "answer": 0,
+   "en": "I brush my teeth every night before bed."
+  },
+  {
+   "id": "s-n5-l16-v29",
+   "word": "n5-l16-v29",
+   "q": "たくさん たべましたから、（　）が いっぱいです。",
+   "choices": [
+    "おなか",
+    "あたま",
+    "みみ",
+    "せ"
+   ],
+   "answer": 0,
+   "en": "I ate a lot, so my stomach is full."
+  },
+  {
+   "id": "s-n5-l16-v30",
+   "word": "n5-l16-v30",
+   "q": "たくさん あるきましたから、（　）が いたいです。",
+   "choices": [
+    "あし",
+    "みみ",
+    "め",
+    "は"
+   ],
+   "answer": 0,
+   "en": "I walked a lot, so my feet hurt."
+  },
+  {
+   "id": "s-n5-l16-v31",
+   "word": "n5-l16-v31",
+   "q": "あには （　）が たかいです。１８５センチです。",
+   "choices": [
+    "せ",
+    "め",
+    "みみ",
+    "くち"
+   ],
+   "answer": 0,
+   "en": "My older brother is tall. He's 185 cm."
+  },
+  {
+   "id": "s-n5-l16-v32",
+   "word": "n5-l16-v32",
+   "q": "この ホテルは （　）が いいです。てんいんが しんせつです。",
+   "choices": [
+    "サービス",
+    "からだ",
+    "ジョギング",
+    "かお"
+   ],
+   "answer": 0,
+   "en": "This hotel has good service. The staff are kind."
+  },
+  {
+   "id": "s-n5-l16-v33",
+   "word": "n5-l16-v33",
+   "q": "まいあさ こうえんで （　）を します。",
+   "choices": [
+    "ジョギング",
+    "サービス",
+    "シャワー",
+    "みどり"
+   ],
+   "answer": 0,
+   "en": "I go jogging in the park every morning."
+  },
+  {
+   "id": "s-n5-l16-v34",
+   "word": "n5-l16-v34",
+   "q": "あさ （　）を あびて、かいしゃへ いきます。",
+   "choices": [
+    "シャワー",
+    "ジョギング",
+    "サービス",
+    "ボタン"
+   ],
+   "answer": 0,
+   "en": "I take a shower in the morning and go to work."
+  },
+  {
+   "id": "s-n5-l16-v35",
+   "word": "n5-l16-v35",
+   "q": "この こうえんは きが おおくて、（　）が きれいです。",
+   "choices": [
+    "みどり",
+    "サービス",
+    "ボタン",
+    "シャワー"
+   ],
+   "answer": 0,
+   "en": "This park has many trees, and the greenery is beautiful."
+  },
+  {
+   "id": "s-n5-l16-v36",
+   "word": "n5-l16-v36",
+   "q": "きょうとには ふるい （　）が たくさん あります。",
+   "choices": [
+    "おてら",
+    "ボタン",
+    "サービス",
+    "シャワー"
+   ],
+   "answer": 0,
+   "en": "There are many old temples in Kyoto."
+  },
+  {
+   "id": "s-n5-l16-v37",
+   "word": "n5-l16-v37",
+   "q": "おしょうがつに （　）へ いきます。",
+   "choices": [
+    "じんじゃ",
+    "シャワー",
+    "ボタン",
+    "ジョギング"
+   ],
+   "answer": 0,
+   "en": "At New Year I go to a shrine."
+  },
+  {
+   "id": "s-n5-l16-v38",
+   "word": "n5-l16-v38",
+   "q": "９（　）の バスに のって ください。",
+   "choices": [
+    "ばん",
+    "まい",
+    "だい",
+    "かい"
+   ],
+   "answer": 0,
+   "en": "Please take bus number 9."
+  },
+  {
+   "id": "s-n5-l16-v39",
+   "word": "n5-l16-v39",
+   "q": "だいがくまで （　） いきますか。…バスで いきます。",
+   "choices": [
+    "どうやって",
+    "どの",
+    "どれ",
+    "どちら"
+   ],
+   "answer": 0,
+   "en": "How do you get to the university? – By bus."
+  },
+  {
+   "id": "s-n5-l16-v40",
+   "word": "n5-l16-v40",
+   "q": "（　） ひとが たなかさんですか。…あの せが たかい ひとです。",
+   "choices": [
+    "どの",
+    "どれ",
+    "どうやって",
+    "どちら"
+   ],
+   "answer": 0,
+   "en": "Which person is Mr. Tanaka? – That tall person."
+  },
+  {
+   "id": "s-n5-l16-v41",
+   "word": "n5-l16-v41",
+   "q": "あなたの かさは （　）ですか。…あの あおいのです。",
+   "choices": [
+    "どれ",
+    "どの",
+    "どうやって",
+    "どなた"
+   ],
+   "answer": 0,
+   "en": "Which one is your umbrella? – That blue one."
+  },
+  {
+   "id": "s-n5-l16-v42",
+   "word": "n5-l16-v42",
+   "q": "５かこくごが はなせます。…（　）。",
+   "choices": [
+    "すごいですね",
+    "まだまだです",
+    "おひきだしですか",
+    "おだいじに"
+   ],
+   "answer": 0,
+   "en": "I can speak five languages. – That's amazing!"
+  },
+  {
+   "id": "s-n5-l16-v43",
+   "word": "n5-l16-v43",
+   "q": "にほんごが じょうずですね。…いいえ、（　）。",
+   "choices": [
+    "まだまだです",
+    "すごいですね",
+    "おひきだしですか",
+    "おだいじに"
+   ],
+   "answer": 0,
+   "en": "Your Japanese is good. – No, I still have a long way to go."
+  },
+  {
+   "id": "s-n5-l16-v44",
+   "word": "n5-l16-v44",
+   "q": "ぎんこういん：「（　）。」…はい、そうです。",
+   "choices": [
+    "おひきだしですか",
+    "すごいですね",
+    "まだまだです",
+    "おだいじに"
+   ],
+   "answer": 0,
+   "en": "Bank clerk: \"Are you making a withdrawal?\" – Yes."
+  },
+  {
+   "id": "s-n5-l16-v45",
+   "word": "n5-l16-v45",
+   "q": "（　） カードを いれて、つぎに ばんごうを おします。",
+   "choices": [
+    "まず",
+    "つぎに",
+    "どれ",
+    "どの"
+   ],
+   "answer": 0,
+   "en": "First you insert the card, and next you press the number."
+  },
+  {
+   "id": "s-n5-l16-v46",
+   "word": "n5-l16-v46",
+   "q": "まず カードを いれます。（　） あんしょうばんごうを おします。",
+   "choices": [
+    "つぎに",
+    "まず",
+    "どれ",
+    "どの"
+   ],
+   "answer": 0,
+   "en": "First insert the card. Next, press your PIN."
+  },
+  {
+   "id": "s-n5-l16-v47",
+   "word": "n5-l16-v47",
+   "q": "ATMに （　）を いれて ください。",
+   "choices": [
+    "キャッシュカード",
+    "ボタン",
+    "サービス",
+    "みどり"
+   ],
+   "answer": 0,
+   "en": "Please insert your cash card into the ATM."
+  },
+  {
+   "id": "s-n5-l16-v48",
+   "word": "n5-l16-v48",
+   "q": "（　）を おして ください。４けたの ばんごうです。",
+   "choices": [
+    "あんしょうばんごう",
+    "きんがく",
+    "かくにん",
+    "サービス"
+   ],
+   "answer": 0,
+   "en": "Please enter your PIN. It's a 4-digit number."
+  },
+  {
+   "id": "s-n5-l16-v49",
+   "word": "n5-l16-v49",
+   "q": "つぎに （　）を おして ください。１まんえんです。",
+   "choices": [
+    "きんがく",
+    "あんしょうばんごう",
+    "かくにん",
+    "ボタン"
+   ],
+   "answer": 0,
+   "en": "Next, enter the amount. It's 10,000 yen."
+  },
+  {
+   "id": "s-n5-l16-v50",
+   "word": "n5-l16-v50",
+   "q": "さいごに （　）の ボタンを おします。",
+   "choices": [
+    "かくにん",
+    "きんがく",
+    "みどり",
+    "サービス"
+   ],
+   "answer": 0,
+   "en": "Finally, press the confirm button."
+  },
+  {
+   "id": "s-n5-l16-v51",
+   "word": "n5-l16-v51",
+   "q": "この （　）を おして ください。ドアが あきます。",
+   "choices": [
+    "ボタン",
+    "みどり",
+    "サービス",
+    "からだ"
+   ],
+   "answer": 0,
+   "en": "Please press this button. The door will open."
+  },
+  {
+   "id": "s-n5-l16-v52",
+   "word": "n5-l16-v52",
+   "q": "（　）の でんしゃで きょうとへ いきます。",
+   "choices": [
+    "JR",
+    "ATM",
+    "ボタン",
+    "サービス"
+   ],
+   "answer": 0,
+   "en": "I'll go to Kyoto on a JR train."
+  },
+  {
+   "id": "s-n5-l16-v53",
+   "word": "n5-l16-v53",
+   "q": "２がつに さっぽろで （　）が あります。",
+   "choices": [
+    "ゆきまつり",
+    "ぎおんまつり",
+    "おしょうがつ",
+    "おはなみ"
+   ],
+   "answer": 0,
+   "en": "There's a snow festival in Sapporo in February."
+  },
+  {
+   "id": "s-n5-l16-v54",
+   "word": "n5-l16-v54",
+   "q": "（　）は インドネシアの まちです。",
+   "choices": [
+    "バンドン",
+    "フランケン",
+    "ベラクルス",
+    "うめだ"
+   ],
+   "answer": 0,
+   "en": "Bandung is a city in Indonesia."
+  },
+  {
+   "id": "s-n5-l16-v55",
+   "word": "n5-l16-v55",
+   "q": "（　）は ドイツの ワインで ゆうめいです。",
+   "choices": [
+    "フランケン",
+    "バンドン",
+    "ベラクルス",
+    "うめだ"
+   ],
+   "answer": 0,
+   "en": "Franconia in Germany is famous for wine."
+  },
+  {
+   "id": "s-n5-l16-v56",
+   "word": "n5-l16-v56",
+   "q": "（　）は メキシコに あります。",
+   "choices": [
+    "ベラクルス",
+    "フランケン",
+    "バンドン",
+    "うめだ"
+   ],
+   "answer": 0,
+   "en": "Veracruz is in Mexico."
+  },
+  {
+   "id": "s-n5-l16-v57",
+   "word": "n5-l16-v57",
+   "q": "おおさかの （　）は デパートが おおいです。",
+   "choices": [
+    "うめだ",
+    "バンドン",
+    "フランケン",
+    "ベラクルス"
+   ],
+   "answer": 0,
+   "en": "Osaka's Umeda has many department stores."
+  }
+ ]
 }

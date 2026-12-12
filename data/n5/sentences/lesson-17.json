@@ -1,5 +1,461 @@
 {
  "lesson": 17,
  "about": "Original fill-in-the-blank sentences, one per word. choices[answer] is right; shuffle when shown.",
- "questions": []
+ "questions": [
+  {
+   "id": "s-n5-l17-v1",
+   "word": "n5-l17-v1",
+   "q": "あしたまでに この ことばを （　） ください。",
+   "choices": [
+    "おぼえて",
+    "わすれて",
+    "なくして",
+    "はらって"
+   ],
+   "answer": 0,
+   "en": "Please memorize these words by tomorrow."
+  },
+  {
+   "id": "s-n5-l17-v2",
+   "word": "n5-l17-v2",
+   "q": "しゅくだいを （　） ください。",
+   "choices": [
+    "わすれないで",
+    "しんぱいしないで",
+    "おぼえないで",
+    "ぬがないで"
+   ],
+   "answer": 0,
+   "en": "Please don't forget your homework."
+  },
+  {
+   "id": "s-n5-l17-v3",
+   "word": "n5-l17-v3",
+   "q": "さいふを （　）。どこにも ありません。",
+   "choices": [
+    "なくしました",
+    "おぼえました",
+    "はらいました",
+    "かえしました"
+   ],
+   "answer": 0,
+   "en": "I lost my wallet. It's nowhere to be found."
+  },
+  {
+   "id": "s-n5-l17-v4",
+   "word": "n5-l17-v4",
+   "q": "レジで おかねを （　） ください。",
+   "choices": [
+    "はらって",
+    "かえして",
+    "ぬいで",
+    "なくして"
+   ],
+   "answer": 0,
+   "en": "Please pay at the register."
+  },
+  {
+   "id": "s-n5-l17-v5",
+   "word": "n5-l17-v5",
+   "q": "あしたまでに ほんを としょかんに （　） ください。",
+   "choices": [
+    "かえして",
+    "はらって",
+    "ぬいで",
+    "おぼえて"
+   ],
+   "answer": 0,
+   "en": "Please return the book to the library by tomorrow."
+  },
+  {
+   "id": "s-n5-l17-v6",
+   "word": "n5-l17-v6",
+   "q": "あめですから、きょうは （　）。うちに います。",
+   "choices": [
+    "でかけません",
+    "かえしません",
+    "ぬぎません",
+    "はらいません"
+   ],
+   "answer": 0,
+   "en": "It's raining, so I won't go out today. I'll stay home."
+  },
+  {
+   "id": "s-n5-l17-v7",
+   "word": "n5-l17-v7",
+   "q": "にほんの うちでは くつを （　） ください。",
+   "choices": [
+    "ぬいで",
+    "はらって",
+    "かえして",
+    "なくして"
+   ],
+   "answer": 0,
+   "en": "Please take off your shoes in a Japanese home."
+  },
+  {
+   "id": "s-n5-l17-v8",
+   "word": "n5-l17-v8",
+   "q": "あめが ふりますから、かさを （　） ください。",
+   "choices": [
+    "もって いって",
+    "もって きて",
+    "ぬいで",
+    "はらって"
+   ],
+   "answer": 0,
+   "en": "It's going to rain, so please take an umbrella."
+  },
+  {
+   "id": "s-n5-l17-v9",
+   "word": "n5-l17-v9",
+   "q": "あした しゃしんを （　） ください。みたいです。",
+   "choices": [
+    "もって きて",
+    "もって いって",
+    "わすれて",
+    "なくして"
+   ],
+   "answer": 0,
+   "en": "Please bring the photos tomorrow. I want to see them."
+  },
+  {
+   "id": "s-n5-l17-v10",
+   "word": "n5-l17-v10",
+   "q": "だいじょうぶですから、（　） ください。",
+   "choices": [
+    "しんぱいしないで",
+    "ざんぎょうしないで",
+    "しゅっちょうしないで",
+    "わすれないで"
+   ],
+   "answer": 0,
+   "en": "I'm fine, so please don't worry."
+  },
+  {
+   "id": "s-n5-l17-v11",
+   "word": "n5-l17-v11",
+   "q": "しごとが おおいですから、きょうは （　）。",
+   "choices": [
+    "ざんぎょうします",
+    "しゅっちょうします",
+    "しんぱいします",
+    "はらいます"
+   ],
+   "answer": 0,
+   "en": "I have a lot of work, so I'll work overtime today."
+  },
+  {
+   "id": "s-n5-l17-v12",
+   "word": "n5-l17-v12",
+   "q": "らいしゅう おおさかへ （　）。かいぎが あります。",
+   "choices": [
+    "しゅっちょうします",
+    "ざんぎょうします",
+    "しんぱいします",
+    "でかけません"
+   ],
+   "answer": 0,
+   "en": "Next week I'll go to Osaka on business. There's a meeting."
+  },
+  {
+   "id": "s-n5-l17-v13",
+   "word": "n5-l17-v13",
+   "q": "この くすりを いちにち ３かい （　） ください。",
+   "choices": [
+    "のんで",
+    "はいって",
+    "ぬいで",
+    "はらって"
+   ],
+   "answer": 0,
+   "en": "Please take this medicine three times a day."
+  },
+  {
+   "id": "s-n5-l17-v14",
+   "word": "n5-l17-v14",
+   "q": "ねつが ありますから、おふろに （　） ください。",
+   "choices": [
+    "はいらないで",
+    "のまないで",
+    "はらわないで",
+    "わすれないで"
+   ],
+   "answer": 0,
+   "en": "You have a fever, so please don't take a bath."
+  },
+  {
+   "id": "s-n5-l17-v15",
+   "word": "n5-l17-v15",
+   "q": "これは （　）な しりょうです。なくさないで ください。",
+   "choices": [
+    "たいせつ",
+    "だいじょうぶ",
+    "あぶない",
+    "ひま"
+   ],
+   "answer": 0,
+   "en": "These are important documents. Please don't lose them."
+  },
+  {
+   "id": "s-n5-l17-v16",
+   "word": "n5-l17-v16",
+   "q": "（　）ですか。…はい、もう げんきです。",
+   "choices": [
+    "だいじょうぶ",
+    "たいせつ",
+    "あぶない",
+    "たいへん"
+   ],
+   "answer": 0,
+   "en": "Are you all right? – Yes, I'm fine now."
+  },
+  {
+   "id": "s-n5-l17-v17",
+   "word": "n5-l17-v17",
+   "q": "ここは くるまが おおいですから、（　）です。",
+   "choices": [
+    "あぶない",
+    "たいせつ",
+    "だいじょうぶ",
+    "しずか"
+   ],
+   "answer": 0,
+   "en": "There are many cars here, so it's dangerous."
+  },
+  {
+   "id": "s-n5-l17-v18",
+   "word": "n5-l17-v18",
+   "q": "ここは （　）です。たばこを すわないで ください。",
+   "choices": [
+    "きんえん",
+    "びょうき",
+    "くすり",
+    "ねつ"
+   ],
+   "answer": 0,
+   "en": "No smoking here. Please don't smoke."
+  },
+  {
+   "id": "s-n5-l17-v19",
+   "word": "n5-l17-v19",
+   "q": "びょういんで （　）を みせて ください。",
+   "choices": [
+    "ほけんしょう",
+    "ねつ",
+    "くすり",
+    "かぜ"
+   ],
+   "answer": 0,
+   "en": "Please show your insurance card at the hospital."
+  },
+  {
+   "id": "s-n5-l17-v20",
+   "word": "n5-l17-v20",
+   "q": "３８どの （　）が あります。",
+   "choices": [
+    "ねつ",
+    "くすり",
+    "びょうき",
+    "きんえん"
+   ],
+   "answer": 0,
+   "en": "I have a fever of 38 degrees."
+  },
+  {
+   "id": "s-n5-l17-v21",
+   "word": "n5-l17-v21",
+   "q": "（　）ですから、かいしゃを やすみました。",
+   "choices": [
+    "びょうき",
+    "くすり",
+    "うわぎ",
+    "したぎ"
+   ],
+   "answer": 0,
+   "en": "I'm sick, so I took the day off work."
+  },
+  {
+   "id": "s-n5-l17-v22",
+   "word": "n5-l17-v22",
+   "q": "この （　）を のんで ください。かぜが なおりますよ。",
+   "choices": [
+    "くすり",
+    "ねつ",
+    "うわぎ",
+    "おふろ"
+   ],
+   "answer": 0,
+   "en": "Take this medicine. Your cold will get better."
+  },
+  {
+   "id": "s-n5-l17-v23",
+   "word": "n5-l17-v23",
+   "q": "まいばん （　）に はいります。",
+   "choices": [
+    "おふろ",
+    "くすり",
+    "ねつ",
+    "うわぎ"
+   ],
+   "answer": 0,
+   "en": "I take a bath every night."
+  },
+  {
+   "id": "s-n5-l17-v24",
+   "word": "n5-l17-v24",
+   "q": "さむいですから、（　）を きて ください。",
+   "choices": [
+    "うわぎ",
+    "したぎ",
+    "くすり",
+    "ねつ"
+   ],
+   "answer": 0,
+   "en": "It's cold, so please put on a jacket."
+  },
+  {
+   "id": "s-n5-l17-v25",
+   "word": "n5-l17-v25",
+   "q": "りょこうに （　）を ３まい もって いきます。",
+   "choices": [
+    "したぎ",
+    "ねつ",
+    "びょうき",
+    "くすり"
+   ],
+   "answer": 0,
+   "en": "I'll take three sets of underwear on my trip."
+  },
+  {
+   "id": "s-n5-l17-v26",
+   "word": "n5-l17-v26",
+   "q": "かぜですね。（　） やすんで ください。",
+   "choices": [
+    "２、３にち",
+    "２、３まい",
+    "２、３だい",
+    "２、３かい"
+   ],
+   "answer": 0,
+   "en": "You have a cold. Please rest for two or three days."
+  },
+  {
+   "id": "s-n5-l17-v27",
+   "word": "n5-l17-v27",
+   "q": "しつもんが （　） あります。",
+   "choices": [
+    "２、３こ",
+    "２、３にち",
+    "２、３じかん",
+    "２、３ねん"
+   ],
+   "answer": 0,
+   "en": "I have two or three questions."
+  },
+  {
+   "id": "s-n5-l17-v28",
+   "word": "n5-l17-v28",
+   "q": "きんようび（　） レポートを だして ください。",
+   "choices": [
+    "までに",
+    "まで",
+    "から",
+    "ごろ"
+   ],
+   "answer": 0,
+   "en": "Please hand in your report by Friday."
+  },
+  {
+   "id": "s-n5-l17-v29",
+   "word": "n5-l17-v29",
+   "q": "あしたは テストです。（　）、こんばん べんきょうします。",
+   "choices": [
+    "ですから",
+    "でも",
+    "それから",
+    "そして"
+   ],
+   "answer": 0,
+   "en": "Tomorrow is the test. So tonight I'll study."
+  },
+  {
+   "id": "s-n5-l17-v30",
+   "word": "n5-l17-v30",
+   "q": "いしゃ：「（　）。」…のどが いたいです。",
+   "choices": [
+    "どう しましたか",
+    "おだいじに",
+    "いたいです",
+    "だいじょうぶです"
+   ],
+   "answer": 0,
+   "en": "Doctor: \"What's the matter?\" – My throat hurts."
+  },
+  {
+   "id": "s-n5-l17-v31",
+   "word": "n5-l17-v31",
+   "q": "かぜで （　）が いたいです。こえが でません。",
+   "choices": [
+    "のど",
+    "は",
+    "め",
+    "せ"
+   ],
+   "answer": 0,
+   "en": "I have a cold and my throat hurts. My voice won't come out."
+  },
+  {
+   "id": "s-n5-l17-v32",
+   "word": "n5-l17-v32",
+   "q": "あたまが （　）。くすりを ください。",
+   "choices": [
+    "いたいです",
+    "おだいじに",
+    "だいじょうぶです",
+    "どう しましたか"
+   ],
+   "answer": 0,
+   "en": "I have a headache. Please give me some medicine."
+  },
+  {
+   "id": "s-n5-l17-v33",
+   "word": "n5-l17-v33",
+   "q": "（　）を ひきましたから、がっこうを やすみます。",
+   "choices": [
+    "かぜ",
+    "ねつ",
+    "くすり",
+    "おふろ"
+   ],
+   "answer": 0,
+   "en": "I caught a cold, so I'm staying home from school."
+  },
+  {
+   "id": "s-n5-l17-v34",
+   "word": "n5-l17-v34",
+   "q": "ねつが あります。（　）、のども いたいです。",
+   "choices": [
+    "それから",
+    "ですから",
+    "でも",
+    "まず"
+   ],
+   "answer": 0,
+   "en": "I have a fever. And also my throat hurts."
+  },
+  {
+   "id": "s-n5-l17-v35",
+   "word": "n5-l17-v35",
+   "q": "じゃ、くすりを だします。（　）。…ありがとう ございました。",
+   "choices": [
+    "おだいじに",
+    "いただきます",
+    "すごいですね",
+    "いってらっしゃい"
+   ],
+   "answer": 0,
+   "en": "Then I'll prescribe medicine. Take care of yourself. – Thank you."
+  }
+ ]
 }

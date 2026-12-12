@@ -1,0 +1,116 @@
+# id | sentence with （　） | answer | wrong1 | wrong2 | wrong3 | English
+n5-l15-v1|ここに にもつを （　）も いいですか。|おいて|つくって|うって|すんで|May I put my bags here?
+n5-l15-v2|ははは まいにち おいしい りょうりを （　）。|つくります|うります|おきます|しります|My mother makes delicious food every day.
+n5-l15-v3|あの みせで くだものを （　） います。|うって|つくって|おいて|すんで|That shop sells fruit.
+n5-l15-v4|やまださんの でんわばんごうを （　） いますか。…いいえ、しりません。|しって|すんで|うって|おいて|Do you know Mr. Yamada's phone number? – No, I don't.
+n5-l15-v5|わたしは おおさかに （　） います。|すんで|しって|うって|つくって|I live in Osaka.
+n5-l15-v6|あには だいがくで けいざいを （　） います。|けんきゅうして|すんで|うって|おいて|My older brother is doing research on economics at university.
+n5-l15-v7|かいぎの （　）を コピーして ください。|しりょう|ふく|はいしゃ|こうこう|Please copy the materials for the meeting.
+n5-l15-v8|この かいしゃの （　）を みせて ください。せいひんを みたいです。|カタログ|はいしゃ|どくしん|けいざい|Please show me this company's catalog. I want to see the products.
+n5-l15-v9|でんしゃの （　）を みて ください。つぎは ９じです。|じこくひょう|カタログ|ふく|ソフト|Look at the train timetable. The next one is at 9.
+n5-l15-v10|デパートで あたらしい （　）を かいました。|ふく|しりょう|けいざい|はいしゃ|I bought new clothes at the department store.
+n5-l15-v11|この かいしゃの （　）は せかいで うって います。|せいひん|はいしゃ|こうこう|どくしん|This company's products are sold all over the world.
+n5-l15-v12|パソコンに あたらしい （　）を いれました。|ソフト|ふく|はいしゃ|しやくしょ|I installed new software on the computer.
+n5-l15-v13|ことばが わかりません。（　）で しらべます。|でんしじしょ|じこくひょう|ふく|はいしゃ|I don't know the word. I'll look it up in my electronic dictionary.
+n5-l15-v14|だいがくで （　）を べんきょうして います。おかねの べんきょうです。|けいざい|ふく|はいしゃ|ソフト|I'm studying economics at university. It's the study of money.
+n5-l15-v15|じゅうしょが かわりました。（　）へ いきます。|しやくしょ|はいしゃ|こうこう|カタログ|My address changed. I'm going to the city office.
+n5-l15-v16|おとうとは （　）の ２ねんせいです。１７さいです。|こうこう|しやくしょ|はいしゃ|けいざい|My younger brother is a second-year high school student. He's 17.
+n5-l15-v17|はが いたいですから、（　）へ いきます。|はいしゃ|しやくしょ|こうこう|カタログ|My tooth hurts, so I'm going to the dentist.
+n5-l15-v18|けっこんして いますか。…いいえ、（　）です。|どくしん|はいしゃ|けいざい|こうこう|Are you married? – No, I'm single.
+n5-l15-v19|（　）、しゃしんを とっても いいですか。…はい、どうぞ。|すみません|みなさん|いらっしゃい|おだいじに|Excuse me, may I take a photo? – Yes, go ahead.
+n5-l15-v20|（　）、おはよう ございます。きょうは テストです。|みなさん|すみません|どくしん|いらっしゃい|Good morning, everyone. Today is the test.
+n5-l15-v21|この しゃしんを みて、こどもの ときを （　）。|おもいだしました|うりました|すみました|つくりました|Seeing this photo, I remembered my childhood.
+n5-l15-v22|せんせいは どちらに （　）か。…けんきゅうしつに います。|いらっしゃいます|いきます|すみます|うります|Where is the teacher? – In the research room.
+n5-l15-v23|おおさかの （　）は でんきせいひんの みせが おおいです。|にっぽんばし|ならこうえん|ふじさん|きんかくじ|Osaka's Nipponbashi has many electronics shops.
+n5-l16-v1|えきで でんしゃに （　）。|のります|おります|だします|おします|I get on the train at the station.
+n5-l16-v2|つぎの えきで でんしゃを （　）。|おります|のります|いれます|はじめます|I get off the train at the next station.
+n5-l16-v3|とうきょうえきで しんかんせんに （　）。|のりかえます|おろします|いれます|あびます|I change to the bullet train at Tokyo Station.
+n5-l16-v4|ジョギングを して、シャワーを （　）。|あびます|のります|おします|だします|I go jogging and then take a shower.
+n5-l16-v5|コーヒーに さとうを （　）。|いれます|だします|おります|おします|I put sugar in my coffee.
+n5-l16-v6|ゆうびんきょくで てがみを （　）。|だします|いれます|のります|あびます|I mail a letter at the post office.
+n5-l16-v7|ATMで おかねを （　）。|おろします|のります|あびます|おります|I withdraw money from the ATM.
+n5-l16-v8|２０２０ねんに だいがくに （　）。|はいりました|でました|おりました|おしました|I entered university in 2020.
+n5-l16-v9|あには きょねん だいがくを （　）。いまは かいしゃいんです。|でました|はいりました|のりました|はじめました|My brother graduated from university last year. Now he's an office worker.
+n5-l16-v10|この ボタンを （　） ください。きっぷが でます。|おして|いれて|あびて|のって|Please press this button. The ticket will come out.
+n5-l16-v11|くすりを （　）、ねて ください。|のんで|あびて|おして|おりて|Take the medicine and go to sleep.
+n5-l16-v12|９じに しごとを （　）。|はじめます|おります|おろします|あびます|I start work at 9.
+n5-l16-v13|きょうは じどうしゃの こうじょうを （　）。|けんがくします|でんわします|はじめます|のりかえます|Today I'll tour a car factory.
+n5-l16-v14|よる ははに （　）。|でんわします|けんがくします|のりかえます|あびます|I phone my mother at night.
+n5-l16-v15|あの せんせいは （　）ですね。２５さいです。|わかい|ながい|みじかい|くらい|That teacher is young, isn't he. He's 25.
+n5-l16-v16|マリアさんは かみが （　）です。|ながい|わかい|あかるい|くらい|Maria has long hair.
+n5-l16-v17|なつは かみを （　） きります。|みじかく|ながく|わかく|くらく|In summer I cut my hair short.
+n5-l16-v18|この へやは まどが おおきいですから、（　）です。|あかるい|くらい|わかい|みじかい|This room has big windows, so it's bright.
+n5-l16-v19|よるは そとが （　）です。|くらい|あかるい|わかい|ながい|It's dark outside at night.
+n5-l16-v20|まいにち ジョギングを しますから、（　）が げんきです。|からだ|みみ|は|め|I jog every day, so my body is healthy.
+n5-l16-v21|かぜで （　）が いたいです。|あたま|せ|サービス|みどり|I have a cold and my head hurts.
+n5-l16-v22|マリアさんは （　）が ながくて、きれいです。|かみ|みみ|は|あし|Maria's hair is long and beautiful.
+n5-l16-v23|あさ おきて、（　）を あらいます。|かお|あし|せ|みみ|I get up in the morning and wash my face.
+n5-l16-v24|ねこの （　）は あおいです。|め|は|せ|あし|The cat's eyes are blue.
+n5-l16-v25|うさぎは （　）が ながいです。|みみ|は|くち|せ|Rabbits have long ears.
+n5-l16-v26|ぞうは （　）が ながいです。|はな|みみ|せ|は|Elephants have long noses.
+n5-l16-v27|ごはんを たべる まえに、（　）を あけて ください。|くち|みみ|せ|あし|Please open your mouth before eating.
+n5-l16-v28|まいばん ねる まえに （　）を みがきます。|は|め|みみ|せ|I brush my teeth every night before bed.
+n5-l16-v29|たくさん たべましたから、（　）が いっぱいです。|おなか|あたま|みみ|せ|I ate a lot, so my stomach is full.
+n5-l16-v30|たくさん あるきましたから、（　）が いたいです。|あし|みみ|め|は|I walked a lot, so my feet hurt.
+n5-l16-v31|あには （　）が たかいです。１８５センチです。|せ|め|みみ|くち|My older brother is tall. He's 185 cm.
+n5-l16-v32|この ホテルは （　）が いいです。てんいんが しんせつです。|サービス|からだ|ジョギング|かお|This hotel has good service. The staff are kind.
+n5-l16-v33|まいあさ こうえんで （　）を します。|ジョギング|サービス|シャワー|みどり|I go jogging in the park every morning.
+n5-l16-v34|あさ （　）を あびて、かいしゃへ いきます。|シャワー|ジョギング|サービス|ボタン|I take a shower in the morning and go to work.
+n5-l16-v35|この こうえんは きが おおくて、（　）が きれいです。|みどり|サービス|ボタン|シャワー|This park has many trees, and the greenery is beautiful.
+n5-l16-v36|きょうとには ふるい （　）が たくさん あります。|おてら|ボタン|サービス|シャワー|There are many old temples in Kyoto.
+n5-l16-v37|おしょうがつに （　）へ いきます。|じんじゃ|シャワー|ボタン|ジョギング|At New Year I go to a shrine.
+n5-l16-v38|９（　）の バスに のって ください。|ばん|まい|だい|かい|Please take bus number 9.
+n5-l16-v39|だいがくまで （　） いきますか。…バスで いきます。|どうやって|どの|どれ|どちら|How do you get to the university? – By bus.
+n5-l16-v40|（　） ひとが たなかさんですか。…あの せが たかい ひとです。|どの|どれ|どうやって|どちら|Which person is Mr. Tanaka? – That tall person.
+n5-l16-v41|あなたの かさは （　）ですか。…あの あおいのです。|どれ|どの|どうやって|どなた|Which one is your umbrella? – That blue one.
+n5-l16-v42|５かこくごが はなせます。…（　）。|すごいですね|まだまだです|おひきだしですか|おだいじに|I can speak five languages. – That's amazing!
+n5-l16-v43|にほんごが じょうずですね。…いいえ、（　）。|まだまだです|すごいですね|おひきだしですか|おだいじに|Your Japanese is good. – No, I still have a long way to go.
+n5-l16-v44|ぎんこういん：「（　）。」…はい、そうです。|おひきだしですか|すごいですね|まだまだです|おだいじに|Bank clerk: "Are you making a withdrawal?" – Yes.
+n5-l16-v45|（　） カードを いれて、つぎに ばんごうを おします。|まず|つぎに|どれ|どの|First you insert the card, and next you press the number.
+n5-l16-v46|まず カードを いれます。（　） あんしょうばんごうを おします。|つぎに|まず|どれ|どの|First insert the card. Next, press your PIN.
+n5-l16-v47|ATMに （　）を いれて ください。|キャッシュカード|ボタン|サービス|みどり|Please insert your cash card into the ATM.
+n5-l16-v48|（　）を おして ください。４けたの ばんごうです。|あんしょうばんごう|きんがく|かくにん|サービス|Please enter your PIN. It's a 4-digit number.
+n5-l16-v49|つぎに （　）を おして ください。１まんえんです。|きんがく|あんしょうばんごう|かくにん|ボタン|Next, enter the amount. It's 10,000 yen.
+n5-l16-v50|さいごに （　）の ボタンを おします。|かくにん|きんがく|みどり|サービス|Finally, press the confirm button.
+n5-l16-v51|この （　）を おして ください。ドアが あきます。|ボタン|みどり|サービス|からだ|Please press this button. The door will open.
+n5-l16-v52|（　）の でんしゃで きょうとへ いきます。|JR|ATM|ボタン|サービス|I'll go to Kyoto on a JR train.
+n5-l16-v53|２がつに さっぽろで （　）が あります。|ゆきまつり|ぎおんまつり|おしょうがつ|おはなみ|There's a snow festival in Sapporo in February.
+n5-l16-v54|（　）は インドネシアの まちです。|バンドン|フランケン|ベラクルス|うめだ|Bandung is a city in Indonesia.
+n5-l16-v55|（　）は ドイツの ワインで ゆうめいです。|フランケン|バンドン|ベラクルス|うめだ|Franconia in Germany is famous for wine.
+n5-l16-v56|（　）は メキシコに あります。|ベラクルス|フランケン|バンドン|うめだ|Veracruz is in Mexico.
+n5-l16-v57|おおさかの （　）は デパートが おおいです。|うめだ|バンドン|フランケン|ベラクルス|Osaka's Umeda has many department stores.
+n5-l17-v1|あしたまでに この ことばを （　） ください。|おぼえて|わすれて|なくして|はらって|Please memorize these words by tomorrow.
+n5-l17-v2|しゅくだいを （　） ください。|わすれないで|しんぱいしないで|おぼえないで|ぬがないで|Please don't forget your homework.
+n5-l17-v3|さいふを （　）。どこにも ありません。|なくしました|おぼえました|はらいました|かえしました|I lost my wallet. It's nowhere to be found.
+n5-l17-v4|レジで おかねを （　） ください。|はらって|かえして|ぬいで|なくして|Please pay at the register.
+n5-l17-v5|あしたまでに ほんを としょかんに （　） ください。|かえして|はらって|ぬいで|おぼえて|Please return the book to the library by tomorrow.
+n5-l17-v6|あめですから、きょうは （　）。うちに います。|でかけません|かえしません|ぬぎません|はらいません|It's raining, so I won't go out today. I'll stay home.
+n5-l17-v7|にほんの うちでは くつを （　） ください。|ぬいで|はらって|かえして|なくして|Please take off your shoes in a Japanese home.
+n5-l17-v8|あめが ふりますから、かさを （　） ください。|もって いって|もって きて|ぬいで|はらって|It's going to rain, so please take an umbrella.
+n5-l17-v9|あした しゃしんを （　） ください。みたいです。|もって きて|もって いって|わすれて|なくして|Please bring the photos tomorrow. I want to see them.
+n5-l17-v10|だいじょうぶですから、（　） ください。|しんぱいしないで|ざんぎょうしないで|しゅっちょうしないで|わすれないで|I'm fine, so please don't worry.
+n5-l17-v11|しごとが おおいですから、きょうは （　）。|ざんぎょうします|しゅっちょうします|しんぱいします|はらいます|I have a lot of work, so I'll work overtime today.
+n5-l17-v12|らいしゅう おおさかへ （　）。かいぎが あります。|しゅっちょうします|ざんぎょうします|しんぱいします|でかけません|Next week I'll go to Osaka on business. There's a meeting.
+n5-l17-v13|この くすりを いちにち ３かい （　） ください。|のんで|はいって|ぬいで|はらって|Please take this medicine three times a day.
+n5-l17-v14|ねつが ありますから、おふろに （　） ください。|はいらないで|のまないで|はらわないで|わすれないで|You have a fever, so please don't take a bath.
+n5-l17-v15|これは （　）な しりょうです。なくさないで ください。|たいせつ|だいじょうぶ|あぶない|ひま|These are important documents. Please don't lose them.
+n5-l17-v16|（　）ですか。…はい、もう げんきです。|だいじょうぶ|たいせつ|あぶない|たいへん|Are you all right? – Yes, I'm fine now.
+n5-l17-v17|ここは くるまが おおいですから、（　）です。|あぶない|たいせつ|だいじょうぶ|しずか|There are many cars here, so it's dangerous.
+n5-l17-v18|ここは （　）です。たばこを すわないで ください。|きんえん|びょうき|くすり|ねつ|No smoking here. Please don't smoke.
+n5-l17-v19|びょういんで （　）を みせて ください。|ほけんしょう|ねつ|くすり|かぜ|Please show your insurance card at the hospital.
+n5-l17-v20|３８どの （　）が あります。|ねつ|くすり|びょうき|きんえん|I have a fever of 38 degrees.
+n5-l17-v21|（　）ですから、かいしゃを やすみました。|びょうき|くすり|うわぎ|したぎ|I'm sick, so I took the day off work.
+n5-l17-v22|この （　）を のんで ください。かぜが なおりますよ。|くすり|ねつ|うわぎ|おふろ|Take this medicine. Your cold will get better.
+n5-l17-v23|まいばん （　）に はいります。|おふろ|くすり|ねつ|うわぎ|I take a bath every night.
+n5-l17-v24|さむいですから、（　）を きて ください。|うわぎ|したぎ|くすり|ねつ|It's cold, so please put on a jacket.
+n5-l17-v25|りょこうに （　）を ３まい もって いきます。|したぎ|ねつ|びょうき|くすり|I'll take three sets of underwear on my trip.
+n5-l17-v26|かぜですね。（　） やすんで ください。|２、３にち|２、３まい|２、３だい|２、３かい|You have a cold. Please rest for two or three days.
+n5-l17-v27|しつもんが （　） あります。|２、３こ|２、３にち|２、３じかん|２、３ねん|I have two or three questions.
+n5-l17-v28|きんようび（　） レポートを だして ください。|までに|まで|から|ごろ|Please hand in your report by Friday.
+n5-l17-v29|あしたは テストです。（　）、こんばん べんきょうします。|ですから|でも|それから|そして|Tomorrow is the test. So tonight I'll study.
+n5-l17-v30|いしゃ：「（　）。」…のどが いたいです。|どう しましたか|おだいじに|いたいです|だいじょうぶです|Doctor: "What's the matter?" – My throat hurts.
+n5-l17-v31|かぜで （　）が いたいです。こえが でません。|のど|は|め|せ|I have a cold and my throat hurts. My voice won't come out.
+n5-l17-v32|あたまが （　）。くすりを ください。|いたいです|おだいじに|だいじょうぶです|どう しましたか|I have a headache. Please give me some medicine.
+n5-l17-v33|（　）を ひきましたから、がっこうを やすみます。|かぜ|ねつ|くすり|おふろ|I caught a cold, so I'm staying home from school.
+n5-l17-v34|ねつが あります。（　）、のども いたいです。|それから|ですから|でも|まず|I have a fever. And also my throat hurts.
+n5-l17-v35|じゃ、くすりを だします。（　）。…ありがとう ございました。|おだいじに|いただきます|すごいですね|いってらっしゃい|Then I'll prescribe medicine. Take care of yourself. – Thank you.

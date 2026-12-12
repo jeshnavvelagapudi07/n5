@@ -1,5 +1,305 @@
 {
  "lesson": 15,
  "about": "Original fill-in-the-blank sentences, one per word. choices[answer] is right; shuffle when shown.",
- "questions": []
+ "questions": [
+  {
+   "id": "s-n5-l15-v1",
+   "word": "n5-l15-v1",
+   "q": "ここに にもつを （　）も いいですか。",
+   "choices": [
+    "おいて",
+    "つくって",
+    "うって",
+    "すんで"
+   ],
+   "answer": 0,
+   "en": "May I put my bags here?"
+  },
+  {
+   "id": "s-n5-l15-v2",
+   "word": "n5-l15-v2",
+   "q": "ははは まいにち おいしい りょうりを （　）。",
+   "choices": [
+    "つくります",
+    "うります",
+    "おきます",
+    "しります"
+   ],
+   "answer": 0,
+   "en": "My mother makes delicious food every day."
+  },
+  {
+   "id": "s-n5-l15-v3",
+   "word": "n5-l15-v3",
+   "q": "あの みせで くだものを （　） います。",
+   "choices": [
+    "うって",
+    "つくって",
+    "おいて",
+    "すんで"
+   ],
+   "answer": 0,
+   "en": "That shop sells fruit."
+  },
+  {
+   "id": "s-n5-l15-v4",
+   "word": "n5-l15-v4",
+   "q": "やまださんの でんわばんごうを （　） いますか。…いいえ、しりません。",
+   "choices": [
+    "しって",
+    "すんで",
+    "うって",
+    "おいて"
+   ],
+   "answer": 0,
+   "en": "Do you know Mr. Yamada's phone number? – No, I don't."
+  },
+  {
+   "id": "s-n5-l15-v5",
+   "word": "n5-l15-v5",
+   "q": "わたしは おおさかに （　） います。",
+   "choices": [
+    "すんで",
+    "しって",
+    "うって",
+    "つくって"
+   ],
+   "answer": 0,
+   "en": "I live in Osaka."
+  },
+  {
+   "id": "s-n5-l15-v6",
+   "word": "n5-l15-v6",
+   "q": "あには だいがくで けいざいを （　） います。",
+   "choices": [
+    "けんきゅうして",
+    "すんで",
+    "うって",
+    "おいて"
+   ],
+   "answer": 0,
+   "en": "My older brother is doing research on economics at university."
+  },
+  {
+   "id": "s-n5-l15-v7",
+   "word": "n5-l15-v7",
+   "q": "かいぎの （　）を コピーして ください。",
+   "choices": [
+    "しりょう",
+    "ふく",
+    "はいしゃ",
+    "こうこう"
+   ],
+   "answer": 0,
+   "en": "Please copy the materials for the meeting."
+  },
+  {
+   "id": "s-n5-l15-v8",
+   "word": "n5-l15-v8",
+   "q": "この かいしゃの （　）を みせて ください。せいひんを みたいです。",
+   "choices": [
+    "カタログ",
+    "はいしゃ",
+    "どくしん",
+    "けいざい"
+   ],
+   "answer": 0,
+   "en": "Please show me this company's catalog. I want to see the products."
+  },
+  {
+   "id": "s-n5-l15-v9",
+   "word": "n5-l15-v9",
+   "q": "でんしゃの （　）を みて ください。つぎは ９じです。",
+   "choices": [
+    "じこくひょう",
+    "カタログ",
+    "ふく",
+    "ソフト"
+   ],
+   "answer": 0,
+   "en": "Look at the train timetable. The next one is at 9."
+  },
+  {
+   "id": "s-n5-l15-v10",
+   "word": "n5-l15-v10",
+   "q": "デパートで あたらしい （　）を かいました。",
+   "choices": [
+    "ふく",
+    "しりょう",
+    "けいざい",
+    "はいしゃ"
+   ],
+   "answer": 0,
+   "en": "I bought new clothes at the department store."
+  },
+  {
+   "id": "s-n5-l15-v11",
+   "word": "n5-l15-v11",
+   "q": "この かいしゃの （　）は せかいで うって います。",
+   "choices": [
+    "せいひん",
+    "はいしゃ",
+    "こうこう",
+    "どくしん"
+   ],
+   "answer": 0,
+   "en": "This company's products are sold all over the world."
+  },
+  {
+   "id": "s-n5-l15-v12",
+   "word": "n5-l15-v12",
+   "q": "パソコンに あたらしい （　）を いれました。",
+   "choices": [
+    "ソフト",
+    "ふく",
+    "はいしゃ",
+    "しやくしょ"
+   ],
+   "answer": 0,
+   "en": "I installed new software on the computer."
+  },
+  {
+   "id": "s-n5-l15-v13",
+   "word": "n5-l15-v13",
+   "q": "ことばが わかりません。（　）で しらべます。",
+   "choices": [
+    "でんしじしょ",
+    "じこくひょう",
+    "ふく",
+    "はいしゃ"
+   ],
+   "answer": 0,
+   "en": "I don't know the word. I'll look it up in my electronic dictionary."
+  },
+  {
+   "id": "s-n5-l15-v14",
+   "word": "n5-l15-v14",
+   "q": "だいがくで （　）を べんきょうして います。おかねの べんきょうです。",
+   "choices": [
+    "けいざい",
+    "ふく",
+    "はいしゃ",
+    "ソフト"
+   ],
+   "answer": 0,
+   "en": "I'm studying economics at university. It's the study of money."
+  },
+  {
+   "id": "s-n5-l15-v15",
+   "word": "n5-l15-v15",
+   "q": "じゅうしょが かわりました。（　）へ いきます。",
+   "choices": [
+    "しやくしょ",
+    "はいしゃ",
+    "こうこう",
+    "カタログ"
+   ],
+   "answer": 0,
+   "en": "My address changed. I'm going to the city office."
+  },
+  {
+   "id": "s-n5-l15-v16",
+   "word": "n5-l15-v16",
+   "q": "おとうとは （　）の ２ねんせいです。１７さいです。",
+   "choices": [
+    "こうこう",
+    "しやくしょ",
+    "はいしゃ",
+    "けいざい"
+   ],
+   "answer": 0,
+   "en": "My younger brother is a second-year high school student. He's 17."
+  },
+  {
+   "id": "s-n5-l15-v17",
+   "word": "n5-l15-v17",
+   "q": "はが いたいですから、（　）へ いきます。",
+   "choices": [
+    "はいしゃ",
+    "しやくしょ",
+    "こうこう",
+    "カタログ"
+   ],
+   "answer": 0,
+   "en": "My tooth hurts, so I'm going to the dentist."
+  },
+  {
+   "id": "s-n5-l15-v18",
+   "word": "n5-l15-v18",
+   "q": "けっこんして いますか。…いいえ、（　）です。",
+   "choices": [
+    "どくしん",
+    "はいしゃ",
+    "けいざい",
+    "こうこう"
+   ],
+   "answer": 0,
+   "en": "Are you married? – No, I'm single."
+  },
+  {
+   "id": "s-n5-l15-v19",
+   "word": "n5-l15-v19",
+   "q": "（　）、しゃしんを とっても いいですか。…はい、どうぞ。",
+   "choices": [
+    "すみません",
+    "みなさん",
+    "いらっしゃい",
+    "おだいじに"
+   ],
+   "answer": 0,
+   "en": "Excuse me, may I take a photo? – Yes, go ahead."
+  },
+  {
+   "id": "s-n5-l15-v20",
+   "word": "n5-l15-v20",
+   "q": "（　）、おはよう ございます。きょうは テストです。",
+   "choices": [
+    "みなさん",
+    "すみません",
+    "どくしん",
+    "いらっしゃい"
+   ],
+   "answer": 0,
+   "en": "Good morning, everyone. Today is the test."
+  },
+  {
+   "id": "s-n5-l15-v21",
+   "word": "n5-l15-v21",
+   "q": "この しゃしんを みて、こどもの ときを （　）。",
+   "choices": [
+    "おもいだしました",
+    "うりました",
+    "すみました",
+    "つくりました"
+   ],
+   "answer": 0,
+   "en": "Seeing this photo, I remembered my childhood."
+  },
+  {
+   "id": "s-n5-l15-v22",
+   "word": "n5-l15-v22",
+   "q": "せんせいは どちらに （　）か。…けんきゅうしつに います。",
+   "choices": [
+    "いらっしゃいます",
+    "いきます",
+    "すみます",
+    "うります"
+   ],
+   "answer": 0,
+   "en": "Where is the teacher? – In the research room."
+  },
+  {
+   "id": "s-n5-l15-v23",
+   "word": "n5-l15-v23",
+   "q": "おおさかの （　）は でんきせいひんの みせが おおいです。",
+   "choices": [
+    "にっぽんばし",
+    "ならこうえん",
+    "ふじさん",
+    "きんかくじ"
+   ],
+   "answer": 0,
+   "en": "Osaka's Nipponbashi has many electronics shops."
+  }
+ ]
 }
