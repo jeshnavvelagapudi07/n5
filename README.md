@@ -31,7 +31,7 @@ What learners get: 25 lessons in Minna no Nihongo order (vocabulary → grammar 
 | [data/n5/tests/](data/n5/tests/) | 266 hand-written JLPT-style questions (grammar, ★ sentence order, vocabulary in context), at least one for every grammar point |
 | [data/n5/reading/](data/n5/reading/) | Original reading passages for checkpoints 1–5 and the N5 mock exam (text grammar, short, mid and information passages, 61 questions) |
 | [data/n5/listening/](data/n5/listening/) | Original listening scripts for checkpoints 1–5 and the mock exam (task, point, expression and quick-response; 69 items) |
-| [audio/listening/](audio/listening/) | Recorded audio for every listening item, plus the mock exam's spoken instructions (made with [tools/make-audio.py](tools/make-audio.py)) |
+| [audio/listening/](audio/listening/) | Recorded audio for every listening item, plus the mock exam's spoken instructions (made with VOICEVOX by [tools/make-audio-vv.py](tools/make-audio-vv.py); voices VOICEVOX:No.7, VOICEVOX:冥鳴ひまり, VOICEVOX:玄野武宏) |
 | [docs/tests.md](docs/tests.md) | Test formats: lesson tests, generated questions, checkpoints, and how the N5 mock exam is put together and scored |
 | [index.html](index.html), [app/](app/) | The website (see [docs/site.md](docs/site.md)) |
 | [tests/](tests/) | Unit tests and browser tests |
