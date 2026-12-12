@@ -505,6 +505,33 @@ await t("exam goal: pick a JLPT date, see the countdown and pace; install row in
   await p.close();
 });
 
+await t("drills: every もんだい type builds; a drill is scored with explanations", async () => {
+  const p = await newPage();
+  await go(p, "#/mock");
+  assert.equal(await p.locator(".card.drill").count(), 14, "one drill per もんだい type");
+  const expect = { kreading: 10, ortho: 10, context: 10, paraphrase: 6, grammar: 12, order: 6, task: 7, point: 6, expression: 5, response: 6 };
+  for (const kind of ["kreading", "ortho", "context", "paraphrase", "grammar", "order", "text-grammar", "short", "mid", "info", "task", "point", "expression", "response"]) {
+    await go(p, `#/mock/drill/${kind}`);
+    await p.click("text=Start the drill");
+    await p.locator(".eq").first().waitFor();
+    const n = await p.locator(".eq").count();
+    if (expect[kind]) assert.equal(n, expect[kind], `${kind}: ${n} questions`);
+    else assert.ok(n >= 4, `${kind}: ${n} questions`); // reading: questions per passage vary
+    assert.equal(await p.locator(".mondai").count(), 1);
+  }
+  // answer the last one (response) right and hand in
+  const opts = p.locator(".opt[data-correct]");
+  for (let i = 0; i < await opts.count(); i++) await opts.nth(i).click();
+  await p.click(".exam-bar button:has-text('Hand in')");
+  await p.locator(".result-hero").waitFor();
+  assert.match(await p.locator(".result-hero").innerText(), /6 \/ 6 correct/);
+  assert.ok(await p.locator(".review-sec[open] .why").count() > 0, "explanations shown");
+  assert.equal(await p.evaluate(() => JSON.parse(localStorage.getItem("n5-progress")).drills.response), 100);
+  await p.click("text=Another set");
+  await p.locator("text=Start the drill").waitFor();
+  await p.close();
+});
+
 await t("theme: settings switch to dark, style guide renders", async () => {
   const p = await newPage();
   await go(p, "#/settings");

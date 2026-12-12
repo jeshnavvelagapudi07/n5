@@ -1,7 +1,7 @@
 // JLPT N5 mock exams, run like the paper test at an exam centre:
 // three timed sections, a question booklet grouped by もんだい with furigana over kanji,
 // listening played once, and a score report in the format of the official result notice.
-import { h, add, fill, page, crumbs, btn, btnLink, chip, notFound } from "../ui.js";
+import { h, add, fill, page, crumbs, btn, btnLink, chip, ring, notFound } from "../ui.js";
 import * as D from "../data.js";
 import * as G from "../gen.js";
 import * as store from "../store.js";
@@ -48,7 +48,17 @@ const PASS = { total: 80, lang: 38, listen: 19 };
 
 const examSeed = (n) => (n === "random" ? Date.now() : `jlpt-n5-${n}`);
 
-async function buildExam(n) {
+/* Drills: one もんだい type, more questions, a little over the real time per question. */
+const DRILL = {
+  kreading: { n: 10, min: 6 }, ortho: { n: 10, min: 6 }, context: { n: 10, min: 7 }, paraphrase: { n: 6, min: 5 },
+  grammar: { n: 12, min: 12 }, order: { n: 6, min: 9 }, "text-grammar": { p: 2, min: 12 }, short: { p: 5, min: 12 }, mid: { p: 2, min: 14 }, info: { p: 4, min: 12 },
+  task: { n: 7, min: 9 }, point: { n: 6, min: 8 }, expression: { n: 5, min: 5 }, response: { n: 6, min: 5 },
+};
+export const drillKinds = () => SECTIONS.flatMap((s) => s.mondai.map((m) => ({ ...m, section: s, drill: DRILL[m.kind] })));
+
+/** counts: questions per kind (passages for reading kinds); defaults are the real exam's. */
+async function buildExam(n, counts = {}) {
+  const C = { kreading: 7, ortho: 5, context: 6, paraphrase: 3, grammar: 9, order: 4, "text-grammar": 1, short: 3, mid: 1, info: 1, task: 7, point: 6, expression: 5, response: 6, ...counts };
   const r = rng(examSeed(n));
   const prevMode = kana.getMode();
   kana.setMode("kanji"); // like the real test: kanji are used, not kana-only
@@ -64,10 +74,10 @@ async function buildExam(n) {
     const sentenceFor = (w) => sample(examples.filter((s) => s.includes(w.kanji) && s.length <= 40), 1, r)[0] || null;
     // Prefer words that appear in an example sentence, so the word is underlined in context like the real test.
     const withSentence = shuffle(eligible, r).map((w) => ({ w, s: sentenceFor(w) })).sort((a, b) => !!b.s - !!a.s);
-    const kr = withSentence.slice(0, 7), or = withSentence.slice(7, 12);
+    const kr = withSentence.slice(0, C.kreading), or = withSentence.slice(C.kreading, C.kreading + C.ortho);
 
     // Reading and listening: exam 1 is the mock set; exams 2–5 take a checkpoint set each, plus a mix.
-    const k = n === "random" ? 1 + Math.floor(r() * 6) : Number(n) === 1 ? 0 : Number(n);
+    const k = n === "random" ? Math.floor(r() * sets.length) : Number(n) === 1 ? 0 : Number(n);
     const passagesOf = (type, i) => reads[i].passages.filter((p) => p.type === type).map((p) => ({ set: reads[i], p }));
     const allPassages = (type) => reads.flatMap((_, i) => passagesOf(type, i));
     const pickP = (type, count) => {
@@ -84,18 +94,18 @@ async function buildExam(n) {
     const q = {
       kreading: kr.map(({ w, s }) => ({ ...G.readingQ(w, eligible, r), sentence: s || w.kanji, underline: w.kanji })),
       ortho: or.map(({ w, s }) => ({ ...G.orthographyQ(w, [...learned], r), sentence: s ? s.replace(w.kanji, w.kana) : w.kana, underline: w.kana, orig: s || w.kanji, word: w })),
-      context: sample(tests.filter((t) => t.type === "vocab"), 6, r).map((t) => G.fromTest(t, r)),
-      paraphrase: sample(para.questions, 3, r).map((p) => { const ch = shuffle(p.choices, r); return { id: p.id, type: "paraphrase", section: "vocab", prompt: p.q, sentence: p.q, underline: p.u, choices: ch, answer: ch.indexOf(p.choices[p.answer]), why: p.why }; }),
-      grammar: pickTests(tests.filter((t) => t.type === "grammar"), 9, r),
-      order: pickTests(tests.filter((t) => t.type === "order"), 4, r),
-      "text-grammar": pickP("text-grammar", 1).flatMap(({ set, p }) => p.questions.map((x) => G.fromReading(set, p, x, r))),
-      short: pickP("short", 3).flatMap(({ set, p }) => p.questions.map((x) => G.fromReading(set, p, x, r))),
-      mid: pickP("mid", 1).flatMap(({ set, p }) => p.questions.map((x) => G.fromReading(set, p, x, r))),
-      info: pickP("info", 1).flatMap(({ set, p }) => p.questions.map((x) => G.fromReading(set, p, x, r))),
+      context: sample(tests.filter((t) => t.type === "vocab"), C.context, r).map((t) => G.fromTest(t, r)),
+      paraphrase: sample(para.questions, C.paraphrase, r).map((p) => { const ch = shuffle(p.choices, r); return { id: p.id, type: "paraphrase", section: "vocab", prompt: p.q, sentence: p.q, underline: p.u, choices: ch, answer: ch.indexOf(p.choices[p.answer]), why: p.why }; }),
+      grammar: pickTests(tests.filter((t) => t.type === "grammar"), C.grammar, r),
+      order: pickTests(tests.filter((t) => t.type === "order"), C.order, r),
+      "text-grammar": pickP("text-grammar", C["text-grammar"]).flatMap(({ set, p }) => p.questions.map((x) => G.fromReading(set, p, x, r))),
+      short: pickP("short", C.short).flatMap(({ set, p }) => p.questions.map((x) => G.fromReading(set, p, x, r))),
+      mid: pickP("mid", C.mid).flatMap(({ set, p }) => p.questions.map((x) => G.fromReading(set, p, x, r))),
+      info: pickP("info", C.info).flatMap(({ set, p }) => p.questions.map((x) => G.fromReading(set, p, x, r))),
     };
     for (const kind of ["task", "point", "expression", "response"]) {
       const m = SECTIONS[2].mondai.find((x) => x.kind === kind);
-      q[kind] = listenPool(kind).slice(0, m.count).map(({ set, it }) => G.fromListening(set, it));
+      q[kind] = listenPool(kind).slice(0, C[kind]).map(({ set, it }) => G.fromListening(set, it));
     }
     // Furigana: every stored kanji text paired with its kana version.
     const furi = dictionary();
@@ -184,14 +194,33 @@ export function examList() {
     h("p", {}, "Scored on the JLPT scale: language knowledge and reading 0–120, listening 0–60, total 0–180. You pass with 80 or more, as long as you also reach 38 and 19 in the two parts."),
     h("ol", { class: "path" },
       Array.from({ length: EXAMS }, (_, i) => row(i + 1, `Mock exam ${i + 1}`, i === 0 ? "The original mock set" : "Fixed questions: retake it to see your progress")),
-      row("random", "Random exam", "New questions every time, drawn from all the material")));
+      row("random", "Random exam", "New questions every time, drawn from all the material")),
+    h("h2", {}, "Drills · 練習"),
+    h("p", {}, "Practise one もんだい type at a time, in exam format with a timer. New questions every time; answers and explanations straight after."),
+    SECTIONS.map((s) => h("div", { class: "drill-group" },
+      h("h3", { lang: "ja" }, s.jp, h("span", { class: "sub" }, ` ${s.en}`)),
+      h("div", { class: "drills" }, drillKinds().filter((d) => d.section.key === s.key).map((d) => {
+        const best = store.get().drills?.[d.kind];
+        return h("a", { class: "card drill", href: `#/mock/drill/${d.kind}` },
+          h("span", { class: "m", lang: "ja" }, `もんだい${d.no}`),
+          h("span", { class: "t" }, d.en.replace(/ \(.*\)$/, "")),
+          h("span", { class: "sub" }, `${d.drill.n ? `${d.drill.n} questions` : `${d.drill.p} passages`} · ${d.drill.min} min`),
+          best != null ? chip(`Best ${best}%`, best >= 80 ? "passed" : "started") : chip("Not tried", "new"));
+      })))));
 }
 
-export function exam({ n }) {
+/** A drill: one もんだい type in exam format, new questions each time. */
+export function drill({ kind }) {
+  const d = drillKinds().find((x) => x.kind === kind);
+  if (!d) throw notFound("There is no drill of that kind.");
+  return exam({ n: "random", drill: d });
+}
+
+export function exam({ n, drill: dr = null }) {
   if (!(n === "random" || (Number(n) >= 1 && Number(n) <= EXAMS))) throw notFound(`There are mock exams 1 to ${EXAMS}.`);
   const root = h("div", { class: "exam-root" });
   const key = `jlpt-n5-${n}`;
-  const title = n === "random" ? "Random mock exam" : `Mock exam ${n}`;
+  const title = dr ? `Drill: ${dr.section.key === "s3" ? "聴解" : dr.section.key === "s1" ? "文字・語彙" : "文法・読解"} もんだい${dr.no}` : n === "random" ? "Random mock exam" : `Mock exam ${n}`;
   const candidate = { name: (accountsEnabled() && auth.user()?.name) || "", no: `N5-${String(Math.abs(hash(`${Date.now()}`)) % 1e8).padStart(8, "0")}` };
 
   // 受験票 + rules
@@ -199,7 +228,15 @@ export function exam({ n }) {
   const voice = h("p", { class: "sub" }, "Listening uses recorded audio. Check your volume: ",
     btn("Test the sound", () => audio.playOne("ban-1"), "small", "volume-2"));
   const info = store.testInfo(key);
-  root.replaceChildren(
+  if (dr) root.replaceChildren(
+    h("div", { class: "card ticket drill-intro" },
+      h("p", { class: "eyebrow" }, "Drill · 練習"),
+      h("p", { class: "big-title", lang: "ja" }, `もんだい${dr.no}`),
+      h("p", {}, dr.en),
+      h("p", { class: "m-inst", lang: "ja" }, dr.jp),
+      h("p", { class: "sub" }, `${dr.drill.n ? `${dr.drill.n} questions` : `${dr.drill.p} passages`} · ${dr.drill.min} minutes · new questions every time${dr.section.key === "s3" ? " · the recording plays once" : ""}`),
+      h("div", { class: "row" }, btn("Start the drill →", () => begin(), "primary"), btnLink("#/mock", "Back", "ghost"))));
+  else root.replaceChildren(
     h("div", { class: "card ticket" },
       h("p", { class: "eyebrow" }, "受験票 · Admission ticket"),
       h("p", { class: "big-title", lang: "ja" }, "日本語能力試験 N5 （模擬試験）"),
@@ -222,7 +259,10 @@ export function exam({ n }) {
 
   async function begin() {
     root.replaceChildren(h("p", { class: "loading-text", role: "status" }, "Preparing your question booklet…"));
-    try { ({ sections, furi } = await buildExam(n)); } catch (e) { root.replaceChildren(h("p", { class: "notice error" }, `Couldn't prepare the exam: ${e.message}`)); return; }
+    try {
+      ({ sections, furi } = await buildExam(n, dr ? { [dr.kind]: dr.drill.n ?? dr.drill.p } : {}));
+      if (dr) { const s = sections.find((x) => x.key === dr.section.key); sections = [{ ...s, minutes: dr.drill.min, mondai: s.mondai.filter((m) => m.kind === dr.kind) }]; }
+    } catch (e) { root.replaceChildren(h("p", { class: "notice error" }, `Couldn't prepare the exam: ${e.message}`)); return; }
     document.body.classList.add("in-exam");
     setGuard(() => "Leave the exam? Your answers will be lost.");
     window.addEventListener("hashchange", function off() { if (!document.body.contains(root)) { document.body.classList.remove("in-exam"); tts.stop(); audio.stop(); window.removeEventListener("hashchange", off); } });
@@ -380,7 +420,7 @@ export function exam({ n }) {
 
     root.replaceChildren(
       h("div", { class: "exam-bar" },
-        h("div", { class: "exam-title" }, h("span", { class: "eyebrow" }, `${title} · Section ${si + 1}/3`), h("span", { lang: "ja", class: "t" }, s.jp)),
+        h("div", { class: "exam-title" }, h("span", { class: "eyebrow" }, dr ? title : `${title} · Section ${si + 1}/3`), h("span", { lang: "ja", class: "t" }, s.jp)),
         count, clock,
         btn("Hand in", () => handIn(false), "small")),
       h("div", { class: "exam-layout" }, booklet));
@@ -410,6 +450,7 @@ export function exam({ n }) {
   function finish() {
     setGuard(null);
     document.body.classList.remove("in-exam");
+    if (dr) return drillDone();
     const sc = scoreExam(sections, answers);
     store.recordTest(key, { score: sc.total, passed: sc.passed, lang: sc.lang, listen: sc.listen, minutes: Math.round((Date.now() - startedAt) / 60000) });
     root.replaceChildren(report(sc));
@@ -456,8 +497,28 @@ export function exam({ n }) {
         btnLink("#/mock", "All mock exams", "primary")));
   }
 
-  function reviewList() {
-    return sections.map((s) => h("details", { class: "review-sec" },
+  function drillDone() {
+    const s = sections[0], m = s.mondai[0];
+    const ok = m.qs.filter((q, i) => answers[`${s.key}-${m.no}-${i}`] === q.answer).length;
+    const pc = Math.round((ok / m.qs.length) * 100);
+    const best = store.get().drills?.[dr.kind];
+    store.recordDrill(dr.kind, pc);
+    root.replaceChildren(h("div", { class: "results report" },
+      h("div", { class: "card result-hero" },
+        ring(ok / m.qs.length, { size: 96, stroke: 10, label: `${ok} of ${m.qs.length} correct` }),
+        h("div", {},
+          h("p", { class: "eyebrow" }, title),
+          h("h2", { tabindex: "-1" }, `${ok} / ${m.qs.length} correct`),
+          h("p", { class: "sub" }, pc >= 80 ? "Strong — this もんだい type is ready for the exam." : pc >= 60 ? "Close. Read the explanations below, then try another set." : "Keep practising: read the explanations below, then try another set."),
+          best != null ? h("p", { class: "sub" }, `Your best before: ${best}%`) : null)),
+      h("h3", {}, "Answers and explanations"),
+      reviewList(true),
+      h("div", { class: "row" }, btn("Another set →", () => { const here = location.hash; history.replaceState(null, "", "#/mock"); location.hash = here; }, "primary"), btnLink("#/mock", "All drills and exams", ""))));
+    root.querySelector("h2")?.focus();
+  }
+
+  function reviewList(open = false) {
+    return sections.map((s) => h("details", { class: "review-sec", open },
       h("summary", {}, h("span", { lang: "ja" }, s.jp), ` — ${s.en}`),
       s.mondai.map((m) => h("div", {}, h("p", { class: "sheet-m", lang: "ja" }, `もんだい${m.no}`),
         h("ol", { class: "mistakes" }, m.qs.map((q, i) => {
@@ -473,7 +534,7 @@ export function exam({ n }) {
         }))))));
   }
 
-  return page(title, crumbs(["#/", "Home"], ["#/n5", "N5"], ["#/mock", "Mock exams"], title), root);
+  return page(title, crumbs(["#/", "Home"], ["#/mock", "Mock exams"], dr ? "Drill" : title), root);
 }
 
 /** What is spoken for a listening item: intro, conversation, question, and (for some types) the choices. */

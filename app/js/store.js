@@ -18,7 +18,7 @@ export const DEFAULT_SETTINGS = {
 };
 
 function fresh() {
-  return { v: VERSION, created: Date.now(), settings: { ...DEFAULT_SETTINGS }, lessons: {}, srs: {}, tests: {}, streak: { last: null, count: 0 }, activity: {} };
+  return { v: VERSION, created: Date.now(), settings: { ...DEFAULT_SETTINGS }, lessons: {}, srs: {}, tests: {}, drills: {}, streak: { last: null, count: 0 }, activity: {} };
 }
 
 function migrate(d) {
@@ -165,6 +165,13 @@ export function recordTest(id, result) {
 }
 
 export const testInfo = (id) => state.tests[id] || null;
+
+/** Best percentage per もんだい drill. */
+export function recordDrill(kind, pc) {
+  state.drills = { ...(state.drills || {}), [kind]: Math.max(state.drills?.[kind] ?? 0, pc) };
+  activity(1);
+  save();
+}
 
 /* ---- spaced repetition ---- */
 

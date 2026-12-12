@@ -94,3 +94,14 @@
   details.review-sec > *:not(summary) { display: block; }
   * { animation: none !important; transition: none !important; }
 }
+
+/* drills (mock exam list) */
+.drill-group h3 { margin: var(--s-6) 0 var(--s-3); font-family: var(--font-jp); }
+.drill-group h3 .sub { font-family: var(--font-sans); font-weight: 400; font-size: var(--fs-sm); }
+.drills { display: grid; gap: var(--s-3); grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
+.card.drill { display: grid; gap: 4px; align-content: start; justify-items: start; padding: var(--s-4); text-decoration: none; color: inherit; transition: transform var(--dur-2) var(--ease-out), box-shadow var(--dur-2); }
+.card.drill:hover { transform: translateY(-2px); box-shadow: var(--shadow-2); }
+.card.drill .m { font-family: var(--font-mincho); font-weight: 800; border: 1.5px solid var(--ink); border-radius: 4px; padding: 0 8px; }
+.card.drill .t { font-weight: 700; }
+.card.drill .chip { margin-top: var(--s-2); }
+.drill-intro .m-inst { font-family: var(--font-mincho); }

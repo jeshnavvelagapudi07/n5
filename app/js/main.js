@@ -50,6 +50,7 @@ route("/lesson/:n/self", L.selfCheck);
 route("/reviews", reviews);
 route("/checkpoint/:k", checkpoint);
 route("/mock", J.examList);
+route("/mock/drill/:kind", J.drill);
 route("/mock/:n", J.exam);
 route("/progress", progress);
 route("/search", search);
