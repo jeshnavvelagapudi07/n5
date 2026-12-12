@@ -20,7 +20,7 @@ import base64, glob, json, os, re, subprocess, sys, tempfile, time
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 API = "https://generativelanguage.googleapis.com/v1beta/models/"
 TTS = "gemini-3.8-flash-tts"
-CHECK = "gemini-3.8-flash"
+CHECK = "gemini-2.5-flash"
 VOICE = {"Narrator": "Kore", "Woman": "Aoede", "Man": "Charon"}
 WHO = {"N": "Narrator", "F": "Woman", "M": "Man"}
 SR = 24000
