@@ -12,7 +12,8 @@ const errors = [];
 
 async function newPage(opts = {}) {
   const ctx = await browser.newContext({ serviceWorkers: "block", ...opts });
-  await ctx.addInitScript(() => { globalThis.__N5_TEST__ = true; });
+  // Accounts off for most tests (the accounts test switches them on with a fake Firebase).
+  await ctx.addInitScript(() => { globalThis.__N5_TEST__ = true; globalThis.__N5_FIREBASE__ = { apiKey: "", projectId: "" }; });
   const p = await ctx.newPage();
   p.on("pageerror", (e) => errors.push(`${p.url()}: ${e}`));
   p.on("console", (m) => { if (m.type() === "error") errors.push(`${p.url()}: ${m.text()}`); });
@@ -418,6 +419,7 @@ await t("accounts: login required, sign up keeps guest progress, saves to the cl
 
 await t("offline: the service worker serves pages visited before", async () => {
   const ctx = await browser.newContext();
+  await ctx.addInitScript(() => { globalThis.__N5_FIREBASE__ = { apiKey: "", projectId: "" }; });
   const p = await ctx.newPage();
   p.on("pageerror", (e) => errors.push(String(e)));
   await p.goto(BASE + "#/lesson/2");
