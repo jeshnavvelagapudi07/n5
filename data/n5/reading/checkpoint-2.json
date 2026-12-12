@@ -1,0 +1,282 @@
+{
+ "set": "checkpoint-2",
+ "uptoLesson": 10,
+ "passages": [
+  {
+   "id": "n5-cp2-r1",
+   "type": "text-grammar",
+   "title": "リンさんの メール",
+   "text": [
+    "マリアさん、こんにちは。",
+    "わたしの 部屋［１］ 新しい テレビ［２］ あります。",
+    "部屋は 小さいです［３］、とても 静かです。",
+    "日曜日に わたしの 部屋で いっしょに 映画［４］ 見ませんか。",
+    "冷蔵庫に ケーキ［５］ ジュースが あります。",
+    "リン"
+   ],
+   "kana": [
+    "マリアさん、こんにちは。",
+    "わたしの へや［１］ あたらしい テレビ［２］ あります。",
+    "へやは ちいさいです［３］、とても しずかです。",
+    "にちようびに わたしの へやで いっしょに えいが［４］ みませんか。",
+    "れいぞうこに ケーキ［５］ ジュースが あります。",
+    "リン"
+   ],
+   "en": [
+    "Hi Maria.",
+    "There's a new TV in my room.",
+    "The room is small, but it's very quiet.",
+    "Would you like to watch a movie together in my room on Sunday?",
+    "There's cake, juice and so on in the fridge.",
+    "Lin"
+   ],
+   "questions": [
+    {
+     "id": "n5-cp2-r1-q1",
+     "q": "［１］",
+     "choices": [
+      "を",
+      "が",
+      "で",
+      "に"
+     ],
+     "answer": 3,
+     "why": "Place of existence + に: 部屋に ～が あります.",
+     "shuffled": true
+    },
+    {
+     "id": "n5-cp2-r1-q2",
+     "q": "［２］",
+     "choices": [
+      "に",
+      "が",
+      "を",
+      "へ"
+     ],
+     "answer": 1,
+     "why": "The thing that exists takes が: テレビが あります.",
+     "shuffled": true
+    },
+    {
+     "id": "n5-cp2-r1-q3",
+     "q": "［３］",
+     "choices": [
+      "を",
+      "が",
+      "で",
+      "の"
+     ],
+     "answer": 1,
+     "why": "S1 が、S2 = but. Small, but quiet.",
+     "shuffled": true
+    },
+    {
+     "id": "n5-cp2-r1-q4",
+     "q": "［４］",
+     "choices": [
+      "に",
+      "で",
+      "を",
+      "が"
+     ],
+     "answer": 2,
+     "why": "Object of 見ます: 映画を.",
+     "shuffled": true
+    },
+    {
+     "id": "n5-cp2-r1-q5",
+     "q": "［５］",
+     "choices": [
+      "や",
+      "を",
+      "に",
+      "で"
+     ],
+     "answer": 0,
+     "why": "N1 や N2 = N1, N2 and so on.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n5-cp2-r2",
+   "type": "short",
+   "title": "メモ",
+   "text": [
+    "ミラーさん",
+    "きのう ミラーさんの 傘を 借りました。ありがとう ございました。",
+    "傘は ミラーさんの 机の 下に あります。",
+    "それから、机の 上に お菓子が あります。京都の お菓子です。どうぞ。",
+    "山田"
+   ],
+   "kana": [
+    "ミラーさん",
+    "きのう ミラーさんの かさを かりました。ありがとう ございました。",
+    "かさは ミラーさんの つくえの したに あります。",
+    "それから、つくえの うえに おかしが あります。きょうとの おかしです。どうぞ。",
+    "やまだ"
+   ],
+   "en": [
+    "Mr. Miller,",
+    "Yesterday I borrowed your umbrella. Thank you.",
+    "The umbrella is under your desk.",
+    "Also, there are sweets on the desk. They're from Kyoto. Please have some.",
+    "Yamada"
+   ],
+   "questions": [
+    {
+     "id": "n5-cp2-r2-q1",
+     "q": "傘は どこに ありますか。",
+     "choices": [
+      "ミラーさんの 机の 下",
+      "山田さんの 机の 下",
+      "京都",
+      "ミラーさんの 机の 上"
+     ],
+     "answer": 0,
+     "why": "傘は ミラーさんの 机の 下に あります. The sweets are on the desk.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n5-cp2-r3",
+   "type": "short",
+   "title": "わたしの 好きな 料理",
+   "text": [
+    "わたしは 日本料理が 好きです。",
+    "てんぷらと すき焼きが 大好きです。でも、さしみは あまり 好きじゃ ありません。",
+    "きのう 友達と 駅の 近くの レストランで すき焼きを 食べました。"
+   ],
+   "kana": [
+    "わたしは にほんりょうりが すきです。",
+    "てんぷらと すきやきが だいすきです。でも、さしみは あまり すきじゃ ありません。",
+    "きのう ともだちと えきの ちかくの レストランで すきやきを たべました。"
+   ],
+   "en": [
+    "I like Japanese food.",
+    "I love tempura and sukiyaki. But I don't like sashimi very much.",
+    "Yesterday I ate sukiyaki with a friend at a restaurant near the station."
+   ],
+   "questions": [
+    {
+     "id": "n5-cp2-r3-q1",
+     "q": "この 人は 何が あまり 好きじゃ ありませんか。",
+     "choices": [
+      "てんぷら",
+      "日本料理",
+      "すき焼き",
+      "さしみ"
+     ],
+     "answer": 3,
+     "why": "さしみは あまり 好きじゃ ありません.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n5-cp2-r4",
+   "type": "mid",
+   "title": "大阪の 生活",
+   "text": [
+    "わたしは 去年 日本へ 来ました。今 大阪に います。",
+    "わたしの アパートは 駅から 近いです。アパートの 隣に コンビニが あります。",
+    "毎晩 そこで パンや 飲み物を 買います。",
+    "日曜日は いつも 公園へ 行きます。公園は 広いです。木が たくさん あります。",
+    "でも、きのうは 公園へ 行きませんでした。友達の うちで ゲームを しました。",
+    "友達は ゲームが とても 上手です。わたしは 下手です。でも、ゲームは おもしろいです。"
+   ],
+   "kana": [
+    "わたしは きょねん にほんへ きました。いま おおさかに います。",
+    "わたしの アパートは えきから ちかいです。アパートの となりに コンビニが あります。",
+    "まいばん そこで パンや のみものを かいます。",
+    "にちようびは いつも こうえんへ いきます。こうえんは ひろいです。きが たくさん あります。",
+    "でも、きのうは こうえんへ いきませんでした。ともだちの うちで ゲームを しました。",
+    "ともだちは ゲームが とても じょうずです。わたしは へたです。でも、ゲームは おもしろいです。"
+   ],
+   "en": [
+    "I came to Japan last year. Now I'm in Osaka.",
+    "My apartment is close to the station. There's a convenience store next to it.",
+    "Every evening I buy bread, drinks and so on there.",
+    "On Sundays I always go to the park. The park is big. There are lots of trees.",
+    "But yesterday I didn't go to the park. I played games at a friend's house.",
+    "My friend is very good at games. I'm bad at them. But games are fun."
+   ],
+   "questions": [
+    {
+     "id": "n5-cp2-r4-q1",
+     "q": "この 人は 毎晩 どこで パンを 買いますか。",
+     "choices": [
+      "公園の 近くの 店",
+      "友達の うち",
+      "駅の 中の 店",
+      "アパートの 隣の コンビニ"
+     ],
+     "answer": 3,
+     "why": "アパートの 隣に コンビニが あります。毎晩 そこで ～を 買います.",
+     "shuffled": true
+    },
+    {
+     "id": "n5-cp2-r4-q2",
+     "q": "きのう この 人は 何を しましたか。",
+     "choices": [
+      "コンビニで ゲームを 買いました。",
+      "友達の うちで ゲームを しました。",
+      "うちで 寝ました。",
+      "公園へ 行きました。"
+     ],
+     "answer": 1,
+     "why": "きのうは 公園へ 行きませんでした。友達の うちで ゲームを しました.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n5-cp2-r5",
+   "type": "info",
+   "title": "さくらデパート",
+   "text": [
+    "さくらデパート",
+    "6階：レストラン",
+    "5階：本・CD",
+    "4階：パソコン・カメラ",
+    "3階：靴・かばん",
+    "1階：花・お菓子",
+    "地下1階：食べ物"
+   ],
+   "kana": [
+    "さくらデパート",
+    "ろっかい：レストラン",
+    "ごかい：ほん・シーディー",
+    "よんかい：パソコン・カメラ",
+    "さんがい：くつ・かばん",
+    "いっかい：はな・おかし",
+    "ちか いっかい：たべもの"
+   ],
+   "en": [
+    "Sakura Department Store",
+    "6F: restaurants",
+    "5F: books, CDs",
+    "4F: computers, cameras",
+    "3F: shoes, bags",
+    "1F: flowers, sweets",
+    "B1: food"
+   ],
+   "questions": [
+    {
+     "id": "n5-cp2-r5-q1",
+     "q": "ワンさんは お母さんに 花を あげます。それから、日本語の 本を 買います。何階と 何階へ 行きますか。",
+     "choices": [
+      "3階と 5階",
+      "1階と 5階",
+      "地下1階と 5階",
+      "1階と 6階"
+     ],
+     "answer": 1,
+     "why": "花 is on 1階; 本 is on 5階.",
+     "shuffled": true
+    }
+   ]
+  }
+ ]
+}

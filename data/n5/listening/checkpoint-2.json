@@ -1,0 +1,300 @@
+{
+ "set": "checkpoint-2",
+ "uptoLesson": 10,
+ "items": [
+  {
+   "id": "n5-cp2-l1",
+   "type": "task",
+   "intro": {
+    "ja": "男の人と 女の人が 話して います。二人は いつ 映画を 見ますか。",
+    "kana": "おとこの ひとと おんなの ひとが はなして います。ふたりは いつ えいがを みますか。"
+   },
+   "script": [
+    {
+     "speaker": "F",
+     "ja": "土曜日 いっしょに 映画を 見ませんか。",
+     "kana": "どようび いっしょに えいがを みませんか。"
+    },
+    {
+     "speaker": "M",
+     "ja": "土曜日は ちょっと……。日曜日は どうですか。",
+     "kana": "どようびは ちょっと……。にちようびは どうですか。"
+    },
+    {
+     "speaker": "F",
+     "ja": "日曜日は 友達と テニスを します。",
+     "kana": "にちようびは ともだちと テニスを します。"
+    },
+    {
+     "speaker": "M",
+     "ja": "じゃ、来週の 土曜日は？",
+     "kana": "じゃ、らいしゅうの どようびは？"
+    },
+    {
+     "speaker": "F",
+     "ja": "いいですね。そう しましょう。",
+     "kana": "いいですね。そう しましょう。"
+    }
+   ],
+   "question": {
+    "ja": "二人は いつ 映画を 見ますか。",
+    "kana": "ふたりは いつ えいがを みますか。"
+   },
+   "choices": [
+    "今週の 土曜日",
+    "今週の 日曜日",
+    "来週の 土曜日",
+    "来週の 日曜日"
+   ],
+   "answer": 2,
+   "en": "This Saturday doesn't suit him and she plays tennis on Sunday, so they go next Saturday.",
+   "why": "来週の 土曜日は？ — いいですね。そう しましょう.",
+   "shuffled": true
+  },
+  {
+   "id": "n5-cp2-l2",
+   "type": "task",
+   "intro": {
+    "ja": "男の人と 女の人が 話して います。男の人は 何を 買いますか。",
+    "kana": "おとこの ひとと おんなの ひとが はなして います。おとこの ひとは なにを かいますか。"
+   },
+   "script": [
+    {
+     "speaker": "M",
+     "ja": "あしたの パーティーの 飲み物は 何が いいですか。",
+     "kana": "あしたの パーティーの のみものは なにが いいですか。"
+    },
+    {
+     "speaker": "F",
+     "ja": "ビールと ジュースが いいです。",
+     "kana": "ビールと ジュースが いいです。"
+    },
+    {
+     "speaker": "M",
+     "ja": "ワインは？",
+     "kana": "ワインは？"
+    },
+    {
+     "speaker": "F",
+     "ja": "ワインは 冷蔵庫に あります。",
+     "kana": "ワインは れいぞうこに あります。"
+    },
+    {
+     "speaker": "M",
+     "ja": "じゃ、ビールと ジュースを 買いましょう。",
+     "kana": "じゃ、ビールと ジュースを かいましょう。"
+    },
+    {
+     "speaker": "F",
+     "ja": "あ、ジュースは もう わたしが 買いました。",
+     "kana": "あ、ジュースは もう わたしが かいました。"
+    }
+   ],
+   "question": {
+    "ja": "男の人は 何を 買いますか。",
+    "kana": "おとこの ひとは なにを かいますか。"
+   },
+   "choices": [
+    "ジュース",
+    "ワイン",
+    "ビール",
+    "ビールと ジュース"
+   ],
+   "answer": 2,
+   "en": "Wine is already in the fridge and she has already bought juice, so he buys only beer.",
+   "why": "ワインは 冷蔵庫に あります; ジュースは もう 買いました → ビール only.",
+   "shuffled": true
+  },
+  {
+   "id": "n5-cp2-l3",
+   "type": "point",
+   "intro": {
+    "ja": "女の人と 男の人が 話して います。かぎは どこに ありましたか。",
+    "kana": "おんなの ひとと おとこの ひとが はなして います。かぎは どこに ありましたか。"
+   },
+   "script": [
+    {
+     "speaker": "F",
+     "ja": "あれ、かぎが ありません。",
+     "kana": "あれ、かぎが ありません。"
+    },
+    {
+     "speaker": "M",
+     "ja": "かばんの 中に ありませんか。",
+     "kana": "かばんの なかに ありませんか。"
+    },
+    {
+     "speaker": "F",
+     "ja": "……ありません。",
+     "kana": "……ありません。"
+    },
+    {
+     "speaker": "M",
+     "ja": "机の 上は？",
+     "kana": "つくえの うえは？"
+    },
+    {
+     "speaker": "F",
+     "ja": "机の 上にも ありません。……あ、ありました。いすの 下に ありました。",
+     "kana": "つくえの うえにも ありません。……あ、ありました。いすの したに ありました。"
+    }
+   ],
+   "question": {
+    "ja": "かぎは どこに ありましたか。",
+    "kana": "かぎは どこに ありましたか。"
+   },
+   "choices": [
+    "いすの 上",
+    "かばんの 中",
+    "机の 上",
+    "いすの 下"
+   ],
+   "answer": 3,
+   "en": "Not in the bag, not on the desk — it was under the chair.",
+   "why": "いすの 下に ありました.",
+   "shuffled": true
+  },
+  {
+   "id": "n5-cp2-l4",
+   "type": "point",
+   "intro": {
+    "ja": "女の人と 男の人が 話して います。男の人は どうして 昼ご飯を 食べませんか。",
+    "kana": "おんなの ひとと おとこの ひとが はなして います。おとこの ひとは どうして ひるごはんを たべませんか。"
+   },
+   "script": [
+    {
+     "speaker": "F",
+     "ja": "リーさん、いっしょに 昼ご飯を 食べませんか。",
+     "kana": "リーさん、いっしょに ひるごはんを たべませんか。"
+    },
+    {
+     "speaker": "M",
+     "ja": "すみません。きょうは ちょっと……。",
+     "kana": "すみません。きょうは ちょっと……。"
+    },
+    {
+     "speaker": "F",
+     "ja": "もう 食べましたか。",
+     "kana": "もう たべましたか。"
+    },
+    {
+     "speaker": "M",
+     "ja": "いいえ、まだです。でも、1時に お客さんが 来ますから。",
+     "kana": "いいえ、まだです。でも、いちじに おきゃくさんが きますから。"
+    },
+    {
+     "speaker": "F",
+     "ja": "そうですか。じゃ、また あした。",
+     "kana": "そうですか。じゃ、また あした。"
+    }
+   ],
+   "question": {
+    "ja": "男の人は どうして 昼ご飯を 食べませんか。",
+    "kana": "おとこの ひとは どうして ひるごはんを たべませんか。"
+   },
+   "choices": [
+    "お金が ありませんから",
+    "もう 食べましたから",
+    "会議が ありますから",
+    "お客さんが 来ますから"
+   ],
+   "answer": 3,
+   "en": "He hasn't eaten yet, but a visitor is coming at 1.",
+   "why": "いいえ、まだです rules out もう 食べました; the reason is お客さんが 来ますから.",
+   "shuffled": true
+  },
+  {
+   "id": "n5-cp2-l5",
+   "type": "expression",
+   "situation": {
+    "ja": "友達に プレゼントを あげます。何と 言いますか。",
+    "kana": "ともだちに プレゼントを あげます。なんと いいますか。",
+    "en": "You give a friend a present. What do you say?"
+   },
+   "script": [],
+   "choices": [
+    "ごちそうさまでした。",
+    "これ、どうぞ。",
+    "いただきます。"
+   ],
+   "answer": 1,
+   "why": "Offering something: これ、どうぞ.",
+   "shuffled": true
+  },
+  {
+   "id": "n5-cp2-l6",
+   "type": "expression",
+   "situation": {
+    "ja": "昼休みです。友達と いっしょに 昼ご飯を 食べます。友達に 何と 言いますか。",
+    "kana": "ひるやすみです。ともだちと いっしょに ひるごはんを たべます。ともだちに なんと いいますか。",
+    "en": "It's lunch break and you want to eat with a friend. What do you say to them?"
+   },
+   "script": [],
+   "choices": [
+    "昼ご飯は 食べません。",
+    "昼ご飯を 食べましたか。",
+    "いっしょに 昼ご飯を 食べませんか。"
+   ],
+   "answer": 2,
+   "why": "Invitation: V ませんか.",
+   "shuffled": true
+  },
+  {
+   "id": "n5-cp2-l7",
+   "type": "response",
+   "script": [
+    {
+     "speaker": "F",
+     "ja": "日本語の 勉強は どうですか。",
+     "kana": "にほんごの べんきょうは どうですか。"
+    }
+   ],
+   "choices": [
+    "日本語の 本です。",
+    "はい、勉強です。",
+    "おもしろいです。"
+   ],
+   "answer": 2,
+   "why": "～は どうですか asks for an impression → an adjective.",
+   "shuffled": true
+  },
+  {
+   "id": "n5-cp2-l8",
+   "type": "response",
+   "script": [
+    {
+     "speaker": "M",
+     "ja": "この 近くに 銀行が ありますか。",
+     "kana": "この ちかくに ぎんこうが ありますか。"
+    }
+   ],
+   "choices": [
+    "いいえ、駅へ 行きます。",
+    "ええ、駅の 前に あります。",
+    "ええ、9時からです。"
+   ],
+   "answer": 1,
+   "why": "Answers where the bank is.",
+   "shuffled": true
+  },
+  {
+   "id": "n5-cp2-l9",
+   "type": "response",
+   "script": [
+    {
+     "speaker": "F",
+     "ja": "あした いっしょに 映画を 見ませんか。",
+     "kana": "あした いっしょに えいがを みませんか。"
+    }
+   ],
+   "choices": [
+    "はい、見ません。",
+    "いいえ、見ました。",
+    "ええ、いいですね。"
+   ],
+   "answer": 2,
+   "why": "Accepting an invitation: ええ、いいですね.",
+   "shuffled": true
+  }
+ ]
+}
