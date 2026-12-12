@@ -15,14 +15,19 @@ Planning. No website code yet.
 | [docs/learning-structure.md](docs/learning-structure.md) | The proposed learner journey: lesson steps, reviews, tests, progress |
 | [docs/n5-syllabus.md](docs/n5-syllabus.md) | Lessons 1–25: theme, can-do goal, grammar points, kanji, vocabulary size |
 | [data/n5/lessons.json](data/n5/lessons.json) | The same syllabus as data, for the site to read |
+| [docs/n5-vocabulary.md](docs/n5-vocabulary.md) | All 1,027 words for lessons 1–25, in the book's order, split into parts |
+| [data/n5/vocab/](data/n5/vocab/) | One vocabulary file per lesson (`lesson-01.json` …) |
 | [data/n5/kanji.json](data/n5/kanji.json) | 120 N5 kanji with readings, meanings, strokes, lesson, and which list each comes from |
-| [tools/build_n5.py](tools/build_n5.py) | Script that regenerates the files above |
+| [tools/](tools/) | Scripts that regenerate the data (`build_vocab.py` → `vocab_finalize.py` → `build_n5.py`) |
 
-## Open decisions
+## Decisions
 
-1. **Where the per-word vocabulary comes from.** The book's word lists and translations are copyrighted. Choose one:
-   - our own lists, following each lesson's topics, with meanings from JMdict (open licence), or
-   - a "companion to the book" site that is free and non-commercial.
-2. **Tech stack** for the website.
+- **Vocabulary and grammar follow Minna no Nihongo, lesson by lesson.** Each lesson uses the book's word list in the book's order, split into parts of about 12 words. English meanings come from JMdict (a free dictionary) or are written by us. We don't copy the book's translations, example sentences or conversations.
+- Made-up shop and company names from the book's stories are left out. Real places and people are kept and marked as `name`.
+
+## Next
+
+- Grammar explanations and original example sentences for each grammar point
+- The website itself
 
 See [ATTRIBUTION.md](ATTRIBUTION.md) for data sources and licences.

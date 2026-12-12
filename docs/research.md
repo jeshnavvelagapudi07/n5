@@ -64,7 +64,7 @@ What they complain about: review piles that grow too big when they skip days (Wa
 - We follow the book's **lesson order and grammar sequence**, which is fine to do. We write **our own explanations, example sentences and questions**.
 - We also must not reuse official JLPT questions. We write original questions in the JLPT *format*.
 - Kanji readings and meanings come from **KANJIDIC** (© EDRDG, CC BY-SA 4.0) through [davidluzgouveia/kanji-data](https://github.com/davidluzgouveia/kanji-data) (MIT). These need attribution, see [ATTRIBUTION.md](../ATTRIBUTION.md).
-- Open decision: where the per-word vocabulary for each lesson will come from (see the README).
+- **Decision:** we follow the book's word list for each lesson, in the book's order, but take the English meanings from JMdict or write them ourselves. Made-up names from the book's stories are left out.
 
 ## Sources
 

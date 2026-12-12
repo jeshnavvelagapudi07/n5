@@ -73,7 +73,7 @@ Listening questions start with the browser's built-in Japanese voice. Recorded a
 ```
 data/n5/lessons.json   lessons: theme, canDo, grammar[], kanji[], bonusKanji[], vocab counts
 data/n5/kanji.json     kanji: readings, meanings, strokes, lesson
-data/n5/vocab/…        (to do) words for each lesson
+data/n5/vocab/lesson-NN.json   words for each lesson: kanji, kana, romaji, meaning, type, part
 data/n5/grammar/…      (to do) explanation + examples for each grammar id
 data/n5/tests/…        (to do) questions tagged by lesson, JLPT question type, grammar/kanji/vocab id
 ```
