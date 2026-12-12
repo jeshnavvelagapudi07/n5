@@ -1,0 +1,80 @@
+{
+ "lesson": 6,
+ "points": [
+  {
+   "id": "n5-l6-g1",
+   "pattern": "N を V",
+   "title": "Object marker を",
+   "formation": "N（object）を + V（transitive）",
+   "explanation": "を marks the direct object: the thing the action is done to (eat WHAT, read WHAT).",
+   "notes": ["を is pronounced \"o\"."],
+   "examples": [
+    {"ja": "毎朝 パンを 食べます。", "kana": "まいあさ パンを たべます。", "en": "I eat bread every morning."},
+    {"ja": "コーヒーを 飲みます。", "kana": "コーヒーを のみます。", "en": "I drink coffee."},
+    {"ja": "きのう 手紙を 書きました。", "kana": "きのう てがみを かきました。", "en": "I wrote a letter yesterday."}
+   ]
+  },
+  {
+   "id": "n5-l6-g2",
+   "pattern": "N を します",
+   "title": "do (a sport, game, homework…)",
+   "formation": "N を します",
+   "explanation": "します means \"do\". It takes many nouns as its object: sports, games, homework, and events such as parties.",
+   "notes": [],
+   "examples": [
+    {"ja": "日曜日 テニスを します。", "kana": "にちようび テニスを します。", "en": "I play tennis on Sundays."},
+    {"ja": "今晩 宿題を します。", "kana": "こんばん しゅくだいを します。", "en": "I'll do my homework this evening."},
+    {"ja": "土曜日に パーティーを します。", "kana": "どようびに パーティーを します。", "en": "We'll have a party on Saturday."}
+   ]
+  },
+  {
+   "id": "n5-l6-g3",
+   "pattern": "何を しますか",
+   "title": "What do you do?",
+   "formation": "何（なに）を + V か",
+   "explanation": "何を V か asks what someone does or did. 何 is read なに before を, and なん before です, before counters, and before words starting with t, d or n sounds.",
+   "notes": ["なに: 何を, 何が.  なん: 何ですか, 何時, 何の."],
+   "examples": [
+    {"ja": "日曜日 何を しますか。…京都へ 行きます。", "kana": "にちようび なにを しますか。…きょうとへ いきます。", "en": "What are you doing on Sunday? — I'm going to Kyoto."},
+    {"ja": "けさ 何を 食べましたか。…何も 食べませんでした。", "kana": "けさ なにを たべましたか。…なにも たべませんでした。", "en": "What did you eat this morning? — I didn't eat anything."}
+   ]
+  },
+  {
+   "id": "n5-l6-g4",
+   "pattern": "N（place）で V",
+   "title": "at / in (place of action)",
+   "formation": "place + で + V",
+   "explanation": "で marks the place where an action happens.",
+   "notes": ["Compare: 駅へ 行きます (go TO the station) — 駅で 会います (meet AT the station)."],
+   "examples": [
+    {"ja": "駅で 新聞を 買います。", "kana": "えきで しんぶんを かいます。", "en": "I buy a newspaper at the station."},
+    {"ja": "図書館で 本を 読みました。", "kana": "としょかんで ほんを よみました。", "en": "I read a book at the library."},
+    {"ja": "どこで その 写真を 撮りましたか。", "kana": "どこで その しゃしんを とりましたか。", "en": "Where did you take that photo?"}
+   ]
+  },
+  {
+   "id": "n5-l6-g5",
+   "pattern": "V ませんか",
+   "title": "Won't you…? (invitation)",
+   "formation": "V（ます-stem）+ ませんか",
+   "explanation": "The negative question form is a polite way to invite someone: \"Would you like to…?\" It gives the listener room to say no.",
+   "notes": ["Accept with ええ、いいですね; refuse politely with ちょっと…."],
+   "examples": [
+    {"ja": "いっしょに 昼ごはんを 食べませんか。…ええ、いいですね。", "kana": "いっしょに ひるごはんを たべませんか。…ええ、いいですね。", "en": "Would you like to have lunch together? — Sure, sounds good."},
+    {"ja": "日曜日 いっしょに 映画を 見ませんか。", "kana": "にちようび いっしょに えいがを みませんか。", "en": "Would you like to see a movie together on Sunday?"}
+   ]
+  },
+  {
+   "id": "n5-l6-g6",
+   "pattern": "V ましょう",
+   "title": "Let's…",
+   "formation": "V（ます-stem）+ ましょう",
+   "explanation": "ましょう means \"let's\". Use it to suggest doing something together, or to accept an invitation with enthusiasm.",
+   "notes": [],
+   "examples": [
+    {"ja": "ちょっと 休みましょう。", "kana": "ちょっと やすみましょう。", "en": "Let's take a short break."},
+    {"ja": "どこで 会いますか。…駅で 会いましょう。", "kana": "どこで あいますか。…えきで あいましょう。", "en": "Where shall we meet? — Let's meet at the station."}
+   ]
+  }
+ ]
+}

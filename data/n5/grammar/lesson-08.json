@@ -1,0 +1,106 @@
+{
+ "lesson": 8,
+ "points": [
+  {
+   "id": "n5-l8-g1",
+   "pattern": "N は な-adj です",
+   "title": "na-adjectives as the predicate",
+   "formation": "N は な-adj（without な）です",
+   "explanation": "Japanese has two types of adjectives. な-adjectives (like 静か, きれい, 元気) act like nouns at the end of a sentence: just add です.",
+   "notes": ["Word lists write them as 静か［な］ — the な appears only before a noun."],
+   "examples": [
+    {"ja": "この 町は 静かです。", "kana": "この まちは しずかです。", "en": "This town is quiet."},
+    {"ja": "田中先生は 親切です。", "kana": "たなかせんせいは しんせつです。", "en": "Mr. Tanaka (our teacher) is kind."},
+    {"ja": "東京は にぎやかです。", "kana": "とうきょうは にぎやかです。", "en": "Tokyo is lively."}
+   ]
+  },
+  {
+   "id": "n5-l8-g2",
+   "pattern": "N は い-adj です",
+   "title": "i-adjectives as the predicate",
+   "formation": "N は い-adj（ending in い）です",
+   "explanation": "い-adjectives (like 大きい, 高い, おもしろい) end in い. Add です to make them polite.",
+   "notes": ["きれい and 有名 end in い but are な-adjectives — learn them as exceptions."],
+   "examples": [
+    {"ja": "この 本は おもしろいです。", "kana": "この ほんは おもしろいです。", "en": "This book is interesting."},
+    {"ja": "富士山は 高いです。", "kana": "ふじさんは たかいです。", "en": "Mt. Fuji is high."},
+    {"ja": "今日は 寒いです。", "kana": "きょうは さむいです。", "en": "It's cold today."}
+   ]
+  },
+  {
+   "id": "n5-l8-g3",
+   "pattern": "～じゃ ありません／～くないです",
+   "title": "Adjective negatives",
+   "formation": "な-adj じゃ ありません ／ い-adj: drop い + くないです",
+   "explanation": "な-adjectives make the negative like nouns: 静かじゃ ありません. い-adjectives drop the final い and add くないです: 高い → 高くないです.",
+   "notes": ["Exception: いい → よくないです."],
+   "examples": [
+    {"ja": "わたしの 部屋は きれいじゃ ありません。", "kana": "わたしの へやは きれいじゃ ありません。", "en": "My room isn't clean."},
+    {"ja": "この カメラは 高くないです。", "kana": "この カメラは たかくないです。", "en": "This camera isn't expensive."},
+    {"ja": "きょうの 天気は よくないです。", "kana": "きょうの てんきは よくないです。", "en": "The weather isn't good today."}
+   ]
+  },
+  {
+   "id": "n5-l8-g4",
+   "pattern": "な-adj な N／い-adj N",
+   "title": "Adjective + noun",
+   "formation": "な-adj + な + N ／ い-adj + N",
+   "explanation": "Before a noun, な-adjectives take な; い-adjectives go directly in front of the noun.",
+   "notes": [],
+   "examples": [
+    {"ja": "京都は きれいな 町です。", "kana": "きょうとは きれいな まちです。", "en": "Kyoto is a beautiful city."},
+    {"ja": "これは 新しい 車です。", "kana": "これは あたらしい くるまです。", "en": "This is a new car."},
+    {"ja": "田中さんは 有名な 先生です。", "kana": "たなかさんは ゆうめいな せんせいです。", "en": "Mr. Tanaka is a famous teacher."}
+   ]
+  },
+  {
+   "id": "n5-l8-g5",
+   "pattern": "とても／あまり",
+   "title": "very / not very",
+   "formation": "とても + adj（positive） ／ あまり + adj（negative）",
+   "explanation": "とても means \"very\" and is used with positive sentences. あまり means \"not very\" and must be used with a negative.",
+   "notes": [],
+   "examples": [
+    {"ja": "この 料理は とても おいしいです。", "kana": "この りょうりは とても おいしいです。", "en": "This food is very tasty."},
+    {"ja": "この 映画は あまり おもしろくないです。", "kana": "この えいがは あまり おもしろくないです。", "en": "This movie isn't very interesting."},
+    {"ja": "駅は あまり 静かじゃ ありません。", "kana": "えきは あまり しずかじゃ ありません。", "en": "The station isn't very quiet."}
+   ]
+  },
+  {
+   "id": "n5-l8-g6",
+   "pattern": "N は どうですか／どんな N",
+   "title": "How is…? / What kind of…?",
+   "formation": "N は どうですか ／ N1 は どんな N2 ですか",
+   "explanation": "どうですか asks for someone's impression of something. どんな comes before a noun and asks what kind of thing it is.",
+   "notes": [],
+   "examples": [
+    {"ja": "日本の 生活は どうですか。…とても 楽しいです。", "kana": "にほんの せいかつは どうですか。…とても たのしいです。", "en": "How is life in Japan? — It's a lot of fun."},
+    {"ja": "奈良は どんな 町ですか。…古い 町です。", "kana": "ならは どんな まちですか。…ふるい まちです。", "en": "What kind of town is Nara? — It's an old town."}
+   ]
+  },
+  {
+   "id": "n5-l8-g7",
+   "pattern": "S1 が、S2",
+   "title": "…, but …",
+   "formation": "sentence 1 + が、sentence 2",
+   "explanation": "が between two sentences means \"but\": the second sentence contrasts with the first.",
+   "notes": ["Not the subject marker が — this one comes after です / ます."],
+   "examples": [
+    {"ja": "日本の 食べ物は おいしいですが、高いです。", "kana": "にほんの たべものは おいしいですが、たかいです。", "en": "Japanese food is tasty, but expensive."},
+    {"ja": "この 部屋は 狭いですが、便利です。", "kana": "この へやは せまいですが、べんりです。", "en": "This room is small but convenient."}
+   ]
+  },
+  {
+   "id": "n5-l8-g8",
+   "pattern": "どれ",
+   "title": "which one?",
+   "formation": "N は どれ ですか",
+   "explanation": "どれ asks \"which one\" when choosing from three or more things.",
+   "notes": ["Before a noun use どの: どの かばんですか."],
+   "examples": [
+    {"ja": "アナさんの 傘は どれですか。…あの 赤い 傘です。", "kana": "アナさんの かさは どれですか。…あの あかい かさです。", "en": "Which one is your umbrella, Ana? — That red one."},
+    {"ja": "田中さんの かばんは どれですか。…その 黒い かばんです。", "kana": "たなかさんの かばんは どれですか。…その くろい かばんです。", "en": "Which bag is Mr. Tanaka's? — That black one."}
+   ]
+  }
+ ]
+}

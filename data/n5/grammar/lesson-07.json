@@ -1,0 +1,68 @@
+{
+ "lesson": 7,
+ "points": [
+  {
+   "id": "n5-l7-g1",
+   "pattern": "N（tool / means）で V",
+   "title": "with / by means of",
+   "formation": "tool or means + で + V",
+   "explanation": "で shows the tool, method or language used to do something.",
+   "notes": ["The same で as for vehicles in lesson 5."],
+   "examples": [
+    {"ja": "はしで ごはんを 食べます。", "kana": "はしで ごはんを たべます。", "en": "I eat rice with chopsticks."},
+    {"ja": "はさみで 紙を 切ります。", "kana": "はさみで かみを きります。", "en": "I cut paper with scissors."},
+    {"ja": "日本語で レポートを 書きました。", "kana": "にほんごで レポートを かきました。", "en": "I wrote the report in Japanese."}
+   ]
+  },
+  {
+   "id": "n5-l7-g2",
+   "pattern": "「word」は ～語で 何ですか",
+   "title": "How do you say … in (language)?",
+   "formation": "「word」は + language で + 何ですか",
+   "explanation": "Use this to ask for a word in another language. Language + で means \"in (that language)\".",
+   "notes": [],
+   "examples": [
+    {"ja": "「Thank you」は 日本語で 何ですか。…「ありがとう」です。", "kana": "「Thank you」は にほんごで なんですか。…「ありがとう」です。", "en": "How do you say \"Thank you\" in Japanese? — \"Arigatou\"."},
+    {"ja": "「さくら」は 英語で 何ですか。…「cherry blossom」です。", "kana": "「さくら」は えいごで なんですか。…「cherry blossom」です。", "en": "What is \"sakura\" in English? — \"Cherry blossom\"."}
+   ]
+  },
+  {
+   "id": "n5-l7-g3",
+   "pattern": "N（person）に あげます／貸します／教えます",
+   "title": "give / lend / teach TO someone",
+   "formation": "person に + thing を + あげます・貸します・教えます・かけます など",
+   "explanation": "With verbs of giving, に marks the person who receives (to whom).",
+   "notes": ["あげます is used when I or someone gives to another person, not when someone gives to me (that is くれます, lesson 24)."],
+   "examples": [
+    {"ja": "友達に 花を あげました。", "kana": "ともだちに はなを あげました。", "en": "I gave flowers to a friend."},
+    {"ja": "アナさんに 本を 貸しました。", "kana": "アナさんに ほんを かしました。", "en": "I lent a book to Ana."},
+    {"ja": "毎晩 母に 電話を かけます。", "kana": "まいばん ははに でんわを かけます。", "en": "I call my mother every night."}
+   ]
+  },
+  {
+   "id": "n5-l7-g4",
+   "pattern": "N（person）に／から もらいます／借ります／習います",
+   "title": "receive / borrow / learn FROM someone",
+   "formation": "person に（or から）+ thing を + もらいます・借ります・習います",
+   "explanation": "With verbs of receiving, に or から marks the person you receive from. Use から (not に) when the giver is a company or school.",
+   "notes": [],
+   "examples": [
+    {"ja": "父に 時計を もらいました。", "kana": "ちちに とけいを もらいました。", "en": "I got a watch from my father."},
+    {"ja": "キムさんから 辞書を 借りました。", "kana": "キムさんから じしょを かりました。", "en": "I borrowed a dictionary from Ms. Kim."},
+    {"ja": "田中さんに 日本語を 習います。", "kana": "たなかさんに にほんごを ならいます。", "en": "I learn Japanese from Mr. Tanaka."}
+   ]
+  },
+  {
+   "id": "n5-l7-g5",
+   "pattern": "もう V ました",
+   "title": "already did",
+   "formation": "もう + V ました ／ answer: いいえ、まだです",
+   "explanation": "もう … ました means \"already\". If the answer is no, say いいえ、まだです (No, not yet). Don't use ませんでした for \"not yet\".",
+   "notes": [],
+   "examples": [
+    {"ja": "もう 昼ごはんを 食べましたか。…はい、もう 食べました。", "kana": "もう ひるごはんを たべましたか。…はい、もう たべました。", "en": "Have you had lunch yet? — Yes, I already ate."},
+    {"ja": "もう 宿題を しましたか。…いいえ、まだです。", "kana": "もう しゅくだいを しましたか。…いいえ、まだです。", "en": "Have you done your homework yet? — No, not yet."}
+   ]
+  }
+ ]
+}

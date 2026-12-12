@@ -1,0 +1,69 @@
+{
+ "lesson": 9,
+ "points": [
+  {
+   "id": "n5-l9-g1",
+   "pattern": "N が あります／わかります",
+   "title": "have / understand",
+   "formation": "N が あります ／ N が わかります",
+   "explanation": "Some verbs mark their object with が instead of を. あります here means \"have\" (time, money, plans) and わかります means \"understand\".",
+   "notes": [],
+   "examples": [
+    {"ja": "わたしは 車が あります。", "kana": "わたしは くるまが あります。", "en": "I have a car."},
+    {"ja": "きょうは 時間が ありません。", "kana": "きょうは じかんが ありません。", "en": "I don't have time today."},
+    {"ja": "アナさんは 英語が わかります。", "kana": "アナさんは えいごが わかります。", "en": "Ana understands English."}
+   ]
+  },
+  {
+   "id": "n5-l9-g2",
+   "pattern": "N が 好き／嫌い／上手／下手 です",
+   "title": "like / dislike / good at / bad at",
+   "formation": "person は + N が + 好きです・嫌いです・上手です・下手です",
+   "explanation": "These are な-adjectives, and the thing you like or are good at is marked with が.",
+   "notes": ["Don't say 上手です about yourself — it sounds like boasting. Use 下手です or あまり上手じゃ ありません."],
+   "examples": [
+    {"ja": "わたしは 日本料理が 好きです。", "kana": "わたしは にほんりょうりが すきです。", "en": "I like Japanese food."},
+    {"ja": "キムさんは 歌が 上手です。", "kana": "キムさんは うたが じょうずです。", "en": "Ms. Kim is good at singing."},
+    {"ja": "わたしは 料理が 下手です。", "kana": "わたしは りょうりが へたです。", "en": "I'm bad at cooking."}
+   ]
+  },
+  {
+   "id": "n5-l9-g3",
+   "pattern": "よく／だいたい／たくさん／少し／あまり／全然",
+   "title": "How well / how much",
+   "formation": "adverb + わかります・あります など",
+   "explanation": "These adverbs show degree or quantity. よく (well), だいたい (mostly), 少し (a little) go with positive verbs. あまり (not much) and 全然 (not at all) go with negative verbs.",
+   "notes": ["たくさん (a lot) is for quantity; よく is for degree."],
+   "examples": [
+    {"ja": "英語が よく わかります。", "kana": "えいごが よく わかります。", "en": "I understand English well."},
+    {"ja": "日本語が 少し わかります。", "kana": "にほんごが すこし わかります。", "en": "I understand a little Japanese."},
+    {"ja": "フランス語が 全然 わかりません。", "kana": "フランスごが ぜんぜん わかりません。", "en": "I don't understand French at all."},
+    {"ja": "お金が たくさん あります。", "kana": "おかねが たくさん あります。", "en": "I have a lot of money."}
+   ]
+  },
+  {
+   "id": "n5-l9-g4",
+   "pattern": "S1 から、S2",
+   "title": "because S1, S2",
+   "formation": "reason + から、result",
+   "explanation": "から after a sentence gives the reason. The reason comes first, then the result. You can also answer a どうして question with just the reason + から.",
+   "notes": [],
+   "examples": [
+    {"ja": "時間が ありませんから、新聞を 読みません。", "kana": "じかんが ありませんから、しんぶんを よみません。", "en": "I don't read the newspaper because I have no time."},
+    {"ja": "あした 子どもの 誕生日ですから、早く 帰ります。", "kana": "あした こどもの たんじょうびですから、はやく かえります。", "en": "Tomorrow is my child's birthday, so I'll go home early."}
+   ]
+  },
+  {
+   "id": "n5-l9-g5",
+   "pattern": "どうして",
+   "title": "why?",
+   "formation": "どうして + sentence か → reason + から です",
+   "explanation": "どうして asks \"why\". The answer usually ends in からです.",
+   "notes": [],
+   "examples": [
+    {"ja": "どうして 早く 帰りますか。…用事が ありますから。", "kana": "どうして はやく かえりますか。…ようじが ありますから。", "en": "Why are you going home early? — Because I have something to do."},
+    {"ja": "どうして 日本語を 勉強しますか。…日本の アニメが 好きですから。", "kana": "どうして にほんごを べんきょうしますか。…にほんの アニメが すきですから。", "en": "Why do you study Japanese? — Because I like Japanese anime."}
+   ]
+  }
+ ]
+}

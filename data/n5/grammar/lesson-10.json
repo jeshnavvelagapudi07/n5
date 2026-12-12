@@ -1,0 +1,68 @@
+{
+ "lesson": 10,
+ "points": [
+  {
+   "id": "n5-l10-g1",
+   "pattern": "N が あります／います",
+   "title": "there is / there are",
+   "formation": "N が あります（things, plants）／ N が います（people, animals）",
+   "explanation": "Both mean \"there is\". Use あります for non-living things and plants, and います for people and animals.",
+   "notes": ["The thing that exists is marked with が."],
+   "examples": [
+    {"ja": "あそこに 銀行が あります。", "kana": "あそこに ぎんこうが あります。", "en": "There is a bank over there."},
+    {"ja": "公園に 子どもが います。", "kana": "こうえんに こどもが います。", "en": "There are children in the park."}
+   ]
+  },
+  {
+   "id": "n5-l10-g2",
+   "pattern": "場所 に N が あります／います",
+   "title": "In (place) there is N",
+   "formation": "place に + N が + あります・います",
+   "explanation": "に marks the place where something exists. This pattern introduces something new: \"In the room, there is a TV.\"",
+   "notes": ["Ask with 何が or だれが: 部屋に 何が ありますか."],
+   "examples": [
+    {"ja": "部屋に テレビが あります。", "kana": "へやに テレビが あります。", "en": "There is a TV in the room."},
+    {"ja": "教室に だれが いますか。…田中先生が います。", "kana": "きょうしつに だれが いますか。…たなかせんせいが います。", "en": "Who is in the classroom? — Mr. Tanaka is there."},
+    {"ja": "箱の 中に 何も ありません。", "kana": "はこの なかに なにも ありません。", "en": "There is nothing in the box."}
+   ]
+  },
+  {
+   "id": "n5-l10-g3",
+   "pattern": "N は 場所 に あります／います",
+   "title": "N is in (place)",
+   "formation": "N は + place に + あります・います",
+   "explanation": "When the thing or person is already the topic, put it first with は and say where it is. Answers often shorten to N は 場所 です.",
+   "notes": ["Ask with どこ: 駅は どこに ありますか."],
+   "examples": [
+    {"ja": "駅は どこに ありますか。…あの ビルの 前に あります。", "kana": "えきは どこに ありますか。…あの ビルの まえに あります。", "en": "Where is the station? — It's in front of that building."},
+    {"ja": "田中さんは 会議室に います。", "kana": "たなかさんは かいぎしつに います。", "en": "Mr. Tanaka is in the meeting room."},
+    {"ja": "猫は どこですか。…いすの 下です。", "kana": "ねこは どこですか。…いすの したです。", "en": "Where's the cat? — Under the chair."}
+   ]
+  },
+  {
+   "id": "n5-l10-g4",
+   "pattern": "N1 の 上／下／前／後ろ／中／外／右／左／隣／近く／間",
+   "title": "Position words",
+   "formation": "N1 の + position word",
+   "explanation": "Japanese puts the reference object first: 机の 上 = on top of the desk. 間 needs two things: AとBの 間 = between A and B.",
+   "notes": ["上 うえ, 下 した, 前 まえ, 後ろ うしろ, 中 なか, 外 そと, 右 みぎ, 左 ひだり, 隣 となり, 近く ちかく, 間 あいだ."],
+   "examples": [
+    {"ja": "机の 上に 本が あります。", "kana": "つくえの うえに ほんが あります。", "en": "There is a book on the desk."},
+    {"ja": "郵便局は 銀行の 隣に あります。", "kana": "ゆうびんきょくは ぎんこうの となりに あります。", "en": "The post office is next to the bank."},
+    {"ja": "本屋は 花屋と 喫茶店の 間です。", "kana": "ほんやは はなやと きっさてんの あいだです。", "en": "The bookshop is between the flower shop and the café."}
+   ]
+  },
+  {
+   "id": "n5-l10-g5",
+   "pattern": "N1 や N2［など］",
+   "title": "N1, N2 and so on",
+   "formation": "N1 や N2 など",
+   "explanation": "や lists some examples but not all of them, unlike と, which gives the complete list. など (etc.) is often added at the end.",
+   "notes": [],
+   "examples": [
+    {"ja": "箱の 中に 手紙や 写真が あります。", "kana": "はこの なかに てがみや しゃしんが あります。", "en": "In the box there are letters, photos and so on."},
+    {"ja": "スーパーで 肉や 野菜などを 買いました。", "kana": "スーパーで にくや やさいなどを かいました。", "en": "I bought meat, vegetables and other things at the supermarket."}
+   ]
+  }
+ ]
+}
