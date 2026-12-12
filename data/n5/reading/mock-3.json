@@ -1,0 +1,299 @@
+{
+ "set": "mock-3",
+ "uptoLesson": 25,
+ "passages": [
+  {
+   "id": "n5-mock3-r1",
+   "type": "text-grammar",
+   "title": "週末の 買い物",
+   "text": [
+    "土曜日、わたしは 姉［１］ デパートへ 行きました。",
+    "デパートは 人が 多くて、とても にぎやか［２］。",
+    "わたしは 青い シャツ［３］ 買いました。",
+    "姉は 靴が 欲しかったですが、いい 靴が ［４］。",
+    "買い物の あとで、レストラン［５］ 昼ご飯を 食べました。"
+   ],
+   "kana": [
+    "どようび、わたしは あね［１］ デパートへ いきました。",
+    "デパートは ひとが おおくて、とても にぎやか［２］。",
+    "わたしは あおい シャツ［３］ かいました。",
+    "あねは くつが ほしかったですが、いい くつが ［４］。",
+    "かいものの あとで、レストラン［５］ ひるごはんを たべました。"
+   ],
+   "en": [
+    "On Saturday I went to a department store with my older sister.",
+    "The store was crowded and very lively.",
+    "I bought a blue shirt.",
+    "My sister wanted shoes, but there weren't any good ones.",
+    "After shopping, we had lunch at a restaurant."
+   ],
+   "questions": [
+    {
+     "id": "n5-mock3-r1-q1",
+     "q": "［１］",
+     "choices": [
+      "を",
+      "に",
+      "が",
+      "と"
+     ],
+     "answer": 3,
+     "why": "Together with someone: 姉と.",
+     "shuffled": true
+    },
+    {
+     "id": "n5-mock3-r1-q2",
+     "q": "［２］",
+     "choices": [
+      "です",
+      "じゃ ありません",
+      "だ",
+      "でした"
+     ],
+     "answer": 3,
+     "why": "Past な-adjective: にぎやかでした.",
+     "shuffled": true
+    },
+    {
+     "id": "n5-mock3-r1-q3",
+     "q": "［３］",
+     "choices": [
+      "で",
+      "を",
+      "が",
+      "に"
+     ],
+     "answer": 1,
+     "why": "Object of 買いました: を.",
+     "shuffled": true
+    },
+    {
+     "id": "n5-mock3-r1-q4",
+     "q": "［４］",
+     "choices": [
+      "ありました",
+      "いませんでした",
+      "あります",
+      "ありませんでした"
+     ],
+     "answer": 3,
+     "why": "But (が) there were no good ones: ありませんでした.",
+     "shuffled": true
+    },
+    {
+     "id": "n5-mock3-r1-q5",
+     "q": "［５］",
+     "choices": [
+      "を",
+      "に",
+      "へ",
+      "で"
+     ],
+     "answer": 3,
+     "why": "Place of an action: レストランで 食べました.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n5-mock3-r2",
+   "type": "short",
+   "title": "教室の 前の お知らせ",
+   "text": [
+    "日本語クラスの みなさんへ",
+    "あしたの 授業は 10時からです。いつもより 1時間 遅いです。",
+    "教室は 同じです。"
+   ],
+   "kana": [
+    "にほんごクラスの みなさんへ",
+    "あしたの じゅぎょうは じゅうじからです。いつもより いちじかん おそいです。",
+    "きょうしつは おなじです。"
+   ],
+   "en": [
+    "To everyone in the Japanese class",
+    "Tomorrow's class starts at 10, one hour later than usual.",
+    "The classroom is the same."
+   ],
+   "questions": [
+    {
+     "id": "n5-mock3-r2-q1",
+     "q": "いつもの 授業は 何時からですか。",
+     "choices": [
+      "10時",
+      "11時",
+      "8時",
+      "9時"
+     ],
+     "answer": 3,
+     "why": "10時 is one hour later than usual, so usually 9.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n5-mock3-r3",
+   "type": "short",
+   "title": "母への メモ",
+   "text": [
+    "お母さんへ",
+    "友達の 家へ 行きます。6時ごろ 帰ります。",
+    "晩ご飯は 家で 食べます。",
+    "さくら"
+   ],
+   "kana": [
+    "おかあさんへ",
+    "ともだちの いえへ いきます。ろくじごろ かえります。",
+    "ばんごはんは いえで たべます。",
+    "さくら"
+   ],
+   "en": [
+    "Mum,",
+    "I'm going to my friend's house. I'll be back around 6.",
+    "I'll eat dinner at home.",
+    "Sakura"
+   ],
+   "questions": [
+    {
+     "id": "n5-mock3-r3-q1",
+     "q": "さくらさんは 晩ご飯を どこで 食べますか。",
+     "choices": [
+      "友達の 家で",
+      "家で",
+      "学校で",
+      "レストランで"
+     ],
+     "answer": 1,
+     "why": "晩ご飯は 家で 食べます.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n5-mock3-r4",
+   "type": "short",
+   "title": "わたしの 部屋",
+   "text": [
+    "わたしの 部屋は 広くないですが、明るいです。",
+    "窓の 前に 机が あります。机の 右に 本棚が あります。",
+    "ベッドは ドアの 隣に あります。"
+   ],
+   "kana": [
+    "わたしの へやは ひろくないですが、あかるいです。",
+    "まどの まえに つくえが あります。つくえの みぎに ほんだなが あります。",
+    "ベッドは ドアの となりに あります。"
+   ],
+   "en": [
+    "My room isn't big, but it's bright.",
+    "There's a desk in front of the window, and a bookshelf to the right of the desk.",
+    "The bed is next to the door."
+   ],
+   "questions": [
+    {
+     "id": "n5-mock3-r4-q1",
+     "q": "本棚は どこに ありますか。",
+     "choices": [
+      "ドアの 隣",
+      "机の 右",
+      "窓の 前",
+      "ベッドの 上"
+     ],
+     "answer": 1,
+     "why": "机の 右に 本棚が あります.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n5-mock3-r5",
+   "type": "mid",
+   "title": "わたしの アルバイト",
+   "text": [
+    "わたしは 大学生です。毎週 火曜日と 金曜日に コンビニで アルバイトを して います。",
+    "時間は 夕方 5時から 9時までです。",
+    "仕事は 少し 大変ですが、店の 人は みんな 親切です。",
+    "アルバイトの お金で、来年の 春、友達と 京都へ 旅行に 行きたいです。",
+    "京都で 古い お寺を 見たり、おいしい 物を 食べたり したいです。"
+   ],
+   "kana": [
+    "わたしは だいがくせいです。まいしゅう かようびと きんようびに コンビニで アルバイトを して います。",
+    "じかんは ゆうがた ごじから くじまでです。",
+    "しごとは すこし たいへんですが、みせの ひとは みんな しんせつです。",
+    "アルバイトの おかねで、らいねんの はる、ともだちと きょうとへ りょこうに いきたいです。",
+    "きょうとで ふるい おてらを みたり、おいしい ものを たべたり したいです。"
+   ],
+   "en": [
+    "I'm a university student. Every Tuesday and Friday I work part-time at a convenience store.",
+    "The hours are from 5 to 9 in the evening.",
+    "The work is a little hard, but everyone at the store is kind.",
+    "With the money, I want to travel to Kyoto with friends next spring.",
+    "In Kyoto I want to see old temples and eat good food."
+   ],
+   "questions": [
+    {
+     "id": "n5-mock3-r5-q1",
+     "q": "この 人は 1週間に 何時間 アルバイトを しますか。",
+     "choices": [
+      "4時間",
+      "5時間",
+      "9時間",
+      "8時間"
+     ],
+     "answer": 3,
+     "why": "Two days × 4 hours (5 to 9) = 8 hours.",
+     "shuffled": true
+    },
+    {
+     "id": "n5-mock3-r5-q2",
+     "q": "この 人は どうして アルバイトを して いますか。",
+     "choices": [
+      "店の 人が 親切ですから",
+      "大学の 勉強の ためです",
+      "仕事が 好きですから",
+      "京都へ 旅行に 行きたいですから"
+     ],
+     "answer": 3,
+     "why": "アルバイトの お金で 京都へ 旅行に 行きたいです.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n5-mock3-r6",
+   "type": "info",
+   "title": "さくら料理教室",
+   "text": [
+    "さくら料理教室　11月の クラス",
+    "A　日本の 家庭料理　毎週 月曜日　10:00〜12:00　3,000円",
+    "B　かんたんな ケーキ　毎週 水曜日　18:30〜20:30　2,500円",
+    "C　すし　毎週 土曜日　13:00〜15:00　4,000円"
+   ],
+   "kana": [
+    "さくらりょうりきょうしつ　じゅういちがつの クラス",
+    "エー　にほんの かていりょうり　まいしゅう げつようび　じゅうじ〜じゅうにじ　さんぜんえん",
+    "ビー　かんたんな ケーキ　まいしゅう すいようび　じゅうはちじはん〜にじゅうじはん　にせんごひゃくえん",
+    "シー　すし　まいしゅう どようび　じゅうさんじ〜じゅうごじ　よんせんえん"
+   ],
+   "en": [
+    "Sakura Cooking School: November classes",
+    "A: Japanese home cooking, Mondays 10:00–12:00, 3,000 yen",
+    "B: Easy cakes, Wednesdays 18:30–20:30, 2,500 yen",
+    "C: Sushi, Saturdays 13:00–15:00, 4,000 yen"
+   ],
+   "questions": [
+    {
+     "id": "n5-mock3-r6-q1",
+     "q": "マリアさんは 月曜日から 金曜日まで 9時から 5時まで 働いて います。3,000円より 安い クラスが いいです。どの クラスに 行きますか。",
+     "choices": [
+      "A",
+      "C",
+      "どの クラスも だめです",
+      "B"
+     ],
+     "answer": 3,
+     "why": "A is during work hours and 3,000 yen; C is 4,000 yen. B is Wednesday evening, 2,500 yen.",
+     "shuffled": true
+    }
+   ]
+  }
+ ]
+}

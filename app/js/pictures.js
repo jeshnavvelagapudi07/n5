@@ -167,7 +167,7 @@ function umbrella(color, long, handle) {
 
 const NOUN = { ジュース: "cup-with-straw", ワイン: "wine-glass", ビール: "beer-mug", 鉛筆: "pencil", ボールペン: "pen", 消しゴム: "eraser", 辞書: "blue-book", お弁当: "bento-box",
   水: "bottle", 帽子: "billed-cap", 傘: "closed-umbrella", 花: "bouquet", ケーキ: "shortcake", 本: "open-book", 牛乳: "glass-of-milk", 卵: "egg", サンドイッチ: "sandwich",
-  そば: "steaming-bowl", カレー: "curry-rice", りんご: "red-apple" };
+  そば: "steaming-bowl", カレー: "curry-rice", りんご: "red-apple", かばん: "handbag" };
 const PLACE = { 入り口: "door", 駅の前: "station" };
 // Activities and weather: the words → one or two illustrations.
 const SCENE_CHOICE = {
@@ -196,6 +196,10 @@ const IDEA = {
   雪が降りましたから: [["cloud-with-snow"], ["snowflake"]], 風邪をひきましたから: [["face-with-thermometer"]], 国から母が来ましたから: [["airplane"], ["woman-standing-medium-light"]],
   頭が痛かったですから: [["face-with-head-bandage"]],
   駅の前のレストラン: [["station"], ["fork-and-knife-with-plate"]], 会社の食堂: [["office-building"], ["fork-and-knife-with-plate"]], 公園: [["national-park"]], うち: [["house"]],
+  部屋を掃除します: [["broom"]], 買い物に行きます: [["shopping-bags"]],
+  約束を忘れましたから: [["spiral-calendar"], ["red-question-mark"]], 熱がありましたから: [["face-with-thermometer"]], 仕事が忙しかったですから: [["man-office-worker"], ["sweat-droplets"]],
+  晴れ: [["sun"]], 雨: [["cloud-with-rain"]], 雪: [["cloud-with-snow"]], くもり: [["cloud"]],
+  写真を撮ること: [["camera"]], テニスをすること: [["tennis"]], 音楽を聞くこと: [["headphone"]], 料理を作ること: [["cooking"]],
   自転車で: [["bicycle"]], バスで: [["bus"]], 歩いて: [["person-walking-light"]], 電車で: [["train"]],
 };
 function idea(spec) {
@@ -219,6 +223,7 @@ export function picture(choice, ctx = {}) {
   const q = String(ctx.question || "").replace(/\s+/g, "");
   let m;
   if (IDEA[c]) return svg(...idea(IDEA[c]));
+  if ((m = c.match(/^(\d+)時間$/)) && /何時間/.test(q)) return svg(...counted(num(m[1]), "hourglass-done"));
   if ((m = c.match(/^(\d+)人$/)) && /何人/.test(q)) return svg(...counted(num(m[1]), "man-standing-light"));
   if ((m = c.match(/^(\d+)階$/)) && num(m[1]) <= 6) return svg(...building(num(m[1])));
   if ((m = c.match(/^(\d+)回$/)) && /行った/.test(q)) return svg(...things([{ icon: "airplane", count: num(m[1]) }]));
@@ -289,6 +294,10 @@ export function choicePanel(choices, question = "") {
 const M = "man-standing-light", F = "woman-standing-light", F2 = "woman-standing-medium-light";
 // me speaks (the arrow); other is who they speak to, with a short label; prop is the thing; mark is a small sign over me.
 const SCENES = [
+  [/朝、学校で 先生/, { place: "school", me: F, other: M, label: "先生", prop: "sun", at: "sky" }],
+  [/友達の 家で 晩ご飯/, { place: "house", me: M, other: F2, label: "友達", prop: "fork-and-knife-with-plate", at: "between" }],
+  [/電話を かけ/, { place: "house", me: F, other: null, prop: "mobile-phone", at: "hand" }],
+  [/道で 駅/, { place: "station", me: M, other: F2, prop: "world-map", at: "hand", mark: "red-question-mark" }],
   [/朝、会社/, { place: "office-building", me: M, other: F, label: "会社の人", prop: "sun", at: "sky" }],
   [/お土産|プレゼント/, { place: "house", me: F, other: M, label: "友達", prop: "wrapped-gift", at: "hand" }],
   [/昼ご飯/, { place: "school", me: F, other: M, label: "友達", prop: "bento-box", at: "hand" }],
@@ -313,12 +322,12 @@ const SCENES = [
 /** The situation as a picture: the place, the two people, a thing, and an arrow at the speaker. */
 export function scene(situation = "") {
   const sp = (SCENES.find(([re]) => re.test(situation)) || [null, { place: null, me: F, other: M, prop: null }])[1];
-  const bed = sp.other.includes("bed");
+  const bed = !!sp.other?.includes("bed");
   const AT = { hand: [104, 104], "hand-b": [182, 112], between: [109, 108], sky: [120, 28], "sky-b": [150, 36], shelf: [190, 102], feet: [108, 126] };
   const g = s("svg", { viewBox: "0 0 240 150", class: "pic scene", "aria-hidden": "true" },
     s("rect", { x: 0, y: 0, width: 240, height: 120, class: "pic-wall" }), s("rect", { x: 0, y: 120, width: 240, height: 30, class: "pic-floorband" }),
     sp.place ? img(sp.place, 200, 54, 70, { opacity: 0.55 }) : null,
-    img(sp.me, 70, 88, 92), bed ? img(sp.other, 150, 100, 70) : img(sp.other, 150, 88, 92),
+    img(sp.me, 70, 88, 92), !sp.other ? null : bed ? img(sp.other, 150, 100, 70) : img(sp.other, 150, 88, 92),
     sp.prop ? img(sp.prop, ...(AT[sp.at] || AT.between), sp.at === "feet" ? 26 : 34) : null,
     sp.mark ? img(sp.mark, 92, 40, 22) : null,
     sp.label ? s("g", {}, s("rect", { x: 150 - sp.label.length * 6 - 6, y: bed ? 60 : 28, width: sp.label.length * 12 + 12, height: 18, rx: 9, class: "pic-name" }),
