@@ -1,0 +1,15 @@
+{
+ "lesson": 10,
+ "questions": [
+  {"id": "n5-l10-q1", "type": "grammar", "grammar": ["n5-l10-g1"], "q": "公園に 子どもが（　）。", "choices": ["です", "します", "います", "あります"], "answer": 2, "why": "People and animals: います.", "shuffled": true},
+  {"id": "n5-l10-q2", "type": "grammar", "grammar": ["n5-l10-g1"], "q": "あそこに 銀行が（　）。", "choices": ["します", "きます", "います", "あります"], "answer": 3, "why": "Things and buildings: あります.", "shuffled": true},
+  {"id": "n5-l10-q3", "type": "grammar", "grammar": ["n5-l10-g2"], "q": "部屋（　）テレビが あります。", "choices": ["へ", "で", "を", "に"], "answer": 3, "why": "The place where something exists takes に.", "shuffled": true},
+  {"id": "n5-l10-q4", "type": "grammar", "grammar": ["n5-l10-g3"], "q": "田中さんは どこ（　）いますか。…会議室に います。", "choices": ["が", "を", "に", "で"], "answer": 2, "why": "Where someone is: どこに いますか.", "shuffled": true},
+  {"id": "n5-l10-q5", "type": "grammar", "grammar": ["n5-l10-g5"], "q": "箱の 中に 手紙（　）写真などが あります。", "choices": ["を", "や", "も", "の"], "answer": 1, "why": "や … など lists some examples.", "shuffled": true},
+  {"id": "n5-l10-q6", "type": "grammar", "grammar": ["n5-l10-g2"], "q": "教室に（　）が いますか。…田中先生が います。", "choices": ["どこ", "どれ", "何", "だれ"], "answer": 3, "why": "The answer is a person: だれが.", "shuffled": true},
+  {"id": "n5-l10-q7", "type": "order", "grammar": ["n5-l10-g4"], "q": "郵便局は ＿＿ ＿＿ ★ ＿＿。", "pieces": ["あります", "隣", "銀行の", "に"], "order": [2, 1, 3, 0], "star": 2, "why": "郵便局は 銀行の 隣 に あります。", "shuffled": true},
+  {"id": "n5-l10-q8", "type": "order", "grammar": ["n5-l10-g4", "n5-l10-g2"], "q": "机の 上 ＿＿ ＿＿ ★ ＿＿。", "pieces": ["本", "に", "が", "あります"], "order": [1, 0, 2, 3], "star": 2, "why": "机の 上 に 本 が あります。 — There is a book on the desk.", "shuffled": true},
+  {"id": "n5-l10-q9", "type": "vocab", "grammar": [], "q": "（　）で 本を かります。", "choices": ["えき", "としょかん", "こうえん", "ゆうびんきょく"], "answer": 1, "why": "You borrow books at the library: としょかん.", "shuffled": true},
+  {"id": "n5-l10-q10", "type": "vocab", "grammar": [], "q": "ほんやは はなやと きっさてんの（　）に あります。", "choices": ["あいだ", "なか", "となり", "うえ"], "answer": 0, "why": "A と B の あいだ = between A and B.", "shuffled": true}
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "lesson": 9,
+ "questions": [
+  {"id": "n5-l9-q1", "type": "grammar", "grammar": ["n5-l9-g2"], "q": "わたしは 日本料理（　）好きです。", "choices": ["が", "を", "で", "に"], "answer": 0, "why": "好きです takes が for what you like.", "shuffled": true},
+  {"id": "n5-l9-q2", "type": "grammar", "grammar": ["n5-l9-g1"], "q": "アナさんは 英語（　）わかります。", "choices": ["で", "が", "へ", "を"], "answer": 1, "why": "わかります takes が.", "shuffled": true},
+  {"id": "n5-l9-q3", "type": "grammar", "grammar": ["n5-l9-g3"], "q": "フランス語が（　）わかりません。", "choices": ["よく", "たくさん", "少し", "全然"], "answer": 3, "why": "全然 goes with a negative: not at all.", "shuffled": true},
+  {"id": "n5-l9-q4", "type": "grammar", "grammar": ["n5-l9-g4"], "q": "時間が ありません（　）、新聞を 読みません。", "choices": ["が", "も", "と", "から"], "answer": 3, "why": "The first part is the reason: から (because).", "shuffled": true},
+  {"id": "n5-l9-q5", "type": "grammar", "grammar": ["n5-l9-g5"], "q": "（　）早く 帰りますか。…用事が ありますから。", "choices": ["どう", "どこ", "どうして", "どんな"], "answer": 2, "why": "The answer gives a reason (～から), so the question is どうして (why).", "shuffled": true},
+  {"id": "n5-l9-q6", "type": "grammar", "grammar": ["n5-l9-g3"], "q": "日本語が（　）わかります。", "choices": ["全然", "なかなか", "あまり", "少し"], "answer": 3, "why": "With a positive verb: 少し (a little). あまり and 全然 need a negative.", "shuffled": true},
+  {"id": "n5-l9-q7", "type": "order", "grammar": ["n5-l9-g2"], "q": "キムさんは ＿＿ ＿＿ ★ ＿＿。", "pieces": ["が", "上手です", "歌", "とても"], "order": [2, 0, 3, 1], "star": 2, "why": "キムさんは 歌 が とても 上手です。", "shuffled": true},
+  {"id": "n5-l9-q8", "type": "order", "grammar": ["n5-l9-g4"], "q": "あした 子どもの 誕生日 ＿＿ ＿＿ ★ ＿＿。", "pieces": ["です", "早く", "から", "帰ります"], "order": [0, 2, 1, 3], "star": 2, "why": "あした 子どもの 誕生日 です から 早く 帰ります。 — It's my child's birthday tomorrow, so I'll go home early.", "shuffled": true},
+  {"id": "n5-l9-q9", "type": "vocab", "grammar": [], "q": "わたしは まんがが（　）です。まいにち よみます。", "choices": ["きらい", "へた", "ざんねん", "すき"], "answer": 3, "why": "I read them every day, so I like (すき) manga.", "shuffled": true},
+  {"id": "n5-l9-q10", "type": "vocab", "grammar": [], "q": "きょうは じかんが ありません。（　）、こんど おねがいします。", "choices": ["いいですよ", "だめですか", "わかりました", "ざんねんですが"], "answer": 3, "why": "Refusing politely: ざんねんですが (That's a pity, but…).", "shuffled": true}
+ ]
+}

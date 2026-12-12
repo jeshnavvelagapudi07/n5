@@ -1,0 +1,15 @@
+{
+ "lesson": 7,
+ "questions": [
+  {"id": "n5-l7-q1", "type": "grammar", "grammar": ["n5-l7-g1"], "q": "はし（　）ごはんを 食べます。", "choices": ["を", "で", "と", "に"], "answer": 1, "why": "で marks the tool you use.", "shuffled": true},
+  {"id": "n5-l7-q2", "type": "grammar", "grammar": ["n5-l7-g3"], "q": "わたしは 友達（　）花を あげました。", "choices": ["が", "に", "を", "で"], "answer": 1, "why": "に marks the person who receives.", "shuffled": true},
+  {"id": "n5-l7-q3", "type": "grammar", "grammar": ["n5-l7-g4"], "q": "わたしは 父（　）時計を もらいました。", "choices": ["を", "へ", "で", "に"], "answer": 3, "why": "With もらいます, に (or から) marks the giver.", "shuffled": true},
+  {"id": "n5-l7-q4", "type": "grammar", "grammar": ["n5-l7-g2"], "q": "「Thank you」は 日本語（　）何ですか。", "choices": ["で", "の", "に", "を"], "answer": 0, "why": "Language + で = in (that language).", "shuffled": true},
+  {"id": "n5-l7-q5", "type": "grammar", "grammar": ["n5-l7-g5"], "q": "もう 宿題を しましたか。…いいえ、（　）。", "choices": ["もうです", "しませんでした", "まだです", "しました"], "answer": 2, "why": "\"Not yet\" is まだです, not ませんでした.", "shuffled": true},
+  {"id": "n5-l7-q6", "type": "grammar", "grammar": ["n5-l7-g4"], "q": "わたしは 田中さん（　）日本語を 習います。", "choices": ["を", "へ", "に", "で"], "answer": 2, "why": "習います: the teacher is marked with に (or から).", "shuffled": true},
+  {"id": "n5-l7-q7", "type": "order", "grammar": ["n5-l7-g3"], "q": "わたしは アナさん ＿＿ ＿＿ ★ ＿＿。", "pieces": ["貸しました", "を", "本", "に"], "order": [3, 2, 1, 0], "star": 2, "why": "わたしは アナさん に 本 を 貸しました。", "shuffled": true},
+  {"id": "n5-l7-q8", "type": "order", "grammar": ["n5-l7-g1"], "q": "わたしは 日本語 ＿＿ ＿＿ ★ ＿＿。", "pieces": ["で", "レポート", "を", "書きました"], "order": [0, 1, 2, 3], "star": 2, "why": "わたしは 日本語 で レポート を 書きました。", "shuffled": true},
+  {"id": "n5-l7-q9", "type": "vocab", "grammar": [], "q": "（　）で かみを きります。", "choices": ["はし", "ナイフとフォーク", "スプーン", "はさみ"], "answer": 3, "why": "You cut paper with はさみ (scissors).", "shuffled": true},
+  {"id": "n5-l7-q10", "type": "vocab", "grammar": [], "q": "ともだちに ほんを かしました。ともだちは ほんを（　）。", "choices": ["あげました", "おしえました", "かしました", "かりました"], "answer": 3, "why": "If I lend (かします), the friend borrows: かりました.", "shuffled": true}
+ ]
+}

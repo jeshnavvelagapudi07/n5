@@ -42,6 +42,8 @@ A lesson test uses about 10 generated questions plus the 10 hand-written ones.
 | `order` | 文法 問題2 — sentence composition ★ | `q` with 4 blanks (one is ★), `pieces` in the order shown, `order` = indices of `pieces` in correct sentence order, `star` = which blank (0–3) is ★. The learner picks the piece that goes in ★: `pieces[order[star]]`. |
 | `vocab` | 文字・語彙 問題3 — word that fits the context | `q` with （　）, 4 `choices`, `answer` |
 
+**Rule for `order` questions:** Japanese word order is flexible (家族と 日本へ = 日本へ 家族と), so a set of pieces must allow **only one** correct sentence. Put one of the movable phrases into the question text to fix the order, e.g. わたしは 家族 ＿＿ ＿＿ ★ ＿＿。
+
 `grammar` lists the grammar point ids each question tests, so a wrong answer can link straight back to the explanation.
 
 Checkpoint tests (every 5 lessons) draw questions from all five lessons' files plus generated ones. The N5 mock exam adds reading passages and listening, which come later.
