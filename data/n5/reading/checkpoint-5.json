@@ -1,0 +1,270 @@
+{
+ "set": "checkpoint-5",
+ "uptoLesson": 25,
+ "passages": [
+  {
+   "id": "n5-cp5-r1",
+   "type": "text-grammar",
+   "title": "母が 来ます",
+   "text": [
+    "先週 国の 母［１］ 手紙が 来ました。",
+    "母は 来年の 春 日本へ 来る［２］ 書いて いました。",
+    "母が 来［３］、いっしょに 京都へ 行きたいです。",
+    "春の 京都は 桜が とても きれい［４］。",
+    "わたしが 撮った 京都の 写真も 母［５］ 見せて あげたいです。"
+   ],
+   "kana": [
+    "せんしゅう くにの はは［１］ てがみが きました。",
+    "はは は らいねんの はる にほんへ くる［２］ かいて いました。",
+    "ははが き［３］、いっしょに きょうとへ いきたいです。",
+    "はるの きょうとは さくらが とても きれい［４］。",
+    "わたしが とった きょうとの しゃしんも はは［５］ みせて あげたいです。"
+   ],
+   "en": [
+    "Last week a letter came from my mother back home.",
+    "She wrote that she'll come to Japan next spring.",
+    "When my mother comes, I want to go to Kyoto with her.",
+    "Kyoto in spring is probably very beautiful with the cherry blossoms.",
+    "I also want to show her the photos of Kyoto I took."
+   ],
+   "questions": [
+    {
+     "id": "n5-cp5-r1-q1",
+     "q": "［１］",
+     "choices": [
+      "で",
+      "から",
+      "を",
+      "へ"
+     ],
+     "answer": 1,
+     "why": "A letter came from my mother: 母から.",
+     "shuffled": true
+    },
+    {
+     "id": "n5-cp5-r1-q2",
+     "q": "［２］",
+     "choices": [
+      "が",
+      "を",
+      "に",
+      "と"
+     ],
+     "answer": 3,
+     "why": "Quoting: plain form + と 書きます／言います.",
+     "shuffled": true
+    },
+    {
+     "id": "n5-cp5-r1-q3",
+     "q": "［３］",
+     "choices": [
+      "まえに",
+      "たら",
+      "ても",
+      "とき"
+     ],
+     "answer": 1,
+     "why": "Future condition: 来たら = when (she) comes.",
+     "shuffled": true
+    },
+    {
+     "id": "n5-cp5-r1-q4",
+     "q": "［４］",
+     "choices": [
+      "でしょう",
+      "たいです",
+      "ましょう",
+      "ください"
+     ],
+     "answer": 0,
+     "why": "Guess: ～でしょう.",
+     "shuffled": true
+    },
+    {
+     "id": "n5-cp5-r1-q5",
+     "q": "［５］",
+     "choices": [
+      "に",
+      "で",
+      "を",
+      "が"
+     ],
+     "answer": 0,
+     "why": "Showing something to a person: 母に 見せます.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n5-cp5-r2",
+   "type": "short",
+   "title": "メモ",
+   "text": [
+    "リンさん",
+    "きのう 貸して くれた 辞書、とても 便利でした。ありがとう。",
+    "辞書は リンさんの 机の 上に 置きました。",
+    "今度、わたしが 作った ケーキを 持って 来ますね。",
+    "アン"
+   ],
+   "kana": [
+    "リンさん",
+    "きのう かして くれた じしょ、とても べんりでした。ありがとう。",
+    "じしょは リンさんの つくえの うえに おきました。",
+    "こんど、わたしが つくった ケーキを もって きますね。",
+    "アン"
+   ],
+   "en": [
+    "Lin,",
+    "The dictionary you lent me yesterday was very useful. Thanks.",
+    "I put it on your desk.",
+    "Next time I'll bring a cake I made.",
+    "Ann"
+   ],
+   "questions": [
+    {
+     "id": "n5-cp5-r2-q1",
+     "q": "アンさんは 辞書を どう しましたか。",
+     "choices": [
+      "リンさんに 貸しました。",
+      "まだ 使って います。",
+      "アンさんの 机の 上に 置きました。",
+      "リンさんの 机の 上に 置きました。"
+     ],
+     "answer": 3,
+     "why": "辞書は リンさんの 机の 上に 置きました. Lin lent it to Ann (貸して くれた).",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n5-cp5-r3",
+   "type": "short",
+   "title": "毎朝の 散歩",
+   "text": [
+    "わたしは 毎朝 犬と 公園を 散歩します。雨が 降っても、散歩します。",
+    "公園を 出て 左へ 曲がると、小さい 喫茶店が あります。",
+    "散歩が 終わったら、そこで コーヒーを 飲みます。"
+   ],
+   "kana": [
+    "わたしは まいあさ いぬと こうえんを さんぽします。あめが ふっても、さんぽします。",
+    "こうえんを でて ひだりへ まがると、ちいさい きっさてんが あります。",
+    "さんぽが おわったら、そこで コーヒーを のみます。"
+   ],
+   "en": [
+    "Every morning I walk my dog in the park. Even if it rains, I go for the walk.",
+    "If you leave the park and turn left, there's a small café.",
+    "When the walk is over, I have coffee there."
+   ],
+   "questions": [
+    {
+     "id": "n5-cp5-r3-q1",
+     "q": "雨の 日、この 人は 何を しますか。",
+     "choices": [
+      "犬と 散歩します。",
+      "喫茶店で 待ちます。",
+      "うちに います。",
+      "犬と うちで 遊びます。"
+     ],
+     "answer": 0,
+     "why": "雨が 降っても、散歩します.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n5-cp5-r4",
+   "type": "mid",
+   "title": "初めての スキー",
+   "text": [
+    "わたしの 国は 一年中 暑いですから、冬が ありません。",
+    "日本で 初めて 雪を 見た とき、とても うれしかったです。",
+    "去年の 冬、会社の 友達が スキーを 教えて くれました。",
+    "最初は 何回も 転びましたが、友達が 「大丈夫だよ」と 言って、手伝って くれました。",
+    "今は 一人で 滑る ことが できます。",
+    "来年 家族が 日本へ 来たら、いっしょに スキーに 行きたいです。"
+   ],
+   "kana": [
+    "わたしの くには いちねんじゅう あついですから、ふゆが ありません。",
+    "にほんで はじめて ゆきを みた とき、とても うれしかったです。",
+    "きょねんの ふゆ、かいしゃの ともだちが スキーを おしえて くれました。",
+    "さいしょは なんかいも ころびましたが、ともだちが 「だいじょうぶだよ」と いって、てつだって くれました。",
+    "いまは ひとりで すべる ことが できます。",
+    "らいねん かぞくが にほんへ きたら、いっしょに スキーに いきたいです。"
+   ],
+   "en": [
+    "My country is hot all year round, so there's no winter.",
+    "When I saw snow for the first time in Japan, I was very happy.",
+    "Last winter a friend from work taught me to ski.",
+    "At first I fell many times, but my friend said \"You're OK\" and helped me.",
+    "Now I can ski on my own.",
+    "When my family comes to Japan next year, I want to go skiing with them."
+   ],
+   "questions": [
+    {
+     "id": "n5-cp5-r4-q1",
+     "q": "この 人の 国は どんな 国ですか。",
+     "choices": [
+      "スキーが 有名な 国",
+      "夏が 短い 国",
+      "冬が ない 国",
+      "雪が 多い 国"
+     ],
+     "answer": 2,
+     "why": "一年中 暑いですから、冬が ありません.",
+     "shuffled": true
+    },
+    {
+     "id": "n5-cp5-r4-q2",
+     "q": "だれが この 人に スキーを 教えましたか。",
+     "choices": [
+      "スキーの 先生",
+      "会社の 友達",
+      "だれも 教えませんでした",
+      "家族"
+     ],
+     "answer": 1,
+     "why": "会社の 友達が スキーを 教えて くれました.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n5-cp5-r5",
+   "type": "info",
+   "title": "さくらプール",
+   "text": [
+    "さくら市 プール",
+    "時間：午前 9時～午後 9時（月曜日は 休み）",
+    "お金：大人 400円、子ども（中学生まで）200円",
+    "水着を 忘れたら、受付で 借りる ことが できます（1枚 300円）。"
+   ],
+   "kana": [
+    "さくらし プール",
+    "じかん：ごぜん くじ～ごご くじ（げつようびは やすみ）",
+    "おかね：おとな よんひゃくえん、こども（ちゅうがくせいまで）にひゃくえん",
+    "みずぎを わすれたら、うけつけで かりる ことが できます（いちまい さんびゃくえん）。"
+   ],
+   "en": [
+    "Sakura City Pool",
+    "Hours: 9 a.m.–9 p.m. (closed Mondays)",
+    "Fee: adults ¥400, children (up to junior high) ¥200",
+    "If you forget your swimsuit, you can rent one at reception (¥300 each)."
+   ],
+   "questions": [
+    {
+     "id": "n5-cp5-r5-q1",
+     "q": "山田さんは 日曜日に 小学生の 子どもと この プールへ 行きます。山田さんは 水着を 忘れました。子どもは 水着を 持って います。全部で いくら 払いますか。",
+     "choices": [
+      "600円",
+      "900円",
+      "700円",
+      "1,200円"
+     ],
+     "answer": 1,
+     "why": "Adult 400 + child 200 + one swimsuit 300 = 900.",
+     "shuffled": true
+    }
+   ]
+  }
+ ]
+}
