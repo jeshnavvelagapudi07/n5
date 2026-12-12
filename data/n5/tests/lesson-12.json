@@ -1,0 +1,15 @@
+{
+ "lesson": 12,
+ "questions": [
+  {"id": "n5-l12-q1", "type": "grammar", "grammar": ["n5-l12-g2"], "q": "きのうは とても（　）です。", "choices": ["暑いでした", "暑くでした", "暑かったでした", "暑かった"], "answer": 3, "why": "い-adjective past: 暑い → 暑かったです. Never 暑いでした.", "shuffled": true},
+  {"id": "n5-l12-q2", "type": "grammar", "grammar": ["n5-l12-g1"], "q": "試験は 簡単（　）。", "choices": ["かった", "くなかったです", "かったです", "でした"], "answer": 3, "why": "簡単 is a な-adjective: past = 簡単でした.", "shuffled": true},
+  {"id": "n5-l12-q3", "type": "grammar", "grammar": ["n5-l12-g3"], "q": "東京は 大阪（　）大きいです。", "choices": ["ほう", "から", "まで", "より"], "answer": 3, "why": "より = than.", "shuffled": true},
+  {"id": "n5-l12-q4", "type": "grammar", "grammar": ["n5-l12-g4"], "q": "サッカーと 野球と（　）が 好きですか。", "choices": ["どれ", "何", "だれ", "どちら"], "answer": 3, "why": "Choosing between two: どちら.", "shuffled": true},
+  {"id": "n5-l12-q5", "type": "grammar", "grammar": ["n5-l12-g5"], "q": "1年で（　）が いちばん 寒いですか。…2月です。", "choices": ["どちら", "どこ", "だれ", "いつ"], "answer": 3, "why": "The answer is a month (a time): いつ.", "shuffled": true},
+  {"id": "n5-l12-q6", "type": "grammar", "grammar": ["n5-l12-g2"], "q": "旅行の 天気は あまり（　）です。", "choices": ["よかった", "いいでした", "いくなかった", "よくなかった"], "answer": 3, "why": "あまり needs a negative; いい → よくなかったです.", "shuffled": true},
+  {"id": "n5-l12-q7", "type": "order", "grammar": ["n5-l12-g4"], "q": "バスと 電車と どちらが 速いですか。…電車 ＿＿ ＿＿ ★ ＿＿。", "pieces": ["ほうが", "速い", "です", "の"], "order": [3, 0, 1, 2], "star": 2, "why": "電車 の ほうが 速い です。", "shuffled": true},
+  {"id": "n5-l12-q8", "type": "order", "grammar": ["n5-l12-g5"], "q": "日本料理で ＿＿ ＿＿ ★ ＿＿。", "pieces": ["何", "が", "好きですか", "いちばん"], "order": [0, 1, 3, 2], "star": 2, "why": "日本料理で 何 が いちばん 好きですか。", "shuffled": true},
+  {"id": "n5-l12-q9", "type": "vocab", "grammar": [], "q": "この にもつは（　）です。10キロ あります。", "choices": ["やすい", "かるい", "おもい", "ちいさい"], "answer": 2, "why": "10 kilos: おもい (heavy).", "shuffled": true},
+  {"id": "n5-l12-q10", "type": "vocab", "grammar": [], "q": "きょうは あめですね。…ええ、きのうは いい（　）でしたが。", "choices": ["おまつり", "きせつ", "しけん", "てんき"], "answer": 3, "why": "いい てんき = good weather.", "shuffled": true}
+ ]
+}

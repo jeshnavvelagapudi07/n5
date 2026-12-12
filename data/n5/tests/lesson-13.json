@@ -1,0 +1,15 @@
+{
+ "lesson": 13,
+ "questions": [
+  {"id": "n5-l13-q1", "type": "grammar", "grammar": ["n5-l13-g1"], "q": "新しい パソコン（　）欲しいです。", "choices": ["を", "が", "に", "で"], "answer": 1, "why": "欲しい takes が for the thing you want.", "shuffled": true},
+  {"id": "n5-l13-q2", "type": "grammar", "grammar": ["n5-l13-g2"], "q": "沖縄へ 行き（　）です。", "choices": ["ほしい", "ます", "たい", "ません"], "answer": 2, "why": "Verb stem + たいです = want to do.", "shuffled": true},
+  {"id": "n5-l13-q3", "type": "grammar", "grammar": ["n5-l13-g3"], "q": "デパートへ 靴を 買い（　）行きます。", "choices": ["を", "へ", "で", "に"], "answer": 3, "why": "Verb stem + に + 行きます = go in order to…", "shuffled": true},
+  {"id": "n5-l13-q4", "type": "grammar", "grammar": ["n5-l13-g4"], "q": "のどが かわきました。何（　）飲みたいです。", "choices": ["か", "が", "も", "で"], "answer": 0, "why": "何か = something.", "shuffled": true},
+  {"id": "n5-l13-q5", "type": "grammar", "grammar": ["n5-l13-g2"], "q": "疲れましたから、何も（　）。", "choices": ["したいでした", "したいです", "したくないです", "しました"], "answer": 2, "why": "何も needs a negative: したくないです (don't want to do anything).", "shuffled": true},
+  {"id": "n5-l13-q6", "type": "grammar", "grammar": ["n5-l13-g3"], "q": "あした 京都へ 花見（　）行きます。", "choices": ["に", "が", "で", "を"], "answer": 0, "why": "Purpose noun + に + 行きます.", "shuffled": true},
+  {"id": "n5-l13-q7", "type": "order", "grammar": ["n5-l13-g3"], "q": "わたしは 日本 ＿＿ ＿＿ ★ ＿＿。", "pieces": ["経済の", "勉強に", "来ました", "へ"], "order": [3, 0, 1, 2], "star": 2, "why": "わたしは 日本 へ 経済の 勉強に 来ました。", "shuffled": true},
+  {"id": "n5-l13-q8", "type": "order", "grammar": ["n5-l13-g4"], "q": "冬休みは ＿＿ ＿＿ ★ ＿＿。", "pieces": ["へ", "どこ", "か", "行きましたか"], "order": [1, 2, 0, 3], "star": 2, "why": "冬休みは どこ か へ 行きましたか。 — Did you go anywhere in the winter holidays?", "shuffled": true},
+  {"id": "n5-l13-q9", "type": "vocab", "grammar": [], "q": "おなかが（　）。何か 食べたいです。", "choices": ["つかれました", "すきました", "いっぱいです", "かわきました"], "answer": 1, "why": "Hungry, want to eat: おなかが すきました.", "shuffled": true},
+  {"id": "n5-l13-q10", "type": "vocab", "grammar": [], "q": "日曜日は こうえんを（　）します。", "choices": ["しょくじ", "かいもの", "さんぽ", "けっこん"], "answer": 2, "why": "こうえんを さんぽします = take a walk in the park.", "shuffled": true}
+ ]
+}

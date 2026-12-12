@@ -1,0 +1,15 @@
+{
+ "lesson": 11,
+ "questions": [
+  {"id": "n5-l11-q1", "type": "grammar", "grammar": ["n5-l11-g1"], "q": "りんごを（　）買いました。", "choices": ["四人", "四台", "四枚", "四つ"], "answer": 3, "why": "Apples are counted with ～つ.", "shuffled": true},
+  {"id": "n5-l11-q2", "type": "grammar", "grammar": ["n5-l11-g1"], "q": "クラスに 学生が 15（　）います。", "choices": ["つ", "枚", "人", "台"], "answer": 2, "why": "People are counted with ～人.", "shuffled": true},
+  {"id": "n5-l11-q3", "type": "grammar", "grammar": ["n5-l11-g1"], "q": "80円の 切手を 3（　）ください。", "choices": ["つ", "人", "枚", "台"], "answer": 2, "why": "Stamps are thin and flat: ～枚.", "shuffled": true},
+  {"id": "n5-l11-q4", "type": "grammar", "grammar": ["n5-l11-g3"], "q": "1週間（　）2回 プールへ 行きます。", "choices": ["で", "を", "の", "に"], "answer": 3, "why": "Period + に + number of times.", "shuffled": true},
+  {"id": "n5-l11-q5", "type": "grammar", "grammar": ["n5-l11-g4"], "q": "休みは 日曜日（　）です。", "choices": ["まで", "だけ", "ごろ", "から"], "answer": 1, "why": "だけ = only: Sunday is my only day off.", "shuffled": true},
+  {"id": "n5-l11-q6", "type": "grammar", "grammar": ["n5-l11-g5"], "q": "東京から 大阪まで 新幹線で（　）かかりますか。…2時間半です。", "choices": ["何回", "どのくらい", "何人", "いくつ"], "answer": 1, "why": "How long it takes: どのくらい.", "shuffled": true},
+  {"id": "n5-l11-q7", "type": "order", "grammar": ["n5-l11-g2"], "q": "うちに ＿＿ ＿＿ ★ ＿＿。", "pieces": ["あります", "が", "2台", "車"], "order": [3, 1, 2, 0], "star": 2, "why": "うちに 車 が 2台 あります。 — The number goes right before the verb.", "shuffled": true},
+  {"id": "n5-l11-q8", "type": "order", "grammar": ["n5-l11-g5"], "q": "うちから 駅 ＿＿ ＿＿ ★ ＿＿。", "pieces": ["かかります", "歩いて", "10分", "まで"], "order": [3, 1, 2, 0], "star": 2, "why": "うちから 駅 まで 歩いて 10分 かかります。", "shuffled": true},
+  {"id": "n5-l11-q9", "type": "vocab", "grammar": [], "q": "わたしは きょうだいが（　）います。あにと いもうとです。", "choices": ["にだい", "ふたり", "ふたつ", "にまい"], "answer": 1, "why": "Two people: ふたり.", "shuffled": true},
+  {"id": "n5-l11-q10", "type": "vocab", "grammar": [], "q": "ゆうびんきょくで にもつを（　）で おくります。", "choices": ["ふなびん", "しんかんせん", "でんしゃ", "ちかてつ"], "answer": 0, "why": "Parcels can be sent by sea mail: ふなびん.", "shuffled": true}
+ ]
+}

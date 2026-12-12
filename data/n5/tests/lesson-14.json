@@ -1,0 +1,15 @@
+{
+ "lesson": 14,
+ "questions": [
+  {"id": "n5-l14-q1", "type": "grammar", "grammar": ["n5-l14-g2", "n5-l14-g3"], "q": "ここに 名前を（　）ください。", "choices": ["書んで", "書って", "書いて", "書きて"], "answer": 2, "why": "書きます → 書いて (き → いて).", "shuffled": true},
+  {"id": "n5-l14-q2", "type": "grammar", "grammar": ["n5-l14-g2", "n5-l14-g3"], "q": "ちょっと（　）ください。", "choices": ["待んで", "待いて", "待って", "待ちて"], "answer": 2, "why": "待ちます → 待って (ち → って).", "shuffled": true},
+  {"id": "n5-l14-q3", "type": "grammar", "grammar": ["n5-l14-g2"], "q": "すみません、塩を（　）ください。", "choices": ["取いて", "取りて", "取んで", "取って"], "answer": 3, "why": "取ります → 取って (り → って).", "shuffled": true},
+  {"id": "n5-l14-q4", "type": "grammar", "grammar": ["n5-l14-g4"], "q": "アナさんは 今 電話を（　）。", "choices": ["かけて います", "かけて ください", "かけましょう", "かけます"], "answer": 0, "why": "今 + action in progress: ～て います.", "shuffled": true},
+  {"id": "n5-l14-q5", "type": "grammar", "grammar": ["n5-l14-g5"], "q": "暑いですね。窓を（　）。…ええ、お願いします。", "choices": ["開けませんでした", "開けて ください", "開けて います", "開けましょうか"], "answer": 3, "why": "Offering help: ～ましょうか (Shall I…?).", "shuffled": true},
+  {"id": "n5-l14-q6", "type": "grammar", "grammar": ["n5-l14-g6"], "q": "あ、雨（　）降って いますよ。", "choices": ["で", "が", "に", "を"], "answer": 1, "why": "Describing what you see happening: が.", "shuffled": true},
+  {"id": "n5-l14-q7", "type": "order", "grammar": ["n5-l14-g3"], "q": "すみませんが、この 漢字の ＿＿ ＿＿ ★ ＿＿。", "pieces": ["読み方", "ください", "を", "教えて"], "order": [0, 2, 3, 1], "star": 2, "why": "この 漢字の 読み方 を 教えて ください。", "shuffled": true},
+  {"id": "n5-l14-q8", "type": "order", "grammar": ["n5-l14-g4"], "q": "子どもたちは ＿＿ ＿＿ ★ ＿＿。", "pieces": ["公園", "で", "遊んで", "います"], "order": [0, 1, 2, 3], "star": 2, "why": "子どもたちは 公園 で 遊んで います。", "shuffled": true},
+  {"id": "n5-l14-q9", "type": "vocab", "grammar": [], "q": "へやが くらいですね。でんきを（　）ましょうか。", "choices": ["まち", "しめ", "つけ", "けし"], "answer": 2, "why": "Dark room → turn on the light: でんきを つけます.", "shuffled": true},
+  {"id": "n5-l14-q10", "type": "vocab", "grammar": [], "q": "じかんが ありません。（　）ください。", "choices": ["まって", "いそいで", "あそんで", "やすんで"], "answer": 1, "why": "No time → please hurry: いそいで ください.", "shuffled": true}
+ ]
+}
