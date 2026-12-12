@@ -292,6 +292,18 @@ await t("JLPT mock exam: booklet with furigana, sections, official-style score r
   assert.equal(st.history.at(-1).lang, 120);
   assert.ok(st.history.at(-1).listen >= 25 && st.history.at(-1).listen <= 35, `listening about half: ${st.history.at(-1).listen}`);
   assert.equal(st.passed, true);
+  // practise only the questions that were wrong (half of listening)
+  const btnTxt = await p.locator("button:has-text('Practise your')").innerText();
+  const wrong = Number(/(\d+) mistakes/.exec(btnTxt)[1]);
+  assert.ok(wrong >= 8 && wrong <= 16, `wrong: ${wrong}`);
+  await p.click("button:has-text('Practise your')");
+  await p.locator(".eq").first().waitFor();
+  assert.equal(await p.locator(".eq").count(), wrong, "only the missed questions");
+  const again = p.locator(".opt[data-correct]");
+  for (let i = 0; i < wrong; i++) await again.nth(i).click();
+  await p.click(".exam-bar button:has-text('Hand in')");
+  await p.locator(".result-hero").waitFor();
+  assert.match(await p.locator(".result-hero").innerText(), new RegExp(`${wrong} / ${wrong} correct`));
   // the same exam number gives the same questions
   await p.reload();
   await p.locator("main h1").waitFor();

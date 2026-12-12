@@ -253,7 +253,7 @@ export function exam({ n, drill: dr = null }) {
     info ? h("p", {}, "Your best on this exam: ", h("strong", {}, `${info.best} / 180`), info.passed ? " 合格 ✓" : "") : null,
     h("div", { class: "row" }, btn("I'm ready — start section 1 →", () => { candidate.name = nameInput.value.trim(); begin(); }, "primary")));
 
-  let sections = null, furi = null;
+  let sections = null, furi = null, practice = false;
   const answers = {}, flags = new Set();
   const startedAt = Date.now();
 
@@ -420,7 +420,7 @@ export function exam({ n, drill: dr = null }) {
 
     root.replaceChildren(
       h("div", { class: "exam-bar" },
-        h("div", { class: "exam-title" }, h("span", { class: "eyebrow" }, dr ? title : `${title} · Section ${si + 1}/3`), h("span", { lang: "ja", class: "t" }, s.jp)),
+        h("div", { class: "exam-title" }, h("span", { class: "eyebrow" }, dr ? title : practice ? `Your mistakes · part ${si + 1}/${sections.length}` : `${title} · Section ${si + 1}/3`), h("span", { lang: "ja", class: "t" }, s.jp)),
         count, clock,
         btn("Hand in", () => handIn(false), "small")),
       h("div", { class: "exam-layout" }, booklet));
@@ -450,7 +450,7 @@ export function exam({ n, drill: dr = null }) {
   function finish() {
     setGuard(null);
     document.body.classList.remove("in-exam");
-    if (dr) return drillDone();
+    if (dr || practice) return drillDone();
     const sc = scoreExam(sections, answers);
     store.recordTest(key, { score: sc.total, passed: sc.passed, lang: sc.lang, listen: sc.listen, minutes: Math.round((Date.now() - startedAt) / 60000) });
     root.replaceChildren(report(sc));
@@ -492,28 +492,53 @@ export function exam({ n, drill: dr = null }) {
       h("h3", {}, "Answers and explanations"),
       reviewList(),
       h("div", { class: "row no-print" },
+        wrongCount() ? btn(`Practise your ${wrongCount()} mistakes →`, practiseMistakes, "primary") : null,
         btn("🖨 Print / save as PDF", () => window.print()),
         btnLink(`#/mock/${n}`, "Retake", ""),
-        btnLink("#/mock", "All mock exams", "primary")));
+        btnLink("#/mock", "All mock exams", "")));
+  }
+
+  const wrongIn = (s, m) => m.qs.filter((q, i) => answers[`${s.key}-${m.no}-${i}`] !== q.answer);
+  const wrongCount = () => sections.reduce((a, s) => a + s.mondai.reduce((b, m) => b + wrongIn(s, m).length, 0), 0);
+
+  /** Answer only the questions you got wrong again, in the same booklet format (a short timer per part). */
+  function practiseMistakes() {
+    const next = sections.map((s) => {
+      const mondai = s.mondai.map((m) => ({ ...m, qs: wrongIn(s, m) })).filter((m) => m.qs.length);
+      const count = mondai.reduce((a, m) => a + m.qs.length, 0);
+      return { ...s, mondai, minutes: Math.max(3, Math.ceil(count * (s.key === "s3" ? 1.5 : 1.2))) };
+    }).filter((s) => s.mondai.length);
+    for (const k of Object.keys(answers)) delete answers[k];
+    flags.clear();
+    sections = next;
+    practice = true;
+    document.body.classList.add("in-exam");
+    setGuard(() => "Leave the practice? Your answers will be lost.");
+    runSection(0);
   }
 
   function drillDone() {
-    const s = sections[0], m = s.mondai[0];
-    const ok = m.qs.filter((q, i) => answers[`${s.key}-${m.no}-${i}`] === q.answer).length;
-    const pc = Math.round((ok / m.qs.length) * 100);
-    const best = store.get().drills?.[dr.kind];
-    store.recordDrill(dr.kind, pc);
+    const total = sections.reduce((a, s) => a + s.mondai.reduce((b, m) => b + m.qs.length, 0), 0);
+    const ok = total - wrongCount();
+    const pc = Math.round((ok / total) * 100);
+    const best = dr ? store.get().drills?.[dr.kind] : null;
+    if (dr) store.recordDrill(dr.kind, pc);
     root.replaceChildren(h("div", { class: "results report" },
       h("div", { class: "card result-hero" },
-        ring(ok / m.qs.length, { size: 96, stroke: 10, label: `${ok} of ${m.qs.length} correct` }),
+        ring(ok / total, { size: 96, stroke: 10, label: `${ok} of ${total} correct` }),
         h("div", {},
-          h("p", { class: "eyebrow" }, title),
-          h("h2", { tabindex: "-1" }, `${ok} / ${m.qs.length} correct`),
-          h("p", { class: "sub" }, pc >= 80 ? "Strong — this もんだい type is ready for the exam." : pc >= 60 ? "Close. Read the explanations below, then try another set." : "Keep practising: read the explanations below, then try another set."),
+          h("p", { class: "eyebrow" }, practice ? `${title} · your mistakes, second try` : title),
+          h("h2", { tabindex: "-1" }, `${ok} / ${total} correct`),
+          h("p", { class: "sub" }, practice
+            ? (ok === total ? "All fixed. Retake the full exam when you're ready." : "Read the explanations for the ones still wrong, then retake the exam later.")
+            : pc >= 80 ? "Strong — this もんだい type is ready for the exam." : pc >= 60 ? "Close. Read the explanations below, then try another set." : "Keep practising: read the explanations below, then try another set."),
           best != null ? h("p", { class: "sub" }, `Your best before: ${best}%`) : null)),
       h("h3", {}, "Answers and explanations"),
       reviewList(true),
-      h("div", { class: "row" }, btn("Another set →", () => { const here = location.hash; history.replaceState(null, "", "#/mock"); location.hash = here; }, "primary"), btnLink("#/mock", "All drills and exams", ""))));
+      h("div", { class: "row" },
+        practice && wrongCount() ? btn(`Try the ${wrongCount()} still wrong →`, practiseMistakes, "primary") : null,
+        dr ? btn("Another set →", () => { const here = location.hash; history.replaceState(null, "", "#/mock"); location.hash = here; }, "primary") : btnLink(`#/mock/${n}`, "Retake the exam", ""),
+        btnLink("#/mock", "All drills and exams", ""))));
     root.querySelector("h2")?.focus();
   }
 
