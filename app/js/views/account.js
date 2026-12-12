@@ -12,7 +12,7 @@ function field(label, attrs) {
 
 function form(title, intro, fields, submitText, onSubmit, footer) {
   const msg = h("p", { class: "form-msg", role: "alert", "aria-live": "assertive" });
-  const submit = h("button", { type: "submit", class: "btn primary wide" }, submitText);
+  const submit = h("button", { type: "submit", class: "btn btn-primary btn-block primary wide" }, submitText);
   const el = h("form", { class: "auth-form", novalidate: true, onsubmit: async (e) => {
     e.preventDefault();
     const data = Object.fromEntries(new FormData(el));
@@ -25,7 +25,7 @@ function form(title, intro, fields, submitText, onSubmit, footer) {
   } }, fields, msg, submit);
   return h("section", { class: "page auth" },
     h("div", { class: "auth-card" },
-      h("p", { class: "auth-brand", lang: "ja" }, "日本語 N5"),
+      h("p", { class: "auth-brand brand" }, h("span", { class: "seal", lang: "ja" }, "道"), h("span", { class: "name" }, "Nihongo ", h("span", {}, "Michi"))),
       h("h1", { tabindex: "-1" }, title), intro ? h("p", { class: "sub" }, intro) : null, el, h("div", { class: "auth-foot" }, footer)));
 }
 
@@ -77,7 +77,7 @@ export function reset() {
 }
 
 function showPassword() {
-  return h("label", { class: "toggle small" }, h("input", { type: "checkbox", onchange: (e) => {
+  return h("label", { class: "check small" }, h("input", { type: "checkbox", onchange: (e) => {
     e.target.closest("form").querySelectorAll("input[name=password]").forEach((i) => { i.type = e.target.checked ? "text" : "password"; });
   } }), " Show password");
 }

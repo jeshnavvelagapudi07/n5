@@ -8,6 +8,12 @@ import { kanaOnly, forQuestion, T } from "./kana.js";
 
 export const TYPE_LABELS = {
   meaning: "Word → meaning",
+  "kana-read": "Read the character",
+  "kana-write": "Pick the character",
+  "kana-listen": "Listening",
+  "kana-type": "Type the romaji",
+  "kana-word": "Read a word",
+  "kana-spell": "Spell a word",
   reverse: "Meaning → word",
   "kanji-reading": "Kanji reading",
   orthography: "Writing (kanji)",

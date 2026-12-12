@@ -184,8 +184,8 @@ export function review(key, correct) {
 export const dueKeys = () => SRS.dueKeys(state.srs, Date.now());
 
 export function counts() {
-  const c = { vocab: 0, kanji: 0, grammar: 0 };
-  for (const k of Object.keys(state.srs)) c[{ v: "vocab", k: "kanji", g: "grammar" }[k[0]]]++;
+  const c = { vocab: 0, kanji: 0, grammar: 0, kana: 0 };
+  for (const k of Object.keys(state.srs)) c[{ v: "vocab", k: "kanji", g: "grammar", n: "kana" }[k[0]]]++;
   return c;
 }
 

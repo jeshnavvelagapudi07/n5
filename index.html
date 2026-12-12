@@ -3,12 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>N5 Japanese</title>
-<meta name="description" content="Learn Japanese from zero to JLPT N5: lessons in Minna no Nihongo order, spaced reviews, and JLPT-style tests.">
+<title>Nihongo Michi · Learn Japanese</title>
+<meta name="description" content="Nihongo Michi (日本語の道): learn Japanese from hiragana and katakana to JLPT N5 — lessons in Minna no Nihongo order, spaced reviews and JLPT-style tests.">
 <meta name="theme-color" content="#c0392b">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="app/icon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="app/css/style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Noto+Sans+JP:wght@400;500;700;900&display=swap">
+<link rel="stylesheet" href="app/css/app.css">
 <script>
   // Apply the saved theme before first paint to avoid a flash.
   try { var t = JSON.parse(localStorage.getItem("n5-progress") || "{}").settings?.theme; if (t && t !== "auto") document.documentElement.dataset.theme = t; } catch (e) {}
@@ -18,7 +21,7 @@
 <body>
 <a class="skip" href="#main" onclick="event.preventDefault();document.getElementById('main').focus()">Skip to content</a>
 <header class="site-header">
-  <a class="brand" href="#/" aria-label="N5 Japanese home"><span lang="ja">日本語</span><span class="lv"> N5</span></a>
+  <a class="brand" href="#/" aria-label="Nihongo Michi home"><span class="seal" lang="ja" aria-hidden="true">道</span><span class="name">Nihongo <span>Michi</span></span></a>
   <nav class="site-nav" aria-label="Main">
     <a href="#/">Home</a>
     <a href="#/reviews">Reviews <span id="due-badge" class="badge" hidden></span></a>
@@ -28,7 +31,7 @@
   </nav>
 </header>
 <main id="main" tabindex="-1">
-  <p class="loading">Loading…</p>
+  <p class="loading-text">Loading…</p>
   <noscript><p>This site needs JavaScript to run.</p></noscript>
 </main>
 <footer class="site-footer">

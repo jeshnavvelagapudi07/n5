@@ -6,6 +6,7 @@ import { runQuiz } from "../quiz.js";
 import { rng, shuffle, pick, hasKanji, fmtDuration } from "../util.js";
 import { nextDue, STAGE_NAMES, DONE } from "../srs.js";
 import { kanaOnly } from "../kana.js";
+import { reviewQ } from "../kanacourse.js";
 
 export async function reviews() {
   const root = h("div");
@@ -30,10 +31,10 @@ export async function reviews() {
 }
 
 async function session(root) {
-  root.replaceChildren(h("p", { class: "loading", role: "status" }, "Preparing your reviews…"));
+  root.replaceChildren(h("p", { class: "loading-text", role: "status" }, "Preparing your reviews…"));
   const keys = store.dueKeys().slice(0, store.settings().batch);
   const r = rng();
-  const needLessons = new Set(keys.filter((k) => k[0] !== "k").map((k) => Number(/-l(\d+)-/.exec(k)[1])));
+  const needLessons = new Set(keys.filter((k) => k[0] === "v" || k[0] === "g").map((k) => Number(/-l(\d+)-/.exec(k)[1])));
   const [pool, ks] = await Promise.all([D.vocabRange(1, 25), D.kanji()]);
   const testsByLesson = Object.fromEntries(await Promise.all([...needLessons].map(async (n) => [n, await D.tests(n)])));
   const kanjiPool = pool.filter((w) => hasKanji(w.kanji));
@@ -49,6 +50,9 @@ async function session(root) {
       const k = pick(kinds, r);
       q = k === "meaning" ? G.meaningQ(w, pool, r) : k === "reverse" ? G.reverseQ(w, pool, r) : G.readingQ(w, kanjiPool, r);
       q.ref = { ...q.ref, part: w.part };
+    } else if (key[0] === "n") {
+      q = reviewQ(id, r);
+      if (!q) continue;
     } else if (key[0] === "k") {
       const k = ks.find((x) => x.char === id);
       if (!k) continue;

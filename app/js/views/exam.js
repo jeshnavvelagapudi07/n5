@@ -71,7 +71,7 @@ export async function checkpoint({ k }) {
   const info = store.testInfo(`cp${k}`);
   const root = h("div");
   async function start() {
-    root.replaceChildren(h("p", { class: "loading", role: "status" }, "Preparing the test…"));
+    root.replaceChildren(h("p", { class: "loading-text", role: "status" }, "Preparing the test…"));
     const r = rng();
     const [words, tests, ks, sets] = await Promise.all([D.vocabRange(a, b), D.testsRange(a, b), D.kanjiSet(), setQs(`checkpoint-${k}`, r)]);
     const qs = [
@@ -83,7 +83,7 @@ export async function checkpoint({ k }) {
       title: `Checkpoint ${k}`, questions: qs, mode: "exam", timeLimit: 50 * 60, passMark: 70,
       onDone: (res) => {
         store.recordTest(`cp${k}`, { score: res.score, passed: res.passed, sections: res.bySection });
-        const el = results(res, { onRetry: start, backHref: res.passed ? (k < 5 ? `#/lesson/${b + 1}` : "#/mock") : "#/", backText: res.passed ? (k < 5 ? `On to lesson ${b + 1} →` : "On to the mock exam →") : "Back home", resultTitle: `Checkpoint ${k} results` });
+        const el = results(res, { onRetry: start, backHref: res.passed ? (k < 5 ? `#/lesson/${b + 1}` : "#/mock") : "#/n5", backText: res.passed ? (k < 5 ? `On to lesson ${b + 1} →` : "On to the mock exam →") : "Back home", resultTitle: `Checkpoint ${k} results` });
         el.insertBefore(sectionTable(res.bySection), el.querySelector("table"));
         return el;
       },
@@ -101,7 +101,7 @@ export async function checkpoint({ k }) {
     audioCheck(),
     info ? h("p", {}, "Best so far: ", h("strong", {}, `${info.best}%`), " ", info.passed ? chip("Passed", "passed") : null) : null,
     btn("Start the checkpoint →", start, "primary"));
-  return page(`Checkpoint ${k}`, crumbs(["#/", "Home"], `Checkpoint ${k}`), root);
+  return page(`Checkpoint ${k}`, crumbs(["#/", "Home"], ["#/n5", "N5"], `Checkpoint ${k}`), root);
 }
 
 /* ---------- N5 mock exam ---------- */
@@ -125,7 +125,7 @@ export async function mock() {
   const root = h("div");
 
   async function start() {
-    root.replaceChildren(h("p", { class: "loading", role: "status" }, "Preparing the exam…"));
+    root.replaceChildren(h("p", { class: "loading-text", role: "status" }, "Preparing the exam…"));
     const r = rng();
     const [words, tests, ks, sets] = await Promise.all([D.vocabRange(1, 25), D.testsRange(1, 25), D.kanjiSet(), setQs("mock-1", r)]);
     const sections = {
@@ -161,7 +161,7 @@ export async function mock() {
     const all = summarize([...done.s1.items, ...done.s2.items, ...done.s3.items].map((x) => x.q),
       [...done.s1.items, ...done.s2.items, ...done.s3.items].map((x) => x.picked), 0);
     store.recordTest("mock1", { score: sc.total, passed: sc.passed, lang: sc.lang, listen: sc.listen });
-    const el = results({ ...all, passed: sc.passed }, { onRetry: start, backHref: "#/", backText: "Back home", resultTitle: "N5 mock exam results" });
+    const el = results({ ...all, passed: sc.passed }, { onRetry: start, backHref: "#/n5", backText: "Back to N5", resultTitle: "N5 mock exam results" });
     el.querySelector(".score").textContent = `${sc.total} / 180`;
     el.querySelector(".score").className = `score ${sc.passed ? "pass" : "fail"}`;
     el.querySelector(".score").nextSibling.textContent = sc.passed
@@ -186,5 +186,5 @@ export async function mock() {
     audioCheck(),
     info ? h("p", {}, "Best so far: ", h("strong", {}, `${info.best} / 180`), " ", info.passed ? chip("Passed", "passed") : null) : null,
     btn("Start the mock exam →", start, "primary"));
-  return page("N5 mock exam", crumbs(["#/", "Home"], "Mock exam"), root);
+  return page("N5 mock exam", crumbs(["#/", "Home"], ["#/n5", "N5"], "Mock exam"), root);
 }

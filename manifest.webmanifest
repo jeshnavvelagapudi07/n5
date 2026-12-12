@@ -1,6 +1,6 @@
 {
- "name": "N5 Japanese",
- "short_name": "N5",
+ "name": "Nihongo Michi",
+ "short_name": "Michi",
  "description": "Learn Japanese from zero to JLPT N5.",
  "start_url": "./",
  "scope": "./",

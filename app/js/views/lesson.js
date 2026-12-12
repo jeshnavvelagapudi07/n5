@@ -40,7 +40,7 @@ async function meta(n) {
   return l;
 }
 
-const lessonCrumbs = (l, last) => crumbs(["#/", "Home"], [`#/lesson/${l.id}`, `Lesson ${l.id}`], last);
+const lessonCrumbs = (l, last) => crumbs(["#/", "Home"], ["#/n5", "N5"], [`#/lesson/${l.id}`, `Lesson ${l.id}`], last);
 
 function nextButton(l, key) {
   const n = after(l, key);
@@ -57,7 +57,7 @@ export async function overview({ n }) {
   const done = st.filter((s) => store.stepDone(l.id, s.key)).length;
   const nx = nextStep(l);
   return page(`Lesson ${l.id}: ${l.theme}`,
-    crumbs(["#/", "Home"], `Lesson ${l.id}`),
+    crumbs(["#/", "Home"], ["#/n5", "N5"], `Lesson ${l.id}`),
     h("p", { class: "lead" }, "🎯 ", l.canDo),
     h("p", {}, chip(STATUS_LABEL[status], status),
       sc.test != null ? [" Lesson test: ", h("strong", {}, `${sc.test}%`)] : null,
@@ -65,7 +65,7 @@ export async function overview({ n }) {
     bar(pct(done, st.length), "Lesson progress"),
     h("p", { class: "sub" }, `${done} of ${st.length} steps done · ${l.vocab.count} words · ${l.grammar.length} grammar points · ${l.kanji.length} kanji`),
     nx ? btnLink(nx.href, done ? `Continue: ${nx.title}` : "Start the lesson", "primary") : null,
-    h("ol", { class: "steps" }, st.map((s) => {
+    h("ol", { class: "lesson-steps" }, st.map((s) => {
       const ok = store.stepDone(l.id, s.key);
       const score = sc[s.key];
       return h("li", { class: ok ? "done" : "" },
@@ -112,8 +112,8 @@ export async function vocab({ n, p }) {
   add(root, 
     h("p", {}, "Read each word aloud and listen. Then hide the meanings and test yourself before the quiz."),
     h("div", { class: "row" },
-      h("label", { class: "toggle" }, h("input", { type: "checkbox", onchange: (e) => { hide = e.target.checked; draw(); } }), " Hide meanings (tap a card to reveal)"),
-      h("label", { class: "toggle" }, h("input", { type: "checkbox", checked: store.settings().romaji, onchange: (e) => { store.setSetting("romaji", e.target.checked); draw(); } }), " Romaji")),
+      h("label", { class: "check" }, h("input", { type: "checkbox", onchange: (e) => { hide = e.target.checked; draw(); } }), " Hide meanings (tap a card to reveal)"),
+      h("label", { class: "check" }, h("input", { type: "checkbox", checked: store.settings().romaji, onchange: (e) => { store.setSetting("romaji", e.target.checked); draw(); } }), " Romaji")),
     list,
     h("div", { class: "row sticky-actions" }, btn(`Take the quiz (${words.length} questions) →`, () => quiz(), "primary"),
       store.stepDone(l.id, key) ? nextButton(l, key) : null));

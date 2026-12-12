@@ -1,4 +1,4 @@
-# n5 — a structured path to learn Japanese
+# Nihongo Michi (日本語の道) — a structured path to learn Japanese
 
 A website that takes learners from zero to **JLPT N5**, then on to N4 and beyond.
 It follows the lesson order of *Minna no Nihongo*. In each lesson you learn the
@@ -13,6 +13,7 @@ It follows the lesson order of *Minna no Nihongo*. In each lesson you learn the
 
 - **Online:** https://jeshnavvelagapudi07.github.io/n5/ (GitHub Pages, `main` / root).
 - **Accounts:** learners sign up and log in; each person's progress is saved to their own account (Firebase). Setup: [docs/accounts.md](docs/accounts.md). Firebase project: `n5-japanese-38ab9`.
+- **Styles:** Tailwind CSS v4 + daisyUI 5. Edit `app/css/src.css`, then run `npm install` once and `npm run build:css` (the compiled `app/css/app.css` is committed, so the site still needs no build to run).
 - **On your computer:** run `npm start` (or `python3 -m http.server 8000`) in this folder and open http://localhost:8000/.
 
 What learners get: 25 lessons in Minna no Nihongo order (vocabulary → grammar → practice → lesson test → kanji → kanji test → self-check). Words, grammar and the lesson tests are in hiragana and katakana only; kanji are taught and tested separately in each lesson's kanji step (a setting can show kanji everywhere). Also: spaced-repetition reviews, 5 timed checkpoints with reading and listening, a full N5 mock exam with real scoring, search across all words, grammar and kanji, Japanese audio, dark mode, offline use, and progress export/import. How it's built: [docs/site.md](docs/site.md).

@@ -9,7 +9,8 @@ import { applyTheme } from "./theme.js";
 import * as kana from "./kana.js";
 import * as D from "./data.js";
 import * as tts from "./tts.js";
-import { home } from "./views/home.js";
+import { home, levels } from "./views/home.js";
+import * as KV from "./views/kana.js";
 import * as L from "./views/lesson.js";
 import { reviews } from "./views/reviews.js";
 import { checkpoint, mock } from "./views/exam.js";
@@ -21,7 +22,14 @@ applyTheme();
 kana.setMode(store.settings().script);
 store.onChange((s) => kana.setMode(s.settings.script));
 
-route("/", home);
+route("/", levels);
+route("/n5", home);
+route("/kana", KV.kanaHome);
+route("/kana/:s", KV.scriptPage);
+route("/kana/:s/final", KV.finalTest);
+route("/kana/:s/:u", KV.unitPage);
+route("/kana/:s/:u/practice", (p) => KV.unitQuiz(p, "practice"));
+route("/kana/:s/:u/test", (p) => KV.unitQuiz(p, "test"));
 route("/lesson/:n", L.overview);
 route("/lesson/:n/goal", L.goal);
 route("/lesson/:n/vocab/:p", L.vocab);
@@ -92,7 +100,7 @@ async function render(handler, params, path) {
 function show(el) {
   main.replaceChildren(el);
   const title = el.querySelector("h1")?.textContent;
-  document.title = title ? `${title} · N5 Japanese` : "N5 Japanese";
+  document.title = title ? `${title} · Nihongo Michi` : "Nihongo Michi";
   window.scrollTo(0, 0);
   // Move focus to the heading so screen readers announce the new page.
   el.querySelector("h1")?.focus({ preventScroll: true });

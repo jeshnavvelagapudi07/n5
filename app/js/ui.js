@@ -45,8 +45,11 @@ export function speakBtn(text, label = "Listen") {
 }
 
 export const link = (href, text, cls = "") => h("a", { href, class: cls }, text);
-export const btn = (text, onclick, cls = "") => h("button", { type: "button", class: `btn ${cls}`, onclick }, text);
-export const btnLink = (href, text, cls = "") => h("a", { href, class: `btn ${cls}` }, text);
+// Buttons use daisyUI classes; short names map to them (the short names stay too, for tests and CSS hooks).
+const BTN = { primary: "btn-primary", ghost: "btn-ghost", small: "btn-sm", danger: "btn-error btn-outline", wide: "btn-block", hidden: "invisible" };
+const btnCls = (cls) => ["btn", ...String(cls).split(/\s+/).filter(Boolean).flatMap((c) => [c, BTN[c]].filter(Boolean))].join(" ");
+export const btn = (text, onclick, cls = "") => h("button", { type: "button", class: btnCls(cls), onclick }, text);
+export const btnLink = (href, text, cls = "") => h("a", { href, class: btnCls(cls) }, text);
 
 export function page(title, ...content) {
   return h("section", { class: "page" }, h("h1", { tabindex: "-1" }, title), ...content);
@@ -67,7 +70,7 @@ export function bar(value, label) {
 }
 
 export function loading(what = "Loading…") {
-  return h("p", { class: "loading", role: "status" }, what);
+  return h("p", { class: "loading-text", role: "status" }, what);
 }
 
 export function errorBox(err, retry) {

@@ -53,9 +53,13 @@ async function t(name, fn) {
   }
 }
 
-await t("home shows the path: 25 lessons, 5 checkpoints, mock", async () => {
+await t("home: level picker, then the N5 path: 25 lessons, 5 checkpoints, mock", async () => {
   const p = await newPage();
   await go(p, "#/");
+  assert.equal(await p.locator(".level-card").count(), 6, "kana, N5 and N4–N1");
+  assert.equal(await p.locator(".level-card.soon").count(), 4);
+  await p.click(".level-card.n5");
+  await p.locator(".path").waitFor();
   assert.equal(await p.locator(".path .node").count(), 31);
   assert.match(await p.locator(".card.next").innerText(), /Lesson 1/);
   await p.close();
@@ -136,6 +140,52 @@ await t("lesson test (exam mode) passes and marks lesson passed", async () => {
   assert.ok(Object.keys(st.srs).some((k) => k.startsWith("k:")), "kanji added to reviews");
   await go(p, "#/lesson/4");
   assert.match(await p.locator("main").innerText(), /Passed|Mastered/);
+  await p.close();
+});
+
+await t("kana course: learn, practise, unit test with typing, reviews", async () => {
+  const p = await newPage();
+  await go(p, "#/kana");
+  await p.click("a.level-card[href='#/kana/h']");
+  await p.locator("main h1:has-text('Hiragana')").waitFor();
+  await p.click("text=Start unit 1: Vowels");
+  await p.locator("main h1:has-text('Unit 1')").waitFor();
+  assert.equal(await p.locator(".kana-card").count(), 5);
+  await go(p, "#/kana/h/1/test");
+  for (let n = 0; n < 40; n++) {
+    await p.locator(".q-card").waitFor();
+    const input = p.locator(".typed input:not([disabled])");
+    if (await input.count()) {
+      // romaji answers: accept the shown spelling, also check a wrong answer is refused once
+      await input.fill(await input.getAttribute("data-answer"));
+      await input.press("Enter");
+    } else {
+      await p.locator(".q-card .choice[data-correct]").click();
+    }
+    const next = p.locator(".quiz-nav .next");
+    await next.waitFor();
+    const label = await next.innerText();
+    await next.click();
+    if (/See results/.test(label)) break;
+  }
+  await p.locator(".results h2").waitFor();
+  assert.match(await p.locator(".results").innerText(), /100%/);
+  const st = await p.evaluate(() => JSON.parse(localStorage.getItem("n5-progress")));
+  assert.ok(st.srs["n:あ"] && st.srs["n:お"], "vowels added to reviews");
+  assert.ok(st.tests["kana-h1"].passed);
+  await go(p, "#/kana/h");
+  assert.match(await p.locator(".path .node").first().innerText(), /Passed/);
+  assert.equal(await p.locator(".kc.known").count(), 5);
+  // a typed answer that is wrong is marked wrong
+  await go(p, "#/kana/h/2/test");
+  for (let n = 0; n < 15; n++) {
+    const input = p.locator(".typed input:not([disabled])");
+    if (await input.count()) { await input.fill("zzz"); await p.click("button:has-text('Check')"); break; }
+    await p.locator(".q-card .choice[data-correct]").click();
+    await p.locator(".quiz-nav .next").click();
+  }
+  await p.locator(".feedback.bad").waitFor();
+  assert.match(await p.locator(".feedback").innerText(), /The answer is/);
   await p.close();
 });
 
@@ -289,7 +339,7 @@ await t("every page of every lesson renders", async () => {
 
 await t("mobile layout has no horizontal scroll", async () => {
   const p = await newPage({ viewport: { width: 375, height: 740 }, isMobile: true, hasTouch: true });
-  for (const h of ["#/", "#/lesson/5/vocab/1", "#/lesson/5/grammar/n5-l5-g1", "#/lesson/5/kanji", "#/mock"]) {
+  for (const h of ["#/", "#/n5", "#/kana/h/1", "#/kana/k", "#/lesson/5/vocab/1", "#/lesson/5/grammar/n5-l5-g1", "#/lesson/5/kanji", "#/mock"]) {
     await go(p, h);
     const over = await p.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
     assert.ok(over <= 0, `${h} overflows by ${over}px`);
@@ -397,7 +447,7 @@ await t("accounts: login required, sign up keeps guest progress, saves to the cl
   await q.fill("#f-email", "aki@example.com");
   await q.fill("#f-password", "correct horse");
   await q.click("main button:has-text('Log in')");
-  await q.locator(".path").waitFor();
+  await q.locator(".levels").waitFor();
   assert.equal(await q.evaluate(() => Object.keys(JSON.parse(localStorage.getItem("n5-progress:u1")).srs).length), cloudWords);
   await go(q, "#/lesson/2");
   assert.match(await q.locator("main .chip").first().innerText(), /In progress/);
@@ -410,7 +460,7 @@ await t("accounts: login required, sign up keeps guest progress, saves to the cl
   await q.fill("#f-email", "ben@example.com");
   await q.fill("#f-password", "another pass");
   await q.click("button:has-text('Sign up')");
-  await q.locator(".path").waitFor();
+  await q.locator(".levels").waitFor();
   assert.equal(await q.evaluate(() => Object.keys(JSON.parse(localStorage.getItem("n5-progress:u2") || '{"srs":{}}').srs).length), 0);
   // a brand-new user's empty cloud copy (404) and the wrong password (400) are expected network errors
   for (let i = errors.length - 1; i >= 0; i--) if (/Failed to load resource.*status of (400|404)/.test(errors[i])) errors.splice(i, 1);

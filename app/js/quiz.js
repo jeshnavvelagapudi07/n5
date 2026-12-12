@@ -9,7 +9,11 @@ import * as tts from "./tts.js";
 import { T } from "./kana.js";
 import { setGuard } from "./router.js";
 
-const EN_TYPES = new Set(["meaning", "kanji-meaning"]);
+const EN_TYPES = new Set(["meaning", "kanji-meaning", "kana-read"]);
+
+/** Is answer p right? Typed questions (q.input) check the text; others compare the choice index. */
+export const isRight = (q, p) => (q.input ? p !== null && p !== "" && q.input.check(p) : p === q.answer);
+const correctText = (q) => (q.input ? q.input.show : q.choices[q.answer]);
 const NUM = ["１", "２", "３", "４"];
 
 export function studyLink(ref) {
@@ -52,7 +56,7 @@ export function runQuiz(root, opts) {
   const onKey = (e) => {
     if (finished || e.target.closest?.("input, textarea, select") || e.metaKey || e.ctrlKey || e.altKey) return;
     const n = "1234".indexOf(e.key);
-    if (n >= 0 && n < qs[i].choices.length) { e.preventDefault(); choose(n); }
+    if (n >= 0 && n < qs[i].choices.length && !qs[i].input) { e.preventDefault(); choose(n); }
     else if (e.key === "Enter" && !exam && locked[i] && !e.target.closest?.("button, a")) { e.preventDefault(); next(); }
     else if (exam && e.key === "ArrowRight" && i < qs.length - 1) { i++; render(); }
     else if (exam && e.key === "ArrowLeft" && i > 0) { i--; render(); }
@@ -66,7 +70,7 @@ export function runQuiz(root, opts) {
     picked[i] = n;
     if (!exam) {
       locked[i] = true;
-      opts.onAnswer?.(qs[i], n === qs[i].answer);
+      opts.onAnswer?.(qs[i], isRight(qs[i], n));
     }
     render(true);
   }
@@ -85,7 +89,7 @@ export function runQuiz(root, opts) {
     }
     finished = true;
     cleanup();
-    if (exam) qs.forEach((q, k) => opts.onAnswer?.(q, picked[k] === q.answer));
+    if (exam) qs.forEach((q, k) => opts.onAnswer?.(q, isRight(q, picked[k])));
     const result = summarize(qs, picked, opts.passMark);
     result.timeUp = timeUp;
     const custom = opts.onDone?.(result);
@@ -112,13 +116,14 @@ export function runQuiz(root, opts) {
         "data-correct": globalThis.__N5_TEST__ && n === q.answer ? "1" : null,
         onclick: () => choose(n) }, h("span", { class: "num", "aria-hidden": "true" }, n + 1), " ", c);
     });
+    const answerArea = q.input ? typedInput(q) : h("div", { class: "choices", role: "group", "aria-label": "Answers" }, choiceEls);
 
     const body = h("div", { class: "q-card" },
       q.passage ? passageView(q.passage, reveal) : null,
       q.listening ? listeningView(q.listening, reveal || noVoice, noVoice) : null,
-      h("p", { class: "label" }, q.label, " ", chip(TYPE_LABELS[q.type] || q.type)),
-      promptView(q),
-      h("div", { class: "choices", role: "group", "aria-label": "Answers" }, choiceEls),
+      h("p", { class: "q-label" }, q.label, " ", chip(TYPE_LABELS[q.type] || q.type)),
+      promptView(q, noVoice),
+      answerArea,
       reveal ? feedback(q, picked[i]) : null);
 
     const nav = exam
@@ -127,12 +132,40 @@ export function runQuiz(root, opts) {
           i < qs.length - 1 ? btn("Next →", () => { i++; render(); }, answered ? "primary" : "") : btn("Submit", () => finish(false), "primary"),
           palette())
       : h("div", { class: "quiz-nav" }, reveal ? btn(i < qs.length - 1 ? "Next →" : "See results", next, "primary next") : null,
-          h("span", { class: "hint" }, reveal ? "Enter = next" : "Keys 1–4 to answer"));
+          h("span", { class: "hint" }, reveal ? "Enter = next" : q.input ? "Enter = check" : "Keys 1–4 to answer"));
 
     fill(wrap, opts.title ? h("h2", { class: "quiz-title", tabindex: "-1" }, opts.title) : null, head, body, nav);
     if (exam && endsAt) tick();
     if (keepFocus) (wrap.querySelector(".next") || wrap.querySelector(".choice[aria-pressed=true]"))?.focus();
-    else wrap.querySelector(".q-card")?.scrollIntoView({ block: "nearest" });
+    else {
+      wrap.querySelector(".q-card")?.scrollIntoView({ block: "nearest" });
+      const inp = wrap.querySelector(".typed input:not([disabled])");
+      if (inp) inp.focus({ preventScroll: true });
+      if (q.listenOnly && !noVoice) tts.say(q.listenOnly);
+    }
+  }
+
+  function typedInput(q) {
+    const reveal = !exam && locked[i];
+    const ok = reveal && isRight(q, picked[i]);
+    const input = h("input", { type: "text", class: `answer-input ${reveal ? (ok ? "right" : "wrong") : ""}`, value: picked[i] ?? "", disabled: reveal,
+      autocomplete: "off", autocapitalize: "off", spellcheck: false, inputmode: "latin", lang: "en", "aria-label": "Your answer", placeholder: q.input.placeholder || "",
+      "data-answer": globalThis.__N5_TEST__ ? q.input.show : null,
+      oninput: exam ? (e) => { picked[i] = e.target.value.trim() || null; } : null,
+      onkeydown: (e) => {
+        if (e.key !== "Enter") return;
+        e.preventDefault();
+        if (exam) { picked[i] = e.target.value.trim() || null; if (i < qs.length - 1) { i++; render(); } }
+        else check(e.target.value);
+      } });
+    const check = (v) => {
+      if (!String(v).trim()) { input.focus(); return; }
+      picked[i] = String(v).trim();
+      locked[i] = true;
+      opts.onAnswer?.(q, isRight(q, picked[i]));
+      render(true);
+    };
+    return h("div", { class: "typed" }, input, !exam && !reveal ? btn("Check", () => check(input.value), "primary check") : null);
   }
 
   function palette() {
@@ -146,7 +179,10 @@ export function runQuiz(root, opts) {
   return { finish };
 }
 
-function promptView(q) {
+function promptView(q, noVoice) {
+  if (q.listenOnly && noVoice) return h("p", { class: "prompt en" }, q.input?.show || q.why?.match(/heard (\S+):/)?.[1], h("span", { class: "sub" }, " (this device has no Japanese voice, so here is the sound written in romaji)"));
+  if (q.listenOnly) return h("div", { class: "prompt listen" }, h("button", { type: "button", class: "btn btn-lg listen-btn", onclick: () => tts.say(q.listenOnly), "aria-label": "Play the sound again" }, "🔊 Play again"),
+    h("p", { class: "sub" }, "No sound? Turn up the volume, or install a Japanese voice in your device's speech settings."));
   if (q.promptLang === "en") return h("p", { class: "prompt en" }, q.prompt);
   if (!q.prompt) return null;
   return h("div", { class: "prompt" },
@@ -155,10 +191,10 @@ function promptView(q) {
 }
 
 function feedback(q, p) {
-  const ok = p === q.answer;
+  const ok = isRight(q, p);
   const study = studyLink(q.ref);
   return h("div", { class: `feedback ${ok ? "ok" : "bad"}`, role: "status", "aria-live": "polite" },
-    h("p", { class: "verdict" }, ok ? "✓ Correct" : `✗ The answer is ${q.answer + 1}: ${q.choices[q.answer]}`),
+    h("p", { class: "verdict" }, ok ? "✓ Correct" : q.input ? `✗ The answer is: ${q.input.show}` : `✗ The answer is ${q.answer + 1}: ${q.choices[q.answer]}`),
     q.full ? h("p", { lang: "ja" }, q.full) : null,
     q.why ? h("p", { class: "why" }, q.why) : null,
     !ok && study ? h("p", {}, h("a", { href: study[0] }, study[1])) : null);
@@ -198,7 +234,7 @@ export function summarize(qs, picked, passMark = 70) {
   const byType = {}, bySection = {};
   let ok = 0;
   const items = qs.map((q, k) => {
-    const right = picked[k] === q.answer;
+    const right = isRight(q, picked[k]);
     ok += right;
     for (const [m, key] of [[byType, q.type], [bySection, q.section]]) {
       m[key] ||= { ok: 0, total: 0 };
@@ -236,8 +272,8 @@ function mistake({ q, picked }) {
   return h("li", {},
     q.passage ? h("p", { class: "sub" }, `From “${q.passage.title}”`) : null,
     q.listening ? h("details", {}, h("summary", {}, "Script"), q.listening.script.map((l) => jp(`${l.speaker === "M" ? "男" : l.speaker === "F" ? "女" : ""}：${l.ja}`, l.kana)), q.listening.en ? h("p", { class: "sub" }, q.listening.en) : null) : null,
-    h("p", { lang: EN_TYPES.has(q.type) || q.promptLang === "en" ? "en" : "ja", class: "ja" }, q.prompt),
-    h("p", {}, "Your answer: ", picked === null ? "—" : q.choices[picked], " · Correct: ", h("strong", {}, q.choices[q.answer])),
+    q.listenOnly ? h("p", {}, "🔊 (listening)") : h("p", { lang: q.promptLang === "en" ? "en" : "ja", class: "ja" }, q.prompt || q.label),
+    h("p", {}, "Your answer: ", picked === null ? "—" : q.input ? picked : q.choices[picked], " · Correct: ", h("strong", {}, correctText(q))),
     q.full ? h("p", { lang: "ja" }, q.full) : null,
     q.why ? h("p", { class: "why" }, q.why) : null,
     study ? h("p", {}, h("a", { href: study[0] }, study[1])) : null);

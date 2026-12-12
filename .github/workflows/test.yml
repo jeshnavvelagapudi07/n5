@@ -9,6 +9,9 @@ jobs:
         with: { node-version: 22 }
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
+      - run: npm ci
+      - name: compiled CSS is up to date
+        run: npm run build:css && git diff --exit-code app/css/app.css
       - run: npm install --no-save playwright@1 && npx playwright install --with-deps chromium
       - run: npm run check:data
       - run: npm test
