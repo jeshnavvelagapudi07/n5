@@ -27,7 +27,8 @@ export function stop() {
 
 function utter(text, { pitch = 1, voice } = {}) {
   return new Promise((res) => {
-    const u = new SpeechSynthesisUtterance(text);
+    // Spaces between words help learners read but make voices pause (話して います): drop them when speaking.
+    const u = new SpeechSynthesisUtterance(String(text).replace(/(?<=[^\x00-\x7f])[ 　]+|[ 　]+(?=[^\x00-\x7f])/g, ""));
     u.lang = "ja-JP";
     u.rate = settings().rate;
     u.pitch = pitch;
