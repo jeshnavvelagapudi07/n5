@@ -1,0 +1,55 @@
+{
+ "lesson": 25,
+ "points": [
+  {
+   "id": "n5-l25-g1",
+   "pattern": "plain past ら、～（たら）",
+   "title": "if… (conditional)",
+   "formation": "V た-form + ら ／ い-adj かったら ／ な-adj・N だったら",
+   "explanation": "たら gives a condition: \"if A, then B\". Unlike と (lesson 23), the second part can be a wish, request or invitation.",
+   "notes": ["Negative: V なかったら (if … not)."],
+   "examples": [
+    {"ja": "雨が 降ったら、出かけません。", "kana": "あめが ふったら、でかけません。", "en": "If it rains, I won't go out."},
+    {"ja": "安かったら、買いたいです。", "kana": "やすかったら、かいたいです。", "en": "If it's cheap, I want to buy it."},
+    {"ja": "暇だったら、手伝って ください。", "kana": "ひまだったら、てつだって ください。", "en": "If you're free, please help me."}
+   ]
+  },
+  {
+   "id": "n5-l25-g2",
+   "pattern": "V たら、～（when / after）",
+   "title": "when / after … (certain to happen)",
+   "formation": "V た-form + ら、～",
+   "explanation": "When the first event is sure to happen, たら means \"when / once (it has happened)\".",
+   "notes": [],
+   "examples": [
+    {"ja": "10時に なったら、出かけましょう。", "kana": "じゅうじに なったら、でかけましょう。", "en": "Let's go out when it gets to ten o'clock."},
+    {"ja": "うちへ 帰ったら、すぐ シャワーを 浴びます。", "kana": "うちへ かえったら、すぐ シャワーを あびます。", "en": "As soon as I get home, I'll take a shower."}
+   ]
+  },
+  {
+   "id": "n5-l25-g3",
+   "pattern": "V て も／い-adj くても／な-adj・N でも",
+   "title": "even if…",
+   "formation": "V て-form + も ／ い-adj: drop い + くても ／ な-adj・N + でも",
+   "explanation": "ても means \"even if\": the result is not what you'd expect from the condition.",
+   "notes": [],
+   "examples": [
+    {"ja": "雨が 降っても、出かけます。", "kana": "あめが ふっても、でかけます。", "en": "I'll go out even if it rains."},
+    {"ja": "高くても、この 辞書を 買いたいです。", "kana": "たかくても、この じしょを かいたいです。", "en": "Even if it's expensive, I want to buy this dictionary."},
+    {"ja": "日曜日でも、働かなければ なりません。", "kana": "にちようびでも、はたらかなければ なりません。", "en": "I have to work, even on Sunday."}
+   ]
+  },
+  {
+   "id": "n5-l25-g4",
+   "pattern": "もし／いくら",
+   "title": "if (emphasis) / no matter how",
+   "formation": "もし + ～たら ／ いくら + ～ても",
+   "explanation": "もし comes at the start of a たら sentence to stress that it is a supposition: \"if by any chance\". いくら with ても means \"no matter how (much)\".",
+   "notes": ["いくら also means \"how much (price)\" (lesson 3)."],
+   "examples": [
+    {"ja": "もし 1億円 あったら、世界を 旅行したいです。", "kana": "もし いちおくえん あったら、せかいを りょこうしたいです。", "en": "If I had 100 million yen, I'd like to travel the world."},
+    {"ja": "いくら 考えても、わかりません。", "kana": "いくら かんがえても、わかりません。", "en": "No matter how hard I think, I can't figure it out."}
+   ]
+  }
+ ]
+}

@@ -230,6 +230,15 @@ def kanji_entry(ch, lesson):
         "on": v["readings_on"], "kun": v["readings_kun"],
     }
 
+def grammar_for(i, outline):
+    """Prefer the detailed grammar file's pattern/title when it exists."""
+    f = repo / "data" / "n5" / "grammar" / f"lesson-{i:02d}.json"
+    if f.exists():
+        pts = json.load(open(f, encoding="utf-8"))["points"]
+        assert len(pts) == len(outline), f"lesson {i}: outline and grammar file differ"
+        return [{"id": p["id"], "pattern": p["pattern"], "function": p["title"], "file": f"grammar/lesson-{i:02d}.json"} for p in pts]
+    return [{"id": f"n5-l{i}-g{j+1}", "pattern": p, "function": f} for j, (p, f) in enumerate(outline)]
+
 lessons, kanji = [], []
 for i, (theme, goal, grammar, _kc, _bonus) in L.items():
     vf = json.load(open(repo / "data" / "n5" / "vocab" / f"lesson-{i:02d}.json", encoding="utf-8"))
@@ -237,7 +246,7 @@ for i, (theme, goal, grammar, _kc, _bonus) in L.items():
     lessons.append({
         "id": i, "level": "N5", "theme": theme, "canDo": goal,
         "vocab": {"count": n, "parts": parts, "file": f"vocab/lesson-{i:02d}.json"},
-        "grammar": [{"id": f"n5-l{i}-g{j+1}", "pattern": p, "function": f} for j, (p, f) in enumerate(grammar)],
+        "grammar": grammar_for(i, grammar),
         "kanji": list(KANJI[i]),
         "checkpointAfter": i % 5 == 0,
     })

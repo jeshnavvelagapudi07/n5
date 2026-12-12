@@ -1,0 +1,42 @@
+{
+ "lesson": 22,
+ "points": [
+  {
+   "id": "n5-l22-g1",
+   "pattern": "Clause（plain form）+ N",
+   "title": "Describing a noun with a clause",
+   "formation": "plain-form clause + N",
+   "explanation": "To describe a noun with a whole sentence (\"the person who lives in Kyoto\", \"the cake I made\"), put the sentence in plain form directly before the noun. There is no word for \"who / which / that\".",
+   "notes": ["な-adjectives keep な and nouns take の in the present: 静かな 町, 医者の 友達."],
+   "examples": [
+    {"ja": "これは 京都で 撮った 写真です。", "kana": "これは きょうとで とった しゃしんです。", "en": "This is a photo (that) I took in Kyoto."},
+    {"ja": "眼鏡を かけて いる 人は だれですか。", "kana": "めがねを かけて いる ひとは だれですか。", "en": "Who is the person wearing glasses?"},
+    {"ja": "わたしが 作った ケーキを 食べて ください。", "kana": "わたしが つくった ケーキを たべて ください。", "en": "Please eat the cake I made."}
+   ]
+  },
+  {
+   "id": "n5-l22-g2",
+   "pattern": "V る 時間／約束／用事 が あります",
+   "title": "have time / an appointment to…",
+   "formation": "V dictionary form + 時間・約束・用事 + が あります",
+   "explanation": "A verb in dictionary form before 時間, 約束 or 用事 says what the time or plan is for.",
+   "notes": [],
+   "examples": [
+    {"ja": "わたしは 朝ごはんを 食べる 時間が ありません。", "kana": "わたしは あさごはんを たべる じかんが ありません。", "en": "I don't have time to eat breakfast."},
+    {"ja": "きょうは 友達と 映画を 見る 約束が あります。", "kana": "きょうは ともだちと えいがを みる やくそくが あります。", "en": "Today I have plans to see a movie with a friend."}
+   ]
+  },
+  {
+   "id": "n5-l22-g3",
+   "pattern": "N が V + N（subject inside a clause）",
+   "title": "Subjects inside describing clauses take が",
+   "formation": "subject が + V + N",
+   "explanation": "Inside a clause that describes a noun, the subject is marked with が, not は.",
+   "notes": ["✓ 母が 作った 料理  ✗ 母は 作った 料理."],
+   "examples": [
+    {"ja": "これは 母が 作った 料理です。", "kana": "これは ははが つくった りょうりです。", "en": "This is food my mother made."},
+    {"ja": "アナさんが 住んで いる 町は 静かです。", "kana": "アナさんが すんで いる まちは しずかです。", "en": "The town where Ana lives is quiet."}
+   ]
+  }
+ ]
+}

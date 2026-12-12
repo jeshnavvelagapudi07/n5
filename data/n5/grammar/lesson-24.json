@@ -1,0 +1,42 @@
+{
+ "lesson": 24,
+ "points": [
+  {
+   "id": "n5-l24-g1",
+   "pattern": "くれます",
+   "title": "someone gives (to me / us)",
+   "formation": "giver は／が + わたしに + thing を + くれます",
+   "explanation": "くれます is \"give\" when the receiver is the speaker or the speaker's group (family, etc.). Use あげます (lesson 7) when you or others give to someone outside your group.",
+   "notes": ["✗ 友達は わたしに あげました → ✓ 友達は わたしに くれました.", "わたしに is often left out."],
+   "examples": [
+    {"ja": "キムさんは わたしに 辞書を くれました。", "kana": "キムさんは わたしに じしょを くれました。", "en": "Ms. Kim gave me a dictionary."},
+    {"ja": "母が 時計を くれました。", "kana": "ははが とけいを くれました。", "en": "My mother gave me a watch."}
+   ]
+  },
+  {
+   "id": "n5-l24-g2",
+   "pattern": "V て あげます／もらいます／くれます",
+   "title": "Doing favors",
+   "formation": "V て-form + あげます（do for someone）／ もらいます（have someone do for me）／ くれます（someone does for me）",
+   "explanation": "The giving verbs can follow a て-form to show that an action is a favor. て あげます: I do something for someone. て もらいます: I receive a favor from someone (marked with に). て くれます: someone does something for me — it shows gratitude.",
+   "notes": ["て あげます can sound condescending when said to the person you're helping; use ましょうか (lesson 14) instead."],
+   "examples": [
+    {"ja": "わたしは 友達に 日本料理を 作って あげました。", "kana": "わたしは ともだちに にほんりょうりを つくって あげました。", "en": "I cooked Japanese food for my friend."},
+    {"ja": "わたしは 田中さんに 駅まで 送って もらいました。", "kana": "わたしは たなかさんに えきまで おくって もらいました。", "en": "Mr. Tanaka took me to the station. (I received that favor.)"},
+    {"ja": "アナさんが 道を 教えて くれました。", "kana": "アナさんが みちを おしえて くれました。", "en": "Ana kindly showed me the way."}
+   ]
+  },
+  {
+   "id": "n5-l24-g3",
+   "pattern": "N（person）が V",
+   "title": "Who did it? (subject focus)",
+   "formation": "だれが V か → person が V",
+   "explanation": "When the question word is the subject (だれが), the answer also marks the person with が, because that person is the new information.",
+   "notes": ["Question words can never take は: ✗ だれは."],
+   "examples": [
+    {"ja": "だれが 手伝って くれましたか。…田中さんが 手伝って くれました。", "kana": "だれが てつだって くれましたか。…たなかさんが てつだって くれました。", "en": "Who helped you? — Mr. Tanaka helped me."},
+    {"ja": "だれが この 写真を 撮りましたか。…キムさんが 撮りました。", "kana": "だれが この しゃしんを とりましたか。…キムさんが とりました。", "en": "Who took this photo? — Ms. Kim did."}
+   ]
+  }
+ ]
+}

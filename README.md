@@ -17,6 +17,7 @@ Planning. No website code yet.
 | [data/n5/lessons.json](data/n5/lessons.json) | The same syllabus as data, for the site to read |
 | [docs/n5-vocabulary.md](docs/n5-vocabulary.md) | All 1,027 words for lessons 1–25, in the book's order, split into parts |
 | [data/n5/vocab/](data/n5/vocab/) | One vocabulary file per lesson (`lesson-01.json` …) |
+| [data/n5/grammar/](data/n5/grammar/) | 134 grammar points: pattern, how to form it, explanation, notes, and original example sentences (kanji / kana / English) |
 | [data/n5/kanji.json](data/n5/kanji.json) | 120 N5 kanji with readings, meanings, strokes, lesson, and which list each comes from |
 | [tools/](tools/) | Scripts that regenerate the data (`build_vocab.py` → `vocab_finalize.py` → `build_n5.py`) |
 
@@ -27,7 +28,6 @@ Planning. No website code yet.
 
 ## Next
 
-- Grammar explanations and original example sentences for each grammar point
 - The website itself
 
 See [ATTRIBUTION.md](ATTRIBUTION.md) for data sources and licences.

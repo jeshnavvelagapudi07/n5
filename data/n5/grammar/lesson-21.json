@@ -1,0 +1,90 @@
+{
+ "lesson": 21,
+ "points": [
+  {
+   "id": "n5-l21-g1",
+   "pattern": "plain と 思います",
+   "title": "I think that…",
+   "formation": "plain form + と 思います（な-adj・N: ～だ と 思います）",
+   "explanation": "と 思います gives your opinion or guess. The part before と is in the plain form. Ask for an opinion with N について どう 思いますか.",
+   "notes": ["Negative opinion: ～ないと 思います (I don't think…)."],
+   "examples": [
+    {"ja": "あしたは 雨が 降ると 思います。", "kana": "あしたは あめが ふると おもいます。", "en": "I think it will rain tomorrow."},
+    {"ja": "田中さんは もう 帰ったと 思います。", "kana": "たなかさんは もう かえったと おもいます。", "en": "I think Mr. Tanaka has already gone home."},
+    {"ja": "日本の 生活に ついて どう 思いますか。…便利だと 思います。", "kana": "にほんの せいかつに ついて どう おもいますか。…べんりだと おもいます。", "en": "What do you think about life in Japan? — I think it's convenient."}
+   ]
+  },
+  {
+   "id": "n5-l21-g2",
+   "pattern": "「…」／plain と 言います",
+   "title": "say that… (quoting)",
+   "formation": "「exact words」と 言います ／ plain form + と 言います",
+   "explanation": "Use 「 」 with と 言います to quote someone's exact words, or the plain form to report what they said.",
+   "notes": [],
+   "examples": [
+    {"ja": "寝る まえに、「おやすみなさい」と 言います。", "kana": "ねる まえに、「おやすみなさい」と いいます。", "en": "Before going to bed, we say \"oyasuminasai\"."},
+    {"ja": "アナさんは あした 休むと 言いました。", "kana": "アナさんは あした やすむと いいました。", "en": "Ana said she'll take tomorrow off."}
+   ]
+  },
+  {
+   "id": "n5-l21-g3",
+   "pattern": "plain でしょう？",
+   "title": "…, right? (checking)",
+   "formation": "plain form + でしょう？（な-adj・N: drop だ）, rising tone",
+   "explanation": "With a rising tone, でしょう？ checks that the listener agrees or knows: \"…, right?\"",
+   "notes": [],
+   "examples": [
+    {"ja": "あしたの パーティーに 行くでしょう？…ええ、行きます。", "kana": "あしたの パーティーに いくでしょう？…ええ、いきます。", "en": "You're going to tomorrow's party, right? — Yes, I am."},
+    {"ja": "北海道は 寒かったでしょう？…いいえ、そんなに 寒くなかったです。", "kana": "ほっかいどうは さむかったでしょう？…いいえ、そんなに さむくなかったです。", "en": "It must have been cold in Hokkaido, right? — No, it wasn't that cold."}
+   ]
+  },
+  {
+   "id": "n5-l21-g4",
+   "pattern": "N1（place）で N2 が あります",
+   "title": "(an event) takes place at…",
+   "formation": "place で + event が あります",
+   "explanation": "When あります is used for events (parties, meetings, festivals, accidents), it means \"take place / be held\", and the place takes で, not に.",
+   "notes": ["Compare: 部屋に テレビが あります (thing exists) — 会議室で 会議が あります (event happens)."],
+   "examples": [
+    {"ja": "ホテルで パーティーが あります。", "kana": "ホテルで パーティーが あります。", "en": "There's a party at the hotel."},
+    {"ja": "あした 3時から 会議室で 会議が あります。", "kana": "あした さんじから かいぎしつで かいぎが あります。", "en": "There's a meeting in the meeting room from 3 tomorrow."}
+   ]
+  },
+  {
+   "id": "n5-l21-g5",
+   "pattern": "N（occasion）で",
+   "title": "at / during (an occasion)",
+   "formation": "occasion + で + V",
+   "explanation": "で after an event or occasion means \"at / during\" that occasion.",
+   "notes": [],
+   "examples": [
+    {"ja": "会議で 何か 意見を 言いましたか。", "kana": "かいぎで なにか いけんを いいましたか。", "en": "Did you say anything (give an opinion) at the meeting?"},
+    {"ja": "パーティーで 古い 友達に 会いました。", "kana": "パーティーで ふるい ともだちに あいました。", "en": "I met an old friend at the party."}
+   ]
+  },
+  {
+   "id": "n5-l21-g6",
+   "pattern": "N でも V",
+   "title": "…or something",
+   "formation": "N + でも + V（invitation, suggestion, wish）",
+   "explanation": "でも after a noun softens a suggestion by giving it as one example: \"How about some tea or something?\"",
+   "notes": [],
+   "examples": [
+    {"ja": "ちょっと ビールでも 飲みませんか。", "kana": "ちょっと ビールでも のみませんか。", "en": "How about a beer or something?"},
+    {"ja": "日曜日 映画でも 見に 行きましょう。", "kana": "にちようび えいがでも みに いきましょう。", "en": "Let's go and see a movie or something on Sunday."}
+   ]
+  },
+  {
+   "id": "n5-l21-g7",
+   "pattern": "V ないと…",
+   "title": "I have to… (casual)",
+   "formation": "V ない-form + と",
+   "explanation": "ないと is a short, casual way of saying なければ なりません (must). The rest of the sentence is left out.",
+   "notes": [],
+   "examples": [
+    {"ja": "もう 9時だ。帰らないと…。", "kana": "もう くじだ。かえらないと…。", "en": "It's already nine. I have to go home…"},
+    {"ja": "あした 試験だから、勉強しないと。", "kana": "あした しけんだから、べんきょうしないと。", "en": "I have an exam tomorrow, so I've got to study."}
+   ]
+  }
+ ]
+}

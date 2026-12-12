@@ -1,0 +1,67 @@
+{
+ "lesson": 23,
+ "points": [
+  {
+   "id": "n5-l23-g1",
+   "pattern": "V る／V ない／adj／N の とき、～",
+   "title": "when…",
+   "formation": "V（plain）・い-adj + とき ／ な-adj + な とき ／ N + の とき",
+   "explanation": "とき (time) joins a description of a time to the main sentence: \"when I was a child…\", \"when you go out…\".",
+   "notes": [],
+   "examples": [
+    {"ja": "図書館で 本を 借りる とき、カードが 要ります。", "kana": "としょかんで ほんを かりる とき、カードが いります。", "en": "When you borrow books from the library, you need a card."},
+    {"ja": "暇な とき、何を しますか。", "kana": "ひまな とき、なにを しますか。", "en": "What do you do when you're free?"},
+    {"ja": "子どもの とき、よく 川で 泳ぎました。", "kana": "こどもの とき、よく かわで およぎました。", "en": "When I was a child, I often swam in the river."}
+   ]
+  },
+  {
+   "id": "n5-l23-g2",
+   "pattern": "V る とき vs V た とき",
+   "title": "Before or after?",
+   "formation": "V dictionary form + とき（before the action is done）／ V た-form + とき（after it is done）",
+   "explanation": "The verb form before とき shows whether the action is finished. 国へ 帰る とき = on the way home / before getting home. 国へ 帰った とき = after getting home.",
+   "notes": [],
+   "examples": [
+    {"ja": "うちを 出る とき、「行って きます」と 言います。", "kana": "うちを でる とき、「いって きます」と いいます。", "en": "When you leave home, you say \"Itte kimasu\"."},
+    {"ja": "うちへ 帰った とき、「ただいま」と 言います。", "kana": "うちへ かえった とき、「ただいま」と いいます。", "en": "When you get home, you say \"Tadaima\"."}
+   ]
+  },
+  {
+   "id": "n5-l23-g3",
+   "pattern": "V る と、～",
+   "title": "whenever / if (natural result)",
+   "formation": "V dictionary form + と、result",
+   "explanation": "と says that when the first thing happens, the second always or automatically follows. It is used for directions, machines and natural results. The second part cannot be a wish, request or invitation.",
+   "notes": [],
+   "examples": [
+    {"ja": "この ボタンを 押すと、お釣りが 出ます。", "kana": "この ボタンを おすと、おつりが でます。", "en": "If you press this button, your change comes out."},
+    {"ja": "まっすぐ 行くと、左に 駅が あります。", "kana": "まっすぐ いくと、ひだりに えきが あります。", "en": "If you go straight, the station is on the left."},
+    {"ja": "春に なると、桜が 咲きます。", "kana": "はるに なると、さくらが さきます。", "en": "When spring comes, the cherry trees bloom."}
+   ]
+  },
+  {
+   "id": "n5-l23-g4",
+   "pattern": "N が adj／V（in とき・と clauses）",
+   "title": "Subjects in とき and と clauses take が",
+   "formation": "N が + adj・V + とき・と",
+   "explanation": "Inside とき and と clauses the subject is marked with が, not は — the same rule as in clauses that describe nouns (lesson 22).",
+   "notes": [],
+   "examples": [
+    {"ja": "音が 小さいと、聞こえません。", "kana": "おとが ちいさいと、きこえません。", "en": "If the sound is low, you can't hear it."},
+    {"ja": "天気が いい とき、ここから 富士山が 見えます。", "kana": "てんきが いい とき、ここから ふじさんが みえます。", "en": "When the weather is good, you can see Mt. Fuji from here."}
+   ]
+  },
+  {
+   "id": "n5-l23-g5",
+   "pattern": "N（place）を V（movement）",
+   "title": "cross / walk along / pass through",
+   "formation": "place を + 渡ります・歩きます・散歩します・曲がります など",
+   "explanation": "With verbs of moving through a space, を marks the place you pass through, cross or move along.",
+   "notes": [],
+   "examples": [
+    {"ja": "橋を 渡って、右へ 曲がって ください。", "kana": "はしを わたって、みぎへ まがって ください。", "en": "Please cross the bridge and turn right."},
+    {"ja": "毎朝 公園を 散歩します。", "kana": "まいあさ こうえんを さんぽします。", "en": "I take a walk in the park every morning."}
+   ]
+  }
+ ]
+}

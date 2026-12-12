@@ -13,37 +13,44 @@
       {
         "id": "n5-l1-g1",
         "pattern": "N1 は N2 です",
-        "function": "N1 is N2 (topic + polite statement)"
+        "function": "N1 is N2",
+        "file": "grammar/lesson-01.json"
       },
       {
         "id": "n5-l1-g2",
         "pattern": "N1 は N2 じゃ（では）ありません",
-        "function": "N1 is not N2"
+        "function": "N1 is not N2",
+        "file": "grammar/lesson-01.json"
       },
       {
         "id": "n5-l1-g3",
-        "pattern": "…か",
-        "function": "turning a sentence into a yes/no question"
+        "pattern": "S か",
+        "function": "Making a question",
+        "file": "grammar/lesson-01.json"
       },
       {
         "id": "n5-l1-g4",
         "pattern": "N も",
-        "function": "also / too"
+        "function": "N also / too",
+        "file": "grammar/lesson-01.json"
       },
       {
         "id": "n5-l1-g5",
         "pattern": "N1 の N2",
-        "function": "N2 belonging to / of N1 (affiliation)"
+        "function": "N2 of / at N1",
+        "file": "grammar/lesson-01.json"
       },
       {
         "id": "n5-l1-g6",
         "pattern": "～さん／～ちゃん／～じん",
-        "function": "name suffixes; nationality"
+        "function": "Name suffixes and nationality",
+        "file": "grammar/lesson-01.json"
       },
       {
         "id": "n5-l1-g7",
         "pattern": "なんさい／おいくつ",
-        "function": "asking age"
+        "function": "Asking someone's age",
+        "file": "grammar/lesson-01.json"
       }
     ],
     "kanji": [
@@ -72,37 +79,44 @@
       {
         "id": "n5-l2-g1",
         "pattern": "これ／それ／あれ",
-        "function": "this / that / that over there (pronouns)"
+        "function": "this / that / that over there",
+        "file": "grammar/lesson-02.json"
       },
       {
         "id": "n5-l2-g2",
         "pattern": "この／その／あの N",
-        "function": "this / that N (before a noun)"
+        "function": "this N / that N",
+        "file": "grammar/lesson-02.json"
       },
       {
         "id": "n5-l2-g3",
-        "pattern": "そうです／そうじゃありません",
-        "function": "short yes/no answers"
+        "pattern": "そうです／そうじゃ ありません",
+        "function": "Short yes / no answers",
+        "file": "grammar/lesson-02.json"
       },
       {
         "id": "n5-l2-g4",
         "pattern": "S1 か、S2 か",
-        "function": "choice question: A or B?"
+        "function": "Choice question: A or B?",
+        "file": "grammar/lesson-02.json"
       },
       {
         "id": "n5-l2-g5",
-        "pattern": "N1 の N2 (about / owner)",
-        "function": "a book ABOUT…, the bag OF…"
+        "pattern": "N1 の N2（about / owner）",
+        "function": "N2 about N1 / N1's N2",
+        "file": "grammar/lesson-02.json"
       },
       {
         "id": "n5-l2-g6",
-        "pattern": "N の (pronoun)",
-        "function": "the one belonging to N"
+        "pattern": "N の（= N's one）",
+        "function": "Mine, yours, Tanaka's",
+        "file": "grammar/lesson-02.json"
       },
       {
         "id": "n5-l2-g7",
         "pattern": "そうですか",
-        "function": "I see (acknowledging new info)"
+        "function": "I see",
+        "file": "grammar/lesson-02.json"
       }
     ],
     "kanji": [
@@ -129,33 +143,39 @@
     "grammar": [
       {
         "id": "n5-l3-g1",
-        "pattern": "ここ／そこ／あそこ／こちら…",
-        "function": "place words, polite direction words"
+        "pattern": "ここ／そこ／あそこ／こちら／そちら／あちら",
+        "function": "here / there / over there",
+        "file": "grammar/lesson-03.json"
       },
       {
         "id": "n5-l3-g2",
         "pattern": "N は 場所 です",
-        "function": "N is at (place)"
+        "function": "N is at (place)",
+        "file": "grammar/lesson-03.json"
       },
       {
         "id": "n5-l3-g3",
         "pattern": "どこ／どちら",
-        "function": "where / which way (polite)"
+        "function": "where / which way",
+        "file": "grammar/lesson-03.json"
       },
       {
         "id": "n5-l3-g4",
-        "pattern": "N1 の N2 (origin / maker)",
-        "function": "a Japanese car, a watch made by…"
+        "pattern": "N1 の N2（origin / maker）",
+        "function": "Made in / made by",
+        "file": "grammar/lesson-03.json"
       },
       {
         "id": "n5-l3-g5",
         "pattern": "いくら",
-        "function": "how much (price)"
+        "function": "How much?",
+        "file": "grammar/lesson-03.json"
       },
       {
         "id": "n5-l3-g6",
         "pattern": "お～",
-        "function": "polite prefix"
+        "function": "Polite prefix お",
+        "file": "grammar/lesson-03.json"
       }
     ],
     "kanji": [
@@ -182,33 +202,39 @@
     "grammar": [
       {
         "id": "n5-l4-g1",
-        "pattern": "いま ～じ ～ふん です",
-        "function": "telling the time"
+        "pattern": "今 ～時 ～分 です",
+        "function": "Telling the time",
+        "file": "grammar/lesson-04.json"
       },
       {
         "id": "n5-l4-g2",
         "pattern": "V ます／ません／ました／ませんでした",
-        "function": "polite verb: present, negative, past, past negative"
+        "function": "Polite verb forms",
+        "file": "grammar/lesson-04.json"
       },
       {
         "id": "n5-l4-g3",
-        "pattern": "N(time) に V",
-        "function": "at (a specific time)"
+        "pattern": "N（time）に V",
+        "function": "at (a time)",
+        "file": "grammar/lesson-04.json"
       },
       {
         "id": "n5-l4-g4",
         "pattern": "N1 から N2 まで",
-        "function": "from N1 until N2"
+        "function": "from N1 to N2",
+        "file": "grammar/lesson-04.json"
       },
       {
         "id": "n5-l4-g5",
         "pattern": "N1 と N2",
-        "function": "N1 and N2 (listing nouns)"
+        "function": "N1 and N2",
+        "file": "grammar/lesson-04.json"
       },
       {
         "id": "n5-l4-g6",
         "pattern": "～ね",
-        "function": "sentence ending seeking agreement"
+        "function": "…isn't it? / …right?",
+        "file": "grammar/lesson-04.json"
       }
     ],
     "kanji": [
@@ -234,33 +260,39 @@
     "grammar": [
       {
         "id": "n5-l5-g1",
-        "pattern": "N(place) へ 行きます／来ます／帰ります",
-        "function": "go / come / return to"
+        "pattern": "N（place）へ 行きます／来ます／帰ります",
+        "function": "go / come / return to a place",
+        "file": "grammar/lesson-05.json"
       },
       {
         "id": "n5-l5-g2",
         "pattern": "どこ[へ]も 行きません",
-        "function": "not going anywhere (question word + も + negative)"
+        "function": "not … anywhere",
+        "file": "grammar/lesson-05.json"
       },
       {
         "id": "n5-l5-g3",
-        "pattern": "N(vehicle) で 行きます",
-        "function": "by (means of transport)"
+        "pattern": "N（vehicle）で 行きます",
+        "function": "by (means of transport)",
+        "file": "grammar/lesson-05.json"
       },
       {
         "id": "n5-l5-g4",
-        "pattern": "N(person) と V",
-        "function": "together with someone"
+        "pattern": "N（person）と V",
+        "function": "with (someone)",
+        "file": "grammar/lesson-05.json"
       },
       {
         "id": "n5-l5-g5",
         "pattern": "いつ",
-        "function": "when"
+        "function": "when?",
+        "file": "grammar/lesson-05.json"
       },
       {
         "id": "n5-l5-g6",
         "pattern": "～よ",
-        "function": "sentence ending: telling new info"
+        "function": "telling someone something new",
+        "file": "grammar/lesson-05.json"
       }
     ],
     "kanji": [
@@ -287,32 +319,38 @@
       {
         "id": "n5-l6-g1",
         "pattern": "N を V",
-        "function": "object marker"
+        "function": "Object marker を",
+        "file": "grammar/lesson-06.json"
       },
       {
         "id": "n5-l6-g2",
         "pattern": "N を します",
-        "function": "do (sport, homework, …)"
+        "function": "do (a sport, game, homework…)",
+        "file": "grammar/lesson-06.json"
       },
       {
         "id": "n5-l6-g3",
-        "pattern": "なに を しますか",
-        "function": "what do you do?"
+        "pattern": "何を しますか",
+        "function": "What do you do?",
+        "file": "grammar/lesson-06.json"
       },
       {
         "id": "n5-l6-g4",
-        "pattern": "N(place) で V",
-        "function": "where an action happens"
+        "pattern": "N（place）で V",
+        "function": "at / in (place of action)",
+        "file": "grammar/lesson-06.json"
       },
       {
         "id": "n5-l6-g5",
         "pattern": "V ませんか",
-        "function": "won't you…? (invitation)"
+        "function": "Won't you…? (invitation)",
+        "file": "grammar/lesson-06.json"
       },
       {
         "id": "n5-l6-g6",
         "pattern": "V ましょう",
-        "function": "let's…"
+        "function": "Let's…",
+        "file": "grammar/lesson-06.json"
       }
     ],
     "kanji": [
@@ -338,28 +376,33 @@
     "grammar": [
       {
         "id": "n5-l7-g1",
-        "pattern": "N(tool/means) で V",
-        "function": "with / by means of"
+        "pattern": "N（tool / means）で V",
+        "function": "with / by means of",
+        "file": "grammar/lesson-07.json"
       },
       {
         "id": "n5-l7-g2",
-        "pattern": "「word」は ～語 で なんですか",
-        "function": "how do you say … in (language)?"
+        "pattern": "「word」は ～語で 何ですか",
+        "function": "How do you say … in (language)?",
+        "file": "grammar/lesson-07.json"
       },
       {
         "id": "n5-l7-g3",
-        "pattern": "N(person) に あげます／かします／おしえます",
-        "function": "give / lend / teach TO someone"
+        "pattern": "N（person）に あげます／貸します／教えます",
+        "function": "give / lend / teach TO someone",
+        "file": "grammar/lesson-07.json"
       },
       {
         "id": "n5-l7-g4",
-        "pattern": "N(person) に／から もらいます／かります／ならいます",
-        "function": "receive / borrow / learn FROM someone"
+        "pattern": "N（person）に／から もらいます／借ります／習います",
+        "function": "receive / borrow / learn FROM someone",
+        "file": "grammar/lesson-07.json"
       },
       {
         "id": "n5-l7-g5",
         "pattern": "もう V ました",
-        "function": "already did"
+        "function": "already did",
+        "file": "grammar/lesson-07.json"
       }
     ],
     "kanji": [
@@ -386,43 +429,51 @@
     "grammar": [
       {
         "id": "n5-l8-g1",
-        "pattern": "N は な-adj [な] です",
-        "function": "na-adjective predicate"
+        "pattern": "N は な-adj です",
+        "function": "na-adjectives as the predicate",
+        "file": "grammar/lesson-08.json"
       },
       {
         "id": "n5-l8-g2",
         "pattern": "N は い-adj です",
-        "function": "i-adjective predicate"
+        "function": "i-adjectives as the predicate",
+        "file": "grammar/lesson-08.json"
       },
       {
         "id": "n5-l8-g3",
-        "pattern": "じゃありません／～くないです",
-        "function": "adjective negatives"
+        "pattern": "～じゃ ありません／～くないです",
+        "function": "Adjective negatives",
+        "file": "grammar/lesson-08.json"
       },
       {
         "id": "n5-l8-g4",
         "pattern": "な-adj な N／い-adj N",
-        "function": "adjective before a noun"
+        "function": "Adjective + noun",
+        "file": "grammar/lesson-08.json"
       },
       {
         "id": "n5-l8-g5",
-        "pattern": "とても／あまり (+neg.)",
-        "function": "very / not very"
+        "pattern": "とても／あまり",
+        "function": "very / not very",
+        "file": "grammar/lesson-08.json"
       },
       {
         "id": "n5-l8-g6",
         "pattern": "N は どうですか／どんな N",
-        "function": "how is…? / what kind of N?"
+        "function": "How is…? / What kind of…?",
+        "file": "grammar/lesson-08.json"
       },
       {
         "id": "n5-l8-g7",
         "pattern": "S1 が、S2",
-        "function": "but (contrast)"
+        "function": "…, but …",
+        "file": "grammar/lesson-08.json"
       },
       {
         "id": "n5-l8-g8",
         "pattern": "どれ",
-        "function": "which one (of three or more)"
+        "function": "which one?",
+        "file": "grammar/lesson-08.json"
       }
     ],
     "kanji": [
@@ -449,27 +500,32 @@
       {
         "id": "n5-l9-g1",
         "pattern": "N が あります／わかります",
-        "function": "have / understand"
+        "function": "have / understand",
+        "file": "grammar/lesson-09.json"
       },
       {
         "id": "n5-l9-g2",
-        "pattern": "N が すき／きらい／じょうず／へた です",
-        "function": "like / dislike / good at / bad at"
+        "pattern": "N が 好き／嫌い／上手／下手 です",
+        "function": "like / dislike / good at / bad at",
+        "file": "grammar/lesson-09.json"
       },
       {
         "id": "n5-l9-g3",
-        "pattern": "よく／だいたい／たくさん／すこし／あまり／ぜんぜん",
-        "function": "degree & quantity adverbs"
+        "pattern": "よく／だいたい／たくさん／少し／あまり／全然",
+        "function": "How well / how much",
+        "file": "grammar/lesson-09.json"
       },
       {
         "id": "n5-l9-g4",
         "pattern": "S1 から、S2",
-        "function": "because S1, S2"
+        "function": "because S1, S2",
+        "file": "grammar/lesson-09.json"
       },
       {
         "id": "n5-l9-g5",
         "pattern": "どうして",
-        "function": "why"
+        "function": "why?",
+        "file": "grammar/lesson-09.json"
       }
     ],
     "kanji": [
@@ -494,27 +550,32 @@
       {
         "id": "n5-l10-g1",
         "pattern": "N が あります／います",
-        "function": "there is (thing / living being)"
+        "function": "there is / there are",
+        "file": "grammar/lesson-10.json"
       },
       {
         "id": "n5-l10-g2",
         "pattern": "場所 に N が あります／います",
-        "function": "at (place) there is N"
+        "function": "In (place) there is N",
+        "file": "grammar/lesson-10.json"
       },
       {
         "id": "n5-l10-g3",
         "pattern": "N は 場所 に あります／います",
-        "function": "N is at (place)"
+        "function": "N is in (place)",
+        "file": "grammar/lesson-10.json"
       },
       {
         "id": "n5-l10-g4",
-        "pattern": "N1 の 上／下／前／うしろ／中／となり…",
-        "function": "position words"
+        "pattern": "N1 の 上／下／前／後ろ／中／外／右／左／隣／近く／間",
+        "function": "Position words",
+        "file": "grammar/lesson-10.json"
       },
       {
         "id": "n5-l10-g5",
-        "pattern": "N1 や N2 [など]",
-        "function": "N1, N2 and so on (non-exhaustive list)"
+        "pattern": "N1 や N2［など］",
+        "function": "N1, N2 and so on",
+        "file": "grammar/lesson-10.json"
       }
     ],
     "kanji": [
@@ -540,28 +601,33 @@
     "grammar": [
       {
         "id": "n5-l11-g1",
-        "pattern": "～つ／～人／～だい／～まい／～かい",
-        "function": "counters"
+        "pattern": "～つ／～人／～台／～枚／～回",
+        "function": "Counters",
+        "file": "grammar/lesson-11.json"
       },
       {
         "id": "n5-l11-g2",
         "pattern": "quantity + V",
-        "function": "position of quantities in a sentence"
+        "function": "Where the number goes",
+        "file": "grammar/lesson-11.json"
       },
       {
         "id": "n5-l11-g3",
         "pattern": "期間 に ～回 V",
-        "function": "frequency: …times per period"
+        "function": "…times per (period)",
+        "file": "grammar/lesson-11.json"
       },
       {
         "id": "n5-l11-g4",
         "pattern": "quantity だけ／N だけ",
-        "function": "only"
+        "function": "only",
+        "file": "grammar/lesson-11.json"
       },
       {
         "id": "n5-l11-g5",
         "pattern": "～かかります",
-        "function": "it takes (time / money)"
+        "function": "It takes (time / money)",
+        "file": "grammar/lesson-11.json"
       }
     ],
     "kanji": [
@@ -586,28 +652,33 @@
     "grammar": [
       {
         "id": "n5-l12-g1",
-        "pattern": "N／な-adj でした・じゃありませんでした",
-        "function": "past of nouns / na-adjectives"
+        "pattern": "N／な-adj でした・じゃ ありませんでした",
+        "function": "Past of nouns and na-adjectives",
+        "file": "grammar/lesson-12.json"
       },
       {
         "id": "n5-l12-g2",
         "pattern": "い-adj かったです・くなかったです",
-        "function": "past of i-adjectives"
+        "function": "Past of i-adjectives",
+        "file": "grammar/lesson-12.json"
       },
       {
         "id": "n5-l12-g3",
         "pattern": "N1 は N2 より adj です",
-        "function": "N1 is more … than N2"
+        "function": "N1 is more … than N2",
+        "file": "grammar/lesson-12.json"
       },
       {
         "id": "n5-l12-g4",
         "pattern": "N1 と N2 と どちらが adj ですか／N1 の ほうが",
-        "function": "which is more…? / N1 is"
+        "function": "Which is more…? (two things)",
+        "file": "grammar/lesson-12.json"
       },
       {
         "id": "n5-l12-g5",
-        "pattern": "N[の 中] で なに／どこ／だれ／いつ が いちばん adj ですか",
-        "function": "superlative: the most…"
+        "pattern": "N［の 中］で 何／どこ／だれ／いつ が いちばん adj ですか",
+        "function": "The most … (three or more)",
+        "file": "grammar/lesson-12.json"
       }
     ],
     "kanji": [
@@ -633,28 +704,33 @@
     "grammar": [
       {
         "id": "n5-l13-g1",
-        "pattern": "N が ほしいです",
-        "function": "I want (a thing)"
+        "pattern": "N が 欲しいです",
+        "function": "I want (something)",
+        "file": "grammar/lesson-13.json"
       },
       {
         "id": "n5-l13-g2",
-        "pattern": "V(ます-stem) たいです",
-        "function": "I want to do"
+        "pattern": "V（ます-stem）たいです",
+        "function": "I want to (do)",
+        "file": "grammar/lesson-13.json"
       },
       {
         "id": "n5-l13-g3",
-        "pattern": "場所 へ V(stem)／N に 行きます",
-        "function": "go somewhere in order to…"
+        "pattern": "場所 へ V（ます-stem）／N に 行きます",
+        "function": "go somewhere to do something",
+        "file": "grammar/lesson-13.json"
       },
       {
         "id": "n5-l13-g4",
-        "pattern": "どこか／なにか",
-        "function": "somewhere / something"
+        "pattern": "どこか／何か",
+        "function": "somewhere / something",
+        "file": "grammar/lesson-13.json"
       },
       {
         "id": "n5-l13-g5",
         "pattern": "ご～",
-        "function": "polite prefix"
+        "function": "Polite prefix ご",
+        "file": "grammar/lesson-13.json"
       }
     ],
     "kanji": [
@@ -679,33 +755,39 @@
     "grammar": [
       {
         "id": "n5-l14-g1",
-        "pattern": "Verb groups I / II / III",
-        "function": "how verbs are classified"
+        "pattern": "Verb groups I・II・III",
+        "function": "The three verb groups",
+        "file": "grammar/lesson-14.json"
       },
       {
         "id": "n5-l14-g2",
         "pattern": "V て-form",
-        "function": "how to build the て-form"
+        "function": "Making the て-form",
+        "file": "grammar/lesson-14.json"
       },
       {
         "id": "n5-l14-g3",
         "pattern": "V て ください",
-        "function": "please do…"
+        "function": "Please do…",
+        "file": "grammar/lesson-14.json"
       },
       {
         "id": "n5-l14-g4",
-        "pattern": "V て います (progressive)",
-        "function": "is doing…"
+        "pattern": "V て います（progressive）",
+        "function": "is doing…",
+        "file": "grammar/lesson-14.json"
       },
       {
         "id": "n5-l14-g5",
         "pattern": "V ましょうか",
-        "function": "shall I…? (offer)"
+        "function": "Shall I…? (offer)",
+        "file": "grammar/lesson-14.json"
       },
       {
         "id": "n5-l14-g6",
-        "pattern": "N が V (natural phenomena)",
-        "function": "describing what you see/hear"
+        "pattern": "N が V（natural phenomena）",
+        "function": "Describing what you see or hear",
+        "file": "grammar/lesson-14.json"
       }
     ],
     "kanji": [
@@ -730,22 +812,26 @@
       {
         "id": "n5-l15-g1",
         "pattern": "V て も いいですか",
-        "function": "may I…?"
+        "function": "May I…?",
+        "file": "grammar/lesson-15.json"
       },
       {
         "id": "n5-l15-g2",
         "pattern": "V て は いけません",
-        "function": "you must not…"
+        "function": "You must not…",
+        "file": "grammar/lesson-15.json"
       },
       {
         "id": "n5-l15-g3",
-        "pattern": "V て います (state / habit / job)",
-        "function": "result state, habitual, occupation"
+        "pattern": "V て います（state / habit / job）",
+        "function": "Result states, habits and jobs",
+        "file": "grammar/lesson-15.json"
       },
       {
         "id": "n5-l15-g4",
-        "pattern": "しって います／すんで います",
-        "function": "know / live (state verbs)"
+        "pattern": "知って います／住んで います",
+        "function": "know / live (somewhere)",
+        "file": "grammar/lesson-15.json"
       }
     ],
     "kanji": [
@@ -771,32 +857,38 @@
       {
         "id": "n5-l16-g1",
         "pattern": "V1 て、V2 て、～",
-        "function": "sequence of actions"
+        "function": "Doing things in sequence",
+        "file": "grammar/lesson-16.json"
       },
       {
         "id": "n5-l16-g2",
-        "pattern": "い-adj (～くて)、～",
-        "function": "linking i-adjectives"
+        "pattern": "い-adj（～くて）、～",
+        "function": "Linking i-adjectives",
+        "file": "grammar/lesson-16.json"
       },
       {
         "id": "n5-l16-g3",
         "pattern": "N／な-adj で、～",
-        "function": "linking nouns / na-adjectives"
+        "function": "Linking nouns and na-adjectives",
+        "file": "grammar/lesson-16.json"
       },
       {
         "id": "n5-l16-g4",
         "pattern": "V1 て から、V2",
-        "function": "after doing V1"
+        "function": "After doing V1, V2",
+        "file": "grammar/lesson-16.json"
       },
       {
         "id": "n5-l16-g5",
         "pattern": "N1 は N2 が adj",
-        "function": "N1 has an adj N2 (e.g. tall, long hair)"
+        "function": "N1 has (adj) N2",
+        "file": "grammar/lesson-16.json"
       },
       {
         "id": "n5-l16-g6",
         "pattern": "どうやって／どの N",
-        "function": "how (method) / which N"
+        "function": "How (by what method)? / Which N?",
+        "file": "grammar/lesson-16.json"
       }
     ],
     "kanji": [
@@ -822,32 +914,38 @@
       {
         "id": "n5-l17-g1",
         "pattern": "V ない-form",
-        "function": "how to build the plain negative"
+        "function": "Making the ない-form",
+        "file": "grammar/lesson-17.json"
       },
       {
         "id": "n5-l17-g2",
         "pattern": "V ないで ください",
-        "function": "please don't…"
+        "function": "Please don't…",
+        "file": "grammar/lesson-17.json"
       },
       {
         "id": "n5-l17-g3",
         "pattern": "V なければ なりません",
-        "function": "must…"
+        "function": "must…",
+        "file": "grammar/lesson-17.json"
       },
       {
         "id": "n5-l17-g4",
         "pattern": "V なくても いいです",
-        "function": "don't have to…"
+        "function": "don't have to…",
+        "file": "grammar/lesson-17.json"
       },
       {
         "id": "n5-l17-g5",
-        "pattern": "N(object) は (topic)",
-        "function": "making the object the topic"
+        "pattern": "N（object）は",
+        "function": "Making the object the topic",
+        "file": "grammar/lesson-17.json"
       },
       {
         "id": "n5-l17-g6",
-        "pattern": "N(time) までに V",
-        "function": "by (deadline)"
+        "pattern": "N（time）までに V",
+        "function": "by (a deadline)",
+        "file": "grammar/lesson-17.json"
       }
     ],
     "kanji": [
@@ -872,32 +970,38 @@
       {
         "id": "n5-l18-g1",
         "pattern": "V dictionary form",
-        "function": "how to build the plain present"
+        "function": "Making the dictionary form",
+        "file": "grammar/lesson-18.json"
       },
       {
         "id": "n5-l18-g2",
         "pattern": "N／V る こと が できます",
-        "function": "can do"
+        "function": "can (do)",
+        "file": "grammar/lesson-18.json"
       },
       {
         "id": "n5-l18-g3",
-        "pattern": "しゅみ は V る こと です",
-        "function": "my hobby is …ing"
+        "pattern": "趣味は V る こと です",
+        "function": "My hobby is …ing",
+        "file": "grammar/lesson-18.json"
       },
       {
         "id": "n5-l18-g4",
         "pattern": "V1 る／N の／quantity まえに、V2",
-        "function": "before…"
+        "function": "before…",
+        "file": "grammar/lesson-18.json"
       },
       {
         "id": "n5-l18-g5",
-        "pattern": "なかなか (+neg.)",
-        "function": "not easily"
+        "pattern": "なかなか（＋ negative）",
+        "function": "not easily / hardly",
+        "file": "grammar/lesson-18.json"
       },
       {
         "id": "n5-l18-g6",
         "pattern": "ぜひ",
-        "function": "by all means"
+        "function": "by all means / really want to",
+        "file": "grammar/lesson-18.json"
       }
     ],
     "kanji": [
@@ -922,27 +1026,32 @@
       {
         "id": "n5-l19-g1",
         "pattern": "V た-form",
-        "function": "how to build the plain past"
+        "function": "Making the た-form",
+        "file": "grammar/lesson-19.json"
       },
       {
         "id": "n5-l19-g2",
         "pattern": "V た こと が あります",
-        "function": "have done before (experience)"
+        "function": "have done (experience)",
+        "file": "grammar/lesson-19.json"
       },
       {
         "id": "n5-l19-g3",
         "pattern": "V たり、V たり します",
-        "function": "do things like A and B"
+        "function": "do things like A and B",
+        "file": "grammar/lesson-19.json"
       },
       {
         "id": "n5-l19-g4",
-        "pattern": "い-adj (～く)／な-adj に／N に なります",
-        "function": "become"
+        "pattern": "い-adj（～く）／な-adj に／N に なります",
+        "function": "become",
+        "file": "grammar/lesson-19.json"
       },
       {
         "id": "n5-l19-g5",
         "pattern": "そうですね",
-        "function": "yes, let me see (agreeing / thinking)"
+        "function": "Agreeing / taking a moment to think",
+        "file": "grammar/lesson-19.json"
       }
     ],
     "kanji": [
@@ -966,18 +1075,21 @@
     "grammar": [
       {
         "id": "n5-l20-g1",
-        "pattern": "普通体 (plain style)",
-        "function": "polite vs plain forms for all word types"
+        "pattern": "普通体（plain style）",
+        "function": "Polite style vs plain style",
+        "file": "grammar/lesson-20.json"
       },
       {
         "id": "n5-l20-g2",
         "pattern": "Plain-style conversation",
-        "function": "dropping particles, question intonation, うん／ううん"
+        "function": "Talking casually",
+        "file": "grammar/lesson-20.json"
       },
       {
         "id": "n5-l20-g3",
         "pattern": "～けど",
-        "function": "but (casual)"
+        "function": "…but (casual)",
+        "file": "grammar/lesson-20.json"
       }
     ],
     "kanji": [
@@ -1000,38 +1112,45 @@
     "grammar": [
       {
         "id": "n5-l21-g1",
-        "pattern": "plain と おもいます",
-        "function": "I think that…"
+        "pattern": "plain と 思います",
+        "function": "I think that…",
+        "file": "grammar/lesson-21.json"
       },
       {
         "id": "n5-l21-g2",
-        "pattern": "「…」／plain と いいます",
-        "function": "say that… (quoting)"
+        "pattern": "「…」／plain と 言います",
+        "function": "say that… (quoting)",
+        "file": "grammar/lesson-21.json"
       },
       {
         "id": "n5-l21-g3",
         "pattern": "plain でしょう？",
-        "function": "…right? (seeking confirmation)"
+        "function": "…, right? (checking)",
+        "file": "grammar/lesson-21.json"
       },
       {
         "id": "n5-l21-g4",
-        "pattern": "N1(place) で N2 が あります",
-        "function": "(event) takes place at"
+        "pattern": "N1（place）で N2 が あります",
+        "function": "(an event) takes place at…",
+        "file": "grammar/lesson-21.json"
       },
       {
         "id": "n5-l21-g5",
-        "pattern": "N(occasion) で",
-        "function": "at / during (an occasion)"
+        "pattern": "N（occasion）で",
+        "function": "at / during (an occasion)",
+        "file": "grammar/lesson-21.json"
       },
       {
         "id": "n5-l21-g6",
         "pattern": "N でも V",
-        "function": "or something (suggestion)"
+        "function": "…or something",
+        "file": "grammar/lesson-21.json"
       },
       {
         "id": "n5-l21-g7",
         "pattern": "V ないと…",
-        "function": "I have to… (casual)"
+        "function": "I have to… (casual)",
+        "file": "grammar/lesson-21.json"
       }
     ],
     "kanji": [
@@ -1053,18 +1172,21 @@
     "grammar": [
       {
         "id": "n5-l22-g1",
-        "pattern": "Clause (plain form) + N",
-        "function": "relative clauses: the person who…"
+        "pattern": "Clause（plain form）+ N",
+        "function": "Describing a noun with a clause",
+        "file": "grammar/lesson-22.json"
       },
       {
         "id": "n5-l22-g2",
         "pattern": "V る 時間／約束／用事 が あります",
-        "function": "have time / plans to…"
+        "function": "have time / an appointment to…",
+        "file": "grammar/lesson-22.json"
       },
       {
         "id": "n5-l22-g3",
-        "pattern": "Clause が の (subject in clause)",
-        "function": "subject marker inside a modifying clause"
+        "pattern": "N が V + N（subject inside a clause）",
+        "function": "Subjects inside describing clauses take が",
+        "file": "grammar/lesson-22.json"
       }
     ],
     "kanji": [
@@ -1087,27 +1209,32 @@
       {
         "id": "n5-l23-g1",
         "pattern": "V る／V ない／adj／N の とき、～",
-        "function": "when…"
+        "function": "when…",
+        "file": "grammar/lesson-23.json"
       },
       {
         "id": "n5-l23-g2",
         "pattern": "V る とき vs V た とき",
-        "function": "timing nuance of とき"
+        "function": "Before or after?",
+        "file": "grammar/lesson-23.json"
       },
       {
         "id": "n5-l23-g3",
         "pattern": "V る と、～",
-        "function": "whenever / if (natural consequence)"
+        "function": "whenever / if (natural result)",
+        "file": "grammar/lesson-23.json"
       },
       {
         "id": "n5-l23-g4",
-        "pattern": "N が adj／V",
-        "function": "describing states"
+        "pattern": "N が adj／V（in とき・と clauses）",
+        "function": "Subjects in とき and と clauses take が",
+        "file": "grammar/lesson-23.json"
       },
       {
         "id": "n5-l23-g5",
-        "pattern": "N(place) を V (movement)",
-        "function": "cross / walk along a place"
+        "pattern": "N（place）を V（movement）",
+        "function": "cross / walk along / pass through",
+        "file": "grammar/lesson-23.json"
       }
     ],
     "kanji": [
@@ -1131,17 +1258,20 @@
       {
         "id": "n5-l24-g1",
         "pattern": "くれます",
-        "function": "someone gives (to me)"
+        "function": "someone gives (to me / us)",
+        "file": "grammar/lesson-24.json"
       },
       {
         "id": "n5-l24-g2",
         "pattern": "V て あげます／もらいます／くれます",
-        "function": "do a favor / receive a favor"
+        "function": "Doing favors",
+        "file": "grammar/lesson-24.json"
       },
       {
         "id": "n5-l24-g3",
-        "pattern": "N(person) が V",
-        "function": "who did it (subject focus)"
+        "pattern": "N（person）が V",
+        "function": "Who did it? (subject focus)",
+        "file": "grammar/lesson-24.json"
       }
     ],
     "kanji": [
@@ -1164,23 +1294,27 @@
     "grammar": [
       {
         "id": "n5-l25-g1",
-        "pattern": "plain past ら、～ (たら)",
-        "function": "if… (conditional)"
+        "pattern": "plain past ら、～（たら）",
+        "function": "if… (conditional)",
+        "file": "grammar/lesson-25.json"
       },
       {
         "id": "n5-l25-g2",
-        "pattern": "V たら、～",
-        "function": "when / after… (completed)"
+        "pattern": "V たら、～（when / after）",
+        "function": "when / after … (certain to happen)",
+        "file": "grammar/lesson-25.json"
       },
       {
         "id": "n5-l25-g3",
         "pattern": "V て も／い-adj くても／な-adj・N でも",
-        "function": "even if…"
+        "function": "even if…",
+        "file": "grammar/lesson-25.json"
       },
       {
         "id": "n5-l25-g4",
         "pattern": "もし／いくら",
-        "function": "if (emphasis) / no matter how"
+        "function": "if (emphasis) / no matter how",
+        "file": "grammar/lesson-25.json"
       }
     ],
     "kanji": [
