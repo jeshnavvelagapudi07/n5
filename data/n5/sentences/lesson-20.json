@@ -1,5 +1,292 @@
 {
  "lesson": 20,
  "about": "Original fill-in-the-blank sentences, one per word. choices[answer] is right; shuffle when shown.",
- "questions": []
+ "questions": [
+  {
+   "id": "s-n5-l20-v1",
+   "word": "n5-l20-v1",
+   "q": "ちゅうごくへ いく とき、ビザが （　）か。",
+   "choices": [
+    "いる",
+    "ある",
+    "する",
+    "なる"
+   ],
+   "answer": 0,
+   "en": "Do you need a visa to go to China?"
+  },
+  {
+   "id": "s-n5-l20-v2",
+   "word": "n5-l20-v2",
+   "q": "ことばの いみを じしょで （　）。",
+   "choices": [
+    "しらべる",
+    "しゅうりする",
+    "いる",
+    "なる"
+   ],
+   "answer": 0,
+   "en": "I look up the meaning of the word in a dictionary."
+  },
+  {
+   "id": "s-n5-l20-v3",
+   "word": "n5-l20-v3",
+   "q": "この とけいを （　） ください。うごきません。",
+   "choices": [
+    "しゅうりして",
+    "しらべて",
+    "いって",
+    "なって"
+   ],
+   "answer": 0,
+   "en": "Please repair this watch. It doesn't work."
+  },
+  {
+   "id": "s-n5-l20-v4",
+   "word": "n5-l20-v4",
+   "q": "（　）は きのう あにと えいがを みたよ。",
+   "choices": [
+    "ぼく",
+    "きみ",
+    "くん",
+    "みんな"
+   ],
+   "answer": 0,
+   "en": "I watched a movie with my brother yesterday."
+  },
+  {
+   "id": "s-n5-l20-v5",
+   "word": "n5-l20-v5",
+   "q": "（　）も いっしょに いく？",
+   "choices": [
+    "きみ",
+    "ぼく",
+    "くん",
+    "こっち"
+   ],
+   "answer": 0,
+   "en": "Are you coming along too?"
+  },
+  {
+   "id": "s-n5-l20-v6",
+   "word": "n5-l20-v6",
+   "q": "たなか（　）、いっしょに かえろう。",
+   "choices": [
+    "くん",
+    "ぼく",
+    "きみ",
+    "みんな"
+   ],
+   "answer": 0,
+   "en": "Tanaka, let's go home together."
+  },
+  {
+   "id": "s-n5-l20-v7",
+   "word": "n5-l20-v7",
+   "q": "あした くる？…（　）、いくよ。",
+   "choices": [
+    "うん",
+    "ううん",
+    "けど",
+    "どっち"
+   ],
+   "answer": 0,
+   "en": "Are you coming tomorrow? – Yeah, I'll go."
+  },
+  {
+   "id": "s-n5-l20-v8",
+   "word": "n5-l20-v8",
+   "q": "コーヒー のむ？…（　）、いらない。",
+   "choices": [
+    "ううん",
+    "うん",
+    "けど",
+    "みんなで"
+   ],
+   "answer": 0,
+   "en": "Want some coffee? – Nah, I don't need any."
+  },
+  {
+   "id": "s-n5-l20-v9",
+   "word": "n5-l20-v9",
+   "q": "この （　）の いみは なんですか。",
+   "choices": [
+    "ことば",
+    "ビザ",
+    "きもの",
+    "はじめ"
+   ],
+   "answer": 0,
+   "en": "What does this word mean?"
+  },
+  {
+   "id": "s-n5-l20-v10",
+   "word": "n5-l20-v10",
+   "q": "おしょうがつに （　）を きます。にほんの ふくです。",
+   "choices": [
+    "きもの",
+    "ビザ",
+    "ことば",
+    "おわり"
+   ],
+   "answer": 0,
+   "en": "I wear a kimono at New Year. It's Japanese clothing."
+  },
+  {
+   "id": "s-n5-l20-v11",
+   "word": "n5-l20-v11",
+   "q": "アメリカへ いく とき、（　）が いりますか。",
+   "choices": [
+    "ビザ",
+    "きもの",
+    "ことば",
+    "はじめ"
+   ],
+   "answer": 0,
+   "en": "Do you need a visa when going to America?"
+  },
+  {
+   "id": "s-n5-l20-v12",
+   "word": "n5-l20-v12",
+   "q": "ひとつきの （　）は いそがしいです。１にちから １０かまでです。",
+   "choices": [
+    "はじめ",
+    "おわり",
+    "こっち",
+    "ことば"
+   ],
+   "answer": 0,
+   "en": "The beginning of the month is busy. From the 1st to the 10th."
+  },
+  {
+   "id": "s-n5-l20-v13",
+   "word": "n5-l20-v13",
+   "q": "えいがの （　）は かなしかった。",
+   "choices": [
+    "おわり",
+    "はじめ",
+    "ビザ",
+    "きもの"
+   ],
+   "answer": 0,
+   "en": "The end of the movie was sad."
+  },
+  {
+   "id": "s-n5-l20-v14",
+   "word": "n5-l20-v14",
+   "q": "（　）に きて。ここだよ。",
+   "choices": [
+    "こっち",
+    "そっち",
+    "あっち",
+    "どっち"
+   ],
+   "answer": 0,
+   "en": "Come over here. I'm here."
+  },
+  {
+   "id": "s-n5-l20-v15",
+   "word": "n5-l20-v15",
+   "q": "いま （　）へ いくね。まってて。",
+   "choices": [
+    "そっち",
+    "こっち",
+    "どっち",
+    "みんなで"
+   ],
+   "answer": 0,
+   "en": "I'm coming over to you now. Wait there."
+  },
+  {
+   "id": "s-n5-l20-v16",
+   "word": "n5-l20-v16",
+   "q": "えきは （　）だよ。あの たかい ビルの ちかく。",
+   "choices": [
+    "あっち",
+    "こっち",
+    "そっち",
+    "どっち"
+   ],
+   "answer": 0,
+   "en": "The station is over there. Near that tall building."
+  },
+  {
+   "id": "s-n5-l20-v17",
+   "word": "n5-l20-v17",
+   "q": "コーヒーと こうちゃ、（　）が いい？",
+   "choices": [
+    "どっち",
+    "こっち",
+    "あっち",
+    "みんなで"
+   ],
+   "answer": 0,
+   "en": "Coffee or tea, which do you want?"
+  },
+  {
+   "id": "s-n5-l20-v18",
+   "word": "n5-l20-v18",
+   "q": "しゅうまつ （　） うみへ いこう。",
+   "choices": [
+    "みんなで",
+    "ぼく",
+    "きみ",
+    "どっち"
+   ],
+   "answer": 0,
+   "en": "Let's all go to the beach together this weekend."
+  },
+  {
+   "id": "s-n5-l20-v19",
+   "word": "n5-l20-v19",
+   "q": "この ケーキ、おいしい（　）、たかいね。",
+   "choices": [
+    "けど",
+    "から",
+    "ので",
+    "と"
+   ],
+   "answer": 0,
+   "en": "This cake is tasty, but expensive."
+  },
+  {
+   "id": "s-n5-l20-v20",
+   "word": "n5-l20-v20",
+   "q": "もう たべないの？…うん、（　）。",
+   "choices": [
+    "おなかが いっぱい",
+    "よかったら",
+    "いろいろ",
+    "ううん"
+   ],
+   "answer": 0,
+   "en": "You're not eating any more? – Yeah, I'm full."
+  },
+  {
+   "id": "s-n5-l20-v21",
+   "word": "n5-l20-v21",
+   "q": "（　）、いっしょに いかない？",
+   "choices": [
+    "よかったら",
+    "おなかが いっぱい",
+    "ううん",
+    "けど"
+   ],
+   "answer": 0,
+   "en": "If you like, why don't you come along?"
+  },
+  {
+   "id": "s-n5-l20-v22",
+   "word": "n5-l20-v22",
+   "q": "きょうとで （　） みたよ。おてらや じんじゃや…。",
+   "choices": [
+    "いろいろ",
+    "みんなで",
+    "こっち",
+    "ううん"
+   ],
+   "answer": 0,
+   "en": "I saw lots of things in Kyoto. Temples, shrines…"
+  }
+ ]
 }

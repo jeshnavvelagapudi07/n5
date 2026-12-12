@@ -1,0 +1,129 @@
+# id | sentence with （　） | answer | wrong1 | wrong2 | wrong3 | English
+n5-l18-v1|わたしは にほんごが すこし （　）。|できます|あらいます|すてます|かえます|I can speak a little Japanese.
+n5-l18-v2|ごはんを たべる まえに、てを （　） ください。|あらって|ひいて|すてて|あつめて|Please wash your hands before eating.
+n5-l18-v3|マリアさんは ピアノを （　） ことが できます。|ひく|うたう|あらう|すてる|Maria can play the piano.
+n5-l18-v4|カラオケで にほんの うたを （　） ことが できます。|うたう|ひく|あらう|かえる|I can sing Japanese songs at karaoke.
+n5-l18-v5|わたしの しゅみは きってを （　） ことです。|あつめる|すてる|かえる|あらう|My hobby is collecting stamps.
+n5-l18-v6|ここに ごみを （　）ないで ください。|すて|あつめ|かえ|ひか|Please don't throw garbage here.
+n5-l18-v7|ドルを えんに （　） ことが できますか。|かえる|すてる|うたう|あらう|Can I exchange dollars for yen?
+n5-l18-v8|くるまを （　） ことが できますか。…はい、できます。|うんてんする|よやくする|あつめる|うたう|Can you drive a car? – Yes, I can.
+n5-l18-v9|レストランを （　）。７じに ４にんです。|よやくしました|うんてんしました|あつめました|すてました|I reserved a restaurant. 7 o'clock, for four.
+n5-l18-v10|いもうとは （　）を ひく ことが できます。|ピアノ|うま|にっき|げんきん|My younger sister can play the piano.
+n5-l18-v11|この プールは ５０（　）です。|メートル|まい|だい|かい|This pool is 50 meters.
+n5-l18-v12|カードで はらう ことが できますか。…いいえ、（　）だけです。|げんきん|しゅみ|にっき|ピアノ|Can I pay by card? – No, cash only.
+n5-l18-v13|あなたの （　）は なんですか。…しゃしんを とる ことです。|しゅみ|にっき|げんきん|うま|What's your hobby? – Taking photos.
+n5-l18-v14|まいばん ねる まえに （　）を かきます。|にっき|ピアノ|うま|げんきん|I write in my diary every night before bed.
+n5-l18-v15|わたしは ねる まえに （　）を します。|おいのり|げんきん|ピアノ|うま|I pray before I go to sleep.
+n5-l18-v16|（　）は ぶちょうより したです。|かちょう|しゃちょう|どうぶつ|うま|A section manager is below a department head.
+n5-l18-v17|（　）は かちょうより うえです。|ぶちょう|かちょう|どうぶつ|しゅみ|A department head is above a section manager.
+n5-l18-v18|この かいしゃの （　）は ６０さいです。いちばん うえの ひとです。|しゃちょう|かちょう|うま|しゅみ|This company's president is 60. He's the top person.
+n5-l18-v19|どんな （　）が すきですか。…いぬが すきです。|どうぶつ|しゅみ|にっき|げんきん|What animals do you like? – I like dogs.
+n5-l18-v20|ほっかいどうで （　）に のる ことが できます。|うま|ピアノ|にっき|げんきん|You can ride horses in Hokkaido.
+n5-l18-v21|（　）で ホテルを よやくする ことが できます。|インターネット|げんきん|ピアノ|うま|You can book hotels on the internet.
+n5-l18-v22|どうぶつが すきです。（　） うまが すきです。|とくに|なかなか|ぜひ|へえ|I like animals. I especially like horses.
+n5-l18-v23|わたしの しゅみは うまに のる ことです。…（　）、すごいですね。|へえ|ぜひ|とくに|なかなか|My hobby is horse riding. – Oh, really? That's great.
+n5-l18-v24|わたしの しゅみは おいのりです。…（　）。|それは おもしろいですね|ぜひ|とくに|ふるさと|My hobby is praying. – That's interesting.
+n5-l18-v25|うまの しゃしんは （　） とる ことが できません。|なかなか|とくに|ぜひ|へえ|It's not easy to take photos of horses.
+n5-l18-v26|あの ひとは ９０さいです。…（　）。わかいですね。|ほんとうですか|ぜひ|とくに|なかなか|That person is 90. – Really? They look young.
+n5-l18-v27|わたしの ふるさとに （　） きて ください。|ぜひ|なかなか|とくに|へえ|Please be sure to come to my hometown.
+n5-l18-v28|わたしの （　）は ほっかいどうです。うまが たくさん います。|ふるさと|しゅみ|げんきん|ピアノ|My hometown is in Hokkaido. There are lots of horses.
+n5-l18-v29|（　）は イギリスの ゆうめいな バンドです。|ビートルズ|あきはばら|インターネット|ピアノ|The Beatles are a famous British band.
+n5-l18-v30|でんきせいひんを かいに （　）へ いきます。|あきはばら|ふるさと|ビートルズ|ならこうえん|I'm going to Akihabara to buy electronics.
+n5-l19-v1|ふじさんに （　） ことが ありますか。|のぼった|とまった|そうじした|なった|Have you ever climbed Mt. Fuji?
+n5-l19-v2|きょうとで ふるい りょかんに （　）。|とまりました|のぼりました|なりました|せんたくしました|I stayed at an old inn in Kyoto.
+n5-l19-v3|にちようびは へやを （　）、かいものに いきます。|そうじして|せんたくして|のぼって|なって|On Sunday I clean my room and go shopping.
+n5-l19-v4|てんきが いいですから、（　）します。シャツを あらいます。|せんたく|そうじ|れんしゅう|ダイエット|The weather's good, so I'll do laundry. I'll wash my shirts.
+n5-l19-v5|４がつに なりました。あたたかく （　）。|なりました|のぼりました|とまりました|しました|It's become April. It's gotten warm.
+n5-l19-v6|きのう ３じかんしか ねませんでしたから、（　）です。|ねむい|つよい|よわい|むり|I only slept 3 hours yesterday, so I'm sleepy.
+n5-l19-v7|あの チームは （　）ですから、いつも かちます。|つよい|よわい|ねむい|むり|That team is strong, so they always win.
+n5-l19-v8|わたしは さけに （　）です。すこし のむと、あかく なります。|よわい|つよい|ねむい|からい|I'm weak with alcohol. When I drink a little, I turn red.
+n5-l19-v9|まいにち ピアノの （　）を します。|れんしゅう|ちょうし|ダイエット|ひ|I practice the piano every day.
+n5-l19-v10|ぶちょうと （　）を しました。ボールが とおくまで いきました。|ゴルフ|すもう|おちゃ|ダイエット|I played golf with the department head. The ball went far.
+n5-l19-v11|（　）を みに いった ことが ありますか。おおきい ひとが たくさん います。|すもう|ゴルフ|おちゃ|ダイエット|Have you ever been to see sumo? There are lots of big people.
+n5-l19-v12|（　）を ならって います。にほんの でんとうです。|おちゃ|ゴルフ|ダイエット|ちょうし|I'm learning the tea ceremony. It's a Japanese tradition.
+n5-l19-v13|あめの （　）は うちで ほんを よみます。|ひ|ちょうし|いちど|ダイエット|On rainy days I read books at home.
+n5-l19-v14|からだの （　）は どうですか。…おかげさまで、よく なりました。|ちょうし|ひ|れんしゅう|おちゃ|How are you feeling? – Thankfully, I've gotten better.
+n5-l19-v15|すもうを （　） みたいです。|いちど|いちども|だんだん|もうすぐ|I'd like to see sumo once.
+n5-l19-v16|ふじさんに （　） のぼった ことが ありません。|いちども|いちど|だんだん|もうすぐ|I've never once climbed Mt. Fuji.
+n5-l19-v17|にほんごが （　） じょうずに なりました。|だんだん|いちども|いちど|もうすぐ|My Japanese has gradually gotten better.
+n5-l19-v18|（　） なつやすみですね。…ええ、たのしみです。|もうすぐ|いちども|だんだん|いちど|Summer vacation is coming soon. – Yes, I'm looking forward to it.
+n5-l19-v19|おげんきですか。…ええ、（　）。|おかげさまで|かんぱい|いちども|でも|How are you? – Fine, thank you.
+n5-l19-v20|ダイエットは たいへんです。（　）、がんばります。|でも|ですから|それから|そして|Dieting is hard. But I'll do my best.
+n5-l19-v21|みなさん、グラスを もって ください。（　）！|かんぱい|おかげさまで|ダイエット|いちども|Everyone, please raise your glasses. Cheers!
+n5-l19-v22|あまい ものは たべません。いま （　）を して います。|ダイエット|ゴルフ|すもう|おちゃ|I don't eat sweets. I'm on a diet now.
+n5-l19-v23|１にちで ふじさんに のぼるのは （　）です。|むり|ねむい|つよい|ひ|Climbing Mt. Fuji in one day is impossible.
+n5-l19-v24|やさいと くだものは （　）です。|からだに いい|ねむい|よわい|むり|Vegetables and fruit are good for your body.
+n5-l19-v25|（　）は とうきょうで いちばん たかい たてものです。|とうきょうスカイツリー|ふじさん|きんかくじ|ならこうえん|Tokyo Skytree is the tallest structure in Tokyo.
+n5-l19-v26|ふじさんの えで ゆうめいな ひとは （　）です。|かつしかほくさい|アインシュタイン|ガリレオ|ビートルズ|The person famous for Mt. Fuji pictures is Katsushika Hokusai.
+n5-l20-v1|ちゅうごくへ いく とき、ビザが （　）か。|いる|ある|する|なる|Do you need a visa to go to China?
+n5-l20-v2|ことばの いみを じしょで （　）。|しらべる|しゅうりする|いる|なる|I look up the meaning of the word in a dictionary.
+n5-l20-v3|この とけいを （　） ください。うごきません。|しゅうりして|しらべて|いって|なって|Please repair this watch. It doesn't work.
+n5-l20-v4|（　）は きのう あにと えいがを みたよ。|ぼく|きみ|くん|みんな|I watched a movie with my brother yesterday.
+n5-l20-v5|（　）も いっしょに いく？|きみ|ぼく|くん|こっち|Are you coming along too?
+n5-l20-v6|たなか（　）、いっしょに かえろう。|くん|ぼく|きみ|みんな|Tanaka, let's go home together.
+n5-l20-v7|あした くる？…（　）、いくよ。|うん|ううん|けど|どっち|Are you coming tomorrow? – Yeah, I'll go.
+n5-l20-v8|コーヒー のむ？…（　）、いらない。|ううん|うん|けど|みんなで|Want some coffee? – Nah, I don't need any.
+n5-l20-v9|この （　）の いみは なんですか。|ことば|ビザ|きもの|はじめ|What does this word mean?
+n5-l20-v10|おしょうがつに （　）を きます。にほんの ふくです。|きもの|ビザ|ことば|おわり|I wear a kimono at New Year. It's Japanese clothing.
+n5-l20-v11|アメリカへ いく とき、（　）が いりますか。|ビザ|きもの|ことば|はじめ|Do you need a visa when going to America?
+n5-l20-v12|ひとつきの （　）は いそがしいです。１にちから １０かまでです。|はじめ|おわり|こっち|ことば|The beginning of the month is busy. From the 1st to the 10th.
+n5-l20-v13|えいがの （　）は かなしかった。|おわり|はじめ|ビザ|きもの|The end of the movie was sad.
+n5-l20-v14|（　）に きて。ここだよ。|こっち|そっち|あっち|どっち|Come over here. I'm here.
+n5-l20-v15|いま （　）へ いくね。まってて。|そっち|こっち|どっち|みんなで|I'm coming over to you now. Wait there.
+n5-l20-v16|えきは （　）だよ。あの たかい ビルの ちかく。|あっち|こっち|そっち|どっち|The station is over there. Near that tall building.
+n5-l20-v17|コーヒーと こうちゃ、（　）が いい？|どっち|こっち|あっち|みんなで|Coffee or tea, which do you want?
+n5-l20-v18|しゅうまつ （　） うみへ いこう。|みんなで|ぼく|きみ|どっち|Let's all go to the beach together this weekend.
+n5-l20-v19|この ケーキ、おいしい（　）、たかいね。|けど|から|ので|と|This cake is tasty, but expensive.
+n5-l20-v20|もう たべないの？…うん、（　）。|おなかが いっぱい|よかったら|いろいろ|ううん|You're not eating any more? – Yeah, I'm full.
+n5-l20-v21|（　）、いっしょに いかない？|よかったら|おなかが いっぱい|ううん|けど|If you like, why don't you come along?
+n5-l20-v22|きょうとで （　） みたよ。おてらや じんじゃや…。|いろいろ|みんなで|こっち|ううん|I saw lots of things in Kyoto. Temples, shrines…
+n5-l21-v1|あしたは あめが ふると （　）。|おもいます|いいます|かちます|うごきます|I think it will rain tomorrow.
+n5-l21-v2|ねる まえに 「おやすみなさい」と （　）。|いいます|おもいます|まけます|やめます|Before sleeping you say "oyasuminasai".
+n5-l21-v3|きのうの しあいは どちらが （　）か。…にほんが かちました。|かちました|まけました|うごきました|やめました|Who won yesterday's match? – Japan won.
+n5-l21-v4|ざんねんですが、わたしたちの チームは （　）。|まけました|かちました|おもいました|いいました|Unfortunately our team lost.
+n5-l21-v5|７がつに おおさかで おまつりが （　）。|あります|います|いいます|おもいます|There's a festival in Osaka in July.
+n5-l21-v6|この じしょは とても （　）。|やくに たちます|きを つけます|うごきます|まけます|This dictionary is very useful.
+n5-l21-v7|この とけいは （　）。でんちが ありません。|うごきません|まけません|かちません|いいません|This clock doesn't move. It has no battery.
+n5-l21-v8|たばこは からだに わるいですから、（　） ほうが いいです。|やめた|うごいた|まけた|かった|Smoking is bad for your body, so you'd better quit.
+n5-l21-v9|くるまが おおいですから、（　） ください。|きを つけて|やくに たって|まけて|かって|There are lots of cars, so please be careful.
+n5-l21-v10|らいねん アメリカへ （　） つもりです。|りゅうがくする|うごく|まける|かつ|I plan to study abroad in America next year.
+n5-l21-v11|つかわない ものを かうのは おかねの （　）です。|むだ|ふべん|ほんとう|すごい|Buying things you don't use is a waste of money.
+n5-l21-v12|えきから とおいですから、（　）です。|ふべん|むだ|てんさい|すごい|It's far from the station, so it's inconvenient.
+n5-l21-v13|あの ひとは ５０メートルを ６びょうで はしります。（　）ですね。|すごい|ふべん|むだ|うそ|That person runs 50 m in 6 seconds. Amazing.
+n5-l21-v14|それは （　）ですか。…ええ、ほんとうですよ。|ほんとう|うそ|ゆめ|いけん|Is that true? – Yes, it's true.
+n5-l21-v15|わたしは １００さいです。…（　）でしょう！|うそ|ほんとう|ゆめ|はなし|I'm 100 years old. – That's a lie!
+n5-l21-v16|にほんの （　）は せかいで ゆうめいです。トヨタや ホンダなど。|じどうしゃ|こうつう|ぶっか|ほうそう|Japanese cars are famous around the world. Toyota, Honda and so on.
+n5-l21-v17|とうきょうは （　）が べんりです。でんしゃが おおいです。|こうつう|ぶっか|ゆめ|うそ|Transport in Tokyo is convenient. There are many trains.
+n5-l21-v18|とうきょうは （　）が たかいです。|ぶっか|こうつう|ほうそう|うそ|Prices are high in Tokyo.
+n5-l21-v19|この しあいは テレビで （　）します。|ほうそう|ぶっか|ゆめ|うそ|This match will be broadcast on TV.
+n5-l21-v20|まいあさ テレビで （　）を みます。|ニュース|ゆめ|うそ|いけん|I watch the news on TV every morning.
+n5-l21-v21|にほんの （　）は せかいで にんきが あります。ジブリなど。|アニメ|ニュース|ぶっか|こうつう|Japanese anime is popular around the world. Ghibli and so on.
+n5-l21-v22|でんしゃで （　）を よむ ひとが おおいです。|マンガ|ほうそう|ぶっか|ちきゅう|Many people read manga on the train.
+n5-l21-v23|この くるまの （　）は すてきですね。|デザイン|ニュース|ほうそう|ぶっか|This car's design is lovely, isn't it.
+n5-l21-v24|わたしの （　）は いしゃに なる ことです。|ゆめ|うそ|ぶっか|こうつう|My dream is to become a doctor.
+n5-l21-v25|アインシュタインは （　）だと おもいます。|てんさい|しあい|ぶっか|ちきゅう|I think Einstein was a genius.
+n5-l21-v26|きのうの サッカーの （　）は どうでしたか。|しあい|てんさい|うそ|ゆめ|How was yesterday's soccer match?
+n5-l21-v27|この けいかくに ついて あなたの （　）を きかせて ください。|いけん|しあい|てんさい|つき|Please tell me your opinion about this plan.
+n5-l21-v28|しゃちょうの （　）は ながかったです。|はなし|ゆめ|つき|ちきゅう|The president's talk was long.
+n5-l21-v29|（　）は あおくて、きれいです。|ちきゅう|うそ|ぶっか|しあい|The Earth is blue and beautiful.
+n5-l21-v30|こんばん （　）が きれいですね。|つき|ちきゅう|ニュース|しあい|The moon is beautiful tonight.
+n5-l21-v31|（　） いそがしいですから、あまり ねて いません。|さいきん|たぶん|きっと|そんなに|I've been busy lately, so I'm not sleeping much.
+n5-l21-v32|やまださんは （　） こないと おもいます。|たぶん|さいきん|ほんとうに|そんなに|I think Mr. Yamada probably won't come.
+n5-l21-v33|あした （　） はれると おもいます。|きっと|さいきん|そんなに|ほんとうに|I'm sure it'll be sunny tomorrow.
+n5-l21-v34|きょうは （　） ありがとう ございました。|ほんとうに|たぶん|さいきん|きっと|Thank you so much for today.
+n5-l21-v35|この みせは （　） たかくないです。|そんなに|ほんとうに|きっと|さいきん|This shop isn't that expensive.
+n5-l21-v36|にほんの アニメ（　） どう おもいますか。|に ついて|まで|から|ごろ|What do you think about Japanese anime?
+n5-l21-v37|やまださん、（　）。…ええ、２ねんぶりですね。|ひさしぶりですね|もちろん|おだいじに|かんぱい|Mr. Yamada, long time no see. – Yes, it's been 2 years.
+n5-l21-v38|ちょっと コーヒー（　）。|でも のみませんか|もう かえらないと|ひさしぶりですね|もちろん|How about a coffee or something?
+n5-l21-v39|いっしょに いきますか。…（　）。いきますよ。|もちろん|ひさしぶりですね|たぶん|そんなに|Are you coming with us? – Of course. I'll go.
+n5-l21-v40|あ、もう １０じですね。（　）。|もう かえらないと……|ひさしぶりですね|もちろん|でも のみませんか|Oh, it's already 10. I have to go home…
+n5-l21-v41|（　）は ゆうめいな ドイツの かがくしゃです。|アインシュタイン|ガガーリン|キャプテン・クック|かぐやひめ|Einstein is a famous German scientist.
+n5-l21-v42|（　）は はじめて うちゅうへ いった ひとです。|ガガーリン|ガリレオ|フランクリン|アインシュタイン|Gagarin was the first person to go to space.
+n5-l21-v43|（　）は 「ちきゅうは うごく」と いいました。|ガリレオ|ガガーリン|かぐやひめ|キャプテン・クック|Galileo said "the Earth moves".
+n5-l21-v44|（　）は 「わたしには ゆめが ある」と いいました。|キングぼくし|ガリレオ|ガガーリン|かぐやひめ|Dr. King said "I have a dream".
+n5-l21-v45|かみなりの じっけんで ゆうめいな ひとは （　）です。|フランクリン|ガガーリン|かぐやひめ|キャプテン・クック|The person famous for the lightning experiment is Franklin.
+n5-l21-v46|むかしばなしの （　）は つきへ かえりました。|かぐやひめ|ガリレオ|フランクリン|アインシュタイン|Kaguya-hime in the folk tale went back to the moon.
+n5-l21-v47|７がつに おおさかで （　）が あります。ふねが たくさん でます。|てんじんまつり|ゆきまつり|ぎおんまつり|おしょうがつ|The Tenjin Festival is held in Osaka in July. Lots of boats come out.
+n5-l21-v48|ならの （　）は さくらで ゆうめいです。|よしのやま|ふじさん|あきはばら|うめだ|Mt. Yoshino in Nara is famous for cherry blossoms.
+n5-l21-v49|オーストラリアには （　）が います。|カンガルー|パンダ|うま|ぞう|There are kangaroos in Australia.
+n5-l21-v50|（　）は オーストラリアへ ふねで いきました。|キャプテン・クック|ガガーリン|ガリレオ|かぐやひめ|Captain Cook went to Australia by ship.

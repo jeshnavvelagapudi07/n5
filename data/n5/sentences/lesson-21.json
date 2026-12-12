@@ -1,5 +1,656 @@
 {
  "lesson": 21,
  "about": "Original fill-in-the-blank sentences, one per word. choices[answer] is right; shuffle when shown.",
- "questions": []
+ "questions": [
+  {
+   "id": "s-n5-l21-v1",
+   "word": "n5-l21-v1",
+   "q": "あしたは あめが ふると （　）。",
+   "choices": [
+    "おもいます",
+    "いいます",
+    "かちます",
+    "うごきます"
+   ],
+   "answer": 0,
+   "en": "I think it will rain tomorrow."
+  },
+  {
+   "id": "s-n5-l21-v2",
+   "word": "n5-l21-v2",
+   "q": "ねる まえに 「おやすみなさい」と （　）。",
+   "choices": [
+    "いいます",
+    "おもいます",
+    "まけます",
+    "やめます"
+   ],
+   "answer": 0,
+   "en": "Before sleeping you say \"oyasuminasai\"."
+  },
+  {
+   "id": "s-n5-l21-v3",
+   "word": "n5-l21-v3",
+   "q": "きのうの しあいは どちらが （　）か。…にほんが かちました。",
+   "choices": [
+    "かちました",
+    "まけました",
+    "うごきました",
+    "やめました"
+   ],
+   "answer": 0,
+   "en": "Who won yesterday's match? – Japan won."
+  },
+  {
+   "id": "s-n5-l21-v4",
+   "word": "n5-l21-v4",
+   "q": "ざんねんですが、わたしたちの チームは （　）。",
+   "choices": [
+    "まけました",
+    "かちました",
+    "おもいました",
+    "いいました"
+   ],
+   "answer": 0,
+   "en": "Unfortunately our team lost."
+  },
+  {
+   "id": "s-n5-l21-v5",
+   "word": "n5-l21-v5",
+   "q": "７がつに おおさかで おまつりが （　）。",
+   "choices": [
+    "あります",
+    "います",
+    "いいます",
+    "おもいます"
+   ],
+   "answer": 0,
+   "en": "There's a festival in Osaka in July."
+  },
+  {
+   "id": "s-n5-l21-v6",
+   "word": "n5-l21-v6",
+   "q": "この じしょは とても （　）。",
+   "choices": [
+    "やくに たちます",
+    "きを つけます",
+    "うごきます",
+    "まけます"
+   ],
+   "answer": 0,
+   "en": "This dictionary is very useful."
+  },
+  {
+   "id": "s-n5-l21-v7",
+   "word": "n5-l21-v7",
+   "q": "この とけいは （　）。でんちが ありません。",
+   "choices": [
+    "うごきません",
+    "まけません",
+    "かちません",
+    "いいません"
+   ],
+   "answer": 0,
+   "en": "This clock doesn't move. It has no battery."
+  },
+  {
+   "id": "s-n5-l21-v8",
+   "word": "n5-l21-v8",
+   "q": "たばこは からだに わるいですから、（　） ほうが いいです。",
+   "choices": [
+    "やめた",
+    "うごいた",
+    "まけた",
+    "かった"
+   ],
+   "answer": 0,
+   "en": "Smoking is bad for your body, so you'd better quit."
+  },
+  {
+   "id": "s-n5-l21-v9",
+   "word": "n5-l21-v9",
+   "q": "くるまが おおいですから、（　） ください。",
+   "choices": [
+    "きを つけて",
+    "やくに たって",
+    "まけて",
+    "かって"
+   ],
+   "answer": 0,
+   "en": "There are lots of cars, so please be careful."
+  },
+  {
+   "id": "s-n5-l21-v10",
+   "word": "n5-l21-v10",
+   "q": "らいねん アメリカへ （　） つもりです。",
+   "choices": [
+    "りゅうがくする",
+    "うごく",
+    "まける",
+    "かつ"
+   ],
+   "answer": 0,
+   "en": "I plan to study abroad in America next year."
+  },
+  {
+   "id": "s-n5-l21-v11",
+   "word": "n5-l21-v11",
+   "q": "つかわない ものを かうのは おかねの （　）です。",
+   "choices": [
+    "むだ",
+    "ふべん",
+    "ほんとう",
+    "すごい"
+   ],
+   "answer": 0,
+   "en": "Buying things you don't use is a waste of money."
+  },
+  {
+   "id": "s-n5-l21-v12",
+   "word": "n5-l21-v12",
+   "q": "えきから とおいですから、（　）です。",
+   "choices": [
+    "ふべん",
+    "むだ",
+    "てんさい",
+    "すごい"
+   ],
+   "answer": 0,
+   "en": "It's far from the station, so it's inconvenient."
+  },
+  {
+   "id": "s-n5-l21-v13",
+   "word": "n5-l21-v13",
+   "q": "あの ひとは ５０メートルを ６びょうで はしります。（　）ですね。",
+   "choices": [
+    "すごい",
+    "ふべん",
+    "むだ",
+    "うそ"
+   ],
+   "answer": 0,
+   "en": "That person runs 50 m in 6 seconds. Amazing."
+  },
+  {
+   "id": "s-n5-l21-v14",
+   "word": "n5-l21-v14",
+   "q": "それは （　）ですか。…ええ、ほんとうですよ。",
+   "choices": [
+    "ほんとう",
+    "うそ",
+    "ゆめ",
+    "いけん"
+   ],
+   "answer": 0,
+   "en": "Is that true? – Yes, it's true."
+  },
+  {
+   "id": "s-n5-l21-v15",
+   "word": "n5-l21-v15",
+   "q": "わたしは １００さいです。…（　）でしょう！",
+   "choices": [
+    "うそ",
+    "ほんとう",
+    "ゆめ",
+    "はなし"
+   ],
+   "answer": 0,
+   "en": "I'm 100 years old. – That's a lie!"
+  },
+  {
+   "id": "s-n5-l21-v16",
+   "word": "n5-l21-v16",
+   "q": "にほんの （　）は せかいで ゆうめいです。トヨタや ホンダなど。",
+   "choices": [
+    "じどうしゃ",
+    "こうつう",
+    "ぶっか",
+    "ほうそう"
+   ],
+   "answer": 0,
+   "en": "Japanese cars are famous around the world. Toyota, Honda and so on."
+  },
+  {
+   "id": "s-n5-l21-v17",
+   "word": "n5-l21-v17",
+   "q": "とうきょうは （　）が べんりです。でんしゃが おおいです。",
+   "choices": [
+    "こうつう",
+    "ぶっか",
+    "ゆめ",
+    "うそ"
+   ],
+   "answer": 0,
+   "en": "Transport in Tokyo is convenient. There are many trains."
+  },
+  {
+   "id": "s-n5-l21-v18",
+   "word": "n5-l21-v18",
+   "q": "とうきょうは （　）が たかいです。",
+   "choices": [
+    "ぶっか",
+    "こうつう",
+    "ほうそう",
+    "うそ"
+   ],
+   "answer": 0,
+   "en": "Prices are high in Tokyo."
+  },
+  {
+   "id": "s-n5-l21-v19",
+   "word": "n5-l21-v19",
+   "q": "この しあいは テレビで （　）します。",
+   "choices": [
+    "ほうそう",
+    "ぶっか",
+    "ゆめ",
+    "うそ"
+   ],
+   "answer": 0,
+   "en": "This match will be broadcast on TV."
+  },
+  {
+   "id": "s-n5-l21-v20",
+   "word": "n5-l21-v20",
+   "q": "まいあさ テレビで （　）を みます。",
+   "choices": [
+    "ニュース",
+    "ゆめ",
+    "うそ",
+    "いけん"
+   ],
+   "answer": 0,
+   "en": "I watch the news on TV every morning."
+  },
+  {
+   "id": "s-n5-l21-v21",
+   "word": "n5-l21-v21",
+   "q": "にほんの （　）は せかいで にんきが あります。ジブリなど。",
+   "choices": [
+    "アニメ",
+    "ニュース",
+    "ぶっか",
+    "こうつう"
+   ],
+   "answer": 0,
+   "en": "Japanese anime is popular around the world. Ghibli and so on."
+  },
+  {
+   "id": "s-n5-l21-v22",
+   "word": "n5-l21-v22",
+   "q": "でんしゃで （　）を よむ ひとが おおいです。",
+   "choices": [
+    "マンガ",
+    "ほうそう",
+    "ぶっか",
+    "ちきゅう"
+   ],
+   "answer": 0,
+   "en": "Many people read manga on the train."
+  },
+  {
+   "id": "s-n5-l21-v23",
+   "word": "n5-l21-v23",
+   "q": "この くるまの （　）は すてきですね。",
+   "choices": [
+    "デザイン",
+    "ニュース",
+    "ほうそう",
+    "ぶっか"
+   ],
+   "answer": 0,
+   "en": "This car's design is lovely, isn't it."
+  },
+  {
+   "id": "s-n5-l21-v24",
+   "word": "n5-l21-v24",
+   "q": "わたしの （　）は いしゃに なる ことです。",
+   "choices": [
+    "ゆめ",
+    "うそ",
+    "ぶっか",
+    "こうつう"
+   ],
+   "answer": 0,
+   "en": "My dream is to become a doctor."
+  },
+  {
+   "id": "s-n5-l21-v25",
+   "word": "n5-l21-v25",
+   "q": "アインシュタインは （　）だと おもいます。",
+   "choices": [
+    "てんさい",
+    "しあい",
+    "ぶっか",
+    "ちきゅう"
+   ],
+   "answer": 0,
+   "en": "I think Einstein was a genius."
+  },
+  {
+   "id": "s-n5-l21-v26",
+   "word": "n5-l21-v26",
+   "q": "きのうの サッカーの （　）は どうでしたか。",
+   "choices": [
+    "しあい",
+    "てんさい",
+    "うそ",
+    "ゆめ"
+   ],
+   "answer": 0,
+   "en": "How was yesterday's soccer match?"
+  },
+  {
+   "id": "s-n5-l21-v27",
+   "word": "n5-l21-v27",
+   "q": "この けいかくに ついて あなたの （　）を きかせて ください。",
+   "choices": [
+    "いけん",
+    "しあい",
+    "てんさい",
+    "つき"
+   ],
+   "answer": 0,
+   "en": "Please tell me your opinion about this plan."
+  },
+  {
+   "id": "s-n5-l21-v28",
+   "word": "n5-l21-v28",
+   "q": "しゃちょうの （　）は ながかったです。",
+   "choices": [
+    "はなし",
+    "ゆめ",
+    "つき",
+    "ちきゅう"
+   ],
+   "answer": 0,
+   "en": "The president's talk was long."
+  },
+  {
+   "id": "s-n5-l21-v29",
+   "word": "n5-l21-v29",
+   "q": "（　）は あおくて、きれいです。",
+   "choices": [
+    "ちきゅう",
+    "うそ",
+    "ぶっか",
+    "しあい"
+   ],
+   "answer": 0,
+   "en": "The Earth is blue and beautiful."
+  },
+  {
+   "id": "s-n5-l21-v30",
+   "word": "n5-l21-v30",
+   "q": "こんばん （　）が きれいですね。",
+   "choices": [
+    "つき",
+    "ちきゅう",
+    "ニュース",
+    "しあい"
+   ],
+   "answer": 0,
+   "en": "The moon is beautiful tonight."
+  },
+  {
+   "id": "s-n5-l21-v31",
+   "word": "n5-l21-v31",
+   "q": "（　） いそがしいですから、あまり ねて いません。",
+   "choices": [
+    "さいきん",
+    "たぶん",
+    "きっと",
+    "そんなに"
+   ],
+   "answer": 0,
+   "en": "I've been busy lately, so I'm not sleeping much."
+  },
+  {
+   "id": "s-n5-l21-v32",
+   "word": "n5-l21-v32",
+   "q": "やまださんは （　） こないと おもいます。",
+   "choices": [
+    "たぶん",
+    "さいきん",
+    "ほんとうに",
+    "そんなに"
+   ],
+   "answer": 0,
+   "en": "I think Mr. Yamada probably won't come."
+  },
+  {
+   "id": "s-n5-l21-v33",
+   "word": "n5-l21-v33",
+   "q": "あした （　） はれると おもいます。",
+   "choices": [
+    "きっと",
+    "さいきん",
+    "そんなに",
+    "ほんとうに"
+   ],
+   "answer": 0,
+   "en": "I'm sure it'll be sunny tomorrow."
+  },
+  {
+   "id": "s-n5-l21-v34",
+   "word": "n5-l21-v34",
+   "q": "きょうは （　） ありがとう ございました。",
+   "choices": [
+    "ほんとうに",
+    "たぶん",
+    "さいきん",
+    "きっと"
+   ],
+   "answer": 0,
+   "en": "Thank you so much for today."
+  },
+  {
+   "id": "s-n5-l21-v35",
+   "word": "n5-l21-v35",
+   "q": "この みせは （　） たかくないです。",
+   "choices": [
+    "そんなに",
+    "ほんとうに",
+    "きっと",
+    "さいきん"
+   ],
+   "answer": 0,
+   "en": "This shop isn't that expensive."
+  },
+  {
+   "id": "s-n5-l21-v36",
+   "word": "n5-l21-v36",
+   "q": "にほんの アニメ（　） どう おもいますか。",
+   "choices": [
+    "に ついて",
+    "まで",
+    "から",
+    "ごろ"
+   ],
+   "answer": 0,
+   "en": "What do you think about Japanese anime?"
+  },
+  {
+   "id": "s-n5-l21-v37",
+   "word": "n5-l21-v37",
+   "q": "やまださん、（　）。…ええ、２ねんぶりですね。",
+   "choices": [
+    "ひさしぶりですね",
+    "もちろん",
+    "おだいじに",
+    "かんぱい"
+   ],
+   "answer": 0,
+   "en": "Mr. Yamada, long time no see. – Yes, it's been 2 years."
+  },
+  {
+   "id": "s-n5-l21-v38",
+   "word": "n5-l21-v38",
+   "q": "ちょっと コーヒー（　）。",
+   "choices": [
+    "でも のみませんか",
+    "もう かえらないと",
+    "ひさしぶりですね",
+    "もちろん"
+   ],
+   "answer": 0,
+   "en": "How about a coffee or something?"
+  },
+  {
+   "id": "s-n5-l21-v39",
+   "word": "n5-l21-v39",
+   "q": "いっしょに いきますか。…（　）。いきますよ。",
+   "choices": [
+    "もちろん",
+    "ひさしぶりですね",
+    "たぶん",
+    "そんなに"
+   ],
+   "answer": 0,
+   "en": "Are you coming with us? – Of course. I'll go."
+  },
+  {
+   "id": "s-n5-l21-v40",
+   "word": "n5-l21-v40",
+   "q": "あ、もう １０じですね。（　）。",
+   "choices": [
+    "もう かえらないと……",
+    "ひさしぶりですね",
+    "もちろん",
+    "でも のみませんか"
+   ],
+   "answer": 0,
+   "en": "Oh, it's already 10. I have to go home…"
+  },
+  {
+   "id": "s-n5-l21-v41",
+   "word": "n5-l21-v41",
+   "q": "（　）は ゆうめいな ドイツの かがくしゃです。",
+   "choices": [
+    "アインシュタイン",
+    "ガガーリン",
+    "キャプテン・クック",
+    "かぐやひめ"
+   ],
+   "answer": 0,
+   "en": "Einstein is a famous German scientist."
+  },
+  {
+   "id": "s-n5-l21-v42",
+   "word": "n5-l21-v42",
+   "q": "（　）は はじめて うちゅうへ いった ひとです。",
+   "choices": [
+    "ガガーリン",
+    "ガリレオ",
+    "フランクリン",
+    "アインシュタイン"
+   ],
+   "answer": 0,
+   "en": "Gagarin was the first person to go to space."
+  },
+  {
+   "id": "s-n5-l21-v43",
+   "word": "n5-l21-v43",
+   "q": "（　）は 「ちきゅうは うごく」と いいました。",
+   "choices": [
+    "ガリレオ",
+    "ガガーリン",
+    "かぐやひめ",
+    "キャプテン・クック"
+   ],
+   "answer": 0,
+   "en": "Galileo said \"the Earth moves\"."
+  },
+  {
+   "id": "s-n5-l21-v44",
+   "word": "n5-l21-v44",
+   "q": "（　）は 「わたしには ゆめが ある」と いいました。",
+   "choices": [
+    "キングぼくし",
+    "ガリレオ",
+    "ガガーリン",
+    "かぐやひめ"
+   ],
+   "answer": 0,
+   "en": "Dr. King said \"I have a dream\"."
+  },
+  {
+   "id": "s-n5-l21-v45",
+   "word": "n5-l21-v45",
+   "q": "かみなりの じっけんで ゆうめいな ひとは （　）です。",
+   "choices": [
+    "フランクリン",
+    "ガガーリン",
+    "かぐやひめ",
+    "キャプテン・クック"
+   ],
+   "answer": 0,
+   "en": "The person famous for the lightning experiment is Franklin."
+  },
+  {
+   "id": "s-n5-l21-v46",
+   "word": "n5-l21-v46",
+   "q": "むかしばなしの （　）は つきへ かえりました。",
+   "choices": [
+    "かぐやひめ",
+    "ガリレオ",
+    "フランクリン",
+    "アインシュタイン"
+   ],
+   "answer": 0,
+   "en": "Kaguya-hime in the folk tale went back to the moon."
+  },
+  {
+   "id": "s-n5-l21-v47",
+   "word": "n5-l21-v47",
+   "q": "７がつに おおさかで （　）が あります。ふねが たくさん でます。",
+   "choices": [
+    "てんじんまつり",
+    "ゆきまつり",
+    "ぎおんまつり",
+    "おしょうがつ"
+   ],
+   "answer": 0,
+   "en": "The Tenjin Festival is held in Osaka in July. Lots of boats come out."
+  },
+  {
+   "id": "s-n5-l21-v48",
+   "word": "n5-l21-v48",
+   "q": "ならの （　）は さくらで ゆうめいです。",
+   "choices": [
+    "よしのやま",
+    "ふじさん",
+    "あきはばら",
+    "うめだ"
+   ],
+   "answer": 0,
+   "en": "Mt. Yoshino in Nara is famous for cherry blossoms."
+  },
+  {
+   "id": "s-n5-l21-v49",
+   "word": "n5-l21-v49",
+   "q": "オーストラリアには （　）が います。",
+   "choices": [
+    "カンガルー",
+    "パンダ",
+    "うま",
+    "ぞう"
+   ],
+   "answer": 0,
+   "en": "There are kangaroos in Australia."
+  },
+  {
+   "id": "s-n5-l21-v50",
+   "word": "n5-l21-v50",
+   "q": "（　）は オーストラリアへ ふねで いきました。",
+   "choices": [
+    "キャプテン・クック",
+    "ガガーリン",
+    "ガリレオ",
+    "かぐやひめ"
+   ],
+   "answer": 0,
+   "en": "Captain Cook went to Australia by ship."
+  }
+ ]
 }

@@ -1,5 +1,396 @@
 {
  "lesson": 18,
  "about": "Original fill-in-the-blank sentences, one per word. choices[answer] is right; shuffle when shown.",
- "questions": []
+ "questions": [
+  {
+   "id": "s-n5-l18-v1",
+   "word": "n5-l18-v1",
+   "q": "わたしは にほんごが すこし （　）。",
+   "choices": [
+    "できます",
+    "あらいます",
+    "すてます",
+    "かえます"
+   ],
+   "answer": 0,
+   "en": "I can speak a little Japanese."
+  },
+  {
+   "id": "s-n5-l18-v2",
+   "word": "n5-l18-v2",
+   "q": "ごはんを たべる まえに、てを （　） ください。",
+   "choices": [
+    "あらって",
+    "ひいて",
+    "すてて",
+    "あつめて"
+   ],
+   "answer": 0,
+   "en": "Please wash your hands before eating."
+  },
+  {
+   "id": "s-n5-l18-v3",
+   "word": "n5-l18-v3",
+   "q": "マリアさんは ピアノを （　） ことが できます。",
+   "choices": [
+    "ひく",
+    "うたう",
+    "あらう",
+    "すてる"
+   ],
+   "answer": 0,
+   "en": "Maria can play the piano."
+  },
+  {
+   "id": "s-n5-l18-v4",
+   "word": "n5-l18-v4",
+   "q": "カラオケで にほんの うたを （　） ことが できます。",
+   "choices": [
+    "うたう",
+    "ひく",
+    "あらう",
+    "かえる"
+   ],
+   "answer": 0,
+   "en": "I can sing Japanese songs at karaoke."
+  },
+  {
+   "id": "s-n5-l18-v5",
+   "word": "n5-l18-v5",
+   "q": "わたしの しゅみは きってを （　） ことです。",
+   "choices": [
+    "あつめる",
+    "すてる",
+    "かえる",
+    "あらう"
+   ],
+   "answer": 0,
+   "en": "My hobby is collecting stamps."
+  },
+  {
+   "id": "s-n5-l18-v6",
+   "word": "n5-l18-v6",
+   "q": "ここに ごみを （　）ないで ください。",
+   "choices": [
+    "すて",
+    "あつめ",
+    "かえ",
+    "ひか"
+   ],
+   "answer": 0,
+   "en": "Please don't throw garbage here."
+  },
+  {
+   "id": "s-n5-l18-v7",
+   "word": "n5-l18-v7",
+   "q": "ドルを えんに （　） ことが できますか。",
+   "choices": [
+    "かえる",
+    "すてる",
+    "うたう",
+    "あらう"
+   ],
+   "answer": 0,
+   "en": "Can I exchange dollars for yen?"
+  },
+  {
+   "id": "s-n5-l18-v8",
+   "word": "n5-l18-v8",
+   "q": "くるまを （　） ことが できますか。…はい、できます。",
+   "choices": [
+    "うんてんする",
+    "よやくする",
+    "あつめる",
+    "うたう"
+   ],
+   "answer": 0,
+   "en": "Can you drive a car? – Yes, I can."
+  },
+  {
+   "id": "s-n5-l18-v9",
+   "word": "n5-l18-v9",
+   "q": "レストランを （　）。７じに ４にんです。",
+   "choices": [
+    "よやくしました",
+    "うんてんしました",
+    "あつめました",
+    "すてました"
+   ],
+   "answer": 0,
+   "en": "I reserved a restaurant. 7 o'clock, for four."
+  },
+  {
+   "id": "s-n5-l18-v10",
+   "word": "n5-l18-v10",
+   "q": "いもうとは （　）を ひく ことが できます。",
+   "choices": [
+    "ピアノ",
+    "うま",
+    "にっき",
+    "げんきん"
+   ],
+   "answer": 0,
+   "en": "My younger sister can play the piano."
+  },
+  {
+   "id": "s-n5-l18-v11",
+   "word": "n5-l18-v11",
+   "q": "この プールは ５０（　）です。",
+   "choices": [
+    "メートル",
+    "まい",
+    "だい",
+    "かい"
+   ],
+   "answer": 0,
+   "en": "This pool is 50 meters."
+  },
+  {
+   "id": "s-n5-l18-v12",
+   "word": "n5-l18-v12",
+   "q": "カードで はらう ことが できますか。…いいえ、（　）だけです。",
+   "choices": [
+    "げんきん",
+    "しゅみ",
+    "にっき",
+    "ピアノ"
+   ],
+   "answer": 0,
+   "en": "Can I pay by card? – No, cash only."
+  },
+  {
+   "id": "s-n5-l18-v13",
+   "word": "n5-l18-v13",
+   "q": "あなたの （　）は なんですか。…しゃしんを とる ことです。",
+   "choices": [
+    "しゅみ",
+    "にっき",
+    "げんきん",
+    "うま"
+   ],
+   "answer": 0,
+   "en": "What's your hobby? – Taking photos."
+  },
+  {
+   "id": "s-n5-l18-v14",
+   "word": "n5-l18-v14",
+   "q": "まいばん ねる まえに （　）を かきます。",
+   "choices": [
+    "にっき",
+    "ピアノ",
+    "うま",
+    "げんきん"
+   ],
+   "answer": 0,
+   "en": "I write in my diary every night before bed."
+  },
+  {
+   "id": "s-n5-l18-v15",
+   "word": "n5-l18-v15",
+   "q": "わたしは ねる まえに （　）を します。",
+   "choices": [
+    "おいのり",
+    "げんきん",
+    "ピアノ",
+    "うま"
+   ],
+   "answer": 0,
+   "en": "I pray before I go to sleep."
+  },
+  {
+   "id": "s-n5-l18-v16",
+   "word": "n5-l18-v16",
+   "q": "（　）は ぶちょうより したです。",
+   "choices": [
+    "かちょう",
+    "しゃちょう",
+    "どうぶつ",
+    "うま"
+   ],
+   "answer": 0,
+   "en": "A section manager is below a department head."
+  },
+  {
+   "id": "s-n5-l18-v17",
+   "word": "n5-l18-v17",
+   "q": "（　）は かちょうより うえです。",
+   "choices": [
+    "ぶちょう",
+    "かちょう",
+    "どうぶつ",
+    "しゅみ"
+   ],
+   "answer": 0,
+   "en": "A department head is above a section manager."
+  },
+  {
+   "id": "s-n5-l18-v18",
+   "word": "n5-l18-v18",
+   "q": "この かいしゃの （　）は ６０さいです。いちばん うえの ひとです。",
+   "choices": [
+    "しゃちょう",
+    "かちょう",
+    "うま",
+    "しゅみ"
+   ],
+   "answer": 0,
+   "en": "This company's president is 60. He's the top person."
+  },
+  {
+   "id": "s-n5-l18-v19",
+   "word": "n5-l18-v19",
+   "q": "どんな （　）が すきですか。…いぬが すきです。",
+   "choices": [
+    "どうぶつ",
+    "しゅみ",
+    "にっき",
+    "げんきん"
+   ],
+   "answer": 0,
+   "en": "What animals do you like? – I like dogs."
+  },
+  {
+   "id": "s-n5-l18-v20",
+   "word": "n5-l18-v20",
+   "q": "ほっかいどうで （　）に のる ことが できます。",
+   "choices": [
+    "うま",
+    "ピアノ",
+    "にっき",
+    "げんきん"
+   ],
+   "answer": 0,
+   "en": "You can ride horses in Hokkaido."
+  },
+  {
+   "id": "s-n5-l18-v21",
+   "word": "n5-l18-v21",
+   "q": "（　）で ホテルを よやくする ことが できます。",
+   "choices": [
+    "インターネット",
+    "げんきん",
+    "ピアノ",
+    "うま"
+   ],
+   "answer": 0,
+   "en": "You can book hotels on the internet."
+  },
+  {
+   "id": "s-n5-l18-v22",
+   "word": "n5-l18-v22",
+   "q": "どうぶつが すきです。（　） うまが すきです。",
+   "choices": [
+    "とくに",
+    "なかなか",
+    "ぜひ",
+    "へえ"
+   ],
+   "answer": 0,
+   "en": "I like animals. I especially like horses."
+  },
+  {
+   "id": "s-n5-l18-v23",
+   "word": "n5-l18-v23",
+   "q": "わたしの しゅみは うまに のる ことです。…（　）、すごいですね。",
+   "choices": [
+    "へえ",
+    "ぜひ",
+    "とくに",
+    "なかなか"
+   ],
+   "answer": 0,
+   "en": "My hobby is horse riding. – Oh, really? That's great."
+  },
+  {
+   "id": "s-n5-l18-v24",
+   "word": "n5-l18-v24",
+   "q": "わたしの しゅみは おいのりです。…（　）。",
+   "choices": [
+    "それは おもしろいですね",
+    "ぜひ",
+    "とくに",
+    "ふるさと"
+   ],
+   "answer": 0,
+   "en": "My hobby is praying. – That's interesting."
+  },
+  {
+   "id": "s-n5-l18-v25",
+   "word": "n5-l18-v25",
+   "q": "うまの しゃしんは （　） とる ことが できません。",
+   "choices": [
+    "なかなか",
+    "とくに",
+    "ぜひ",
+    "へえ"
+   ],
+   "answer": 0,
+   "en": "It's not easy to take photos of horses."
+  },
+  {
+   "id": "s-n5-l18-v26",
+   "word": "n5-l18-v26",
+   "q": "あの ひとは ９０さいです。…（　）。わかいですね。",
+   "choices": [
+    "ほんとうですか",
+    "ぜひ",
+    "とくに",
+    "なかなか"
+   ],
+   "answer": 0,
+   "en": "That person is 90. – Really? They look young."
+  },
+  {
+   "id": "s-n5-l18-v27",
+   "word": "n5-l18-v27",
+   "q": "わたしの ふるさとに （　） きて ください。",
+   "choices": [
+    "ぜひ",
+    "なかなか",
+    "とくに",
+    "へえ"
+   ],
+   "answer": 0,
+   "en": "Please be sure to come to my hometown."
+  },
+  {
+   "id": "s-n5-l18-v28",
+   "word": "n5-l18-v28",
+   "q": "わたしの （　）は ほっかいどうです。うまが たくさん います。",
+   "choices": [
+    "ふるさと",
+    "しゅみ",
+    "げんきん",
+    "ピアノ"
+   ],
+   "answer": 0,
+   "en": "My hometown is in Hokkaido. There are lots of horses."
+  },
+  {
+   "id": "s-n5-l18-v29",
+   "word": "n5-l18-v29",
+   "q": "（　）は イギリスの ゆうめいな バンドです。",
+   "choices": [
+    "ビートルズ",
+    "あきはばら",
+    "インターネット",
+    "ピアノ"
+   ],
+   "answer": 0,
+   "en": "The Beatles are a famous British band."
+  },
+  {
+   "id": "s-n5-l18-v30",
+   "word": "n5-l18-v30",
+   "q": "でんきせいひんを かいに （　）へ いきます。",
+   "choices": [
+    "あきはばら",
+    "ふるさと",
+    "ビートルズ",
+    "ならこうえん"
+   ],
+   "answer": 0,
+   "en": "I'm going to Akihabara to buy electronics."
+  }
+ ]
 }

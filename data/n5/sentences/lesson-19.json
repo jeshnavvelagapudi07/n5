@@ -1,5 +1,344 @@
 {
  "lesson": 19,
  "about": "Original fill-in-the-blank sentences, one per word. choices[answer] is right; shuffle when shown.",
- "questions": []
+ "questions": [
+  {
+   "id": "s-n5-l19-v1",
+   "word": "n5-l19-v1",
+   "q": "ふじさんに （　） ことが ありますか。",
+   "choices": [
+    "のぼった",
+    "とまった",
+    "そうじした",
+    "なった"
+   ],
+   "answer": 0,
+   "en": "Have you ever climbed Mt. Fuji?"
+  },
+  {
+   "id": "s-n5-l19-v2",
+   "word": "n5-l19-v2",
+   "q": "きょうとで ふるい りょかんに （　）。",
+   "choices": [
+    "とまりました",
+    "のぼりました",
+    "なりました",
+    "せんたくしました"
+   ],
+   "answer": 0,
+   "en": "I stayed at an old inn in Kyoto."
+  },
+  {
+   "id": "s-n5-l19-v3",
+   "word": "n5-l19-v3",
+   "q": "にちようびは へやを （　）、かいものに いきます。",
+   "choices": [
+    "そうじして",
+    "せんたくして",
+    "のぼって",
+    "なって"
+   ],
+   "answer": 0,
+   "en": "On Sunday I clean my room and go shopping."
+  },
+  {
+   "id": "s-n5-l19-v4",
+   "word": "n5-l19-v4",
+   "q": "てんきが いいですから、（　）します。シャツを あらいます。",
+   "choices": [
+    "せんたく",
+    "そうじ",
+    "れんしゅう",
+    "ダイエット"
+   ],
+   "answer": 0,
+   "en": "The weather's good, so I'll do laundry. I'll wash my shirts."
+  },
+  {
+   "id": "s-n5-l19-v5",
+   "word": "n5-l19-v5",
+   "q": "４がつに なりました。あたたかく （　）。",
+   "choices": [
+    "なりました",
+    "のぼりました",
+    "とまりました",
+    "しました"
+   ],
+   "answer": 0,
+   "en": "It's become April. It's gotten warm."
+  },
+  {
+   "id": "s-n5-l19-v6",
+   "word": "n5-l19-v6",
+   "q": "きのう ３じかんしか ねませんでしたから、（　）です。",
+   "choices": [
+    "ねむい",
+    "つよい",
+    "よわい",
+    "むり"
+   ],
+   "answer": 0,
+   "en": "I only slept 3 hours yesterday, so I'm sleepy."
+  },
+  {
+   "id": "s-n5-l19-v7",
+   "word": "n5-l19-v7",
+   "q": "あの チームは （　）ですから、いつも かちます。",
+   "choices": [
+    "つよい",
+    "よわい",
+    "ねむい",
+    "むり"
+   ],
+   "answer": 0,
+   "en": "That team is strong, so they always win."
+  },
+  {
+   "id": "s-n5-l19-v8",
+   "word": "n5-l19-v8",
+   "q": "わたしは さけに （　）です。すこし のむと、あかく なります。",
+   "choices": [
+    "よわい",
+    "つよい",
+    "ねむい",
+    "からい"
+   ],
+   "answer": 0,
+   "en": "I'm weak with alcohol. When I drink a little, I turn red."
+  },
+  {
+   "id": "s-n5-l19-v9",
+   "word": "n5-l19-v9",
+   "q": "まいにち ピアノの （　）を します。",
+   "choices": [
+    "れんしゅう",
+    "ちょうし",
+    "ダイエット",
+    "ひ"
+   ],
+   "answer": 0,
+   "en": "I practice the piano every day."
+  },
+  {
+   "id": "s-n5-l19-v10",
+   "word": "n5-l19-v10",
+   "q": "ぶちょうと （　）を しました。ボールが とおくまで いきました。",
+   "choices": [
+    "ゴルフ",
+    "すもう",
+    "おちゃ",
+    "ダイエット"
+   ],
+   "answer": 0,
+   "en": "I played golf with the department head. The ball went far."
+  },
+  {
+   "id": "s-n5-l19-v11",
+   "word": "n5-l19-v11",
+   "q": "（　）を みに いった ことが ありますか。おおきい ひとが たくさん います。",
+   "choices": [
+    "すもう",
+    "ゴルフ",
+    "おちゃ",
+    "ダイエット"
+   ],
+   "answer": 0,
+   "en": "Have you ever been to see sumo? There are lots of big people."
+  },
+  {
+   "id": "s-n5-l19-v12",
+   "word": "n5-l19-v12",
+   "q": "（　）を ならって います。にほんの でんとうです。",
+   "choices": [
+    "おちゃ",
+    "ゴルフ",
+    "ダイエット",
+    "ちょうし"
+   ],
+   "answer": 0,
+   "en": "I'm learning the tea ceremony. It's a Japanese tradition."
+  },
+  {
+   "id": "s-n5-l19-v13",
+   "word": "n5-l19-v13",
+   "q": "あめの （　）は うちで ほんを よみます。",
+   "choices": [
+    "ひ",
+    "ちょうし",
+    "いちど",
+    "ダイエット"
+   ],
+   "answer": 0,
+   "en": "On rainy days I read books at home."
+  },
+  {
+   "id": "s-n5-l19-v14",
+   "word": "n5-l19-v14",
+   "q": "からだの （　）は どうですか。…おかげさまで、よく なりました。",
+   "choices": [
+    "ちょうし",
+    "ひ",
+    "れんしゅう",
+    "おちゃ"
+   ],
+   "answer": 0,
+   "en": "How are you feeling? – Thankfully, I've gotten better."
+  },
+  {
+   "id": "s-n5-l19-v15",
+   "word": "n5-l19-v15",
+   "q": "すもうを （　） みたいです。",
+   "choices": [
+    "いちど",
+    "いちども",
+    "だんだん",
+    "もうすぐ"
+   ],
+   "answer": 0,
+   "en": "I'd like to see sumo once."
+  },
+  {
+   "id": "s-n5-l19-v16",
+   "word": "n5-l19-v16",
+   "q": "ふじさんに （　） のぼった ことが ありません。",
+   "choices": [
+    "いちども",
+    "いちど",
+    "だんだん",
+    "もうすぐ"
+   ],
+   "answer": 0,
+   "en": "I've never once climbed Mt. Fuji."
+  },
+  {
+   "id": "s-n5-l19-v17",
+   "word": "n5-l19-v17",
+   "q": "にほんごが （　） じょうずに なりました。",
+   "choices": [
+    "だんだん",
+    "いちども",
+    "いちど",
+    "もうすぐ"
+   ],
+   "answer": 0,
+   "en": "My Japanese has gradually gotten better."
+  },
+  {
+   "id": "s-n5-l19-v18",
+   "word": "n5-l19-v18",
+   "q": "（　） なつやすみですね。…ええ、たのしみです。",
+   "choices": [
+    "もうすぐ",
+    "いちども",
+    "だんだん",
+    "いちど"
+   ],
+   "answer": 0,
+   "en": "Summer vacation is coming soon. – Yes, I'm looking forward to it."
+  },
+  {
+   "id": "s-n5-l19-v19",
+   "word": "n5-l19-v19",
+   "q": "おげんきですか。…ええ、（　）。",
+   "choices": [
+    "おかげさまで",
+    "かんぱい",
+    "いちども",
+    "でも"
+   ],
+   "answer": 0,
+   "en": "How are you? – Fine, thank you."
+  },
+  {
+   "id": "s-n5-l19-v20",
+   "word": "n5-l19-v20",
+   "q": "ダイエットは たいへんです。（　）、がんばります。",
+   "choices": [
+    "でも",
+    "ですから",
+    "それから",
+    "そして"
+   ],
+   "answer": 0,
+   "en": "Dieting is hard. But I'll do my best."
+  },
+  {
+   "id": "s-n5-l19-v21",
+   "word": "n5-l19-v21",
+   "q": "みなさん、グラスを もって ください。（　）！",
+   "choices": [
+    "かんぱい",
+    "おかげさまで",
+    "ダイエット",
+    "いちども"
+   ],
+   "answer": 0,
+   "en": "Everyone, please raise your glasses. Cheers!"
+  },
+  {
+   "id": "s-n5-l19-v22",
+   "word": "n5-l19-v22",
+   "q": "あまい ものは たべません。いま （　）を して います。",
+   "choices": [
+    "ダイエット",
+    "ゴルフ",
+    "すもう",
+    "おちゃ"
+   ],
+   "answer": 0,
+   "en": "I don't eat sweets. I'm on a diet now."
+  },
+  {
+   "id": "s-n5-l19-v23",
+   "word": "n5-l19-v23",
+   "q": "１にちで ふじさんに のぼるのは （　）です。",
+   "choices": [
+    "むり",
+    "ねむい",
+    "つよい",
+    "ひ"
+   ],
+   "answer": 0,
+   "en": "Climbing Mt. Fuji in one day is impossible."
+  },
+  {
+   "id": "s-n5-l19-v24",
+   "word": "n5-l19-v24",
+   "q": "やさいと くだものは （　）です。",
+   "choices": [
+    "からだに いい",
+    "ねむい",
+    "よわい",
+    "むり"
+   ],
+   "answer": 0,
+   "en": "Vegetables and fruit are good for your body."
+  },
+  {
+   "id": "s-n5-l19-v25",
+   "word": "n5-l19-v25",
+   "q": "（　）は とうきょうで いちばん たかい たてものです。",
+   "choices": [
+    "とうきょうスカイツリー",
+    "ふじさん",
+    "きんかくじ",
+    "ならこうえん"
+   ],
+   "answer": 0,
+   "en": "Tokyo Skytree is the tallest structure in Tokyo."
+  },
+  {
+   "id": "s-n5-l19-v26",
+   "word": "n5-l19-v26",
+   "q": "ふじさんの えで ゆうめいな ひとは （　）です。",
+   "choices": [
+    "かつしかほくさい",
+    "アインシュタイン",
+    "ガリレオ",
+    "ビートルズ"
+   ],
+   "answer": 0,
+   "en": "The person famous for Mt. Fuji pictures is Katsushika Hokusai."
+  }
+ ]
 }
