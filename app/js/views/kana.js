@@ -1,4 +1,5 @@
 // Beginner course: learn hiragana and katakana, unit by unit.
+import { strokeButton } from "../strokes.js";
 import { h, page, crumbs, btn, btnLink, chip, bar, speakBtn, notFound, icon } from "../ui.js";
 import * as K from "../kanacourse.js";
 import * as store from "../store.js";
@@ -104,10 +105,11 @@ export function unitPage({ s, u }) {
     unit.chars.length ? [
       h("h2", {}, "1. Learn the characters"),
       h("p", { class: "sub" }, "Say each one out loud. Tap the speaker to hear it."),
-      h("ul", { class: `kana-cards ${unit.chars[0].length > 1 ? "wide" : ""}` }, unit.chars.map((k) => h("li", { class: "card kana-card" },
+      h("ul", { class: `kana-cards ${unit.chars[0].length > 1 ? "wide" : ""}` }, unit.chars.map((k) => { let li; return li = h("li", { class: "card kana-card" },
         h("div", { class: "kana-big", lang: "ja" }, k),
         h("p", { class: "romaji" }, K.charInfo(k).r, K.charInfo(k).alt.length > 1 ? h("span", { class: "sub" }, ` (also ${K.charInfo(k).alt.slice(1).join(", ")})`) : null, " ", speakBtn(k)),
-        exampleWord(s, k)))),
+        exampleWord(s, k),
+        strokeButton(k, () => li)); })),
     ] : h("ul", { class: "cards" }, words.map(([w, en]) => h("li", { class: "card word" },
       h("div", { class: "word-head" }, h("span", { lang: "ja", class: "w" }, w), speakBtn(w)),
       h("p", { class: "romaji" }, K.romajiOf(w)[0].replace(/'/g, "")), h("p", { class: "meaning" }, en)))),

@@ -1,3 +1,4 @@
+import { strokeButton } from "../strokes.js";
 import { h, add, fill, notFound, jp, page, crumbs, btn, btnLink, link, chip, speakBtn, toast, STATUS_LABEL, bar, station, icon } from "../ui.js";
 import * as D from "../data.js";
 import * as G from "../gen.js";
@@ -208,9 +209,12 @@ export async function grammar({ n, id }) {
 export const kun = (r) => r.replace(/^-/, "～").replace(/-$/, "～").replace(/\.(.+)$/, "($1)");
 
 export function kanjiCard(k) {
-  return h("li", { class: "card kanji" },
+  let card;
+  return card = h("li", { class: "card kanji" },
     h("div", { class: "kanji-head" }, h("span", { lang: "ja", class: "k" }, k.char),
-      h("div", {}, h("p", { class: "meaning" }, k.meanings.join(", ")), h("p", { class: "sub" }, `${k.strokes} stroke${k.strokes > 1 ? "s" : ""} · lesson ${k.lesson}`))),
+      h("div", {}, h("p", { class: "meaning" }, k.meanings.join(", ")), h("p", { class: "sub" }, `${k.strokes} stroke${k.strokes > 1 ? "s" : ""} · lesson ${k.lesson}`),
+        strokeButton(k.char, () => card.querySelector(".so-slot")))),
+    h("div", { class: "so-slot" }),
     h("dl", {},
       h("dt", {}, "On"), h("dd", { lang: "ja" }, k.on.join("、") || "—"),
       h("dt", {}, "Kun"), h("dd", { lang: "ja" }, k.kun.map(kun).join("、") || "—")),

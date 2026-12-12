@@ -215,3 +215,17 @@ a.card:active { transform: translateY(-1px); transition-duration: var(--dur-1); 
 @keyframes blink { 50% { opacity: .35; } }
 @keyframes pop { 0% { transform: scale(.4); opacity: 0; } 100% { transform: scale(1); opacity: 1; } }
 .page .crumbs ol { padding: 0; margin: 0 0 0 -6px; }
+
+/* ---------- stroke order ---------- */
+.stroke-order { margin: var(--s-3) 0 0; display: grid; gap: var(--s-2); justify-items: start; }
+.so-stage { display: flex; gap: var(--s-2); flex-wrap: wrap; }
+.so-svg { width: 150px; height: 150px; background: var(--paper); border: 1px solid var(--line); border-radius: var(--r-sm); }
+.so-grid { stroke: var(--line-2); stroke-width: .6; stroke-dasharray: 2 2; fill: none; }
+.so-ghost path { fill: none; stroke: color-mix(in oklab, var(--ink) 12%, transparent); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+.so-ink path { fill: none; stroke: var(--ink); stroke-width: 3.2; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 1; stroke-dashoffset: 1; animation: so-draw .5s var(--ease-out) forwards; }
+.so-nums text { font: 600 7px var(--font-sans); fill: var(--shu-text); opacity: 0; animation: so-show .2s forwards; }
+.stroke-order.still .so-ink path, .stroke-order.still .so-nums text { animation: none; stroke-dashoffset: 0; opacity: 1; }
+.so-missing { font-size: 3rem; }
+@keyframes so-draw { to { stroke-dashoffset: 0; } }
+@keyframes so-show { to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .so-ink path, .so-nums text { animation: none !important; stroke-dashoffset: 0; opacity: 1; } }

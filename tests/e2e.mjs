@@ -544,6 +544,21 @@ await t("drills: every もんだい type builds; a drill is scored with explanat
   await p.close();
 });
 
+await t("stroke order: kanji and kana cards draw the strokes in order", async () => {
+  const p = await newPage();
+  await go(p, "#/lesson/5/kanji");
+  const card = p.locator(".card.kanji").first();
+  const n = Number(/(\d+) stroke/.exec(await card.locator(".sub").first().innerText())[1]);
+  await card.locator(".so-btn").click();
+  await card.locator(".so-svg").waitFor();
+  assert.equal(await card.locator(".so-ink path").count(), n, "one path per stroke");
+  assert.equal(await card.locator(".so-nums text").count(), n, "numbered");
+  await go(p, "#/kana/h/1");
+  await p.locator(".kana-card .so-btn").first().click();
+  assert.equal(await p.locator(".kana-card .so-ink path").count(), 3, "あ has 3 strokes");
+  await p.close();
+});
+
 await t("theme: settings switch to dark, style guide renders", async () => {
   const p = await newPage();
   await go(p, "#/settings");
