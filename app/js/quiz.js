@@ -295,5 +295,5 @@ function mistake({ q, picked }) {
     h("p", {}, "Your answer: ", picked === null ? "—" : q.input ? picked : q.choices[picked], " · Correct: ", h("strong", {}, correctText(q))),
     q.full ? h("p", { lang: "ja" }, q.full) : null,
     q.why ? h("p", { class: "why" }, q.why) : null,
-    study ? h("p", {}, h("a", { href: study[0] }, study[1])) : null);
+    study ? h("p", { class: "study" }, h("a", { href: study[0], class: "btn ghost small" }, icon("book-open", { size: 16 }), " ", study[1], " →")) : null);
 }

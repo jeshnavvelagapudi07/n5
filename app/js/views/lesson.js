@@ -147,13 +147,15 @@ const backTo = (l, key, fallback, text) => ({
   backText: () => (store.stepDone(l.id, key) ? `Next: ${after(l, key).title} →` : text),
 });
 
+const wlen = (t) => { const n = [...String(t)].length; return n > 11 ? " xlong" : n > 5 ? " long" : ""; };
+
 export function wordCard(w, hide = false) {
   const meaning = h("p", { class: "meaning" }, G.shortMeaning(w.meaning, 120));
   const card = h("li", { class: `card word ${hide ? "hidden-meaning" : ""}`, tabindex: hide ? "0" : null,
     onclick: hide ? () => card.classList.toggle("hidden-meaning") : null,
     onkeydown: hide ? (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); card.classList.toggle("hidden-meaning"); } } : null },
     h("div", { class: "word-head" },
-      h("span", { lang: "ja", class: "w" }, G.display(w)), speakBtn(w.kana)),
+      h("span", { lang: "ja", class: `w${wlen(G.display(w))}` }, G.display(w)), speakBtn(w.kana)),
     w.kanji && getMode() !== "kana" ? h("p", { lang: "ja", class: "kana" }, w.kana) : null,
     store.settings().romaji ? h("p", { class: "romaji" }, w.romaji) : null,
     meaning,

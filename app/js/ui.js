@@ -227,6 +227,7 @@ function stack() {
 
 /** A short message. opts: { ico, tone, ms } */
 export function toast(msg, { ico = null, tone = "", ms = 3200 } = {}) {
+  for (const o of stack().children) if (o.textContent === msg) o.remove();
   const t = h("div", { class: `toast ${tone}` }, ico ? icon(ico, { size: 18 }) : null, h("span", {}, msg));
   stack().append(t);
   spr(t, { transform: ["translateY(16px) scale(.96)", "none"], opacity: [0, 1] }, { bounce: 0.35, duration: 0.5 });

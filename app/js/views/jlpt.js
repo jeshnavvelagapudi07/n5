@@ -555,7 +555,7 @@ export function exam({ n, drill: dr = null }) {
             h("p", { lang: "ja", class: "ja" }, q.sentence || q.prompt || (q.passage ? `「${q.passage.title}」` : "")),
             h("p", {}, ok ? "✓ " : "✗ ", "Your answer: ", a == null ? "—" : `${CIRCLED[a]} ${q.choices[a]}`, " · Correct: ", h("strong", {}, `${CIRCLED[q.answer]} ${q.choices[q.answer]}`)),
             q.why ? h("p", { class: "why" }, q.why) : null,
-            !ok && study ? h("p", {}, h("a", { href: study[0] }, study[1])) : null);
+            !ok && study ? h("p", { class: "study" }, h("a", { href: study[0], class: "btn ghost small" }, study[1], " →")) : null);
         }))))));
   }
 

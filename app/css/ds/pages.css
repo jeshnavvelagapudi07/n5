@@ -155,6 +155,9 @@ a.level-card:hover .lc-rail { animation: rail-run 900ms var(--ease-out); }
 .card.word:hover { transform: translateY(-2px); box-shadow: var(--shadow-2); }
 .word .word-head { display: flex; justify-content: space-between; align-items: flex-start; gap: var(--s-2); }
 .word .w { font-size: 1.75rem; font-weight: 500; line-height: 1.25; margin: 0; font-family: var(--font-jp); letter-spacing: .01em; }
+.word .w { min-width: 0; word-break: keep-all; overflow-wrap: anywhere; }
+.word .w.long { font-size: 1.35rem; }
+.word .w.xlong { font-size: 1.1rem; line-height: 1.45; }
 .word .kana { margin: 2px 0 0; font-size: var(--fs-md); color: var(--ink-2); }
 .word .romaji { margin: 2px 0 0; color: var(--muted); font-size: var(--fs-sm); letter-spacing: .02em; }
 .word .meaning { margin: var(--s-3) 0 0; padding-top: var(--s-3); border-top: 1px dashed var(--line-2); font-weight: 600; transition: filter var(--dur-3) var(--ease-out), opacity var(--dur-3); }
@@ -483,3 +486,4 @@ a.level-card:hover .lc-rail { animation: rail-run 900ms var(--ease-out); }
 @media (max-width: 560px) { .card.plan { flex-direction: column; align-items: flex-start; } }
 .set-date { width: auto; padding: 8px 12px; }
 .install-ctrl { max-width: 320px; text-align: right; }
+.mistakes .study { margin-top: var(--s-3); }

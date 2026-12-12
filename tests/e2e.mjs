@@ -345,6 +345,19 @@ await t("search finds words, grammar and kanji", async () => {
   await p.close();
 });
 
+await t("quiz results: the study link back to the same lesson page shows the words", async () => {
+  const p = await newPage();
+  await go(p, "#/lesson/1/vocab/1");
+  await p.click("text=Take the quiz");
+  await answerAll(p, false);
+  const link = p.locator(".mistakes .study a.btn").first();
+  assert.match(await link.innerText(), /Review lesson 1 words/);
+  await link.click();
+  await p.locator("ul.cards .card.word").first().waitFor();
+  assert.equal(await p.locator(".results").count(), 0, "back on the word list");
+  await p.close();
+});
+
 await t("settings: script choice, export and import round-trip, reset", async () => {
   const p = await newPage({ acceptDownloads: true });
   await go(p, "#/lesson/1/vocab/1");
