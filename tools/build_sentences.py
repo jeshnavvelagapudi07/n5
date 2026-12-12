@@ -39,6 +39,8 @@ for msg in warnings: print("warn:", msg)
 if errors:
     print("\n".join(errors)); sys.exit(1)
 out = ROOT / "data/n5/sentences"; out.mkdir(exist_ok=True)
+for lesson in range(1, 26):
+    by_lesson.setdefault(lesson, [])
 for lesson, qs in sorted(by_lesson.items()):
     total = sum(1 for w in words.values() if w["id"].startswith(f"n5-l{lesson}-"))
     (out / f"lesson-{lesson:02d}.json").write_text(json.dumps({"lesson": lesson, "about": "Original fill-in-the-blank sentences, one per word. choices[answer] is right; shuffle when shown.", "questions": qs}, ensure_ascii=False, indent=1) + "\n")
