@@ -1,0 +1,82 @@
+{
+ "lesson": 14,
+ "points": [
+  {
+   "id": "n5-l14-g1",
+   "pattern": "Verb groups I・II・III",
+   "title": "The three verb groups",
+   "formation": "Group I: ～い-row + ます（書きます, 飲みます）／ Group II: ～え-row + ます（食べます）and some ～い-row（見ます, 起きます）／ Group III: します, 来ます",
+   "explanation": "Every verb belongs to one of three groups, and the group decides how it changes form. Group I stems end in an \"i\" sound (かき-, のみ-). Group II stems mostly end in an \"e\" sound (たべ-), plus a few \"i\"-sound verbs you must memorise (見ます, 起きます, 借ります, 浴びます, できます, います). Group III has just two irregular verbs: します and 来ます (plus noun + します).",
+   "notes": ["帰ります (かえる), 入ります (はいる) and 切ります (きる) end in る in their dictionary form like Group II verbs, but they are Group I."],
+   "examples": [
+    {"ja": "書きます・行きます・待ちます（I）", "kana": "かきます・いきます・まちます", "en": "write, go, wait — Group I"},
+    {"ja": "食べます・寝ます・見ます（II）", "kana": "たべます・ねます・みます", "en": "eat, sleep, see — Group II"},
+    {"ja": "します・来ます・勉強します（III）", "kana": "します・きます・べんきょうします", "en": "do, come, study — Group III"}
+   ]
+  },
+  {
+   "id": "n5-l14-g2",
+   "pattern": "V て-form",
+   "title": "Making the て-form",
+   "formation": "I: い・ち・り → って, み・び・に → んで, き → いて, ぎ → いで, し → して ／ II: drop ます + て ／ III: して, 来て",
+   "explanation": "The て-form is used in many patterns (please do, is doing, may I…). Group II just replaces ます with て. Group I changes depending on the last sound of the stem.",
+   "notes": ["Exception: 行きます → 行って.", "かいます → かって, まちます → まって, とります → とって, のみます → のんで, よびます → よんで, しにます → しんで, かきます → かいて, いそぎます → いそいで, はなします → はなして."],
+   "examples": [
+    {"ja": "買います → 買って、待ちます → 待って、帰ります → 帰って", "kana": "かいます → かって、まちます → まって、かえります → かえって", "en": "buy, wait, go home → て-form with って"},
+    {"ja": "飲みます → 飲んで、呼びます → 呼んで", "kana": "のみます → のんで、よびます → よんで", "en": "drink, call → て-form with んで"},
+    {"ja": "書きます → 書いて、急ぎます → 急いで、話します → 話して", "kana": "かきます → かいて、いそぎます → いそいで、はなします → はなして", "en": "write, hurry, speak"},
+    {"ja": "食べます → 食べて、します → して、来ます → 来て", "kana": "たべます → たべて、します → して、きます → きて", "en": "eat, do, come"}
+   ]
+  },
+  {
+   "id": "n5-l14-g3",
+   "pattern": "V て ください",
+   "title": "Please do…",
+   "formation": "V て-form + ください",
+   "explanation": "て ください asks, instructs or offers politely: \"please…\". Add すみませんが before it to sound softer.",
+   "notes": [],
+   "examples": [
+    {"ja": "すみませんが、この 漢字の 読み方を 教えて ください。", "kana": "すみませんが、この かんじの よみかたを おしえて ください。", "en": "Excuse me, please tell me how to read this kanji."},
+    {"ja": "ここに 名前を 書いて ください。", "kana": "ここに なまえを かいて ください。", "en": "Please write your name here."},
+    {"ja": "どうぞ たくさん 食べて ください。", "kana": "どうぞ たくさん たべて ください。", "en": "Please, eat as much as you like."}
+   ]
+  },
+  {
+   "id": "n5-l14-g4",
+   "pattern": "V て います（progressive）",
+   "title": "is doing…",
+   "formation": "V て-form + います",
+   "explanation": "て います with an action verb shows an action in progress: \"is …ing\".",
+   "notes": ["Other uses of て います come in lesson 15."],
+   "examples": [
+    {"ja": "アナさんは 今 電話を かけて います。", "kana": "アナさんは いま でんわを かけて います。", "en": "Ana is making a phone call now."},
+    {"ja": "今 雨が 降って いますか。…いいえ、降って いません。", "kana": "いま あめが ふって いますか。…いいえ、ふって いません。", "en": "Is it raining now? — No, it isn't."},
+    {"ja": "子どもたちは 公園で 遊んで います。", "kana": "こどもたちは こうえんで あそんで います。", "en": "The children are playing in the park."}
+   ]
+  },
+  {
+   "id": "n5-l14-g5",
+   "pattern": "V ましょうか",
+   "title": "Shall I…? (offer)",
+   "formation": "V（ます-stem）+ ましょうか",
+   "explanation": "ましょうか offers to do something for the listener: \"Shall I…?\" Accept with ええ、お願いします or decline with いいえ、けっこうです.",
+   "notes": [],
+   "examples": [
+    {"ja": "暑いですね。窓を 開けましょうか。…ええ、お願いします。", "kana": "あついですね。まどを あけましょうか。…ええ、おねがいします。", "en": "It's hot, isn't it. Shall I open the window? — Yes, please."},
+    {"ja": "荷物を 持ちましょうか。…いいえ、けっこうです。", "kana": "にもつを もちましょうか。…いいえ、けっこうです。", "en": "Shall I carry your bag? — No, thank you."}
+   ]
+  },
+  {
+   "id": "n5-l14-g6",
+   "pattern": "N が V（natural phenomena）",
+   "title": "Describing what you see or hear",
+   "formation": "N が + V",
+   "explanation": "When you simply describe something you notice — weather, something happening in front of you — the subject is marked with が, not は.",
+   "notes": [],
+   "examples": [
+    {"ja": "雨が 降って います。", "kana": "あめが ふって います。", "en": "It's raining."},
+    {"ja": "あ、田中さんが 来ましたよ。", "kana": "あ、たなかさんが きましたよ。", "en": "Oh, here comes Mr. Tanaka."}
+   ]
+  }
+ ]
+}

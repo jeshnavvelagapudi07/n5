@@ -1,0 +1,68 @@
+{
+ "lesson": 13,
+ "points": [
+  {
+   "id": "n5-l13-g1",
+   "pattern": "N が 欲しいです",
+   "title": "I want (something)",
+   "formation": "N が + 欲しいです",
+   "explanation": "欲しい is an い-adjective meaning \"want\". The thing you want is marked with が. It describes the speaker's wish (or asks the listener's).",
+   "notes": ["Don't use it to say what a third person wants, and avoid it with superiors (it can sound too direct)."],
+   "examples": [
+    {"ja": "新しい パソコンが 欲しいです。", "kana": "あたらしい パソコンが ほしいです。", "en": "I want a new computer."},
+    {"ja": "今 何が いちばん 欲しいですか。…車が 欲しいです。", "kana": "いま なにが いちばん ほしいですか。…くるまが ほしいです。", "en": "What do you want most now? — I want a car."},
+    {"ja": "子どもは 欲しくないです。", "kana": "こどもは ほしくないです。", "en": "I don't want children."}
+   ]
+  },
+  {
+   "id": "n5-l13-g2",
+   "pattern": "V（ます-stem）たいです",
+   "title": "I want to (do)",
+   "formation": "V ます → drop ます + たいです",
+   "explanation": "Add たい to the verb stem to say what you want to do. It conjugates like an い-adjective: たくないです, たかったです. The object can take を or が.",
+   "notes": ["行きます → 行きたいです; 食べます → 食べたいです; します → したいです."],
+   "examples": [
+    {"ja": "沖縄へ 行きたいです。", "kana": "おきなわへ いきたいです。", "en": "I want to go to Okinawa."},
+    {"ja": "てんぷらを 食べたいです。", "kana": "てんぷらを たべたいです。", "en": "I want to eat tempura."},
+    {"ja": "疲れましたから、何も したくないです。", "kana": "つかれましたから、なにも したくないです。", "en": "I'm tired, so I don't want to do anything."}
+   ]
+  },
+  {
+   "id": "n5-l13-g3",
+   "pattern": "場所 へ V（ます-stem）／N に 行きます",
+   "title": "go somewhere to do something",
+   "formation": "place へ + V stem に or する-noun に + 行きます・来ます・帰ります",
+   "explanation": "に after a verb stem (or a noun like 買い物 / 食事) gives the purpose of going.",
+   "notes": ["Verb stem: 見ます → 見に; 買い物します → 買い物に."],
+   "examples": [
+    {"ja": "デパートへ 靴を 買いに 行きます。", "kana": "デパートへ くつを かいに いきます。", "en": "I'm going to the department store to buy shoes."},
+    {"ja": "日本へ 経済の 勉強に 来ました。", "kana": "にほんへ けいざいの べんきょうに きました。", "en": "I came to Japan to study economics."},
+    {"ja": "あした 京都へ 花見に 行きます。", "kana": "あした きょうとへ はなみに いきます。", "en": "Tomorrow I'll go to Kyoto to see the cherry blossoms."}
+   ]
+  },
+  {
+   "id": "n5-l13-g4",
+   "pattern": "どこか／何か",
+   "title": "somewhere / something",
+   "formation": "question word + か",
+   "explanation": "Add か to a question word to make \"some-\": どこか (somewhere), 何か (something), だれか (someone). へ and を after them can be dropped.",
+   "notes": ["Compare: どこも + negative = nowhere (lesson 5)."],
+   "examples": [
+    {"ja": "冬休みは どこか［へ］ 行きましたか。…はい、北海道へ 行きました。", "kana": "ふゆやすみは どこか［へ］ いきましたか。…はい、ほっかいどうへ いきました。", "en": "Did you go anywhere in the winter holidays? — Yes, I went to Hokkaido."},
+    {"ja": "のどが かわきましたから、何か［を］ 飲みたいです。", "kana": "のどが かわきましたから、なにか［を］ のみたいです。", "en": "I'm thirsty, so I want to drink something."}
+   ]
+  },
+  {
+   "id": "n5-l13-g5",
+   "pattern": "ご～",
+   "title": "Polite prefix ご",
+   "formation": "ご + some nouns (mostly Chinese-origin words)",
+   "explanation": "Like お (lesson 3), ご makes a noun polite. It is mostly used with words of Chinese origin, such as 注文 or 家族.",
+   "notes": [],
+   "examples": [
+    {"ja": "ご注文は？", "kana": "ごちゅうもんは？", "en": "May I take your order?"},
+    {"ja": "ご家族は 何人ですか。", "kana": "ごかぞくは なんにんですか。", "en": "How many people are in your family?"}
+   ]
+  }
+ ]
+}

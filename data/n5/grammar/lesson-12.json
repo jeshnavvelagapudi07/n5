@@ -1,0 +1,68 @@
+{
+ "lesson": 12,
+ "points": [
+  {
+   "id": "n5-l12-g1",
+   "pattern": "N／な-adj でした・じゃ ありませんでした",
+   "title": "Past of nouns and na-adjectives",
+   "formation": "N・な-adj + でした（was） ／ じゃ ありませんでした（wasn't）",
+   "explanation": "Nouns and な-adjectives make the past by changing です to でした, and the past negative with じゃ ありませんでした.",
+   "notes": [],
+   "examples": [
+    {"ja": "きのうは 雨でした。", "kana": "きのうは あめでした。", "en": "It was rainy yesterday."},
+    {"ja": "試験は 簡単じゃ ありませんでした。", "kana": "しけんは かんたんじゃ ありませんでした。", "en": "The exam wasn't easy."},
+    {"ja": "パーティーは にぎやかでした。", "kana": "パーティーは にぎやかでした。", "en": "The party was lively."}
+   ]
+  },
+  {
+   "id": "n5-l12-g2",
+   "pattern": "い-adj かったです・くなかったです",
+   "title": "Past of i-adjectives",
+   "formation": "い-adj: drop い + かったです（was） ／ drop い + くなかったです（wasn't）",
+   "explanation": "い-adjectives change their own ending for the past: 暑い → 暑かったです, 暑くなかったです. Don't use でした with い-adjectives.",
+   "notes": ["いい → よかったです・よくなかったです.", "✗ 暑いでした."],
+   "examples": [
+    {"ja": "きのうは とても 暑かったです。", "kana": "きのうは とても あつかったです。", "en": "It was very hot yesterday."},
+    {"ja": "旅行は 楽しかったです。", "kana": "りょこうは たのしかったです。", "en": "The trip was fun."},
+    {"ja": "天気は あまり よくなかったです。", "kana": "てんきは あまり よくなかったです。", "en": "The weather wasn't very good."}
+   ]
+  },
+  {
+   "id": "n5-l12-g3",
+   "pattern": "N1 は N2 より adj です",
+   "title": "N1 is more … than N2",
+   "formation": "N1 は N2 より + adj です",
+   "explanation": "より means \"than\". The adjective itself does not change: 大きい can mean \"bigger\".",
+   "notes": [],
+   "examples": [
+    {"ja": "東京は 大阪より 大きいです。", "kana": "とうきょうは おおさかより おおきいです。", "en": "Tokyo is bigger than Osaka."},
+    {"ja": "この かばんは あの かばんより 軽いです。", "kana": "この かばんは あの かばんより かるいです。", "en": "This bag is lighter than that one."}
+   ]
+  },
+  {
+   "id": "n5-l12-g4",
+   "pattern": "N1 と N2 と どちらが adj ですか／N1 の ほうが",
+   "title": "Which is more…? (two things)",
+   "formation": "N1 と N2 と どちらが adj ですか → N1 の ほうが adj です",
+   "explanation": "To compare two things, ask with どちら (which of the two). Answer with ～の ほうが (N1 is more…). If they're the same, say どちらも.",
+   "notes": ["どちらも 好きです = I like both."],
+   "examples": [
+    {"ja": "サッカーと 野球と どちらが 好きですか。…サッカーの ほうが 好きです。", "kana": "サッカーと やきゅうと どちらが すきですか。…サッカーの ほうが すきです。", "en": "Which do you like better, soccer or baseball? — I like soccer better."},
+    {"ja": "バスと 電車と どちらが 速いですか。…電車の ほうが 速いです。", "kana": "バスと でんしゃと どちらが はやいですか。…でんしゃの ほうが はやいです。", "en": "Which is faster, the bus or the train? — The train."}
+   ]
+  },
+  {
+   "id": "n5-l12-g5",
+   "pattern": "N［の 中］で 何／どこ／だれ／いつ が いちばん adj ですか",
+   "title": "The most … (three or more)",
+   "formation": "group［の 中］で + question word + が いちばん + adj ですか",
+   "explanation": "いちばん means \"the most\". The group you are choosing from is marked with で. Use the question word that fits: 何 (what), どこ (where), だれ (who), いつ (when).",
+   "notes": [],
+   "examples": [
+    {"ja": "日本料理［の 中］で 何が いちばん 好きですか。…すしが いちばん 好きです。", "kana": "にほんりょうり［の なか］で なにが いちばん すきですか。…すしが いちばん すきです。", "en": "What's your favourite Japanese food? — I like sushi the most."},
+    {"ja": "1年で いつが いちばん 寒いですか。…2月が いちばん 寒いです。", "kana": "いちねんで いつが いちばん さむいですか。…にがつが いちばん さむいです。", "en": "When is the coldest time of the year? — February is the coldest."},
+    {"ja": "家族で だれが いちばん 背が 高いですか。", "kana": "かぞくで だれが いちばん せが たかいですか。", "en": "Who is the tallest in your family?"}
+   ]
+  }
+ ]
+}

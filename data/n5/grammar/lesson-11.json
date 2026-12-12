@@ -1,0 +1,72 @@
+{
+ "lesson": 11,
+ "points": [
+  {
+   "id": "n5-l11-g1",
+   "pattern": "～つ／～人／～台／～枚／～回",
+   "title": "Counters",
+   "formation": "number + counter",
+   "explanation": "Japanese counts things with counters that depend on the kind of thing. ～つ is the general counter for objects (up to 10). ～人 counts people, ～台 machines and vehicles, ～枚 thin flat things (paper, shirts, stamps), ～回 times.",
+   "notes": [
+    "～つ: ひとつ, ふたつ, みっつ, よっつ, いつつ, むっつ, ななつ, やっつ, ここのつ, とお; how many: いくつ.",
+    "～人: ひとり, ふたり, さんにん, よにん…; how many: なんにん.",
+    "～台／～枚: いちだい, にだい… / いちまい, にまい…",
+    "～回: いっかい, にかい, さんかい… じゅっかい."
+   ],
+   "examples": [
+    {"ja": "りんごを 四つ 買いました。", "kana": "りんごを よっつ かいました。", "en": "I bought four apples."},
+    {"ja": "クラスに 学生が 15人 います。", "kana": "クラスに がくせいが じゅうごにん います。", "en": "There are 15 students in the class."},
+    {"ja": "80円の 切手を 3枚 ください。", "kana": "はちじゅうえんの きってを さんまい ください。", "en": "Three 80-yen stamps, please."}
+   ]
+  },
+  {
+   "id": "n5-l11-g2",
+   "pattern": "quantity + V",
+   "title": "Where the number goes",
+   "formation": "N を／が + number+counter + V",
+   "explanation": "A number with its counter usually goes right before the verb, after the particle, not before the noun.",
+   "notes": ["✓ 卵を 2つ 買います.  ✗ 2つの 卵を 買います (sounds unnatural here)."],
+   "examples": [
+    {"ja": "卵を 二つ 食べました。", "kana": "たまごを ふたつ たべました。", "en": "I ate two eggs."},
+    {"ja": "うちに 車が 2台 あります。", "kana": "うちに くるまが にだい あります。", "en": "We have two cars at home."},
+    {"ja": "兄弟が 何人 いますか。…3人 います。", "kana": "きょうだいが なんにん いますか。…さんにん います。", "en": "How many brothers and sisters do you have? — Three."}
+   ]
+  },
+  {
+   "id": "n5-l11-g3",
+   "pattern": "期間 に ～回 V",
+   "title": "…times per (period)",
+   "formation": "period（1週間・1か月・1年）に + number 回 + V",
+   "explanation": "Frequency: period + に + number of times. 1週間に 2回 = twice a week.",
+   "notes": ["Periods: ～分（間）, ～時間, ～日, ～週間, ～か月, ～年."],
+   "examples": [
+    {"ja": "1週間に 2回 プールへ 行きます。", "kana": "いっしゅうかんに にかい プールへ いきます。", "en": "I go to the pool twice a week."},
+    {"ja": "1か月に 1回 映画を 見ます。", "kana": "いっかげつに いっかい えいがを みます。", "en": "I see a movie once a month."}
+   ]
+  },
+  {
+   "id": "n5-l11-g4",
+   "pattern": "quantity だけ／N だけ",
+   "title": "only",
+   "formation": "number+counter + だけ ／ N + だけ",
+   "explanation": "だけ means \"only / just\" and comes after the amount or the noun it limits.",
+   "notes": [],
+   "examples": [
+    {"ja": "休みは 日曜日だけです。", "kana": "やすみは にちようびだけです。", "en": "My only day off is Sunday."},
+    {"ja": "日本人の 友達は 一人だけ います。", "kana": "にほんじんの ともだちは ひとりだけ います。", "en": "I have only one Japanese friend."}
+   ]
+  },
+  {
+   "id": "n5-l11-g5",
+   "pattern": "～かかります",
+   "title": "It takes (time / money)",
+   "formation": "（place から place まで）+ amount + かかります",
+   "explanation": "かかります means \"it takes\" (time) or \"it costs\" (money). Ask with どのくらい (how long / how much).",
+   "notes": ["どのくらい かかりますか = How long does it take?"],
+   "examples": [
+    {"ja": "うちから 駅まで 歩いて 10分 かかります。", "kana": "うちから えきまで あるいて じゅっぷん かかります。", "en": "It takes ten minutes to walk from my house to the station."},
+    {"ja": "東京から 大阪まで 新幹線で どのくらい かかりますか。…2時間半 かかります。", "kana": "とうきょうから おおさかまで しんかんせんで どのくらい かかりますか。…にじかんはん かかります。", "en": "How long does it take from Tokyo to Osaka by shinkansen? — Two and a half hours."}
+   ]
+  }
+ ]
+}

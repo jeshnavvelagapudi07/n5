@@ -1,0 +1,55 @@
+{
+ "lesson": 15,
+ "points": [
+  {
+   "id": "n5-l15-g1",
+   "pattern": "V て も いいですか",
+   "title": "May I…?",
+   "formation": "V て-form + も いいですか ／ answer: ええ、いいですよ ／ すみません、ちょっと…",
+   "explanation": "て も いいです gives permission (\"you may…\"); with か it asks for permission. Refuse politely with すみません、ちょっと….",
+   "notes": [],
+   "examples": [
+    {"ja": "写真を 撮っても いいですか。…ええ、いいですよ。", "kana": "しゃしんを とっても いいですか。…ええ、いいですよ。", "en": "May I take a photo? — Sure, go ahead."},
+    {"ja": "この 辞書を 借りても いいですか。…すみません、ちょっと…。", "kana": "この じしょを かりても いいですか。…すみません、ちょっと…。", "en": "May I borrow this dictionary? — Sorry, I'd rather you didn't…"},
+    {"ja": "ここで たばこを 吸っても いいです。", "kana": "ここで たばこを すっても いいです。", "en": "You may smoke here."}
+   ]
+  },
+  {
+   "id": "n5-l15-g2",
+   "pattern": "V て は いけません",
+   "title": "You must not…",
+   "formation": "V て-form + は いけません",
+   "explanation": "てはいけません forbids something: \"you must not\". It is strong; it is used for rules, or as a negative answer to ても いいですか.",
+   "notes": ["Don't use it to a superior."],
+   "examples": [
+    {"ja": "ここで 写真を 撮っては いけません。", "kana": "ここで しゃしんを とっては いけません。", "en": "You must not take photos here."},
+    {"ja": "先生、ここに 車を 止めても いいですか。…いいえ、止めては いけません。", "kana": "せんせい、ここに くるまを とめても いいですか。…いいえ、とめては いけません。", "en": "Teacher, may I park my car here? — No, you mustn't."}
+   ]
+  },
+  {
+   "id": "n5-l15-g3",
+   "pattern": "V て います（state / habit / job）",
+   "title": "Result states, habits and jobs",
+   "formation": "V て-form + います",
+   "explanation": "Besides \"is doing\" (lesson 14), て います shows: (1) a state that continues after an action — 結婚して います (is married); (2) a habit or repeated action; (3) someone's job or position — 銀行で 働いて います.",
+   "notes": [],
+   "examples": [
+    {"ja": "田中さんは 結婚して います。", "kana": "たなかさんは けっこんして います。", "en": "Mr. Tanaka is married."},
+    {"ja": "妹は 大学で 経済を 勉強して います。", "kana": "いもうとは だいがくで けいざいを べんきょうして います。", "en": "My younger sister studies economics at university."},
+    {"ja": "兄は 銀行で 働いて います。", "kana": "あには ぎんこうで はたらいて います。", "en": "My older brother works at a bank."}
+   ]
+  },
+  {
+   "id": "n5-l15-g4",
+   "pattern": "知って います／住んで います",
+   "title": "know / live (somewhere)",
+   "formation": "N を 知って います ／ place に 住んで います",
+   "explanation": "\"Know\" and \"live\" are states, so they are used in the て います form. The negative of 知って います is 知りません (not 知って いません).",
+   "notes": ["住みます takes に: 東京に 住んで います."],
+   "examples": [
+    {"ja": "キムさんの 電話番号を 知って いますか。…いいえ、知りません。", "kana": "キムさんの でんわばんごうを しって いますか。…いいえ、しりません。", "en": "Do you know Ms. Kim's phone number? — No, I don't."},
+    {"ja": "わたしは 大阪に 住んで います。", "kana": "わたしは おおさかに すんで います。", "en": "I live in Osaka."}
+   ]
+  }
+ ]
+}
