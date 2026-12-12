@@ -510,6 +510,10 @@ await t("mock exam listening: one recorded audio for the whole section, no scrip
   // it starts by itself and moves through the questions in order
   await p.waitForFunction(() => globalThis.__played.includes("ban-1.mp3"), null, { timeout: 8000 });
   assert.equal(await p.evaluate(() => globalThis.__played[0]), "mondai-task.mp3");
+  // mock 2 has its own conversations, not the checkpoints'
+  const items = await p.evaluate(() => [...new Set(globalThis.__played.filter((f) => f.startsWith("n5-")))]);
+  assert.equal(items.length, 24, "24 conversations");
+  assert.ok(items.every((f) => f.startsWith("n5-mock2-")), `only mock 2's own: ${items.filter((f) => !f.startsWith("n5-mock2-"))}`);
   await p.locator(".eq.now#s3-1-0").waitFor();
   assert.match(await p.locator(".m-player[data-m='1']").innerText(), /1ばん/);
   // the files exist
