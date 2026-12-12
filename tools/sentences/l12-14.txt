@@ -1,0 +1,128 @@
+# id | sentence with （　） | answer | wrong1 | wrong2 | wrong3 | English
+n5-l12-v1|この しけんは （　）でした。すぐ おわりました。|かんたん|たいへん|へた|ゆうめい|This exam was simple. I finished quickly.
+n5-l12-v2|がっこうは うちから （　）ですから、あるいて いきます。|ちかい|とおい|おもい|からい|School is near my home, so I walk.
+n5-l12-v3|くうこうは まちから （　）です。でんしゃで ２じかん かかります。|とおい|ちかい|かるい|あまい|The airport is far from town. It takes 2 hours by train.
+n5-l12-v4|しんかんせんは バスより （　）です。|はやい|おそい|おもい|すくない|The bullet train is faster than the bus.
+n5-l12-v5|バスは でんしゃより （　）です。|おそい|はやい|かるい|あまい|The bus is slower than the train.
+n5-l12-v6|おまつりは ひとが （　）です。|おおい|すくない|かるい|からい|There are lots of people at the festival.
+n5-l12-v7|この むらは ひとが （　）です。しずかです。|すくない|おおい|はやい|あまい|There are few people in this village. It's quiet.
+n5-l12-v8|はるは （　）です。さくらが さきます。|あたたかい|さむい|からい|おもい|Spring is warm. The cherry trees bloom.
+n5-l12-v9|あきは （　）ですから、すきです。|すずしい|からい|おもい|おそい|Autumn is cool, so I like it.
+n5-l12-v10|この ケーキは さとうが おおいですから、とても （　）です。|あまい|からい|おもい|とおい|This cake has a lot of sugar, so it's very sweet.
+n5-l12-v11|タイの カレーは （　）ですが、おいしいです。|からい|あまい|かるい|すずしい|Thai curry is spicy, but delicious.
+n5-l12-v12|この かばんは ほんが たくさん ありますから、（　）です。|おもい|かるい|あまい|すずしい|This bag has many books in it, so it's heavy.
+n5-l12-v13|この パソコンは １キロです。（　）ですね。|かるい|おもい|からい|とおい|This computer is 1 kilo. It's light, isn't it.
+n5-l12-v14|コーヒーと こうちゃと どちらが いいですか。…コーヒーが （　）です。|いい|わるい|おもい|からい|Which would you like, coffee or tea? – Coffee would be good.
+n5-l12-v15|どの （　）が いちばん すきですか。…なつです。|きせつ|てんき|せかい|うみ|Which season do you like best? – Summer.
+n5-l12-v16|（　）は さくらが きれいです。|はる|なつ|あき|ふゆ|In spring the cherry blossoms are beautiful.
+n5-l12-v17|（　）は あついですから、うみで およぎます。|なつ|ふゆ|はる|あき|Summer is hot, so I swim in the sea.
+n5-l12-v18|（　）は もみじが きれいです。|あき|なつ|はる|ふゆ|In autumn the red leaves are beautiful.
+n5-l12-v19|（　）は さむいです。ゆきが ふります。|ふゆ|なつ|はる|あき|Winter is cold. It snows.
+n5-l12-v20|きのうの （　）は どうでしたか。…あめでした。|てんき|きせつ|せかい|うみ|How was the weather yesterday? – It was rainy.
+n5-l12-v21|（　）ですから、かさを もって いきます。|あめ|ゆき|くもり|はれ|It's raining, so I'll take an umbrella.
+n5-l12-v22|ほっかいどうは ふゆ （　）が たくさん ふります。|ゆき|あめ|くもり|うみ|In Hokkaido a lot of snow falls in winter.
+n5-l12-v23|きょうは はれでは ありません。（　）です。そらが しろいです。|くもり|あめ|ゆき|うみ|It's not sunny today. It's cloudy. The sky is white.
+n5-l12-v24|りょこうで えきの ちかくの （　）に とまりました。|ホテル|くうこう|うみ|パーティー|On my trip I stayed at a hotel near the station.
+n5-l12-v25|ひこうきに のりますから、（　）へ いきます。|くうこう|うみ|ホテル|まつり|I'm taking a plane, so I'm going to the airport.
+n5-l12-v26|なつは （　）で およぎます。|うみ|くうこう|せかい|きせつ|In summer I swim in the sea.
+n5-l12-v27|（　）で いちばん たかい やまは どこですか。|せかい|きせつ|てんき|ホテル|Which is the highest mountain in the world?
+n5-l12-v28|ともだちの たんじょうびの （　）は たのしかったです。|パーティー|くうこう|てんき|せかい|My friend's birthday party was fun.
+n5-l12-v29|なつに きょうとで おおきい （　）が あります。|おまつり|くもり|ホテル|うみ|There's a big festival in Kyoto in summer.
+n5-l12-v30|（　）は ぎゅうにくと やさいの なべ りょうりです。|すきやき|さしみ|てんぷら|すし|Sukiyaki is a hot-pot of beef and vegetables.
+n5-l12-v31|なまの さかなの （　）を たべた ことが ありますか。|さしみ|てんぷら|すきやき|ぶたにく|Have you ever eaten raw fish sashimi?
+n5-l12-v32|ごはんの うえに さかなが あります。（　）です。|すし|すきやき|てんぷら|ぶたにく|There's fish on top of the rice. It's sushi.
+n5-l12-v33|えびの （　）は あつくて、おいしいです。|てんぷら|さしみ|レモン|いけばな|Shrimp tempura is hot and delicious.
+n5-l12-v34|とんかつは （　）の りょうりです。|ぶたにく|とりにく|ぎゅうにく|さかな|Tonkatsu is a pork dish.
+n5-l12-v35|やきとりは （　）の りょうりです。|とりにく|ぶたにく|ぎゅうにく|たまご|Yakitori is a chicken dish.
+n5-l12-v36|ステーキは （　）です。|ぎゅうにく|とりにく|ぶたにく|さかな|Steak is beef.
+n5-l12-v37|こうちゃに （　）を いれます。すっぱいです。|レモン|さとう|しお|もみじ|I put lemon in my tea. It's sour.
+n5-l12-v38|はなを きれいに いれます。（　）を ならって います。|いけばな|すきやき|もみじ|てんぷら|I arrange flowers beautifully. I'm learning ikebana.
+n5-l12-v39|あきの （　）は あかくて、きれいです。|もみじ|ゆき|さくら|あめ|The autumn leaves are red and beautiful.
+n5-l12-v40|コーヒーと こうちゃと （　）が いいですか。|どちら|どれ|だれ|いつ|Which would you prefer, coffee or tea?
+n5-l12-v41|にくと さかなと どちらが すきですか。…（　） すきです。|どちらも|どちら|いちばん|ずっと|Which do you like, meat or fish? – I like both.
+n5-l12-v42|スポーツで なにが （　） すきですか。…サッカーです。|いちばん|どちらも|ずっと|はじめて|Which sport do you like best? – Soccer.
+n5-l12-v43|しんかんせんは バスより （　） はやいです。|ずっと|いちばん|どちらも|はじめて|The bullet train is much faster than the bus.
+n5-l12-v44|きのう （　） すしを たべました。いままで たべませんでした。|はじめて|ずっと|いちばん|どちらも|Yesterday I ate sushi for the first time. I'd never eaten it before.
+n5-l12-v45|がっこうから かえりました。「（　）。」…おかえりなさい。|ただいま|おかえりなさい|いってらっしゃい|いただきます|I came home from school. "I'm home." – Welcome back.
+n5-l12-v46|ただいま。…（　）。|おかえりなさい|ただいま|いって きます|いただきます|I'm home. – Welcome home.
+n5-l12-v47|おまつりですね。（　）。|わあ、すごい ひとですね|おかえりなさい|ただいま|いただきます|It's the festival. Wow, so many people!
+n5-l12-v48|たくさん あるきましたね。…ええ、（　）。|つかれました|おかえりなさい|ただいま|いただきます|We walked a lot. – Yes, I'm tired.
+n5-l12-v49|７がつに きょうとで （　）が あります。|ぎおんまつり|ホンコン|シンガポール|ふじさん|The Gion Festival is held in Kyoto in July.
+n5-l12-v50|（　）は ちゅうごくの みなみに あります。|ホンコン|シンガポール|オーストラリア|メキシコ|Hong Kong is in the south of China.
+n5-l12-v51|マーライオンは （　）に あります。|シンガポール|ホンコン|スペイン|メキシコ|The Merlion is in Singapore.
+n5-l13-v1|こどもは こうえんで （　）。|あそびます|およぎます|むかえます|けっこんします|Children play in the park.
+n5-l13-v2|なつは うみで （　）。|およぎます|あそびます|むかえます|つかれます|In summer I swim in the sea.
+n5-l13-v3|くうこうへ ともだちを （　）に いきます。|むかえ|およぎ|あそび|かいもの|I'm going to the airport to meet a friend.
+n5-l13-v4|たくさん はたらきましたから、（　）。|つかれました|けっこんしました|むかえました|およぎました|I worked a lot, so I'm tired.
+n5-l13-v5|あには らいねん （　）。|けっこんします|むかえます|およぎます|つかれます|My older brother will get married next year.
+n5-l13-v6|デパートへ （　）に いきます。|かいもの|およぎ|むかえ|けっこん|I'm going to the department store to shop.
+n5-l13-v7|ともだちと レストランで （　）。|しょくじします|けっこんします|およぎます|むかえます|I have a meal at a restaurant with a friend.
+n5-l13-v8|あさ こうえんを （　）。|さんぽします|およぎます|けっこんします|むかえます|I take a walk in the park in the morning.
+n5-l13-v9|しごとが おおいですから、（　）です。|たいへん|かんたん|ひま|しずか|I have a lot of work, so it's tough.
+n5-l13-v10|いま なにが いちばん （　）ですか。…くるまが ほしいです。|ほしい|ひろい|せまい|たいへん|What do you want most now? – I want a car.
+n5-l13-v11|この へやは （　）ですね。１０にん はいります。|ひろい|せまい|ちいさい|たかい|This room is spacious. Ten people fit in.
+n5-l13-v12|わたしの へやは （　）です。ベッドだけ あります。|せまい|ひろい|おおきい|たかい|My room is small. There's only a bed.
+n5-l13-v13|なつは がっこうの （　）で およぎます。|プール|かわ|びじゅつ|スキー|In summer I swim in the school pool.
+n5-l13-v14|（　）で さかなを つります。|かわ|プール|びじゅつ|しゅうまつ|I catch fish in the river.
+n5-l13-v15|パリで （　）の べんきょうを したいです。|びじゅつ|つり|スキー|プール|I want to study art in Paris.
+n5-l13-v16|ちちは かわへ （　）に いきました。さかなが すきです。|つり|スキー|びじゅつ|プール|My father went fishing at the river. He likes fish.
+n5-l13-v17|ふゆ ほっかいどうへ （　）に いきます。|スキー|つり|およぎ|プール|In winter I go skiing in Hokkaido.
+n5-l13-v18|（　）は なにを しますか。…どようびは テニスを します。|しゅうまつ|おしょうがつ|スキー|かわ|What do you do on the weekend? – I play tennis on Saturday.
+n5-l13-v19|（　）に かぞくと じんじゃへ いきます。１がつ １にちです。|おしょうがつ|しゅうまつ|なつやすみ|クリスマス|At New Year I go to a shrine with my family. It's January 1st.
+n5-l13-v20|まいばん １１じ（　） ねます。|ごろ|ぐらい|だけ|まで|I go to bed around 11 every night.
+n5-l13-v21|のどが かわきました。（　） のみたいです。|なにか|どこか|だれか|いつか|I'm thirsty. I want to drink something.
+n5-l13-v22|ふゆやすみは （　）へ いきましたか。…いいえ、どこも いきませんでした。|どこか|なにか|だれか|どちら|Did you go somewhere in the winter holidays? – No, nowhere.
+n5-l13-v23|あついですね。（　）。…じゃ、ジュースを のみましょう。|のどが かわきました|おなかが すきました|つかれました|けっこんしました|It's hot. I'm thirsty. – Then let's drink some juice.
+n5-l13-v24|あさごはんを たべませんでした。（　）。|おなかが すきました|のどが かわきました|けっこんしました|およぎました|I didn't eat breakfast. I'm hungry.
+n5-l13-v25|あの レストランで たべましょうか。…ええ、（　）。|そう しましょう|ごちゅうもんは|べつべつに|おまち ください|Shall we eat at that restaurant? – Yes, let's do that.
+n5-l13-v26|いらっしゃいませ。（　）。…ぎゅうどんを ください。|ごちゅうもんは？|そう しましょう|べつべつに|いただきます|Welcome. What would you like? – Gyudon, please.
+n5-l13-v27|ひるごはんに さかなの （　）を たべました。ごはんと みそしるも ありました。|ていしょく|プール|びじゅつ|つり|I had a fish set meal for lunch. It came with rice and miso soup.
+n5-l13-v28|（　）は ごはんの うえに ぎゅうにくが あります。|ぎゅうどん|ていしょく|スキー|プール|Gyudon has beef on top of rice.
+n5-l13-v29|ぎゅうどんですね。しょうしょう （　）。|おまち ください|ごちゅうもんは|そう しましょう|べつべつに|Gyudon, right? Please wait a moment.
+n5-l13-v30|てんいん：「ていしょく （　）。」|で ございます|べつべつに|おまち|そう しましょう|Waiter: "Here is your set meal."
+n5-l13-v31|おかいけいは いっしょですか。…いいえ、（　） おねがいします。|べつべつに|いっしょに|ぜんぶで|だけ|Will that be one bill? – No, separately, please.
+n5-l14-v1|くらいですね。でんきを （　）。|つけましょう|けしましょう|しめましょう|まちましょう|It's dark. Let's turn on the light.
+n5-l14-v2|ねます。でんきを （　） ください。|けして|つけて|あけて|よんで|I'm going to sleep. Please turn off the light.
+n5-l14-v3|あついですね。まどを （　）か。|あけましょう|しめましょう|けしましょう|まちましょう|It's hot. Shall I open the window?
+n5-l14-v4|さむいですから、ドアを （　） ください。|しめて|あけて|つけて|いそいで|It's cold, so please close the door.
+n5-l14-v5|じかんが ありません。（　） ください。|いそいで|まって|すわって|もって|There's no time. Please hurry.
+n5-l14-v6|すぐ きます。ちょっと （　） ください。|まって|いそいで|たって|でて|I'll come right away. Please wait a moment.
+n5-l14-v7|にもつを （　）ましょうか。…すみません。おねがいします。|もち|まち|よび|すわり|Shall I carry your bags? – Thank you. Please.
+n5-l14-v8|すみません、しおを （　） ください。|とって|しめて|けして|いそいで|Excuse me, please pass the salt.
+n5-l14-v9|いそがしいですね。（　）ましょうか。|てつだい|よび|まち|でかけ|You're busy. Shall I help you?
+n5-l14-v10|タクシーを （　） ください。|よんで|はなして|すわって|まって|Please call a taxi.
+n5-l14-v11|ゆっくり （　） ください。わかりません。|はなして|よんで|つかって|とめて|Please speak slowly. I don't understand.
+n5-l14-v12|この パソコンを （　）も いいですか。|つかって|はなして|すわって|まって|May I use this computer?
+n5-l14-v13|ここで くるまを （　） ください。|とめて|いそいで|すわって|はなして|Please stop the car here.
+n5-l14-v14|パスポートを （　） ください。|みせて|すわって|よんで|いそいで|Please show me your passport.
+n5-l14-v15|じゅうしょを （　） ください。てがみを おくります。|おしえて|すわって|いそいで|けして|Please tell me your address. I'll send you a letter.
+n5-l14-v16|どうぞ、いすに （　） ください。|すわって|たって|でて|いそいで|Please sit on the chair.
+n5-l14-v17|みなさん、（　） ください。こうちょうせんせいが きました。|たって|すわって|ねて|やすんで|Everyone, please stand. The principal has come.
+n5-l14-v18|あめですね。きっさてんに （　）ましょう。|はいり|で|すわり|とめ|It's raining. Let's go into a café.
+n5-l14-v19|８じに うちを （　）。|でます|はいります|すわります|ふります|I leave home at 8.
+n5-l14-v20|あめが （　） いますから、かさを もって いきます。|ふって|でて|たって|はいって|It's raining, so I'll take an umbrella.
+n5-l14-v21|この しりょうを １０まい （　） ください。|コピーして|でんわして|けっこんして|さんぽして|Please make 10 copies of this document.
+n5-l14-v22|（　）を つけて ください。くらいです。|でんき|パスポート|ちず|しお|Please turn on the light. It's dark.
+n5-l14-v23|あついですから、（　）を つけましょう。|エアコン|パスポート|こたえ|もんだい|It's hot, so let's turn on the air conditioner.
+n5-l14-v24|くうこうで （　）を みせます。|パスポート|しお|さとう|エアコン|I show my passport at the airport.
+n5-l14-v25|ここに （　）を かいて ください。…わかりました。「マリア」です。|なまえ|ちず|しお|でんき|Please write your name here. – OK. "Maria".
+n5-l14-v26|この かみに （　）と でんわばんごうを かいて ください。|じゅうしょ|でんき|しお|エアコン|Please write your address and phone number on this paper.
+n5-l14-v27|みちが わかりません。（　）を かいて ください。|ちず|さとう|でんき|こたえ|I don't know the way. Please draw me a map.
+n5-l14-v28|すこし （　）を いれて ください。からいのが すきです。|しお|さとう|でんき|ちず|Please add a little salt. I like it salty.
+n5-l14-v29|コーヒーに （　）を いれますか。…いいえ、あまいのは きらいです。|さとう|しお|ちず|でんき|Do you put sugar in your coffee? – No, I don't like sweet things.
+n5-l14-v30|この （　）は むずかしいですね。わかりません。|もんだい|しお|さとう|エアコン|This question is difficult. I don't know it.
+n5-l14-v31|もんだいの （　）を かいて ください。|こたえ|じゅうしょ|でんき|パスポート|Please write the answer to the question.
+n5-l14-v32|この かんじの （　）を おしえて ください。|よみかた|こたえ|じゅうしょ|でんき|Please teach me how to read this kanji.
+n5-l14-v33|この きっぷの かい（　）を おしえて ください。|かた|ごろ|だけ|ぐらい|Please show me how to buy this ticket.
+n5-l14-v34|この みちを （　） いって ください。|まっすぐ|ゆっくり|あとで|もう|Please go straight along this road.
+n5-l14-v35|もう すこし （　） はなして ください。|ゆっくり|すぐ|まっすぐ|あとで|Please speak a little more slowly.
+n5-l14-v36|あぶないです。（　） きて ください。|すぐ|ゆっくり|あとで|また|It's dangerous. Please come right away.
+n5-l14-v37|わかりません。（　） いって ください。|また|すぐ|まっすぐ|もう すこし|I didn't understand. Please say it again.
+n5-l14-v38|いま いそがしいです。（　） でんわします。|あとで|まっすぐ|もう|さあ|I'm busy now. I'll call you later.
+n5-l14-v39|（　） まって ください。すぐ おわります。|もう すこし|まっすぐ|あれ|さあ|Please wait a little longer. I'll be done soon.
+n5-l14-v40|すみません、（　） いちど いって ください。|もう|まだ|すぐ|まっすぐ|Excuse me, please say it once more.
+n5-l14-v41|（　）、いきましょう。じかんですよ。|さあ|あれ？|また|あとで|All right, let's go. It's time.
+n5-l14-v42|（　） かぎが ありません。どこですか。|あれ？|さあ|また|あとで|Huh? My key isn't here. Where is it?
+n5-l14-v43|タクシーで：「（　）。」…はい。|しんごうを みぎへ まがって ください|これで おねがいします|おつり|さあ|In a taxi: "Please turn right at the lights." – Yes.
+n5-l14-v44|２０００えんです。…（　）。１まんえんさつです。|これで おねがいします|しんごうを みぎへ まがって ください|あれ？|さあ|It's 2000 yen. – Here you are. It's a 10,000-yen note.
+n5-l14-v45|１０００えんを だしました。８００えんの かいものでした。（　）は ２００えんです。|おつり|しお|ちず|こたえ|I paid 1000 yen. It was an 800-yen purchase. The change is 200 yen.

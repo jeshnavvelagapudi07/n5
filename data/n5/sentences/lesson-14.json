@@ -1,5 +1,591 @@
 {
  "lesson": 14,
  "about": "Original fill-in-the-blank sentences, one per word. choices[answer] is right; shuffle when shown.",
- "questions": []
+ "questions": [
+  {
+   "id": "s-n5-l14-v1",
+   "word": "n5-l14-v1",
+   "q": "くらいですね。でんきを （　）。",
+   "choices": [
+    "つけましょう",
+    "けしましょう",
+    "しめましょう",
+    "まちましょう"
+   ],
+   "answer": 0,
+   "en": "It's dark. Let's turn on the light."
+  },
+  {
+   "id": "s-n5-l14-v2",
+   "word": "n5-l14-v2",
+   "q": "ねます。でんきを （　） ください。",
+   "choices": [
+    "けして",
+    "つけて",
+    "あけて",
+    "よんで"
+   ],
+   "answer": 0,
+   "en": "I'm going to sleep. Please turn off the light."
+  },
+  {
+   "id": "s-n5-l14-v3",
+   "word": "n5-l14-v3",
+   "q": "あついですね。まどを （　）か。",
+   "choices": [
+    "あけましょう",
+    "しめましょう",
+    "けしましょう",
+    "まちましょう"
+   ],
+   "answer": 0,
+   "en": "It's hot. Shall I open the window?"
+  },
+  {
+   "id": "s-n5-l14-v4",
+   "word": "n5-l14-v4",
+   "q": "さむいですから、ドアを （　） ください。",
+   "choices": [
+    "しめて",
+    "あけて",
+    "つけて",
+    "いそいで"
+   ],
+   "answer": 0,
+   "en": "It's cold, so please close the door."
+  },
+  {
+   "id": "s-n5-l14-v5",
+   "word": "n5-l14-v5",
+   "q": "じかんが ありません。（　） ください。",
+   "choices": [
+    "いそいで",
+    "まって",
+    "すわって",
+    "もって"
+   ],
+   "answer": 0,
+   "en": "There's no time. Please hurry."
+  },
+  {
+   "id": "s-n5-l14-v6",
+   "word": "n5-l14-v6",
+   "q": "すぐ きます。ちょっと （　） ください。",
+   "choices": [
+    "まって",
+    "いそいで",
+    "たって",
+    "でて"
+   ],
+   "answer": 0,
+   "en": "I'll come right away. Please wait a moment."
+  },
+  {
+   "id": "s-n5-l14-v7",
+   "word": "n5-l14-v7",
+   "q": "にもつを （　）ましょうか。…すみません。おねがいします。",
+   "choices": [
+    "もち",
+    "まち",
+    "よび",
+    "すわり"
+   ],
+   "answer": 0,
+   "en": "Shall I carry your bags? – Thank you. Please."
+  },
+  {
+   "id": "s-n5-l14-v8",
+   "word": "n5-l14-v8",
+   "q": "すみません、しおを （　） ください。",
+   "choices": [
+    "とって",
+    "しめて",
+    "けして",
+    "いそいで"
+   ],
+   "answer": 0,
+   "en": "Excuse me, please pass the salt."
+  },
+  {
+   "id": "s-n5-l14-v9",
+   "word": "n5-l14-v9",
+   "q": "いそがしいですね。（　）ましょうか。",
+   "choices": [
+    "てつだい",
+    "よび",
+    "まち",
+    "でかけ"
+   ],
+   "answer": 0,
+   "en": "You're busy. Shall I help you?"
+  },
+  {
+   "id": "s-n5-l14-v10",
+   "word": "n5-l14-v10",
+   "q": "タクシーを （　） ください。",
+   "choices": [
+    "よんで",
+    "はなして",
+    "すわって",
+    "まって"
+   ],
+   "answer": 0,
+   "en": "Please call a taxi."
+  },
+  {
+   "id": "s-n5-l14-v11",
+   "word": "n5-l14-v11",
+   "q": "ゆっくり （　） ください。わかりません。",
+   "choices": [
+    "はなして",
+    "よんで",
+    "つかって",
+    "とめて"
+   ],
+   "answer": 0,
+   "en": "Please speak slowly. I don't understand."
+  },
+  {
+   "id": "s-n5-l14-v12",
+   "word": "n5-l14-v12",
+   "q": "この パソコンを （　）も いいですか。",
+   "choices": [
+    "つかって",
+    "はなして",
+    "すわって",
+    "まって"
+   ],
+   "answer": 0,
+   "en": "May I use this computer?"
+  },
+  {
+   "id": "s-n5-l14-v13",
+   "word": "n5-l14-v13",
+   "q": "ここで くるまを （　） ください。",
+   "choices": [
+    "とめて",
+    "いそいで",
+    "すわって",
+    "はなして"
+   ],
+   "answer": 0,
+   "en": "Please stop the car here."
+  },
+  {
+   "id": "s-n5-l14-v14",
+   "word": "n5-l14-v14",
+   "q": "パスポートを （　） ください。",
+   "choices": [
+    "みせて",
+    "すわって",
+    "よんで",
+    "いそいで"
+   ],
+   "answer": 0,
+   "en": "Please show me your passport."
+  },
+  {
+   "id": "s-n5-l14-v15",
+   "word": "n5-l14-v15",
+   "q": "じゅうしょを （　） ください。てがみを おくります。",
+   "choices": [
+    "おしえて",
+    "すわって",
+    "いそいで",
+    "けして"
+   ],
+   "answer": 0,
+   "en": "Please tell me your address. I'll send you a letter."
+  },
+  {
+   "id": "s-n5-l14-v16",
+   "word": "n5-l14-v16",
+   "q": "どうぞ、いすに （　） ください。",
+   "choices": [
+    "すわって",
+    "たって",
+    "でて",
+    "いそいで"
+   ],
+   "answer": 0,
+   "en": "Please sit on the chair."
+  },
+  {
+   "id": "s-n5-l14-v17",
+   "word": "n5-l14-v17",
+   "q": "みなさん、（　） ください。こうちょうせんせいが きました。",
+   "choices": [
+    "たって",
+    "すわって",
+    "ねて",
+    "やすんで"
+   ],
+   "answer": 0,
+   "en": "Everyone, please stand. The principal has come."
+  },
+  {
+   "id": "s-n5-l14-v18",
+   "word": "n5-l14-v18",
+   "q": "あめですね。きっさてんに （　）ましょう。",
+   "choices": [
+    "はいり",
+    "で",
+    "すわり",
+    "とめ"
+   ],
+   "answer": 0,
+   "en": "It's raining. Let's go into a café."
+  },
+  {
+   "id": "s-n5-l14-v19",
+   "word": "n5-l14-v19",
+   "q": "８じに うちを （　）。",
+   "choices": [
+    "でます",
+    "はいります",
+    "すわります",
+    "ふります"
+   ],
+   "answer": 0,
+   "en": "I leave home at 8."
+  },
+  {
+   "id": "s-n5-l14-v20",
+   "word": "n5-l14-v20",
+   "q": "あめが （　） いますから、かさを もって いきます。",
+   "choices": [
+    "ふって",
+    "でて",
+    "たって",
+    "はいって"
+   ],
+   "answer": 0,
+   "en": "It's raining, so I'll take an umbrella."
+  },
+  {
+   "id": "s-n5-l14-v21",
+   "word": "n5-l14-v21",
+   "q": "この しりょうを １０まい （　） ください。",
+   "choices": [
+    "コピーして",
+    "でんわして",
+    "けっこんして",
+    "さんぽして"
+   ],
+   "answer": 0,
+   "en": "Please make 10 copies of this document."
+  },
+  {
+   "id": "s-n5-l14-v22",
+   "word": "n5-l14-v22",
+   "q": "（　）を つけて ください。くらいです。",
+   "choices": [
+    "でんき",
+    "パスポート",
+    "ちず",
+    "しお"
+   ],
+   "answer": 0,
+   "en": "Please turn on the light. It's dark."
+  },
+  {
+   "id": "s-n5-l14-v23",
+   "word": "n5-l14-v23",
+   "q": "あついですから、（　）を つけましょう。",
+   "choices": [
+    "エアコン",
+    "パスポート",
+    "こたえ",
+    "もんだい"
+   ],
+   "answer": 0,
+   "en": "It's hot, so let's turn on the air conditioner."
+  },
+  {
+   "id": "s-n5-l14-v24",
+   "word": "n5-l14-v24",
+   "q": "くうこうで （　）を みせます。",
+   "choices": [
+    "パスポート",
+    "しお",
+    "さとう",
+    "エアコン"
+   ],
+   "answer": 0,
+   "en": "I show my passport at the airport."
+  },
+  {
+   "id": "s-n5-l14-v25",
+   "word": "n5-l14-v25",
+   "q": "ここに （　）を かいて ください。…わかりました。「マリア」です。",
+   "choices": [
+    "なまえ",
+    "ちず",
+    "しお",
+    "でんき"
+   ],
+   "answer": 0,
+   "en": "Please write your name here. – OK. \"Maria\"."
+  },
+  {
+   "id": "s-n5-l14-v26",
+   "word": "n5-l14-v26",
+   "q": "この かみに （　）と でんわばんごうを かいて ください。",
+   "choices": [
+    "じゅうしょ",
+    "でんき",
+    "しお",
+    "エアコン"
+   ],
+   "answer": 0,
+   "en": "Please write your address and phone number on this paper."
+  },
+  {
+   "id": "s-n5-l14-v27",
+   "word": "n5-l14-v27",
+   "q": "みちが わかりません。（　）を かいて ください。",
+   "choices": [
+    "ちず",
+    "さとう",
+    "でんき",
+    "こたえ"
+   ],
+   "answer": 0,
+   "en": "I don't know the way. Please draw me a map."
+  },
+  {
+   "id": "s-n5-l14-v28",
+   "word": "n5-l14-v28",
+   "q": "すこし （　）を いれて ください。からいのが すきです。",
+   "choices": [
+    "しお",
+    "さとう",
+    "でんき",
+    "ちず"
+   ],
+   "answer": 0,
+   "en": "Please add a little salt. I like it salty."
+  },
+  {
+   "id": "s-n5-l14-v29",
+   "word": "n5-l14-v29",
+   "q": "コーヒーに （　）を いれますか。…いいえ、あまいのは きらいです。",
+   "choices": [
+    "さとう",
+    "しお",
+    "ちず",
+    "でんき"
+   ],
+   "answer": 0,
+   "en": "Do you put sugar in your coffee? – No, I don't like sweet things."
+  },
+  {
+   "id": "s-n5-l14-v30",
+   "word": "n5-l14-v30",
+   "q": "この （　）は むずかしいですね。わかりません。",
+   "choices": [
+    "もんだい",
+    "しお",
+    "さとう",
+    "エアコン"
+   ],
+   "answer": 0,
+   "en": "This question is difficult. I don't know it."
+  },
+  {
+   "id": "s-n5-l14-v31",
+   "word": "n5-l14-v31",
+   "q": "もんだいの （　）を かいて ください。",
+   "choices": [
+    "こたえ",
+    "じゅうしょ",
+    "でんき",
+    "パスポート"
+   ],
+   "answer": 0,
+   "en": "Please write the answer to the question."
+  },
+  {
+   "id": "s-n5-l14-v32",
+   "word": "n5-l14-v32",
+   "q": "この かんじの （　）を おしえて ください。",
+   "choices": [
+    "よみかた",
+    "こたえ",
+    "じゅうしょ",
+    "でんき"
+   ],
+   "answer": 0,
+   "en": "Please teach me how to read this kanji."
+  },
+  {
+   "id": "s-n5-l14-v33",
+   "word": "n5-l14-v33",
+   "q": "この きっぷの かい（　）を おしえて ください。",
+   "choices": [
+    "かた",
+    "ごろ",
+    "だけ",
+    "ぐらい"
+   ],
+   "answer": 0,
+   "en": "Please show me how to buy this ticket."
+  },
+  {
+   "id": "s-n5-l14-v34",
+   "word": "n5-l14-v34",
+   "q": "この みちを （　） いって ください。",
+   "choices": [
+    "まっすぐ",
+    "ゆっくり",
+    "あとで",
+    "もう"
+   ],
+   "answer": 0,
+   "en": "Please go straight along this road."
+  },
+  {
+   "id": "s-n5-l14-v35",
+   "word": "n5-l14-v35",
+   "q": "もう すこし （　） はなして ください。",
+   "choices": [
+    "ゆっくり",
+    "すぐ",
+    "まっすぐ",
+    "あとで"
+   ],
+   "answer": 0,
+   "en": "Please speak a little more slowly."
+  },
+  {
+   "id": "s-n5-l14-v36",
+   "word": "n5-l14-v36",
+   "q": "あぶないです。（　） きて ください。",
+   "choices": [
+    "すぐ",
+    "ゆっくり",
+    "あとで",
+    "また"
+   ],
+   "answer": 0,
+   "en": "It's dangerous. Please come right away."
+  },
+  {
+   "id": "s-n5-l14-v37",
+   "word": "n5-l14-v37",
+   "q": "わかりません。（　） いって ください。",
+   "choices": [
+    "また",
+    "すぐ",
+    "まっすぐ",
+    "もう すこし"
+   ],
+   "answer": 0,
+   "en": "I didn't understand. Please say it again."
+  },
+  {
+   "id": "s-n5-l14-v38",
+   "word": "n5-l14-v38",
+   "q": "いま いそがしいです。（　） でんわします。",
+   "choices": [
+    "あとで",
+    "まっすぐ",
+    "もう",
+    "さあ"
+   ],
+   "answer": 0,
+   "en": "I'm busy now. I'll call you later."
+  },
+  {
+   "id": "s-n5-l14-v39",
+   "word": "n5-l14-v39",
+   "q": "（　） まって ください。すぐ おわります。",
+   "choices": [
+    "もう すこし",
+    "まっすぐ",
+    "あれ",
+    "さあ"
+   ],
+   "answer": 0,
+   "en": "Please wait a little longer. I'll be done soon."
+  },
+  {
+   "id": "s-n5-l14-v40",
+   "word": "n5-l14-v40",
+   "q": "すみません、（　） いちど いって ください。",
+   "choices": [
+    "もう",
+    "まだ",
+    "すぐ",
+    "まっすぐ"
+   ],
+   "answer": 0,
+   "en": "Excuse me, please say it once more."
+  },
+  {
+   "id": "s-n5-l14-v41",
+   "word": "n5-l14-v41",
+   "q": "（　）、いきましょう。じかんですよ。",
+   "choices": [
+    "さあ",
+    "あれ？",
+    "また",
+    "あとで"
+   ],
+   "answer": 0,
+   "en": "All right, let's go. It's time."
+  },
+  {
+   "id": "s-n5-l14-v42",
+   "word": "n5-l14-v42",
+   "q": "（　） かぎが ありません。どこですか。",
+   "choices": [
+    "あれ？",
+    "さあ",
+    "また",
+    "あとで"
+   ],
+   "answer": 0,
+   "en": "Huh? My key isn't here. Where is it?"
+  },
+  {
+   "id": "s-n5-l14-v43",
+   "word": "n5-l14-v43",
+   "q": "タクシーで：「（　）。」…はい。",
+   "choices": [
+    "しんごうを みぎへ まがって ください",
+    "これで おねがいします",
+    "おつり",
+    "さあ"
+   ],
+   "answer": 0,
+   "en": "In a taxi: \"Please turn right at the lights.\" – Yes."
+  },
+  {
+   "id": "s-n5-l14-v44",
+   "word": "n5-l14-v44",
+   "q": "２０００えんです。…（　）。１まんえんさつです。",
+   "choices": [
+    "これで おねがいします",
+    "しんごうを みぎへ まがって ください",
+    "あれ？",
+    "さあ"
+   ],
+   "answer": 0,
+   "en": "It's 2000 yen. – Here you are. It's a 10,000-yen note."
+  },
+  {
+   "id": "s-n5-l14-v45",
+   "word": "n5-l14-v45",
+   "q": "１０００えんを だしました。８００えんの かいものでした。（　）は ２００えんです。",
+   "choices": [
+    "おつり",
+    "しお",
+    "ちず",
+    "こたえ"
+   ],
+   "answer": 0,
+   "en": "I paid 1000 yen. It was an 800-yen purchase. The change is 200 yen."
+  }
+ ]
 }

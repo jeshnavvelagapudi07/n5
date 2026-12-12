@@ -1,5 +1,409 @@
 {
  "lesson": 13,
  "about": "Original fill-in-the-blank sentences, one per word. choices[answer] is right; shuffle when shown.",
- "questions": []
+ "questions": [
+  {
+   "id": "s-n5-l13-v1",
+   "word": "n5-l13-v1",
+   "q": "こどもは こうえんで （　）。",
+   "choices": [
+    "あそびます",
+    "およぎます",
+    "むかえます",
+    "けっこんします"
+   ],
+   "answer": 0,
+   "en": "Children play in the park."
+  },
+  {
+   "id": "s-n5-l13-v2",
+   "word": "n5-l13-v2",
+   "q": "なつは うみで （　）。",
+   "choices": [
+    "およぎます",
+    "あそびます",
+    "むかえます",
+    "つかれます"
+   ],
+   "answer": 0,
+   "en": "In summer I swim in the sea."
+  },
+  {
+   "id": "s-n5-l13-v3",
+   "word": "n5-l13-v3",
+   "q": "くうこうへ ともだちを （　）に いきます。",
+   "choices": [
+    "むかえ",
+    "およぎ",
+    "あそび",
+    "かいもの"
+   ],
+   "answer": 0,
+   "en": "I'm going to the airport to meet a friend."
+  },
+  {
+   "id": "s-n5-l13-v4",
+   "word": "n5-l13-v4",
+   "q": "たくさん はたらきましたから、（　）。",
+   "choices": [
+    "つかれました",
+    "けっこんしました",
+    "むかえました",
+    "およぎました"
+   ],
+   "answer": 0,
+   "en": "I worked a lot, so I'm tired."
+  },
+  {
+   "id": "s-n5-l13-v5",
+   "word": "n5-l13-v5",
+   "q": "あには らいねん （　）。",
+   "choices": [
+    "けっこんします",
+    "むかえます",
+    "およぎます",
+    "つかれます"
+   ],
+   "answer": 0,
+   "en": "My older brother will get married next year."
+  },
+  {
+   "id": "s-n5-l13-v6",
+   "word": "n5-l13-v6",
+   "q": "デパートへ （　）に いきます。",
+   "choices": [
+    "かいもの",
+    "およぎ",
+    "むかえ",
+    "けっこん"
+   ],
+   "answer": 0,
+   "en": "I'm going to the department store to shop."
+  },
+  {
+   "id": "s-n5-l13-v7",
+   "word": "n5-l13-v7",
+   "q": "ともだちと レストランで （　）。",
+   "choices": [
+    "しょくじします",
+    "けっこんします",
+    "およぎます",
+    "むかえます"
+   ],
+   "answer": 0,
+   "en": "I have a meal at a restaurant with a friend."
+  },
+  {
+   "id": "s-n5-l13-v8",
+   "word": "n5-l13-v8",
+   "q": "あさ こうえんを （　）。",
+   "choices": [
+    "さんぽします",
+    "およぎます",
+    "けっこんします",
+    "むかえます"
+   ],
+   "answer": 0,
+   "en": "I take a walk in the park in the morning."
+  },
+  {
+   "id": "s-n5-l13-v9",
+   "word": "n5-l13-v9",
+   "q": "しごとが おおいですから、（　）です。",
+   "choices": [
+    "たいへん",
+    "かんたん",
+    "ひま",
+    "しずか"
+   ],
+   "answer": 0,
+   "en": "I have a lot of work, so it's tough."
+  },
+  {
+   "id": "s-n5-l13-v10",
+   "word": "n5-l13-v10",
+   "q": "いま なにが いちばん （　）ですか。…くるまが ほしいです。",
+   "choices": [
+    "ほしい",
+    "ひろい",
+    "せまい",
+    "たいへん"
+   ],
+   "answer": 0,
+   "en": "What do you want most now? – I want a car."
+  },
+  {
+   "id": "s-n5-l13-v11",
+   "word": "n5-l13-v11",
+   "q": "この へやは （　）ですね。１０にん はいります。",
+   "choices": [
+    "ひろい",
+    "せまい",
+    "ちいさい",
+    "たかい"
+   ],
+   "answer": 0,
+   "en": "This room is spacious. Ten people fit in."
+  },
+  {
+   "id": "s-n5-l13-v12",
+   "word": "n5-l13-v12",
+   "q": "わたしの へやは （　）です。ベッドだけ あります。",
+   "choices": [
+    "せまい",
+    "ひろい",
+    "おおきい",
+    "たかい"
+   ],
+   "answer": 0,
+   "en": "My room is small. There's only a bed."
+  },
+  {
+   "id": "s-n5-l13-v13",
+   "word": "n5-l13-v13",
+   "q": "なつは がっこうの （　）で およぎます。",
+   "choices": [
+    "プール",
+    "かわ",
+    "びじゅつ",
+    "スキー"
+   ],
+   "answer": 0,
+   "en": "In summer I swim in the school pool."
+  },
+  {
+   "id": "s-n5-l13-v14",
+   "word": "n5-l13-v14",
+   "q": "（　）で さかなを つります。",
+   "choices": [
+    "かわ",
+    "プール",
+    "びじゅつ",
+    "しゅうまつ"
+   ],
+   "answer": 0,
+   "en": "I catch fish in the river."
+  },
+  {
+   "id": "s-n5-l13-v15",
+   "word": "n5-l13-v15",
+   "q": "パリで （　）の べんきょうを したいです。",
+   "choices": [
+    "びじゅつ",
+    "つり",
+    "スキー",
+    "プール"
+   ],
+   "answer": 0,
+   "en": "I want to study art in Paris."
+  },
+  {
+   "id": "s-n5-l13-v16",
+   "word": "n5-l13-v16",
+   "q": "ちちは かわへ （　）に いきました。さかなが すきです。",
+   "choices": [
+    "つり",
+    "スキー",
+    "びじゅつ",
+    "プール"
+   ],
+   "answer": 0,
+   "en": "My father went fishing at the river. He likes fish."
+  },
+  {
+   "id": "s-n5-l13-v17",
+   "word": "n5-l13-v17",
+   "q": "ふゆ ほっかいどうへ （　）に いきます。",
+   "choices": [
+    "スキー",
+    "つり",
+    "およぎ",
+    "プール"
+   ],
+   "answer": 0,
+   "en": "In winter I go skiing in Hokkaido."
+  },
+  {
+   "id": "s-n5-l13-v18",
+   "word": "n5-l13-v18",
+   "q": "（　）は なにを しますか。…どようびは テニスを します。",
+   "choices": [
+    "しゅうまつ",
+    "おしょうがつ",
+    "スキー",
+    "かわ"
+   ],
+   "answer": 0,
+   "en": "What do you do on the weekend? – I play tennis on Saturday."
+  },
+  {
+   "id": "s-n5-l13-v19",
+   "word": "n5-l13-v19",
+   "q": "（　）に かぞくと じんじゃへ いきます。１がつ １にちです。",
+   "choices": [
+    "おしょうがつ",
+    "しゅうまつ",
+    "なつやすみ",
+    "クリスマス"
+   ],
+   "answer": 0,
+   "en": "At New Year I go to a shrine with my family. It's January 1st."
+  },
+  {
+   "id": "s-n5-l13-v20",
+   "word": "n5-l13-v20",
+   "q": "まいばん １１じ（　） ねます。",
+   "choices": [
+    "ごろ",
+    "ぐらい",
+    "だけ",
+    "まで"
+   ],
+   "answer": 0,
+   "en": "I go to bed around 11 every night."
+  },
+  {
+   "id": "s-n5-l13-v21",
+   "word": "n5-l13-v21",
+   "q": "のどが かわきました。（　） のみたいです。",
+   "choices": [
+    "なにか",
+    "どこか",
+    "だれか",
+    "いつか"
+   ],
+   "answer": 0,
+   "en": "I'm thirsty. I want to drink something."
+  },
+  {
+   "id": "s-n5-l13-v22",
+   "word": "n5-l13-v22",
+   "q": "ふゆやすみは （　）へ いきましたか。…いいえ、どこも いきませんでした。",
+   "choices": [
+    "どこか",
+    "なにか",
+    "だれか",
+    "どちら"
+   ],
+   "answer": 0,
+   "en": "Did you go somewhere in the winter holidays? – No, nowhere."
+  },
+  {
+   "id": "s-n5-l13-v23",
+   "word": "n5-l13-v23",
+   "q": "あついですね。（　）。…じゃ、ジュースを のみましょう。",
+   "choices": [
+    "のどが かわきました",
+    "おなかが すきました",
+    "つかれました",
+    "けっこんしました"
+   ],
+   "answer": 0,
+   "en": "It's hot. I'm thirsty. – Then let's drink some juice."
+  },
+  {
+   "id": "s-n5-l13-v24",
+   "word": "n5-l13-v24",
+   "q": "あさごはんを たべませんでした。（　）。",
+   "choices": [
+    "おなかが すきました",
+    "のどが かわきました",
+    "けっこんしました",
+    "およぎました"
+   ],
+   "answer": 0,
+   "en": "I didn't eat breakfast. I'm hungry."
+  },
+  {
+   "id": "s-n5-l13-v25",
+   "word": "n5-l13-v25",
+   "q": "あの レストランで たべましょうか。…ええ、（　）。",
+   "choices": [
+    "そう しましょう",
+    "ごちゅうもんは",
+    "べつべつに",
+    "おまち ください"
+   ],
+   "answer": 0,
+   "en": "Shall we eat at that restaurant? – Yes, let's do that."
+  },
+  {
+   "id": "s-n5-l13-v26",
+   "word": "n5-l13-v26",
+   "q": "いらっしゃいませ。（　）。…ぎゅうどんを ください。",
+   "choices": [
+    "ごちゅうもんは？",
+    "そう しましょう",
+    "べつべつに",
+    "いただきます"
+   ],
+   "answer": 0,
+   "en": "Welcome. What would you like? – Gyudon, please."
+  },
+  {
+   "id": "s-n5-l13-v27",
+   "word": "n5-l13-v27",
+   "q": "ひるごはんに さかなの （　）を たべました。ごはんと みそしるも ありました。",
+   "choices": [
+    "ていしょく",
+    "プール",
+    "びじゅつ",
+    "つり"
+   ],
+   "answer": 0,
+   "en": "I had a fish set meal for lunch. It came with rice and miso soup."
+  },
+  {
+   "id": "s-n5-l13-v28",
+   "word": "n5-l13-v28",
+   "q": "（　）は ごはんの うえに ぎゅうにくが あります。",
+   "choices": [
+    "ぎゅうどん",
+    "ていしょく",
+    "スキー",
+    "プール"
+   ],
+   "answer": 0,
+   "en": "Gyudon has beef on top of rice."
+  },
+  {
+   "id": "s-n5-l13-v29",
+   "word": "n5-l13-v29",
+   "q": "ぎゅうどんですね。しょうしょう （　）。",
+   "choices": [
+    "おまち ください",
+    "ごちゅうもんは",
+    "そう しましょう",
+    "べつべつに"
+   ],
+   "answer": 0,
+   "en": "Gyudon, right? Please wait a moment."
+  },
+  {
+   "id": "s-n5-l13-v30",
+   "word": "n5-l13-v30",
+   "q": "てんいん：「ていしょく （　）。」",
+   "choices": [
+    "で ございます",
+    "べつべつに",
+    "おまち",
+    "そう しましょう"
+   ],
+   "answer": 0,
+   "en": "Waiter: \"Here is your set meal.\""
+  },
+  {
+   "id": "s-n5-l13-v31",
+   "word": "n5-l13-v31",
+   "q": "おかいけいは いっしょですか。…いいえ、（　） おねがいします。",
+   "choices": [
+    "べつべつに",
+    "いっしょに",
+    "ぜんぶで",
+    "だけ"
+   ],
+   "answer": 0,
+   "en": "Will that be one bill? – No, separately, please."
+  }
+ ]
 }

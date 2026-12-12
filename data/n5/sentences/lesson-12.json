@@ -1,5 +1,669 @@
 {
  "lesson": 12,
  "about": "Original fill-in-the-blank sentences, one per word. choices[answer] is right; shuffle when shown.",
- "questions": []
+ "questions": [
+  {
+   "id": "s-n5-l12-v1",
+   "word": "n5-l12-v1",
+   "q": "この しけんは （　）でした。すぐ おわりました。",
+   "choices": [
+    "かんたん",
+    "たいへん",
+    "へた",
+    "ゆうめい"
+   ],
+   "answer": 0,
+   "en": "This exam was simple. I finished quickly."
+  },
+  {
+   "id": "s-n5-l12-v2",
+   "word": "n5-l12-v2",
+   "q": "がっこうは うちから （　）ですから、あるいて いきます。",
+   "choices": [
+    "ちかい",
+    "とおい",
+    "おもい",
+    "からい"
+   ],
+   "answer": 0,
+   "en": "School is near my home, so I walk."
+  },
+  {
+   "id": "s-n5-l12-v3",
+   "word": "n5-l12-v3",
+   "q": "くうこうは まちから （　）です。でんしゃで ２じかん かかります。",
+   "choices": [
+    "とおい",
+    "ちかい",
+    "かるい",
+    "あまい"
+   ],
+   "answer": 0,
+   "en": "The airport is far from town. It takes 2 hours by train."
+  },
+  {
+   "id": "s-n5-l12-v4",
+   "word": "n5-l12-v4",
+   "q": "しんかんせんは バスより （　）です。",
+   "choices": [
+    "はやい",
+    "おそい",
+    "おもい",
+    "すくない"
+   ],
+   "answer": 0,
+   "en": "The bullet train is faster than the bus."
+  },
+  {
+   "id": "s-n5-l12-v5",
+   "word": "n5-l12-v5",
+   "q": "バスは でんしゃより （　）です。",
+   "choices": [
+    "おそい",
+    "はやい",
+    "かるい",
+    "あまい"
+   ],
+   "answer": 0,
+   "en": "The bus is slower than the train."
+  },
+  {
+   "id": "s-n5-l12-v6",
+   "word": "n5-l12-v6",
+   "q": "おまつりは ひとが （　）です。",
+   "choices": [
+    "おおい",
+    "すくない",
+    "かるい",
+    "からい"
+   ],
+   "answer": 0,
+   "en": "There are lots of people at the festival."
+  },
+  {
+   "id": "s-n5-l12-v7",
+   "word": "n5-l12-v7",
+   "q": "この むらは ひとが （　）です。しずかです。",
+   "choices": [
+    "すくない",
+    "おおい",
+    "はやい",
+    "あまい"
+   ],
+   "answer": 0,
+   "en": "There are few people in this village. It's quiet."
+  },
+  {
+   "id": "s-n5-l12-v8",
+   "word": "n5-l12-v8",
+   "q": "はるは （　）です。さくらが さきます。",
+   "choices": [
+    "あたたかい",
+    "さむい",
+    "からい",
+    "おもい"
+   ],
+   "answer": 0,
+   "en": "Spring is warm. The cherry trees bloom."
+  },
+  {
+   "id": "s-n5-l12-v9",
+   "word": "n5-l12-v9",
+   "q": "あきは （　）ですから、すきです。",
+   "choices": [
+    "すずしい",
+    "からい",
+    "おもい",
+    "おそい"
+   ],
+   "answer": 0,
+   "en": "Autumn is cool, so I like it."
+  },
+  {
+   "id": "s-n5-l12-v10",
+   "word": "n5-l12-v10",
+   "q": "この ケーキは さとうが おおいですから、とても （　）です。",
+   "choices": [
+    "あまい",
+    "からい",
+    "おもい",
+    "とおい"
+   ],
+   "answer": 0,
+   "en": "This cake has a lot of sugar, so it's very sweet."
+  },
+  {
+   "id": "s-n5-l12-v11",
+   "word": "n5-l12-v11",
+   "q": "タイの カレーは （　）ですが、おいしいです。",
+   "choices": [
+    "からい",
+    "あまい",
+    "かるい",
+    "すずしい"
+   ],
+   "answer": 0,
+   "en": "Thai curry is spicy, but delicious."
+  },
+  {
+   "id": "s-n5-l12-v12",
+   "word": "n5-l12-v12",
+   "q": "この かばんは ほんが たくさん ありますから、（　）です。",
+   "choices": [
+    "おもい",
+    "かるい",
+    "あまい",
+    "すずしい"
+   ],
+   "answer": 0,
+   "en": "This bag has many books in it, so it's heavy."
+  },
+  {
+   "id": "s-n5-l12-v13",
+   "word": "n5-l12-v13",
+   "q": "この パソコンは １キロです。（　）ですね。",
+   "choices": [
+    "かるい",
+    "おもい",
+    "からい",
+    "とおい"
+   ],
+   "answer": 0,
+   "en": "This computer is 1 kilo. It's light, isn't it."
+  },
+  {
+   "id": "s-n5-l12-v14",
+   "word": "n5-l12-v14",
+   "q": "コーヒーと こうちゃと どちらが いいですか。…コーヒーが （　）です。",
+   "choices": [
+    "いい",
+    "わるい",
+    "おもい",
+    "からい"
+   ],
+   "answer": 0,
+   "en": "Which would you like, coffee or tea? – Coffee would be good."
+  },
+  {
+   "id": "s-n5-l12-v15",
+   "word": "n5-l12-v15",
+   "q": "どの （　）が いちばん すきですか。…なつです。",
+   "choices": [
+    "きせつ",
+    "てんき",
+    "せかい",
+    "うみ"
+   ],
+   "answer": 0,
+   "en": "Which season do you like best? – Summer."
+  },
+  {
+   "id": "s-n5-l12-v16",
+   "word": "n5-l12-v16",
+   "q": "（　）は さくらが きれいです。",
+   "choices": [
+    "はる",
+    "なつ",
+    "あき",
+    "ふゆ"
+   ],
+   "answer": 0,
+   "en": "In spring the cherry blossoms are beautiful."
+  },
+  {
+   "id": "s-n5-l12-v17",
+   "word": "n5-l12-v17",
+   "q": "（　）は あついですから、うみで およぎます。",
+   "choices": [
+    "なつ",
+    "ふゆ",
+    "はる",
+    "あき"
+   ],
+   "answer": 0,
+   "en": "Summer is hot, so I swim in the sea."
+  },
+  {
+   "id": "s-n5-l12-v18",
+   "word": "n5-l12-v18",
+   "q": "（　）は もみじが きれいです。",
+   "choices": [
+    "あき",
+    "なつ",
+    "はる",
+    "ふゆ"
+   ],
+   "answer": 0,
+   "en": "In autumn the red leaves are beautiful."
+  },
+  {
+   "id": "s-n5-l12-v19",
+   "word": "n5-l12-v19",
+   "q": "（　）は さむいです。ゆきが ふります。",
+   "choices": [
+    "ふゆ",
+    "なつ",
+    "はる",
+    "あき"
+   ],
+   "answer": 0,
+   "en": "Winter is cold. It snows."
+  },
+  {
+   "id": "s-n5-l12-v20",
+   "word": "n5-l12-v20",
+   "q": "きのうの （　）は どうでしたか。…あめでした。",
+   "choices": [
+    "てんき",
+    "きせつ",
+    "せかい",
+    "うみ"
+   ],
+   "answer": 0,
+   "en": "How was the weather yesterday? – It was rainy."
+  },
+  {
+   "id": "s-n5-l12-v21",
+   "word": "n5-l12-v21",
+   "q": "（　）ですから、かさを もって いきます。",
+   "choices": [
+    "あめ",
+    "ゆき",
+    "くもり",
+    "はれ"
+   ],
+   "answer": 0,
+   "en": "It's raining, so I'll take an umbrella."
+  },
+  {
+   "id": "s-n5-l12-v22",
+   "word": "n5-l12-v22",
+   "q": "ほっかいどうは ふゆ （　）が たくさん ふります。",
+   "choices": [
+    "ゆき",
+    "あめ",
+    "くもり",
+    "うみ"
+   ],
+   "answer": 0,
+   "en": "In Hokkaido a lot of snow falls in winter."
+  },
+  {
+   "id": "s-n5-l12-v23",
+   "word": "n5-l12-v23",
+   "q": "きょうは はれでは ありません。（　）です。そらが しろいです。",
+   "choices": [
+    "くもり",
+    "あめ",
+    "ゆき",
+    "うみ"
+   ],
+   "answer": 0,
+   "en": "It's not sunny today. It's cloudy. The sky is white."
+  },
+  {
+   "id": "s-n5-l12-v24",
+   "word": "n5-l12-v24",
+   "q": "りょこうで えきの ちかくの （　）に とまりました。",
+   "choices": [
+    "ホテル",
+    "くうこう",
+    "うみ",
+    "パーティー"
+   ],
+   "answer": 0,
+   "en": "On my trip I stayed at a hotel near the station."
+  },
+  {
+   "id": "s-n5-l12-v25",
+   "word": "n5-l12-v25",
+   "q": "ひこうきに のりますから、（　）へ いきます。",
+   "choices": [
+    "くうこう",
+    "うみ",
+    "ホテル",
+    "まつり"
+   ],
+   "answer": 0,
+   "en": "I'm taking a plane, so I'm going to the airport."
+  },
+  {
+   "id": "s-n5-l12-v26",
+   "word": "n5-l12-v26",
+   "q": "なつは （　）で およぎます。",
+   "choices": [
+    "うみ",
+    "くうこう",
+    "せかい",
+    "きせつ"
+   ],
+   "answer": 0,
+   "en": "In summer I swim in the sea."
+  },
+  {
+   "id": "s-n5-l12-v27",
+   "word": "n5-l12-v27",
+   "q": "（　）で いちばん たかい やまは どこですか。",
+   "choices": [
+    "せかい",
+    "きせつ",
+    "てんき",
+    "ホテル"
+   ],
+   "answer": 0,
+   "en": "Which is the highest mountain in the world?"
+  },
+  {
+   "id": "s-n5-l12-v28",
+   "word": "n5-l12-v28",
+   "q": "ともだちの たんじょうびの （　）は たのしかったです。",
+   "choices": [
+    "パーティー",
+    "くうこう",
+    "てんき",
+    "せかい"
+   ],
+   "answer": 0,
+   "en": "My friend's birthday party was fun."
+  },
+  {
+   "id": "s-n5-l12-v29",
+   "word": "n5-l12-v29",
+   "q": "なつに きょうとで おおきい （　）が あります。",
+   "choices": [
+    "おまつり",
+    "くもり",
+    "ホテル",
+    "うみ"
+   ],
+   "answer": 0,
+   "en": "There's a big festival in Kyoto in summer."
+  },
+  {
+   "id": "s-n5-l12-v30",
+   "word": "n5-l12-v30",
+   "q": "（　）は ぎゅうにくと やさいの なべ りょうりです。",
+   "choices": [
+    "すきやき",
+    "さしみ",
+    "てんぷら",
+    "すし"
+   ],
+   "answer": 0,
+   "en": "Sukiyaki is a hot-pot of beef and vegetables."
+  },
+  {
+   "id": "s-n5-l12-v31",
+   "word": "n5-l12-v31",
+   "q": "なまの さかなの （　）を たべた ことが ありますか。",
+   "choices": [
+    "さしみ",
+    "てんぷら",
+    "すきやき",
+    "ぶたにく"
+   ],
+   "answer": 0,
+   "en": "Have you ever eaten raw fish sashimi?"
+  },
+  {
+   "id": "s-n5-l12-v32",
+   "word": "n5-l12-v32",
+   "q": "ごはんの うえに さかなが あります。（　）です。",
+   "choices": [
+    "すし",
+    "すきやき",
+    "てんぷら",
+    "ぶたにく"
+   ],
+   "answer": 0,
+   "en": "There's fish on top of the rice. It's sushi."
+  },
+  {
+   "id": "s-n5-l12-v33",
+   "word": "n5-l12-v33",
+   "q": "えびの （　）は あつくて、おいしいです。",
+   "choices": [
+    "てんぷら",
+    "さしみ",
+    "レモン",
+    "いけばな"
+   ],
+   "answer": 0,
+   "en": "Shrimp tempura is hot and delicious."
+  },
+  {
+   "id": "s-n5-l12-v34",
+   "word": "n5-l12-v34",
+   "q": "とんかつは （　）の りょうりです。",
+   "choices": [
+    "ぶたにく",
+    "とりにく",
+    "ぎゅうにく",
+    "さかな"
+   ],
+   "answer": 0,
+   "en": "Tonkatsu is a pork dish."
+  },
+  {
+   "id": "s-n5-l12-v35",
+   "word": "n5-l12-v35",
+   "q": "やきとりは （　）の りょうりです。",
+   "choices": [
+    "とりにく",
+    "ぶたにく",
+    "ぎゅうにく",
+    "たまご"
+   ],
+   "answer": 0,
+   "en": "Yakitori is a chicken dish."
+  },
+  {
+   "id": "s-n5-l12-v36",
+   "word": "n5-l12-v36",
+   "q": "ステーキは （　）です。",
+   "choices": [
+    "ぎゅうにく",
+    "とりにく",
+    "ぶたにく",
+    "さかな"
+   ],
+   "answer": 0,
+   "en": "Steak is beef."
+  },
+  {
+   "id": "s-n5-l12-v37",
+   "word": "n5-l12-v37",
+   "q": "こうちゃに （　）を いれます。すっぱいです。",
+   "choices": [
+    "レモン",
+    "さとう",
+    "しお",
+    "もみじ"
+   ],
+   "answer": 0,
+   "en": "I put lemon in my tea. It's sour."
+  },
+  {
+   "id": "s-n5-l12-v38",
+   "word": "n5-l12-v38",
+   "q": "はなを きれいに いれます。（　）を ならって います。",
+   "choices": [
+    "いけばな",
+    "すきやき",
+    "もみじ",
+    "てんぷら"
+   ],
+   "answer": 0,
+   "en": "I arrange flowers beautifully. I'm learning ikebana."
+  },
+  {
+   "id": "s-n5-l12-v39",
+   "word": "n5-l12-v39",
+   "q": "あきの （　）は あかくて、きれいです。",
+   "choices": [
+    "もみじ",
+    "ゆき",
+    "さくら",
+    "あめ"
+   ],
+   "answer": 0,
+   "en": "The autumn leaves are red and beautiful."
+  },
+  {
+   "id": "s-n5-l12-v40",
+   "word": "n5-l12-v40",
+   "q": "コーヒーと こうちゃと （　）が いいですか。",
+   "choices": [
+    "どちら",
+    "どれ",
+    "だれ",
+    "いつ"
+   ],
+   "answer": 0,
+   "en": "Which would you prefer, coffee or tea?"
+  },
+  {
+   "id": "s-n5-l12-v41",
+   "word": "n5-l12-v41",
+   "q": "にくと さかなと どちらが すきですか。…（　） すきです。",
+   "choices": [
+    "どちらも",
+    "どちら",
+    "いちばん",
+    "ずっと"
+   ],
+   "answer": 0,
+   "en": "Which do you like, meat or fish? – I like both."
+  },
+  {
+   "id": "s-n5-l12-v42",
+   "word": "n5-l12-v42",
+   "q": "スポーツで なにが （　） すきですか。…サッカーです。",
+   "choices": [
+    "いちばん",
+    "どちらも",
+    "ずっと",
+    "はじめて"
+   ],
+   "answer": 0,
+   "en": "Which sport do you like best? – Soccer."
+  },
+  {
+   "id": "s-n5-l12-v43",
+   "word": "n5-l12-v43",
+   "q": "しんかんせんは バスより （　） はやいです。",
+   "choices": [
+    "ずっと",
+    "いちばん",
+    "どちらも",
+    "はじめて"
+   ],
+   "answer": 0,
+   "en": "The bullet train is much faster than the bus."
+  },
+  {
+   "id": "s-n5-l12-v44",
+   "word": "n5-l12-v44",
+   "q": "きのう （　） すしを たべました。いままで たべませんでした。",
+   "choices": [
+    "はじめて",
+    "ずっと",
+    "いちばん",
+    "どちらも"
+   ],
+   "answer": 0,
+   "en": "Yesterday I ate sushi for the first time. I'd never eaten it before."
+  },
+  {
+   "id": "s-n5-l12-v45",
+   "word": "n5-l12-v45",
+   "q": "がっこうから かえりました。「（　）。」…おかえりなさい。",
+   "choices": [
+    "ただいま",
+    "おかえりなさい",
+    "いってらっしゃい",
+    "いただきます"
+   ],
+   "answer": 0,
+   "en": "I came home from school. \"I'm home.\" – Welcome back."
+  },
+  {
+   "id": "s-n5-l12-v46",
+   "word": "n5-l12-v46",
+   "q": "ただいま。…（　）。",
+   "choices": [
+    "おかえりなさい",
+    "ただいま",
+    "いって きます",
+    "いただきます"
+   ],
+   "answer": 0,
+   "en": "I'm home. – Welcome home."
+  },
+  {
+   "id": "s-n5-l12-v47",
+   "word": "n5-l12-v47",
+   "q": "おまつりですね。（　）。",
+   "choices": [
+    "わあ、すごい ひとですね",
+    "おかえりなさい",
+    "ただいま",
+    "いただきます"
+   ],
+   "answer": 0,
+   "en": "It's the festival. Wow, so many people!"
+  },
+  {
+   "id": "s-n5-l12-v48",
+   "word": "n5-l12-v48",
+   "q": "たくさん あるきましたね。…ええ、（　）。",
+   "choices": [
+    "つかれました",
+    "おかえりなさい",
+    "ただいま",
+    "いただきます"
+   ],
+   "answer": 0,
+   "en": "We walked a lot. – Yes, I'm tired."
+  },
+  {
+   "id": "s-n5-l12-v49",
+   "word": "n5-l12-v49",
+   "q": "７がつに きょうとで （　）が あります。",
+   "choices": [
+    "ぎおんまつり",
+    "ホンコン",
+    "シンガポール",
+    "ふじさん"
+   ],
+   "answer": 0,
+   "en": "The Gion Festival is held in Kyoto in July."
+  },
+  {
+   "id": "s-n5-l12-v50",
+   "word": "n5-l12-v50",
+   "q": "（　）は ちゅうごくの みなみに あります。",
+   "choices": [
+    "ホンコン",
+    "シンガポール",
+    "オーストラリア",
+    "メキシコ"
+   ],
+   "answer": 0,
+   "en": "Hong Kong is in the south of China."
+  },
+  {
+   "id": "s-n5-l12-v51",
+   "word": "n5-l12-v51",
+   "q": "マーライオンは （　）に あります。",
+   "choices": [
+    "シンガポール",
+    "ホンコン",
+    "スペイン",
+    "メキシコ"
+   ],
+   "answer": 0,
+   "en": "The Merlion is in Singapore."
+  }
+ ]
 }
