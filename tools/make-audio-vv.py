@@ -39,6 +39,7 @@ def loose(s):
     s = s.replace("ヲ", "オ").replace("ヅ", "ズ").replace("ヂ", "ジ").replace("ハ", "ワ").replace("ヘ", "エ")
     s = re.sub(r"(?<=[オコソトノホモヨロゴゾドボポョ])[ウオ]", "", s)  # どう／どお
     s = re.sub(r"(?<=[エケセテネヘメレゲゼデベペ])[イエ]", "", s)  # せい／せえ
+    s = re.sub(r"(?<=[アカサタナハマヤラワガザダバパャ])ア", "", s)  # ラー／ラア
     return s.replace("ワ", "").replace("エ", "").replace("ウ", "").replace("イ", "")
 
 def same_reading(engine_kana, kana):
