@@ -120,6 +120,21 @@ function counted(n, icon) {
   return kids;
 }
 
+// A six-floor building with one floor marked, for "which floor" questions.
+function building(floor, floors = 6) {
+  const kids = [], h = 11, x = 42, w = 40, base = 84;
+  for (let f = 1; f <= floors; f++) {
+    const y = base - f * h;
+    kids.push(s("rect", { x, y, width: w, height: h, class: f === floor ? "pic-cell sun" : "pic-cell" }));
+    for (const wx of [x + 7, x + 18, x + 29]) kids.push(s("rect", { x: wx, y: y + 3, width: 5, height: 5, class: "pic-win" }));
+    kids.push(text(x - 9, y + 8.5, String(f), 8, { class: "pic-t dim" }));
+  }
+  kids.push(s("rect", { x: x - 2, y: base - floors * h - 3, width: w + 4, height: 3, class: "pic-band" }));
+  const y = base - floor * h + h / 2;
+  kids.push(img("woman-standing-light", x + w + 16, y, 20), s("path", { d: `M${x + w + 4} ${y} l-5 -4 v8 z`, class: "pic-pin" }));
+  return kids;
+}
+
 // A corner of a room for "where" questions.
 const REF = {
   窓: (x) => img("window", x, 34, 40),
@@ -177,6 +192,11 @@ const IDEA = {
   "財布を忘れて、うちへ帰りましたから": [["purse"], ["house"]],
   静かな部屋: [["couch-and-lamp"], ["shushing-face"]], 広い部屋: [["couch-and-lamp"], ["left-right-arrow"]], 新しい部屋: [["couch-and-lamp"], ["sparkles"]], 駅から近い部屋: [["house"], ["station"]],
   行ったことがありません: [["airplane", "no"]],
+  郵便局へ行きます: [["japanese-post-office"], ["envelope"]], コーヒーを買います: [["hot-beverage"], ["yen-banknote"]], 手紙を書きます: [["writing-hand-light"], ["envelope"]],
+  雪が降りましたから: [["cloud-with-snow"], ["snowflake"]], 風邪をひきましたから: [["face-with-thermometer"]], 国から母が来ましたから: [["airplane"], ["woman-standing-medium-light"]],
+  頭が痛かったですから: [["face-with-head-bandage"]],
+  駅の前のレストラン: [["station"], ["fork-and-knife-with-plate"]], 会社の食堂: [["office-building"], ["fork-and-knife-with-plate"]], 公園: [["national-park"]], うち: [["house"]],
+  自転車で: [["bicycle"]], バスで: [["bus"]], 歩いて: [["person-walking-light"]], 電車で: [["train"]],
 };
 function idea(spec) {
   const icons = spec.filter((x) => Array.isArray(x)), word = spec.find((x) => typeof x === "string");
@@ -199,6 +219,8 @@ export function picture(choice, ctx = {}) {
   const q = String(ctx.question || "").replace(/\s+/g, "");
   let m;
   if (IDEA[c]) return svg(...idea(IDEA[c]));
+  if ((m = c.match(/^(\d+)人$/)) && /何人/.test(q)) return svg(...counted(num(m[1]), "man-standing-light"));
+  if ((m = c.match(/^(\d+)階$/)) && num(m[1]) <= 6) return svg(...building(num(m[1])));
   if ((m = c.match(/^(\d+)回$/)) && /行った/.test(q)) return svg(...things([{ icon: "airplane", count: num(m[1]) }]));
   if (SCENE_CHOICE[c]) {
     const [a, b] = SCENE_CHOICE[c];
@@ -280,6 +302,11 @@ const SCENES = [
   [/機械/, { place: "office-building", me: F, other: M, label: "会社の人", prop: "printer", at: "between", mark: "red-question-mark" }],
   [/学校から うちへ/, { place: "house", me: M, other: F2, label: "母", prop: "school", at: "sky" }],
   [/晩ご飯/, { place: "house", me: M, other: F2, label: "家族", prop: "fork-and-knife-with-plate", at: "between" }],
+  [/友達の うちに 入/, { place: "house", me: F, other: M, label: "友達", prop: "door", at: "shelf" }],
+  [/レストランで 店の 人を 呼/, { place: "fork-and-knife-with-plate", me: M, other: F2, label: "店の人", prop: null, mark: "person-raising-hand-light" }],
+  [/友達が 先に 帰/, { place: "school", me: F, other: M, label: "友達", prop: "backpack", at: "hand-b" }],
+  [/先生に 質問/, { place: "school", me: F, other: M, label: "先生", prop: "open-book", at: "hand", mark: "red-question-mark" }],
+  [/誕生日/, { place: "house", me: M, other: F2, label: "友達", prop: "birthday-cake", at: "between" }],
   [/病気/, { place: "house", me: F, other: "person-in-bed-light", label: "友達", prop: "face-with-thermometer", at: "sky-b" }],
 ];
 

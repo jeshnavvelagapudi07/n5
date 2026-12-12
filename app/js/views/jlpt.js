@@ -17,6 +17,8 @@ import { dictionary, rubyNodes } from "../furigana.js";
 import { choicePanel, scene } from "../pictures.js";
 
 export const EXAMS = 5;
+/** Mock exams 1..OWN_SETS have reading and listening written just for them (data/n5/reading/mock-N.json and data/n5/listening/mock-N.json). */
+const OWN_SETS = 2;
 const CIRCLED = ["①", "②", "③", "④"];
 
 /* Points per もんだい. The JLPT uses scaled scores and doesn't publish per-question points;
@@ -64,7 +66,9 @@ async function buildExam(n, counts = {}) {
   const prevMode = kana.getMode();
   kana.setMode("kanji"); // like the real test: kanji are used, not kana-only
   try {
-    const sets = ["mock-1", ...[1, 2, 3, 4, 5].map((k) => `checkpoint-${k}`)];
+    // Mocks with their own reading and listening; the others borrow a checkpoint's set.
+    const mocks = Array.from({ length: OWN_SETS }, (_, i) => `mock-${i + 1}`);
+    const sets = [...mocks, ...[1, 2, 3, 4, 5].map((k) => `checkpoint-${k}`)];
     const [words, tests, ks, grammar, para, reads, listens] = await Promise.all([
       D.vocabRange(1, 25), D.testsRange(1, 25), D.kanjiSet(), D.grammarRange(1, 25), D.json("paraphrase.json"),
       Promise.all(sets.map((s) => D.reading(s))), Promise.all(sets.map((s) => D.listening(s)))]);
@@ -77,8 +81,8 @@ async function buildExam(n, counts = {}) {
     const withSentence = shuffle(eligible, r).map((w) => ({ w, s: sentenceFor(w) })).sort((a, b) => !!b.s - !!a.s);
     const kr = withSentence.slice(0, C.kreading), or = withSentence.slice(C.kreading, C.kreading + C.ortho);
 
-    // Reading and listening: exam 1 is the mock set; exams 2–5 take a checkpoint set each, plus a mix.
-    const k = n === "random" ? Math.floor(r() * sets.length) : Number(n) === 1 ? 0 : Number(n);
+    // Reading and listening: a mock with its own set uses it; otherwise mock n takes checkpoint n's set, plus a mix.
+    const k = n === "random" ? Math.floor(r() * sets.length) : sets.indexOf(Number(n) <= OWN_SETS ? `mock-${n}` : `checkpoint-${n}`);
     const passagesOf = (type, i) => reads[i].passages.filter((p) => p.type === type).map((p) => ({ set: reads[i], p }));
     const allPassages = (type) => reads.flatMap((_, i) => passagesOf(type, i));
     const pickP = (type, count) => {

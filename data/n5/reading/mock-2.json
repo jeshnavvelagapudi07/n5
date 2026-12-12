@@ -1,0 +1,308 @@
+{
+ "set": "mock-2",
+ "uptoLesson": 25,
+ "passages": [
+  {
+   "id": "n5-mock2-r1",
+   "type": "text-grammar",
+   "title": "わたしの 一日",
+   "text": [
+    "わたしは 毎朝 6時半［１］ 起きます。",
+    "朝ご飯を 食べて［２］、駅まで 歩いて 行きます。",
+    "会社は 駅［３］ 近いですから、とても 便利です。",
+    "仕事は 9時から 6時［４］ です。",
+    "夜は 疲れて いますから、早く 寝［５］。"
+   ],
+   "kana": [
+    "わたしは まいあさ ろくじはん［１］ おきます。",
+    "あさごはんを たべて［２］、えきまで あるいて いきます。",
+    "かいしゃは えき［３］ ちかいですから、とても べんりです。",
+    "しごとは くじから ろくじ［４］ です。",
+    "よるは つかれて いますから、はやく ね［５］。"
+   ],
+   "en": [
+    "I get up at 6:30 every morning.",
+    "After eating breakfast, I walk to the station.",
+    "My company is close to the station, so it's very convenient.",
+    "Work is from 9 to 6.",
+    "In the evening I'm tired, so I go to bed early."
+   ],
+   "questions": [
+    {
+     "id": "n5-mock2-r1-q1",
+     "q": "［１］",
+     "choices": [
+      "が",
+      "で",
+      "を",
+      "に"
+     ],
+     "answer": 3,
+     "why": "A clock time takes に: 6時半に 起きます.",
+     "shuffled": true
+    },
+    {
+     "id": "n5-mock2-r1-q2",
+     "q": "［２］",
+     "choices": [
+      "ので",
+      "まで",
+      "から",
+      "が"
+     ],
+     "answer": 2,
+     "why": "V-て から: after doing.",
+     "shuffled": true
+    },
+    {
+     "id": "n5-mock2-r1-q3",
+     "q": "［３］",
+     "choices": [
+      "から",
+      "に",
+      "を",
+      "で"
+     ],
+     "answer": 0,
+     "why": "Close to a place: 駅から 近い.",
+     "shuffled": true
+    },
+    {
+     "id": "n5-mock2-r1-q4",
+     "q": "［４］",
+     "choices": [
+      "に",
+      "へ",
+      "と",
+      "まで"
+     ],
+     "answer": 3,
+     "why": "From … to …: 9時から 6時まで.",
+     "shuffled": true
+    },
+    {
+     "id": "n5-mock2-r1-q5",
+     "q": "［５］",
+     "choices": [
+      "ません",
+      "ましょう",
+      "ました",
+      "ます"
+     ],
+     "answer": 3,
+     "why": "A daily habit: 早く 寝ます.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n5-mock2-r2",
+   "type": "short",
+   "title": "図書館の お知らせ",
+   "text": [
+    "市の 図書館から",
+    "図書館は 毎週 月曜日が 休みです。",
+    "来週は 水曜日も 休みです。本の 整理を しますから。",
+    "本は 一人 5冊まで 借りる ことが できます。"
+   ],
+   "kana": [
+    "しの としょかんから",
+    "としょかんは まいしゅう げつようびが やすみです。",
+    "らいしゅうは すいようびも やすみです。ほんの せいりを しますから。",
+    "ほんは ひとり ごさつまで かりる ことが できます。"
+   ],
+   "en": [
+    "From the city library",
+    "The library is closed every Monday.",
+    "Next week it is also closed on Wednesday, because we are sorting the books.",
+    "Each person can borrow up to five books."
+   ],
+   "questions": [
+    {
+     "id": "n5-mock2-r2-q1",
+     "q": "来週、図書館が 休みの 日は いつですか。",
+     "choices": [
+      "水曜日だけ",
+      "月曜日と 水曜日",
+      "月曜日だけ",
+      "火曜日と 水曜日"
+     ],
+     "answer": 1,
+     "why": "Every Monday, and next week Wednesday too.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n5-mock2-r3",
+   "type": "short",
+   "title": "友達からの メール",
+   "text": [
+    "リーさん",
+    "あしたの テニスですが、雨ですから、やめましょう。",
+    "かわりに、駅の 近くの 喫茶店で 会いませんか。",
+    "時間は 同じ 2時で いいです。",
+    "マリア"
+   ],
+   "kana": [
+    "リーさん",
+    "あしたの テニスですが、あめですから、やめましょう。",
+    "かわりに、えきの ちかくの きっさてんで あいませんか。",
+    "じかんは おなじ にじで いいです。",
+    "マリア"
+   ],
+   "en": [
+    "Dear Lee,",
+    "About tomorrow's tennis: it's going to rain, so let's not.",
+    "Instead, shall we meet at the café near the station?",
+    "The same time, 2 o'clock, is fine.",
+    "Maria"
+   ],
+   "questions": [
+    {
+     "id": "n5-mock2-r3-q1",
+     "q": "あした 二人は 何を しますか。",
+     "choices": [
+      "2時に 喫茶店で 会います",
+      "喫茶店で テニスの 話を しません",
+      "雨ですから、会いません",
+      "2時に テニスを します"
+     ],
+     "answer": 0,
+     "why": "Tennis is off; they meet at the café at the same time, 2.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n5-mock2-r4",
+   "type": "short",
+   "title": "わたしの 家族",
+   "text": [
+    "わたしは 父と 母と 姉の 4人家族です。",
+    "父は 銀行で 働いて います。母は 料理が 上手です。",
+    "姉は 去年 結婚して、今は 大阪に 住んで います。"
+   ],
+   "kana": [
+    "わたしは ちちと ははと あねの よにんかぞくです。",
+    "ちちは ぎんこうで はたらいて います。ははは りょうりが じょうずです。",
+    "あねは きょねん けっこんして、いまは おおさかに すんで います。"
+   ],
+   "en": [
+    "There are four in my family: father, mother, older sister and me.",
+    "My father works at a bank. My mother is good at cooking.",
+    "My sister got married last year and now lives in Osaka."
+   ],
+   "questions": [
+    {
+     "id": "n5-mock2-r4-q1",
+     "q": "今 この 人の 家に 何人 住んで いますか。",
+     "choices": [
+      "5人",
+      "3人",
+      "2人",
+      "4人"
+     ],
+     "answer": 1,
+     "why": "Four in the family, but the sister lives in Osaka now.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n5-mock2-r5",
+   "type": "mid",
+   "title": "初めての 日本の 冬",
+   "text": [
+    "わたしは 去年の 秋に タイから 日本へ 来ました。",
+    "タイは 一年中 暑いですから、日本の 冬は 初めてでした。",
+    "12月に 初めて 雪を 見ました。とても きれいでしたが、寒くて 大変でした。",
+    "それで、友達と デパートへ 行って、暖かい コートを 買いました。",
+    "今は 冬が 好きです。来年は 北海道へ スキーに 行きたいです。"
+   ],
+   "kana": [
+    "わたしは きょねんの あきに タイから にほんへ きました。",
+    "タイは いちねんじゅう あついですから、にほんの ふゆは はじめてでした。",
+    "じゅうにがつに はじめて ゆきを みました。とても きれいでしたが、さむくて たいへんでした。",
+    "それで、ともだちと デパートへ いって、あたたかい コートを かいました。",
+    "いまは ふゆが すきです。らいねんは ほっかいどうへ スキーに いきたいです。"
+   ],
+   "en": [
+    "I came to Japan from Thailand last autumn.",
+    "Thailand is hot all year, so it was my first Japanese winter.",
+    "In December I saw snow for the first time. It was beautiful, but very cold and hard.",
+    "So I went to a department store with a friend and bought a warm coat.",
+    "Now I like winter. Next year I want to go skiing in Hokkaido."
+   ],
+   "questions": [
+    {
+     "id": "n5-mock2-r5-q1",
+     "q": "この 人は どうして コートを 買いましたか。",
+     "choices": [
+      "雪が きれいでしたから",
+      "デパートが 好きですから",
+      "スキーに 行きますから",
+      "日本の 冬が 寒かったですから"
+     ],
+     "answer": 3,
+     "why": "寒くて 大変でした → それで コートを 買いました.",
+     "shuffled": true
+    },
+    {
+     "id": "n5-mock2-r5-q2",
+     "q": "この 人は 来年 何を したいですか。",
+     "choices": [
+      "新しい コートを 買いたいです",
+      "雪を 見たいです",
+      "タイへ 帰りたいです",
+      "北海道で スキーを したいです"
+     ],
+     "answer": 3,
+     "why": "来年は 北海道へ スキーに 行きたいです.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n5-mock2-r6",
+   "type": "info",
+   "title": "さくら市 スポーツセンター",
+   "text": [
+    "さくら市 スポーツセンター　料金",
+    "プール　大人 400円　子ども 200円（2時間）",
+    "テニスコート　1時間 1,000円（4人まで）",
+    "トレーニングルーム　大人 300円（16歳から）",
+    "月曜日は 休みです。"
+   ],
+   "kana": [
+    "さくらし スポーツセンター　りょうきん",
+    "プール　おとな よんひゃくえん　こども にひゃくえん（にじかん）",
+    "テニスコート　いちじかん せんえん（よにんまで）",
+    "トレーニングルーム　おとな さんびゃくえん（じゅうろくさいから）",
+    "げつようびは やすみです。"
+   ],
+   "en": [
+    "Sakura City Sports Centre: prices",
+    "Pool: adults 400 yen, children 200 yen (2 hours)",
+    "Tennis court: 1,000 yen an hour (up to 4 people)",
+    "Training room: adults 300 yen (16 and over)",
+    "Closed on Mondays."
+   ],
+   "questions": [
+    {
+     "id": "n5-mock2-r6-q1",
+     "q": "日曜日に お父さんと 10歳の 子どもが 二人で プールに 行きます。全部で いくらですか。",
+     "choices": [
+      "400円",
+      "800円",
+      "600円",
+      "700円"
+     ],
+     "answer": 2,
+     "why": "Adult 400 + child 200 = 600 yen.",
+     "shuffled": true
+    }
+   ]
+  }
+ ]
+}
