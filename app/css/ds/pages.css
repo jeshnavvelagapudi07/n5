@@ -487,3 +487,4 @@ a.level-card:hover .lc-rail { animation: rail-run 900ms var(--ease-out); }
 .set-date { width: auto; padding: 8px 12px; }
 .install-ctrl { max-width: 320px; text-align: right; }
 .mistakes .study { margin-top: var(--s-3); }
+.listening .pic-panel, .listening .scene-box { margin: 0 0 var(--s-3); }

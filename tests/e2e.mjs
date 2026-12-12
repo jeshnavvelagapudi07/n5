@@ -495,11 +495,23 @@ await t("mock exam listening: one recorded audio for the whole section, no scrip
   assert.equal(await p.locator(".listen-box, .script, .script-box").count(), 0, "no scripts during the test");
   // もんだい3–4 choices are heard, not printed
   assert.equal((await p.locator("#s3-4-0 .opt").first().innerText()).trim(), "①");
+  // like the paper: an instruction box and a player for each もんだい, pictures for もんだい1–3, none for もんだい4
+  assert.equal(await p.locator(".mondai .m-box").count(), 4);
+  assert.equal(await p.locator(".m-player").count(), 4);
+  assert.ok(await p.locator(".mondai").nth(0).locator(".pic-panel").count() >= 4, "picture panels in もんだい1");
+  assert.equal(await p.locator(".pic-panel").first().locator(".pic-cell-box svg").count(), 4, "2×2 numbered pictures");
+  assert.equal(await p.locator(".mondai").nth(2).locator(".scene-box svg.scene").count(), 5, "a scene for each もんだい3 question");
+  assert.equal(await p.locator(".mondai").nth(3).locator(".pic-panel, .scene-box").count(), 0, "もんだい4 has no pictures");
+  // numbering starts again in each もんだい, and the navigator shows 7/6/5/6
+  assert.equal((await p.locator("#s3-2-0 .eq-no").innerText()).trim(), "1");
+  assert.deepEqual(await p.locator(".q-nav-m").evaluateAll((ms) => ms.map((m) => m.querySelectorAll("button").length)), [7, 6, 5, 6]);
+  await p.locator("#s3-1-0 .opt").first().click();
+  assert.equal(await p.locator(".q-nav-b button.done").count(), 1, "answered questions are filled in the navigator");
   // it starts by itself and moves through the questions in order
   await p.waitForFunction(() => globalThis.__played.includes("ban-1.mp3"), null, { timeout: 8000 });
   assert.equal(await p.evaluate(() => globalThis.__played[0]), "mondai-task.mp3");
   await p.locator(".eq.now#s3-1-0").waitFor();
-  assert.match(await p.locator(".audio-deck").innerText(), /もんだい1 · 1ばん/);
+  assert.match(await p.locator(".m-player[data-m='1']").innerText(), /1ばん/);
   // the files exist
   for (const f of ["mondai-task", "ban-1", "n5-mock1-l1", "n5-cp1-l1"]) {
     const r = await p.request.get(`${BASE}audio/listening/${f}.mp3`);

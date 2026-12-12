@@ -159,7 +159,8 @@ a.card:active { transform: translateY(-1px); transition-duration: var(--dur-1); 
 .toasts { position: fixed; z-index: 90; left: 50%; bottom: calc(var(--s-6) + env(safe-area-inset-bottom)); transform: translateX(-50%); display: grid; gap: var(--s-2); justify-items: center; pointer-events: none; width: max-content; max-width: calc(100vw - 32px); }
 .toast { pointer-events: auto; display: flex; align-items: center; gap: var(--s-2); padding: 12px 18px; border-radius: var(--r-full); background: var(--ink); color: var(--paper); font-weight: 650; font-size: var(--fs-sm); box-shadow: var(--shadow-pop); }
 .toast .ico { color: var(--kin); }
-@media (min-width: 900px) { .toasts { left: auto; right: var(--s-6); bottom: auto; top: var(--s-6); transform: none; justify-items: end; } }
+@media (max-width: 1023.98px) { .toasts { bottom: auto; top: calc(68px + env(safe-area-inset-top)); } }
+@media (min-width: 1024px) { .toasts { left: auto; right: var(--s-6); bottom: auto; top: var(--s-6); transform: none; justify-items: end; } }
 
 /* 判子: the red seal (pass marks on results) */
 .hanko {

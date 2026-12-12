@@ -2,6 +2,7 @@
 //   practice mode: answer → instant feedback → next
 //   exam mode:     move freely, change answers, timer, submit at the end
 import { h, fill, jp, btn, btnLink, chip, bar, ring, icon, speakBtn } from "./ui.js";
+import { choicePanel, scene } from "./pictures.js";
 import * as fx from "./fx.js";
 import { TYPE_LABELS } from "./gen.js";
 import { pct, fmtClock } from "./util.js";
@@ -237,6 +238,8 @@ export function listeningView(it, showScript) {
     h("div", { class: "row" },
       btn("Play", () => { status.textContent = "Playing…"; audio.playOne(it.id, () => { status.textContent = ""; }).catch(() => { status.textContent = "Press Play again to start the audio."; }); }, "primary", "play"),
       btn("Stop", () => { audio.stop(); status.textContent = ""; }, "ghost", "square"), status),
+    ["task", "point"].includes(it.type) ? choicePanel(it.choices, it.question?.ja) : null,
+    it.type === "expression" ? h("figure", { class: "scene-box" }, scene(it.situation?.ja)) : null,
     it.situation ? jp(it.situation.ja, it.situation.kana) : null,
     it.situation?.en ? h("p", { class: "sub" }, it.situation.en) : null,
     // The script only after answering: reading it first would turn listening into reading.

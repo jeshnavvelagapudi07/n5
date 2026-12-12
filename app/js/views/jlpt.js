@@ -1,7 +1,7 @@
 // JLPT N5 mock exams, run like the paper test at an exam centre:
 // three timed sections, a question booklet grouped by もんだい with furigana over kanji,
 // listening played once, and a score report in the format of the official result notice.
-import { h, add, fill, page, crumbs, btn, btnLink, chip, ring, notFound } from "../ui.js";
+import { h, add, fill, page, crumbs, btn, btnLink, chip, ring, notFound, icon } from "../ui.js";
 import * as D from "../data.js";
 import * as G from "../gen.js";
 import * as store from "../store.js";
@@ -14,6 +14,7 @@ import { rng, sample, shuffle, hash } from "../util.js";
 import { setGuard } from "../router.js";
 import { studyLink } from "../quiz.js";
 import { dictionary, rubyNodes } from "../furigana.js";
+import { choicePanel, scene } from "../pictures.js";
 
 export const EXAMS = 5;
 const CIRCLED = ["①", "②", "③", "④"];
@@ -38,7 +39,7 @@ const SECTIONS = [
   { key: "s3", jp: "聴解", en: "Listening", minutes: 30, mondai: [
     { no: 1, kind: "task", count: 7, points: 21, area: "listening", jp: "もんだい１では、はじめに しつもんを きいて ください。それから はなしを きいて、もんだいようしの １から４の なかから、いちばん いい ものを 一つ えらんで ください。", en: "Task: listen, then choose what the person will do." },
     { no: 2, kind: "point", count: 6, points: 12, area: "listening", jp: "もんだい２では、はじめに しつもんを きいて ください。それから はなしを きいて、もんだいようしの １から４の なかから、いちばん いい ものを 一つ えらんで ください。", en: "Point: listen for the key information." },
-    { no: 3, kind: "expression", count: 5, points: 15, area: "listening", jp: "もんだい３では、えを みながら しつもんを きいて ください。→（やじるし）の 人は 何と いいますか。１から３の なかから、いちばん いい ものを 一つ えらんで ください。", en: "Expressions: what does the person say? (The situation is written instead of a picture.)" },
+    { no: 3, kind: "expression", count: 5, points: 15, area: "listening", jp: "もんだい３では、えを みながら しつもんを きいて ください。→（やじるし）の 人は 何と いいますか。１から３の なかから、いちばん いい ものを 一つ えらんで ください。", en: "Expressions: look at the picture. What does the person with the arrow (→) say?" },
     { no: 4, kind: "response", count: 6, points: 12, area: "listening", jp: "もんだい４は、えなどが ありません。ぶんを きいて、１から３の なかから、いちばん いい ものを 一つ えらんで ください。", en: "Quick response: choose the best reply." },
   ] },
 ];
@@ -285,17 +286,31 @@ export function exam({ n, drill: dr = null }) {
     };
     const updateCount = () => { count.textContent = `${ids.filter((id) => answers[id] != null).length}/${ids.length} answered`; };
 
-    // Numbered like the paper: 1, 2, 3… across the section.
+    // Numbered like the paper: 1, 2, 3… across the section; listening starts again at 1 in each もんだい (1ばん, 2ばん…).
     let no = 0;
     const numberOf = {};
-    for (const id of ids) numberOf[id] = ++no;
+    for (const m of s.mondai) {
+      if (s.key === "s3") no = 0;
+      m.qs.forEach((_, i) => { numberOf[`${s.key}-${m.no}-${i}`] = ++no; });
+    }
+    // Question navigator: one button per question, grouped by もんだい.
+    const navBtns = {};
+    const syncNav = (id) => { const b = navBtns[id]; if (b) { b.classList.toggle("done", answers[id] != null); b.classList.toggle("flag", flags.has(id)); } };
+    const nav = h("nav", { class: "q-nav", "aria-label": "Questions" },
+      s.mondai.map((m) => h("div", { class: "q-nav-m" },
+        h("span", { class: "q-nav-t", lang: "ja" }, `もんだい${m.no}`),
+        h("div", { class: "q-nav-b" }, m.qs.map((_, i) => {
+          const id = `${s.key}-${m.no}-${i}`;
+          return (navBtns[id] = h("button", { type: "button", "aria-label": `もんだい${m.no} question ${numberOf[id]}`,
+            onclick: () => document.getElementById(id)?.scrollIntoView({ behavior: "smooth", block: "center" }) }, String(numberOf[id])));
+        })))));
 
     const mark = (id, c) => {
       answers[id] = answers[id] === c ? null : c;
       document.querySelectorAll(`[data-q="${id}"] .opt`).forEach((b, k) => { b.classList.toggle("on", answers[id] === k); b.setAttribute("aria-pressed", String(answers[id] === k)); });
-      updateCount();
+      updateCount(); syncNav(id);
     };
-    const flag = (id, b) => { flags.has(id) ? flags.delete(id) : flags.add(id); b.classList.toggle("on", flags.has(id)); };
+    const flag = (id, b) => { flags.has(id) ? flags.delete(id) : flags.add(id); b.classList.toggle("on", flags.has(id)); syncNav(id); };
 
     // Text with furigana over its kanji. range: [start, end) to underline; noRead: no furigana there (the word being tested).
     const R = (text, { u = null, noRead = false } = {}) => {
@@ -326,7 +341,7 @@ export function exam({ n, drill: dr = null }) {
       if (m.kind === "kreading") return R(q.sentence, { u: q.underline, noRead: true });
       if (m.kind === "ortho") return orthoPrompt(q);
       if (q.sentence) return R(q.sentence, { u: q.underline });
-      if (s.key === "s3") return m.kind === "expression" ? R(q.listening.situation?.ja) : "";
+      if (s.key === "s3") return "";
       return R(q.prompt);
     };
     // Choices: plain where the choices themselves are the test (kanji spellings), furigana elsewhere.
@@ -336,62 +351,87 @@ export function exam({ n, drill: dr = null }) {
     const isListen = s.key === "s3";
     const qBlock = (m, q, i) => {
       const id = `${s.key}-${m.no}-${i}`;
-      // もんだい3–4: the choices are only heard, never printed — like the real test.
-      const showChoiceText = !isListen || !["expression", "response"].includes(m.kind);
-      return h("div", { class: "eq", id, "data-q": id },
+      // Listening pictures: もんだい1–2 a numbered 2×2 panel (words only when a choice can't be drawn),
+      // もんだい3 a scene with an arrow at the speaker, もんだい4 nothing. もんだい3–4 choices are only heard.
+      const L = isListen ? q.listening : null;
+      const panel = L && ["task", "point"].includes(m.kind) ? choicePanel(L.choices, L.question?.ja) : null;
+      const pic = panel || (L && m.kind === "expression"
+        ? h("figure", { class: "scene-box" }, scene(L.situation?.ja), h("figcaption", { lang: "ja" }, R(L.situation?.ja)))
+        : null);
+      const showChoiceText = !isListen || (!panel && !["expression", "response"].includes(m.kind));
+      return h("div", { class: `eq${isListen ? " listen" : ""}`, id, "data-q": id },
         q.passage && !passageOnce.has(q.passage) ? (passageOnce.add(q.passage), passage(q.passage)) : null,
         h("div", { class: "eq-head" },
           h("span", { class: "eq-no" }, numberOf[id]),
           h("div", { class: "eq-prompt", lang: "ja" }, promptOf(m, q)),
           h("button", { type: "button", class: `flag-btn ${flags.has(id) ? "on" : ""}`, title: "Mark to check later (見直し)", onclick: (e) => flag(id, e.currentTarget) }, "見直し")),
-        h("div", { class: "eq-opts", role: "group", "aria-label": `Question ${numberOf[id]} choices` },
+        pic,
+        h("div", { class: `eq-opts${showChoiceText ? "" : " nums"}`, role: "group", "aria-label": `Question ${numberOf[id]} choices` },
           q.choices.map((c, k) => h("button", { type: "button", class: `opt ${answers[id] === k ? "on" : ""}`, lang: "ja", "aria-pressed": String(answers[id] === k),
             "data-correct": globalThis.__N5_TEST__ && k === q.answer ? "1" : null, onclick: () => mark(id, k) },
-            h("span", { class: "c" }, CIRCLED[k]), " ", showChoiceText ? choiceOf(m, c) : ""))));
+            h("span", { class: "c" }, panel ? String(k + 1) : CIRCLED[k]), showChoiceText ? [" ", choiceOf(m, c)] : null))));
     };
     const passage = (p) => h("article", { class: `passage exam-passage ${p.type}` },
       p.title ? h("h3", { lang: "ja" }, R(p.title)) : null,
       p.text.map((t) => h("p", { lang: "ja", class: "ja" }, R(t))));
 
-    // Listening: one continuous recording for the whole section, played once — like the test centre.
+    // Listening: one continuous recording, played once — like the test centre. Each もんだい shows its own
+    // player (instructions, then 1ばん, 2ばん…), and the recording runs on into the next もんだい by itself.
     // The scripts are never shown here; they appear in the answers after the exam.
+    const players = {};
     let deck = null;
     if (isListen) {
       const steps = [], at = [];
-      const push = (step, id = null, label = "") => { steps.push(step); at.push({ id, label }); };
+      const push = (step, m, id = null, label = "") => { steps.push(step); at.push({ m: m.no, id, label }); };
       for (const m of s.mondai) {
-        push({ file: `mondai-${m.kind}` }, null, `もんだい${m.no}`);
-        push({ pause: 1500 }, null, `もんだい${m.no}`);
+        push({ file: `mondai-${m.kind}` }, m, null, "せつめい");
+        push({ pause: 1500 }, m, null, "せつめい");
         m.qs.forEach((q, i) => {
-          const id = `${s.key}-${m.no}-${i}`, label = `もんだい${m.no} · ${numberOf[id]}ばん`;
-          push({ file: `ban-${numberOf[id]}` }, id, label);
-          push({ pause: 600 }, id, label);
-          push({ file: q.listening.id }, id, label);
-          push({ pause: ["task", "point"].includes(m.kind) ? 10000 : 7000 }, id, label);
+          const id = `${s.key}-${m.no}-${i}`, label = `${numberOf[id]}ばん`;
+          push({ file: `ban-${numberOf[id]}` }, m, id, label);
+          push({ pause: 600 }, m, id, label);
+          push({ file: q.listening.id }, m, id, label);
+          push({ pause: ["task", "point"].includes(m.kind) ? 10000 : 7000 }, m, id, label);
         });
       }
-      const now = h("span", { class: "now", lang: "ja" }, "The recording starts in a moment and plays once, without stopping.");
-      const meter = h("span", { class: "meter", "aria-hidden": "true" }, h("i"));
+      for (const m of s.mondai) {
+        const first = at.findIndex((x) => x.m === m.no), last = at.length - 1 - [...at].reverse().findIndex((x) => x.m === m.no);
+        const state = h("span", { class: "p-state" }, "Waiting");
+        const bar = h("span", { class: "meter", "aria-hidden": "true" }, h("i"));
+        const el = h("div", { class: "m-player", role: "status", "data-m": m.no },
+          h("span", { class: "p-ico", "aria-hidden": "true" }, icon("headphones", { size: 18 })),
+          h("span", { class: "p-name", lang: "ja" }, `もんだい${m.no}`), bar, state);
+        players[m.no] = { el, state, bar, first, last };
+      }
       const startBtn = btn("Start the listening audio", () => start(), "primary small");
       startBtn.hidden = true;
-      deck = h("div", { class: "audio-deck", role: "status" }, h("span", { class: "dot" }), now, meter, startBtn);
+      const msg = h("span", { class: "now" }, "The recording starts in a moment and plays once, without stopping.");
+      deck = h("div", { class: "audio-deck" }, h("span", { class: "dot" }), msg, startBtn);
       let started = false, cur = null;
+      const setPlayer = (k) => {
+        for (const p of Object.values(players)) {
+          const done = k < 0 || k > p.last, on = k >= p.first && k <= p.last;
+          p.el.classList.toggle("on", on); p.el.classList.toggle("done", done);
+          p.state.textContent = on ? `Playing · ${at[k].label}` : done ? "Played" : "Waiting";
+          p.bar.firstChild.style.width = done ? "100%" : on ? `${Math.round(((k - p.first) / (p.last - p.first + 1)) * 100)}%` : "0";
+        }
+      };
       const start = () => {
         if (started) return;
         started = true;
         startBtn.hidden = true;
         deck.classList.add("playing");
+        msg.textContent = "Playing — the recording runs through every もんだい once.";
         audio.playlist(steps, (k) => {
-          if (k < 0) { deck.classList.remove("playing"); now.textContent = "The recording has finished. Check your answers, then hand in."; meter.firstChild.style.width = "100%"; cur?.classList.remove("now"); return; }
-          now.textContent = `Now playing: ${at[k].label}`;
-          meter.firstChild.style.width = `${Math.round((k / steps.length) * 100)}%`;
-          const el = at[k].id && document.getElementById(at[k].id);
-          if (el && el !== cur) { cur?.classList.remove("now"); cur = el; el.classList.add("now"); el.scrollIntoView({ behavior: "smooth", block: "nearest" }); }
+          setPlayer(k);
+          if (k < 0) { deck.classList.remove("playing"); msg.textContent = "The recording has finished. Check your answers, then hand in."; cur?.classList.remove("now"); return; }
+          const el = at[k].id ? document.getElementById(at[k].id) : players[at[k].m].el;
+          if (el && el !== cur) { cur?.classList.remove("now"); cur = el; if (at[k].id) el.classList.add("now"); el.scrollIntoView({ behavior: "smooth", block: "nearest" }); }
         }).catch(() => {
           // The browser blocked autoplay: one press starts it (still only once).
           started = false;
           deck.classList.remove("playing");
-          now.textContent = "Press to start the recording. It plays once, without stopping.";
+          msg.textContent = "Press to start the recording. It plays once, without stopping.";
           startBtn.hidden = false;
         });
       };
@@ -414,7 +454,8 @@ export function exam({ n, drill: dr = null }) {
       deck,
       s.mondai.map((m) => h("section", { class: "mondai" },
         h("h3", { class: "m-title", lang: "ja" }, `もんだい${m.no}`),
-        h("p", { class: "m-inst", lang: "ja" }, R(m.jp)), h("p", { class: "m-en sub" }, m.en),
+        h("div", { class: "m-box" }, h("p", { class: "m-inst", lang: "ja" }, R(m.jp)), h("p", { class: "m-en sub" }, m.en)),
+        players[m.no]?.el,
         m.qs.map((q, i) => qBlock(m, q, i)))),
       h("div", { class: "row" }, btn("Hand in this section →", () => handIn(false), "primary")));
 
@@ -423,7 +464,7 @@ export function exam({ n, drill: dr = null }) {
         h("div", { class: "exam-title" }, h("span", { class: "eyebrow" }, dr ? title : practice ? `Your mistakes · part ${si + 1}/${sections.length}` : `${title} · Section ${si + 1}/3`), h("span", { lang: "ja", class: "t" }, s.jp)),
         count, clock,
         btn("Hand in", () => handIn(false), "small")),
-      h("div", { class: "exam-layout" }, booklet));
+      h("div", { class: "exam-layout" }, nav, booklet));
     updateCount(); tick();
     timer = setInterval(tick, 500);
     window.addEventListener("hashchange", () => { clearInterval(timer); tts.stop(); audio.stop(); }, { once: true });
