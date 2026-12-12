@@ -6,6 +6,7 @@ import { TYPE_LABELS } from "./gen.js";
 import { pct, fmtClock } from "./util.js";
 import { settings } from "./store.js";
 import * as tts from "./tts.js";
+import { T } from "./kana.js";
 import { setGuard } from "./router.js";
 
 const EN_TYPES = new Set(["meaning", "kanji-meaning"]);
@@ -165,7 +166,7 @@ function feedback(q, p) {
 
 export function passageView(p, showEn) {
   return h("article", { class: `passage ${p.type}` },
-    h("h3", { lang: "ja" }, p.title),
+    h("h3", { lang: "ja" }, T(p.title)),
     p.text.map((t, k) => jp(t, p.kana[k])),
     h("details", { class: "translation", open: !!showEn },
       h("summary", {}, showEn ? "English translation" : "English translation (try without it first)"),

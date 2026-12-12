@@ -28,7 +28,11 @@ export async function settings() {
 
   return page("Settings", crumbs(["#/", "Home"], "Settings"),
     h("h2", {}, "Display"),
-    toggle("kana", "Show kana under Japanese sentences", "turn off to practise reading kanji"),
+    h("label", { class: "setting" }, h("span", {}, "Japanese text "),
+      h("select", { "aria-describedby": "script-help", onchange: (e) => store.setSetting("script", e.target.value) },
+        [["kana", "Hiragana & katakana only (recommended)"], ["both", "Kanji with kana underneath"], ["kanji", "Kanji only"]]
+          .map(([v, t]) => h("option", { value: v, selected: s.script === v }, t)))),
+    h("p", { id: "script-help", class: "sub" }, "With kana only, words, grammar and tests are shown in hiragana and katakana; you meet kanji in each lesson's kanji step and kanji test."),
     toggle("romaji", "Show romaji on word cards"),
     h("label", { class: "setting" }, h("span", {}, "Theme "),
       h("select", { onchange: (e) => { store.setSetting("theme", e.target.value); applyTheme(); } },

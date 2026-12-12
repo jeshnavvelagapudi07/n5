@@ -40,6 +40,7 @@ async function answerAll(p, right = true) {
 }
 
 async function t(name, fn) {
+  if (process.env.ONLY && !name.includes(process.env.ONLY)) return; // e.g. ONLY=accounts node tests/e2e.mjs
   const start = errors.length;
   try {
     await fn();
@@ -47,7 +48,7 @@ async function t(name, fn) {
     console.log(`ok - ${name}`);
   } catch (e) {
     failed++;
-    console.log(`not ok - ${name}\n  ${String(e.stack || e).split("\n").slice(0, 4).join("\n  ")}`);
+    console.log(`not ok - ${name}\n  ${String(e.stack || e).split("\n").slice(0, 14).join("\n  ")}`);
   }
 }
 
@@ -124,6 +125,14 @@ await t("lesson test (exam mode) passes and marks lesson passed", async () => {
   assert.equal(await p.locator(".feedback").count(), 0);
   await answerAll(p, 0.8);
   assert.match(await p.locator(".results").innerText(), /Passed/);
+  await go(p, "#/lesson/4");
+  assert.match(await p.locator("main .chip").first().innerText(), /In progress/, "kanji test still needed");
+  await go(p, "#/lesson/4/kanji-test");
+  await p.click("text=Start the kanji test");
+  await answerAll(p, true);
+  assert.match(await p.locator(".results").innerText(), /Passed|mastered/);
+  const st = await p.evaluate(() => JSON.parse(localStorage.getItem("n5-progress")));
+  assert.ok(Object.keys(st.srs).some((k) => k.startsWith("k:")), "kanji added to reviews");
   await go(p, "#/lesson/4");
   assert.match(await p.locator("main").innerText(), /Passed|Mastered/);
   await p.close();
@@ -205,7 +214,7 @@ await t("search finds words, grammar and kanji", async () => {
   const p = await newPage();
   await go(p, "#/search");
   await p.fill("input[type=search]", "tabemasu");
-  await p.locator("text=食べます").first().waitFor();
+  await p.locator("text=たべます").first().waitFor();
   await p.fill("input[type=search]", "食");
   await p.locator("h2:has-text('Kanji')").waitFor();
   await p.fill("input[type=search]", "zzzzqq");
@@ -213,24 +222,44 @@ await t("search finds words, grammar and kanji", async () => {
   await p.close();
 });
 
-await t("settings: kana toggle, export and import round-trip, reset", async () => {
+await t("settings: script choice, export and import round-trip, reset", async () => {
   const p = await newPage({ acceptDownloads: true });
   await go(p, "#/lesson/1/vocab/1");
   await p.click("text=Take the quiz");
   await answerAll(p, true);
   await go(p, "#/settings");
-  await p.uncheck("text=Show kana under Japanese sentences");
+  await p.selectOption("select[aria-describedby=script-help]", "kanji");
   const [dl] = await Promise.all([p.waitForEvent("download"), p.click("text=Export progress")]);
   const file = await dl.path();
   await p.click("text=Reset all progress");
   await go(p, "#/");
   assert.equal(await p.evaluate(() => Object.keys(JSON.parse(localStorage.getItem("n5-progress")).srs).length), 0);
-  assert.equal(await p.evaluate(() => JSON.parse(localStorage.getItem("n5-progress")).settings.kana), false, "settings kept on reset");
+  assert.equal(await p.evaluate(() => JSON.parse(localStorage.getItem("n5-progress")).settings.script), "kanji", "settings kept on reset");
   await go(p, "#/settings");
   await p.setInputFiles("input[type=file]", file);
   await p.waitForFunction(() => Object.keys(JSON.parse(localStorage.getItem("n5-progress")).srs).length > 0);
   await go(p, "#/lesson/3/grammar/n5-l3-g1");
   assert.equal(await p.locator(".examples .kana").count(), 0, "kana hidden");
+  assert.match(await p.locator(".examples .ja").first().innerText(), /[\u4e00-\u9fff]/, "kanji shown");
+  await p.close();
+});
+
+await t("kana mode (default): vocab, grammar and lesson test show no kanji", async () => {
+  const p = await newPage();
+  const KANJI = /[\u4e00-\u9fff]/;
+  const jpText = () => p.$$eval("main [lang=ja]", (els) => els.filter((e) => !e.closest(".kanji-only")).map((e) => e.textContent).join(" "));
+  await go(p, "#/lesson/6/vocab/1");
+  assert.doesNotMatch(await jpText(), KANJI);
+  await go(p, "#/lesson/6/grammar/n5-l6-g1");
+  assert.doesNotMatch(await jpText(), KANJI);
+  await go(p, "#/lesson/6/test");
+  await p.click("text=Start the test");
+  for (let i = 0; i < 5; i++) {
+    await p.locator(".q-card .choice").first().waitFor();
+    assert.doesNotMatch(await p.locator(".q-card").innerText(), KANJI);
+    await p.locator(".q-card .choice[data-correct]").click();
+    await p.locator(".quiz-nav button:has-text('Next →')").first().click();
+  }
   await p.close();
 });
 
@@ -269,6 +298,122 @@ await t("mobile layout has no horizontal scroll", async () => {
   await p.locator(".q-card").waitFor();
   assert.ok((await p.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)) <= 0, "quiz overflows");
   await p.close();
+});
+
+/** A browser context with accounts switched on, talking to a fake Firebase. */
+function fakeFirebase() {
+  const users = {}, docs = {};
+  const cors = { "access-control-allow-origin": "*", "access-control-allow-headers": "*", "access-control-allow-methods": "*" };
+  const json = (route, status, body) => route.fulfill({ status, headers: { ...cors, "content-type": "application/json" }, body: JSON.stringify(body) });
+  const session = (u) => ({ localId: u.uid, email: u.email, displayName: u.name, idToken: `tok-${u.uid}`, refreshToken: "r", expiresIn: "3600" });
+  const fail = (route, message) => json(route, 400, { error: { message } });
+  async function handle(route) {
+    const req = route.request(), url = new URL(req.url());
+    if (req.method() === "OPTIONS") return route.fulfill({ status: 204, headers: cors });
+    const body = req.postData() ? JSON.parse(req.postData()) : {};
+    if (url.host === "identitytoolkit.googleapis.com") {
+      const op = url.pathname.split(":").pop();
+      if (op === "signUp") {
+        if (users[body.email]) return fail(route, "EMAIL_EXISTS");
+        const u = users[body.email] = { uid: `u${Object.keys(users).length + 1}`, email: body.email, password: body.password, name: "" };
+        return json(route, 200, session(u));
+      }
+      if (op === "signInWithPassword") {
+        const u = users[body.email];
+        return u && u.password === body.password ? json(route, 200, session(u)) : fail(route, "INVALID_LOGIN_CREDENTIALS");
+      }
+      if (op === "update") return json(route, 200, {});
+      if (op === "sendOobCode") return json(route, 200, { email: body.email });
+    }
+    if (url.host === "firestore.googleapis.com") {
+      const uid = decodeURIComponent(url.pathname.split("/").pop());
+      if (req.headers().authorization !== `Bearer tok-${uid}`) return json(route, 403, { error: { message: "PERMISSION_DENIED" } });
+      if (req.method() === "GET") return docs[uid] ? json(route, 200, docs[uid]) : json(route, 404, { error: { message: "NOT_FOUND" } });
+      if (req.method() === "PATCH") { docs[uid] = body; return json(route, 200, body); }
+      if (req.method() === "DELETE") { delete docs[uid]; return json(route, 200, {}); }
+    }
+    return json(route, 404, { error: { message: "unexpected " + req.url() } });
+  }
+  return {
+    docs,
+    progress: (uid) => docs[uid] && JSON.parse(docs[uid].fields.progress.stringValue),
+    async page() {
+      const p = await newPage();
+      await p.context().addInitScript(() => { globalThis.__N5_FIREBASE__ = { apiKey: "test-key", projectId: "demo" }; });
+      await p.context().route(/googleapis\.com/, handle);
+      return p;
+    },
+  };
+}
+
+await t("accounts: login required, sign up keeps guest progress, saves to the cloud", async () => {
+  const fb = fakeFirebase();
+  const p = await fb.page();
+  await p.goto(BASE + "#/");
+  // progress made before accounts existed on this device
+  await p.evaluate(() => localStorage.setItem("n5-progress", JSON.stringify({ v: 1, settings: {}, lessons: { 1: { done: { goal: 1 }, scores: {} } }, tests: {}, srs: { "v:n5-l1-v1": { s: 1, due: 0, ok: 1, bad: 0 } } })));
+  await go(p, "#/lesson/2");
+  assert.equal(await p.locator("main h1").innerText(), "Log in");
+  assert.ok(!(await p.locator(".site-nav").isVisible()), "nav hidden when logged out");
+  await p.click("text=Create an account");
+  await p.locator("main h1:has-text('Create your account')").waitFor();
+  await p.fill("#f-name", "Aki");
+  await p.fill("#f-email", "aki@example.com");
+  await p.fill("#f-password", "short");
+  await p.click("button:has-text('Sign up')");
+  await p.locator(".form-msg.error:has-text('8 characters')").waitFor();
+  await p.fill("#f-password", "correct horse");
+  await p.click("button:has-text('Sign up')");
+  await p.locator("main h1:has-text('Lesson 2')").waitFor(); // back where they were going
+  assert.match(await p.locator("#account-link").innerText(), /Aki/);
+  await p.waitForFunction(() => document.getElementById("sync-dot").dataset.status === "saved");
+  assert.ok(fb.progress("u1").srs["v:n5-l1-v1"], "guest progress moved into the account");
+  assert.equal(await p.evaluate(() => localStorage.getItem("n5-progress")), null, "guest copy removed");
+  // new progress is saved to the cloud a few seconds later
+  await go(p, "#/lesson/2/vocab/1");
+  await p.click("text=Take the quiz");
+  await answerAll(p, true);
+  await p.waitForFunction(() => document.getElementById("sync-dot").dataset.status === "saved" && JSON.parse(localStorage.getItem("n5-progress:u1")).lessons[2]);
+  await p.waitForTimeout(3500);
+  assert.ok(fb.progress("u1").lessons[2], "lesson 2 progress in the cloud");
+  const cloudWords = Object.keys(fb.progress("u1").srs).length;
+  assert.ok(cloudWords > 1);
+  // log out: back to the login page, this device's copy removed
+  await go(p, "#/account");
+  assert.match(await p.locator("main").innerText(), /aki@example\.com/);
+  await p.click("main button:has-text('Log out')");
+  await p.locator("main h1:has-text('Log in')").waitFor();
+  assert.equal(await p.evaluate(() => localStorage.getItem("n5-progress:u1")), null);
+  await p.fill("#f-email", "aki@example.com");
+  await p.fill("#f-password", "wrong password");
+  await p.click("main button:has-text('Log in')");
+  await p.locator(".form-msg.error:has-text('wrong')").waitFor();
+  await p.close();
+
+  // another device: logging in brings the progress back
+  const q = await fb.page();
+  await go(q, "#/");
+  await q.fill("#f-email", "aki@example.com");
+  await q.fill("#f-password", "correct horse");
+  await q.click("main button:has-text('Log in')");
+  await q.locator(".path").waitFor();
+  assert.equal(await q.evaluate(() => Object.keys(JSON.parse(localStorage.getItem("n5-progress:u1")).srs).length), cloudWords);
+  await go(q, "#/lesson/2");
+  assert.match(await q.locator("main .chip").first().innerText(), /In progress/);
+  // a second user on the same browser sees none of it
+  await go(q, "#/account");
+  await q.click("main button:has-text('Log out')");
+  await q.locator("main h1:has-text('Log in')").waitFor();
+  await q.click("text=Create an account");
+  await q.locator("main h1:has-text('Create your account')").waitFor();
+  await q.fill("#f-email", "ben@example.com");
+  await q.fill("#f-password", "another pass");
+  await q.click("button:has-text('Sign up')");
+  await q.locator(".path").waitFor();
+  assert.equal(await q.evaluate(() => Object.keys(JSON.parse(localStorage.getItem("n5-progress:u2") || '{"srs":{}}').srs).length), 0);
+  // a brand-new user's empty cloud copy (404) and the wrong password (400) are expected network errors
+  for (let i = errors.length - 1; i >= 0; i--) if (/Failed to load resource.*status of (400|404)/.test(errors[i])) errors.splice(i, 1);
+  await q.close();
 });
 
 await t("offline: the service worker serves pages visited before", async () => {

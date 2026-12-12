@@ -7,17 +7,19 @@ import { rng, sample, shuffle, pct } from "../util.js";
 import { setGuard } from "../router.js";
 import * as tts from "../tts.js";
 
-const SECTION_LABEL = { vocab: "Vocabulary", grammar: "Grammar", reading: "Reading", listening: "Listening" };
+const SECTION_LABEL = { kanji: "Kanji", vocab: "Vocabulary", grammar: "Grammar", reading: "Reading", listening: "Listening" };
 
 /* Shared builders */
 
-function vocabQs(words, tests, ks, r, { reading, ortho, context }) {
-  const eligible = words.filter((w) => G.n5KanjiWord(w, ks.set));
+/** Kanji questions use only words written with kanji learned by lesson `upto`. */
+function vocabQs(words, tests, ks, r, { reading, ortho, context }, upto) {
+  const learned = G.learnedKanji(ks.list, upto);
+  const eligible = G.wordsWithLearnedKanji(words, learned);
   const picked = sample(eligible, reading + ortho, r);
-  const kpool = words.filter((w) => G.n5KanjiWord(w, ks.set));
+  const asKanji = (q) => ({ ...q, section: "kanji" });
   return [
-    ...picked.slice(0, reading).map((w) => G.readingQ(w, kpool, r)),
-    ...picked.slice(reading).map((w) => G.orthographyQ(w, ks.chars, r)),
+    ...picked.slice(0, reading).map((w) => asKanji(G.readingQ(w, eligible, r))),
+    ...picked.slice(reading).map((w) => asKanji(G.orthographyQ(w, [...learned], r))),
     ...sample(tests.filter((t) => t.type === "vocab"), context, r).map((t) => G.fromTest(t, r)),
   ];
 }
@@ -73,7 +75,7 @@ export async function checkpoint({ k }) {
     const r = rng();
     const [words, tests, ks, sets] = await Promise.all([D.vocabRange(a, b), D.testsRange(a, b), D.kanjiSet(), setQs(`checkpoint-${k}`, r)]);
     const qs = [
-      ...vocabQs(words, tests, ks, r, { reading: 3, ortho: 2, context: 5 }),
+      ...vocabQs(words, tests, ks, r, { reading: 3, ortho: 2, context: 5 }, b),
       ...grammarQs(tests, r, { form: 7, order: 3 }),
       ...sets.reading, ...sets.listening,
     ];
@@ -90,7 +92,8 @@ export async function checkpoint({ k }) {
   add(root, 
     h("p", { class: "lead" }, `Lessons ${a}–${b}, mixed together the way the JLPT does it.`),
     h("ul", {},
-      h("li", {}, "Vocabulary: 10 questions (kanji reading, writing, words in context)"),
+      h("li", {}, "Kanji: 5 questions (reading and writing, only kanji from these lessons and earlier)"),
+      h("li", {}, "Vocabulary: 5 questions (words in context)"),
       h("li", {}, "Grammar: 10 questions (forms and ★ sentence order)"),
       h("li", {}, "Reading: 5 passages, 10 questions"),
       h("li", {}, "Listening: 9 questions")),
@@ -126,7 +129,7 @@ export async function mock() {
     const r = rng();
     const [words, tests, ks, sets] = await Promise.all([D.vocabRange(1, 25), D.testsRange(1, 25), D.kanjiSet(), setQs("mock-1", r)]);
     const sections = {
-      s1: vocabQs(words, tests, ks, r, { reading: 7, ortho: 5, context: 9 }),
+      s1: vocabQs(words, tests, ks, r, { reading: 7, ortho: 5, context: 9 }, 25),
       s2: [...grammarQs(tests, r, { form: 9, order: 4 }), ...sets.reading],
       s3: sets.listening,
     };

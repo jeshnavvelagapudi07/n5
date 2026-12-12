@@ -1,6 +1,7 @@
 import { h, fill, page, crumbs, link, speakBtn } from "../ui.js";
 import * as D from "../data.js";
 import { shortMeaning, display } from "../gen.js";
+import { T, kanaOnly } from "../kana.js";
 
 const norm = (s) => (s || "").toLowerCase().normalize("NFKC")
   .replace(/[ァ-ヶ]/g, (c) => String.fromCharCode(c.charCodeAt(0) - 0x60)).replace(/\s+/g, " ").trim();
@@ -33,10 +34,10 @@ export async function search() {
         link(`#/lesson/${k.lesson}/kanji`, k.char, "ja big-link"), " ", k.meanings.join(", "), h("span", { class: "sub" }, ` · lesson ${k.lesson}`))))] : null,
       gw.length ? [h("h2", {}, `Grammar (${gw.length})`), h("ul", { class: "results-list" }, gw.map(({ g }) => {
         const n = Number(/-l(\d+)-/.exec(g.id)[1]);
-        return h("li", {}, link(`#/lesson/${n}/grammar/${g.id}`, g.pattern, "ja"), " — ", g.title, h("span", { class: "sub" }, ` · lesson ${n}`));
+        return h("li", {}, link(`#/lesson/${n}/grammar/${g.id}`, T(g.pattern), "ja"), " — ", T(g.title), h("span", { class: "sub" }, ` · lesson ${n}`));
       }))] : null,
       ww.length ? [h("h2", {}, `Words (${ww.length}${ww.length === 40 ? "+" : ""})`), h("ul", { class: "results-list" }, ww.map(({ w }) => h("li", {},
-        link(`#/lesson/${w.lesson}/vocab/${w.part}`, display(w), "ja"), w.kanji ? h("span", { lang: "ja", class: "kana" }, ` ${w.kana}`) : null, " ", speakBtn(w.kana), " ",
+        link(`#/lesson/${w.lesson}/vocab/${w.part}`, display(w), "ja"), w.kanji && !kanaOnly() ? h("span", { lang: "ja", class: "kana" }, ` ${w.kana}`) : null, " ", speakBtn(w.kana), " ",
         shortMeaning(w.meaning), h("span", { class: "sub" }, ` · lesson ${w.lesson}`))))] : null);
   }
   run();

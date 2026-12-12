@@ -4,6 +4,7 @@
 // - type:    finer label used in the per-type breakdown
 // - ref:     { lesson, grammar?: [ids], vocabId?, kanji? }  for "go back and study" links
 import { shuffle, sample, pick, hasKanji, KANJI_RE } from "./util.js";
+import { kanaOnly, forQuestion, T } from "./kana.js";
 
 export const TYPE_LABELS = {
   meaning: "Word → meaning",
@@ -26,9 +27,11 @@ export const TYPE_LABELS = {
 
 /* ---------- words ---------- */
 
-export const display = (w) => w.kanji || w.kana;
+/** How a word is written: kana in kana-only mode, otherwise its usual spelling. */
+export const display = (w) => (kanaOnly() ? w.kana : w.kanji || w.kana);
 
-export function shortMeaning(m, max = 70) {
+export function shortMeaning(m0, max = 70) {
+  const m = T(m0);
   if (m.length <= max) return m;
   const parts = m.split("; ");
   let out = parts[0];
@@ -71,7 +74,7 @@ export function meaningQ(w, pool, r) {
   const others = shuffle(sameType.length >= 6 ? sameType : pool.filter((x) => x.id !== w.id), r);
   const wrong = distinct(shortMeaning(w.meaning), others.map((x) => shortMeaning(x.meaning)), 3);
   return mc({ id: `m:${w.id}`, section: "vocab", type: "meaning", label: "What does this mean?",
-    prompt: display(w), sub: w.kanji ? w.kana : null, speak: w.kana, ref: ref(w) }, shortMeaning(w.meaning), wrong, r);
+    prompt: display(w), sub: w.kanji && !kanaOnly() ? w.kana : null, speak: w.kana, ref: ref(w) }, shortMeaning(w.meaning), wrong, r);
 }
 
 export function reverseQ(w, pool, r) {
@@ -181,7 +184,9 @@ export function kanjiExampleQ(k, pool, r) {
 
 /* ---------- stored (hand-written) questions ---------- */
 
-export function fromTest(t, r) {
+export function fromTest(t0, r) {
+  const k = forQuestion(t0.id);
+  const t = k ? { ...t0, ...k } : t0;
   const lesson = lessonOf(t.id);
   if (t.type === "order") {
     const correct = t.pieces[t.order[t.star]];
@@ -202,16 +207,20 @@ export function fillOrder(t) {
   return t.q.replace(/＿＿|★/g, () => t.pieces[t.order[k++]] ?? "");
 }
 
-export function fromReading(set, p, q, r) {
+export function fromReading(set, p, q0, r) {
+  const k = forQuestion(q0.id);
+  const q = k ? { ...q0, ...k } : q0;
   const choices = shuffle(q.choices, r);
   return { id: q.id, section: "reading", type: p.type, label: p.type === "text-grammar" ? "Choose what goes in the blank." : "Read and answer.",
     prompt: q.q, choices, answer: choices.indexOf(q.choices[q.answer]), why: q.why, passage: p, ref: { lesson: set.uptoLesson } };
 }
 
-export function fromListening(set, it) {
+export function fromListening(set, it0) {
+  const k = forQuestion(it0.id);
+  const it = k ? { ...it0, choices: k.choices, why: k.why } : it0;
   // Keep listening choices in stored order: they are referred to by number when spoken.
-  return { id: it.id, section: "listening", type: it.type, label: LISTEN_LABEL[it.type], prompt: it.question?.ja ?? it.situation?.ja ?? "",
-    choices: it.choices, answer: it.answer, why: it.why, listening: it, ref: { lesson: set.uptoLesson } };
+  return { id: it.id, section: "listening", type: it.type, label: LISTEN_LABEL[it.type], prompt: (kanaOnly() ? it.question?.kana ?? it.situation?.kana : it.question?.ja ?? it.situation?.ja) ?? "",
+    choices: it.choices, answer: it.answer, why: it.why, listening: it0, ref: { lesson: set.uptoLesson } };
 }
 
 const LISTEN_LABEL = {
@@ -238,10 +247,52 @@ export function generatedFor(words, allWords, kanjiSet, kanjiList, r, n = 10) {
   return out;
 }
 
-/** Quiz for one vocabulary part: each word once, mixing directions. */
+/** Quiz for one vocabulary part: each word once, mixing directions. Kana only — kanji have their own tests. */
 export function vocabPartQuiz(words, pool, r) {
-  return shuffle(words, r).map((w, i) => {
-    if (hasKanji(w.kanji) && !/[～〜…－\-]/.test(w.kanji) && i % 3 === 2) return readingQ(w, pool, r);
-    return i % 2 ? reverseQ(w, pool, r) : meaningQ(w, pool, r);
-  });
+  return shuffle(words, r).map((w, i) => (i % 2 ? reverseQ(w, pool, r) : meaningQ(w, pool, r)));
+}
+
+/** Vocabulary questions for a lesson test: meaning and reverse, no kanji. */
+export function lessonVocabQs(words, pool, r, n = 10) {
+  const ws = sample(words.filter((w) => w.type !== "name"), n, r);
+  return ws.map((w, i) => (i % 2 ? reverseQ(w, pool, r) : meaningQ(w, pool, r)));
+}
+
+/** Kanji learned up to and including a lesson. */
+export const learnedKanji = (kanjiList, upto) => new Set(kanjiList.filter((k) => k.lesson <= upto).map((k) => k.char));
+
+/** Words written only with kanji learned so far (any kana allowed). */
+export function wordsWithLearnedKanji(words, learned) {
+  return words.filter((w) => hasKanji(w.kanji) && !/[～〜…－\-（]/.test(w.kanji) && w.type !== "phrase" &&
+    [...w.kanji].every((c) => !KANJI_RE.test(c) || learned.has(c)));
+}
+
+/**
+ * JLPT-style kanji test for one lesson: meaning of each new kanji, then reading and writing of
+ * words that use this lesson's kanji (and only kanji learned so far).
+ */
+export function kanjiTestQs(lessonId, kanjiList, allWords, r) {
+  const mine = kanjiList.filter((k) => k.lesson === lessonId);
+  if (!mine.length) return [];
+  const learned = learnedKanji(kanjiList, lessonId);
+  const chars = new Set(mine.map((k) => k.char));
+  const known = wordsWithLearnedKanji(allWords, learned);
+  // Example words from kanji.json count too, if they only use learned kanji.
+  const examples = kanjiList.flatMap((k) => k.examples.map((e) => ({ id: e.vocabId || `k-${k.char}-${e.word}`, kanji: e.word, kana: e.kana, meaning: e.meaning, lesson: k.lesson, type: "noun" })));
+  const seen = new Set();
+  const pool = [...known, ...wordsWithLearnedKanji(examples, learned)].filter((w) => !seen.has(w.kanji) && seen.add(w.kanji));
+  const target = shuffle(pool.filter((w) => [...w.kanji].some((c) => chars.has(c))), r);
+  const nWords = Math.min(target.length, Math.max(4, 12 - mine.length));
+  const half = Math.ceil(nWords / 2);
+  const readPool = pool.length >= 6 ? pool : allWords.filter((w) => hasKanji(w.kanji));
+  const kref = (w) => ({ lesson: lessonId, kanji: [...w.kanji].find((c) => chars.has(c)) || [...w.kanji].find((c) => learned.has(c)) });
+  // Lessons with few new kanji are topped up with review words from earlier lessons' kanji.
+  const review = shuffle(pool.filter((w) => !target.includes(w)), r).slice(0, Math.max(0, 10 - mine.length - nWords));
+  const words = [...target.slice(0, nWords), ...review];
+  const h2 = Math.ceil(words.length / 2);
+  return [
+    ...mine.map((k) => kanjiMeaningQ(k, kanjiList, r)),
+    ...words.slice(0, h2).map((w) => ({ ...readingQ(w, readPool, r), ref: kref(w) })),
+    ...words.slice(h2).map((w) => ({ ...orthographyQ(w, [...learned], r), ref: kref(w) })),
+  ];
 }

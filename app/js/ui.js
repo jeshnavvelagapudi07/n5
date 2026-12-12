@@ -1,6 +1,7 @@
 // Tiny DOM helpers. Text is always set with textContent (never innerHTML).
 import { settings } from "./store.js";
 import * as tts from "./tts.js";
+import { getMode } from "./kana.js";
 
 export function h(tag, props = {}, ...kids) {
   const el = document.createElement(tag);
@@ -28,11 +29,13 @@ function append(el, kids) {
   }
 }
 
-/** Japanese text with an optional kana line underneath. */
+/** Japanese text in the learner's chosen script: kana only, kanji + kana line, or kanji only. */
 export function jp(ja, kana, { tag = "p", cls = "", big = false, speak = null } = {}) {
-  const showKana = settings().kana && kana && kana !== ja;
+  const mode = getMode();
+  const main = mode === "kana" ? kana || ja : ja;
+  const showKana = mode === "both" && kana && kana !== ja;
   return h("div", { class: `jp ${big ? "big" : ""} ${cls}` },
-    h(tag, { lang: "ja", class: "ja" }, ja, speak ? [" ", speakBtn(speak)] : null),
+    h(tag, { lang: "ja", class: "ja" }, main, speak ? [" ", speakBtn(speak)] : null),
     showKana ? h("p", { lang: "ja", class: "kana" }, kana) : null);
 }
 

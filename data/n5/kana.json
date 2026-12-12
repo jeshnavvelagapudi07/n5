@@ -1,0 +1,3417 @@
+{
+"strings": {
+"\"Know\" and \"live\" are states, so they are used in the て います form. The negative of 知って います is 知りません (not 知って いません).": "\"Know\" and \"live\" are states, so they are used in the て います form. The negative of しって います is しりません (not しって いません).",
+"-th (ordinal: ～つ目, ～番目)": "-th (ordinal: ～つめ, ～ばんめ)",
+"A question word followed by も and a negative verb means \"nowhere / nothing / nobody\": どこへも 行きません = I don't go anywhere.": "A question word followed by も and a negative verb means \"nowhere / nothing / nobody\": どこへも いきません = I don't go anywhere.",
+"A verb in dictionary form before 時間, 約束 or 用事 says what the time or plan is for.": "A verb in dictionary form before じかん, やくそく or ようじ says what the time or plan is for.",
+"Add か to a question word to make \"some-\": どこか (somewhere), 何か (something), だれか (someone). へ and を after them can be dropped.": "Add か to a question word to make \"some-\": どこか (somewhere), なにか (something), だれか (someone). へ and を after them can be dropped.",
+"Add さん after other people's names (family name or given name) to be polite. Never use it with your own name. ちゃん is used for children and close friends. Country name + 人 means a person from that country.": "Add さん after other people's names (family name or given name) to be polite. Never use it with your own name. ちゃん is used for children and close friends. Country name + じん means a person from that country.",
+"Ask with だれと: だれと 行きますか = Who are you going with?": "Ask with だれと: だれと いきますか = Who are you going with?",
+"Ask with どこ: 駅は どこに ありますか.": "Ask with どこ: えきは どこに ありますか.",
+"Ask with 何が or だれが: 部屋に 何が ありますか.": "Ask with なにが or だれが: へやに なにが ありますか.",
+"Ask with 何で（なんで）: 何で 来ましたか = How did you come?": "Ask with なんで（なんで）: なんで きましたか = How did you come?",
+"Asking an adult's age can be rude; 失礼ですが (excuse me, but…) softens it.": "Asking an adult's age can be rude; しつれいですが (excuse me, but…) softens it.",
+"Besides \"is doing\" (lesson 14), て います shows: (1) a state that continues after an action — 結婚して います (is married); (2) a habit or repeated action; (3) someone's job or position — 銀行で 働いて います.": "Besides \"is doing\" (lesson 14), て います shows: (1) a state that continues after an action — けっこんして います (is married); (2) a habit or repeated action; (3) someone's job or position — ぎんこうで はたらいて います.",
+"Compare: 部屋に テレビが あります (thing exists) — 会議室で 会議が あります (event happens).": "Compare: へやに テレビが あります (thing exists) — かいぎしつで かいぎが あります (event happens).",
+"Compare: 駅へ 行きます (go TO the station) — 駅で 会います (meet AT the station).": "Compare: えきへ いきます (go TO the station) — えきで あいます (meet AT the station).",
+"Dates: 1日 ついたち, 2日 ふつか, 3日 みっか, 4日 よっか, 5日 いつか, 6日 むいか, 7日 なのか, 8日 ようか, 9日 ここのか, 10日 とおか, 14日 じゅうよっか, 20日 はつか, 24日 にじゅうよっか.": "Dates: ついたち ついたち, ふつか ふつか, みっか みっか, よっか よっか, いつか いつか, むいか むいか, なのか なのか, ようか ようか, ここのか ここのか, とおか とおか, じゅうよっか じゅうよっか, はつか はつか, にじゅうよっか にじゅうよっか.",
+"Do not use this for people: ✗ あの 人は 会社のです.": "Do not use this for people: ✗ あの ひとは かいしゃのです.",
+"Don't say 上手です about yourself — it sounds like boasting. Use 下手です or あまり上手じゃ ありません.": "Don't say じょうずです about yourself — it sounds like boasting. Use へたです or あまりじょうずじゃ ありません.",
+"Don't use it for your own things: ✗ わたしの お国.": "Don't use it for your own things: ✗ わたしの おくに.",
+"Every verb belongs to one of three groups, and the group decides how it changes form. Group I stems end in an \"i\" sound (かき-, のみ-). Group II stems mostly end in an \"e\" sound (たべ-), plus a few \"i\"-sound verbs you must memorise (見ます, 起きます, 借ります, 浴びます, できます, います). Group III has just two irregular verbs: します and 来ます (plus noun + します).": "Every verb belongs to one of three groups, and the group decides how it changes form. Group I stems end in an \"i\" sound (かき-, のみ-). Group II stems mostly end in an \"e\" sound (たべ-), plus a few \"i\"-sound verbs you must memorise (みます, おきます, かります, あびます, できます, います). Group III has just two irregular verbs: します and きます (plus noun + します).",
+"Exception: 行きます → 行って.": "Exception: いきます → いって.",
+"Floors: 1階 いっかい, 2階 にかい, 3階 さんがい, 何階 なんがい.": "Floors: 1かい いっかい, 2かい にかい, 3がい さんがい, なんがい なんがい.",
+"Frequency: period + に + number of times. 1週間に 2回 = twice a week.": "Frequency: period + に + number of times. 1しゅうかんに 2かい = twice a week.",
+"Group I: ～い-row + ます（書きます, 飲みます）／ Group II: ～え-row + ます（食べます）and some ～い-row（見ます, 起きます）／ Group III: します, 来ます": "Group I: ～い-row + ます（かきます, のみます）／ Group II: ～え-row + ます（たべます）and some ～い-row（みます, おきます）／ Group III: します, きます",
+"Hours: 4時 よじ, 7時 しちじ, 9時 くじ.": "Hours: 4じ よじ, 7じ しちじ, 9じ くじ.",
+"I: change the ます-stem's い-sound to あ-sound + ない（い → わ）／ II: drop ます + ない ／ III: しない, 来ない（こない）": "I: change the ます-stem's い-sound to あ-sound + ない（い → わ）／ II: drop ます + ない ／ III: しない, こない（こない）",
+"I: change the ます-stem's い-sound to う-sound（かき → かく）／ II: drop ます + る ／ III: する, 来る（くる）": "I: change the ます-stem's い-sound to う-sound（かき → かく）／ II: drop ます + る ／ III: する, くる（くる）",
+"I: い・ち・り → って, み・び・に → んで, き → いて, ぎ → いで, し → して ／ II: drop ます + て ／ III: して, 来て": "I: い・ち・り → って, み・び・に → んで, き → いて, ぎ → いで, し → して ／ II: drop ます + て ／ III: して, きて",
+"In speech, だ is often dropped in questions: 元気？": "In speech, だ is often dropped in questions: げんき？",
+"Irregular: 1歳 いっさい, 8歳 はっさい, 10歳 じゅっさい, 20歳 はたち.": "Irregular: 1さい いっさい, 8さい はっさい, 10さい じゅっさい, はたち はたち.",
+"Japanese counts things with counters that depend on the kind of thing. ～つ is the general counter for objects (up to 10). ～人 counts people, ～台 machines and vehicles, ～枚 thin flat things (paper, shirts, stamps), ～回 times.": "Japanese counts things with counters that depend on the kind of thing. ～つ is the general counter for objects (up to 10). ～にん counts people, ～だい machines and vehicles, ～まい thin flat things (paper, shirts, stamps), ～かい times.",
+"Japanese has two types of adjectives. な-adjectives (like 静か, きれい, 元気) act like nouns at the end of a sentence: just add です.": "Japanese has two types of adjectives. な-adjectives (like しずか, きれい, げんき) act like nouns at the end of a sentence: just add です.",
+"Japanese puts the reference object first: 机の 上 = on top of the desk. 間 needs two things: AとBの 間 = between A and B.": "Japanese puts the reference object first: つくえの うえ = on top of the desk. あいだ needs two things: AとBの あいだ = between A and B.",
+"Like お (lesson 3), ご makes a noun polite. It is mostly used with words of Chinese origin, such as 注文 or 家族.": "Like お (lesson 3), ご makes a noun polite. It is mostly used with words of Chinese origin, such as ちゅうもん or かぞく.",
+"Minutes: 1分 いっぷん, 3分 さんぷん, 4分 よんぷん, 6分 ろっぷん, 8分 はっぷん, 10分 じゅっぷん; but 2分 にふん, 5分 ごふん.": "Minutes: 1ぷん いっぷん, 3ぷん さんぷん, 4ぷん よんぷん, 6ぷん ろっぷん, 8ぷん はっぷん, 10ぷん じゅっぷん; but 2ふん にふん, 5ふん ごふん.",
+"Months: 4月 しがつ, 7月 しちがつ, 9月 くがつ.": "Months: 4がつ しがつ, 7がつ しちがつ, 9がつ くがつ.",
+"N が + 欲しいです": "N が + ほしいです",
+"N が 好き／嫌い／上手／下手 です": "N が すき／きらい／じょうず／へた です",
+"N が 欲しいです": "N が ほしいです",
+"N は いくら ですか → ～円 です": "N は いくら ですか → ～えん です",
+"N は 場所 です": "N は ばしょ です",
+"N は 場所 に あります／います": "N は ばしょ に あります／います",
+"N を 知って います ／ place に 住んで います": "N を しって います ／ place に すんで います",
+"N1 の 上／下／前／後ろ／中／外／右／左／隣／近く／間": "N1 の うえ／した／まえ／うしろ／なか／そと／みぎ／ひだり／となり／ちかく／あいだ",
+"Negative opinion: ～ないと 思います (I don't think…).": "Negative opinion: ～ないと おもいます (I don't think…).",
+"N（person）に あげます／貸します／教えます": "N（person）に あげます／かします／おしえます",
+"N（person）に／から もらいます／借ります／習います": "N（person）に／から もらいます／かります／ならいます",
+"N（place）へ 行きます／来ます／帰ります": "N（place）へ いきます／きます／かえります",
+"N（thing / person / place）は ここ・そこ・2階 など です": "N（thing / person / place）は ここ・そこ・2かい など です",
+"N（vehicle）で 行きます": "N（vehicle）で いきます",
+"N［の 中］で 何／どこ／だれ／いつ が いちばん adj ですか": "N［の なか］で なに／どこ／だれ／いつ が いちばん adj ですか",
+"Other examples later: 何も (nothing), だれも (nobody).": "Other examples later: なにも (nothing), だれも (nobody).",
+"Periods: ～分（間）, ～時間, ～日, ～週間, ～か月, ～年.": "Periods: ～ふん（あいだ）, ～じかん, ～にち, ～しゅうかん, ～かげつ, ～ねん.",
+"Plain past negative: ない → なかった (行かなかった).": "Plain past negative: ない → なかった (いかなかった).",
+"The order is the opposite of English \"of\": 大学の 先生 = a teacher at the university.": "The order is the opposite of English \"of\": だいがくの せんせい = a teacher at the university.",
+"The verb form before とき shows whether the action is finished. 国へ 帰る とき = on the way home / before getting home. 国へ 帰った とき = after getting home.": "The verb form before とき shows whether the action is finished. くにへ かえる とき = on the way home / before getting home. くにへ かえった とき = after getting home.",
+"These adverbs show degree or quantity. よく (well), だいたい (mostly), 少し (a little) go with positive verbs. あまり (not much) and 全然 (not at all) go with negative verbs.": "These adverbs show degree or quantity. よく (well), だいたい (mostly), すこし (a little) go with positive verbs. あまり (not much) and ぜんぜん (not at all) go with negative verbs.",
+"To join an い-adjective to another description, change the final い to くて: 安くて おいしい = cheap and tasty.": "To join an い-adjective to another description, change the final い to くて: やすくて おいしい = cheap and tasty.",
+"Use the title instead of さん for teachers: 田中先生.": "Use the title instead of さん for teachers: たなかせんせい.",
+"Use 「 」 with と 言います to quote someone's exact words, or the plain form to report what they said.": "Use 「 」 with と いいます to quote someone's exact words, or the plain form to report what they said.",
+"V dictionary form + 時間・約束・用事 + が あります": "V dictionary form + じかん・やくそく・ようじ + が あります",
+"V る 時間／約束／用事 が あります": "V る じかん／やくそく／ようじ が あります",
+"Verb stem: 見ます → 見に; 買い物します → 買い物に.": "Verb stem: みます → みに; かいものします → かいものに.",
+"Verb: 行きます → 行く・行かない・行った・行かなかった ／ い-adj: 高いです → 高い・高くない・高かった・高くなかった ／ な-adj・N: 静かです → 静かだ・静かじゃ ない・静かだった・静かじゃ なかった": "Verb: いきます → いく・いかない・いった・いかなかった ／ い-adj: たかいです → たかい・たかくない・たかかった・たかくなかった ／ な-adj・N: しずかです → しずかだ・しずかじゃ ない・しずかだった・しずかじゃ なかった",
+"When the thing or person is already the topic, put it first with は and say where it is. Answers often shorten to N は 場所 です.": "When the thing or person is already the topic, put it first with は and say where it is. Answers often shorten to N は ばしょ です.",
+"With days of the week に is optional: 日曜日[に] 休みます.": "With days of the week に is optional: にちようび[に] やすみます.",
+"Word lists write them as 静か［な］ — the な appears only before a noun.": "Word lists write them as しずか［な］ — the な appears only before a noun.",
+"disliked (～が嫌い: to dislike)": "disliked (～がきらい: to dislike)",
+"group［の 中］で + question word + が いちばん + adj ですか": "group［の なか］で + question word + が いちばん + adj ですか",
+"liked; favourite (～が好き: to like)": "liked; favourite (～がすき: to like)",
+"name + さん ／ child's name + ちゃん ／ country + 人（じん）": "name + さん ／ child's name + ちゃん ／ country + じん",
+"period（1週間・1か月・1年）に + number 回 + V": "period（1しゅうかん・1かげつ・1ねん）に + number かい + V",
+"person from ~ (nationality: アメリカ人 = an American)": "person from ~ (nationality: アメリカひと = an American)",
+"person に + thing を + あげます・貸します・教えます・かけます など": "person に + thing を + あげます・かします・おしえます・かけます など",
+"person に（or から）+ thing を + もらいます・借ります・習います": "person に（or から）+ thing を + もらいます・かります・ならいます",
+"person は + N が + 好きです・嫌いです・上手です・下手です": "person は + N が + すきです・きらいです・じょうずです・へたです",
+"place + へ + 行きます・来ます・帰ります": "place + へ + いきます・きます・かえります",
+"place へ + V stem に or する-noun に + 行きます・来ます・帰ります": "place へ + V stem に or する-noun に + いきます・きます・かえります",
+"place を + 渡ります・歩きます・散歩します・曲がります など": "place を + わたります・あるきます・さんぽします・きょくがります など",
+"plain form + と 思います（な-adj・N: ～だ と 思います）": "plain form + と おもいます（な-adj・N: ～だ と おもいます）",
+"plain と 思います": "plain と おもいます",
+"to grow old (年を取る)": "to grow old (ねんをとる)",
+"vehicle + で + 行きます・来ます・帰ります": "vehicle + で + いきます・きます・かえります",
+"✓ 卵を 2つ 買います.  ✗ 2つの 卵を 買います (sounds unnatural here).": "✓ たまごを 2つ かいます.  ✗ 2つの たまごを かいます (sounds unnatural here).",
+"✓ 母が 作った 料理  ✗ 母は 作った 料理.": "✓ ははが つくった りょうり  ✗ ははは つくった りょうり.",
+"✗ この は 本です → ✓ この 本は… or ✓ これは…": "✗ この は ほんです → ✓ この ほんは… or ✓ これは…",
+"✗ 友達は わたしに あげました → ✓ 友達は わたしに くれました.": "✗ ともだちは わたしに あげました → ✓ ともだちは わたしに くれました.",
+"✗ 暑いでした.": "✗ あついでした.",
+"「exact words」と 言います ／ plain form + と 言います": "「exact words」と いいます ／ plain form + と いいます",
+"「word」は + language で + 何ですか": "「word」は + language で + なんですか",
+"「word」は ～語で 何ですか": "「word」は ～ごで なんですか",
+"「…」／plain と 言います": "「…」／plain と いいます",
+"い-adjectives (like 大きい, 高い, おもしろい) end in い. Add です to make them polite.": "い-adjectives (like おおきい, たかい, おもしろい) end in い. Add です to make them polite.",
+"い-adjectives change their own ending for the past: 暑い → 暑かったです, 暑くなかったです. Don't use でした with い-adjectives.": "い-adjectives change their own ending for the past: あつい → あつかったです, あつくなかったです. Don't use でした with い-adjectives.",
+"いくら asks the price. Answer with the number + 円（えん, yen）.": "いくら asks the price. Answer with the number + えん（えん, yen）.",
+"いちばん means \"the most\". The group you are choosing from is marked with で. Use the question word that fits: 何 (what), どこ (where), だれ (who), いつ (when).": "いちばん means \"the most\". The group you are choosing from is marked with で. Use the question word that fits: なに (what), どこ (where), だれ (who), いつ (when).",
+"きれい and 有名 end in い but are な-adjectives — learn them as exceptions.": "きれい and ゆうめい end in い but are な-adjectives — learn them as exceptions.",
+"ごみの 日": "ごみの ひ",
+"さくら映画館": "さくらえいがかん",
+"で shows the means of transport. For walking, use 歩いて without で.": "で shows the means of transport. For walking, use あるいて without で.",
+"と 思います gives your opinion or guess. The part before と is in the plain form. Ask for an opinion with N について どう 思いますか.": "と おもいます gives your opinion or guess. The part before と is in the plain form. Ask for an opinion with N について どう おもいますか.",
+"どこ[へ]も 行きません": "どこ[へ]も いきません",
+"どこか／何か": "どこか／なにか",
+"どちらも 好きです = I like both.": "どちらも すきです = I like both.",
+"な-adjectives keep な and nouns take の in the present: 静かな 町, 医者の 友達.": "な-adjectives keep な and nouns take の in the present: しずかな まち, いしゃの ともだち.",
+"な-adjectives make the negative like nouns: 静かじゃ ありません. い-adjectives drop the final い and add くないです: 高い → 高くないです.": "な-adjectives make the negative like nouns: しずかじゃ ありません. い-adjectives drop the final い and add くないです: たかい → たかくないです.",
+"なに: 何を, 何が.  なん: 何ですか, 何時, 何の.": "なに: なにを, なにが.  なん: なんですか, なんじ, なんの.",
+"に after a verb stem (or a noun like 買い物 / 食事) gives the purpose of going.": "に after a verb stem (or a noun like かいもの / しょくじ) gives the purpose of going.",
+"に can also be used for the destination: 京都に 行きます.": "に can also be used for the destination: きょうとに いきます.",
+"に marks the time when an action happens, with clock times, dates and years. Don't use に with relative time words such as 今日, あした, きのう, 毎朝 or 今.": "に marks the time when an action happens, with clock times, dates and years. Don't use に with relative time words such as きょう, あした, きのう, まいあさ or いま.",
+"の can show what something is about (a book about computers) or who owns it (my umbrella). Ask about content with 何の (what kind of) and about ownership with だれの (whose).": "の can show what something is about (a book about computers) or who owns it (my umbrella). Ask about content with なんの (what kind of) and about ownership with だれの (whose).",
+"へ marks the direction or destination of movement. 行きます = go, 来ます = come (towards the speaker), 帰ります = go back home / to your country.": "へ marks the direction or destination of movement. いきます = go, きます = come (towards the speaker), かえります = go back home / to your country.",
+"ましょうか offers to do something for the listener: \"Shall I…?\" Accept with ええ、お願いします or decline with いいえ、けっこうです.": "ましょうか offers to do something for the listener: \"Shall I…?\" Accept with ええ、おねがいします or decline with いいえ、けっこうです.",
+"まで: 5時まで 働きます (work until 5).  までに: 5時までに 帰ります (be back by 5).": "まで: 5じまで はたらきます (work until 5).  までに: 5じまでに かえります (be back by 5).",
+"よく／だいたい／たくさん／少し／あまり／全然": "よく／だいたい／たくさん／すこし／あまり／ぜんぜん",
+"より means \"than\". The adjective itself does not change: 大きい can mean \"bigger\".": "より means \"than\". The adjective itself does not change: おおきい can mean \"bigger\".",
+"わたしの = my, あなたの = your, 田中さんの = Mr. Tanaka's.": "わたしの = my, あなたの = your, たなかさんの = Mr. Tanaka's.",
+"わたしの 一日": "わたしの いちにち",
+"わたしの 好きな 料理": "わたしの すきな りょうり",
+"わたしの 毎日": "わたしの まいにち",
+"わたしの 町": "わたしの まち",
+"わたしの 趣味": "わたしの しゅみ",
+"マリアさんの 生活": "マリアさんの せいかつ",
+"上 うえ, 下 した, 前 まえ, 後ろ うしろ, 中 なか, 外 そと, 右 みぎ, 左 ひだり, 隣 となり, 近く ちかく, 間 あいだ.": "うえ うえ, した した, まえ まえ, うしろ うしろ, なか なか, そと そと, みぎ みぎ, ひだり ひだり, となり となり, ちかく ちかく, あいだ あいだ.",
+"今 + number 時（じ）+ number 分（ふん／ぷん）です": "いま + number じ+ number ふん（ふん／ぷん）です",
+"今 ～時 ～分 です": "いま ～じ ～ふん です",
+"会議の お知らせ": "かいぎの おしらせ",
+"住みます takes に: 東京に 住んで います.": "すみます takes に: とうきょうに すんで います.",
+"何を V か asks what someone does or did. 何 is read なに before を, and なん before です, before counters, and before words starting with t, d or n sounds.": "なにを V か asks what someone does or did. なに is read なに before を, and なん before です, before counters, and before words starting with t, d or n sounds.",
+"何を しますか": "なにを しますか",
+"何歳（なんさい） asks someone's age; おいくつ is more polite and used for adults. Answer with number + 歳（さい）.": "なんさい（なんさい） asks someone's age; おいくつ is more polite and used for adults. Answer with number + さい.",
+"何（なに）を + V か": "なに（なに）を + V か",
+"先生からの メール": "せんせいからの メール",
+"初めての スキー": "はじめての スキー",
+"北海道の 旅行": "ほっかいどうの りょこう",
+"図書館の きまり": "としょかんの きまり",
+"図書館の 時間": "としょかんの じかん",
+"場所 に N が あります／います": "ばしょ に N が あります／います",
+"場所 へ V（ます-stem）／N に 行きます": "ばしょ へ V（ます-stem）／N に いきます",
+"大阪の 生活": "おおさかの せいかつ",
+"帰ります (かえる), 入ります (はいる) and 切ります (きる) end in る in their dictionary form like Group II verbs, but they are Group I.": "かえります (かえる), はいります (はいる) and きります (きる) end in る in their dictionary form like Group II verbs, but they are Group I.",
+"弟の 誕生日": "おとうとの たんじょうび",
+"日曜日の 動物園": "にちようびの どうぶつえん",
+"日本の 電車": "にほんの でんしゃ",
+"日本語教室": "にほんごきょうしつ",
+"時 counts hours and 分 counts minutes. 半（はん） means half past. 午前 = a.m., 午後 = p.m. (they come before the time).": "じ counts hours and ふん counts minutes. はん means half past. ごぜん = a.m., ごご = p.m. (they come before the time).",
+"普通体（plain style）": "ふつうからだ（plain style）",
+"期間 に ～回 V": "きかん に ～かい V",
+"欲しい is an い-adjective meaning \"want\". The thing you want is marked with が. It describes the speaker's wish (or asks the listener's).": "ほしい is an い-adjective meaning \"want\". The thing you want is marked with が. It describes the speaker's wish (or asks the listener's).",
+"母が 来ます": "ははが きます",
+"毎朝の 散歩": "まいあさの さんぽ",
+"知って います／住んで います": "しって います／すんで います",
+"行かない → 行かなければ なりません.": "いかない → いかなければ なりません.",
+"行きます → 行きたいです; 食べます → 食べたいです; します → したいです.": "いきます → いきたいです; たべます → たべたいです; します → したいです.",
+"行って → 行った, 飲んで → 飲んだ, 来て → 来た.": "いって → いった, のんで → のんだ, きて → きた.",
+"趣味は + N ／ V dictionary form + こと + です": "しゅみは + N ／ V dictionary form + こと + です",
+"趣味は V る こと です": "しゅみは V る こと です",
+"～つ／～人／～台／～枚／～回": "～つ／～にん／～だい／～まい／～かい",
+"～人: ひとり, ふたり, さんにん, よにん…; how many: なんにん.": "～にん: ひとり, ふたり, さんにん, よにん…; how many: なんにん.",
+"～台／～枚: いちだい, にだい… / いちまい, にまい…": "～だい／～まい: いちだい, にだい… / いちまい, にまい…",
+"～回: いっかい, にかい, さんかい… じゅっかい.": "～かい: いっかい, にかい, さんかい… じゅっかい."
+},
+"tests": {
+"n5-cp1-l1": {
+"choices": [
+"8じ50ぷん",
+"8じはん",
+"9じはん",
+"9じ"
+],
+"why": "えきへ 9じに いきます. 9じはん is the train time."
+},
+"n5-cp1-l2": {
+"choices": [
+"2,800えん",
+"1,800えん",
+"2,500えん",
+"1,500えん"
+],
+"why": "この かさを ください — この かさ is the 1,500-yen one."
+},
+"n5-cp1-l3": {
+"choices": [
+"どようびと にちようび",
+"どようび",
+"きんようび",
+"にちようび"
+],
+"why": "あしたの どようびは やすみじゃ ありません → only Sunday."
+},
+"n5-cp1-l4": {
+"choices": [
+"4がつ ようか",
+"7がつ ようか",
+"7がつ よっか",
+"8がつ なのか"
+],
+"why": "ようか = 8th; よっか = 4th."
+},
+"n5-cp1-l7": {
+"choices": [
+"3がいです。",
+"インドです。",
+"1,000えんです。"
+],
+"why": "おくには どちら = which country."
+},
+"n5-cp1-l8": {
+"choices": [
+"はい、いきました。",
+"いいえ、きませんでした。",
+"はい、きます。"
+],
+"why": "A question about tomorrow needs a non-past answer: きます."
+},
+"n5-cp1-l9": {
+"choices": [
+"ラジです。",
+"インドの くるまです。",
+"25さいです。"
+],
+"why": "おなまえは？ asks your name."
+},
+"n5-cp1-r1-q4": {
+"choices": [
+"へ",
+"から",
+"と",
+"まで"
+],
+"q": "［４］",
+"why": "9じから 4じまで = from 9 to 4."
+},
+"n5-cp1-r1-q5": {
+"choices": [
+"が",
+"と",
+"を",
+"で"
+],
+"q": "［５］",
+"why": "With a friend: ともだちと."
+},
+"n5-cp1-r2-q1": {
+"choices": [
+"3じ",
+"4じはん",
+"6じ",
+"5じ"
+],
+"q": "たなかさんは なんじに かいしゃへ かえりますか。",
+"why": "4じはんに かいしゃへ かえります."
+},
+"n5-cp1-r3-q1": {
+"choices": [
+"せんせい",
+"かぞく",
+"ともだち",
+"ひとり"
+],
+"q": "「わたし」は きのう だれと おおさかへ いきましたか。",
+"why": "ともだちと でんしゃで おおさかへ いきました."
+},
+"n5-cp1-r4-q1": {
+"choices": [
+"らいしゅうの にちようび",
+"ことしの 4がつ",
+"きょねんの 4がつ",
+"きょねんの 9がつ"
+],
+"q": "キムさんは いつ にほんへ きましたか。",
+"why": "きょねんの 4がつに にほんへ きました."
+},
+"n5-cp1-r4-q2": {
+"choices": [
+"あるいて",
+"くるま",
+"でんしゃ",
+"バス"
+],
+"q": "キムさんは らいしゅうの にちようび なんで かまくらへ いきますか。",
+"why": "でんしゃじゃ ありません。バスで いきます."
+},
+"n5-cp1-r5-q1": {
+"choices": [
+"ごご 5じ",
+"ごぜん 9じ",
+"ごご 7じ",
+"やすみです"
+],
+"q": "アナさんは にちようびの ごご としょかんへ いきます。としょかんは なんじまでですか。",
+"why": "どようび・にちようび：～ごご 5じ."
+},
+"n5-cp2-l1": {
+"choices": [
+"こんしゅうの どようび",
+"こんしゅうの にちようび",
+"らいしゅうの どようび",
+"らいしゅうの にちようび"
+],
+"why": "らいしゅうの どようびは？ — いいですね。そう しましょう."
+},
+"n5-cp2-l2": {
+"choices": [
+"ジュース",
+"ワイン",
+"ビール",
+"ビールと ジュース"
+],
+"why": "ワインは れいぞうこに あります; ジュースは もう かいました → ビール only."
+},
+"n5-cp2-l3": {
+"choices": [
+"いすの うえ",
+"かばんの なか",
+"つくえの うえ",
+"いすの した"
+],
+"why": "いすの したに ありました."
+},
+"n5-cp2-l4": {
+"choices": [
+"おかねが ありませんから",
+"もう たべましたから",
+"かいぎが ありますから",
+"おきゃくさんが きますから"
+],
+"why": "いいえ、まだです rules out もう たべました; the reason is おきゃくさんが きますから."
+},
+"n5-cp2-l6": {
+"choices": [
+"ひるごはんは たべません。",
+"ひるごはんを たべましたか。",
+"いっしょに ひるごはんを たべませんか。"
+],
+"why": "Invitation: V ませんか."
+},
+"n5-cp2-l7": {
+"choices": [
+"にほんごの ほんです。",
+"はい、べんきょうです。",
+"おもしろいです。"
+],
+"why": "～は どうですか asks for an impression → an adjective."
+},
+"n5-cp2-l8": {
+"choices": [
+"いいえ、えきへ いきます。",
+"ええ、えきの まえに あります。",
+"ええ、9じからです。"
+],
+"why": "Answers where the bank is."
+},
+"n5-cp2-l9": {
+"choices": [
+"はい、みません。",
+"いいえ、みました。",
+"ええ、いいですね。"
+],
+"why": "Accepting an invitation: ええ、いいですね."
+},
+"n5-cp2-r1-q1": {
+"choices": [
+"を",
+"が",
+"で",
+"に"
+],
+"q": "［１］",
+"why": "Place of existence + に: へやに ～が あります."
+},
+"n5-cp2-r1-q4": {
+"choices": [
+"に",
+"で",
+"を",
+"が"
+],
+"q": "［４］",
+"why": "Object of みます: えいがを."
+},
+"n5-cp2-r2-q1": {
+"choices": [
+"ミラーさんの つくえの した",
+"やまださんの つくえの した",
+"きょうと",
+"ミラーさんの つくえの うえ"
+],
+"q": "かさは どこに ありますか。",
+"why": "かさは ミラーさんの つくえの したに あります. The sweets are on the desk."
+},
+"n5-cp2-r3-q1": {
+"choices": [
+"てんぷら",
+"にほんりょうり",
+"すきやき",
+"さしみ"
+],
+"q": "この ひとは なにが あまり すきじゃ ありませんか。",
+"why": "さしみは あまり すきじゃ ありません."
+},
+"n5-cp2-r4-q1": {
+"choices": [
+"こうえんの ちかくの みせ",
+"ともだちの うち",
+"えきの なかの みせ",
+"アパートの となりの コンビニ"
+],
+"q": "この ひとは まいばん どこで パンを かいますか。",
+"why": "アパートの となりに コンビニが あります。まいばん そこで ～を かいます."
+},
+"n5-cp2-r4-q2": {
+"choices": [
+"コンビニで ゲームを かいました。",
+"ともだちの うちで ゲームを しました。",
+"うちで ねました。",
+"こうえんへ いきました。"
+],
+"q": "きのう この ひとは なにを しましたか。",
+"why": "きのうは こうえんへ いきませんでした。ともだちの うちで ゲームを しました."
+},
+"n5-cp2-r5-q1": {
+"choices": [
+"3がいと 5かい",
+"1かいと 5かい",
+"ちか1かいと 5かい",
+"1かいと 6かい"
+],
+"q": "ワンさんは おかあさんに はなを あげます。それから、にほんごの ほんを かいます。なんがいと なんがいへ いきますか。",
+"why": "はな is on 1かい; ほん is on 5かい."
+},
+"n5-cp3-l2": {
+"choices": [
+"えんぴつと ボールペン",
+"えんぴつと けしゴム",
+"ボールペンと けしゴム",
+"えんぴつと じしょ"
+],
+"why": "えんぴつと けしゴムを もって きて ください; じしょ and ボールペン are not allowed."
+},
+"n5-cp3-l3": {
+"choices": [
+"うみは とおいですから",
+"うみは ひとが おおいですから",
+"およぎたいですから",
+"やまは ひとが おおいですから"
+],
+"why": "なつは うみは ひとが おおいですから."
+},
+"n5-cp3-l4": {
+"choices": [
+"さむかったです。",
+"あつかったです。",
+"あめでした。",
+"とても よかったです。"
+],
+"why": "あめは おりませんでした。でも、とても さむかったです."
+},
+"n5-cp3-l5": {
+"choices": [
+"ここに すわりましょう。",
+"ここに すわって ください。",
+"ここに すわっても いいですか。"
+],
+"why": "Asking permission: V ても いいですか."
+},
+"n5-cp3-l6": {
+"choices": [
+"すみません、あの かばんを みせて ください。",
+"すみません、あの かばんを みませんか。",
+"すみません、あの かばんを みて います。"
+],
+"why": "Request: みせて ください = please show me."
+},
+"n5-cp3-l7": {
+"choices": [
+"ええ、おねがいします。",
+"いいえ、まどです。",
+"はい、あけました。"
+],
+"why": "Accepting an offer (V ましょうか): ええ、おねがいします."
+},
+"n5-cp3-l8": {
+"choices": [
+"4つです。",
+"4かいです。",
+"4にんです。"
+],
+"why": "People are counted with ～にん."
+},
+"n5-cp3-l9": {
+"choices": [
+"おおさかに すんで います。",
+"おおさかへ いきました。",
+"はい、すんで います。"
+],
+"why": "どこに すんで いますか asks where you live."
+},
+"n5-cp3-r1-q1": {
+"choices": [
+"に",
+"で",
+"へ",
+"を"
+],
+"q": "［１］",
+"why": "Purpose of going: N に いきます."
+},
+"n5-cp3-r1-q3": {
+"choices": [
+"むずかしくでした",
+"むずかしいでした",
+"むずかしかったです",
+"むずかしかったでした"
+],
+"q": "［３］",
+"why": "Past of an い-adjective: ～かったです."
+},
+"n5-cp3-r2-q1": {
+"choices": [
+"ほんの しゃしんを とります。",
+"としょかんの なかで パンを たべます。",
+"ほんを 3しゅうかん かります。",
+"ロビーで ジュースを のみます。"
+],
+"q": "としょかんで なにを しても いいですか。",
+"why": "のみものは ロビーで のんでも いいです. The others are forbidden or over the limit."
+},
+"n5-cp3-r3-q1": {
+"choices": [
+"てんきが わるかったです。",
+"パンダが いませんでした。",
+"ひとが おおかったです。",
+"ひとが すくなかったです。"
+],
+"q": "どうぶつえんは どうでしたか。",
+"why": "どうぶつえんは ひとが とても おおかったです."
+},
+"n5-cp3-r4-q1": {
+"choices": [
+"だいがくで べんきょうして います。",
+"レストランで はたらいて います。",
+"すしを つくって います。",
+"きょうとへ いって います。"
+],
+"q": "マリアさんは まいしゅう どようび なにを して いますか。",
+"why": "どようび レストランで アルバイトを して います."
+},
+"n5-cp3-r4-q2": {
+"choices": [
+"きょうとで おてらを みたいです。",
+"すしを たべたいです。",
+"ブラジルへ かえりたいです。",
+"アルバイトを したいです。"
+],
+"q": "マリアさんは なつやすみに なにを したいですか。",
+"why": "なつやすみに きょうとへ おてらを みに いきたいです."
+},
+"n5-cp3-r5-q1": {
+"choices": [
+"1,300えん",
+"900えん",
+"1,100えん",
+"800えん"
+],
+"q": "キムさんは 12じに この みせへ いきます。カレーと コーヒーを たのみます。ぜんぶで いくらですか。",
+"why": "Lunch hours, so coffee with a lunch is ¥100: 800 + 100 = 900."
+},
+"n5-cp4-l1": {
+"choices": [
+"しょるいを ぶちょうに わたします。",
+"しょるいを コピーします。",
+"かいぎに でます。",
+"しょるいを かきます。"
+],
+"why": "コピーしてから ぶちょうに わたして ください → copying comes first."
+},
+"n5-cp4-l2": {
+"choices": [
+"おべんとうと みず",
+"みずと ぼうし",
+"おべんとうと かさ",
+"おべんとうと ぼうし"
+],
+"why": "おべんとうを もって きて; ぼうしを わすれないで. みず and かさ are not needed."
+},
+"n5-cp4-l3": {
+"choices": [
+"2かい",
+"3かい",
+"1かい",
+"いった ことが ありません"
+],
+"why": "わたしも 3かい いった ことが あります. はじめて refers to the man."
+},
+"n5-cp4-l4": {
+"choices": [
+"えいがが すきじゃ ありませんから",
+"あさって テストが ありますから",
+"あした テストが ありますから",
+"アルバイトが ありますから"
+],
+"why": "ううん denies アルバイト; あさって テストが あるから."
+},
+"n5-cp4-l5": {
+"choices": [
+"しゃしん、とらないで。",
+"しゃしん、とった ことが ある？",
+"しゃしん、とっても いい？"
+],
+"why": "Asking permission (casual): ～ても いい？"
+},
+"n5-cp4-l6": {
+"choices": [
+"すみません、もう いちど はなしましょうか。",
+"すみません、もう いちど いって ください。",
+"すみません、もう いちど きいて ください。"
+],
+"why": "Asking someone to repeat: もう いちど いって ください."
+},
+"n5-cp4-l7": {
+"choices": [
+"ほんを よみませんでした。",
+"ほんを よむ ことです。",
+"ほんを よんで ください。"
+],
+"why": "しゅみは V る ことです."
+},
+"n5-cp4-l8": {
+"choices": [
+"いいえ、かんじです。",
+"ええ、すこし できます。",
+"ええ、すこし よみました。"
+],
+"why": "～ことが できますか → できます／できません."
+},
+"n5-cp4-l9": {
+"choices": [
+"うん、したよ。",
+"あした テニスを するよ。",
+"ともだちと テニスを したよ。"
+],
+"why": "Asks what you did yesterday (past, casual)."
+},
+"n5-cp4-r1-q1": {
+"choices": [
+"とった",
+"とって",
+"とり",
+"とる"
+],
+"q": "［１］",
+"why": "しゅみは V（dictionary form）ことです."
+},
+"n5-cp4-r2-q1": {
+"choices": [
+"かいぎしつで たばこを すいます。",
+"しりょうを もって いきます。",
+"10じに かいしゃへ きます。",
+"9じ50ぷんまでに かいぎしつへ いきます。"
+],
+"q": "あした なにを しなければ なりませんか。",
+"why": "9じ50ぷんまでに かいぎしつに きて ください. Materials are not needed."
+},
+"n5-cp4-r3-q1": {
+"choices": [
+"たべもの",
+"のみもの",
+"なにも もって いきません",
+"たべものと のみもの"
+],
+"q": "ケンさんは パーティーに なにを もって いきますか。",
+"why": "たべものは わたしが つくる; のみものを かって きて."
+},
+"n5-cp4-r4-q1": {
+"choices": [
+"かいしゃへ いきます。",
+"シャワーを あびます。",
+"はしります。",
+"あさごはんを たべます。"
+],
+"q": "この ひとは おきてから、まず なにを しますか。",
+"why": "おきてから、30ぷん はしります。それから シャワー…"
+},
+"n5-cp4-r4-q2": {
+"choices": [
+"ばんごはんの まえ",
+"ばんごはんの あと",
+"でんしゃの なか",
+"あさごはんの まえ"
+],
+"q": "この ひとは いつ にほんごを べんきょうしますか。",
+"why": "ばんごはんを たべる まえに、にほんごを べんきょうします."
+},
+"n5-cp4-r5-q1": {
+"choices": [
+"すいようびに 500えん はらいます。",
+"なにも しなくても いいです。",
+"かようびに こくさいセンターへ いきます。",
+"かようびまでに でんわを します。"
+],
+"q": "ジョンさんは らいしゅうの すいようび、はじめて この きょうしつへ いきます。なにを しなければ なりませんか。",
+"why": "First-timers call by the day before (Tuesday) and pay nothing."
+},
+"n5-cp5-l1": {
+"choices": [
+"6じ15ふんに はいりくちで",
+"6じに はいりくちで",
+"6じに えきの まえで",
+"6じ15ふんに えきの まえで"
+],
+"why": "Place changed to はいりくち, time changed to 6じ15ふん."
+},
+"n5-cp5-l2": {
+"choices": [
+"はなと ケーキ",
+"はな",
+"ほん",
+"ケーキ"
+],
+"why": "ほん was last year; はな is from やまださん → ケーキ."
+},
+"n5-cp5-l3": {
+"choices": [
+"りょうりが たかかったから",
+"みせの ひとが すくなかったから",
+"みせに きゃくが おおかったから",
+"りょうりが おいしかったから"
+],
+"why": "みせの ひとが すくないから、りょうりが くるまで 30ぷん まった."
+},
+"n5-cp5-l4": {
+"choices": [
+"うみへ いきます。",
+"うちで ねます。",
+"えいがかんへ いきます。",
+"うちで えいがを みます。"
+],
+"why": "てんきが よかったら、うみへ いきます."
+},
+"n5-cp5-l6": {
+"choices": [
+"すみません、つかいかたを おしえて ください。",
+"すみません、つかいかたを おしえて もらいました。",
+"すみません、つかいかたを おしえて あげます。"
+],
+"why": "Asking for help: おしえて ください."
+},
+"n5-cp5-l7": {
+"choices": [
+"ええ、ちちに あげました。",
+"いいえ、とけいです。",
+"ありがとう。ちちに もらいました。"
+],
+"why": "Responding to a compliment and saying where it came from."
+},
+"n5-cp5-l8": {
+"choices": [
+"ええ、きて ください。",
+"ええ、くると おもいます。",
+"ええ、きた ことが あります。"
+],
+"why": "～と おもいますか → ～と おもいます."
+},
+"n5-cp5-l9": {
+"choices": [
+"はい、つきました。",
+"はい、わかりました。",
+"いいえ、でんわです。"
+],
+"why": "Acknowledging a request."
+},
+"n5-cp5-r1-q1": {
+"choices": [
+"で",
+"から",
+"を",
+"へ"
+],
+"q": "［１］",
+"why": "A letter came from my mother: ははから."
+},
+"n5-cp5-r1-q2": {
+"choices": [
+"が",
+"を",
+"に",
+"と"
+],
+"q": "［２］",
+"why": "Quoting: plain form + と かきます／いいます."
+},
+"n5-cp5-r1-q3": {
+"choices": [
+"まえに",
+"たら",
+"ても",
+"とき"
+],
+"q": "［３］",
+"why": "Future condition: きたら = when (she) comes."
+},
+"n5-cp5-r1-q5": {
+"choices": [
+"に",
+"で",
+"を",
+"が"
+],
+"q": "［５］",
+"why": "Showing something to a person: ははに みせます."
+},
+"n5-cp5-r2-q1": {
+"choices": [
+"リンさんに かしました。",
+"まだ つかって います。",
+"アンさんの つくえの うえに おきました。",
+"リンさんの つくえの うえに おきました。"
+],
+"q": "アンさんは じしょを どう しましたか。",
+"why": "じしょは リンさんの つくえの うえに おきました. Lin lent it to Ann (かして くれた)."
+},
+"n5-cp5-r3-q1": {
+"choices": [
+"いぬと さんぽします。",
+"きっさてんで まちます。",
+"うちに います。",
+"いぬと うちで あそびます。"
+],
+"q": "あめの ひ、この ひとは なにを しますか。",
+"why": "あめが ふっても、さんぽします."
+},
+"n5-cp5-r4-q1": {
+"choices": [
+"スキーが ゆうめいな くに",
+"なつが みじかい くに",
+"ふゆが ない くに",
+"ゆきが おおい くに"
+],
+"q": "この ひとの くには どんな くにですか。",
+"why": "いちねんじゅう あついですから、ふゆが ありません."
+},
+"n5-cp5-r4-q2": {
+"choices": [
+"スキーの せんせい",
+"かいしゃの ともだち",
+"だれも おしえませんでした",
+"かぞく"
+],
+"q": "だれが この ひとに スキーを おしえましたか。",
+"why": "かいしゃの ともだちが スキーを おしえて くれました."
+},
+"n5-cp5-r5-q1": {
+"choices": [
+"600えん",
+"900えん",
+"700えん",
+"1,200えん"
+],
+"q": "やまださんは にちようびに しょうがくせいの こどもと この プールへ いきます。やまださんは みずぎを わすれました。こどもは みずぎを もって います。ぜんぶで いくら はらいますか。",
+"why": "Adult 400 + child 200 + one swimsuit 300 = 900."
+},
+"n5-l1-q11": {
+"choices": [
+"さん",
+"じん",
+"かた",
+"の"
+],
+"q": "こちらは たなか（　）です。",
+"why": "Add さん after someone else's name."
+},
+"n5-l1-q2": {
+"choices": [
+"の",
+"じゃ",
+"も",
+"が"
+],
+"q": "ラジさんは せんせい（　）ありません。",
+"why": "The negative of です is じゃ ありません."
+},
+"n5-l1-q3": {
+"choices": [
+"の",
+"を",
+"も",
+"か"
+],
+"q": "アナさんは がくせいです。ラジさん（　）がくせいです。",
+"why": "も = also: Raj is a student too."
+},
+"n5-l1-q4": {
+"choices": [
+"は",
+"か",
+"も",
+"の"
+],
+"q": "たなかさんは にほんご（　）せんせいです。",
+"why": "N1 の N2: a teacher of Japanese."
+},
+"n5-l1-q5": {
+"choices": [
+"か",
+"も",
+"の",
+"は"
+],
+"q": "あの ひとは だれです（　）。",
+"why": "か at the end makes a question."
+},
+"n5-l1-q6": {
+"choices": [
+"なんさい",
+"だれ",
+"なん",
+"どなた"
+],
+"q": "けんちゃんは（　）ですか。…5さいです。",
+"why": "The answer is an age, so the question is なんさい (how old)."
+},
+"n5-l1-q7": {
+"pieces": [
+"がくせい",
+"とうきょう",
+"だいがく",
+"の"
+],
+"q": "わたしは ＿＿ ＿＿ ★ ＿＿ です。",
+"why": "わたしは とうきょう だいがく の がくせい です。"
+},
+"n5-l1-q8": {
+"pieces": [
+"です",
+"だれ",
+"は",
+"ひと"
+],
+"q": "あの ＿＿ ＿＿ ★ ＿＿ か。",
+"why": "あの ひと は だれ です か。"
+},
+"n5-l10-q1": {
+"choices": [
+"です",
+"します",
+"います",
+"あります"
+],
+"q": "こうえんに こどもが（　）。",
+"why": "People and animals: います."
+},
+"n5-l10-q2": {
+"choices": [
+"します",
+"きます",
+"います",
+"あります"
+],
+"q": "あそこに ぎんこうが（　）。",
+"why": "Things and buildings: あります."
+},
+"n5-l10-q3": {
+"choices": [
+"へ",
+"で",
+"を",
+"に"
+],
+"q": "へや（　）テレビが あります。",
+"why": "The place where something exists takes に."
+},
+"n5-l10-q4": {
+"choices": [
+"が",
+"を",
+"に",
+"で"
+],
+"q": "たなかさんは どこ（　）いますか。…かいぎしつに います。",
+"why": "Where someone is: どこに いますか."
+},
+"n5-l10-q5": {
+"choices": [
+"を",
+"や",
+"も",
+"の"
+],
+"q": "はこの なかに てがみ（　）しゃしんなどが あります。",
+"why": "や … など lists some examples."
+},
+"n5-l10-q6": {
+"choices": [
+"どこ",
+"どれ",
+"なに",
+"だれ"
+],
+"q": "きょうしつに（　）が いますか。…たなかせんせいが います。",
+"why": "The answer is a person: だれが."
+},
+"n5-l10-q7": {
+"pieces": [
+"あります",
+"となり",
+"ぎんこうの",
+"に"
+],
+"q": "ゆうびんきょくは ＿＿ ＿＿ ★ ＿＿。",
+"why": "ゆうびんきょくは ぎんこうの となり に あります。"
+},
+"n5-l10-q8": {
+"pieces": [
+"ほん",
+"に",
+"が",
+"あります"
+],
+"q": "つくえの うえ ＿＿ ＿＿ ★ ＿＿。",
+"why": "つくえの うえ に ほん が あります。 — There is a book on the desk."
+},
+"n5-l10-q9": {
+"choices": [
+"えき",
+"としょかん",
+"こうえん",
+"ゆうびんきょく"
+],
+"q": "（　）で ほんを かります。",
+"why": "You borrow books at the library: としょかん."
+},
+"n5-l11-q1": {
+"choices": [
+"よにん",
+"よんだい",
+"よんまい",
+"よっつ"
+],
+"q": "りんごを（　）かいました。",
+"why": "Apples are counted with ～つ."
+},
+"n5-l11-q2": {
+"choices": [
+"つ",
+"まい",
+"にん",
+"だい"
+],
+"q": "クラスに がくせいが 15（　）います。",
+"why": "People are counted with ～にん."
+},
+"n5-l11-q3": {
+"choices": [
+"つ",
+"にん",
+"まい",
+"だい"
+],
+"q": "80えんの きってを 3（　）ください。",
+"why": "Stamps are thin and flat: ～まい."
+},
+"n5-l11-q4": {
+"choices": [
+"で",
+"を",
+"の",
+"に"
+],
+"q": "1しゅうかん（　）2かい プールへ いきます。",
+"why": "Period + に + number of times."
+},
+"n5-l11-q5": {
+"choices": [
+"まで",
+"だけ",
+"ごろ",
+"から"
+],
+"q": "やすみは にちようび（　）です。",
+"why": "だけ = only: Sunday is my only day off."
+},
+"n5-l11-q6": {
+"choices": [
+"なんかい",
+"どのくらい",
+"なんにん",
+"いくつ"
+],
+"q": "とうきょうから おおさかまで しんかんせんで（　）かかりますか。…2じかんはんです。",
+"why": "How long it takes: どのくらい."
+},
+"n5-l11-q7": {
+"pieces": [
+"あります",
+"が",
+"2だい",
+"くるま"
+],
+"q": "うちに ＿＿ ＿＿ ★ ＿＿。",
+"why": "うちに くるま が 2だい あります。 — The number goes right before the verb."
+},
+"n5-l11-q8": {
+"pieces": [
+"かかります",
+"あるいて",
+"10ぷん",
+"まで"
+],
+"q": "うちから えき ＿＿ ＿＿ ★ ＿＿。",
+"why": "うちから えき まで あるいて 10ぷん かかります。"
+},
+"n5-l12-q1": {
+"choices": [
+"あついでした",
+"あつくでした",
+"あつかったでした",
+"あつかった"
+],
+"q": "きのうは とても（　）です。",
+"why": "い-adjective past: あつい → あつかったです. Never あついでした."
+},
+"n5-l12-q2": {
+"choices": [
+"かった",
+"くなかったです",
+"かったです",
+"でした"
+],
+"q": "しけんは かんたん（　）。",
+"why": "かんたん is a な-adjective: past = かんたんでした."
+},
+"n5-l12-q3": {
+"choices": [
+"ほう",
+"から",
+"まで",
+"より"
+],
+"q": "とうきょうは おおさか（　）おおきいです。",
+"why": "より = than."
+},
+"n5-l12-q4": {
+"choices": [
+"どれ",
+"なに",
+"だれ",
+"どちら"
+],
+"q": "サッカーと やきゅうと（　）が すきですか。",
+"why": "Choosing between two: どちら."
+},
+"n5-l12-q5": {
+"choices": [
+"どちら",
+"どこ",
+"だれ",
+"いつ"
+],
+"q": "1ねんで（　）が いちばん さむいですか。…2がつです。",
+"why": "The answer is a month (a time): いつ."
+},
+"n5-l12-q6": {
+"choices": [
+"よかった",
+"いいでした",
+"いくなかった",
+"よくなかった"
+],
+"q": "りょこうの てんきは あまり（　）です。",
+"why": "あまり needs a negative; いい → よくなかったです."
+},
+"n5-l12-q7": {
+"pieces": [
+"ほうが",
+"はやい",
+"です",
+"の"
+],
+"q": "バスと でんしゃと どちらが はやいですか。…でんしゃ ＿＿ ＿＿ ★ ＿＿。",
+"why": "でんしゃ の ほうが はやい です。"
+},
+"n5-l12-q8": {
+"pieces": [
+"なに",
+"が",
+"すきですか",
+"いちばん"
+],
+"q": "にほんりょうりで ＿＿ ＿＿ ★ ＿＿。",
+"why": "にほんりょうりで なに が いちばん すきですか。"
+},
+"n5-l13-q1": {
+"choices": [
+"を",
+"が",
+"に",
+"で"
+],
+"q": "あたらしい パソコン（　）ほしいです。",
+"why": "ほしい takes が for the thing you want."
+},
+"n5-l13-q10": {
+"choices": [
+"しょくじ",
+"かいもの",
+"さんぽ",
+"けっこん"
+],
+"q": "にちようびは こうえんを（　）します。",
+"why": "こうえんを さんぽします = take a walk in the park."
+},
+"n5-l13-q11": {
+"choices": [
+"の",
+"ご",
+"が",
+"お"
+],
+"q": "（　）かぞくは なんにんですか。",
+"why": "かぞく takes the polite prefix ご."
+},
+"n5-l13-q2": {
+"choices": [
+"ほしい",
+"ます",
+"たい",
+"ません"
+],
+"q": "おきなわへ いき（　）です。",
+"why": "Verb stem + たいです = want to do."
+},
+"n5-l13-q3": {
+"choices": [
+"を",
+"へ",
+"で",
+"に"
+],
+"q": "デパートへ くつを かい（　）いきます。",
+"why": "Verb stem + に + いきます = go in order to…"
+},
+"n5-l13-q4": {
+"choices": [
+"か",
+"が",
+"も",
+"で"
+],
+"q": "のどが かわきました。なに（　）のみたいです。",
+"why": "なにか = something."
+},
+"n5-l13-q5": {
+"choices": [
+"したいでした",
+"したいです",
+"したくないです",
+"しました"
+],
+"q": "つかれましたから、なにも（　）。",
+"why": "なにも needs a negative: したくないです (don't want to do anything)."
+},
+"n5-l13-q6": {
+"choices": [
+"に",
+"が",
+"で",
+"を"
+],
+"q": "あした きょうとへ はなみ（　）いきます。",
+"why": "Purpose noun + に + いきます."
+},
+"n5-l13-q7": {
+"pieces": [
+"けいざいの",
+"べんきょうに",
+"きました",
+"へ"
+],
+"q": "わたしは にほん ＿＿ ＿＿ ★ ＿＿。",
+"why": "わたしは にほん へ けいざいの べんきょうに きました。"
+},
+"n5-l13-q8": {
+"pieces": [
+"へ",
+"どこ",
+"か",
+"いきましたか"
+],
+"q": "ふゆやすみは ＿＿ ＿＿ ★ ＿＿。",
+"why": "ふゆやすみは どこ か へ いきましたか。 — Did you go anywhere in the winter holidays?"
+},
+"n5-l13-q9": {
+"choices": [
+"つかれました",
+"すきました",
+"いっぱいです",
+"かわきました"
+],
+"q": "おなかが（　）。なにか たべたいです。",
+"why": "Hungry, want to eat: おなかが すきました."
+},
+"n5-l14-q1": {
+"choices": [
+"かんで",
+"かって",
+"かいて",
+"かきて"
+],
+"q": "ここに なまえを（　）ください。",
+"why": "かきます → かいて (き → いて)."
+},
+"n5-l14-q11": {
+"choices": [
+"かえります",
+"します",
+"かきます",
+"たべます"
+],
+"q": "グループII の どうしは（　）です。",
+"why": "たべます (え-sound before ます) is Group II. かきます and かえります are Group I; します is Group III."
+},
+"n5-l14-q2": {
+"choices": [
+"まんで",
+"まいて",
+"まって",
+"まちて"
+],
+"q": "ちょっと（　）ください。",
+"why": "まちます → まって (ち → って)."
+},
+"n5-l14-q3": {
+"choices": [
+"といて",
+"とりて",
+"とんで",
+"とって"
+],
+"q": "すみません、しおを（　）ください。",
+"why": "とります → とって (り → って)."
+},
+"n5-l14-q4": {
+"choices": [
+"かけて います",
+"かけて ください",
+"かけましょう",
+"かけます"
+],
+"q": "アナさんは いま でんわを（　）。",
+"why": "いま + action in progress: ～て います."
+},
+"n5-l14-q5": {
+"choices": [
+"あけませんでした",
+"あけて ください",
+"あけて います",
+"あけましょうか"
+],
+"q": "あついですね。まどを（　）。…ええ、おねがいします。",
+"why": "Offering help: ～ましょうか (Shall I…?)."
+},
+"n5-l14-q6": {
+"choices": [
+"で",
+"が",
+"に",
+"を"
+],
+"q": "あ、あめ（　）ふって いますよ。",
+"why": "Describing what you see happening: が."
+},
+"n5-l14-q7": {
+"pieces": [
+"よみかた",
+"ください",
+"を",
+"おしえて"
+],
+"q": "すみませんが、この かんじの ＿＿ ＿＿ ★ ＿＿。",
+"why": "この かんじの よみかた を おしえて ください。"
+},
+"n5-l14-q8": {
+"pieces": [
+"こうえん",
+"で",
+"あそんで",
+"います"
+],
+"q": "こどもたちは ＿＿ ＿＿ ★ ＿＿。",
+"why": "こどもたちは こうえん で あそんで います。"
+},
+"n5-l15-q1": {
+"choices": [
+"くださいか",
+"いますか",
+"いけませんか",
+"いいですか"
+],
+"q": "しゃしんを とっても（　）。…ええ、どうぞ。",
+"why": "Asking permission: ～ても いいですか."
+},
+"n5-l15-q10": {
+"choices": [
+"そうじ",
+"さんぽ",
+"けんきゅう",
+"けっこん"
+],
+"q": "わたしは だいがくで にほんの けいざいを（　）して います。",
+"why": "At university: けんきゅうします (do research)."
+},
+"n5-l15-q2": {
+"choices": [
+"ください",
+"いけません",
+"いいです",
+"います"
+],
+"q": "ここで たばこを すっては（　）。",
+"why": "Prohibition: ～ては いけません."
+},
+"n5-l15-q3": {
+"choices": [
+"へ",
+"に",
+"で",
+"を"
+],
+"q": "わたしは おおさか（　）すんで います。",
+"why": "すみます takes に for the place."
+},
+"n5-l15-q4": {
+"choices": [
+"しって いません",
+"しって ください",
+"しりませんでした",
+"しりません"
+],
+"q": "キムさんの じゅうしょを しって いますか。…いいえ、（　）。",
+"why": "The negative of しって います is しりません."
+},
+"n5-l15-q5": {
+"choices": [
+"から",
+"います",
+"ください",
+"ましょう"
+],
+"q": "たなかさんは けっこんして（　）。こどもが ふたり います。",
+"why": "A state that continues: けっこんして います (is married)."
+},
+"n5-l15-q6": {
+"choices": [
+"はたらんで います",
+"はたらきて います",
+"はたらいて います",
+"はたらって います"
+],
+"q": "あには ぎんこうで（　）。",
+"why": "Occupation: はたらいて います (き → いて)."
+},
+"n5-l15-q7": {
+"pieces": [
+"を",
+"かりて",
+"も",
+"いいですか"
+],
+"q": "この じしょ ＿＿ ＿＿ ★ ＿＿。",
+"why": "この じしょ を かりて も いいですか。"
+},
+"n5-l15-q8": {
+"pieces": [
+"を",
+"べんきょうして",
+"で",
+"けいざい"
+],
+"q": "いもうとは だいがく ＿＿ ＿＿ ★ ＿＿ います。",
+"why": "いもうとは だいがく で けいざい を べんきょうして います。"
+},
+"n5-l15-q9": {
+"choices": [
+"じこくひょう",
+"せいひん",
+"しりょう",
+"ふく"
+],
+"q": "わたしは にほんの かいしゃの（　）を つくって います。カメラです。",
+"why": "Things a company makes: せいひん (products)."
+},
+"n5-l16-q1": {
+"choices": [
+"あびて",
+"あびるて",
+"あびた",
+"あびます"
+],
+"q": "あさ シャワーを（　）、かいしゃへ いきます。",
+"why": "Joining actions in order: て-form."
+},
+"n5-l16-q2": {
+"choices": [
+"やすいくて",
+"やすかって",
+"やすくて",
+"やすいで"
+],
+"q": "この みせは（　）、おいしいです。",
+"why": "い-adjective: drop い + くて."
+},
+"n5-l16-q3": {
+"choices": [
+"に",
+"で",
+"な",
+"くて"
+],
+"q": "ならは しずか（　）、きれいな まちです。",
+"why": "な-adjective + で to join."
+},
+"n5-l16-q4": {
+"choices": [
+"より",
+"から",
+"まで",
+"ごろ"
+],
+"q": "しごとが おわって（　）、のみに いきます。",
+"why": "て から = after doing."
+},
+"n5-l16-q5": {
+"choices": [
+"が",
+"で",
+"を",
+"に"
+],
+"q": "アナさんは かみ（　）ながいです。",
+"why": "N1 は N2 が adj: Ana has long hair."
+},
+"n5-l16-q6": {
+"choices": [
+"どんな",
+"どうやって",
+"どれ",
+"どの"
+],
+"q": "だいがくまで（　）いきますか。…バスで いきます。",
+"why": "Asking how (method): どうやって."
+},
+"n5-l16-q7": {
+"pieces": [
+"おして ください",
+"ボタンを",
+"から",
+"いれて"
+],
+"q": "おかねを ＿＿ ＿＿ ★ ＿＿。",
+"why": "おかねを いれて から ボタンを おして ください。"
+},
+"n5-l16-q8": {
+"pieces": [
+"せが",
+"たかくて",
+"です",
+"ハンサム"
+],
+"q": "たなかさんは ＿＿ ＿＿ ★ ＿＿。",
+"why": "たなかさんは せが たかくて ハンサム です。"
+},
+"n5-l17-q1": {
+"choices": [
+"なければ",
+"ない",
+"なくて",
+"ないで"
+],
+"q": "ここで しゃしんを とら（　）ください。",
+"why": "Please don't: ない-form + で ください."
+},
+"n5-l17-q2": {
+"choices": [
+"なくても",
+"なければ",
+"ない",
+"ないで"
+],
+"q": "あした びょういんへ いか（　）なりません。",
+"why": "Must: なければ なりません."
+},
+"n5-l17-q3": {
+"choices": [
+"なければ",
+"なくても",
+"ないで",
+"ない"
+],
+"q": "あしたは こ（　）いいです。",
+"why": "Don't have to: なくても いいです."
+},
+"n5-l17-q4": {
+"choices": [
+"ごろ",
+"までに",
+"まで",
+"から"
+],
+"q": "きんようび（　）レポートを だして ください。",
+"why": "A deadline: までに (by)."
+},
+"n5-l17-q5": {
+"choices": [
+"と",
+"へ",
+"は",
+"で"
+],
+"q": "にもつ（　）ここに おかないで ください。",
+"why": "The object becomes the topic: にもつは."
+},
+"n5-l17-q6": {
+"choices": [
+"のみなければ",
+"のむなければ",
+"のまないければ",
+"のまなければ"
+],
+"q": "まいにち くすりを（　）なりません。",
+"why": "のむ → のまない → のまなければ."
+},
+"n5-l17-q7": {
+"pieces": [
+"へ",
+"びょういん",
+"なりません",
+"いかなければ"
+],
+"q": "あした ＿＿ ＿＿ ★ ＿＿。",
+"why": "あした びょういん へ いかなければ なりません。"
+},
+"n5-l17-q8": {
+"pieces": [
+"いい",
+"です",
+"かかなくて",
+"も"
+],
+"q": "なまえを ＿＿ ＿＿ ★ ＿＿。",
+"why": "なまえを かかなくて も いい です。"
+},
+"n5-l18-q1": {
+"choices": [
+"もの",
+"まえ",
+"とき",
+"こと"
+],
+"q": "わたしは かんじを よむ（　）が できます。",
+"why": "Dictionary form + こと が できます = can do."
+},
+"n5-l18-q10": {
+"choices": [
+"うんてん",
+"ざんぎょう",
+"けんがく",
+"よやく"
+],
+"q": "ホテルを（　）しました。らいしゅう とまります。",
+"why": "Book a hotel: よやくします."
+},
+"n5-l18-q2": {
+"choices": [
+"まえが",
+"まえで",
+"まえに",
+"まえを"
+],
+"q": "ねる（　）、ほんを よみます。",
+"why": "Before: dictionary form + まえに."
+},
+"n5-l18-q3": {
+"choices": [
+"とる",
+"とり",
+"とって",
+"とります"
+],
+"q": "わたしの しゅみは しゃしんを（　）ことです。",
+"why": "こと follows the dictionary form: とる こと."
+},
+"n5-l18-q4": {
+"choices": [
+"の",
+"に",
+"を",
+"が"
+],
+"q": "しょくじ（　）まえに、てを あらいます。",
+"why": "Noun + の + まえに."
+},
+"n5-l18-q5": {
+"choices": [
+"とても",
+"よく",
+"なかなか",
+"たくさん"
+],
+"q": "バスが（　）きません。",
+"why": "なかなか + negative = not easily / just won't."
+},
+"n5-l18-q6": {
+"choices": [
+"なかなか",
+"ぜひ",
+"あまり",
+"ぜんぜん"
+],
+"q": "（　）うちへ あそびに きて ください。",
+"why": "ぜひ strengthens an invitation: please do come."
+},
+"n5-l18-q7": {
+"pieces": [
+"カードで",
+"できますか",
+"ことが",
+"はらう"
+],
+"q": "この みせで ＿＿ ＿＿ ★ ＿＿。",
+"why": "この みせで カードで はらう ことが できますか。"
+},
+"n5-l18-q8": {
+"pieces": [
+"まえに",
+"にほん",
+"へ",
+"きました"
+],
+"q": "3ねん ＿＿ ＿＿ ★ ＿＿。",
+"why": "3ねん まえに にほん へ きました。 — I came to Japan three years ago."
+},
+"n5-l19-q1": {
+"choices": [
+"もの",
+"とき",
+"まえ",
+"こと"
+],
+"q": "ふじさんに のぼった（　）が あります。",
+"why": "Experience: た-form + こと が あります."
+},
+"n5-l19-q11": {
+"choices": [
+"ちがいます",
+"そうですね",
+"そうです",
+"そうですか"
+],
+"q": "なにが たべたいですか。…（　）。すしが たべたいです。",
+"why": "そうですね = let me see (thinking before answering)."
+},
+"n5-l19-q2": {
+"choices": [
+"たべる",
+"たべて",
+"たべた",
+"たべ"
+],
+"q": "すしを（　）ことが ありますか。",
+"why": "Experience uses the た-form."
+},
+"n5-l19-q3": {
+"choices": [
+"みて",
+"みた",
+"みたり",
+"みます"
+],
+"q": "にちようびは テニスを したり、えいがを（　）します。",
+"why": "たり … たり します."
+},
+"n5-l19-q4": {
+"choices": [
+"あり",
+"い",
+"なり",
+"で"
+],
+"q": "さむく（　）ましたね。",
+"why": "い-adj く + なります = become."
+},
+"n5-l19-q5": {
+"choices": [
+"で",
+"に",
+"な",
+"く"
+],
+"q": "にほんごが じょうず（　）なりました。",
+"why": "な-adjective + に + なります."
+},
+"n5-l19-q6": {
+"choices": [
+"いいた",
+"いった",
+"いきた",
+"いんだ"
+],
+"q": "おきなわへ（　）ことが ありますか。",
+"why": "いきます is irregular: いって / いった."
+},
+"n5-l19-q7": {
+"pieces": [
+"に",
+"ことが",
+"のった",
+"ありません"
+],
+"q": "わたしは うま ＿＿ ＿＿ ★ ＿＿。",
+"why": "わたしは うま に のった ことが ありません。 — I've never ridden a horse."
+},
+"n5-l19-q8": {
+"pieces": [
+"せんたく",
+"しました",
+"したり、",
+"したり"
+],
+"q": "きのうは そうじ ＿＿ ＿＿ ★ ＿＿。",
+"why": "きのうは そうじ したり、 せんたく したり しました。"
+},
+"n5-l2-q1": {
+"choices": [
+"この",
+"ここ",
+"これ",
+"どれ"
+],
+"q": "（　）ほんは わたしの ほんです。",
+"why": "Before a noun use この; これ stands alone."
+},
+"n5-l2-q10": {
+"choices": [
+"なまえ",
+"みやげ",
+"くに",
+"しごと"
+],
+"q": "これは にほんの お（　）です。どうぞ。…ありがとう ございます。",
+"why": "おみやげ = a souvenir / small gift."
+},
+"n5-l2-q11": {
+"choices": [
+"そうじゃ ありません",
+"そうです",
+"そうですか",
+"ちがいます"
+],
+"q": "これは おみやげです。どうぞ。…（　）。ありがとう ございます。",
+"why": "そうですか = Oh, I see (reacting to new information)."
+},
+"n5-l2-q2": {
+"choices": [
+"どの",
+"これ",
+"この",
+"あの"
+],
+"q": "（　）は なんですか。…それは じしょです。",
+"why": "これ is used alone, and the answer それ refers to something near the listener — so the speaker said これ."
+},
+"n5-l2-q3": {
+"choices": [
+"どこ",
+"なん",
+"いくら",
+"だれ"
+],
+"q": "それは（　）の かばんですか。…たなかさんのです。",
+"why": "The answer names the owner, so ask だれの (whose)."
+},
+"n5-l2-q4": {
+"choices": [
+"だれ",
+"なん",
+"どちら",
+"どれ"
+],
+"q": "これは（　）の ざっしですか。…くるまの ざっしです。",
+"why": "The answer is what the magazine is about: なんの (what kind of)."
+},
+"n5-l2-q6": {
+"choices": [
+"も",
+"の",
+"か",
+"は"
+],
+"q": "この かさは アナさん（　）です。",
+"why": "アナさんの = Ana's (the noun かさ is dropped)."
+},
+"n5-l2-q7": {
+"pieces": [
+"ほんですか、",
+"にほん",
+"アメリカの",
+"の"
+],
+"q": "これは ＿＿ ＿＿ ★ ＿＿ ほんですか。",
+"why": "これは にほん の ほんですか、アメリカの ほんですか。"
+},
+"n5-l2-q8": {
+"pieces": [
+"わたし",
+"の",
+"ほん",
+"これは"
+],
+"q": "＿＿ ＿＿ ★ ＿＿ です。",
+"why": "これは わたし の ほん です。 — This is my book."
+},
+"n5-l2-q9": {
+"choices": [
+"じしょ",
+"かさ",
+"とけい",
+"かばん"
+],
+"q": "これは（　）です。じかんを みます。",
+"why": "You look at a とけい (watch/clock) to see the time."
+},
+"n5-l20-q1": {
+"choices": [
+"いくだ",
+"いきだ",
+"いきる",
+"いく"
+],
+"q": "あした とうきょうへ（　）。（plain style）",
+"why": "Plain form of いきます = いく."
+},
+"n5-l20-q2": {
+"choices": [
+"いそがしいだった",
+"いそがしだった",
+"いそがしかった",
+"いそがしかっただ"
+],
+"q": "きのうは（　）。（plain style）",
+"why": "い-adjective plain past: いそがしかった (no だ)."
+},
+"n5-l20-q3": {
+"choices": [
+"だ",
+"な",
+"い",
+"く"
+],
+"q": "きょうは やすみ（　）。（plain style）",
+"why": "Noun + です → noun + だ in plain style."
+},
+"n5-l20-q4": {
+"choices": [
+"じゃない",
+"ない",
+"くない",
+"なかっただ"
+],
+"q": "わたしは おさけを のま（　）。（plain style）",
+"why": "Plain negative of のみます: のまない."
+},
+"n5-l20-q5": {
+"choices": [
+"ううん",
+"うん",
+"ちがう",
+"いいえ"
+],
+"q": "コーヒー、のむ？…（　）、のむ。",
+"why": "Casual yes: うん."
+},
+"n5-l20-q6": {
+"choices": [
+"と",
+"まで",
+"けど",
+"から"
+],
+"q": "この ラーメン、たかい（　）、おいしい。",
+"why": "けど = but (casual)."
+},
+"n5-l20-q7": {
+"pieces": [
+"えいが",
+"を",
+"みる",
+"と"
+],
+"q": "あした ともだち ＿＿ ＿＿ ★ ＿＿。",
+"why": "あした ともだち と えいが を みる。"
+},
+"n5-l20-q8": {
+"pieces": [
+"けど、",
+"いかない",
+"いっしょに",
+"いく"
+],
+"q": "あした えいがに ＿＿ ＿＿ ★ ＿＿？",
+"why": "あした えいがに いく けど、 いっしょに いかない？"
+},
+"n5-l21-q1": {
+"choices": [
+"が",
+"と",
+"を",
+"に"
+],
+"q": "あしたは あめが ふる（　）おもいます。",
+"why": "Plain form + と おもいます."
+},
+"n5-l21-q11": {
+"choices": [
+"を",
+"へ",
+"で",
+"が"
+],
+"q": "パーティー（　）ふるい ともだちに あいました。",
+"why": "At an occasion: で."
+},
+"n5-l21-q12": {
+"choices": [
+"ないと",
+"なかった",
+"ないで",
+"なくて"
+],
+"q": "もう 9じだ。はやく かえら（　）…。",
+"why": "ないと = I have to (casual)."
+},
+"n5-l21-q2": {
+"choices": [
+"です",
+"に",
+"な",
+"だ"
+],
+"q": "にほんの せいかつは べんり（　）と おもいます。",
+"why": "な-adjective + だ + と おもいます."
+},
+"n5-l21-q3": {
+"choices": [
+"と",
+"が",
+"を",
+"で"
+],
+"q": "アナさんは あした やすむ（　）いいました。",
+"why": "Reporting speech: plain form + と いいました."
+},
+"n5-l21-q4": {
+"choices": [
+"でしょう",
+"ません",
+"ましょう",
+"ください"
+],
+"q": "あしたの パーティーに いく（　）？…ええ、いきます。",
+"why": "Checking: plain form + でしょう？"
+},
+"n5-l21-q6": {
+"choices": [
+"より",
+"でも",
+"まで",
+"だけ"
+],
+"q": "ちょっと ビール（　）のみませんか。",
+"why": "でも softens a suggestion: a beer or something."
+},
+"n5-l21-q7": {
+"pieces": [
+"かえった",
+"おもいます",
+"もう",
+"と"
+],
+"q": "たなかさんは ＿＿ ＿＿ ★ ＿＿。",
+"why": "たなかさんは もう かえった と おもいます。"
+},
+"n5-l21-q8": {
+"pieces": [
+"かいぎしつで",
+"が",
+"かいぎ",
+"あります"
+],
+"q": "あした 3じから ＿＿ ＿＿ ★ ＿＿。",
+"why": "あした 3じから かいぎしつで かいぎ が あります。"
+},
+"n5-l21-q9": {
+"choices": [
+"はじめました",
+"やめました",
+"かちました",
+"うごきました"
+],
+"q": "サッカーの しあいで にほんが ブラジルに（　）。",
+"why": "Win a match: かちます."
+},
+"n5-l22-q1": {
+"choices": [
+"とった",
+"とりました",
+"とりましょう",
+"とって"
+],
+"q": "これは きょうとで（　）しゃしんです。",
+"why": "Before a noun, use the plain form: とった しゃしん."
+},
+"n5-l22-q10": {
+"choices": [
+"かけて",
+"はいて",
+"かぶって",
+"きて"
+],
+"q": "めがねを（　）いる ひとは だれですか。",
+"why": "Glasses: めがねを かけます."
+},
+"n5-l22-q2": {
+"choices": [
+"が",
+"は",
+"を",
+"で"
+],
+"q": "これは はは（　）つくった りょうりです。",
+"why": "The subject inside a describing clause takes が."
+},
+"n5-l22-q3": {
+"choices": [
+"まえ",
+"ほう",
+"じかん",
+"とき"
+],
+"q": "わたしは あさごはんを たべる（　）が ありません。",
+"why": "たべる じかんが ありません = I have no time to eat."
+},
+"n5-l22-q4": {
+"choices": [
+"は",
+"に",
+"を",
+"で"
+],
+"q": "あそこで ほんを よんで いる ひと（　）たなかさんです。",
+"why": "The whole phrase \"the person reading a book over there\" is the topic: は."
+},
+"n5-l22-q5": {
+"choices": [
+"だ",
+"の",
+"が",
+"な"
+],
+"q": "わたしは いしゃ（　）ともだちが います。",
+"why": "Noun before noun: いしゃの ともだち (a friend who is a doctor)."
+},
+"n5-l22-q6": {
+"choices": [
+"まえ",
+"ほう",
+"やくそく",
+"より"
+],
+"q": "きょうは ともだちと えいがを みる（　）が あります。",
+"why": "みる やくそくが あります = I have plans to see a movie."
+},
+"n5-l22-q7": {
+"pieces": [
+"ケーキ",
+"つくった",
+"わたし",
+"が"
+],
+"q": "これは ＿＿ ＿＿ ★ ＿＿ です。",
+"why": "これは わたし が つくった ケーキ です。"
+},
+"n5-l22-q8": {
+"pieces": [
+"いる",
+"まちは",
+"すんで",
+"しずかです"
+],
+"q": "アナさんが ＿＿ ＿＿ ★ ＿＿。",
+"why": "アナさんが すんで いる まちは しずかです。"
+},
+"n5-l23-q1": {
+"choices": [
+"だ",
+"な",
+"の",
+"に"
+],
+"q": "ひま（　）とき、なにを しますか。",
+"why": "な-adjective + な + とき."
+},
+"n5-l23-q2": {
+"choices": [
+"だ",
+"の",
+"な",
+"に"
+],
+"q": "こども（　）とき、よく かわで およぎました。",
+"why": "Noun + の + とき."
+},
+"n5-l23-q3": {
+"choices": [
+"かえって",
+"かえった",
+"かえりました",
+"かえりましょう"
+],
+"q": "うちへ（　）とき、「ただいま」と いいます。",
+"why": "You say ただいま after you have arrived home: た-form + とき. (て-form and ます-forms can't come before とき.)"
+},
+"n5-l23-q4": {
+"choices": [
+"だけ",
+"と",
+"より",
+"まで"
+],
+"q": "この ボタンを おす（　）、おつりが でます。",
+"why": "と = whenever / if (automatic result)."
+},
+"n5-l23-q5": {
+"choices": [
+"が",
+"を",
+"に",
+"で"
+],
+"q": "はし（　）わたって、みぎへ きょくがって ください。",
+"why": "The place you cross takes を."
+},
+"n5-l23-q6": {
+"choices": [
+"で",
+"に",
+"が",
+"を"
+],
+"q": "てんき（　）いい とき、ふじさんが みえます。",
+"why": "The subject inside a とき clause takes が."
+},
+"n5-l23-q7": {
+"pieces": [
+"と",
+"おつりが",
+"おす",
+"でます"
+],
+"q": "この ボタンを ＿＿ ＿＿ ★ ＿＿。",
+"why": "この ボタンを おす と おつりが でます。"
+},
+"n5-l23-q8": {
+"pieces": [
+"かりる",
+"いります",
+"とき、",
+"カードが"
+],
+"q": "としょかんで ほんを ＿＿ ＿＿ ★ ＿＿。",
+"why": "としょかんで ほんを かりる とき、 カードが いります。"
+},
+"n5-l24-q1": {
+"choices": [
+"くれました",
+"もらいました",
+"あげました",
+"ならいました"
+],
+"q": "ははが わたしに セーターを（　）。",
+"why": "Someone gives to me: くれました."
+},
+"n5-l24-q10": {
+"choices": [
+"ひっこし",
+"おかし",
+"しょうかい",
+"じゅんび"
+],
+"q": "あしたは（　）です。あたらしい うちへ いきます。",
+"why": "Moving to a new home: ひっこし."
+},
+"n5-l24-q2": {
+"choices": [
+"に",
+"を",
+"で",
+"が"
+],
+"q": "わたしは たなかさん（　）えきまで おくって もらいました。",
+"why": "て もらいます: the person who does the favor takes に."
+},
+"n5-l24-q3": {
+"choices": [
+"あげました",
+"くれました",
+"ましょう",
+"もらいました"
+],
+"q": "アナさんが みちを おしえて（　）。",
+"why": "Ana (subject with が) did a favor for me: て くれました."
+},
+"n5-l24-q4": {
+"choices": [
+"で",
+"が",
+"に",
+"を"
+],
+"q": "わたしは ともだち（　）にほんりょうりを つくって あげました。",
+"why": "て あげます: the person receiving the favor takes に."
+},
+"n5-l24-q5": {
+"choices": [
+"を",
+"に",
+"が",
+"は"
+],
+"q": "だれ（　）てつだって くれましたか。",
+"why": "A question word as subject takes が, never は."
+},
+"n5-l24-q6": {
+"choices": [
+"が",
+"で",
+"を",
+"に"
+],
+"q": "ともだちは わたし（　）はなを くれました。",
+"why": "The receiver takes に."
+},
+"n5-l24-q7": {
+"pieces": [
+"くれました",
+"えきまで",
+"おくって",
+"わたしを"
+],
+"q": "たなかさんは ＿＿ ＿＿ ★ ＿＿。",
+"why": "たなかさんは わたしを えきまで おくって くれました。"
+},
+"n5-l24-q8": {
+"pieces": [
+"に",
+"もらいました",
+"つくって",
+"ケーキを"
+],
+"q": "わたしは アナさん ＿＿ ＿＿ ★ ＿＿。",
+"why": "わたしは アナさん に ケーキを つくって もらいました。"
+},
+"n5-l24-q9": {
+"choices": [
+"せつめい",
+"あんない",
+"しょうかい",
+"じゅんび"
+],
+"q": "ともだちに きょうとを（　）しました。ふるい おてらを みました。",
+"why": "Show someone around a place: あんないします."
+},
+"n5-l25-q1": {
+"choices": [
+"ふるたら",
+"おりたら",
+"ふったら",
+"ふったり"
+],
+"q": "あめが（　）、でかけません。",
+"why": "た-form + ら: ふった → ふったら."
+},
+"n5-l25-q10": {
+"choices": [
+"いみ",
+"いなか",
+"チャンス",
+"てんきん"
+],
+"q": "らいげつ とうきょうから おおさかの かいしゃへ（　）します。",
+"why": "Be transferred to another office: てんきんします."
+},
+"n5-l25-q11": {
+"choices": [
+"なっても",
+"なって",
+"なると",
+"なったら"
+],
+"q": "10じに（　）、でかけましょう。",
+"why": "When it gets to 10: なったら. と can't be used before an invitation like ～ましょう."
+},
+"n5-l25-q2": {
+"choices": [
+"かったら",
+"だたら",
+"くたら",
+"だったら"
+],
+"q": "ひま（　）、てつだって ください。",
+"why": "な-adjective + だったら."
+},
+"n5-l25-q3": {
+"choices": [
+"を",
+"が",
+"も",
+"は"
+],
+"q": "あめが ふって（　）、でかけます。",
+"why": "て-form + も = even if."
+},
+"n5-l25-q4": {
+"choices": [
+"たら",
+"ても",
+"て",
+"で"
+],
+"q": "たかく（　）、この じしょを かいたいです。",
+"why": "Even if it's expensive: たかくても."
+},
+"n5-l25-q5": {
+"choices": [
+"いくら",
+"もし",
+"まだ",
+"もう"
+],
+"q": "（　）1おくえん あったら、せかいを りょこうしたいです。",
+"why": "もし stresses a supposition: if (by any chance)."
+},
+"n5-l25-q6": {
+"choices": [
+"もう",
+"もし",
+"いくら",
+"まだ"
+],
+"q": "（　）かんがえても、わかりません。",
+"why": "いくら … ても = no matter how much."
+},
+"n5-l25-q7": {
+"pieces": [
+"この",
+"かいたい",
+"かばんを",
+"です"
+],
+"q": "やすかったら ＿＿ ＿＿ ★ ＿＿。",
+"why": "やすかったら この かばんを かいたい です。"
+},
+"n5-l25-q8": {
+"pieces": [
+"ふっても",
+"れんしゅうを",
+"サッカーの",
+"します"
+],
+"q": "あめが ＿＿ ＿＿ ★ ＿＿。",
+"why": "あめが ふっても サッカーの れんしゅうを します。"
+},
+"n5-l25-q9": {
+"choices": [
+"たりません",
+"かんがえません",
+"つきません",
+"とりません"
+],
+"q": "おかねが（　）から、かう ことが できません。",
+"why": "Not enough money: たりません."
+},
+"n5-l3-q11": {
+"choices": [
+"は",
+"ご",
+"の",
+"お"
+],
+"q": "（　）なまえは？",
+"why": "Polite prefix: おなまえ."
+},
+"n5-l3-q2": {
+"choices": [
+"だれ",
+"どこ",
+"いくら",
+"なん"
+],
+"q": "うけつけは（　）ですか。…1かいです。",
+"why": "The answer is a place, so ask どこ (where)."
+},
+"n5-l3-q3": {
+"choices": [
+"なん",
+"どちら",
+"いくら",
+"だれ"
+],
+"q": "おくには（　）ですか。…インドです。",
+"why": "どちら is the polite way to ask about someone's country."
+},
+"n5-l3-q5": {
+"choices": [
+"いくら",
+"どこ",
+"どちら",
+"なん"
+],
+"q": "この とけいは（　）ですか。…3,000えんです。",
+"why": "The answer is a price: いくら (how much)."
+},
+"n5-l3-q7": {
+"pieces": [
+"の",
+"です",
+"くるま",
+"どこ"
+],
+"q": "それは ＿＿ ＿＿ ★ ＿＿ か。",
+"why": "それは どこ の くるま です か。 — Where is that car from?"
+},
+"n5-l3-q8": {
+"pieces": [
+"は",
+"あそこ",
+"かいしゃ",
+"です"
+],
+"q": "たなかさんの ＿＿ ＿＿ ★ ＿＿。",
+"why": "たなかさんの かいしゃ は あそこ です。 — Mr. Tanaka's company is over there."
+},
+"n5-l3-q9": {
+"choices": [
+"じむしょ",
+"きょうしつ",
+"かいぎしつ",
+"しょくどう"
+],
+"q": "ここは（　）です。ごはんを たべます。",
+"why": "You eat in a しょくどう (cafeteria)."
+},
+"n5-l4-q1": {
+"choices": [
+"に",
+"の",
+"を",
+"で"
+],
+"q": "まいあさ 6じ（　）おきます。",
+"why": "に marks a clock time."
+},
+"n5-l4-q10": {
+"choices": [
+"あした",
+"あさって",
+"おととい",
+"けさ"
+],
+"q": "きのうの まえの ひは（　）です。",
+"why": "The day before yesterday = おととい."
+},
+"n5-l4-q11": {
+"choices": [
+"にち",
+"はん",
+"じ",
+"ふん"
+],
+"q": "いま なんじですか。…9じ（　）です。",
+"why": "9じはん = half past nine."
+},
+"n5-l4-q12": {
+"choices": [
+"で",
+"ね",
+"を",
+"と"
+],
+"q": "まいばん 12じまで べんきょうします。…たいへんです（　）。",
+"why": "ね shows sympathy: That must be hard."
+},
+"n5-l4-q2": {
+"choices": [
+"と",
+"から",
+"で",
+"に"
+],
+"q": "ぎんこうは 9じ（　）3じまでです。",
+"why": "から … まで = from … until."
+},
+"n5-l4-q3": {
+"choices": [
+"しましょう",
+"しません",
+"します",
+"しました"
+],
+"q": "きのう べんきょう（　）。",
+"why": "きのう (yesterday) needs the past: しました."
+},
+"n5-l4-q4": {
+"choices": [
+"ません",
+"ませんでした",
+"ました",
+"ます"
+],
+"q": "おととい はたらき（　）。やすみでした。",
+"why": "It was a day off, so: didn't work = はたらきませんでした."
+},
+"n5-l4-q5": {
+"choices": [
+"も",
+"と",
+"の",
+"か"
+],
+"q": "やすみは どようび（　）にちようびです。",
+"why": "と joins nouns: Saturday and Sunday."
+},
+"n5-l4-q6": {
+"choices": [
+"あしたに",
+"9じから まで",
+"あした",
+"9じ"
+],
+"q": "（　）はたらきます。",
+"why": "Relative time words like あした take no に. (9じ alone would need に.)"
+},
+"n5-l4-q7": {
+"pieces": [
+"9じ",
+"から",
+"5じ",
+"まで"
+],
+"q": "わたしは ＿＿ ＿＿ ★ ＿＿ はたらきます。",
+"why": "わたしは 9じ から 5じ まで はたらきます。"
+},
+"n5-l4-q8": {
+"pieces": [
+"はん",
+"に",
+"11じ",
+"ねます"
+],
+"q": "わたしは まいばん ＿＿ ＿＿ ★ ＿＿。",
+"why": "わたしは まいばん 11じ はん に ねます。 — I go to bed at 11:30 every night."
+},
+"n5-l4-q9": {
+"choices": [
+"しけん",
+"えいが",
+"かいぎ",
+"ひるやすみ"
+],
+"q": "12じから 1じまでは（　）です。ごはんを たべます。",
+"why": "12 to 1, eating lunch: ひるやすみ (lunch break)."
+},
+"n5-l5-q1": {
+"choices": [
+"を",
+"で",
+"へ",
+"と"
+],
+"q": "らいしゅう きょうと（　）いきます。",
+"why": "へ marks where you are going."
+},
+"n5-l5-q10": {
+"choices": [
+"つぎ",
+"らいげつ",
+"ひとり",
+"せんしゅう"
+],
+"q": "この でんしゃは きょうとへ いきますか。…いいえ、いきません。（　）の でんしゃですよ。",
+"why": "つぎの でんしゃ = the next train."
+},
+"n5-l5-q11": {
+"choices": [
+"を",
+"に",
+"よ",
+"で"
+],
+"q": "あの バスは えきへ いきます（　）。（telling someone new information）",
+"why": "よ tells the listener something they don't know."
+},
+"n5-l5-q2": {
+"choices": [
+"を",
+"に",
+"へ",
+"で"
+],
+"q": "でんしゃ（　）かいしゃへ いきます。",
+"why": "で marks the means of transport."
+},
+"n5-l5-q3": {
+"choices": [
+"へ",
+"と",
+"を",
+"で"
+],
+"q": "ともだち（　）おおさかへ いきました。",
+"why": "と after a person = together with."
+},
+"n5-l5-q4": {
+"choices": [
+"か",
+"で",
+"へも",
+"へ"
+],
+"q": "きのう どこ（　）いきませんでした。",
+"why": "Question word + も + negative = nowhere."
+},
+"n5-l5-q5": {
+"choices": [
+"どこ",
+"だれ",
+"なんで",
+"いつ"
+],
+"q": "（　）にほんへ きましたか。…きょねん きました。",
+"why": "The answer is a time: いつ (when)."
+},
+"n5-l5-q6": {
+"choices": [
+"あるくで",
+"あるいて",
+"あるいてで",
+"あるきで"
+],
+"q": "えきから（　）かえりました。",
+"why": "On foot is あるいて, with no で."
+},
+"n5-l5-q7": {
+"pieces": [
+"にほん",
+"と",
+"きました",
+"へ"
+],
+"q": "わたしは かぞく ＿＿ ＿＿ ★ ＿＿。",
+"why": "わたしは かぞく と にほん へ きました。 — I came to Japan with my family."
+},
+"n5-l5-q8": {
+"pieces": [
+"かえります",
+"へ",
+"くに",
+"で"
+],
+"q": "キムさんは ひこうき ＿＿ ＿＿ ★ ＿＿。",
+"why": "キムさんは ひこうき で くに へ かえります。"
+},
+"n5-l5-q9": {
+"choices": [
+"せんしゅう",
+"たんじょうび",
+"なつやすみ",
+"らいねん"
+],
+"q": "（　）は 6がつ はつかです。プレゼントを もらいます。",
+"why": "A date on which you receive presents: たんじょうび (birthday)."
+},
+"n5-l6-q1": {
+"choices": [
+"へ",
+"を",
+"に",
+"で"
+],
+"q": "まいあさ コーヒー（　）のみます。",
+"why": "を marks the object: what you drink."
+},
+"n5-l6-q11": {
+"choices": [
+"へ",
+"で",
+"に",
+"を"
+],
+"q": "にちようび テニス（　）します。",
+"why": "N を します: play tennis."
+},
+"n5-l6-q2": {
+"choices": [
+"へ",
+"で",
+"を",
+"と"
+],
+"q": "としょかん（　）ほんを よみます。",
+"why": "で marks where an action happens."
+},
+"n5-l6-q3": {
+"choices": [
+"ません",
+"ました",
+"ます",
+"ましょう"
+],
+"q": "いっしょに えいがを み（　）か。…ええ、いいですね。",
+"why": "Invitation: ～ませんか (won't you…?)."
+},
+"n5-l6-q4": {
+"choices": [
+"ませんでした",
+"ません",
+"ました",
+"ましょう"
+],
+"q": "ちょっと つかれましたね。やすみ（　）。",
+"why": "～ましょう = let's…"
+},
+"n5-l6-q5": {
+"choices": [
+"いつ",
+"どこ",
+"なに",
+"だれ"
+],
+"q": "にちようび（　）を しますか。…テニスを します。",
+"why": "なにを します = what do you do?"
+},
+"n5-l6-q6": {
+"choices": [
+"を",
+"と",
+"へ",
+"で"
+],
+"q": "どこ（　）その かばんを かいましたか。",
+"why": "The place where you bought something takes で."
+},
+"n5-l6-q7": {
+"pieces": [
+"を",
+"かいます",
+"パン",
+"で"
+],
+"q": "わたしは スーパー ＿＿ ＿＿ ★ ＿＿。",
+"why": "わたしは スーパー で パン を かいます。"
+},
+"n5-l7-q1": {
+"choices": [
+"を",
+"で",
+"と",
+"に"
+],
+"q": "はし（　）ごはんを たべます。",
+"why": "で marks the tool you use."
+},
+"n5-l7-q2": {
+"choices": [
+"が",
+"に",
+"を",
+"で"
+],
+"q": "わたしは ともだち（　）はなを あげました。",
+"why": "に marks the person who receives."
+},
+"n5-l7-q3": {
+"choices": [
+"を",
+"へ",
+"で",
+"に"
+],
+"q": "わたしは ちち（　）とけいを もらいました。",
+"why": "With もらいます, に (or から) marks the giver."
+},
+"n5-l7-q4": {
+"choices": [
+"で",
+"の",
+"に",
+"を"
+],
+"q": "「Thank you」は にほんご（　）なんですか。",
+"why": "Language + で = in (that language)."
+},
+"n5-l7-q5": {
+"choices": [
+"もうです",
+"しませんでした",
+"まだです",
+"しました"
+],
+"q": "もう しゅくだいを しましたか。…いいえ、（　）。",
+"why": "\"Not yet\" is まだです, not ませんでした."
+},
+"n5-l7-q6": {
+"choices": [
+"を",
+"へ",
+"に",
+"で"
+],
+"q": "わたしは たなかさん（　）にほんごを ならいます。",
+"why": "ならいます: the teacher is marked with に (or から)."
+},
+"n5-l7-q7": {
+"pieces": [
+"かしました",
+"を",
+"ほん",
+"に"
+],
+"q": "わたしは アナさん ＿＿ ＿＿ ★ ＿＿。",
+"why": "わたしは アナさん に ほん を かしました。"
+},
+"n5-l7-q8": {
+"pieces": [
+"で",
+"レポート",
+"を",
+"かきました"
+],
+"q": "わたしは にほんご ＿＿ ＿＿ ★ ＿＿。",
+"why": "わたしは にほんご で レポート を かきました。"
+},
+"n5-l8-q1": {
+"choices": [
+"な",
+"い",
+"の",
+"で"
+],
+"q": "きょうとは きれい（　）まちです。",
+"why": "な-adjectives take な before a noun."
+},
+"n5-l8-q11": {
+"choices": [
+"しずかくです",
+"しずかです",
+"しずかなです",
+"しずかいです"
+],
+"q": "この まちは（　）。",
+"why": "な-adjective at the end: no な, just です."
+},
+"n5-l8-q12": {
+"choices": [
+"おもしろいです",
+"おもしろです",
+"おもしろいだです",
+"おもしろいなです"
+],
+"q": "この ほんは（　）。",
+"why": "い-adjective + です."
+},
+"n5-l8-q13": {
+"choices": [
+"どれ",
+"どんな",
+"だれ",
+"どの"
+],
+"q": "アナさんの かさは（　）ですか。…あの あかい かさです。",
+"why": "Which one (alone, no noun after): どれ."
+},
+"n5-l8-q2": {
+"choices": [
+"たかくない",
+"たかいじゃ ありません",
+"たかくないじゃ",
+"たかいない"
+],
+"q": "この カメラは（　）です。",
+"why": "い-adjective negative: drop い + くないです."
+},
+"n5-l8-q3": {
+"choices": [
+"しずかくないです",
+"しずかないです",
+"しずかいです",
+"しずかじゃ ありません"
+],
+"q": "わたしの へやは（　）。",
+"why": "な-adjective negative: しずかじゃ ありません."
+},
+"n5-l8-q4": {
+"choices": [
+"たくさん",
+"あまり",
+"よく",
+"とても"
+],
+"q": "この ほんは（　）おもしろくないです。",
+"why": "あまり goes with a negative: not very."
+},
+"n5-l8-q5": {
+"choices": [
+"どこ",
+"どう",
+"どんな",
+"どれ"
+],
+"q": "ならは（　）まちですか。…ふるい まちです。",
+"why": "どんな + noun = what kind of."
+},
+"n5-l8-q6": {
+"choices": [
+"が",
+"も",
+"と",
+"から"
+],
+"q": "にほんの たべものは おいしいです（　）、たかいです。",
+"why": "が between sentences = but."
+},
+"n5-l8-q7": {
+"pieces": [
+"です",
+"ゆうめいな",
+"やま",
+"とても"
+],
+"q": "あれは ＿＿ ＿＿ ★ ＿＿。",
+"why": "あれは とても ゆうめいな やま です。 — That is a very famous mountain."
+},
+"n5-l8-q8": {
+"pieces": [
+"せいかつ",
+"は",
+"ですか",
+"どう"
+],
+"q": "にほんの ＿＿ ＿＿ ★ ＿＿。",
+"why": "にほんの せいかつ は どう ですか。 — How is life in Japan?"
+},
+"n5-l9-q1": {
+"choices": [
+"が",
+"を",
+"で",
+"に"
+],
+"q": "わたしは にほんりょうり（　）すきです。",
+"why": "すきです takes が for what you like."
+},
+"n5-l9-q2": {
+"choices": [
+"で",
+"が",
+"へ",
+"を"
+],
+"q": "アナさんは えいご（　）わかります。",
+"why": "わかります takes が."
+},
+"n5-l9-q3": {
+"choices": [
+"よく",
+"たくさん",
+"すこし",
+"ぜんぜん"
+],
+"q": "フランスごが（　）わかりません。",
+"why": "ぜんぜん goes with a negative: not at all."
+},
+"n5-l9-q4": {
+"choices": [
+"が",
+"も",
+"と",
+"から"
+],
+"q": "じかんが ありません（　）、しんぶんを よみません。",
+"why": "The first part is the reason: から (because)."
+},
+"n5-l9-q5": {
+"choices": [
+"どう",
+"どこ",
+"どうして",
+"どんな"
+],
+"q": "（　）はやく かえりますか。…ようじが ありますから。",
+"why": "The answer gives a reason (～から), so the question is どうして (why)."
+},
+"n5-l9-q6": {
+"choices": [
+"ぜんぜん",
+"なかなか",
+"あまり",
+"すこし"
+],
+"q": "にほんごが（　）わかります。",
+"why": "With a positive verb: すこし (a little). あまり and ぜんぜん need a negative."
+},
+"n5-l9-q7": {
+"pieces": [
+"が",
+"じょうずです",
+"うた",
+"とても"
+],
+"q": "キムさんは ＿＿ ＿＿ ★ ＿＿。",
+"why": "キムさんは うた が とても じょうずです。"
+},
+"n5-l9-q8": {
+"pieces": [
+"です",
+"はやく",
+"から",
+"かえります"
+],
+"q": "あした こどもの たんじょうび ＿＿ ＿＿ ★ ＿＿。",
+"why": "あした こどもの たんじょうび です から はやく かえります。 — It's my child's birthday tomorrow, so I'll go home early."
+},
+"n5-mock1-l1": {
+"choices": [
+"まどの となり",
+"まどの まえ",
+"ドアの ひだり",
+"ドアの みぎ"
+],
+"why": "ドアの となり → ひだりに おねがいします."
+},
+"n5-mock1-l10": {
+"choices": [
+"しずかな へや",
+"ひろい へや",
+"あたらしい へや",
+"えきから ちかい へや"
+],
+"why": "えきから ちかい へやが いいです."
+},
+"n5-mock1-l11": {
+"choices": [
+"あかくて ながい かさ",
+"くろくて ながくて、もつ ところも くろい かさ",
+"くろくて ながくて、もつ ところが あかい かさ",
+"くろくて みじかい かさ"
+],
+"why": "くろくて ながい + もつ ところが あかい."
+},
+"n5-mock1-l12": {
+"choices": [
+"11じ",
+"9じ",
+"8じ",
+"10じ"
+],
+"why": "あしたは にちようびですから、11じからです."
+},
+"n5-mock1-l13": {
+"choices": [
+"サンドイッチ",
+"そば",
+"カレー",
+"そばと カレー"
+],
+"why": "カレーを たべました."
+},
+"n5-mock1-l14": {
+"choices": [
+"しつれいします。",
+"いってきます。",
+"ただいま。"
+],
+"why": "Entering someone's room: しつれいします."
+},
+"n5-mock1-l18": {
+"choices": [
+"おめでとう ございます。",
+"いらっしゃいませ。",
+"おだいじに。"
+],
+"why": "To someone who is ill: おだいじに."
+},
+"n5-mock1-l19": {
+"choices": [
+"ぎんこういんです。",
+"はい、しごとです。",
+"ぎんこうへ いきます。"
+],
+"why": "Asks your occupation."
+},
+"n5-mock1-l2": {
+"choices": [
+"ぎゅうにゅう 1ぽんと たまご 10こ",
+"ぎゅうにゅう 2ほんと たまご 10こ",
+"ぎゅうにゅう 1ぽんと たまご 2こ",
+"ぎゅうにゅう 2ほんと たまご 1こ"
+],
+"why": "1ぽんで いいです; たまごは 10こ."
+},
+"n5-mock1-l20": {
+"choices": [
+"ありがとう ございます。いただきます。",
+"はい、おちゃです。",
+"どういたしまして。"
+],
+"why": "Accepting something offered."
+},
+"n5-mock1-l21": {
+"choices": [
+"10じごろです。",
+"200えんぐらいです。",
+"あるいて 10ぷんぐらいです。"
+],
+"why": "どのぐらい かかりますか asks how long."
+},
+"n5-mock1-l22": {
+"choices": [
+"すみません、まだ しごとが ありますから。",
+"ええ、かえって ください。",
+"はい、かえりました。"
+],
+"why": "Politely declining an invitation with a reason."
+},
+"n5-mock1-l23": {
+"choices": [
+"わたしの あにです。",
+"こうえんで とりました。",
+"きのうです。"
+],
+"why": "だれが → a person."
+},
+"n5-mock1-l24": {
+"choices": [
+"おつかれさまでした。",
+"いらっしゃいませ。",
+"いってらっしゃい。"
+],
+"why": "Reply to a colleague leaving work first."
+},
+"n5-mock1-l3": {
+"choices": [
+"3ばん",
+"20ばん",
+"5ばん",
+"10ばん"
+],
+"why": "5ばんが いいですよ."
+},
+"n5-mock1-l5": {
+"choices": [
+"すいようび",
+"げつようび",
+"かようび",
+"もくようび"
+],
+"why": "すいようびに いきましょう."
+},
+"n5-mock1-l6": {
+"choices": [
+"ばんごはんを たべます。",
+"いぬと さんぽに いきます。",
+"おふろに はいります。",
+"ばんごはんを つくります。"
+],
+"why": "その まえに いぬと さんぽに いって きます."
+},
+"n5-mock1-l7": {
+"choices": [
+"2,000えん",
+"1,600えん",
+"1,200えん",
+"800えん"
+],
+"why": "Two adults only."
+},
+"n5-mock1-l8": {
+"choices": [
+"でんしゃが とまりましたから",
+"みちが わかりませんでしたから",
+"あさ おそく おきましたから",
+"さいふを わすれて、うちへ かえりましたから"
+],
+"why": "さいふを わすれましたから、いちど かえりました."
+},
+"n5-mock1-l9": {
+"choices": [
+"こうえんで テニスを します。",
+"だいがくへ いきます。",
+"ともだちと りょうりを たべに いきます。",
+"うちで ほんを よんだり りょうりを つくったり します。"
+],
+"why": "にちようびは うちで ほんを よんだり、りょうりを つくったり."
+},
+"n5-mock1-r1-q1": {
+"choices": [
+"で",
+"に",
+"が",
+"を"
+],
+"q": "［１］",
+"why": "すんで います takes に for the place."
+},
+"n5-mock1-r1-q2": {
+"choices": [
+"まで",
+"で",
+"から",
+"より"
+],
+"q": "［２］",
+"why": "Distance from Tokyo: とうきょうから 1じかん."
+},
+"n5-mock1-r1-q3": {
+"choices": [
+"で",
+"に",
+"な",
+"と"
+],
+"q": "［３］",
+"why": "Linking a な-adjective: しずかで、～."
+},
+"n5-mock1-r1-q5": {
+"choices": [
+"で",
+"を",
+"へ",
+"に"
+],
+"q": "［５］",
+"why": "Purpose: ます-stem + に きます."
+},
+"n5-mock1-r2-q1": {
+"choices": [
+"もえる ごみ",
+"びんや かん",
+"ふるい かみ",
+"なにも だしません"
+],
+"q": "すいようびの あさ、なにを だしますか。",
+"why": "びんや かんは すいようびです."
+},
+"n5-mock1-r3-q1": {
+"choices": [
+"4かいの 302きょうしつ",
+"3がいの 405きょうしつ",
+"4かいの 405きょうしつ",
+"3がいの 302きょうしつ"
+],
+"q": "あした がくせいは どこへ いきますか。",
+"why": "4かいの 405きょうしつです."
+},
+"n5-mock1-r4-q1": {
+"choices": [
+"わたし",
+"おとうさん",
+"おかあさん",
+"ともだち"
+],
+"q": "おとうとは だれに じてんしゃを もらいましたか。",
+"why": "ちちは おとうとに あたらしい じてんしゃを あげました."
+},
+"n5-mock1-r5-q1": {
+"choices": [
+"じゅぎょうが 8じからですから",
+"としょかんが 7じに あきますから",
+"7じの でんしゃは あまり こんで いませんから",
+"にほんの でんしゃは はやいですから"
+],
+"q": "どうして この ひとは 7じに うちを でますか。",
+"why": "7じの でんしゃは あまり こんで いません."
+},
+"n5-mock1-r5-q2": {
+"choices": [
+"おんがくを ききます。",
+"すぐ じゅぎょうに でます。",
+"としょかんで べんきょうします。",
+"にほんごの ほんを かいます。"
+],
+"q": "この ひとは だいがくに ついてから、なにを しますか。",
+"why": "じゅぎょうの まえに としょかんで べんきょうする ことが できます."
+},
+"n5-mock1-r6-q1": {
+"choices": [
+"「やまの いえ」の 2じはん",
+"「ねこの いちにち」の 12じ",
+"「あおい うみ」の 1じ",
+"「あおい うみ」の 4じ"
+],
+"q": "リーさんは ごご 1じに えいがかんに つきます。4じまでに うちへ かえりたいです。えいがかんから うちまで 30ぷん かかります。どの えいがを みますか。",
+"why": "13:00 + 2 h = 15:00, home by 15:30. やまのいえ ends 16:00; 12じ is before he arrives."
+}
+}
+}

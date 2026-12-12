@@ -1,7 +1,13 @@
-import { route, start } from "./router.js";
+import { route, start, go } from "./router.js";
+import { accountsEnabled } from "./config.js";
+import * as auth from "./auth.js";
+import * as sync from "./sync.js";
+import * as A from "./views/account.js";
 import { h, page, btnLink, errorBox, loading } from "./ui.js";
 import * as store from "./store.js";
 import { applyTheme } from "./theme.js";
+import * as kana from "./kana.js";
+import * as D from "./data.js";
 import * as tts from "./tts.js";
 import { home } from "./views/home.js";
 import * as L from "./views/lesson.js";
@@ -12,6 +18,8 @@ import { settings } from "./views/settings.js";
 
 store.load();
 applyTheme();
+kana.setMode(store.settings().script);
+store.onChange((s) => kana.setMode(s.settings.script));
 
 route("/", home);
 route("/lesson/:n", L.overview);
@@ -21,12 +29,19 @@ route("/lesson/:n/grammar/:id", L.grammar);
 route("/lesson/:n/kanji", L.kanji);
 route("/lesson/:n/practice", L.practice);
 route("/lesson/:n/test", L.lessonTest);
+route("/lesson/:n/kanji-test", L.kanjiTest);
 route("/lesson/:n/self", L.selfCheck);
 route("/reviews", reviews);
 route("/checkpoint/:k", checkpoint);
 route("/mock", mock);
 route("/search", search);
 route("/settings", settings);
+route("/login", A.login);
+route("/signup", A.signup);
+route("/reset", A.reset);
+route("/account", A.account);
+
+const PUBLIC = new Set(["/login", "/signup", "/reset"]);
 
 const main = document.getElementById("main");
 const badge = document.getElementById("due-badge");
@@ -42,6 +57,17 @@ store.onChange(updateBadge);
 setInterval(updateBadge, 60_000);
 
 async function render(handler, params, path) {
+  // Accounts: everything except the login pages needs a logged-in user.
+  if (accountsEnabled()) {
+    const u = auth.user();
+    if (!u && !PUBLIC.has(path)) {
+      if (!["#/login", "#/", ""].includes(location.hash)) sessionStorage.setItem("n5-after-login", location.hash);
+      return go("/login");
+    }
+    if (u && PUBLIC.has(path)) return go("/");
+  } else if (PUBLIC.has(path) || path === "/account") return go("/");
+  document.body.classList.toggle("signed-out", accountsEnabled() && !auth.user());
+  updateAccount();
   const my = ++seq;
   tts.stop();
   document.querySelectorAll(".site-nav a").forEach((a) => a.toggleAttribute("aria-current", a.getAttribute("href") === `#${path}` || (path === "/" && a.getAttribute("href") === "#/")));
@@ -74,8 +100,25 @@ function show(el) {
   if (err) main.prepend(h("p", { class: "notice error", role: "alert" }, err));
 }
 
+function updateAccount() {
+  const a = document.getElementById("account-link");
+  const u = accountsEnabled() && auth.user();
+  a.hidden = !u;
+  if (u) a.querySelector(".name").textContent = u.name || "Account";
+}
+const dot = document.getElementById("sync-dot");
+sync.onStatus((st) => {
+  dot.dataset.status = st;
+  dot.title = { saved: "All progress saved", saving: "Saving…", offline: "Offline — will save later", error: "Problem saving — see Account", idle: "" }[st];
+  dot.setAttribute("aria-label", dot.title);
+});
+auth.onAuth((u) => { if (!u && accountsEnabled()) { sync.end({ keepLocal: true }).finally(() => { store.load(null); go("/login"); }); } });
+
 updateBadge();
-start(render);
+// The kana table is small; load it before the first page so text never flips script.
+const ready = [D.kanaTable().then(kana.setTable, () => {})];
+if (accountsEnabled() && auth.user()) ready.push(sync.begin(auth.user().uid).catch(() => {}));
+Promise.all(ready).finally(() => start(render));
 
 if ("serviceWorker" in navigator && location.protocol !== "file:" && !/[?&]nosw\b/.test(location.search)) {
   navigator.serviceWorker.register("sw.js").catch(() => {});

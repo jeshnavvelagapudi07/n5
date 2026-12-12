@@ -11,10 +11,11 @@ It follows the lesson order of *Minna no Nihongo*. In each lesson you learn the
 
 ### Use it
 
-- **Online:** turn on GitHub Pages for this repository (Settings → Pages → Deploy from branch → `main` / root). The site will then be at `https://jeshnavvelagapudi07.github.io/n5/`.
+- **Online:** https://jeshnavvelagapudi07.github.io/n5/ (GitHub Pages, `main` / root).
+- **Accounts:** learners sign up and log in; each person's progress is saved to their own account (Firebase). Setup: [docs/accounts.md](docs/accounts.md). Until `app/js/config.js` is filled in, the site runs without login and keeps progress in the browser.
 - **On your computer:** run `npm start` (or `python3 -m http.server 8000`) in this folder and open http://localhost:8000/.
 
-What learners get: 25 lessons in Minna no Nihongo order (vocabulary → grammar → kanji → practice → JLPT-style test → self-check), spaced-repetition reviews, 5 timed checkpoints with reading and listening, a full N5 mock exam with real scoring, search across all words, grammar and kanji, Japanese audio, dark mode, offline use, and progress export/import. How it's built: [docs/site.md](docs/site.md).
+What learners get: 25 lessons in Minna no Nihongo order (vocabulary → grammar → practice → lesson test → kanji → kanji test → self-check). Words, grammar and the lesson tests are in hiragana and katakana only; kanji are taught and tested separately in each lesson's kanji step (a setting can show kanji everywhere). Also: spaced-repetition reviews, 5 timed checkpoints with reading and listening, a full N5 mock exam with real scoring, search across all words, grammar and kanji, Japanese audio, dark mode, offline use, and progress export/import. How it's built: [docs/site.md](docs/site.md).
 
 | File | What's in it |
 |---|---|

@@ -2,11 +2,12 @@
 import { today } from "./util.js";
 import * as SRS from "./srs.js";
 
-const KEY = "n5-progress";
+const GUEST_KEY = "n5-progress";
+let KEY = GUEST_KEY; // per-user key once logged in: n5-progress:<uid>
 const VERSION = 1;
 
 export const DEFAULT_SETTINGS = {
-  kana: true,        // show kana line under Japanese sentences
+  script: "kana",    // kana | both | kanji — how Japanese text is shown (kanji are taught in the kanji steps)
   romaji: true,      // show romaji on vocabulary cards
   rate: 0.9,         // speech rate
   theme: "auto",     // auto | light | dark
@@ -20,14 +21,18 @@ function fresh() {
 function migrate(d) {
   if (!d || typeof d !== "object" || typeof d.v !== "number") return fresh();
   const f = fresh();
-  return { ...f, ...d, settings: { ...f.settings, ...(d.settings || {}) }, v: VERSION };
+  const settings = { ...f.settings, ...(d.settings || {}) };
+  delete settings.kana; // replaced by "script"
+  return { ...f, ...d, settings, v: VERSION };
 }
 
 let state = fresh();
 let saveError = null;
 const listeners = new Set();
 
-export function load() {
+/** Load progress for a user (or the guest copy when uid is null). */
+export function load(uid = null) {
+  KEY = uid ? `${GUEST_KEY}:${uid}` : GUEST_KEY;
   try {
     const raw = localStorage.getItem(KEY);
     state = raw ? migrate(JSON.parse(raw)) : fresh();
@@ -39,6 +44,7 @@ export function load() {
 }
 
 export function save() {
+  state.updated = Date.now();
   try {
     localStorage.setItem(KEY, JSON.stringify(state));
     saveError = null;
@@ -49,6 +55,63 @@ export function save() {
 }
 
 export const get = () => state;
+
+/** Replace the whole state (after merging with the cloud copy) and save it. */
+export function replace(next) {
+  state = migrate(next);
+  save();
+}
+
+/** Progress saved on this device before accounts existed (or before logging in), if any. */
+export function takeGuest() {
+  try {
+    const raw = localStorage.getItem(GUEST_KEY);
+    if (!raw) return null;
+    const d = migrate(JSON.parse(raw));
+    return Object.keys(d.lessons).length || Object.keys(d.srs).length || Object.keys(d.tests).length ? d : null;
+  } catch { return null; }
+}
+export function dropGuest() { try { localStorage.removeItem(GUEST_KEY); } catch {} }
+export function dropLocal(uid) { try { localStorage.removeItem(`${GUEST_KEY}:${uid}`); } catch {} }
+
+/**
+ * Combine two copies of progress (e.g. this device and the cloud) without losing anything:
+ * steps done are united, best scores kept, each review item keeps the copy with more reviews.
+ */
+export function merge(a, b) {
+  if (!a) return migrate(b);
+  if (!b) return migrate(a);
+  a = migrate(a); b = migrate(b);
+  const newer = (b.updated || 0) > (a.updated || 0) ? b : a;
+  const out = fresh();
+  out.created = Math.min(a.created || Infinity, b.created || Infinity);
+  out.updated = Math.max(a.updated || 0, b.updated || 0);
+  out.settings = { ...newer.settings };
+  for (const n of new Set([...Object.keys(a.lessons), ...Object.keys(b.lessons)])) {
+    const x = a.lessons[n] || { done: {}, scores: {} }, y = b.lessons[n] || { done: {}, scores: {} };
+    const scores = { ...x.scores };
+    for (const [k, v] of Object.entries(y.scores || {})) scores[k] = Math.max(scores[k] ?? 0, v);
+    out.lessons[n] = { done: { ...x.done, ...y.done }, scores };
+    const self = (newer === b ? y.self ?? x.self : x.self ?? y.self);
+    if (self) out.lessons[n].self = self;
+  }
+  for (const k of new Set([...Object.keys(a.srs), ...Object.keys(b.srs)])) {
+    const x = a.srs[k], y = b.srs[k];
+    if (!x || !y) { out.srs[k] = x || y; continue; }
+    const nx = x.ok + x.bad, ny = y.ok + y.bad;
+    out.srs[k] = nx > ny ? x : ny > nx ? y : (x.due ?? Infinity) >= (y.due ?? Infinity) ? x : y;
+  }
+  for (const k of new Set([...Object.keys(a.tests), ...Object.keys(b.tests)])) {
+    const x = a.tests[k], y = b.tests[k];
+    if (!x || !y) { out.tests[k] = x || y; continue; }
+    const hist = [...x.history, ...y.history].filter((h, i, all) => all.findIndex((o) => o.date === h.date) === i).sort((p, q) => p.date - q.date).slice(-10);
+    out.tests[k] = { best: Math.max(x.best, y.best), passed: x.passed || y.passed, history: hist };
+  }
+  out.streak = (a.streak.last || "") > (b.streak.last || "") ? a.streak : (b.streak.last || "") > (a.streak.last || "") ? b.streak
+    : { last: a.streak.last, count: Math.max(a.streak.count, b.streak.count) };
+  for (const [d, n] of [...Object.entries(a.activity), ...Object.entries(b.activity)]) out.activity[d] = Math.max(out.activity[d] || 0, n);
+  return out;
+}
 export const settings = () => state.settings;
 export const lastSaveError = () => saveError;
 export const onChange = (f) => (listeners.add(f), () => listeners.delete(f));
@@ -77,9 +140,11 @@ export function completeStep(n, key, score = null, passed = true) {
   save();
 }
 
+/** A lesson is passed when both its lesson test and its kanji test are passed (70%); mastered at 90%. */
 export function lessonStatus(n) {
-  const best = state.lessons[n]?.scores?.test ?? null;
-  if (best === null) return Object.keys(state.lessons[n]?.done || {}).length ? "started" : "new";
+  const sc = state.lessons[n]?.scores || {};
+  if (sc.test == null || sc.ktest == null) return Object.keys(state.lessons[n]?.done || {}).length ? "started" : "new";
+  const best = Math.min(sc.test, sc.ktest);
   if (best >= 90) return "mastered";
   if (best >= 70) return "passed";
   return "started";

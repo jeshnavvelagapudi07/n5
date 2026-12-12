@@ -209,6 +209,33 @@ blockquote { margin: 1em 0; padding: 12px 16px; border-left: 4px solid var(--acc
 .mistakes p { margin: 3px 0; }
 .mistakes .ja { font-size: 1.1rem; }
 
+/* accounts */
+.signed-out .site-nav { display: none; }
+.sync-dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--line); vertical-align: middle; }
+.sync-dot[data-status="saved"] { background: var(--ok); }
+.sync-dot[data-status="saving"] { background: var(--gold); }
+.sync-dot[data-status="offline"], .sync-dot[data-status="error"] { background: var(--bad); }
+.site-nav .name { max-width: 9em; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; display: inline-block; vertical-align: bottom; }
+.auth { display: grid; place-items: center; min-height: 60vh; }
+.auth-card { width: 100%; max-width: 420px; background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 28px 24px; box-shadow: var(--shadow); }
+.auth-brand { margin: 0; color: var(--accent); font-weight: 800; font-size: 1.1rem; }
+.auth-form { display: grid; gap: 14px; margin-top: 16px; }
+.field { display: grid; gap: 4px; }
+.field label { font-weight: 600; font-size: .9rem; }
+.field input { font: inherit; padding: 11px 12px; border-radius: 10px; border: 2px solid var(--line); background: var(--bg); color: var(--fg); }
+.field input:focus { border-color: var(--accent); outline: none; }
+.btn.wide { width: 100%; }
+.btn:disabled { opacity: .6; cursor: progress; }
+.form-msg { margin: 0; min-height: 0; }
+.form-msg.error { color: var(--bad); }
+.form-msg.ok { color: var(--ok); }
+.toggle.small { font-size: .9rem; color: var(--muted); }
+.auth-foot { margin-top: 16px; font-size: .95rem; }
+.auth-foot p { margin: 6px 0; }
+.account { display: grid; grid-template-columns: 80px 1fr; gap: 6px; }
+.account dt { color: var(--muted); }
+.account dd { margin: 0; word-break: break-all; }
+
 /* search & settings */
 .search-box input { width: 100%; font: inherit; font-size: 1.1rem; padding: 12px 14px; border-radius: 10px; border: 2px solid var(--line); background: var(--card); color: var(--fg); }
 .search-box input:focus { border-color: var(--accent); outline: none; }

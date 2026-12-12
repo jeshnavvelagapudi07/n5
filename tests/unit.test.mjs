@@ -4,7 +4,8 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import * as G from "../app/js/gen.js";
 import * as S from "../app/js/srs.js";
-import { rng, shuffle, hash } from "../app/js/util.js";
+import { rng, shuffle, hash, hasKanji } from "../app/js/util.js";
+import * as KANA from "../app/js/kana.js";
 
 const D = (p) => JSON.parse(readFileSync(new URL(`../data/n5/${p}`, import.meta.url), "utf8"));
 const pad = (n) => String(n).padStart(2, "0");
@@ -14,6 +15,10 @@ const kanjiSet = new Set(kanji.map((k) => k.char));
 const kanjiList = [...kanjiSet];
 const words = lessons.flatMap((l) => D(`vocab/lesson-${pad(l.id)}.json`).words.map((w) => ({ ...w, lesson: l.id })));
 const tests = lessons.flatMap((l) => D(`tests/lesson-${pad(l.id)}.json`).questions);
+KANA.setTable(D("kana.json"));
+KANA.setMode("kanji"); // most generator tests check the original spellings
+const inKana = (fn) => { KANA.setMode("kana"); try { return fn(); } finally { KANA.setMode("kanji"); } };
+const noKanji = (q) => [q.prompt, q.full, q.why, ...q.choices].filter(Boolean).every((x) => !hasKanji(x));
 
 function valid(q, n = 4) {
   assert.equal(q.choices.length, n, `${q.id}: ${n} choices, got ${JSON.stringify(q.choices)}`);
@@ -129,4 +134,75 @@ test("srs stages and intervals", () => {
   const srs = { a: { s: 1, due: 5 }, b: { s: 2, due: 3 }, c: { s: 2, due: 50 }, d: { s: 9, due: null } };
   assert.deepEqual(S.dueKeys(srs, 10), ["b", "a"]);
   assert.equal(S.nextDue(srs, 10), 50);
+});
+
+test("kana mode: vocabulary quizzes, lesson tests and stored questions contain no kanji", () => inKana(() => {
+  const r = rng(21);
+  for (const l of lessons) {
+    const lw = words.filter((w) => w.lesson === l.id);
+    for (const q of G.lessonVocabQs(lw, words, r)) assert.ok(noKanji(q), `${q.id}: ${q.prompt} ${q.choices}`);
+    for (let p = 1; p <= Math.max(...lw.map((w) => w.part)); p++)
+      for (const q of G.vocabPartQuiz(lw.filter((w) => w.part === p), words, r)) assert.ok(noKanji(q), `${q.id}: ${q.choices}`);
+  }
+  for (const t of tests) {
+    const q = G.fromTest(t, r); valid(q);
+    assert.ok(noKanji(q), `${t.id}: ${q.prompt} | ${q.choices} | ${q.full ?? ""} | ${q.why}`);
+    if (t.type === "order") assert.ok(!/＿＿|★/.test(q.full));
+  }
+  for (const s of ["checkpoint-1", "checkpoint-2", "checkpoint-3", "checkpoint-4", "checkpoint-5", "mock-1"]) {
+    const rd = D(`reading/${s}.json`), ls = D(`listening/${s}.json`);
+    for (const p of rd.passages) {
+      p.kana.forEach((k) => assert.ok(!hasKanji(k), `${p.id} kana line`));
+      for (const q of p.questions) assert.ok(noKanji(G.fromReading(rd, p, q, r)), q.id);
+    }
+    for (const it of ls.items) assert.ok(noKanji(G.fromListening(ls, it)), it.id);
+  }
+  const kt = D("kana.json");
+  for (const [k, v] of Object.entries(kt.strings)) assert.ok(!hasKanji(v), `string: ${k} → ${v}`);
+}));
+
+test("kanji test for every lesson only uses kanji learned so far", () => {
+  const r = rng(31);
+  for (const l of lessons) {
+    const qs = G.kanjiTestQs(l.id, kanji, words, r);
+    assert.ok(qs.length >= Math.min(8, l.kanji.length + 4), `lesson ${l.id}: ${qs.length} questions`);
+    const learned = G.learnedKanji(kanji, l.id);
+    for (const q of qs) {
+      valid(q);
+      if (q.type === "kanji-reading") assert.ok([...q.prompt].every((c) => !/[\u4e00-\u9fff]/.test(c) || learned.has(c)), `lesson ${l.id}: ${q.prompt}`);
+      if (q.type === "orthography") assert.ok([...q.choices[q.answer]].every((c) => !/[\u4e00-\u9fff]/.test(c) || learned.has(c)), `lesson ${l.id}: ${q.choices[q.answer]}`);
+    }
+    assert.equal(qs.filter((q) => q.type === "kanji-meaning").length, l.kanji.length);
+  }
+});
+
+test("merging two copies of progress loses nothing", async () => {
+  const { merge } = await import("../app/js/store.js");
+  const base = { v: 1, created: 100, settings: { script: "kana" }, streak: { last: null, count: 0 }, activity: {} };
+  const phone = { ...base, updated: 200, settings: { script: "kana", kana: true },
+    lessons: { 1: { done: { vocab1: 1 }, scores: { test: 80 } } },
+    srs: { "w:a": { stage: 3, ok: 3, bad: 0, due: 5 }, "w:b": { stage: 1, ok: 1, bad: 0, due: 1 } },
+    tests: { "cp-1": { best: 60, passed: false, history: [{ date: 1, score: 60 }] } },
+    streak: { last: "2026-12-01", count: 4 }, activity: { "2026-12-01": 10 } };
+  const laptop = { ...base, updated: 300, settings: { script: "both" },
+    lessons: { 1: { done: { vocab2: 1 }, scores: { test: 70, ktest: 90 } }, 2: { done: { goal: 1 }, scores: {} } },
+    srs: { "w:a": { stage: 1, ok: 1, bad: 0, due: 9 }, "k:x": { stage: 2, ok: 2, bad: 0, due: 3 } },
+    tests: { "cp-1": { best: 75, passed: true, history: [{ date: 2, score: 75 }] } },
+    streak: { last: "2026-12-02", count: 5 }, activity: { "2026-12-01": 4, "2026-12-02": 7 } };
+  const m = merge(phone, laptop);
+  assert.deepEqual(m.lessons[1].done, { vocab1: 1, vocab2: 1 });
+  assert.deepEqual(m.lessons[1].scores, { test: 80, ktest: 90 });
+  assert.ok(m.lessons[2]);
+  assert.equal(m.srs["w:a"].stage, 3, "the copy with more reviews wins");
+  assert.ok(m.srs["w:b"] && m.srs["k:x"]);
+  assert.equal(m.tests["cp-1"].best, 75);
+  assert.equal(m.tests["cp-1"].passed, true);
+  assert.equal(m.tests["cp-1"].history.length, 2);
+  assert.equal(m.settings.script, "both", "settings from the newer copy");
+  assert.equal(m.settings.kana, undefined);
+  assert.equal(m.streak.count, 5);
+  assert.deepEqual(m.activity, { "2026-12-01": 10, "2026-12-02": 7 });
+  assert.equal(m.updated, 300);
+  assert.deepEqual(merge(m, m).srs, m.srs, "merging with itself changes nothing");
+  assert.deepEqual(merge(null, laptop).lessons, merge(laptop, null).lessons);
 });

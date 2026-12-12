@@ -17,6 +17,7 @@ export function json(path) {
 
 export const lessons = () => json("lessons.json");
 export const kanji = () => json("kanji.json");
+export const kanaTable = () => json("kana.json");
 export const vocab = (n) => json(`vocab/lesson-${pad(n)}.json`).then((d) => d.words.map((w) => ({ ...w, lesson: n })));
 export const grammar = (n) => json(`grammar/lesson-${pad(n)}.json`).then((d) => d.points);
 export const tests = (n) => json(`tests/lesson-${pad(n)}.json`).then((d) => d.questions);

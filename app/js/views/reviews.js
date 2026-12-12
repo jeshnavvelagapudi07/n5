@@ -5,6 +5,7 @@ import * as store from "../store.js";
 import { runQuiz } from "../quiz.js";
 import { rng, shuffle, pick, hasKanji, fmtDuration } from "../util.js";
 import { nextDue, STAGE_NAMES, DONE } from "../srs.js";
+import { kanaOnly } from "../kana.js";
 
 export async function reviews() {
   const root = h("div");
@@ -44,7 +45,7 @@ async function session(root) {
       const w = pool.find((x) => x.id === id);
       if (!w) continue;
       const kinds = ["meaning", "reverse"];
-      if (hasKanji(w.kanji) && !/[～〜…－]/.test(w.kanji)) kinds.push("reading");
+      if (!kanaOnly() && hasKanji(w.kanji) && !/[～〜…－]/.test(w.kanji)) kinds.push("reading");
       const k = pick(kinds, r);
       q = k === "meaning" ? G.meaningQ(w, pool, r) : k === "reverse" ? G.reverseQ(w, pool, r) : G.readingQ(w, kanjiPool, r);
       q.ref = { ...q.ref, part: w.part };

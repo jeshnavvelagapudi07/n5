@@ -1,12 +1,14 @@
-// Offline support. App files: cache first, refreshed in the background.
-// Bump VERSION when files change so old caches are cleared.
-const VERSION = "n5-v1";
+// Offline support. Network first (so updates show at once), cached copy when offline.
+// Bump VERSION when the list of app files changes so old caches are cleared.
+const VERSION = "n5-v2";
 const SHELL = [
   "./", "index.html", "manifest.webmanifest", "app/icon.svg", "app/css/style.css",
   "app/js/main.js", "app/js/router.js", "app/js/ui.js", "app/js/util.js", "app/js/store.js", "app/js/srs.js",
-  "app/js/gen.js", "app/js/data.js", "app/js/tts.js", "app/js/quiz.js", "app/js/theme.js",
+  "app/js/gen.js", "app/js/data.js", "app/js/tts.js", "app/js/quiz.js", "app/js/theme.js", "app/js/kana.js",
+  "app/js/config.js", "app/js/auth.js", "app/js/cloud.js", "app/js/sync.js",
   "app/js/views/home.js", "app/js/views/lesson.js", "app/js/views/reviews.js", "app/js/views/exam.js",
-  "app/js/views/search.js", "app/js/views/settings.js", "data/n5/lessons.json", "data/n5/kanji.json",
+  "app/js/views/search.js", "app/js/views/settings.js", "app/js/views/account.js",
+  "data/n5/lessons.json", "data/n5/kanji.json", "data/n5/kana.json",
 ];
 
 self.addEventListener("install", (e) => {
@@ -19,14 +21,17 @@ self.addEventListener("activate", (e) => {
 
 self.addEventListener("fetch", (e) => {
   const url = new URL(e.request.url);
+  // Only our own files; login and cloud saves always go straight to the network.
   if (e.request.method !== "GET" || url.origin !== location.origin) return;
   e.respondWith(caches.open(VERSION).then(async (cache) => {
-    const hit = await cache.match(e.request, { ignoreSearch: true });
-    const net = fetch(e.request).then((res) => {
+    try {
+      const res = await fetch(e.request, { cache: "no-cache" });
       if (res.ok) cache.put(e.request, res.clone());
       return res;
-    });
-    if (hit) { net.catch(() => {}); e.waitUntil?.(net.catch(() => {})); return hit; }
-    return net;
+    } catch (err) {
+      const hit = await cache.match(e.request, { ignoreSearch: true });
+      if (hit) return hit;
+      throw err;
+    }
   }));
 });

@@ -5,6 +5,7 @@ import * as store from "../store.js";
 import { runQuiz } from "../quiz.js";
 import { rng, sample, shuffle, pct } from "../util.js";
 import { go } from "../router.js";
+import { T, getMode } from "../kana.js";
 
 const PASS_STEP = 80, PASS_TEST = 70;
 
@@ -13,10 +14,13 @@ const PASS_STEP = 80, PASS_TEST = 70;
 export function steps(l) {
   const s = [{ key: "goal", title: "Lesson goal", href: `#/lesson/${l.id}/goal` }];
   for (let p = 1; p <= l.vocab.parts; p++) s.push({ key: `v${p}`, title: `Vocabulary ${p} of ${l.vocab.parts}`, href: `#/lesson/${l.id}/vocab/${p}`, kind: "vocab" });
-  l.grammar.forEach((g, k) => s.push({ key: `g:${g.id}`, title: `Grammar ${k + 1}: ${g.pattern}`, href: `#/lesson/${l.id}/grammar/${g.id}`, kind: "grammar", lang: "ja" }));
-  if (l.kanji.length) s.push({ key: "kanji", title: `Kanji: ${l.kanji.join(" ")}`, href: `#/lesson/${l.id}/kanji`, kind: "kanji" });
+  l.grammar.forEach((g, k) => s.push({ key: `g:${g.id}`, title: `Grammar ${k + 1}: ${T(g.pattern)}`, href: `#/lesson/${l.id}/grammar/${g.id}`, kind: "grammar", lang: "ja" }));
   s.push({ key: "practice", title: "Mixed practice", href: `#/lesson/${l.id}/practice` });
-  s.push({ key: "test", title: "Lesson test", href: `#/lesson/${l.id}/test` });
+  s.push({ key: "test", title: "Lesson test (words & grammar)", href: `#/lesson/${l.id}/test` });
+  if (l.kanji.length) {
+    s.push({ key: "kanji", title: `Kanji: ${l.kanji.join(" ")}`, href: `#/lesson/${l.id}/kanji`, kind: "kanji" });
+    s.push({ key: "ktest", title: "Kanji test", href: `#/lesson/${l.id}/kanji-test` });
+  }
   s.push({ key: "self", title: "Self-check", href: `#/lesson/${l.id}/self` });
   return s;
 }
@@ -55,7 +59,9 @@ export async function overview({ n }) {
   return page(`Lesson ${l.id}: ${l.theme}`,
     crumbs(["#/", "Home"], `Lesson ${l.id}`),
     h("p", { class: "lead" }, "🎯 ", l.canDo),
-    h("p", {}, chip(STATUS_LABEL[status], status), sc.test != null ? [" Best test score: ", h("strong", {}, `${sc.test}%`)] : null),
+    h("p", {}, chip(STATUS_LABEL[status], status),
+      sc.test != null ? [" Lesson test: ", h("strong", {}, `${sc.test}%`)] : null,
+      sc.ktest != null ? [" · Kanji test: ", h("strong", {}, `${sc.ktest}%`)] : null),
     bar(pct(done, st.length), "Lesson progress"),
     h("p", { class: "sub" }, `${done} of ${st.length} steps done · ${l.vocab.count} words · ${l.grammar.length} grammar points · ${l.kanji.length} kanji`),
     nx ? btnLink(nx.href, done ? `Continue: ${nx.title}` : "Start the lesson", "primary") : null,
@@ -83,9 +89,10 @@ export async function goal({ n }) {
     h("h2", {}, "In this lesson"),
     h("ul", {},
       h("li", {}, `${l.vocab.count} words in ${l.vocab.parts} parts of about 12`),
-      h("li", {}, `${l.grammar.length} grammar points:`, h("ul", {}, l.grammar.map((g) => h("li", {}, h("span", { lang: "ja" }, g.pattern), " — ", g.function)))),
+      h("li", {}, `${l.grammar.length} grammar points:`, h("ul", {}, l.grammar.map((g) => h("li", {}, h("span", { lang: "ja" }, T(g.pattern)), " — ", T(g.function))))),
       l.kanji.length ? h("li", {}, "Kanji: ", h("span", { lang: "ja", class: "ja" }, l.kanji.join("、"))) : null),
-    h("p", { class: "sub" }, "Each step takes 5–15 minutes. Quizzes need 80% to count as done; the lesson test needs 70%. You can repeat anything."),
+    h("p", {}, "Words and grammar are shown in hiragana and katakana. Kanji come at the end of the lesson, in their own step and test, so you learn them one lesson at a time. (You can change this in Settings.)"),
+    h("p", { class: "sub" }, "Each step takes 5–15 minutes. Quizzes need 80% to count as done; the lesson test and the kanji test need 70%. You can repeat anything."),
     btn("Let's start →", () => { store.completeStep(l.id, "goal"); go(after(l, "goal").href.slice(1)); }, "primary"));
 }
 
@@ -143,7 +150,7 @@ export function wordCard(w, hide = false) {
     onkeydown: hide ? (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); card.classList.toggle("hidden-meaning"); } } : null },
     h("div", { class: "word-head" },
       h("span", { lang: "ja", class: "w" }, G.display(w)), speakBtn(w.kana)),
-    w.kanji ? h("p", { lang: "ja", class: "kana" }, w.kana) : null,
+    w.kanji && getMode() !== "kana" ? h("p", { lang: "ja", class: "kana" }, w.kana) : null,
     store.settings().romaji ? h("p", { class: "romaji" }, w.romaji) : null,
     meaning,
     h("p", { class: "type" }, w.type));
@@ -162,11 +169,11 @@ export async function grammar({ n, id }) {
   const tests = (await D.tests(l.id)).filter((t) => t.grammar.includes(g.id));
   const root = h("div",
     {},
-    h("p", { class: "pattern", lang: "ja" }, g.pattern),
-    h("p", { class: "lead" }, g.title),
-    h("div", { class: "box" }, h("h2", {}, "How to make it"), h("p", { lang: "ja" }, g.formation)),
-    h("p", {}, g.explanation),
-    g.notes?.length ? h("ul", { class: "notes" }, g.notes.map((x) => h("li", {}, x))) : null,
+    h("p", { class: "pattern", lang: "ja" }, T(g.pattern)),
+    h("p", { class: "lead" }, T(g.title)),
+    h("div", { class: "box" }, h("h2", {}, "How to make it"), h("p", { lang: "ja" }, T(g.formation))),
+    h("p", {}, T(g.explanation)),
+    g.notes?.length ? h("ul", { class: "notes" }, g.notes.map((x) => h("li", {}, T(x)))) : null,
     h("h2", {}, "Examples"),
     h("ol", { class: "examples" }, g.examples.map((e) => h("li", {}, jp(e.ja, e.kana, { speak: e.kana }), h("p", { class: "en" }, e.en)))),
     h("div", { class: "row sticky-actions" },
@@ -180,7 +187,7 @@ export async function grammar({ n, id }) {
   function quiz() {
     const r = rng();
     runQuiz(root, {
-      title: `Check: ${g.pattern}`, questions: shuffle(tests, r).map((t) => G.fromTest(t, r)), mode: "practice", passMark: PASS_STEP,
+      title: `Check: ${T(g.pattern)}`, questions: shuffle(tests, r).map((t) => G.fromTest(t, r)), mode: "practice", passMark: PASS_STEP,
       onDone: (res) => {
         const passed = res.score >= PASS_STEP;
         store.completeStep(l.id, key, res.score, passed);
@@ -247,7 +254,8 @@ export async function practice({ n }) {
     const { words, pool, tests, ks } = await lessonPools(l);
     const r = rng();
     const mine = ks.list.filter((k) => k.lesson === l.id);
-    const kq = sample(mine, 3, r).map((k) => (r() < 0.5 ? G.kanjiMeaningQ(k, ks.list, r) : G.kanjiExampleQ(k, pool, r)));
+    // Kanji come after practice in the lesson, so practice is words and grammar only.
+    const kq = [];
     const gq = sample(tests, 4, r).map((t) => G.fromTest(t, r));
     // Always 12 questions: words fill whatever kanji/grammar can't.
     const wq = sample(words.filter((w) => w.type !== "name"), 12 - kq.length - gq.length, r).map((w, i) => (i % 2 ? G.reverseQ(w, pool, r) : G.meaningQ(w, pool, r)));
@@ -258,7 +266,7 @@ export async function practice({ n }) {
       onRetry: start, backHref: after(l, "practice").href, backText: `Next: ${after(l, "practice").title} →`,
     });
   }
-  add(root, h("p", {}, "A short warm-up that mixes the lesson's words, grammar and kanji, with instant feedback. Do it as often as you like."),
+  add(root, h("p", {}, "A short warm-up that mixes the lesson's words and grammar, with instant feedback. Do it as often as you like."),
     btn("Start practice →", start, "primary"));
   return page(`Lesson ${l.id} · Mixed practice`, lessonCrumbs(l, "Practice"), root);
 }
@@ -268,12 +276,12 @@ export async function lessonTest({ n }) {
   const best = store.get().lessons[l.id]?.scores?.test;
   const root = h("div");
   async function start() {
-    const { words, pool, tests, ks } = await lessonPools(l);
+    const { words, pool, tests } = await lessonPools(l);
     const r = rng();
-    const gen = G.generatedFor(words, pool, ks.set, ks.chars, r);
+    const gen = G.lessonVocabQs(words, pool, r);
     const hand = tests.map((t) => G.fromTest(t, r));
-    // JLPT order: vocabulary first, then grammar.
-    const order = { "kanji-reading": 0, orthography: 1, meaning: 2, context: 3, grammar: 4, order: 5 };
+    // JLPT order: vocabulary first, then grammar. Kanji have their own test.
+    const order = { meaning: 0, reverse: 1, context: 2, grammar: 3, order: 4 };
     const qs = [...gen, ...hand].sort((a, b) => order[a.type] - order[b.type]);
     runQuiz(root, {
       title: `Lesson ${l.id} test`, questions: qs, mode: "exam", passMark: PASS_TEST,
@@ -283,11 +291,40 @@ export async function lessonTest({ n }) {
     });
   }
   add(root, 
-    h("p", {}, "About 20 questions in JLPT style: kanji reading, writing, word meaning, words in context, grammar and ★ sentence order. You see your answers at the end."),
+    h("p", {}, "About 20 questions in JLPT style: word meanings, words in context, grammar and ★ sentence order. You see your answers at the end. Kanji are tested separately in the kanji test."),
     h("p", {}, `Pass with ${PASS_TEST}%; 90% or more marks the lesson as mastered ⭐. No time limit.`),
     best != null ? h("p", {}, "Your best so far: ", h("strong", {}, `${best}%`)) : null,
     btn("Start the test →", start, "primary"));
   return page(`Lesson ${l.id} test`, lessonCrumbs(l, "Test"), root);
+}
+
+/* ---------- kanji test ---------- */
+
+export async function kanjiTest({ n }) {
+  const l = await meta(n);
+  if (!l.kanji.length) throw notFound(`Lesson ${l.id} has no kanji.`);
+  const best = store.get().lessons[l.id]?.scores?.ktest;
+  const root = h("div");
+  async function start() {
+    const [all, words] = await Promise.all([D.kanji(), D.vocabRange(1, 25)]);
+    const r = rng();
+    const qs = G.kanjiTestQs(l.id, all, words, r);
+    runQuiz(root, {
+      title: `Lesson ${l.id} kanji test`, questions: qs, mode: "exam", passMark: PASS_TEST,
+      onDone: (res) => {
+        store.completeStep(l.id, "ktest", res.score, res.passed);
+        if (res.passed) store.learnItems(l.kanji.map((c) => `k:${c}`));
+      },
+      onRetry: start, ...backTo(l, "ktest", `#/lesson/${l.id}/kanji`, "Study the kanji again"),
+    });
+  }
+  add(root,
+    h("p", {}, "Kanji: ", h("span", { lang: "ja", class: "ja big-link" }, l.kanji.join(" "))),
+    h("p", {}, "JLPT-style questions on this lesson's kanji: what each kanji means, how words written with them are read (漢字読み), and how to write words in kanji (表記). Words only use kanji you have learned up to this lesson."),
+    h("p", {}, `Pass with ${PASS_TEST}%; 90% or more counts as mastered. No time limit.`),
+    best != null ? h("p", {}, "Your best so far: ", h("strong", {}, `${best}%`)) : null,
+    btn("Start the kanji test →", start, "primary"));
+  return page(`Lesson ${l.id} · Kanji test`, lessonCrumbs(l, "Kanji test"), root);
 }
 
 /* ---------- self-check ---------- */
