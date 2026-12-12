@@ -198,7 +198,7 @@ export function examList() {
         h("td", {}, s.mondai.map((m) => `もんだい${m.no}: ${m.count}`).join(" · ")))))),
     h("p", {}, "Scored on the JLPT scale: language knowledge and reading 0–120, listening 0–60, total 0–180. You pass with 80 or more, as long as you also reach 38 and 19 in the two parts."),
     h("ol", { class: "path" },
-      Array.from({ length: EXAMS }, (_, i) => row(i + 1, `Mock exam ${i + 1}`, i === 0 ? "The original mock set" : "Fixed questions: retake it to see your progress")),
+      Array.from({ length: EXAMS }, (_, i) => row(i + 1, `Mock exam ${i + 1}`, "Its own questions and recordings: retake it to see your progress")),
       row("random", "Random exam", "New questions every time, drawn from all the material")),
     h("h2", {}, "Drills · 練習"),
     h("p", {}, "Practise one もんだい type at a time, in exam format with a timer. New questions every time; answers and explanations straight after."),
