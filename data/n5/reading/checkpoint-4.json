@@ -1,0 +1,276 @@
+{
+ "set": "checkpoint-4",
+ "uptoLesson": 20,
+ "passages": [
+  {
+   "id": "n5-cp4-r1",
+   "type": "text-grammar",
+   "title": "わたしの 趣味",
+   "text": [
+    "わたしの 趣味は 写真を ［１］ ことです。",
+    "日本へ 来て［２］、山や 川の 写真を たくさん 撮りました。",
+    "富士山に 登った ［３］が あります。",
+    "休みの 日は 写真を 撮ったり、本を 読んだり ［４］。",
+    "来月 国へ 帰ります。帰る ［５］、もう 一度 富士山へ 行きたいです。"
+   ],
+   "kana": [
+    "わたしの しゅみは しゃしんを ［１］ ことです。",
+    "にほんへ きて［２］、やまや かわの しゃしんを たくさん とりました。",
+    "ふじさんに のぼった ［３］が あります。",
+    "やすみの ひは しゃしんを とったり、ほんを よんだり ［４］。",
+    "らいげつ くにへ かえります。かえる ［５］、もう いちど ふじさんへ いきたいです。"
+   ],
+   "en": [
+    "My hobby is taking photos.",
+    "Since coming to Japan, I've taken lots of photos of mountains and rivers.",
+    "I have climbed Mt. Fuji.",
+    "On my days off I do things like taking photos and reading.",
+    "I'm going back to my country next month. Before I go, I want to visit Mt. Fuji once more."
+   ],
+   "questions": [
+    {
+     "id": "n5-cp4-r1-q1",
+     "q": "［１］",
+     "choices": [
+      "撮った",
+      "撮って",
+      "撮り",
+      "撮る"
+     ],
+     "answer": 3,
+     "why": "趣味は V（dictionary form）ことです.",
+     "shuffled": true
+    },
+    {
+     "id": "n5-cp4-r1-q2",
+     "q": "［２］",
+     "choices": [
+      "まで",
+      "だけ",
+      "より",
+      "から"
+     ],
+     "answer": 3,
+     "why": "V て から = after / since doing.",
+     "shuffled": true
+    },
+    {
+     "id": "n5-cp4-r1-q3",
+     "q": "［３］",
+     "choices": [
+      "もの",
+      "ところ",
+      "こと",
+      "とき"
+     ],
+     "answer": 2,
+     "why": "Experience: V た ことが あります.",
+     "shuffled": true
+    },
+    {
+     "id": "n5-cp4-r1-q4",
+     "q": "［４］",
+     "choices": [
+      "です",
+      "あります",
+      "なります",
+      "します"
+     ],
+     "answer": 3,
+     "why": "V たり、V たり します.",
+     "shuffled": true
+    },
+    {
+     "id": "n5-cp4-r1-q5",
+     "q": "［５］",
+     "choices": [
+      "まえに",
+      "や",
+      "より",
+      "だけ"
+     ],
+     "answer": 0,
+     "why": "V（dictionary form）まえに = before doing.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n5-cp4-r2",
+   "type": "short",
+   "title": "会議の お知らせ",
+   "text": [
+    "あしたの 会議は 10時からです。9時50分までに 会議室に 来て ください。",
+    "資料は 会議室に あります。持って 来なくても いいです。",
+    "会議室で たばこを 吸わないで ください。"
+   ],
+   "kana": [
+    "あしたの かいぎは じゅうじからです。くじごじゅっぷんまでに かいぎしつに きて ください。",
+    "しりょうは かいぎしつに あります。もって こなくても いいです。",
+    "かいぎしつで たばこを すわないで ください。"
+   ],
+   "en": [
+    "Tomorrow's meeting starts at 10. Please come to the meeting room by 9:50.",
+    "The materials are in the meeting room. You don't need to bring them.",
+    "Please don't smoke in the meeting room."
+   ],
+   "questions": [
+    {
+     "id": "n5-cp4-r2-q1",
+     "q": "あした 何を しなければ なりませんか。",
+     "choices": [
+      "会議室で たばこを 吸います。",
+      "資料を 持って 行きます。",
+      "10時に 会社へ 来ます。",
+      "9時50分までに 会議室へ 行きます。"
+     ],
+     "answer": 3,
+     "why": "9時50分までに 会議室に 来て ください. Materials are not needed.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n5-cp4-r3",
+   "type": "short",
+   "title": "ケンさんへの メッセージ",
+   "text": [
+    "ケン、元気？",
+    "来週の 土曜日、うちで パーティーを するけど、来ない？ 6時からだよ。",
+    "食べ物は わたしが 作るから、持って 来なくても いいよ。",
+    "飲み物を 買って 来て。",
+    "ユミ"
+   ],
+   "kana": [
+    "ケン、げんき？",
+    "らいしゅうの どようび、うちで パーティーを するけど、こない？ ろくじからだよ。",
+    "たべものは わたしが つくるから、もって こなくても いいよ。",
+    "のみものを かって きて。",
+    "ユミ"
+   ],
+   "en": [
+    "Ken, how are you?",
+    "I'm having a party at my place next Saturday — want to come? It starts at 6.",
+    "I'll make the food, so you don't need to bring any.",
+    "Please buy some drinks and bring them.",
+    "Yumi"
+   ],
+   "questions": [
+    {
+     "id": "n5-cp4-r3-q1",
+     "q": "ケンさんは パーティーに 何を 持って 行きますか。",
+     "choices": [
+      "食べ物",
+      "飲み物",
+      "何も 持って 行きません",
+      "食べ物と 飲み物"
+     ],
+     "answer": 1,
+     "why": "食べ物は わたしが 作る; 飲み物を 買って 来て.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n5-cp4-r4",
+   "type": "mid",
+   "title": "わたしの 一日",
+   "text": [
+    "わたしは 毎朝 6時に 起きます。",
+    "起きてから、30分 走ります。それから シャワーを 浴びて、朝ご飯を 食べて、会社へ 行きます。",
+    "会社まで 電車で 40分 かかります。",
+    "夜は 7時ごろ うちへ 帰ります。",
+    "晩ご飯を 食べる まえに、日本語を 1時間 勉強します。",
+    "日本語は 難しいですが、だんだん おもしろく なりました。"
+   ],
+   "kana": [
+    "わたしは まいあさ ろくじに おきます。",
+    "おきてから、さんじゅっぷん はしります。それから シャワーを あびて、あさごはんを たべて、かいしゃへ いきます。",
+    "かいしゃまで でんしゃで よんじゅっぷん かかります。",
+    "よるは しちじごろ うちへ かえります。",
+    "ばんごはんを たべる まえに、にほんごを いちじかん べんきょうします。",
+    "にほんごは むずかしいですが、だんだん おもしろく なりました。"
+   ],
+   "en": [
+    "I get up at 6 every morning.",
+    "After getting up I run for 30 minutes. Then I shower, eat breakfast and go to work.",
+    "It takes 40 minutes by train to get to work.",
+    "In the evening I get home around 7.",
+    "Before dinner I study Japanese for an hour.",
+    "Japanese is hard, but it has gradually become interesting."
+   ],
+   "questions": [
+    {
+     "id": "n5-cp4-r4-q1",
+     "q": "この 人は 起きてから、まず 何を しますか。",
+     "choices": [
+      "会社へ 行きます。",
+      "シャワーを 浴びます。",
+      "走ります。",
+      "朝ご飯を 食べます。"
+     ],
+     "answer": 2,
+     "why": "起きてから、30分 走ります。それから シャワー…",
+     "shuffled": true
+    },
+    {
+     "id": "n5-cp4-r4-q2",
+     "q": "この 人は いつ 日本語を 勉強しますか。",
+     "choices": [
+      "晩ご飯の 前",
+      "晩ご飯の 後",
+      "電車の 中",
+      "朝ご飯の 前"
+     ],
+     "answer": 0,
+     "why": "晩ご飯を 食べる まえに、日本語を 勉強します.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n5-cp4-r5",
+   "type": "info",
+   "title": "日本語教室",
+   "text": [
+    "さくら市 国際センター　日本語教室",
+    "時間：毎週 水曜日　午後 7時～8時半",
+    "場所：国際センター 3階",
+    "お金：1回 500円（初めての 人は 0円）",
+    "初めての 人は 前の 日までに 電話を して ください。",
+    "電話：03-1234-5678"
+   ],
+   "kana": [
+    "さくらし こくさいセンター　にほんごきょうしつ",
+    "じかん：まいしゅう すいようび　ごご しちじ～はちじはん",
+    "ばしょ：こくさいセンター さんがい",
+    "おかね：いっかい ごひゃくえん（はじめての ひとは ゼロえん）",
+    "はじめての ひとは まえの ひまでに でんわを して ください。",
+    "でんわ：ゼロさん いちにさんよん ごろくななはち"
+   ],
+   "en": [
+    "Sakura City International Center — Japanese class",
+    "Time: every Wednesday, 7:00–8:30 p.m.",
+    "Place: International Center, 3rd floor",
+    "Fee: ¥500 per class (free for first-timers)",
+    "First-timers, please call by the day before.",
+    "Tel: 03-1234-5678"
+   ],
+   "questions": [
+    {
+     "id": "n5-cp4-r5-q1",
+     "q": "ジョンさんは 来週の 水曜日、初めて この 教室へ 行きます。何を しなければ なりませんか。",
+     "choices": [
+      "水曜日に 500円 払います。",
+      "何も しなくても いいです。",
+      "火曜日に 国際センターへ 行きます。",
+      "火曜日までに 電話を します。"
+     ],
+     "answer": 3,
+     "why": "First-timers call by the day before (Tuesday) and pay nothing.",
+     "shuffled": true
+    }
+   ]
+  }
+ ]
+}
