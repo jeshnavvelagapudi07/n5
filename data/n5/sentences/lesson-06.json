@@ -1,5 +1,669 @@
 {
  "lesson": 6,
  "about": "Original fill-in-the-blank sentences, one per word. choices[answer] is right; shuffle when shown.",
- "questions": []
+ "questions": [
+  {
+   "id": "s-n5-l6-v1",
+   "word": "n5-l6-v1",
+   "q": "まいあさ パンを （　）。",
+   "choices": [
+    "たべます",
+    "のみます",
+    "ききます",
+    "よみます"
+   ],
+   "answer": 0,
+   "en": "I eat bread every morning."
+  },
+  {
+   "id": "s-n5-l6-v2",
+   "word": "n5-l6-v2",
+   "q": "あさ コーヒーを （　）。",
+   "choices": [
+    "のみます",
+    "たべます",
+    "かきます",
+    "みます"
+   ],
+   "answer": 0,
+   "en": "I drink coffee in the morning."
+  },
+  {
+   "id": "s-n5-l6-v3",
+   "word": "n5-l6-v3",
+   "q": "ここで たばこを （　）か。…いいえ、だめです。",
+   "choices": [
+    "すいます",
+    "のみます",
+    "たべます",
+    "ききます"
+   ],
+   "answer": 0,
+   "en": "May I smoke here? – No, you may not."
+  },
+  {
+   "id": "s-n5-l6-v4",
+   "word": "n5-l6-v4",
+   "q": "きのう うちで ビデオを （　）。",
+   "choices": [
+    "みました",
+    "ききました",
+    "かきました",
+    "かいました"
+   ],
+   "answer": 0,
+   "en": "I watched a video at home yesterday."
+  },
+  {
+   "id": "s-n5-l6-v5",
+   "word": "n5-l6-v5",
+   "q": "へやで おんがくを （　）。",
+   "choices": [
+    "ききます",
+    "みます",
+    "よみます",
+    "たべます"
+   ],
+   "answer": 0,
+   "en": "I listen to music in my room."
+  },
+  {
+   "id": "s-n5-l6-v6",
+   "word": "n5-l6-v6",
+   "q": "でんしゃで しんぶんを （　）。",
+   "choices": [
+    "よみます",
+    "ききます",
+    "のみます",
+    "あいます"
+   ],
+   "answer": 0,
+   "en": "I read the newspaper on the train."
+  },
+  {
+   "id": "s-n5-l6-v7",
+   "word": "n5-l6-v7",
+   "q": "ははに てがみを （　）。",
+   "choices": [
+    "かきます",
+    "よみます",
+    "ききます",
+    "みます"
+   ],
+   "answer": 0,
+   "en": "I write a letter to my mother."
+  },
+  {
+   "id": "s-n5-l6-v8",
+   "word": "n5-l6-v8",
+   "q": "デパートで くつを （　）。",
+   "choices": [
+    "かいます",
+    "かきます",
+    "すいます",
+    "のみます"
+   ],
+   "answer": 0,
+   "en": "I buy shoes at the department store."
+  },
+  {
+   "id": "s-n5-l6-v9",
+   "word": "n5-l6-v9",
+   "q": "こうえんで しゃしんを （　）。",
+   "choices": [
+    "とります",
+    "かきます",
+    "かいます",
+    "ききます"
+   ],
+   "answer": 0,
+   "en": "I take photos in the park."
+  },
+  {
+   "id": "s-n5-l6-v10",
+   "word": "n5-l6-v10",
+   "q": "にちようび テニスを （　）。",
+   "choices": [
+    "します",
+    "みます",
+    "たべます",
+    "よみます"
+   ],
+   "answer": 0,
+   "en": "I play tennis on Sunday."
+  },
+  {
+   "id": "s-n5-l6-v11",
+   "word": "n5-l6-v11",
+   "q": "えきで ともだちに （　）。",
+   "choices": [
+    "あいます",
+    "かいます",
+    "とります",
+    "します"
+   ],
+   "answer": 0,
+   "en": "I meet a friend at the station."
+  },
+  {
+   "id": "s-n5-l6-v12",
+   "word": "n5-l6-v12",
+   "q": "にほんじんは まいにち （　）を たべます。",
+   "choices": [
+    "ごはん",
+    "ビール",
+    "おちゃ",
+    "みず"
+   ],
+   "answer": 0,
+   "en": "Japanese people eat rice every day."
+  },
+  {
+   "id": "s-n5-l6-v13",
+   "word": "n5-l6-v13",
+   "q": "７じに （　）を たべます。それから がっこうへ いきます。",
+   "choices": [
+    "あさごはん",
+    "ばんごはん",
+    "ひるごはん",
+    "おさけ"
+   ],
+   "answer": 0,
+   "en": "I eat breakfast at 7. Then I go to school."
+  },
+  {
+   "id": "s-n5-l6-v14",
+   "word": "n5-l6-v14",
+   "q": "１２じに しょくどうで （　）を たべます。",
+   "choices": [
+    "ひるごはん",
+    "あさごはん",
+    "ばんごはん",
+    "こうちゃ"
+   ],
+   "answer": 0,
+   "en": "I eat lunch in the cafeteria at 12."
+  },
+  {
+   "id": "s-n5-l6-v15",
+   "word": "n5-l6-v15",
+   "q": "よる ７じに かぞくと （　）を たべます。",
+   "choices": [
+    "ばんごはん",
+    "あさごはん",
+    "ひるごはん",
+    "ジュース"
+   ],
+   "answer": 0,
+   "en": "I eat dinner with my family at 7 p.m."
+  },
+  {
+   "id": "s-n5-l6-v16",
+   "word": "n5-l6-v16",
+   "q": "あさは いつも （　）と たまごを たべます。",
+   "choices": [
+    "パン",
+    "ビール",
+    "ジュース",
+    "おちゃ"
+   ],
+   "answer": 0,
+   "en": "I always eat bread and eggs in the morning."
+  },
+  {
+   "id": "s-n5-l6-v17",
+   "word": "n5-l6-v17",
+   "q": "スーパーで （　）を ６つ かいました。",
+   "choices": [
+    "たまご",
+    "みず",
+    "おさけ",
+    "こうちゃ"
+   ],
+   "answer": 0,
+   "en": "I bought six eggs at the supermarket."
+  },
+  {
+   "id": "s-n5-l6-v18",
+   "word": "n5-l6-v18",
+   "q": "わたしは （　）が すきです。ステーキを よく たべます。",
+   "choices": [
+    "にく",
+    "さかな",
+    "やさい",
+    "くだもの"
+   ],
+   "answer": 0,
+   "en": "I like meat. I often eat steak."
+  },
+  {
+   "id": "s-n5-l6-v19",
+   "word": "n5-l6-v19",
+   "q": "うみの ちかくの みせで （　）を たべました。",
+   "choices": [
+    "さかな",
+    "ぎゅうにゅう",
+    "ビール",
+    "こうちゃ"
+   ],
+   "answer": 0,
+   "en": "I ate fish at a shop near the sea."
+  },
+  {
+   "id": "s-n5-l6-v20",
+   "word": "n5-l6-v20",
+   "q": "トマトや キャベツは （　）です。",
+   "choices": [
+    "やさい",
+    "くだもの",
+    "にく",
+    "さかな"
+   ],
+   "answer": 0,
+   "en": "Tomatoes and cabbage are vegetables."
+  },
+  {
+   "id": "s-n5-l6-v21",
+   "word": "n5-l6-v21",
+   "q": "りんごや バナナは （　）です。",
+   "choices": [
+    "くだもの",
+    "やさい",
+    "にく",
+    "たまご"
+   ],
+   "answer": 0,
+   "en": "Apples and bananas are fruit."
+  },
+  {
+   "id": "s-n5-l6-v22",
+   "word": "n5-l6-v22",
+   "q": "あついですね。つめたい （　）を のみます。",
+   "choices": [
+    "みず",
+    "パン",
+    "にく",
+    "やさい"
+   ],
+   "answer": 0,
+   "en": "It's hot, isn't it. I'll drink cold water."
+  },
+  {
+   "id": "s-n5-l6-v23",
+   "word": "n5-l6-v23",
+   "q": "にほんの みどりの （　）は おいしいです。",
+   "choices": [
+    "おちゃ",
+    "ビール",
+    "ジュース",
+    "ぎゅうにゅう"
+   ],
+   "answer": 0,
+   "en": "Japanese green tea is delicious."
+  },
+  {
+   "id": "s-n5-l6-v24",
+   "word": "n5-l6-v24",
+   "q": "イギリスの ひとは よく （　）を のみます。",
+   "choices": [
+    "こうちゃ",
+    "パン",
+    "やさい",
+    "たまご"
+   ],
+   "answer": 0,
+   "en": "British people often drink black tea."
+  },
+  {
+   "id": "s-n5-l6-v25",
+   "word": "n5-l6-v25",
+   "q": "こどもは まいあさ （　）を のみます。",
+   "choices": [
+    "ぎゅうにゅう",
+    "たばこ",
+    "おさけ",
+    "ビール"
+   ],
+   "answer": 0,
+   "en": "Children drink milk every morning."
+  },
+  {
+   "id": "s-n5-l6-v26",
+   "word": "n5-l6-v26",
+   "q": "オレンジの （　）を ください。",
+   "choices": [
+    "ジュース",
+    "にく",
+    "やさい",
+    "たまご"
+   ],
+   "answer": 0,
+   "en": "Orange juice, please."
+  },
+  {
+   "id": "s-n5-l6-v27",
+   "word": "n5-l6-v27",
+   "q": "ドイツの （　）は ゆうめいです。",
+   "choices": [
+    "ビール",
+    "こうちゃ",
+    "ごはん",
+    "パン"
+   ],
+   "answer": 0,
+   "en": "German beer is famous."
+  },
+  {
+   "id": "s-n5-l6-v28",
+   "word": "n5-l6-v28",
+   "q": "わたしは （　）を のみません。おちゃを のみます。",
+   "choices": [
+    "おさけ",
+    "ごはん",
+    "パン",
+    "たまご"
+   ],
+   "answer": 0,
+   "en": "I don't drink alcohol. I drink tea."
+  },
+  {
+   "id": "s-n5-l6-v29",
+   "word": "n5-l6-v29",
+   "q": "ちちは （　）を すいません。",
+   "choices": [
+    "たばこ",
+    "てがみ",
+    "ビデオ",
+    "しゃしん"
+   ],
+   "answer": 0,
+   "en": "My father doesn't smoke."
+  },
+  {
+   "id": "s-n5-l6-v30",
+   "word": "n5-l6-v30",
+   "q": "にほんの ともだちに （　）を かきました。",
+   "choices": [
+    "てがみ",
+    "ビール",
+    "やさい",
+    "にわ"
+   ],
+   "answer": 0,
+   "en": "I wrote a letter to a Japanese friend."
+  },
+  {
+   "id": "s-n5-l6-v31",
+   "word": "n5-l6-v31",
+   "q": "あしたまでに （　）を かきます。",
+   "choices": [
+    "レポート",
+    "ジュース",
+    "サッカー",
+    "みせ"
+   ],
+   "answer": 0,
+   "en": "I'll write a report by tomorrow."
+  },
+  {
+   "id": "s-n5-l6-v32",
+   "word": "n5-l6-v32",
+   "q": "これは かぞくの （　）です。",
+   "choices": [
+    "しゃしん",
+    "しゅくだい",
+    "みず",
+    "にく"
+   ],
+   "answer": 0,
+   "en": "This is a photo of my family."
+  },
+  {
+   "id": "s-n5-l6-v33",
+   "word": "n5-l6-v33",
+   "q": "うちで えいがの （　）を みます。",
+   "choices": [
+    "ビデオ",
+    "てがみ",
+    "さかな",
+    "おちゃ"
+   ],
+   "answer": 0,
+   "en": "I watch a movie video at home."
+  },
+  {
+   "id": "s-n5-l6-v34",
+   "word": "n5-l6-v34",
+   "q": "あの （　）で ぎゅうにゅうを かいます。",
+   "choices": [
+    "みせ",
+    "しゅくだい",
+    "テニス",
+    "たまご"
+   ],
+   "answer": 0,
+   "en": "I buy milk at that shop."
+  },
+  {
+   "id": "s-n5-l6-v35",
+   "word": "n5-l6-v35",
+   "q": "うちの （　）に はなが あります。",
+   "choices": [
+    "にわ",
+    "ビール",
+    "レポート",
+    "ごはん"
+   ],
+   "answer": 0,
+   "en": "There are flowers in our garden."
+  },
+  {
+   "id": "s-n5-l6-v36",
+   "word": "n5-l6-v36",
+   "q": "こんばん にほんごの （　）を します。",
+   "choices": [
+    "しゅくだい",
+    "みせ",
+    "にく",
+    "ジュース"
+   ],
+   "answer": 0,
+   "en": "I'll do my Japanese homework tonight."
+  },
+  {
+   "id": "s-n5-l6-v37",
+   "word": "n5-l6-v37",
+   "q": "あした こうえんで （　）を しませんか。",
+   "choices": [
+    "テニス",
+    "てがみ",
+    "しゃしん",
+    "くだもの"
+   ],
+   "answer": 0,
+   "en": "Won't you play tennis in the park tomorrow?"
+  },
+  {
+   "id": "s-n5-l6-v38",
+   "word": "n5-l6-v38",
+   "q": "ブラジルの （　）の チームは つよいです。",
+   "choices": [
+    "サッカー",
+    "こうちゃ",
+    "レポート",
+    "しゅくだい"
+   ],
+   "answer": 0,
+   "en": "Brazil's soccer team is strong."
+  },
+  {
+   "id": "s-n5-l6-v39",
+   "word": "n5-l6-v39",
+   "q": "４がつに こうえんで （　）を します。さくらが きれいです。",
+   "choices": [
+    "おはなみ",
+    "サッカー",
+    "しゅくだい",
+    "レポート"
+   ],
+   "answer": 0,
+   "en": "In April we view the cherry blossoms in the park. They're beautiful."
+  },
+  {
+   "id": "s-n5-l6-v40",
+   "word": "n5-l6-v40",
+   "q": "あした （　）を しますか。…きょうとへ いきます。",
+   "choices": [
+    "なに",
+    "だれ",
+    "どこ",
+    "いつ"
+   ],
+   "answer": 0,
+   "en": "What will you do tomorrow? – I'll go to Kyoto."
+  },
+  {
+   "id": "s-n5-l6-v41",
+   "word": "n5-l6-v41",
+   "q": "あした （　）に ひるごはんを たべませんか。",
+   "choices": [
+    "いっしょに",
+    "ちょっと",
+    "ときどき",
+    "それから"
+   ],
+   "answer": 0,
+   "en": "Won't you have lunch together tomorrow?"
+  },
+  {
+   "id": "s-n5-l6-v42",
+   "word": "n5-l6-v42",
+   "q": "すみません、きょうは （　）…。",
+   "choices": [
+    "ちょっと",
+    "いつも",
+    "いっしょに",
+    "それから"
+   ],
+   "answer": 0,
+   "en": "Sorry, today is a little… (difficult)."
+  },
+  {
+   "id": "s-n5-l6-v43",
+   "word": "n5-l6-v43",
+   "q": "わたしは （　）７じに おきます。まいにち おなじです。",
+   "choices": [
+    "いつも",
+    "ちょっと",
+    "なに",
+    "ええ"
+   ],
+   "answer": 0,
+   "en": "I always get up at 7. Every day is the same."
+  },
+  {
+   "id": "s-n5-l6-v44",
+   "word": "n5-l6-v44",
+   "q": "（　） えいがを みます。でも、あまり みません。",
+   "choices": [
+    "ときどき",
+    "いつも",
+    "いっしょに",
+    "なに"
+   ],
+   "answer": 0,
+   "en": "I sometimes watch movies. But not much."
+  },
+  {
+   "id": "s-n5-l6-v45",
+   "word": "n5-l6-v45",
+   "q": "ごはんを たべます。（　） テレビを みます。",
+   "choices": [
+    "それから",
+    "ちょっと",
+    "いつも",
+    "いっしょに"
+   ],
+   "answer": 0,
+   "en": "I eat. After that, I watch TV."
+  },
+  {
+   "id": "s-n5-l6-v46",
+   "word": "n5-l6-v46",
+   "q": "あした いっしょに いきませんか。…（　）、いきましょう。",
+   "choices": [
+    "ええ",
+    "いいえ",
+    "なに",
+    "ちょっと"
+   ],
+   "answer": 0,
+   "en": "Shall we go together tomorrow? – Yes, let's go."
+  },
+  {
+   "id": "s-n5-l6-v47",
+   "word": "n5-l6-v47",
+   "q": "いっしょに テニスを しませんか。…（　）。",
+   "choices": [
+    "いいですね",
+    "なんですか",
+    "わかりません",
+    "しつれいします"
+   ],
+   "answer": 0,
+   "en": "Won't you play tennis with me? – That sounds good."
+  },
+  {
+   "id": "s-n5-l6-v48",
+   "word": "n5-l6-v48",
+   "q": "じゃ、あした ２じに えきで あいましょう。…はい、（　）。",
+   "choices": [
+    "わかりました",
+    "いただきます",
+    "なんですか",
+    "すみません"
+   ],
+   "answer": 0,
+   "en": "Then let's meet at the station at 2 tomorrow. – OK, got it."
+  },
+  {
+   "id": "s-n5-l6-v49",
+   "word": "n5-l6-v49",
+   "q": "やまださん。…はい、（　）。",
+   "choices": [
+    "なんですか",
+    "いいですね",
+    "わかりました",
+    "じゃ、また"
+   ],
+   "answer": 0,
+   "en": "Mr. Yamada. – Yes, what is it?"
+  },
+  {
+   "id": "s-n5-l6-v50",
+   "word": "n5-l6-v50",
+   "q": "きょうは ありがとう。（　）あした。",
+   "choices": [
+    "じゃ、また",
+    "いただきます",
+    "はじめまして",
+    "いいですね"
+   ],
+   "answer": 0,
+   "en": "Thanks for today. See you tomorrow."
+  },
+  {
+   "id": "s-n5-l6-v51",
+   "word": "n5-l6-v51",
+   "q": "マリアさんは （　）から きました。タコスが すきです。",
+   "choices": [
+    "メキシコ",
+    "ドイツ",
+    "イギリス",
+    "ブラジル"
+   ],
+   "answer": 0,
+   "en": "Maria came from Mexico. She likes tacos."
+  }
+ ]
 }

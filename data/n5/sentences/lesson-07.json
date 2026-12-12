@@ -1,5 +1,604 @@
 {
  "lesson": 7,
  "about": "Original fill-in-the-blank sentences, one per word. choices[answer] is right; shuffle when shown.",
- "questions": []
+ "questions": [
+  {
+   "id": "s-n5-l7-v1",
+   "word": "n5-l7-v1",
+   "q": "はさみで かみを （　）。",
+   "choices": [
+    "きります",
+    "おくります",
+    "かします",
+    "かけます"
+   ],
+   "answer": 0,
+   "en": "I cut paper with scissors."
+  },
+  {
+   "id": "s-n5-l7-v2",
+   "word": "n5-l7-v2",
+   "q": "くにの かぞくに にもつを （　）。",
+   "choices": [
+    "おくります",
+    "きります",
+    "かります",
+    "ならいます"
+   ],
+   "answer": 0,
+   "en": "I send a package to my family back home."
+  },
+  {
+   "id": "s-n5-l7-v3",
+   "word": "n5-l7-v3",
+   "q": "ははの ひに ははに はなを （　）。",
+   "choices": [
+    "あげます",
+    "もらいます",
+    "かります",
+    "ならいます"
+   ],
+   "answer": 0,
+   "en": "On Mother's Day I give my mother flowers."
+  },
+  {
+   "id": "s-n5-l7-v4",
+   "word": "n5-l7-v4",
+   "q": "たんじょうびに ちちに とけいを （　）。",
+   "choices": [
+    "もらいました",
+    "あげました",
+    "かしました",
+    "きりました"
+   ],
+   "answer": 0,
+   "en": "I received a watch from my father on my birthday."
+  },
+  {
+   "id": "s-n5-l7-v5",
+   "word": "n5-l7-v5",
+   "q": "ともだちに ほんを （　）。あした かえします。",
+   "choices": [
+    "かしました",
+    "もらいました",
+    "おしえました",
+    "きりました"
+   ],
+   "answer": 0,
+   "en": "I lent a book to a friend. They'll return it tomorrow."
+  },
+  {
+   "id": "s-n5-l7-v6",
+   "word": "n5-l7-v6",
+   "q": "としょかんで ほんを （　）。",
+   "choices": [
+    "かります",
+    "かします",
+    "あげます",
+    "おしえます"
+   ],
+   "answer": 0,
+   "en": "I borrow books from the library."
+  },
+  {
+   "id": "s-n5-l7-v7",
+   "word": "n5-l7-v7",
+   "q": "わたしは がっこうで えいごを （　）。せんせいです。",
+   "choices": [
+    "おしえます",
+    "ならいます",
+    "もらいます",
+    "かります"
+   ],
+   "answer": 0,
+   "en": "I teach English at a school. I'm a teacher."
+  },
+  {
+   "id": "s-n5-l7-v8",
+   "word": "n5-l7-v8",
+   "q": "にほんじんの せんせいに にほんごを （　）。",
+   "choices": [
+    "ならいます",
+    "おしえます",
+    "かします",
+    "おくります"
+   ],
+   "answer": 0,
+   "en": "I learn Japanese from a Japanese teacher."
+  },
+  {
+   "id": "s-n5-l7-v9",
+   "word": "n5-l7-v9",
+   "q": "よる くにの かぞくに でんわを （　）。",
+   "choices": [
+    "かけます",
+    "きります",
+    "かします",
+    "もらいます"
+   ],
+   "answer": 0,
+   "en": "At night I call my family back home."
+  },
+  {
+   "id": "s-n5-l7-v10",
+   "word": "n5-l7-v10",
+   "q": "にほんじんは （　）で すしを たべますか。",
+   "choices": [
+    "て",
+    "かみ",
+    "はさみ",
+    "はな"
+   ],
+   "answer": 0,
+   "en": "Do Japanese people eat sushi with their hands?"
+  },
+  {
+   "id": "s-n5-l7-v11",
+   "word": "n5-l7-v11",
+   "q": "にほんじんは （　）で ごはんを たべます。",
+   "choices": [
+    "はし",
+    "はさみ",
+    "かみ",
+    "はな"
+   ],
+   "answer": 0,
+   "en": "Japanese people eat rice with chopsticks."
+  },
+  {
+   "id": "s-n5-l7-v12",
+   "word": "n5-l7-v12",
+   "q": "スープは （　）で のみます。",
+   "choices": [
+    "スプーン",
+    "はさみ",
+    "パンチ",
+    "かみ"
+   ],
+   "answer": 0,
+   "en": "I have soup with a spoon."
+  },
+  {
+   "id": "s-n5-l7-v13",
+   "word": "n5-l7-v13",
+   "q": "ステーキは （　）と フォークで たべます。",
+   "choices": [
+    "ナイフ",
+    "はし",
+    "パンチ",
+    "けしゴム"
+   ],
+   "answer": 0,
+   "en": "I eat steak with a knife and fork."
+  },
+  {
+   "id": "s-n5-l7-v14",
+   "word": "n5-l7-v14",
+   "q": "ナイフと （　）で ステーキを たべます。",
+   "choices": [
+    "フォーク",
+    "ホッチキス",
+    "はさみ",
+    "けしゴム"
+   ],
+   "answer": 0,
+   "en": "I eat steak with a knife and fork."
+  },
+  {
+   "id": "s-n5-l7-v15",
+   "word": "n5-l7-v15",
+   "q": "（　）で かみを きります。",
+   "choices": [
+    "はさみ",
+    "スプーン",
+    "けしゴム",
+    "おかね"
+   ],
+   "answer": 0,
+   "en": "I cut paper with scissors."
+  },
+  {
+   "id": "s-n5-l7-v16",
+   "word": "n5-l7-v16",
+   "q": "（　）で メールを かきます。",
+   "choices": [
+    "パソコン",
+    "はさみ",
+    "はし",
+    "スプーン"
+   ],
+   "answer": 0,
+   "en": "I write emails on my computer."
+  },
+  {
+   "id": "s-n5-l7-v17",
+   "word": "n5-l7-v17",
+   "q": "（　）で ははに でんわを かけます。",
+   "choices": [
+    "ケータイ",
+    "はし",
+    "かみ",
+    "けしゴム"
+   ],
+   "answer": 0,
+   "en": "I call my mother on my mobile."
+  },
+  {
+   "id": "s-n5-l7-v18",
+   "word": "n5-l7-v18",
+   "q": "ともだちに パソコンで （　）を おくりました。",
+   "choices": [
+    "メール",
+    "はし",
+    "はな",
+    "て"
+   ],
+   "answer": 0,
+   "en": "I sent my friend an email from my computer."
+  },
+  {
+   "id": "s-n5-l7-v19",
+   "word": "n5-l7-v19",
+   "q": "１がつ １にちに （　）を もらいました。",
+   "choices": [
+    "ねんがじょう",
+    "クリスマス",
+    "はさみ",
+    "スプーン"
+   ],
+   "answer": 0,
+   "en": "I received New Year's cards on January 1st."
+  },
+  {
+   "id": "s-n5-l7-v20",
+   "word": "n5-l7-v20",
+   "q": "（　）で かみに あなを あけます。",
+   "choices": [
+    "パンチ",
+    "スプーン",
+    "フォーク",
+    "はし"
+   ],
+   "answer": 0,
+   "en": "I make holes in paper with a hole punch."
+  },
+  {
+   "id": "s-n5-l7-v21",
+   "word": "n5-l7-v21",
+   "q": "（　）で かみを とめます。",
+   "choices": [
+    "ホッチキス",
+    "ナイフ",
+    "はし",
+    "フォーク"
+   ],
+   "answer": 0,
+   "en": "I fasten papers with a stapler."
+  },
+  {
+   "id": "s-n5-l7-v22",
+   "word": "n5-l7-v22",
+   "q": "ポスターを （　）で とめます。",
+   "choices": [
+    "セロテープ",
+    "スプーン",
+    "はし",
+    "ナイフ"
+   ],
+   "answer": 0,
+   "en": "I put up the poster with sticky tape."
+  },
+  {
+   "id": "s-n5-l7-v23",
+   "word": "n5-l7-v23",
+   "q": "えんぴつと （　）を かして ください。",
+   "choices": [
+    "けしゴム",
+    "フォーク",
+    "はし",
+    "ねんがじょう"
+   ],
+   "answer": 0,
+   "en": "Please lend me a pencil and an eraser."
+  },
+  {
+   "id": "s-n5-l7-v24",
+   "word": "n5-l7-v24",
+   "q": "この （　）に なまえを かいて ください。",
+   "choices": [
+    "かみ",
+    "て",
+    "はし",
+    "はな"
+   ],
+   "answer": 0,
+   "en": "Please write your name on this paper."
+  },
+  {
+   "id": "s-n5-l7-v25",
+   "word": "n5-l7-v25",
+   "q": "かのじょに あかい （　）を あげました。",
+   "choices": [
+    "はな",
+    "はし",
+    "て",
+    "パンチ"
+   ],
+   "answer": 0,
+   "en": "I gave her red flowers."
+  },
+  {
+   "id": "s-n5-l7-v26",
+   "word": "n5-l7-v26",
+   "q": "あたらしい しろい （　）を かいました。",
+   "choices": [
+    "シャツ",
+    "はし",
+    "メール",
+    "パソコン"
+   ],
+   "answer": 0,
+   "en": "I bought a new white shirt."
+  },
+  {
+   "id": "s-n5-l7-v27",
+   "word": "n5-l7-v27",
+   "q": "ともだちの たんじょうびに （　）を あげます。",
+   "choices": [
+    "プレゼント",
+    "はし",
+    "パンチ",
+    "て"
+   ],
+   "answer": 0,
+   "en": "I'll give a present for my friend's birthday."
+  },
+  {
+   "id": "s-n5-l7-v28",
+   "word": "n5-l7-v28",
+   "q": "ゆうびんきょくで （　）を おくります。",
+   "choices": [
+    "にもつ",
+    "て",
+    "クリスマス",
+    "ちち"
+   ],
+   "answer": 0,
+   "en": "I send a package at the post office."
+  },
+  {
+   "id": "s-n5-l7-v29",
+   "word": "n5-l7-v29",
+   "q": "ぎんこうで （　）を かります。",
+   "choices": [
+    "おかね",
+    "はな",
+    "て",
+    "はし"
+   ],
+   "answer": 0,
+   "en": "I borrow money from the bank."
+  },
+  {
+   "id": "s-n5-l7-v30",
+   "word": "n5-l7-v30",
+   "q": "えきで しんかんせんの （　）を かいました。",
+   "choices": [
+    "きっぷ",
+    "シャツ",
+    "はし",
+    "けしゴム"
+   ],
+   "answer": 0,
+   "en": "I bought a bullet train ticket at the station."
+  },
+  {
+   "id": "s-n5-l7-v31",
+   "word": "n5-l7-v31",
+   "q": "１２がつ ２５にちは （　）です。",
+   "choices": [
+    "クリスマス",
+    "ねんがじょう",
+    "プレゼント",
+    "パソコン"
+   ],
+   "answer": 0,
+   "en": "December 25th is Christmas."
+  },
+  {
+   "id": "s-n5-l7-v32",
+   "word": "n5-l7-v32",
+   "q": "これは わたしの （　）です。かいしゃいんです。",
+   "choices": [
+    "ちち",
+    "おとうさん",
+    "おかあさん",
+    "て"
+   ],
+   "answer": 0,
+   "en": "This is my father. He's a company employee."
+  },
+  {
+   "id": "s-n5-l7-v33",
+   "word": "n5-l7-v33",
+   "q": "わたしの （　）は せんせいです。",
+   "choices": [
+    "はは",
+    "おかあさん",
+    "おとうさん",
+    "はな"
+   ],
+   "answer": 0,
+   "en": "My mother is a teacher."
+  },
+  {
+   "id": "s-n5-l7-v34",
+   "word": "n5-l7-v34",
+   "q": "やまださんの （　）は いしゃですか。",
+   "choices": [
+    "おとうさん",
+    "ちち",
+    "はは",
+    "はし"
+   ],
+   "answer": 0,
+   "en": "Is Mr. Yamada's father a doctor?"
+  },
+  {
+   "id": "s-n5-l7-v35",
+   "word": "n5-l7-v35",
+   "q": "たなかさんの （　）は やさしいですね。",
+   "choices": [
+    "おかあさん",
+    "はは",
+    "ちち",
+    "かみ"
+   ],
+   "answer": 0,
+   "en": "Ms. Tanaka's mother is kind, isn't she."
+  },
+  {
+   "id": "s-n5-l7-v36",
+   "word": "n5-l7-v36",
+   "q": "ひるごはんを たべましたか。…はい、（　） たべました。",
+   "choices": [
+    "もう",
+    "まだ",
+    "これから",
+    "いつも"
+   ],
+   "answer": 0,
+   "en": "Have you eaten lunch? – Yes, I already have."
+  },
+  {
+   "id": "s-n5-l7-v37",
+   "word": "n5-l7-v37",
+   "q": "しゅくだいを しましたか。…いいえ、（　）です。",
+   "choices": [
+    "まだ",
+    "もう",
+    "いつも",
+    "ちょっと"
+   ],
+   "answer": 0,
+   "en": "Have you done your homework? – No, not yet."
+  },
+  {
+   "id": "s-n5-l7-v38",
+   "word": "n5-l7-v38",
+   "q": "ばんごはんは もう たべましたか。…いいえ、（　） たべます。",
+   "choices": [
+    "これから",
+    "もう",
+    "いっしょに",
+    "ときどき"
+   ],
+   "answer": 0,
+   "en": "Have you had dinner yet? – No, I'm about to eat now."
+  },
+  {
+   "id": "s-n5-l7-v39",
+   "word": "n5-l7-v39",
+   "q": "あたらしい シャツですね。（　）。",
+   "choices": [
+    "すてきですね",
+    "いただきます",
+    "しつれいします",
+    "いらっしゃい"
+   ],
+   "answer": 0,
+   "en": "What a new shirt. It's lovely."
+  },
+  {
+   "id": "s-n5-l7-v40",
+   "word": "n5-l7-v40",
+   "q": "（　）。どうぞ おあがり ください。",
+   "choices": [
+    "いらっしゃい",
+    "いただきます",
+    "ごちそうさまでした",
+    "わかりました"
+   ],
+   "answer": 0,
+   "en": "Welcome. Please come in."
+  },
+  {
+   "id": "s-n5-l7-v41",
+   "word": "n5-l7-v41",
+   "q": "いらっしゃい。（　）。…おじゃまします。",
+   "choices": [
+    "どうぞ おあがり ください",
+    "ごちそうさまでした",
+    "いただきます",
+    "じゃ、また"
+   ],
+   "answer": 0,
+   "en": "Welcome. Please come in. – Thank you for having me."
+  },
+  {
+   "id": "s-n5-l7-v42",
+   "word": "n5-l7-v42",
+   "q": "へやに はいります。「（　）。」",
+   "choices": [
+    "しつれいします",
+    "いただきます",
+    "いいですね",
+    "すてきですね"
+   ],
+   "answer": 0,
+   "en": "I enter the room. \"Excuse me.\""
+  },
+  {
+   "id": "s-n5-l7-v43",
+   "word": "n5-l7-v43",
+   "q": "コーヒーは （　）。…ありがとう ございます。",
+   "choices": [
+    "いかがですか",
+    "しつれいします",
+    "いただきます",
+    "わかりました"
+   ],
+   "answer": 0,
+   "en": "How about some coffee? – Thank you."
+  },
+  {
+   "id": "s-n5-l7-v44",
+   "word": "n5-l7-v44",
+   "q": "ごはんを たべます。「（　）。」",
+   "choices": [
+    "いただきます",
+    "ごちそうさまでした",
+    "しつれいします",
+    "いらっしゃい"
+   ],
+   "answer": 0,
+   "en": "Before eating: \"Let's eat.\""
+  },
+  {
+   "id": "s-n5-l7-v45",
+   "word": "n5-l7-v45",
+   "q": "ごはんを たべました。「（　）。」",
+   "choices": [
+    "ごちそうさまでした",
+    "いただきます",
+    "いらっしゃい",
+    "いかがですか"
+   ],
+   "answer": 0,
+   "en": "After eating: \"Thank you for the meal.\""
+  },
+  {
+   "id": "s-n5-l7-v46",
+   "word": "n5-l7-v46",
+   "q": "カルロスさんは （　）じんです。マドリードから きました。",
+   "choices": [
+    "スペイン",
+    "メキシコ",
+    "ドイツ",
+    "イギリス"
+   ],
+   "answer": 0,
+   "en": "Carlos is Spanish. He came from Madrid."
+  }
+ ]
 }

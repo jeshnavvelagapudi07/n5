@@ -1,0 +1,98 @@
+# id | sentence with （　） | answer | wrong1 | wrong2 | wrong3 | English
+n5-l6-v1|まいあさ パンを （　）。|たべます|のみます|ききます|よみます|I eat bread every morning.
+n5-l6-v2|あさ コーヒーを （　）。|のみます|たべます|かきます|みます|I drink coffee in the morning.
+n5-l6-v3|ここで たばこを （　）か。…いいえ、だめです。|すいます|のみます|たべます|ききます|May I smoke here? – No, you may not.
+n5-l6-v4|きのう うちで ビデオを （　）。|みました|ききました|かきました|かいました|I watched a video at home yesterday.
+n5-l6-v5|へやで おんがくを （　）。|ききます|みます|よみます|たべます|I listen to music in my room.
+n5-l6-v6|でんしゃで しんぶんを （　）。|よみます|ききます|のみます|あいます|I read the newspaper on the train.
+n5-l6-v7|ははに てがみを （　）。|かきます|よみます|ききます|みます|I write a letter to my mother.
+n5-l6-v8|デパートで くつを （　）。|かいます|かきます|すいます|のみます|I buy shoes at the department store.
+n5-l6-v9|こうえんで しゃしんを （　）。|とります|かきます|かいます|ききます|I take photos in the park.
+n5-l6-v10|にちようび テニスを （　）。|します|みます|たべます|よみます|I play tennis on Sunday.
+n5-l6-v11|えきで ともだちに （　）。|あいます|かいます|とります|します|I meet a friend at the station.
+n5-l6-v12|にほんじんは まいにち （　）を たべます。|ごはん|ビール|おちゃ|みず|Japanese people eat rice every day.
+n5-l6-v13|７じに （　）を たべます。それから がっこうへ いきます。|あさごはん|ばんごはん|ひるごはん|おさけ|I eat breakfast at 7. Then I go to school.
+n5-l6-v14|１２じに しょくどうで （　）を たべます。|ひるごはん|あさごはん|ばんごはん|こうちゃ|I eat lunch in the cafeteria at 12.
+n5-l6-v15|よる ７じに かぞくと （　）を たべます。|ばんごはん|あさごはん|ひるごはん|ジュース|I eat dinner with my family at 7 p.m.
+n5-l6-v16|あさは いつも （　）と たまごを たべます。|パン|ビール|ジュース|おちゃ|I always eat bread and eggs in the morning.
+n5-l6-v17|スーパーで （　）を ６つ かいました。|たまご|みず|おさけ|こうちゃ|I bought six eggs at the supermarket.
+n5-l6-v18|わたしは （　）が すきです。ステーキを よく たべます。|にく|さかな|やさい|くだもの|I like meat. I often eat steak.
+n5-l6-v19|うみの ちかくの みせで （　）を たべました。|さかな|ぎゅうにゅう|ビール|こうちゃ|I ate fish at a shop near the sea.
+n5-l6-v20|トマトや キャベツは （　）です。|やさい|くだもの|にく|さかな|Tomatoes and cabbage are vegetables.
+n5-l6-v21|りんごや バナナは （　）です。|くだもの|やさい|にく|たまご|Apples and bananas are fruit.
+n5-l6-v22|あついですね。つめたい （　）を のみます。|みず|パン|にく|やさい|It's hot, isn't it. I'll drink cold water.
+n5-l6-v23|にほんの みどりの （　）は おいしいです。|おちゃ|ビール|ジュース|ぎゅうにゅう|Japanese green tea is delicious.
+n5-l6-v24|イギリスの ひとは よく （　）を のみます。|こうちゃ|パン|やさい|たまご|British people often drink black tea.
+n5-l6-v25|こどもは まいあさ （　）を のみます。|ぎゅうにゅう|たばこ|おさけ|ビール|Children drink milk every morning.
+n5-l6-v26|オレンジの （　）を ください。|ジュース|にく|やさい|たまご|Orange juice, please.
+n5-l6-v27|ドイツの （　）は ゆうめいです。|ビール|こうちゃ|ごはん|パン|German beer is famous.
+n5-l6-v28|わたしは （　）を のみません。おちゃを のみます。|おさけ|ごはん|パン|たまご|I don't drink alcohol. I drink tea.
+n5-l6-v29|ちちは （　）を すいません。|たばこ|てがみ|ビデオ|しゃしん|My father doesn't smoke.
+n5-l6-v30|にほんの ともだちに （　）を かきました。|てがみ|ビール|やさい|にわ|I wrote a letter to a Japanese friend.
+n5-l6-v31|あしたまでに （　）を かきます。|レポート|ジュース|サッカー|みせ|I'll write a report by tomorrow.
+n5-l6-v32|これは かぞくの （　）です。|しゃしん|しゅくだい|みず|にく|This is a photo of my family.
+n5-l6-v33|うちで えいがの （　）を みます。|ビデオ|てがみ|さかな|おちゃ|I watch a movie video at home.
+n5-l6-v34|あの （　）で ぎゅうにゅうを かいます。|みせ|しゅくだい|テニス|たまご|I buy milk at that shop.
+n5-l6-v35|うちの （　）に はなが あります。|にわ|ビール|レポート|ごはん|There are flowers in our garden.
+n5-l6-v36|こんばん にほんごの （　）を します。|しゅくだい|みせ|にく|ジュース|I'll do my Japanese homework tonight.
+n5-l6-v37|あした こうえんで （　）を しませんか。|テニス|てがみ|しゃしん|くだもの|Won't you play tennis in the park tomorrow?
+n5-l6-v38|ブラジルの （　）の チームは つよいです。|サッカー|こうちゃ|レポート|しゅくだい|Brazil's soccer team is strong.
+n5-l6-v39|４がつに こうえんで （　）を します。さくらが きれいです。|おはなみ|サッカー|しゅくだい|レポート|In April we view the cherry blossoms in the park. They're beautiful.
+n5-l6-v40|あした （　）を しますか。…きょうとへ いきます。|なに|だれ|どこ|いつ|What will you do tomorrow? – I'll go to Kyoto.
+n5-l6-v41|あした （　）に ひるごはんを たべませんか。|いっしょに|ちょっと|ときどき|それから|Won't you have lunch together tomorrow?
+n5-l6-v42|すみません、きょうは （　）…。|ちょっと|いつも|いっしょに|それから|Sorry, today is a little… (difficult).
+n5-l6-v43|わたしは （　）７じに おきます。まいにち おなじです。|いつも|ちょっと|なに|ええ|I always get up at 7. Every day is the same.
+n5-l6-v44|（　） えいがを みます。でも、あまり みません。|ときどき|いつも|いっしょに|なに|I sometimes watch movies. But not much.
+n5-l6-v45|ごはんを たべます。（　） テレビを みます。|それから|ちょっと|いつも|いっしょに|I eat. After that, I watch TV.
+n5-l6-v46|あした いっしょに いきませんか。…（　）、いきましょう。|ええ|いいえ|なに|ちょっと|Shall we go together tomorrow? – Yes, let's go.
+n5-l6-v47|いっしょに テニスを しませんか。…（　）。|いいですね|なんですか|わかりません|しつれいします|Won't you play tennis with me? – That sounds good.
+n5-l6-v48|じゃ、あした ２じに えきで あいましょう。…はい、（　）。|わかりました|いただきます|なんですか|すみません|Then let's meet at the station at 2 tomorrow. – OK, got it.
+n5-l6-v49|やまださん。…はい、（　）。|なんですか|いいですね|わかりました|じゃ、また|Mr. Yamada. – Yes, what is it?
+n5-l6-v50|きょうは ありがとう。（　）あした。|じゃ、また|いただきます|はじめまして|いいですね|Thanks for today. See you tomorrow.
+n5-l6-v51|マリアさんは （　）から きました。タコスが すきです。|メキシコ|ドイツ|イギリス|ブラジル|Maria came from Mexico. She likes tacos.
+n5-l7-v1|はさみで かみを （　）。|きります|おくります|かします|かけます|I cut paper with scissors.
+n5-l7-v2|くにの かぞくに にもつを （　）。|おくります|きります|かります|ならいます|I send a package to my family back home.
+n5-l7-v3|ははの ひに ははに はなを （　）。|あげます|もらいます|かります|ならいます|On Mother's Day I give my mother flowers.
+n5-l7-v4|たんじょうびに ちちに とけいを （　）。|もらいました|あげました|かしました|きりました|I received a watch from my father on my birthday.
+n5-l7-v5|ともだちに ほんを （　）。あした かえします。|かしました|もらいました|おしえました|きりました|I lent a book to a friend. They'll return it tomorrow.
+n5-l7-v6|としょかんで ほんを （　）。|かります|かします|あげます|おしえます|I borrow books from the library.
+n5-l7-v7|わたしは がっこうで えいごを （　）。せんせいです。|おしえます|ならいます|もらいます|かります|I teach English at a school. I'm a teacher.
+n5-l7-v8|にほんじんの せんせいに にほんごを （　）。|ならいます|おしえます|かします|おくります|I learn Japanese from a Japanese teacher.
+n5-l7-v9|よる くにの かぞくに でんわを （　）。|かけます|きります|かします|もらいます|At night I call my family back home.
+n5-l7-v10|にほんじんは （　）で すしを たべますか。|て|かみ|はさみ|はな|Do Japanese people eat sushi with their hands?
+n5-l7-v11|にほんじんは （　）で ごはんを たべます。|はし|はさみ|かみ|はな|Japanese people eat rice with chopsticks.
+n5-l7-v12|スープは （　）で のみます。|スプーン|はさみ|パンチ|かみ|I have soup with a spoon.
+n5-l7-v13|ステーキは （　）と フォークで たべます。|ナイフ|はし|パンチ|けしゴム|I eat steak with a knife and fork.
+n5-l7-v14|ナイフと （　）で ステーキを たべます。|フォーク|ホッチキス|はさみ|けしゴム|I eat steak with a knife and fork.
+n5-l7-v15|（　）で かみを きります。|はさみ|スプーン|けしゴム|おかね|I cut paper with scissors.
+n5-l7-v16|（　）で メールを かきます。|パソコン|はさみ|はし|スプーン|I write emails on my computer.
+n5-l7-v17|（　）で ははに でんわを かけます。|ケータイ|はし|かみ|けしゴム|I call my mother on my mobile.
+n5-l7-v18|ともだちに パソコンで （　）を おくりました。|メール|はし|はな|て|I sent my friend an email from my computer.
+n5-l7-v19|１がつ １にちに （　）を もらいました。|ねんがじょう|クリスマス|はさみ|スプーン|I received New Year's cards on January 1st.
+n5-l7-v20|（　）で かみに あなを あけます。|パンチ|スプーン|フォーク|はし|I make holes in paper with a hole punch.
+n5-l7-v21|（　）で かみを とめます。|ホッチキス|ナイフ|はし|フォーク|I fasten papers with a stapler.
+n5-l7-v22|ポスターを （　）で とめます。|セロテープ|スプーン|はし|ナイフ|I put up the poster with sticky tape.
+n5-l7-v23|えんぴつと （　）を かして ください。|けしゴム|フォーク|はし|ねんがじょう|Please lend me a pencil and an eraser.
+n5-l7-v24|この （　）に なまえを かいて ください。|かみ|て|はし|はな|Please write your name on this paper.
+n5-l7-v25|かのじょに あかい （　）を あげました。|はな|はし|て|パンチ|I gave her red flowers.
+n5-l7-v26|あたらしい しろい （　）を かいました。|シャツ|はし|メール|パソコン|I bought a new white shirt.
+n5-l7-v27|ともだちの たんじょうびに （　）を あげます。|プレゼント|はし|パンチ|て|I'll give a present for my friend's birthday.
+n5-l7-v28|ゆうびんきょくで （　）を おくります。|にもつ|て|クリスマス|ちち|I send a package at the post office.
+n5-l7-v29|ぎんこうで （　）を かります。|おかね|はな|て|はし|I borrow money from the bank.
+n5-l7-v30|えきで しんかんせんの （　）を かいました。|きっぷ|シャツ|はし|けしゴム|I bought a bullet train ticket at the station.
+n5-l7-v31|１２がつ ２５にちは （　）です。|クリスマス|ねんがじょう|プレゼント|パソコン|December 25th is Christmas.
+n5-l7-v32|これは わたしの （　）です。かいしゃいんです。|ちち|おとうさん|おかあさん|て|This is my father. He's a company employee.
+n5-l7-v33|わたしの （　）は せんせいです。|はは|おかあさん|おとうさん|はな|My mother is a teacher.
+n5-l7-v34|やまださんの （　）は いしゃですか。|おとうさん|ちち|はは|はし|Is Mr. Yamada's father a doctor?
+n5-l7-v35|たなかさんの （　）は やさしいですね。|おかあさん|はは|ちち|かみ|Ms. Tanaka's mother is kind, isn't she.
+n5-l7-v36|ひるごはんを たべましたか。…はい、（　） たべました。|もう|まだ|これから|いつも|Have you eaten lunch? – Yes, I already have.
+n5-l7-v37|しゅくだいを しましたか。…いいえ、（　）です。|まだ|もう|いつも|ちょっと|Have you done your homework? – No, not yet.
+n5-l7-v38|ばんごはんは もう たべましたか。…いいえ、（　） たべます。|これから|もう|いっしょに|ときどき|Have you had dinner yet? – No, I'm about to eat now.
+n5-l7-v39|あたらしい シャツですね。（　）。|すてきですね|いただきます|しつれいします|いらっしゃい|What a new shirt. It's lovely.
+n5-l7-v40|（　）。どうぞ おあがり ください。|いらっしゃい|いただきます|ごちそうさまでした|わかりました|Welcome. Please come in.
+n5-l7-v41|いらっしゃい。（　）。…おじゃまします。|どうぞ おあがり ください|ごちそうさまでした|いただきます|じゃ、また|Welcome. Please come in. – Thank you for having me.
+n5-l7-v42|へやに はいります。「（　）。」|しつれいします|いただきます|いいですね|すてきですね|I enter the room. "Excuse me."
+n5-l7-v43|コーヒーは （　）。…ありがとう ございます。|いかがですか|しつれいします|いただきます|わかりました|How about some coffee? – Thank you.
+n5-l7-v44|ごはんを たべます。「（　）。」|いただきます|ごちそうさまでした|しつれいします|いらっしゃい|Before eating: "Let's eat."
+n5-l7-v45|ごはんを たべました。「（　）。」|ごちそうさまでした|いただきます|いらっしゃい|いかがですか|After eating: "Thank you for the meal."
+n5-l7-v46|カルロスさんは （　）じんです。マドリードから きました。|スペイン|メキシコ|ドイツ|イギリス|Carlos is Spanish. He came from Madrid.
