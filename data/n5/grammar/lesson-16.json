@@ -1,0 +1,78 @@
+{
+ "lesson": 16,
+ "points": [
+  {
+   "id": "n5-l16-g1",
+   "pattern": "V1 て、V2 て、～",
+   "title": "Doing things in sequence",
+   "formation": "V1 て-form、V2 て-form、V3（final form）",
+   "explanation": "Join actions with the て-form to say they happen one after another. Only the last verb shows the tense (past, polite, etc.).",
+   "notes": ["Usually up to two or three verbs."],
+   "examples": [
+    {"ja": "朝 ジョギングを して、シャワーを 浴びて、会社へ 行きます。", "kana": "あさ ジョギングを して、シャワーを あびて、かいしゃへ いきます。", "en": "In the morning I go jogging, take a shower and go to work."},
+    {"ja": "きのう 神戸へ 行って、友達に 会って、ごはんを 食べました。", "kana": "きのう こうべへ いって、ともだちに あって、ごはんを たべました。", "en": "Yesterday I went to Kobe, met a friend and had dinner."}
+   ]
+  },
+  {
+   "id": "n5-l16-g2",
+   "pattern": "い-adj（～くて）、～",
+   "title": "Linking i-adjectives",
+   "formation": "い-adj: drop い + くて",
+   "explanation": "To join an い-adjective to another description, change the final い to くて: 安くて おいしい = cheap and tasty.",
+   "notes": ["いい → よくて."],
+   "examples": [
+    {"ja": "この 店は 安くて、おいしいです。", "kana": "この みせは やすくて、おいしいです。", "en": "This restaurant is cheap and tasty."},
+    {"ja": "アナさんの 部屋は 広くて、明るいです。", "kana": "アナさんの へやは ひろくて、あかるいです。", "en": "Ana's room is large and bright."}
+   ]
+  },
+  {
+   "id": "n5-l16-g3",
+   "pattern": "N／な-adj で、～",
+   "title": "Linking nouns and na-adjectives",
+   "formation": "N・な-adj + で、～",
+   "explanation": "For nouns and な-adjectives, use で to join them to the next description.",
+   "notes": ["Join descriptions that are both positive or both negative; use が for contrast (lesson 8)."],
+   "examples": [
+    {"ja": "奈良は 静かで、きれいな 町です。", "kana": "ならは しずかで、きれいな まちです。", "en": "Nara is a quiet, beautiful town."},
+    {"ja": "キムさんは 韓国人で、大学の 先生です。", "kana": "キムさんは かんこくじんで、だいがくの せんせいです。", "en": "Ms. Kim is Korean and a university teacher."}
+   ]
+  },
+  {
+   "id": "n5-l16-g4",
+   "pattern": "V1 て から、V2",
+   "title": "After doing V1, V2",
+   "formation": "V1 て-form + から、V2",
+   "explanation": "てから stresses that V2 happens only after V1 is finished.",
+   "notes": ["The tense is shown by V2."],
+   "examples": [
+    {"ja": "仕事が 終わって から、飲みに 行きます。", "kana": "しごとが おわって から、のみに いきます。", "en": "After work is over, I'll go for a drink."},
+    {"ja": "お金を 入れて から、ボタンを 押して ください。", "kana": "おかねを いれて から、ボタンを おして ください。", "en": "Please press the button after putting in the money."}
+   ]
+  },
+  {
+   "id": "n5-l16-g5",
+   "pattern": "N1 は N2 が adj",
+   "title": "N1 has (adj) N2",
+   "formation": "N1（topic）は + N2（part / feature）が + adj",
+   "explanation": "Use this to describe a feature of a person or thing: \"Tokyo has many people\", \"Ana has long hair\". N1 is the topic and N2 is the part being described.",
+   "notes": [],
+   "examples": [
+    {"ja": "大阪は 食べ物が おいしいです。", "kana": "おおさかは たべものが おいしいです。", "en": "Osaka has delicious food."},
+    {"ja": "アナさんは 髪が 長いです。", "kana": "アナさんは かみが ながいです。", "en": "Ana has long hair."},
+    {"ja": "田中さんは 背が 高いです。", "kana": "たなかさんは せが たかいです。", "en": "Mr. Tanaka is tall."}
+   ]
+  },
+  {
+   "id": "n5-l16-g6",
+   "pattern": "どうやって／どの N",
+   "title": "How (by what method)? / Which N?",
+   "formation": "どうやって + V か ／ どの + N",
+   "explanation": "どうやって asks how to do something or how to get somewhere. どの comes before a noun and asks \"which\" among three or more.",
+   "notes": ["どれ (lesson 8) stands alone; どの needs a noun."],
+   "examples": [
+    {"ja": "大学まで どうやって 行きますか。…駅から 3番の バスに 乗って、大学前で 降ります。", "kana": "だいがくまで どうやって いきますか。…えきから さんばんの バスに のって、だいがくまえで おります。", "en": "How do you get to the university? — Take the number 3 bus from the station and get off at the university stop."},
+    {"ja": "アナさんは どの 人ですか。…あの 赤い 服の 人です。", "kana": "アナさんは どの ひとですか。…あの あかい ふくの ひとです。", "en": "Which one is Ana? — That person in red clothes."}
+   ]
+  }
+ ]
+}

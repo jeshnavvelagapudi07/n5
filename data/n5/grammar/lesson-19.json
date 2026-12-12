@@ -1,0 +1,67 @@
+{
+ "lesson": 19,
+ "points": [
+  {
+   "id": "n5-l19-g1",
+   "pattern": "V た-form",
+   "title": "Making the た-form",
+   "formation": "Make the て-form, then change て → た and で → だ",
+   "explanation": "The た-form is the plain past. It is made exactly like the て-form, with た instead of て.",
+   "notes": ["行って → 行った, 飲んで → 飲んだ, 来て → 来た."],
+   "examples": [
+    {"ja": "書きます → 書いた、飲みます → 飲んだ、行きます → 行った", "kana": "かきます → かいた、のみます → のんだ、いきます → いった", "en": "write, drink, go (Group I)"},
+    {"ja": "食べます → 食べた、見ます → 見た", "kana": "たべます → たべた、みます → みた", "en": "eat, see (Group II)"},
+    {"ja": "します → した、来ます → 来た", "kana": "します → した、きます → きた", "en": "do, come (Group III)"}
+   ]
+  },
+  {
+   "id": "n5-l19-g2",
+   "pattern": "V た こと が あります",
+   "title": "have done (experience)",
+   "formation": "V た-form + こと が あります",
+   "explanation": "たことが あります talks about past experience: \"I have (ever) done…\". It is not used for things done recently or regularly.",
+   "notes": ["Negative: たことが ありません = have never done."],
+   "examples": [
+    {"ja": "富士山に 登った ことが あります。", "kana": "ふじさんに のぼった ことが あります。", "en": "I have climbed Mt. Fuji."},
+    {"ja": "すしを 食べた ことが ありますか。…いいえ、一度も ありません。", "kana": "すしを たべた ことが ありますか。…いいえ、いちども ありません。", "en": "Have you ever eaten sushi? — No, never."}
+   ]
+  },
+  {
+   "id": "n5-l19-g3",
+   "pattern": "V たり、V たり します",
+   "title": "do things like A and B",
+   "formation": "V1 た-form + り、V2 た-form + り + します",
+   "explanation": "This lists some typical actions as examples, out of several. The tense goes on the final します.",
+   "notes": ["Compare: て、て (lesson 16) lists actions in order; たり、たり gives examples in no particular order."],
+   "examples": [
+    {"ja": "日曜日は テニスを したり、映画を 見たり します。", "kana": "にちようびは テニスを したり、えいがを みたり します。", "en": "On Sundays I do things like play tennis and watch movies."},
+    {"ja": "きのうは 掃除したり、洗濯したり しました。", "kana": "きのうは そうじしたり、せんたくしたり しました。", "en": "Yesterday I did things like cleaning and laundry."}
+   ]
+  },
+  {
+   "id": "n5-l19-g4",
+   "pattern": "い-adj（～く）／な-adj に／N に なります",
+   "title": "become",
+   "formation": "い-adj: drop い + く なります ／ な-adj・N + に なります",
+   "explanation": "なります means \"become\": something changes into a new state.",
+   "notes": ["いい → よく なります."],
+   "examples": [
+    {"ja": "寒く なりましたね。", "kana": "さむく なりましたね。", "en": "It's got cold, hasn't it."},
+    {"ja": "日本語が 上手に なりました。", "kana": "にほんごが じょうずに なりました。", "en": "My Japanese has got better."},
+    {"ja": "妹は 来年 20歳に なります。", "kana": "いもうとは らいねん はたちに なります。", "en": "My younger sister will turn 20 next year."}
+   ]
+  },
+  {
+   "id": "n5-l19-g5",
+   "pattern": "そうですね",
+   "title": "Agreeing / taking a moment to think",
+   "formation": "そうですね（falling tone）",
+   "explanation": "そうですね shows you agree with what the other person said, or gives you a moment to think before answering: \"Yes, let me see…\".",
+   "notes": ["Different from そうですか (I see, lesson 2) and ね alone (lesson 4)."],
+   "examples": [
+    {"ja": "暑いですね。…そうですね。", "kana": "あついですね。…そうですね。", "en": "It's hot, isn't it. — Yes, it is."},
+    {"ja": "何が 食べたいですか。…そうですね。すしが 食べたいです。", "kana": "なにが たべたいですか。…そうですね。すしが たべたいです。", "en": "What do you want to eat? — Let me see… I'd like sushi."}
+   ]
+  }
+ ]
+}

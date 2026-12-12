@@ -1,0 +1,43 @@
+{
+ "lesson": 20,
+ "points": [
+  {
+   "id": "n5-l20-g1",
+   "pattern": "普通体（plain style）",
+   "title": "Polite style vs plain style",
+   "formation": "Verb: 行きます → 行く・行かない・行った・行かなかった ／ い-adj: 高いです → 高い・高くない・高かった・高くなかった ／ な-adj・N: 静かです → 静かだ・静かじゃ ない・静かだった・静かじゃ なかった",
+   "explanation": "Japanese has a polite style (です・ます) for people you don't know well or who are above you, and a plain style for family, close friends and in writing such as diaries or essays. Plain forms are the dictionary, ない, た and なかった forms. For nouns and な-adjectives, です becomes だ.",
+   "notes": ["Plain past negative: ない → なかった (行かなかった).", "In speech, だ is often dropped in questions: 元気？"],
+   "examples": [
+    {"ja": "あした 東京へ 行く。", "kana": "あした とうきょうへ いく。", "en": "I'm going to Tokyo tomorrow. (plain)"},
+    {"ja": "きのうは 忙しかった。", "kana": "きのうは いそがしかった。", "en": "I was busy yesterday. (plain)"},
+    {"ja": "今日は 休みだ。", "kana": "きょうは やすみだ。", "en": "Today is a day off. (plain)"}
+   ]
+  },
+  {
+   "id": "n5-l20-g2",
+   "pattern": "Plain-style conversation",
+   "title": "Talking casually",
+   "formation": "plain form + rising tone for questions ／ うん（yes）・ううん（no）",
+   "explanation": "In casual talk, questions usually drop か and use a rising tone. Particles like を, へ and が are often dropped. Yes is うん and no is ううん.",
+   "notes": ["Don't use the plain style with teachers, customers or people you've just met."],
+   "examples": [
+    {"ja": "コーヒー、飲む？…うん、飲む。", "kana": "コーヒー、のむ？…うん、のむ。", "en": "Want some coffee? — Yeah."},
+    {"ja": "あした 暇？…ううん、暇じゃ ない。", "kana": "あした ひま？…ううん、ひまじゃ ない。", "en": "Are you free tomorrow? — No, I'm not."},
+    {"ja": "その 映画、もう 見た？…ううん、まだ。", "kana": "その えいが、もう みた？…ううん、まだ。", "en": "Have you seen that movie yet? — No, not yet."}
+   ]
+  },
+  {
+   "id": "n5-l20-g3",
+   "pattern": "～けど",
+   "title": "…but (casual)",
+   "formation": "plain form + けど",
+   "explanation": "けど is the casual version of が (but). It also introduces a topic softly before a request or question.",
+   "notes": [],
+   "examples": [
+    {"ja": "この ラーメン、高いけど、おいしい。", "kana": "この ラーメン、たかいけど、おいしい。", "en": "This ramen is expensive, but it's good."},
+    {"ja": "あした 映画に 行くけど、いっしょに 行かない？", "kana": "あした えいがに いくけど、いっしょに いかない？", "en": "I'm going to a movie tomorrow — want to come?"}
+   ]
+  }
+ ]
+}

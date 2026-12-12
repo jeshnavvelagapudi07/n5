@@ -1,0 +1,80 @@
+{
+ "lesson": 18,
+ "points": [
+  {
+   "id": "n5-l18-g1",
+   "pattern": "V dictionary form",
+   "title": "Making the dictionary form",
+   "formation": "I: change the ます-stem's い-sound to う-sound（かき → かく）／ II: drop ます + る ／ III: する, 来る（くる）",
+   "explanation": "The dictionary form is the plain present form — the form you find in dictionaries. Group I changes the last stem sound from the \"i\" row to the \"u\" row.",
+   "notes": ["かいます → かう, まちます → まつ, とります → とる, のみます → のむ, いそぎます → いそぐ, はなします → はなす."],
+   "examples": [
+    {"ja": "書きます → 書く、飲みます → 飲む、待ちます → 待つ", "kana": "かきます → かく、のみます → のむ、まちます → まつ", "en": "write, drink, wait (Group I)"},
+    {"ja": "食べます → 食べる、見ます → 見る", "kana": "たべます → たべる、みます → みる", "en": "eat, see (Group II)"},
+    {"ja": "します → する、来ます → 来る", "kana": "します → する、きます → くる", "en": "do, come (Group III)"}
+   ]
+  },
+  {
+   "id": "n5-l18-g2",
+   "pattern": "N／V る こと が できます",
+   "title": "can (do)",
+   "formation": "N が できます ／ V dictionary form + こと が できます",
+   "explanation": "できます means \"can / be able to\" or \"be possible\". With a verb, add こと to the dictionary form to turn it into a noun.",
+   "notes": [],
+   "examples": [
+    {"ja": "アナさんは ピアノが できます。", "kana": "アナさんは ピアノが できます。", "en": "Ana can play the piano."},
+    {"ja": "わたしは 漢字を 読む ことが できます。", "kana": "わたしは かんじを よむ ことが できます。", "en": "I can read kanji."},
+    {"ja": "この 店で カードで 払う ことが できますか。", "kana": "この みせで カードで はらう ことが できますか。", "en": "Can I pay by card at this shop?"}
+   ]
+  },
+  {
+   "id": "n5-l18-g3",
+   "pattern": "趣味は V る こと です",
+   "title": "My hobby is …ing",
+   "formation": "趣味は + N ／ V dictionary form + こと + です",
+   "explanation": "Use the dictionary form + こと to describe a hobby as an activity.",
+   "notes": [],
+   "examples": [
+    {"ja": "わたしの 趣味は 写真を 撮る ことです。", "kana": "わたしの しゅみは しゃしんを とる ことです。", "en": "My hobby is taking photos."},
+    {"ja": "趣味は 何ですか。…音楽を 聞く ことです。", "kana": "しゅみは なんですか。…おんがくを きく ことです。", "en": "What's your hobby? — Listening to music."}
+   ]
+  },
+  {
+   "id": "n5-l18-g4",
+   "pattern": "V1 る／N の／quantity まえに、V2",
+   "title": "before…",
+   "formation": "V1 dictionary form + まえに ／ N の まえに ／ time period + まえに",
+   "explanation": "まえに means \"before\". The verb before まえに is always in the dictionary form, even when talking about the past. With a time period it means \"…ago\".",
+   "notes": [],
+   "examples": [
+    {"ja": "寝る まえに、本を 読みます。", "kana": "ねる まえに、ほんを よみます。", "en": "I read a book before going to bed."},
+    {"ja": "食事の まえに、手を 洗います。", "kana": "しょくじの まえに、てを あらいます。", "en": "I wash my hands before meals."},
+    {"ja": "3年 まえに、日本へ 来ました。", "kana": "さんねん まえに、にほんへ きました。", "en": "I came to Japan three years ago."}
+   ]
+  },
+  {
+   "id": "n5-l18-g5",
+   "pattern": "なかなか（＋ negative）",
+   "title": "not easily / hardly",
+   "formation": "なかなか + negative verb",
+   "explanation": "With a negative verb, なかなか means something doesn't happen as easily or as soon as expected.",
+   "notes": [],
+   "examples": [
+    {"ja": "日本では なかなか 馬を 見る ことが できません。", "kana": "にほんでは なかなか うまを みる ことが できません。", "en": "In Japan you hardly ever get to see horses."},
+    {"ja": "バスが なかなか 来ません。", "kana": "バスが なかなか きません。", "en": "The bus just isn't coming."}
+   ]
+  },
+  {
+   "id": "n5-l18-g6",
+   "pattern": "ぜひ",
+   "title": "by all means / really want to",
+   "formation": "ぜひ + たいです ／ て ください",
+   "explanation": "ぜひ strengthens a wish or a request: \"I really want to…\" / \"Please do…\".",
+   "notes": [],
+   "examples": [
+    {"ja": "ぜひ 北海道へ 行きたいです。", "kana": "ぜひ ほっかいどうへ いきたいです。", "en": "I'd really like to go to Hokkaido."},
+    {"ja": "ぜひ うちへ 遊びに 来て ください。", "kana": "ぜひ うちへ あそびに きて ください。", "en": "Please do come and visit us."}
+   ]
+  }
+ ]
+}

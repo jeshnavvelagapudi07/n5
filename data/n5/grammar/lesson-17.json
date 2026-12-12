@@ -1,0 +1,78 @@
+{
+ "lesson": 17,
+ "points": [
+  {
+   "id": "n5-l17-g1",
+   "pattern": "V ない-form",
+   "title": "Making the ない-form",
+   "formation": "I: change the ます-stem's い-sound to あ-sound + ない（い → わ）／ II: drop ます + ない ／ III: しない, 来ない（こない）",
+   "explanation": "The ない-form is the plain negative. Group I verbs change the last sound of the stem from the \"i\" row to the \"a\" row; stems ending in い become わ.",
+   "notes": ["かいます → かわない, かきます → かかない, まちます → またない, のみます → のまない, かえります → かえらない.", "Exception: あります → ない."],
+   "examples": [
+    {"ja": "書きます → 書かない、飲みます → 飲まない、買います → 買わない", "kana": "かきます → かかない、のみます → のまない、かいます → かわない", "en": "write, drink, buy (Group I)"},
+    {"ja": "食べます → 食べない、見ます → 見ない", "kana": "たべます → たべない、みます → みない", "en": "eat, see (Group II)"},
+    {"ja": "します → しない、来ます → 来ない", "kana": "します → しない、きます → こない", "en": "do, come (Group III)"}
+   ]
+  },
+  {
+   "id": "n5-l17-g2",
+   "pattern": "V ないで ください",
+   "title": "Please don't…",
+   "formation": "V ない-form + で ください",
+   "explanation": "ないで ください asks someone not to do something, often with a reason or out of consideration.",
+   "notes": [],
+   "examples": [
+    {"ja": "ここで 写真を 撮らないで ください。", "kana": "ここで しゃしんを とらないで ください。", "en": "Please don't take photos here."},
+    {"ja": "わたしは 元気ですから、心配しないで ください。", "kana": "わたしは げんきですから、しんぱいしないで ください。", "en": "I'm fine, so please don't worry."}
+   ]
+  },
+  {
+   "id": "n5-l17-g3",
+   "pattern": "V なければ なりません",
+   "title": "must…",
+   "formation": "V ない-form: drop い + ければ なりません",
+   "explanation": "なければ なりません means \"must / have to\", regardless of what the speaker wants.",
+   "notes": ["行かない → 行かなければ なりません."],
+   "examples": [
+    {"ja": "あした 病院へ 行かなければ なりません。", "kana": "あした びょういんへ いかなければ なりません。", "en": "I have to go to the hospital tomorrow."},
+    {"ja": "毎日 薬を 飲まなければ なりません。", "kana": "まいにち くすりを のまなければ なりません。", "en": "I have to take medicine every day."}
+   ]
+  },
+  {
+   "id": "n5-l17-g4",
+   "pattern": "V なくても いいです",
+   "title": "don't have to…",
+   "formation": "V ない-form: drop い + くても いいです",
+   "explanation": "なくても いいです means \"you don't have to / it's OK not to\". It is the answer to なければ なりませんか when the answer is no.",
+   "notes": [],
+   "examples": [
+    {"ja": "あしたは 来なくても いいです。", "kana": "あしたは こなくても いいです。", "en": "You don't have to come tomorrow."},
+    {"ja": "名前を 書かなければ なりませんか。…いいえ、書かなくても いいです。", "kana": "なまえを かかなければ なりませんか。…いいえ、かかなくても いいです。", "en": "Do I have to write my name? — No, you don't have to."}
+   ]
+  },
+  {
+   "id": "n5-l17-g5",
+   "pattern": "N（object）は",
+   "title": "Making the object the topic",
+   "formation": "N を V → N は V",
+   "explanation": "When you want to talk about the object as the topic, move it to the front and replace を with は.",
+   "notes": [],
+   "examples": [
+    {"ja": "荷物は ここに 置かないで ください。", "kana": "にもつは ここに おかないで ください。", "en": "Please don't leave your luggage here."},
+    {"ja": "昼ごはんは 会社の 食堂で 食べます。", "kana": "ひるごはんは かいしゃの しょくどうで たべます。", "en": "Lunch, I eat in the company cafeteria."}
+   ]
+  },
+  {
+   "id": "n5-l17-g6",
+   "pattern": "N（time）までに V",
+   "title": "by (a deadline)",
+   "formation": "time + までに + V",
+   "explanation": "までに gives a deadline: the action happens before or at that time. まで (lesson 4) means \"until\" and describes something that continues.",
+   "notes": ["まで: 5時まで 働きます (work until 5).  までに: 5時までに 帰ります (be back by 5)."],
+   "examples": [
+    {"ja": "金曜日までに レポートを 出さなければ なりません。", "kana": "きんようびまでに レポートを ださなければ なりません。", "en": "I have to hand in my report by Friday."},
+    {"ja": "10時までに 帰って ください。", "kana": "じゅうじまでに かえって ください。", "en": "Please be home by ten."}
+   ]
+  }
+ ]
+}
