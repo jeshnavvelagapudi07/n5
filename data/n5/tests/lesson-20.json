@@ -1,0 +1,15 @@
+{
+ "lesson": 20,
+ "questions": [
+  {"id": "n5-l20-q1", "type": "grammar", "grammar": ["n5-l20-g1"], "q": "あした 東京へ（　）。（plain style）", "choices": ["行くだ", "行きだ", "行きる", "行く"], "answer": 3, "why": "Plain form of 行きます = 行く.", "shuffled": true},
+  {"id": "n5-l20-q2", "type": "grammar", "grammar": ["n5-l20-g1"], "q": "きのうは（　）。（plain style）", "choices": ["忙しいだった", "忙しだった", "忙しかった", "忙しかっただ"], "answer": 2, "why": "い-adjective plain past: 忙しかった (no だ).", "shuffled": true},
+  {"id": "n5-l20-q3", "type": "grammar", "grammar": ["n5-l20-g1"], "q": "今日は 休み（　）。（plain style）", "choices": ["だ", "な", "い", "く"], "answer": 0, "why": "Noun + です → noun + だ in plain style.", "shuffled": true},
+  {"id": "n5-l20-q4", "type": "grammar", "grammar": ["n5-l20-g1"], "q": "わたしは お酒を 飲ま（　）。（plain style）", "choices": ["じゃない", "ない", "くない", "なかっただ"], "answer": 1, "why": "Plain negative of 飲みます: 飲まない.", "shuffled": true},
+  {"id": "n5-l20-q5", "type": "grammar", "grammar": ["n5-l20-g2"], "q": "コーヒー、飲む？…（　）、飲む。", "choices": ["ううん", "うん", "ちがう", "いいえ"], "answer": 1, "why": "Casual yes: うん.", "shuffled": true},
+  {"id": "n5-l20-q6", "type": "grammar", "grammar": ["n5-l20-g3"], "q": "この ラーメン、高い（　）、おいしい。", "choices": ["と", "まで", "けど", "から"], "answer": 2, "why": "けど = but (casual).", "shuffled": true},
+  {"id": "n5-l20-q7", "type": "order", "grammar": ["n5-l20-g1"], "q": "あした 友達 ＿＿ ＿＿ ★ ＿＿。", "pieces": ["映画", "を", "見る", "と"], "order": [3, 0, 1, 2], "star": 2, "why": "あした 友達 と 映画 を 見る。", "shuffled": true},
+  {"id": "n5-l20-q8", "type": "order", "grammar": ["n5-l20-g3"], "q": "あした 映画に ＿＿ ＿＿ ★ ＿＿？", "pieces": ["けど、", "行かない", "いっしょに", "行く"], "order": [3, 0, 2, 1], "star": 2, "why": "あした 映画に 行く けど、 いっしょに 行かない？", "shuffled": true},
+  {"id": "n5-l20-q9", "type": "vocab", "grammar": [], "q": "ことばの いみを じしょで（　）。", "choices": ["いります", "しゅうりします", "なります", "しらべます"], "answer": 3, "why": "Look up a word: しらべます.", "shuffled": true},
+  {"id": "n5-l20-q10", "type": "vocab", "grammar": [], "q": "とけいが こわれました。（　）して ください。", "choices": ["よやく", "せんたく", "そうじ", "しゅうり"], "answer": 3, "why": "Something broken → repair: しゅうりします.", "shuffled": true}
+ ]
+}

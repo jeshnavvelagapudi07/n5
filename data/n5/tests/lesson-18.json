@@ -1,0 +1,15 @@
+{
+ "lesson": 18,
+ "questions": [
+  {"id": "n5-l18-q1", "type": "grammar", "grammar": ["n5-l18-g2"], "q": "わたしは 漢字を 読む（　）が できます。", "choices": ["もの", "まえ", "とき", "こと"], "answer": 3, "why": "Dictionary form + こと が できます = can do.", "shuffled": true},
+  {"id": "n5-l18-q2", "type": "grammar", "grammar": ["n5-l18-g4"], "q": "寝る（　）、本を 読みます。", "choices": ["まえが", "まえで", "まえに", "まえを"], "answer": 2, "why": "Before: dictionary form + まえに.", "shuffled": true},
+  {"id": "n5-l18-q3", "type": "grammar", "grammar": ["n5-l18-g3", "n5-l18-g1"], "q": "わたしの 趣味は 写真を（　）ことです。", "choices": ["撮る", "撮り", "撮って", "撮ります"], "answer": 0, "why": "こと follows the dictionary form: 撮る こと.", "shuffled": true},
+  {"id": "n5-l18-q4", "type": "grammar", "grammar": ["n5-l18-g4"], "q": "食事（　）まえに、手を 洗います。", "choices": ["の", "に", "を", "が"], "answer": 0, "why": "Noun + の + まえに.", "shuffled": true},
+  {"id": "n5-l18-q5", "type": "grammar", "grammar": ["n5-l18-g5"], "q": "バスが（　）来ません。", "choices": ["とても", "よく", "なかなか", "たくさん"], "answer": 2, "why": "なかなか + negative = not easily / just won't.", "shuffled": true},
+  {"id": "n5-l18-q6", "type": "grammar", "grammar": ["n5-l18-g6"], "q": "（　）うちへ 遊びに 来て ください。", "choices": ["なかなか", "ぜひ", "あまり", "全然"], "answer": 1, "why": "ぜひ strengthens an invitation: please do come.", "shuffled": true},
+  {"id": "n5-l18-q7", "type": "order", "grammar": ["n5-l18-g2"], "q": "この 店で ＿＿ ＿＿ ★ ＿＿。", "pieces": ["カードで", "できますか", "ことが", "払う"], "order": [0, 3, 2, 1], "star": 2, "why": "この 店で カードで 払う ことが できますか。", "shuffled": true},
+  {"id": "n5-l18-q8", "type": "order", "grammar": ["n5-l18-g4"], "q": "3年 ＿＿ ＿＿ ★ ＿＿。", "pieces": ["まえに", "日本", "へ", "来ました"], "order": [0, 1, 2, 3], "star": 2, "why": "3年 まえに 日本 へ 来ました。 — I came to Japan three years ago.", "shuffled": true},
+  {"id": "n5-l18-q9", "type": "vocab", "grammar": [], "q": "アナさんは ピアノを（　）ことが できます。", "choices": ["うたう", "ひく", "すてる", "あらう"], "answer": 1, "why": "Play the piano: ピアノを ひく.", "shuffled": true},
+  {"id": "n5-l18-q10", "type": "vocab", "grammar": [], "q": "ホテルを（　）しました。来週 とまります。", "choices": ["うんてん", "ざんぎょう", "けんがく", "よやく"], "answer": 3, "why": "Book a hotel: よやくします.", "shuffled": true}
+ ]
+}

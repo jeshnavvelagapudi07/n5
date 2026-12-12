@@ -1,0 +1,15 @@
+{
+ "lesson": 17,
+ "questions": [
+  {"id": "n5-l17-q1", "type": "grammar", "grammar": ["n5-l17-g2"], "q": "ここで 写真を 撮ら（　）ください。", "choices": ["なければ", "ない", "なくて", "ないで"], "answer": 3, "why": "Please don't: ない-form + で ください.", "shuffled": true},
+  {"id": "n5-l17-q2", "type": "grammar", "grammar": ["n5-l17-g3"], "q": "あした 病院へ 行か（　）なりません。", "choices": ["なくても", "なければ", "ない", "ないで"], "answer": 1, "why": "Must: なければ なりません.", "shuffled": true},
+  {"id": "n5-l17-q3", "type": "grammar", "grammar": ["n5-l17-g4"], "q": "あしたは 来（　）いいです。", "choices": ["なければ", "なくても", "ないで", "ない"], "answer": 1, "why": "Don't have to: なくても いいです.", "shuffled": true},
+  {"id": "n5-l17-q4", "type": "grammar", "grammar": ["n5-l17-g6"], "q": "金曜日（　）レポートを 出して ください。", "choices": ["ごろ", "までに", "まで", "から"], "answer": 1, "why": "A deadline: までに (by).", "shuffled": true},
+  {"id": "n5-l17-q5", "type": "grammar", "grammar": ["n5-l17-g5"], "q": "荷物（　）ここに 置かないで ください。", "choices": ["と", "へ", "は", "で"], "answer": 2, "why": "The object becomes the topic: 荷物は.", "shuffled": true},
+  {"id": "n5-l17-q6", "type": "grammar", "grammar": ["n5-l17-g1", "n5-l17-g3"], "q": "毎日 薬を（　）なりません。", "choices": ["飲みなければ", "飲むなければ", "飲まないければ", "飲まなければ"], "answer": 3, "why": "飲む → 飲まない → 飲まなければ.", "shuffled": true},
+  {"id": "n5-l17-q7", "type": "order", "grammar": ["n5-l17-g3"], "q": "あした ＿＿ ＿＿ ★ ＿＿。", "pieces": ["へ", "病院", "なりません", "行かなければ"], "order": [1, 0, 3, 2], "star": 2, "why": "あした 病院 へ 行かなければ なりません。", "shuffled": true},
+  {"id": "n5-l17-q8", "type": "order", "grammar": ["n5-l17-g4"], "q": "名前を ＿＿ ＿＿ ★ ＿＿。", "pieces": ["いい", "です", "書かなくて", "も"], "order": [2, 3, 0, 1], "star": 2, "why": "名前を 書かなくて も いい です。", "shuffled": true},
+  {"id": "n5-l17-q9", "type": "vocab", "grammar": [], "q": "パスポートを（　）。どこにも ありません。", "choices": ["かえしました", "なくしました", "おぼえました", "はらいました"], "answer": 1, "why": "It's nowhere to be found: なくしました (lost).", "shuffled": true},
+  {"id": "n5-l17-q10", "type": "vocab", "grammar": [], "q": "かぜですね。この くすりを（　）ください。", "choices": ["かけて", "のんで", "たべて", "いれて"], "answer": 1, "why": "Medicine is taken with のみます.", "shuffled": true}
+ ]
+}
