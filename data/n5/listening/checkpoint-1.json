@@ -1,0 +1,280 @@
+{
+ "set": "checkpoint-1",
+ "uptoLesson": 5,
+ "items": [
+  {
+   "id": "n5-cp1-l1",
+   "type": "task",
+   "intro": {
+    "ja": "男の人と 女の人が 話して います。男の人は 何時に 駅へ 行きますか。",
+    "kana": "おとこの ひとと おんなの ひとが はなして います。おとこの ひとは なんじに えきへ いきますか。"
+   },
+   "script": [
+    {
+     "speaker": "F",
+     "ja": "あした 京都へ 行きますね。何時の 電車ですか。",
+     "kana": "あした きょうとへ いきますね。なんじの でんしゃですか。"
+    },
+    {
+     "speaker": "M",
+     "ja": "9時半の 電車です。",
+     "kana": "くじはんの でんしゃです。"
+    },
+    {
+     "speaker": "F",
+     "ja": "駅まで 何で 行きますか。",
+     "kana": "えきまで なんで いきますか。"
+    },
+    {
+     "speaker": "M",
+     "ja": "バスで 行きます。駅へ 9時に 行きます。",
+     "kana": "バスで いきます。えきへ くじに いきます。"
+    }
+   ],
+   "question": {
+    "ja": "男の人は 何時に 駅へ 行きますか。",
+    "kana": "おとこの ひとは なんじに えきへ いきますか。"
+   },
+   "choices": [
+    "8時50分",
+    "8時半",
+    "9時半",
+    "9時"
+   ],
+   "answer": 3,
+   "en": "The train is at 9:30, but he goes to the station at 9.",
+   "why": "駅へ 9時に 行きます. 9時半 is the train time.",
+   "shuffled": true
+  },
+  {
+   "id": "n5-cp1-l2",
+   "type": "task",
+   "intro": {
+    "ja": "店で 男の人と 店の 人が 話して います。男の人の 傘は いくらですか。",
+    "kana": "みせで おとこの ひとと みせの ひとが はなして います。おとこの ひとの かさは いくらですか。"
+   },
+   "script": [
+    {
+     "speaker": "M",
+     "ja": "すみません、この 傘は いくらですか。",
+     "kana": "すみません、この かさは いくらですか。"
+    },
+    {
+     "speaker": "F",
+     "ja": "1,500円です。",
+     "kana": "せんごひゃくえんです。"
+    },
+    {
+     "speaker": "M",
+     "ja": "その 傘は？",
+     "kana": "その かさは？"
+    },
+    {
+     "speaker": "F",
+     "ja": "それは 2,800円です。",
+     "kana": "それは にせんはっぴゃくえんです。"
+    },
+    {
+     "speaker": "M",
+     "ja": "そうですか。じゃ、この 傘を ください。",
+     "kana": "そうですか。じゃ、この かさを ください。"
+    }
+   ],
+   "question": {
+    "ja": "男の人の 傘は いくらですか。",
+    "kana": "おとこの ひとの かさは いくらですか。"
+   },
+   "choices": [
+    "2,800円",
+    "1,800円",
+    "2,500円",
+    "1,500円"
+   ],
+   "answer": 3,
+   "en": "He asks about two umbrellas and takes the first one (1,500 yen).",
+   "why": "この 傘を ください — この 傘 is the 1,500-yen one.",
+   "shuffled": true
+  },
+  {
+   "id": "n5-cp1-l3",
+   "type": "point",
+   "intro": {
+    "ja": "女の人と 男の人が 話して います。男の人は 今週 何曜日が 休みですか。",
+    "kana": "おんなの ひとと おとこの ひとが はなして います。おとこの ひとは こんしゅう なんようびが やすみですか。"
+   },
+   "script": [
+    {
+     "speaker": "F",
+     "ja": "田中さん、会社の 休みは 何曜日ですか。",
+     "kana": "たなかさん、かいしゃの やすみは なんようびですか。"
+    },
+    {
+     "speaker": "M",
+     "ja": "土曜日と 日曜日です。",
+     "kana": "どようびと にちようびです。"
+    },
+    {
+     "speaker": "F",
+     "ja": "じゃ、あしたは 休みですね。",
+     "kana": "じゃ、あしたは やすみですね。"
+    },
+    {
+     "speaker": "M",
+     "ja": "いいえ、あしたの 土曜日は 休みじゃ ありません。働きます。",
+     "kana": "いいえ、あしたの どようびは やすみじゃ ありません。はたらきます。"
+    }
+   ],
+   "question": {
+    "ja": "男の人は 今週 何曜日が 休みですか。",
+    "kana": "おとこの ひとは こんしゅう なんようびが やすみですか。"
+   },
+   "choices": [
+    "土曜日と 日曜日",
+    "土曜日",
+    "金曜日",
+    "日曜日"
+   ],
+   "answer": 3,
+   "en": "His days off are usually Saturday and Sunday, but he works this Saturday.",
+   "why": "あしたの 土曜日は 休みじゃ ありません → only Sunday.",
+   "shuffled": true
+  },
+  {
+   "id": "n5-cp1-l4",
+   "type": "point",
+   "intro": {
+    "ja": "男の人と 女の人が 話して います。女の人の 誕生日は いつですか。",
+    "kana": "おとこの ひとと おんなの ひとが はなして います。おんなの ひとの たんじょうびは いつですか。"
+   },
+   "script": [
+    {
+     "speaker": "M",
+     "ja": "アナさんの 誕生日は いつですか。",
+     "kana": "アナさんの たんじょうびは いつですか。"
+    },
+    {
+     "speaker": "F",
+     "ja": "7月 8日です。",
+     "kana": "しちがつ ようかです。"
+    },
+    {
+     "speaker": "M",
+     "ja": "7月 4日ですか。",
+     "kana": "しちがつ よっかですか。"
+    },
+    {
+     "speaker": "F",
+     "ja": "いいえ、8日です。",
+     "kana": "いいえ、ようかです。"
+    }
+   ],
+   "question": {
+    "ja": "女の人の 誕生日は いつですか。",
+    "kana": "おんなの ひとの たんじょうびは いつですか。"
+   },
+   "choices": [
+    "4月 8日",
+    "7月 8日",
+    "7月 4日",
+    "8月 7日"
+   ],
+   "answer": 1,
+   "en": "Her birthday is July 8th (ようか), not the 4th (よっか).",
+   "why": "ようか = 8th; よっか = 4th.",
+   "shuffled": true
+  },
+  {
+   "id": "n5-cp1-l5",
+   "type": "expression",
+   "situation": {
+    "ja": "朝、会社の 人に 会いました。何と 言いますか。",
+    "kana": "あさ、かいしゃの ひとに あいました。なんと いいますか。",
+    "en": "In the morning you meet a colleague. What do you say?"
+   },
+   "script": [],
+   "choices": [
+    "おはよう ございます。",
+    "おやすみなさい。",
+    "こんばんは。"
+   ],
+   "answer": 0,
+   "why": "Morning greeting: おはよう ございます.",
+   "shuffled": true
+  },
+  {
+   "id": "n5-cp1-l6",
+   "type": "expression",
+   "situation": {
+    "ja": "友達に お土産を あげます。何と 言いますか。",
+    "kana": "ともだちに おみやげを あげます。なんと いいますか。",
+    "en": "You give a friend a souvenir. What do you say?"
+   },
+   "script": [],
+   "choices": [
+    "いただきます。",
+    "これ、どうぞ。",
+    "ありがとう ございます。"
+   ],
+   "answer": 1,
+   "why": "When offering something: どうぞ.",
+   "shuffled": true
+  },
+  {
+   "id": "n5-cp1-l7",
+   "type": "response",
+   "script": [
+    {
+     "speaker": "M",
+     "ja": "お国は どちらですか。",
+     "kana": "おくには どちらですか。"
+    }
+   ],
+   "choices": [
+    "3階です。",
+    "インドです。",
+    "1,000円です。"
+   ],
+   "answer": 1,
+   "why": "お国は どちら = which country.",
+   "shuffled": true
+  },
+  {
+   "id": "n5-cp1-l8",
+   "type": "response",
+   "script": [
+    {
+     "speaker": "F",
+     "ja": "あしたも 来ますか。",
+     "kana": "あしたも きますか。"
+    }
+   ],
+   "choices": [
+    "はい、行きました。",
+    "いいえ、来ませんでした。",
+    "はい、来ます。"
+   ],
+   "answer": 2,
+   "why": "A question about tomorrow needs a non-past answer: 来ます.",
+   "shuffled": true
+  },
+  {
+   "id": "n5-cp1-l9",
+   "type": "response",
+   "script": [
+    {
+     "speaker": "M",
+     "ja": "失礼ですが、お名前は？",
+     "kana": "しつれいですが、おなまえは？"
+    }
+   ],
+   "choices": [
+    "ラジです。",
+    "インドの 車です。",
+    "25歳です。"
+   ],
+   "answer": 0,
+   "why": "お名前は？ asks your name.",
+   "shuffled": true
+  }
+ ]
+}

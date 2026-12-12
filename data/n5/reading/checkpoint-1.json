@@ -1,0 +1,243 @@
+{
+ "set": "checkpoint-1",
+ "uptoLesson": 5,
+ "passages": [
+  {
+   "id": "n5-cp1-r1",
+   "type": "text-grammar",
+   "title": "じこしょうかい",
+   "text": [
+    "はじめまして。わたし［１］アナです。ブラジル［２］来ました。東京大学の 学生です。",
+    "毎朝 7時［３］起きます。大学は 9時から 4時［４］です。",
+    "日曜日 友達［５］京都へ 行きます。どうぞ よろしく。"
+   ],
+   "kana": [
+    "はじめまして。わたし［１］アナです。ブラジル［２］きました。とうきょうだいがくの がくせいです。",
+    "まいあさ しちじ［３］おきます。だいがくは くじから よじ［４］です。",
+    "にちようび ともだち［５］きょうとへ いきます。どうぞ よろしく。"
+   ],
+   "en": [
+    "Nice to meet you. I'm Ana. I came from Brazil. I'm a student at the University of Tokyo.",
+    "I get up at 7 every morning. University is from 9 to 4.",
+    "On Sunday I'm going to Kyoto with a friend. Nice to meet you."
+   ],
+   "questions": [
+    {
+     "id": "n5-cp1-r1-q1",
+     "q": "［１］",
+     "choices": [
+      "で",
+      "を",
+      "は",
+      "に"
+     ],
+     "answer": 2,
+     "why": "Topic marker: わたしは.",
+     "shuffled": true
+    },
+    {
+     "id": "n5-cp1-r1-q2",
+     "q": "［２］",
+     "choices": [
+      "を",
+      "まで",
+      "から",
+      "の"
+     ],
+     "answer": 2,
+     "why": "Came from Brazil: ブラジルから.",
+     "shuffled": true
+    },
+    {
+     "id": "n5-cp1-r1-q3",
+     "q": "［３］",
+     "choices": [
+      "で",
+      "に",
+      "を",
+      "と"
+     ],
+     "answer": 1,
+     "why": "Clock time + に.",
+     "shuffled": true
+    },
+    {
+     "id": "n5-cp1-r1-q4",
+     "q": "［４］",
+     "choices": [
+      "へ",
+      "から",
+      "と",
+      "まで"
+     ],
+     "answer": 3,
+     "why": "9時から 4時まで = from 9 to 4.",
+     "shuffled": true
+    },
+    {
+     "id": "n5-cp1-r1-q5",
+     "q": "［５］",
+     "choices": [
+      "が",
+      "と",
+      "を",
+      "で"
+     ],
+     "answer": 1,
+     "why": "With a friend: 友達と.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n5-cp1-r2",
+   "type": "short",
+   "title": "メモ",
+   "text": [
+    "アナさん",
+    "きょう わたしは 3時に 銀行へ 行きます。4時半に 会社へ 帰ります。5時から 6時まで 会議です。",
+    "田中"
+   ],
+   "kana": [
+    "アナさん",
+    "きょう わたしは さんじに ぎんこうへ いきます。よじはんに かいしゃへ かえります。ごじから ろくじまで かいぎです。",
+    "たなか"
+   ],
+   "en": [
+    "Ana,",
+    "Today I'm going to the bank at 3. I'll be back at the office at 4:30. The meeting is from 5 to 6.",
+    "Tanaka"
+   ],
+   "questions": [
+    {
+     "id": "n5-cp1-r2-q1",
+     "q": "田中さんは 何時に 会社へ 帰りますか。",
+     "choices": [
+      "3時",
+      "4時半",
+      "6時",
+      "5時"
+     ],
+     "answer": 1,
+     "why": "4時半に 会社へ 帰ります.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n5-cp1-r3",
+   "type": "short",
+   "title": "にちようび",
+   "text": [
+    "きのうは 日曜日でした。わたしは 友達と 電車で 大阪へ 行きました。大阪城と デパートへ 行きました。9時に うちへ 帰りました。"
+   ],
+   "kana": [
+    "きのうは にちようびでした。わたしは ともだちと でんしゃで おおさかへ いきました。おおさかじょうと デパートへ いきました。くじに うちへ かえりました。"
+   ],
+   "en": [
+    "Yesterday was Sunday. I went to Osaka by train with a friend. We went to Osaka Castle and a department store. I got home at nine."
+   ],
+   "questions": [
+    {
+     "id": "n5-cp1-r3-q1",
+     "q": "「わたし」は きのう だれと 大阪へ 行きましたか。",
+     "choices": [
+      "先生",
+      "家族",
+      "友達",
+      "ひとり"
+     ],
+     "answer": 2,
+     "why": "友達と 電車で 大阪へ 行きました.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n5-cp1-r4",
+   "type": "mid",
+   "title": "わたしの 毎日",
+   "text": [
+    "わたしは キムです。韓国から 来ました。去年の 4月に 日本へ 来ました。今 東京の 日本語学校の 学生です。",
+    "毎日 9時から 12時まで 日本語を 勉強します。午後は 2時から 6時まで 働きます。土曜日と 日曜日は 休みです。",
+    "来週の 日曜日、クラスの 友達と 鎌倉へ 行きます。電車じゃ ありません。バスで 行きます。"
+   ],
+   "kana": [
+    "わたしは キムです。かんこくから きました。きょねんの しがつに にほんへ きました。いま とうきょうの にほんごがっこうの がくせいです。",
+    "まいにち くじから じゅうにじまで にほんごを べんきょうします。ごごは にじから ろくじまで はたらきます。どようびと にちようびは やすみです。",
+    "らいしゅうの にちようび、クラスの ともだちと かまくらへ いきます。でんしゃじゃ ありません。バスで いきます。"
+   ],
+   "en": [
+    "I'm Kim. I came from Korea. I came to Japan in April last year. Now I'm a student at a Japanese language school in Tokyo.",
+    "Every day I study Japanese from 9 to 12. In the afternoon I work from 2 to 6. Saturdays and Sundays are my days off.",
+    "Next Sunday I'm going to Kamakura with friends from my class. Not by train — we're going by bus."
+   ],
+   "questions": [
+    {
+     "id": "n5-cp1-r4-q1",
+     "q": "キムさんは いつ 日本へ 来ましたか。",
+     "choices": [
+      "来週の 日曜日",
+      "今年の 4月",
+      "去年の 4月",
+      "去年の 9月"
+     ],
+     "answer": 2,
+     "why": "去年の 4月に 日本へ 来ました.",
+     "shuffled": true
+    },
+    {
+     "id": "n5-cp1-r4-q2",
+     "q": "キムさんは 来週の 日曜日 何で 鎌倉へ 行きますか。",
+     "choices": [
+      "歩いて",
+      "車",
+      "電車",
+      "バス"
+     ],
+     "answer": 3,
+     "why": "電車じゃ ありません。バスで 行きます.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n5-cp1-r5",
+   "type": "info",
+   "title": "図書館の 時間",
+   "text": [
+    "さくら市 図書館",
+    "月曜日：休み",
+    "火曜日～金曜日：午前 9時～午後 7時",
+    "土曜日・日曜日：午前 9時～午後 5時"
+   ],
+   "kana": [
+    "さくらし としょかん",
+    "げつようび：やすみ",
+    "かようび～きんようび：ごぜん くじ～ごご しちじ",
+    "どようび・にちようび：ごぜん くじ～ごご ごじ"
+   ],
+   "en": [
+    "Sakura City Library",
+    "Monday: closed",
+    "Tuesday–Friday: 9 a.m.–7 p.m.",
+    "Saturday & Sunday: 9 a.m.–5 p.m."
+   ],
+   "questions": [
+    {
+     "id": "n5-cp1-r5-q1",
+     "q": "アナさんは 日曜日の 午後 図書館へ 行きます。図書館は 何時までですか。",
+     "choices": [
+      "午後 5時",
+      "午前 9時",
+      "午後 7時",
+      "休みです"
+     ],
+     "answer": 0,
+     "why": "土曜日・日曜日：～午後 5時.",
+     "shuffled": true
+    }
+   ]
+  }
+ ]
+}
