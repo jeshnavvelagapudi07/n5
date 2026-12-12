@@ -1,0 +1,15 @@
+{
+ "lesson": 3,
+ "questions": [
+  {"id": "n5-l3-q1", "type": "grammar", "grammar": ["n5-l3-g2"], "q": "トイレは（　）です。", "choices": ["だれ", "あそこ", "あれ", "あの"], "answer": 1, "why": "A place word is needed: トイレは あそこです (The toilet is over there).", "shuffled": true},
+  {"id": "n5-l3-q2", "type": "grammar", "grammar": ["n5-l3-g3"], "q": "受付は（　）ですか。…1階です。", "choices": ["だれ", "どこ", "いくら", "何"], "answer": 1, "why": "The answer is a place, so ask どこ (where).", "shuffled": true},
+  {"id": "n5-l3-q3", "type": "grammar", "grammar": ["n5-l3-g3"], "q": "お国は（　）ですか。…インドです。", "choices": ["何", "どちら", "いくら", "だれ"], "answer": 1, "why": "どちら is the polite way to ask about someone's country.", "shuffled": true},
+  {"id": "n5-l3-q4", "type": "grammar", "grammar": ["n5-l3-g4"], "q": "これは（　）の ワインですか。…フランスの ワインです。", "choices": ["だれ", "どこ", "どれ", "いくら"], "answer": 1, "why": "The answer is a country of origin: どこの (from where).", "shuffled": true},
+  {"id": "n5-l3-q5", "type": "grammar", "grammar": ["n5-l3-g5"], "q": "この 時計は（　）ですか。…3,000円です。", "choices": ["いくら", "どこ", "どちら", "何"], "answer": 0, "why": "The answer is a price: いくら (how much).", "shuffled": true},
+  {"id": "n5-l3-q6", "type": "grammar", "grammar": ["n5-l3-g1"], "q": "エレベーターは（　）です。どうぞ。", "choices": ["どちら", "これ", "こちら", "この"], "answer": 2, "why": "こちら = this way (polite), used when showing someone the way.", "shuffled": true},
+  {"id": "n5-l3-q7", "type": "order", "grammar": ["n5-l3-g4"], "q": "それは ＿＿ ＿＿ ★ ＿＿ か。", "pieces": ["の", "です", "車", "どこ"], "order": [3, 0, 2, 1], "star": 2, "why": "それは どこ の 車 です か。 — Where is that car from?", "shuffled": true},
+  {"id": "n5-l3-q8", "type": "order", "grammar": ["n5-l3-g2"], "q": "田中さんの ＿＿ ＿＿ ★ ＿＿。", "pieces": ["は", "あそこ", "会社", "です"], "order": [2, 0, 1, 3], "star": 2, "why": "田中さんの 会社 は あそこ です。 — Mr. Tanaka's company is over there.", "shuffled": true},
+  {"id": "n5-l3-q9", "type": "vocab", "grammar": [], "q": "ここは（　）です。ごはんを 食べます。", "choices": ["じむしょ", "きょうしつ", "かいぎしつ", "しょくどう"], "answer": 3, "why": "You eat in a しょくどう (cafeteria).", "shuffled": true},
+  {"id": "n5-l3-q10", "type": "vocab", "grammar": [], "q": "すみません。ワインうりばは（　）ですか。…ちかです。", "choices": ["いくら", "なんさい", "だれ", "なんがい"], "answer": 3, "why": "The answer ちか (basement) is a floor: なんがい (which floor).", "shuffled": true}
+ ]
+}

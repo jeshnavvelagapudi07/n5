@@ -1,0 +1,15 @@
+{
+ "lesson": 1,
+ "questions": [
+  {"id": "n5-l1-q1", "type": "grammar", "grammar": ["n5-l1-g1"], "q": "わたし（　）アナです。", "choices": ["を", "で", "は", "に"], "answer": 2, "why": "は marks the topic: わたしは… = as for me…", "shuffled": true},
+  {"id": "n5-l1-q2", "type": "grammar", "grammar": ["n5-l1-g2"], "q": "ラジさんは 先生（　）ありません。", "choices": ["の", "じゃ", "も", "が"], "answer": 1, "why": "The negative of です is じゃ ありません.", "shuffled": true},
+  {"id": "n5-l1-q3", "type": "grammar", "grammar": ["n5-l1-g4"], "q": "アナさんは 学生です。ラジさん（　）学生です。", "choices": ["の", "を", "も", "か"], "answer": 2, "why": "も = also: Raj is a student too.", "shuffled": true},
+  {"id": "n5-l1-q4", "type": "grammar", "grammar": ["n5-l1-g5"], "q": "田中さんは 日本語（　）先生です。", "choices": ["は", "か", "も", "の"], "answer": 3, "why": "N1 の N2: a teacher of Japanese.", "shuffled": true},
+  {"id": "n5-l1-q5", "type": "grammar", "grammar": ["n5-l1-g3"], "q": "あの 人は だれです（　）。", "choices": ["か", "も", "の", "は"], "answer": 0, "why": "か at the end makes a question.", "shuffled": true},
+  {"id": "n5-l1-q6", "type": "grammar", "grammar": ["n5-l1-g7"], "q": "けんちゃんは（　）ですか。…5歳です。", "choices": ["何歳", "だれ", "何", "どなた"], "answer": 0, "why": "The answer is an age, so the question is 何歳 (how old).", "shuffled": true},
+  {"id": "n5-l1-q7", "type": "order", "grammar": ["n5-l1-g5"], "q": "わたしは ＿＿ ＿＿ ★ ＿＿ です。", "pieces": ["学生", "東京", "大学", "の"], "order": [1, 2, 3, 0], "star": 2, "why": "わたしは 東京 大学 の 学生 です。", "shuffled": true},
+  {"id": "n5-l1-q8", "type": "order", "grammar": ["n5-l1-g1", "n5-l1-g3"], "q": "あの ＿＿ ＿＿ ★ ＿＿ か。", "pieces": ["です", "だれ", "は", "人"], "order": [3, 2, 1, 0], "star": 2, "why": "あの 人 は だれ です か。", "shuffled": true},
+  {"id": "n5-l1-q9", "type": "vocab", "grammar": [], "q": "キムさんは びょういんの（　）です。", "choices": ["なまえ", "だいがく", "くに", "いしゃ"], "answer": 3, "why": "Someone who works at a hospital: いしゃ (doctor).", "shuffled": true},
+  {"id": "n5-l1-q10", "type": "vocab", "grammar": [], "q": "はじめまして。アナです。（　）。", "choices": ["しつれいですが", "そうですか", "どうぞ よろしく", "おなまえは"], "answer": 2, "why": "When introducing yourself: はじめまして … どうぞ よろしく.", "shuffled": true}
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "lesson": 5,
+ "questions": [
+  {"id": "n5-l5-q1", "type": "grammar", "grammar": ["n5-l5-g1"], "q": "来週 京都（　）行きます。", "choices": ["を", "で", "へ", "と"], "answer": 2, "why": "へ marks where you are going.", "shuffled": true},
+  {"id": "n5-l5-q2", "type": "grammar", "grammar": ["n5-l5-g3"], "q": "電車（　）会社へ 行きます。", "choices": ["を", "に", "へ", "で"], "answer": 3, "why": "で marks the means of transport.", "shuffled": true},
+  {"id": "n5-l5-q3", "type": "grammar", "grammar": ["n5-l5-g4"], "q": "友達（　）大阪へ 行きました。", "choices": ["へ", "と", "を", "で"], "answer": 1, "why": "と after a person = together with.", "shuffled": true},
+  {"id": "n5-l5-q4", "type": "grammar", "grammar": ["n5-l5-g2"], "q": "きのう どこ（　）行きませんでした。", "choices": ["か", "で", "へも", "へ"], "answer": 2, "why": "Question word + も + negative = nowhere.", "shuffled": true},
+  {"id": "n5-l5-q5", "type": "grammar", "grammar": ["n5-l5-g5"], "q": "（　）日本へ 来ましたか。…去年 来ました。", "choices": ["どこ", "だれ", "何で", "いつ"], "answer": 3, "why": "The answer is a time: いつ (when).", "shuffled": true},
+  {"id": "n5-l5-q6", "type": "grammar", "grammar": ["n5-l5-g3"], "q": "駅から（　）帰りました。", "choices": ["歩くで", "歩いて", "歩いてで", "歩きで"], "answer": 1, "why": "On foot is 歩いて, with no で.", "shuffled": true},
+  {"id": "n5-l5-q7", "type": "order", "grammar": ["n5-l5-g4", "n5-l5-g1"], "q": "わたしは ＿＿ ＿＿ ★ ＿＿ 来ました。", "pieces": ["と", "家族", "へ", "日本"], "order": [1, 0, 3, 2], "star": 2, "why": "わたしは 家族 と 日本 へ 来ました。 — I came to Japan with my family.", "shuffled": true},
+  {"id": "n5-l5-q8", "type": "order", "grammar": ["n5-l5-g3"], "q": "キムさんは ＿＿ ＿＿ ★ ＿＿ 帰ります。", "pieces": ["国", "飛行機", "で", "へ"], "order": [1, 2, 0, 3], "star": 2, "why": "キムさんは 飛行機 で 国 へ 帰ります。", "shuffled": true},
+  {"id": "n5-l5-q9", "type": "vocab", "grammar": [], "q": "（　）は 6月 20日です。プレゼントを もらいます。", "choices": ["せんしゅう", "たんじょうび", "なつやすみ", "らいねん"], "answer": 1, "why": "A date on which you receive presents: たんじょうび (birthday).", "shuffled": true},
+  {"id": "n5-l5-q10", "type": "vocab", "grammar": [], "q": "この 電車は 京都へ 行きますか。…いいえ、行きません。（　）の 電車ですよ。", "choices": ["つぎ", "らいげつ", "ひとり", "せんしゅう"], "answer": 0, "why": "つぎの 電車 = the next train.", "shuffled": true}
+ ]
+}
