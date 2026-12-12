@@ -1,5 +1,799 @@
 {
  "lesson": 11,
  "about": "Original fill-in-the-blank sentences, one per word. choices[answer] is right; shuffle when shown.",
- "questions": []
+ "questions": [
+  {
+   "id": "s-n5-l11-v1",
+   "word": "n5-l11-v1",
+   "q": "わたしは こどもが ふたり （　）。",
+   "choices": [
+    "います",
+    "あります",
+    "かかります",
+    "やすみます"
+   ],
+   "answer": 0,
+   "en": "I have two children."
+  },
+  {
+   "id": "s-n5-l11-v2",
+   "word": "n5-l11-v2",
+   "q": "わたしは １ねん にほんに （　）。",
+   "choices": [
+    "います",
+    "あります",
+    "かかります",
+    "やすみます"
+   ],
+   "answer": 0,
+   "en": "I'll be in Japan for a year."
+  },
+  {
+   "id": "s-n5-l11-v3",
+   "word": "n5-l11-v3",
+   "q": "うちから がっこうまで ３０ぷん （　）。",
+   "choices": [
+    "かかります",
+    "やすみます",
+    "あります",
+    "います"
+   ],
+   "answer": 0,
+   "en": "It takes 30 minutes from home to school."
+  },
+  {
+   "id": "s-n5-l11-v4",
+   "word": "n5-l11-v4",
+   "q": "かぜですから、きょうは かいしゃを （　）。",
+   "choices": [
+    "やすみます",
+    "かかります",
+    "います",
+    "あります"
+   ],
+   "answer": 0,
+   "en": "I have a cold, so I'm taking the day off work."
+  },
+  {
+   "id": "s-n5-l11-v5",
+   "word": "n5-l11-v5",
+   "q": "りんごを （　） ください。１こ です。",
+   "choices": [
+    "ひとつ",
+    "ふたつ",
+    "みっつ",
+    "よっつ"
+   ],
+   "answer": 0,
+   "en": "One apple, please. Just one."
+  },
+  {
+   "id": "s-n5-l11-v6",
+   "word": "n5-l11-v6",
+   "q": "みかんを （　） かいました。２こです。",
+   "choices": [
+    "ふたつ",
+    "ひとつ",
+    "みっつ",
+    "むっつ"
+   ],
+   "answer": 0,
+   "en": "I bought two mandarins. Two of them."
+  },
+  {
+   "id": "s-n5-l11-v7",
+   "word": "n5-l11-v7",
+   "q": "たまごを （　） ください。３こです。",
+   "choices": [
+    "みっつ",
+    "ふたつ",
+    "よっつ",
+    "やっつ"
+   ],
+   "answer": 0,
+   "en": "Three eggs, please."
+  },
+  {
+   "id": "s-n5-l11-v8",
+   "word": "n5-l11-v8",
+   "q": "いすが （　） あります。４こです。",
+   "choices": [
+    "よっつ",
+    "みっつ",
+    "いつつ",
+    "やっつ"
+   ],
+   "answer": 0,
+   "en": "There are four chairs."
+  },
+  {
+   "id": "s-n5-l11-v9",
+   "word": "n5-l11-v9",
+   "q": "ケーキを （　） かいました。５こです。",
+   "choices": [
+    "いつつ",
+    "よっつ",
+    "むっつ",
+    "ななつ"
+   ],
+   "answer": 0,
+   "en": "I bought five cakes."
+  },
+  {
+   "id": "s-n5-l11-v10",
+   "word": "n5-l11-v10",
+   "q": "コップが （　） あります。６こです。",
+   "choices": [
+    "むっつ",
+    "いつつ",
+    "ななつ",
+    "やっつ"
+   ],
+   "answer": 0,
+   "en": "There are six cups."
+  },
+  {
+   "id": "s-n5-l11-v11",
+   "word": "n5-l11-v11",
+   "q": "はこの なかに ボールが （　） あります。７こです。",
+   "choices": [
+    "ななつ",
+    "むっつ",
+    "やっつ",
+    "ここのつ"
+   ],
+   "answer": 0,
+   "en": "There are seven balls in the box."
+  },
+  {
+   "id": "s-n5-l11-v12",
+   "word": "n5-l11-v12",
+   "q": "おにぎりを （　） つくりました。８こです。",
+   "choices": [
+    "やっつ",
+    "ななつ",
+    "ここのつ",
+    "むっつ"
+   ],
+   "answer": 0,
+   "en": "I made eight rice balls."
+  },
+  {
+   "id": "s-n5-l11-v13",
+   "word": "n5-l11-v13",
+   "q": "あめが （　） あります。９こです。",
+   "choices": [
+    "ここのつ",
+    "やっつ",
+    "とお",
+    "ななつ"
+   ],
+   "answer": 0,
+   "en": "There are nine candies."
+  },
+  {
+   "id": "s-n5-l11-v14",
+   "word": "n5-l11-v14",
+   "q": "りんごが （　） あります。１０こです。",
+   "choices": [
+    "とお",
+    "ここのつ",
+    "やっつ",
+    "いつつ"
+   ],
+   "answer": 0,
+   "en": "There are ten apples."
+  },
+  {
+   "id": "s-n5-l11-v15",
+   "word": "n5-l11-v15",
+   "q": "みかんを （　） かいましたか。…よっつ かいました。",
+   "choices": [
+    "いくつ",
+    "なんにん",
+    "どのくらい",
+    "なんだい"
+   ],
+   "answer": 0,
+   "en": "How many mandarins did you buy? – Four."
+  },
+  {
+   "id": "s-n5-l11-v16",
+   "word": "n5-l11-v16",
+   "q": "わたしは （　）で にほんへ きました。",
+   "choices": [
+    "ひとり",
+    "ひとつ",
+    "いっかい",
+    "いちまい"
+   ],
+   "answer": 0,
+   "en": "I came to Japan alone."
+  },
+  {
+   "id": "s-n5-l11-v17",
+   "word": "n5-l11-v17",
+   "q": "きょうだいは （　） います。あにと あねです。",
+   "choices": [
+    "ふたり",
+    "ふたつ",
+    "にだい",
+    "にまい"
+   ],
+   "answer": 0,
+   "en": "I have two siblings. An older brother and an older sister."
+  },
+  {
+   "id": "s-n5-l11-v18",
+   "word": "n5-l11-v18",
+   "q": "クラスに がくせいが ２０（　） います。",
+   "choices": [
+    "にん",
+    "だい",
+    "まい",
+    "かい"
+   ],
+   "answer": 0,
+   "en": "There are 20 students in the class."
+  },
+  {
+   "id": "s-n5-l11-v19",
+   "word": "n5-l11-v19",
+   "q": "うちに くるまが ２（　） あります。",
+   "choices": [
+    "だい",
+    "にん",
+    "まい",
+    "かい"
+   ],
+   "answer": 0,
+   "en": "We have two cars at home."
+  },
+  {
+   "id": "s-n5-l11-v20",
+   "word": "n5-l11-v20",
+   "q": "８０えんの きってを ５（　） ください。",
+   "choices": [
+    "まい",
+    "だい",
+    "にん",
+    "かい"
+   ],
+   "answer": 0,
+   "en": "Five 80-yen stamps, please."
+  },
+  {
+   "id": "s-n5-l11-v21",
+   "word": "n5-l11-v21",
+   "q": "１しゅうかんに ２（　） テニスを します。",
+   "choices": [
+    "かい",
+    "まい",
+    "だい",
+    "にん"
+   ],
+   "answer": 0,
+   "en": "I play tennis twice a week."
+  },
+  {
+   "id": "s-n5-l11-v22",
+   "word": "n5-l11-v22",
+   "q": "あかい （　）を ３つ ください。",
+   "choices": [
+    "りんご",
+    "きって",
+    "ふうとう",
+    "はがき"
+   ],
+   "answer": 0,
+   "en": "Three red apples, please."
+  },
+  {
+   "id": "s-n5-l11-v23",
+   "word": "n5-l11-v23",
+   "q": "ふゆは こたつで （　）を たべます。",
+   "choices": [
+    "みかん",
+    "きって",
+    "ふうとう",
+    "はがき"
+   ],
+   "answer": 0,
+   "en": "In winter I eat mandarins at the kotatsu."
+  },
+  {
+   "id": "s-n5-l11-v24",
+   "word": "n5-l11-v24",
+   "q": "ひるごはんに パンの （　）を たべました。",
+   "choices": [
+    "サンドイッチ",
+    "ふうとう",
+    "はがき",
+    "きって"
+   ],
+   "answer": 0,
+   "en": "For lunch I had a bread sandwich."
+  },
+  {
+   "id": "s-n5-l11-v25",
+   "word": "n5-l11-v25",
+   "q": "しょくどうで （　）を たべます。すこし からいです。",
+   "choices": [
+    "カレー",
+    "アイスクリーム",
+    "みかん",
+    "きって"
+   ],
+   "answer": 0,
+   "en": "I eat curry at the cafeteria. It's a little spicy."
+  },
+  {
+   "id": "s-n5-l11-v26",
+   "word": "n5-l11-v26",
+   "q": "あついですから、（　）を たべましょう。つめたいですよ。",
+   "choices": [
+    "アイスクリーム",
+    "カレー",
+    "ふうとう",
+    "はがき"
+   ],
+   "answer": 0,
+   "en": "It's hot, so let's eat ice cream. It's cold."
+  },
+  {
+   "id": "s-n5-l11-v27",
+   "word": "n5-l11-v27",
+   "q": "ゆうびんきょくで ８０えんの （　）を かいます。",
+   "choices": [
+    "きって",
+    "りんご",
+    "サンドイッチ",
+    "カレー"
+   ],
+   "answer": 0,
+   "en": "I buy an 80-yen stamp at the post office."
+  },
+  {
+   "id": "s-n5-l11-v28",
+   "word": "n5-l11-v28",
+   "q": "りょこうさきから ともだちに （　）を おくりました。",
+   "choices": [
+    "はがき",
+    "カレー",
+    "みかん",
+    "サンドイッチ"
+   ],
+   "answer": 0,
+   "en": "I sent a postcard to a friend from my trip."
+  },
+  {
+   "id": "s-n5-l11-v29",
+   "word": "n5-l11-v29",
+   "q": "てがみを （　）に いれて、だします。",
+   "choices": [
+    "ふうとう",
+    "きって",
+    "りんご",
+    "カレー"
+   ],
+   "answer": 0,
+   "en": "I put the letter in an envelope and send it."
+  },
+  {
+   "id": "s-n5-l11-v30",
+   "word": "n5-l11-v30",
+   "q": "わたしの （　）は オーストラリアに います。ちちと ははです。",
+   "choices": [
+    "りょうしん",
+    "きょうだい",
+    "あに",
+    "いもうと"
+   ],
+   "answer": 0,
+   "en": "My parents are in Australia. My father and mother."
+  },
+  {
+   "id": "s-n5-l11-v31",
+   "word": "n5-l11-v31",
+   "q": "（　）が いますか。…はい、あにと いもうとが います。",
+   "choices": [
+    "きょうだい",
+    "りょうしん",
+    "おっと",
+    "つま"
+   ],
+   "answer": 0,
+   "en": "Do you have siblings? – Yes, an older brother and a younger sister."
+  },
+  {
+   "id": "s-n5-l11-v32",
+   "word": "n5-l11-v32",
+   "q": "わたしの （　）は ２５さいです。わたしは ２０さいです。",
+   "choices": [
+    "あに",
+    "おとうと",
+    "いもうと",
+    "おにいさん"
+   ],
+   "answer": 0,
+   "en": "My older brother is 25. I'm 20."
+  },
+  {
+   "id": "s-n5-l11-v33",
+   "word": "n5-l11-v33",
+   "q": "たなかさんの （　）は いしゃですか。",
+   "choices": [
+    "おにいさん",
+    "あに",
+    "おとうと",
+    "いもうと"
+   ],
+   "answer": 0,
+   "en": "Is Mr. Tanaka's older brother a doctor?"
+  },
+  {
+   "id": "s-n5-l11-v34",
+   "word": "n5-l11-v34",
+   "q": "わたしの （　）は かいしゃいんです。わたしより ３さい うえです。",
+   "choices": [
+    "あね",
+    "いもうと",
+    "おとうと",
+    "おねえさん"
+   ],
+   "answer": 0,
+   "en": "My older sister is an office worker. She's 3 years older than me."
+  },
+  {
+   "id": "s-n5-l11-v35",
+   "word": "n5-l11-v35",
+   "q": "やまださんの （　）は きれいですね。",
+   "choices": [
+    "おねえさん",
+    "あね",
+    "いもうと",
+    "おとうと"
+   ],
+   "answer": 0,
+   "en": "Ms. Yamada's older sister is pretty, isn't she."
+  },
+  {
+   "id": "s-n5-l11-v36",
+   "word": "n5-l11-v36",
+   "q": "わたしの （　）は こうこうせいです。わたしより ２さい したです。",
+   "choices": [
+    "おとうと",
+    "あに",
+    "あね",
+    "おにいさん"
+   ],
+   "answer": 0,
+   "en": "My younger brother is a high school student. He's 2 years younger than me."
+  },
+  {
+   "id": "s-n5-l11-v37",
+   "word": "n5-l11-v37",
+   "q": "ミラーさんの （　）は なんさいですか。",
+   "choices": [
+    "おとうとさん",
+    "おとうと",
+    "あね",
+    "あに"
+   ],
+   "answer": 0,
+   "en": "How old is Mr. Miller's younger brother?"
+  },
+  {
+   "id": "s-n5-l11-v38",
+   "word": "n5-l11-v38",
+   "q": "わたしの （　）は ８さいです。しょうがっこうに いって います。",
+   "choices": [
+    "いもうと",
+    "あね",
+    "あに",
+    "おねえさん"
+   ],
+   "answer": 0,
+   "en": "My younger sister is 8. She goes to elementary school."
+  },
+  {
+   "id": "s-n5-l11-v39",
+   "word": "n5-l11-v39",
+   "q": "すずきさんの （　）は かわいいですね。",
+   "choices": [
+    "いもうとさん",
+    "いもうと",
+    "あに",
+    "あね"
+   ],
+   "answer": 0,
+   "en": "Mr. Suzuki's little sister is cute, isn't she."
+  },
+  {
+   "id": "s-n5-l11-v40",
+   "word": "n5-l11-v40",
+   "q": "（　）へ いった ことが ありますか。…はい、アメリカへ いきました。",
+   "choices": [
+    "がいこく",
+    "クラス",
+    "りょうしん",
+    "きょうだい"
+   ],
+   "answer": 0,
+   "en": "Have you been abroad? – Yes, I went to America."
+  },
+  {
+   "id": "s-n5-l11-v41",
+   "word": "n5-l11-v41",
+   "q": "この だいがくには （　）が たくさん います。",
+   "choices": [
+    "りゅうがくせい",
+    "りょうしん",
+    "ふうとう",
+    "はがき"
+   ],
+   "answer": 0,
+   "en": "There are many international students at this university."
+  },
+  {
+   "id": "s-n5-l11-v42",
+   "word": "n5-l11-v42",
+   "q": "わたしの （　）には がくせいが １５にん います。",
+   "choices": [
+    "クラス",
+    "がいこく",
+    "ふうとう",
+    "きって"
+   ],
+   "answer": 0,
+   "en": "There are 15 students in my class."
+  },
+  {
+   "id": "s-n5-l11-v43",
+   "word": "n5-l11-v43",
+   "q": "まいにち ２（　） にほんごを べんきょうします。",
+   "choices": [
+    "じかん",
+    "しゅうかん",
+    "かげつ",
+    "ねん"
+   ],
+   "answer": 0,
+   "en": "I study Japanese for two hours every day."
+  },
+  {
+   "id": "s-n5-l11-v44",
+   "word": "n5-l11-v44",
+   "q": "なつやすみは ３（　）です。２１にちです。",
+   "choices": [
+    "しゅうかん",
+    "じかん",
+    "かげつ",
+    "ねん"
+   ],
+   "answer": 0,
+   "en": "Summer vacation is 3 weeks. 21 days."
+  },
+  {
+   "id": "s-n5-l11-v45",
+   "word": "n5-l11-v45",
+   "q": "にほんに ６（　） います。はんとしです。",
+   "choices": [
+    "かげつ",
+    "じかん",
+    "しゅうかん",
+    "まい"
+   ],
+   "answer": 0,
+   "en": "I've been in Japan for 6 months. Half a year."
+  },
+  {
+   "id": "s-n5-l11-v46",
+   "word": "n5-l11-v46",
+   "q": "にほんごを ２（　） べんきょうしました。",
+   "choices": [
+    "ねん",
+    "まい",
+    "だい",
+    "にん"
+   ],
+   "answer": 0,
+   "en": "I studied Japanese for 2 years."
+  },
+  {
+   "id": "s-n5-l11-v47",
+   "word": "n5-l11-v47",
+   "q": "えきまで あるいて １０ぷん（　） かかります。",
+   "choices": [
+    "ぐらい",
+    "だけ",
+    "ぜんぶで",
+    "みんな"
+   ],
+   "answer": 0,
+   "en": "It takes about 10 minutes to walk to the station."
+  },
+  {
+   "id": "s-n5-l11-v48",
+   "word": "n5-l11-v48",
+   "q": "うちから かいしゃまで （　） かかりますか。…１じかん かかります。",
+   "choices": [
+    "どのくらい",
+    "いくつ",
+    "なんまい",
+    "なんだい"
+   ],
+   "answer": 0,
+   "en": "How long does it take from home to work? – One hour."
+  },
+  {
+   "id": "s-n5-l11-v49",
+   "word": "n5-l11-v49",
+   "q": "りんごと みかんで （　） ５００えんです。",
+   "choices": [
+    "ぜんぶで",
+    "ぐらい",
+    "だけ",
+    "みんな"
+   ],
+   "answer": 0,
+   "en": "Apples and mandarins come to 500 yen in total."
+  },
+  {
+   "id": "s-n5-l11-v50",
+   "word": "n5-l11-v50",
+   "q": "クラスの （　）で えいがを みに いきました。",
+   "choices": [
+    "みんな",
+    "ぜんぶで",
+    "だけ",
+    "どのくらい"
+   ],
+   "answer": 0,
+   "en": "Everyone in the class went to see a movie."
+  },
+  {
+   "id": "s-n5-l11-v51",
+   "word": "n5-l11-v51",
+   "q": "やすみは にちようび（　）です。どようびは しごとです。",
+   "choices": [
+    "だけ",
+    "ぐらい",
+    "ぜんぶで",
+    "まで"
+   ],
+   "answer": 0,
+   "en": "My only day off is Sunday. I work on Saturday."
+  },
+  {
+   "id": "s-n5-l11-v52",
+   "word": "n5-l11-v52",
+   "q": "コーヒーを ふたつ おねがいします。…はい、（　）。",
+   "choices": [
+    "かしこまりました",
+    "いってらっしゃい",
+    "いって きます",
+    "おでかけですか"
+   ],
+   "answer": 0,
+   "en": "Two coffees, please. – Certainly."
+  },
+  {
+   "id": "s-n5-l11-v53",
+   "word": "n5-l11-v53",
+   "q": "おはようございます。（　）。…ええ、そうですね。",
+   "choices": [
+    "いい おてんきですね",
+    "かしこまりました",
+    "いってらっしゃい",
+    "おねがいします"
+   ],
+   "answer": 0,
+   "en": "Good morning. Nice weather, isn't it? – Yes, it is."
+  },
+  {
+   "id": "s-n5-l11-v54",
+   "word": "n5-l11-v54",
+   "q": "あ、やまださん、（　）。…ええ、ちょっと ゆうびんきょくまで。",
+   "choices": [
+    "おでかけですか",
+    "かしこまりました",
+    "いって きます",
+    "おねがいします"
+   ],
+   "answer": 0,
+   "en": "Ah, Mr. Yamada, are you going out? – Yes, just to the post office."
+  },
+  {
+   "id": "s-n5-l11-v55",
+   "word": "n5-l11-v55",
+   "q": "おでかけですか。…ええ、（　）。",
+   "choices": [
+    "ちょっと ゆうびんきょくまで",
+    "いってらっしゃい",
+    "かしこまりました",
+    "いい おてんきですね"
+   ],
+   "answer": 0,
+   "en": "Are you going out? – Yes, just to the post office."
+  },
+  {
+   "id": "s-n5-l11-v56",
+   "word": "n5-l11-v56",
+   "q": "いって きます。…（　）。",
+   "choices": [
+    "いってらっしゃい",
+    "いって きます",
+    "かしこまりました",
+    "おねがいします"
+   ],
+   "answer": 0,
+   "en": "I'm off. – Have a good day."
+  },
+  {
+   "id": "s-n5-l11-v57",
+   "word": "n5-l11-v57",
+   "q": "がっこうへ いきます。「（　）。」…いってらっしゃい。",
+   "choices": [
+    "いって きます",
+    "いってらっしゃい",
+    "かしこまりました",
+    "おでかけですか"
+   ],
+   "answer": 0,
+   "en": "I'm going to school. \"I'm off.\" – See you later."
+  },
+  {
+   "id": "s-n5-l11-v58",
+   "word": "n5-l11-v58",
+   "q": "この にもつを （　）で おねがいします。やすいですから。",
+   "choices": [
+    "ふなびん",
+    "こうくうびん",
+    "はがき",
+    "クラス"
+   ],
+   "answer": 0,
+   "en": "Please send this package by sea mail, since it's cheap."
+  },
+  {
+   "id": "s-n5-l11-v59",
+   "word": "n5-l11-v59",
+   "q": "はやく おくりたいです。（　）で おねがいします。",
+   "choices": [
+    "こうくうびん",
+    "ふなびん",
+    "ふうとう",
+    "きって"
+   ],
+   "answer": 0,
+   "en": "I want to send it fast. Airmail, please."
+  },
+  {
+   "id": "s-n5-l11-v60",
+   "word": "n5-l11-v60",
+   "q": "この にもつを オーストラリアまで （　）。",
+   "choices": [
+    "おねがいします",
+    "かしこまりました",
+    "いってらっしゃい",
+    "いって きます"
+   ],
+   "answer": 0,
+   "en": "I'd like to send this package to Australia, please."
+  },
+  {
+   "id": "s-n5-l11-v61",
+   "word": "n5-l11-v61",
+   "q": "コアラと カンガルーの くには （　）です。",
+   "choices": [
+    "オーストラリア",
+    "スペイン",
+    "メキシコ",
+    "ドイツ"
+   ],
+   "answer": 0,
+   "en": "The land of koalas and kangaroos is Australia."
+  }
+ ]
 }

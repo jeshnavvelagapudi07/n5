@@ -1,0 +1,110 @@
+# id | sentence with （　） | answer | wrong1 | wrong2 | wrong3 | English
+n5-l10-v1|つくえの うえに ほんが （　）。|あります|います|いきます|かえります|There is a book on the desk.
+n5-l10-v2|こうえんに こどもが （　）。|います|あります|きます|かいます|There are children in the park.
+n5-l10-v3|デパートには （　）な ものが あります。|いろいろ|ひま|へた|げんき|There are all kinds of things in the department store.
+n5-l10-v4|あの （　）は だれですか。…やまださんです。かれは いしゃです。|おとこの ひと|おんなの ひと|おんなの こ|ねこ|Who is that man? – Mr. Yamada. He's a doctor.
+n5-l10-v5|あの （　）は きれいですね。…マリアさんです。かのじょは がくせいです。|おんなの ひと|おとこの ひと|おとこの こ|いぬ|That woman is pretty. – That's Maria. She's a student.
+n5-l10-v6|こうえんに （　）が います。サッカーを して います。|おとこの こ|おんなの ひと|ぞう|ポスト|There's a boy in the park. He's playing soccer.
+n5-l10-v7|あの ちいさい （　）は ５さいです。むすめです。|おんなの こ|おとこの ひと|ビル|たな|That little girl is 5. She's my daughter.
+n5-l10-v8|うちに （　）が います。「ワンワン」と なきます。|いぬ|ねこ|パンダ|ぞう|We have a dog at home. It barks "woof woof".
+n5-l10-v9|ベッドの うえに （　）が います。「ニャー」。|ねこ|いぬ|ぞう|パンダ|There's a cat on the bed. "Meow".
+n5-l10-v10|どうぶつえんに しろと くろの （　）が います。|パンダ|ねこ|ドア|でんち|There's a black-and-white panda at the zoo.
+n5-l10-v11|（　）は おおきい どうぶつです。はなが ながいです。|ぞう|ねこ|いぬ|パンダ|Elephants are big animals. They have long trunks.
+n5-l10-v12|こうえんの （　）の したに いぬが います。|き|はこ|たな|でんち|There's a dog under the tree in the park.
+n5-l10-v13|はこの なかに なにが ありますか。…なにも ありません。（　）は ありません。|もの|ひと|こ|いぬ|What's in the box? – Nothing. There are no things in it.
+n5-l10-v14|この とけいは うごきません。（　）を かいます。|でんち|はこ|まど|き|This clock doesn't work. I'll buy a battery.
+n5-l10-v15|（　）の なかに プレゼントが あります。|はこ|まど|ドア|ポスト|There's a present inside the box.
+n5-l10-v16|でんきの （　）は ドアの よこに あります。|スイッチ|ポスト|ビル|ベッド|The light switch is beside the door.
+n5-l10-v17|ジュースは （　）の なかに あります。つめたいですよ。|れいぞうこ|ポスト|ベッド|まど|The juice is in the fridge. It's cold.
+n5-l10-v18|（　）の うえに りんごが あります。|テーブル|ポスト|まど|ドア|There are apples on the table.
+n5-l10-v19|ねこは （　）の うえで ねて います。|ベッド|ポスト|でんち|スイッチ|The cat is sleeping on the bed.
+n5-l10-v20|ほんは （　）の いちばん うえに あります。|たな|まど|ドア|ポスト|The book is on the top shelf.
+n5-l10-v21|（　）を あけて ください。へやに はいります。|ドア|でんち|テーブル|はこ|Please open the door. I'll come into the room.
+n5-l10-v22|あついですね。（　）を あけましょうか。|まど|たな|でんち|れいぞうこ|It's hot, isn't it. Shall I open the window?
+n5-l10-v23|てがみは えきの まえの （　）に いれます。|ポスト|れいぞうこ|ベッド|テーブル|I put the letter in the postbox in front of the station.
+n5-l10-v24|あの たかい （　）の なかに かいしゃが あります。|ビル|はこ|たな|ベッド|My company is in that tall building.
+n5-l10-v25|ぎんこうの （　）で おかねを だします。|ATM|コーナー|ポスト|たな|I withdraw money at the bank's ATM.
+n5-l10-v26|２４じかん あいて いる （　）は べんりです。|コンビニ|こうえん|きっさてん|のりば|24-hour convenience stores are handy.
+n5-l10-v27|（　）で こどもが あそんで います。|こうえん|れいぞうこ|ATM|たな|Children are playing in the park.
+n5-l10-v28|えきの まえの （　）で コーヒーを のみましょう。|きっさてん|ポスト|のりば|けん|Let's have coffee at the café in front of the station.
+n5-l10-v29|あの ほん（　）で じしょを かいました。|や|ば|けん|そと|I bought a dictionary at that bookstore.
+n5-l10-v30|タクシー（　）は えきの まえに あります。|のりば|コーナー|きっさてん|や|The taxi stand is in front of the station.
+n5-l10-v31|かながわ（　）は とうきょうの となりです。|けん|や|のりば|コーナー|Kanagawa Prefecture is next to Tokyo.
+n5-l10-v32|つくえの （　）に パソコンが あります。|うえ|そと|うしろ|となり|There's a computer on the desk.
+n5-l10-v33|いぬは テーブルの （　）に います。|した|うえ|みぎ|そと|The dog is under the table.
+n5-l10-v34|えきの （　）に タクシーのりばが あります。|まえ|なか|した|あいだ|There's a taxi stand in front of the station.
+n5-l10-v35|わたしの （　）に だれが いますか。…たなかさんが います。|うしろ|なか|した|うえ|Who is behind me? – Mr. Tanaka is.
+n5-l10-v36|ぎんこうは ゆうびんきょくの （　）です。ひだりでは ありません。|みぎ|ひだり|なか|うえ|The bank is to the right of the post office. Not the left.
+n5-l10-v37|みぎでは ありません。ほんやは はなやの （　）です。|ひだり|みぎ|うえ|なか|Not the right. The bookstore is to the left of the flower shop.
+n5-l10-v38|かばんの （　）に さいふが あります。|なか|そと|まえ|となり|There's a wallet in the bag.
+n5-l10-v39|ねこは うちの なかですか。…いいえ、（　）です。にわに います。|そと|なか|うえ|した|Is the cat inside? – No, outside. It's in the garden.
+n5-l10-v40|わたしの うちの （　）に きっさてんが あります。|となり|なか|した|うえ|There's a café next to my house.
+n5-l10-v41|えきの （　）に スーパーが ありますか。|ちかく|なか|うえ|した|Is there a supermarket near the station?
+n5-l10-v42|ほんやと はなやの （　）に パンやが あります。|あいだ|うえ|した|なか|There's a bakery between the bookstore and the flower shop.
+n5-l10-v43|はこの なかに ペン（　）けしゴムなどが あります。|や|と|も|が|In the box there are pens, erasers and so on.
+n5-l10-v44|（　）。ナンプラーは どこですか。…あの たなに あります。|すみません|いただきます|いってらっしゃい|ごちそうさま|Excuse me. Where is the fish sauce? – It's on that shelf.
+n5-l10-v45|タイの りょうりに （　）を つかいます。|ナンプラー|でんち|スイッチ|ポスト|Fish sauce is used in Thai cooking.
+n5-l10-v46|タイの たべものは あちらの （　）に あります。|コーナー|のりば|ポスト|ベッド|Thai food is in that section over there.
+n5-l10-v47|ナンプラーは たなの （　）に あります。|いちばん した|そと|となり|あいだ|The fish sauce is on the very bottom shelf.
+n5-l10-v48|（　）は ちばけんに あります。ミッキーが います。|とうきょう ディズニーランド|コンビニ|きっさてん|のりば|Tokyo Disneyland is in Chiba Prefecture. Mickey is there.
+n5-l11-v1|わたしは こどもが ふたり （　）。|います|あります|かかります|やすみます|I have two children.
+n5-l11-v2|わたしは １ねん にほんに （　）。|います|あります|かかります|やすみます|I'll be in Japan for a year.
+n5-l11-v3|うちから がっこうまで ３０ぷん （　）。|かかります|やすみます|あります|います|It takes 30 minutes from home to school.
+n5-l11-v4|かぜですから、きょうは かいしゃを （　）。|やすみます|かかります|います|あります|I have a cold, so I'm taking the day off work.
+n5-l11-v5|りんごを （　） ください。１こ です。|ひとつ|ふたつ|みっつ|よっつ|One apple, please. Just one.
+n5-l11-v6|みかんを （　） かいました。２こです。|ふたつ|ひとつ|みっつ|むっつ|I bought two mandarins. Two of them.
+n5-l11-v7|たまごを （　） ください。３こです。|みっつ|ふたつ|よっつ|やっつ|Three eggs, please.
+n5-l11-v8|いすが （　） あります。４こです。|よっつ|みっつ|いつつ|やっつ|There are four chairs.
+n5-l11-v9|ケーキを （　） かいました。５こです。|いつつ|よっつ|むっつ|ななつ|I bought five cakes.
+n5-l11-v10|コップが （　） あります。６こです。|むっつ|いつつ|ななつ|やっつ|There are six cups.
+n5-l11-v11|はこの なかに ボールが （　） あります。７こです。|ななつ|むっつ|やっつ|ここのつ|There are seven balls in the box.
+n5-l11-v12|おにぎりを （　） つくりました。８こです。|やっつ|ななつ|ここのつ|むっつ|I made eight rice balls.
+n5-l11-v13|あめが （　） あります。９こです。|ここのつ|やっつ|とお|ななつ|There are nine candies.
+n5-l11-v14|りんごが （　） あります。１０こです。|とお|ここのつ|やっつ|いつつ|There are ten apples.
+n5-l11-v15|みかんを （　） かいましたか。…よっつ かいました。|いくつ|なんにん|どのくらい|なんだい|How many mandarins did you buy? – Four.
+n5-l11-v16|わたしは （　）で にほんへ きました。|ひとり|ひとつ|いっかい|いちまい|I came to Japan alone.
+n5-l11-v17|きょうだいは （　） います。あにと あねです。|ふたり|ふたつ|にだい|にまい|I have two siblings. An older brother and an older sister.
+n5-l11-v18|クラスに がくせいが ２０（　） います。|にん|だい|まい|かい|There are 20 students in the class.
+n5-l11-v19|うちに くるまが ２（　） あります。|だい|にん|まい|かい|We have two cars at home.
+n5-l11-v20|８０えんの きってを ５（　） ください。|まい|だい|にん|かい|Five 80-yen stamps, please.
+n5-l11-v21|１しゅうかんに ２（　） テニスを します。|かい|まい|だい|にん|I play tennis twice a week.
+n5-l11-v22|あかい （　）を ３つ ください。|りんご|きって|ふうとう|はがき|Three red apples, please.
+n5-l11-v23|ふゆは こたつで （　）を たべます。|みかん|きって|ふうとう|はがき|In winter I eat mandarins at the kotatsu.
+n5-l11-v24|ひるごはんに パンの （　）を たべました。|サンドイッチ|ふうとう|はがき|きって|For lunch I had a bread sandwich.
+n5-l11-v25|しょくどうで （　）を たべます。すこし からいです。|カレー|アイスクリーム|みかん|きって|I eat curry at the cafeteria. It's a little spicy.
+n5-l11-v26|あついですから、（　）を たべましょう。つめたいですよ。|アイスクリーム|カレー|ふうとう|はがき|It's hot, so let's eat ice cream. It's cold.
+n5-l11-v27|ゆうびんきょくで ８０えんの （　）を かいます。|きって|りんご|サンドイッチ|カレー|I buy an 80-yen stamp at the post office.
+n5-l11-v28|りょこうさきから ともだちに （　）を おくりました。|はがき|カレー|みかん|サンドイッチ|I sent a postcard to a friend from my trip.
+n5-l11-v29|てがみを （　）に いれて、だします。|ふうとう|きって|りんご|カレー|I put the letter in an envelope and send it.
+n5-l11-v30|わたしの （　）は オーストラリアに います。ちちと ははです。|りょうしん|きょうだい|あに|いもうと|My parents are in Australia. My father and mother.
+n5-l11-v31|（　）が いますか。…はい、あにと いもうとが います。|きょうだい|りょうしん|おっと|つま|Do you have siblings? – Yes, an older brother and a younger sister.
+n5-l11-v32|わたしの （　）は ２５さいです。わたしは ２０さいです。|あに|おとうと|いもうと|おにいさん|My older brother is 25. I'm 20.
+n5-l11-v33|たなかさんの （　）は いしゃですか。|おにいさん|あに|おとうと|いもうと|Is Mr. Tanaka's older brother a doctor?
+n5-l11-v34|わたしの （　）は かいしゃいんです。わたしより ３さい うえです。|あね|いもうと|おとうと|おねえさん|My older sister is an office worker. She's 3 years older than me.
+n5-l11-v35|やまださんの （　）は きれいですね。|おねえさん|あね|いもうと|おとうと|Ms. Yamada's older sister is pretty, isn't she.
+n5-l11-v36|わたしの （　）は こうこうせいです。わたしより ２さい したです。|おとうと|あに|あね|おにいさん|My younger brother is a high school student. He's 2 years younger than me.
+n5-l11-v37|ミラーさんの （　）は なんさいですか。|おとうとさん|おとうと|あね|あに|How old is Mr. Miller's younger brother?
+n5-l11-v38|わたしの （　）は ８さいです。しょうがっこうに いって います。|いもうと|あね|あに|おねえさん|My younger sister is 8. She goes to elementary school.
+n5-l11-v39|すずきさんの （　）は かわいいですね。|いもうとさん|いもうと|あに|あね|Mr. Suzuki's little sister is cute, isn't she.
+n5-l11-v40|（　）へ いった ことが ありますか。…はい、アメリカへ いきました。|がいこく|クラス|りょうしん|きょうだい|Have you been abroad? – Yes, I went to America.
+n5-l11-v41|この だいがくには （　）が たくさん います。|りゅうがくせい|りょうしん|ふうとう|はがき|There are many international students at this university.
+n5-l11-v42|わたしの （　）には がくせいが １５にん います。|クラス|がいこく|ふうとう|きって|There are 15 students in my class.
+n5-l11-v43|まいにち ２（　） にほんごを べんきょうします。|じかん|しゅうかん|かげつ|ねん|I study Japanese for two hours every day.
+n5-l11-v44|なつやすみは ３（　）です。２１にちです。|しゅうかん|じかん|かげつ|ねん|Summer vacation is 3 weeks. 21 days.
+n5-l11-v45|にほんに ６（　） います。はんとしです。|かげつ|じかん|しゅうかん|まい|I've been in Japan for 6 months. Half a year.
+n5-l11-v46|にほんごを ２（　） べんきょうしました。|ねん|まい|だい|にん|I studied Japanese for 2 years.
+n5-l11-v47|えきまで あるいて １０ぷん（　） かかります。|ぐらい|だけ|ぜんぶで|みんな|It takes about 10 minutes to walk to the station.
+n5-l11-v48|うちから かいしゃまで （　） かかりますか。…１じかん かかります。|どのくらい|いくつ|なんまい|なんだい|How long does it take from home to work? – One hour.
+n5-l11-v49|りんごと みかんで （　） ５００えんです。|ぜんぶで|ぐらい|だけ|みんな|Apples and mandarins come to 500 yen in total.
+n5-l11-v50|クラスの （　）で えいがを みに いきました。|みんな|ぜんぶで|だけ|どのくらい|Everyone in the class went to see a movie.
+n5-l11-v51|やすみは にちようび（　）です。どようびは しごとです。|だけ|ぐらい|ぜんぶで|まで|My only day off is Sunday. I work on Saturday.
+n5-l11-v52|コーヒーを ふたつ おねがいします。…はい、（　）。|かしこまりました|いってらっしゃい|いって きます|おでかけですか|Two coffees, please. – Certainly.
+n5-l11-v53|おはようございます。（　）。…ええ、そうですね。|いい おてんきですね|かしこまりました|いってらっしゃい|おねがいします|Good morning. Nice weather, isn't it? – Yes, it is.
+n5-l11-v54|あ、やまださん、（　）。…ええ、ちょっと ゆうびんきょくまで。|おでかけですか|かしこまりました|いって きます|おねがいします|Ah, Mr. Yamada, are you going out? – Yes, just to the post office.
+n5-l11-v55|おでかけですか。…ええ、（　）。|ちょっと ゆうびんきょくまで|いってらっしゃい|かしこまりました|いい おてんきですね|Are you going out? – Yes, just to the post office.
+n5-l11-v56|いって きます。…（　）。|いってらっしゃい|いって きます|かしこまりました|おねがいします|I'm off. – Have a good day.
+n5-l11-v57|がっこうへ いきます。「（　）。」…いってらっしゃい。|いって きます|いってらっしゃい|かしこまりました|おでかけですか|I'm going to school. "I'm off." – See you later.
+n5-l11-v58|この にもつを （　）で おねがいします。やすいですから。|ふなびん|こうくうびん|はがき|クラス|Please send this package by sea mail, since it's cheap.
+n5-l11-v59|はやく おくりたいです。（　）で おねがいします。|こうくうびん|ふなびん|ふうとう|きって|I want to send it fast. Airmail, please.
+n5-l11-v60|この にもつを オーストラリアまで （　）。|おねがいします|かしこまりました|いってらっしゃい|いって きます|I'd like to send this package to Australia, please.
+n5-l11-v61|コアラと カンガルーの くには （　）です。|オーストラリア|スペイン|メキシコ|ドイツ|The land of koalas and kangaroos is Australia.

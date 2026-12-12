@@ -1,5 +1,630 @@
 {
  "lesson": 10,
  "about": "Original fill-in-the-blank sentences, one per word. choices[answer] is right; shuffle when shown.",
- "questions": []
+ "questions": [
+  {
+   "id": "s-n5-l10-v1",
+   "word": "n5-l10-v1",
+   "q": "つくえの うえに ほんが （　）。",
+   "choices": [
+    "あります",
+    "います",
+    "いきます",
+    "かえります"
+   ],
+   "answer": 0,
+   "en": "There is a book on the desk."
+  },
+  {
+   "id": "s-n5-l10-v2",
+   "word": "n5-l10-v2",
+   "q": "こうえんに こどもが （　）。",
+   "choices": [
+    "います",
+    "あります",
+    "きます",
+    "かいます"
+   ],
+   "answer": 0,
+   "en": "There are children in the park."
+  },
+  {
+   "id": "s-n5-l10-v3",
+   "word": "n5-l10-v3",
+   "q": "デパートには （　）な ものが あります。",
+   "choices": [
+    "いろいろ",
+    "ひま",
+    "へた",
+    "げんき"
+   ],
+   "answer": 0,
+   "en": "There are all kinds of things in the department store."
+  },
+  {
+   "id": "s-n5-l10-v4",
+   "word": "n5-l10-v4",
+   "q": "あの （　）は だれですか。…やまださんです。かれは いしゃです。",
+   "choices": [
+    "おとこの ひと",
+    "おんなの ひと",
+    "おんなの こ",
+    "ねこ"
+   ],
+   "answer": 0,
+   "en": "Who is that man? – Mr. Yamada. He's a doctor."
+  },
+  {
+   "id": "s-n5-l10-v5",
+   "word": "n5-l10-v5",
+   "q": "あの （　）は きれいですね。…マリアさんです。かのじょは がくせいです。",
+   "choices": [
+    "おんなの ひと",
+    "おとこの ひと",
+    "おとこの こ",
+    "いぬ"
+   ],
+   "answer": 0,
+   "en": "That woman is pretty. – That's Maria. She's a student."
+  },
+  {
+   "id": "s-n5-l10-v6",
+   "word": "n5-l10-v6",
+   "q": "こうえんに （　）が います。サッカーを して います。",
+   "choices": [
+    "おとこの こ",
+    "おんなの ひと",
+    "ぞう",
+    "ポスト"
+   ],
+   "answer": 0,
+   "en": "There's a boy in the park. He's playing soccer."
+  },
+  {
+   "id": "s-n5-l10-v7",
+   "word": "n5-l10-v7",
+   "q": "あの ちいさい （　）は ５さいです。むすめです。",
+   "choices": [
+    "おんなの こ",
+    "おとこの ひと",
+    "ビル",
+    "たな"
+   ],
+   "answer": 0,
+   "en": "That little girl is 5. She's my daughter."
+  },
+  {
+   "id": "s-n5-l10-v8",
+   "word": "n5-l10-v8",
+   "q": "うちに （　）が います。「ワンワン」と なきます。",
+   "choices": [
+    "いぬ",
+    "ねこ",
+    "パンダ",
+    "ぞう"
+   ],
+   "answer": 0,
+   "en": "We have a dog at home. It barks \"woof woof\"."
+  },
+  {
+   "id": "s-n5-l10-v9",
+   "word": "n5-l10-v9",
+   "q": "ベッドの うえに （　）が います。「ニャー」。",
+   "choices": [
+    "ねこ",
+    "いぬ",
+    "ぞう",
+    "パンダ"
+   ],
+   "answer": 0,
+   "en": "There's a cat on the bed. \"Meow\"."
+  },
+  {
+   "id": "s-n5-l10-v10",
+   "word": "n5-l10-v10",
+   "q": "どうぶつえんに しろと くろの （　）が います。",
+   "choices": [
+    "パンダ",
+    "ねこ",
+    "ドア",
+    "でんち"
+   ],
+   "answer": 0,
+   "en": "There's a black-and-white panda at the zoo."
+  },
+  {
+   "id": "s-n5-l10-v11",
+   "word": "n5-l10-v11",
+   "q": "（　）は おおきい どうぶつです。はなが ながいです。",
+   "choices": [
+    "ぞう",
+    "ねこ",
+    "いぬ",
+    "パンダ"
+   ],
+   "answer": 0,
+   "en": "Elephants are big animals. They have long trunks."
+  },
+  {
+   "id": "s-n5-l10-v12",
+   "word": "n5-l10-v12",
+   "q": "こうえんの （　）の したに いぬが います。",
+   "choices": [
+    "き",
+    "はこ",
+    "たな",
+    "でんち"
+   ],
+   "answer": 0,
+   "en": "There's a dog under the tree in the park."
+  },
+  {
+   "id": "s-n5-l10-v13",
+   "word": "n5-l10-v13",
+   "q": "はこの なかに なにが ありますか。…なにも ありません。（　）は ありません。",
+   "choices": [
+    "もの",
+    "ひと",
+    "こ",
+    "いぬ"
+   ],
+   "answer": 0,
+   "en": "What's in the box? – Nothing. There are no things in it."
+  },
+  {
+   "id": "s-n5-l10-v14",
+   "word": "n5-l10-v14",
+   "q": "この とけいは うごきません。（　）を かいます。",
+   "choices": [
+    "でんち",
+    "はこ",
+    "まど",
+    "き"
+   ],
+   "answer": 0,
+   "en": "This clock doesn't work. I'll buy a battery."
+  },
+  {
+   "id": "s-n5-l10-v15",
+   "word": "n5-l10-v15",
+   "q": "（　）の なかに プレゼントが あります。",
+   "choices": [
+    "はこ",
+    "まど",
+    "ドア",
+    "ポスト"
+   ],
+   "answer": 0,
+   "en": "There's a present inside the box."
+  },
+  {
+   "id": "s-n5-l10-v16",
+   "word": "n5-l10-v16",
+   "q": "でんきの （　）は ドアの よこに あります。",
+   "choices": [
+    "スイッチ",
+    "ポスト",
+    "ビル",
+    "ベッド"
+   ],
+   "answer": 0,
+   "en": "The light switch is beside the door."
+  },
+  {
+   "id": "s-n5-l10-v17",
+   "word": "n5-l10-v17",
+   "q": "ジュースは （　）の なかに あります。つめたいですよ。",
+   "choices": [
+    "れいぞうこ",
+    "ポスト",
+    "ベッド",
+    "まど"
+   ],
+   "answer": 0,
+   "en": "The juice is in the fridge. It's cold."
+  },
+  {
+   "id": "s-n5-l10-v18",
+   "word": "n5-l10-v18",
+   "q": "（　）の うえに りんごが あります。",
+   "choices": [
+    "テーブル",
+    "ポスト",
+    "まど",
+    "ドア"
+   ],
+   "answer": 0,
+   "en": "There are apples on the table."
+  },
+  {
+   "id": "s-n5-l10-v19",
+   "word": "n5-l10-v19",
+   "q": "ねこは （　）の うえで ねて います。",
+   "choices": [
+    "ベッド",
+    "ポスト",
+    "でんち",
+    "スイッチ"
+   ],
+   "answer": 0,
+   "en": "The cat is sleeping on the bed."
+  },
+  {
+   "id": "s-n5-l10-v20",
+   "word": "n5-l10-v20",
+   "q": "ほんは （　）の いちばん うえに あります。",
+   "choices": [
+    "たな",
+    "まど",
+    "ドア",
+    "ポスト"
+   ],
+   "answer": 0,
+   "en": "The book is on the top shelf."
+  },
+  {
+   "id": "s-n5-l10-v21",
+   "word": "n5-l10-v21",
+   "q": "（　）を あけて ください。へやに はいります。",
+   "choices": [
+    "ドア",
+    "でんち",
+    "テーブル",
+    "はこ"
+   ],
+   "answer": 0,
+   "en": "Please open the door. I'll come into the room."
+  },
+  {
+   "id": "s-n5-l10-v22",
+   "word": "n5-l10-v22",
+   "q": "あついですね。（　）を あけましょうか。",
+   "choices": [
+    "まど",
+    "たな",
+    "でんち",
+    "れいぞうこ"
+   ],
+   "answer": 0,
+   "en": "It's hot, isn't it. Shall I open the window?"
+  },
+  {
+   "id": "s-n5-l10-v23",
+   "word": "n5-l10-v23",
+   "q": "てがみは えきの まえの （　）に いれます。",
+   "choices": [
+    "ポスト",
+    "れいぞうこ",
+    "ベッド",
+    "テーブル"
+   ],
+   "answer": 0,
+   "en": "I put the letter in the postbox in front of the station."
+  },
+  {
+   "id": "s-n5-l10-v24",
+   "word": "n5-l10-v24",
+   "q": "あの たかい （　）の なかに かいしゃが あります。",
+   "choices": [
+    "ビル",
+    "はこ",
+    "たな",
+    "ベッド"
+   ],
+   "answer": 0,
+   "en": "My company is in that tall building."
+  },
+  {
+   "id": "s-n5-l10-v25",
+   "word": "n5-l10-v25",
+   "q": "ぎんこうの （　）で おかねを だします。",
+   "choices": [
+    "ATM",
+    "コーナー",
+    "ポスト",
+    "たな"
+   ],
+   "answer": 0,
+   "en": "I withdraw money at the bank's ATM."
+  },
+  {
+   "id": "s-n5-l10-v26",
+   "word": "n5-l10-v26",
+   "q": "２４じかん あいて いる （　）は べんりです。",
+   "choices": [
+    "コンビニ",
+    "こうえん",
+    "きっさてん",
+    "のりば"
+   ],
+   "answer": 0,
+   "en": "24-hour convenience stores are handy."
+  },
+  {
+   "id": "s-n5-l10-v27",
+   "word": "n5-l10-v27",
+   "q": "（　）で こどもが あそんで います。",
+   "choices": [
+    "こうえん",
+    "れいぞうこ",
+    "ATM",
+    "たな"
+   ],
+   "answer": 0,
+   "en": "Children are playing in the park."
+  },
+  {
+   "id": "s-n5-l10-v28",
+   "word": "n5-l10-v28",
+   "q": "えきの まえの （　）で コーヒーを のみましょう。",
+   "choices": [
+    "きっさてん",
+    "ポスト",
+    "のりば",
+    "けん"
+   ],
+   "answer": 0,
+   "en": "Let's have coffee at the café in front of the station."
+  },
+  {
+   "id": "s-n5-l10-v29",
+   "word": "n5-l10-v29",
+   "q": "あの ほん（　）で じしょを かいました。",
+   "choices": [
+    "や",
+    "ば",
+    "けん",
+    "そと"
+   ],
+   "answer": 0,
+   "en": "I bought a dictionary at that bookstore."
+  },
+  {
+   "id": "s-n5-l10-v30",
+   "word": "n5-l10-v30",
+   "q": "タクシー（　）は えきの まえに あります。",
+   "choices": [
+    "のりば",
+    "コーナー",
+    "きっさてん",
+    "や"
+   ],
+   "answer": 0,
+   "en": "The taxi stand is in front of the station."
+  },
+  {
+   "id": "s-n5-l10-v31",
+   "word": "n5-l10-v31",
+   "q": "かながわ（　）は とうきょうの となりです。",
+   "choices": [
+    "けん",
+    "や",
+    "のりば",
+    "コーナー"
+   ],
+   "answer": 0,
+   "en": "Kanagawa Prefecture is next to Tokyo."
+  },
+  {
+   "id": "s-n5-l10-v32",
+   "word": "n5-l10-v32",
+   "q": "つくえの （　）に パソコンが あります。",
+   "choices": [
+    "うえ",
+    "そと",
+    "うしろ",
+    "となり"
+   ],
+   "answer": 0,
+   "en": "There's a computer on the desk."
+  },
+  {
+   "id": "s-n5-l10-v33",
+   "word": "n5-l10-v33",
+   "q": "いぬは テーブルの （　）に います。",
+   "choices": [
+    "した",
+    "うえ",
+    "みぎ",
+    "そと"
+   ],
+   "answer": 0,
+   "en": "The dog is under the table."
+  },
+  {
+   "id": "s-n5-l10-v34",
+   "word": "n5-l10-v34",
+   "q": "えきの （　）に タクシーのりばが あります。",
+   "choices": [
+    "まえ",
+    "なか",
+    "した",
+    "あいだ"
+   ],
+   "answer": 0,
+   "en": "There's a taxi stand in front of the station."
+  },
+  {
+   "id": "s-n5-l10-v35",
+   "word": "n5-l10-v35",
+   "q": "わたしの （　）に だれが いますか。…たなかさんが います。",
+   "choices": [
+    "うしろ",
+    "なか",
+    "した",
+    "うえ"
+   ],
+   "answer": 0,
+   "en": "Who is behind me? – Mr. Tanaka is."
+  },
+  {
+   "id": "s-n5-l10-v36",
+   "word": "n5-l10-v36",
+   "q": "ぎんこうは ゆうびんきょくの （　）です。ひだりでは ありません。",
+   "choices": [
+    "みぎ",
+    "ひだり",
+    "なか",
+    "うえ"
+   ],
+   "answer": 0,
+   "en": "The bank is to the right of the post office. Not the left."
+  },
+  {
+   "id": "s-n5-l10-v37",
+   "word": "n5-l10-v37",
+   "q": "みぎでは ありません。ほんやは はなやの （　）です。",
+   "choices": [
+    "ひだり",
+    "みぎ",
+    "うえ",
+    "なか"
+   ],
+   "answer": 0,
+   "en": "Not the right. The bookstore is to the left of the flower shop."
+  },
+  {
+   "id": "s-n5-l10-v38",
+   "word": "n5-l10-v38",
+   "q": "かばんの （　）に さいふが あります。",
+   "choices": [
+    "なか",
+    "そと",
+    "まえ",
+    "となり"
+   ],
+   "answer": 0,
+   "en": "There's a wallet in the bag."
+  },
+  {
+   "id": "s-n5-l10-v39",
+   "word": "n5-l10-v39",
+   "q": "ねこは うちの なかですか。…いいえ、（　）です。にわに います。",
+   "choices": [
+    "そと",
+    "なか",
+    "うえ",
+    "した"
+   ],
+   "answer": 0,
+   "en": "Is the cat inside? – No, outside. It's in the garden."
+  },
+  {
+   "id": "s-n5-l10-v40",
+   "word": "n5-l10-v40",
+   "q": "わたしの うちの （　）に きっさてんが あります。",
+   "choices": [
+    "となり",
+    "なか",
+    "した",
+    "うえ"
+   ],
+   "answer": 0,
+   "en": "There's a café next to my house."
+  },
+  {
+   "id": "s-n5-l10-v41",
+   "word": "n5-l10-v41",
+   "q": "えきの （　）に スーパーが ありますか。",
+   "choices": [
+    "ちかく",
+    "なか",
+    "うえ",
+    "した"
+   ],
+   "answer": 0,
+   "en": "Is there a supermarket near the station?"
+  },
+  {
+   "id": "s-n5-l10-v42",
+   "word": "n5-l10-v42",
+   "q": "ほんやと はなやの （　）に パンやが あります。",
+   "choices": [
+    "あいだ",
+    "うえ",
+    "した",
+    "なか"
+   ],
+   "answer": 0,
+   "en": "There's a bakery between the bookstore and the flower shop."
+  },
+  {
+   "id": "s-n5-l10-v43",
+   "word": "n5-l10-v43",
+   "q": "はこの なかに ペン（　）けしゴムなどが あります。",
+   "choices": [
+    "や",
+    "と",
+    "も",
+    "が"
+   ],
+   "answer": 0,
+   "en": "In the box there are pens, erasers and so on."
+  },
+  {
+   "id": "s-n5-l10-v44",
+   "word": "n5-l10-v44",
+   "q": "（　）。ナンプラーは どこですか。…あの たなに あります。",
+   "choices": [
+    "すみません",
+    "いただきます",
+    "いってらっしゃい",
+    "ごちそうさま"
+   ],
+   "answer": 0,
+   "en": "Excuse me. Where is the fish sauce? – It's on that shelf."
+  },
+  {
+   "id": "s-n5-l10-v45",
+   "word": "n5-l10-v45",
+   "q": "タイの りょうりに （　）を つかいます。",
+   "choices": [
+    "ナンプラー",
+    "でんち",
+    "スイッチ",
+    "ポスト"
+   ],
+   "answer": 0,
+   "en": "Fish sauce is used in Thai cooking."
+  },
+  {
+   "id": "s-n5-l10-v46",
+   "word": "n5-l10-v46",
+   "q": "タイの たべものは あちらの （　）に あります。",
+   "choices": [
+    "コーナー",
+    "のりば",
+    "ポスト",
+    "ベッド"
+   ],
+   "answer": 0,
+   "en": "Thai food is in that section over there."
+  },
+  {
+   "id": "s-n5-l10-v47",
+   "word": "n5-l10-v47",
+   "q": "ナンプラーは たなの （　）に あります。",
+   "choices": [
+    "いちばん した",
+    "そと",
+    "となり",
+    "あいだ"
+   ],
+   "answer": 0,
+   "en": "The fish sauce is on the very bottom shelf."
+  },
+  {
+   "id": "s-n5-l10-v48",
+   "word": "n5-l10-v48",
+   "q": "（　）は ちばけんに あります。ミッキーが います。",
+   "choices": [
+    "とうきょう ディズニーランド",
+    "コンビニ",
+    "きっさてん",
+    "のりば"
+   ],
+   "answer": 0,
+   "en": "Tokyo Disneyland is in Chiba Prefecture. Mickey is there."
+  }
+ ]
 }
