@@ -247,6 +247,19 @@ export function typeWordQ([w, en], script, unit) {
   return { id: `kwt-${w}`, type: "kana-word", section: "kana", label: "Read the word: type it in romaji", prompt: w, speak: w, sub: en, ref: ref(script, unit),
     choices: [], input: { placeholder: "romaji", show: rs[0].replace(/'/g, ""), check: (t) => romajiMatches(w, t) }, why: `${w} = ${rs[0].replace(/'/g, "")} (“${en}”)` };
 }
+/** kana word → pick the romaji (wrong choices: near-miss readings) */
+export function wordReadQ([w, en], words, r, script, unit) {
+  const right = romajiOf(w)[0].replace(/'/g, "");
+  const near = new Set();
+  for (let i = 0; i < w.length; i++) for (const s of similar(w[i])) near.add(romajiOf(w.slice(0, i) + s + w.slice(i + 1))[0]);
+  if (/[っッ]/.test(w)) near.add(romajiOf(w.replace(/[っッ]/, ""))[0]);
+  if (/ー/.test(w)) near.add(romajiOf(w.replace("ー", ""))[0]);
+  const others = shuffle(words.filter(([x]) => x !== w && Math.abs(x.length - w.length) <= 1), r).map(([x]) => romajiOf(x)[0]);
+  const wrong = [...shuffle([...near], r), ...others].map((x) => x.replace(/'/g, "")).filter((x, i, a) => x !== right && !x.includes("-") && a.indexOf(x) === i);
+  if (wrong.length < 3) return null;
+  return choiceQ({ id: `kwr-${w}`, type: "kana-wordread", section: "kana", label: "How do you read this word?", prompt: w, speak: w, ref: ref(script, unit), why: `${w} = ${right} (“${en}”)` }, right, wrong, r);
+}
+
 /** romaji word → pick the kana spelling */
 export function spellWordQ([w, en], words, r, script, unit) {
   const others = shuffle(words.filter(([x]) => x !== w && x.length === w.length), r).map(([x]) => x);
@@ -286,22 +299,34 @@ export function unitQuestions(script, unitId, kind, seed = Date.now()) {
   const allWords = wordsFor(script, unitId);
   const nWords = u.words ? (kind === "test" ? 14 : 12) : kind === "test" ? 3 : 2;
   for (const w of sample(words.length >= nWords ? words : allWords, nWords, r)) {
-    const q = r() < 0.6 || !u.words ? typeWordQ(w, script, unitId) : spellWordQ(w, allWords, r, script, unitId);
+    const x = r();
+    const q = x < 0.4 ? typeWordQ(w, script, unitId) : x < 0.7 ? wordReadQ(w, allWords, r, script, unitId) : spellWordQ(w, allWords, r, script, unitId);
     if (q) qs.push(q);
   }
   return kind === "practice" ? qs : shuffle(qs, r);
 }
 
-/** Final test for a whole script: 30 random characters and words, mostly typed. */
+/**
+ * A whole-alphabet test: 30 questions. 20 characters (type, read, pick) and 10 words
+ * (type, read, spell). The same seed always gives the same test, so "Test 3" is always Test 3.
+ */
 export function scriptTest(script, seed = Date.now()) {
   const r = rng(seed);
   const units = SCRIPTS[script].units;
   const pool = learnedUpTo(script, units.at(-1).id);
+  const words = WORDS[script];
   const qs = [];
-  for (const k of sample(pool, 20, r)) qs.push(r() < 0.6 ? typeQ(k, script, 0) : readQ(k, pool, r, script, 0));
-  for (const w of sample(WORDS[script], 10, r)) qs.push(typeWordQ(w, script, 0));
+  for (const k of sample(pool, 20, r)) { const x = r(); qs.push(x < 0.5 ? typeQ(k, script, 0) : x < 0.75 ? readQ(k, pool, r, script, 0) : writeQ(k, pool, r, script, 0)); }
+  for (const w of sample(words, 14, r)) {
+    if (qs.length >= 30) break;
+    const x = r();
+    const q = x < 0.4 ? typeWordQ(w, script, 0) : x < 0.7 ? wordReadQ(w, words, r, script, 0) : spellWordQ(w, words, r, script, 0);
+    if (q) qs.push(q);
+  }
   return shuffle(qs, r);
 }
+export const FIXED_TESTS = 10;
+export const fixedTest = (script, n) => scriptTest(script, `kana-${script}-test-${n}`);
 
 /** A review question for one character (SRS key n:<kana>). */
 export function reviewQ(k, r) {
@@ -315,3 +340,20 @@ export function reviewQ(k, r) {
 }
 
 export const TOTAL_CHARS = { h: learnedUpTo("h", 99).length, k: learnedUpTo("k", 99).length };
+
+/* ---------- reading practice ---------- */
+
+/** Which unit of each alphabet a text needs: { h: 0–12, k: 0–13 } (0 = none). */
+export function unitsNeeded(text) {
+  const need = { h: 0, k: 0 };
+  const unitOfChar = (s, c) => SCRIPTS[s].units.find((u) => u.chars.some((k) => k.includes(c)))?.id || 0;
+  for (const c of text) {
+    const s = /[ぁ-ゖ]/.test(c) ? "h" : /[ァ-ヺー]/.test(c) ? "k" : null;
+    if (!s) continue;
+    let u = /[っッ]/.test(c) || c === "ー" ? 12 : /[ゃゅょャュョ]/.test(c) ? 11 : /[ァィゥェォヴ]/.test(c) ? 13 : unitOfChar(s, c);
+    need[s] = Math.max(need[s], u);
+  }
+  return need;
+}
+/** Number of kana in a text (what reading speed is measured in). */
+export const kanaCount = (text) => (text.match(/[ぁ-ゖァ-ヺー]/g) || []).length;

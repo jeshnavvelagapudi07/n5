@@ -189,6 +189,23 @@ await t("kana course: learn, practise, unit test with typing, reviews", async ()
   await p.close();
 });
 
+await t("kana: fixed tests and reading speed", async () => {
+  const p = await newPage();
+  // the same test number gives the same questions
+  await go(p, "#/kana/k/test/3");
+  const first = async () => { await p.reload(); await p.locator("main h1").waitFor(); await p.click("text=Start test 3"); await p.locator(".q-card").waitFor(); return p.locator(".q-card").innerText(); };
+  assert.equal(await first(), await first());
+  await go(p, "#/kana/read");
+  await p.click("a[href='#/kana/read/b1']");
+  await p.click("text=Start reading");
+  await p.waitForTimeout(1200);
+  await p.click("text=Done ✓");
+  assert.match(await p.locator(".results h2").innerText(), /\d+ kana per minute/);
+  await go(p, "#/kana/read");
+  assert.ok(await p.locator(".speed-chart span").count() >= 1);
+  await p.close();
+});
+
 await t("reviews: due items are asked and rescheduled", async () => {
   const p = await newPage();
   await go(p, "#/");

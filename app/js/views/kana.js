@@ -41,6 +41,11 @@ export function kanaHome() {
         h("div", { class: "stat-row" }, h("span", {}, "Units"), h("span", { class: "n" }, `${p.done}/${p.total}`), bar(pct(p.done, p.total), `${sc.name} units`)),
         h("p", { class: "go" }, p.done === p.total ? (p.final?.passed ? "Complete ✓ — review any time" : "Take the final test →") : p.done ? `Continue: unit ${nx.id} →` : "Start →"));
     })),
+    h("a", { class: "card level-card", href: "#/kana/read" },
+      h("p", { class: "eyebrow" }, "After hiragana unit 10"),
+      h("p", { class: "big-title" }, "📖 Reading speed practice"),
+      h("p", { class: "sub" }, "28 short passages in kana. Read them out loud against the clock and watch your speed grow."),
+      h("p", { class: "go" }, "Practise reading →")),
     h("p", { class: "sub" }, "Tip: start with hiragana. Katakana is easier once you know hiragana, because the sounds and rules are the same."));
 }
 
@@ -65,6 +70,9 @@ export function scriptPage({ s }) {
         h("span", { class: "num" }, "🎓"),
         h("span", { class: "info" }, h("span", { class: "t" }, `${sc.name} final test`), h("span", { class: "sub" }, "30 questions from every unit, 10 minutes")),
         h("span", { class: "state" }, p.final ? chip(`Best ${p.final.best}%`, p.final.passed ? "passed" : "started") : chip("Not taken", "new"))))),
+    h("h2", {}, "Practice tests"),
+    h("p", {}, "Ten fixed 30-question tests covering the whole alphabet. Take them after the units, and again later to check you still remember."),
+    testList(s),
     h("h2", {}, "Chart"),
     chart(s));
 }
@@ -154,4 +162,117 @@ export function finalTest({ s }) {
   });
   intro();
   return page(`${sc.name} final test`, crumbs(["#/", "Home"], ["#/kana", "Kana"], [`#/kana/${s}`, sc.name], "Final test"), root);
+}
+
+/* ---------- fixed whole-alphabet tests ---------- */
+
+export function fixedTest({ s, n }) {
+  const sc = script(s);
+  n = Number(n);
+  if (!(n >= 1 && n <= K.FIXED_TESTS)) throw notFound(`There are tests 1 to ${K.FIXED_TESTS}.`);
+  const key = `kana-${s}-t${n}`;
+  const root = h("div");
+  const start = () => runQuiz(root, {
+    title: `${sc.name} test ${n}`, questions: K.fixedTest(s, n), mode: "practice", passMark: 80,
+    onAnswer: (q, ok) => { if (q.srs && store.get().srs[q.srs]) store.review(q.srs, ok); },
+    onDone: (res) => { store.recordTest(key, { score: res.score, passed: res.passed }); },
+    onRetry: start,
+    backHref: n < K.FIXED_TESTS ? `#/kana/${s}/test/${n + 1}` : `#/kana/${s}`, backText: n < K.FIXED_TESTS ? `Test ${n + 1} →` : `Back to ${sc.name}`,
+  });
+  const info = store.testInfo(key);
+  root.replaceChildren(
+    h("p", { class: "lead" }, `30 questions from all of ${sc.name.toLowerCase()}: characters and whole words, read, picked and typed. Test ${n} always has the same questions, so you can see yourself improve.`),
+    info ? h("p", {}, "Your best: ", h("strong", {}, `${info.best}%`)) : null,
+    btn(`Start test ${n} →`, start, "primary"));
+  return page(`${sc.name} test ${n}`, crumbs(["#/", "Home"], ["#/kana", "Kana"], [`#/kana/${s}`, sc.name], `Test ${n}`), root);
+}
+
+export function testList(s) {
+  return h("div", { class: "test-grid" }, Array.from({ length: K.FIXED_TESTS }, (_, i) => {
+    const t = store.testInfo(`kana-${s}-t${i + 1}`);
+    return h("a", { class: `test-tile ${t ? (t.passed ? "passed" : "started") : ""}`, href: `#/kana/${s}/test/${i + 1}` },
+      h("span", { class: "t" }, `Test ${i + 1}`), h("span", { class: "sub" }, t ? `Best ${t.best}%` : "Not taken"));
+  }));
+}
+
+/* ---------- reading speed ---------- */
+
+let readingData = null;
+const loadReading = async () => (readingData ||= await fetch("data/kana-reading.json").then((r) => { if (!r.ok) throw new Error(`Couldn't load the passages (${r.status}).`); return r.json(); }));
+const readKey = (id) => `kread-${id}`;
+const ready = (need) => ["h", "k"].every((s) => need[s] === 0 || K.SCRIPTS[s].units.filter((u) => u.id <= need[s]).every((u) => passed(s, u.id)));
+
+export async function readingList() {
+  const d = await loadReading();
+  const rows = d.passages.map((p) => ({ p, need: K.unitsNeeded(p.text), info: store.testInfo(readKey(p.id)) }));
+  const speeds = rows.filter((x) => x.info).map((x) => x.info.best);
+  return page("Reading speed practice",
+    crumbs(["#/", "Home"], ["#/kana", "Kana"], "Reading practice"),
+    h("p", { class: "lead" }, "Read short passages out loud as smoothly as you can. You don't need to understand every word: the goal is to read kana quickly and without stopping."),
+    h("p", {}, "Press Start, read, press Done. Your speed is measured in kana per minute. Native children read about 300; a good first goal is 60, then 100."),
+    speeds.length ? h("div", { class: "card" }, h("p", { class: "eyebrow" }, "Your speed"),
+      h("p", { class: "big-title" }, `Best ${Math.max(...speeds)} kana/min · ${speeds.length} passage${speeds.length > 1 ? "s" : ""} read`), speedChart()) : null,
+    h("ol", { class: "path" }, rows.map(({ p, need, info }) => {
+      const ok = ready(need);
+      const req = [need.h ? `hiragana unit ${need.h}` : null, need.k ? `katakana unit ${need.k}` : null].filter(Boolean).join(" + ");
+      return h("li", { class: `node ${info ? "passed" : ok ? "" : "locked"}` }, h("a", { href: `#/kana/read/${p.id}` },
+        h("span", { class: "num", lang: "ja" }, p.title[0]),
+        h("span", { class: "info" }, h("span", { class: "t", lang: "ja" }, p.title), h("span", { class: "sub" }, `${K.kanaCount(p.text)} kana · needs ${req}`)),
+        h("span", { class: "state" }, info ? chip(`${info.best}/min`, "passed") : ok ? chip("Ready", "started") : chip("Learn more kana first", "new"))));
+    })));
+}
+
+/** Speeds over time (every attempt), as a small bar chart. */
+function speedChart() {
+  const all = Object.entries(store.get().tests).filter(([k]) => k.startsWith("kread-"))
+    .flatMap(([, t]) => t.history.map((x) => ({ date: x.date, v: x.score }))).sort((a, b) => a.date - b.date).slice(-20);
+  const max = Math.max(60, ...all.map((x) => x.v));
+  return h("div", { class: "speed-chart", role: "img", "aria-label": `Reading speeds of your last ${all.length} attempts: ${all.map((x) => x.v).join(", ")} kana per minute` },
+    all.map((x) => h("span", { style: `height:${Math.max(4, (x.v / max) * 100)}%`, title: `${x.v} kana/min · ${new Date(x.date).toLocaleDateString()}` })));
+}
+
+export async function readingSession({ id }) {
+  const d = await loadReading();
+  const i = d.passages.findIndex((x) => x.id === id);
+  if (i < 0) throw notFound("No such passage.");
+  const p = d.passages[i], next = d.passages[i + 1];
+  const root = h("div");
+  const n = K.kanaCount(p.text);
+  let t0 = 0, timer = null;
+  const clock = h("span", { class: "timer" }, "0:00");
+  const text = h("p", { class: "read-text", lang: "ja" }, p.text);
+  const intro = () => {
+    clearInterval(timer);
+    const info = store.testInfo(readKey(p.id));
+    root.replaceChildren(
+      h("p", {}, `${n} kana. Read the whole passage out loud, then press Done.`, info ? [" Your best: ", h("strong", {}, `${info.best} kana/min`), "."] : null),
+      h("div", { class: "card read-card blurred", "aria-hidden": "true" }, h("p", { class: "read-text", lang: "ja" }, p.text)),
+      h("div", { class: "row" }, btn("Start reading →", go, "primary"), speakBtn(p.text, "Hear a native-speed model")));
+  };
+  const go = () => {
+    t0 = performance.now();
+    timer = setInterval(() => { const s = (performance.now() - t0) / 1000; clock.textContent = `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, "0")}`; }, 250);
+    root.replaceChildren(h("div", { class: "quiz-head" }, h("span", { class: "sub" }, "Reading… "), clock),
+      h("div", { class: "card read-card" }, text),
+      h("div", { class: "row" }, btn("Done ✓", done, "primary"), btn("Restart", intro, "ghost")));
+    root.querySelector(".btn-primary")?.focus();
+  };
+  const done = () => {
+    clearInterval(timer);
+    const sec = Math.max(1, (performance.now() - t0) / 1000);
+    const cpm = Math.round(n / (sec / 60));
+    const before = store.testInfo(readKey(p.id))?.best;
+    store.recordTest(readKey(p.id), { score: cpm, passed: true, seconds: Math.round(sec) });
+    root.replaceChildren(
+      h("div", { class: "results" },
+        h("h2", { tabindex: "-1" }, `${cpm} kana per minute`),
+        h("p", {}, `${n} kana in ${Math.round(sec)} seconds.`, before ? (cpm > before ? ` New best! (was ${before}) 🎉` : ` Your best is ${before}.`) : ""),
+        h("p", { class: "sub" }, cpm < 40 ? "Good start. Read it again: the second time is always faster." : cpm < 100 ? "Nice and steady. Try the next passage, then come back to this one later." : "Fast! You're reading kana fluently."),
+        h("details", {}, h("summary", {}, "What does it mean? (English)"), h("p", {}, p.en)),
+        h("div", { class: "row" }, btn("Read it again", intro), next ? btnLink(`#/kana/read/${next.id}`, "Next passage →", "primary") : btnLink("#/kana/read", "All passages", "primary"))));
+    root.querySelector("h2").focus();
+  };
+  window.addEventListener("hashchange", () => clearInterval(timer), { once: true });
+  intro();
+  return page(p.title, crumbs(["#/", "Home"], ["#/kana", "Kana"], ["#/kana/read", "Reading practice"], p.title), root);
 }

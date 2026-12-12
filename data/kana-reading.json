@@ -1,0 +1,173 @@
+{
+ "about": "Original short passages for kana reading-speed practice. Words are separated by spaces, as in beginner books.",
+ "passages": [
+  {
+   "id": "b1",
+   "title": "うみ",
+   "text": "うみは あおいです。そらも あおいです。わたしは うみの ちかくに すみたいです。まいにち うみを みたいです。",
+   "en": "The sea is blue. The sky is blue too. I want to live near the sea. I want to see the sea every day."
+  },
+  {
+   "id": "b2",
+   "title": "しろい ねこ",
+   "text": "わたしの ねこは しろいです。なまえは ゆきです。ゆきは まいにち よく ねます。あさは にわの きの したに います。",
+   "en": "My cat is white. Her name is Yuki (snow). Yuki sleeps a lot every day. In the morning she is under the tree in the garden."
+  },
+  {
+   "id": "b3",
+   "title": "はる",
+   "text": "はるに なりました。さくらの はなは とても きれいです。ひとは みな そとに いて、はなを みて います。",
+   "en": "Spring has come. The cherry blossoms are very pretty. Everyone is outside looking at the flowers."
+  },
+  {
+   "id": "b4",
+   "title": "あかい くるま",
+   "text": "ちちの くるまは あかいです。ちちは この くるまを たいせつに して います。やすみの ひに よく あらいます。",
+   "en": "My father's car is red. He takes good care of this car. He often washes it on his days off."
+  },
+  {
+   "id": "r01",
+   "title": "あさ",
+   "text": "あさ おきます。かおを あらいます。それから おちゃを のみます。",
+   "en": "I get up in the morning. I wash my face. Then I drink tea."
+  },
+  {
+   "id": "r02",
+   "title": "いぬ と ねこ",
+   "text": "うちに いぬと ねこが います。いぬは おおきいです。ねこは ちいさいです。ふたりは なかよしです。",
+   "en": "We have a dog and a cat at home. The dog is big. The cat is small. The two are good friends."
+  },
+  {
+   "id": "r03",
+   "title": "あき",
+   "text": "あきは すずしいです。やまの きの はなが あかく なります。わたしは あきが いちばん すきです。",
+   "en": "Autumn is cool. The leaves on the mountain turn red. I like autumn best."
+  },
+  {
+   "id": "r04",
+   "title": "わたしの いえ",
+   "text": "わたしの いえは ちいさいです。にわに さくらの きが あります。はるに なると、しろい はなが さきます。きれいです。",
+   "en": "My house is small. There is a cherry tree in the garden. When spring comes, white flowers bloom. It's pretty."
+  },
+  {
+   "id": "r05",
+   "title": "ともだち",
+   "text": "ともだちの なまえは さくらです。さくらさんは うたが じょうずです。まいにち いっしょに かえります。",
+   "en": "My friend's name is Sakura. Sakura is good at singing. We go home together every day."
+  },
+  {
+   "id": "r06",
+   "title": "かいもの",
+   "text": "きょうは みせで りんごを みっつ かいました。それから パンも かいました。ぜんぶで ごひゃく えんでした。",
+   "en": "Today I bought three apples at the shop. Then I also bought bread. It was 500 yen in total."
+  },
+  {
+   "id": "r07",
+   "title": "にちようび",
+   "text": "にちようびは がっこうが やすみです。あさ ゆっくり ねます。ひるから ともだちと こうえんへ いきます。よる しゅくだいを します。",
+   "en": "There's no school on Sunday. I sleep late in the morning. From noon I go to the park with friends. At night I do my homework."
+  },
+  {
+   "id": "r08",
+   "title": "でんしゃ",
+   "text": "まいあさ でんしゃで かいしゃへ いきます。でんしゃは いつも こんで います。すわる ことが できません。でも、ほんを よみます。",
+   "en": "Every morning I go to work by train. The train is always crowded. I can't sit down. But I read a book."
+  },
+  {
+   "id": "r09",
+   "title": "りょこう",
+   "text": "なつやすみに かぞくと きょうとへ りょこうしました。おてらを たくさん みました。しゃしんも いっぱい とりました。とても たのしかったです。",
+   "en": "In the summer holidays I travelled to Kyoto with my family. We saw many temples. We also took lots of photos. It was a lot of fun."
+  },
+  {
+   "id": "r10",
+   "title": "びょういん",
+   "text": "きのう あたまが いたかったです。びょういんへ いきました。おいしゃさんは「かぜですね。くすりを のんで、ゆっくり やすんで ください」と いいました。",
+   "en": "Yesterday I had a headache. I went to the hospital. The doctor said, \"It's a cold. Take the medicine and rest well.\""
+  },
+  {
+   "id": "r11",
+   "title": "しゅみ",
+   "text": "わたしの しゅみは りょうりです。しゅうまつに よく ぎょうざを つくります。ちゅうごくの ともだちに ならいました。",
+   "en": "My hobby is cooking. I often make gyoza at the weekend. A friend from China taught me."
+  },
+  {
+   "id": "r12",
+   "title": "てがみ",
+   "text": "おばあちゃん、おげんきですか。わたしは げんきです。らいげつ そちらへ あそびに いきます。いっしょに おちゃを のみましょう。",
+   "en": "Grandma, how are you? I'm fine. Next month I'll come to visit. Let's have tea together."
+  },
+  {
+   "id": "r13",
+   "title": "カフェ",
+   "text": "えきの まえに あたらしい カフェが あります。コーヒーと ケーキが おいしいです。メニューは えいごでも かいて あります。",
+   "en": "There's a new café in front of the station. The coffee and cake are good. The menu is also written in English."
+  },
+  {
+   "id": "r14",
+   "title": "スポーツ",
+   "text": "わたしは スポーツが すきです。なつは テニスを します。ふゆは スキーに いきます。サッカーも よく テレビで みます。",
+   "en": "I like sports. In summer I play tennis. In winter I go skiing. I also often watch football on TV."
+  },
+  {
+   "id": "r15",
+   "title": "パーティー",
+   "text": "どようびに ともだちの うちで パーティーが ありました。ピザや サラダや ジュースが ありました。みんなで ゲームも しました。",
+   "en": "On Saturday there was a party at a friend's house. There was pizza, salad and juice. We all played games too."
+  },
+  {
+   "id": "r16",
+   "title": "デパート",
+   "text": "デパートの さんがいで シャツと ネクタイを かいました。エレベーターは こんで いたので、エスカレーターで おりました。",
+   "en": "I bought a shirt and a tie on the third floor of the department store. The elevator was crowded, so I went down by escalator."
+  },
+  {
+   "id": "r17",
+   "title": "わたしの へや",
+   "text": "わたしの へやには ベッドと つくえが あります。つくえの うえに パソコンと ランプが あります。まどから やまが みえます。",
+   "en": "In my room there is a bed and a desk. On the desk there's a computer and a lamp. I can see the mountains from the window."
+  },
+  {
+   "id": "r18",
+   "title": "アメリカの ともだち",
+   "text": "アメリカから ジョンさんが きました。ジョンさんは にほんの アニメが だいすきです。いっしょに アニメの ミュージアムへ いきました。",
+   "en": "John came from America. John loves Japanese anime. We went to an anime museum together."
+  },
+  {
+   "id": "r19",
+   "title": "レストラン",
+   "text": "きのう レストランで ハンバーグと スープを たべました。デザートは アイスクリームでした。ウェイターは とても しんせつでした。",
+   "en": "Yesterday I ate a hamburg steak and soup at a restaurant. Dessert was ice cream. The waiter was very kind."
+  },
+  {
+   "id": "r20",
+   "title": "ニュース",
+   "text": "けさの ニュースに よると、あしたは たいふうが きます。バスも タクシーも すくないでしょう。うちで ゆっくり えいがを みましょう。",
+   "en": "According to this morning's news, a typhoon is coming tomorrow. There probably won't be many buses or taxis. Let's watch films at home."
+  },
+  {
+   "id": "r21",
+   "title": "コンビニ",
+   "text": "にほんの コンビニは べんりです。おにぎりや サンドイッチや コピーの サービスが あります。にじゅうよじかん あいて います。",
+   "en": "Japanese convenience stores are handy. There are rice balls, sandwiches and a copy service. They're open 24 hours."
+  },
+  {
+   "id": "r22",
+   "title": "ファッション",
+   "text": "あねは ファッションの しごとを して います。パリや ミラノへ よく しゅっちょうします。フェイスブックに きれいな しゃしんを のせて います。",
+   "en": "My older sister works in fashion. She often goes on business trips to Paris and Milan. She posts beautiful photos on Facebook."
+  },
+  {
+   "id": "r23",
+   "title": "ちかてつの えき",
+   "text": "ちかてつの えきは ひろくて、でぐちが たくさん あります。きっぷうりばの となりに ちずが あります。わからない ときは えきいんさんに ききましょう。",
+   "en": "Subway stations are big and have many exits. There is a map next to the ticket counter. When you don't know, ask a station attendant."
+  },
+  {
+   "id": "r24",
+   "title": "ゆめ",
+   "text": "わたしの ゆめは にほんで はたらく ことです。まいにち すこしずつ にほんごを べんきょうして います。いつか ふじさんに のぼりたいです。",
+   "en": "My dream is to work in Japan. I study a little Japanese every day. Someday I want to climb Mt Fuji."
+  }
+ ]
+}

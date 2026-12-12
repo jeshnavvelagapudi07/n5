@@ -8,7 +8,7 @@ const SHELL = [
   "app/js/config.js", "app/js/auth.js", "app/js/cloud.js", "app/js/sync.js",
   "app/js/views/home.js", "app/js/views/lesson.js", "app/js/views/reviews.js", "app/js/views/exam.js",
   "app/js/views/search.js", "app/js/views/settings.js", "app/js/views/account.js",
-  "data/n5/lessons.json", "data/n5/kanji.json", "data/n5/kana.json",
+  "data/n5/lessons.json", "data/n5/kanji.json", "data/n5/kana.json", "data/kana-reading.json",
 ];
 
 self.addEventListener("install", (e) => {

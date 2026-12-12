@@ -353,3 +353,16 @@ a.level-card:hover { transform: translateY(-3px); border-color: var(--accent); b
 .prompt.listen { display: grid; gap: 6px; justify-items: start; }
 .listen-btn { font-size: 1.2rem; }
 .stat-row.wide { grid-template-columns: 120px auto 1fr; }
+.test-grid { display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); }
+.test-tile { display: grid; gap: 2px; padding: 12px 14px; border: 1px solid var(--line); border-radius: 14px; background: var(--card); color: var(--fg); text-decoration: none; box-shadow: var(--shadow); }
+.test-tile .t { font-weight: 700; }
+.test-tile:hover { border-color: var(--accent); }
+.test-tile.passed { background: var(--ok-soft); }
+.test-tile.started { background: var(--warn-soft); }
+.node.locked a { opacity: .6; }
+.read-card { padding: 22px 24px; }
+.read-text { font-family: var(--jp); font-size: 1.6rem; line-height: 2.1; margin: 0; letter-spacing: .02em; }
+.read-card.blurred .read-text { filter: blur(7px); user-select: none; }
+.speed-chart { display: flex; align-items: flex-end; gap: 4px; height: 90px; margin-top: 8px; }
+.speed-chart span { flex: 1; max-width: 24px; background: var(--accent); border-radius: 4px 4px 0 0; opacity: .85; }
+@media (max-width: 560px) { .read-text { font-size: 1.35rem; } }
