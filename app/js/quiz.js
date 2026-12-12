@@ -1,0 +1,243 @@
+// The question runner used by every quiz, test and exam.
+//   practice mode: answer → instant feedback → next
+//   exam mode:     move freely, change answers, timer, submit at the end
+import { h, fill, jp, btn, btnLink, chip, bar, speakBtn } from "./ui.js";
+import { TYPE_LABELS } from "./gen.js";
+import { pct, fmtClock } from "./util.js";
+import { settings } from "./store.js";
+import * as tts from "./tts.js";
+import { setGuard } from "./router.js";
+
+const EN_TYPES = new Set(["meaning", "kanji-meaning"]);
+const NUM = ["１", "２", "３", "４"];
+
+export function studyLink(ref) {
+  if (!ref?.lesson) return null;
+  const n = ref.lesson;
+  if (ref.grammar?.length) return [`#/lesson/${n}/grammar/${ref.grammar[0]}`, `Review the grammar (lesson ${n})`];
+  if (ref.kanji) return [`#/lesson/${n}/kanji`, `Review lesson ${n} kanji`];
+  if (ref.vocabId) return [`#/lesson/${n}/vocab/${ref.part || 1}`, `Review lesson ${n} words`];
+  return [`#/lesson/${n}`, `Go to lesson ${n}`];
+}
+
+/**
+ * opts: { title, questions, mode, timeLimit?, passMark?, onAnswer?(q, ok), onDone?(result) → element|void,
+ *         onRetry?, backHref, backText, intro? }
+ */
+export function runQuiz(root, opts) {
+  const qs = opts.questions;
+  const exam = opts.mode === "exam";
+  const picked = new Array(qs.length).fill(null);
+  const locked = new Array(qs.length).fill(false);
+  let i = 0, finished = false, timer = null, endsAt = null;
+  let noVoice = false;
+  tts.ready().then((ok) => { noVoice = !ok; if (qs[i]?.listening && !finished) render(); });
+
+  const wrap = h("div", { class: "quiz" });
+  root.replaceChildren(wrap);
+  setGuard(() => (!finished && picked.some((p) => p !== null) ? "Leave this quiz? Your answers so far will be lost." : null));
+
+  if (exam && opts.timeLimit) {
+    endsAt = Date.now() + opts.timeLimit * 1000;
+    timer = setInterval(tick, 500);
+  }
+  function tick() {
+    const left = (endsAt - Date.now()) / 1000;
+    const el = wrap.querySelector(".timer");
+    if (el) { el.textContent = `⏱ ${fmtClock(left)}`; el.classList.toggle("low", left < 60); }
+    if (left <= 0) finish(true);
+  }
+
+  const onKey = (e) => {
+    if (finished || e.target.closest?.("input, textarea, select") || e.metaKey || e.ctrlKey || e.altKey) return;
+    const n = "1234".indexOf(e.key);
+    if (n >= 0 && n < qs[i].choices.length) { e.preventDefault(); choose(n); }
+    else if (e.key === "Enter" && !exam && locked[i] && !e.target.closest?.("button, a")) { e.preventDefault(); next(); }
+    else if (exam && e.key === "ArrowRight" && i < qs.length - 1) { i++; render(); }
+    else if (exam && e.key === "ArrowLeft" && i > 0) { i--; render(); }
+  };
+  document.addEventListener("keydown", onKey);
+  const cleanup = () => { clearInterval(timer); document.removeEventListener("keydown", onKey); tts.stop(); setGuard(null); };
+  window.addEventListener("hashchange", function off() { if (!document.body.contains(wrap)) { cleanup(); window.removeEventListener("hashchange", off); } });
+
+  function choose(n) {
+    if (finished || (locked[i] && !exam)) return;
+    picked[i] = n;
+    if (!exam) {
+      locked[i] = true;
+      opts.onAnswer?.(qs[i], n === qs[i].answer);
+    }
+    render(true);
+  }
+
+  function next() {
+    tts.stop();
+    if (i < qs.length - 1) { i++; render(); }
+    else finish(false);
+  }
+
+  function finish(timeUp) {
+    if (finished) return;
+    if (exam && !timeUp) {
+      const blank = picked.filter((p) => p === null).length;
+      if (blank && !confirm(`${blank} question${blank > 1 ? "s are" : " is"} unanswered. Submit anyway?`)) return;
+    }
+    finished = true;
+    cleanup();
+    if (exam) qs.forEach((q, k) => opts.onAnswer?.(q, picked[k] === q.answer));
+    const result = summarize(qs, picked, opts.passMark);
+    result.timeUp = timeUp;
+    const custom = opts.onDone?.(result);
+    wrap.replaceChildren(custom || results(result, opts));
+    wrap.querySelector("h2")?.focus();
+  }
+
+  function render(keepFocus = false) {
+    const q = qs[i];
+    const answered = picked[i] !== null;
+    const reveal = !exam && locked[i];
+    const lang = EN_TYPES.has(q.type) ? "en" : "ja";
+    const head = h("div", { class: "quiz-head" },
+      h("span", { class: "count" }, `${i + 1} / ${qs.length}`),
+      bar(pct(exam ? picked.filter((p) => p !== null).length : i + (reveal ? 1 : 0), qs.length), "Progress"),
+      exam && endsAt ? h("span", { class: "timer", role: "timer", "aria-live": "off" }, `⏱ ${fmtClock((endsAt - Date.now()) / 1000)}`) : null);
+
+    const choiceEls = q.choices.map((c, n) => {
+      let cls = "choice";
+      if (reveal && n === q.answer) cls += " right";
+      else if (reveal && n === picked[i]) cls += " wrong";
+      else if (exam && n === picked[i]) cls += " picked";
+      return h("button", { type: "button", class: cls, lang, "aria-pressed": String(picked[i] === n), disabled: reveal,
+        "data-correct": globalThis.__N5_TEST__ && n === q.answer ? "1" : null,
+        onclick: () => choose(n) }, h("span", { class: "num", "aria-hidden": "true" }, n + 1), " ", c);
+    });
+
+    const body = h("div", { class: "q-card" },
+      q.passage ? passageView(q.passage, reveal) : null,
+      q.listening ? listeningView(q.listening, reveal || noVoice, noVoice) : null,
+      h("p", { class: "label" }, q.label, " ", chip(TYPE_LABELS[q.type] || q.type)),
+      promptView(q),
+      h("div", { class: "choices", role: "group", "aria-label": "Answers" }, choiceEls),
+      reveal ? feedback(q, picked[i]) : null);
+
+    const nav = exam
+      ? h("div", { class: "quiz-nav" },
+          btn("← Back", () => { i--; render(); }, i === 0 ? "hidden" : "ghost"),
+          i < qs.length - 1 ? btn("Next →", () => { i++; render(); }, answered ? "primary" : "") : btn("Submit", () => finish(false), "primary"),
+          palette())
+      : h("div", { class: "quiz-nav" }, reveal ? btn(i < qs.length - 1 ? "Next →" : "See results", next, "primary next") : null,
+          h("span", { class: "hint" }, reveal ? "Enter = next" : "Keys 1–4 to answer"));
+
+    fill(wrap, opts.title ? h("h2", { class: "quiz-title", tabindex: "-1" }, opts.title) : null, head, body, nav);
+    if (exam && endsAt) tick();
+    if (keepFocus) (wrap.querySelector(".next") || wrap.querySelector(".choice[aria-pressed=true]"))?.focus();
+    else wrap.querySelector(".q-card")?.scrollIntoView({ block: "nearest" });
+  }
+
+  function palette() {
+    return h("details", { class: "palette" }, h("summary", {}, `Questions (${picked.filter((p) => p !== null).length}/${qs.length} answered)`),
+      h("div", { class: "grid" }, qs.map((_, k) => h("button", { type: "button", class: `pal ${picked[k] !== null ? "done" : ""} ${k === i ? "cur" : ""}`,
+        "aria-label": `Question ${k + 1}${picked[k] !== null ? ", answered" : ""}`, onclick: () => { i = k; render(); } }, k + 1))),
+      btn("Submit now", () => finish(false), "small"));
+  }
+
+  render();
+  return { finish };
+}
+
+function promptView(q) {
+  if (q.promptLang === "en") return h("p", { class: "prompt en" }, q.prompt);
+  if (!q.prompt) return null;
+  return h("div", { class: "prompt" },
+    h("p", { lang: "ja", class: `ja ${q.prompt.length <= 6 ? "huge" : ""}` }, q.prompt, q.speak ? [" ", speakBtn(q.speak)] : null),
+    q.sub ? h("p", { class: "sub", lang: /[ぁ-ん]/.test(q.sub) ? "ja" : "en" }, q.sub) : null);
+}
+
+function feedback(q, p) {
+  const ok = p === q.answer;
+  const study = studyLink(q.ref);
+  return h("div", { class: `feedback ${ok ? "ok" : "bad"}`, role: "status", "aria-live": "polite" },
+    h("p", { class: "verdict" }, ok ? "✓ Correct" : `✗ The answer is ${q.answer + 1}: ${q.choices[q.answer]}`),
+    q.full ? h("p", { lang: "ja" }, q.full) : null,
+    q.why ? h("p", { class: "why" }, q.why) : null,
+    !ok && study ? h("p", {}, h("a", { href: study[0] }, study[1])) : null);
+}
+
+export function passageView(p, showEn) {
+  return h("article", { class: `passage ${p.type}` },
+    h("h3", { lang: "ja" }, p.title),
+    p.text.map((t, k) => jp(t, p.kana[k])),
+    h("details", { class: "translation", open: !!showEn },
+      h("summary", {}, showEn ? "English translation" : "English translation (try without it first)"),
+      p.en.map((t) => h("p", {}, t))));
+}
+
+export function listeningView(it, showScript, noVoice) {
+  const lines = [];
+  if (it.intro) lines.push({ speaker: "N", text: it.intro.ja });
+  if (it.situation) lines.push({ speaker: "N", text: it.situation.ja });
+  it.script.forEach((l) => lines.push({ speaker: l.speaker, text: l.ja }));
+  if (it.question) lines.push({ speaker: "N", text: it.question.ja });
+  if (it.type === "expression" || it.type === "response") it.choices.forEach((c, n) => lines.push({ speaker: "N", text: `${n + 1}。${c}` }));
+  const status = h("span", { class: "playing", "aria-live": "polite" });
+  const scriptEl = h("ol", { class: "script" }, it.script.map((l) => h("li", { class: `sp-${l.speaker}` },
+    h("span", { class: "who" }, { M: "男", F: "女", N: "" }[l.speaker]), jp(l.ja, l.kana))));
+  return h("div", { class: "listening" },
+    noVoice ? h("p", { class: "notice" }, "This device has no Japanese voice, so read the script instead. (Installing a Japanese voice in your system's speech settings turns on audio.)") : null,
+    !noVoice ? h("div", { class: "row" },
+      btn("▶ Play", () => tts.play(lines, (k) => { status.textContent = k >= 0 ? `Playing ${k + 1}/${lines.length}…` : ""; }), "primary"),
+      btn("■ Stop", () => { tts.stop(); status.textContent = ""; }, "ghost"), status) : null,
+    it.situation ? jp(it.situation.ja, it.situation.kana) : null,
+    it.situation?.en ? h("p", { class: "sub" }, it.situation.en) : null,
+    it.script.length ? h("details", { class: "script-box", open: !!showScript }, h("summary", {}, "Script"), scriptEl,
+      it.en && showScript ? h("p", { class: "sub" }, it.en) : null) : null);
+}
+
+export function summarize(qs, picked, passMark = 70) {
+  const byType = {}, bySection = {};
+  let ok = 0;
+  const items = qs.map((q, k) => {
+    const right = picked[k] === q.answer;
+    ok += right;
+    for (const [m, key] of [[byType, q.type], [bySection, q.section]]) {
+      m[key] ||= { ok: 0, total: 0 };
+      m[key].ok += right; m[key].total++;
+    }
+    return { q, picked: picked[k], right };
+  });
+  const score = pct(ok, qs.length);
+  return { ok, total: qs.length, score, passed: score >= passMark, passMark, byType, bySection, items };
+}
+
+export function results(r, opts = {}) {
+  const wrong = r.items.filter((x) => !x.right);
+  return h("div", { class: "results" },
+    h("h2", { tabindex: "-1" }, opts.resultTitle || "Results"),
+    r.timeUp ? h("p", { class: "notice" }, "Time's up — your answers were submitted.") : null,
+    h("p", { class: `score ${r.passed ? "pass" : "fail"}` }, `${r.ok} / ${r.total}  (${r.score}%)`),
+    h("p", {}, r.passed ? (r.score >= 90 ? "Excellent — mastered! ⭐" : "Passed ✓") : `Not yet — you need ${r.passMark}%. Review the items below and try again.`),
+    breakdown(r.byType),
+    wrong.length ? [h("h3", {}, `Review your mistakes (${wrong.length})`), h("ol", { class: "mistakes" }, wrong.map(mistake))] : h("p", {}, "No mistakes. 🎉"),
+    h("div", { class: "row" },
+      opts.onRetry ? btn("Try again", opts.onRetry, "primary") : null,
+      opts.backHref ? btnLink(val(opts.backHref), val(opts.backText) || "Back") : null));
+}
+
+const val = (x) => (typeof x === "function" ? x() : x);
+
+export function breakdown(byType) {
+  return h("table", { class: "breakdown" }, h("thead", {}, h("tr", {}, h("th", {}, "Question type"), h("th", {}, "Score"))),
+    h("tbody", {}, Object.entries(byType).map(([t, v]) => h("tr", {}, h("td", {}, TYPE_LABELS[t] || t), h("td", {}, `${v.ok}/${v.total}`, " ", bar(pct(v.ok, v.total), TYPE_LABELS[t] || t))))));
+}
+
+function mistake({ q, picked }) {
+  const study = studyLink(q.ref);
+  return h("li", {},
+    q.passage ? h("p", { class: "sub" }, `From “${q.passage.title}”`) : null,
+    q.listening ? h("details", {}, h("summary", {}, "Script"), q.listening.script.map((l) => jp(`${l.speaker === "M" ? "男" : l.speaker === "F" ? "女" : ""}：${l.ja}`, l.kana)), q.listening.en ? h("p", { class: "sub" }, q.listening.en) : null) : null,
+    h("p", { lang: EN_TYPES.has(q.type) || q.promptLang === "en" ? "en" : "ja", class: "ja" }, q.prompt),
+    h("p", {}, "Your answer: ", picked === null ? "—" : q.choices[picked], " · Correct: ", h("strong", {}, q.choices[q.answer])),
+    q.full ? h("p", { lang: "ja" }, q.full) : null,
+    q.why ? h("p", { class: "why" }, q.why) : null,
+    study ? h("p", {}, h("a", { href: study[0] }, study[1])) : null);
+}

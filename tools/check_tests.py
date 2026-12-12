@@ -26,6 +26,7 @@ for f in sorted((repo / "data/n5/tests").glob("lesson-*.json")):
             if q["q"].count("＿＿") != 3 or q["q"].count("★") != 1: errors.append(f"{qid}: needs 3 ＿＿ and one ★")
             if len(q["pieces"]) != 4 or sorted(q["order"]) != [0, 1, 2, 3]: errors.append(f"{qid}: pieces/order must cover 4 pieces")
             if any(p.strip("。、 ") == "" for p in q["pieces"]): errors.append(f"{qid}: a piece is only punctuation")
+            if len(set(q["pieces"])) != len(q["pieces"]): errors.append(f"{qid}: pieces must all be different")
             blanks = [t for t in q["q"].replace("★", " ★ ").split() if t in ("＿＿", "★")]
             if blanks.index("★") != q["star"]: errors.append(f"{qid}: star is blank {blanks.index('★')}, data says {q['star']}")
             if len({q["pieces"][i] for i in range(4)} ) < 4 and q["pieces"][q["order"][q["star"]]] in [p for k, p in enumerate(q["pieces"]) if k != q["order"][q["star"]]]:

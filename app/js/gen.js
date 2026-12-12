@@ -1,0 +1,247 @@
+// Question builders. Every question the app shows is normalised to one shape:
+// { id, section, type, label, prompt, sub?, choices[], answer, why?, ref, passage?, listening?, full? }
+// - section: "vocab" | "grammar" | "reading" | "listening"  (used for scoring)
+// - type:    finer label used in the per-type breakdown
+// - ref:     { lesson, grammar?: [ids], vocabId?, kanji? }  for "go back and study" links
+import { shuffle, sample, pick, hasKanji, KANJI_RE } from "./util.js";
+
+export const TYPE_LABELS = {
+  meaning: "Word → meaning",
+  reverse: "Meaning → word",
+  "kanji-reading": "Kanji reading",
+  orthography: "Writing (kanji)",
+  "kanji-meaning": "Kanji meaning",
+  context: "Word in context",
+  grammar: "Grammar form",
+  order: "Sentence order ★",
+  "text-grammar": "Text grammar",
+  short: "Short passage",
+  mid: "Mid passage",
+  info: "Information search",
+  task: "Task listening",
+  point: "Point listening",
+  expression: "Expressions",
+  response: "Quick response",
+};
+
+/* ---------- words ---------- */
+
+export const display = (w) => w.kanji || w.kana;
+
+export function shortMeaning(m, max = 70) {
+  if (m.length <= max) return m;
+  const parts = m.split("; ");
+  let out = parts[0];
+  for (const p of parts.slice(1)) {
+    if ((out + "; " + p).length > max) break;
+    out += "; " + p;
+  }
+  return out.length > max ? out.slice(0, max - 1) + "…" : out;
+}
+
+/** Words whose every kanji is one of the N5 kanji (what the JLPT N5 actually tests). */
+export function n5KanjiWord(w, kanjiSet) {
+  if (!hasKanji(w.kanji) || /[～〜…－\-]/.test(w.kanji) || w.type === "phrase") return false;
+  return [...w.kanji].every((c) => !KANJI_RE.test(c) || kanjiSet.has(c));
+}
+
+function distinct(correct, candidates, n, key = (x) => x) {
+  const seen = new Set([key(correct)]);
+  const out = [];
+  for (const c of candidates) {
+    const k = key(c);
+    if (seen.has(k)) continue;
+    seen.add(k);
+    out.push(c);
+    if (out.length === n) break;
+  }
+  return out;
+}
+
+function mc(base, correct, wrong, r) {
+  const choices = shuffle([correct, ...wrong], r);
+  return { ...base, choices, answer: choices.indexOf(correct) };
+}
+
+const ref = (w) => ({ lesson: w.lesson ?? lessonOf(w.id), vocabId: w.id });
+export const lessonOf = (id) => Number(/-l(\d+)-/.exec(id)?.[1] || 0);
+
+export function meaningQ(w, pool, r) {
+  const sameType = pool.filter((x) => x.type === w.type && x.id !== w.id);
+  const others = shuffle(sameType.length >= 6 ? sameType : pool.filter((x) => x.id !== w.id), r);
+  const wrong = distinct(shortMeaning(w.meaning), others.map((x) => shortMeaning(x.meaning)), 3);
+  return mc({ id: `m:${w.id}`, section: "vocab", type: "meaning", label: "What does this mean?",
+    prompt: display(w), sub: w.kanji ? w.kana : null, speak: w.kana, ref: ref(w) }, shortMeaning(w.meaning), wrong, r);
+}
+
+export function reverseQ(w, pool, r) {
+  const sameType = pool.filter((x) => x.type === w.type && x.id !== w.id);
+  const others = shuffle(sameType.length >= 6 ? sameType : pool.filter((x) => x.id !== w.id), r);
+  const wrong = distinct(display(w), others.filter((x) => x.meaning !== w.meaning).map(display), 3);
+  return mc({ id: `r:${w.id}`, section: "vocab", type: "reverse", label: "Which word means…",
+    prompt: shortMeaning(w.meaning), promptLang: "en", ref: ref(w) }, display(w), wrong, r);
+}
+
+/* ---------- kana look-alike readings (JLPT 問題1 distractors) ---------- */
+
+const DAK = "かがきぎくぐけげこごさざしじすずせぜそぞただちぢつづてでとどはばひびふぶへべほぼ";
+const HAN = "はぱひぴふぷへぺほぽ";
+const SWAP = new Map();
+for (let i = 0; i < DAK.length; i += 2) { SWAP.set(DAK[i], [DAK[i + 1]]); SWAP.set(DAK[i + 1], [DAK[i]]); }
+for (let i = 0; i < HAN.length; i += 2) {
+  SWAP.set(HAN[i], [...(SWAP.get(HAN[i]) || []), HAN[i + 1]]);
+  SWAP.set(HAN[i + 1], [HAN[i], DAK[DAK.indexOf(HAN[i]) + 1]]);
+}
+const O_ROW = "おこごそぞとどのほぼぽもよろょ";
+const E_ROW = "えけげせぜてでねへべぺめれ";
+const I_ROW = "きぎしじちにひびぴみり";
+const SMALL = { ゃ: "や", ゅ: "ゆ", ょ: "よ", や: "ゃ", ゆ: "ゅ", よ: "ょ" };
+const GEMINABLE = "かきくけこさしすせそたちつてとぱぴぷぺぽ";
+
+/** Plausible wrong readings: dakuten, small っ, long vowels, small ゃゅょ. */
+export function kanaVariants(s) {
+  const ch = [...s];
+  const out = new Set();
+  const put = (arr) => out.add(arr.join(""));
+  ch.forEach((c, i) => {
+    for (const alt of SWAP.get(c) || []) put([...ch.slice(0, i), alt, ...ch.slice(i + 1)]);
+    if (c === "っ") put([...ch.slice(0, i), ...ch.slice(i + 1)]);
+    else if (i > 0 && GEMINABLE.includes(c) && ch[i - 1] !== "っ" && ch[i - 1] !== "ん") put([...ch.slice(0, i), "っ", ...ch.slice(i)]);
+    if ((c === "う" && O_ROW.includes(ch[i - 1])) || (c === "い" && E_ROW.includes(ch[i - 1])) || c === "ー") put([...ch.slice(0, i), ...ch.slice(i + 1)]);
+    if (O_ROW.includes(c) && ch[i + 1] !== "う" && ch[i + 1] !== "お") put([...ch.slice(0, i + 1), "う", ...ch.slice(i + 1)]);
+    if (SMALL[c] && I_ROW.includes(ch[i - 1])) put([...ch.slice(0, i), SMALL[c], ...ch.slice(i + 1)]);
+  });
+  out.delete(s);
+  return [...out];
+}
+
+export function readingQ(w, pool, r) {
+  const reading = w.kana;
+  const near = shuffle(pool.filter((x) => x.id !== w.id && hasKanji(x.kanji) && Math.abs([...x.kana].length - [...reading].length) <= 1), r).map((x) => x.kana);
+  const variants = shuffle(kanaVariants(reading), r);
+  // Prefer two look-alikes and one other real reading, like the real test.
+  const wrong = distinct(reading, [...variants.slice(0, 2), ...near.slice(0, 1), ...variants.slice(2), ...near.slice(1)], 3);
+  return mc({ id: `kr:${w.id}`, section: "vocab", type: "kanji-reading", label: "How is this read?",
+    prompt: w.kanji, ref: ref(w) }, reading, wrong, r);
+}
+
+/** Kanji that are easy to confuse with each other. */
+const LOOKALIKE = [
+  "日目白百旧", "人入八大", "大犬太天夫", "木本休体末", "千午牛干", "右左石若", "田由男町", "小少", "円内丙", "見貝買",
+  "間聞門問開", "読話語説", "時持待詩", "先生洗", "校交", "学字子", "母毎海", "東車束", "北比", "外夕多", "上土止",
+  "下不", "今会合", "何可河", "分刀切", "気汽", "長張", "前首", "後役", "月用", "火水", "金全", "国困園", "西酒四",
+  "南商", "手毛", "足走", "目自首", "口回品", "耳取", "父交", "友反", "家室", "電雷", "駅馬", "道首", "山出", "川州",
+  "社休", "言計", "方万", "花化", "茶荷", "歩少", "教数", "館食飯", "屋室", "事車", "立位", "雨両", "空究", "天夫",
+  "肉内", "魚黒", "店広", "入人", "出山", "書昼晝", "朝潮", "半羊", "午年", "週過", "年午", "女安", "子字", "気汽",
+];
+const LOOK = new Map();
+for (const g of LOOKALIKE) for (const c of g) LOOK.set(c, [...new Set([...(LOOK.get(c) || []), ...[...g].filter((x) => x !== c)])]);
+
+export function orthographyQ(w, kanjiList, r) {
+  const ch = [...w.kanji];
+  const pos = ch.map((c, i) => (KANJI_RE.test(c) ? i : -1)).filter((i) => i >= 0);
+  const cands = new Set();
+  for (let tries = 0; tries < 200 && cands.size < 8; tries++) {
+    const i = pick(pos, r);
+    const alts = LOOK.get(ch[i]) || [];
+    const alt = alts.length && r() < 0.8 ? pick(alts, r) : pick(kanjiList, r);
+    if (alt === ch[i]) continue;
+    const v = [...ch];
+    v[i] = alt;
+    // Sometimes change a second kanji too, so the choices don't all differ in one place.
+    if (pos.length > 1 && r() < 0.3) {
+      const j = pick(pos.filter((p) => p !== i), r);
+      const a2 = LOOK.get(ch[j]) || [];
+      if (a2.length) v[j] = pick(a2, r);
+    }
+    cands.add(v.join(""));
+  }
+  const wrong = distinct(w.kanji, shuffle([...cands], r), 3);
+  return mc({ id: `o:${w.id}`, section: "vocab", type: "orthography", label: "How is this written in kanji?",
+    prompt: w.kana, speak: w.kana, ref: ref(w) }, w.kanji, wrong, r);
+}
+
+/* ---------- kanji ---------- */
+
+export const kanjiMeaning = (k) => k.meanings.slice(0, 3).join(", ");
+
+export function kanjiMeaningQ(k, all, r) {
+  const wrong = distinct(kanjiMeaning(k), shuffle(all.filter((x) => x.char !== k.char), r).map(kanjiMeaning), 3);
+  return mc({ id: `km:${k.char}`, section: "vocab", type: "kanji-meaning", label: "What does this kanji mean?",
+    prompt: k.char, ref: { lesson: k.lesson, kanji: k.char } }, kanjiMeaning(k), wrong, r);
+}
+
+/** Reading of one of the kanji's example words. */
+export function kanjiExampleQ(k, pool, r) {
+  const ex = pick(k.examples, r);
+  const w = { id: ex.vocabId || `k-${k.char}-${ex.word}`, kanji: ex.word, kana: ex.kana, lesson: ex.lesson };
+  const q = readingQ(w, pool, r);
+  return { ...q, id: `kx:${k.char}:${ex.word}`, sub: ex.meaning, ref: { lesson: k.lesson, kanji: k.char } };
+}
+
+/* ---------- stored (hand-written) questions ---------- */
+
+export function fromTest(t, r) {
+  const lesson = lessonOf(t.id);
+  if (t.type === "order") {
+    const correct = t.pieces[t.order[t.star]];
+    const choices = shuffle(t.pieces, r);
+    return { id: t.id, section: "grammar", type: "order", label: "Which piece goes in ★?", prompt: t.q,
+      choices, answer: choices.indexOf(correct), why: t.why, full: fillOrder(t), ref: { lesson, grammar: t.grammar } };
+  }
+  const choices = shuffle(t.choices, r);
+  const correct = t.choices[t.answer];
+  return { id: t.id, section: t.type === "vocab" ? "vocab" : "grammar", type: t.type === "vocab" ? "context" : "grammar",
+    label: "Choose the best answer for （　）.", prompt: t.q, choices, answer: choices.indexOf(correct), why: t.why,
+    ref: { lesson, grammar: t.grammar } };
+}
+
+/** The ★ question with its blanks filled in the correct order. */
+export function fillOrder(t) {
+  let k = 0;
+  return t.q.replace(/＿＿|★/g, () => t.pieces[t.order[k++]] ?? "");
+}
+
+export function fromReading(set, p, q, r) {
+  const choices = shuffle(q.choices, r);
+  return { id: q.id, section: "reading", type: p.type, label: p.type === "text-grammar" ? "Choose what goes in the blank." : "Read and answer.",
+    prompt: q.q, choices, answer: choices.indexOf(q.choices[q.answer]), why: q.why, passage: p, ref: { lesson: set.uptoLesson } };
+}
+
+export function fromListening(set, it) {
+  // Keep listening choices in stored order: they are referred to by number when spoken.
+  return { id: it.id, section: "listening", type: it.type, label: LISTEN_LABEL[it.type], prompt: it.question?.ja ?? it.situation?.ja ?? "",
+    choices: it.choices, answer: it.answer, why: it.why, listening: it, ref: { lesson: set.uptoLesson } };
+}
+
+const LISTEN_LABEL = {
+  task: "Listen, then choose what the person will do.",
+  point: "Listen for the key point.",
+  expression: "What do you say in this situation?",
+  response: "Choose the best reply.",
+};
+
+/* ---------- test assembly ---------- */
+
+/** About 10 generated questions for one lesson's vocabulary and kanji. */
+export function generatedFor(words, allWords, kanjiSet, kanjiList, r, n = 10) {
+  const eligible = words.filter((w) => n5KanjiWord(w, kanjiSet));
+  const pool = allWords;
+  const out = [];
+  const nRead = Math.min(4, eligible.length);
+  const nOrtho = Math.min(3, Math.max(0, eligible.length - nRead));
+  const picked = sample(eligible, nRead + nOrtho, r);
+  picked.slice(0, nRead).forEach((w) => out.push(readingQ(w, pool.filter((x) => n5KanjiWord(x, kanjiSet)), r)));
+  picked.slice(nRead).forEach((w) => out.push(orthographyQ(w, kanjiList, r)));
+  const rest = sample(words.filter((w) => !picked.includes(w) && w.type !== "name"), n - out.length, r);
+  rest.forEach((w) => out.push(meaningQ(w, pool, r)));
+  return out;
+}
+
+/** Quiz for one vocabulary part: each word once, mixing directions. */
+export function vocabPartQuiz(words, pool, r) {
+  return shuffle(words, r).map((w, i) => {
+    if (hasKanji(w.kanji) && !/[～〜…－\-]/.test(w.kanji) && i % 3 === 2) return readingQ(w, pool, r);
+    return i % 2 ? reverseQ(w, pool, r) : meaningQ(w, pool, r);
+  });
+}

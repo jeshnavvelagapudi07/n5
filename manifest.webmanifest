@@ -1,0 +1,11 @@
+{
+ "name": "N5 Japanese",
+ "short_name": "N5",
+ "description": "Learn Japanese from zero to JLPT N5.",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#fafaf7",
+ "theme_color": "#c0392b",
+ "icons": [{ "src": "app/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}

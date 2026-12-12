@@ -7,7 +7,14 @@ It follows the lesson order of *Minna no Nihongo*. In each lesson you learn the
 
 ## Status
 
-**N5 data is complete; the website hasn't been built yet.**
+**N5 data is complete and the website works.** It runs from these files with no build step.
+
+### Use it
+
+- **Online:** turn on GitHub Pages for this repository (Settings → Pages → Deploy from branch → `main` / root). The site will then be at `https://jeshnavvelagapudi07.github.io/n5/`.
+- **On your computer:** run `npm start` (or `python3 -m http.server 8000`) in this folder and open http://localhost:8000/.
+
+What learners get: 25 lessons in Minna no Nihongo order (vocabulary → grammar → kanji → practice → JLPT-style test → self-check), spaced-repetition reviews, 5 timed checkpoints with reading and listening, a full N5 mock exam with real scoring, search across all words, grammar and kanji, Japanese audio, dark mode, offline use, and progress export/import. How it's built: [docs/site.md](docs/site.md).
 
 | File | What's in it |
 |---|---|
@@ -23,6 +30,8 @@ It follows the lesson order of *Minna no Nihongo*. In each lesson you learn the
 | [data/n5/reading/](data/n5/reading/) | Original reading passages for checkpoints 1–5 and the N5 mock exam (text grammar, short, mid and information passages, 61 questions) |
 | [data/n5/listening/](data/n5/listening/) | Original listening scripts for checkpoints 1–5 and the mock exam (task, point, expression and quick-response; 69 items) |
 | [docs/tests.md](docs/tests.md) | Test formats: lesson tests, generated questions, checkpoints, and how the N5 mock exam is put together and scored |
+| [index.html](index.html), [app/](app/) | The website (see [docs/site.md](docs/site.md)) |
+| [tests/](tests/) | Unit tests and browser tests |
 | [tools/](tools/) | Scripts that regenerate the data (`build_vocab.py` → `vocab_finalize.py` → `build_n5.py`) |
 
 ## Decisions
@@ -32,15 +41,14 @@ It follows the lesson order of *Minna no Nihongo*. In each lesson you learn the
 
 ## Next
 
-- The website itself
-- Audio for the listening scripts (text-to-speech)
+- Recorded audio (the site uses the browser's Japanese voice for now)
+- Level N4
 
 ## Checking the data
 
 ```bash
-python3 tools/check_grammar.py
-python3 tools/check_tests.py
-python3 -I tools/check_sets.py
+npm run check:data
+npm test
 ```
 
 See [ATTRIBUTION.md](ATTRIBUTION.md) for data sources and licences.

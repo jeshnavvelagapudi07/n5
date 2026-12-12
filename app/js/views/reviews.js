@@ -1,0 +1,76 @@
+import { h, add, fill, page, crumbs, btnLink, btn, bar } from "../ui.js";
+import * as D from "../data.js";
+import * as G from "../gen.js";
+import * as store from "../store.js";
+import { runQuiz } from "../quiz.js";
+import { rng, shuffle, pick, hasKanji, fmtDuration } from "../util.js";
+import { nextDue, STAGE_NAMES, DONE } from "../srs.js";
+
+export async function reviews() {
+  const root = h("div");
+  const due = store.dueKeys();
+  if (!due.length) {
+    const s = store.get().srs;
+    const nd = nextDue(s, Date.now());
+    const byStage = {};
+    for (const it of Object.values(s)) { const n = STAGE_NAMES[Math.min(it.s, DONE)]; byStage[n] = (byStage[n] || 0) + 1; }
+    add(root, 
+      h("p", { class: "lead" }, Object.keys(s).length ? "Nothing to review right now. ✓" : "Your review queue is empty."),
+      h("p", {}, Object.keys(s).length ? (nd ? `Next review in ${fmtDuration(nd - Date.now())}.` : "") : "Words, grammar and kanji join your reviews when you pass their quiz in a lesson."),
+      Object.keys(byStage).length ? h("ul", { class: "stages" }, Object.entries(byStage).map(([k, v]) => h("li", {}, `${k}: ${v}`))) : null,
+      btnLink("#/", "Back home"));
+    return page("Reviews", crumbs(["#/", "Home"], "Reviews"), root);
+  }
+  add(root, 
+    h("p", { class: "lead" }, `${due.length} item${due.length > 1 ? "s" : ""} due.`),
+    h("p", {}, `A session has up to ${store.settings().batch} items. A right answer moves an item to a longer wait (4 hours → 4 months); a wrong one brings it back sooner.`),
+    btn("Start reviews →", () => session(root), "primary"));
+  return page("Reviews", crumbs(["#/", "Home"], "Reviews"), root);
+}
+
+async function session(root) {
+  root.replaceChildren(h("p", { class: "loading", role: "status" }, "Preparing your reviews…"));
+  const keys = store.dueKeys().slice(0, store.settings().batch);
+  const r = rng();
+  const needLessons = new Set(keys.filter((k) => k[0] !== "k").map((k) => Number(/-l(\d+)-/.exec(k)[1])));
+  const [pool, ks] = await Promise.all([D.vocabRange(1, 25), D.kanji()]);
+  const testsByLesson = Object.fromEntries(await Promise.all([...needLessons].map(async (n) => [n, await D.tests(n)])));
+  const kanjiPool = pool.filter((w) => hasKanji(w.kanji));
+  const qs = [];
+  for (const key of keys) {
+    const id = key.slice(2);
+    let q = null;
+    if (key[0] === "v") {
+      const w = pool.find((x) => x.id === id);
+      if (!w) continue;
+      const kinds = ["meaning", "reverse"];
+      if (hasKanji(w.kanji) && !/[～〜…－]/.test(w.kanji)) kinds.push("reading");
+      const k = pick(kinds, r);
+      q = k === "meaning" ? G.meaningQ(w, pool, r) : k === "reverse" ? G.reverseQ(w, pool, r) : G.readingQ(w, kanjiPool, r);
+      q.ref = { ...q.ref, part: w.part };
+    } else if (key[0] === "k") {
+      const k = ks.find((x) => x.char === id);
+      if (!k) continue;
+      q = r() < 0.5 ? G.kanjiMeaningQ(k, ks, r) : G.kanjiExampleQ(k, kanjiPool, r);
+    } else {
+      const n = Number(/-l(\d+)-/.exec(id)[1]);
+      const ts = (testsByLesson[n] || []).filter((t) => t.grammar.includes(id));
+      if (!ts.length) continue;
+      q = G.fromTest(pick(ts, r), r);
+    }
+    qs.push({ ...q, srsKey: key });
+  }
+  if (!qs.length) { root.replaceChildren(h("p", {}, "Nothing to review.")); return; }
+  runQuiz(root, {
+    title: "Reviews", questions: shuffle(qs, r), mode: "practice", passMark: 0,
+    onAnswer: (q, ok) => store.review(q.srsKey, ok),
+    onDone: (res) => {
+      const left = store.dueKeys().length;
+      return h("div", { class: "results" },
+        h("h2", { tabindex: "-1" }, "Session done"),
+        h("p", { class: "score" }, `${res.ok} / ${res.total} right`), bar(res.score, "Score"),
+        res.items.some((x) => !x.right) ? h("p", {}, "Missed items come back in a few hours.") : h("p", {}, "Perfect session! 🎉"),
+        h("div", { class: "row" }, left ? btn(`Next ${Math.min(left, store.settings().batch)} reviews →`, () => session(root), "primary") : null, btnLink("#/", "Back home")));
+    },
+  });
+}

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>N5 Japanese</title>
+<meta name="description" content="Learn Japanese from zero to JLPT N5: lessons in Minna no Nihongo order, spaced reviews, and JLPT-style tests.">
+<meta name="theme-color" content="#c0392b">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="app/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="app/css/style.css">
+<script>
+  // Apply the saved theme before first paint to avoid a flash.
+  try { var t = JSON.parse(localStorage.getItem("n5-progress") || "{}").settings?.theme; if (t && t !== "auto") document.documentElement.dataset.theme = t; } catch (e) {}
+</script>
+<script type="module" src="app/js/main.js"></script>
+</head>
+<body>
+<a class="skip" href="#main" onclick="event.preventDefault();document.getElementById('main').focus()">Skip to content</a>
+<header class="site-header">
+  <a class="brand" href="#/" aria-label="N5 Japanese home"><span lang="ja">日本語</span><span class="lv"> N5</span></a>
+  <nav class="site-nav" aria-label="Main">
+    <a href="#/">Home</a>
+    <a href="#/reviews">Reviews <span id="due-badge" class="badge" hidden></span></a>
+    <a href="#/search">Search</a>
+    <a href="#/settings">Settings</a>
+  </nav>
+</header>
+<main id="main" tabindex="-1">
+  <p class="loading">Loading…</p>
+  <noscript><p>This site needs JavaScript to run.</p></noscript>
+</main>
+<footer class="site-footer">
+  <p>Original learning content following the Minna no Nihongo lesson order. Not affiliated with 3A Corporation or the JLPT. Dictionary data © EDRDG (CC BY-SA 4.0).</p>
+</footer>
+</body>
+</html>

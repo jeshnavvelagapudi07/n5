@@ -1,0 +1,64 @@
+// Japanese text-to-speech via the browser's Web Speech API.
+import { settings } from "./store.js";
+
+const synth = typeof window !== "undefined" ? window.speechSynthesis : null;
+let voices = [];
+function refresh() {
+  if (!synth) return;
+  voices = synth.getVoices().filter((v) => /^ja(-|_|$)/i.test(v.lang));
+}
+if (synth) { refresh(); synth.addEventListener?.("voiceschanged", refresh); }
+
+export const available = () => !!synth && voices.length > 0;
+/** Voices can load late; resolves once known (or after a short wait). */
+export function ready(ms = 1500) {
+  return new Promise((res) => {
+    if (!synth || voices.length) return res(available());
+    const t = setTimeout(() => res(available()), ms);
+    synth.addEventListener?.("voiceschanged", () => { clearTimeout(t); res(available()); }, { once: true });
+  });
+}
+
+let token = 0;
+export function stop() {
+  token++;
+  synth?.cancel();
+}
+
+function utter(text, { pitch = 1, voice } = {}) {
+  return new Promise((res) => {
+    const u = new SpeechSynthesisUtterance(text);
+    u.lang = "ja-JP";
+    u.rate = settings().rate;
+    u.pitch = pitch;
+    if (voice) u.voice = voice;
+    u.onend = u.onerror = () => res();
+    synth.speak(u);
+  });
+}
+
+/** Speak one string. */
+export function say(text) {
+  if (!synth) return Promise.resolve();
+  stop();
+  return utter(text, { voice: voices[0] });
+}
+
+/** Speak a sequence of {speaker, text}; men lower, women higher, narrator neutral. */
+export async function play(lines, onLine) {
+  if (!synth) return;
+  stop();
+  const my = token;
+  const male = voices.find((v) => /male|otoya|keita|ichiro|daichi/i.test(v.name) && !/female/i.test(v.name));
+  const female = voices.find((v) => /female|kyoko|haruka|nanami|ayumi|o-ren|sayaka/i.test(v.name));
+  for (let i = 0; i < lines.length; i++) {
+    if (my !== token) return;
+    const { speaker, text } = lines[i];
+    onLine?.(i);
+    const voice = speaker === "M" ? male || voices[0] : speaker === "F" ? female || voices[0] : voices[0];
+    const pitch = voice === voices[0] && speaker !== "N" ? (speaker === "M" ? 0.8 : 1.2) : 1;
+    await utter(text, { voice, pitch });
+    await new Promise((r) => setTimeout(r, 350));
+  }
+  if (my === token) onLine?.(-1);
+}
