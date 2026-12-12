@@ -498,7 +498,7 @@ await t("mock exam listening: one recorded audio for the whole section, no scrip
   // like the paper: an instruction box and a player for each もんだい, pictures for もんだい1–3, none for もんだい4
   assert.equal(await p.locator(".mondai .m-box").count(), 4);
   assert.equal(await p.locator(".m-player").count(), 4);
-  assert.ok(await p.locator(".mondai").nth(0).locator(".pic-panel").count() >= 4, "picture panels in もんだい1");
+  for (const [k, n] of [[0, 7], [1, 6]]) assert.equal(await p.locator(".mondai").nth(k).locator(".pic-panel").count(), n, `a picture panel for every もんだい${k + 1} question`);
   assert.equal(await p.locator(".pic-panel").first().locator(".pic-cell-box svg").count(), 4, "2×2 numbered pictures");
   assert.equal(await p.locator(".mondai").nth(2).locator(".scene-box svg.scene").count(), 5, "a scene for each もんだい3 question");
   assert.equal(await p.locator(".mondai").nth(3).locator(".pic-panel, .scene-box").count(), 0, "もんだい4 has no pictures");

@@ -102,7 +102,7 @@ function things(parts) {
     const cx = slot * i + slot / 2;
     if (p.count > 1 && p.count <= 3) {
       const z = size * (n === 1 ? 0.72 : 0.56);
-      for (let k = 0; k < p.count; k++) kids.push(pic(p.icon, cx - ((p.count - 1) * z * 0.66) / 2 + k * z * 0.66, 45, z));
+      { const gap = z * (n === 1 ? 0.95 : 0.66); for (let k = 0; k < p.count; k++) kids.push(pic(p.icon, cx - ((p.count - 1) * gap) / 2 + k * gap, 45, z)); }
     } else {
       kids.push(pic(p.icon, cx, p.count > 1 ? 38 : 45, size));
       if (p.count > 1) kids.push(badge(cx, 76, `×${p.count}`));
@@ -162,6 +162,34 @@ const SCENE_CHOICE = {
   公園でテニスをします: ["tennis", "deciduous-tree"], 大学へ行きます: ["school"], 友達と料理を食べに行きます: ["busts-in-silhouette", "fork-and-knife-with-plate"], うちで本を読んだり料理を作ったりします: ["books", "cooking"],
   寒かったです: ["cold-face", "snowflake"], 暑かったです: ["hot-face", "sun"], 雨でした: ["cloud-with-rain", "umbrella"], とてもよかったです: ["sun", "smiling-face-with-smiling-eyes"],
 };
+// Reasons, rooms and "how many times": [icon, overlay?] pairs and an optional short word under them.
+// overlays: no = ✕ (not / none), ok = ✓ (done).
+const IDEA = {
+  お金がありませんから: [["purse", "no"]], もう食べましたから: [["fork-and-knife-with-plate", "ok"]], 会議がありますから: [["busts-in-silhouette"], ["office-building"]],
+  お客さんが来ますから: [["handshake"], ["door"]],
+  海は遠いですから: [["beach-with-umbrella"], ["footprints"]], 海は人が多いですから: [["beach-with-umbrella"], ["busts-in-silhouette"]], 泳ぎたいですから: [["person-swimming-light"]],
+  山は人が多いですから: [["mountain"], ["busts-in-silhouette"]],
+  映画が好きじゃありませんから: [["cinema"], ["broken-heart"]], あさってテストがありますから: [["memo"], ["pencil"], "あさって"], あしたテストがありますから: [["memo"], ["pencil"], "あした"],
+  アルバイトがありますから: [["convenience-store"], ["yen-banknote"]],
+  料理が高かったから: [["fork-and-knife-with-plate"], ["money-with-wings"]], 店の人が少なかったから: [["man-cook-light"], ["sweat-droplets"]], 店に客が多かったから: [["fork-and-knife-with-plate"], ["busts-in-silhouette"]],
+  料理がおいしかったから: [["fork-and-knife-with-plate"], ["face-savoring-food"]],
+  電車が止まりましたから: [["train"], ["stop-sign"]], 道がわかりませんでしたから: [["world-map"], ["red-question-mark"]], 朝遅く起きましたから: [["person-in-bed-light"], ["alarm-clock"]],
+  "財布を忘れて、うちへ帰りましたから": [["purse"], ["house"]],
+  静かな部屋: [["couch-and-lamp"], ["shushing-face"]], 広い部屋: [["couch-and-lamp"], ["left-right-arrow"]], 新しい部屋: [["couch-and-lamp"], ["sparkles"]], 駅から近い部屋: [["house"], ["station"]],
+  行ったことがありません: [["airplane", "no"]],
+};
+function idea(spec) {
+  const icons = spec.filter((x) => Array.isArray(x)), word = spec.find((x) => typeof x === "string");
+  const n = icons.length, size = n === 1 ? 60 : 46, slot = W / n, cy = word ? 38 : 45, kids = [];
+  icons.forEach(([name, over], i) => {
+    const cx = slot * i + slot / 2;
+    kids.push(img(name, cx, cy, size));
+    if (over) kids.push(img(over === "no" ? "cross-mark" : "check-mark-button", cx + size * 0.32, cy + size * 0.3, size * 0.42));
+  });
+  if (word) kids.push(s("rect", { x: W / 2 - word.length * 6 - 8, y: 64, width: word.length * 12 + 16, height: 20, rx: 10, class: "pic-name" }), text(W / 2, 78.5, word, 12, { "font-weight": 700 }));
+  return kids;
+}
+
 const PRICED = { 傘: "closed-umbrella", 本: "open-book", かばん: "handbag", ケーキ: "shortcake" };
 const num = (x) => Number(String(x).replace(/,/g, ""));
 
@@ -170,6 +198,8 @@ export function picture(choice, ctx = {}) {
   const c = String(choice).replace(/\s+/g, "").replace(/。$/, "");
   const q = String(ctx.question || "").replace(/\s+/g, "");
   let m;
+  if (IDEA[c]) return svg(...idea(IDEA[c]));
+  if ((m = c.match(/^(\d+)回$/)) && /行った/.test(q)) return svg(...things([{ icon: "airplane", count: num(m[1]) }]));
   if (SCENE_CHOICE[c]) {
     const [a, b] = SCENE_CHOICE[c];
     return b ? svg(img(a, 36, 47, 50), img(b, 86, 47, 46)) : svg(img(a, 60, 45, 66));
