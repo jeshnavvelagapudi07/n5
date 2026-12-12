@@ -1,0 +1,1889 @@
+[
+  {
+    "char": "日",
+    "lesson": 1,
+    "bonus": false,
+    "strokes": 4,
+    "jlpt": 5,
+    "meanings": [
+      "Day",
+      "Sun",
+      "Japan",
+      "Counter For Days"
+    ],
+    "on": [
+      "にち",
+      "じつ"
+    ],
+    "kun": [
+      "ひ",
+      "-び",
+      "-か"
+    ]
+  },
+  {
+    "char": "本",
+    "lesson": 1,
+    "bonus": false,
+    "strokes": 5,
+    "jlpt": 5,
+    "meanings": [
+      "Book",
+      "Present",
+      "Main",
+      "Origin"
+    ],
+    "on": [
+      "ほん"
+    ],
+    "kun": [
+      "もと"
+    ]
+  },
+  {
+    "char": "人",
+    "lesson": 1,
+    "bonus": false,
+    "strokes": 2,
+    "jlpt": 5,
+    "meanings": [
+      "Person"
+    ],
+    "on": [
+      "じん",
+      "にん"
+    ],
+    "kun": [
+      "ひと",
+      "-り",
+      "-と"
+    ]
+  },
+  {
+    "char": "学",
+    "lesson": 1,
+    "bonus": false,
+    "strokes": 8,
+    "jlpt": 5,
+    "meanings": [
+      "Study",
+      "Learning",
+      "Science"
+    ],
+    "on": [
+      "がく"
+    ],
+    "kun": [
+      "まな.ぶ"
+    ]
+  },
+  {
+    "char": "生",
+    "lesson": 1,
+    "bonus": false,
+    "strokes": 5,
+    "jlpt": 5,
+    "meanings": [
+      "Life",
+      "Genuine",
+      "Birth"
+    ],
+    "on": [
+      "せい",
+      "しょう"
+    ],
+    "kun": [
+      "い.きる",
+      "い.かす",
+      "い.ける",
+      "う.まれる",
+      "うま.れる",
+      "う.まれ",
+      "うまれ",
+      "う.む",
+      "お.う",
+      "は.える",
+      "は.やす",
+      "き",
+      "なま",
+      "なま-",
+      "な.る",
+      "な.す",
+      "む.す",
+      "-う"
+    ]
+  },
+  {
+    "char": "先",
+    "lesson": 2,
+    "bonus": false,
+    "strokes": 6,
+    "jlpt": 5,
+    "meanings": [
+      "Before",
+      "Ahead",
+      "Previous",
+      "Future"
+    ],
+    "on": [
+      "せん"
+    ],
+    "kun": [
+      "さき",
+      "ま.ず"
+    ]
+  },
+  {
+    "char": "何",
+    "lesson": 2,
+    "bonus": false,
+    "strokes": 7,
+    "jlpt": 5,
+    "meanings": [
+      "What"
+    ],
+    "on": [
+      "か"
+    ],
+    "kun": [
+      "なに",
+      "なん",
+      "なに-",
+      "なん-"
+    ]
+  },
+  {
+    "char": "名",
+    "lesson": 2,
+    "bonus": false,
+    "strokes": 6,
+    "jlpt": 5,
+    "meanings": [
+      "Name",
+      "Noted",
+      "Distinguished",
+      "Reputation"
+    ],
+    "on": [
+      "めい",
+      "みょう"
+    ],
+    "kun": [
+      "な",
+      "-な"
+    ]
+  },
+  {
+    "char": "前",
+    "lesson": 2,
+    "bonus": false,
+    "strokes": 9,
+    "jlpt": 5,
+    "meanings": [
+      "In Front",
+      "Before"
+    ],
+    "on": [
+      "ぜん"
+    ],
+    "kun": [
+      "まえ",
+      "-まえ"
+    ]
+  },
+  {
+    "char": "円",
+    "lesson": 3,
+    "bonus": false,
+    "strokes": 4,
+    "jlpt": 5,
+    "meanings": [
+      "Circle",
+      "Yen",
+      "Round"
+    ],
+    "on": [
+      "えん"
+    ],
+    "kun": [
+      "まる.い",
+      "まる",
+      "まど",
+      "まど.か",
+      "まろ.やか"
+    ]
+  },
+  {
+    "char": "百",
+    "lesson": 3,
+    "bonus": false,
+    "strokes": 6,
+    "jlpt": 5,
+    "meanings": [
+      "Hundred"
+    ],
+    "on": [
+      "ひゃく",
+      "びゃく"
+    ],
+    "kun": [
+      "もも"
+    ]
+  },
+  {
+    "char": "千",
+    "lesson": 3,
+    "bonus": false,
+    "strokes": 3,
+    "jlpt": 5,
+    "meanings": [
+      "Thousand"
+    ],
+    "on": [
+      "せん"
+    ],
+    "kun": [
+      "ち"
+    ]
+  },
+  {
+    "char": "万",
+    "lesson": 3,
+    "bonus": false,
+    "strokes": 3,
+    "jlpt": 5,
+    "meanings": [
+      "Ten Thousand",
+      "10,000"
+    ],
+    "on": [
+      "まん",
+      "ばん"
+    ],
+    "kun": [
+      "よろず"
+    ]
+  },
+  {
+    "char": "時",
+    "lesson": 4,
+    "bonus": false,
+    "strokes": 10,
+    "jlpt": 5,
+    "meanings": [
+      "Time",
+      "Hour"
+    ],
+    "on": [
+      "じ"
+    ],
+    "kun": [
+      "とき",
+      "-どき"
+    ]
+  },
+  {
+    "char": "半",
+    "lesson": 4,
+    "bonus": false,
+    "strokes": 5,
+    "jlpt": 5,
+    "meanings": [
+      "Half",
+      "Middle",
+      "Odd Number",
+      "Semi-"
+    ],
+    "on": [
+      "はん"
+    ],
+    "kun": [
+      "なか.ば"
+    ]
+  },
+  {
+    "char": "今",
+    "lesson": 4,
+    "bonus": false,
+    "strokes": 4,
+    "jlpt": 5,
+    "meanings": [
+      "Now"
+    ],
+    "on": [
+      "こん",
+      "きん"
+    ],
+    "kun": [
+      "いま"
+    ]
+  },
+  {
+    "char": "毎",
+    "lesson": 4,
+    "bonus": false,
+    "strokes": 6,
+    "jlpt": 5,
+    "meanings": [
+      "Every"
+    ],
+    "on": [
+      "まい"
+    ],
+    "kun": [
+      "ごと",
+      "-ごと.に"
+    ]
+  },
+  {
+    "char": "一",
+    "lesson": 5,
+    "bonus": false,
+    "strokes": 1,
+    "jlpt": 5,
+    "meanings": [
+      "One"
+    ],
+    "on": [
+      "いち",
+      "いつ"
+    ],
+    "kun": [
+      "ひと-",
+      "ひと.つ"
+    ]
+  },
+  {
+    "char": "二",
+    "lesson": 5,
+    "bonus": false,
+    "strokes": 2,
+    "jlpt": 5,
+    "meanings": [
+      "Two"
+    ],
+    "on": [
+      "に",
+      "じ"
+    ],
+    "kun": [
+      "ふた",
+      "ふた.つ",
+      "ふたたび"
+    ]
+  },
+  {
+    "char": "三",
+    "lesson": 5,
+    "bonus": false,
+    "strokes": 3,
+    "jlpt": 5,
+    "meanings": [
+      "Three"
+    ],
+    "on": [
+      "さん",
+      "ぞう"
+    ],
+    "kun": [
+      "み",
+      "み.つ",
+      "みっ.つ"
+    ]
+  },
+  {
+    "char": "四",
+    "lesson": 5,
+    "bonus": false,
+    "strokes": 5,
+    "jlpt": 5,
+    "meanings": [
+      "Four"
+    ],
+    "on": [
+      "し"
+    ],
+    "kun": [
+      "よ",
+      "よ.つ",
+      "よっ.つ",
+      "よん"
+    ]
+  },
+  {
+    "char": "五",
+    "lesson": 5,
+    "bonus": false,
+    "strokes": 4,
+    "jlpt": 5,
+    "meanings": [
+      "Five"
+    ],
+    "on": [
+      "ご"
+    ],
+    "kun": [
+      "いつ",
+      "いつ.つ"
+    ]
+  },
+  {
+    "char": "六",
+    "lesson": 6,
+    "bonus": false,
+    "strokes": 4,
+    "jlpt": 5,
+    "meanings": [
+      "Six"
+    ],
+    "on": [
+      "ろく",
+      "りく"
+    ],
+    "kun": [
+      "む",
+      "む.つ",
+      "むっ.つ",
+      "むい"
+    ]
+  },
+  {
+    "char": "七",
+    "lesson": 6,
+    "bonus": false,
+    "strokes": 2,
+    "jlpt": 5,
+    "meanings": [
+      "Seven"
+    ],
+    "on": [
+      "しち"
+    ],
+    "kun": [
+      "なな",
+      "なな.つ",
+      "なの"
+    ]
+  },
+  {
+    "char": "八",
+    "lesson": 6,
+    "bonus": false,
+    "strokes": 2,
+    "jlpt": 5,
+    "meanings": [
+      "Eight"
+    ],
+    "on": [
+      "はち"
+    ],
+    "kun": [
+      "や",
+      "や.つ",
+      "やっ.つ",
+      "よう"
+    ]
+  },
+  {
+    "char": "九",
+    "lesson": 6,
+    "bonus": false,
+    "strokes": 2,
+    "jlpt": 5,
+    "meanings": [
+      "Nine"
+    ],
+    "on": [
+      "きゅう",
+      "く"
+    ],
+    "kun": [
+      "ここの",
+      "ここの.つ"
+    ]
+  },
+  {
+    "char": "十",
+    "lesson": 6,
+    "bonus": false,
+    "strokes": 2,
+    "jlpt": 5,
+    "meanings": [
+      "Ten"
+    ],
+    "on": [
+      "じゅう",
+      "じっ",
+      "じゅっ"
+    ],
+    "kun": [
+      "とお",
+      "と"
+    ]
+  },
+  {
+    "char": "月",
+    "lesson": 7,
+    "bonus": false,
+    "strokes": 4,
+    "jlpt": 5,
+    "meanings": [
+      "Month",
+      "Moon"
+    ],
+    "on": [
+      "げつ",
+      "がつ"
+    ],
+    "kun": [
+      "つき"
+    ]
+  },
+  {
+    "char": "火",
+    "lesson": 7,
+    "bonus": false,
+    "strokes": 4,
+    "jlpt": 5,
+    "meanings": [
+      "Fire"
+    ],
+    "on": [
+      "か"
+    ],
+    "kun": [
+      "ひ",
+      "-び",
+      "ほ-"
+    ]
+  },
+  {
+    "char": "水",
+    "lesson": 7,
+    "bonus": false,
+    "strokes": 4,
+    "jlpt": 5,
+    "meanings": [
+      "Water"
+    ],
+    "on": [
+      "すい"
+    ],
+    "kun": [
+      "みず",
+      "みず-"
+    ]
+  },
+  {
+    "char": "木",
+    "lesson": 7,
+    "bonus": false,
+    "strokes": 4,
+    "jlpt": 5,
+    "meanings": [
+      "Tree",
+      "Wood"
+    ],
+    "on": [
+      "ぼく",
+      "もく"
+    ],
+    "kun": [
+      "き",
+      "こ-"
+    ]
+  },
+  {
+    "char": "金",
+    "lesson": 7,
+    "bonus": false,
+    "strokes": 8,
+    "jlpt": 5,
+    "meanings": [
+      "Gold"
+    ],
+    "on": [
+      "きん",
+      "こん",
+      "ごん"
+    ],
+    "kun": [
+      "かね",
+      "かな-",
+      "-がね"
+    ]
+  },
+  {
+    "char": "土",
+    "lesson": 7,
+    "bonus": false,
+    "strokes": 3,
+    "jlpt": 5,
+    "meanings": [
+      "Soil",
+      "Earth",
+      "Ground",
+      "Turkey"
+    ],
+    "on": [
+      "ど",
+      "と"
+    ],
+    "kun": [
+      "つち"
+    ]
+  },
+  {
+    "char": "大",
+    "lesson": 8,
+    "bonus": false,
+    "strokes": 3,
+    "jlpt": 5,
+    "meanings": [
+      "Large",
+      "Big"
+    ],
+    "on": [
+      "だい",
+      "たい"
+    ],
+    "kun": [
+      "おお-",
+      "おお.きい",
+      "-おお.いに"
+    ]
+  },
+  {
+    "char": "小",
+    "lesson": 8,
+    "bonus": false,
+    "strokes": 3,
+    "jlpt": 5,
+    "meanings": [
+      "Little",
+      "Small"
+    ],
+    "on": [
+      "しょう"
+    ],
+    "kun": [
+      "ちい.さい",
+      "こ-",
+      "お-",
+      "さ-"
+    ]
+  },
+  {
+    "char": "高",
+    "lesson": 8,
+    "bonus": false,
+    "strokes": 10,
+    "jlpt": 5,
+    "meanings": [
+      "Tall",
+      "High",
+      "Expensive"
+    ],
+    "on": [
+      "こう"
+    ],
+    "kun": [
+      "たか.い",
+      "たか",
+      "-だか",
+      "たか.まる",
+      "たか.める"
+    ]
+  },
+  {
+    "char": "白",
+    "lesson": 8,
+    "bonus": false,
+    "strokes": 5,
+    "jlpt": 5,
+    "meanings": [
+      "White"
+    ],
+    "on": [
+      "はく",
+      "びゃく"
+    ],
+    "kun": [
+      "しろ",
+      "しら-",
+      "しろ.い"
+    ]
+  },
+  {
+    "char": "山",
+    "lesson": 8,
+    "bonus": false,
+    "strokes": 3,
+    "jlpt": 5,
+    "meanings": [
+      "Mountain"
+    ],
+    "on": [
+      "さん",
+      "せん"
+    ],
+    "kun": [
+      "やま"
+    ]
+  },
+  {
+    "char": "語",
+    "lesson": 9,
+    "bonus": false,
+    "strokes": 14,
+    "jlpt": 5,
+    "meanings": [
+      "Word",
+      "Speech",
+      "Language"
+    ],
+    "on": [
+      "ご"
+    ],
+    "kun": [
+      "かた.る",
+      "かた.らう"
+    ]
+  },
+  {
+    "char": "話",
+    "lesson": 9,
+    "bonus": false,
+    "strokes": 13,
+    "jlpt": 5,
+    "meanings": [
+      "Tale",
+      "Talk"
+    ],
+    "on": [
+      "わ"
+    ],
+    "kun": [
+      "はな.す",
+      "はなし"
+    ]
+  },
+  {
+    "char": "聞",
+    "lesson": 9,
+    "bonus": false,
+    "strokes": 14,
+    "jlpt": 5,
+    "meanings": [
+      "Hear",
+      "Ask",
+      "Listen"
+    ],
+    "on": [
+      "ぶん",
+      "もん"
+    ],
+    "kun": [
+      "き.く",
+      "き.こえる"
+    ]
+  },
+  {
+    "char": "読",
+    "lesson": 9,
+    "bonus": false,
+    "strokes": 14,
+    "jlpt": 5,
+    "meanings": [
+      "Read"
+    ],
+    "on": [
+      "どく",
+      "とく",
+      "とう"
+    ],
+    "kun": [
+      "よ.む",
+      "-よ.み"
+    ]
+  },
+  {
+    "char": "書",
+    "lesson": 9,
+    "bonus": false,
+    "strokes": 10,
+    "jlpt": 5,
+    "meanings": [
+      "Write"
+    ],
+    "on": [
+      "しょ"
+    ],
+    "kun": [
+      "か.く",
+      "-が.き",
+      "-がき"
+    ]
+  },
+  {
+    "char": "上",
+    "lesson": 10,
+    "bonus": false,
+    "strokes": 3,
+    "jlpt": 5,
+    "meanings": [
+      "Above",
+      "Up"
+    ],
+    "on": [
+      "じょう",
+      "しょう",
+      "しゃん"
+    ],
+    "kun": [
+      "うえ",
+      "-うえ",
+      "うわ-",
+      "かみ",
+      "あ.げる",
+      "-あ.げる",
+      "あ.がる",
+      "-あ.がる",
+      "あ.がり",
+      "-あ.がり",
+      "のぼ.る",
+      "のぼ.り",
+      "のぼ.せる",
+      "のぼ.す",
+      "たてまつ.る"
+    ]
+  },
+  {
+    "char": "下",
+    "lesson": 10,
+    "bonus": false,
+    "strokes": 3,
+    "jlpt": 5,
+    "meanings": [
+      "Below",
+      "Down",
+      "Descend",
+      "Give"
+    ],
+    "on": [
+      "か",
+      "げ"
+    ],
+    "kun": [
+      "した",
+      "しも",
+      "もと",
+      "さ.げる",
+      "さ.がる",
+      "くだ.る",
+      "くだ.り",
+      "くだ.す",
+      "-くだ.す",
+      "くだ.さる",
+      "お.ろす",
+      "お.りる"
+    ]
+  },
+  {
+    "char": "中",
+    "lesson": 10,
+    "bonus": false,
+    "strokes": 4,
+    "jlpt": 5,
+    "meanings": [
+      "In",
+      "Inside",
+      "Middle",
+      "Mean"
+    ],
+    "on": [
+      "ちゅう"
+    ],
+    "kun": [
+      "なか",
+      "うち",
+      "あた.る"
+    ]
+  },
+  {
+    "char": "外",
+    "lesson": 10,
+    "bonus": false,
+    "strokes": 5,
+    "jlpt": 5,
+    "meanings": [
+      "Outside"
+    ],
+    "on": [
+      "がい",
+      "げ"
+    ],
+    "kun": [
+      "そと",
+      "ほか",
+      "はず.す",
+      "はず.れる",
+      "と-"
+    ]
+  },
+  {
+    "char": "右",
+    "lesson": 10,
+    "bonus": false,
+    "strokes": 5,
+    "jlpt": 5,
+    "meanings": [
+      "Right"
+    ],
+    "on": [
+      "う",
+      "ゆう"
+    ],
+    "kun": [
+      "みぎ"
+    ]
+  },
+  {
+    "char": "左",
+    "lesson": 10,
+    "bonus": false,
+    "strokes": 5,
+    "jlpt": 5,
+    "meanings": [
+      "Left"
+    ],
+    "on": [
+      "さ",
+      "しゃ"
+    ],
+    "kun": [
+      "ひだり"
+    ]
+  },
+  {
+    "char": "男",
+    "lesson": 11,
+    "bonus": false,
+    "strokes": 7,
+    "jlpt": 5,
+    "meanings": [
+      "Male"
+    ],
+    "on": [
+      "だん",
+      "なん"
+    ],
+    "kun": [
+      "おとこ",
+      "お"
+    ]
+  },
+  {
+    "char": "女",
+    "lesson": 11,
+    "bonus": false,
+    "strokes": 3,
+    "jlpt": 5,
+    "meanings": [
+      "Woman",
+      "Female"
+    ],
+    "on": [
+      "じょ",
+      "にょ",
+      "にょう"
+    ],
+    "kun": [
+      "おんな",
+      "め"
+    ]
+  },
+  {
+    "char": "子",
+    "lesson": 11,
+    "bonus": false,
+    "strokes": 3,
+    "jlpt": 5,
+    "meanings": [
+      "Child",
+      "Sign Of The Rat",
+      "11pm-1am",
+      "First Sign Of Chinese Zodiac"
+    ],
+    "on": [
+      "し",
+      "す",
+      "つ"
+    ],
+    "kun": [
+      "こ",
+      "-こ",
+      "ね"
+    ]
+  },
+  {
+    "char": "年",
+    "lesson": 11,
+    "bonus": false,
+    "strokes": 6,
+    "jlpt": 5,
+    "meanings": [
+      "Year",
+      "Counter For Years"
+    ],
+    "on": [
+      "ねん"
+    ],
+    "kun": [
+      "とし"
+    ]
+  },
+  {
+    "char": "天",
+    "lesson": 12,
+    "bonus": false,
+    "strokes": 4,
+    "jlpt": 5,
+    "meanings": [
+      "Heavens",
+      "Sky",
+      "Imperial"
+    ],
+    "on": [
+      "てん"
+    ],
+    "kun": [
+      "あまつ",
+      "あめ",
+      "あま-"
+    ]
+  },
+  {
+    "char": "気",
+    "lesson": 12,
+    "bonus": false,
+    "strokes": 6,
+    "jlpt": 5,
+    "meanings": [
+      "Spirit",
+      "Mind",
+      "Air",
+      "Atmosphere"
+    ],
+    "on": [
+      "き",
+      "け"
+    ],
+    "kun": [
+      "いき"
+    ]
+  },
+  {
+    "char": "雨",
+    "lesson": 12,
+    "bonus": false,
+    "strokes": 8,
+    "jlpt": 5,
+    "meanings": [
+      "Rain"
+    ],
+    "on": [
+      "う"
+    ],
+    "kun": [
+      "あめ",
+      "あま-",
+      "-さめ"
+    ]
+  },
+  {
+    "char": "川",
+    "lesson": 12,
+    "bonus": false,
+    "strokes": 3,
+    "jlpt": 5,
+    "meanings": [
+      "Stream",
+      "River"
+    ],
+    "on": [
+      "せん"
+    ],
+    "kun": [
+      "かわ"
+    ]
+  },
+  {
+    "char": "行",
+    "lesson": 13,
+    "bonus": false,
+    "strokes": 6,
+    "jlpt": 5,
+    "meanings": [
+      "Going",
+      "Journey",
+      "Carry Out",
+      "Conduct"
+    ],
+    "on": [
+      "こう",
+      "ぎょう",
+      "あん"
+    ],
+    "kun": [
+      "い.く",
+      "ゆ.く",
+      "-ゆ.き",
+      "-ゆき",
+      "-い.き",
+      "-いき",
+      "おこな.う",
+      "おこ.なう"
+    ]
+  },
+  {
+    "char": "来",
+    "lesson": 13,
+    "bonus": false,
+    "strokes": 7,
+    "jlpt": 5,
+    "meanings": [
+      "Come",
+      "Due",
+      "Next",
+      "Cause"
+    ],
+    "on": [
+      "らい",
+      "たい"
+    ],
+    "kun": [
+      "く.る",
+      "きた.る",
+      "きた.す",
+      "き.たす",
+      "き.たる",
+      "き",
+      "こ"
+    ]
+  },
+  {
+    "char": "食",
+    "lesson": 13,
+    "bonus": false,
+    "strokes": 9,
+    "jlpt": 5,
+    "meanings": [
+      "Eat",
+      "Food"
+    ],
+    "on": [
+      "しょく",
+      "じき"
+    ],
+    "kun": [
+      "く.う",
+      "く.らう",
+      "た.べる",
+      "は.む"
+    ]
+  },
+  {
+    "char": "見",
+    "lesson": 13,
+    "bonus": false,
+    "strokes": 7,
+    "jlpt": 5,
+    "meanings": [
+      "See",
+      "Hopes",
+      "Chances",
+      "Idea"
+    ],
+    "on": [
+      "けん"
+    ],
+    "kun": [
+      "み.る",
+      "み.える",
+      "み.せる"
+    ]
+  },
+  {
+    "char": "入",
+    "lesson": 14,
+    "bonus": false,
+    "strokes": 2,
+    "jlpt": 5,
+    "meanings": [
+      "Enter",
+      "Insert"
+    ],
+    "on": [
+      "にゅう",
+      "じゅ"
+    ],
+    "kun": [
+      "い.る",
+      "-い.る",
+      "-い.り",
+      "い.れる",
+      "-い.れ",
+      "はい.る"
+    ]
+  },
+  {
+    "char": "出",
+    "lesson": 14,
+    "bonus": false,
+    "strokes": 5,
+    "jlpt": 5,
+    "meanings": [
+      "Exit",
+      "Leave",
+      "Go Out",
+      "Come Out"
+    ],
+    "on": [
+      "しゅつ",
+      "すい"
+    ],
+    "kun": [
+      "で.る",
+      "-で",
+      "だ.す",
+      "-だ.す",
+      "い.でる",
+      "い.だす"
+    ]
+  },
+  {
+    "char": "休",
+    "lesson": 14,
+    "bonus": false,
+    "strokes": 6,
+    "jlpt": 5,
+    "meanings": [
+      "Rest",
+      "Day Off",
+      "Retire",
+      "Sleep"
+    ],
+    "on": [
+      "きゅう"
+    ],
+    "kun": [
+      "やす.む",
+      "やす.まる",
+      "やす.める"
+    ]
+  },
+  {
+    "char": "国",
+    "lesson": 15,
+    "bonus": false,
+    "strokes": 8,
+    "jlpt": 5,
+    "meanings": [
+      "Country"
+    ],
+    "on": [
+      "こく"
+    ],
+    "kun": [
+      "くに"
+    ]
+  },
+  {
+    "char": "東",
+    "lesson": 15,
+    "bonus": false,
+    "strokes": 8,
+    "jlpt": 5,
+    "meanings": [
+      "East"
+    ],
+    "on": [
+      "とう"
+    ],
+    "kun": [
+      "ひがし"
+    ]
+  },
+  {
+    "char": "西",
+    "lesson": 15,
+    "bonus": false,
+    "strokes": 6,
+    "jlpt": 5,
+    "meanings": [
+      "West",
+      "Spain"
+    ],
+    "on": [
+      "せい",
+      "さい",
+      "す"
+    ],
+    "kun": [
+      "にし"
+    ]
+  },
+  {
+    "char": "南",
+    "lesson": 16,
+    "bonus": false,
+    "strokes": 9,
+    "jlpt": 5,
+    "meanings": [
+      "South"
+    ],
+    "on": [
+      "なん",
+      "な"
+    ],
+    "kun": [
+      "みなみ"
+    ]
+  },
+  {
+    "char": "北",
+    "lesson": 16,
+    "bonus": false,
+    "strokes": 5,
+    "jlpt": 5,
+    "meanings": [
+      "North"
+    ],
+    "on": [
+      "ほく"
+    ],
+    "kun": [
+      "きた"
+    ]
+  },
+  {
+    "char": "電",
+    "lesson": 16,
+    "bonus": false,
+    "strokes": 13,
+    "jlpt": 5,
+    "meanings": [
+      "Electricity"
+    ],
+    "on": [
+      "でん"
+    ],
+    "kun": []
+  },
+  {
+    "char": "車",
+    "lesson": 16,
+    "bonus": false,
+    "strokes": 7,
+    "jlpt": 5,
+    "meanings": [
+      "Car"
+    ],
+    "on": [
+      "しゃ"
+    ],
+    "kun": [
+      "くるま"
+    ]
+  },
+  {
+    "char": "父",
+    "lesson": 17,
+    "bonus": false,
+    "strokes": 4,
+    "jlpt": 5,
+    "meanings": [
+      "Father"
+    ],
+    "on": [
+      "ふ"
+    ],
+    "kun": [
+      "ちち"
+    ]
+  },
+  {
+    "char": "母",
+    "lesson": 17,
+    "bonus": false,
+    "strokes": 5,
+    "jlpt": 5,
+    "meanings": [
+      "Mother"
+    ],
+    "on": [
+      "ぼ"
+    ],
+    "kun": [
+      "はは",
+      "も"
+    ]
+  },
+  {
+    "char": "友",
+    "lesson": 17,
+    "bonus": false,
+    "strokes": 4,
+    "jlpt": 5,
+    "meanings": [
+      "Friend"
+    ],
+    "on": [
+      "ゆう"
+    ],
+    "kun": [
+      "とも"
+    ]
+  },
+  {
+    "char": "長",
+    "lesson": 18,
+    "bonus": false,
+    "strokes": 8,
+    "jlpt": 5,
+    "meanings": [
+      "Long",
+      "Leader",
+      "Superior",
+      "Senior"
+    ],
+    "on": [
+      "ちょう"
+    ],
+    "kun": [
+      "なが.い",
+      "おさ"
+    ]
+  },
+  {
+    "char": "間",
+    "lesson": 18,
+    "bonus": false,
+    "strokes": 12,
+    "jlpt": 5,
+    "meanings": [
+      "Interval",
+      "Space"
+    ],
+    "on": [
+      "かん",
+      "けん"
+    ],
+    "kun": [
+      "あいだ",
+      "ま",
+      "あい"
+    ]
+  },
+  {
+    "char": "午",
+    "lesson": 19,
+    "bonus": false,
+    "strokes": 4,
+    "jlpt": 5,
+    "meanings": [
+      "Noon",
+      "Sign Of The Horse",
+      "11am-1pm",
+      "Seventh Sign Of Chinese Zodiac"
+    ],
+    "on": [
+      "ご"
+    ],
+    "kun": [
+      "うま"
+    ]
+  },
+  {
+    "char": "後",
+    "lesson": 19,
+    "bonus": false,
+    "strokes": 9,
+    "jlpt": 5,
+    "meanings": [
+      "Behind",
+      "Back",
+      "Later"
+    ],
+    "on": [
+      "ご",
+      "こう"
+    ],
+    "kun": [
+      "のち",
+      "うし.ろ",
+      "うしろ",
+      "あと",
+      "おく.れる"
+    ]
+  },
+  {
+    "char": "校",
+    "lesson": 19,
+    "bonus": false,
+    "strokes": 10,
+    "jlpt": 5,
+    "meanings": [
+      "Exam",
+      "School",
+      "Printing",
+      "Proof"
+    ],
+    "on": [
+      "こう",
+      "きょう"
+    ],
+    "kun": []
+  },
+  {
+    "char": "会",
+    "lesson": 20,
+    "bonus": true,
+    "strokes": 6,
+    "jlpt": 4,
+    "meanings": [
+      "Meeting",
+      "Meet",
+      "Party",
+      "Association"
+    ],
+    "on": [
+      "かい",
+      "え"
+    ],
+    "kun": [
+      "あ.う",
+      "あ.わせる",
+      "あつ.まる"
+    ]
+  },
+  {
+    "char": "社",
+    "lesson": 20,
+    "bonus": true,
+    "strokes": 7,
+    "jlpt": 4,
+    "meanings": [
+      "Company",
+      "Firm",
+      "Office",
+      "Association"
+    ],
+    "on": [
+      "しゃ"
+    ],
+    "kun": [
+      "やしろ"
+    ]
+  },
+  {
+    "char": "手",
+    "lesson": 20,
+    "bonus": true,
+    "strokes": 4,
+    "jlpt": 4,
+    "meanings": [
+      "Hand"
+    ],
+    "on": [
+      "しゅ",
+      "ず"
+    ],
+    "kun": [
+      "て",
+      "て-",
+      "-て",
+      "た-"
+    ]
+  },
+  {
+    "char": "曜",
+    "lesson": 21,
+    "bonus": true,
+    "strokes": 18,
+    "jlpt": 4,
+    "meanings": [
+      "Weekday"
+    ],
+    "on": [
+      "よう"
+    ],
+    "kun": []
+  },
+  {
+    "char": "週",
+    "lesson": 21,
+    "bonus": true,
+    "strokes": 11,
+    "jlpt": 4,
+    "meanings": [
+      "Week"
+    ],
+    "on": [
+      "しゅう"
+    ],
+    "kun": []
+  },
+  {
+    "char": "朝",
+    "lesson": 21,
+    "bonus": true,
+    "strokes": 12,
+    "jlpt": 4,
+    "meanings": [
+      "Morning",
+      "Dynasty",
+      "Regime",
+      "Epoch"
+    ],
+    "on": [
+      "ちょう"
+    ],
+    "kun": [
+      "あさ"
+    ]
+  },
+  {
+    "char": "飲",
+    "lesson": 22,
+    "bonus": true,
+    "strokes": 12,
+    "jlpt": 4,
+    "meanings": [
+      "Drink",
+      "Smoke",
+      "Take"
+    ],
+    "on": [
+      "いん",
+      "おん"
+    ],
+    "kun": [
+      "の.む",
+      "-の.み"
+    ]
+  },
+  {
+    "char": "物",
+    "lesson": 22,
+    "bonus": true,
+    "strokes": 8,
+    "jlpt": 4,
+    "meanings": [
+      "Thing",
+      "Object",
+      "Matter"
+    ],
+    "on": [
+      "ぶつ",
+      "もつ"
+    ],
+    "kun": [
+      "もの",
+      "もの-"
+    ]
+  },
+  {
+    "char": "茶",
+    "lesson": 22,
+    "bonus": true,
+    "strokes": 9,
+    "jlpt": 4,
+    "meanings": [
+      "Tea"
+    ],
+    "on": [
+      "ちゃ",
+      "さ"
+    ],
+    "kun": []
+  },
+  {
+    "char": "店",
+    "lesson": 23,
+    "bonus": true,
+    "strokes": 8,
+    "jlpt": 4,
+    "meanings": [
+      "Store",
+      "Shop"
+    ],
+    "on": [
+      "てん"
+    ],
+    "kun": [
+      "みせ",
+      "たな"
+    ]
+  },
+  {
+    "char": "新",
+    "lesson": 23,
+    "bonus": true,
+    "strokes": 13,
+    "jlpt": 4,
+    "meanings": [
+      "New"
+    ],
+    "on": [
+      "しん"
+    ],
+    "kun": [
+      "あたら.しい",
+      "あら.た",
+      "あら-",
+      "にい-"
+    ]
+  },
+  {
+    "char": "少",
+    "lesson": 23,
+    "bonus": true,
+    "strokes": 4,
+    "jlpt": 4,
+    "meanings": [
+      "Few",
+      "Little"
+    ],
+    "on": [
+      "しょう"
+    ],
+    "kun": [
+      "すく.ない",
+      "すこ.し"
+    ]
+  },
+  {
+    "char": "教",
+    "lesson": 24,
+    "bonus": true,
+    "strokes": 11,
+    "jlpt": 4,
+    "meanings": [
+      "Teach",
+      "Faith",
+      "Doctrine"
+    ],
+    "on": [
+      "きょう"
+    ],
+    "kun": [
+      "おし.える",
+      "おそ.わる"
+    ]
+  },
+  {
+    "char": "方",
+    "lesson": 24,
+    "bonus": true,
+    "strokes": 4,
+    "jlpt": 4,
+    "meanings": [
+      "Direction",
+      "Person",
+      "Alternative"
+    ],
+    "on": [
+      "ほう"
+    ],
+    "kun": [
+      "かた",
+      "-かた",
+      "-がた"
+    ]
+  },
+  {
+    "char": "自",
+    "lesson": 24,
+    "bonus": true,
+    "strokes": 6,
+    "jlpt": 4,
+    "meanings": [
+      "Oneself"
+    ],
+    "on": [
+      "じ",
+      "し"
+    ],
+    "kun": [
+      "みずか.ら",
+      "おの.ずから",
+      "おの.ずと"
+    ]
+  },
+  {
+    "char": "家",
+    "lesson": 25,
+    "bonus": true,
+    "strokes": 10,
+    "jlpt": 4,
+    "meanings": [
+      "House",
+      "Home",
+      "Family",
+      "Professional"
+    ],
+    "on": [
+      "か",
+      "け"
+    ],
+    "kun": [
+      "いえ",
+      "や",
+      "うち"
+    ]
+  },
+  {
+    "char": "帰",
+    "lesson": 25,
+    "bonus": true,
+    "strokes": 10,
+    "jlpt": 4,
+    "meanings": [
+      "Homecoming",
+      "Arrive At",
+      "Lead To",
+      "Result In"
+    ],
+    "on": [
+      "き"
+    ],
+    "kun": [
+      "かえ.る",
+      "かえ.す",
+      "おく.る",
+      "とつ.ぐ"
+    ]
+  },
+  {
+    "char": "歩",
+    "lesson": 25,
+    "bonus": true,
+    "strokes": 8,
+    "jlpt": 4,
+    "meanings": [
+      "Walk",
+      "Counter For Steps"
+    ],
+    "on": [
+      "ほ",
+      "ぶ",
+      "ふ"
+    ],
+    "kun": [
+      "ある.く",
+      "あゆ.む"
+    ]
+  }
+]

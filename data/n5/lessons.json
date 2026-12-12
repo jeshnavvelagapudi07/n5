@@ -1,0 +1,1194 @@
+[
+  {
+    "id": 1,
+    "level": "N5",
+    "theme": "Introductions",
+    "canDo": "Introduce yourself: name, country, job, age.",
+    "vocab": {
+      "count": 41,
+      "parts": 4,
+      "source": "Minna no Nihongo Shokyu I, 2nd ed., lesson 1"
+    },
+    "grammar": [
+      {
+        "id": "n5-l1-g1",
+        "pattern": "N1 は N2 です",
+        "function": "N1 is N2 (topic + polite statement)"
+      },
+      {
+        "id": "n5-l1-g2",
+        "pattern": "N1 は N2 じゃ（では）ありません",
+        "function": "N1 is not N2"
+      },
+      {
+        "id": "n5-l1-g3",
+        "pattern": "…か",
+        "function": "turning a sentence into a yes/no question"
+      },
+      {
+        "id": "n5-l1-g4",
+        "pattern": "N も",
+        "function": "also / too"
+      },
+      {
+        "id": "n5-l1-g5",
+        "pattern": "N1 の N2",
+        "function": "N2 belonging to / of N1 (affiliation)"
+      },
+      {
+        "id": "n5-l1-g6",
+        "pattern": "～さん／～ちゃん／～じん",
+        "function": "name suffixes; nationality"
+      },
+      {
+        "id": "n5-l1-g7",
+        "pattern": "なんさい／おいくつ",
+        "function": "asking age"
+      }
+    ],
+    "kanji": [
+      "日",
+      "本",
+      "人",
+      "学",
+      "生"
+    ],
+    "bonusKanji": [],
+    "checkpointAfter": false
+  },
+  {
+    "id": 2,
+    "level": "N5",
+    "theme": "Things around you",
+    "canDo": "Ask what something is and whose it is.",
+    "vocab": {
+      "count": 46,
+      "parts": 4,
+      "source": "Minna no Nihongo Shokyu I, 2nd ed., lesson 2"
+    },
+    "grammar": [
+      {
+        "id": "n5-l2-g1",
+        "pattern": "これ／それ／あれ",
+        "function": "this / that / that over there (pronouns)"
+      },
+      {
+        "id": "n5-l2-g2",
+        "pattern": "この／その／あの N",
+        "function": "this / that N (before a noun)"
+      },
+      {
+        "id": "n5-l2-g3",
+        "pattern": "そうです／そうじゃありません",
+        "function": "short yes/no answers"
+      },
+      {
+        "id": "n5-l2-g4",
+        "pattern": "S1 か、S2 か",
+        "function": "choice question: A or B?"
+      },
+      {
+        "id": "n5-l2-g5",
+        "pattern": "N1 の N2 (about / owner)",
+        "function": "a book ABOUT…, the bag OF…"
+      },
+      {
+        "id": "n5-l2-g6",
+        "pattern": "N の (pronoun)",
+        "function": "the one belonging to N"
+      },
+      {
+        "id": "n5-l2-g7",
+        "pattern": "そうですか",
+        "function": "I see (acknowledging new info)"
+      }
+    ],
+    "kanji": [
+      "先",
+      "何",
+      "名",
+      "前"
+    ],
+    "bonusKanji": [],
+    "checkpointAfter": false
+  },
+  {
+    "id": 3,
+    "level": "N5",
+    "theme": "Places & prices",
+    "canDo": "Ask where places are and how much things cost.",
+    "vocab": {
+      "count": 49,
+      "parts": 5,
+      "source": "Minna no Nihongo Shokyu I, 2nd ed., lesson 3"
+    },
+    "grammar": [
+      {
+        "id": "n5-l3-g1",
+        "pattern": "ここ／そこ／あそこ／こちら…",
+        "function": "place words, polite direction words"
+      },
+      {
+        "id": "n5-l3-g2",
+        "pattern": "N は 場所 です",
+        "function": "N is at (place)"
+      },
+      {
+        "id": "n5-l3-g3",
+        "pattern": "どこ／どちら",
+        "function": "where / which way (polite)"
+      },
+      {
+        "id": "n5-l3-g4",
+        "pattern": "N1 の N2 (origin / maker)",
+        "function": "a Japanese car, a watch made by…"
+      },
+      {
+        "id": "n5-l3-g5",
+        "pattern": "いくら",
+        "function": "how much (price)"
+      },
+      {
+        "id": "n5-l3-g6",
+        "pattern": "お～",
+        "function": "polite prefix"
+      }
+    ],
+    "kanji": [
+      "円",
+      "百",
+      "千",
+      "万"
+    ],
+    "bonusKanji": [],
+    "checkpointAfter": false
+  },
+  {
+    "id": 4,
+    "level": "N5",
+    "theme": "Time & daily routine",
+    "canDo": "Tell the time and describe your daily schedule.",
+    "vocab": {
+      "count": 60,
+      "parts": 5,
+      "source": "Minna no Nihongo Shokyu I, 2nd ed., lesson 4"
+    },
+    "grammar": [
+      {
+        "id": "n5-l4-g1",
+        "pattern": "いま ～じ ～ふん です",
+        "function": "telling the time"
+      },
+      {
+        "id": "n5-l4-g2",
+        "pattern": "V ます／ません／ました／ませんでした",
+        "function": "polite verb: present, negative, past, past negative"
+      },
+      {
+        "id": "n5-l4-g3",
+        "pattern": "N(time) に V",
+        "function": "at (a specific time)"
+      },
+      {
+        "id": "n5-l4-g4",
+        "pattern": "N1 から N2 まで",
+        "function": "from N1 until N2"
+      },
+      {
+        "id": "n5-l4-g5",
+        "pattern": "N1 と N2",
+        "function": "N1 and N2 (listing nouns)"
+      },
+      {
+        "id": "n5-l4-g6",
+        "pattern": "～ね",
+        "function": "sentence ending seeking agreement"
+      }
+    ],
+    "kanji": [
+      "時",
+      "半",
+      "今",
+      "毎"
+    ],
+    "bonusKanji": [],
+    "checkpointAfter": false
+  },
+  {
+    "id": 5,
+    "level": "N5",
+    "theme": "Going places",
+    "canDo": "Say where, when, how and with whom you go.",
+    "vocab": {
+      "count": 61,
+      "parts": 6,
+      "source": "Minna no Nihongo Shokyu I, 2nd ed., lesson 5"
+    },
+    "grammar": [
+      {
+        "id": "n5-l5-g1",
+        "pattern": "N(place) へ 行きます／来ます／帰ります",
+        "function": "go / come / return to"
+      },
+      {
+        "id": "n5-l5-g2",
+        "pattern": "どこ[へ]も 行きません",
+        "function": "not going anywhere (question word + も + negative)"
+      },
+      {
+        "id": "n5-l5-g3",
+        "pattern": "N(vehicle) で 行きます",
+        "function": "by (means of transport)"
+      },
+      {
+        "id": "n5-l5-g4",
+        "pattern": "N(person) と V",
+        "function": "together with someone"
+      },
+      {
+        "id": "n5-l5-g5",
+        "pattern": "いつ",
+        "function": "when"
+      },
+      {
+        "id": "n5-l5-g6",
+        "pattern": "～よ",
+        "function": "sentence ending: telling new info"
+      }
+    ],
+    "kanji": [
+      "一",
+      "二",
+      "三",
+      "四",
+      "五"
+    ],
+    "bonusKanji": [],
+    "checkpointAfter": true
+  },
+  {
+    "id": 6,
+    "level": "N5",
+    "theme": "Actions & invitations",
+    "canDo": "Talk about what you do and invite someone.",
+    "vocab": {
+      "count": 55,
+      "parts": 5,
+      "source": "Minna no Nihongo Shokyu I, 2nd ed., lesson 6"
+    },
+    "grammar": [
+      {
+        "id": "n5-l6-g1",
+        "pattern": "N を V",
+        "function": "object marker"
+      },
+      {
+        "id": "n5-l6-g2",
+        "pattern": "N を します",
+        "function": "do (sport, homework, …)"
+      },
+      {
+        "id": "n5-l6-g3",
+        "pattern": "なに を しますか",
+        "function": "what do you do?"
+      },
+      {
+        "id": "n5-l6-g4",
+        "pattern": "N(place) で V",
+        "function": "where an action happens"
+      },
+      {
+        "id": "n5-l6-g5",
+        "pattern": "V ませんか",
+        "function": "won't you…? (invitation)"
+      },
+      {
+        "id": "n5-l6-g6",
+        "pattern": "V ましょう",
+        "function": "let's…"
+      }
+    ],
+    "kanji": [
+      "六",
+      "七",
+      "八",
+      "九",
+      "十"
+    ],
+    "bonusKanji": [],
+    "checkpointAfter": false
+  },
+  {
+    "id": 7,
+    "level": "N5",
+    "theme": "Giving, receiving & tools",
+    "canDo": "Talk about gifts and how you do things.",
+    "vocab": {
+      "count": 46,
+      "parts": 4,
+      "source": "Minna no Nihongo Shokyu I, 2nd ed., lesson 7"
+    },
+    "grammar": [
+      {
+        "id": "n5-l7-g1",
+        "pattern": "N(tool/means) で V",
+        "function": "with / by means of"
+      },
+      {
+        "id": "n5-l7-g2",
+        "pattern": "「word」は ～語 で なんですか",
+        "function": "how do you say … in (language)?"
+      },
+      {
+        "id": "n5-l7-g3",
+        "pattern": "N(person) に あげます／かします／おしえます",
+        "function": "give / lend / teach TO someone"
+      },
+      {
+        "id": "n5-l7-g4",
+        "pattern": "N(person) に／から もらいます／かります／ならいます",
+        "function": "receive / borrow / learn FROM someone"
+      },
+      {
+        "id": "n5-l7-g5",
+        "pattern": "もう V ました",
+        "function": "already did"
+      }
+    ],
+    "kanji": [
+      "月",
+      "火",
+      "水",
+      "木",
+      "金",
+      "土"
+    ],
+    "bonusKanji": [],
+    "checkpointAfter": false
+  },
+  {
+    "id": 8,
+    "level": "N5",
+    "theme": "Describing things",
+    "canDo": "Describe people, places and things with adjectives.",
+    "vocab": {
+      "count": 60,
+      "parts": 5,
+      "source": "Minna no Nihongo Shokyu I, 2nd ed., lesson 8"
+    },
+    "grammar": [
+      {
+        "id": "n5-l8-g1",
+        "pattern": "N は な-adj [な] です",
+        "function": "na-adjective predicate"
+      },
+      {
+        "id": "n5-l8-g2",
+        "pattern": "N は い-adj です",
+        "function": "i-adjective predicate"
+      },
+      {
+        "id": "n5-l8-g3",
+        "pattern": "じゃありません／～くないです",
+        "function": "adjective negatives"
+      },
+      {
+        "id": "n5-l8-g4",
+        "pattern": "な-adj な N／い-adj N",
+        "function": "adjective before a noun"
+      },
+      {
+        "id": "n5-l8-g5",
+        "pattern": "とても／あまり (+neg.)",
+        "function": "very / not very"
+      },
+      {
+        "id": "n5-l8-g6",
+        "pattern": "N は どうですか／どんな N",
+        "function": "how is…? / what kind of N?"
+      },
+      {
+        "id": "n5-l8-g7",
+        "pattern": "S1 が、S2",
+        "function": "but (contrast)"
+      },
+      {
+        "id": "n5-l8-g8",
+        "pattern": "どれ",
+        "function": "which one (of three or more)"
+      }
+    ],
+    "kanji": [
+      "大",
+      "小",
+      "高",
+      "白",
+      "山"
+    ],
+    "bonusKanji": [],
+    "checkpointAfter": false
+  },
+  {
+    "id": 9,
+    "level": "N5",
+    "theme": "Likes, skills & reasons",
+    "canDo": "Say what you like, what you can do, and why.",
+    "vocab": {
+      "count": 52,
+      "parts": 5,
+      "source": "Minna no Nihongo Shokyu I, 2nd ed., lesson 9"
+    },
+    "grammar": [
+      {
+        "id": "n5-l9-g1",
+        "pattern": "N が あります／わかります",
+        "function": "have / understand"
+      },
+      {
+        "id": "n5-l9-g2",
+        "pattern": "N が すき／きらい／じょうず／へた です",
+        "function": "like / dislike / good at / bad at"
+      },
+      {
+        "id": "n5-l9-g3",
+        "pattern": "よく／だいたい／たくさん／すこし／あまり／ぜんぜん",
+        "function": "degree & quantity adverbs"
+      },
+      {
+        "id": "n5-l9-g4",
+        "pattern": "S1 から、S2",
+        "function": "because S1, S2"
+      },
+      {
+        "id": "n5-l9-g5",
+        "pattern": "どうして",
+        "function": "why"
+      }
+    ],
+    "kanji": [
+      "語",
+      "話",
+      "聞",
+      "読",
+      "書"
+    ],
+    "bonusKanji": [],
+    "checkpointAfter": false
+  },
+  {
+    "id": 10,
+    "level": "N5",
+    "theme": "Where things are",
+    "canDo": "Say where people and things are located.",
+    "vocab": {
+      "count": 49,
+      "parts": 5,
+      "source": "Minna no Nihongo Shokyu I, 2nd ed., lesson 10"
+    },
+    "grammar": [
+      {
+        "id": "n5-l10-g1",
+        "pattern": "N が あります／います",
+        "function": "there is (thing / living being)"
+      },
+      {
+        "id": "n5-l10-g2",
+        "pattern": "場所 に N が あります／います",
+        "function": "at (place) there is N"
+      },
+      {
+        "id": "n5-l10-g3",
+        "pattern": "N は 場所 に あります／います",
+        "function": "N is at (place)"
+      },
+      {
+        "id": "n5-l10-g4",
+        "pattern": "N1 の 上／下／前／うしろ／中／となり…",
+        "function": "position words"
+      },
+      {
+        "id": "n5-l10-g5",
+        "pattern": "N1 や N2 [など]",
+        "function": "N1, N2 and so on (non-exhaustive list)"
+      }
+    ],
+    "kanji": [
+      "上",
+      "下",
+      "中",
+      "外",
+      "右",
+      "左"
+    ],
+    "bonusKanji": [],
+    "checkpointAfter": true
+  },
+  {
+    "id": 11,
+    "level": "N5",
+    "theme": "Counting & duration",
+    "canDo": "Count things and people, say how long something takes.",
+    "vocab": {
+      "count": 61,
+      "parts": 6,
+      "source": "Minna no Nihongo Shokyu I, 2nd ed., lesson 11"
+    },
+    "grammar": [
+      {
+        "id": "n5-l11-g1",
+        "pattern": "～つ／～人／～だい／～まい／～かい",
+        "function": "counters"
+      },
+      {
+        "id": "n5-l11-g2",
+        "pattern": "quantity + V",
+        "function": "position of quantities in a sentence"
+      },
+      {
+        "id": "n5-l11-g3",
+        "pattern": "期間 に ～回 V",
+        "function": "frequency: …times per period"
+      },
+      {
+        "id": "n5-l11-g4",
+        "pattern": "quantity だけ／N だけ",
+        "function": "only"
+      },
+      {
+        "id": "n5-l11-g5",
+        "pattern": "～かかります",
+        "function": "it takes (time / money)"
+      }
+    ],
+    "kanji": [
+      "男",
+      "女",
+      "子",
+      "年"
+    ],
+    "bonusKanji": [],
+    "checkpointAfter": false
+  },
+  {
+    "id": 12,
+    "level": "N5",
+    "theme": "Past & comparison",
+    "canDo": "Talk about the past and compare things.",
+    "vocab": {
+      "count": 53,
+      "parts": 5,
+      "source": "Minna no Nihongo Shokyu I, 2nd ed., lesson 12"
+    },
+    "grammar": [
+      {
+        "id": "n5-l12-g1",
+        "pattern": "N／な-adj でした・じゃありませんでした",
+        "function": "past of nouns / na-adjectives"
+      },
+      {
+        "id": "n5-l12-g2",
+        "pattern": "い-adj かったです・くなかったです",
+        "function": "past of i-adjectives"
+      },
+      {
+        "id": "n5-l12-g3",
+        "pattern": "N1 は N2 より adj です",
+        "function": "N1 is more … than N2"
+      },
+      {
+        "id": "n5-l12-g4",
+        "pattern": "N1 と N2 と どちらが adj ですか／N1 の ほうが",
+        "function": "which is more…? / N1 is"
+      },
+      {
+        "id": "n5-l12-g5",
+        "pattern": "N[の 中] で なに／どこ／だれ／いつ が いちばん adj ですか",
+        "function": "superlative: the most…"
+      }
+    ],
+    "kanji": [
+      "天",
+      "気",
+      "雨",
+      "川"
+    ],
+    "bonusKanji": [],
+    "checkpointAfter": false
+  },
+  {
+    "id": 13,
+    "level": "N5",
+    "theme": "Wants & purpose",
+    "canDo": "Say what you want and the purpose of going somewhere.",
+    "vocab": {
+      "count": 33,
+      "parts": 3,
+      "source": "Minna no Nihongo Shokyu I, 2nd ed., lesson 13"
+    },
+    "grammar": [
+      {
+        "id": "n5-l13-g1",
+        "pattern": "N が ほしいです",
+        "function": "I want (a thing)"
+      },
+      {
+        "id": "n5-l13-g2",
+        "pattern": "V(ます-stem) たいです",
+        "function": "I want to do"
+      },
+      {
+        "id": "n5-l13-g3",
+        "pattern": "場所 へ V(stem)／N に 行きます",
+        "function": "go somewhere in order to…"
+      },
+      {
+        "id": "n5-l13-g4",
+        "pattern": "どこか／なにか",
+        "function": "somewhere / something"
+      },
+      {
+        "id": "n5-l13-g5",
+        "pattern": "ご～",
+        "function": "polite prefix"
+      }
+    ],
+    "kanji": [
+      "行",
+      "来",
+      "食",
+      "見"
+    ],
+    "bonusKanji": [],
+    "checkpointAfter": false
+  },
+  {
+    "id": 14,
+    "level": "N5",
+    "theme": "Te-form & requests",
+    "canDo": "Make requests, offer help, describe ongoing actions.",
+    "vocab": {
+      "count": 46,
+      "parts": 4,
+      "source": "Minna no Nihongo Shokyu I, 2nd ed., lesson 14"
+    },
+    "grammar": [
+      {
+        "id": "n5-l14-g1",
+        "pattern": "Verb groups I / II / III",
+        "function": "how verbs are classified"
+      },
+      {
+        "id": "n5-l14-g2",
+        "pattern": "V て-form",
+        "function": "how to build the て-form"
+      },
+      {
+        "id": "n5-l14-g3",
+        "pattern": "V て ください",
+        "function": "please do…"
+      },
+      {
+        "id": "n5-l14-g4",
+        "pattern": "V て います (progressive)",
+        "function": "is doing…"
+      },
+      {
+        "id": "n5-l14-g5",
+        "pattern": "V ましょうか",
+        "function": "shall I…? (offer)"
+      },
+      {
+        "id": "n5-l14-g6",
+        "pattern": "N が V (natural phenomena)",
+        "function": "describing what you see/hear"
+      }
+    ],
+    "kanji": [
+      "入",
+      "出",
+      "休"
+    ],
+    "bonusKanji": [],
+    "checkpointAfter": false
+  },
+  {
+    "id": 15,
+    "level": "N5",
+    "theme": "Permission & states",
+    "canDo": "Ask permission, state rules, talk about your situation.",
+    "vocab": {
+      "count": 24,
+      "parts": 2,
+      "source": "Minna no Nihongo Shokyu I, 2nd ed., lesson 15"
+    },
+    "grammar": [
+      {
+        "id": "n5-l15-g1",
+        "pattern": "V て も いいですか",
+        "function": "may I…?"
+      },
+      {
+        "id": "n5-l15-g2",
+        "pattern": "V て は いけません",
+        "function": "you must not…"
+      },
+      {
+        "id": "n5-l15-g3",
+        "pattern": "V て います (state / habit / job)",
+        "function": "result state, habitual, occupation"
+      },
+      {
+        "id": "n5-l15-g4",
+        "pattern": "しって います／すんで います",
+        "function": "know / live (state verbs)"
+      }
+    ],
+    "kanji": [
+      "国",
+      "東",
+      "西"
+    ],
+    "bonusKanji": [],
+    "checkpointAfter": true
+  },
+  {
+    "id": 16,
+    "level": "N5",
+    "theme": "Linking actions & descriptions",
+    "canDo": "Describe a sequence of actions and describe people.",
+    "vocab": {
+      "count": 58,
+      "parts": 5,
+      "source": "Minna no Nihongo Shokyu I, 2nd ed., lesson 16"
+    },
+    "grammar": [
+      {
+        "id": "n5-l16-g1",
+        "pattern": "V1 て、V2 て、～",
+        "function": "sequence of actions"
+      },
+      {
+        "id": "n5-l16-g2",
+        "pattern": "い-adj (～くて)、～",
+        "function": "linking i-adjectives"
+      },
+      {
+        "id": "n5-l16-g3",
+        "pattern": "N／な-adj で、～",
+        "function": "linking nouns / na-adjectives"
+      },
+      {
+        "id": "n5-l16-g4",
+        "pattern": "V1 て から、V2",
+        "function": "after doing V1"
+      },
+      {
+        "id": "n5-l16-g5",
+        "pattern": "N1 は N2 が adj",
+        "function": "N1 has an adj N2 (e.g. tall, long hair)"
+      },
+      {
+        "id": "n5-l16-g6",
+        "pattern": "どうやって／どの N",
+        "function": "how (method) / which N"
+      }
+    ],
+    "kanji": [
+      "南",
+      "北",
+      "電",
+      "車"
+    ],
+    "bonusKanji": [],
+    "checkpointAfter": false
+  },
+  {
+    "id": 17,
+    "level": "N5",
+    "theme": "Nai-form & obligation",
+    "canDo": "Say what you must and don't have to do.",
+    "vocab": {
+      "count": 35,
+      "parts": 3,
+      "source": "Minna no Nihongo Shokyu I, 2nd ed., lesson 17"
+    },
+    "grammar": [
+      {
+        "id": "n5-l17-g1",
+        "pattern": "V ない-form",
+        "function": "how to build the plain negative"
+      },
+      {
+        "id": "n5-l17-g2",
+        "pattern": "V ないで ください",
+        "function": "please don't…"
+      },
+      {
+        "id": "n5-l17-g3",
+        "pattern": "V なければ なりません",
+        "function": "must…"
+      },
+      {
+        "id": "n5-l17-g4",
+        "pattern": "V なくても いいです",
+        "function": "don't have to…"
+      },
+      {
+        "id": "n5-l17-g5",
+        "pattern": "N(object) は (topic)",
+        "function": "making the object the topic"
+      },
+      {
+        "id": "n5-l17-g6",
+        "pattern": "N(time) までに V",
+        "function": "by (deadline)"
+      }
+    ],
+    "kanji": [
+      "父",
+      "母",
+      "友"
+    ],
+    "bonusKanji": [],
+    "checkpointAfter": false
+  },
+  {
+    "id": 18,
+    "level": "N5",
+    "theme": "Dictionary form & ability",
+    "canDo": "Talk about abilities and hobbies; say what you do before something.",
+    "vocab": {
+      "count": 30,
+      "parts": 3,
+      "source": "Minna no Nihongo Shokyu I, 2nd ed., lesson 18"
+    },
+    "grammar": [
+      {
+        "id": "n5-l18-g1",
+        "pattern": "V dictionary form",
+        "function": "how to build the plain present"
+      },
+      {
+        "id": "n5-l18-g2",
+        "pattern": "N／V る こと が できます",
+        "function": "can do"
+      },
+      {
+        "id": "n5-l18-g3",
+        "pattern": "しゅみ は V る こと です",
+        "function": "my hobby is …ing"
+      },
+      {
+        "id": "n5-l18-g4",
+        "pattern": "V1 る／N の／quantity まえに、V2",
+        "function": "before…"
+      },
+      {
+        "id": "n5-l18-g5",
+        "pattern": "なかなか (+neg.)",
+        "function": "not easily"
+      },
+      {
+        "id": "n5-l18-g6",
+        "pattern": "ぜひ",
+        "function": "by all means"
+      }
+    ],
+    "kanji": [
+      "長",
+      "間"
+    ],
+    "bonusKanji": [],
+    "checkpointAfter": false
+  },
+  {
+    "id": 19,
+    "level": "N5",
+    "theme": "Ta-form & experiences",
+    "canDo": "Talk about past experiences and list activities.",
+    "vocab": {
+      "count": 26,
+      "parts": 3,
+      "source": "Minna no Nihongo Shokyu I, 2nd ed., lesson 19"
+    },
+    "grammar": [
+      {
+        "id": "n5-l19-g1",
+        "pattern": "V た-form",
+        "function": "how to build the plain past"
+      },
+      {
+        "id": "n5-l19-g2",
+        "pattern": "V た こと が あります",
+        "function": "have done before (experience)"
+      },
+      {
+        "id": "n5-l19-g3",
+        "pattern": "V たり、V たり します",
+        "function": "do things like A and B"
+      },
+      {
+        "id": "n5-l19-g4",
+        "pattern": "い-adj (～く)／な-adj に／N に なります",
+        "function": "become"
+      },
+      {
+        "id": "n5-l19-g5",
+        "pattern": "そうですね",
+        "function": "yes, let me see (agreeing / thinking)"
+      }
+    ],
+    "kanji": [
+      "午",
+      "後",
+      "校"
+    ],
+    "bonusKanji": [],
+    "checkpointAfter": false
+  },
+  {
+    "id": 20,
+    "level": "N5",
+    "theme": "Plain (casual) style",
+    "canDo": "Speak casually with friends and family.",
+    "vocab": {
+      "count": 22,
+      "parts": 2,
+      "source": "Minna no Nihongo Shokyu I, 2nd ed., lesson 20"
+    },
+    "grammar": [
+      {
+        "id": "n5-l20-g1",
+        "pattern": "普通体 (plain style)",
+        "function": "polite vs plain forms for all word types"
+      },
+      {
+        "id": "n5-l20-g2",
+        "pattern": "Plain-style conversation",
+        "function": "dropping particles, question intonation, うん／ううん"
+      },
+      {
+        "id": "n5-l20-g3",
+        "pattern": "～けど",
+        "function": "but (casual)"
+      }
+    ],
+    "kanji": [],
+    "bonusKanji": [
+      "会",
+      "社",
+      "手"
+    ],
+    "checkpointAfter": true
+  },
+  {
+    "id": 21,
+    "level": "N5",
+    "theme": "Opinions & quoting",
+    "canDo": "Give opinions and report what someone said.",
+    "vocab": {
+      "count": 51,
+      "parts": 5,
+      "source": "Minna no Nihongo Shokyu I, 2nd ed., lesson 21"
+    },
+    "grammar": [
+      {
+        "id": "n5-l21-g1",
+        "pattern": "plain と おもいます",
+        "function": "I think that…"
+      },
+      {
+        "id": "n5-l21-g2",
+        "pattern": "「…」／plain と いいます",
+        "function": "say that… (quoting)"
+      },
+      {
+        "id": "n5-l21-g3",
+        "pattern": "plain でしょう？",
+        "function": "…right? (seeking confirmation)"
+      },
+      {
+        "id": "n5-l21-g4",
+        "pattern": "N1(place) で N2 が あります",
+        "function": "(event) takes place at"
+      },
+      {
+        "id": "n5-l21-g5",
+        "pattern": "N(occasion) で",
+        "function": "at / during (an occasion)"
+      },
+      {
+        "id": "n5-l21-g6",
+        "pattern": "N でも V",
+        "function": "or something (suggestion)"
+      },
+      {
+        "id": "n5-l21-g7",
+        "pattern": "V ないと…",
+        "function": "I have to… (casual)"
+      }
+    ],
+    "kanji": [],
+    "bonusKanji": [
+      "曜",
+      "週",
+      "朝"
+    ],
+    "checkpointAfter": false
+  },
+  {
+    "id": 22,
+    "level": "N5",
+    "theme": "Noun-modifying clauses",
+    "canDo": "Describe people and things with whole clauses.",
+    "vocab": {
+      "count": 31,
+      "parts": 3,
+      "source": "Minna no Nihongo Shokyu I, 2nd ed., lesson 22"
+    },
+    "grammar": [
+      {
+        "id": "n5-l22-g1",
+        "pattern": "Clause (plain form) + N",
+        "function": "relative clauses: the person who…"
+      },
+      {
+        "id": "n5-l22-g2",
+        "pattern": "V る 時間／約束／用事 が あります",
+        "function": "have time / plans to…"
+      },
+      {
+        "id": "n5-l22-g3",
+        "pattern": "Clause が の (subject in clause)",
+        "function": "subject marker inside a modifying clause"
+      }
+    ],
+    "kanji": [],
+    "bonusKanji": [
+      "飲",
+      "物",
+      "茶"
+    ],
+    "checkpointAfter": false
+  },
+  {
+    "id": 23,
+    "level": "N5",
+    "theme": "When & natural results",
+    "canDo": "Say when something happens and what happens if…",
+    "vocab": {
+      "count": 28,
+      "parts": 3,
+      "source": "Minna no Nihongo Shokyu I, 2nd ed., lesson 23"
+    },
+    "grammar": [
+      {
+        "id": "n5-l23-g1",
+        "pattern": "V る／V ない／adj／N の とき、～",
+        "function": "when…"
+      },
+      {
+        "id": "n5-l23-g2",
+        "pattern": "V る とき vs V た とき",
+        "function": "timing nuance of とき"
+      },
+      {
+        "id": "n5-l23-g3",
+        "pattern": "V る と、～",
+        "function": "whenever / if (natural consequence)"
+      },
+      {
+        "id": "n5-l23-g4",
+        "pattern": "N が adj／V",
+        "function": "describing states"
+      },
+      {
+        "id": "n5-l23-g5",
+        "pattern": "N(place) を V (movement)",
+        "function": "cross / walk along a place"
+      }
+    ],
+    "kanji": [],
+    "bonusKanji": [
+      "店",
+      "新",
+      "少"
+    ],
+    "checkpointAfter": false
+  },
+  {
+    "id": 24,
+    "level": "N5",
+    "theme": "Giving & receiving favors",
+    "canDo": "Talk about favors done for you and for others.",
+    "vocab": {
+      "count": 18,
+      "parts": 2,
+      "source": "Minna no Nihongo Shokyu I, 2nd ed., lesson 24"
+    },
+    "grammar": [
+      {
+        "id": "n5-l24-g1",
+        "pattern": "くれます",
+        "function": "someone gives (to me)"
+      },
+      {
+        "id": "n5-l24-g2",
+        "pattern": "V て あげます／もらいます／くれます",
+        "function": "do a favor / receive a favor"
+      },
+      {
+        "id": "n5-l24-g3",
+        "pattern": "N(person) が V",
+        "function": "who did it (subject focus)"
+      }
+    ],
+    "kanji": [],
+    "bonusKanji": [
+      "教",
+      "方",
+      "自"
+    ],
+    "checkpointAfter": false
+  },
+  {
+    "id": 25,
+    "level": "N5",
+    "theme": "Conditionals & concession",
+    "canDo": "Talk about conditions and \"even if\".",
+    "vocab": {
+      "count": 17,
+      "parts": 2,
+      "source": "Minna no Nihongo Shokyu I, 2nd ed., lesson 25"
+    },
+    "grammar": [
+      {
+        "id": "n5-l25-g1",
+        "pattern": "plain past ら、～ (たら)",
+        "function": "if… (conditional)"
+      },
+      {
+        "id": "n5-l25-g2",
+        "pattern": "V たら、～",
+        "function": "when / after… (completed)"
+      },
+      {
+        "id": "n5-l25-g3",
+        "pattern": "V て も／い-adj くても／な-adj・N でも",
+        "function": "even if…"
+      },
+      {
+        "id": "n5-l25-g4",
+        "pattern": "もし／いくら",
+        "function": "if (emphasis) / no matter how"
+      }
+    ],
+    "kanji": [],
+    "bonusKanji": [
+      "家",
+      "帰",
+      "歩"
+    ],
+    "checkpointAfter": true
+  }
+]
