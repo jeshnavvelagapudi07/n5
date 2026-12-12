@@ -1,0 +1,15 @@
+{
+ "lesson": 22,
+ "questions": [
+  {"id": "n5-l22-q1", "type": "grammar", "grammar": ["n5-l22-g1"], "q": "これは 京都で（　）写真です。", "choices": ["撮った", "撮りました", "撮りましょう", "撮って"], "answer": 0, "why": "Before a noun, use the plain form: 撮った 写真.", "shuffled": true},
+  {"id": "n5-l22-q2", "type": "grammar", "grammar": ["n5-l22-g3"], "q": "これは 母（　）作った 料理です。", "choices": ["が", "は", "を", "で"], "answer": 0, "why": "The subject inside a describing clause takes が.", "shuffled": true},
+  {"id": "n5-l22-q3", "type": "grammar", "grammar": ["n5-l22-g2"], "q": "わたしは 朝ごはんを 食べる（　）が ありません。", "choices": ["まえ", "ほう", "時間", "とき"], "answer": 2, "why": "食べる 時間が ありません = I have no time to eat.", "shuffled": true},
+  {"id": "n5-l22-q4", "type": "grammar", "grammar": ["n5-l22-g1"], "q": "あそこで 本を 読んで いる 人（　）田中さんです。", "choices": ["は", "に", "を", "で"], "answer": 0, "why": "The whole phrase \"the person reading a book over there\" is the topic: は.", "shuffled": true},
+  {"id": "n5-l22-q5", "type": "grammar", "grammar": ["n5-l22-g1"], "q": "わたしは 医者（　）友達が います。", "choices": ["だ", "の", "が", "な"], "answer": 1, "why": "Noun before noun: 医者の 友達 (a friend who is a doctor).", "shuffled": true},
+  {"id": "n5-l22-q6", "type": "grammar", "grammar": ["n5-l22-g2"], "q": "きょうは 友達と 映画を 見る（　）が あります。", "choices": ["まえ", "ほう", "約束", "より"], "answer": 2, "why": "見る 約束が あります = I have plans to see a movie.", "shuffled": true},
+  {"id": "n5-l22-q7", "type": "order", "grammar": ["n5-l22-g1", "n5-l22-g3"], "q": "これは ＿＿ ＿＿ ★ ＿＿ です。", "pieces": ["ケーキ", "作った", "わたし", "が"], "order": [2, 3, 1, 0], "star": 2, "why": "これは わたし が 作った ケーキ です。", "shuffled": true},
+  {"id": "n5-l22-q8", "type": "order", "grammar": ["n5-l22-g1"], "q": "アナさんが ＿＿ ＿＿ ★ ＿＿。", "pieces": ["いる", "町は", "住んで", "静かです"], "order": [2, 0, 1, 3], "star": 2, "why": "アナさんが 住んで いる 町は 静かです。", "shuffled": true},
+  {"id": "n5-l22-q9", "type": "vocab", "grammar": [], "q": "さむいですから、（　）を きます。", "choices": ["くつ", "めがね", "ぼうし", "コート"], "answer": 3, "why": "きます (wear on the body) is used with a coat. Hats: かぶります, glasses: かけます, shoes: はきます.", "shuffled": true},
+  {"id": "n5-l22-q10", "type": "vocab", "grammar": [], "q": "めがねを（　）いる 人は だれですか。", "choices": ["かけて", "はいて", "かぶって", "きて"], "answer": 0, "why": "Glasses: めがねを かけます.", "shuffled": true}
+ ]
+}

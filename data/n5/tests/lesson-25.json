@@ -1,0 +1,16 @@
+{
+ "lesson": 25,
+ "questions": [
+  {"id": "n5-l25-q1", "type": "grammar", "grammar": ["n5-l25-g1"], "q": "雨が（　）、出かけません。", "choices": ["降るたら", "降りたら", "降ったら", "降ったり"], "answer": 2, "why": "た-form + ら: 降った → 降ったら.", "shuffled": true},
+  {"id": "n5-l25-q2", "type": "grammar", "grammar": ["n5-l25-g1"], "q": "暇（　）、手伝って ください。", "choices": ["かったら", "だたら", "くたら", "だったら"], "answer": 3, "why": "な-adjective + だったら.", "shuffled": true},
+  {"id": "n5-l25-q3", "type": "grammar", "grammar": ["n5-l25-g3"], "q": "雨が 降って（　）、出かけます。", "choices": ["を", "が", "も", "は"], "answer": 2, "why": "て-form + も = even if.", "shuffled": true},
+  {"id": "n5-l25-q4", "type": "grammar", "grammar": ["n5-l25-g3"], "q": "高く（　）、この 辞書を 買いたいです。", "choices": ["たら", "ても", "て", "で"], "answer": 1, "why": "Even if it's expensive: 高くても.", "shuffled": true},
+  {"id": "n5-l25-q5", "type": "grammar", "grammar": ["n5-l25-g4"], "q": "（　）1億円 あったら、世界を 旅行したいです。", "choices": ["いくら", "もし", "まだ", "もう"], "answer": 1, "why": "もし stresses a supposition: if (by any chance).", "shuffled": true},
+  {"id": "n5-l25-q6", "type": "grammar", "grammar": ["n5-l25-g4"], "q": "（　）考えても、わかりません。", "choices": ["もう", "もし", "いくら", "まだ"], "answer": 2, "why": "いくら … ても = no matter how much.", "shuffled": true},
+  {"id": "n5-l25-q7", "type": "order", "grammar": ["n5-l25-g1"], "q": "安かったら ＿＿ ＿＿ ★ ＿＿。", "pieces": ["この", "買いたい", "かばんを", "です"], "order": [0, 2, 1, 3], "star": 2, "why": "安かったら この かばんを 買いたい です。", "shuffled": true},
+  {"id": "n5-l25-q8", "type": "order", "grammar": ["n5-l25-g3"], "q": "雨が ＿＿ ＿＿ ★ ＿＿。", "pieces": ["降っても", "練習を", "サッカーの", "します"], "order": [0, 2, 1, 3], "star": 2, "why": "雨が 降っても サッカーの 練習を します。", "shuffled": true},
+  {"id": "n5-l25-q9", "type": "vocab", "grammar": [], "q": "お金が（　）から、買う ことが できません。", "choices": ["たりません", "かんがえません", "つきません", "とりません"], "answer": 0, "why": "Not enough money: たりません.", "shuffled": true},
+  {"id": "n5-l25-q10", "type": "vocab", "grammar": [], "q": "来月 東京から 大阪の 会社へ（　）します。", "choices": ["いみ", "いなか", "チャンス", "てんきん"], "answer": 3, "why": "Be transferred to another office: てんきんします.", "shuffled": true},
+  {"id": "n5-l25-q11", "type": "grammar", "grammar": ["n5-l25-g2"], "q": "10時に（　）、出かけましょう。", "choices": ["なっても", "なって", "なると", "なったら"], "answer": 3, "why": "When it gets to 10: なったら. と can't be used before an invitation like ～ましょう.", "shuffled": true}
+ ]
+}

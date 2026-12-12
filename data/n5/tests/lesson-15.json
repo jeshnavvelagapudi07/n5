@@ -5,7 +5,7 @@
   {"id": "n5-l15-q2", "type": "grammar", "grammar": ["n5-l15-g2"], "q": "ここで たばこを 吸っては（　）。", "choices": ["ください", "いけません", "いいです", "います"], "answer": 1, "why": "Prohibition: ～ては いけません.", "shuffled": true},
   {"id": "n5-l15-q3", "type": "grammar", "grammar": ["n5-l15-g4"], "q": "わたしは 大阪（　）住んで います。", "choices": ["へ", "に", "で", "を"], "answer": 1, "why": "住みます takes に for the place.", "shuffled": true},
   {"id": "n5-l15-q4", "type": "grammar", "grammar": ["n5-l15-g4"], "q": "キムさんの 住所を 知って いますか。…いいえ、（　）。", "choices": ["知って いません", "知って ください", "知りませんでした", "知りません"], "answer": 3, "why": "The negative of 知って います is 知りません.", "shuffled": true},
-  {"id": "n5-l15-q5", "type": "grammar", "grammar": ["n5-l15-g3"], "q": "田中さんは 結婚して（　）。子どもが 二人 います。", "choices": ["は いけません", "います", "ください", "も いいです"], "answer": 1, "why": "A state that continues: 結婚して います (is married).", "shuffled": true},
+  {"id": "n5-l15-q5", "type": "grammar", "grammar": ["n5-l15-g3"], "q": "田中さんは 結婚して（　）。子どもが 二人 います。", "choices": ["から", "います", "ください", "ましょう"], "answer": 1, "why": "A state that continues: 結婚して います (is married).", "shuffled": true},
   {"id": "n5-l15-q6", "type": "grammar", "grammar": ["n5-l15-g3"], "q": "兄は 銀行で（　）。", "choices": ["働んで います", "働きて います", "働いて います", "働って います"], "answer": 2, "why": "Occupation: 働いて います (き → いて).", "shuffled": true},
   {"id": "n5-l15-q7", "type": "order", "grammar": ["n5-l15-g1"], "q": "この 辞書 ＿＿ ＿＿ ★ ＿＿。", "pieces": ["を", "借りて", "も", "いいですか"], "order": [0, 1, 2, 3], "star": 2, "why": "この 辞書 を 借りて も いいですか。", "shuffled": true},
   {"id": "n5-l15-q8", "type": "order", "grammar": ["n5-l15-g3"], "q": "妹は 大学 ＿＿ ＿＿ ★ ＿＿ います。", "pieces": ["を", "勉強して", "で", "経済"], "order": [2, 3, 0, 1], "star": 2, "why": "妹は 大学 で 経済 を 勉強して います。", "shuffled": true},

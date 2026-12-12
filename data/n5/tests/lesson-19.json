@@ -4,12 +4,13 @@
   {"id": "n5-l19-q1", "type": "grammar", "grammar": ["n5-l19-g2"], "q": "富士山に 登った（　）が あります。", "choices": ["もの", "とき", "まえ", "こと"], "answer": 3, "why": "Experience: た-form + こと が あります.", "shuffled": true},
   {"id": "n5-l19-q2", "type": "grammar", "grammar": ["n5-l19-g1", "n5-l19-g2"], "q": "すしを（　）ことが ありますか。", "choices": ["食べる", "食べて", "食べた", "食べ"], "answer": 2, "why": "Experience uses the た-form.", "shuffled": true},
   {"id": "n5-l19-q3", "type": "grammar", "grammar": ["n5-l19-g3"], "q": "日曜日は テニスを したり、映画を（　）します。", "choices": ["見て", "見た", "見たり", "見ます"], "answer": 2, "why": "たり … たり します.", "shuffled": true},
-  {"id": "n5-l19-q4", "type": "grammar", "grammar": ["n5-l19-g4"], "q": "寒く（　）ましたね。", "choices": ["あり", "い", "なり", "し"], "answer": 2, "why": "い-adj く + なります = become.", "shuffled": true},
+  {"id": "n5-l19-q4", "type": "grammar", "grammar": ["n5-l19-g4"], "q": "寒く（　）ましたね。", "choices": ["あり", "い", "なり", "で"], "answer": 2, "why": "い-adj く + なります = become.", "shuffled": true},
   {"id": "n5-l19-q5", "type": "grammar", "grammar": ["n5-l19-g4"], "q": "日本語が 上手（　）なりました。", "choices": ["で", "に", "な", "く"], "answer": 1, "why": "な-adjective + に + なります.", "shuffled": true},
   {"id": "n5-l19-q6", "type": "grammar", "grammar": ["n5-l19-g1"], "q": "沖縄へ（　）ことが ありますか。", "choices": ["行いた", "行った", "行きた", "行んだ"], "answer": 1, "why": "行きます is irregular: 行って / 行った.", "shuffled": true},
   {"id": "n5-l19-q7", "type": "order", "grammar": ["n5-l19-g2"], "q": "わたしは 馬 ＿＿ ＿＿ ★ ＿＿。", "pieces": ["に", "ことが", "乗った", "ありません"], "order": [0, 2, 1, 3], "star": 2, "why": "わたしは 馬 に 乗った ことが ありません。 — I've never ridden a horse.", "shuffled": true},
   {"id": "n5-l19-q8", "type": "order", "grammar": ["n5-l19-g3"], "q": "きのうは 掃除 ＿＿ ＿＿ ★ ＿＿。", "pieces": ["洗濯", "しました", "したり、", "したり"], "order": [2, 0, 3, 1], "star": 2, "why": "きのうは 掃除 したり、 洗濯 したり しました。", "shuffled": true},
   {"id": "n5-l19-q9", "type": "vocab", "grammar": [], "q": "ゆうべ あまり ねませんでしたから、（　）です。", "choices": ["つよい", "ねむい", "よわい", "ひろい"], "answer": 1, "why": "Didn't sleep → sleepy: ねむい.", "shuffled": true},
-  {"id": "n5-l19-q10", "type": "vocab", "grammar": [], "q": "まいあさ へやを（　）します。", "choices": ["せんたく", "れんしゅう", "けんきゅう", "そうじ"], "answer": 3, "why": "Clean a room: へやを そうじします. (せんたく is for clothes.)", "shuffled": true}
+  {"id": "n5-l19-q10", "type": "vocab", "grammar": [], "q": "まいあさ へやを（　）します。", "choices": ["せんたく", "れんしゅう", "けんきゅう", "そうじ"], "answer": 3, "why": "Clean a room: へやを そうじします. (せんたく is for clothes.)", "shuffled": true},
+  {"id": "n5-l19-q11", "type": "grammar", "grammar": ["n5-l19-g5"], "q": "何が 食べたいですか。…（　）。すしが 食べたいです。", "choices": ["ちがいます", "そうですね", "そうです", "そうですか"], "answer": 1, "why": "そうですね = let me see (thinking before answering).", "shuffled": true}
  ]
 }

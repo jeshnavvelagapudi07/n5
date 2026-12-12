@@ -10,6 +10,7 @@
   {"id": "n5-l13-q7", "type": "order", "grammar": ["n5-l13-g3"], "q": "わたしは 日本 ＿＿ ＿＿ ★ ＿＿。", "pieces": ["経済の", "勉強に", "来ました", "へ"], "order": [3, 0, 1, 2], "star": 2, "why": "わたしは 日本 へ 経済の 勉強に 来ました。", "shuffled": true},
   {"id": "n5-l13-q8", "type": "order", "grammar": ["n5-l13-g4"], "q": "冬休みは ＿＿ ＿＿ ★ ＿＿。", "pieces": ["へ", "どこ", "か", "行きましたか"], "order": [1, 2, 0, 3], "star": 2, "why": "冬休みは どこ か へ 行きましたか。 — Did you go anywhere in the winter holidays?", "shuffled": true},
   {"id": "n5-l13-q9", "type": "vocab", "grammar": [], "q": "おなかが（　）。何か 食べたいです。", "choices": ["つかれました", "すきました", "いっぱいです", "かわきました"], "answer": 1, "why": "Hungry, want to eat: おなかが すきました.", "shuffled": true},
-  {"id": "n5-l13-q10", "type": "vocab", "grammar": [], "q": "日曜日は こうえんを（　）します。", "choices": ["しょくじ", "かいもの", "さんぽ", "けっこん"], "answer": 2, "why": "こうえんを さんぽします = take a walk in the park.", "shuffled": true}
+  {"id": "n5-l13-q10", "type": "vocab", "grammar": [], "q": "日曜日は こうえんを（　）します。", "choices": ["しょくじ", "かいもの", "さんぽ", "けっこん"], "answer": 2, "why": "こうえんを さんぽします = take a walk in the park.", "shuffled": true},
+  {"id": "n5-l13-q11", "type": "grammar", "grammar": ["n5-l13-g5"], "q": "（　）家族は 何人ですか。", "choices": ["の", "ご", "が", "お"], "answer": 1, "why": "家族 takes the polite prefix ご.", "shuffled": true}
  ]
 }

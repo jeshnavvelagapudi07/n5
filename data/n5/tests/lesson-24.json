@@ -1,0 +1,15 @@
+{
+ "lesson": 24,
+ "questions": [
+  {"id": "n5-l24-q1", "type": "grammar", "grammar": ["n5-l24-g1"], "q": "母が わたしに セーターを（　）。", "choices": ["くれました", "もらいました", "あげました", "ならいました"], "answer": 0, "why": "Someone gives to me: くれました.", "shuffled": true},
+  {"id": "n5-l24-q2", "type": "grammar", "grammar": ["n5-l24-g2"], "q": "わたしは 田中さん（　）駅まで 送って もらいました。", "choices": ["に", "を", "で", "が"], "answer": 0, "why": "て もらいます: the person who does the favor takes に.", "shuffled": true},
+  {"id": "n5-l24-q3", "type": "grammar", "grammar": ["n5-l24-g2"], "q": "アナさんが 道を 教えて（　）。", "choices": ["あげました", "くれました", "ましょう", "もらいました"], "answer": 1, "why": "Ana (subject with が) did a favor for me: て くれました.", "shuffled": true},
+  {"id": "n5-l24-q4", "type": "grammar", "grammar": ["n5-l24-g2"], "q": "わたしは 友達（　）日本料理を 作って あげました。", "choices": ["で", "が", "に", "を"], "answer": 2, "why": "て あげます: the person receiving the favor takes に.", "shuffled": true},
+  {"id": "n5-l24-q5", "type": "grammar", "grammar": ["n5-l24-g3"], "q": "だれ（　）手伝って くれましたか。", "choices": ["を", "に", "が", "は"], "answer": 2, "why": "A question word as subject takes が, never は.", "shuffled": true},
+  {"id": "n5-l24-q6", "type": "grammar", "grammar": ["n5-l24-g1"], "q": "友達は わたし（　）花を くれました。", "choices": ["が", "で", "を", "に"], "answer": 3, "why": "The receiver takes に.", "shuffled": true},
+  {"id": "n5-l24-q7", "type": "order", "grammar": ["n5-l24-g2"], "q": "田中さんは ＿＿ ＿＿ ★ ＿＿。", "pieces": ["くれました", "駅まで", "送って", "わたしを"], "order": [3, 1, 2, 0], "star": 2, "why": "田中さんは わたしを 駅まで 送って くれました。", "shuffled": true},
+  {"id": "n5-l24-q8", "type": "order", "grammar": ["n5-l24-g2"], "q": "わたしは アナさん ＿＿ ＿＿ ★ ＿＿。", "pieces": ["に", "もらいました", "作って", "ケーキを"], "order": [0, 3, 2, 1], "star": 2, "why": "わたしは アナさん に ケーキを 作って もらいました。", "shuffled": true},
+  {"id": "n5-l24-q9", "type": "vocab", "grammar": [], "q": "友達に 京都を（　）しました。古い お寺を 見ました。", "choices": ["せつめい", "あんない", "しょうかい", "じゅんび"], "answer": 1, "why": "Show someone around a place: あんないします.", "shuffled": true},
+  {"id": "n5-l24-q10", "type": "vocab", "grammar": [], "q": "あしたは（　）です。新しい うちへ 行きます。", "choices": ["ひっこし", "おかし", "しょうかい", "じゅんび"], "answer": 0, "why": "Moving to a new home: ひっこし.", "shuffled": true}
+ ]
+}

@@ -10,6 +10,7 @@
   {"id": "n5-l1-q7", "type": "order", "grammar": ["n5-l1-g5"], "q": "わたしは ＿＿ ＿＿ ★ ＿＿ です。", "pieces": ["学生", "東京", "大学", "の"], "order": [1, 2, 3, 0], "star": 2, "why": "わたしは 東京 大学 の 学生 です。", "shuffled": true},
   {"id": "n5-l1-q8", "type": "order", "grammar": ["n5-l1-g1", "n5-l1-g3"], "q": "あの ＿＿ ＿＿ ★ ＿＿ か。", "pieces": ["です", "だれ", "は", "人"], "order": [3, 2, 1, 0], "star": 2, "why": "あの 人 は だれ です か。", "shuffled": true},
   {"id": "n5-l1-q9", "type": "vocab", "grammar": [], "q": "キムさんは びょういんの（　）です。", "choices": ["なまえ", "だいがく", "くに", "いしゃ"], "answer": 3, "why": "Someone who works at a hospital: いしゃ (doctor).", "shuffled": true},
-  {"id": "n5-l1-q10", "type": "vocab", "grammar": [], "q": "はじめまして。アナです。（　）。", "choices": ["しつれいですが", "そうですか", "どうぞ よろしく", "おなまえは"], "answer": 2, "why": "When introducing yourself: はじめまして … どうぞ よろしく.", "shuffled": true}
+  {"id": "n5-l1-q10", "type": "vocab", "grammar": [], "q": "はじめまして。アナです。（　）。", "choices": ["しつれいですが", "そうですか", "どうぞ よろしく", "おなまえは"], "answer": 2, "why": "When introducing yourself: はじめまして … どうぞ よろしく.", "shuffled": true},
+  {"id": "n5-l1-q11", "type": "grammar", "grammar": ["n5-l1-g6"], "q": "こちらは 田中（　）です。", "choices": ["さん", "じん", "かた", "の"], "answer": 0, "why": "Add さん after someone else's name.", "shuffled": true}
  ]
 }

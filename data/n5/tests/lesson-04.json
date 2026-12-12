@@ -10,6 +10,8 @@
   {"id": "n5-l4-q7", "type": "order", "grammar": ["n5-l4-g4"], "q": "わたしは ＿＿ ＿＿ ★ ＿＿ 働きます。", "pieces": ["9時", "から", "5時", "まで"], "order": [0, 1, 2, 3], "star": 2, "why": "わたしは 9時 から 5時 まで 働きます。", "shuffled": true},
   {"id": "n5-l4-q8", "type": "order", "grammar": ["n5-l4-g3"], "q": "わたしは 毎晩 ＿＿ ＿＿ ★ ＿＿。", "pieces": ["半", "に", "11時", "寝ます"], "order": [2, 0, 1, 3], "star": 2, "why": "わたしは 毎晩 11時 半 に 寝ます。 — I go to bed at 11:30 every night.", "shuffled": true},
   {"id": "n5-l4-q9", "type": "vocab", "grammar": [], "q": "12時から 1時までは（　）です。ごはんを 食べます。", "choices": ["しけん", "えいが", "かいぎ", "ひるやすみ"], "answer": 3, "why": "12 to 1, eating lunch: ひるやすみ (lunch break).", "shuffled": true},
-  {"id": "n5-l4-q10", "type": "vocab", "grammar": [], "q": "きのうの まえの 日は（　）です。", "choices": ["あした", "あさって", "おととい", "けさ"], "answer": 2, "why": "The day before yesterday = おととい.", "shuffled": true}
+  {"id": "n5-l4-q10", "type": "vocab", "grammar": [], "q": "きのうの まえの 日は（　）です。", "choices": ["あした", "あさって", "おととい", "けさ"], "answer": 2, "why": "The day before yesterday = おととい.", "shuffled": true},
+  {"id": "n5-l4-q11", "type": "grammar", "grammar": ["n5-l4-g1"], "q": "今 何時ですか。…9時（　）です。", "choices": ["日", "半", "時", "分"], "answer": 1, "why": "9時半 = half past nine.", "shuffled": true},
+  {"id": "n5-l4-q12", "type": "grammar", "grammar": ["n5-l4-g6"], "q": "毎晩 12時まで 勉強します。…大変です（　）。", "choices": ["で", "ね", "を", "と"], "answer": 1, "why": "ね shows sympathy: That must be hard.", "shuffled": true}
  ]
 }

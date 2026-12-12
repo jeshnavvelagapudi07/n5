@@ -10,6 +10,7 @@
   {"id": "n5-l6-q7", "type": "order", "grammar": ["n5-l6-g4", "n5-l6-g1"], "q": "わたしは スーパー ＿＿ ＿＿ ★ ＿＿。", "pieces": ["を", "買います", "パン", "で"], "order": [3, 2, 0, 1], "star": 2, "why": "わたしは スーパー で パン を 買います。", "shuffled": true},
   {"id": "n5-l6-q8", "type": "order", "grammar": ["n5-l6-g5"], "q": "あした テニス ＿＿ ＿＿ ★ ＿＿。", "pieces": ["しません", "いっしょに", "か", "を"], "order": [3, 1, 0, 2], "star": 2, "why": "あした テニス を いっしょに しません か。 — Shall we play tennis together tomorrow?", "shuffled": true},
   {"id": "n5-l6-q9", "type": "vocab", "grammar": [], "q": "カメラで しゃしんを（　）。", "choices": ["かきます", "のみます", "とります", "ききます"], "answer": 2, "why": "しゃしんを とります = take a photo.", "shuffled": true},
-  {"id": "n5-l6-q10", "type": "vocab", "grammar": [], "q": "まいばん ラジオで おんがくを（　）。", "choices": ["みます", "たべます", "ききます", "よみます"], "answer": 2, "why": "You listen to music: おんがくを ききます.", "shuffled": true}
+  {"id": "n5-l6-q10", "type": "vocab", "grammar": [], "q": "まいばん ラジオで おんがくを（　）。", "choices": ["みます", "たべます", "ききます", "よみます"], "answer": 2, "why": "You listen to music: おんがくを ききます.", "shuffled": true},
+  {"id": "n5-l6-q11", "type": "grammar", "grammar": ["n5-l6-g2"], "q": "日曜日 テニス（　）します。", "choices": ["へ", "で", "に", "を"], "answer": 3, "why": "N を します: play tennis.", "shuffled": true}
  ]
 }

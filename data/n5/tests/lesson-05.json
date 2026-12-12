@@ -10,6 +10,7 @@
   {"id": "n5-l5-q7", "type": "order", "grammar": ["n5-l5-g4", "n5-l5-g1"], "q": "わたしは 家族 ＿＿ ＿＿ ★ ＿＿。", "pieces": ["日本", "と", "来ました", "へ"], "order": [1, 0, 3, 2], "star": 2, "why": "わたしは 家族 と 日本 へ 来ました。 — I came to Japan with my family.", "shuffled": true},
   {"id": "n5-l5-q8", "type": "order", "grammar": ["n5-l5-g3"], "q": "キムさんは 飛行機 ＿＿ ＿＿ ★ ＿＿。", "pieces": ["帰ります", "へ", "国", "で"], "order": [3, 2, 1, 0], "star": 2, "why": "キムさんは 飛行機 で 国 へ 帰ります。", "shuffled": true},
   {"id": "n5-l5-q9", "type": "vocab", "grammar": [], "q": "（　）は 6月 20日です。プレゼントを もらいます。", "choices": ["せんしゅう", "たんじょうび", "なつやすみ", "らいねん"], "answer": 1, "why": "A date on which you receive presents: たんじょうび (birthday).", "shuffled": true},
-  {"id": "n5-l5-q10", "type": "vocab", "grammar": [], "q": "この 電車は 京都へ 行きますか。…いいえ、行きません。（　）の 電車ですよ。", "choices": ["つぎ", "らいげつ", "ひとり", "せんしゅう"], "answer": 0, "why": "つぎの 電車 = the next train.", "shuffled": true}
+  {"id": "n5-l5-q10", "type": "vocab", "grammar": [], "q": "この 電車は 京都へ 行きますか。…いいえ、行きません。（　）の 電車ですよ。", "choices": ["つぎ", "らいげつ", "ひとり", "せんしゅう"], "answer": 0, "why": "つぎの 電車 = the next train.", "shuffled": true},
+  {"id": "n5-l5-q11", "type": "grammar", "grammar": ["n5-l5-g6"], "q": "あの バスは 駅へ 行きます（　）。（telling someone new information）", "choices": ["を", "に", "よ", "で"], "answer": 2, "why": "よ tells the listener something they don't know.", "shuffled": true}
  ]
 }

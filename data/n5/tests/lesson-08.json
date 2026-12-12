@@ -10,6 +10,9 @@
   {"id": "n5-l8-q7", "type": "order", "grammar": ["n5-l8-g4"], "q": "あれは ＿＿ ＿＿ ★ ＿＿。", "pieces": ["です", "有名な", "山", "とても"], "order": [3, 1, 2, 0], "star": 2, "why": "あれは とても 有名な 山 です。 — That is a very famous mountain.", "shuffled": true},
   {"id": "n5-l8-q8", "type": "order", "grammar": ["n5-l8-g6"], "q": "日本の ＿＿ ＿＿ ★ ＿＿。", "pieces": ["生活", "は", "ですか", "どう"], "order": [0, 1, 3, 2], "star": 2, "why": "日本の 生活 は どう ですか。 — How is life in Japan?", "shuffled": true},
   {"id": "n5-l8-q9", "type": "vocab", "grammar": [], "q": "この へやは ひろくないです。（　）です。", "choices": ["あたらしい", "せまい", "おおきい", "たかい"], "answer": 1, "why": "Not spacious (ひろくない) = small, cramped: せまい.", "shuffled": true},
-  {"id": "n5-l8-q10", "type": "vocab", "grammar": [], "q": "きょうは（　）ですね。…ええ、30どですよ。", "choices": ["さむい", "あつい", "すずしい", "つめたい"], "answer": 1, "why": "30 degrees = hot: あつい.", "shuffled": true}
+  {"id": "n5-l8-q10", "type": "vocab", "grammar": [], "q": "きょうは（　）ですね。…ええ、30どですよ。", "choices": ["さむい", "あつい", "すずしい", "つめたい"], "answer": 1, "why": "30 degrees = hot: あつい.", "shuffled": true},
+  {"id": "n5-l8-q11", "type": "grammar", "grammar": ["n5-l8-g1"], "q": "この 町は（　）。", "choices": ["静かくです", "静かです", "静かなです", "静かいです"], "answer": 1, "why": "な-adjective at the end: no な, just です.", "shuffled": true},
+  {"id": "n5-l8-q12", "type": "grammar", "grammar": ["n5-l8-g2"], "q": "この 本は（　）。", "choices": ["おもしろいです", "おもしろです", "おもしろいだです", "おもしろいなです"], "answer": 0, "why": "い-adjective + です.", "shuffled": true},
+  {"id": "n5-l8-q13", "type": "grammar", "grammar": ["n5-l8-g8"], "q": "アナさんの 傘は（　）ですか。…あの 赤い 傘です。", "choices": ["どれ", "どんな", "だれ", "どの"], "answer": 0, "why": "Which one (alone, no noun after): どれ.", "shuffled": true}
  ]
 }

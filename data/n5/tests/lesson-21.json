@@ -1,0 +1,17 @@
+{
+ "lesson": 21,
+ "questions": [
+  {"id": "n5-l21-q1", "type": "grammar", "grammar": ["n5-l21-g1"], "q": "あしたは 雨が 降る（　）思います。", "choices": ["が", "と", "を", "に"], "answer": 1, "why": "Plain form + と 思います.", "shuffled": true},
+  {"id": "n5-l21-q2", "type": "grammar", "grammar": ["n5-l21-g1"], "q": "日本の 生活は 便利（　）と 思います。", "choices": ["です", "に", "な", "だ"], "answer": 3, "why": "な-adjective + だ + と 思います.", "shuffled": true},
+  {"id": "n5-l21-q3", "type": "grammar", "grammar": ["n5-l21-g2"], "q": "アナさんは あした 休む（　）言いました。", "choices": ["と", "が", "を", "で"], "answer": 0, "why": "Reporting speech: plain form + と 言いました.", "shuffled": true},
+  {"id": "n5-l21-q4", "type": "grammar", "grammar": ["n5-l21-g3"], "q": "あしたの パーティーに 行く（　）？…ええ、行きます。", "choices": ["でしょう", "ません", "ましょう", "ください"], "answer": 0, "why": "Checking: plain form + でしょう？", "shuffled": true},
+  {"id": "n5-l21-q5", "type": "grammar", "grammar": ["n5-l21-g4"], "q": "ホテル（　）パーティーが あります。", "choices": ["を", "へ", "に", "で"], "answer": 3, "why": "Events take place: で.", "shuffled": true},
+  {"id": "n5-l21-q6", "type": "grammar", "grammar": ["n5-l21-g6"], "q": "ちょっと ビール（　）飲みませんか。", "choices": ["より", "でも", "まで", "だけ"], "answer": 1, "why": "でも softens a suggestion: a beer or something.", "shuffled": true},
+  {"id": "n5-l21-q7", "type": "order", "grammar": ["n5-l21-g1"], "q": "田中さんは ＿＿ ＿＿ ★ ＿＿。", "pieces": ["帰った", "思います", "もう", "と"], "order": [2, 0, 3, 1], "star": 2, "why": "田中さんは もう 帰った と 思います。", "shuffled": true},
+  {"id": "n5-l21-q8", "type": "order", "grammar": ["n5-l21-g4"], "q": "あした 3時から ＿＿ ＿＿ ★ ＿＿。", "pieces": ["会議室で", "が", "会議", "あります"], "order": [0, 2, 1, 3], "star": 2, "why": "あした 3時から 会議室で 会議 が あります。", "shuffled": true},
+  {"id": "n5-l21-q9", "type": "vocab", "grammar": [], "q": "サッカーの しあいで 日本が ブラジルに（　）。", "choices": ["はじめました", "やめました", "かちました", "うごきました"], "answer": 2, "why": "Win a match: かちます.", "shuffled": true},
+  {"id": "n5-l21-q10", "type": "vocab", "grammar": [], "q": "この じしょは とても（　）に たちます。", "choices": ["ため", "き", "やく", "ほう"], "answer": 2, "why": "やくに たちます = be useful.", "shuffled": true},
+  {"id": "n5-l21-q11", "type": "grammar", "grammar": ["n5-l21-g5"], "q": "パーティー（　）古い 友達に 会いました。", "choices": ["を", "へ", "で", "が"], "answer": 2, "why": "At an occasion: で.", "shuffled": true},
+  {"id": "n5-l21-q12", "type": "grammar", "grammar": ["n5-l21-g7"], "q": "もう 9時だ。早く 帰ら（　）…。", "choices": ["ないと", "なかった", "ないで", "なくて"], "answer": 0, "why": "ないと = I have to (casual).", "shuffled": true}
+ ]
+}

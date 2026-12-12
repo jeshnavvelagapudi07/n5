@@ -10,6 +10,7 @@
   {"id": "n5-l2-q7", "type": "order", "grammar": ["n5-l2-g4"], "q": "それは ボールペン ＿＿ ＿＿ ★ ＿＿ か。", "pieces": ["か、", "です", "シャープペンシル", "です"], "order": [1, 0, 2, 3], "star": 2, "why": "それは ボールペン です か、シャープペンシル です か。", "shuffled": true},
   {"id": "n5-l2-q8", "type": "order", "grammar": ["n5-l2-g5"], "q": "＿＿ ＿＿ ★ ＿＿ です。", "pieces": ["わたし", "の", "本", "これは"], "order": [3, 0, 1, 2], "star": 2, "why": "これは わたし の 本 です。 — This is my book.", "shuffled": true},
   {"id": "n5-l2-q9", "type": "vocab", "grammar": [], "q": "これは（　）です。時間を 見ます。", "choices": ["じしょ", "かさ", "とけい", "かばん"], "answer": 2, "why": "You look at a とけい (watch/clock) to see the time.", "shuffled": true},
-  {"id": "n5-l2-q10", "type": "vocab", "grammar": [], "q": "これは 日本の お（　）です。どうぞ。…ありがとう ございます。", "choices": ["なまえ", "みやげ", "くに", "しごと"], "answer": 1, "why": "おみやげ = a souvenir / small gift.", "shuffled": true}
+  {"id": "n5-l2-q10", "type": "vocab", "grammar": [], "q": "これは 日本の お（　）です。どうぞ。…ありがとう ございます。", "choices": ["なまえ", "みやげ", "くに", "しごと"], "answer": 1, "why": "おみやげ = a souvenir / small gift.", "shuffled": true},
+  {"id": "n5-l2-q11", "type": "grammar", "grammar": ["n5-l2-g7"], "q": "これは お土産です。どうぞ。…（　）。ありがとう ございます。", "choices": ["そうじゃ ありません", "そうです", "そうですか", "ちがいます"], "answer": 2, "why": "そうですか = Oh, I see (reacting to new information).", "shuffled": true}
  ]
 }

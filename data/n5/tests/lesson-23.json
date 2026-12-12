@@ -1,0 +1,15 @@
+{
+ "lesson": 23,
+ "questions": [
+  {"id": "n5-l23-q1", "type": "grammar", "grammar": ["n5-l23-g1"], "q": "暇（　）とき、何を しますか。", "choices": ["だ", "な", "の", "に"], "answer": 1, "why": "な-adjective + な + とき.", "shuffled": true},
+  {"id": "n5-l23-q2", "type": "grammar", "grammar": ["n5-l23-g1"], "q": "子ども（　）とき、よく 川で 泳ぎました。", "choices": ["だ", "の", "な", "に"], "answer": 1, "why": "Noun + の + とき.", "shuffled": true},
+  {"id": "n5-l23-q3", "type": "grammar", "grammar": ["n5-l23-g2"], "q": "うちへ（　）とき、「ただいま」と 言います。", "choices": ["帰って", "帰った", "帰りました", "帰りましょう"], "answer": 1, "why": "You say ただいま after you have arrived home: た-form + とき. (て-form and ます-forms can't come before とき.)", "shuffled": true},
+  {"id": "n5-l23-q4", "type": "grammar", "grammar": ["n5-l23-g3"], "q": "この ボタンを 押す（　）、お釣りが 出ます。", "choices": ["だけ", "と", "より", "まで"], "answer": 1, "why": "と = whenever / if (automatic result).", "shuffled": true},
+  {"id": "n5-l23-q5", "type": "grammar", "grammar": ["n5-l23-g5"], "q": "橋（　）渡って、右へ 曲がって ください。", "choices": ["が", "を", "に", "で"], "answer": 1, "why": "The place you cross takes を.", "shuffled": true},
+  {"id": "n5-l23-q6", "type": "grammar", "grammar": ["n5-l23-g4"], "q": "天気（　）いい とき、富士山が 見えます。", "choices": ["で", "に", "が", "を"], "answer": 2, "why": "The subject inside a とき clause takes が.", "shuffled": true},
+  {"id": "n5-l23-q7", "type": "order", "grammar": ["n5-l23-g3"], "q": "この ボタンを ＿＿ ＿＿ ★ ＿＿。", "pieces": ["と", "お釣りが", "押す", "出ます"], "order": [2, 0, 1, 3], "star": 2, "why": "この ボタンを 押す と お釣りが 出ます。", "shuffled": true},
+  {"id": "n5-l23-q8", "type": "order", "grammar": ["n5-l23-g1"], "q": "図書館で 本を ＿＿ ＿＿ ★ ＿＿。", "pieces": ["借りる", "要ります", "とき、", "カードが"], "order": [0, 2, 3, 1], "star": 2, "why": "図書館で 本を 借りる とき、 カードが 要ります。", "shuffled": true},
+  {"id": "n5-l23-q9", "type": "vocab", "grammar": [], "q": "こうさてんを みぎへ（　）。", "choices": ["わたります", "まがります", "さわります", "まわします"], "answer": 1, "why": "Turn right at the intersection: まがります.", "shuffled": true},
+  {"id": "n5-l23-q10", "type": "vocab", "grammar": [], "q": "おとが（　）ですから、きこえません。", "choices": ["ちいさい", "さびしい", "あたたかい", "おおきい"], "answer": 0, "why": "You can't hear because the sound is quiet: ちいさい.", "shuffled": true}
+ ]
+}

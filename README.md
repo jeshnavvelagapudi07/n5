@@ -7,7 +7,7 @@ It follows the lesson order of *Minna no Nihongo*. In each lesson you learn the
 
 ## Status
 
-Planning. No website code yet.
+**N5 data is complete; the website hasn't been built yet.**
 
 | File | What's in it |
 |---|---|
@@ -18,7 +18,9 @@ Planning. No website code yet.
 | [docs/n5-vocabulary.md](docs/n5-vocabulary.md) | All 1,027 words for lessons 1–25, in the book's order, split into parts |
 | [data/n5/vocab/](data/n5/vocab/) | One vocabulary file per lesson (`lesson-01.json` …) |
 | [data/n5/grammar/](data/n5/grammar/) | 134 grammar points: pattern, how to form it, explanation, notes, and original example sentences (kanji / kana / English) |
-| [data/n5/kanji.json](data/n5/kanji.json) | 120 N5 kanji with readings, meanings, strokes, lesson, and which list each comes from |
+| [data/n5/kanji.json](data/n5/kanji.json) | 120 N5 kanji with readings, meanings, strokes, lesson, which list each comes from, and 1–3 example words |
+| [data/n5/tests/](data/n5/tests/) | 266 hand-written JLPT-style questions (grammar, ★ sentence order, vocabulary in context), at least one for every grammar point |
+| [docs/tests.md](docs/tests.md) | Test question format, plus the question types the site generates from the vocab and kanji data |
 | [tools/](tools/) | Scripts that regenerate the data (`build_vocab.py` → `vocab_finalize.py` → `build_n5.py`) |
 
 ## Decisions
@@ -29,5 +31,13 @@ Planning. No website code yet.
 ## Next
 
 - The website itself
+- Reading passages and listening questions for the checkpoint tests and the N5 mock exam
+
+## Checking the data
+
+```bash
+python3 tools/check_grammar.py
+python3 tools/check_tests.py
+```
 
 See [ATTRIBUTION.md](ATTRIBUTION.md) for data sources and licences.

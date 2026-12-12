@@ -10,6 +10,7 @@
   {"id": "n5-l14-q7", "type": "order", "grammar": ["n5-l14-g3"], "q": "すみませんが、この 漢字の ＿＿ ＿＿ ★ ＿＿。", "pieces": ["読み方", "ください", "を", "教えて"], "order": [0, 2, 3, 1], "star": 2, "why": "この 漢字の 読み方 を 教えて ください。", "shuffled": true},
   {"id": "n5-l14-q8", "type": "order", "grammar": ["n5-l14-g4"], "q": "子どもたちは ＿＿ ＿＿ ★ ＿＿。", "pieces": ["公園", "で", "遊んで", "います"], "order": [0, 1, 2, 3], "star": 2, "why": "子どもたちは 公園 で 遊んで います。", "shuffled": true},
   {"id": "n5-l14-q9", "type": "vocab", "grammar": [], "q": "へやが くらいですね。でんきを（　）ましょうか。", "choices": ["まち", "しめ", "つけ", "けし"], "answer": 2, "why": "Dark room → turn on the light: でんきを つけます.", "shuffled": true},
-  {"id": "n5-l14-q10", "type": "vocab", "grammar": [], "q": "じかんが ありません。（　）ください。", "choices": ["まって", "いそいで", "あそんで", "やすんで"], "answer": 1, "why": "No time → please hurry: いそいで ください.", "shuffled": true}
+  {"id": "n5-l14-q10", "type": "vocab", "grammar": [], "q": "じかんが ありません。（　）ください。", "choices": ["まって", "いそいで", "あそんで", "やすんで"], "answer": 1, "why": "No time → please hurry: いそいで ください.", "shuffled": true},
+  {"id": "n5-l14-q11", "type": "grammar", "grammar": ["n5-l14-g1"], "q": "グループII の 動詞は（　）です。", "choices": ["帰ります", "します", "書きます", "食べます"], "answer": 3, "why": "食べます (え-sound before ます) is Group II. 書きます and 帰ります are Group I; します is Group III.", "shuffled": true}
  ]
 }
