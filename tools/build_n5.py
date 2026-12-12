@@ -198,19 +198,41 @@ L = {
      "", "家帰歩"),
 }
 
+# 120 kanji, grouped by lesson topic. Sources of the set:
+#  core  = current N5 list (79, J. Waller / tanos.co.uk)
+#  old   = also on the pre-2010 Level 4 list (+24 = 103)
+#  extra = very common in lessons 1-25 vocabulary (+17 = 120)
+KANJI = {
+  1: "日本人学生先何名",  2: "一二三四五六七",   3: "八九十百千万円",
+  4: "時分半今朝昼",      5: "午前後行来帰",     6: "食飲見聞読書",
+  7: "月火水木金土曜",    8: "大小高安新古",     9: "語話字歌",
+ 10: "上下中外右左",     11: "男女子年週",       12: "天気雨空多少",
+ 13: "買物店肉魚",       14: "入出立休",         15: "国東西南北",
+ 16: "手足目口耳",       17: "父母友家",         18: "電車駅道",
+ 19: "山川長間",         20: "会社白",           21: "言方",
+ 22: "花茶",             23: "歩毎校",           24: "教館屋",
+ 25: "自事",
+}
+
 PART = 12  # target words per vocab part
 
-def kanji_entry(ch, lesson, bonus):
+def tier(ch):
+    v = kd[ch]
+    if v.get("jlpt_new") == 5: return "core"
+    if v.get("jlpt_old") == 4: return "old"
+    return "extra"
+
+def kanji_entry(ch, lesson):
     v = kd[ch]
     return {
-        "char": ch, "lesson": lesson, "bonus": bonus,
-        "strokes": v["strokes"], "jlpt": v.get("jlpt_new"),
+        "char": ch, "lesson": lesson, "list": tier(ch),
+        "strokes": v["strokes"],
         "meanings": [m for m in v["meanings"] if "radical" not in m.lower()][:4],
         "on": v["readings_on"], "kun": v["readings_kun"],
     }
 
 lessons, kanji = [], []
-for i, (theme, goal, grammar, kc, bonus) in L.items():
+for i, (theme, goal, grammar, _kc, _bonus) in L.items():
     words = [w for w in ds[f"lesson-{i:02d}"] if 2 in w.get("edition", [])]
     n = len(words)
     parts = max(1, math.ceil(n / PART))
@@ -218,14 +240,17 @@ for i, (theme, goal, grammar, kc, bonus) in L.items():
         "id": i, "level": "N5", "theme": theme, "canDo": goal,
         "vocab": {"count": n, "parts": parts, "source": "Minna no Nihongo Shokyu I, 2nd ed., lesson %d" % i},
         "grammar": [{"id": f"n5-l{i}-g{j+1}", "pattern": p, "function": f} for j, (p, f) in enumerate(grammar)],
-        "kanji": list(kc), "bonusKanji": list(bonus),
+        "kanji": list(KANJI[i]),
         "checkpointAfter": i % 5 == 0,
     })
-    kanji += [kanji_entry(c, i, False) for c in kc] + [kanji_entry(c, i, True) for c in bonus]
+    kanji += [kanji_entry(c, i) for c in KANJI[i]]
 
-core = [k for k in kanji if not k["bonus"]]
-n5set = {c for c, v in kd.items() if v.get("jlpt_new") == 5}
-assert {k["char"] for k in core} == n5set, set(n5set) ^ {k["char"] for k in core}
+chars = [k["char"] for k in kanji]
+assert len(chars) == len(set(chars)) == 120, (len(chars), len(set(chars)))
+n5new = {c for c, v in kd.items() if v.get("jlpt_new") == 5}
+n5old = {c for c, v in kd.items() if v.get("jlpt_old") == 4}
+assert (n5new | n5old) <= set(chars), (n5new | n5old) - set(chars)
+count = {t: sum(k["list"] == t for k in kanji) for t in ("core", "old", "extra")}
 
 out = repo / "data" / "n5"; out.mkdir(parents=True, exist_ok=True)
 json.dump(lessons, open(out / "lessons.json", "w", encoding="utf-8"), ensure_ascii=False, indent=2)
@@ -235,24 +260,25 @@ json.dump(kanji, open(out / "kanji.json", "w", encoding="utf-8"), ensure_ascii=F
 md = ["# N5 syllabus — lesson by lesson", "",
       "Lessons follow the order of *Minna no Nihongo Shokyu I* (lessons 1–25). "
       "Grammar wording, goals and kanji placement are our own. "
-      "Generated from `data/n5/lessons.json` — edit the JSON, not this file.", "",
+      "Generated from `data/n5/lessons.json` by `tools/build_n5.py` — edit the script, not this file.", "",
+      "## Kanji: why 120?", "",
+      "There has been no official JLPT kanji list since 2010, so lists differ. We teach **120**:", "",
+      f"- **{count['core']}** from the current N5 list (Jonathan Waller / tanos.co.uk), used by most sites",
+      f"- **+{count['old']}** from the old Level 4 list (103 kanji in total)",
+      f"- **+{count['extra']}** that appear very often in the vocabulary of lessons 1–25 (曜, 朝, 物, 茶, …)", "",
+      "Each kanji in `data/n5/kanji.json` has a `list` field (`core` / `old` / `extra`), so the site can label them.", "",
       "| Lesson | Theme | Words (parts) | Grammar points | Kanji |", "|---|---|---|---|---|"]
 for l in lessons:
-    kj = "".join(l["kanji"]) + (f" + bonus {''.join(l['bonusKanji'])}" if l["bonusKanji"] else "")
-    md.append(f"| {l['id']} | {l['theme']} | {l['vocab']['count']} ({l['vocab']['parts']}) | {len(l['grammar'])} | {kj} |")
+    md.append(f"| {l['id']} | {l['theme']} | {l['vocab']['count']} ({l['vocab']['parts']}) | {len(l['grammar'])} | {''.join(l['kanji'])} |")
     if l["checkpointAfter"]:
         md.append(f"| ✅ | **Checkpoint test: lessons {l['id']-4}–{l['id']}** | | | |")
 md += ["", f"Totals: {sum(l['vocab']['count'] for l in lessons)} words, "
-       f"{sum(len(l['grammar']) for l in lessons)} grammar points, "
-       f"{len(core)} N5 kanji + {len(kanji)-len(core)} bonus kanji.", ""]
+       f"{sum(len(l['grammar']) for l in lessons)} grammar points, {len(kanji)} kanji.", ""]
 for l in lessons:
     md += [f"## Lesson {l['id']} — {l['theme']}", "", f"**Can-do:** {l['canDo']}", "",
            f"**Vocabulary:** {l['vocab']['count']} words in {l['vocab']['parts']} parts", "", "**Grammar:**", ""]
     md += [f"{j+1}. `{g['pattern']}` — {g['function']}" for j, g in enumerate(l["grammar"])]
-    md += ["", "**Kanji:** " + ("、".join(
-        f"{k['char']} ({', '.join(k['meanings'][:2]).lower()})" for k in kanji
-        if k["lesson"] == l["id"]) or "—"), ""]
-    if l["bonusKanji"]:
-        md += ["*Lessons 20–25 have no new N5 kanji left, so they review and add bonus N4 kanji that appear often in lessons 1–25.*", ""]
+    md += ["", "**Kanji:** " + "、".join(
+        f"{k['char']} ({', '.join(k['meanings'][:2]).lower()})" for k in kanji if k["lesson"] == l["id"]), ""]
 open(repo / "docs" / "n5-syllabus.md", "w", encoding="utf-8").write("\n".join(md))
-print(len(lessons), "lessons;", len(kanji), "kanji")
+print(len(lessons), "lessons;", len(kanji), "kanji", count)

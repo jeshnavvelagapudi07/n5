@@ -15,7 +15,7 @@ Planning. No website code yet.
 | [docs/learning-structure.md](docs/learning-structure.md) | The proposed learner journey: lesson steps, reviews, tests, progress |
 | [docs/n5-syllabus.md](docs/n5-syllabus.md) | Lessons 1–25: theme, can-do goal, grammar points, kanji, vocabulary size |
 | [data/n5/lessons.json](data/n5/lessons.json) | The same syllabus as data, for the site to read |
-| [data/n5/kanji.json](data/n5/kanji.json) | 79 N5 kanji + 18 bonus kanji with readings, meanings, strokes and lesson |
+| [data/n5/kanji.json](data/n5/kanji.json) | 120 N5 kanji with readings, meanings, strokes, lesson, and which list each comes from |
 | [tools/build_n5.py](tools/build_n5.py) | Script that regenerates the files above |
 
 ## Open decisions

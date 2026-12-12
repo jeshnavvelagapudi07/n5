@@ -1,41 +1,51 @@
 # N5 syllabus — lesson by lesson
 
-Lessons follow the order of *Minna no Nihongo Shokyu I* (lessons 1–25). Grammar wording, goals and kanji placement are our own. Generated from `data/n5/lessons.json` — edit the JSON, not this file.
+Lessons follow the order of *Minna no Nihongo Shokyu I* (lessons 1–25). Grammar wording, goals and kanji placement are our own. Generated from `data/n5/lessons.json` by `tools/build_n5.py` — edit the script, not this file.
+
+## Kanji: why 120?
+
+There has been no official JLPT kanji list since 2010, so lists differ. We teach **120**:
+
+- **79** from the current N5 list (Jonathan Waller / tanos.co.uk), used by most sites
+- **+24** from the old Level 4 list (103 kanji in total)
+- **+17** that appear very often in the vocabulary of lessons 1–25 (曜, 朝, 物, 茶, …)
+
+Each kanji in `data/n5/kanji.json` has a `list` field (`core` / `old` / `extra`), so the site can label them.
 
 | Lesson | Theme | Words (parts) | Grammar points | Kanji |
 |---|---|---|---|---|
-| 1 | Introductions | 41 (4) | 7 | 日本人学生 |
-| 2 | Things around you | 46 (4) | 7 | 先何名前 |
-| 3 | Places & prices | 49 (5) | 6 | 円百千万 |
-| 4 | Time & daily routine | 60 (5) | 6 | 時半今毎 |
-| 5 | Going places | 61 (6) | 6 | 一二三四五 |
+| 1 | Introductions | 41 (4) | 7 | 日本人学生先何名 |
+| 2 | Things around you | 46 (4) | 7 | 一二三四五六七 |
+| 3 | Places & prices | 49 (5) | 6 | 八九十百千万円 |
+| 4 | Time & daily routine | 60 (5) | 6 | 時分半今朝昼 |
+| 5 | Going places | 61 (6) | 6 | 午前後行来帰 |
 | ✅ | **Checkpoint test: lessons 1–5** | | | |
-| 6 | Actions & invitations | 55 (5) | 6 | 六七八九十 |
-| 7 | Giving, receiving & tools | 46 (4) | 5 | 月火水木金土 |
-| 8 | Describing things | 60 (5) | 8 | 大小高白山 |
-| 9 | Likes, skills & reasons | 52 (5) | 5 | 語話聞読書 |
+| 6 | Actions & invitations | 55 (5) | 6 | 食飲見聞読書 |
+| 7 | Giving, receiving & tools | 46 (4) | 5 | 月火水木金土曜 |
+| 8 | Describing things | 60 (5) | 8 | 大小高安新古 |
+| 9 | Likes, skills & reasons | 52 (5) | 5 | 語話字歌 |
 | 10 | Where things are | 49 (5) | 5 | 上下中外右左 |
 | ✅ | **Checkpoint test: lessons 6–10** | | | |
-| 11 | Counting & duration | 61 (6) | 5 | 男女子年 |
-| 12 | Past & comparison | 53 (5) | 5 | 天気雨川 |
-| 13 | Wants & purpose | 33 (3) | 5 | 行来食見 |
-| 14 | Te-form & requests | 46 (4) | 6 | 入出休 |
-| 15 | Permission & states | 24 (2) | 4 | 国東西 |
+| 11 | Counting & duration | 61 (6) | 5 | 男女子年週 |
+| 12 | Past & comparison | 53 (5) | 5 | 天気雨空多少 |
+| 13 | Wants & purpose | 33 (3) | 5 | 買物店肉魚 |
+| 14 | Te-form & requests | 46 (4) | 6 | 入出立休 |
+| 15 | Permission & states | 24 (2) | 4 | 国東西南北 |
 | ✅ | **Checkpoint test: lessons 11–15** | | | |
-| 16 | Linking actions & descriptions | 58 (5) | 6 | 南北電車 |
-| 17 | Nai-form & obligation | 35 (3) | 6 | 父母友 |
-| 18 | Dictionary form & ability | 30 (3) | 6 | 長間 |
-| 19 | Ta-form & experiences | 26 (3) | 5 | 午後校 |
-| 20 | Plain (casual) style | 22 (2) | 3 |  + bonus 会社手 |
+| 16 | Linking actions & descriptions | 58 (5) | 6 | 手足目口耳 |
+| 17 | Nai-form & obligation | 35 (3) | 6 | 父母友家 |
+| 18 | Dictionary form & ability | 30 (3) | 6 | 電車駅道 |
+| 19 | Ta-form & experiences | 26 (3) | 5 | 山川長間 |
+| 20 | Plain (casual) style | 22 (2) | 3 | 会社白 |
 | ✅ | **Checkpoint test: lessons 16–20** | | | |
-| 21 | Opinions & quoting | 51 (5) | 7 |  + bonus 曜週朝 |
-| 22 | Noun-modifying clauses | 31 (3) | 3 |  + bonus 飲物茶 |
-| 23 | When & natural results | 28 (3) | 5 |  + bonus 店新少 |
-| 24 | Giving & receiving favors | 18 (2) | 3 |  + bonus 教方自 |
-| 25 | Conditionals & concession | 17 (2) | 4 |  + bonus 家帰歩 |
+| 21 | Opinions & quoting | 51 (5) | 7 | 言方 |
+| 22 | Noun-modifying clauses | 31 (3) | 3 | 花茶 |
+| 23 | When & natural results | 28 (3) | 5 | 歩毎校 |
+| 24 | Giving & receiving favors | 18 (2) | 3 | 教館屋 |
+| 25 | Conditionals & concession | 17 (2) | 4 | 自事 |
 | ✅ | **Checkpoint test: lessons 21–25** | | | |
 
-Totals: 1052 words, 134 grammar points, 79 N5 kanji + 18 bonus kanji.
+Totals: 1052 words, 134 grammar points, 120 kanji.
 
 ## Lesson 1 — Introductions
 
@@ -53,7 +63,7 @@ Totals: 1052 words, 134 grammar points, 79 N5 kanji + 18 bonus kanji.
 6. `～さん／～ちゃん／～じん` — name suffixes; nationality
 7. `なんさい／おいくつ` — asking age
 
-**Kanji:** 日 (day, sun)、本 (book, present)、人 (person)、学 (study, learning)、生 (life, genuine)
+**Kanji:** 日 (day, sun)、本 (book, present)、人 (person)、学 (study, learning)、生 (life, genuine)、先 (before, ahead)、何 (what)、名 (name, noted)
 
 ## Lesson 2 — Things around you
 
@@ -71,7 +81,7 @@ Totals: 1052 words, 134 grammar points, 79 N5 kanji + 18 bonus kanji.
 6. `N の (pronoun)` — the one belonging to N
 7. `そうですか` — I see (acknowledging new info)
 
-**Kanji:** 先 (before, ahead)、何 (what)、名 (name, noted)、前 (in front, before)
+**Kanji:** 一 (one)、二 (two)、三 (three)、四 (four)、五 (five)、六 (six)、七 (seven)
 
 ## Lesson 3 — Places & prices
 
@@ -88,7 +98,7 @@ Totals: 1052 words, 134 grammar points, 79 N5 kanji + 18 bonus kanji.
 5. `いくら` — how much (price)
 6. `お～` — polite prefix
 
-**Kanji:** 円 (circle, yen)、百 (hundred)、千 (thousand)、万 (ten thousand, 10,000)
+**Kanji:** 八 (eight)、九 (nine)、十 (ten)、百 (hundred)、千 (thousand)、万 (ten thousand, 10,000)、円 (circle, yen)
 
 ## Lesson 4 — Time & daily routine
 
@@ -105,7 +115,7 @@ Totals: 1052 words, 134 grammar points, 79 N5 kanji + 18 bonus kanji.
 5. `N1 と N2` — N1 and N2 (listing nouns)
 6. `～ね` — sentence ending seeking agreement
 
-**Kanji:** 時 (time, hour)、半 (half, middle)、今 (now)、毎 (every)
+**Kanji:** 時 (time, hour)、分 (part, minute of time)、半 (half, middle)、今 (now)、朝 (morning, dynasty)、昼 (daytime, noon)
 
 ## Lesson 5 — Going places
 
@@ -122,7 +132,7 @@ Totals: 1052 words, 134 grammar points, 79 N5 kanji + 18 bonus kanji.
 5. `いつ` — when
 6. `～よ` — sentence ending: telling new info
 
-**Kanji:** 一 (one)、二 (two)、三 (three)、四 (four)、五 (five)
+**Kanji:** 午 (noon, sign of the horse)、前 (in front, before)、後 (behind, back)、行 (going, journey)、来 (come, due)、帰 (homecoming, arrive at)
 
 ## Lesson 6 — Actions & invitations
 
@@ -139,7 +149,7 @@ Totals: 1052 words, 134 grammar points, 79 N5 kanji + 18 bonus kanji.
 5. `V ませんか` — won't you…? (invitation)
 6. `V ましょう` — let's…
 
-**Kanji:** 六 (six)、七 (seven)、八 (eight)、九 (nine)、十 (ten)
+**Kanji:** 食 (eat, food)、飲 (drink, smoke)、見 (see, hopes)、聞 (hear, ask)、読 (read)、書 (write)
 
 ## Lesson 7 — Giving, receiving & tools
 
@@ -155,7 +165,7 @@ Totals: 1052 words, 134 grammar points, 79 N5 kanji + 18 bonus kanji.
 4. `N(person) に／から もらいます／かります／ならいます` — receive / borrow / learn FROM someone
 5. `もう V ました` — already did
 
-**Kanji:** 月 (month, moon)、火 (fire)、水 (water)、木 (tree, wood)、金 (gold)、土 (soil, earth)
+**Kanji:** 月 (month, moon)、火 (fire)、水 (water)、木 (tree, wood)、金 (gold)、土 (soil, earth)、曜 (weekday)
 
 ## Lesson 8 — Describing things
 
@@ -174,7 +184,7 @@ Totals: 1052 words, 134 grammar points, 79 N5 kanji + 18 bonus kanji.
 7. `S1 が、S2` — but (contrast)
 8. `どれ` — which one (of three or more)
 
-**Kanji:** 大 (large, big)、小 (little, small)、高 (tall, high)、白 (white)、山 (mountain)
+**Kanji:** 大 (large, big)、小 (little, small)、高 (tall, high)、安 (relax, cheap)、新 (new)、古 (old)
 
 ## Lesson 9 — Likes, skills & reasons
 
@@ -190,7 +200,7 @@ Totals: 1052 words, 134 grammar points, 79 N5 kanji + 18 bonus kanji.
 4. `S1 から、S2` — because S1, S2
 5. `どうして` — why
 
-**Kanji:** 語 (word, speech)、話 (tale, talk)、聞 (hear, ask)、読 (read)、書 (write)
+**Kanji:** 語 (word, speech)、話 (tale, talk)、字 (character, letter)、歌 (song, sing)
 
 ## Lesson 10 — Where things are
 
@@ -222,7 +232,7 @@ Totals: 1052 words, 134 grammar points, 79 N5 kanji + 18 bonus kanji.
 4. `quantity だけ／N だけ` — only
 5. `～かかります` — it takes (time / money)
 
-**Kanji:** 男 (male)、女 (woman, female)、子 (child, sign of the rat)、年 (year, counter for years)
+**Kanji:** 男 (male)、女 (woman, female)、子 (child, sign of the rat)、年 (year, counter for years)、週 (week)
 
 ## Lesson 12 — Past & comparison
 
@@ -238,7 +248,7 @@ Totals: 1052 words, 134 grammar points, 79 N5 kanji + 18 bonus kanji.
 4. `N1 と N2 と どちらが adj ですか／N1 の ほうが` — which is more…? / N1 is
 5. `N[の 中] で なに／どこ／だれ／いつ が いちばん adj ですか` — superlative: the most…
 
-**Kanji:** 天 (heavens, sky)、気 (spirit, mind)、雨 (rain)、川 (stream, river)
+**Kanji:** 天 (heavens, sky)、気 (spirit, mind)、雨 (rain)、空 (empty, sky)、多 (many, frequent)、少 (few, little)
 
 ## Lesson 13 — Wants & purpose
 
@@ -254,7 +264,7 @@ Totals: 1052 words, 134 grammar points, 79 N5 kanji + 18 bonus kanji.
 4. `どこか／なにか` — somewhere / something
 5. `ご～` — polite prefix
 
-**Kanji:** 行 (going, journey)、来 (come, due)、食 (eat, food)、見 (see, hopes)
+**Kanji:** 買 (buy)、物 (thing, object)、店 (store, shop)、肉 (meat)、魚 (fish)
 
 ## Lesson 14 — Te-form & requests
 
@@ -271,7 +281,7 @@ Totals: 1052 words, 134 grammar points, 79 N5 kanji + 18 bonus kanji.
 5. `V ましょうか` — shall I…? (offer)
 6. `N が V (natural phenomena)` — describing what you see/hear
 
-**Kanji:** 入 (enter, insert)、出 (exit, leave)、休 (rest, day off)
+**Kanji:** 入 (enter, insert)、出 (exit, leave)、立 (stand up, rise)、休 (rest, day off)
 
 ## Lesson 15 — Permission & states
 
@@ -286,7 +296,7 @@ Totals: 1052 words, 134 grammar points, 79 N5 kanji + 18 bonus kanji.
 3. `V て います (state / habit / job)` — result state, habitual, occupation
 4. `しって います／すんで います` — know / live (state verbs)
 
-**Kanji:** 国 (country)、東 (east)、西 (west, spain)
+**Kanji:** 国 (country)、東 (east)、西 (west, spain)、南 (south)、北 (north)
 
 ## Lesson 16 — Linking actions & descriptions
 
@@ -303,7 +313,7 @@ Totals: 1052 words, 134 grammar points, 79 N5 kanji + 18 bonus kanji.
 5. `N1 は N2 が adj` — N1 has an adj N2 (e.g. tall, long hair)
 6. `どうやって／どの N` — how (method) / which N
 
-**Kanji:** 南 (south)、北 (north)、電 (electricity)、車 (car)
+**Kanji:** 手 (hand)、足 (leg, foot)、目 (eye, class)、口 (mouth)、耳 (ear)
 
 ## Lesson 17 — Nai-form & obligation
 
@@ -320,7 +330,7 @@ Totals: 1052 words, 134 grammar points, 79 N5 kanji + 18 bonus kanji.
 5. `N(object) は (topic)` — making the object the topic
 6. `N(time) までに V` — by (deadline)
 
-**Kanji:** 父 (father)、母 (mother)、友 (friend)
+**Kanji:** 父 (father)、母 (mother)、友 (friend)、家 (house, home)
 
 ## Lesson 18 — Dictionary form & ability
 
@@ -337,7 +347,7 @@ Totals: 1052 words, 134 grammar points, 79 N5 kanji + 18 bonus kanji.
 5. `なかなか (+neg.)` — not easily
 6. `ぜひ` — by all means
 
-**Kanji:** 長 (long, leader)、間 (interval, space)
+**Kanji:** 電 (electricity)、車 (car)、駅 (station)、道 (road-way, street)
 
 ## Lesson 19 — Ta-form & experiences
 
@@ -353,7 +363,7 @@ Totals: 1052 words, 134 grammar points, 79 N5 kanji + 18 bonus kanji.
 4. `い-adj (～く)／な-adj に／N に なります` — become
 5. `そうですね` — yes, let me see (agreeing / thinking)
 
-**Kanji:** 午 (noon, sign of the horse)、後 (behind, back)、校 (exam, school)
+**Kanji:** 山 (mountain)、川 (stream, river)、長 (long, leader)、間 (interval, space)
 
 ## Lesson 20 — Plain (casual) style
 
@@ -367,9 +377,7 @@ Totals: 1052 words, 134 grammar points, 79 N5 kanji + 18 bonus kanji.
 2. `Plain-style conversation` — dropping particles, question intonation, うん／ううん
 3. `～けど` — but (casual)
 
-**Kanji:** 会 (meeting, meet)、社 (company, firm)、手 (hand)
-
-*Lessons 20–25 have no new N5 kanji left, so they review and add bonus N4 kanji that appear often in lessons 1–25.*
+**Kanji:** 会 (meeting, meet)、社 (company, firm)、白 (white)
 
 ## Lesson 21 — Opinions & quoting
 
@@ -387,9 +395,7 @@ Totals: 1052 words, 134 grammar points, 79 N5 kanji + 18 bonus kanji.
 6. `N でも V` — or something (suggestion)
 7. `V ないと…` — I have to… (casual)
 
-**Kanji:** 曜 (weekday)、週 (week)、朝 (morning, dynasty)
-
-*Lessons 20–25 have no new N5 kanji left, so they review and add bonus N4 kanji that appear often in lessons 1–25.*
+**Kanji:** 言 (say, word)、方 (direction, person)
 
 ## Lesson 22 — Noun-modifying clauses
 
@@ -403,9 +409,7 @@ Totals: 1052 words, 134 grammar points, 79 N5 kanji + 18 bonus kanji.
 2. `V る 時間／約束／用事 が あります` — have time / plans to…
 3. `Clause が の (subject in clause)` — subject marker inside a modifying clause
 
-**Kanji:** 飲 (drink, smoke)、物 (thing, object)、茶 (tea)
-
-*Lessons 20–25 have no new N5 kanji left, so they review and add bonus N4 kanji that appear often in lessons 1–25.*
+**Kanji:** 花 (flower)、茶 (tea)
 
 ## Lesson 23 — When & natural results
 
@@ -421,9 +425,7 @@ Totals: 1052 words, 134 grammar points, 79 N5 kanji + 18 bonus kanji.
 4. `N が adj／V` — describing states
 5. `N(place) を V (movement)` — cross / walk along a place
 
-**Kanji:** 店 (store, shop)、新 (new)、少 (few, little)
-
-*Lessons 20–25 have no new N5 kanji left, so they review and add bonus N4 kanji that appear often in lessons 1–25.*
+**Kanji:** 歩 (walk, counter for steps)、毎 (every)、校 (exam, school)
 
 ## Lesson 24 — Giving & receiving favors
 
@@ -437,9 +439,7 @@ Totals: 1052 words, 134 grammar points, 79 N5 kanji + 18 bonus kanji.
 2. `V て あげます／もらいます／くれます` — do a favor / receive a favor
 3. `N(person) が V` — who did it (subject focus)
 
-**Kanji:** 教 (teach, faith)、方 (direction, person)、自 (oneself)
-
-*Lessons 20–25 have no new N5 kanji left, so they review and add bonus N4 kanji that appear often in lessons 1–25.*
+**Kanji:** 教 (teach, faith)、館 (building, mansion)、屋 (roof, house)
 
 ## Lesson 25 — Conditionals & concession
 
@@ -454,6 +454,4 @@ Totals: 1052 words, 134 grammar points, 79 N5 kanji + 18 bonus kanji.
 3. `V て も／い-adj くても／な-adj・N でも` — even if…
 4. `もし／いくら` — if (emphasis) / no matter how
 
-**Kanji:** 家 (house, home)、帰 (homecoming, arrive at)、歩 (walk, counter for steps)
-
-*Lessons 20–25 have no new N5 kanji left, so they review and add bonus N4 kanji that appear often in lessons 1–25.*
+**Kanji:** 自 (oneself)、事 (matter, thing)

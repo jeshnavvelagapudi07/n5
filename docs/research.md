@@ -8,7 +8,7 @@ What we found while planning the N5 course, and where it came from.
 - Each lesson in the book has: vocabulary, sentence patterns, example sentences, a conversation, practice drills and review questions. Kanji are taught in a separate companion book.
 - **Vocabulary:** lessons 1–25 introduce **1,052 words** (2nd edition, not counting words that only appear in the 1st edition). Lessons range from 17 words (L25) to 61 (L5, L11). Counts come from the open dataset [vitto4/MinnaNoDS](https://github.com/vitto4/MinnaNoDS).
 - **Grammar:** we listed **134 grammar points** across the 25 lessons (see [n5-syllabus.md](n5-syllabus.md)). They follow the book's order. The explanations are written in our own words.
-- **Kanji:** the official JLPT N5 kanji list (Jonathan Waller's list, which most sites use) has **79 kanji**. We spread them over lessons 1–19 by topic. Examples: numbers come with dates and time, days of the week with the giving/receiving lesson, position words with the location lesson. Lessons 20–25 add 18 bonus N4 kanji that show up a lot in lessons 1–25 (会, 社, 手, 曜, 週, 朝, 飲, 物, 茶, 店, 新, 少, 教, 方, 自, 家, 帰, 歩).
+- **Kanji:** there has been no official JLPT kanji list since 2010, so N5 lists range from 79 to about 120. The current list most sites use (Jonathan Waller's) has 79, the old pre-2010 Level 4 list had 103, and many study sites teach 100–120. **We teach 120**: all 103 from both lists, plus 17 that show up very often in lessons 1–25 (曜, 朝, 昼, 物, 茶, 肉, 事, 館, 教, 方, 自, 家, 帰, 歩, 歌, 字, 屋). They're grouped by lesson topic (numbers with prices, days of the week, body parts in the lesson that describes people, and so on) and spread over all 25 lessons, 2–8 per lesson.
 
 ## 2. Official JLPT N5 format
 

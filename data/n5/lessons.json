@@ -51,9 +51,11 @@
       "本",
       "人",
       "学",
-      "生"
+      "生",
+      "先",
+      "何",
+      "名"
     ],
-    "bonusKanji": [],
     "checkpointAfter": false
   },
   {
@@ -104,12 +106,14 @@
       }
     ],
     "kanji": [
-      "先",
-      "何",
-      "名",
-      "前"
+      "一",
+      "二",
+      "三",
+      "四",
+      "五",
+      "六",
+      "七"
     ],
-    "bonusKanji": [],
     "checkpointAfter": false
   },
   {
@@ -155,12 +159,14 @@
       }
     ],
     "kanji": [
-      "円",
+      "八",
+      "九",
+      "十",
       "百",
       "千",
-      "万"
+      "万",
+      "円"
     ],
-    "bonusKanji": [],
     "checkpointAfter": false
   },
   {
@@ -207,11 +213,12 @@
     ],
     "kanji": [
       "時",
+      "分",
       "半",
       "今",
-      "毎"
+      "朝",
+      "昼"
     ],
-    "bonusKanji": [],
     "checkpointAfter": false
   },
   {
@@ -257,13 +264,13 @@
       }
     ],
     "kanji": [
-      "一",
-      "二",
-      "三",
-      "四",
-      "五"
+      "午",
+      "前",
+      "後",
+      "行",
+      "来",
+      "帰"
     ],
-    "bonusKanji": [],
     "checkpointAfter": true
   },
   {
@@ -309,13 +316,13 @@
       }
     ],
     "kanji": [
-      "六",
-      "七",
-      "八",
-      "九",
-      "十"
+      "食",
+      "飲",
+      "見",
+      "聞",
+      "読",
+      "書"
     ],
-    "bonusKanji": [],
     "checkpointAfter": false
   },
   {
@@ -361,9 +368,9 @@
       "水",
       "木",
       "金",
-      "土"
+      "土",
+      "曜"
     ],
-    "bonusKanji": [],
     "checkpointAfter": false
   },
   {
@@ -422,10 +429,10 @@
       "大",
       "小",
       "高",
-      "白",
-      "山"
+      "安",
+      "新",
+      "古"
     ],
-    "bonusKanji": [],
     "checkpointAfter": false
   },
   {
@@ -468,11 +475,9 @@
     "kanji": [
       "語",
       "話",
-      "聞",
-      "読",
-      "書"
+      "字",
+      "歌"
     ],
-    "bonusKanji": [],
     "checkpointAfter": false
   },
   {
@@ -520,7 +525,6 @@
       "右",
       "左"
     ],
-    "bonusKanji": [],
     "checkpointAfter": true
   },
   {
@@ -564,9 +568,9 @@
       "男",
       "女",
       "子",
-      "年"
+      "年",
+      "週"
     ],
-    "bonusKanji": [],
     "checkpointAfter": false
   },
   {
@@ -610,9 +614,10 @@
       "天",
       "気",
       "雨",
-      "川"
+      "空",
+      "多",
+      "少"
     ],
-    "bonusKanji": [],
     "checkpointAfter": false
   },
   {
@@ -653,12 +658,12 @@
       }
     ],
     "kanji": [
-      "行",
-      "来",
-      "食",
-      "見"
+      "買",
+      "物",
+      "店",
+      "肉",
+      "魚"
     ],
-    "bonusKanji": [],
     "checkpointAfter": false
   },
   {
@@ -706,9 +711,9 @@
     "kanji": [
       "入",
       "出",
+      "立",
       "休"
     ],
-    "bonusKanji": [],
     "checkpointAfter": false
   },
   {
@@ -746,9 +751,10 @@
     "kanji": [
       "国",
       "東",
-      "西"
+      "西",
+      "南",
+      "北"
     ],
-    "bonusKanji": [],
     "checkpointAfter": true
   },
   {
@@ -794,12 +800,12 @@
       }
     ],
     "kanji": [
-      "南",
-      "北",
-      "電",
-      "車"
+      "手",
+      "足",
+      "目",
+      "口",
+      "耳"
     ],
-    "bonusKanji": [],
     "checkpointAfter": false
   },
   {
@@ -847,9 +853,9 @@
     "kanji": [
       "父",
       "母",
-      "友"
+      "友",
+      "家"
     ],
-    "bonusKanji": [],
     "checkpointAfter": false
   },
   {
@@ -895,10 +901,11 @@
       }
     ],
     "kanji": [
-      "長",
-      "間"
+      "電",
+      "車",
+      "駅",
+      "道"
     ],
-    "bonusKanji": [],
     "checkpointAfter": false
   },
   {
@@ -939,11 +946,11 @@
       }
     ],
     "kanji": [
-      "午",
-      "後",
-      "校"
+      "山",
+      "川",
+      "長",
+      "間"
     ],
-    "bonusKanji": [],
     "checkpointAfter": false
   },
   {
@@ -973,11 +980,10 @@
         "function": "but (casual)"
       }
     ],
-    "kanji": [],
-    "bonusKanji": [
+    "kanji": [
       "会",
       "社",
-      "手"
+      "白"
     ],
     "checkpointAfter": true
   },
@@ -1028,11 +1034,9 @@
         "function": "I have to… (casual)"
       }
     ],
-    "kanji": [],
-    "bonusKanji": [
-      "曜",
-      "週",
-      "朝"
+    "kanji": [
+      "言",
+      "方"
     ],
     "checkpointAfter": false
   },
@@ -1063,10 +1067,8 @@
         "function": "subject marker inside a modifying clause"
       }
     ],
-    "kanji": [],
-    "bonusKanji": [
-      "飲",
-      "物",
+    "kanji": [
+      "花",
       "茶"
     ],
     "checkpointAfter": false
@@ -1108,11 +1110,10 @@
         "function": "cross / walk along a place"
       }
     ],
-    "kanji": [],
-    "bonusKanji": [
-      "店",
-      "新",
-      "少"
+    "kanji": [
+      "歩",
+      "毎",
+      "校"
     ],
     "checkpointAfter": false
   },
@@ -1143,11 +1144,10 @@
         "function": "who did it (subject focus)"
       }
     ],
-    "kanji": [],
-    "bonusKanji": [
+    "kanji": [
       "教",
-      "方",
-      "自"
+      "館",
+      "屋"
     ],
     "checkpointAfter": false
   },
@@ -1183,11 +1183,9 @@
         "function": "if (emphasis) / no matter how"
       }
     ],
-    "kanji": [],
-    "bonusKanji": [
-      "家",
-      "帰",
-      "歩"
+    "kanji": [
+      "自",
+      "事"
     ],
     "checkpointAfter": true
   }

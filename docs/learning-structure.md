@@ -24,7 +24,7 @@ Each lesson is a short series of steps. Each step takes about 5–15 minutes.
 | 0 | **Lesson goal** | Reads the can-do goal (e.g. "Introduce yourself: name, country, job, age") | Opened |
 | 1 | **Vocabulary part A, B, C…** (≈12 words each) | Word cards: kana, kanji, meaning, audio, romaji toggle → quick quiz: meaning (multiple choice) → reading (typed) | ≥ 80% on the part quiz |
 | 2 | **Grammar 1…n** | Short explanation → 3–5 original example sentences with audio → mini-drill (fill the particle/form, build the sentence) | ≥ 80% on the drill |
-| 3 | **Kanji** (2–6 per lesson) | Meaning, readings, stroke count, example words from this lesson's vocabulary → reading/meaning quiz | ≥ 80% |
+| 3 | **Kanji** (2–8 per lesson) | Meaning, readings, stroke count, example words from this lesson's vocabulary → reading/meaning quiz | ≥ 80% |
 | 4 | **Mixed practice** | Vocab, grammar and kanji questions mixed together | Done once |
 | 5 | **Lesson test** (JLPT style, ~20 questions) | Kanji reading, orthography, context, paraphrase, grammar form, ★ sentence ordering, a short reading | **≥ 70% passes; ≥ 90% = "mastered" ⭐** |
 | 6 | **Self-check** | "Can I do it?" yes / not yet, for the can-do goal | — |
