@@ -1,0 +1,281 @@
+{
+ "lesson": 23,
+ "parts": 3,
+ "words": [
+  {
+   "id": "n5-l23-v1",
+   "part": 1,
+   "kanji": "聞きます［先生に～］",
+   "kana": "ききます［せんせいに～］",
+   "romaji": "kikimasu [senseini~]",
+   "meaning": "to ask; to enquire; to query",
+   "type": "verb",
+   "meaningSource": "jmdict",
+   "jmdict": "1591110"
+  },
+  {
+   "id": "n5-l23-v2",
+   "part": 1,
+   "kanji": "回します",
+   "kana": "まわします",
+   "romaji": "mawashimasu",
+   "meaning": "to turn; to rotate; to spin",
+   "type": "verb",
+   "meaningSource": "jmdict",
+   "jmdict": "1199350"
+  },
+  {
+   "id": "n5-l23-v3",
+   "part": 1,
+   "kanji": "引きます",
+   "kana": "ひきます",
+   "romaji": "hikimasu",
+   "meaning": "to pull; to tug; to lead (e.g. a horse)",
+   "type": "verb",
+   "meaningSource": "jmdict",
+   "jmdict": "1169250"
+  },
+  {
+   "id": "n5-l23-v4",
+   "part": 1,
+   "kanji": "変えます",
+   "kana": "かえます",
+   "romaji": "kaemasu",
+   "meaning": "to change; to alter; to transform",
+   "type": "verb",
+   "meaningSource": "jmdict",
+   "jmdict": "1510650"
+  },
+  {
+   "id": "n5-l23-v5",
+   "part": 1,
+   "kanji": "触ります［ドアに～］",
+   "kana": "さわります［ドアに～］",
+   "romaji": "sawarimasu [doani~]",
+   "meaning": "to touch; to feel; to handle",
+   "type": "verb",
+   "meaningSource": "jmdict",
+   "jmdict": "1357980"
+  },
+  {
+   "id": "n5-l23-v6",
+   "part": 1,
+   "kanji": "出ます［お釣りが～］",
+   "kana": "でます［おつりが～］",
+   "romaji": "demasu [otsuriga~]",
+   "meaning": "to come out (change from a machine)",
+   "type": "verb",
+   "meaningSource": "own",
+   "jmdict": null
+  },
+  {
+   "id": "n5-l23-v7",
+   "part": 1,
+   "kanji": "歩きます",
+   "kana": "あるきます",
+   "romaji": "arukimasu",
+   "meaning": "to walk",
+   "type": "verb",
+   "meaningSource": "jmdict",
+   "jmdict": "1514320"
+  },
+  {
+   "id": "n5-l23-v8",
+   "part": 1,
+   "kanji": "渡ります［橋を～］",
+   "kana": "わたります［はしを～］",
+   "romaji": "watarimasu [hashiwo~]",
+   "meaning": "to cross over; to go across",
+   "type": "verb",
+   "meaningSource": "jmdict",
+   "jmdict": "1444680"
+  },
+  {
+   "id": "n5-l23-v9",
+   "part": 1,
+   "kanji": "曲がります［右へ～］",
+   "kana": "まがります［みぎへ～］",
+   "romaji": "magarimasu [migihe~]",
+   "meaning": "to turn",
+   "type": "verb",
+   "meaningSource": "jmdict",
+   "jmdict": "1239730"
+  },
+  {
+   "id": "n5-l23-v10",
+   "part": 2,
+   "kanji": "寂しい",
+   "kana": "さびしい",
+   "romaji": "sabishii",
+   "meaning": "lonely (e.g. person, feeling); lonesome; forlorn",
+   "type": "i-adj",
+   "meaningSource": "jmdict",
+   "jmdict": "1579720"
+  },
+  {
+   "id": "n5-l23-v11",
+   "part": 2,
+   "kanji": "［お］湯",
+   "kana": "［お］ゆ",
+   "romaji": "[o] yu",
+   "meaning": "hot water",
+   "type": "noun",
+   "meaningSource": "jmdict",
+   "jmdict": "1448580"
+  },
+  {
+   "id": "n5-l23-v12",
+   "part": 2,
+   "kanji": "音",
+   "kana": "おと",
+   "romaji": "oto",
+   "meaning": "sound; noise",
+   "type": "noun",
+   "meaningSource": "jmdict",
+   "jmdict": "1576900"
+  },
+  {
+   "id": "n5-l23-v13",
+   "part": 2,
+   "kanji": null,
+   "kana": "サイズ",
+   "romaji": "saizu",
+   "meaning": "size",
+   "type": "noun",
+   "meaningSource": "jmdict",
+   "jmdict": "1055780"
+  },
+  {
+   "id": "n5-l23-v14",
+   "part": 2,
+   "kanji": "故障",
+   "kana": "こしょう",
+   "romaji": "koshō",
+   "meaning": "fault; trouble; breakdown",
+   "type": "verb",
+   "meaningSource": "jmdict",
+   "jmdict": "1267180"
+  },
+  {
+   "id": "n5-l23-v15",
+   "part": 2,
+   "kanji": "道",
+   "kana": "みち",
+   "romaji": "michi",
+   "meaning": "road; path; street",
+   "type": "noun",
+   "meaningSource": "jmdict",
+   "jmdict": "1454080"
+  },
+  {
+   "id": "n5-l23-v16",
+   "part": 2,
+   "kanji": "交差点",
+   "kana": "こうさてん",
+   "romaji": "kōsaten",
+   "meaning": "crossing; intersection",
+   "type": "noun",
+   "meaningSource": "jmdict",
+   "jmdict": "1592970"
+  },
+  {
+   "id": "n5-l23-v17",
+   "part": 2,
+   "kanji": "信号",
+   "kana": "しんごう",
+   "romaji": "shingō",
+   "meaning": "traffic light; traffic signal",
+   "type": "noun",
+   "meaningSource": "jmdict",
+   "jmdict": "1359240"
+  },
+  {
+   "id": "n5-l23-v18",
+   "part": 2,
+   "kanji": "角",
+   "kana": "かど",
+   "romaji": "kado",
+   "meaning": "corner; edge",
+   "type": "noun",
+   "meaningSource": "jmdict",
+   "jmdict": "1206110"
+  },
+  {
+   "id": "n5-l23-v19",
+   "part": 3,
+   "kanji": "橋",
+   "kana": "はし",
+   "romaji": "hashi",
+   "meaning": "bridge",
+   "type": "noun",
+   "meaningSource": "jmdict",
+   "jmdict": "1237410"
+  },
+  {
+   "id": "n5-l23-v20",
+   "part": 3,
+   "kanji": "駐車場",
+   "kana": "ちゅうしゃじょう",
+   "romaji": "chūshajō",
+   "meaning": "parking lot; car park; carpark",
+   "type": "noun",
+   "meaningSource": "jmdict",
+   "jmdict": "1426920"
+  },
+  {
+   "id": "n5-l23-v21",
+   "part": 3,
+   "kanji": "建物",
+   "kana": "たてもの",
+   "romaji": "tatemono",
+   "meaning": "building",
+   "type": "noun",
+   "meaningSource": "jmdict",
+   "jmdict": "1257540"
+  },
+  {
+   "id": "n5-l23-v22",
+   "part": 3,
+   "kanji": "何回も",
+   "kana": "なんかいも",
+   "romaji": "nankaimo",
+   "meaning": "time and time again; many times; a number of times",
+   "type": "adverb",
+   "meaningSource": "jmdict",
+   "jmdict": "1188660"
+  },
+  {
+   "id": "n5-l23-v23",
+   "part": 3,
+   "kanji": "－目",
+   "kana": "－め",
+   "romaji": "-me",
+   "meaning": "-th (ordinal: ～つ目, ～番目)",
+   "type": "suffix",
+   "meaningSource": "own",
+   "jmdict": null
+  },
+  {
+   "id": "n5-l23-v24",
+   "part": 3,
+   "kanji": "聖徳太子",
+   "kana": "しょうとくたいし",
+   "romaji": "shōtokutaishi",
+   "meaning": "Prince Shotoku",
+   "type": "name",
+   "meaningSource": "own",
+   "jmdict": null
+  },
+  {
+   "id": "n5-l23-v25",
+   "part": 3,
+   "kanji": "法隆寺",
+   "kana": "ほうりゅうじ",
+   "romaji": "hōryūji",
+   "meaning": "Horyuji Temple (Nara)",
+   "type": "name",
+   "meaningSource": "own",
+   "jmdict": null
+  }
+ ]
+}

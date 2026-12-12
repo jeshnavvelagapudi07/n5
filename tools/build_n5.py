@@ -1,13 +1,12 @@
 """Builds data/n5/*.json and docs/n5-syllabus.md for the n5 repo.
 
-Usage: python3 build.py <MinnaNoDS dir> <kanji-data dir> <repo dir>
-Only per-lesson word COUNTS are taken from MinnaNoDS (no words or translations).
+Usage: python3 -I tools/build_n5.py <unused> <kanji-data dir> <repo dir>
+Run tools/build_vocab.py first: word counts come from data/n5/vocab/.
 Kanji readings/meanings come from kanji-data (MIT) / KANJIDIC (CC BY-SA 4.0).
 """
 import json, math, sys, yaml, pathlib
 
 mds, kdir, repo = map(pathlib.Path, sys.argv[1:4])
-ds = yaml.safe_load(open(mds / "minna-no-ds.yaml", encoding="utf-8"))
 kd = json.load(open(kdir / "kanji.json", encoding="utf-8"))
 
 # (theme, can-do goal, [(pattern, function)], kanji, bonus kanji)
@@ -233,12 +232,11 @@ def kanji_entry(ch, lesson):
 
 lessons, kanji = [], []
 for i, (theme, goal, grammar, _kc, _bonus) in L.items():
-    words = [w for w in ds[f"lesson-{i:02d}"] if 2 in w.get("edition", [])]
-    n = len(words)
-    parts = max(1, math.ceil(n / PART))
+    vf = json.load(open(repo / "data" / "n5" / "vocab" / f"lesson-{i:02d}.json", encoding="utf-8"))
+    n, parts = len(vf["words"]), vf["parts"]
     lessons.append({
         "id": i, "level": "N5", "theme": theme, "canDo": goal,
-        "vocab": {"count": n, "parts": parts, "source": "Minna no Nihongo Shokyu I, 2nd ed., lesson %d" % i},
+        "vocab": {"count": n, "parts": parts, "file": f"vocab/lesson-{i:02d}.json"},
         "grammar": [{"id": f"n5-l{i}-g{j+1}", "pattern": p, "function": f} for j, (p, f) in enumerate(grammar)],
         "kanji": list(KANJI[i]),
         "checkpointAfter": i % 5 == 0,

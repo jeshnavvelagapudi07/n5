@@ -5,9 +5,9 @@
     "theme": "Introductions",
     "canDo": "Introduce yourself: name, country, job, age.",
     "vocab": {
-      "count": 41,
+      "count": 37,
       "parts": 4,
-      "source": "Minna no Nihongo Shokyu I, 2nd ed., lesson 1"
+      "file": "vocab/lesson-01.json"
     },
     "grammar": [
       {
@@ -66,7 +66,7 @@
     "vocab": {
       "count": 46,
       "parts": 4,
-      "source": "Minna no Nihongo Shokyu I, 2nd ed., lesson 2"
+      "file": "vocab/lesson-02.json"
     },
     "grammar": [
       {
@@ -124,7 +124,7 @@
     "vocab": {
       "count": 49,
       "parts": 5,
-      "source": "Minna no Nihongo Shokyu I, 2nd ed., lesson 3"
+      "file": "vocab/lesson-03.json"
     },
     "grammar": [
       {
@@ -175,9 +175,9 @@
     "theme": "Time & daily routine",
     "canDo": "Tell the time and describe your daily schedule.",
     "vocab": {
-      "count": 60,
+      "count": 56,
       "parts": 5,
-      "source": "Minna no Nihongo Shokyu I, 2nd ed., lesson 4"
+      "file": "vocab/lesson-04.json"
     },
     "grammar": [
       {
@@ -229,7 +229,7 @@
     "vocab": {
       "count": 61,
       "parts": 6,
-      "source": "Minna no Nihongo Shokyu I, 2nd ed., lesson 5"
+      "file": "vocab/lesson-05.json"
     },
     "grammar": [
       {
@@ -279,9 +279,9 @@
     "theme": "Actions & invitations",
     "canDo": "Talk about what you do and invite someone.",
     "vocab": {
-      "count": 55,
+      "count": 51,
       "parts": 5,
-      "source": "Minna no Nihongo Shokyu I, 2nd ed., lesson 6"
+      "file": "vocab/lesson-06.json"
     },
     "grammar": [
       {
@@ -333,7 +333,7 @@
     "vocab": {
       "count": 46,
       "parts": 4,
-      "source": "Minna no Nihongo Shokyu I, 2nd ed., lesson 7"
+      "file": "vocab/lesson-07.json"
     },
     "grammar": [
       {
@@ -381,7 +381,7 @@
     "vocab": {
       "count": 60,
       "parts": 5,
-      "source": "Minna no Nihongo Shokyu I, 2nd ed., lesson 8"
+      "file": "vocab/lesson-08.json"
     },
     "grammar": [
       {
@@ -443,7 +443,7 @@
     "vocab": {
       "count": 52,
       "parts": 5,
-      "source": "Minna no Nihongo Shokyu I, 2nd ed., lesson 9"
+      "file": "vocab/lesson-09.json"
     },
     "grammar": [
       {
@@ -486,9 +486,9 @@
     "theme": "Where things are",
     "canDo": "Say where people and things are located.",
     "vocab": {
-      "count": 49,
-      "parts": 5,
-      "source": "Minna no Nihongo Shokyu I, 2nd ed., lesson 10"
+      "count": 48,
+      "parts": 4,
+      "file": "vocab/lesson-10.json"
     },
     "grammar": [
       {
@@ -535,7 +535,7 @@
     "vocab": {
       "count": 61,
       "parts": 6,
-      "source": "Minna no Nihongo Shokyu I, 2nd ed., lesson 11"
+      "file": "vocab/lesson-11.json"
     },
     "grammar": [
       {
@@ -579,9 +579,9 @@
     "theme": "Past & comparison",
     "canDo": "Talk about the past and compare things.",
     "vocab": {
-      "count": 53,
+      "count": 51,
       "parts": 5,
-      "source": "Minna no Nihongo Shokyu I, 2nd ed., lesson 12"
+      "file": "vocab/lesson-12.json"
     },
     "grammar": [
       {
@@ -626,9 +626,9 @@
     "theme": "Wants & purpose",
     "canDo": "Say what you want and the purpose of going somewhere.",
     "vocab": {
-      "count": 33,
+      "count": 31,
       "parts": 3,
-      "source": "Minna no Nihongo Shokyu I, 2nd ed., lesson 13"
+      "file": "vocab/lesson-13.json"
     },
     "grammar": [
       {
@@ -672,9 +672,9 @@
     "theme": "Te-form & requests",
     "canDo": "Make requests, offer help, describe ongoing actions.",
     "vocab": {
-      "count": 46,
+      "count": 45,
       "parts": 4,
-      "source": "Minna no Nihongo Shokyu I, 2nd ed., lesson 14"
+      "file": "vocab/lesson-14.json"
     },
     "grammar": [
       {
@@ -722,9 +722,9 @@
     "theme": "Permission & states",
     "canDo": "Ask permission, state rules, talk about your situation.",
     "vocab": {
-      "count": 24,
+      "count": 23,
       "parts": 2,
-      "source": "Minna no Nihongo Shokyu I, 2nd ed., lesson 15"
+      "file": "vocab/lesson-15.json"
     },
     "grammar": [
       {
@@ -763,9 +763,9 @@
     "theme": "Linking actions & descriptions",
     "canDo": "Describe a sequence of actions and describe people.",
     "vocab": {
-      "count": 58,
+      "count": 57,
       "parts": 5,
-      "source": "Minna no Nihongo Shokyu I, 2nd ed., lesson 16"
+      "file": "vocab/lesson-16.json"
     },
     "grammar": [
       {
@@ -816,7 +816,7 @@
     "vocab": {
       "count": 35,
       "parts": 3,
-      "source": "Minna no Nihongo Shokyu I, 2nd ed., lesson 17"
+      "file": "vocab/lesson-17.json"
     },
     "grammar": [
       {
@@ -866,7 +866,7 @@
     "vocab": {
       "count": 30,
       "parts": 3,
-      "source": "Minna no Nihongo Shokyu I, 2nd ed., lesson 18"
+      "file": "vocab/lesson-18.json"
     },
     "grammar": [
       {
@@ -916,7 +916,7 @@
     "vocab": {
       "count": 26,
       "parts": 3,
-      "source": "Minna no Nihongo Shokyu I, 2nd ed., lesson 19"
+      "file": "vocab/lesson-19.json"
     },
     "grammar": [
       {
@@ -961,7 +961,7 @@
     "vocab": {
       "count": 22,
       "parts": 2,
-      "source": "Minna no Nihongo Shokyu I, 2nd ed., lesson 20"
+      "file": "vocab/lesson-20.json"
     },
     "grammar": [
       {
@@ -993,9 +993,9 @@
     "theme": "Opinions & quoting",
     "canDo": "Give opinions and report what someone said.",
     "vocab": {
-      "count": 51,
+      "count": 50,
       "parts": 5,
-      "source": "Minna no Nihongo Shokyu I, 2nd ed., lesson 21"
+      "file": "vocab/lesson-21.json"
     },
     "grammar": [
       {
@@ -1046,9 +1046,9 @@
     "theme": "Noun-modifying clauses",
     "canDo": "Describe people and things with whole clauses.",
     "vocab": {
-      "count": 31,
+      "count": 30,
       "parts": 3,
-      "source": "Minna no Nihongo Shokyu I, 2nd ed., lesson 22"
+      "file": "vocab/lesson-22.json"
     },
     "grammar": [
       {
@@ -1079,9 +1079,9 @@
     "theme": "When & natural results",
     "canDo": "Say when something happens and what happens if…",
     "vocab": {
-      "count": 28,
+      "count": 25,
       "parts": 3,
-      "source": "Minna no Nihongo Shokyu I, 2nd ed., lesson 23"
+      "file": "vocab/lesson-23.json"
     },
     "grammar": [
       {
@@ -1125,7 +1125,7 @@
     "vocab": {
       "count": 18,
       "parts": 2,
-      "source": "Minna no Nihongo Shokyu I, 2nd ed., lesson 24"
+      "file": "vocab/lesson-24.json"
     },
     "grammar": [
       {
@@ -1159,7 +1159,7 @@
     "vocab": {
       "count": 17,
       "parts": 2,
-      "source": "Minna no Nihongo Shokyu I, 2nd ed., lesson 25"
+      "file": "vocab/lesson-25.json"
     },
     "grammar": [
       {

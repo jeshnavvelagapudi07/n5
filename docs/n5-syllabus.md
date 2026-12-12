@@ -14,44 +14,44 @@ Each kanji in `data/n5/kanji.json` has a `list` field (`core` / `old` / `extra`)
 
 | Lesson | Theme | Words (parts) | Grammar points | Kanji |
 |---|---|---|---|---|
-| 1 | Introductions | 41 (4) | 7 | 日本人学生先何名 |
+| 1 | Introductions | 37 (4) | 7 | 日本人学生先何名 |
 | 2 | Things around you | 46 (4) | 7 | 一二三四五六七 |
 | 3 | Places & prices | 49 (5) | 6 | 八九十百千万円 |
-| 4 | Time & daily routine | 60 (5) | 6 | 時分半今朝昼 |
+| 4 | Time & daily routine | 56 (5) | 6 | 時分半今朝昼 |
 | 5 | Going places | 61 (6) | 6 | 午前後行来帰 |
 | ✅ | **Checkpoint test: lessons 1–5** | | | |
-| 6 | Actions & invitations | 55 (5) | 6 | 食飲見聞読書 |
+| 6 | Actions & invitations | 51 (5) | 6 | 食飲見聞読書 |
 | 7 | Giving, receiving & tools | 46 (4) | 5 | 月火水木金土曜 |
 | 8 | Describing things | 60 (5) | 8 | 大小高安新古 |
 | 9 | Likes, skills & reasons | 52 (5) | 5 | 語話字歌 |
-| 10 | Where things are | 49 (5) | 5 | 上下中外右左 |
+| 10 | Where things are | 48 (4) | 5 | 上下中外右左 |
 | ✅ | **Checkpoint test: lessons 6–10** | | | |
 | 11 | Counting & duration | 61 (6) | 5 | 男女子年週 |
-| 12 | Past & comparison | 53 (5) | 5 | 天気雨空多少 |
-| 13 | Wants & purpose | 33 (3) | 5 | 買物店肉魚 |
-| 14 | Te-form & requests | 46 (4) | 6 | 入出立休 |
-| 15 | Permission & states | 24 (2) | 4 | 国東西南北 |
+| 12 | Past & comparison | 51 (5) | 5 | 天気雨空多少 |
+| 13 | Wants & purpose | 31 (3) | 5 | 買物店肉魚 |
+| 14 | Te-form & requests | 45 (4) | 6 | 入出立休 |
+| 15 | Permission & states | 23 (2) | 4 | 国東西南北 |
 | ✅ | **Checkpoint test: lessons 11–15** | | | |
-| 16 | Linking actions & descriptions | 58 (5) | 6 | 手足目口耳 |
+| 16 | Linking actions & descriptions | 57 (5) | 6 | 手足目口耳 |
 | 17 | Nai-form & obligation | 35 (3) | 6 | 父母友家 |
 | 18 | Dictionary form & ability | 30 (3) | 6 | 電車駅道 |
 | 19 | Ta-form & experiences | 26 (3) | 5 | 山川長間 |
 | 20 | Plain (casual) style | 22 (2) | 3 | 会社白 |
 | ✅ | **Checkpoint test: lessons 16–20** | | | |
-| 21 | Opinions & quoting | 51 (5) | 7 | 言方 |
-| 22 | Noun-modifying clauses | 31 (3) | 3 | 花茶 |
-| 23 | When & natural results | 28 (3) | 5 | 歩毎校 |
+| 21 | Opinions & quoting | 50 (5) | 7 | 言方 |
+| 22 | Noun-modifying clauses | 30 (3) | 3 | 花茶 |
+| 23 | When & natural results | 25 (3) | 5 | 歩毎校 |
 | 24 | Giving & receiving favors | 18 (2) | 3 | 教館屋 |
 | 25 | Conditionals & concession | 17 (2) | 4 | 自事 |
 | ✅ | **Checkpoint test: lessons 21–25** | | | |
 
-Totals: 1052 words, 134 grammar points, 120 kanji.
+Totals: 1027 words, 134 grammar points, 120 kanji.
 
 ## Lesson 1 — Introductions
 
 **Can-do:** Introduce yourself: name, country, job, age.
 
-**Vocabulary:** 41 words in 4 parts
+**Vocabulary:** 37 words in 4 parts
 
 **Grammar:**
 
@@ -104,7 +104,7 @@ Totals: 1052 words, 134 grammar points, 120 kanji.
 
 **Can-do:** Tell the time and describe your daily schedule.
 
-**Vocabulary:** 60 words in 5 parts
+**Vocabulary:** 56 words in 5 parts
 
 **Grammar:**
 
@@ -138,7 +138,7 @@ Totals: 1052 words, 134 grammar points, 120 kanji.
 
 **Can-do:** Talk about what you do and invite someone.
 
-**Vocabulary:** 55 words in 5 parts
+**Vocabulary:** 51 words in 5 parts
 
 **Grammar:**
 
@@ -206,7 +206,7 @@ Totals: 1052 words, 134 grammar points, 120 kanji.
 
 **Can-do:** Say where people and things are located.
 
-**Vocabulary:** 49 words in 5 parts
+**Vocabulary:** 48 words in 4 parts
 
 **Grammar:**
 
@@ -238,7 +238,7 @@ Totals: 1052 words, 134 grammar points, 120 kanji.
 
 **Can-do:** Talk about the past and compare things.
 
-**Vocabulary:** 53 words in 5 parts
+**Vocabulary:** 51 words in 5 parts
 
 **Grammar:**
 
@@ -254,7 +254,7 @@ Totals: 1052 words, 134 grammar points, 120 kanji.
 
 **Can-do:** Say what you want and the purpose of going somewhere.
 
-**Vocabulary:** 33 words in 3 parts
+**Vocabulary:** 31 words in 3 parts
 
 **Grammar:**
 
@@ -270,7 +270,7 @@ Totals: 1052 words, 134 grammar points, 120 kanji.
 
 **Can-do:** Make requests, offer help, describe ongoing actions.
 
-**Vocabulary:** 46 words in 4 parts
+**Vocabulary:** 45 words in 4 parts
 
 **Grammar:**
 
@@ -287,7 +287,7 @@ Totals: 1052 words, 134 grammar points, 120 kanji.
 
 **Can-do:** Ask permission, state rules, talk about your situation.
 
-**Vocabulary:** 24 words in 2 parts
+**Vocabulary:** 23 words in 2 parts
 
 **Grammar:**
 
@@ -302,7 +302,7 @@ Totals: 1052 words, 134 grammar points, 120 kanji.
 
 **Can-do:** Describe a sequence of actions and describe people.
 
-**Vocabulary:** 58 words in 5 parts
+**Vocabulary:** 57 words in 5 parts
 
 **Grammar:**
 
@@ -383,7 +383,7 @@ Totals: 1052 words, 134 grammar points, 120 kanji.
 
 **Can-do:** Give opinions and report what someone said.
 
-**Vocabulary:** 51 words in 5 parts
+**Vocabulary:** 50 words in 5 parts
 
 **Grammar:**
 
@@ -401,7 +401,7 @@ Totals: 1052 words, 134 grammar points, 120 kanji.
 
 **Can-do:** Describe people and things with whole clauses.
 
-**Vocabulary:** 31 words in 3 parts
+**Vocabulary:** 30 words in 3 parts
 
 **Grammar:**
 
@@ -415,7 +415,7 @@ Totals: 1052 words, 134 grammar points, 120 kanji.
 
 **Can-do:** Say when something happens and what happens if…
 
-**Vocabulary:** 28 words in 3 parts
+**Vocabulary:** 25 words in 3 parts
 
 **Grammar:**
 

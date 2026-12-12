@@ -1,0 +1,193 @@
+{
+ "lesson": 25,
+ "parts": 2,
+ "words": [
+  {
+   "id": "n5-l25-v1",
+   "part": 1,
+   "kanji": "考えます",
+   "kana": "かんがえます",
+   "romaji": "kangaemasu",
+   "meaning": "to think (about, of); to think over; to ponder",
+   "type": "verb",
+   "meaningSource": "jmdict",
+   "jmdict": "1281020"
+  },
+  {
+   "id": "n5-l25-v2",
+   "part": 1,
+   "kanji": "着きます",
+   "kana": "つきます",
+   "romaji": "tsukimasu",
+   "meaning": "to arrive at; to reach",
+   "type": "verb",
+   "meaningSource": "jmdict",
+   "jmdict": "1422970"
+  },
+  {
+   "id": "n5-l25-v3",
+   "part": 1,
+   "kanji": "取ります［年を～］",
+   "kana": "とります［としを～］",
+   "romaji": "torimasu [toshiwo~]",
+   "meaning": "to grow old (年を取る)",
+   "type": "verb",
+   "meaningSource": "own",
+   "jmdict": null
+  },
+  {
+   "id": "n5-l25-v4",
+   "part": 1,
+   "kanji": "足ります",
+   "kana": "たります",
+   "romaji": "tarimasu",
+   "meaning": "to be sufficient; to be enough",
+   "type": "verb",
+   "meaningSource": "jmdict",
+   "jmdict": "1404740"
+  },
+  {
+   "id": "n5-l25-v5",
+   "part": 1,
+   "kanji": "田舎",
+   "kana": "いなか",
+   "romaji": "inaka",
+   "meaning": "rural area; countryside; the sticks",
+   "type": "noun",
+   "meaningSource": "jmdict",
+   "jmdict": "1442750"
+  },
+  {
+   "id": "n5-l25-v6",
+   "part": 1,
+   "kanji": null,
+   "kana": "チャンス",
+   "romaji": "chansu",
+   "meaning": "chance; opportunity",
+   "type": "noun",
+   "meaningSource": "jmdict",
+   "jmdict": "1078040"
+  },
+  {
+   "id": "n5-l25-v7",
+   "part": 1,
+   "kanji": "億",
+   "kana": "おく",
+   "romaji": "oku",
+   "meaning": "hundred million; 100,000,000; 10^8",
+   "type": "num",
+   "meaningSource": "jmdict",
+   "jmdict": "1182620"
+  },
+  {
+   "id": "n5-l25-v8",
+   "part": 1,
+   "kanji": null,
+   "kana": "もし［～たら］",
+   "romaji": "moshi [~tara]",
+   "meaning": "if; in case; supposing",
+   "type": "adverb",
+   "meaningSource": "jmdict",
+   "jmdict": "1012500"
+  },
+  {
+   "id": "n5-l25-v9",
+   "part": 1,
+   "kanji": "意味",
+   "kana": "いみ",
+   "romaji": "imi",
+   "meaning": "meaning; significance; sense",
+   "type": "verb",
+   "meaningSource": "jmdict",
+   "jmdict": "1156800"
+  },
+  {
+   "id": "n5-l25-v10",
+   "part": 2,
+   "kanji": null,
+   "kana": "もしもし",
+   "romaji": "moshimoshi",
+   "meaning": "hello (e.g. on phone)",
+   "type": "interjection",
+   "meaningSource": "jmdict",
+   "jmdict": "1012550"
+  },
+  {
+   "id": "n5-l25-v11",
+   "part": 2,
+   "kanji": "転勤",
+   "kana": "てんきん",
+   "romaji": "tenkin",
+   "meaning": "job transfer; job relocation; intra-company transfer",
+   "type": "verb",
+   "meaningSource": "jmdict",
+   "jmdict": "1441120"
+  },
+  {
+   "id": "n5-l25-v12",
+   "part": 2,
+   "kanji": null,
+   "kana": "こと",
+   "romaji": "koto",
+   "meaning": "thing; matter",
+   "type": "noun",
+   "meaningSource": "jmdict",
+   "jmdict": "1313580"
+  },
+  {
+   "id": "n5-l25-v13",
+   "part": 2,
+   "kanji": "暇",
+   "kana": "ひま",
+   "romaji": "hima",
+   "meaning": "spare time; free time; leisure",
+   "type": "noun",
+   "meaningSource": "jmdict",
+   "jmdict": "1577280"
+  },
+  {
+   "id": "n5-l25-v14",
+   "part": 2,
+   "kanji": "［いろいろ］お世話に なりました。",
+   "kana": "［いろいろ］おせわに なりました。",
+   "romaji": "[iroiro] osewani narimashita.",
+   "meaning": "Thank you for everything (you did for me).",
+   "type": "phrase",
+   "meaningSource": "own",
+   "jmdict": null
+  },
+  {
+   "id": "n5-l25-v15",
+   "part": 2,
+   "kanji": "頑張ります",
+   "kana": "がんばります",
+   "romaji": "ganbarimasu",
+   "meaning": "to persevere; to persist; to keep at it",
+   "type": "verb",
+   "meaningSource": "jmdict",
+   "jmdict": "1217700"
+  },
+  {
+   "id": "n5-l25-v16",
+   "part": 2,
+   "kanji": "どうぞ お元気で。",
+   "kana": "どうぞ おげんきで。",
+   "romaji": "dōzo ogenkide.",
+   "meaning": "Take care. / All the best.",
+   "type": "phrase",
+   "meaningSource": "own",
+   "jmdict": null
+  },
+  {
+   "id": "n5-l25-v17",
+   "part": 2,
+   "kanji": null,
+   "kana": "ベトナム",
+   "romaji": "betonamu",
+   "meaning": "Vietnam",
+   "type": "noun",
+   "meaningSource": "jmdict",
+   "jmdict": "1119720"
+  }
+ ]
+}

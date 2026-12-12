@@ -1,0 +1,248 @@
+{
+ "lesson": 20,
+ "parts": 2,
+ "words": [
+  {
+   "id": "n5-l20-v1",
+   "part": 1,
+   "kanji": "要ります［ビザが～］",
+   "kana": "いります［ビザが～］",
+   "romaji": "irimasu [bizaga~]",
+   "meaning": "to be needed; to be necessary; to be required",
+   "type": "verb",
+   "meaningSource": "jmdict",
+   "jmdict": "1546640"
+  },
+  {
+   "id": "n5-l20-v2",
+   "part": 1,
+   "kanji": "調べます",
+   "kana": "しらべます",
+   "romaji": "shirabemasu",
+   "meaning": "to examine; to look up; to investigate",
+   "type": "verb",
+   "meaningSource": "jmdict",
+   "jmdict": "1429060"
+  },
+  {
+   "id": "n5-l20-v3",
+   "part": 1,
+   "kanji": "修理します",
+   "kana": "しゅうりします",
+   "romaji": "shūrishimasu",
+   "meaning": "to repair",
+   "type": "verb",
+   "meaningSource": "own",
+   "jmdict": null
+  },
+  {
+   "id": "n5-l20-v4",
+   "part": 1,
+   "kanji": "僕",
+   "kana": "ぼく",
+   "romaji": "boku",
+   "meaning": "I; me",
+   "type": "pronoun",
+   "meaningSource": "jmdict",
+   "jmdict": "1521400"
+  },
+  {
+   "id": "n5-l20-v5",
+   "part": 1,
+   "kanji": "君",
+   "kana": "きみ",
+   "romaji": "kimi",
+   "meaning": "you; buddy; pal",
+   "type": "pronoun",
+   "meaningSource": "jmdict",
+   "jmdict": "1247250"
+  },
+  {
+   "id": "n5-l20-v6",
+   "part": 1,
+   "kanji": "～君",
+   "kana": "～くん",
+   "romaji": "~kun",
+   "meaning": "Mr; master; boy",
+   "type": "suffix",
+   "meaningSource": "jmdict",
+   "jmdict": "1247260"
+  },
+  {
+   "id": "n5-l20-v7",
+   "part": 1,
+   "kanji": null,
+   "kana": "うん",
+   "romaji": "un",
+   "meaning": "yes; yeah; uh huh",
+   "type": "interjection",
+   "meaningSource": "jmdict",
+   "jmdict": "1001090"
+  },
+  {
+   "id": "n5-l20-v8",
+   "part": 1,
+   "kanji": null,
+   "kana": "ううん",
+   "romaji": "uun",
+   "meaning": "nuh-uh; no",
+   "type": "interjection",
+   "meaningSource": "jmdict",
+   "jmdict": "2002400"
+  },
+  {
+   "id": "n5-l20-v9",
+   "part": 1,
+   "kanji": null,
+   "kana": "ことば",
+   "romaji": "kotoba",
+   "meaning": "language; dialect",
+   "type": "noun",
+   "meaningSource": "jmdict",
+   "jmdict": "1264540"
+  },
+  {
+   "id": "n5-l20-v10",
+   "part": 1,
+   "kanji": "着物",
+   "kana": "きもの",
+   "romaji": "kimono",
+   "meaning": "kimono; Japanese traditional clothing (esp. full-length)",
+   "type": "noun",
+   "meaningSource": "jmdict",
+   "jmdict": "1423240"
+  },
+  {
+   "id": "n5-l20-v11",
+   "part": 1,
+   "kanji": null,
+   "kana": "ビザ",
+   "romaji": "biza",
+   "meaning": "visa",
+   "type": "noun",
+   "meaningSource": "jmdict",
+   "jmdict": "1104720"
+  },
+  {
+   "id": "n5-l20-v12",
+   "part": 2,
+   "kanji": "初め",
+   "kana": "はじめ",
+   "romaji": "hajime",
+   "meaning": "beginning; start; outset",
+   "type": "adverb",
+   "meaningSource": "jmdict",
+   "jmdict": "1342540"
+  },
+  {
+   "id": "n5-l20-v13",
+   "part": 2,
+   "kanji": "終わり",
+   "kana": "おわり",
+   "romaji": "owari",
+   "meaning": "end; ending; close",
+   "type": "noun",
+   "meaningSource": "jmdict",
+   "jmdict": "1589590"
+  },
+  {
+   "id": "n5-l20-v14",
+   "part": 2,
+   "kanji": null,
+   "kana": "こっち",
+   "romaji": "kotchi",
+   "meaning": "this way; this direction",
+   "type": "pronoun",
+   "meaningSource": "jmdict",
+   "jmdict": "1004500"
+  },
+  {
+   "id": "n5-l20-v15",
+   "part": 2,
+   "kanji": null,
+   "kana": "そっち",
+   "romaji": "sotchi",
+   "meaning": "that way; that direction",
+   "type": "pronoun",
+   "meaningSource": "jmdict",
+   "jmdict": "1006780"
+  },
+  {
+   "id": "n5-l20-v16",
+   "part": 2,
+   "kanji": null,
+   "kana": "あっち",
+   "romaji": "atchi",
+   "meaning": "that way; that direction; over there",
+   "type": "pronoun",
+   "meaningSource": "jmdict",
+   "jmdict": "1483185"
+  },
+  {
+   "id": "n5-l20-v17",
+   "part": 2,
+   "kanji": null,
+   "kana": "どっち",
+   "romaji": "dotchi",
+   "meaning": "which way; which direction; where",
+   "type": "pronoun",
+   "meaningSource": "jmdict",
+   "jmdict": "1189360"
+  },
+  {
+   "id": "n5-l20-v18",
+   "part": 2,
+   "kanji": null,
+   "kana": "みんなで",
+   "romaji": "minnade",
+   "meaning": "all together; everyone together",
+   "type": "adverb",
+   "meaningSource": "own",
+   "jmdict": null
+  },
+  {
+   "id": "n5-l20-v19",
+   "part": 2,
+   "kanji": null,
+   "kana": "～けど",
+   "romaji": "~kedo",
+   "meaning": "but; however; although",
+   "type": "conjunction",
+   "meaningSource": "jmdict",
+   "jmdict": "1004200"
+  },
+  {
+   "id": "n5-l20-v20",
+   "part": 2,
+   "kanji": null,
+   "kana": "おなかが いっぱいです",
+   "romaji": "onakaga ippaidesu",
+   "meaning": "I'm full.",
+   "type": "phrase",
+   "meaningSource": "own",
+   "jmdict": null
+  },
+  {
+   "id": "n5-l20-v21",
+   "part": 2,
+   "kanji": null,
+   "kana": "よかったら",
+   "romaji": "yokattara",
+   "meaning": "if you like",
+   "type": "phrase",
+   "meaningSource": "jmdict",
+   "jmdict": "1554530"
+  },
+  {
+   "id": "n5-l20-v22",
+   "part": 2,
+   "kanji": null,
+   "kana": "いろいろ",
+   "romaji": "iroiro",
+   "meaning": "various; a variety of; all sorts of",
+   "type": "na-adj",
+   "meaningSource": "jmdict",
+   "jmdict": "1587850"
+  }
+ ]
+}

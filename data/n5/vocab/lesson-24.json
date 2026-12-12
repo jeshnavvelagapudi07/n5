@@ -1,0 +1,204 @@
+{
+ "lesson": 24,
+ "parts": 2,
+ "words": [
+  {
+   "id": "n5-l24-v1",
+   "part": 1,
+   "kanji": null,
+   "kana": "くれます",
+   "romaji": "kuremasu",
+   "meaning": "to give; to let (one) have",
+   "type": "verb",
+   "meaningSource": "jmdict",
+   "jmdict": "1269130"
+  },
+  {
+   "id": "n5-l24-v2",
+   "part": 1,
+   "kanji": "直します",
+   "kana": "なおします",
+   "romaji": "naoshimasu",
+   "meaning": "to repair; to mend; to fix",
+   "type": "verb",
+   "meaningSource": "jmdict",
+   "jmdict": "1599390"
+  },
+  {
+   "id": "n5-l24-v3",
+   "part": 1,
+   "kanji": "連れて 行きます",
+   "kana": "つれて いきます",
+   "romaji": "tsurete ikimasu",
+   "meaning": "to take (someone to a place); to take (someone) with one; to take along",
+   "type": "verb",
+   "meaningSource": "jmdict",
+   "jmdict": "1598220"
+  },
+  {
+   "id": "n5-l24-v4",
+   "part": 1,
+   "kanji": "連れて 来ます",
+   "kana": "つれて きます",
+   "romaji": "tsurete kimasu",
+   "meaning": "to bring someone along",
+   "type": "verb",
+   "meaningSource": "jmdict",
+   "jmdict": "1610460"
+  },
+  {
+   "id": "n5-l24-v5",
+   "part": 1,
+   "kanji": "送ります［人を～］",
+   "kana": "おくります［ひとを～］",
+   "romaji": "okurimasu [hitowo~]",
+   "meaning": "to see (someone) off; to escort; to accompany",
+   "type": "verb",
+   "meaningSource": "jmdict",
+   "jmdict": "1402730"
+  },
+  {
+   "id": "n5-l24-v6",
+   "part": 1,
+   "kanji": "紹介します",
+   "kana": "しょうかいします",
+   "romaji": "shōkaishimasu",
+   "meaning": "to introduce",
+   "type": "verb",
+   "meaningSource": "own",
+   "jmdict": null
+  },
+  {
+   "id": "n5-l24-v7",
+   "part": 1,
+   "kanji": "案内します",
+   "kana": "あんないします",
+   "romaji": "annaishimasu",
+   "meaning": "to show around; to guide",
+   "type": "verb",
+   "meaningSource": "own",
+   "jmdict": null
+  },
+  {
+   "id": "n5-l24-v8",
+   "part": 1,
+   "kanji": "説明します",
+   "kana": "せつめいします",
+   "romaji": "setsumeishimasu",
+   "meaning": "to explain",
+   "type": "verb",
+   "meaningSource": "own",
+   "jmdict": null
+  },
+  {
+   "id": "n5-l24-v9",
+   "part": 1,
+   "kanji": null,
+   "kana": "おじいさん／おじいちゃん",
+   "romaji": "ojiisan/ojiichan",
+   "meaning": "male senior-citizen; old man",
+   "type": "noun",
+   "meaningSource": "jmdict",
+   "jmdict": "1002320"
+  },
+  {
+   "id": "n5-l24-v10",
+   "part": 2,
+   "kanji": null,
+   "kana": "おばあさん／おばあちゃん",
+   "romaji": "obāsan/obāchan",
+   "meaning": "old woman; female senior citizen",
+   "type": "noun",
+   "meaningSource": "jmdict",
+   "jmdict": "1002330"
+  },
+  {
+   "id": "n5-l24-v11",
+   "part": 2,
+   "kanji": "準備",
+   "kana": "じゅんび",
+   "romaji": "junbi",
+   "meaning": "preparation; arrangements; getting ready",
+   "type": "verb",
+   "meaningSource": "jmdict",
+   "jmdict": "1341670"
+  },
+  {
+   "id": "n5-l24-v12",
+   "part": 2,
+   "kanji": "引っ越し",
+   "kana": "ひっこし",
+   "romaji": "hikkoshi",
+   "meaning": "moving (dwelling, office, etc.); changing residence",
+   "type": "verb",
+   "meaningSource": "jmdict",
+   "jmdict": "1601880"
+  },
+  {
+   "id": "n5-l24-v13",
+   "part": 2,
+   "kanji": "［お］菓子",
+   "kana": "［お］かし",
+   "romaji": "[o] kashi",
+   "meaning": "confectionery; sweets; candy",
+   "type": "noun",
+   "meaningSource": "jmdict",
+   "jmdict": "1195670"
+  },
+  {
+   "id": "n5-l24-v14",
+   "part": 2,
+   "kanji": null,
+   "kana": "ホームステイ",
+   "romaji": "hōmusutei",
+   "meaning": "homestay",
+   "type": "noun",
+   "meaningSource": "jmdict",
+   "jmdict": "1121880"
+  },
+  {
+   "id": "n5-l24-v15",
+   "part": 2,
+   "kanji": "全部",
+   "kana": "ぜんぶ",
+   "romaji": "zenbu",
+   "meaning": "all; entire; whole",
+   "type": "adverb",
+   "meaningSource": "jmdict",
+   "jmdict": "1396130"
+  },
+  {
+   "id": "n5-l24-v16",
+   "part": 2,
+   "kanji": "自分で",
+   "kana": "じぶんで",
+   "romaji": "jibunde",
+   "meaning": "by myself; in person; by oneself",
+   "type": "phrase",
+   "meaningSource": "jmdict",
+   "jmdict": "2830519"
+  },
+  {
+   "id": "n5-l24-v17",
+   "part": 2,
+   "kanji": null,
+   "kana": "ほかに",
+   "romaji": "hokani",
+   "meaning": "else; in addition; besides",
+   "type": "adverb",
+   "meaningSource": "jmdict",
+   "jmdict": "1203280"
+  },
+  {
+   "id": "n5-l24-v18",
+   "part": 2,
+   "kanji": "母の 日",
+   "kana": "ははの ひ",
+   "romaji": "hahano hi",
+   "meaning": "Mother's Day (2nd Sunday of May)",
+   "type": "phrase",
+   "meaningSource": "jmdict",
+   "jmdict": "1515000"
+  }
+ ]
+}

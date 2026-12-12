@@ -1,0 +1,292 @@
+{
+ "lesson": 19,
+ "parts": 3,
+ "words": [
+  {
+   "id": "n5-l19-v1",
+   "part": 1,
+   "kanji": "登ります、上ります",
+   "kana": "のぼります",
+   "romaji": "noborimasu",
+   "meaning": "to ascend; to go up; to climb",
+   "type": "verb",
+   "meaningSource": "jmdict",
+   "jmdict": "1352570"
+  },
+  {
+   "id": "n5-l19-v2",
+   "part": 1,
+   "kanji": "泊まります［ホテルに～］",
+   "kana": "とまります［ホテルに～］",
+   "romaji": "tomarimasu [hoteruni~]",
+   "meaning": "to stay at (e.g. hotel)",
+   "type": "verb",
+   "meaningSource": "jmdict",
+   "jmdict": "1474850"
+  },
+  {
+   "id": "n5-l19-v3",
+   "part": 1,
+   "kanji": "掃除します",
+   "kana": "そうじします",
+   "romaji": "sōjishimasu",
+   "meaning": "to clean (a room)",
+   "type": "verb",
+   "meaningSource": "own",
+   "jmdict": null
+  },
+  {
+   "id": "n5-l19-v4",
+   "part": 1,
+   "kanji": "洗濯します",
+   "kana": "せんたくします",
+   "romaji": "sentakushimasu",
+   "meaning": "to do the laundry",
+   "type": "verb",
+   "meaningSource": "own",
+   "jmdict": null
+  },
+  {
+   "id": "n5-l19-v5",
+   "part": 1,
+   "kanji": null,
+   "kana": "なります",
+   "romaji": "narimasu",
+   "meaning": "to become; to get; to grow",
+   "type": "verb",
+   "meaningSource": "jmdict",
+   "jmdict": "1375610"
+  },
+  {
+   "id": "n5-l19-v6",
+   "part": 1,
+   "kanji": "眠い",
+   "kana": "ねむい",
+   "romaji": "nemui",
+   "meaning": "sleepy; drowsy; somnolent",
+   "type": "i-adj",
+   "meaningSource": "jmdict",
+   "jmdict": "1529330"
+  },
+  {
+   "id": "n5-l19-v7",
+   "part": 1,
+   "kanji": "強い",
+   "kana": "つよい",
+   "romaji": "tsuyoi",
+   "meaning": "strong; potent; competent",
+   "type": "i-adj",
+   "meaningSource": "jmdict",
+   "jmdict": "1236070"
+  },
+  {
+   "id": "n5-l19-v8",
+   "part": 1,
+   "kanji": "弱い",
+   "kana": "よわい",
+   "romaji": "yowai",
+   "meaning": "weak; frail; delicate",
+   "type": "i-adj",
+   "meaningSource": "jmdict",
+   "jmdict": "1324520"
+  },
+  {
+   "id": "n5-l19-v9",
+   "part": 1,
+   "kanji": "練習",
+   "kana": "れんしゅう",
+   "romaji": "renshū",
+   "meaning": "practice; training; drill",
+   "type": "verb",
+   "meaningSource": "jmdict",
+   "jmdict": "1559160"
+  },
+  {
+   "id": "n5-l19-v10",
+   "part": 2,
+   "kanji": null,
+   "kana": "ゴルフ",
+   "romaji": "gorufu",
+   "meaning": "golf",
+   "type": "noun",
+   "meaningSource": "jmdict",
+   "jmdict": "1054620"
+  },
+  {
+   "id": "n5-l19-v11",
+   "part": 2,
+   "kanji": "相撲",
+   "kana": "すもう",
+   "romaji": "sumou",
+   "meaning": "sumo (wrestling)",
+   "type": "noun",
+   "meaningSource": "jmdict",
+   "jmdict": "1401360"
+  },
+  {
+   "id": "n5-l19-v12",
+   "part": 2,
+   "kanji": "お茶",
+   "kana": "おちゃ",
+   "romaji": "ocha",
+   "meaning": "tea ceremony",
+   "type": "noun",
+   "meaningSource": "jmdict",
+   "jmdict": "1002430"
+  },
+  {
+   "id": "n5-l19-v13",
+   "part": 2,
+   "kanji": "日",
+   "kana": "ひ",
+   "romaji": "hi",
+   "meaning": "day; days",
+   "type": "noun",
+   "meaningSource": "jmdict",
+   "jmdict": "1463770"
+  },
+  {
+   "id": "n5-l19-v14",
+   "part": 2,
+   "kanji": "調子",
+   "kana": "ちょうし",
+   "romaji": "chōshi",
+   "meaning": "condition; state of health; shape",
+   "type": "noun",
+   "meaningSource": "jmdict",
+   "jmdict": "1429170"
+  },
+  {
+   "id": "n5-l19-v15",
+   "part": 2,
+   "kanji": "一度",
+   "kana": "いちど",
+   "romaji": "ichido",
+   "meaning": "once; one time; on one occasion",
+   "type": "adverb",
+   "meaningSource": "jmdict",
+   "jmdict": "1576250"
+  },
+  {
+   "id": "n5-l19-v16",
+   "part": 2,
+   "kanji": "一度も",
+   "kana": "いちども",
+   "romaji": "ichidomo",
+   "meaning": "(not) even once; (not) ever",
+   "type": "phrase",
+   "meaningSource": "jmdict",
+   "jmdict": "2266600"
+  },
+  {
+   "id": "n5-l19-v17",
+   "part": 2,
+   "kanji": null,
+   "kana": "だんだん",
+   "romaji": "dandan",
+   "meaning": "gradually; by degrees; little by little",
+   "type": "adverb",
+   "meaningSource": "jmdict",
+   "jmdict": "1597350"
+  },
+  {
+   "id": "n5-l19-v18",
+   "part": 2,
+   "kanji": null,
+   "kana": "もうすぐ",
+   "romaji": "mōsugu",
+   "meaning": "soon; shortly; before long",
+   "type": "adverb",
+   "meaningSource": "jmdict",
+   "jmdict": "2015610"
+  },
+  {
+   "id": "n5-l19-v19",
+   "part": 3,
+   "kanji": null,
+   "kana": "おかげさまで",
+   "romaji": "okagesamade",
+   "meaning": "thankfully; fortunately; luckily",
+   "type": "phrase",
+   "meaningSource": "jmdict",
+   "jmdict": "1270220"
+  },
+  {
+   "id": "n5-l19-v20",
+   "part": 3,
+   "kanji": null,
+   "kana": "でも",
+   "romaji": "demo",
+   "meaning": "but; however; though",
+   "type": "conjunction",
+   "meaningSource": "jmdict",
+   "jmdict": "1008460"
+  },
+  {
+   "id": "n5-l19-v21",
+   "part": 3,
+   "kanji": "乾杯",
+   "kana": "かんぱい",
+   "romaji": "kanpai",
+   "meaning": "cheers; bottoms-up; prosit",
+   "type": "interjection",
+   "meaningSource": "jmdict",
+   "jmdict": "1590950"
+  },
+  {
+   "id": "n5-l19-v22",
+   "part": 3,
+   "kanji": null,
+   "kana": "ダイエット",
+   "romaji": "daietto",
+   "meaning": "diet; dieting",
+   "type": "verb",
+   "meaningSource": "jmdict",
+   "jmdict": "1076730"
+  },
+  {
+   "id": "n5-l19-v23",
+   "part": 3,
+   "kanji": "無理［な］",
+   "kana": "むり［な］",
+   "romaji": "muri [na]",
+   "meaning": "impossible",
+   "type": "na-adj",
+   "meaningSource": "jmdict",
+   "jmdict": "1530970"
+  },
+  {
+   "id": "n5-l19-v24",
+   "part": 3,
+   "kanji": "体に いい",
+   "kana": "からだに いい",
+   "romaji": "karadani ii",
+   "meaning": "good for the body; good for the health",
+   "type": "phrase",
+   "meaningSource": "jmdict",
+   "jmdict": "2864377"
+  },
+  {
+   "id": "n5-l19-v25",
+   "part": 3,
+   "kanji": "東京スカイツリー",
+   "kana": "とうきょうスカイツリー",
+   "romaji": "tōkyōsukaitsurii",
+   "meaning": "Tokyo Skytree (broadcasting and observation tower in Sumida, Tokyo)",
+   "type": "noun",
+   "meaningSource": "jmdict",
+   "jmdict": "2685640"
+  },
+  {
+   "id": "n5-l19-v26",
+   "part": 3,
+   "kanji": "葛飾北斎",
+   "kana": "かつしかほくさい",
+   "romaji": "katsushikahokusai",
+   "meaning": "Katsushika Hokusai (ukiyo-e artist)",
+   "type": "name",
+   "meaningSource": "own",
+   "jmdict": null
+  }
+ ]
+}

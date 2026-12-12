@@ -1,0 +1,259 @@
+{
+ "lesson": 15,
+ "parts": 2,
+ "words": [
+  {
+   "id": "n5-l15-v1",
+   "part": 1,
+   "kanji": "置きます",
+   "kana": "おきます",
+   "romaji": "okimasu",
+   "meaning": "to put; to place",
+   "type": "verb",
+   "meaningSource": "jmdict",
+   "jmdict": "1421850"
+  },
+  {
+   "id": "n5-l15-v2",
+   "part": 1,
+   "kanji": "作ります、造ります",
+   "kana": "つくります",
+   "romaji": "tsukurimasu",
+   "meaning": "to make; to produce; to manufacture",
+   "type": "verb",
+   "meaningSource": "jmdict",
+   "jmdict": "1597890"
+  },
+  {
+   "id": "n5-l15-v3",
+   "part": 1,
+   "kanji": "売ります",
+   "kana": "うります",
+   "romaji": "urimasu",
+   "meaning": "to sell",
+   "type": "verb",
+   "meaningSource": "jmdict",
+   "jmdict": "1473950"
+  },
+  {
+   "id": "n5-l15-v4",
+   "part": 1,
+   "kanji": "知ります",
+   "kana": "しります",
+   "romaji": "shirimasu",
+   "meaning": "to get acquainted with (a person); to get to know",
+   "type": "verb",
+   "meaningSource": "jmdict",
+   "jmdict": "1420470"
+  },
+  {
+   "id": "n5-l15-v5",
+   "part": 1,
+   "kanji": "住みます",
+   "kana": "すみます",
+   "romaji": "sumimasu",
+   "meaning": "to live (of humans); to reside; to inhabit",
+   "type": "verb",
+   "meaningSource": "jmdict",
+   "jmdict": "1334040"
+  },
+  {
+   "id": "n5-l15-v6",
+   "part": 1,
+   "kanji": "研究します",
+   "kana": "けんきゅうします",
+   "romaji": "kenkyūshimasu",
+   "meaning": "to do research",
+   "type": "verb",
+   "meaningSource": "own",
+   "jmdict": null
+  },
+  {
+   "id": "n5-l15-v7",
+   "part": 1,
+   "kanji": "資料",
+   "kana": "しりょう",
+   "romaji": "shiryō",
+   "meaning": "material; materials; data",
+   "type": "noun",
+   "meaningSource": "jmdict",
+   "jmdict": "1312820"
+  },
+  {
+   "id": "n5-l15-v8",
+   "part": 1,
+   "kanji": null,
+   "kana": "カタログ",
+   "romaji": "katarogu",
+   "meaning": "catalog; catalogue",
+   "type": "noun",
+   "meaningSource": "jmdict",
+   "jmdict": "1037560"
+  },
+  {
+   "id": "n5-l15-v9",
+   "part": 1,
+   "kanji": "時刻表",
+   "kana": "じこくひょう",
+   "romaji": "jikokuhyō",
+   "meaning": "timetable; schedule",
+   "type": "noun",
+   "meaningSource": "jmdict",
+   "jmdict": "1316230"
+  },
+  {
+   "id": "n5-l15-v10",
+   "part": 1,
+   "kanji": "服",
+   "kana": "ふく",
+   "romaji": "fuku",
+   "meaning": "clothes (esp. Western clothes); clothing; dress",
+   "type": "noun",
+   "meaningSource": "jmdict",
+   "jmdict": "1500940"
+  },
+  {
+   "id": "n5-l15-v11",
+   "part": 1,
+   "kanji": "製品",
+   "kana": "せいひん",
+   "romaji": "seihin",
+   "meaning": "manufactured goods; finished goods; product",
+   "type": "noun",
+   "meaningSource": "jmdict",
+   "jmdict": "1380760"
+  },
+  {
+   "id": "n5-l15-v12",
+   "part": 1,
+   "kanji": null,
+   "kana": "ソフト",
+   "romaji": "sofuto",
+   "meaning": "software",
+   "type": "noun",
+   "meaningSource": "jmdict",
+   "jmdict": "1075500"
+  },
+  {
+   "id": "n5-l15-v13",
+   "part": 2,
+   "kanji": "電子辞書",
+   "kana": "でんしじしょ",
+   "romaji": "denshijisho",
+   "meaning": "(portable) electronic dictionary; pocket electronic dictionary; PED",
+   "type": "noun",
+   "meaningSource": "jmdict",
+   "jmdict": "1443460"
+  },
+  {
+   "id": "n5-l15-v14",
+   "part": 2,
+   "kanji": "経済",
+   "kana": "けいざい",
+   "romaji": "keizai",
+   "meaning": "economy; economics",
+   "type": "noun",
+   "meaningSource": "jmdict",
+   "jmdict": "1251320"
+  },
+  {
+   "id": "n5-l15-v15",
+   "part": 2,
+   "kanji": "市役所",
+   "kana": "しやくしょ",
+   "romaji": "shiyakusho",
+   "meaning": "municipal office; council; city hall",
+   "type": "noun",
+   "meaningSource": "jmdict",
+   "jmdict": "1308760"
+  },
+  {
+   "id": "n5-l15-v16",
+   "part": 2,
+   "kanji": "高校",
+   "kana": "こうこう",
+   "romaji": "kōkō",
+   "meaning": "senior high school; high school",
+   "type": "noun",
+   "meaningSource": "jmdict",
+   "jmdict": "1283500"
+  },
+  {
+   "id": "n5-l15-v17",
+   "part": 2,
+   "kanji": "歯医者",
+   "kana": "はいしゃ",
+   "romaji": "haisha",
+   "meaning": "dentist",
+   "type": "noun",
+   "meaningSource": "jmdict",
+   "jmdict": "1313080"
+  },
+  {
+   "id": "n5-l15-v18",
+   "part": 2,
+   "kanji": "独身",
+   "kana": "どくしん",
+   "romaji": "dokushin",
+   "meaning": "unmarried; single",
+   "type": "noun",
+   "meaningSource": "jmdict",
+   "jmdict": "1455850"
+  },
+  {
+   "id": "n5-l15-v19",
+   "part": 2,
+   "kanji": null,
+   "kana": "すみません",
+   "romaji": "sumimasen",
+   "meaning": "excuse me; pardon me; I'm sorry",
+   "type": "phrase",
+   "meaningSource": "jmdict",
+   "jmdict": "1295060"
+  },
+  {
+   "id": "n5-l15-v20",
+   "part": 2,
+   "kanji": "皆さん",
+   "kana": "みなさん",
+   "romaji": "minasan",
+   "meaning": "all; everyone; everybody",
+   "type": "noun",
+   "meaningSource": "jmdict",
+   "jmdict": "1202170"
+  },
+  {
+   "id": "n5-l15-v21",
+   "part": 2,
+   "kanji": "思い出します",
+   "kana": "おもいだします",
+   "romaji": "omoidashimasu",
+   "meaning": "to recall; to remember; to recollect",
+   "type": "verb",
+   "meaningSource": "jmdict",
+   "jmdict": "1309260"
+  },
+  {
+   "id": "n5-l15-v22",
+   "part": 2,
+   "kanji": null,
+   "kana": "いらっしゃいます",
+   "romaji": "irasshaimasu",
+   "meaning": "to be; to come; to go (respectful form)",
+   "type": "verb",
+   "meaningSource": "own",
+   "jmdict": null
+  },
+  {
+   "id": "n5-l15-v23",
+   "part": 2,
+   "kanji": "日本橋",
+   "kana": "にっぽんばし",
+   "romaji": "nipponbashi",
+   "meaning": "Nihonbashi (district in Osaka)",
+   "type": "name",
+   "meaningSource": "own",
+   "jmdict": null
+  }
+ ]
+}
