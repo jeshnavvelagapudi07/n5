@@ -43,10 +43,12 @@ def post(model, body):
             if not err:
                 return d
             code, msg = err.get("code"), err.get("message", "")
-            if code == 429 and "per day" in msg.lower():
+            quota = ""
+            quota = " ".join(v.get("quotaId", "") for x in err.get("details", []) for v in x.get("violations", []))
+            if code == 429 and "PerDay" in quota:
                 sys.exit(f"Daily free-tier limit reached for {model}. Run again tomorrow; finished files are kept.\n{msg[:300]}")
             if code in (429, 500, 503, 0):
-                print(f"  {model}: {code} {msg[:120]!r} — retrying", flush=True)
+                print(f"  {model}: {code} {quota or msg[:120]!r} — retrying", flush=True)
                 time.sleep(21 if code == 429 else 5)
                 continue
             raise RuntimeError(f"{model}: {code} {msg[:300]}")
