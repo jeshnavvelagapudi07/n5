@@ -55,6 +55,7 @@
 .pic .pic-t { fill: #1c1a17; font-family: var(--font-jp); }
 .pic .pic-t.inv { fill: #fff; } .pic .pic-t.dim { fill: #8f8778; }
 .pic .pic-win { fill: #cfe3f7; }
+.pic .pic-shirt { stroke: #3a352e; stroke-width: 1.6; stroke-linejoin: round; } .pic .pic-shirt.white { fill: #fff; } .pic .pic-shirt.black { fill: #2b2926; } .pic .pic-shirt.blue { fill: #3d6fc4; } .pic .pic-shirt.red { fill: #d4432c; }
 .pic .pic-face, .pic .pic-tag, .pic .pic-page { fill: #fffdf8; stroke: #3a352e; stroke-width: 1.6; }
 .pic .pic-face.shadow { filter: drop-shadow(0 2px 2px rgba(0,0,0,.18)); }
 .pic .pic-rim { fill: #c8402a; }

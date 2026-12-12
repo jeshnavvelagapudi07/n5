@@ -120,6 +120,11 @@ function counted(n, icon) {
   return kids;
 }
 
+// A plain shirt in one colour.
+function shirt(color) {
+  return [s("path", { d: "M44 18 L52 14 Q60 22 68 14 L76 18 L92 30 L84 42 L76 36 L76 78 L44 78 L44 36 L36 42 L28 30 Z", class: `pic-shirt ${color}` })];
+}
+
 // A six-floor building with one floor marked, for "which floor" questions.
 function building(floor, floors = 6) {
   const kids = [], h = 11, x = 42, w = 40, base = 84;
@@ -196,6 +201,10 @@ const IDEA = {
   雪が降りましたから: [["cloud-with-snow"], ["snowflake"]], 風邪をひきましたから: [["face-with-thermometer"]], 国から母が来ましたから: [["airplane"], ["woman-standing-medium-light"]],
   頭が痛かったですから: [["face-with-head-bandage"]],
   駅の前のレストラン: [["station"], ["fork-and-knife-with-plate"]], 会社の食堂: [["office-building"], ["fork-and-knife-with-plate"]], 公園: [["national-park"]], うち: [["house"]],
+  電話をかけます: [["mobile-phone"]],
+  傘を電車に忘れましたから: [["closed-umbrella"], ["train"]], 古い傘が壊れましたから: [["closed-umbrella", "no"]], 安かったですから: [["yen-banknote"], ["down-arrow"]],
+  きれいでしたから: [["closed-umbrella"], ["sparkles"]],
+  温泉に入りました: [["hot-springs"]], 山に登りました: [["mountain"], ["person-walking-light"]], 海で泳ぎました: [["person-swimming-light"]], 買い物をしました: [["shopping-bags"]],
   部屋を掃除します: [["broom"]], 買い物に行きます: [["shopping-bags"]],
   約束を忘れましたから: [["spiral-calendar"], ["red-question-mark"]], 熱がありましたから: [["face-with-thermometer"]], 仕事が忙しかったですから: [["man-office-worker"], ["sweat-droplets"]],
   晴れ: [["sun"]], 雨: [["cloud-with-rain"]], 雪: [["cloud-with-snow"]], くもり: [["cloud"]],
@@ -223,6 +232,8 @@ export function picture(choice, ctx = {}) {
   const q = String(ctx.question || "").replace(/\s+/g, "");
   let m;
   if (IDEA[c]) return svg(...idea(IDEA[c]));
+  if ((m = c.match(/^(\d+)枚$/)) && /切符/.test(q)) return svg(...counted(num(m[1]), "ticket"));
+  if ((m = c.match(/^(白|黒|青|赤)いシャツ$/))) return svg(...shirt({ 白: "white", 黒: "black", 青: "blue", 赤: "red" }[m[1]]));
   if ((m = c.match(/^(\d+)時間$/)) && /何時間/.test(q)) return svg(...counted(num(m[1]), "hourglass-done"));
   if ((m = c.match(/^(\d+)人$/)) && /何人/.test(q)) return svg(...counted(num(m[1]), "man-standing-light"));
   if ((m = c.match(/^(\d+)階$/)) && num(m[1]) <= 6) return svg(...building(num(m[1])));
@@ -294,6 +305,10 @@ export function choicePanel(choices, question = "") {
 const M = "man-standing-light", F = "woman-standing-light", F2 = "woman-standing-medium-light";
 // me speaks (the arrow); other is who they speak to, with a short label; prop is the thing; mark is a small sign over me.
 const SCENES = [
+  [/人の 前を 通/, { place: "train", me: F, other: M, prop: "chair", at: "between" }],
+  [/会社の 人より 先に/, { place: "office-building", me: M, other: F, label: "会社の人", prop: "briefcase", at: "hand" }],
+  [/家を 出/, { place: "house", me: M, other: F2, label: "母", prop: "backpack", at: "hand" }],
+  [/本を 借り/, { place: "school", me: F, other: M, label: "友達", prop: "books", at: "between" }],
   [/朝、学校で 先生/, { place: "school", me: F, other: M, label: "先生", prop: "sun", at: "sky" }],
   [/友達の 家で 晩ご飯/, { place: "house", me: M, other: F2, label: "友達", prop: "fork-and-knife-with-plate", at: "between" }],
   [/電話を かけ/, { place: "house", me: F, other: null, prop: "mobile-phone", at: "hand" }],

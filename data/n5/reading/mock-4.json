@@ -1,0 +1,299 @@
+{
+ "set": "mock-4",
+ "uptoLesson": 25,
+ "passages": [
+  {
+   "id": "n5-mock4-r1",
+   "type": "text-grammar",
+   "title": "国の 友達への 手紙",
+   "text": [
+    "お元気ですか。わたしは 今 東京［１］ 日本語を 勉強して います。",
+    "学校は 家［２］ 歩いて 15分です。",
+    "クラスには いろいろな 国の 学生［３］ います。",
+    "日本語は 難しいですが、［４］。",
+    "夏休みに 会い［５］ 来て ください。"
+   ],
+   "kana": [
+    "おげんきですか。わたしは いま とうきょう［１］ にほんごを べんきょうして います。",
+    "がっこうは いえ［２］ あるいて じゅうごふんです。",
+    "クラスには いろいろな くにの がくせい［３］ います。",
+    "にほんごは むずかしいですが、［４］。",
+    "なつやすみに あい［５］ きて ください。"
+   ],
+   "en": [
+    "How are you? I'm studying Japanese in Tokyo now.",
+    "The school is a 15-minute walk from home.",
+    "There are students from many countries in my class.",
+    "Japanese is hard, but it's interesting.",
+    "Please come to see me in the summer holidays."
+   ],
+   "questions": [
+    {
+     "id": "n5-mock4-r1-q1",
+     "q": "［１］",
+     "choices": [
+      "を",
+      "へ",
+      "で",
+      "に"
+     ],
+     "answer": 2,
+     "why": "Place of an action: 東京で 勉強して います.",
+     "shuffled": true
+    },
+    {
+     "id": "n5-mock4-r1-q2",
+     "q": "［２］",
+     "choices": [
+      "まで",
+      "で",
+      "から",
+      "に"
+     ],
+     "answer": 2,
+     "why": "Distance from home: 家から.",
+     "shuffled": true
+    },
+    {
+     "id": "n5-mock4-r1-q3",
+     "q": "［３］",
+     "choices": [
+      "へ",
+      "で",
+      "が",
+      "を"
+     ],
+     "answer": 2,
+     "why": "Existence: 学生が います.",
+     "shuffled": true
+    },
+    {
+     "id": "n5-mock4-r1-q4",
+     "q": "［４］",
+     "choices": [
+      "簡単です",
+      "難しくないです",
+      "つまらないです",
+      "おもしろいです"
+     ],
+     "answer": 3,
+     "why": "が (but) contrasts: hard, but interesting.",
+     "shuffled": true
+    },
+    {
+     "id": "n5-mock4-r1-q5",
+     "q": "［５］",
+     "choices": [
+      "が",
+      "に",
+      "を",
+      "で"
+     ],
+     "answer": 1,
+     "why": "Purpose with 来ます: 会いに 来て ください.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n5-mock4-r2",
+   "type": "short",
+   "title": "店の お知らせ",
+   "text": [
+    "さくらパン",
+    "あしたから 1週間、店が 新しく なりますから、休みます。",
+    "来週の 土曜日から また 開きます。"
+   ],
+   "kana": [
+    "さくらパン",
+    "あしたから いっしゅうかん、みせが あたらしく なりますから、やすみます。",
+    "らいしゅうの どようびから また あきます。"
+   ],
+   "en": [
+    "Sakura Bakery",
+    "From tomorrow we will be closed for a week while the shop is renovated.",
+    "We open again from next Saturday."
+   ],
+   "questions": [
+    {
+     "id": "n5-mock4-r2-q1",
+     "q": "店は どうして 休みますか。",
+     "choices": [
+      "土曜日ですから",
+      "店の 人が 病気ですから",
+      "パンが ありませんから",
+      "店が 新しく なりますから"
+     ],
+     "answer": 3,
+     "why": "店が 新しく なりますから、休みます.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n5-mock4-r3",
+   "type": "short",
+   "title": "先生への メール",
+   "text": [
+    "鈴木先生",
+    "きょうは 頭が 痛いですから、学校を 休みます。",
+    "きのうの 宿題は 友達に 渡しました。",
+    "ワン"
+   ],
+   "kana": [
+    "すずきせんせい",
+    "きょうは あたまが いたいですから、がっこうを やすみます。",
+    "きのうの しゅくだいは ともだちに わたしました。",
+    "ワン"
+   ],
+   "en": [
+    "Dear Ms Suzuki,",
+    "I have a headache today, so I'll be absent from school.",
+    "I gave yesterday's homework to a friend.",
+    "Wang"
+   ],
+   "questions": [
+    {
+     "id": "n5-mock4-r3-q1",
+     "q": "ワンさんの 宿題は 今 どこに ありますか。",
+     "choices": [
+      "友達の ところ",
+      "先生の 机の 上",
+      "ワンさんの 家",
+      "学校の 図書館"
+     ],
+     "answer": 0,
+     "why": "宿題は 友達に 渡しました.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n5-mock4-r4",
+   "type": "short",
+   "title": "わたしの 町の 公園",
+   "text": [
+    "家の 近くに 大きい 公園が あります。",
+    "春は 桜が きれいですから、人が とても 多いです。",
+    "わたしは 人が 少ない 秋の 公園が いちばん 好きです。"
+   ],
+   "kana": [
+    "いえの ちかくに おおきい こうえんが あります。",
+    "はるは さくらが きれいですから、ひとが とても おおいです。",
+    "わたしは ひとが すくない あきの こうえんが いちばん すきです。"
+   ],
+   "en": [
+    "There is a big park near my home.",
+    "In spring the cherry blossoms are pretty, so it's very crowded.",
+    "I like the park best in autumn, when there are few people."
+   ],
+   "questions": [
+    {
+     "id": "n5-mock4-r4-q1",
+     "q": "この 人は いつの 公園が いちばん 好きですか。",
+     "choices": [
+      "冬",
+      "秋",
+      "春",
+      "夏"
+     ],
+     "answer": 1,
+     "why": "人が 少ない 秋の 公園が いちばん 好きです.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n5-mock4-r5",
+   "type": "mid",
+   "title": "日本の お正月",
+   "text": [
+    "去年の 12月、わたしは 日本人の 友達の 家へ 行きました。",
+    "友達の 家族と いっしょに お正月を しました。",
+    "1月1日の 朝、みんなで 特別な 料理を 食べました。とても おいしかったです。",
+    "それから、近くの 神社へ 行きました。人が 多くて、30分 待ちました。",
+    "来年も また 日本で お正月を したいです。"
+   ],
+   "kana": [
+    "きょねんの じゅうにがつ、わたしは にほんじんの ともだちの いえへ いきました。",
+    "ともだちの かぞくと いっしょに おしょうがつを しました。",
+    "いちがつ ついたちの あさ、みんなで とくべつな りょうりを たべました。とても おいしかったです。",
+    "それから、ちかくの じんじゃへ いきました。ひとが おおくて、さんじゅっぷん まちました。",
+    "らいねんも また にほんで おしょうがつを したいです。"
+   ],
+   "en": [
+    "Last December I went to my Japanese friend's home.",
+    "I spent New Year with her family.",
+    "On the morning of 1 January we all ate special food. It was delicious.",
+    "Then we went to a nearby shrine. It was crowded and we waited 30 minutes.",
+    "I want to spend New Year in Japan again next year."
+   ],
+   "questions": [
+    {
+     "id": "n5-mock4-r5-q1",
+     "q": "1月1日の 朝、この 人は 何を しましたか。",
+     "choices": [
+      "30分 待ちました",
+      "国へ 帰りました",
+      "神社へ 行きました",
+      "友達の 家族と 料理を 食べました"
+     ],
+     "answer": 3,
+     "why": "朝、みんなで 特別な 料理を 食べました. The shrine came after.",
+     "shuffled": true
+    },
+    {
+     "id": "n5-mock4-r5-q2",
+     "q": "神社は どうでしたか。",
+     "choices": [
+      "人が 少なかったです",
+      "静かでした",
+      "遠かったです",
+      "人が 多かったです"
+     ],
+     "answer": 3,
+     "why": "人が 多くて、30分 待ちました.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n5-mock4-r6",
+   "type": "info",
+   "title": "さくら駅から 空港への バス",
+   "text": [
+    "さくら駅 → 空港　バスの 時間",
+    "6:30　7:30　8:30　9:30　10:30（毎時 30分）",
+    "空港まで 1時間 かかります。",
+    "料金：大人 1,200円　子ども 600円"
+   ],
+   "kana": [
+    "さくらえき → くうこう　バスの じかん",
+    "ろくじさんじゅっぷん　しちじさんじゅっぷん　はちじさんじゅっぷん　くじさんじゅっぷん　じゅうじさんじゅっぷん（まいじ さんじゅっぷん）",
+    "くうこうまで いちじかん かかります。",
+    "りょうきん：おとな せんにひゃくえん　こども ろっぴゃくえん"
+   ],
+   "en": [
+    "Sakura Station → Airport: bus times",
+    "6:30, 7:30, 8:30, 9:30, 10:30 (every hour at :30)",
+    "It takes one hour to the airport.",
+    "Fare: adults 1,200 yen, children 600 yen"
+   ],
+   "questions": [
+    {
+     "id": "n5-mock4-r6-q1",
+     "q": "キムさんは 10時までに 空港に 着きたいです。いちばん 遅い バスは 何時の バスですか。",
+     "choices": [
+      "7:30",
+      "10:30",
+      "8:30",
+      "9:30"
+     ],
+     "answer": 2,
+     "why": "8:30 + 1 hour = 9:30 (in time); 9:30 arrives at 10:30 (too late).",
+     "shuffled": true
+    }
+   ]
+  }
+ ]
+}

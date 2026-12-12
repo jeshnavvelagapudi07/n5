@@ -239,3 +239,11 @@ test("furigana: kanji runs line up with their kana", async () => {
   d.add("毎日 勉強します", "まいにち べんきょうします");
   assert.equal(fmt(d.segs("毎日学校へ")), "毎日(まいにち)学校(がっこう)へ");
 });
+
+test("pictures: every illustration the listening pictures use is in app/pics", () => {
+  const src = readFileSync(new URL("../app/js/pictures.js", import.meta.url), "utf8");
+  const notIcons = new Set(["aria-hidden", "font-size", "font-weight", "text-anchor", "hand-b", "sky-b", "stroke-width"]);
+  const names = [...new Set([...src.matchAll(/"([a-z]+(?:-[a-z]+)+)"/g)].map((m) => m[1]))].filter((n) => !n.startsWith("pic-") && !notIcons.has(n));
+  const missing = names.filter((n) => { try { readFileSync(new URL(`../app/pics/${n}.svg`, import.meta.url)); return false; } catch { return true; } });
+  assert.deepEqual(missing, []);
+});
