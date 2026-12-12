@@ -1,0 +1,270 @@
+{
+ "set": "checkpoint-3",
+ "uptoLesson": 15,
+ "passages": [
+  {
+   "id": "n5-cp3-r1",
+   "type": "text-grammar",
+   "title": "北海道の 旅行",
+   "text": [
+    "先週 友達と 北海道へ スキー［１］ 行きました。",
+    "北海道は 東京［２］ ずっと 寒かったです。",
+    "スキーは 少し ［３］が、とても 楽しかったです。",
+    "今度は 冬休みに 家族と 行き［４］です。",
+    "写真を 送りますから、見て ［５］。"
+   ],
+   "kana": [
+    "せんしゅう ともだちと ほっかいどうへ スキー［１］ いきました。",
+    "ほっかいどうは とうきょう［２］ ずっと さむかったです。",
+    "スキーは すこし ［３］が、とても たのしかったです。",
+    "こんどは ふゆやすみに かぞくと いき［４］です。",
+    "しゃしんを おくりますから、みて ［５］。"
+   ],
+   "en": [
+    "Last week I went skiing in Hokkaido with a friend.",
+    "Hokkaido was much colder than Tokyo.",
+    "Skiing was a little difficult, but it was a lot of fun.",
+    "Next time I want to go with my family during the winter holiday.",
+    "I'll send photos, so please have a look."
+   ],
+   "questions": [
+    {
+     "id": "n5-cp3-r1-q1",
+     "q": "［１］",
+     "choices": [
+      "に",
+      "で",
+      "へ",
+      "を"
+     ],
+     "answer": 0,
+     "why": "Purpose of going: N に 行きます.",
+     "shuffled": true
+    },
+    {
+     "id": "n5-cp3-r1-q2",
+     "q": "［２］",
+     "choices": [
+      "ほう",
+      "まで",
+      "から",
+      "より"
+     ],
+     "answer": 3,
+     "why": "N1 は N2 より adj: colder than Tokyo.",
+     "shuffled": true
+    },
+    {
+     "id": "n5-cp3-r1-q3",
+     "q": "［３］",
+     "choices": [
+      "難しくでした",
+      "難しいでした",
+      "難しかったです",
+      "難しかったでした"
+     ],
+     "answer": 2,
+     "why": "Past of an い-adjective: ～かったです.",
+     "shuffled": true
+    },
+    {
+     "id": "n5-cp3-r1-q4",
+     "q": "［４］",
+     "choices": [
+      "て",
+      "たい",
+      "ます",
+      "たく"
+     ],
+     "answer": 1,
+     "why": "Wish: ます-stem + たいです.",
+     "shuffled": true
+    },
+    {
+     "id": "n5-cp3-r1-q5",
+     "q": "［５］",
+     "choices": [
+      "いいです",
+      "ください",
+      "ましょう",
+      "います"
+     ],
+     "answer": 1,
+     "why": "Request: V て ください.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n5-cp3-r2",
+   "type": "short",
+   "title": "図書館の きまり",
+   "text": [
+    "図書館の 中で 食べ物を 食べては いけません。",
+    "飲み物は 1階の ロビーで 飲んでも いいです。",
+    "写真を 撮っては いけません。",
+    "本は 2週間 借りても いいです。"
+   ],
+   "kana": [
+    "としょかんの なかで たべものを たべては いけません。",
+    "のみものは いっかいの ロビーで のんでも いいです。",
+    "しゃしんを とっては いけません。",
+    "ほんは にしゅうかん かりても いいです。"
+   ],
+   "en": [
+    "Don't eat food inside the library.",
+    "You may have drinks in the first-floor lobby.",
+    "Don't take photos.",
+    "You may borrow books for two weeks."
+   ],
+   "questions": [
+    {
+     "id": "n5-cp3-r2-q1",
+     "q": "図書館で 何を しても いいですか。",
+     "choices": [
+      "本の 写真を 撮ります。",
+      "図書館の 中で パンを 食べます。",
+      "本を 3週間 借ります。",
+      "ロビーで ジュースを 飲みます。"
+     ],
+     "answer": 3,
+     "why": "飲み物は ロビーで 飲んでも いいです. The others are forbidden or over the limit.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n5-cp3-r3",
+   "type": "short",
+   "title": "日曜日の 動物園",
+   "text": [
+    "きのうは 天気が よかったです。",
+    "家族と 動物園へ パンダを 見に 行きました。",
+    "動物園は 人が とても 多かったです。パンダの 前に 人が たくさん いましたから、パンダは 5分だけ 見ました。"
+   ],
+   "kana": [
+    "きのうは てんきが よかったです。",
+    "かぞくと どうぶつえんへ パンダを みに いきました。",
+    "どうぶつえんは ひとが とても おおかったです。パンダの まえに ひとが たくさん いましたから、パンダは ごふんだけ みました。"
+   ],
+   "en": [
+    "Yesterday the weather was good.",
+    "I went to the zoo with my family to see the pandas.",
+    "The zoo was very crowded. There were lots of people in front of the pandas, so I only saw them for five minutes."
+   ],
+   "questions": [
+    {
+     "id": "n5-cp3-r3-q1",
+     "q": "動物園は どうでしたか。",
+     "choices": [
+      "天気が 悪かったです。",
+      "パンダが いませんでした。",
+      "人が 多かったです。",
+      "人が 少なかったです。"
+     ],
+     "answer": 2,
+     "why": "動物園は 人が とても 多かったです.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n5-cp3-r4",
+   "type": "mid",
+   "title": "マリアさんの 生活",
+   "text": [
+    "わたしは マリアです。ブラジルから 来ました。今 東京に 住んで います。",
+    "大学で 経済を 勉強して います。",
+    "毎週 土曜日 レストランで アルバイトを して います。",
+    "東京は ブラジルより 物が 高いです。でも、電車や 地下鉄が 便利です。",
+    "日本の 食べ物の 中で すしが いちばん 好きです。",
+    "夏休みに 京都へ お寺を 見に 行きたいです。"
+   ],
+   "kana": [
+    "わたしは マリアです。ブラジルから きました。いま とうきょうに すんで います。",
+    "だいがくで けいざいを べんきょうして います。",
+    "まいしゅう どようび レストランで アルバイトを して います。",
+    "とうきょうは ブラジルより ものが たかいです。でも、でんしゃや ちかてつが べんりです。",
+    "にほんの たべものの なかで すしが いちばん すきです。",
+    "なつやすみに きょうとへ おてらを みに いきたいです。"
+   ],
+   "en": [
+    "I'm Maria. I'm from Brazil. I live in Tokyo now.",
+    "I study economics at university.",
+    "Every Saturday I work part-time at a restaurant.",
+    "Things are more expensive in Tokyo than in Brazil. But the trains and subway are convenient.",
+    "Of all Japanese food, I like sushi best.",
+    "In the summer holiday I want to go to Kyoto to see temples."
+   ],
+   "questions": [
+    {
+     "id": "n5-cp3-r4-q1",
+     "q": "マリアさんは 毎週 土曜日 何を して いますか。",
+     "choices": [
+      "大学で 勉強して います。",
+      "レストランで 働いて います。",
+      "すしを 作って います。",
+      "京都へ 行って います。"
+     ],
+     "answer": 1,
+     "why": "土曜日 レストランで アルバイトを して います.",
+     "shuffled": true
+    },
+    {
+     "id": "n5-cp3-r4-q2",
+     "q": "マリアさんは 夏休みに 何を したいですか。",
+     "choices": [
+      "京都で お寺を 見たいです。",
+      "すしを 食べたいです。",
+      "ブラジルへ 帰りたいです。",
+      "アルバイトを したいです。"
+     ],
+     "answer": 0,
+     "why": "夏休みに 京都へ お寺を 見に 行きたいです.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n5-cp3-r5",
+   "type": "info",
+   "title": "ランチメニュー",
+   "text": [
+    "レストラン さくら　ランチ（11時～2時）",
+    "カレー　800円",
+    "天ぷら定食　1,200円",
+    "サンドイッチ　600円",
+    "コーヒー　300円（ランチと いっしょに：100円）"
+   ],
+   "kana": [
+    "レストラン さくら　ランチ（じゅういちじ～にじ）",
+    "カレー　はっぴゃくえん",
+    "てんぷらていしょく　せんにひゃくえん",
+    "サンドイッチ　ろっぴゃくえん",
+    "コーヒー　さんびゃくえん（ランチと いっしょに：ひゃくえん）"
+   ],
+   "en": [
+    "Restaurant Sakura — lunch (11:00–2:00)",
+    "Curry ¥800",
+    "Tempura set meal ¥1,200",
+    "Sandwich ¥600",
+    "Coffee ¥300 (with a lunch: ¥100)"
+   ],
+   "questions": [
+    {
+     "id": "n5-cp3-r5-q1",
+     "q": "キムさんは 12時に この 店へ 行きます。カレーと コーヒーを 頼みます。全部で いくらですか。",
+     "choices": [
+      "1,300円",
+      "900円",
+      "1,100円",
+      "800円"
+     ],
+     "answer": 1,
+     "why": "Lunch hours, so coffee with a lunch is ¥100: 800 + 100 = 900.",
+     "shuffled": true
+    }
+   ]
+  }
+ ]
+}
