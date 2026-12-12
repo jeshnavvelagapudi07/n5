@@ -1,0 +1,82 @@
+{
+ "lesson": 4,
+ "points": [
+  {
+   "id": "n5-l4-g1",
+   "pattern": "今 ～時 ～分 です",
+   "title": "Telling the time",
+   "formation": "今 + number 時（じ）+ number 分（ふん／ぷん）です",
+   "explanation": "時 counts hours and 分 counts minutes. 半（はん） means half past. 午前 = a.m., 午後 = p.m. (they come before the time).",
+   "notes": ["Hours: 4時 よじ, 7時 しちじ, 9時 くじ.", "Minutes: 1分 いっぷん, 3分 さんぷん, 4分 よんぷん, 6分 ろっぷん, 8分 はっぷん, 10分 じゅっぷん; but 2分 にふん, 5分 ごふん."],
+   "examples": [
+    {"ja": "今 何時ですか。…9時半です。", "kana": "いま なんじですか。…くじはんです。", "en": "What time is it now? — Half past nine."},
+    {"ja": "ニューヨークは 今 午前 4時です。", "kana": "ニューヨークは いま ごぜん よじです。", "en": "It's 4 a.m. in New York now."},
+    {"ja": "今 7時 10分です。", "kana": "いま しちじ じゅっぷんです。", "en": "It's ten past seven now."}
+   ]
+  },
+  {
+   "id": "n5-l4-g2",
+   "pattern": "V ます／ません／ました／ませんでした",
+   "title": "Polite verb forms",
+   "formation": "～ます（do / will do）・～ません（don't / won't）・～ました（did）・～ませんでした（didn't）",
+   "explanation": "Polite verbs end in ます. Change the ending to make the negative and the past. The ます form covers both habits and the future.",
+   "notes": ["Japanese verbs don't change for I / you / he / they."],
+   "examples": [
+    {"ja": "毎朝 6時に 起きます。", "kana": "まいあさ ろくじに おきます。", "en": "I get up at six every morning."},
+    {"ja": "あした 働きません。", "kana": "あした はたらきません。", "en": "I won't work tomorrow."},
+    {"ja": "きのう 勉強しました。", "kana": "きのう べんきょうしました。", "en": "I studied yesterday."},
+    {"ja": "おととい 休みませんでした。", "kana": "おととい やすみませんでした。", "en": "I didn't rest the day before yesterday."}
+   ]
+  },
+  {
+   "id": "n5-l4-g3",
+   "pattern": "N（time）に V",
+   "title": "at (a time)",
+   "formation": "time + に + V",
+   "explanation": "に marks the time when an action happens, with clock times, dates and years. Don't use に with relative time words such as 今日, あした, きのう, 毎朝 or 今.",
+   "notes": ["With days of the week に is optional: 日曜日[に] 休みます."],
+   "examples": [
+    {"ja": "7時半に 起きます。", "kana": "しちじはんに おきます。", "en": "I get up at 7:30."},
+    {"ja": "11時に 寝ます。", "kana": "じゅういちじに ねます。", "en": "I go to bed at 11."},
+    {"ja": "あした 働きます。", "kana": "あした はたらきます。", "en": "I'll work tomorrow. (no に)"}
+   ]
+  },
+  {
+   "id": "n5-l4-g4",
+   "pattern": "N1 から N2 まで",
+   "title": "from N1 to N2",
+   "formation": "N1 から N2 まで + V ／ です",
+   "explanation": "から shows a starting time or place and まで an ending time or place. They can be used separately, and can come directly before です.",
+   "notes": [],
+   "examples": [
+    {"ja": "銀行は 9時から 3時までです。", "kana": "ぎんこうは くじから さんじまでです。", "en": "The bank is open from 9 to 3."},
+    {"ja": "毎日 9時から 5時まで 働きます。", "kana": "まいにち くじから ごじまで はたらきます。", "en": "I work from 9 to 5 every day."},
+    {"ja": "昼休みは 12時からです。", "kana": "ひるやすみは じゅうにじからです。", "en": "Lunch break starts at 12."}
+   ]
+  },
+  {
+   "id": "n5-l4-g5",
+   "pattern": "N1 と N2",
+   "title": "N1 and N2",
+   "formation": "N1 と N2",
+   "explanation": "と joins nouns to give a complete list: \"A and B\".",
+   "notes": ["と joins nouns only — not verbs or sentences."],
+   "examples": [
+    {"ja": "休みは 土曜日と 日曜日です。", "kana": "やすみは どようびと にちようびです。", "en": "The days off are Saturday and Sunday."},
+    {"ja": "図書館の 休みは 月曜日と 木曜日です。", "kana": "としょかんの やすみは げつようびと もくようびです。", "en": "The library is closed on Mondays and Thursdays."}
+   ]
+  },
+  {
+   "id": "n5-l4-g6",
+   "pattern": "～ね",
+   "title": "…isn't it? / …right?",
+   "formation": "sentence + ね",
+   "explanation": "ね at the end of a sentence asks the listener to agree, shows sympathy, or checks something you think is true.",
+   "notes": [],
+   "examples": [
+    {"ja": "毎晩 12時まで 勉強します。…大変ですね。", "kana": "まいばん じゅうにじまで べんきょうします。…たいへんですね。", "en": "I study until midnight every night. — That must be hard."},
+    {"ja": "田中さんは 先生ですね。…はい、そうです。", "kana": "たなかさんは せんせいですね。…はい、そうです。", "en": "Mr. Tanaka is a teacher, isn't he? — Yes, he is."}
+   ]
+  }
+ ]
+}

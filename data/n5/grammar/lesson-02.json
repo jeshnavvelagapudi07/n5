@@ -1,0 +1,93 @@
+{
+ "lesson": 2,
+ "points": [
+  {
+   "id": "n5-l2-g1",
+   "pattern": "これ／それ／あれ",
+   "title": "this / that / that over there",
+   "formation": "これ・それ・あれ は N です",
+   "explanation": "These words stand alone like nouns. これ is something near the speaker, それ is near the listener, and あれ is far from both.",
+   "notes": ["Question word: どれ (which one) — taught in lesson 8."],
+   "examples": [
+    {"ja": "これは 辞書です。", "kana": "これは じしょです。", "en": "This is a dictionary."},
+    {"ja": "それは 何ですか。…これは 日本語の 本です。", "kana": "それは なんですか。…これは にほんごの ほんです。", "en": "What is that? — This is a Japanese book."},
+    {"ja": "あれは 時計です。", "kana": "あれは とけいです。", "en": "That (over there) is a clock."}
+   ]
+  },
+  {
+   "id": "n5-l2-g2",
+   "pattern": "この／その／あの N",
+   "title": "this N / that N",
+   "formation": "この・その・あの + N",
+   "explanation": "この, その and あの must be followed by a noun. The distance rule is the same as これ / それ / あれ.",
+   "notes": ["✗ この は 本です → ✓ この 本は… or ✓ これは…"],
+   "examples": [
+    {"ja": "この かばんは わたしのです。", "kana": "この かばんは わたしのです。", "en": "This bag is mine."},
+    {"ja": "その 雑誌は 何の 雑誌ですか。…車の 雑誌です。", "kana": "その ざっしは なんの ざっしですか。…くるまの ざっしです。", "en": "What is that magazine about? — It's a car magazine."},
+    {"ja": "あの 人は 田中さんです。", "kana": "あの ひとは たなかさんです。", "en": "That person is Mr. Tanaka."}
+   ]
+  },
+  {
+   "id": "n5-l2-g3",
+   "pattern": "そうです／そうじゃ ありません",
+   "title": "Short yes / no answers",
+   "formation": "はい、そうです。／ いいえ、そうじゃ ありません。／ いいえ、ちがいます。",
+   "explanation": "To answer a question that ends in N ですか, you can reply \"That's right\" with はい、そうです, or \"That's not right\" with いいえ、そうじゃ ありません or いいえ、ちがいます.",
+   "notes": ["Use this only for noun questions (…N ですか). It is not used to answer verb or adjective questions."],
+   "examples": [
+    {"ja": "それは テレビですか。…はい、そうです。", "kana": "それは テレビですか。…はい、そうです。", "en": "Is that a TV? — Yes, it is."},
+    {"ja": "これは 鉛筆ですか。…いいえ、そうじゃ ありません。ボールペンです。", "kana": "これは えんぴつですか。…いいえ、そうじゃ ありません。ボールペンです。", "en": "Is this a pencil? — No, it isn't. It's a ballpoint pen."},
+    {"ja": "アナさんは 先生ですか。…いいえ、ちがいます。", "kana": "アナさんは せんせいですか。…いいえ、ちがいます。", "en": "Is Ana a teacher? — No, she isn't."}
+   ]
+  },
+  {
+   "id": "n5-l2-g4",
+   "pattern": "S1 か、S2 か",
+   "title": "Choice question: A or B?",
+   "formation": "N1 ですか、N2 ですか",
+   "explanation": "Two questions in a row ask the listener to choose. Answer with the choice itself, without はい or いいえ.",
+   "notes": [],
+   "examples": [
+    {"ja": "それは ボールペンですか、シャープペンシルですか。…シャープペンシルです。", "kana": "それは ボールペンですか、シャープペンシルですか。…シャープペンシルです。", "en": "Is that a ballpoint pen or a mechanical pencil? — It's a mechanical pencil."},
+    {"ja": "キムさんは 学生ですか、先生ですか。…先生です。", "kana": "キムさんは がくせいですか、せんせいですか。…せんせいです。", "en": "Is Ms. Kim a student or a teacher? — She's a teacher."}
+   ]
+  },
+  {
+   "id": "n5-l2-g5",
+   "pattern": "N1 の N2（about / owner）",
+   "title": "N2 about N1 / N1's N2",
+   "formation": "N1 の N2",
+   "explanation": "の can show what something is about (a book about computers) or who owns it (my umbrella). Ask about content with 何の (what kind of) and about ownership with だれの (whose).",
+   "notes": ["わたしの = my, あなたの = your, 田中さんの = Mr. Tanaka's."],
+   "examples": [
+    {"ja": "これは コンピューターの 本です。", "kana": "これは コンピューターの ほんです。", "en": "This is a book about computers."},
+    {"ja": "これは わたしの 傘です。", "kana": "これは わたしの かさです。", "en": "This is my umbrella."},
+    {"ja": "それは だれの かばんですか。…ラジさんの かばんです。", "kana": "それは だれの かばんですか。…ラジさんの かばんです。", "en": "Whose bag is that? — It's Raj's bag."}
+   ]
+  },
+  {
+   "id": "n5-l2-g6",
+   "pattern": "N の（= N's one）",
+   "title": "Mine, yours, Tanaka's",
+   "formation": "N1 の N2 → N1 の（N2 is dropped）",
+   "explanation": "When the thing is already clear, drop the second noun: わたしの かばん → わたしの (mine).",
+   "notes": ["Do not use this for people: ✗ あの 人は 会社のです."],
+   "examples": [
+    {"ja": "この ノートは アナさんのです。", "kana": "この ノートは アナさんのです。", "en": "This notebook is Ana's."},
+    {"ja": "あの 車は だれのですか。…田中さんのです。", "kana": "あの くるまは だれのですか。…たなかさんのです。", "en": "Whose is that car? — It's Mr. Tanaka's."}
+   ]
+  },
+  {
+   "id": "n5-l2-g7",
+   "pattern": "そうですか",
+   "title": "I see",
+   "formation": "そうですか（falling tone）",
+   "explanation": "Said with a falling tone, そうですか shows that you have heard and understood new information: \"Oh, I see / Is that so.\"",
+   "notes": ["With a rising tone it becomes a real question: \"Really?\""],
+   "examples": [
+    {"ja": "これは お土産です。…そうですか。ありがとう ございます。", "kana": "これは おみやげです。…そうですか。ありがとう ございます。", "en": "This is a souvenir (for you). — Oh! Thank you very much."},
+    {"ja": "わたしは 25歳です。…そうですか。", "kana": "わたしは にじゅうごさいです。…そうですか。", "en": "I'm 25. — I see."}
+   ]
+  }
+ ]
+}

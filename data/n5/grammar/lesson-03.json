@@ -1,0 +1,81 @@
+{
+ "lesson": 3,
+ "points": [
+  {
+   "id": "n5-l3-g1",
+   "pattern": "ここ／そこ／あそこ／こちら／そちら／あちら",
+   "title": "here / there / over there",
+   "formation": "ここ・そこ・あそこ（places） ／ こちら・そちら・あちら（polite, also directions）",
+   "explanation": "ここ is where the speaker is, そこ is near the listener, and あそこ is away from both. こちら, そちら and あちら are the polite versions and can also mean \"this way / that way\".",
+   "notes": ["こ／そ／あ／ど family: これ・この・ここ・こちら → どれ・どの・どこ・どちら."],
+   "examples": [
+    {"ja": "ここは 教室です。", "kana": "ここは きょうしつです。", "en": "This (place) is the classroom."},
+    {"ja": "そこは 食堂です。", "kana": "そこは しょくどうです。", "en": "That (place) is the cafeteria."},
+    {"ja": "お手洗いは あちらです。", "kana": "おてあらいは あちらです。", "en": "The restroom is that way."}
+   ]
+  },
+  {
+   "id": "n5-l3-g2",
+   "pattern": "N は 場所 です",
+   "title": "N is at (place)",
+   "formation": "N（thing / person / place）は ここ・そこ・2階 など です",
+   "explanation": "With a place word after は, です means \"is at / is in\". It tells where a thing, a place or a person is.",
+   "notes": ["Floors: 1階 いっかい, 2階 にかい, 3階 さんがい, 何階 なんがい."],
+   "examples": [
+    {"ja": "トイレは あそこです。", "kana": "トイレは あそこです。", "en": "The toilet is over there."},
+    {"ja": "田中さんは 会議室です。", "kana": "たなかさんは かいぎしつです。", "en": "Mr. Tanaka is in the meeting room."},
+    {"ja": "電話は 2階です。", "kana": "でんわは にかいです。", "en": "The telephone is on the second floor."}
+   ]
+  },
+  {
+   "id": "n5-l3-g3",
+   "pattern": "どこ／どちら",
+   "title": "where / which way",
+   "formation": "N は どこ ですか ／ N は どちら ですか",
+   "explanation": "どこ asks \"where\". どちら is the polite version; it is also used to ask politely about someone's country, company or school.",
+   "notes": [],
+   "examples": [
+    {"ja": "受付は どこですか。…あそこです。", "kana": "うけつけは どこですか。…あそこです。", "en": "Where is the reception desk? — Over there."},
+    {"ja": "エレベーターは どちらですか。…あちらです。", "kana": "エレベーターは どちらですか。…あちらです。", "en": "Which way is the elevator? — That way."},
+    {"ja": "お国は どちらですか。…インドです。", "kana": "おくには どちらですか。…インドです。", "en": "Which country are you from? — India."}
+   ]
+  },
+  {
+   "id": "n5-l3-g4",
+   "pattern": "N1 の N2（origin / maker）",
+   "title": "Made in / made by",
+   "formation": "country or company の N2",
+   "explanation": "Here の shows where a product comes from or which company makes it. Ask with どこの (from where / by which maker).",
+   "notes": [],
+   "examples": [
+    {"ja": "これは 日本の 車です。", "kana": "これは にほんの くるまです。", "en": "This is a Japanese car."},
+    {"ja": "それは どこの ワインですか。…フランスの ワインです。", "kana": "それは どこの ワインですか。…フランスの ワインです。", "en": "Where is that wine from? — It's French wine."},
+    {"ja": "この 靴は イタリアのです。", "kana": "この くつは イタリアのです。", "en": "These shoes are Italian."}
+   ]
+  },
+  {
+   "id": "n5-l3-g5",
+   "pattern": "いくら",
+   "title": "How much?",
+   "formation": "N は いくら ですか → ～円 です",
+   "explanation": "いくら asks the price. Answer with the number + 円（えん, yen）.",
+   "notes": ["Sound changes: 300 さんびゃく, 600 ろっぴゃく, 800 はっぴゃく, 3,000 さんぜん, 8,000 はっせん, 10,000 いちまん."],
+   "examples": [
+    {"ja": "この 傘は いくらですか。…1,500円です。", "kana": "この かさは いくらですか。…せんごひゃくえんです。", "en": "How much is this umbrella? — 1,500 yen."},
+    {"ja": "その 時計は いくらですか。…3万円です。", "kana": "その とけいは いくらですか。…さんまんえんです。", "en": "How much is that watch? — 30,000 yen."}
+   ]
+  },
+  {
+   "id": "n5-l3-g6",
+   "pattern": "お～",
+   "title": "Polite prefix お",
+   "formation": "お + some nouns",
+   "explanation": "お is added to some nouns to sound polite, especially when they belong to the listener or someone you respect.",
+   "notes": ["Don't use it for your own things: ✗ わたしの お国."],
+   "examples": [
+    {"ja": "お国は どちらですか。", "kana": "おくには どちらですか。", "en": "Where are you from?"},
+    {"ja": "お名前は？", "kana": "おなまえは？", "en": "What is your name?"}
+   ]
+  }
+ ]
+}

@@ -1,0 +1,94 @@
+{
+ "lesson": 1,
+ "points": [
+  {
+   "id": "n5-l1-g1",
+   "pattern": "N1 は N2 です",
+   "title": "N1 is N2",
+   "formation": "N1 は N2 です",
+   "explanation": "は marks the topic of the sentence (\"as for N1\"), and です ends a polite sentence, like \"is / am / are\". です never changes for I / you / he / they, and Japanese has no words for \"a\" or \"the\".",
+   "notes": ["The particle は is written with the hiragana は but pronounced \"wa\".", "You can drop わたしは when it is obvious you are talking about yourself."],
+   "examples": [
+    {"ja": "わたしは アナです。", "kana": "わたしは アナです。", "en": "I am Ana."},
+    {"ja": "田中さんは 先生です。", "kana": "たなかさんは せんせいです。", "en": "Mr. Tanaka is a teacher."},
+    {"ja": "ラジさんは エンジニアです。", "kana": "ラジさんは エンジニアです。", "en": "Raj is an engineer."}
+   ]
+  },
+  {
+   "id": "n5-l1-g2",
+   "pattern": "N1 は N2 じゃ（では）ありません",
+   "title": "N1 is not N2",
+   "formation": "N1 は N2 じゃ ありません ／ N1 は N2 では ありません",
+   "explanation": "This is the negative of です. じゃ ありません is used in conversation; では ありません is more formal and common in writing.",
+   "notes": ["では is pronounced \"dewa\"."],
+   "examples": [
+    {"ja": "わたしは 学生じゃ ありません。", "kana": "わたしは がくせいじゃ ありません。", "en": "I am not a student."},
+    {"ja": "キムさんは 医者では ありません。", "kana": "キムさんは いしゃでは ありません。", "en": "Ms. Kim is not a doctor."},
+    {"ja": "ラジさんは 先生じゃ ありません。会社員です。", "kana": "ラジさんは せんせいじゃ ありません。かいしゃいんです。", "en": "Raj is not a teacher. He is an office worker."}
+   ]
+  },
+  {
+   "id": "n5-l1-g3",
+   "pattern": "S か",
+   "title": "Making a question",
+   "formation": "sentence + か",
+   "explanation": "Put か at the end of a sentence to make it a question. The word order does not change. Answer yes/no questions with はい (yes) or いいえ (no). With a question word such as だれ (who), put the question word where the answer will go.",
+   "notes": ["Japanese does not use \"?\" in formal writing; 。 is enough after か.", "Say the question with a rising tone."],
+   "examples": [
+    {"ja": "アナさんは 学生ですか。…はい、学生です。", "kana": "アナさんは がくせいですか。…はい、がくせいです。", "en": "Are you a student, Ana? — Yes, I am."},
+    {"ja": "田中さんは 医者ですか。…いいえ、医者じゃ ありません。", "kana": "たなかさんは いしゃですか。…いいえ、いしゃじゃ ありません。", "en": "Is Mr. Tanaka a doctor? — No, he isn't."},
+    {"ja": "あの 人は だれですか。…キムさんです。", "kana": "あの ひとは だれですか。…キムさんです。", "en": "Who is that person? — It's Ms. Kim."}
+   ]
+  },
+  {
+   "id": "n5-l1-g4",
+   "pattern": "N も",
+   "title": "N also / too",
+   "formation": "N も（replaces は）",
+   "explanation": "も means \"also / too\". It replaces は when the same thing is true of another person or thing.",
+   "notes": ["Do not say はも; も takes the place of は."],
+   "examples": [
+    {"ja": "わたしは 学生です。ラジさんも 学生です。", "kana": "わたしは がくせいです。ラジさんも がくせいです。", "en": "I am a student. Raj is a student too."},
+    {"ja": "キムさんも 韓国人ですか。…はい、キムさんも 韓国人です。", "kana": "キムさんも かんこくじんですか。…はい、キムさんも かんこくじんです。", "en": "Is Ms. Kim Korean too? — Yes, she is Korean too."}
+   ]
+  },
+  {
+   "id": "n5-l1-g5",
+   "pattern": "N1 の N2",
+   "title": "N2 of / at N1",
+   "formation": "N1 の N2",
+   "explanation": "の joins two nouns; N1 describes N2. In this lesson it shows where someone belongs: the school, company or subject they are connected to.",
+   "notes": ["The order is the opposite of English \"of\": 大学の 先生 = a teacher at the university."],
+   "examples": [
+    {"ja": "わたしは 東京大学の 学生です。", "kana": "わたしは とうきょうだいがくの がくせいです。", "en": "I am a student at the University of Tokyo."},
+    {"ja": "田中さんは 日本語の 先生です。", "kana": "たなかさんは にほんごの せんせいです。", "en": "Mr. Tanaka is a Japanese teacher."},
+    {"ja": "キムさんは 病院の 医者です。", "kana": "キムさんは びょういんの いしゃです。", "en": "Ms. Kim is a doctor at a hospital."}
+   ]
+  },
+  {
+   "id": "n5-l1-g6",
+   "pattern": "～さん／～ちゃん／～じん",
+   "title": "Name suffixes and nationality",
+   "formation": "name + さん ／ child's name + ちゃん ／ country + 人（じん）",
+   "explanation": "Add さん after other people's names (family name or given name) to be polite. Never use it with your own name. ちゃん is used for children and close friends. Country name + 人 means a person from that country.",
+   "notes": ["Use the title instead of さん for teachers: 田中先生.", "When someone's name is known, Japanese prefers the name + さん over あなた (you)."],
+   "examples": [
+    {"ja": "こちらは 田中さんです。", "kana": "こちらは たなかさんです。", "en": "This is Mr. Tanaka."},
+    {"ja": "アナさんは ブラジル人です。", "kana": "アナさんは ブラジルじんです。", "en": "Ana is Brazilian."},
+    {"ja": "けんちゃんは 5歳です。", "kana": "けんちゃんは ごさいです。", "en": "Little Ken is five years old."}
+   ]
+  },
+  {
+   "id": "n5-l1-g7",
+   "pattern": "なんさい／おいくつ",
+   "title": "Asking someone's age",
+   "formation": "N は なんさい ですか ／ おいくつ ですか → ～さい です",
+   "explanation": "何歳（なんさい） asks someone's age; おいくつ is more polite and used for adults. Answer with number + 歳（さい）.",
+   "notes": ["Irregular: 1歳 いっさい, 8歳 はっさい, 10歳 じゅっさい, 20歳 はたち.", "Asking an adult's age can be rude; 失礼ですが (excuse me, but…) softens it."],
+   "examples": [
+    {"ja": "アナさんは 何歳ですか。…25歳です。", "kana": "アナさんは なんさいですか。…にじゅうごさいです。", "en": "How old are you, Ana? — I'm 25."},
+    {"ja": "失礼ですが、おいくつですか。…40歳です。", "kana": "しつれいですが、おいくつですか。…よんじゅっさいです。", "en": "Excuse me, but how old are you? — I'm 40."}
+   ]
+  }
+ ]
+}

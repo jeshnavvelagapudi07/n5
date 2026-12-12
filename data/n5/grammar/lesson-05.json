@@ -1,0 +1,80 @@
+{
+ "lesson": 5,
+ "points": [
+  {
+   "id": "n5-l5-g1",
+   "pattern": "N（place）へ 行きます／来ます／帰ります",
+   "title": "go / come / return to a place",
+   "formation": "place + へ + 行きます・来ます・帰ります",
+   "explanation": "へ marks the direction or destination of movement. 行きます = go, 来ます = come (towards the speaker), 帰ります = go back home / to your country.",
+   "notes": ["The particle へ is pronounced \"e\".", "に can also be used for the destination: 京都に 行きます."],
+   "examples": [
+    {"ja": "来週 京都へ 行きます。", "kana": "らいしゅう きょうとへ いきます。", "en": "I'll go to Kyoto next week."},
+    {"ja": "3月に 日本へ 来ました。", "kana": "さんがつに にほんへ きました。", "en": "I came to Japan in March."},
+    {"ja": "7時に うちへ 帰ります。", "kana": "しちじに うちへ かえります。", "en": "I'll go home at seven."}
+   ]
+  },
+  {
+   "id": "n5-l5-g2",
+   "pattern": "どこ[へ]も 行きません",
+   "title": "not … anywhere",
+   "formation": "question word + も + negative verb",
+   "explanation": "A question word followed by も and a negative verb means \"nowhere / nothing / nobody\": どこへも 行きません = I don't go anywhere.",
+   "notes": ["Other examples later: 何も (nothing), だれも (nobody)."],
+   "examples": [
+    {"ja": "きのう どこへも 行きませんでした。", "kana": "きのう どこへも いきませんでした。", "en": "I didn't go anywhere yesterday."},
+    {"ja": "日曜日は どこも 行きません。", "kana": "にちようびは どこも いきません。", "en": "I'm not going anywhere on Sunday."}
+   ]
+  },
+  {
+   "id": "n5-l5-g3",
+   "pattern": "N（vehicle）で 行きます",
+   "title": "by (means of transport)",
+   "formation": "vehicle + で + 行きます・来ます・帰ります",
+   "explanation": "で shows the means of transport. For walking, use 歩いて without で.",
+   "notes": ["Ask with 何で（なんで）: 何で 来ましたか = How did you come?"],
+   "examples": [
+    {"ja": "電車で 会社へ 行きます。", "kana": "でんしゃで かいしゃへ いきます。", "en": "I go to work by train."},
+    {"ja": "飛行機で 国へ 帰ります。", "kana": "ひこうきで くにへ かえります。", "en": "I'll go back to my country by plane."},
+    {"ja": "駅から 歩いて 帰りました。", "kana": "えきから あるいて かえりました。", "en": "I walked home from the station."}
+   ]
+  },
+  {
+   "id": "n5-l5-g4",
+   "pattern": "N（person）と V",
+   "title": "with (someone)",
+   "formation": "person + と + V",
+   "explanation": "と after a person means \"(together) with\". To say \"alone\", use ひとりで (no と).",
+   "notes": ["Ask with だれと: だれと 行きますか = Who are you going with?"],
+   "examples": [
+    {"ja": "友達と 大阪へ 行きます。", "kana": "ともだちと おおさかへ いきます。", "en": "I'm going to Osaka with a friend."},
+    {"ja": "家族と 日本へ 来ました。", "kana": "かぞくと にほんへ きました。", "en": "I came to Japan with my family."},
+    {"ja": "ひとりで 東京へ 行きました。", "kana": "ひとりで とうきょうへ いきました。", "en": "I went to Tokyo alone."}
+   ]
+  },
+  {
+   "id": "n5-l5-g5",
+   "pattern": "いつ",
+   "title": "when?",
+   "formation": "いつ + V か ／ N は いつ ですか",
+   "explanation": "いつ asks \"when\". It does not take に. Answer with a time word.",
+   "notes": ["Dates: 1日 ついたち, 2日 ふつか, 3日 みっか, 4日 よっか, 5日 いつか, 6日 むいか, 7日 なのか, 8日 ようか, 9日 ここのか, 10日 とおか, 14日 じゅうよっか, 20日 はつか, 24日 にじゅうよっか.", "Months: 4月 しがつ, 7月 しちがつ, 9月 くがつ."],
+   "examples": [
+    {"ja": "いつ 日本へ 来ましたか。…去年の 4月に 来ました。", "kana": "いつ にほんへ きましたか。…きょねんの しがつに きました。", "en": "When did you come to Japan? — I came in April last year."},
+    {"ja": "誕生日は いつですか。…6月 20日です。", "kana": "たんじょうびは いつですか。…ろくがつ はつかです。", "en": "When is your birthday? — June 20th."}
+   ]
+  },
+  {
+   "id": "n5-l5-g6",
+   "pattern": "～よ",
+   "title": "telling someone something new",
+   "formation": "sentence + よ",
+   "explanation": "よ at the end of a sentence tells the listener something they don't know yet, or stresses your opinion: \"you know / I tell you\".",
+   "notes": ["Too much よ can sound pushy; use it when the information is useful to the listener."],
+   "examples": [
+    {"ja": "あの バスは 駅へ 行きますよ。", "kana": "あの バスは えきへ いきますよ。", "en": "That bus goes to the station, you know."},
+    {"ja": "あしたは 休みですよ。", "kana": "あしたは やすみですよ。", "en": "Tomorrow is a holiday, you know."}
+   ]
+  }
+ ]
+}
