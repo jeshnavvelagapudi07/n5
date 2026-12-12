@@ -18,6 +18,29 @@
       "ひ",
       "-び",
       "-か"
+    ],
+    "examples": [
+      {
+        "word": "日本",
+        "kana": "にほん",
+        "meaning": "Japan",
+        "lesson": 1,
+        "vocabId": "n5-l1-v36"
+      },
+      {
+        "word": "日本語",
+        "kana": "にほんご",
+        "meaning": "Japanese (language)",
+        "lesson": 2,
+        "vocabId": "n5-l2-v34"
+      },
+      {
+        "word": "毎日",
+        "kana": "まいにち",
+        "meaning": "every day",
+        "lesson": 4,
+        "vocabId": "n5-l4-v37"
+      }
     ]
   },
   {
@@ -36,6 +59,29 @@
     ],
     "kun": [
       "もと"
+    ],
+    "examples": [
+      {
+        "word": "日本",
+        "kana": "にほん",
+        "meaning": "Japan",
+        "lesson": 1,
+        "vocabId": "n5-l1-v36"
+      },
+      {
+        "word": "本",
+        "kana": "ほん",
+        "meaning": "book",
+        "lesson": 2,
+        "vocabId": "n5-l2-v7"
+      },
+      {
+        "word": "日本語",
+        "kana": "にほんご",
+        "meaning": "Japanese (language)",
+        "lesson": 2,
+        "vocabId": "n5-l2-v34"
+      }
     ]
   },
   {
@@ -54,6 +100,29 @@
       "ひと",
       "-り",
       "-と"
+    ],
+    "examples": [
+      {
+        "word": "あの人",
+        "kana": "あのひと",
+        "meaning": "he",
+        "lesson": 1,
+        "vocabId": "n5-l1-v3"
+      },
+      {
+        "word": "ご主人",
+        "kana": "ごしゅじん",
+        "meaning": "your husband",
+        "lesson": 9,
+        "vocabId": "n5-l9-v32"
+      },
+      {
+        "word": "一人",
+        "kana": "ひとり",
+        "meaning": "one person",
+        "lesson": 11,
+        "vocabId": "n5-l11-v16"
+      }
     ]
   },
   {
@@ -71,6 +140,29 @@
     ],
     "kun": [
       "まな.ぶ"
+    ],
+    "examples": [
+      {
+        "word": "学生",
+        "kana": "がくせい",
+        "meaning": "student (esp. a university student)",
+        "lesson": 1,
+        "vocabId": "n5-l1-v9"
+      },
+      {
+        "word": "大学",
+        "kana": "だいがく",
+        "meaning": "university",
+        "lesson": 1,
+        "vocabId": "n5-l1-v15"
+      },
+      {
+        "word": "学校",
+        "kana": "がっこう",
+        "meaning": "school",
+        "lesson": 5,
+        "vocabId": "n5-l5-v4"
+      }
     ]
   },
   {
@@ -106,6 +198,29 @@
       "な.す",
       "む.す",
       "-う"
+    ],
+    "examples": [
+      {
+        "word": "先生",
+        "kana": "せんせい",
+        "meaning": "teacher",
+        "lesson": 1,
+        "vocabId": "n5-l1-v7"
+      },
+      {
+        "word": "学生",
+        "kana": "がくせい",
+        "meaning": "student (esp. a university student)",
+        "lesson": 1,
+        "vocabId": "n5-l1-v9"
+      },
+      {
+        "word": "誕生日",
+        "kana": "たんじょうび",
+        "meaning": "birthday",
+        "lesson": 5,
+        "vocabId": "n5-l5-v51"
+      }
     ]
   },
   {
@@ -125,6 +240,29 @@
     "kun": [
       "さき",
       "ま.ず"
+    ],
+    "examples": [
+      {
+        "word": "先生",
+        "kana": "せんせい",
+        "meaning": "teacher",
+        "lesson": 1,
+        "vocabId": "n5-l1-v7"
+      },
+      {
+        "word": "先週",
+        "kana": "せんしゅう",
+        "meaning": "last week",
+        "lesson": 5,
+        "vocabId": "n5-l5-v22"
+      },
+      {
+        "word": "先月",
+        "kana": "せんげつ",
+        "meaning": "last month",
+        "lesson": 5,
+        "vocabId": "n5-l5-v25"
+      }
     ]
   },
   {
@@ -143,6 +281,29 @@
       "なん",
       "なに-",
       "なん-"
+    ],
+    "examples": [
+      {
+        "word": "何歳",
+        "kana": "なんさい",
+        "meaning": "how old",
+        "lesson": 1,
+        "vocabId": "n5-l1-v19"
+      },
+      {
+        "word": "何階",
+        "kana": "なんがい",
+        "meaning": "what floor",
+        "lesson": 3,
+        "vocabId": "n5-l3-v31"
+      },
+      {
+        "word": "何時",
+        "kana": "なんじ",
+        "meaning": "what time",
+        "lesson": 4,
+        "vocabId": "n5-l4-v16"
+      }
     ]
   },
   {
@@ -163,6 +324,29 @@
     "kun": [
       "な",
       "-な"
+    ],
+    "examples": [
+      {
+        "word": "名刺",
+        "kana": "めいし",
+        "meaning": "business card",
+        "lesson": 2,
+        "vocabId": "n5-l2-v13"
+      },
+      {
+        "word": "有名",
+        "kana": "ゆうめい",
+        "meaning": "famous",
+        "lesson": 8,
+        "vocabId": "n5-l8-v5"
+      },
+      {
+        "word": "名前",
+        "kana": "なまえ",
+        "meaning": "name",
+        "lesson": 14,
+        "vocabId": "n5-l14-v25"
+      }
     ]
   },
   {
@@ -180,6 +364,29 @@
     "kun": [
       "ひと-",
       "ひと.つ"
+    ],
+    "examples": [
+      {
+        "word": "一日",
+        "kana": "ついたち",
+        "meaning": "first day of the month",
+        "lesson": 5,
+        "vocabId": "n5-l5-v35"
+      },
+      {
+        "word": "一つ",
+        "kana": "ひとつ",
+        "meaning": "one",
+        "lesson": 11,
+        "vocabId": "n5-l11-v5"
+      },
+      {
+        "word": "一人",
+        "kana": "ひとり",
+        "meaning": "one person",
+        "lesson": 11,
+        "vocabId": "n5-l11-v16"
+      }
     ]
   },
   {
@@ -198,6 +405,29 @@
       "ふた",
       "ふた.つ",
       "ふたたび"
+    ],
+    "examples": [
+      {
+        "word": "二日",
+        "kana": "ふつか",
+        "meaning": "two days",
+        "lesson": 5,
+        "vocabId": "n5-l5-v36"
+      },
+      {
+        "word": "二十日",
+        "kana": "はつか",
+        "meaning": "20 days",
+        "lesson": 5,
+        "vocabId": "n5-l5-v46"
+      },
+      {
+        "word": "二つ",
+        "kana": "ふたつ",
+        "meaning": "two",
+        "lesson": 11,
+        "vocabId": "n5-l11-v6"
+      }
     ]
   },
   {
@@ -216,6 +446,29 @@
       "み",
       "み.つ",
       "みっ.つ"
+    ],
+    "examples": [
+      {
+        "word": "三日",
+        "kana": "みっか",
+        "meaning": "three days",
+        "lesson": 5,
+        "vocabId": "n5-l5-v37"
+      },
+      {
+        "word": "三つ",
+        "kana": "みっつ",
+        "meaning": "three",
+        "lesson": 11,
+        "vocabId": "n5-l11-v7"
+      },
+      {
+        "word": "三月",
+        "kana": "さんがつ",
+        "meaning": "March",
+        "lesson": null,
+        "vocabId": null
+      }
     ]
   },
   {
@@ -234,6 +487,29 @@
       "よ.つ",
       "よっ.つ",
       "よん"
+    ],
+    "examples": [
+      {
+        "word": "四日",
+        "kana": "よっか",
+        "meaning": "four days",
+        "lesson": 5,
+        "vocabId": "n5-l5-v38"
+      },
+      {
+        "word": "十四日",
+        "kana": "じゅうよっか",
+        "meaning": "14 days",
+        "lesson": 5,
+        "vocabId": "n5-l5-v45"
+      },
+      {
+        "word": "四つ",
+        "kana": "よっつ",
+        "meaning": "four",
+        "lesson": 11,
+        "vocabId": "n5-l11-v8"
+      }
     ]
   },
   {
@@ -250,6 +526,29 @@
     "kun": [
       "いつ",
       "いつ.つ"
+    ],
+    "examples": [
+      {
+        "word": "五日",
+        "kana": "いつか",
+        "meaning": "five days",
+        "lesson": 5,
+        "vocabId": "n5-l5-v39"
+      },
+      {
+        "word": "五つ",
+        "kana": "いつつ",
+        "meaning": "five",
+        "lesson": 11,
+        "vocabId": "n5-l11-v9"
+      },
+      {
+        "word": "五月",
+        "kana": "ごがつ",
+        "meaning": "May",
+        "lesson": null,
+        "vocabId": null
+      }
     ]
   },
   {
@@ -269,6 +568,29 @@
       "む.つ",
       "むっ.つ",
       "むい"
+    ],
+    "examples": [
+      {
+        "word": "六日",
+        "kana": "むいか",
+        "meaning": "six days",
+        "lesson": 5,
+        "vocabId": "n5-l5-v40"
+      },
+      {
+        "word": "六つ",
+        "kana": "むっつ",
+        "meaning": "six",
+        "lesson": 11,
+        "vocabId": "n5-l11-v10"
+      },
+      {
+        "word": "六月",
+        "kana": "ろくがつ",
+        "meaning": "June",
+        "lesson": null,
+        "vocabId": null
+      }
     ]
   },
   {
@@ -286,6 +608,29 @@
       "なな",
       "なな.つ",
       "なの"
+    ],
+    "examples": [
+      {
+        "word": "七日",
+        "kana": "なのか",
+        "meaning": "seven days",
+        "lesson": 5,
+        "vocabId": "n5-l5-v41"
+      },
+      {
+        "word": "七つ",
+        "kana": "ななつ",
+        "meaning": "seven",
+        "lesson": 11,
+        "vocabId": "n5-l11-v11"
+      },
+      {
+        "word": "七月",
+        "kana": "しちがつ",
+        "meaning": "July",
+        "lesson": null,
+        "vocabId": null
+      }
     ]
   },
   {
@@ -304,6 +649,29 @@
       "や.つ",
       "やっ.つ",
       "よう"
+    ],
+    "examples": [
+      {
+        "word": "八日",
+        "kana": "ようか",
+        "meaning": "eight days",
+        "lesson": 5,
+        "vocabId": "n5-l5-v42"
+      },
+      {
+        "word": "八つ",
+        "kana": "やっつ",
+        "meaning": "eight",
+        "lesson": 11,
+        "vocabId": "n5-l11-v12"
+      },
+      {
+        "word": "八月",
+        "kana": "はちがつ",
+        "meaning": "August",
+        "lesson": null,
+        "vocabId": null
+      }
     ]
   },
   {
@@ -321,6 +689,29 @@
     "kun": [
       "ここの",
       "ここの.つ"
+    ],
+    "examples": [
+      {
+        "word": "九日",
+        "kana": "ここのか",
+        "meaning": "nine days",
+        "lesson": 5,
+        "vocabId": "n5-l5-v43"
+      },
+      {
+        "word": "九つ",
+        "kana": "ここのつ",
+        "meaning": "nine",
+        "lesson": 11,
+        "vocabId": "n5-l11-v13"
+      },
+      {
+        "word": "九月",
+        "kana": "くがつ",
+        "meaning": "September",
+        "lesson": null,
+        "vocabId": null
+      }
     ]
   },
   {
@@ -339,6 +730,29 @@
     "kun": [
       "とお",
       "と"
+    ],
+    "examples": [
+      {
+        "word": "十日",
+        "kana": "とおか",
+        "meaning": "ten days",
+        "lesson": 5,
+        "vocabId": "n5-l5-v44"
+      },
+      {
+        "word": "十四日",
+        "kana": "じゅうよっか",
+        "meaning": "14 days",
+        "lesson": 5,
+        "vocabId": "n5-l5-v45"
+      },
+      {
+        "word": "二十日",
+        "kana": "はつか",
+        "meaning": "20 days",
+        "lesson": 5,
+        "vocabId": "n5-l5-v46"
+      }
     ]
   },
   {
@@ -355,6 +769,22 @@
     ],
     "kun": [
       "もも"
+    ],
+    "examples": [
+      {
+        "word": "百",
+        "kana": "ひゃく",
+        "meaning": "hundred",
+        "lesson": 3,
+        "vocabId": "n5-l3-v34"
+      },
+      {
+        "word": "三百",
+        "kana": "さんびゃく",
+        "meaning": "three hundred",
+        "lesson": null,
+        "vocabId": null
+      }
     ]
   },
   {
@@ -370,6 +800,22 @@
     ],
     "kun": [
       "ち"
+    ],
+    "examples": [
+      {
+        "word": "千",
+        "kana": "せん",
+        "meaning": "thousand",
+        "lesson": 3,
+        "vocabId": "n5-l3-v35"
+      },
+      {
+        "word": "三千",
+        "kana": "さんぜん",
+        "meaning": "three thousand",
+        "lesson": null,
+        "vocabId": null
+      }
     ]
   },
   {
@@ -387,6 +833,29 @@
     ],
     "kun": [
       "よろず"
+    ],
+    "examples": [
+      {
+        "word": "万",
+        "kana": "まん",
+        "meaning": "10,000",
+        "lesson": 3,
+        "vocabId": "n5-l3-v36"
+      },
+      {
+        "word": "一万円",
+        "kana": "いちまんえん",
+        "meaning": "10,000 yen",
+        "lesson": null,
+        "vocabId": null
+      },
+      {
+        "word": "百万",
+        "kana": "ひゃくまん",
+        "meaning": "one million",
+        "lesson": null,
+        "vocabId": null
+      }
     ]
   },
   {
@@ -408,6 +877,22 @@
       "まど",
       "まど.か",
       "まろ.やか"
+    ],
+    "examples": [
+      {
+        "word": "百円",
+        "kana": "ひゃくえん",
+        "meaning": "100 yen",
+        "lesson": null,
+        "vocabId": null
+      },
+      {
+        "word": "千円",
+        "kana": "せんえん",
+        "meaning": "1,000 yen",
+        "lesson": null,
+        "vocabId": null
+      }
     ]
   },
   {
@@ -425,6 +910,29 @@
     "kun": [
       "とき",
       "-どき"
+    ],
+    "examples": [
+      {
+        "word": "時計",
+        "kana": "とけい",
+        "meaning": "clock",
+        "lesson": 2,
+        "vocabId": "n5-l2-v19"
+      },
+      {
+        "word": "何時",
+        "kana": "なんじ",
+        "meaning": "what time",
+        "lesson": 4,
+        "vocabId": "n5-l4-v16"
+      },
+      {
+        "word": "時々",
+        "kana": "ときどき",
+        "meaning": "sometimes",
+        "lesson": 6,
+        "vocabId": "n5-l6-v44"
+      }
     ]
   },
   {
@@ -449,6 +957,22 @@
       "わ.かれる",
       "わ.かる",
       "わ.かつ"
+    ],
+    "examples": [
+      {
+        "word": "何分",
+        "kana": "なんぷん",
+        "meaning": "what minute",
+        "lesson": 4,
+        "vocabId": "n5-l4-v17"
+      },
+      {
+        "word": "十分",
+        "kana": "じゅっぷん",
+        "meaning": "ten minutes",
+        "lesson": null,
+        "vocabId": null
+      }
     ]
   },
   {
@@ -467,6 +991,29 @@
     ],
     "kun": [
       "なか.ば"
+    ],
+    "examples": [
+      {
+        "word": "半",
+        "kana": "はん",
+        "meaning": "half",
+        "lesson": 4,
+        "vocabId": "n5-l4-v15"
+      },
+      {
+        "word": "半分",
+        "kana": "はんぶん",
+        "meaning": "half",
+        "lesson": null,
+        "vocabId": null
+      },
+      {
+        "word": "三時半",
+        "kana": "さんじはん",
+        "meaning": "half past three",
+        "lesson": null,
+        "vocabId": null
+      }
     ]
   },
   {
@@ -483,6 +1030,29 @@
     ],
     "kun": [
       "いま"
+    ],
+    "examples": [
+      {
+        "word": "今晩",
+        "kana": "こんばん",
+        "meaning": "tonight",
+        "lesson": 4,
+        "vocabId": "n5-l4-v29"
+      },
+      {
+        "word": "今週",
+        "kana": "こんしゅう",
+        "meaning": "this week",
+        "lesson": 5,
+        "vocabId": "n5-l5-v23"
+      },
+      {
+        "word": "今月",
+        "kana": "こんげつ",
+        "meaning": "this month",
+        "lesson": 5,
+        "vocabId": "n5-l5-v26"
+      }
     ]
   },
   {
@@ -501,6 +1071,29 @@
     ],
     "kun": [
       "あさ"
+    ],
+    "examples": [
+      {
+        "word": "朝",
+        "kana": "あさ",
+        "meaning": "morning",
+        "lesson": 4,
+        "vocabId": "n5-l4-v20"
+      },
+      {
+        "word": "毎朝",
+        "kana": "まいあさ",
+        "meaning": "every morning",
+        "lesson": 4,
+        "vocabId": "n5-l4-v35"
+      },
+      {
+        "word": "朝ごはん",
+        "kana": "あさごはん",
+        "meaning": "breakfast",
+        "lesson": 6,
+        "vocabId": "n5-l6-v13"
+      }
     ]
   },
   {
@@ -517,6 +1110,29 @@
     ],
     "kun": [
       "ひる"
+    ],
+    "examples": [
+      {
+        "word": "昼",
+        "kana": "ひる",
+        "meaning": "noon",
+        "lesson": 4,
+        "vocabId": "n5-l4-v21"
+      },
+      {
+        "word": "昼休み",
+        "kana": "ひるやすみ",
+        "meaning": "lunch break",
+        "lesson": 4,
+        "vocabId": "n5-l4-v31"
+      },
+      {
+        "word": "昼ごはん",
+        "kana": "ひるごはん",
+        "meaning": "lunch",
+        "lesson": 6,
+        "vocabId": "n5-l6-v14"
+      }
     ]
   },
   {
@@ -535,6 +1151,22 @@
     ],
     "kun": [
       "うま"
+    ],
+    "examples": [
+      {
+        "word": "午前",
+        "kana": "ごぜん",
+        "meaning": "morning",
+        "lesson": 4,
+        "vocabId": "n5-l4-v18"
+      },
+      {
+        "word": "午後",
+        "kana": "ごご",
+        "meaning": "afternoon",
+        "lesson": 4,
+        "vocabId": "n5-l4-v19"
+      }
     ]
   },
   {
@@ -552,6 +1184,29 @@
     "kun": [
       "まえ",
       "-まえ"
+    ],
+    "examples": [
+      {
+        "word": "午前",
+        "kana": "ごぜん",
+        "meaning": "morning",
+        "lesson": 4,
+        "vocabId": "n5-l4-v18"
+      },
+      {
+        "word": "前",
+        "kana": "まえ",
+        "meaning": "in front (of)",
+        "lesson": 10,
+        "vocabId": "n5-l10-v34"
+      },
+      {
+        "word": "名前",
+        "kana": "なまえ",
+        "meaning": "name",
+        "lesson": 14,
+        "vocabId": "n5-l14-v25"
+      }
     ]
   },
   {
@@ -574,6 +1229,22 @@
       "うしろ",
       "あと",
       "おく.れる"
+    ],
+    "examples": [
+      {
+        "word": "午後",
+        "kana": "ごご",
+        "meaning": "afternoon",
+        "lesson": 4,
+        "vocabId": "n5-l4-v19"
+      },
+      {
+        "word": "後ろ",
+        "kana": "うしろ",
+        "meaning": "behind",
+        "lesson": null,
+        "vocabId": null
+      }
     ]
   },
   {
@@ -601,6 +1272,29 @@
       "-いき",
       "おこな.う",
       "おこ.なう"
+    ],
+    "examples": [
+      {
+        "word": "銀行員",
+        "kana": "ぎんこういん",
+        "meaning": "bank employee",
+        "lesson": 1,
+        "vocabId": "n5-l1-v12"
+      },
+      {
+        "word": "銀行",
+        "kana": "ぎんこう",
+        "meaning": "bank",
+        "lesson": 4,
+        "vocabId": "n5-l4-v8"
+      },
+      {
+        "word": "飛行機",
+        "kana": "ひこうき",
+        "meaning": "airplane",
+        "lesson": 5,
+        "vocabId": "n5-l5-v7"
+      }
     ]
   },
   {
@@ -626,6 +1320,29 @@
       "き.たる",
       "き",
       "こ"
+    ],
+    "examples": [
+      {
+        "word": "来ます",
+        "kana": "きます",
+        "meaning": "to come (spatially or temporally)",
+        "lesson": 5,
+        "vocabId": "n5-l5-v2"
+      },
+      {
+        "word": "来週",
+        "kana": "らいしゅう",
+        "meaning": "next week",
+        "lesson": 5,
+        "vocabId": "n5-l5-v24"
+      },
+      {
+        "word": "来月",
+        "kana": "らいげつ",
+        "meaning": "next month",
+        "lesson": 5,
+        "vocabId": "n5-l5-v27"
+      }
     ]
   },
   {
@@ -647,6 +1364,22 @@
       "かえ.す",
       "おく.る",
       "とつ.ぐ"
+    ],
+    "examples": [
+      {
+        "word": "帰ります",
+        "kana": "かえります",
+        "meaning": "to return",
+        "lesson": 5,
+        "vocabId": "n5-l5-v3"
+      },
+      {
+        "word": "帰り",
+        "kana": "かえり",
+        "meaning": "return; way home",
+        "lesson": null,
+        "vocabId": null
+      }
     ]
   },
   {
@@ -667,6 +1400,29 @@
       "く.らう",
       "た.べる",
       "は.む"
+    ],
+    "examples": [
+      {
+        "word": "食堂",
+        "kana": "しょくどう",
+        "meaning": "dining room",
+        "lesson": 3,
+        "vocabId": "n5-l3-v10"
+      },
+      {
+        "word": "食べます",
+        "kana": "たべます",
+        "meaning": "to eat",
+        "lesson": 6,
+        "vocabId": "n5-l6-v1"
+      },
+      {
+        "word": "食べ物",
+        "kana": "たべもの",
+        "meaning": "food",
+        "lesson": 8,
+        "vocabId": "n5-l8-v36"
+      }
     ]
   },
   {
@@ -686,6 +1442,22 @@
     "kun": [
       "の.む",
       "-の.み"
+    ],
+    "examples": [
+      {
+        "word": "飲みます",
+        "kana": "のみます",
+        "meaning": "to drink",
+        "lesson": 6,
+        "vocabId": "n5-l6-v2"
+      },
+      {
+        "word": "飲み物",
+        "kana": "のみもの",
+        "meaning": "drink",
+        "lesson": 9,
+        "vocabId": "n5-l9-v7"
+      }
     ]
   },
   {
@@ -706,6 +1478,29 @@
       "み.る",
       "み.える",
       "み.せる"
+    ],
+    "examples": [
+      {
+        "word": "見ます",
+        "kana": "みます",
+        "meaning": "to see",
+        "lesson": 6,
+        "vocabId": "n5-l6-v4"
+      },
+      {
+        "word": "花見",
+        "kana": "はなみ",
+        "meaning": "cherry blossom viewing",
+        "lesson": 6,
+        "vocabId": "n5-l6-v39"
+      },
+      {
+        "word": "意見",
+        "kana": "いけん",
+        "meaning": "opinion",
+        "lesson": 21,
+        "vocabId": "n5-l21-v27"
+      }
     ]
   },
   {
@@ -725,6 +1520,22 @@
     "kun": [
       "き.く",
       "き.こえる"
+    ],
+    "examples": [
+      {
+        "word": "新聞",
+        "kana": "しんぶん",
+        "meaning": "newspaper",
+        "lesson": 2,
+        "vocabId": "n5-l2-v10"
+      },
+      {
+        "word": "聞きます",
+        "kana": "ききます",
+        "meaning": "to hear",
+        "lesson": 6,
+        "vocabId": "n5-l6-v5"
+      }
     ]
   },
   {
@@ -743,6 +1554,22 @@
     "kun": [
       "よ.む",
       "-よ.み"
+    ],
+    "examples": [
+      {
+        "word": "読みます",
+        "kana": "よみます",
+        "meaning": "to read",
+        "lesson": 6,
+        "vocabId": "n5-l6-v6"
+      },
+      {
+        "word": "読み方",
+        "kana": "よみかた",
+        "meaning": "way of reading (out loud)",
+        "lesson": 14,
+        "vocabId": "n5-l14-v32"
+      }
     ]
   },
   {
@@ -760,6 +1587,29 @@
       "か.く",
       "-が.き",
       "-がき"
+    ],
+    "examples": [
+      {
+        "word": "辞書",
+        "kana": "じしょ",
+        "meaning": "dictionary",
+        "lesson": 2,
+        "vocabId": "n5-l2-v8"
+      },
+      {
+        "word": "図書館",
+        "kana": "としょかん",
+        "meaning": "library",
+        "lesson": 4,
+        "vocabId": "n5-l4-v10"
+      },
+      {
+        "word": "書きます",
+        "kana": "かきます",
+        "meaning": "to draw",
+        "lesson": 6,
+        "vocabId": "n5-l6-v7"
+      }
     ]
   },
   {
@@ -777,6 +1627,29 @@
     ],
     "kun": [
       "つき"
+    ],
+    "examples": [
+      {
+        "word": "月曜日",
+        "kana": "げつようび",
+        "meaning": "Monday",
+        "lesson": 4,
+        "vocabId": "n5-l4-v38"
+      },
+      {
+        "word": "先月",
+        "kana": "せんげつ",
+        "meaning": "last month",
+        "lesson": 5,
+        "vocabId": "n5-l5-v25"
+      },
+      {
+        "word": "今月",
+        "kana": "こんげつ",
+        "meaning": "this month",
+        "lesson": 5,
+        "vocabId": "n5-l5-v26"
+      }
     ]
   },
   {
@@ -794,6 +1667,22 @@
       "ひ",
       "-び",
       "ほ-"
+    ],
+    "examples": [
+      {
+        "word": "火曜日",
+        "kana": "かようび",
+        "meaning": "Tuesday",
+        "lesson": 4,
+        "vocabId": "n5-l4-v39"
+      },
+      {
+        "word": "火",
+        "kana": "ひ",
+        "meaning": "fire",
+        "lesson": null,
+        "vocabId": null
+      }
     ]
   },
   {
@@ -810,6 +1699,22 @@
     "kun": [
       "みず",
       "みず-"
+    ],
+    "examples": [
+      {
+        "word": "水曜日",
+        "kana": "すいようび",
+        "meaning": "Wednesday",
+        "lesson": 4,
+        "vocabId": "n5-l4-v40"
+      },
+      {
+        "word": "水",
+        "kana": "みず",
+        "meaning": "water (esp. cool or cold)",
+        "lesson": 6,
+        "vocabId": "n5-l6-v22"
+      }
     ]
   },
   {
@@ -828,6 +1733,22 @@
     "kun": [
       "き",
       "こ-"
+    ],
+    "examples": [
+      {
+        "word": "木曜日",
+        "kana": "もくようび",
+        "meaning": "Thursday",
+        "lesson": 4,
+        "vocabId": "n5-l4-v41"
+      },
+      {
+        "word": "木",
+        "kana": "き",
+        "meaning": "tree",
+        "lesson": 10,
+        "vocabId": "n5-l10-v12"
+      }
     ]
   },
   {
@@ -847,6 +1768,29 @@
       "かね",
       "かな-",
       "-がね"
+    ],
+    "examples": [
+      {
+        "word": "金曜日",
+        "kana": "きんようび",
+        "meaning": "Friday",
+        "lesson": 4,
+        "vocabId": "n5-l4-v42"
+      },
+      {
+        "word": "お金",
+        "kana": "おかね",
+        "meaning": "money",
+        "lesson": 7,
+        "vocabId": "n5-l7-v29"
+      },
+      {
+        "word": "金閣寺",
+        "kana": "きんかくじ",
+        "meaning": "Kinkakuji (temple in Kyoto)",
+        "lesson": 8,
+        "vocabId": "n5-l8-v57"
+      }
     ]
   },
   {
@@ -866,6 +1810,22 @@
     ],
     "kun": [
       "つち"
+    ],
+    "examples": [
+      {
+        "word": "土産",
+        "kana": "みやげ",
+        "meaning": "local specialty or souvenir bought as a gift while travelling",
+        "lesson": 2,
+        "vocabId": "n5-l2-v32"
+      },
+      {
+        "word": "土曜日",
+        "kana": "どようび",
+        "meaning": "Saturday",
+        "lesson": 4,
+        "vocabId": "n5-l4-v43"
+      }
     ]
   },
   {
@@ -879,7 +1839,30 @@
     "on": [
       "よう"
     ],
-    "kun": []
+    "kun": [],
+    "examples": [
+      {
+        "word": "月曜日",
+        "kana": "げつようび",
+        "meaning": "Monday",
+        "lesson": 4,
+        "vocabId": "n5-l4-v38"
+      },
+      {
+        "word": "火曜日",
+        "kana": "かようび",
+        "meaning": "Tuesday",
+        "lesson": 4,
+        "vocabId": "n5-l4-v39"
+      },
+      {
+        "word": "水曜日",
+        "kana": "すいようび",
+        "meaning": "Wednesday",
+        "lesson": 4,
+        "vocabId": "n5-l4-v40"
+      }
+    ]
   },
   {
     "char": "大",
@@ -898,6 +1881,29 @@
       "おお-",
       "おお.きい",
       "-おお.いに"
+    ],
+    "examples": [
+      {
+        "word": "大学",
+        "kana": "だいがく",
+        "meaning": "university",
+        "lesson": 1,
+        "vocabId": "n5-l1-v15"
+      },
+      {
+        "word": "大きい",
+        "kana": "おおきい",
+        "meaning": "big",
+        "lesson": 8,
+        "vocabId": "n5-l8-v11"
+      },
+      {
+        "word": "大変",
+        "kana": "たいへん",
+        "meaning": "difficult",
+        "lesson": 13,
+        "vocabId": "n5-l13-v9"
+      }
     ]
   },
   {
@@ -917,6 +1923,22 @@
       "こ-",
       "お-",
       "さ-"
+    ],
+    "examples": [
+      {
+        "word": "小さい",
+        "kana": "ちいさい",
+        "meaning": "small",
+        "lesson": 8,
+        "vocabId": "n5-l8-v12"
+      },
+      {
+        "word": "小学校",
+        "kana": "しょうがっこう",
+        "meaning": "elementary school",
+        "lesson": null,
+        "vocabId": null
+      }
     ]
   },
   {
@@ -938,6 +1960,22 @@
       "-だか",
       "たか.まる",
       "たか.める"
+    ],
+    "examples": [
+      {
+        "word": "高い",
+        "kana": "たかい",
+        "meaning": "high",
+        "lesson": 8,
+        "vocabId": "n5-l8-v22"
+      },
+      {
+        "word": "高校",
+        "kana": "こうこう",
+        "meaning": "senior high school",
+        "lesson": 15,
+        "vocabId": "n5-l15-v16"
+      }
     ]
   },
   {
@@ -959,6 +1997,15 @@
       "やす.まる",
       "やす",
       "やす.らか"
+    ],
+    "examples": [
+      {
+        "word": "安い",
+        "kana": "やすい",
+        "meaning": "cheap",
+        "lesson": 8,
+        "vocabId": "n5-l8-v23"
+      }
     ]
   },
   {
@@ -977,6 +2024,29 @@
       "あら.た",
       "あら-",
       "にい-"
+    ],
+    "examples": [
+      {
+        "word": "新聞",
+        "kana": "しんぶん",
+        "meaning": "newspaper",
+        "lesson": 2,
+        "vocabId": "n5-l2-v10"
+      },
+      {
+        "word": "新幹線",
+        "kana": "しんかんせん",
+        "meaning": "Shinkansen",
+        "lesson": 5,
+        "vocabId": "n5-l5-v11"
+      },
+      {
+        "word": "新しい",
+        "kana": "あたらしい",
+        "meaning": "new",
+        "lesson": 8,
+        "vocabId": "n5-l8-v13"
+      }
     ]
   },
   {
@@ -994,6 +2064,22 @@
       "ふる.い",
       "ふる-",
       "-ふる.す"
+    ],
+    "examples": [
+      {
+        "word": "古い",
+        "kana": "ふるい",
+        "meaning": "old",
+        "lesson": 8,
+        "vocabId": "n5-l8-v14"
+      },
+      {
+        "word": "中古",
+        "kana": "ちゅうこ",
+        "meaning": "second-hand",
+        "lesson": null,
+        "vocabId": null
+      }
     ]
   },
   {
@@ -1012,6 +2098,22 @@
     "kun": [
       "かた.る",
       "かた.らう"
+    ],
+    "examples": [
+      {
+        "word": "英語",
+        "kana": "えいご",
+        "meaning": "English (language)",
+        "lesson": 2,
+        "vocabId": "n5-l2-v33"
+      },
+      {
+        "word": "日本語",
+        "kana": "にほんご",
+        "meaning": "Japanese (language)",
+        "lesson": 2,
+        "vocabId": "n5-l2-v34"
+      }
     ]
   },
   {
@@ -1029,6 +2131,29 @@
     "kun": [
       "はな.す",
       "はなし"
+    ],
+    "examples": [
+      {
+        "word": "電話",
+        "kana": "でんわ",
+        "meaning": "telephone call",
+        "lesson": 3,
+        "vocabId": "n5-l3-v21"
+      },
+      {
+        "word": "話します",
+        "kana": "はなします",
+        "meaning": "to talk",
+        "lesson": 14,
+        "vocabId": "n5-l14-v11"
+      },
+      {
+        "word": "電話します",
+        "kana": "でんわします",
+        "meaning": "to phone",
+        "lesson": 16,
+        "vocabId": "n5-l16-v14"
+      }
     ]
   },
   {
@@ -1049,6 +2174,29 @@
       "あざ",
       "あざな",
       "-な"
+    ],
+    "examples": [
+      {
+        "word": "字",
+        "kana": "じ",
+        "meaning": "character (esp. kanji)",
+        "lesson": 9,
+        "vocabId": "n5-l9-v21"
+      },
+      {
+        "word": "漢字",
+        "kana": "かんじ",
+        "meaning": "kanji",
+        "lesson": 9,
+        "vocabId": "n5-l9-v22"
+      },
+      {
+        "word": "ローマ字",
+        "kana": "ローマじ",
+        "meaning": "Latin alphabet",
+        "lesson": 9,
+        "vocabId": "n5-l9-v25"
+      }
     ]
   },
   {
@@ -1066,6 +2214,29 @@
     "kun": [
       "うた",
       "うた.う"
+    ],
+    "examples": [
+      {
+        "word": "歌",
+        "kana": "うた",
+        "meaning": "song",
+        "lesson": 9,
+        "vocabId": "n5-l9-v14"
+      },
+      {
+        "word": "歌舞伎",
+        "kana": "かぶき",
+        "meaning": "kabuki",
+        "lesson": 9,
+        "vocabId": "n5-l9-v19"
+      },
+      {
+        "word": "歌います",
+        "kana": "うたいます",
+        "meaning": "to sing",
+        "lesson": 18,
+        "vocabId": "n5-l18-v4"
+      }
     ]
   },
   {
@@ -1098,6 +2269,29 @@
       "のぼ.せる",
       "のぼ.す",
       "たてまつ.る"
+    ],
+    "examples": [
+      {
+        "word": "上手",
+        "kana": "じょうず",
+        "meaning": "good at",
+        "lesson": 9,
+        "vocabId": "n5-l9-v5"
+      },
+      {
+        "word": "上",
+        "kana": "うえ",
+        "meaning": "above",
+        "lesson": 10,
+        "vocabId": "n5-l10-v32"
+      },
+      {
+        "word": "上着",
+        "kana": "うわぎ",
+        "meaning": "coat",
+        "lesson": 17,
+        "vocabId": "n5-l17-v24"
+      }
     ]
   },
   {
@@ -1128,6 +2322,29 @@
       "くだ.さる",
       "お.ろす",
       "お.りる"
+    ],
+    "examples": [
+      {
+        "word": "地下",
+        "kana": "ちか",
+        "meaning": "underground",
+        "lesson": 3,
+        "vocabId": "n5-l3-v29"
+      },
+      {
+        "word": "地下鉄",
+        "kana": "ちかてつ",
+        "meaning": "subway",
+        "lesson": 5,
+        "vocabId": "n5-l5-v10"
+      },
+      {
+        "word": "下手",
+        "kana": "へた",
+        "meaning": "bad at",
+        "lesson": 9,
+        "vocabId": "n5-l9-v6"
+      }
     ]
   },
   {
@@ -1148,6 +2365,22 @@
       "なか",
       "うち",
       "あた.る"
+    ],
+    "examples": [
+      {
+        "word": "中国",
+        "kana": "ちゅうごく",
+        "meaning": "China",
+        "lesson": 1,
+        "vocabId": "n5-l1-v34"
+      },
+      {
+        "word": "中",
+        "kana": "なか",
+        "meaning": "inside",
+        "lesson": 10,
+        "vocabId": "n5-l10-v38"
+      }
     ]
   },
   {
@@ -1168,6 +2401,22 @@
       "はず.す",
       "はず.れる",
       "と-"
+    ],
+    "examples": [
+      {
+        "word": "外",
+        "kana": "そと",
+        "meaning": "outside",
+        "lesson": 10,
+        "vocabId": "n5-l10-v39"
+      },
+      {
+        "word": "外国",
+        "kana": "がいこく",
+        "meaning": "foreign country",
+        "lesson": 11,
+        "vocabId": "n5-l11-v40"
+      }
     ]
   },
   {
@@ -1184,6 +2433,22 @@
     ],
     "kun": [
       "みぎ"
+    ],
+    "examples": [
+      {
+        "word": "右",
+        "kana": "みぎ",
+        "meaning": "right",
+        "lesson": 10,
+        "vocabId": "n5-l10-v36"
+      },
+      {
+        "word": "右手",
+        "kana": "みぎて",
+        "meaning": "right hand",
+        "lesson": null,
+        "vocabId": null
+      }
     ]
   },
   {
@@ -1200,6 +2465,22 @@
     ],
     "kun": [
       "ひだり"
+    ],
+    "examples": [
+      {
+        "word": "左",
+        "kana": "ひだり",
+        "meaning": "left",
+        "lesson": 10,
+        "vocabId": "n5-l10-v37"
+      },
+      {
+        "word": "左手",
+        "kana": "ひだりて",
+        "meaning": "left hand",
+        "lesson": null,
+        "vocabId": null
+      }
     ]
   },
   {
@@ -1217,6 +2498,22 @@
     "kun": [
       "おとこ",
       "お"
+    ],
+    "examples": [
+      {
+        "word": "男の人",
+        "kana": "おとこのひと",
+        "meaning": "man",
+        "lesson": null,
+        "vocabId": null
+      },
+      {
+        "word": "男の子",
+        "kana": "おとこのこ",
+        "meaning": "boy",
+        "lesson": null,
+        "vocabId": null
+      }
     ]
   },
   {
@@ -1236,6 +2533,29 @@
     "kun": [
       "おんな",
       "め"
+    ],
+    "examples": [
+      {
+        "word": "彼女",
+        "kana": "かのじょ",
+        "meaning": "she",
+        "lesson": 5,
+        "vocabId": "n5-l5-v19"
+      },
+      {
+        "word": "女の人",
+        "kana": "おんなのひと",
+        "meaning": "woman",
+        "lesson": null,
+        "vocabId": null
+      },
+      {
+        "word": "女の子",
+        "kana": "おんなのこ",
+        "meaning": "girl",
+        "lesson": null,
+        "vocabId": null
+      }
     ]
   },
   {
@@ -1258,6 +2578,29 @@
       "こ",
       "-こ",
       "ね"
+    ],
+    "examples": [
+      {
+        "word": "子ども",
+        "kana": "こども",
+        "meaning": "child",
+        "lesson": 9,
+        "vocabId": "n5-l9-v36"
+      },
+      {
+        "word": "調子",
+        "kana": "ちょうし",
+        "meaning": "condition",
+        "lesson": 19,
+        "vocabId": "n5-l19-v14"
+      },
+      {
+        "word": "帽子",
+        "kana": "ぼうし",
+        "meaning": "hat",
+        "lesson": 22,
+        "vocabId": "n5-l22-v11"
+      }
     ]
   },
   {
@@ -1274,6 +2617,29 @@
     ],
     "kun": [
       "とし"
+    ],
+    "examples": [
+      {
+        "word": "去年",
+        "kana": "きょねん",
+        "meaning": "last year",
+        "lesson": 5,
+        "vocabId": "n5-l5-v28"
+      },
+      {
+        "word": "来年",
+        "kana": "らいねん",
+        "meaning": "next year",
+        "lesson": 5,
+        "vocabId": "n5-l5-v30"
+      },
+      {
+        "word": "何年",
+        "kana": "なんねん",
+        "meaning": "what year",
+        "lesson": 5,
+        "vocabId": "n5-l5-v32"
+      }
     ]
   },
   {
@@ -1287,7 +2653,30 @@
     "on": [
       "しゅう"
     ],
-    "kun": []
+    "kun": [],
+    "examples": [
+      {
+        "word": "先週",
+        "kana": "せんしゅう",
+        "meaning": "last week",
+        "lesson": 5,
+        "vocabId": "n5-l5-v22"
+      },
+      {
+        "word": "今週",
+        "kana": "こんしゅう",
+        "meaning": "this week",
+        "lesson": 5,
+        "vocabId": "n5-l5-v23"
+      },
+      {
+        "word": "来週",
+        "kana": "らいしゅう",
+        "meaning": "next week",
+        "lesson": 5,
+        "vocabId": "n5-l5-v24"
+      }
+    ]
   },
   {
     "char": "天",
@@ -1306,6 +2695,29 @@
       "あまつ",
       "あめ",
       "あま-"
+    ],
+    "examples": [
+      {
+        "word": "天気",
+        "kana": "てんき",
+        "meaning": "weather",
+        "lesson": 12,
+        "vocabId": "n5-l12-v20"
+      },
+      {
+        "word": "天才",
+        "kana": "てんさい",
+        "meaning": "genius",
+        "lesson": 21,
+        "vocabId": "n5-l21-v25"
+      },
+      {
+        "word": "天神祭",
+        "kana": "てんじんまつり",
+        "meaning": "Tenjin Festival (Osaka)",
+        "lesson": 21,
+        "vocabId": "n5-l21-v47"
+      }
     ]
   },
   {
@@ -1325,6 +2737,29 @@
     ],
     "kun": [
       "いき"
+    ],
+    "examples": [
+      {
+        "word": "元気",
+        "kana": "げんき",
+        "meaning": "lively",
+        "lesson": 8,
+        "vocabId": "n5-l8-v7"
+      },
+      {
+        "word": "天気",
+        "kana": "てんき",
+        "meaning": "weather",
+        "lesson": 12,
+        "vocabId": "n5-l12-v20"
+      },
+      {
+        "word": "電気",
+        "kana": "でんき",
+        "meaning": "electricity",
+        "lesson": 14,
+        "vocabId": "n5-l14-v22"
+      }
     ]
   },
   {
@@ -1342,6 +2777,22 @@
       "あめ",
       "あま-",
       "-さめ"
+    ],
+    "examples": [
+      {
+        "word": "雨",
+        "kana": "あめ",
+        "meaning": "rain",
+        "lesson": 12,
+        "vocabId": "n5-l12-v21"
+      },
+      {
+        "word": "大雨",
+        "kana": "おおあめ",
+        "meaning": "heavy rain",
+        "lesson": null,
+        "vocabId": null
+      }
     ]
   },
   {
@@ -1367,6 +2818,22 @@
       "す.く",
       "す.かす",
       "むな.しい"
+    ],
+    "examples": [
+      {
+        "word": "航空便",
+        "kana": "こうくうびん",
+        "meaning": "airmail",
+        "lesson": 11,
+        "vocabId": "n5-l11-v59"
+      },
+      {
+        "word": "空港",
+        "kana": "くうこう",
+        "meaning": "airport",
+        "lesson": 12,
+        "vocabId": "n5-l12-v25"
+      }
     ]
   },
   {
@@ -1386,6 +2853,22 @@
       "おお.い",
       "まさ.に",
       "まさ.る"
+    ],
+    "examples": [
+      {
+        "word": "多い",
+        "kana": "おおい",
+        "meaning": "many",
+        "lesson": 12,
+        "vocabId": "n5-l12-v6"
+      },
+      {
+        "word": "多分",
+        "kana": "たぶん",
+        "meaning": "probably",
+        "lesson": null,
+        "vocabId": null
+      }
     ]
   },
   {
@@ -1403,6 +2886,22 @@
     "kun": [
       "すく.ない",
       "すこ.し"
+    ],
+    "examples": [
+      {
+        "word": "少し",
+        "kana": "すこし",
+        "meaning": "a little",
+        "lesson": 9,
+        "vocabId": "n5-l9-v40"
+      },
+      {
+        "word": "少ない",
+        "kana": "すくない",
+        "meaning": "few",
+        "lesson": 12,
+        "vocabId": "n5-l12-v7"
+      }
     ]
   },
   {
@@ -1418,6 +2917,22 @@
     ],
     "kun": [
       "か.う"
+    ],
+    "examples": [
+      {
+        "word": "買います",
+        "kana": "かいます",
+        "meaning": "to buy",
+        "lesson": 6,
+        "vocabId": "n5-l6-v8"
+      },
+      {
+        "word": "買い物",
+        "kana": "かいもの",
+        "meaning": "shopping",
+        "lesson": null,
+        "vocabId": null
+      }
     ]
   },
   {
@@ -1437,6 +2952,29 @@
     "kun": [
       "もの",
       "もの-"
+    ],
+    "examples": [
+      {
+        "word": "果物",
+        "kana": "くだもの",
+        "meaning": "fruit",
+        "lesson": 6,
+        "vocabId": "n5-l6-v21"
+      },
+      {
+        "word": "荷物",
+        "kana": "にもつ",
+        "meaning": "luggage",
+        "lesson": 7,
+        "vocabId": "n5-l7-v28"
+      },
+      {
+        "word": "食べ物",
+        "kana": "たべもの",
+        "meaning": "food",
+        "lesson": 8,
+        "vocabId": "n5-l8-v36"
+      }
     ]
   },
   {
@@ -1454,6 +2992,22 @@
     "kun": [
       "みせ",
       "たな"
+    ],
+    "examples": [
+      {
+        "word": "店",
+        "kana": "みせ",
+        "meaning": "store",
+        "lesson": 6,
+        "vocabId": "n5-l6-v34"
+      },
+      {
+        "word": "喫茶店",
+        "kana": "きっさてん",
+        "meaning": "coffee shop",
+        "lesson": 10,
+        "vocabId": "n5-l10-v28"
+      }
     ]
   },
   {
@@ -1469,6 +3023,29 @@
     ],
     "kun": [
       "しし"
+    ],
+    "examples": [
+      {
+        "word": "豚肉",
+        "kana": "ぶたにく",
+        "meaning": "pork",
+        "lesson": 12,
+        "vocabId": "n5-l12-v34"
+      },
+      {
+        "word": "とり肉",
+        "kana": "とりにく",
+        "meaning": "chicken meat",
+        "lesson": 12,
+        "vocabId": "n5-l12-v35"
+      },
+      {
+        "word": "牛肉",
+        "kana": "ぎゅうにく",
+        "meaning": "beef",
+        "lesson": 12,
+        "vocabId": "n5-l12-v36"
+      }
     ]
   },
   {
@@ -1486,6 +3063,22 @@
       "うお",
       "さかな",
       "-ざかな"
+    ],
+    "examples": [
+      {
+        "word": "魚",
+        "kana": "さかな",
+        "meaning": "fish",
+        "lesson": 6,
+        "vocabId": "n5-l6-v19"
+      },
+      {
+        "word": "魚屋",
+        "kana": "さかなや",
+        "meaning": "fish shop",
+        "lesson": null,
+        "vocabId": null
+      }
     ]
   },
   {
@@ -1508,6 +3101,29 @@
       "い.れる",
       "-い.れ",
       "はい.る"
+    ],
+    "examples": [
+      {
+        "word": "入ります",
+        "kana": "はいります",
+        "meaning": "to enter",
+        "lesson": 14,
+        "vocabId": "n5-l14-v18"
+      },
+      {
+        "word": "入れます",
+        "kana": "いれます",
+        "meaning": "to put in",
+        "lesson": 16,
+        "vocabId": "n5-l16-v5"
+      },
+      {
+        "word": "押し入れ",
+        "kana": "おしいれ",
+        "meaning": "closet (built into the wall, usu. with sliding doors)",
+        "lesson": 22,
+        "vocabId": "n5-l22-v27"
+      }
     ]
   },
   {
@@ -1532,6 +3148,29 @@
       "-だ.す",
       "い.でる",
       "い.だす"
+    ],
+    "examples": [
+      {
+        "word": "出ます",
+        "kana": "でます",
+        "meaning": "to leave",
+        "lesson": 14,
+        "vocabId": "n5-l14-v19"
+      },
+      {
+        "word": "出します",
+        "kana": "だします",
+        "meaning": "to take out",
+        "lesson": 16,
+        "vocabId": "n5-l16-v6"
+      },
+      {
+        "word": "出かけます",
+        "kana": "でかけます",
+        "meaning": "to go out (e.g. on an excursion or outing)",
+        "lesson": 17,
+        "vocabId": "n5-l17-v6"
+      }
     ]
   },
   {
@@ -1561,6 +3200,15 @@
       "-た.て",
       "-だ.て",
       "-だ.てる"
+    ],
+    "examples": [
+      {
+        "word": "立ちます",
+        "kana": "たちます",
+        "meaning": "to stand (up)",
+        "lesson": 14,
+        "vocabId": "n5-l14-v17"
+      }
     ]
   },
   {
@@ -1581,6 +3229,29 @@
       "やす.む",
       "やす.まる",
       "やす.める"
+    ],
+    "examples": [
+      {
+        "word": "休み",
+        "kana": "やすみ",
+        "meaning": "rest",
+        "lesson": 4,
+        "vocabId": "n5-l4-v30"
+      },
+      {
+        "word": "昼休み",
+        "kana": "ひるやすみ",
+        "meaning": "lunch break",
+        "lesson": 4,
+        "vocabId": "n5-l4-v31"
+      },
+      {
+        "word": "休みます",
+        "kana": "やすみます",
+        "meaning": "to be absent",
+        "lesson": 4,
+        "vocabId": "n5-l4-v4"
+      }
     ]
   },
   {
@@ -1596,6 +3267,29 @@
     ],
     "kun": [
       "くに"
+    ],
+    "examples": [
+      {
+        "word": "韓国",
+        "kana": "かんこく",
+        "meaning": "South Korea",
+        "lesson": 1,
+        "vocabId": "n5-l1-v32"
+      },
+      {
+        "word": "中国",
+        "kana": "ちゅうごく",
+        "meaning": "China",
+        "lesson": 1,
+        "vocabId": "n5-l1-v34"
+      },
+      {
+        "word": "外国",
+        "kana": "がいこく",
+        "meaning": "foreign country",
+        "lesson": 11,
+        "vocabId": "n5-l11-v40"
+      }
     ]
   },
   {
@@ -1611,6 +3305,22 @@
     ],
     "kun": [
       "ひがし"
+    ],
+    "examples": [
+      {
+        "word": "東",
+        "kana": "ひがし",
+        "meaning": "east",
+        "lesson": null,
+        "vocabId": null
+      },
+      {
+        "word": "東京",
+        "kana": "とうきょう",
+        "meaning": "Tokyo",
+        "lesson": null,
+        "vocabId": null
+      }
     ]
   },
   {
@@ -1629,6 +3339,22 @@
     ],
     "kun": [
       "にし"
+    ],
+    "examples": [
+      {
+        "word": "西",
+        "kana": "にし",
+        "meaning": "west",
+        "lesson": null,
+        "vocabId": null
+      },
+      {
+        "word": "関西",
+        "kana": "かんさい",
+        "meaning": "Kansai region",
+        "lesson": null,
+        "vocabId": null
+      }
     ]
   },
   {
@@ -1645,6 +3371,22 @@
     ],
     "kun": [
       "みなみ"
+    ],
+    "examples": [
+      {
+        "word": "南",
+        "kana": "みなみ",
+        "meaning": "south",
+        "lesson": null,
+        "vocabId": null
+      },
+      {
+        "word": "南口",
+        "kana": "みなみぐち",
+        "meaning": "south exit",
+        "lesson": null,
+        "vocabId": null
+      }
     ]
   },
   {
@@ -1660,6 +3402,22 @@
     ],
     "kun": [
       "きた"
+    ],
+    "examples": [
+      {
+        "word": "北",
+        "kana": "きた",
+        "meaning": "north",
+        "lesson": null,
+        "vocabId": null
+      },
+      {
+        "word": "北口",
+        "kana": "きたぐち",
+        "meaning": "north exit",
+        "lesson": null,
+        "vocabId": null
+      }
     ]
   },
   {
@@ -1679,6 +3437,29 @@
       "て-",
       "-て",
       "た-"
+    ],
+    "examples": [
+      {
+        "word": "手帳",
+        "kana": "てちょう",
+        "meaning": "notebook",
+        "lesson": 2,
+        "vocabId": "n5-l2-v12"
+      },
+      {
+        "word": "手紙",
+        "kana": "てがみ",
+        "meaning": "letter",
+        "lesson": 6,
+        "vocabId": "n5-l6-v30"
+      },
+      {
+        "word": "上手",
+        "kana": "じょうず",
+        "meaning": "good at",
+        "lesson": 9,
+        "vocabId": "n5-l9-v5"
+      }
     ]
   },
   {
@@ -1700,6 +3481,22 @@
       "た.りる",
       "た.る",
       "た.す"
+    ],
+    "examples": [
+      {
+        "word": "足",
+        "kana": "あし",
+        "meaning": "foot",
+        "lesson": 16,
+        "vocabId": "n5-l16-v30"
+      },
+      {
+        "word": "足ります",
+        "kana": "たります",
+        "meaning": "to be sufficient",
+        "lesson": 25,
+        "vocabId": "n5-l25-v4"
+      }
     ]
   },
   {
@@ -1721,6 +3518,22 @@
       "め",
       "-め",
       "ま-"
+    ],
+    "examples": [
+      {
+        "word": "目",
+        "kana": "め",
+        "meaning": "eye",
+        "lesson": 16,
+        "vocabId": "n5-l16-v24"
+      },
+      {
+        "word": "一つ目",
+        "kana": "ひとつめ",
+        "meaning": "the first",
+        "lesson": null,
+        "vocabId": null
+      }
     ]
   },
   {
@@ -1737,6 +3550,29 @@
     ],
     "kun": [
       "くち"
+    ],
+    "examples": [
+      {
+        "word": "口",
+        "kana": "くち",
+        "meaning": "mouth",
+        "lesson": 16,
+        "vocabId": "n5-l16-v27"
+      },
+      {
+        "word": "入り口",
+        "kana": "いりぐち",
+        "meaning": "entrance",
+        "lesson": null,
+        "vocabId": null
+      },
+      {
+        "word": "出口",
+        "kana": "でぐち",
+        "meaning": "exit",
+        "lesson": null,
+        "vocabId": null
+      }
     ]
   },
   {
@@ -1752,6 +3588,15 @@
     ],
     "kun": [
       "みみ"
+    ],
+    "examples": [
+      {
+        "word": "耳",
+        "kana": "みみ",
+        "meaning": "ear",
+        "lesson": 16,
+        "vocabId": "n5-l16-v25"
+      }
     ]
   },
   {
@@ -1767,6 +3612,22 @@
     ],
     "kun": [
       "ちち"
+    ],
+    "examples": [
+      {
+        "word": "父",
+        "kana": "ちち",
+        "meaning": "father",
+        "lesson": 7,
+        "vocabId": "n5-l7-v32"
+      },
+      {
+        "word": "お父さん",
+        "kana": "おとうさん",
+        "meaning": "father",
+        "lesson": 7,
+        "vocabId": "n5-l7-v34"
+      }
     ]
   },
   {
@@ -1783,6 +3644,22 @@
     "kun": [
       "はは",
       "も"
+    ],
+    "examples": [
+      {
+        "word": "母",
+        "kana": "はは",
+        "meaning": "mother",
+        "lesson": 7,
+        "vocabId": "n5-l7-v33"
+      },
+      {
+        "word": "お母さん",
+        "kana": "おかあさん",
+        "meaning": "mother",
+        "lesson": 7,
+        "vocabId": "n5-l7-v35"
+      }
     ]
   },
   {
@@ -1798,6 +3675,22 @@
     ],
     "kun": [
       "とも"
+    ],
+    "examples": [
+      {
+        "word": "友達",
+        "kana": "ともだち",
+        "meaning": "friend",
+        "lesson": 5,
+        "vocabId": "n5-l5-v17"
+      },
+      {
+        "word": "友人",
+        "kana": "ゆうじん",
+        "meaning": "friend (formal)",
+        "lesson": null,
+        "vocabId": null
+      }
     ]
   },
   {
@@ -1819,6 +3712,22 @@
       "いえ",
       "や",
       "うち"
+    ],
+    "examples": [
+      {
+        "word": "家族",
+        "kana": "かぞく",
+        "meaning": "family",
+        "lesson": 5,
+        "vocabId": "n5-l5-v20"
+      },
+      {
+        "word": "家賃",
+        "kana": "やちん",
+        "meaning": "rent (house, apartment, etc.)",
+        "lesson": 22,
+        "vocabId": "n5-l22-v24"
+      }
     ]
   },
   {
@@ -1832,7 +3741,30 @@
     "on": [
       "でん"
     ],
-    "kun": []
+    "kun": [],
+    "examples": [
+      {
+        "word": "電話",
+        "kana": "でんわ",
+        "meaning": "telephone call",
+        "lesson": 3,
+        "vocabId": "n5-l3-v21"
+      },
+      {
+        "word": "電車",
+        "kana": "でんしゃ",
+        "meaning": "train",
+        "lesson": 5,
+        "vocabId": "n5-l5-v9"
+      },
+      {
+        "word": "電池",
+        "kana": "でんち",
+        "meaning": "battery",
+        "lesson": 10,
+        "vocabId": "n5-l10-v14"
+      }
+    ]
   },
   {
     "char": "車",
@@ -1847,6 +3779,29 @@
     ],
     "kun": [
       "くるま"
+    ],
+    "examples": [
+      {
+        "word": "電車",
+        "kana": "でんしゃ",
+        "meaning": "train",
+        "lesson": 5,
+        "vocabId": "n5-l5-v9"
+      },
+      {
+        "word": "自転車",
+        "kana": "じてんしゃ",
+        "meaning": "bicycle",
+        "lesson": 5,
+        "vocabId": "n5-l5-v14"
+      },
+      {
+        "word": "自動車",
+        "kana": "じどうしゃ",
+        "meaning": "car",
+        "lesson": 21,
+        "vocabId": "n5-l21-v16"
+      }
     ]
   },
   {
@@ -1860,7 +3815,23 @@
     "on": [
       "えき"
     ],
-    "kun": []
+    "kun": [],
+    "examples": [
+      {
+        "word": "駅",
+        "kana": "えき",
+        "meaning": "railway station",
+        "lesson": 5,
+        "vocabId": "n5-l5-v6"
+      },
+      {
+        "word": "駅員",
+        "kana": "えきいん",
+        "meaning": "station staff",
+        "lesson": null,
+        "vocabId": null
+      }
+    ]
   },
   {
     "char": "道",
@@ -1880,6 +3851,22 @@
     "kun": [
       "みち",
       "いう"
+    ],
+    "examples": [
+      {
+        "word": "道",
+        "kana": "みち",
+        "meaning": "road",
+        "lesson": 23,
+        "vocabId": "n5-l23-v15"
+      },
+      {
+        "word": "北海道",
+        "kana": "ほっかいどう",
+        "meaning": "Hokkaido",
+        "lesson": null,
+        "vocabId": null
+      }
     ]
   },
   {
@@ -1896,6 +3883,22 @@
     ],
     "kun": [
       "やま"
+    ],
+    "examples": [
+      {
+        "word": "山",
+        "kana": "やま",
+        "meaning": "mountain",
+        "lesson": 8,
+        "vocabId": "n5-l8-v34"
+      },
+      {
+        "word": "富士山",
+        "kana": "ふじさん",
+        "meaning": "Mount Fuji",
+        "lesson": 8,
+        "vocabId": "n5-l8-v59"
+      }
     ]
   },
   {
@@ -1912,6 +3915,22 @@
     ],
     "kun": [
       "かわ"
+    ],
+    "examples": [
+      {
+        "word": "川",
+        "kana": "かわ",
+        "meaning": "river",
+        "lesson": 13,
+        "vocabId": "n5-l13-v14"
+      },
+      {
+        "word": "小川",
+        "kana": "おがわ",
+        "meaning": "stream",
+        "lesson": null,
+        "vocabId": null
+      }
     ]
   },
   {
@@ -1931,6 +3950,29 @@
     "kun": [
       "なが.い",
       "おさ"
+    ],
+    "examples": [
+      {
+        "word": "長い",
+        "kana": "ながい",
+        "meaning": "long (distance, length)",
+        "lesson": 16,
+        "vocabId": "n5-l16-v16"
+      },
+      {
+        "word": "課長",
+        "kana": "かちょう",
+        "meaning": "section manager",
+        "lesson": 18,
+        "vocabId": "n5-l18-v16"
+      },
+      {
+        "word": "部長",
+        "kana": "ぶちょう",
+        "meaning": "head (chief, director) of a section or department",
+        "lesson": 18,
+        "vocabId": "n5-l18-v17"
+      }
     ]
   },
   {
@@ -1950,6 +3992,22 @@
       "あいだ",
       "ま",
       "あい"
+    ],
+    "examples": [
+      {
+        "word": "時間",
+        "kana": "じかん",
+        "meaning": "time",
+        "lesson": 9,
+        "vocabId": "n5-l9-v28"
+      },
+      {
+        "word": "間",
+        "kana": "あいだ",
+        "meaning": "space (between)",
+        "lesson": 10,
+        "vocabId": "n5-l10-v42"
+      }
     ]
   },
   {
@@ -1971,6 +4029,29 @@
       "あ.う",
       "あ.わせる",
       "あつ.まる"
+    ],
+    "examples": [
+      {
+        "word": "会社員",
+        "kana": "かいしゃいん",
+        "meaning": "company employee",
+        "lesson": 1,
+        "vocabId": "n5-l1-v10"
+      },
+      {
+        "word": "会議室",
+        "kana": "かいぎしつ",
+        "meaning": "conference room",
+        "lesson": 3,
+        "vocabId": "n5-l3-v12"
+      },
+      {
+        "word": "会社",
+        "kana": "かいしゃ",
+        "meaning": "company",
+        "lesson": 3,
+        "vocabId": "n5-l3-v23"
+      }
     ]
   },
   {
@@ -1989,6 +4070,29 @@
     ],
     "kun": [
       "やしろ"
+    ],
+    "examples": [
+      {
+        "word": "会社員",
+        "kana": "かいしゃいん",
+        "meaning": "company employee",
+        "lesson": 1,
+        "vocabId": "n5-l1-v10"
+      },
+      {
+        "word": "社員",
+        "kana": "しゃいん",
+        "meaning": "company employee",
+        "lesson": 1,
+        "vocabId": "n5-l1-v11"
+      },
+      {
+        "word": "会社",
+        "kana": "かいしゃ",
+        "meaning": "company",
+        "lesson": 3,
+        "vocabId": "n5-l3-v23"
+      }
     ]
   },
   {
@@ -2007,6 +4111,22 @@
       "しろ",
       "しら-",
       "しろ.い"
+    ],
+    "examples": [
+      {
+        "word": "白い",
+        "kana": "しろい",
+        "meaning": "white",
+        "lesson": 8,
+        "vocabId": "n5-l8-v29"
+      },
+      {
+        "word": "白",
+        "kana": "しろ",
+        "meaning": "white (colour)",
+        "lesson": null,
+        "vocabId": null
+      }
     ]
   },
   {
@@ -2025,6 +4145,29 @@
     "kun": [
       "い.う",
       "こと"
+    ],
+    "examples": [
+      {
+        "word": "言います",
+        "kana": "いいます",
+        "meaning": "to say",
+        "lesson": 21,
+        "vocabId": "n5-l21-v2"
+      },
+      {
+        "word": "言う",
+        "kana": "いう",
+        "meaning": "to say",
+        "lesson": null,
+        "vocabId": null
+      },
+      {
+        "word": "言葉",
+        "kana": "ことば",
+        "meaning": "word; language",
+        "lesson": null,
+        "vocabId": null
+      }
     ]
   },
   {
@@ -2044,6 +4187,22 @@
       "かた",
       "-かた",
       "-がた"
+    ],
+    "examples": [
+      {
+        "word": "読み方",
+        "kana": "よみかた",
+        "meaning": "way of reading (out loud)",
+        "lesson": 14,
+        "vocabId": "n5-l14-v32"
+      },
+      {
+        "word": "夕方",
+        "kana": "ゆうがた",
+        "meaning": "evening",
+        "lesson": null,
+        "vocabId": null
+      }
     ]
   },
   {
@@ -2060,6 +4219,29 @@
     ],
     "kun": [
       "はな"
+    ],
+    "examples": [
+      {
+        "word": "花見",
+        "kana": "はなみ",
+        "meaning": "cherry blossom viewing",
+        "lesson": 6,
+        "vocabId": "n5-l6-v39"
+      },
+      {
+        "word": "花",
+        "kana": "はな",
+        "meaning": "flower",
+        "lesson": 7,
+        "vocabId": "n5-l7-v25"
+      },
+      {
+        "word": "生け花",
+        "kana": "いけばな",
+        "meaning": "ikebana",
+        "lesson": 12,
+        "vocabId": "n5-l12-v38"
+      }
     ]
   },
   {
@@ -2074,7 +4256,30 @@
       "ちゃ",
       "さ"
     ],
-    "kun": []
+    "kun": [],
+    "examples": [
+      {
+        "word": "お茶",
+        "kana": "おちゃ",
+        "meaning": "tea (esp. green or barley)",
+        "lesson": 6,
+        "vocabId": "n5-l6-v23"
+      },
+      {
+        "word": "紅茶",
+        "kana": "こうちゃ",
+        "meaning": "black tea",
+        "lesson": 6,
+        "vocabId": "n5-l6-v24"
+      },
+      {
+        "word": "喫茶店",
+        "kana": "きっさてん",
+        "meaning": "coffee shop",
+        "lesson": 10,
+        "vocabId": "n5-l10-v28"
+      }
+    ]
   },
   {
     "char": "歩",
@@ -2093,6 +4298,29 @@
     "kun": [
       "ある.く",
       "あゆ.む"
+    ],
+    "examples": [
+      {
+        "word": "歩いて",
+        "kana": "あるいて",
+        "meaning": "on foot",
+        "lesson": 5,
+        "vocabId": "n5-l5-v15"
+      },
+      {
+        "word": "歩きます",
+        "kana": "あるきます",
+        "meaning": "to walk",
+        "lesson": 23,
+        "vocabId": "n5-l23-v7"
+      },
+      {
+        "word": "散歩します",
+        "kana": "さんぽします",
+        "meaning": "to walk",
+        "lesson": 13,
+        "vocabId": "n5-l13-v8"
+      }
     ]
   },
   {
@@ -2109,6 +4337,29 @@
     "kun": [
       "ごと",
       "-ごと.に"
+    ],
+    "examples": [
+      {
+        "word": "毎朝",
+        "kana": "まいあさ",
+        "meaning": "every morning",
+        "lesson": 4,
+        "vocabId": "n5-l4-v35"
+      },
+      {
+        "word": "毎晩",
+        "kana": "まいばん",
+        "meaning": "every night",
+        "lesson": 4,
+        "vocabId": "n5-l4-v36"
+      },
+      {
+        "word": "毎日",
+        "kana": "まいにち",
+        "meaning": "every day",
+        "lesson": 4,
+        "vocabId": "n5-l4-v37"
+      }
     ]
   },
   {
@@ -2126,7 +4377,23 @@
       "こう",
       "きょう"
     ],
-    "kun": []
+    "kun": [],
+    "examples": [
+      {
+        "word": "学校",
+        "kana": "がっこう",
+        "meaning": "school",
+        "lesson": 5,
+        "vocabId": "n5-l5-v4"
+      },
+      {
+        "word": "高校",
+        "kana": "こうこう",
+        "meaning": "senior high school",
+        "lesson": 15,
+        "vocabId": "n5-l15-v16"
+      }
+    ]
   },
   {
     "char": "教",
@@ -2144,6 +4411,29 @@
     "kun": [
       "おし.える",
       "おそ.わる"
+    ],
+    "examples": [
+      {
+        "word": "教師",
+        "kana": "きょうし",
+        "meaning": "teacher",
+        "lesson": 1,
+        "vocabId": "n5-l1-v8"
+      },
+      {
+        "word": "教室",
+        "kana": "きょうしつ",
+        "meaning": "classroom",
+        "lesson": 3,
+        "vocabId": "n5-l3-v9"
+      },
+      {
+        "word": "教えます",
+        "kana": "おしえます",
+        "meaning": "to teach",
+        "lesson": 7,
+        "vocabId": "n5-l7-v7"
+      }
     ]
   },
   {
@@ -2163,6 +4453,22 @@
     "kun": [
       "やかた",
       "たて"
+    ],
+    "examples": [
+      {
+        "word": "図書館",
+        "kana": "としょかん",
+        "meaning": "library",
+        "lesson": 4,
+        "vocabId": "n5-l4-v10"
+      },
+      {
+        "word": "美術館",
+        "kana": "びじゅつかん",
+        "meaning": "art museum",
+        "lesson": 4,
+        "vocabId": "n5-l4-v11"
+      }
     ]
   },
   {
@@ -2181,6 +4487,29 @@
     ],
     "kun": [
       "や"
+    ],
+    "examples": [
+      {
+        "word": "部屋",
+        "kana": "へや",
+        "meaning": "room",
+        "lesson": 3,
+        "vocabId": "n5-l3-v15"
+      },
+      {
+        "word": "本屋",
+        "kana": "ほんや",
+        "meaning": "bookshop",
+        "lesson": null,
+        "vocabId": null
+      },
+      {
+        "word": "八百屋",
+        "kana": "やおや",
+        "meaning": "greengrocer",
+        "lesson": null,
+        "vocabId": null
+      }
     ]
   },
   {
@@ -2199,6 +4528,29 @@
       "みずか.ら",
       "おの.ずから",
       "おの.ずと"
+    ],
+    "examples": [
+      {
+        "word": "自転車",
+        "kana": "じてんしゃ",
+        "meaning": "bicycle",
+        "lesson": 5,
+        "vocabId": "n5-l5-v14"
+      },
+      {
+        "word": "自動車",
+        "kana": "じどうしゃ",
+        "meaning": "car",
+        "lesson": 21,
+        "vocabId": "n5-l21-v16"
+      },
+      {
+        "word": "自動販売機",
+        "kana": "じどうはんばいき",
+        "meaning": "vending machine",
+        "lesson": 3,
+        "vocabId": "n5-l3-v20"
+      }
     ]
   },
   {
@@ -2220,6 +4572,29 @@
       "こと",
       "つか.う",
       "つか.える"
+    ],
+    "examples": [
+      {
+        "word": "事務所",
+        "kana": "じむしょ",
+        "meaning": "office",
+        "lesson": 3,
+        "vocabId": "n5-l3-v11"
+      },
+      {
+        "word": "仕事",
+        "kana": "しごと",
+        "meaning": "work",
+        "lesson": 8,
+        "vocabId": "n5-l8-v41"
+      },
+      {
+        "word": "用事",
+        "kana": "ようじ",
+        "meaning": "business",
+        "lesson": 9,
+        "vocabId": "n5-l9-v29"
+      }
     ]
   }
 ]
