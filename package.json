@@ -1,7 +1,7 @@
 {
   "name": "n5",
   "private": true,
-  "description": "Nihongo Michi: learn Japanese from kana to JLPT N5. Static site; only the CSS is built.",
+  "description": "Nihongo Michi: learn Japanese from kana to JLPT N5. Static site; only the CSS (and one vendored animation library) is built.",
   "type": "module",
   "scripts": {
     "start": "node tests/serve.mjs 8000",
@@ -10,11 +10,13 @@
     "test:e2e": "node tests/e2e.mjs",
     "check:data": "python3 tools/check_grammar.py && python3 tools/check_tests.py && python3 -I tools/check_sets.py && python3 -I tools/build_sentences.py",
     "build:css": "tailwindcss -i app/css/src.css -o app/css/app.css --minify",
-    "watch:css": "tailwindcss -i app/css/src.css -o app/css/app.css --watch"
+    "watch:css": "tailwindcss -i app/css/src.css -o app/css/app.css --watch",
+    "vendor:motion": "esbuild tools/vendor/motion-entry.js --bundle --format=esm --minify --legal-comments=none --outfile=app/vendor/motion.js \"--banner:js=/*! Motion 12.43.0 (animate + spring, from \\\"motion/mini\\\" and \\\"motion\\\") — MIT License, (c) 2024 Motion B.V., https://motion.dev\n    Rebuild: npm run vendor:motion */\""
   },
   "devDependencies": {
     "@tailwindcss/cli": "^4.3.5",
-    "daisyui": "^5.8.3",
+    "esbuild": "^0.25.12",
+    "motion": "12.43.0",
     "tailwindcss": "^4.3.5"
   }
 }

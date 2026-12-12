@@ -12,6 +12,8 @@ export const DEFAULT_SETTINGS = {
   rate: 0.9,         // speech rate
   theme: "auto",     // auto | light | dark
   batch: 20,         // reviews per session
+  sfx: true,         // sound effects in quizzes
+  motion: "auto",    // auto | reduce — animations
 };
 
 function fresh() {

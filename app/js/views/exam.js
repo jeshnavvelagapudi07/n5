@@ -56,7 +56,7 @@ function sectionTable(bySection) {
 function audioCheck() {
   const out = h("p", { class: "sub" }, "Checking for a Japanese voice…");
   tts.ready().then((ok) => {
-    fill(out, ok ? "🔊 Japanese audio is available. " : "No Japanese voice was found on this device, so listening questions will show their script to read instead. ",
+    fill(out, ok ? "Japanese audio is available. " : "No Japanese voice was found on this device, so listening questions will show their script to read instead. ",
       ok ? btn("Test audio", () => tts.say("これは テストです。"), "small") : null);
   });
   return out;

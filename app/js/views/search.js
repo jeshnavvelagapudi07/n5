@@ -1,4 +1,4 @@
-import { h, fill, page, crumbs, link, speakBtn } from "../ui.js";
+import { h, fill, page, crumbs, link, speakBtn, icon, empty } from "../ui.js";
 import * as D from "../data.js";
 import { shortMeaning, display } from "../gen.js";
 import { T, kanaOnly } from "../kana.js";
@@ -22,14 +22,18 @@ export async function search() {
 
   function run() {
     const q = norm(input.value);
-    if (!q) { out.replaceChildren(h("p", { class: "sub" }, `Search ${words.length} words, ${grammar.length} grammar points and ${kanji.length} kanji.`)); return; }
+    if (!q) {
+      out.replaceChildren(h("p", { class: "sub" }, `Search ${words.length.toLocaleString("en")} words, ${grammar.length} grammar points and ${kanji.length} kanji. Try:`),
+        h("div", { class: "row" }, ["たべます", "eat", "日", "て-form", "Friday"].map((t) => h("button", { type: "button", class: "btn btn-soft soft btn-sm small", lang: /[ぁ-ん一-鿿]/.test(t) ? "ja" : null, onclick: () => { input.value = t; run(); input.focus(); } }, t))));
+      return;
+    }
     const exactFirst = (arr, get) => arr.filter((x) => x.t.includes(q)).sort((a, b) => score(get(a)) - score(get(b)));
     const score = (fields) => (fields.some((f) => norm(f) === q) ? 0 : fields.some((f) => norm(f).startsWith(q)) ? 1 : 2);
     const kw = exactFirst(idx.kanji, (x) => [x.k.char, ...x.k.meanings]).slice(0, 12);
     const gw = exactFirst(idx.grammar, (x) => [x.g.pattern, x.g.title]).slice(0, 15);
     const ww = exactFirst(idx.words, (x) => [x.w.kanji || "", x.w.kana, x.w.romaji, ...x.w.meaning.split("; ")]).slice(0, 40);
     fill(out,
-      !kw.length && !gw.length && !ww.length ? h("p", {}, "No results.") : null,
+      !kw.length && !gw.length && !ww.length ? empty({ title: "No results.", text: "Try the dictionary form, romaji, or a shorter English word.", art: "icon", ico: "search" }) : null,
       kw.length ? [h("h2", {}, `Kanji (${kw.length})`), h("ul", { class: "results-list" }, kw.map(({ k }) => h("li", {},
         link(`#/lesson/${k.lesson}/kanji`, k.char, "ja big-link"), " ", k.meanings.join(", "), h("span", { class: "sub" }, ` · lesson ${k.lesson}`))))] : null,
       gw.length ? [h("h2", {}, `Grammar (${gw.length})`), h("ul", { class: "results-list" }, gw.map(({ g }) => {
@@ -41,5 +45,5 @@ export async function search() {
         shortMeaning(w.meaning), h("span", { class: "sub" }, ` · lesson ${w.lesson}`))))] : null);
   }
   run();
-  return page("Search", crumbs(["#/", "Home"], "Search"), h("div", { class: "search-box" }, input), out);
+  return page("Search", crumbs(["#/", "Home"], "Search"), h("div", { class: "search-box" }, icon("search", { size: 22 }), input), out);
 }

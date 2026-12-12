@@ -1,4 +1,4 @@
-import { h, add, fill, notFound, jp, page, crumbs, btn, btnLink, link, chip, speakBtn, toast, STATUS_LABEL, bar } from "../ui.js";
+import { h, add, fill, notFound, jp, page, crumbs, btn, btnLink, link, chip, speakBtn, toast, STATUS_LABEL, bar, station, icon } from "../ui.js";
 import * as D from "../data.js";
 import * as G from "../gen.js";
 import * as store from "../store.js";
@@ -56,21 +56,24 @@ export async function overview({ n }) {
   const st = steps(l);
   const done = st.filter((s) => store.stepDone(l.id, s.key)).length;
   const nx = nextStep(l);
-  return page(`Lesson ${l.id}: ${l.theme}`,
-    crumbs(["#/", "Home"], ["#/n5", "N5"], `Lesson ${l.id}`),
-    h("p", { class: "lead" }, "🎯 ", l.canDo),
-    h("p", {}, chip(STATUS_LABEL[status], status),
-      sc.test != null ? [" Lesson test: ", h("strong", {}, `${sc.test}%`)] : null,
-      sc.ktest != null ? [" · Kanji test: ", h("strong", {}, `${sc.ktest}%`)] : null),
-    bar(pct(done, st.length), "Lesson progress"),
-    h("p", { class: "sub" }, `${done} of ${st.length} steps done · ${l.vocab.count} words · ${l.grammar.length} grammar points · ${l.kanji.length} kanji`),
-    nx ? btnLink(nx.href, done ? `Continue: ${nx.title}` : "Start the lesson", "primary") : null,
-    h("ol", { class: "lesson-steps" }, st.map((s) => {
+  return page({ title: `Lesson ${l.id}: ${l.theme}`, eyebrow: "The N5 line", crumbs: crumbs(["#/", "Home"], ["#/n5", "N5"], `Lesson ${l.id}`) },
+    h("div", { class: "card lesson-hero" },
+      station("n5", l.id, `lg ${status === "passed" || status === "mastered" ? "done" : ""}`),
+      h("div", { class: "lh-body" },
+        h("p", { class: "lead" }, icon("target", { size: 20 }), " ", l.canDo),
+        h("p", { class: "lh-meta" }, chip(STATUS_LABEL[status], status),
+          sc.test != null ? h("span", {}, "Lesson test ", h("strong", {}, `${sc.test}%`)) : null,
+          sc.ktest != null ? h("span", {}, "Kanji test ", h("strong", {}, `${sc.ktest}%`)) : null),
+        bar(pct(done, st.length), "Lesson progress", "shu"),
+        h("p", { class: "sub" }, `${done} of ${st.length} steps done · ${l.vocab.count} words · ${l.grammar.length} grammar points · ${l.kanji.length} kanji`),
+        nx ? btnLink(nx.href, done ? `Continue: ${nx.title} →` : "Start the lesson →", "primary") : null)),
+    h("h2", {}, "Steps"),
+    h("ol", { class: "lesson-steps stagger" }, st.map((s, k) => {
       const ok = store.stepDone(l.id, s.key);
       const score = sc[s.key];
-      return h("li", { class: ok ? "done" : "" },
-        h("a", { href: s.href }, h("span", { class: "tick", "aria-hidden": "true" }, ok ? "✓" : "○"), " ", h("span", { lang: s.lang || null }, s.title)),
-        score != null ? h("span", { class: "sub" }, ` ${score}%`) : null,
+      return h("li", { class: ok ? "done" : "", style: `--i:${k}` },
+        h("a", { href: s.href }, h("span", { class: "tick", "aria-hidden": "true" }, ok ? icon("check", { size: 18 }) : String(k + 1)), h("span", { lang: s.lang || null }, s.title)),
+        score != null ? chip(`${score}%`, score >= 70 ? "passed" : "started") : null,
         ok ? h("span", { class: "visually-hidden" }, " (done)") : null);
     })),
     h("nav", { class: "row pager" },
@@ -292,7 +295,7 @@ export async function lessonTest({ n }) {
   }
   add(root, 
     h("p", {}, "About 20 questions in JLPT style: word meanings, words in context, grammar and ★ sentence order. You see your answers at the end. Kanji are tested separately in the kanji test."),
-    h("p", {}, `Pass with ${PASS_TEST}%; 90% or more marks the lesson as mastered ⭐. No time limit.`),
+    h("p", {}, `Pass with ${PASS_TEST}%; 90% or more marks the lesson as mastered. No time limit.`),
     best != null ? h("p", {}, "Your best so far: ", h("strong", {}, `${best}%`)) : null,
     btn("Start the test →", start, "primary"));
   return page(`Lesson ${l.id} test`, lessonCrumbs(l, "Test"), root);

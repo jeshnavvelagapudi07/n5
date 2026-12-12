@@ -3,12 +3,13 @@ import { accountsEnabled } from "./config.js";
 import * as auth from "./auth.js";
 import * as sync from "./sync.js";
 import * as A from "./views/account.js";
-import { h, page, btnLink, errorBox, loading } from "./ui.js";
+import { h, page, btnLink, errorBox, skeleton, icon, empty } from "./ui.js";
 import * as store from "./store.js";
 import { applyTheme } from "./theme.js";
 import * as kana from "./kana.js";
 import * as D from "./data.js";
 import * as tts from "./tts.js";
+import * as fx from "./fx.js";
 import { home, levels } from "./views/home.js";
 import * as KV from "./views/kana.js";
 import * as L from "./views/lesson.js";
@@ -17,6 +18,8 @@ import { checkpoint } from "./views/exam.js";
 import * as J from "./views/jlpt.js";
 import { search } from "./views/search.js";
 import { settings } from "./views/settings.js";
+import { progress } from "./views/progress.js";
+import { styleguide } from "./views/styleguide.js";
 
 store.load();
 applyTheme();
@@ -47,18 +50,29 @@ route("/reviews", reviews);
 route("/checkpoint/:k", checkpoint);
 route("/mock", J.examList);
 route("/mock/:n", J.exam);
+route("/progress", progress);
 route("/search", search);
 route("/settings", settings);
+route("/styleguide", styleguide);
 route("/login", A.login);
 route("/signup", A.signup);
 route("/reset", A.reset);
 route("/account", A.account);
 
 const PUBLIC = new Set(["/login", "/signup", "/reset"]);
+/** Skeleton shape while a page loads. */
+const SKELETON = [[/^\/$/, "dash"], [/^\/(n5|kana\/[hk]|mock|kana\/read)$/, "path"], [/\/(vocab|kanji)\b|^\/kana\/[hk]\/\d+$/, "cards"], [/\/(test|practice|final)$/, "quiz"]];
 
 const main = document.getElementById("main");
 const badge = document.getElementById("due-badge");
 let seq = 0;
+
+/* ---------- shell ---------- */
+
+for (const a of document.querySelectorAll("[data-icon]")) {
+  const name = a.dataset.icon;
+  a.prepend(name === "kana" ? h("span", { class: "ico glyph", lang: "ja", "aria-hidden": "true" }, "あ") : icon(name, { size: 20 }));
+}
 
 function updateBadge() {
   const n = store.dueKeys().length;
@@ -66,8 +80,17 @@ function updateBadge() {
   badge.hidden = !n;
   badge.setAttribute("aria-label", `${n} reviews due`);
 }
-store.onChange(updateBadge);
+
+let shellQueued = false;
+function updateShell() {
+  if (shellQueued) return;
+  shellQueued = true;
+  requestAnimationFrame(() => { shellQueued = false; updateBadge(); });
+}
+store.onChange(updateShell);
 setInterval(updateBadge, 60_000);
+
+/* ---------- routing ---------- */
 
 async function render(handler, params, path) {
   // Accounts: everything except the login pages needs a logged-in user.
@@ -83,18 +106,21 @@ async function render(handler, params, path) {
   updateAccount();
   const my = ++seq;
   tts.stop();
-  document.querySelectorAll(".site-nav a").forEach((a) => a.toggleAttribute("aria-current", a.getAttribute("href") === `#${path}` || (path === "/" && a.getAttribute("href") === "#/")));
+  const section = path === "/" ? "/" : `/${path.split("/")[1]}`;
+  const navFor = { "/lesson": "/n5", "/checkpoint": "/n5" }[section] || section;
+  document.querySelectorAll(".site-nav a").forEach((a) => a.toggleAttribute("aria-current", a.getAttribute("href") === `#${navFor}`));
   if (!handler) {
-    show(page("Page not found", h("p", {}, "That page doesn't exist."), btnLink("#/", "Go home", "primary")));
+    show(page({ title: "Page not found", eyebrow: "404" }, empty({ title: "This station doesn't exist", text: "The page you were looking for isn't on the line.", action: btnLink("#/", "Go home", "primary") })));
     return;
   }
-  const slow = setTimeout(() => my === seq && main.replaceChildren(loading()), 150);
+  const kind = (SKELETON.find(([re]) => re.test(path)) || [null, "page"])[1];
+  const slow = setTimeout(() => my === seq && main.replaceChildren(skeleton(kind)), 120);
   try {
     const el = await handler(params);
     if (my === seq) show(el);
   } catch (err) {
     if (my !== seq) return;
-    if (err.notFound) { show(page("Page not found", h("p", {}, err.message), btnLink("#/", "Go home", "primary"))); return; }
+    if (err.notFound) { show(page({ title: "Page not found", eyebrow: "404" }, empty({ title: err.message, action: btnLink("#/", "Go home", "primary") }))); return; }
     console.error(err);
     show(page("Couldn't load this page", errorBox(err, () => render(handler, params, path))));
   } finally {
@@ -103,21 +129,33 @@ async function render(handler, params, path) {
 }
 
 function show(el) {
-  main.replaceChildren(el);
-  const title = el.querySelector("h1")?.textContent;
-  document.title = title ? `${title} · Nihongo Michi` : "Nihongo Michi";
-  window.scrollTo(0, 0);
-  // Move focus to the heading so screen readers announce the new page.
-  el.querySelector("h1")?.focus({ preventScroll: true });
-  const err = store.lastSaveError();
-  if (err) main.prepend(h("p", { class: "notice error", role: "alert" }, err));
+  const swap = () => {
+    main.replaceChildren(el);
+    const title = el.querySelector("h1")?.textContent;
+    document.title = title ? `${title} · Nihongo Michi` : "Nihongo Michi";
+    window.scrollTo(0, 0);
+    // Move focus to the heading so screen readers announce the new page.
+    el.querySelector("h1")?.focus({ preventScroll: true });
+    const err = store.lastSaveError();
+    if (err) main.prepend(h("p", { class: "notice error", role: "alert" }, err));
+    // stagger the page's first blocks in
+    [...el.children].slice(0, 8).forEach((c, i) => c.style.setProperty("--i", i));
+  };
+  if (document.startViewTransition && !fx.reduced() && document.visibilityState === "visible" && main.firstElementChild?.matches(".page, .skeleton")) {
+    // A newer navigation can skip this transition: the page still updates, so the rejection is expected.
+    const vt = document.startViewTransition(swap);
+    for (const pr of [vt.ready, vt.finished, vt.updateCallbackDone]) pr.catch(() => {});
+  } else swap();
 }
 
 function updateAccount() {
-  const a = document.getElementById("account-link");
   const u = accountsEnabled() && auth.user();
-  a.hidden = !u;
-  if (u) a.querySelector(".name").textContent = u.name || "Account";
+  for (const id of ["account-link", "top-account"]) {
+    const a = document.getElementById(id);
+    a.hidden = !u;
+    if (u) a.querySelector(".avatar").textContent = (u.name || u.email || "?").trim()[0].toUpperCase();
+  }
+  if (u) document.querySelector("#account-link .name").textContent = u.name || "Account";
 }
 const dot = document.getElementById("sync-dot");
 sync.onStatus((st) => {
@@ -125,13 +163,22 @@ sync.onStatus((st) => {
   dot.title = { saved: "All progress saved", saving: "Saving…", offline: "Offline — will save later", error: "Problem saving — see Account", idle: "" }[st];
   dot.setAttribute("aria-label", dot.title);
 });
-auth.onAuth((u) => { if (!u && accountsEnabled()) { sync.end({ keepLocal: true }).finally(() => { store.load(null); go("/login"); }); } });
+auth.onAuth((u) => { if (!u && accountsEnabled()) { sync.end({ keepLocal: true }).finally(() => { store.load(null); updateShell(); go("/login"); }); } });
 
-updateBadge();
+// "/" jumps to search from anywhere (unless typing).
+document.addEventListener("keydown", (e) => {
+  if (e.key !== "/" || e.metaKey || e.ctrlKey || e.altKey || e.target.closest?.("input, textarea, select, [contenteditable]")) return;
+  if (document.body.classList.contains("in-exam")) return;
+  e.preventDefault();
+  if (location.hash.startsWith("#/search")) document.querySelector("main input[type=search]")?.focus();
+  else go("/search");
+});
+
+updateShell();
 // The kana table is small; load it before the first page so text never flips script.
 const ready = [D.kanaTable().then(kana.setTable, () => {})];
 if (accountsEnabled() && auth.user()) ready.push(sync.begin(auth.user().uid).catch(() => {}));
-Promise.all(ready).finally(() => start(render));
+Promise.all(ready).finally(() => { updateShell(); start(render); });
 
 if ("serviceWorker" in navigator && location.protocol !== "file:" && !/[?&]nosw\b/.test(location.search)) {
   navigator.serviceWorker.register("sw.js").catch(() => {});

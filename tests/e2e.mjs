@@ -11,7 +11,7 @@ let failed = 0;
 const errors = [];
 
 async function newPage(opts = {}) {
-  const ctx = await browser.newContext({ serviceWorkers: "block", ...opts });
+  const ctx = await browser.newContext({ serviceWorkers: "block", reducedMotion: "reduce", ...opts });
   // Accounts off for most tests (the accounts test switches them on with a fake Firebase).
   await ctx.addInitScript(() => { globalThis.__N5_TEST__ = true; globalThis.__N5_FIREBASE__ = { apiKey: "", projectId: "" }; });
   const p = await ctx.newPage();
@@ -392,6 +392,58 @@ await t("mobile layout has no horizontal scroll", async () => {
   await p.click("text=Start the checkpoint");
   await p.locator(".q-card").waitFor();
   assert.ok((await p.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)) <= 0, "quiz overflows");
+  await p.close();
+});
+
+await t("tablet layout has no horizontal scroll, including the new pages", async () => {
+  const p = await newPage({ viewport: { width: 768, height: 1024 }, hasTouch: true });
+  for (const h of ["#/", "#/n5", "#/progress", "#/settings", "#/search", "#/styleguide", "#/lesson/3", "#/kana"]) {
+    await go(p, h);
+    const over = await p.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
+    assert.ok(over <= 0, `${h} overflows by ${over}px`);
+  }
+  // phones and tablets get the bottom tab bar, not the sidebar
+  assert.ok(await p.locator(".rail .site-nav a[href='#/progress']").isVisible());
+  assert.equal(await p.locator(".site-nav a[href='#/settings']").isVisible(), false);
+  await p.close();
+});
+
+await t("progress dashboard: empty state, then charts with tooltips and table views", async () => {
+  const p = await newPage();
+  await go(p, "#/progress");
+  assert.match(await p.locator("main").innerText(), /Nothing here yet/);
+  await p.evaluate(() => {
+    const d = new Date(); const day = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+    localStorage.setItem("n5-progress", JSON.stringify({ v: 1, settings: {}, tests: { cp1: { best: 84, passed: true, history: [] } },
+      lessons: { 1: { done: { goal: true, test: true, ktest: true }, scores: { test: 95, ktest: 92 } }, 2: { done: { goal: true }, scores: {} } },
+      srs: { "v:n5-l1-v1": { s: 1, due: 0, ok: 0, bad: 0 }, "v:n5-l1-v2": { s: 9, due: null, ok: 8, bad: 0 } }, activity: { [day]: 12 } }));
+  });
+  await p.reload();
+  await p.locator(".heat").waitFor();
+  assert.equal(await p.locator(".heat .cell.l2.today").count(), 1, "today's 12 actions are level 2");
+  assert.equal(await p.locator(".mastery a").count(), 25);
+  assert.equal(await p.locator(".mastery a.mastered").count(), 1);
+  assert.equal(await p.locator(".mastery a.started").count(), 1);
+  assert.equal(await p.locator(".seg-bar > span").count(), 2, "new and mastered stages");
+  await p.locator(".heat .cell.today").focus();
+  assert.match(await p.locator(".viz-tip.on").innerText(), /12 study actions/);
+  assert.equal(await p.locator("details.table-view").count(), 3);
+  assert.match(await p.locator(".meters").innerText(), /84%/);
+  await p.close();
+});
+
+await t("theme: settings switch to dark, style guide renders", async () => {
+  const p = await newPage();
+  await go(p, "#/settings");
+  await p.locator(".seg-opt:has-text('Dark')").click();
+  await p.waitForFunction(() => document.documentElement.dataset.theme === "dark");
+  assert.equal(await p.evaluate(() => JSON.parse(localStorage.getItem("n5-progress")).settings.theme), "dark");
+  await p.reload();
+  assert.equal(await p.evaluate(() => document.documentElement.dataset.theme), "dark", "theme applied before first paint");
+  await go(p, "#/styleguide");
+  assert.ok(await p.locator(".sg-swatch").count() >= 8);
+  await p.click("text=Show a toast");
+  await p.locator(".toast").waitFor();
   await p.close();
 });
 

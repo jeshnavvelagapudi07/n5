@@ -1,5 +1,5 @@
 // Beginner course: learn hiragana and katakana, unit by unit.
-import { h, page, crumbs, btn, btnLink, chip, bar, speakBtn, notFound } from "../ui.js";
+import { h, page, crumbs, btn, btnLink, chip, bar, speakBtn, notFound, icon } from "../ui.js";
 import * as K from "../kanacourse.js";
 import * as store from "../store.js";
 import { runQuiz } from "../quiz.js";
@@ -58,7 +58,7 @@ export function scriptPage({ s }) {
     h("p", { class: "lead" }, sc.about),
     h("div", { class: "stat-row wide" }, h("span", {}, "Units passed"), h("span", { class: "n" }, `${p.done}/${p.total}`), bar(pct(p.done, p.total), "Units passed")),
     nx ? h("div", { class: "row" }, btnLink(`#/kana/${s}/${nx.id}`, p.done ? `Continue: unit ${nx.id}, ${nx.title} →` : `Start unit 1: ${nx.title} →`, "primary")) : null,
-    h("ol", { class: "path" },
+    h("ol", { class: "path kana" },
       sc.units.map((u) => {
         const ok = passed(s, u.id), b = best(s, u.id);
         return h("li", { class: `node ${ok ? (b >= 90 ? "mastered" : "passed") : b != null ? "started" : "new"}` }, h("a", { href: `#/kana/${s}/${u.id}` },
@@ -67,7 +67,7 @@ export function scriptPage({ s }) {
           h("span", { class: "state" }, ok ? chip(`Passed ${b}%`, b >= 90 ? "mastered" : "passed") : b != null ? chip(`Best ${b}%`, "started") : chip("Not started", "new"))));
       }),
       h("li", { class: `node test mock ${p.final?.passed ? "passed" : ""}` }, h("a", { href: `#/kana/${s}/final` },
-        h("span", { class: "num" }, "🎓"),
+        h("span", { class: "num" }, icon("graduation-cap", { size: 22 })),
         h("span", { class: "info" }, h("span", { class: "t" }, `${sc.name} final test`), h("span", { class: "sub" }, "30 questions from every unit, 10 minutes")),
         h("span", { class: "state" }, p.final ? chip(`Best ${p.final.best}%`, p.final.passed ? "passed" : "started") : chip("Not taken", "new"))))),
     h("h2", {}, "Practice tests"),
@@ -103,7 +103,7 @@ export function unitPage({ s, u }) {
     h("p", { class: "notice tip" }, "💡 ", unit.note),
     unit.chars.length ? [
       h("h2", {}, "1. Learn the characters"),
-      h("p", { class: "sub" }, "Say each one out loud. Tap 🔊 to hear it."),
+      h("p", { class: "sub" }, "Say each one out loud. Tap the speaker to hear it."),
       h("ul", { class: `kana-cards ${unit.chars[0].length > 1 ? "wide" : ""}` }, unit.chars.map((k) => h("li", { class: "card kana-card" },
         h("div", { class: "kana-big", lang: "ja" }, k),
         h("p", { class: "romaji" }, K.charInfo(k).r, K.charInfo(k).alt.length > 1 ? h("span", { class: "sub" }, ` (also ${K.charInfo(k).alt.slice(1).join(", ")})`) : null, " ", speakBtn(k)),
@@ -212,7 +212,7 @@ export async function readingList() {
     h("p", {}, "Press Start, read, press Done. Your speed is measured in kana per minute. Native children read about 300; a good first goal is 60, then 100."),
     speeds.length ? h("div", { class: "card" }, h("p", { class: "eyebrow" }, "Your speed"),
       h("p", { class: "big-title" }, `Best ${Math.max(...speeds)} kana/min · ${speeds.length} passage${speeds.length > 1 ? "s" : ""} read`), speedChart()) : null,
-    h("ol", { class: "path" }, rows.map(({ p, need, info }) => {
+    h("ol", { class: "path kana" }, rows.map(({ p, need, info }) => {
       const ok = ready(need);
       const req = [need.h ? `hiragana unit ${need.h}` : null, need.k ? `katakana unit ${need.k}` : null].filter(Boolean).join(" + ");
       return h("li", { class: `node ${info ? "passed" : ok ? "" : "locked"}` }, h("a", { href: `#/kana/read/${p.id}` },
@@ -266,7 +266,7 @@ export async function readingSession({ id }) {
     root.replaceChildren(
       h("div", { class: "results" },
         h("h2", { tabindex: "-1" }, `${cpm} kana per minute`),
-        h("p", {}, `${n} kana in ${Math.round(sec)} seconds.`, before ? (cpm > before ? ` New best! (was ${before}) 🎉` : ` Your best is ${before}.`) : ""),
+        h("p", {}, `${n} kana in ${Math.round(sec)} seconds.`, before ? (cpm > before ? ` New best! (was ${before})` : ` Your best is ${before}.`) : ""),
         h("p", { class: "sub" }, cpm < 40 ? "Good start. Read it again: the second time is always faster." : cpm < 100 ? "Nice and steady. Try the next passage, then come back to this one later." : "Fast! You're reading kana fluently."),
         h("details", {}, h("summary", {}, "What does it mean? (English)"), h("p", {}, p.en)),
         h("div", { class: "row" }, btn("Read it again", intro), next ? btnLink(`#/kana/read/${next.id}`, "Next passage →", "primary") : btnLink("#/kana/read", "All passages", "primary"))));

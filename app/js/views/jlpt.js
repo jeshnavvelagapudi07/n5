@@ -176,7 +176,7 @@ export function exam({ n }) {
   // 受験票 + rules
   const nameInput = h("input", { type: "text", class: "answer-input", value: candidate.name, placeholder: "Your name", "aria-label": "Your name", maxlength: 40 });
   const voice = h("p", { class: "sub" }, "Checking audio…");
-  tts.ready().then((ok) => fill(voice, ok ? "🔊 Japanese audio works. " : "⚠ No Japanese voice on this device: listening will show the script instead (install a Japanese voice in your system's speech settings for the real experience). ",
+  tts.ready().then((ok) => fill(voice, ok ? "Japanese audio works. " : "No Japanese voice on this device: listening will show the script instead (install a Japanese voice in your system's speech settings for the real experience). ",
     ok ? btn("Test the sound", () => tts.say("これから 日本語能力試験 N5 を はじめます。"), "small") : null));
   const info = store.testInfo(key);
   root.replaceChildren(
@@ -220,7 +220,7 @@ export function exam({ n }) {
     const count = h("span", { class: "sub" });
     const tick = () => {
       const left = Math.max(0, (endsAt - Date.now()) / 1000);
-      clock.textContent = `⏱ ${Math.floor(left / 60)}:${String(Math.floor(left % 60)).padStart(2, "0")}`;
+      clock.textContent = `${Math.floor(left / 60)}:${String(Math.floor(left % 60)).padStart(2, "0")}`;
       clock.classList.toggle("low", left < 120);
       if (left <= 0) handIn(true);
     };
@@ -280,7 +280,7 @@ export function exam({ n }) {
       const it = q.listening;
       const noVoice = !tts.available();
       const status = h("span", { class: "sub" });
-      const b = btn(played.has(id) ? "Played" : "▶ Play (once)", () => {
+      const b = btn(played.has(id) ? "Played" : "Play (once)", () => {
         if (played.has(id)) return;
         played.add(id); b.disabled = true; b.textContent = "Playing…";
         tts.play(listenLines(it), (k) => { if (k < 0) { b.textContent = "Played"; status.textContent = ""; } });
@@ -373,7 +373,7 @@ export function exam({ n }) {
           h("div", {}, h("span", { lang: "ja" }, "文字・語彙"), h("span", { class: `grade g${sc.reference.vocab}` }, sc.reference.vocab)),
           h("div", {}, h("span", { lang: "ja" }, "文法"), h("span", { class: `grade g${sc.reference.grammar}` }, sc.reference.grammar))),
         h("p", { class: "sub" }, "A: 67% or more correct · B: 34–66% · C: under 34% (the same bands as the official notice)."),
-        h("p", {}, sc.passed ? "合格 — at this level you are ready for the real JLPT N5. 🎉"
+        h("p", {}, sc.passed ? "合格 — at this level you are ready for the real JLPT N5."
           : `Not a pass yet. You need ${PASS.total}/180 in total, at least ${PASS.lang} in language knowledge & reading and at least ${PASS.listen} in listening.`)),
       h("h3", {}, "Score by もんだい"),
       h("table", { class: "breakdown" }, h("thead", {}, h("tr", {}, h("th", {}, "Part"), h("th", {}, "Correct"), h("th", {}, "Points"))),

@@ -1,41 +1,63 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Nihongo Michi · Learn Japanese</title>
 <meta name="description" content="Nihongo Michi (日本語の道): learn Japanese from hiragana and katakana to JLPT N5 — lessons in Minna no Nihongo order, spaced reviews and JLPT-style tests.">
-<meta name="theme-color" content="#c0392b">
+<meta name="theme-color" content="#f4efe6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f1012" media="(prefers-color-scheme: dark)">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="app/icon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Noto+Sans+JP:wght@400;500;700;900&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400..800&family=Shippori+Mincho+B1:wght@500;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
 <link rel="stylesheet" href="app/css/app.css">
 <script>
-  // Apply the saved theme before first paint to avoid a flash.
-  try { var t = JSON.parse(localStorage.getItem("n5-progress") || "{}").settings?.theme; if (t && t !== "auto") document.documentElement.dataset.theme = t; } catch (e) {}
+  // Theme and motion before first paint (no flash). Reads the logged-in learner's copy when there is one.
+  try {
+    var sess = JSON.parse(localStorage.getItem("n5-session") || "null");
+    var raw = (sess && localStorage.getItem("n5-progress:" + sess.uid)) || localStorage.getItem("n5-progress") || "{}";
+    var st = JSON.parse(raw).settings || {};
+    var t = st.theme || "auto";
+    if (t === "auto") t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+    document.documentElement.dataset.theme = t;
+    if (st.motion === "reduce") document.documentElement.dataset.motion = "reduce";
+  } catch (e) {}
 </script>
 <script type="module" src="app/js/main.js"></script>
 </head>
 <body>
 <a class="skip" href="#main" onclick="event.preventDefault();document.getElementById('main').focus()">Skip to content</a>
-<header class="site-header">
-  <a class="brand" href="#/" aria-label="Nihongo Michi home"><span class="seal" lang="ja" aria-hidden="true">道</span><span class="name">Nihongo <span>Michi</span></span></a>
-  <nav class="site-nav" aria-label="Main">
-    <a href="#/">Home</a>
-    <a href="#/reviews">Reviews <span id="due-badge" class="badge" hidden></span></a>
-    <a href="#/search">Search</a>
-    <a href="#/settings">Settings</a>
-    <a href="#/account" id="account-link" hidden><span class="name">Account</span> <span id="sync-dot" class="sync-dot" role="img"></span></a>
-  </nav>
-</header>
-<main id="main" tabindex="-1">
-  <p class="loading-text">Loading…</p>
-  <noscript><p>This site needs JavaScript to run.</p></noscript>
-</main>
-<footer class="site-footer">
-  <p>Original learning content following the Minna no Nihongo lesson order. Not affiliated with 3A Corporation or the JLPT. Dictionary data © EDRDG (CC BY-SA 4.0).</p>
-</footer>
+<div class="app">
+  <header class="topbar">
+    <a class="brand" href="#/" aria-label="Nihongo Michi home"><span class="seal" lang="ja" aria-hidden="true">道</span><span class="name">Nihongo <span>Michi</span></span></a>
+    <span class="top-spacer"></span>
+    <a class="icon-btn top-link" href="#/search" aria-label="Search" data-icon="search"></a>
+    <a class="icon-btn top-link" href="#/settings" aria-label="Settings" data-icon="settings"></a>
+    <a class="avatar-link" href="#/account" id="top-account" aria-label="Your account" hidden><span class="avatar"></span></a>
+  </header>
+  <aside class="rail">
+    <a class="brand" href="#/" aria-label="Nihongo Michi home"><span class="seal" lang="ja" aria-hidden="true">道</span><span class="name">Nihongo <span>Michi</span></span></a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="#/" data-icon="house"><span class="t">Home</span></a>
+      <a href="#/kana" data-icon="kana"><span class="t">Kana</span></a>
+      <a href="#/n5" data-icon="train-front"><span class="t"><span class="long">N5 course</span><span class="short">N5</span></span></a>
+      <a href="#/reviews" data-icon="repeat-2"><span class="t">Reviews</span> <span id="due-badge" class="badge" hidden></span></a>
+      <a href="#/mock" data-icon="graduation-cap" class="secondary"><span class="t">Mock exams</span></a>
+      <a href="#/progress" data-icon="chart-column"><span class="t">Progress</span></a>
+      <a href="#/search" data-icon="search" class="secondary"><span class="t">Search</span> <kbd class="hint-key">/</kbd></a>
+      <a href="#/settings" data-icon="settings" class="secondary"><span class="t">Settings</span></a>
+    </nav>
+    <a href="#/account" id="account-link" class="account-link" hidden><span class="avatar"></span><span class="name">Account</span> <span id="sync-dot" class="sync-dot" role="img"></span></a>
+  </aside>
+  <main id="main" tabindex="-1">
+    <div class="skeleton" role="status"><span class="visually-hidden">Loading…</span></div>
+    <noscript><p>This site needs JavaScript to run.</p></noscript>
+  </main>
+  <footer class="site-footer">
+    <p><span class="seal sm" lang="ja" aria-hidden="true">道</span> Original learning content following the Minna no Nihongo lesson order. Not affiliated with 3A Corporation or the JLPT. Dictionary data © EDRDG (CC BY-SA 4.0).</p>
+  </footer>
+</div>
 </body>
 </html>

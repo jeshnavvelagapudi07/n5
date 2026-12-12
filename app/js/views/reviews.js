@@ -1,4 +1,4 @@
-import { h, add, fill, page, crumbs, btnLink, btn, bar } from "../ui.js";
+import { h, add, fill, page, crumbs, btnLink, btn, bar, empty, icon, skeleton } from "../ui.js";
 import * as D from "../data.js";
 import * as G from "../gen.js";
 import * as store from "../store.js";
@@ -16,22 +16,24 @@ export async function reviews() {
     const nd = nextDue(s, Date.now());
     const byStage = {};
     for (const it of Object.values(s)) { const n = STAGE_NAMES[Math.min(it.s, DONE)]; byStage[n] = (byStage[n] || 0) + 1; }
-    add(root, 
-      h("p", { class: "lead" }, Object.keys(s).length ? "Nothing to review right now. ✓" : "Your review queue is empty."),
-      h("p", {}, Object.keys(s).length ? (nd ? `Next review in ${fmtDuration(nd - Date.now())}.` : "") : "Words, grammar and kanji join your reviews when you pass their quiz in a lesson."),
-      Object.keys(byStage).length ? h("ul", { class: "stages" }, Object.entries(byStage).map(([k, v]) => h("li", {}, `${k}: ${v}`))) : null,
-      btnLink("#/", "Back home"));
+    const has = Object.keys(s).length;
+    add(root,
+      empty({ title: has ? "Nothing to review right now." : "Your review queue is empty.",
+        text: has ? (nd ? `All caught up. Next review in ${fmtDuration(nd - Date.now())}.` : "Everything you've learned is mastered.") : "Words, grammar and kanji join your reviews when you pass their quiz in a lesson.",
+        action: btnLink(has ? "#/progress" : "#/", has ? "See your progress →" : "Back home", has ? "" : "primary") }),
+      Object.keys(byStage).length ? h("ul", { class: "legend stages", "aria-label": "Items by stage" }, Object.entries(byStage).map(([k, v]) => h("li", {}, `${k}: ${v}`))) : null);
     return page("Reviews", crumbs(["#/", "Home"], "Reviews"), root);
   }
-  add(root, 
-    h("p", { class: "lead" }, `${due.length} item${due.length > 1 ? "s" : ""} due.`),
-    h("p", {}, `A session has up to ${store.settings().batch} items. A right answer moves an item to a longer wait (4 hours → 4 months); a wrong one brings it back sooner.`),
-    btn("Start reviews →", () => session(root), "primary"));
+  add(root,
+    h("div", { class: "card review-hero" },
+      h("p", { class: "big-count" }, String(due.length), h("span", {}, `item${due.length > 1 ? "s" : ""} due`)),
+      h("p", { class: "sub" }, `A session has up to ${store.settings().batch} items. A right answer moves an item to a longer wait (4 hours → 4 months); a wrong one brings it back sooner.`),
+      btn("Start reviews →", () => session(root), "primary lg")));
   return page("Reviews", crumbs(["#/", "Home"], "Reviews"), root);
 }
 
 async function session(root) {
-  root.replaceChildren(h("p", { class: "loading-text", role: "status" }, "Preparing your reviews…"));
+  root.replaceChildren(skeleton("quiz"));
   const keys = store.dueKeys().slice(0, store.settings().batch);
   const r = rng();
   const needLessons = new Set(keys.filter((k) => k[0] === "v" || k[0] === "g").map((k) => Number(/-l(\d+)-/.exec(k)[1])));
@@ -76,7 +78,7 @@ async function session(root) {
       return h("div", { class: "results" },
         h("h2", { tabindex: "-1" }, "Session done"),
         h("p", { class: "score" }, `${res.ok} / ${res.total} right`), bar(res.score, "Score"),
-        res.items.some((x) => !x.right) ? h("p", {}, "Missed items come back in a few hours.") : h("p", {}, "Perfect session! 🎉"),
+        res.items.some((x) => !x.right) ? h("p", {}, "Missed items come back in a few hours.") : h("p", {}, "Perfect session!"),
         h("div", { class: "row" }, left ? btn(`Next ${Math.min(left, store.settings().batch)} reviews →`, () => session(root), "primary") : null, btnLink("#/", "Back home")));
     },
   });

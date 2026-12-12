@@ -1,7 +1,8 @@
 // The question runner used by every quiz, test and exam.
 //   practice mode: answer → instant feedback → next
 //   exam mode:     move freely, change answers, timer, submit at the end
-import { h, fill, jp, btn, btnLink, chip, bar, speakBtn } from "./ui.js";
+import { h, fill, jp, btn, btnLink, chip, bar, ring, icon, speakBtn } from "./ui.js";
+import * as fx from "./fx.js";
 import { TYPE_LABELS } from "./gen.js";
 import { pct, fmtClock } from "./util.js";
 import { settings } from "./store.js";
@@ -49,7 +50,7 @@ export function runQuiz(root, opts) {
   function tick() {
     const left = (endsAt - Date.now()) / 1000;
     const el = wrap.querySelector(".timer");
-    if (el) { el.textContent = `⏱ ${fmtClock(left)}`; el.classList.toggle("low", left < 60); }
+    if (el) { el.querySelector(".tv").textContent = fmtClock(left); el.classList.toggle("low", left < 60); }
     if (left <= 0) finish(true);
   }
 
@@ -73,6 +74,13 @@ export function runQuiz(root, opts) {
       opts.onAnswer?.(qs[i], isRight(qs[i], n));
     }
     render(true);
+    if (!exam) react(isRight(qs[i], n));
+  }
+
+  /** Feedback you can feel: a chime and a few petals when right, a low tone when wrong. */
+  function react(ok) {
+    if (ok) { fx.sfx.right(); fx.burst(wrap.querySelector(".choice.right, .answer-input.right"), { count: 10, spread: 0.8 }); }
+    else fx.sfx.wrong();
   }
 
   function next() {
@@ -95,6 +103,8 @@ export function runQuiz(root, opts) {
     const custom = opts.onDone?.(result);
     wrap.replaceChildren(custom || results(result, opts));
     wrap.querySelector("h2")?.focus();
+    window.scrollTo({ top: 0 });
+    if (result.passed && (opts.passMark ?? 70) > 0) { fx.sfx.done(); setTimeout(() => fx.shower(), 250); }
   }
 
   function render(keepFocus = false) {
@@ -105,7 +115,7 @@ export function runQuiz(root, opts) {
     const head = h("div", { class: "quiz-head" },
       h("span", { class: "count" }, `${i + 1} / ${qs.length}`),
       bar(pct(exam ? picked.filter((p) => p !== null).length : i + (reveal ? 1 : 0), qs.length), "Progress"),
-      exam && endsAt ? h("span", { class: "timer", role: "timer", "aria-live": "off" }, `⏱ ${fmtClock((endsAt - Date.now()) / 1000)}`) : null);
+      exam && endsAt ? h("span", { class: "timer", role: "timer", "aria-live": "off" }, icon("timer", { size: 16 }), h("span", { class: "tv" }, fmtClock((endsAt - Date.now()) / 1000))) : null);
 
     const choiceEls = q.choices.map((c, n) => {
       let cls = "choice";
@@ -114,25 +124,28 @@ export function runQuiz(root, opts) {
       else if (exam && n === picked[i]) cls += " picked";
       return h("button", { type: "button", class: cls, lang, "aria-pressed": String(picked[i] === n), disabled: reveal,
         "data-correct": globalThis.__N5_TEST__ && n === q.answer ? "1" : null,
-        onclick: () => choose(n) }, h("span", { class: "num", "aria-hidden": "true" }, n + 1), " ", c);
+        onclick: () => choose(n) }, h("span", { class: "num", "aria-hidden": "true" }, n + 1), " ", c,
+        reveal && n === q.answer ? h("span", { class: "mark" }, icon("circle-check", { size: 22, label: "Correct answer" }))
+          : reveal && n === picked[i] ? h("span", { class: "mark" }, icon("circle-x", { size: 22, label: "Your answer" })) : null);
     });
     const answerArea = q.input ? typedInput(q) : h("div", { class: "choices", role: "group", "aria-label": "Answers" }, choiceEls);
 
-    const body = h("div", { class: "q-card" },
+    const body = h("div", { class: `q-card ${keepFocus ? "again" : ""}` },
       q.passage ? passageView(q.passage, reveal) : null,
       q.listening ? listeningView(q.listening, reveal || noVoice, noVoice) : null,
       h("p", { class: "q-label" }, q.label, " ", chip(TYPE_LABELS[q.type] || q.type)),
       promptView(q, noVoice),
-      answerArea,
-      reveal ? feedback(q, picked[i]) : null);
+      answerArea);
 
     const nav = exam
       ? h("div", { class: "quiz-nav" },
           btn("← Back", () => { i--; render(); }, i === 0 ? "hidden" : "ghost"),
           i < qs.length - 1 ? btn("Next →", () => { i++; render(); }, answered ? "primary" : "") : btn("Submit", () => finish(false), "primary"),
           palette())
-      : h("div", { class: "quiz-nav" }, reveal ? btn(i < qs.length - 1 ? "Next →" : "See results", next, "primary next") : null,
-          h("span", { class: "hint" }, reveal ? "Enter = next" : q.input ? "Enter = check" : "Keys 1–4 to answer"));
+      : reveal
+        ? h("div", { class: `quiz-nav revealed ${isRight(q, picked[i]) ? "ok" : "bad"}` }, feedback(q, picked[i]),
+            btn(i < qs.length - 1 ? "Next →" : "See results", next, "primary next lg"))
+        : h("div", { class: "quiz-nav" }, h("span", { class: "hint" }, icon("keyboard", { size: 16 }), q.input ? "Enter to check" : "Keys 1–4 to answer"));
 
     fill(wrap, opts.title ? h("h2", { class: "quiz-title", tabindex: "-1" }, opts.title) : null, head, body, nav);
     if (exam && endsAt) tick();
@@ -181,7 +194,7 @@ export function runQuiz(root, opts) {
 
 function promptView(q, noVoice) {
   if (q.listenOnly && noVoice) return h("p", { class: "prompt en" }, q.input?.show || q.why?.match(/heard (\S+):/)?.[1], h("span", { class: "sub" }, " (this device has no Japanese voice, so here is the sound written in romaji)"));
-  if (q.listenOnly) return h("div", { class: "prompt listen" }, h("button", { type: "button", class: "btn btn-lg listen-btn", onclick: () => tts.say(q.listenOnly), "aria-label": "Play the sound again" }, "🔊 Play again"),
+  if (q.listenOnly) return h("div", { class: "prompt listen" }, h("button", { type: "button", class: "btn btn-lg listen-btn", onclick: () => tts.say(q.listenOnly), "aria-label": "Play the sound again" }, icon("volume-2", { size: 20 }), "Play again"),
     h("p", { class: "sub" }, "No sound? Turn up the volume, or install a Japanese voice in your device's speech settings."));
   if (q.promptLang === "en") return h("p", { class: "prompt en" }, q.prompt);
   if (!q.prompt) return null;
@@ -190,12 +203,15 @@ function promptView(q, noVoice) {
     q.sub ? h("p", { class: "sub", lang: /[ぁ-ん]/.test(q.sub) ? "ja" : "en" }, q.sub) : null);
 }
 
+const PRAISE = ["Correct!", "Nice!", "That's right!", "Great job!", "Correct — well done!"];
+const pick = (a) => a[Math.floor(Math.random() * a.length)];
+
 function feedback(q, p) {
   const ok = isRight(q, p);
   const study = studyLink(q.ref);
   return h("div", { class: `feedback ${ok ? "ok" : "bad"}`, role: "status", "aria-live": "polite" },
-    h("p", { class: "verdict" }, ok ? "✓ Correct" : q.input ? `✗ The answer is: ${q.input.show}` : `✗ The answer is ${q.answer + 1}: ${q.choices[q.answer]}`),
-    q.full ? h("p", { lang: "ja" }, q.full) : null,
+    h("p", { class: "verdict" }, icon(ok ? "circle-check" : "circle-x", { size: 22 }), h("span", {}, ok ? pick(PRAISE) : q.input ? `The answer is: ${q.input.show}` : `The answer is ${q.answer + 1}: ${q.choices[q.answer]}`)),
+    q.full ? h("p", { lang: "ja", class: "ja-line" }, q.full) : null,
     q.why ? h("p", { class: "why" }, q.why) : null,
     !ok && study ? h("p", {}, h("a", { href: study[0] }, study[1])) : null);
 }
@@ -222,8 +238,8 @@ export function listeningView(it, showScript, noVoice) {
   return h("div", { class: "listening" },
     noVoice ? h("p", { class: "notice" }, "This device has no Japanese voice, so read the script instead. (Installing a Japanese voice in your system's speech settings turns on audio.)") : null,
     !noVoice ? h("div", { class: "row" },
-      btn("▶ Play", () => tts.play(lines, (k) => { status.textContent = k >= 0 ? `Playing ${k + 1}/${lines.length}…` : ""; }), "primary"),
-      btn("■ Stop", () => { tts.stop(); status.textContent = ""; }, "ghost"), status) : null,
+      btn("Play", () => tts.play(lines, (k) => { status.textContent = k >= 0 ? `Playing ${k + 1}/${lines.length}…` : ""; }), "primary", "play"),
+      btn("Stop", () => { tts.stop(); status.textContent = ""; }, "ghost", "square"), status) : null,
     it.situation ? jp(it.situation.ja, it.situation.kana) : null,
     it.situation?.en ? h("p", { class: "sub" }, it.situation.en) : null,
     it.script.length ? h("details", { class: "script-box", open: !!showScript }, h("summary", {}, "Script"), scriptEl,
@@ -248,13 +264,18 @@ export function summarize(qs, picked, passMark = 70) {
 
 export function results(r, opts = {}) {
   const wrong = r.items.filter((x) => !x.right);
+  const top = r.passed && r.score >= 90;
   return h("div", { class: "results" },
-    h("h2", { tabindex: "-1" }, opts.resultTitle || "Results"),
-    r.timeUp ? h("p", { class: "notice" }, "Time's up — your answers were submitted.") : null,
-    h("p", { class: `score ${r.passed ? "pass" : "fail"}` }, `${r.ok} / ${r.total}  (${r.score}%)`),
-    h("p", {}, r.passed ? (r.score >= 90 ? "Excellent — mastered! ⭐" : "Passed ✓") : `Not yet — you need ${r.passMark}%. Review the items below and try again.`),
+    h("div", { class: `card result-hero ${r.passed ? "pass" : "fail"} ${top ? "top" : ""}` },
+      ring(r.score / 100, { size: 120, stroke: 8, label: `Score ${r.score}%`, center: `${r.score}%` }),
+      h("div", {},
+        h("h2", { tabindex: "-1" }, opts.resultTitle || "Results"),
+        h("p", { class: `score ${r.passed ? "pass" : "fail"}` }, h("span", { class: "pc" }, `${r.score}%`), `${r.ok} / ${r.total} correct`),
+        h("p", { class: "result-msg" }, r.passed ? (top ? "Excellent — mastered!" : "Passed — nice work.") : `Not yet — you need ${r.passMark}%. Review the items below and try again.`)),
+      r.passed ? h("div", { class: `hanko ${top ? "" : "matcha"}`, lang: "ja", "aria-hidden": "true" }, top ? "優" : "合格") : null),
+    r.timeUp ? h("p", { class: "notice" }, icon("timer", { size: 20 }), h("span", {}, "Time's up — your answers were submitted.")) : null,
     breakdown(r.byType),
-    wrong.length ? [h("h3", {}, `Review your mistakes (${wrong.length})`), h("ol", { class: "mistakes" }, wrong.map(mistake))] : h("p", {}, "No mistakes. 🎉"),
+    wrong.length ? [h("h3", {}, `Review your mistakes (${wrong.length})`), h("ol", { class: "mistakes" }, wrong.map(mistake))] : h("p", { class: "perfect" }, icon("party-popper", { size: 22 }), "No mistakes — a perfect score."),
     h("div", { class: "row" },
       opts.onRetry ? btn("Try again", opts.onRetry, "primary") : null,
       opts.backHref ? btnLink(val(opts.backHref), val(opts.backText) || "Back") : null));
@@ -272,7 +293,7 @@ function mistake({ q, picked }) {
   return h("li", {},
     q.passage ? h("p", { class: "sub" }, `From “${q.passage.title}”`) : null,
     q.listening ? h("details", {}, h("summary", {}, "Script"), q.listening.script.map((l) => jp(`${l.speaker === "M" ? "男" : l.speaker === "F" ? "女" : ""}：${l.ja}`, l.kana)), q.listening.en ? h("p", { class: "sub" }, q.listening.en) : null) : null,
-    q.listenOnly ? h("p", {}, "🔊 (listening)") : h("p", { lang: q.promptLang === "en" ? "en" : "ja", class: "ja" }, q.prompt || q.label),
+    q.listenOnly ? h("p", {}, icon("volume-2", { size: 16 }), " (listening question)") : h("p", { lang: q.promptLang === "en" ? "en" : "ja", class: "ja" }, q.prompt || q.label),
     h("p", {}, "Your answer: ", picked === null ? "—" : q.input ? picked : q.choices[picked], " · Correct: ", h("strong", {}, correctText(q))),
     q.full ? h("p", { lang: "ja" }, q.full) : null,
     q.why ? h("p", { class: "why" }, q.why) : null,

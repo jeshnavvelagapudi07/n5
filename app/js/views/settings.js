@@ -1,17 +1,15 @@
-import { h, page, crumbs, btn, toast, link } from "../ui.js";
+import { h, page, crumbs, btn, toast, link, seg, switchEl } from "../ui.js";
 import * as store from "../store.js";
 import * as tts from "../tts.js";
-import { applyTheme } from "../theme.js";
+import { applyTheme, switchTheme } from "../theme.js";
 
 export async function settings() {
   const s = store.settings();
   const voice = h("span", { class: "sub" }, "checking…");
   tts.ready().then((ok) => { voice.textContent = ok ? "A Japanese voice is available ✓" : "No Japanese voice found. Add one in your device's speech settings (for example Settings → Accessibility → Spoken content, or Windows speech → add Japanese)."; });
 
-  const toggle = (key, label, hint) => h("label", { class: "setting" },
-    h("input", { type: "checkbox", checked: s[key], onchange: (e) => store.setSetting(key, e.target.checked) }),
-    h("span", {}, label, hint ? h("span", { class: "sub" }, " — ", hint) : null));
-
+  const row = (label, sub, ...ctrl) => h("div", { class: "set-row" }, h("div", { class: "label" }, h("strong", {}, label), sub ? h("p", { class: "sub" }, sub) : null), ...ctrl);
+  const sw = (key, aria) => switchEl(s[key], (v) => store.setSetting(key, v), aria);
   const rateOut = h("output", {}, `${s.rate}×`);
   const fileInput = h("input", { type: "file", accept: "application/json,.json", class: "visually-hidden", onchange: async (e) => {
     const f = e.target.files[0];
@@ -26,27 +24,36 @@ export async function settings() {
     e.target.value = "";
   } });
 
-  return page("Settings", crumbs(["#/", "Home"], "Settings"),
+  return page({ title: "Settings", crumbs: crumbs(["#/", "Home"], "Settings") },
     h("h2", {}, "Display"),
-    h("label", { class: "setting" }, h("span", {}, "Japanese text "),
-      h("select", { "aria-describedby": "script-help", onchange: (e) => store.setSetting("script", e.target.value) },
-        [["kana", "Hiragana & katakana only (recommended)"], ["both", "Kanji with kana underneath"], ["kanji", "Kanji only"]]
-          .map(([v, t]) => h("option", { value: v, selected: s.script === v }, t)))),
-    h("p", { id: "script-help", class: "sub" }, "With kana only, words, grammar and tests are shown in hiragana and katakana; you meet kanji in each lesson's kanji step and kanji test."),
-    toggle("romaji", "Show romaji on word cards"),
-    h("label", { class: "setting" }, h("span", {}, "Theme "),
-      h("select", { onchange: (e) => { store.setSetting("theme", e.target.value); applyTheme(); } },
-        ["auto", "light", "dark"].map((t) => h("option", { value: t, selected: s.theme === t }, t[0].toUpperCase() + t.slice(1))))),
+    h("div", { class: "settings-group" },
+      row("Theme", "Light, dark, or follow your device.",
+        seg("theme", [["light", "Light", "sun"], ["dark", "Dark", "moon"], ["auto", "Auto", "monitor"]], s.theme, (v) => {
+          const r = document.querySelector(`.seg-opt input[value="${v}"]`)?.getBoundingClientRect();
+          switchTheme(() => store.setSetting("theme", v), r ? r.left + r.width / 2 : innerWidth / 2, r ? r.top + r.height / 2 : 0);
+        }, "Theme")),
+      h("div", { class: "set-row" },
+        h("div", { class: "label" }, h("strong", {}, h("label", { for: "script-sel" }, "Japanese text")), h("p", { id: "script-help", class: "sub" }, "With kana only, words, grammar and tests are shown in hiragana and katakana; you meet kanji in each lesson's kanji step and kanji test.")),
+        h("select", { id: "script-sel", "aria-describedby": "script-help", onchange: (e) => store.setSetting("script", e.target.value) },
+          [["kana", "Hiragana & katakana only (recommended)"], ["both", "Kanji with kana underneath"], ["kanji", "Kanji only"]]
+            .map(([v, t]) => h("option", { value: v, selected: s.script === v }, t)))),
+      row("Romaji on word cards", "Show the Latin spelling under each word.", sw("romaji", "Show romaji on word cards")),
+      row("Animations", "Page transitions, card motion and petals. “Reduced” keeps only what helps you follow along.",
+        seg("motion", [["auto", "Full"], ["reduce", "Reduced"]], s.motion, (v) => { store.setSetting("motion", v); applyTheme(); }, "Animations"))),
 
-    h("h2", {}, "Audio"),
-    h("p", {}, voice),
-    h("label", { class: "setting" }, h("span", {}, "Speech speed "),
-      h("input", { type: "range", min: "0.5", max: "1.2", step: "0.1", value: s.rate, oninput: (e) => { rateOut.textContent = `${e.target.value}×`; }, onchange: (e) => store.setSetting("rate", Number(e.target.value)) }), " ", rateOut,
-      " ", btn("Test", () => tts.say("にほんごを べんきょうしましょう。"), "small")),
+    h("h2", {}, "Sound"),
+    h("div", { class: "settings-group" },
+      row("Japanese voice", null, voice),
+      row("Speech speed", null,
+        h("div", { class: "row", style: "margin:0" },
+          h("input", { type: "range", min: "0.5", max: "1.2", step: "0.1", value: s.rate, "aria-label": "Speech speed", oninput: (e) => { rateOut.textContent = `${e.target.value}×`; }, onchange: (e) => store.setSetting("rate", Number(e.target.value)) }), rateOut,
+          btn("Test", () => tts.say("にほんごを べんきょうしましょう。"), "small", "volume-2"))),
+      row("Sound effects", "A soft chime for right answers and a low tone for wrong ones.", sw("sfx", "Sound effects"))),
 
     h("h2", {}, "Reviews"),
-    h("label", { class: "setting" }, h("span", {}, "Items per review session "),
-      h("select", { onchange: (e) => store.setSetting("batch", Number(e.target.value)) }, [10, 20, 30, 50, 100].map((n) => h("option", { value: n, selected: s.batch === n }, n)))),
+    h("div", { class: "settings-group" },
+      row("Items per review session", null,
+        h("select", { "aria-label": "Items per review session", onchange: (e) => store.setSetting("batch", Number(e.target.value)) }, [10, 20, 30, 50, 100].map((n) => h("option", { value: n, selected: s.batch === n }, n))))),
 
     h("h2", {}, "Your progress"),
     h("p", {}, "Progress is saved only in this browser. Export it to keep a backup or move to another device."),
@@ -66,6 +73,7 @@ export async function settings() {
       }, "danger")),
 
     h("h2", {}, "About"),
+    h("p", {}, link("#/styleguide", "Design system"), " — the colours, type and components this site is built from."),
     h("p", {}, "This course follows the lesson order of Minna no Nihongo Shokyu I (lessons 1–25), so you can use it with the book. All explanations, example sentences, tests, reading passages and listening scripts are original, and this site is not affiliated with 3A Corporation or the JLPT."),
     h("p", {}, "Word meanings come from JMdict and kanji data from KANJIDIC (both © EDRDG, CC BY-SA 4.0). ",
       link("https://github.com/jeshnavvelagapudi07/n5/blob/main/ATTRIBUTION.md", "Full attribution"), "."));
