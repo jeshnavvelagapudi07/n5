@@ -214,3 +214,4 @@ a.card:active { transform: translateY(-1px); transition-duration: var(--dur-1); 
 .sync-dot[data-status="offline"], .sync-dot[data-status="error"] { background: var(--danger); }
 @keyframes blink { 50% { opacity: .35; } }
 @keyframes pop { 0% { transform: scale(.4); opacity: 0; } 100% { transform: scale(1); opacity: 1; } }
+.page .crumbs ol { padding: 0; margin: 0 0 0 -6px; }

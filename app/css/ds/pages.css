@@ -305,8 +305,9 @@ a.level-card:hover .lc-rail { animation: rail-run 900ms var(--ease-out); }
 .result-hero .hanko { width: 84px; height: 84px; font-size: 30px; border-radius: 50%; border-width: 4px; animation: stamp 520ms var(--ease-spring) 300ms both; }
 @keyframes stamp { from { opacity: 0; transform: scale(1.8) rotate(-16deg); } to { opacity: 1; transform: rotate(-8deg); } }
 .breakdown { width: 100%; margin: var(--s-3) 0 var(--s-6); }
-.breakdown td:last-child { display: flex; gap: var(--s-3); align-items: center; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.breakdown td:last-child:has(.bar) { display: flex; gap: var(--s-3); align-items: center; white-space: nowrap; font-variant-numeric: tabular-nums; }
 .breakdown td:last-child .bar { flex: 1; min-width: 60px; }
+.breakdown td { overflow-wrap: anywhere; }
 .mistakes { list-style: none; padding: 0; margin: var(--s-3) 0; display: grid; gap: var(--s-3); }
 .mistakes li { margin: 0; padding: var(--s-4) var(--s-5); border: 1px solid var(--line); border-left: 4px solid var(--danger); border-radius: var(--r-md); background: var(--surface); }
 .mistakes li.ok { border-left-color: var(--matcha); }
