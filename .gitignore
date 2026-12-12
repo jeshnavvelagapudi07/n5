@@ -1,2 +1,4 @@
 node_modules/
 test-results/
+tools/voices/
+.venv-tts/

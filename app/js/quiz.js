@@ -7,6 +7,7 @@ import { TYPE_LABELS } from "./gen.js";
 import { pct, fmtClock } from "./util.js";
 import { settings } from "./store.js";
 import * as tts from "./tts.js";
+import * as audio from "./audio.js";
 import { T } from "./kana.js";
 import { setGuard } from "./router.js";
 
@@ -63,7 +64,7 @@ export function runQuiz(root, opts) {
     else if (exam && e.key === "ArrowLeft" && i > 0) { i--; render(); }
   };
   document.addEventListener("keydown", onKey);
-  const cleanup = () => { clearInterval(timer); document.removeEventListener("keydown", onKey); tts.stop(); setGuard(null); };
+  const cleanup = () => { clearInterval(timer); document.removeEventListener("keydown", onKey); tts.stop(); audio.stop(); setGuard(null); };
   window.addEventListener("hashchange", function off() { if (!document.body.contains(wrap)) { cleanup(); window.removeEventListener("hashchange", off); } });
 
   function choose(n) {
@@ -84,7 +85,7 @@ export function runQuiz(root, opts) {
   }
 
   function next() {
-    tts.stop();
+    tts.stop(); audio.stop();
     if (i < qs.length - 1) { i++; render(); }
     else finish(false);
   }
@@ -117,6 +118,8 @@ export function runQuiz(root, opts) {
       bar(pct(exam ? picked.filter((p) => p !== null).length : i + (reveal ? 1 : 0), qs.length), "Progress"),
       exam && endsAt ? h("span", { class: "timer", role: "timer", "aria-live": "off" }, icon("timer", { size: 16 }), h("span", { class: "tv" }, fmtClock((endsAt - Date.now()) / 1000))) : null);
 
+    // Listening もんだい3–4: the choices are heard, not printed (shown after answering).
+    const heardOnly = q.listening && ["expression", "response"].includes(q.listening.type);
     const choiceEls = q.choices.map((c, n) => {
       let cls = "choice";
       if (reveal && n === q.answer) cls += " right";
@@ -124,7 +127,7 @@ export function runQuiz(root, opts) {
       else if (exam && n === picked[i]) cls += " picked";
       return h("button", { type: "button", class: cls, lang, "aria-pressed": String(picked[i] === n), disabled: reveal,
         "data-correct": globalThis.__N5_TEST__ && n === q.answer ? "1" : null,
-        onclick: () => choose(n) }, h("span", { class: "num", "aria-hidden": "true" }, n + 1), " ", c,
+        onclick: () => choose(n) }, h("span", { class: "num", "aria-hidden": "true" }, n + 1), " ", heardOnly && !reveal ? "" : c,
         reveal && n === q.answer ? h("span", { class: "mark" }, icon("circle-check", { size: 22, label: "Correct answer" }))
           : reveal && n === picked[i] ? h("span", { class: "mark" }, icon("circle-x", { size: 22, label: "Your answer" })) : null);
     });
@@ -132,15 +135,15 @@ export function runQuiz(root, opts) {
 
     const body = h("div", { class: `q-card ${keepFocus ? "again" : ""}` },
       q.passage ? passageView(q.passage, reveal) : null,
-      q.listening ? listeningView(q.listening, reveal || noVoice, noVoice) : null,
+      q.listening ? listeningView(q.listening, reveal) : null,
       h("p", { class: "q-label" }, q.label, " ", chip(TYPE_LABELS[q.type] || q.type)),
       promptView(q, noVoice),
       answerArea);
 
     const nav = exam
       ? h("div", { class: "quiz-nav" },
-          btn("← Back", () => { i--; render(); }, i === 0 ? "hidden" : "ghost"),
-          i < qs.length - 1 ? btn("Next →", () => { i++; render(); }, answered ? "primary" : "") : btn("Submit", () => finish(false), "primary"),
+          btn("← Back", () => { audio.stop(); i--; render(); }, i === 0 ? "hidden" : "ghost"),
+          i < qs.length - 1 ? btn("Next →", () => { audio.stop(); i++; render(); }, answered ? "primary" : "") : btn("Submit", () => finish(false), "primary"),
           palette())
       : reveal
         ? h("div", { class: `quiz-nav revealed ${isRight(q, picked[i]) ? "ok" : "bad"}` }, feedback(q, picked[i]),
@@ -225,25 +228,20 @@ export function passageView(p, showEn) {
       p.en.map((t) => h("p", {}, t))));
 }
 
-export function listeningView(it, showScript, noVoice) {
-  const lines = [];
-  if (it.intro) lines.push({ speaker: "N", text: it.intro.ja });
-  if (it.situation) lines.push({ speaker: "N", text: it.situation.ja });
-  it.script.forEach((l) => lines.push({ speaker: l.speaker, text: l.ja }));
-  if (it.question) lines.push({ speaker: "N", text: it.question.ja });
-  if (it.type === "expression" || it.type === "response") it.choices.forEach((c, n) => lines.push({ speaker: "N", text: `${n + 1}。${c}` }));
+/** A listening item: its recording (play and replay), the situation, and the script once answered. */
+export function listeningView(it, showScript) {
   const status = h("span", { class: "playing", "aria-live": "polite" });
   const scriptEl = h("ol", { class: "script" }, it.script.map((l) => h("li", { class: `sp-${l.speaker}` },
     h("span", { class: "who" }, { M: "男", F: "女", N: "" }[l.speaker]), jp(l.ja, l.kana))));
   return h("div", { class: "listening" },
-    noVoice ? h("p", { class: "notice" }, "This device has no Japanese voice, so read the script instead. (Installing a Japanese voice in your system's speech settings turns on audio.)") : null,
-    !noVoice ? h("div", { class: "row" },
-      btn("Play", () => tts.play(lines, (k) => { status.textContent = k >= 0 ? `Playing ${k + 1}/${lines.length}…` : ""; }), "primary", "play"),
-      btn("Stop", () => { tts.stop(); status.textContent = ""; }, "ghost", "square"), status) : null,
+    h("div", { class: "row" },
+      btn("Play", () => { status.textContent = "Playing…"; audio.playOne(it.id, () => { status.textContent = ""; }).catch(() => { status.textContent = "Press Play again to start the audio."; }); }, "primary", "play"),
+      btn("Stop", () => { audio.stop(); status.textContent = ""; }, "ghost", "square"), status),
     it.situation ? jp(it.situation.ja, it.situation.kana) : null,
     it.situation?.en ? h("p", { class: "sub" }, it.situation.en) : null,
-    it.script.length ? h("details", { class: "script-box", open: !!showScript }, h("summary", {}, "Script"), scriptEl,
-      it.en && showScript ? h("p", { class: "sub" }, it.en) : null) : null);
+    // The script only after answering: reading it first would turn listening into reading.
+    showScript && it.script.length ? h("details", { class: "script-box" }, h("summary", {}, "Script"), scriptEl,
+      it.en ? h("p", { class: "sub" }, it.en) : null) : null);
 }
 
 export function summarize(qs, picked, passMark = 70) {

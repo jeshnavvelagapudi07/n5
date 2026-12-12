@@ -7,6 +7,7 @@ import * as G from "../gen.js";
 import * as store from "../store.js";
 import * as auth from "../auth.js";
 import * as tts from "../tts.js";
+import * as audio from "../audio.js";
 import * as kana from "../kana.js";
 import { accountsEnabled } from "../config.js";
 import { rng, sample, shuffle, hash } from "../util.js";
@@ -195,9 +196,8 @@ export function exam({ n }) {
 
   // 受験票 + rules
   const nameInput = h("input", { type: "text", class: "answer-input", value: candidate.name, placeholder: "Your name", "aria-label": "Your name", maxlength: 40 });
-  const voice = h("p", { class: "sub" }, "Checking audio…");
-  tts.ready().then((ok) => fill(voice, ok ? "Japanese audio works. " : "No Japanese voice on this device: listening will show the script instead (install a Japanese voice in your system's speech settings for the real experience). ",
-    ok ? btn("Test the sound", () => tts.say("これから 日本語能力試験 N5 を はじめます。"), "small") : null));
+  const voice = h("p", { class: "sub" }, "Listening uses recorded audio. Check your volume: ",
+    btn("Test the sound", () => audio.playOne("ban-1"), "small", "volume-2"));
   const info = store.testInfo(key);
   root.replaceChildren(
     h("div", { class: "card ticket" },
@@ -209,7 +209,7 @@ export function exam({ n }) {
       h("li", {}, "Three sections, each with its own timer: vocabulary 20 min, grammar & reading 40 min, listening 30 min. When time runs out, the section is handed in automatically."),
       h("li", {}, "Choose an answer by clicking it. You can change answers and mark questions 見直し (to check) until you hand the section in."),
       h("li", {}, "Once a section is handed in you can't go back to it, just like the real exam."),
-      h("li", {}, "Listening is one recording for the whole section, like the test centre: it plays once without stopping, with a short pause after each question to answer."),
+      h("li", {}, "Listening is one recording for the whole section, like the test centre: it starts by itself, plays once without stopping, and pauses after each question so you can answer. The script is not shown until the exam is over."),
       h("li", {}, "No dictionaries or notes. Find a quiet place for about 1 hour 40 minutes, with short breaks between sections."),
       h("li", {}, "Like the real test, kanji have their reading (ふりがな) printed above them, except in the questions that test how a kanji word is read.")),
     voice,
@@ -225,7 +225,7 @@ export function exam({ n }) {
     try { ({ sections, furi } = await buildExam(n)); } catch (e) { root.replaceChildren(h("p", { class: "notice error" }, `Couldn't prepare the exam: ${e.message}`)); return; }
     document.body.classList.add("in-exam");
     setGuard(() => "Leave the exam? Your answers will be lost.");
-    window.addEventListener("hashchange", function off() { if (!document.body.contains(root)) { document.body.classList.remove("in-exam"); tts.stop(); window.removeEventListener("hashchange", off); } });
+    window.addEventListener("hashchange", function off() { if (!document.body.contains(root)) { document.body.classList.remove("in-exam"); tts.stop(); audio.stop(); window.removeEventListener("hashchange", off); } });
     runSection(0);
   }
 
@@ -294,13 +294,12 @@ export function exam({ n }) {
 
     const passageOnce = new Set();
     const isListen = s.key === "s3";
-    const voice = isListen && tts.available();
     const qBlock = (m, q, i) => {
       const id = `${s.key}-${m.no}-${i}`;
-      const showChoiceText = !isListen || !["expression", "response"].includes(m.kind) || !voice;
+      // もんだい3–4: the choices are only heard, never printed — like the real test.
+      const showChoiceText = !isListen || !["expression", "response"].includes(m.kind);
       return h("div", { class: "eq", id, "data-q": id },
         q.passage && !passageOnce.has(q.passage) ? (passageOnce.add(q.passage), passage(q.passage)) : null,
-        isListen && !voice ? scriptBox(q) : null,
         h("div", { class: "eq-head" },
           h("span", { class: "eq-no" }, numberOf[id]),
           h("div", { class: "eq-prompt", lang: "ja" }, promptOf(m, q)),
@@ -313,45 +312,50 @@ export function exam({ n }) {
     const passage = (p) => h("article", { class: `passage exam-passage ${p.type}` },
       p.title ? h("h3", { lang: "ja" }, R(p.title)) : null,
       p.text.map((t) => h("p", { lang: "ja", class: "ja" }, R(t))));
-    // Without a Japanese voice the script is printed under each question instead.
-    const scriptBox = (q) => h("details", { class: "listen-box", open: true }, h("summary", {}, "Script (no Japanese voice on this device)"),
-      listenLines(q.listening).map((l) => h("p", { lang: "ja" }, R(l.text))));
 
     // Listening: one continuous recording for the whole section, played once — like the test centre.
+    // The scripts are never shown here; they appear in the answers after the exam.
     let deck = null;
-    if (voice) {
-      const lines = [], at = [];
-      const push = (line, id = null, label = "") => { lines.push(line); at.push({ id, label }); };
+    if (isListen) {
+      const steps = [], at = [];
+      const push = (step, id = null, label = "") => { steps.push(step); at.push({ id, label }); };
       for (const m of s.mondai) {
-        push({ speaker: "N", text: `もんだい${m.no}。` }, null, `もんだい${m.no}`);
-        push({ speaker: "N", text: m.jp }, null, `もんだい${m.no}`);
+        push({ file: `mondai-${m.kind}` }, null, `もんだい${m.no}`);
         push({ pause: 1500 }, null, `もんだい${m.no}`);
         m.qs.forEach((q, i) => {
           const id = `${s.key}-${m.no}-${i}`, label = `もんだい${m.no} · ${numberOf[id]}ばん`;
-          push({ speaker: "N", text: `${numberOf[id]}ばん。` }, id, label);
-          listenLines(q.listening).forEach((l) => push(l, id, label));
-          push({ pause: ["task", "point"].includes(m.kind) ? 9000 : 6000 }, id, label);
+          push({ file: `ban-${numberOf[id]}` }, id, label);
+          push({ pause: 600 }, id, label);
+          push({ file: q.listening.id }, id, label);
+          push({ pause: ["task", "point"].includes(m.kind) ? 10000 : 7000 }, id, label);
         });
       }
-      const now = h("span", { class: "now", lang: "ja" }, "");
+      const now = h("span", { class: "now", lang: "ja" }, "The recording starts in a moment and plays once, without stopping.");
       const meter = h("span", { class: "meter", "aria-hidden": "true" }, h("i"));
       const startBtn = btn("Start the listening audio", () => start(), "primary small");
+      startBtn.hidden = true;
       deck = h("div", { class: "audio-deck", role: "status" }, h("span", { class: "dot" }), now, meter, startBtn);
       let started = false, cur = null;
       const start = () => {
         if (started) return;
         started = true;
-        startBtn.remove();
+        startBtn.hidden = true;
         deck.classList.add("playing");
-        tts.play(lines, (k) => {
+        audio.playlist(steps, (k) => {
           if (k < 0) { deck.classList.remove("playing"); now.textContent = "The recording has finished. Check your answers, then hand in."; meter.firstChild.style.width = "100%"; cur?.classList.remove("now"); return; }
           now.textContent = `Now playing: ${at[k].label}`;
-          meter.firstChild.style.width = `${Math.round((k / lines.length) * 100)}%`;
+          meter.firstChild.style.width = `${Math.round((k / steps.length) * 100)}%`;
           const el = at[k].id && document.getElementById(at[k].id);
           if (el && el !== cur) { cur?.classList.remove("now"); cur = el; el.classList.add("now"); el.scrollIntoView({ behavior: "smooth", block: "nearest" }); }
+        }).catch(() => {
+          // The browser blocked autoplay: one press starts it (still only once).
+          started = false;
+          deck.classList.remove("playing");
+          now.textContent = "Press to start the recording. It plays once, without stopping.";
+          startBtn.hidden = false;
         });
       };
-      now.textContent = "The recording starts in a moment and plays once, without stopping.";
+      audio.load(steps[0].file).catch(() => {});
       setTimeout(() => { if (document.body.contains(deck)) start(); }, 2500);
     }
 
@@ -362,7 +366,7 @@ export function exam({ n }) {
         const msg = [blank ? `${blank} unanswered` : null, fl ? `${fl} marked 見直し` : null].filter(Boolean).join(", ");
         if (!confirm(`Hand in this section${msg ? ` (${msg})` : ""}? You can't come back to it.`)) return;
       }
-      clearInterval(timer); tts.stop();
+      clearInterval(timer); tts.stop(); audio.stop();
       if (si < sections.length - 1) breakScreen(si, timeUp); else finish();
     };
 
@@ -382,7 +386,7 @@ export function exam({ n }) {
       h("div", { class: "exam-layout" }, booklet));
     updateCount(); tick();
     timer = setInterval(tick, 500);
-    window.addEventListener("hashchange", () => { clearInterval(timer); tts.stop(); }, { once: true });
+    window.addEventListener("hashchange", () => { clearInterval(timer); tts.stop(); audio.stop(); }, { once: true });
     root.scrollIntoView();
   }
 

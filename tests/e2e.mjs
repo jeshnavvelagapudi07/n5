@@ -228,9 +228,16 @@ await t("reviews: due items are asked and rescheduled", async () => {
   await p.close();
 });
 
-await t("checkpoint 1: all sections, listening falls back to script without a voice", async () => {
+await t("checkpoint 1: all sections; listening has recorded audio and no script until the end", async () => {
   const p = await newPage();
   await go(p, "#/checkpoint/1");
+  await p.click("text=Start the checkpoint");
+  await p.locator(".timer").waitFor();
+  // jump to the first listening question: a Play button, no script
+  for (let k = 0; k < 80 && !(await p.locator(".listening").count()); k++) await p.click(".quiz-nav button:has-text('Next →')");
+  assert.ok(await p.locator(".listening button:has-text('Play')").count() === 1, "play button");
+  assert.equal(await p.locator(".script-box, .script").count(), 0, "no script before answering");
+  await p.reload();
   await p.click("text=Start the checkpoint");
   await p.locator(".timer").waitFor();
   await answerAll(p, true);
@@ -441,17 +448,14 @@ await t("progress dashboard: empty state, then charts with tooltips and table vi
   await p.close();
 });
 
-await t("mock exam listening: one recording for the whole section, no per-question play buttons", async () => {
+await t("mock exam listening: one recorded audio for the whole section, no scripts, no per-question play buttons", async () => {
   const p = await newPage();
-  // A fake Japanese voice that "speaks" instantly and records what it said.
+  // Record which audio files are fetched, and make playback finish at once.
   await p.context().addInitScript(() => {
-    globalThis.__spoken = [];
-    const voice = { lang: "ja-JP", name: "Test Kyoko", default: true };
-    globalThis.SpeechSynthesisUtterance = class { constructor(t) { this.text = t; } };
-    Object.defineProperty(window, "speechSynthesis", { value: {
-      getVoices: () => [voice], addEventListener() {}, cancel() {}, speaking: false,
-      speak(u) { globalThis.__spoken.push(u.text); setTimeout(() => u.onend?.(), 5); },
-    } });
+    globalThis.__played = [];
+    const f = window.fetch;
+    window.fetch = (u, o) => { if (String(u).includes("audio/listening/")) globalThis.__played.push(String(u).split("/").pop()); return f(u, o); };
+    HTMLMediaElement.prototype.play = function () { setTimeout(() => this.dispatchEvent(new Event("ended")), 5); return Promise.resolve(); };
   });
   await go(p, "#/mock/2");
   await p.click("text=I'm ready");
@@ -463,12 +467,19 @@ await t("mock exam listening: one recording for the whole section, no per-questi
   await p.locator(".audio-deck").waitFor();
   assert.equal(await p.locator(".audio-deck").count(), 1, "one audio player for the section");
   assert.equal(await p.locator(".eq button:has-text('Play')").count(), 0, "no per-question play buttons");
-  assert.equal(await p.locator(".listen-box").count(), 0, "no printed scripts when a voice exists");
+  assert.equal(await p.locator(".listen-box, .script, .script-box").count(), 0, "no scripts during the test");
+  // もんだい3–4 choices are heard, not printed
+  assert.equal((await p.locator("#s3-4-0 .opt").first().innerText()).trim(), "①");
   // it starts by itself and moves through the questions in order
-  await p.waitForFunction(() => globalThis.__spoken.includes("1ばん。"), null, { timeout: 8000 });
-  assert.equal(await p.evaluate(() => globalThis.__spoken[0]), "もんだい1。");
+  await p.waitForFunction(() => globalThis.__played.includes("ban-1.mp3"), null, { timeout: 8000 });
+  assert.equal(await p.evaluate(() => globalThis.__played[0]), "mondai-task.mp3");
   await p.locator(".eq.now#s3-1-0").waitFor();
   assert.match(await p.locator(".audio-deck").innerText(), /もんだい1 · 1ばん/);
+  // the files exist
+  for (const f of ["mondai-task", "ban-1", "n5-mock1-l1", "n5-cp1-l1"]) {
+    const r = await p.request.get(`${BASE}audio/listening/${f}.mp3`);
+    assert.equal(r.status(), 200, f);
+  }
   await p.close();
 });
 

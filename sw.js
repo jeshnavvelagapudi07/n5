@@ -1,6 +1,6 @@
 // Offline support. Network first (so updates show at once), cached copy when offline.
 // Bump VERSION when the list of app files changes so old caches are cleared.
-const VERSION = "n5-v6";
+const VERSION = "n5-v7";
 const SHELL = [
   "./", "index.html", "manifest.webmanifest", "app/icon.svg", "app/css/app.css",
   "app/js/main.js", "app/js/router.js", "app/js/ui.js", "app/js/util.js", "app/js/store.js", "app/js/srs.js",
@@ -8,7 +8,7 @@ const SHELL = [
   "app/js/config.js", "app/js/auth.js", "app/js/cloud.js", "app/js/sync.js",
   "app/js/views/home.js", "app/js/views/lesson.js", "app/js/views/reviews.js", "app/js/views/exam.js",
   "app/js/views/search.js", "app/js/views/settings.js", "app/js/views/account.js", "app/js/views/jlpt.js",
-  "app/js/views/progress.js", "app/js/views/styleguide.js", "app/js/icons.js", "app/js/fx.js", "app/js/furigana.js", "app/vendor/motion.js", "data/n5/paraphrase.json",
+  "app/js/views/progress.js", "app/js/views/styleguide.js", "app/js/icons.js", "app/js/fx.js", "app/js/furigana.js", "app/js/audio.js", "app/vendor/motion.js", "data/n5/paraphrase.json",
   "data/n5/lessons.json", "data/n5/kanji.json", "data/n5/kana.json", "data/kana-reading.json",
 ];
 
@@ -27,7 +27,7 @@ self.addEventListener("fetch", (e) => {
   e.respondWith(caches.open(VERSION).then(async (cache) => {
     try {
       const res = await fetch(e.request, { cache: "no-cache" });
-      if (res.ok) cache.put(e.request, res.clone());
+      if (res.status === 200) cache.put(e.request, res.clone()); // not 206 (partial audio)
       return res;
     } catch (err) {
       const hit = await cache.match(e.request, { ignoreSearch: true });
