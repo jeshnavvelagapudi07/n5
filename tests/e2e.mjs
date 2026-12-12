@@ -483,6 +483,28 @@ await t("mock exam listening: one recorded audio for the whole section, no scrip
   await p.close();
 });
 
+await t("exam goal: pick a JLPT date, see the countdown and pace; install row in settings", async () => {
+  const p = await newPage();
+  await go(p, "#/");
+  const card = p.locator(".card.plan");
+  await card.locator("button").first().click();
+  await card.locator(".plan-count").waitFor();
+  const days = Number(await card.locator(".plan-count .n").innerText());
+  assert.ok(days > 0 && days < 400, `days left: ${days}`);
+  assert.match(await card.innerText(), /Pace: \d+ lessons? a week/);
+  const saved = await p.evaluate(() => JSON.parse(localStorage.getItem("n5-progress")).settings.examDate);
+  assert.match(saved, /^\d{4}-\d{2}-\d{2}$/);
+  // the setting shows the same date and can clear it
+  await go(p, "#/settings");
+  assert.equal(await p.inputValue("input[aria-label='JLPT exam date']"), saved);
+  await p.fill("input[aria-label='JLPT exam date']", "");
+  await p.locator("input[aria-label='JLPT exam date']").dispatchEvent("change");
+  assert.ok(await p.locator(".set-row:has-text('Install the app')").isVisible());
+  await go(p, "#/");
+  await p.locator(".card.plan .plan-ico").waitFor();
+  await p.close();
+});
+
 await t("theme: settings switch to dark, style guide renders", async () => {
   const p = await newPage();
   await go(p, "#/settings");

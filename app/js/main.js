@@ -10,6 +10,7 @@ import * as kana from "./kana.js";
 import * as D from "./data.js";
 import * as tts from "./tts.js";
 import * as fx from "./fx.js";
+import "./install.js"; // catches the browser's install prompt early
 import { home, levels } from "./views/home.js";
 import * as KV from "./views/kana.js";
 import * as L from "./views/lesson.js";

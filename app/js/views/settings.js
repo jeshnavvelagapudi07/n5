@@ -2,6 +2,7 @@ import { h, page, crumbs, btn, toast, link, seg, switchEl } from "../ui.js";
 import * as store from "../store.js";
 import * as tts from "../tts.js";
 import { applyTheme, switchTheme } from "../theme.js";
+import * as install from "../install.js";
 
 export async function settings() {
   const s = store.settings();
@@ -53,7 +54,13 @@ export async function settings() {
     h("h2", {}, "Reviews"),
     h("div", { class: "settings-group" },
       row("Items per review session", null,
-        h("select", { "aria-label": "Items per review session", onchange: (e) => store.setSetting("batch", Number(e.target.value)) }, [10, 20, 30, 50, 100].map((n) => h("option", { value: n, selected: s.batch === n }, n))))),
+        h("select", { "aria-label": "Items per review session", onchange: (e) => store.setSetting("batch", Number(e.target.value)) }, [10, 20, 30, 50, 100].map((n) => h("option", { value: n, selected: s.batch === n }, n)))),
+      row("JLPT exam date", "Home counts down to it and suggests a weekly pace. Leave empty for no plan.",
+        h("input", { type: "date", class: "answer-input set-date", "aria-label": "JLPT exam date", value: s.examDate || "",
+          onchange: (e) => { store.setSetting("examDate", e.target.value || null); toast(e.target.value ? "Exam date saved." : "Exam date cleared."); } }))),
+
+    h("h2", {}, "App"),
+    h("div", { class: "settings-group" }, installRow(row)),
 
     h("h2", {}, "Your progress"),
     h("p", {}, "Progress is saved only in this browser. Export it to keep a backup or move to another device."),
@@ -77,4 +84,17 @@ export async function settings() {
     h("p", {}, "This course follows the lesson order of Minna no Nihongo Shokyu I (lessons 1–25), so you can use it with the book. All explanations, example sentences, tests, reading passages and listening scripts are original, and this site is not affiliated with 3A Corporation or the JLPT."),
     h("p", {}, "Word meanings come from JMdict and kanji data from KANJIDIC (both © EDRDG, CC BY-SA 4.0). ",
       link("https://github.com/jeshnavvelagapudi07/n5/blob/main/ATTRIBUTION.md", "Full attribution"), "."));
+}
+
+/** Install as an app: works offline, opens in its own window, no browser bars. */
+function installRow(row) {
+  const ctrl = h("div", { class: "install-ctrl" });
+  const draw = () => {
+    if (install.installed()) ctrl.replaceChildren(h("span", { class: "sub" }, "Installed — you're using the app."));
+    else if (install.canPrompt()) ctrl.replaceChildren(btn("Install", async () => { if (await install.prompt()) toast("Installed."); draw(); }, "primary small", "download"));
+    else ctrl.replaceChildren(h("span", { class: "sub" }, install.howTo()));
+  };
+  draw();
+  const off = install.onChange(() => { if (!document.body.contains(ctrl)) return off(); draw(); });
+  return row("Install the app", "Opens in its own window or from your home screen, and works offline.", ctrl);
 }

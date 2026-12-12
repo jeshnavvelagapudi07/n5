@@ -1,4 +1,4 @@
-import { h, page, btnLink, link, chip, bar, ring, station, icon, crumbs, STATUS_LABEL } from "../ui.js";
+import { h, fill, page, btnLink, link, chip, bar, ring, station, icon, crumbs, STATUS_LABEL } from "../ui.js";
 import * as D from "../data.js";
 import * as store from "../store.js";
 import { steps, nextStep } from "./lesson.js";
@@ -8,6 +8,7 @@ import { kanaProgress } from "./kana.js";
 import { bestMock } from "./jlpt.js";
 import { accountsEnabled } from "../config.js";
 import * as auth from "../auth.js";
+import { nextExamDates, makePlan, iso, parseIso } from "../plan.js";
 
 const TOTAL = { vocab: 1027, kanji: 120, grammar: 134 };
 
@@ -77,6 +78,7 @@ export async function levels() {
           h("p", { class: "sub" }, due ? `${due === 1 ? "item is" : "items are"} due. A few minutes keeps them fresh.` : nd ? `All caught up. Next review in ${fmtDuration(nd - Date.now())}.` : "Finish a lesson step or kana unit to start your reviews."),
           due ? h("div", { class: "row" }, btnLink("#/reviews", "Review now →", "primary small")) : null),
         h("a", { class: "today-foot", href: "#/progress" }, icon("chart-column", { size: 18 }), "See your progress", h("span", { class: "arr", "aria-hidden": "true" }, " →")))),
+    planCard(25 - passedLessons),
     h("div", { class: "section-title" }, h("h2", {}, "Your route"), h("p", { class: "sub" }, "Start with kana, then ride the N5 line lesson by lesson.")),
     h("div", { class: "levels stagger" },
       h("a", { class: "card level-card kana", href: "#/kana", style: "--i:0" },
@@ -104,6 +106,50 @@ export async function levels() {
         h("p", { class: "eyebrow" }, `JLPT ${lv.name}`),
         h("p", { class: "big-title" }, lv.title),
         h("p", { class: "sub" }, lv.desc)))));
+}
+
+/* ---------- exam goal: countdown and pace ---------- */
+
+const longDate = (d) => d.toLocaleDateString("en", { weekday: "short", day: "numeric", month: "long", year: "numeric" });
+const shortDate = (d) => d.toLocaleDateString("en", { day: "numeric", month: "long" });
+
+export function planCard(lessonsLeft) {
+  const card = h("section", { class: "card plan", "aria-label": "Exam goal" });
+  const set = (v) => { store.setSetting("examDate", v); draw(); };
+  const draw = () => {
+    const date = parseIso(store.get().settings.examDate);
+    const p = date && makePlan(date, lessonsLeft);
+    if (!p || p.past) {
+      const [a, b] = nextExamDates();
+      const other = h("input", { type: "date", class: "answer-input", "aria-label": "Another exam date", min: iso(new Date()),
+        onchange: (e) => e.target.value && set(e.target.value) });
+      return fill(card,
+        h("div", { class: "plan-ico", "aria-hidden": "true" }, icon("calendar-days", { size: 26 })),
+        h("div", { class: "plan-body" },
+          h("p", { class: "eyebrow" }, p?.past ? "Your exam day has passed" : "Exam goal"),
+          h("p", { class: "big-title" }, "Taking the JLPT N5?"),
+          h("p", { class: "sub" }, "Pick your exam day for a countdown and a weekly pace that finishes the lessons with time left for mock exams. The JLPT is held on the first Sunday of July and December (dates can differ outside Japan)."),
+          h("div", { class: "row" },
+            [a, b].map((d) => h("button", { type: "button", class: "btn small", onclick: () => set(iso(d)) }, longDate(d))),
+            h("label", { class: "plan-other" }, "or ", other))));
+    }
+    const msg = lessonsLeft === 0
+      ? "All 25 lessons passed. Now take the mock exams, drill the もんだい types you miss, and keep up your reviews."
+      : p.mocksFrom
+        ? `Pace: ${p.perWeek} lesson${p.perWeek > 1 ? "s" : ""} a week to finish the ${lessonsLeft} left by ${shortDate(p.finishBy)}, then mock exams until the day.`
+        : `Pace: ${p.perWeek} lesson${p.perWeek > 1 ? "s" : ""} a week to finish the ${lessonsLeft} left before the exam.`;
+    return fill(card,
+      h("div", { class: "plan-count" }, h("span", { class: "n" }, String(p.days)), h("span", { class: "u" }, p.days === 1 ? "day" : "days")),
+      h("div", { class: "plan-body" },
+        h("p", { class: "eyebrow" }, `to JLPT N5 · ${longDate(date)}`),
+        h("p", { class: "plan-msg" }, msg),
+        p.tight && lessonsLeft ? h("p", { class: "sub" }, icon("triangle-alert", { size: 16 }), " That's a fast pace. Do a little every day, and keep reviews short.") : null,
+        h("div", { class: "row" },
+          lessonsLeft ? null : btnLink("#/mock", "Mock exams →", "primary small"),
+          h("button", { type: "button", class: "btn ghost small", onclick: () => set(null) }, "Change date"))));
+  };
+  draw();
+  return card;
 }
 
 /* ---------- the N5 course page ---------- */

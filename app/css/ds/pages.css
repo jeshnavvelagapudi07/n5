@@ -467,3 +467,19 @@ a.level-card:hover .lc-rail { animation: rail-run 900ms var(--ease-out); }
 .big-count { margin: 0; display: flex; align-items: baseline; gap: var(--s-3); font-size: var(--fs-hero); font-weight: 800; letter-spacing: -.04em; line-height: 1; color: var(--shu-text); }
 .big-count span { font-size: var(--fs-xl); letter-spacing: -.01em; color: var(--ink); font-weight: 700; }
 .stages { justify-content: center; margin-top: var(--s-4); }
+
+/* ---------- exam goal (dashboard) ---------- */
+.card.plan { display: flex; gap: var(--s-5); align-items: center; margin: var(--s-5) 0 0; padding: var(--s-5) var(--s-6); }
+.card.plan .eyebrow { margin: 0 0 var(--s-1); }
+.card.plan .big-title { margin: 0 0 var(--s-1); }
+.card.plan .row { margin: var(--s-3) 0 0; flex-wrap: wrap; align-items: center; }
+.plan-ico { flex: 0 0 auto; display: grid; place-items: center; width: 56px; height: 56px; border-radius: var(--r-md); background: var(--ai-soft); color: var(--ai); }
+.plan-count { flex: 0 0 auto; display: grid; justify-items: center; min-width: 96px; padding: var(--s-2) var(--s-3); border-radius: var(--r-md); background: var(--shu-soft); color: var(--shu-text); }
+.plan-count .n { font-size: 2.6rem; font-weight: 800; line-height: 1; font-variant-numeric: tabular-nums; }
+.plan-count .u { font-size: var(--fs-sm); font-weight: 700; }
+.plan-msg { margin: 0; font-size: var(--fs-lg); font-weight: 600; }
+.plan-other { display: inline-flex; gap: var(--s-2); align-items: center; color: var(--muted); font-size: var(--fs-sm); }
+.plan-other input { width: auto; padding: 6px 10px; font-size: var(--fs-sm); }
+@media (max-width: 560px) { .card.plan { flex-direction: column; align-items: flex-start; } }
+.set-date { width: auto; padding: 8px 12px; }
+.install-ctrl { max-width: 320px; text-align: right; }

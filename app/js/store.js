@@ -13,6 +13,7 @@ export const DEFAULT_SETTINGS = {
   theme: "auto",     // auto | light | dark
   batch: 20,         // reviews per session
   sfx: true,         // sound effects in quizzes
+  examDate: null,    // "yyyy-mm-dd": the JLPT date the study plan counts down to
   motion: "auto",    // auto | reduce — animations
 };
 
