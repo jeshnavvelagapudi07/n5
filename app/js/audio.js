@@ -16,6 +16,14 @@ export function load(name) {
   return blobs.get(name);
 }
 
+/** Fetch every file first, so a long recording never stalls on the network. onProgress(done, total). */
+export async function preload(names, onProgress) {
+  const list = [...new Set(names)];
+  let done = 0;
+  onProgress?.(0, list.length);
+  await Promise.all(list.map((n) => load(n).catch(() => {}).finally(() => onProgress?.(++done, list.length))));
+}
+
 export function stop() {
   token++;
   if (el) { el.pause(); el.removeAttribute("src"); el.load(); }

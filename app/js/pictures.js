@@ -1,9 +1,10 @@
-// Pictures for the listening questions, drawn here as SVG (no images are copied from anywhere).
+// Pictures for the listening questions. Illustrations: Fluent Emoji (Microsoft, MIT licence) in app/pics/;
+// clocks, tags, calendars and rooms are drawn here. Nothing is copied from JLPT or other test materials.
 // もんだい1–2: a 2×2 panel, one picture per choice, numbered 1–4 like the test paper.
 // もんだい3: a scene with an arrow at the person who speaks.
-import { PIC } from "./picicons.js";
 
 const NS = "http://www.w3.org/2000/svg";
+const BASE = "app/pics/";
 function s(tag, attrs = {}, ...kids) {
   const el = document.createElementNS(NS, tag);
   for (const [k, v] of Object.entries(attrs)) if (v != null) el.setAttribute(k, v);
@@ -13,18 +14,14 @@ function s(tag, attrs = {}, ...kids) {
 const W = 120, H = 90;
 const svg = (...kids) => s("svg", { viewBox: `0 0 ${W} ${H}`, class: "pic", "aria-hidden": "true" }, ...kids);
 const text = (x, y, t, size = 12, extra = {}) => s("text", { x, y, "font-size": size, "text-anchor": "middle", class: "pic-t", ...extra }, t);
+/** An illustration centred at cx,cy. */
+const img = (name, cx, cy, size, extra = {}) => s("image", { href: BASE + name + ".svg", x: cx - size / 2, y: cy - size / 2, width: size, height: size, ...extra });
+const badge = (cx, cy, t) => s("g", {}, s("rect", { x: cx - 15, y: cy - 9, width: 30, height: 18, rx: 9, class: "pic-badge" }), text(cx, cy + 4.5, t, 11, { "font-weight": 800, class: "pic-t inv" }));
 
-/** A Lucide drawing (24×24) placed at x,y with the given size. */
-function item(name, x, y, size = 34, cls = "") {
-  const g = s("g", { transform: `translate(${x} ${y}) scale(${size / 24})`, class: `pic-i ${cls}`.trim() });
-  for (const [tag, attrs] of PIC[name] || []) g.append(s(tag, attrs));
-  return g;
-}
-
-/* ---------- the pieces ---------- */
+/* ---------- drawn pieces ---------- */
 
 function clock(h, m, cx = 60, cy = 45, r = 36) {
-  const kids = [s("circle", { cx, cy, r, class: "pic-face" })];
+  const kids = [s("circle", { cx, cy, r: r + 3, class: "pic-rim" }), s("circle", { cx, cy, r, class: "pic-face" })];
   for (let i = 0; i < 12; i++) {
     const a = (i * 30 * Math.PI) / 180, long = i % 3 === 0;
     const r1 = r - (long ? 7 : 4);
@@ -37,21 +34,26 @@ function clock(h, m, cx = 60, cy = 45, r = 36) {
   return kids;
 }
 
-function priceTag(label) {
-  return [s("path", { d: "M10 22 h78 l18 23 l-18 23 h-78 z", class: "pic-tag" }), s("circle", { cx: 93, cy: 45, r: 3.5, class: "pic-hole" }), text(49, 51, label, 16, { "font-weight": 700 })];
+function priceTag(label, thing) {
+  const kids = [];
+  if (thing) kids.push(img(thing, 26, 45, 40));
+  const x = thing ? 46 : 12, w = thing ? 58 : 76;
+  kids.push(s("path", { d: `M${x} 26 h${w} l14 19 l-14 19 h-${w} z`, class: "pic-tag" }), s("circle", { cx: x + w + 4, cy: 45, r: 3, class: "pic-hole" }),
+    text(x + w / 2, 50, label, thing ? 13 : 16, { "font-weight": 800 }));
+  return kids;
 }
 
 const DAYS = "日月火水木金土";
 function week(marks, nextWeek) {
-  const kids = [], x0 = 8, cw = 14.8, top = 12;
-  const rows = nextWeek == null ? 1 : 2;
-  const rh = rows === 1 ? 34 : 24;
-  for (let d = 0; d < 7; d++) kids.push(text(x0 + cw * d + cw / 2, top + 8, DAYS[d], 9, { class: `pic-t ${d === 0 ? "sun" : d === 6 ? "sat" : ""}` }));
+  const kids = [], x0 = 8, cw = 14.8, top = 8;
+  const rows = nextWeek == null ? 1 : 2, rh = rows === 1 ? 40 : 28;
+  kids.push(s("rect", { x: x0, y: top, width: cw * 7, height: 14, class: "pic-band" }));
+  for (let d = 0; d < 7; d++) kids.push(text(x0 + cw * d + cw / 2, top + 10.5, DAYS[d], 9, { class: "pic-t inv", "font-weight": 700 }));
   for (let r = 0; r < rows; r++) {
     const y = top + 14 + r * rh;
     for (let d = 0; d < 7; d++) {
-      kids.push(s("rect", { x: x0 + cw * d, y, width: cw, height: rh, class: "pic-cell" }));
-      if (rows === 2 && r === 0 && d === 3) kids.push(text(x0 + cw * d + cw / 2, y + rh / 2 + 3, "きょう", 6.5, { "font-weight": 700 }));
+      kids.push(s("rect", { x: x0 + cw * d, y, width: cw, height: rh, class: `pic-cell ${d === 0 ? "sun" : d === 6 ? "sat" : ""}` }));
+      if (rows === 2 && r === 0 && d === 3) kids.push(text(x0 + cw * d + cw / 2, y + rh / 2 + 3, "きょう", 6.5, { "font-weight": 800 }));
       if (marks.includes(d) && r === (nextWeek ? 1 : 0)) kids.push(s("circle", { cx: x0 + cw * d + cw / 2, cy: y + rh / 2, r: Math.min(cw, rh) / 2 - 1.5, class: "pic-mark" }));
     }
   }
@@ -59,123 +61,143 @@ function week(marks, nextWeek) {
 }
 
 function dateCard(mon, day) {
-  return [s("rect", { x: 30, y: 8, width: 60, height: 74, rx: 6, class: "pic-face" }), s("rect", { x: 30, y: 8, width: 60, height: 20, rx: 6, class: "pic-band" }),
-    text(60, 23, `${mon}月`, 13, { "font-weight": 700, class: "pic-t inv" }), text(60, 66, String(day), 32, { "font-weight": 700 })];
+  return [s("rect", { x: 32, y: 6, width: 56, height: 78, rx: 7, class: "pic-face shadow" }), s("path", { d: "M32 26 v-13 a7 7 0 0 1 7 -7 h42 a7 7 0 0 1 7 7 v13 z", class: "pic-band" }),
+    text(60, 21, `${mon}月`, 13, { "font-weight": 800, class: "pic-t inv" }), text(60, 68, String(day), 32, { "font-weight": 800 })];
 }
 
 function sign(n, withBus) {
   const kids = [];
-  if (withBus) kids.push(item("bus", 6, 26, 40));
-  const cx = withBus ? 82 : 60;
-  kids.push(s("line", { x1: cx, y1: 60, x2: cx, y2: 86, class: "pic-line" }), s("circle", { cx, cy: 36, r: 26, class: "pic-face" }), text(cx, 46, String(n), 26, { "font-weight": 700 }));
+  if (withBus) kids.push(img("bus", 34, 50, 50));
+  const cx = withBus ? 88 : 60;
+  kids.push(s("line", { x1: cx, y1: 50, x2: cx, y2: 86, class: "pic-pole" }), s("circle", { cx, cy: 32, r: 22, class: "pic-sign" }), text(cx, 41, String(n), 24, { "font-weight": 800, class: "pic-t inv" }));
   return kids;
 }
 
 function pages(all, chosen) {
-  const kids = [], n = all.length, w = 26, gap = 8, x0 = (W - (n * w + (n - 1) * gap)) / 2;
+  const kids = [], n = all.length, w = 28, gap = 8, x0 = (W - (n * w + (n - 1) * gap)) / 2;
   all.forEach((p, i) => {
     const x = x0 + i * (w + gap), on = chosen.includes(p);
-    kids.push(s("path", { d: `M${x} 16 h${w - 7} l7 7 v${52} h-${w} z`, class: on ? "pic-page on" : "pic-page" }), text(x + w / 2, 48, String(p), 11, { "font-weight": 700 }));
-    if (on) kids.push(s("path", { d: `M${x + 6} 80 l5 5 l10 -11`, class: "pic-check" }));
+    kids.push(s("path", { d: `M${x} 12 h${w - 7} l7 7 v${54} h-${w} z`, class: on ? "pic-page on" : "pic-page" }), text(x + w / 2, 46, String(p), 11, { "font-weight": 800 }));
+    if (on) kids.push(s("path", { d: `M${x + 6} 78 l5 5 l10 -11`, class: "pic-check" }));
   });
   return kids;
 }
 
+// Things with no illustration of their own.
+const DRAWN = {
+  eraser: (cx, cy, z) => s("g", { transform: `rotate(-18 ${cx} ${cy})` },
+    s("rect", { x: cx - z * 0.45, y: cy - z * 0.22, width: z * 0.9, height: z * 0.44, rx: 3, class: "pic-eraser" }),
+    s("rect", { x: cx - z * 0.1, y: cy - z * 0.22, width: z * 0.55, height: z * 0.44, class: "pic-eraser-sleeve" })),
+  bottle: (cx, cy, z) => s("g", {},
+    s("path", { d: `M${cx - z * 0.08} ${cy - z * 0.48} h${z * 0.16} v${z * 0.1} q${z * 0.14} ${z * 0.08} ${z * 0.14} ${z * 0.22} v${z * 0.56} a3 3 0 0 1 -3 3 h-${z * 0.44 - 6} a3 3 0 0 1 -3 -3 v-${z * 0.56} q0 -${z * 0.14} ${z * 0.14} -${z * 0.22} z`, class: "pic-bottle" }),
+    s("rect", { x: cx - z * 0.22, y: cy - z * 0.02, width: z * 0.44, height: z * 0.2, class: "pic-label" })),
+  desk: (cx, cy, z) => s("g", { class: "pic-desk" }, s("rect", { x: cx - z / 2, y: cy - 4, width: z, height: 7, rx: 2 }), s("rect", { x: cx - z / 2 + 3, y: cy + 3, width: 5, height: z * 0.42 }), s("rect", { x: cx + z / 2 - 8, y: cy + 3, width: 5, height: z * 0.42 })),
+};
+const pic = (name, cx, cy, z) => (DRAWN[name] ? DRAWN[name](cx, cy, z) : img(name, cx, cy, z));
+
+/** One or two things, with ×N under a thing when there are several. */
 function things(parts) {
-  const kids = [], n = parts.length, size = n === 1 ? 46 : 36, slot = W / n;
+  const kids = [], n = parts.length, size = n === 1 ? 54 : 42, slot = W / n;
   parts.forEach((p, i) => {
     const cx = slot * i + slot / 2;
-    const cy = p.count > 1 ? 36 : 45;
-    kids.push(CUSTOM[p.icon] ? CUSTOM[p.icon](cx, cy, size) : item(p.icon, cx - size / 2, cy - size / 2, size));
-    if (p.count > 1) kids.push(text(cx, 82, `×${p.count}`, 14, { "font-weight": 700 }));
+    if (p.count > 1 && p.count <= 3) {
+      const z = size * (n === 1 ? 0.72 : 0.56);
+      for (let k = 0; k < p.count; k++) kids.push(pic(p.icon, cx - ((p.count - 1) * z * 0.66) / 2 + k * z * 0.66, 45, z));
+    } else {
+      kids.push(pic(p.icon, cx, p.count > 1 ? 38 : 45, size));
+      if (p.count > 1) kids.push(badge(cx, 76, `×${p.count}`));
+    }
   });
   return kids;
 }
 
-// Things Lucide has no drawing for.
-const CUSTOM = {
-  bento: (x, y, z) => s("g", { class: "pic-bento" },
-    s("rect", { x: x - z / 2, y: y - z * 0.32, width: z, height: z * 0.64, rx: 3 }),
-    s("path", { d: `M${x - z * 0.08} ${y - z * 0.32} v${z * 0.64} M${x - z * 0.08} ${y} h${z * 0.58}` }),
-    s("circle", { cx: x - z * 0.29, cy: y, r: z * 0.1, class: "ume" })),
-  curry: (x, y, z) => s("g", { class: "pic-curry" },
-    s("ellipse", { cx: x, cy: y + z * 0.08, rx: z / 2, ry: z * 0.26 }),
-    s("path", { d: `M${x - z * 0.4} ${y + z * 0.08} q${z * 0.2} -${z * 0.36} ${z * 0.42} 0 z`, class: "rice" }),
-    s("path", { d: `M${x + 0.02 * z} ${y + z * 0.08} q${z * 0.19} -${z * 0.3} ${z * 0.38} 0 z`, class: "roux" })),
-};
-
 function counted(n, icon) {
-  const kids = [], per = n > 4 ? Math.ceil(n / 2) : n, rows = Math.ceil(n / per), size = 20;
+  const kids = [], per = n > 4 ? Math.ceil(n / 2) : n, rows = Math.ceil(n / per), z = 22;
   for (let i = 0; i < n; i++) {
     const r = Math.floor(i / per), c = i % per, inRow = Math.min(per, n - r * per);
-    const x = W / 2 - (inRow * (size + 4)) / 2 + c * (size + 4), y = H / 2 - (rows * (size + 6)) / 2 + r * (size + 6);
-    kids.push(item(icon, x, y, size));
+    kids.push(img(icon, W / 2 - ((inRow - 1) * (z + 2)) / 2 + c * (z + 2), H / 2 - ((rows - 1) * (z + 4)) / 2 + r * (z + 4), z));
   }
   return kids;
 }
 
-// Furniture and places for "where" questions.
+// A corner of a room for "where" questions.
 const REF = {
-  窓: (x, y) => [s("rect", { x: x - 20, y: y - 16, width: 40, height: 32, class: "pic-face" }), s("path", { d: `M${x} ${y - 16} v32 M${x - 20} ${y} h40`, class: "pic-line" })],
-  ドア: (x, y) => [s("rect", { x: x - 13, y: y - 26, width: 26, height: 52, class: "pic-face" }), s("circle", { cx: x + 7, cy: y + 2, r: 2.2, class: "pic-pin" })],
-  机: (x, y) => [s("path", { d: `M${x - 26} ${y - 6} h52 M${x - 22} ${y - 6} v26 M${x + 22} ${y - 6} v26`, class: "pic-line thick" })],
-  いす: (x, y, cls = "") => [s("path", { d: `M${x - 9} ${y - 20} v22 h18 M${x - 9} ${y + 2} v14 M${x + 9} ${y + 2} v14`, class: `pic-line thick ${cls}` })],
-  かばん: (x, y) => [item("briefcase", x - 17, y - 17, 34)],
+  窓: (x) => img("window", x, 34, 40),
+  ドア: (x) => img("door", x, 50, 58),
+  机: (x) => DRAWN.desk(x, 56, 50),
+  いす: (x) => img("chair", x, 58, 40),
+  かばん: (x) => img("handbag", x, 60, 36),
 };
-const SPOT = { 上: [0, -1], 下: [0, 1], 中: [0, 0], 隣: [1, 0], 右: [1, 0], 左: [-1, 0], 前: [0, 0.75] };
 function where(ref, rel, target) {
-  const cx = 60, cy = 48, kids = [s("line", { x1: 6, y1: 82, x2: 114, y2: 82, class: "pic-floor" })];
-  kids.push(...REF[ref](cx, cy));
-  const [dx, dy] = SPOT[rel];
-  const tx = cx + dx * 36, ty = rel === "中" ? cy + 2 : rel === "上" && ref === "机" ? cy - 18 : cy + dy * 30;
-  if (target === "いす") kids.push(...REF.いす(tx, Math.min(ty, 64), "acc"));
-  else if (target === "かぎ") kids.push(item("key", tx - 9, ty - 9, 18, "acc"));
-  else kids.push(s("circle", { cx: tx, cy: ty, r: 6, class: "pic-dot" }));
+  const cx = 60, kids = [s("rect", { x: 0, y: 0, width: W, height: 76, class: "pic-wall" }), s("rect", { x: 0, y: 76, width: W, height: 14, class: "pic-floorband" })];
+  kids.push(REF[ref](cx));
+  const dx = { 隣: 38, 右: 38, 左: -38 }[rel] ?? 0;
+  let tx = cx + dx, ty = { 上: ref === "机" ? 42 : ref === "いす" ? 38 : 16, 下: 74, 中: 62, 前: 68 }[rel] ?? 62;
+  if (target === "いす") ty = Math.max(ty, 58);
+  const z = target === "いす" ? 38 : 20;
+  kids.push(target ? img(target === "いす" ? "chair" : "key", tx, ty, z, { class: "pic-target" }) : s("circle", { cx: tx, cy: ty, r: 6, class: "pic-dot" }));
   return kids;
 }
 
 function umbrella(color, long, handle) {
-  const len = long ? 48 : 30, top = 16;
+  const len = long ? 46 : 26, top = 14;
   return [
-    s("path", { d: `M24 ${top + 22} Q60 ${top - 22} 96 ${top + 22} Q84 ${top + 16} 72 ${top + 22} Q60 ${top + 16} 48 ${top + 22} Q36 ${top + 16} 24 ${top + 22} z`, class: `pic-cloth ${color}` }),
-    s("line", { x1: 60, y1: top + 20, x2: 60, y2: top + 20 + len, class: "pic-line" }),
-    s("path", { d: `M60 ${top + 20 + len} q0 9 -8 9 q-6 0 -6 -6`, class: `pic-handle ${handle}` }),
+    s("path", { d: `M22 ${top + 24} Q60 ${top - 24} 98 ${top + 24} Q86 ${top + 17} 73 ${top + 24} Q60 ${top + 17} 47 ${top + 24} Q34 ${top + 17} 22 ${top + 24} z`, class: `pic-cloth ${color}` }),
+    s("line", { x1: 60, y1: top + 22, x2: 60, y2: top + 22 + len, class: "pic-shaft" }),
+    s("path", { d: `M60 ${top + 22 + len} q0 10 -9 10 q-7 0 -7 -7`, class: `pic-handle ${handle}` }),
   ];
 }
 
 /* ---------- reading a choice ---------- */
 
-const NOUN = { ジュース: "cup-soda", ワイン: "wine", ビール: "beer", 鉛筆: "pencil", ボールペン: "pen", 消しゴム: "eraser", 辞書: "book-a", お弁当: "bento", 水: "glass-water", 帽子: "cap", 傘: "umbrella",
-  花: "flower-2", ケーキ: "cake-slice", 本: "book", 牛乳: "milk", 卵: "egg", サンドイッチ: "sandwich", そば: "bowl-chopsticks", カレー: "curry", りんご: "apple" };
-const PLACE = { 入り口: "door-open", 駅の前: "train-front" };
-const n = (x) => Number(String(x).replace(/,/g, ""));
+const NOUN = { ジュース: "cup-with-straw", ワイン: "wine-glass", ビール: "beer-mug", 鉛筆: "pencil", ボールペン: "pen", 消しゴム: "eraser", 辞書: "blue-book", お弁当: "bento-box",
+  水: "bottle", 帽子: "billed-cap", 傘: "closed-umbrella", 花: "bouquet", ケーキ: "shortcake", 本: "open-book", 牛乳: "glass-of-milk", 卵: "egg", サンドイッチ: "sandwich",
+  そば: "steaming-bowl", カレー: "curry-rice", りんご: "red-apple" };
+const PLACE = { 入り口: "door", 駅の前: "station" };
+// Activities and weather: the words → one or two illustrations.
+const SCENE_CHOICE = {
+  晩ご飯を食べます: ["fork-and-knife-with-plate"], 犬と散歩に行きます: ["person-walking-light", "dog"], お風呂に入ります: ["bathtub"], 晩ご飯を作ります: ["man-cook-light", "cooking"],
+  書類を部長に渡します: ["page-facing-up", "man-office-worker"], 書類をコピーします: ["printer"], 会議に出ます: ["busts-in-silhouette", "office-building"], 書類を書きます: ["writing-hand-light", "page-facing-up"],
+  海へ行きます: ["beach-with-umbrella"], うちで寝ます: ["bed"], 映画館へ行きます: ["cinema"], うちで映画を見ます: ["house", "television"],
+  公園でテニスをします: ["tennis", "deciduous-tree"], 大学へ行きます: ["school"], 友達と料理を食べに行きます: ["busts-in-silhouette", "fork-and-knife-with-plate"], うちで本を読んだり料理を作ったりします: ["books", "cooking"],
+  寒かったです: ["cold-face", "snowflake"], 暑かったです: ["hot-face", "sun"], 雨でした: ["cloud-with-rain", "umbrella"], とてもよかったです: ["sun", "smiling-face-with-smiling-eyes"],
+};
+const PRICED = { 傘: "closed-umbrella", 本: "open-book", かばん: "handbag", ケーキ: "shortcake" };
+const num = (x) => Number(String(x).replace(/,/g, ""));
 
 /** One picture for a choice, or null if this choice can't be drawn. ctx: { question, all } */
 export function picture(choice, ctx = {}) {
   const c = String(choice).replace(/\s+/g, "").replace(/。$/, "");
-  const q = ctx.question || "";
+  const q = String(ctx.question || "").replace(/\s+/g, "");
   let m;
+  if (SCENE_CHOICE[c]) {
+    const [a, b] = SCENE_CHOICE[c];
+    return b ? svg(img(a, 36, 47, 50), img(b, 86, 47, 46)) : svg(img(a, 60, 45, 66));
+  }
   if ((m = c.match(/^(\d+)時(?:(半)|(\d+)分)?(?:に(.+)で)?$/))) {
-    const h = n(m[1]), mm = m[2] ? 30 : m[3] ? n(m[3]) : 0;
+    const h = num(m[1]), mm = m[2] ? 30 : m[3] ? num(m[3]) : 0;
     if (!m[4]) return svg(...clock(h, mm));
     if (!PLACE[m[4]]) return null;
-    return svg(...clock(h, mm, 36, 45, 30), item(PLACE[m[4]], 74, 24, 40));
+    return svg(...clock(h, mm, 36, 45, 28), img(PLACE[m[4]], 88, 46, 46));
   }
-  if ((m = c.match(/^([\d,]+)円$/))) return svg(...priceTag(`${m[1]}円`));
+  if ((m = c.match(/^([\d,]+)円$/))) {
+    const thing = Object.keys(PRICED).find((k) => q.includes(`${k}は`) || q.includes(`の${k}`));
+    return svg(...priceTag(`${m[1]}円`, thing ? PRICED[thing] : null));
+  }
   if ((m = c.match(/^(今週の|来週の)?((?:[日月火水木金土]曜日と?)+)$/))) {
     const marks = [...m[2].matchAll(/([日月火水木金土])曜日/g)].map((x) => DAYS.indexOf(x[1]));
     const weeks = (ctx.all || []).some((x) => /来週|今週/.test(x));
     return svg(...week(marks, weeks ? m[1] === "来週の" : null));
   }
-  if ((m = c.match(/^(\d+)月(\d+)日$/))) return svg(...dateCard(n(m[1]), n(m[2])));
-  if ((m = c.match(/^(\d+)番$/))) return svg(...sign(n(m[1]), /バス/.test(q)));
+  if ((m = c.match(/^(\d+)月(\d+)日$/))) return svg(...dateCard(num(m[1]), num(m[2])));
+  if ((m = c.match(/^(\d+)番$/))) return svg(...sign(num(m[1]), /バス/.test(q)));
   if ((m = c.match(/^(\d+)ページ(?:(だけ)|と(\d+)ページ)$/))) {
-    const all = [...new Set((ctx.all || [choice]).flatMap((x) => [...String(x).matchAll(/(\d+)ページ/g)].map((y) => n(y[1]))))].sort((a, b) => a - b);
-    return svg(...pages(all, [n(m[1]), m[3] ? n(m[3]) : null].filter((x) => x != null)));
+    const all = [...new Set((ctx.all || [choice]).flatMap((x) => [...String(x).matchAll(/(\d+)ページ/g)].map((y) => num(y[1]))))].sort((a, b) => a - b);
+    return svg(...pages(all, [num(m[1]), m[3] ? num(m[3]) : null].filter((x) => x != null)));
   }
   if ((m = c.match(/^(\d+)つ$/))) {
     const thing = Object.keys(NOUN).find((k) => q.includes(`${k}を`));
-    return thing ? svg(...counted(n(m[1]), NOUN[thing])) : null;
+    return thing ? svg(...counted(num(m[1]), NOUN[thing])) : null;
   }
   if ((m = c.match(/^(窓|ドア|いす|かばん|机)の(隣|前|左|右|上|下|中)$/))) {
     const target = /いすを/.test(q) ? "いす" : /かぎ/.test(q) ? "かぎ" : null;
@@ -183,11 +205,10 @@ export function picture(choice, ctx = {}) {
   }
   if (/傘$/.test(c) && /(赤|黒)/.test(c)) {
     const color = c.startsWith("赤") ? "red" : "black";
-    const long = !/短い/.test(c);
     const handle = /持つところが赤/.test(c) ? "red" : /持つところも黒/.test(c) ? "black" : "plain";
-    return svg(...umbrella(color, long, handle));
+    return svg(...umbrella(color, !/短い/.test(c), handle));
   }
-  const parts = c.split("と").map((p) => p.match(/^(.+?)(?:(\d+)(?:本|個|つ|枚))?$/)).map((x) => x && NOUN[x[1]] ? { icon: NOUN[x[1]], count: x[2] ? n(x[2]) : 1 } : null);
+  const parts = c.split("と").map((p) => p.match(/^(.+?)(?:(\d+)(?:本|個|つ|枚))?$/)).map((x) => (x && NOUN[x[1]] ? { icon: NOUN[x[1]], count: x[2] ? num(x[2]) : 1 } : null));
   if (parts.length <= 2 && parts.every(Boolean)) return svg(...things(parts));
   return null;
 }
@@ -196,9 +217,6 @@ export function picture(choice, ctx = {}) {
 export function choicePanel(choices, question = "") {
   const pics = choices.map((c) => picture(c, { question, all: choices }));
   if (pics.some((p) => !p)) return null;
-  return h2x2(pics);
-}
-function h2x2(pics) {
   const box = document.createElement("div");
   box.className = "pic-panel";
   pics.forEach((p, i) => {
@@ -215,21 +233,32 @@ function h2x2(pics) {
 
 /* ---------- もんだい3: a scene ---------- */
 
-const SCENE = [
-  [/電車/, "train-front"], [/店/, "store"], [/会社|機械/, "building-2"], [/先生の 部屋|先生/, "school"], [/学校から うちへ|うちから 帰ります|帰りました/, "house"],
-  [/写真/, "camera"], [/お土産|プレゼント/, "gift"], [/昼ご飯|晩ご飯/, "utensils"], [/荷物/, "box"], [/病気/, "bed-double"],
+// [pattern, { place, me, other, prop, at }]: me is the speaker (with the arrow), other is who they talk to.
+const SCENES = [
+  [/朝、会社/, { place: "office-building", me: "man-standing-light", other: "woman-standing-light", prop: "sun", at: "sky" }],
+  [/お土産|プレゼント/, { place: "house", me: "woman-standing-light", other: "man-standing-light", prop: "wrapped-gift", at: "hand" }],
+  [/昼ご飯/, { place: "school", me: "woman-standing-light", other: "man-standing-light", prop: "bento-box", at: "hand" }],
+  [/電車で、?隣の 席/, { place: "train", me: "woman-standing-light", other: "man-standing-light", prop: "chair", at: "between" }],
+  [/足を 踏み/, { place: "train", me: "man-standing-light", other: "woman-standing-medium-light", prop: null }],
+  [/店で/, { place: "department-store", me: "woman-standing-light", other: "man-standing-light", prop: "handbag", at: "shelf" }],
+  [/写真/, { place: "house", me: "man-standing-light", other: "woman-standing-medium-light", prop: "camera", at: "hand" }],
+  [/先生の 話/, { place: "school", me: "man-standing-light", other: "man-standing-light", prop: "books", at: "between" }],
+  [/先生の 部屋/, { place: "door", me: "woman-standing-light", other: "man-standing-light", prop: null }],
+  [/荷物/, { place: "station", me: "woman-standing-light", other: "man-standing-light", prop: "luggage", at: "hand-b" }],
+  [/機械/, { place: "office-building", me: "woman-standing-light", other: "man-standing-light", prop: "printer", at: "between" }],
+  [/学校から うちへ/, { place: "house", me: "man-standing-light", other: "woman-standing-medium-light", prop: "school", at: "sky" }],
+  [/晩ご飯/, { place: "house", me: "man-standing-light", other: "woman-standing-medium-light", prop: "fork-and-knife-with-plate", at: "between" }],
+  [/病気/, { place: "house", me: "woman-standing-light", other: "person-in-bed-light", prop: "face-with-thermometer", at: "sky-b" }],
 ];
-function person(x, y, cls = "") {
-  return s("g", { class: `pic-person ${cls}`.trim() }, s("circle", { cx: x, cy: y, r: 7 }), s("path", { d: `M${x - 11} ${y + 30} q0 -20 11 -20 q11 0 11 20 z` }));
-}
-/** The situation as a picture: two people, the place or thing, and an arrow at the speaker. */
+
+/** The situation as a picture: the place, the two people, a thing, and an arrow at the speaker. */
 export function scene(situation = "") {
-  const icon = (SCENE.find(([re]) => re.test(situation)) || [null, null])[1];
-  const g = svg(
-    s("line", { x1: 4, y1: 82, x2: 116, y2: 82, class: "pic-floor" }),
-    icon ? item(icon, 82, 10, 30, "faint") : null,
-    person(34, 46, "me"), person(76, 50),
-    s("path", { d: "M18 10 L28 30", class: "pic-arrow" }), s("path", { d: "M22 29 L29 32 L30 24 z", class: "pic-arrow-head" }));
-  g.setAttribute("class", "pic scene");
+  const sp = (SCENES.find(([re]) => re.test(situation)) || [null, { place: null, me: "woman-standing-light", other: "man-standing-light", prop: null }])[1];
+  const g = s("svg", { viewBox: "0 0 240 150", class: "pic scene", "aria-hidden": "true" },
+    s("rect", { x: 0, y: 0, width: 240, height: 120, class: "pic-wall" }), s("rect", { x: 0, y: 120, width: 240, height: 30, class: "pic-floorband" }),
+    sp.place ? img(sp.place, 200, 54, 70, { opacity: 0.55 }) : null,
+    img(sp.me, 70, 88, 92), sp.other.includes("bed") ? img(sp.other, 150, 100, 70) : img(sp.other, 150, 88, 92),
+    sp.prop ? img(sp.prop, ...({ hand: [104, 104], "hand-b": [182, 112], between: [109, 108], sky: [120, 28], "sky-b": [150, 36], shelf: [190, 102] }[sp.at] || [109, 108]), 34) : null,
+    s("path", { d: "M40 4 L58 32", class: "pic-arrow" }), s("path", { d: "M50 31 L61 38 L63 26 z", class: "pic-arrow-head" }));
   return g;
 }

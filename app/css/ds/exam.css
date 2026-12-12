@@ -46,39 +46,40 @@
 .m-player.done .p-ico { color: var(--ok, var(--ink)); }
 
 /* listening pictures (drawn in pictures.js) */
-.pic-panel { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0; margin: var(--s-3) 0 0 42px; border: 1.5px solid var(--ink); max-width: 420px; background: #fff; color: #1c1a17; }
-.pic-cell-box { position: relative; padding: 8px 8px 4px 26px; border-right: 1.5px solid var(--ink); border-bottom: 1.5px solid var(--ink); }
+.pic-panel { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0; margin: var(--s-3) 0 0 42px; border: 1.5px solid var(--ink); max-width: 480px; background: #fff; color: #1c1a17; }
+.pic-cell-box { position: relative; padding: 6px; border-right: 1.5px solid var(--ink); border-bottom: 1.5px solid var(--ink); }
 .pic-cell-box:nth-child(2n) { border-right: 0; }
 .pic-cell-box:nth-child(n+3) { border-bottom: 0; }
-.pic-no { position: absolute; left: 7px; top: 5px; font: 700 15px/1 var(--font-sans); }
+.pic-no { position: absolute; left: 6px; top: 5px; z-index: 1; display: grid; place-items: center; width: 20px; height: 20px; border-radius: 50%; background: #1c1a17; color: #fff; font: 800 12px/1 var(--font-sans); }
 .pic { display: block; width: 100%; height: auto; overflow: visible; }
-.pic * { vector-effect: non-scaling-stroke; }
 .pic .pic-t { fill: #1c1a17; font-family: var(--font-jp); }
 .pic .pic-t.inv { fill: #fff; }
-.pic .pic-t.sun { fill: #b4321c; } .pic .pic-t.sat { fill: #2a4e8c; }
-.pic .pic-face, .pic .pic-tag, .pic .pic-cell, .pic .pic-page { fill: #fff; stroke: #1c1a17; stroke-width: 1.6; }
-.pic .pic-page.on { fill: #fde9c9; }
-.pic .pic-band { fill: #b4321c; }
-.pic .pic-tick { stroke: #1c1a17; stroke-width: 1; } .pic .pic-tick.long { stroke-width: 2; }
-.pic .pic-hand { stroke: #1c1a17; stroke-linecap: round; } .pic .pic-hand.hour { stroke-width: 3.2; } .pic .pic-hand.min { stroke-width: 2; }
-.pic .pic-pin, .pic .pic-hole { fill: #1c1a17; } .pic .pic-hole { fill: #fff; stroke: #1c1a17; }
-.pic .pic-mark { fill: none; stroke: #b4321c; stroke-width: 2.2; }
-.pic .pic-line { fill: none; stroke: #1c1a17; stroke-width: 2; stroke-linecap: round; } .pic .pic-line.thick { stroke-width: 3; }
-.pic .pic-line.acc { stroke: #b4321c; }
-.pic .pic-floor { stroke: #9a948a; stroke-width: 1.2; }
-.pic .pic-dot { fill: #b4321c; }
-.pic .pic-check { fill: none; stroke: #2f7a3a; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
-.pic .pic-i { fill: none; stroke: #1c1a17; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
-.pic .pic-i.acc { stroke: #b4321c; } .pic .pic-i.faint { stroke: #9a948a; }
-.pic .pic-cloth { stroke: #1c1a17; stroke-width: 1.6; } .pic .pic-cloth.red { fill: #c8402a; } .pic .pic-cloth.black { fill: #2b2926; }
-.pic .pic-handle { fill: none; stroke-width: 3.2; stroke-linecap: round; } .pic .pic-handle.red { stroke: #c8402a; } .pic .pic-handle.black { stroke: #2b2926; } .pic .pic-handle.plain { stroke: #8a6a45; }
-.scene-box { margin: var(--s-3) 0 0 42px; max-width: 340px; border: 1.5px solid var(--ink); background: #fff; color: #1c1a17; padding: 8px; }
-.scene-box .pic { max-height: 200px; }
-.scene-box figcaption { font-size: .95rem; line-height: 2; padding: 4px 4px 0; border-top: 1px dashed #c9c3b8; margin-top: 4px; color: #1c1a17; }
-.pic.scene .pic-person { fill: #e9e4da; stroke: #1c1a17; stroke-width: 1.6; } .pic.scene .pic-person.me { fill: #f6d9a8; }
-.pic.scene .pic-arrow { fill: none; stroke: #1c1a17; stroke-width: 2.6; } .pic.scene .pic-arrow-head { fill: #1c1a17; }
-.pic .pic-bento rect, .pic .pic-bento path { fill: #fff; stroke: #1c1a17; stroke-width: 2; } .pic .pic-bento .ume { fill: #c8402a; stroke: none; }
-.pic .pic-curry ellipse { fill: #fff; stroke: #1c1a17; stroke-width: 2; } .pic .pic-curry .rice { fill: #fff; stroke: #1c1a17; stroke-width: 1.4; } .pic .pic-curry .roux { fill: #b0702a; stroke: #1c1a17; stroke-width: 1.4; }
+.pic .pic-face, .pic .pic-tag, .pic .pic-page { fill: #fffdf8; stroke: #3a352e; stroke-width: 1.6; }
+.pic .pic-face.shadow { filter: drop-shadow(0 2px 2px rgba(0,0,0,.18)); }
+.pic .pic-rim { fill: #c8402a; }
+.pic .pic-tag { fill: #fff4d6; stroke: #b98a2c; }
+.pic .pic-cell { fill: #fffdf8; stroke: #8f8778; stroke-width: 1; } .pic .pic-cell.sun { fill: #fdeceb; } .pic .pic-cell.sat { fill: #e9f0fb; }
+.pic .pic-page.on { fill: #ffe7b3; stroke: #b98a2c; }
+.pic .pic-band { fill: #c8402a; }
+.pic .pic-badge { fill: #2a4e8c; }
+.pic .pic-sign { fill: #2a7a4b; stroke: #fff; stroke-width: 2.5; } .pic .pic-pole { stroke: #8f8778; stroke-width: 4; stroke-linecap: round; }
+.pic .pic-tick { stroke: #3a352e; stroke-width: 1; } .pic .pic-tick.long { stroke-width: 2.2; }
+.pic .pic-hand { stroke: #1c1a17; stroke-linecap: round; } .pic .pic-hand.hour { stroke-width: 3.4; } .pic .pic-hand.min { stroke-width: 2; }
+.pic .pic-pin { fill: #c8402a; } .pic .pic-hole { fill: #fff; stroke: #b98a2c; }
+.pic .pic-mark { fill: none; stroke: #c8402a; stroke-width: 2.4; }
+.pic .pic-wall { fill: #f3ede2; } .pic .pic-floorband { fill: #dcc7a5; }
+.pic .pic-dot { fill: #c8402a; stroke: #fff; stroke-width: 2; }
+.pic .pic-check { fill: none; stroke: #2f7a3a; stroke-width: 2.8; stroke-linecap: round; stroke-linejoin: round; }
+.pic .pic-desk rect { fill: #a9744a; }
+.pic .pic-eraser { fill: #fff; stroke: #8f8778; stroke-width: 1.2; } .pic .pic-eraser-sleeve { fill: #3d6fc4; }
+.pic .pic-bottle { fill: #d7ecfb; stroke: #4b8fcf; stroke-width: 1.5; } .pic .pic-label { fill: #4b8fcf; }
+.pic .pic-cloth { stroke: #1c1a17; stroke-width: 1.4; } .pic .pic-cloth.red { fill: #d4432c; } .pic .pic-cloth.black { fill: #2b2926; }
+.pic .pic-shaft { stroke: #6b665e; stroke-width: 2.2; }
+.pic .pic-handle { fill: none; stroke-width: 4; stroke-linecap: round; } .pic .pic-handle.red { stroke: #d4432c; } .pic .pic-handle.black { stroke: #2b2926; } .pic .pic-handle.plain { stroke: #a9744a; }
+.scene-box { margin: var(--s-3) 0 0 42px; max-width: 380px; border: 1.5px solid var(--ink); background: #fff; color: #1c1a17; padding: 0; overflow: hidden; }
+.scene-box .pic { width: 100%; }
+.scene-box figcaption { font-size: .95rem; line-height: 2; padding: 4px 10px 6px; border-top: 1px solid #ddd6c8; color: #1c1a17; background: #fffdf8; }
+.pic.scene .pic-arrow { fill: none; stroke: #1c1a17; stroke-width: 3.2; stroke-linecap: round; } .pic.scene .pic-arrow-head { fill: #1c1a17; }
 .eq-opts.nums { grid-template-columns: repeat(4, max-content); gap: var(--s-3); }
 .eq-opts.nums .opt { min-width: 56px; text-align: center; border-color: var(--line-2); background: var(--paper); font-family: var(--font-sans); font-weight: 700; }
 .eq-opts.nums .opt.on { border-color: var(--ink); background: var(--ink); color: var(--paper); }

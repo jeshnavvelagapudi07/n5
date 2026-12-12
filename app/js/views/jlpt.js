@@ -435,8 +435,10 @@ export function exam({ n, drill: dr = null }) {
           startBtn.hidden = false;
         });
       };
-      audio.load(steps[0].file).catch(() => {});
-      setTimeout(() => { if (document.body.contains(deck)) start(); }, 2500);
+      // Download the whole recording before it starts, then play it from memory without gaps.
+      const t0 = Date.now();
+      audio.preload(steps.filter((x) => x.file).map((x) => x.file), (d, n) => { if (!started) msg.textContent = `Loading the recording… ${d}/${n}`; })
+        .then(() => setTimeout(() => { if (document.body.contains(deck)) { msg.textContent = "The recording starts now and plays once, without stopping."; start(); } }, Math.max(0, 2500 - (Date.now() - t0))));
     }
 
     const handIn = (timeUp = false) => {
