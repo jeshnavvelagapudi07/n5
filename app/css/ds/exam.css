@@ -16,22 +16,25 @@
 .exam-title .eyebrow { margin: 0; }
 .exam-bar .timer { font-size: var(--fs-lg); padding: 6px 14px; }
 
-.exam-layout { display: grid; gap: var(--s-5); grid-template-columns: minmax(0, 1fr) 250px; align-items: start; }
+.exam-layout { max-width: 880px; margin: 0 auto; }
 .booklet { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-md); padding: clamp(16px, 3vw, 36px); box-shadow: var(--shadow-1); }
 .booklet, .booklet [lang="ja"] { font-family: var(--font-mincho); }
 .booklet .btn, .booklet .sub, .booklet .m-en { font-family: var(--font-sans); }
-
-.sheet { position: sticky; top: 76px; max-height: calc(100dvh - 96px); overflow: auto; background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-md); padding: var(--s-3) var(--s-4); font-size: var(--fs-sm); box-shadow: var(--shadow-1); }
-.sheet .eyebrow { margin: 0 0 var(--s-2); }
 .sheet-m { margin: var(--s-3) 0 var(--s-1); font-weight: 700; font-family: var(--font-jp); font-size: var(--fs-sm); padding-bottom: 4px; border-bottom: 1px solid var(--line); }
-.sheet-row { display: flex; align-items: center; gap: 4px; margin: 4px 0; }
-.sheet-no { width: 26px; text-align: right; font-variant-numeric: tabular-nums; color: var(--ink) !important; text-decoration: none !important; font-weight: 700; margin-right: 4px; font-size: var(--fs-xs); }
-/* mark-sheet bubbles (ovals) */
-.bubble { width: 30px; height: 20px; border-radius: 50%; border: 1.5px solid color-mix(in oklab, var(--shu) 70%, var(--muted)); background: var(--surface); font-size: 11px; font-weight: 700; color: color-mix(in oklab, var(--shu) 70%, var(--muted)); cursor: pointer; padding: 0; line-height: 1; transition: background var(--dur-2), color var(--dur-2), transform var(--dur-2) var(--ease-spring); }
-.bubble:hover { transform: scale(1.1); }
-.bubble.on { background: var(--ink); border-color: var(--ink); color: var(--surface); animation: pop var(--dur-3) var(--ease-spring); }
-.sheet-row.flag .sheet-no { color: var(--shu-text) !important; }
-.flag-mark { color: var(--shu-text); font-size: 11px; }
+
+/* furigana: small kana above kanji, like the printed test */
+.booklet ruby { ruby-position: over; }
+.booklet rt { font-size: .5em; font-weight: 400; letter-spacing: 0; color: var(--ink-2, var(--ink)); user-select: none; }
+.m-inst { line-height: 2.2 !important; }
+
+/* listening: one continuous recording for the section */
+.audio-deck { display: flex; align-items: center; gap: var(--s-3); flex-wrap: wrap; margin: 0 0 var(--s-6); padding: var(--s-3) var(--s-4); border: 1.5px solid var(--ink); border-radius: var(--r-md); background: var(--paper); font-family: var(--font-sans); }
+.audio-deck .now { font-weight: 700; font-family: var(--font-jp); }
+.audio-deck .meter { flex: 1 1 160px; height: 6px; border-radius: 99px; background: var(--line); overflow: hidden; }
+.audio-deck .meter > i { display: block; height: 100%; width: 0; background: var(--ai); transition: width .4s linear; }
+.audio-deck.playing .dot { width: 10px; height: 10px; border-radius: 50%; background: var(--shu); animation: pulse 1.2s infinite; }
+@keyframes pulse { 50% { opacity: .25; } }
+.eq.now { background: color-mix(in oklab, var(--ai-soft) 60%, transparent); border-radius: var(--r-sm); box-shadow: 0 0 0 8px color-mix(in oklab, var(--ai-soft) 60%, transparent); }
 
 .mondai { margin-bottom: var(--s-10); }
 .m-title { font-family: var(--font-mincho); font-weight: 800; font-size: var(--fs-lg); margin: 0 0 var(--s-1); display: inline-block; border: 2px solid var(--ink); border-radius: 4px; padding: 0 12px; }
@@ -52,8 +55,6 @@
 .opt.on { border-color: var(--ink); background: var(--paper-2); font-weight: 700; }
 .opt .c { font-size: 1.2rem; margin-right: 4px; }
 .exam-passage { max-height: none; background: var(--paper); font-family: var(--font-mincho); }
-.exam-passage .furi { display: none; }
-.show-furi .exam-passage .furi { display: block; }
 .listen-box { margin-bottom: var(--s-2); }
 .listen-box .row { margin: 0; }
 .break { max-width: 640px; margin: var(--s-8) auto; text-align: center; }
@@ -79,8 +80,6 @@
 .review-sec > summary { font-weight: 700; padding: var(--s-3) 0; }
 
 @media (max-width: 860px) {
-  .exam-layout { grid-template-columns: 1fr; }
-  .sheet { position: static; max-height: none; order: 2; }
   .eq-opts { padding-left: 0; }
 }
 

@@ -107,7 +107,8 @@ async function render(handler, params, path) {
   const my = ++seq;
   tts.stop();
   const section = path === "/" ? "/" : `/${path.split("/")[1]}`;
-  const navFor = { "/lesson": "/n5", "/checkpoint": "/n5" }[section] || section;
+  // Courses are opened from Home, so their pages light up Home in the nav.
+  const navFor = ["/lesson", "/checkpoint", "/n5", "/kana"].includes(section) ? "/" : section;
   document.querySelectorAll(".site-nav a").forEach((a) => a.toggleAttribute("aria-current", a.getAttribute("href") === `#${navFor}`));
   if (!handler) {
     show(page({ title: "Page not found", eyebrow: "404" }, empty({ title: "This station doesn't exist", text: "The page you were looking for isn't on the line.", action: btnLink("#/", "Go home", "primary") })));

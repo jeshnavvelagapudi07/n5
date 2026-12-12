@@ -44,7 +44,7 @@ export function say(text) {
   return utter(text, { voice: voices[0] });
 }
 
-/** Speak a sequence of {speaker, text}; men lower, women higher, narrator neutral. */
+/** Speak a sequence of {speaker, text} (or {pause: ms} for silence); men lower, women higher, narrator neutral. */
 export async function play(lines, onLine) {
   if (!synth) return;
   stop();
@@ -53,8 +53,9 @@ export async function play(lines, onLine) {
   const female = voices.find((v) => /female|kyoko|haruka|nanami|ayumi|o-ren|sayaka/i.test(v.name));
   for (let i = 0; i < lines.length; i++) {
     if (my !== token) return;
-    const { speaker, text } = lines[i];
+    const { speaker, text, pause } = lines[i];
     onLine?.(i);
+    if (pause) { await new Promise((r) => setTimeout(r, pause)); continue; }
     const voice = speaker === "M" ? male || voices[0] : speaker === "F" ? female || voices[0] : voices[0];
     const pitch = voice === voices[0] && speaker !== "N" ? (speaker === "M" ? 0.8 : 1.2) : 1;
     await utter(text, { voice, pitch });

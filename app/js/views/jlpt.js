@@ -1,5 +1,5 @@
 // JLPT N5 mock exams, run like the paper test at an exam centre:
-// three timed sections, a question booklet grouped by もんだい, a separate answer sheet,
+// three timed sections, a question booklet grouped by もんだい with furigana over kanji,
 // listening played once, and a score report in the format of the official result notice.
 import { h, add, fill, page, crumbs, btn, btnLink, chip, notFound } from "../ui.js";
 import * as D from "../data.js";
@@ -12,6 +12,7 @@ import { accountsEnabled } from "../config.js";
 import { rng, sample, shuffle, hash } from "../util.js";
 import { setGuard } from "../router.js";
 import { studyLink } from "../quiz.js";
+import { dictionary, rubyNodes } from "../furigana.js";
 
 export const EXAMS = 5;
 const CIRCLED = ["①", "②", "③", "④"];
@@ -57,7 +58,8 @@ async function buildExam(n) {
       Promise.all(sets.map((s) => D.reading(s))), Promise.all(sets.map((s) => D.listening(s)))]);
     const learned = G.learnedKanji(ks.list, 25);
     const eligible = G.wordsWithLearnedKanji(words, learned).filter((w) => !/[～〜…－]/.test(w.kanji));
-    const examples = grammar.flatMap((g) => g.examples.map((e) => e.ja));
+    // Real sentences only (not conjugation tables like "食べます → 食べて").
+    const examples = grammar.flatMap((g) => g.examples.map((e) => e.ja)).filter((s) => !/[→／]/.test(s));
     const sentenceFor = (w) => sample(examples.filter((s) => s.includes(w.kanji) && s.length <= 40), 1, r)[0] || null;
     // Prefer words that appear in an example sentence, so the word is underlined in context like the real test.
     const withSentence = shuffle(eligible, r).map((w) => ({ w, s: sentenceFor(w) })).sort((a, b) => !!b.s - !!a.s);
@@ -80,7 +82,7 @@ async function buildExam(n) {
 
     const q = {
       kreading: kr.map(({ w, s }) => ({ ...G.readingQ(w, eligible, r), sentence: s || w.kanji, underline: w.kanji })),
-      ortho: or.map(({ w, s }) => ({ ...G.orthographyQ(w, [...learned], r), sentence: s ? s.replace(w.kanji, w.kana) : w.kana, underline: w.kana })),
+      ortho: or.map(({ w, s }) => ({ ...G.orthographyQ(w, [...learned], r), sentence: s ? s.replace(w.kanji, w.kana) : w.kana, underline: w.kana, orig: s || w.kanji, word: w })),
       context: sample(tests.filter((t) => t.type === "vocab"), 6, r).map((t) => G.fromTest(t, r)),
       paraphrase: sample(para.questions, 3, r).map((p) => { const ch = shuffle(p.choices, r); return { id: p.id, type: "paraphrase", section: "vocab", prompt: p.q, sentence: p.q, underline: p.u, choices: ch, answer: ch.indexOf(p.choices[p.answer]), why: p.why }; }),
       grammar: pickTests(tests.filter((t) => t.type === "grammar"), 9, r),
@@ -94,7 +96,25 @@ async function buildExam(n) {
       const m = SECTIONS[2].mondai.find((x) => x.kind === kind);
       q[kind] = listenPool(kind).slice(0, m.count).map(({ set, it }) => G.fromListening(set, it));
     }
-    return SECTIONS.map((s) => ({ ...s, mondai: s.mondai.map((m) => ({ ...m, qs: q[m.kind] })) }));
+    // Furigana: every stored kanji text paired with its kana version.
+    const furi = dictionary();
+    for (const [ja, k] of Object.entries(kana.kanaStrings())) furi.add(ja, k);
+    for (const w of words) furi.add(w.kanji, w.kana);
+    for (const g of grammar) for (const e of g.examples) furi.add(e.ja, e.kana);
+    const addTest = (t) => {
+      const k = kana.kanaTest(t.id);
+      if (!k) return;
+      furi.add(t.q, k.q);
+      (t.choices || []).forEach((c, i) => furi.add(c, k.choices?.[i]));
+      (t.pieces || []).forEach((c, i) => furi.add(c, k.pieces?.[i]));
+    };
+    tests.forEach(addTest);
+    for (const set of reads) for (const p of set.passages) { p.text.forEach((t, i) => furi.add(t, p.kana?.[i])); p.questions.forEach(addTest); }
+    for (const set of listens) for (const it of set.items) {
+      for (const x of [it.intro, it.situation, it.question, ...it.script]) if (x) furi.add(x.ja, x.kana);
+      addTest(it);
+    }
+    return { furi, sections: SECTIONS.map((s) => ({ ...s, mondai: s.mondai.map((m) => ({ ...m, qs: q[m.kind] })) })) };
   } finally {
     kana.setMode(prevMode);
   }
@@ -187,22 +207,22 @@ export function exam({ n }) {
     h("h2", {}, "受験上の注意 · Rules"),
     h("ul", {},
       h("li", {}, "Three sections, each with its own timer: vocabulary 20 min, grammar & reading 40 min, listening 30 min. When time runs out, the section is handed in automatically."),
-      h("li", {}, "Mark your answers on the answer sheet (解答用紙) on the right, or by clicking a choice. You can change answers and mark questions 見直し (to check) until you hand the section in."),
+      h("li", {}, "Choose an answer by clicking it. You can change answers and mark questions 見直し (to check) until you hand the section in."),
       h("li", {}, "Once a section is handed in you can't go back to it, just like the real exam."),
-      h("li", {}, "Listening: each item plays once only. Listen carefully."),
+      h("li", {}, "Listening is one recording for the whole section, like the test centre: it plays once without stopping, with a short pause after each question to answer."),
       h("li", {}, "No dictionaries or notes. Find a quiet place for about 1 hour 40 minutes, with short breaks between sections."),
-      h("li", {}, "The questions use kanji like the real test. Turn on ふりがな in each section if you need help reading them.")),
+      h("li", {}, "Like the real test, kanji have their reading (ふりがな) printed above them, except in the questions that test how a kanji word is read.")),
     voice,
     info ? h("p", {}, "Your best on this exam: ", h("strong", {}, `${info.best} / 180`), info.passed ? " 合格 ✓" : "") : null,
     h("div", { class: "row" }, btn("I'm ready — start section 1 →", () => { candidate.name = nameInput.value.trim(); begin(); }, "primary")));
 
-  let sections = null;
+  let sections = null, furi = null;
   const answers = {}, flags = new Set();
   const startedAt = Date.now();
 
   async function begin() {
     root.replaceChildren(h("p", { class: "loading-text", role: "status" }, "Preparing your question booklet…"));
-    try { sections = await buildExam(n); } catch (e) { root.replaceChildren(h("p", { class: "notice error" }, `Couldn't prepare the exam: ${e.message}`)); return; }
+    try { ({ sections, furi } = await buildExam(n)); } catch (e) { root.replaceChildren(h("p", { class: "notice error" }, `Couldn't prepare the exam: ${e.message}`)); return; }
     document.body.classList.add("in-exam");
     setGuard(() => "Leave the exam? Your answers will be lost.");
     window.addEventListener("hashchange", function off() { if (!document.body.contains(root)) { document.body.classList.remove("in-exam"); tts.stop(); window.removeEventListener("hashchange", off); } });
@@ -213,8 +233,7 @@ export function exam({ n }) {
     const s = sections[si];
     const ids = s.mondai.flatMap((m) => m.qs.map((_, i) => `${s.key}-${m.no}-${i}`));
     const endsAt = Date.now() + s.minutes * 60 * 1000;
-    const played = new Set();
-    let furigana = false, timer = null;
+    let timer = null;
 
     const clock = h("span", { class: "timer", role: "timer" });
     const count = h("span", { class: "sub" });
@@ -231,65 +250,110 @@ export function exam({ n }) {
     const numberOf = {};
     for (const id of ids) numberOf[id] = ++no;
 
-    const sheet = h("aside", { class: "sheet", "aria-label": "Answer sheet" });
-    const drawSheet = () => fill(sheet,
-      h("p", { class: "eyebrow" }, "解答用紙 · Answer sheet"),
-      s.mondai.map((m) => [h("p", { class: "sheet-m", lang: "ja" }, `もんだい${m.no}`),
-        m.qs.map((q, i) => {
-          const id = `${s.key}-${m.no}-${i}`;
-          return h("div", { class: `sheet-row ${flags.has(id) ? "flag" : ""}` },
-            h("a", { href: `#${id}`, class: "sheet-no", onclick: (e) => { e.preventDefault(); document.getElementById(id)?.scrollIntoView({ behavior: "smooth", block: "center" }); } }, numberOf[id]),
-            q.choices.map((_, c) => h("button", { type: "button", class: `bubble ${answers[id] === c ? "on" : ""}`, "aria-label": `Question ${numberOf[id]}: answer ${c + 1}`, "aria-pressed": String(answers[id] === c), onclick: () => mark(id, c) }, c + 1)),
-            flags.has(id) ? h("span", { class: "flag-mark", title: "見直し" }, "●") : null);
-        })]));
-
     const mark = (id, c) => {
       answers[id] = answers[id] === c ? null : c;
       document.querySelectorAll(`[data-q="${id}"] .opt`).forEach((b, k) => { b.classList.toggle("on", answers[id] === k); b.setAttribute("aria-pressed", String(answers[id] === k)); });
-      drawSheet(); updateCount();
+      updateCount();
     };
-    const flag = (id, b) => { flags.has(id) ? flags.delete(id) : flags.add(id); b.classList.toggle("on", flags.has(id)); drawSheet(); };
+    const flag = (id, b) => { flags.has(id) ? flags.delete(id) : flags.add(id); b.classList.toggle("on", flags.has(id)); };
 
-    const underline = (text, u) => {
-      if (!u || !text.includes(u)) return text;
-      const i = text.indexOf(u);
-      return [text.slice(0, i), h("u", { class: "ul" }, u), text.slice(i + u.length)];
+    // Text with furigana over its kanji. range: [start, end) to underline; noRead: no furigana there (the word being tested).
+    const R = (text, { u = null, noRead = false } = {}) => {
+      if (!text) return "";
+      const i = u ? text.indexOf(u) : -1;
+      const range = i >= 0 ? [i, i + u.length] : null;
+      return rubyNodes(h, furi.segs(text), { skip: range, underline: !!range, noRead });
     };
+    // もんだい2 (orthography): the tested word is written in kana; the rest of the sentence keeps its kanji and furigana.
+    const orthoPrompt = (q) => {
+      const segs = furi.segs(q.orig), w = q.word, at = q.orig.indexOf(w.kanji);
+      if (at < 0) return R(q.sentence, { u: q.underline });
+      const out = [];
+      let pos = 0, put = false;
+      for (const x of segs) {
+        const a = pos, b = pos + x.t.length;
+        pos = b;
+        if (b <= at || a >= at + w.kanji.length) { if (a >= at + w.kanji.length && !put) { out.push({ t: w.kana, mark: true }); put = true; } out.push(x); continue; }
+        if (a < at) out.push({ t: x.t.slice(0, at - a) });
+        if (!put) { out.push({ t: w.kana, mark: true }); put = true; }
+        if (b > at + w.kanji.length) out.push({ t: x.t.slice(at + w.kanji.length - a) });
+      }
+      if (!put) out.push({ t: w.kana, mark: true });
+      return out.map((x) => (x.mark ? h("u", { class: "ul" }, x.t) : x.rt ? rubyNodes(h, [x]) : x.t));
+    };
+
+    const promptOf = (m, q) => {
+      if (m.kind === "kreading") return R(q.sentence, { u: q.underline, noRead: true });
+      if (m.kind === "ortho") return orthoPrompt(q);
+      if (q.sentence) return R(q.sentence, { u: q.underline });
+      if (s.key === "s3") return m.kind === "expression" ? R(q.listening.situation?.ja) : "";
+      return R(q.prompt);
+    };
+    // Choices: plain where the choices themselves are the test (kanji spellings), furigana elsewhere.
+    const choiceOf = (m, c) => (m.kind === "ortho" || m.kind === "kreading" ? c : R(c));
+
     const passageOnce = new Set();
+    const isListen = s.key === "s3";
+    const voice = isListen && tts.available();
     const qBlock = (m, q, i) => {
       const id = `${s.key}-${m.no}-${i}`;
-      const isListen = s.key === "s3";
-      const showChoiceText = !isListen || !["expression", "response"].includes(m.kind) || !tts.available();
+      const showChoiceText = !isListen || !["expression", "response"].includes(m.kind) || !voice;
       return h("div", { class: "eq", id, "data-q": id },
         q.passage && !passageOnce.has(q.passage) ? (passageOnce.add(q.passage), passage(q.passage)) : null,
-        isListen ? listenBox(q, id) : null,
+        isListen && !voice ? scriptBox(q) : null,
         h("div", { class: "eq-head" },
           h("span", { class: "eq-no" }, numberOf[id]),
-          h("div", { class: "eq-prompt", lang: "ja" },
-            q.sentence ? underline(q.sentence, q.underline) : q.type === "order" ? q.prompt : isListen ? (m.kind === "expression" ? q.listening.situation?.ja || "" : "") : q.prompt),
+          h("div", { class: "eq-prompt", lang: "ja" }, promptOf(m, q)),
           h("button", { type: "button", class: `flag-btn ${flags.has(id) ? "on" : ""}`, title: "Mark to check later (見直し)", onclick: (e) => flag(id, e.currentTarget) }, "見直し")),
         h("div", { class: "eq-opts", role: "group", "aria-label": `Question ${numberOf[id]} choices` },
           q.choices.map((c, k) => h("button", { type: "button", class: `opt ${answers[id] === k ? "on" : ""}`, lang: "ja", "aria-pressed": String(answers[id] === k),
             "data-correct": globalThis.__N5_TEST__ && k === q.answer ? "1" : null, onclick: () => mark(id, k) },
-            h("span", { class: "c" }, CIRCLED[k]), " ", showChoiceText ? c : ""))));
+            h("span", { class: "c" }, CIRCLED[k]), " ", showChoiceText ? choiceOf(m, c) : ""))));
     };
     const passage = (p) => h("article", { class: `passage exam-passage ${p.type}` },
-      p.title ? h("h3", { lang: "ja" }, p.title) : null,
-      p.text.map((t, k) => h("div", { class: "jp" }, h("p", { lang: "ja", class: "ja" }, t), h("p", { lang: "ja", class: "kana furi" }, p.kana[k]))));
-    const listenBox = (q, id) => {
-      const it = q.listening;
-      const noVoice = !tts.available();
-      const status = h("span", { class: "sub" });
-      const b = btn(played.has(id) ? "Played" : "Play (once)", () => {
-        if (played.has(id)) return;
-        played.add(id); b.disabled = true; b.textContent = "Playing…";
-        tts.play(listenLines(it), (k) => { if (k < 0) { b.textContent = "Played"; status.textContent = ""; } });
-      }, "primary small");
-      if (played.has(id)) b.disabled = true;
-      return h("div", { class: "listen-box" },
-        noVoice ? h("details", { open: true }, h("summary", {}, "Script (no Japanese voice on this device)"),
-          listenLines(it).map((l) => h("p", { lang: "ja" }, l.text))) : h("div", { class: "row" }, b, status));
-    };
+      p.title ? h("h3", { lang: "ja" }, R(p.title)) : null,
+      p.text.map((t) => h("p", { lang: "ja", class: "ja" }, R(t))));
+    // Without a Japanese voice the script is printed under each question instead.
+    const scriptBox = (q) => h("details", { class: "listen-box", open: true }, h("summary", {}, "Script (no Japanese voice on this device)"),
+      listenLines(q.listening).map((l) => h("p", { lang: "ja" }, R(l.text))));
+
+    // Listening: one continuous recording for the whole section, played once — like the test centre.
+    let deck = null;
+    if (voice) {
+      const lines = [], at = [];
+      const push = (line, id = null, label = "") => { lines.push(line); at.push({ id, label }); };
+      for (const m of s.mondai) {
+        push({ speaker: "N", text: `もんだい${m.no}。` }, null, `もんだい${m.no}`);
+        push({ speaker: "N", text: m.jp }, null, `もんだい${m.no}`);
+        push({ pause: 1500 }, null, `もんだい${m.no}`);
+        m.qs.forEach((q, i) => {
+          const id = `${s.key}-${m.no}-${i}`, label = `もんだい${m.no} · ${numberOf[id]}ばん`;
+          push({ speaker: "N", text: `${numberOf[id]}ばん。` }, id, label);
+          listenLines(q.listening).forEach((l) => push(l, id, label));
+          push({ pause: ["task", "point"].includes(m.kind) ? 9000 : 6000 }, id, label);
+        });
+      }
+      const now = h("span", { class: "now", lang: "ja" }, "");
+      const meter = h("span", { class: "meter", "aria-hidden": "true" }, h("i"));
+      const startBtn = btn("Start the listening audio", () => start(), "primary small");
+      deck = h("div", { class: "audio-deck", role: "status" }, h("span", { class: "dot" }), now, meter, startBtn);
+      let started = false, cur = null;
+      const start = () => {
+        if (started) return;
+        started = true;
+        startBtn.remove();
+        deck.classList.add("playing");
+        tts.play(lines, (k) => {
+          if (k < 0) { deck.classList.remove("playing"); now.textContent = "The recording has finished. Check your answers, then hand in."; meter.firstChild.style.width = "100%"; cur?.classList.remove("now"); return; }
+          now.textContent = `Now playing: ${at[k].label}`;
+          meter.firstChild.style.width = `${Math.round((k / lines.length) * 100)}%`;
+          const el = at[k].id && document.getElementById(at[k].id);
+          if (el && el !== cur) { cur?.classList.remove("now"); cur = el; el.classList.add("now"); el.scrollIntoView({ behavior: "smooth", block: "nearest" }); }
+        });
+      };
+      now.textContent = "The recording starts in a moment and plays once, without stopping.";
+      setTimeout(() => { if (document.body.contains(deck)) start(); }, 2500);
+    }
 
     const handIn = (timeUp = false) => {
       if (!timeUp) {
@@ -303,23 +367,22 @@ export function exam({ n }) {
     };
 
     const booklet = h("div", { class: "booklet" },
+      deck,
       s.mondai.map((m) => h("section", { class: "mondai" },
         h("h3", { class: "m-title", lang: "ja" }, `もんだい${m.no}`),
-        h("p", { class: "m-inst", lang: "ja" }, m.jp), h("p", { class: "m-en sub" }, m.en),
+        h("p", { class: "m-inst", lang: "ja" }, R(m.jp)), h("p", { class: "m-en sub" }, m.en),
         m.qs.map((q, i) => qBlock(m, q, i)))),
       h("div", { class: "row" }, btn("Hand in this section →", () => handIn(false), "primary")));
 
-    const furiBtn = h("label", { class: "check small" }, h("input", { type: "checkbox", onchange: (e) => { furigana = e.target.checked; root.classList.toggle("show-furi", furigana); } }), " ふりがな");
-    root.classList.remove("show-furi");
     root.replaceChildren(
       h("div", { class: "exam-bar" },
         h("div", { class: "exam-title" }, h("span", { class: "eyebrow" }, `${title} · Section ${si + 1}/3`), h("span", { lang: "ja", class: "t" }, s.jp)),
-        count, s.key !== "s3" ? furiBtn : null, clock,
+        count, clock,
         btn("Hand in", () => handIn(false), "small")),
-      h("div", { class: "exam-layout" }, booklet, sheet));
-    drawSheet(); updateCount(); tick();
+      h("div", { class: "exam-layout" }, booklet));
+    updateCount(); tick();
     timer = setInterval(tick, 500);
-    window.addEventListener("hashchange", () => clearInterval(timer), { once: true });
+    window.addEventListener("hashchange", () => { clearInterval(timer); tts.stop(); }, { once: true });
     root.scrollIntoView();
   }
 
@@ -334,7 +397,7 @@ export function exam({ n }) {
       timeUp ? h("p", { class: "notice" }, "Time ran out, so the section was handed in automatically.") : null,
       h("p", {}, `You answered ${answered} of ${total} questions.`),
       h("p", {}, "Next: ", h("strong", { lang: "ja" }, nx.jp), ` (${nx.en}) — ${nx.minutes} minutes.`),
-      nx.key === "s3" ? h("p", { class: "sub" }, "Put on headphones and check the volume. Each item plays once.") : null,
+      nx.key === "s3" ? h("p", { class: "sub" }, "Put on headphones and check the volume. The listening is one recording that starts by itself and plays once, without stopping.") : null,
       h("p", { class: "sub" }, "Take a short break. The timer starts when you press the button."),
       btn(`Start section ${si + 2} →`, () => runSection(si + 1), "primary")));
     root.querySelector("h2").focus();

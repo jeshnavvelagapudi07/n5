@@ -242,7 +242,7 @@ await t("checkpoint 1: all sections, listening falls back to script without a vo
   await p.close();
 });
 
-await t("JLPT mock exam: booklet, answer sheet, sections, official-style score report", async () => {
+await t("JLPT mock exam: booklet with furigana, sections, official-style score report", async () => {
   const p = await newPage();
   await go(p, "#/mock");
   assert.equal(await p.locator(".path .node").count(), 6, "5 fixed exams + random");
@@ -258,10 +258,19 @@ await t("JLPT mock exam: booklet, answer sheet, sections, official-style score r
     // all right in sections 1–2; half right in listening
     for (let i = 0; i < n; i++) if (s < 2 || i % 2 === 0) await opts.nth(i).click();
     if (s === 0) {
-      // the answer sheet mirrors the booklet, and 見直し flags show on it
-      assert.equal(await p.locator(".sheet .bubble.on").count(), n);
+      // no separate answer sheet; answers show in the booklet and the count
+      assert.equal(await p.locator(".sheet").count(), 0);
+      assert.equal(await p.locator(".opt.on").count(), n);
+      assert.match(await p.locator(".exam-bar").innerText(), new RegExp(`${n}/${n} answered`));
       await p.locator(".eq .flag-btn").first().click();
-      assert.equal(await p.locator(".sheet .flag-mark").count(), 1);
+      assert.equal(await p.locator(".flag-btn.on").count(), 1);
+      // furigana over kanji, but not on the word whose reading is tested (もんだい1)
+      const m1 = p.locator(".mondai").first();
+      assert.equal(await m1.locator(".eq-prompt u ruby").count(), 0, "no furigana on the tested word");
+      assert.ok(await m1.locator(".eq-prompt u").count() === 7, "tested word underlined");
+      assert.ok(await p.locator(".mondai").nth(2).locator(".eq-prompt ruby").count() > 0, "furigana in もんだい3 sentences");
+      // もんだい2: the kanji choices have no furigana
+      assert.equal(await p.locator(".mondai").nth(1).locator(".opt ruby").count(), 0);
     }
     await p.click(".exam-bar button:has-text('Hand in')");
     if (s < 2) { await p.locator(".break h2").waitFor(); await p.click(`text=Start section ${s + 2}`); }
@@ -429,6 +438,37 @@ await t("progress dashboard: empty state, then charts with tooltips and table vi
   assert.match(await p.locator(".viz-tip.on").innerText(), /12 study actions/);
   assert.equal(await p.locator("details.table-view").count(), 3);
   assert.match(await p.locator(".meters").innerText(), /84%/);
+  await p.close();
+});
+
+await t("mock exam listening: one recording for the whole section, no per-question play buttons", async () => {
+  const p = await newPage();
+  // A fake Japanese voice that "speaks" instantly and records what it said.
+  await p.context().addInitScript(() => {
+    globalThis.__spoken = [];
+    const voice = { lang: "ja-JP", name: "Test Kyoko", default: true };
+    globalThis.SpeechSynthesisUtterance = class { constructor(t) { this.text = t; } };
+    Object.defineProperty(window, "speechSynthesis", { value: {
+      getVoices: () => [voice], addEventListener() {}, cancel() {}, speaking: false,
+      speak(u) { globalThis.__spoken.push(u.text); setTimeout(() => u.onend?.(), 5); },
+    } });
+  });
+  await go(p, "#/mock/2");
+  await p.click("text=I'm ready");
+  for (let s = 0; s < 2; s++) {
+    await p.locator(".eq").first().waitFor();
+    await p.click(".exam-bar button:has-text('Hand in')");
+    await p.click(`text=Start section ${s + 2}`);
+  }
+  await p.locator(".audio-deck").waitFor();
+  assert.equal(await p.locator(".audio-deck").count(), 1, "one audio player for the section");
+  assert.equal(await p.locator(".eq button:has-text('Play')").count(), 0, "no per-question play buttons");
+  assert.equal(await p.locator(".listen-box").count(), 0, "no printed scripts when a voice exists");
+  // it starts by itself and moves through the questions in order
+  await p.waitForFunction(() => globalThis.__spoken.includes("1ばん。"), null, { timeout: 8000 });
+  assert.equal(await p.evaluate(() => globalThis.__spoken[0]), "もんだい1。");
+  await p.locator(".eq.now#s3-1-0").waitFor();
+  assert.match(await p.locator(".audio-deck").innerText(), /もんだい1 · 1ばん/);
   await p.close();
 });
 

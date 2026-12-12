@@ -227,3 +227,15 @@ test("sentence questions: one per word, kana only, valid choices", async () => {
   const part = G.vocabPartQuiz(words.filter((w) => w.lesson === 1), words, rng(1), l1);
   assert.ok(part.filter((q) => q.type === "sentence").length >= part.length / 2, "mostly sentence questions");
 });
+
+test("furigana: kanji runs line up with their kana", async () => {
+  const F = await import("../app/js/furigana.js");
+  const fmt = (segs) => segs.map((x) => (x.rt ? `${x.t}(${x.rt})` : x.t)).join("");
+  assert.equal(fmt(F.segments("来週 京都へ 行きます。", "らいしゅう きょうとへ いきます。")), "来週(らいしゅう) 京都(きょうと)へ 行(い)きます。");
+  assert.equal(fmt(F.segments("9時に 来ます", "9じに きます")), "9時(じ)に 来(き)ます");
+  assert.equal(F.segments("今日は", "あした"), null);
+  const d = F.dictionary();
+  d.add("学校へ 行きます", "がっこうへ いきます");
+  d.add("毎日 勉強します", "まいにち べんきょうします");
+  assert.equal(fmt(d.segs("毎日学校へ")), "毎日(まいにち)学校(がっこう)へ");
+});

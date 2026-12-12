@@ -23,7 +23,7 @@ The look of Nihongo Michi: **washi paper and sumi ink**, **vermilion (朱 shu) f
 | `components.css` | Buttons, cards, chips, badges, bars, rings, station plates, stat tiles, notices, breadcrumbs, segmented controls, toasts, seals, skeletons, empty states, chart tooltip |
 | `shell.css` | App frame: sidebar rail (≥1024px), top bar and bottom tab bar (<1024px), signed-out and exam modes |
 | `pages.css` | Dashboard, route map, lessons, quiz, results, kana, accounts, search, settings, progress charts, style guide |
-| `exam.css` | JLPT mock exam (booklet, answer sheet, score report) and print styles |
+| `exam.css` | JLPT mock exam (booklet with furigana, listening audio deck, score report) and print styles |
 | `motion.css` | Page transitions, keyframes, reduced motion |
 
 `app/css/src.css` imports them after Tailwind's reset; `npm run build:css` writes `app/css/app.css`.

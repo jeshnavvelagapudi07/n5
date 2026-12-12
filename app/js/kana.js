@@ -15,3 +15,7 @@ export const T = (s) => (mode === "kana" && s ? table.strings[s] ?? s : s);
 
 /** Kana versions of a stored question's fields (q, choices, pieces, why), or null. */
 export const forQuestion = (id) => (mode === "kana" ? table.tests[id] || null : null);
+
+/** Kana versions whatever the mode (for furigana). */
+export const kanaStrings = () => table.strings;
+export const kanaTest = (id) => table.tests[id] || null;
