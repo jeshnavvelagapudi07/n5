@@ -206,3 +206,24 @@ test("merging two copies of progress loses nothing", async () => {
   assert.deepEqual(merge(m, m).srs, m.srs, "merging with itself changes nothing");
   assert.deepEqual(merge(null, laptop).lessons, merge(laptop, null).lessons);
 });
+
+test("sentence questions: one per word, kana only, valid choices", async () => {
+  const { readdirSync } = await import("node:fs");
+  const files = readdirSync(new URL("../data/n5/sentences/", import.meta.url)).filter((f) => f.endsWith(".json"));
+  assert.ok(files.length >= 3);
+  const ids = new Set(words.map((w) => w.id));
+  const r = rng(5);
+  for (const f of files) {
+    for (const s of D(`sentences/${f}`).questions) {
+      assert.ok(ids.has(s.word), s.id);
+      const w = words.find((x) => x.id === s.word);
+      const q = G.sentenceQ(s, w, r);
+      valid(q);
+      assert.equal(q.choices[q.answer], s.choices[s.answer]);
+      assert.ok(!hasKanji(q.prompt) && q.choices.every((c) => !hasKanji(c)), s.id);
+    }
+  }
+  const l1 = Object.fromEntries(D("sentences/lesson-01.json").questions.map((q) => [q.word, q]));
+  const part = G.vocabPartQuiz(words.filter((w) => w.lesson === 1), words, rng(1), l1);
+  assert.ok(part.filter((q) => q.type === "sentence").length >= part.length / 2, "mostly sentence questions");
+});

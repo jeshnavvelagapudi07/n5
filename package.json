@@ -8,7 +8,7 @@
     "test": "node --test tests/unit.test.mjs && node tests/e2e.mjs",
     "test:unit": "node --test tests/unit.test.mjs",
     "test:e2e": "node tests/e2e.mjs",
-    "check:data": "python3 tools/check_grammar.py && python3 tools/check_tests.py && python3 -I tools/check_sets.py",
+    "check:data": "python3 tools/check_grammar.py && python3 tools/check_tests.py && python3 -I tools/check_sets.py && python3 -I tools/build_sentences.py",
     "build:css": "tailwindcss -i app/css/src.css -o app/css/app.css --minify",
     "watch:css": "tailwindcss -i app/css/src.css -o app/css/app.css --watch"
   },

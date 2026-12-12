@@ -1,0 +1,643 @@
+{
+ "lesson": 3,
+ "about": "Original fill-in-the-blank sentences, one per word. choices[answer] is right; shuffle when shown.",
+ "questions": [
+  {
+   "id": "s-n5-l3-v1",
+   "word": "n5-l3-v1",
+   "q": "すみません、トイレは どこですか。…（　）です。この へやの となりです。",
+   "choices": [
+    "ここ",
+    "なん",
+    "だれ",
+    "いくら"
+   ],
+   "answer": 0,
+   "en": "Excuse me, where's the toilet? – It's here, next to this room."
+  },
+  {
+   "id": "s-n5-l3-v2",
+   "word": "n5-l3-v2",
+   "q": "わたしの かさは どこですか。…（　）です。あなたの うしろです。",
+   "choices": [
+    "そこ",
+    "なん",
+    "だれ",
+    "いくら"
+   ],
+   "answer": 0,
+   "en": "Where's my umbrella? – It's there, behind you."
+  },
+  {
+   "id": "s-n5-l3-v3",
+   "word": "n5-l3-v3",
+   "q": "エレベーターは どこですか。…（　）です。あの ドアの となりです。",
+   "choices": [
+    "あそこ",
+    "なん",
+    "だれ",
+    "いくら"
+   ],
+   "answer": 0,
+   "en": "Where's the elevator? – Over there, next to that door."
+  },
+  {
+   "id": "s-n5-l3-v4",
+   "word": "n5-l3-v4",
+   "q": "しょくどうは （　）ですか。…ちかです。",
+   "choices": [
+    "どこ",
+    "だれ",
+    "なん",
+    "いくら"
+   ],
+   "answer": 0,
+   "en": "Where's the cafeteria? – In the basement."
+  },
+  {
+   "id": "s-n5-l3-v5",
+   "word": "n5-l3-v5",
+   "q": "いらっしゃいませ。どうぞ （　）へ。",
+   "choices": [
+    "こちら",
+    "だれ",
+    "なん",
+    "いくら"
+   ],
+   "answer": 0,
+   "en": "Welcome. This way, please."
+  },
+  {
+   "id": "s-n5-l3-v6",
+   "word": "n5-l3-v6",
+   "q": "うけつけは どこですか。…（　）です。あなたの みぎです。",
+   "choices": [
+    "そちら",
+    "だれ",
+    "なん",
+    "いくら"
+   ],
+   "answer": 0,
+   "en": "Where's reception? – It's there, on your right."
+  },
+  {
+   "id": "s-n5-l3-v7",
+   "word": "n5-l3-v7",
+   "q": "かいぎしつは どこですか。…（　）です。あの エレベーターの まえです。",
+   "choices": [
+    "あちら",
+    "だれ",
+    "なん",
+    "いくら"
+   ],
+   "answer": 0,
+   "en": "Where's the meeting room? – Over there, in front of that elevator."
+  },
+  {
+   "id": "s-n5-l3-v8",
+   "word": "n5-l3-v8",
+   "q": "おくには （　）ですか。…アメリカです。",
+   "choices": [
+    "どちら",
+    "だれ",
+    "なん",
+    "いくら"
+   ],
+   "answer": 0,
+   "en": "Which country are you from? – America."
+  },
+  {
+   "id": "s-n5-l3-v9",
+   "word": "n5-l3-v9",
+   "q": "がくせいは （　）で にほんごを べんきょうします。",
+   "choices": [
+    "きょうしつ",
+    "トイレ",
+    "エレベーター",
+    "じどうはんばいき"
+   ],
+   "answer": 0,
+   "en": "The students study Japanese in the classroom."
+  },
+  {
+   "id": "s-n5-l3-v10",
+   "word": "n5-l3-v10",
+   "q": "ひるごはんは （　）で たべます。",
+   "choices": [
+    "しょくどう",
+    "かいだん",
+    "エレベーター",
+    "うけつけ"
+   ],
+   "answer": 0,
+   "en": "We eat lunch in the cafeteria."
+  },
+  {
+   "id": "s-n5-l3-v11",
+   "word": "n5-l3-v11",
+   "q": "せんせいは いま （　）に います。しごとを して います。",
+   "choices": [
+    "じむしょ",
+    "かいだん",
+    "エスカレーター",
+    "トイレ"
+   ],
+   "answer": 0,
+   "en": "The teacher is in the office now. She's working."
+  },
+  {
+   "id": "s-n5-l3-v12",
+   "word": "n5-l3-v12",
+   "q": "２じから （　）で かいぎが あります。",
+   "choices": [
+    "かいぎしつ",
+    "トイレ",
+    "かいだん",
+    "じどうはんばいき"
+   ],
+   "answer": 0,
+   "en": "There's a meeting in the conference room from two."
+  },
+  {
+   "id": "s-n5-l3-v13",
+   "word": "n5-l3-v13",
+   "q": "ホテルの （　）で なまえを かきます。",
+   "choices": [
+    "うけつけ",
+    "かいだん",
+    "トイレ",
+    "ワイン"
+   ],
+   "answer": 0,
+   "en": "You write your name at the hotel reception."
+  },
+  {
+   "id": "s-n5-l3-v14",
+   "word": "n5-l3-v14",
+   "q": "ホテルの （　）で ともだちを まちます。",
+   "choices": [
+    "ロビー",
+    "かいだん",
+    "エレベーター",
+    "じどうはんばいき"
+   ],
+   "answer": 0,
+   "en": "I'll wait for my friend in the hotel lobby."
+  },
+  {
+   "id": "s-n5-l3-v15",
+   "word": "n5-l3-v15",
+   "q": "わたしの （　）は ５かいです。",
+   "choices": [
+    "へや",
+    "くつ",
+    "ネクタイ",
+    "ワイン"
+   ],
+   "answer": 0,
+   "en": "My room is on the fifth floor."
+  },
+  {
+   "id": "s-n5-l3-v16",
+   "word": "n5-l3-v16",
+   "q": "すみません、（　）は どこですか。…あそこです。",
+   "choices": [
+    "トイレ",
+    "くつ",
+    "ネクタイ",
+    "ワイン"
+   ],
+   "answer": 0,
+   "en": "Excuse me, where's the toilet? – Over there."
+  },
+  {
+   "id": "s-n5-l3-v17",
+   "word": "n5-l3-v17",
+   "q": "エレベーターは あそこです。（　）は こちらです。",
+   "choices": [
+    "かいだん",
+    "くつ",
+    "ワイン",
+    "ネクタイ"
+   ],
+   "answer": 0,
+   "en": "The elevator is over there. The stairs are this way."
+  },
+  {
+   "id": "s-n5-l3-v18",
+   "word": "n5-l3-v18",
+   "q": "５かいまで （　）で いきます。",
+   "choices": [
+    "エレベーター",
+    "ロビー",
+    "トイレ",
+    "うけつけ"
+   ],
+   "answer": 0,
+   "en": "I'll go up to the fifth floor in the elevator."
+  },
+  {
+   "id": "s-n5-l3-v19",
+   "word": "n5-l3-v19",
+   "q": "２かいへ （　）で いきます。",
+   "choices": [
+    "エスカレーター",
+    "ロビー",
+    "トイレ",
+    "うけつけ"
+   ],
+   "answer": 0,
+   "en": "I'll go to the second floor on the escalator."
+  },
+  {
+   "id": "s-n5-l3-v20",
+   "word": "n5-l3-v20",
+   "q": "ジュースは （　）で かいます。",
+   "choices": [
+    "じどうはんばいき",
+    "かいだん",
+    "トイレ",
+    "ロビー"
+   ],
+   "answer": 0,
+   "en": "I buy juice from the vending machine."
+  },
+  {
+   "id": "s-n5-l3-v21",
+   "word": "n5-l3-v21",
+   "q": "（　）は あそこです。でんわばんごうは １２３です。",
+   "choices": [
+    "でんわ",
+    "くつ",
+    "ワイン",
+    "ネクタイ"
+   ],
+   "answer": 0,
+   "en": "The telephone is over there. The number is 123."
+  },
+  {
+   "id": "s-n5-l3-v22",
+   "word": "n5-l3-v22",
+   "q": "おくには どちらですか。…（　）は ドイツです。",
+   "choices": [
+    "くに",
+    "へや",
+    "かいしゃ",
+    "うち"
+   ],
+   "answer": 0,
+   "en": "Which country are you from? – My country is Germany."
+  },
+  {
+   "id": "s-n5-l3-v23",
+   "word": "n5-l3-v23",
+   "q": "ミラーさんの （　）は パワーでんきです。",
+   "choices": [
+    "かいしゃ",
+    "くに",
+    "へや",
+    "ロビー"
+   ],
+   "answer": 0,
+   "en": "Mr Miller's company is Power Electric."
+  },
+  {
+   "id": "s-n5-l3-v24",
+   "word": "n5-l3-v24",
+   "q": "わたしの （　）は ここです。どうぞ、はいって ください。",
+   "choices": [
+    "うち",
+    "かいしゃ",
+    "くに",
+    "うりば"
+   ],
+   "answer": 0,
+   "en": "This is my house. Please come in."
+  },
+  {
+   "id": "s-n5-l3-v25",
+   "word": "n5-l3-v25",
+   "q": "これは イタリアの （　）です。いい くつですね。",
+   "choices": [
+    "くつ",
+    "ワイン",
+    "ネクタイ",
+    "とけい"
+   ],
+   "answer": 0,
+   "en": "These are Italian shoes. Nice shoes."
+  },
+  {
+   "id": "s-n5-l3-v26",
+   "word": "n5-l3-v26",
+   "q": "あの しろい シャツと この （　）を ください。",
+   "choices": [
+    "ネクタイ",
+    "ワイン",
+    "くつ",
+    "とけい"
+   ],
+   "answer": 0,
+   "en": "I'll take that white shirt and this tie."
+  },
+  {
+   "id": "s-n5-l3-v27",
+   "word": "n5-l3-v27",
+   "q": "これは フランスの （　）です。おいしいですよ。",
+   "choices": [
+    "ワイン",
+    "ネクタイ",
+    "くつ",
+    "とけい"
+   ],
+   "answer": 0,
+   "en": "This is French wine. It's good."
+  },
+  {
+   "id": "s-n5-l3-v28",
+   "word": "n5-l3-v28",
+   "q": "すみません、くつ（　）は どこですか。…３がいです。",
+   "choices": [
+    "うりば",
+    "へや",
+    "うち",
+    "かいしゃ"
+   ],
+   "answer": 0,
+   "en": "Excuse me, where's the shoe department? – On the third floor."
+  },
+  {
+   "id": "s-n5-l3-v29",
+   "word": "n5-l3-v29",
+   "q": "ワインうりばは （　）１かいです。",
+   "choices": [
+    "ちか",
+    "うち",
+    "くに",
+    "へや"
+   ],
+   "answer": 0,
+   "en": "The wine department is on basement floor one."
+  },
+  {
+   "id": "s-n5-l3-v30",
+   "word": "n5-l3-v30",
+   "q": "くつうりばは ３（　）です。",
+   "choices": [
+    "がい",
+    "えん",
+    "じん",
+    "さい"
+   ],
+   "answer": 0,
+   "en": "The shoe department is on the third floor."
+  },
+  {
+   "id": "s-n5-l3-v31",
+   "word": "n5-l3-v31",
+   "q": "ネクタイうりばは （　）ですか。…５かいです。",
+   "choices": [
+    "なんがい",
+    "いくら",
+    "だれ",
+    "なんさい"
+   ],
+   "answer": 0,
+   "en": "What floor is the tie department on? – The fifth floor."
+  },
+  {
+   "id": "s-n5-l3-v32",
+   "word": "n5-l3-v32",
+   "q": "この ワインは ３,０００（　）です。",
+   "choices": [
+    "えん",
+    "かい",
+    "さい",
+    "じん"
+   ],
+   "answer": 0,
+   "en": "This wine is 3,000 yen."
+  },
+  {
+   "id": "s-n5-l3-v33",
+   "word": "n5-l3-v33",
+   "q": "この ネクタイは （　）ですか。…２,５００えんです。",
+   "choices": [
+    "いくら",
+    "なんがい",
+    "だれ",
+    "どこ"
+   ],
+   "answer": 0,
+   "en": "How much is this tie? – 2,500 yen."
+  },
+  {
+   "id": "s-n5-l3-v34",
+   "word": "n5-l3-v34",
+   "q": "この ボールペンは （　）えんです。やすいですね。",
+   "choices": [
+    "ひゃく",
+    "まん",
+    "せん",
+    "ひゃくまん"
+   ],
+   "answer": 0,
+   "en": "This ballpoint pen is a hundred yen. That's cheap."
+  },
+  {
+   "id": "s-n5-l3-v35",
+   "word": "n5-l3-v35",
+   "q": "コーヒーは ひゃくえんです。ワインは （　）えんです。",
+   "choices": [
+    "せん",
+    "じん",
+    "さい",
+    "がい"
+   ],
+   "answer": 0,
+   "en": "Coffee is 100 yen. Wine is 1,000 yen."
+  },
+  {
+   "id": "s-n5-l3-v36",
+   "word": "n5-l3-v36",
+   "q": "この とけいは ２（　）えんです。たかいですね。",
+   "choices": [
+    "まん",
+    "じん",
+    "さい",
+    "がい"
+   ],
+   "answer": 0,
+   "en": "This watch is 20,000 yen. That's expensive."
+  },
+  {
+   "id": "s-n5-l3-v37",
+   "word": "n5-l3-v37",
+   "q": "（　）、トイレは どこですか。",
+   "choices": [
+    "すみません",
+    "いらっしゃいませ",
+    "どう いたしまして",
+    "こちらこそ"
+   ],
+   "answer": 0,
+   "en": "Excuse me, where's the toilet?"
+  },
+  {
+   "id": "s-n5-l3-v38",
+   "word": "n5-l3-v38",
+   "q": "これ、どうぞ。…（　）。",
+   "choices": [
+    "どうも",
+    "いらっしゃいませ",
+    "すみません、どこですか",
+    "いいえ、ちがいます"
+   ],
+   "answer": 0,
+   "en": "This is for you. – Thanks."
+  },
+  {
+   "id": "s-n5-l3-v39",
+   "word": "n5-l3-v39",
+   "q": "（　）。なにを さしあげましょうか。",
+   "choices": [
+    "いらっしゃいませ",
+    "どう いたしまして",
+    "ありがとう ございました",
+    "はじめまして"
+   ],
+   "answer": 0,
+   "en": "Welcome. How may I help you?"
+  },
+  {
+   "id": "s-n5-l3-v40",
+   "word": "n5-l3-v40",
+   "q": "すみません、その くつを （　）。",
+   "choices": [
+    "みせて ください",
+    "いらっしゃいませ",
+    "どう いたしまして",
+    "こちらこそ"
+   ],
+   "answer": 0,
+   "en": "Excuse me, please show me those shoes."
+  },
+  {
+   "id": "s-n5-l3-v41",
+   "word": "n5-l3-v41",
+   "q": "この ワインは ２,０００えんです。…（　）、これを ください。",
+   "choices": [
+    "じゃ",
+    "いいえ",
+    "どうぞ",
+    "ちがいます"
+   ],
+   "answer": 0,
+   "en": "This wine is 2,000 yen. – Well then, I'll take it."
+  },
+  {
+   "id": "s-n5-l3-v42",
+   "word": "n5-l3-v42",
+   "q": "じゃ、この ネクタイを （　）。",
+   "choices": [
+    "ください",
+    "いらっしゃいませ",
+    "どう いたしまして",
+    "はじめまして"
+   ],
+   "answer": 0,
+   "en": "Well then, I'll take this tie."
+  },
+  {
+   "id": "s-n5-l3-v43",
+   "word": "n5-l3-v43",
+   "q": "この ワインは （　）の ワインです。ローマから きました。",
+   "choices": [
+    "イタリア",
+    "ドイツ",
+    "インド",
+    "タイ"
+   ],
+   "answer": 0,
+   "en": "This wine is Italian. It came from Rome."
+  },
+  {
+   "id": "s-n5-l3-v44",
+   "word": "n5-l3-v44",
+   "q": "これは （　）の とけいです。いい とけいですね。",
+   "choices": [
+    "スイス",
+    "インド",
+    "タイ",
+    "インドネシア"
+   ],
+   "answer": 0,
+   "en": "This is a Swiss watch. It's a good watch."
+  },
+  {
+   "id": "s-n5-l3-v45",
+   "word": "n5-l3-v45",
+   "q": "この ワインは パリから きました。（　）の ワインです。",
+   "choices": [
+    "フランス",
+    "インド",
+    "タイ",
+    "かんこく"
+   ],
+   "answer": 0,
+   "en": "This wine came from Paris. It's French wine."
+  },
+  {
+   "id": "s-n5-l3-v46",
+   "word": "n5-l3-v46",
+   "q": "インドネシアの まちです。…（　）ですか。",
+   "choices": [
+    "ジャカルタ",
+    "ベルリン",
+    "ロンドン",
+    "ペキン"
+   ],
+   "answer": 0,
+   "en": "It's a city in Indonesia. – Jakarta?"
+  },
+  {
+   "id": "s-n5-l3-v47",
+   "word": "n5-l3-v47",
+   "q": "ポンさんは タイの （　）から きました。",
+   "choices": [
+    "バンコク",
+    "ベルリン",
+    "ロンドン",
+    "ペキン"
+   ],
+   "answer": 0,
+   "en": "Pon came from Bangkok in Thailand."
+  },
+  {
+   "id": "s-n5-l3-v48",
+   "word": "n5-l3-v48",
+   "q": "シュミットさんは ドイツの （　）から きました。",
+   "choices": [
+    "ベルリン",
+    "バンコク",
+    "ジャカルタ",
+    "ペキン"
+   ],
+   "answer": 0,
+   "en": "Mr Schmidt came from Berlin in Germany."
+  },
+  {
+   "id": "s-n5-l3-v49",
+   "word": "n5-l3-v49",
+   "q": "しんかんせんで とうきょうから （　）まで いきます。",
+   "choices": [
+    "しんおおさか",
+    "ベルリン",
+    "ロンドン",
+    "ジャカルタ"
+   ],
+   "answer": 0,
+   "en": "I go from Tokyo to Shin-Osaka by bullet train."
+  }
+ ]
+}

@@ -1,0 +1,250 @@
+# id | sentence with （　） | answer | wrong1 | wrong2 | wrong3 | English
+n5-l1-v1|はじめまして。（　）は たなかです。どうぞ よろしく。|わたし|だれ|なんさい|いいえ|Nice to meet you. I'm Tanaka. Pleased to meet you.
+n5-l1-v2|（　）は がくせいですか。…はい、がくせいです。|あなた|だれ|なんさい|いいえ|Are you a student? – Yes, I am.
+n5-l1-v3|（　）は だれですか。…ミラーさんです。|あの ひと|わたし|なんさい|いいえ|Who is that person? – It's Mr Miller.
+n5-l1-v4|あの ひとは ミラー（　）です。|さん|じん|さい|ご|That person is Mr Miller.
+n5-l1-v5|テレサ（　）は ９さいです。|ちゃん|じん|ご|えん|Teresa is nine years old.
+n5-l1-v6|ミラーさんは アメリカ（　）です。|じん|ご|さい|えん|Mr Miller is American.
+n5-l1-v7|ワットさんは さくらだいがくの えいごの （　）です。|せんせい|びょういん|なんさい|にほん|Mr Watt is an English teacher at Sakura University.
+n5-l1-v8|マリアさんは にほんごの （　）です。がくせいじゃ ありません。|きょうし|がくせい|びょういん|だいがく|Maria is a Japanese teacher. She isn't a student.
+n5-l1-v9|わたしは さくらだいがくの （　）です。|がくせい|びょういん|アメリカ|なんさい|I'm a student at Sakura University.
+n5-l1-v10|ミラーさんは パワーでんきの （　）です。|かいしゃいん|だいがく|びょういん|にほん|Mr Miller is an employee of Power Electric.
+n5-l1-v11|サントスさんは ブラジルエアーの （　）です。|しゃいん|だいがく|ちゅうごく|なんさい|Mr Santos is an employee of Brazil Air.
+n5-l1-v12|あの ひとは さくらぎんこうの （　）です。|ぎんこういん|だいがく|びょういん|がくせい|That person works for Sakura Bank.
+n5-l1-v13|ワンさんは こうべびょういんの （　）です。|いしゃ|がくせい|だいがく|アメリカ|Mr Wang is a doctor at Kobe Hospital.
+n5-l1-v14|カリナさんは ふじだいがくの （　）です。|けんきゅうしゃ|びょういん|にほんご|なんさい|Karina is a researcher at Fuji University.
+n5-l1-v15|わたしは ふじ（　）の がくせいです。|だいがく|びょういん|じん|さい|I'm a student at Fuji University.
+n5-l1-v16|ワンさんは こうべ（　）の いしゃです。|びょういん|じん|ちゃん|ご|Mr Wang is a doctor at Kobe Hospital.
+n5-l1-v17|あの ひとは （　）ですか。…きむらさんです。|だれ|なんさい|わたし|いいえ|Who is that person? – It's Ms Kimura.
+n5-l1-v18|わたしは にじゅう（　）です。|さい|じん|さん|ご|I'm twenty years old.
+n5-l1-v19|テレサちゃんは （　）ですか。…９さいです。|なんさい|だれ|あなた|いいえ|How old is Teresa? – She's nine.
+n5-l1-v20|あなたは がくせいですか。…（　）、がくせいです。|はい|いいえ|はじめまして|しつれいですが|Are you a student? – Yes, I am.
+n5-l1-v21|ミラーさんは がくせいですか。…（　）、がくせいじゃ ありません。|いいえ|はい|はじめまして|おなまえは|Is Mr Miller a student? – No, he isn't.
+n5-l1-v22|（　）。マイク・ミラーです。アメリカから きました。|はじめまして|いいえ|おなまえは|しつれいですが|How do you do. I'm Mike Miller. I'm from America.
+n5-l1-v23|わたしは アメリカ（　）。|から きました|さいです|ちゃんです|ごです|I'm from America.
+n5-l1-v24|はじめまして。サントスです。どうぞ （　）。|よろしく おねがいします|しつれいですが|おなまえは|いいえ|How do you do. I'm Santos. Pleased to meet you.
+n5-l1-v25|（　）、おなまえは？…イーです。|しつれいですが|はい|いいえ|よろしく おねがいします|Excuse me, but what's your name? – It's Lee.
+n5-l1-v26|しつれいですが、（　）？…マリア・サントスです。|おなまえは|なんさいですか|だれですか|がくせいですか|Excuse me, but what's your name? – Maria Santos.
+n5-l1-v27|ミラーさん、（　）。…はじめまして。やまだです。|こちらは やまださんです|はじめまして|しつれいですが|おなまえは|Mr Miller, this is Mr Yamada. – How do you do. I'm Yamada.
+n5-l1-v28|ミラーさんは （　）じんです。ニューヨークから きました。|アメリカ|タイ|ドイツ|インド|Mr Miller is American. He's from New York.
+n5-l1-v29|ワットさんは （　）じんです。ロンドンから きました。|イギリス|ブラジル|タイ|インド|Mr Watt is British. He's from London.
+n5-l1-v30|ラオさんは （　）じんです。ムンバイから きました。|インド|アメリカ|ドイツ|ブラジル|Mr Rao is Indian. He's from Mumbai.
+n5-l1-v31|スハルトさんは （　）じんです。ジャカルタから きました。|インドネシア|イギリス|ドイツ|ブラジル|Mr Suharto is Indonesian. He's from Jakarta.
+n5-l1-v32|イーさんは （　）じんです。ソウルから きました。|かんこく|アメリカ|インド|ドイツ|Ms Lee is Korean. She's from Seoul.
+n5-l1-v33|ポンさんは バンコクから きました。（　）じんです。|タイ|イギリス|ドイツ|ブラジル|Pon is from Bangkok. He's Thai.
+n5-l1-v34|ワンさんは ペキンから きました。（　）じんです。|ちゅうごく|アメリカ|ドイツ|イギリス|Mr Wang is from Beijing. He's Chinese.
+n5-l1-v35|シュミットさんは ベルリンから きました。（　）じんです。|ドイツ|タイ|かんこく|インド|Mr Schmidt is from Berlin. He's German.
+n5-l1-v36|やまださんは とうきょうから きました。（　）じんです。|にほん|アメリカ|ドイツ|タイ|Mr Yamada is from Tokyo. He's Japanese.
+n5-l1-v37|サントスさんは サンパウロから きました。（　）じんです。|ブラジル|かんこく|タイ|イギリス|Mr Santos is from São Paulo. He's Brazilian.
+n5-l2-v1|（　）は なんですか。…それは じしょです。|これ|あれ|だれ|わたし|What is this? – That's a dictionary.
+n5-l2-v2|（　）は なんですか。…これは かぎです。|それ|これ|あれ|だれ|What is that? – This is a key.
+n5-l2-v3|（　）は だれの かばんですか。…あれは さとうさんの かばんです。|あれ|これ|それ|わたし|Whose bag is that over there? – That's Ms Sato's bag.
+n5-l2-v4|その ほんは なんですか。…（　） ほんは にほんごの ほんです。|この|その|あの|これ|What's that book? – This book is a Japanese book.
+n5-l2-v5|この かさは あなたのですか。…はい、（　） かさは わたしのです。|その|この|あの|それ|Is this umbrella yours? – Yes, that umbrella is mine.
+n5-l2-v6|（　） ひとは だれですか。…あの ひとは ミラーさんです。|あの|この|その|あれ|Who is that person over there? – That's Mr Miller.
+n5-l2-v7|これは にほんごの （　）です。|ほん|いす|かぎ|くるま|This is a Japanese book.
+n5-l2-v8|これは にほんごと えいごの （　）です。|じしょ|いす|とけい|くるま|This is a Japanese–English dictionary.
+n5-l2-v9|これは くるまの （　）です。|ざっし|いす|かさ|えんぴつ|This is a car magazine.
+n5-l2-v10|これは きょうの （　）です。|しんぶん|いす|かぎ|かばん|This is today's newspaper.
+n5-l2-v11|これは わたしの にほんごの （　）です。|ノート|いす|かぎ|くるま|This is my Japanese notebook.
+n5-l2-v12|この （　）に ともだちの でんわばんごうを かきます。|てちょう|いす|コーヒー|とけい|I write my friend's phone number in this pocketbook.
+n5-l2-v13|はじめまして。ミラーです。これは わたしの （　）です。どうぞ。|めいし|くるま|つくえ|いす|How do you do. I'm Miller. This is my business card. Here you are.
+n5-l2-v14|これは ぎんこうの （　）です。|カード|いす|コーヒー|えんぴつ|This is a bank card.
+n5-l2-v15|それは ボールペンですか。…いいえ、（　）です。|えんぴつ|いす|かさ|テレビ|Is that a ballpoint pen? – No, it's a pencil.
+n5-l2-v16|これは えんぴつですか。…いいえ、（　）です。|ボールペン|いす|くるま|テレビ|Is this a pencil? – No, it's a ballpoint pen.
+n5-l2-v17|それは ボールペンですか。…いいえ、（　）です。|シャープペンシル|いす|コーヒー|くるま|Is that a ballpoint pen? – No, it's a mechanical pencil.
+n5-l2-v18|これは くるまの （　）です。|かぎ|いす|コーヒー|チョコレート|This is the car key.
+n5-l2-v19|あの （　）は いま ３じです。|とけい|くるま|いす|かさ|That clock says three o'clock now.
+n5-l2-v20|あめですね。（　）を どうぞ。|かさ|コーヒー|チョコレート|めいし|It's raining. Take an umbrella.
+n5-l2-v21|この （　）に ほんと じしょと ノートが あります。|かばん|えんぴつ|とけい|コーヒー|There are books, a dictionary and a notebook in this bag.
+n5-l2-v22|これは えいごの うたの （　）です。|CD|いす|くるま|かぎ|This is a CD of English songs.
+n5-l2-v23|まいばん （　）で ニュースを みます。|テレビ|いす|かぎ|かさ|I watch the news on TV every evening.
+n5-l2-v24|（　）で にほんごの ニュースを ききます。|ラジオ|いす|かさ|えんぴつ|I listen to the Japanese news on the radio.
+n5-l2-v25|この （　）で しゃしんを とります。|カメラ|いす|かさ|ノート|I take photos with this camera.
+n5-l2-v26|この （　）で メールを かきます。|コンピューター|いす|かさ|くつ|I write emails on this computer.
+n5-l2-v27|わたしは （　）で かいしゃへ いきます。|くるま|いす|つくえ|とけい|I go to the office by car.
+n5-l2-v28|（　）の うえに ほんが あります。|つくえ|コーヒー|えいご|なん|There's a book on the desk.
+n5-l2-v29|どうぞ、この （　）に すわって ください。|いす|かばん|コーヒー|とけい|Please sit on this chair.
+n5-l2-v30|これは スイスの （　）です。おいしいですよ。|チョコレート|いす|くるま|かぎ|This is Swiss chocolate. It's delicious.
+n5-l2-v31|まいあさ （　）を のみます。|コーヒー|いす|ほん|かぎ|I drink coffee every morning.
+n5-l2-v32|これは にほんの （　）です。どうぞ。…ありがとう ございます。|おみやげ|くるま|つくえ|えいご|This is a souvenir from Japan. Here you are. – Thank you.
+n5-l2-v33|ワットさんは （　）の せんせいです。イギリスじんです。|えいご|びょういん|いす|かばん|Mr Watt is an English teacher. He's British.
+n5-l2-v34|マリアさんは （　）を べんきょうします。にほんの ことばです。|にほんご|いす|くるま|とけい|Maria studies Japanese. It's the language of Japan.
+n5-l2-v35|ドイツじんは ドイツ（　）を はなします。|ご|じん|さん|さい|Germans speak German.
+n5-l2-v36|これは （　）ですか。…ほんです。|なん|だれ|なんさい|あなた|What is this? – It's a book.
+n5-l2-v37|これは ボールペンですか。…はい、（　）です。|そう|なん|だれ|あなた|Is this a ballpoint pen? – Yes, it is.
+n5-l2-v38|（　）、これは にほんごで なんですか。|あのう|そうですか|ありがとう|ちがいます|Um, what is this in Japanese?
+n5-l2-v39|この とけいは １まんえんです。…（　）、１まんえんですか。たかいですね。|えっ|はい|どうぞ|ありがとう|This watch is 10,000 yen. – What, 10,000 yen? That's expensive.
+n5-l2-v40|これ、おみやげです。（　）。…ありがとう ございます。|どうぞ|ちがいます|そうですか|あのう|This is a present for you. Here you are. – Thank you.
+n5-l2-v41|これ、おみやげです。どうぞ。…（　）。|ありがとう ございます|どうぞ|ちがいます|はじめまして|This is a present for you. Here you are. – Thank you.
+n5-l2-v42|これは スイスの とけいです。…（　）。いい とけいですね。|そうですか|ちがいます|はじめまして|どうぞ|This is a Swiss watch. – I see. It's a nice watch.
+n5-l2-v43|これは あなたの かさですか。…いいえ、（　）。|ちがいます|そうです|ありがとう|どうぞ|Is this your umbrella? – No, it isn't.
+n5-l2-v44|（　）、これは わたしの かぎです。ありがとう ございます。|あ|いいえ|ちがいます|はじめまして|Oh, this is my key. Thank you.
+n5-l2-v45|きょうから となりの へやに すみます。サントスです。（　）。|これから おせわに なります|どう いたしまして|ちがいます|そうですか|I'm moving in next door from today. I'm Santos. I hope we'll get on well.
+n5-l2-v46|どうぞ よろしく おねがいします。…（　）。|こちらこそ よろしく おねがいします|どう いたしまして|ちがいます|いらっしゃいませ|Pleased to meet you. – Pleased to meet you too.
+n5-l3-v1|すみません、トイレは どこですか。…（　）です。この へやの となりです。|ここ|なん|だれ|いくら|Excuse me, where's the toilet? – It's here, next to this room.
+n5-l3-v2|わたしの かさは どこですか。…（　）です。あなたの うしろです。|そこ|なん|だれ|いくら|Where's my umbrella? – It's there, behind you.
+n5-l3-v3|エレベーターは どこですか。…（　）です。あの ドアの となりです。|あそこ|なん|だれ|いくら|Where's the elevator? – Over there, next to that door.
+n5-l3-v4|しょくどうは （　）ですか。…ちかです。|どこ|だれ|なん|いくら|Where's the cafeteria? – In the basement.
+n5-l3-v5|いらっしゃいませ。どうぞ （　）へ。|こちら|だれ|なん|いくら|Welcome. This way, please.
+n5-l3-v6|うけつけは どこですか。…（　）です。あなたの みぎです。|そちら|だれ|なん|いくら|Where's reception? – It's there, on your right.
+n5-l3-v7|かいぎしつは どこですか。…（　）です。あの エレベーターの まえです。|あちら|だれ|なん|いくら|Where's the meeting room? – Over there, in front of that elevator.
+n5-l3-v8|おくには （　）ですか。…アメリカです。|どちら|だれ|なん|いくら|Which country are you from? – America.
+n5-l3-v9|がくせいは （　）で にほんごを べんきょうします。|きょうしつ|トイレ|エレベーター|じどうはんばいき|The students study Japanese in the classroom.
+n5-l3-v10|ひるごはんは （　）で たべます。|しょくどう|かいだん|エレベーター|うけつけ|We eat lunch in the cafeteria.
+n5-l3-v11|せんせいは いま （　）に います。しごとを して います。|じむしょ|かいだん|エスカレーター|トイレ|The teacher is in the office now. She's working.
+n5-l3-v12|２じから （　）で かいぎが あります。|かいぎしつ|トイレ|かいだん|じどうはんばいき|There's a meeting in the conference room from two.
+n5-l3-v13|ホテルの （　）で なまえを かきます。|うけつけ|かいだん|トイレ|ワイン|You write your name at the hotel reception.
+n5-l3-v14|ホテルの （　）で ともだちを まちます。|ロビー|かいだん|エレベーター|じどうはんばいき|I'll wait for my friend in the hotel lobby.
+n5-l3-v15|わたしの （　）は ５かいです。|へや|くつ|ネクタイ|ワイン|My room is on the fifth floor.
+n5-l3-v16|すみません、（　）は どこですか。…あそこです。|トイレ|くつ|ネクタイ|ワイン|Excuse me, where's the toilet? – Over there.
+n5-l3-v17|エレベーターは あそこです。（　）は こちらです。|かいだん|くつ|ワイン|ネクタイ|The elevator is over there. The stairs are this way.
+n5-l3-v18|５かいまで （　）で いきます。|エレベーター|ロビー|トイレ|うけつけ|I'll go up to the fifth floor in the elevator.
+n5-l3-v19|２かいへ （　）で いきます。|エスカレーター|ロビー|トイレ|うけつけ|I'll go to the second floor on the escalator.
+n5-l3-v20|ジュースは （　）で かいます。|じどうはんばいき|かいだん|トイレ|ロビー|I buy juice from the vending machine.
+n5-l3-v21|（　）は あそこです。でんわばんごうは １２３です。|でんわ|くつ|ワイン|ネクタイ|The telephone is over there. The number is 123.
+n5-l3-v22|おくには どちらですか。…（　）は ドイツです。|くに|へや|かいしゃ|うち|Which country are you from? – My country is Germany.
+n5-l3-v23|ミラーさんの （　）は パワーでんきです。|かいしゃ|くに|へや|ロビー|Mr Miller's company is Power Electric.
+n5-l3-v24|わたしの （　）は ここです。どうぞ、はいって ください。|うち|かいしゃ|くに|うりば|This is my house. Please come in.
+n5-l3-v25|これは イタリアの （　）です。いい くつですね。|くつ|ワイン|ネクタイ|とけい|These are Italian shoes. Nice shoes.
+n5-l3-v26|あの しろい シャツと この （　）を ください。|ネクタイ|ワイン|くつ|とけい|I'll take that white shirt and this tie.
+n5-l3-v27|これは フランスの （　）です。おいしいですよ。|ワイン|ネクタイ|くつ|とけい|This is French wine. It's good.
+n5-l3-v28|すみません、くつ（　）は どこですか。…３がいです。|うりば|へや|うち|かいしゃ|Excuse me, where's the shoe department? – On the third floor.
+n5-l3-v29|ワインうりばは （　）１かいです。|ちか|うち|くに|へや|The wine department is on basement floor one.
+n5-l3-v30|くつうりばは ３（　）です。|がい|えん|じん|さい|The shoe department is on the third floor.
+n5-l3-v31|ネクタイうりばは （　）ですか。…５かいです。|なんがい|いくら|だれ|なんさい|What floor is the tie department on? – The fifth floor.
+n5-l3-v32|この ワインは ３,０００（　）です。|えん|かい|さい|じん|This wine is 3,000 yen.
+n5-l3-v33|この ネクタイは （　）ですか。…２,５００えんです。|いくら|なんがい|だれ|どこ|How much is this tie? – 2,500 yen.
+n5-l3-v34|この ボールペンは （　）えんです。やすいですね。|ひゃく|まん|せん|ひゃくまん|This ballpoint pen is a hundred yen. That's cheap.
+n5-l3-v35|コーヒーは ひゃくえんです。ワインは （　）えんです。|せん|じん|さい|がい|Coffee is 100 yen. Wine is 1,000 yen.
+n5-l3-v36|この とけいは ２（　）えんです。たかいですね。|まん|じん|さい|がい|This watch is 20,000 yen. That's expensive.
+n5-l3-v37|（　）、トイレは どこですか。|すみません|いらっしゃいませ|どう いたしまして|こちらこそ|Excuse me, where's the toilet?
+n5-l3-v38|これ、どうぞ。…（　）。|どうも|いらっしゃいませ|すみません、どこですか|いいえ、ちがいます|This is for you. – Thanks.
+n5-l3-v39|（　）。なにを さしあげましょうか。|いらっしゃいませ|どう いたしまして|ありがとう ございました|はじめまして|Welcome. How may I help you?
+n5-l3-v40|すみません、その くつを （　）。|みせて ください|いらっしゃいませ|どう いたしまして|こちらこそ|Excuse me, please show me those shoes.
+n5-l3-v41|この ワインは ２,０００えんです。…（　）、これを ください。|じゃ|いいえ|どうぞ|ちがいます|This wine is 2,000 yen. – Well then, I'll take it.
+n5-l3-v42|じゃ、この ネクタイを （　）。|ください|いらっしゃいませ|どう いたしまして|はじめまして|Well then, I'll take this tie.
+n5-l3-v43|この ワインは （　）の ワインです。ローマから きました。|イタリア|ドイツ|インド|タイ|This wine is Italian. It came from Rome.
+n5-l3-v44|これは （　）の とけいです。いい とけいですね。|スイス|インド|タイ|インドネシア|This is a Swiss watch. It's a good watch.
+n5-l3-v45|この ワインは パリから きました。（　）の ワインです。|フランス|インド|タイ|かんこく|This wine came from Paris. It's French wine.
+n5-l3-v46|インドネシアの まちです。…（　）ですか。|ジャカルタ|ベルリン|ロンドン|ペキン|It's a city in Indonesia. – Jakarta?
+n5-l3-v47|ポンさんは タイの （　）から きました。|バンコク|ベルリン|ロンドン|ペキン|Pon came from Bangkok in Thailand.
+n5-l3-v48|シュミットさんは ドイツの （　）から きました。|ベルリン|バンコク|ジャカルタ|ペキン|Mr Schmidt came from Berlin in Germany.
+n5-l3-v49|しんかんせんで とうきょうから （　）まで いきます。|しんおおさか|ベルリン|ロンドン|ジャカルタ|I go from Tokyo to Shin-Osaka by bullet train.
+n5-l4-v1|まいあさ ６じに （　）。|おきます|ねます|おわります|やすみます|I get up at six every morning.
+n5-l4-v2|まいばん １１じに （　）。|ねます|おきます|はたらきます|べんきょうします|I go to bed at eleven every night.
+n5-l4-v3|ちちは ぎんこうで （　）。|はたらきます|ねます|おきます|おわります|My father works at a bank.
+n5-l4-v4|きのうは びょうきでした。かいしゃを （　）。|やすみました|はたらきました|おわりました|べんきょうしました|I was ill yesterday. I took the day off work.
+n5-l4-v5|まいばん としょかんで にほんごを （　）。|べんきょうします|ねます|おわります|おきます|I study Japanese at the library every evening.
+n5-l4-v6|しごとは ５じに （　）。|おわります|ねます|べんきょうします|はたらきます|Work ends at five.
+n5-l4-v7|（　）で ネクタイと くつを かいました。|デパート|ゆうびんきょく|びじゅつかん|としょかん|I bought a tie and shoes at the department store.
+n5-l4-v8|（　）は ９じから ３じまでです。おかねを だします。|ぎんこう|びじゅつかん|としょかん|デパート|The bank is open from nine to three. I take out money.
+n5-l4-v9|（　）で きってを かいます。|ゆうびんきょく|びじゅつかん|ぎんこう|としょかん|I buy stamps at the post office.
+n5-l4-v10|（　）で ほんを よみます。しずかです。|としょかん|ゆうびんきょく|ぎんこう|デパート|I read books in the library. It's quiet.
+n5-l4-v11|にちようびに （　）で えを みました。|びじゅつかん|ゆうびんきょく|ぎんこう|うけつけ|On Sunday I looked at paintings at the art museum.
+n5-l4-v12|（　） なんじですか。…４じはんです。|いま|あした|きのう|まいにち|What time is it now? – Half past four.
+n5-l4-v13|ひるやすみは １２（　）からです。|じ|えん|さい|かい|Lunch break is from twelve o'clock.
+n5-l4-v14|いま ９じ １０（　）です。|ぷん|えん|さい|じん|It's ten past nine now.
+n5-l4-v15|まいあさ ６じ（　）に おきます。|はん|まん|せん|ひゃく|I get up at half past six every morning.
+n5-l4-v16|ニューヨークは いま （　）ですか。…ごぜん ７じです。|なんじ|なんがい|なんさい|いくら|What time is it in New York now? – 7 a.m.
+n5-l4-v17|いま ４じ （　）ですか。…４じ ２０ぷんです。|なんぷん|なんさい|なんがい|いくら|How many minutes past four is it? – Twenty past four.
+n5-l4-v18|ぎんこうは （　）９じから ごご ３じまでです。|ごぜん|ばん|こんばん|けさ|The bank is open from 9 a.m. to 3 p.m.
+n5-l4-v19|ごぜん ９じから （　）５じまで はたらきます。|ごご|ごぜん|あさ|けさ|I work from 9 a.m. to 5 p.m.
+n5-l4-v20|（　） ６じに おきます。|あさ|ばん|ひるやすみ|こんばん|I get up at six in the morning.
+n5-l4-v21|（　）は しょくどうで ごはんを たべます。|ひる|けさ|おととい|まいばん|At noon I eat in the cafeteria.
+n5-l4-v22|（　） １１じに ねます。|ばん|あさ|ごぜん|けさ|I go to bed at eleven at night.
+n5-l4-v23|きょうは すいようびです。（　）は げつようびでした。|おととい|きのう|あした|あさって|Today is Wednesday. The day before yesterday was Monday.
+n5-l4-v24|きょうは すいようびです。（　）は かようびでした。|きのう|おととい|あした|あさって|Today is Wednesday. Yesterday was Tuesday.
+n5-l4-v25|（　）は なんようびですか。…きんようびです。あしたは どようびですね。|きょう|きのう|おととい|あさって|What day is it today? – Friday. Tomorrow is Saturday, isn't it?
+n5-l4-v26|きょうは きんようびです。（　）は どようびです。|あした|きのう|おととい|あさって|Today is Friday. Tomorrow is Saturday.
+n5-l4-v27|きょうは きんようびです。（　）は にちようびです。|あさって|あした|きのう|おととい|Today is Friday. The day after tomorrow is Sunday.
+n5-l4-v28|（　） ７じに おきました。いまは １０じです。|けさ|こんばん|あした|あさって|I got up at seven this morning. Now it's ten.
+n5-l4-v29|（　） ８じから テレビを みます。|こんばん|けさ|きのう|おととい|I'll watch TV from eight tonight.
+n5-l4-v30|あしたは （　）です。しごとが ありません。|やすみ|しけん|かいぎ|ばんごう|Tomorrow is a day off. There's no work.
+n5-l4-v31|（　）は １２じから １じまでです。|ひるやすみ|けさ|ばんごう|しけん|Lunch break is from twelve to one.
+n5-l4-v32|あしたは にほんごの （　）です。きょう べんきょうします。|しけん|やすみ|ひるやすみ|ばんごう|Tomorrow is the Japanese exam. I'll study today.
+n5-l4-v33|２じから かいぎしつで （　）が あります。|かいぎ|やすみ|ばんごう|ひるやすみ|There's a meeting in the conference room from two.
+n5-l4-v34|どようびに ともだちと （　）を みます。|えいが|ばんごう|しけん|やすみ|On Saturday I'll see a film with a friend.
+n5-l4-v35|（　） コーヒーを のみます。あさごはんは たべません。|まいあさ|まいばん|こんばん|おととい|Every morning I drink coffee. I don't eat breakfast.
+n5-l4-v36|（　） １１じに ねます。|まいばん|まいあさ|けさ|ごぜん|I go to bed at eleven every night.
+n5-l4-v37|（　） にほんごを べんきょうします。|まいにち|おととい|きのう|けさ|I study Japanese every day.
+n5-l4-v38|にちようびの つぎの ひは （　）です。|げつようび|かようび|すいようび|どようび|The day after Sunday is Monday.
+n5-l4-v39|げつようびの つぎの ひは （　）です。|かようび|もくようび|きんようび|にちようび|The day after Monday is Tuesday.
+n5-l4-v40|かようびの つぎの ひは （　）です。|すいようび|げつようび|きんようび|どようび|The day after Tuesday is Wednesday.
+n5-l4-v41|すいようびの つぎの ひは （　）です。|もくようび|げつようび|かようび|にちようび|The day after Wednesday is Thursday.
+n5-l4-v42|もくようびの つぎの ひは （　）です。|きんようび|げつようび|すいようび|にちようび|The day after Thursday is Friday.
+n5-l4-v43|きんようびの つぎの ひは （　）です。|どようび|げつようび|かようび|もくようび|The day after Friday is Saturday.
+n5-l4-v44|どようびの つぎの ひは （　）です。|にちようび|かようび|すいようび|きんようび|The day after Saturday is Sunday.
+n5-l4-v45|しけんは （　）ですか。…もくようびです。|なんようび|なんさい|なんがい|いくら|What day is the exam? – Thursday.
+n5-l4-v46|ぎんこうは ９じ（　） ３じまでです。|から|と|へ|も|The bank is open from nine until three.
+n5-l4-v47|デパートは １０じから ８じ（　）です。|まで|から|と|の|The department store is open from ten until eight.
+n5-l4-v48|やすみは どようび（　） にちようびです。|と|まで|から|の|The days off are Saturday and Sunday.
+n5-l4-v49|まいにち １０じまで はたらきます。…（　）。|たいへんですね|どう いたしまして|はじめまして|いらっしゃいませ|I work until ten every day. – That must be hard.
+n5-l4-v50|としょかんの でんわ（　）は なんばんですか。|ばんごう|しけん|やすみ|かいぎ|What's the library's phone number?
+n5-l4-v51|ぎんこうの でんわばんごうは （　）ですか。…０３の １２３４です。|なんばん|なんさい|なんがい|なんようび|What's the bank's phone number? – 03-1234.
+n5-l4-v52|はい、やまとびじゅつかんです。…すみません、（　）は なんじまでですか。|そちら|わたし|あなた|これ|Hello, Yamato Art Museum. – Excuse me, until what time are you open?
+n5-l4-v53|（　）は アメリカの まちです。いま ごぜん ２じです。|ニューヨーク|ロンドン|ペキン|ベルリン|New York is a city in America. It's 2 a.m. there now.
+n5-l4-v54|（　）は ちゅうごくの まちです。|ペキン|ロンドン|ニューヨーク|ロサンゼルス|Beijing is a city in China.
+n5-l4-v55|（　）は アメリカの まちです。えいがの まちです。|ロサンゼルス|ロンドン|ペキン|ベルリン|Los Angeles is a city in America. It's a city of films.
+n5-l4-v56|（　）は イギリスの まちです。|ロンドン|ペキン|ロサンゼルス|バンコク|London is a city in Britain.
+n5-l5-v1|あした きょうとへ （　）。|いきます|おきます|ねます|おわります|I'll go to Kyoto tomorrow.
+n5-l5-v2|ミラーさんは きょねん にほんへ （　）。|きました|ねました|おわりました|おきました|Mr Miller came to Japan last year.
+n5-l5-v3|しごとが おわりました。うちへ （　）。|かえります|おきます|はたらきます|やすみます|Work is over. I'll go home.
+n5-l5-v4|こどもは あさ ８じに （　）へ いきます。|がっこう|ゆうびんきょく|ぎんこう|かいぎ|The children go to school at eight in the morning.
+n5-l5-v5|（　）で やさいと パンを かいます。|スーパー|がっこう|えき|ひこうき|I buy vegetables and bread at the supermarket.
+n5-l5-v6|でんしゃで いきます。（　）は あそこです。|えき|スーパー|じてんしゃ|ふね|I'll go by train. The station is over there.
+n5-l5-v7|にほんから アメリカまで （　）で いきます。|ひこうき|じてんしゃ|ちかてつ|タクシー|I'll go from Japan to America by plane.
+n5-l5-v8|（　）で しまへ いきます。うみを みます。|ふね|ちかてつ|じてんしゃ|エレベーター|I'll go to the island by boat. I'll see the sea.
+n5-l5-v9|まいあさ （　）で かいしゃへ いきます。えきは ちかいです。|でんしゃ|ひこうき|ふね|エスカレーター|Every morning I go to work by train. The station is close.
+n5-l5-v10|とうきょうの （　）は ちかを はしります。|ちかてつ|ひこうき|ふね|じてんしゃ|Tokyo's subway runs underground.
+n5-l5-v11|とうきょうから おおさかまで （　）で ２じかん はんです。|しんかんせん|じてんしゃ|ふね|エレベーター|Tokyo to Osaka is two and a half hours by bullet train.
+n5-l5-v12|えきから だいがくまで （　）で いきます。１０ぷんです。|バス|ひこうき|ふね|エレベーター|From the station I go to the university by bus. It takes ten minutes.
+n5-l5-v13|おそく なりました。（　）で かえります。|タクシー|ふね|ひこうき|しんかんせん|It got late. I'll go home by taxi.
+n5-l5-v14|わたしは まいにち （　）で がっこうへ いきます。|じてんしゃ|ひこうき|ふね|しんかんせん|I go to school by bike every day.
+n5-l5-v15|うちから えきまで （　） いきます。５ふんです。|あるいて|ひとりで|いつ|どこ|I walk from home to the station. It's five minutes.
+n5-l5-v16|あの （　）は だれですか。…やまださんです。|ひと|えき|バス|がっこう|Who is that person? – Mr Yamada.
+n5-l5-v17|にちようびに （　）と えいがを みました。|ともだち|えき|スーパー|ひこうき|On Sunday I saw a film with a friend.
+n5-l5-v18|ミラーさんは わたしの ともだちです。（　）は アメリカじんです。|かれ|かのじょ|わたし|これ|Mr Miller is my friend. He's American.
+n5-l5-v19|マリアさんは わたしの ともだちです。（　）は ブラジルじんです。|かのじょ|かれ|わたし|これ|Maria is my friend. She's Brazilian.
+n5-l5-v20|なつやすみに （　）と ほっかいどうへ いきます。ちちと ははと いもうとです。|かぞく|ひこうき|えき|スーパー|In the summer holidays I'll go to Hokkaido with my family: my father, mother and sister.
+n5-l5-v21|ともだちと いきませんでした。（　） いきました。|ひとりで|あるいて|いつ|どこ|I didn't go with a friend. I went alone.
+n5-l5-v22|きょうは ３がつ １０かです。（　）の すいようびは ３がつ ２かでした。|せんしゅう|らいしゅう|らいげつ|らいねん|Today is March 10th. Last week's Wednesday was March 2nd.
+n5-l5-v23|（　）の どようびに きょうとへ いきます。あさってです。|こんしゅう|せんしゅう|せんげつ|きょねん|I'm going to Kyoto this Saturday – the day after tomorrow.
+n5-l5-v24|（　）の げつようびに しけんが あります。|らいしゅう|せんしゅう|きのう|おととい|There's an exam next Monday.
+n5-l5-v25|いまは ５がつです。（　）は ４がつでした。|せんげつ|らいげつ|らいねん|らいしゅう|It's May now. Last month was April.
+n5-l5-v26|（　）は ５がつです。らいげつは ６がつです。|こんげつ|せんげつ|せんしゅう|きょねん|This month is May. Next month is June.
+n5-l5-v27|いまは ５がつです。（　）は ６がつです。|らいげつ|せんげつ|きょねん|せんしゅう|It's May now. Next month is June.
+n5-l5-v28|わたしは （　） にほんへ きました。いま にほんで ２ねんめです。|きょねん|らいねん|らいげつ|らいしゅう|I came to Japan last year. This is my second year here.
+n5-l5-v29|（　）は ２０２６ねんです。|ことし|きょねん|せんげつ|せんしゅう|This year is 2026.
+n5-l5-v30|ことしは ２０２６ねんです。（　）は ２０２７ねんです。|らいねん|きょねん|せんげつ|らいしゅう|This year is 2026. Next year is 2027.
+n5-l5-v31|わたしは １９９９（　）に うまれました。|ねん|かい|えん|さい|I was born in 1999.
+n5-l5-v32|（　）に にほんへ きましたか。…２０２４ねんです。|なんねん|なんさい|なんがい|いくら|What year did you come to Japan? – 2024.
+n5-l5-v33|たんじょうびは ７（　） ７かです。|がつ|ねん|かい|えん|My birthday is July 7th.
+n5-l5-v34|たんじょうびは （　）ですか。…１０がつです。|なんがつ|なんがい|なんさい|いくら|Which month is your birthday? – October.
+n5-l5-v35|１がつ （　）は おしょうがつです。|ついたち|ふつか|とおか|はつか|January 1st is New Year's Day.
+n5-l5-v36|ついたちの つぎの ひは （　）です。|ふつか|みっか|よっか|むいか|The day after the 1st is the 2nd.
+n5-l5-v37|ふつかの つぎの ひは （　）です。|みっか|よっか|むいか|ようか|The day after the 2nd is the 3rd.
+n5-l5-v38|みっかの つぎの ひは （　）です。|よっか|いつか|むいか|ようか|The day after the 3rd is the 4th.
+n5-l5-v39|よっかの つぎの ひは （　）です。|いつか|むいか|みっか|ここのか|The day after the 4th is the 5th.
+n5-l5-v40|いつかの つぎの ひは （　）です。|むいか|なのか|ようか|みっか|The day after the 5th is the 6th.
+n5-l5-v41|むいかの つぎの ひは （　）です。|なのか|ようか|いつか|ここのか|The day after the 6th is the 7th.
+n5-l5-v42|なのかの つぎの ひは （　）です。|ようか|ここのか|むいか|よっか|The day after the 7th is the 8th.
+n5-l5-v43|ようかの つぎの ひは （　）です。|ここのか|とおか|なのか|いつか|The day after the 8th is the 9th.
+n5-l5-v44|ここのかの つぎの ひは （　）です。|とおか|ようか|はつか|なのか|The day after the 9th is the 10th.
+n5-l5-v45|じゅうさんにちの つぎの ひは （　）です。|じゅうよっか|はつか|よっか|とおか|The day after the 13th is the 14th.
+n5-l5-v46|じゅうくにちの つぎの ひは （　）です。|はつか|とおか|ふつか|ようか|The day after the 19th is the 20th.
+n5-l5-v47|にじゅうさんにちの つぎの ひは （　）です。|にじゅうよっか|じゅうよっか|はつか|よっか|The day after the 23rd is the 24th.
+n5-l5-v48|しけんは ６がつ １５（　）です。|にち|がつ|ねん|さい|The exam is on June 15th.
+n5-l5-v49|たんじょうびは （　）ですか。…６がつ １２にちです。|なんにち|なんさい|なんがい|いくら|What date is your birthday? – June 12th.
+n5-l5-v50|（　） にほんへ きましたか。…きょねんの ３がつです。|いつ|どこ|だれ|なん|When did you come to Japan? – March last year.
+n5-l5-v51|きょうは わたしの （　）です。ともだちから プレゼントを もらいました。|たんじょうび|やすみ|しけん|かいぎ|Today is my birthday. I got presents from friends.
+n5-l5-v52|あついですね。…（　）。ことしの なつは あついですね。|そうですね|どう いたしまして|はじめまして|いらっしゃいませ|It's hot, isn't it? – Yes, it is. This summer is hot.
+n5-l5-v53|いろいろ おせわに なりました。（　）。|ありがとう ございました|いらっしゃいませ|はじめまして|どう いたしまして|Thank you for everything you did for me.
+n5-l5-v54|ありがとう ございました。…（　）。|どう いたしまして|いらっしゃいませ|はじめまして|そうですね|Thank you very much. – You're welcome.
+n5-l5-v55|こうしえんへ いく でんしゃは ５（　）です。|ばんせん|がつ|ねん|かい|The train for Koshien leaves from platform 5.
+n5-l5-v56|この でんしゃは とまりません。（　） でんしゃに のって ください。|つぎの|あるいて|ひとりで|いつ|This train doesn't stop there. Please take the next train.
+n5-l5-v57|この でんしゃは （　）です。どの えきにも とまります。|ふつう|きゅうこう|とっきゅう|しんかんせん|This is a local train. It stops at every station.
+n5-l5-v58|（　）は ふつうより はやいです。おおきい えきに とまります。|きゅうこう|ふつう|じてんしゃ|ふね|The express is faster than the local train. It stops at the big stations.
+n5-l5-v59|（　）は いちばん はやい でんしゃです。きっぷが たかいです。|とっきゅう|ふつう|じてんしゃ|バス|The limited express is the fastest train. The tickets are expensive.
+n5-l5-v60|やきゅうを みに （　）へ いきます。|こうしえん|おおさかじょう|びじゅつかん|としょかん|I'm going to Koshien to watch baseball.
+n5-l5-v61|おおさかの おしろの なまえは （　）です。|おおさかじょう|こうしえん|しんおおさか|ペキン|The name of the castle in Osaka is Osaka Castle.

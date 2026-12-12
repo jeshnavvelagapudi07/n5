@@ -1,0 +1,604 @@
+{
+ "lesson": 2,
+ "about": "Original fill-in-the-blank sentences, one per word. choices[answer] is right; shuffle when shown.",
+ "questions": [
+  {
+   "id": "s-n5-l2-v1",
+   "word": "n5-l2-v1",
+   "q": "（　）は なんですか。…それは じしょです。",
+   "choices": [
+    "これ",
+    "あれ",
+    "だれ",
+    "わたし"
+   ],
+   "answer": 0,
+   "en": "What is this? – That's a dictionary."
+  },
+  {
+   "id": "s-n5-l2-v2",
+   "word": "n5-l2-v2",
+   "q": "（　）は なんですか。…これは かぎです。",
+   "choices": [
+    "それ",
+    "これ",
+    "あれ",
+    "だれ"
+   ],
+   "answer": 0,
+   "en": "What is that? – This is a key."
+  },
+  {
+   "id": "s-n5-l2-v3",
+   "word": "n5-l2-v3",
+   "q": "（　）は だれの かばんですか。…あれは さとうさんの かばんです。",
+   "choices": [
+    "あれ",
+    "これ",
+    "それ",
+    "わたし"
+   ],
+   "answer": 0,
+   "en": "Whose bag is that over there? – That's Ms Sato's bag."
+  },
+  {
+   "id": "s-n5-l2-v4",
+   "word": "n5-l2-v4",
+   "q": "その ほんは なんですか。…（　） ほんは にほんごの ほんです。",
+   "choices": [
+    "この",
+    "その",
+    "あの",
+    "これ"
+   ],
+   "answer": 0,
+   "en": "What's that book? – This book is a Japanese book."
+  },
+  {
+   "id": "s-n5-l2-v5",
+   "word": "n5-l2-v5",
+   "q": "この かさは あなたのですか。…はい、（　） かさは わたしのです。",
+   "choices": [
+    "その",
+    "この",
+    "あの",
+    "それ"
+   ],
+   "answer": 0,
+   "en": "Is this umbrella yours? – Yes, that umbrella is mine."
+  },
+  {
+   "id": "s-n5-l2-v6",
+   "word": "n5-l2-v6",
+   "q": "（　） ひとは だれですか。…あの ひとは ミラーさんです。",
+   "choices": [
+    "あの",
+    "この",
+    "その",
+    "あれ"
+   ],
+   "answer": 0,
+   "en": "Who is that person over there? – That's Mr Miller."
+  },
+  {
+   "id": "s-n5-l2-v7",
+   "word": "n5-l2-v7",
+   "q": "これは にほんごの （　）です。",
+   "choices": [
+    "ほん",
+    "いす",
+    "かぎ",
+    "くるま"
+   ],
+   "answer": 0,
+   "en": "This is a Japanese book."
+  },
+  {
+   "id": "s-n5-l2-v8",
+   "word": "n5-l2-v8",
+   "q": "これは にほんごと えいごの （　）です。",
+   "choices": [
+    "じしょ",
+    "いす",
+    "とけい",
+    "くるま"
+   ],
+   "answer": 0,
+   "en": "This is a Japanese–English dictionary."
+  },
+  {
+   "id": "s-n5-l2-v9",
+   "word": "n5-l2-v9",
+   "q": "これは くるまの （　）です。",
+   "choices": [
+    "ざっし",
+    "いす",
+    "かさ",
+    "えんぴつ"
+   ],
+   "answer": 0,
+   "en": "This is a car magazine."
+  },
+  {
+   "id": "s-n5-l2-v10",
+   "word": "n5-l2-v10",
+   "q": "これは きょうの （　）です。",
+   "choices": [
+    "しんぶん",
+    "いす",
+    "かぎ",
+    "かばん"
+   ],
+   "answer": 0,
+   "en": "This is today's newspaper."
+  },
+  {
+   "id": "s-n5-l2-v11",
+   "word": "n5-l2-v11",
+   "q": "これは わたしの にほんごの （　）です。",
+   "choices": [
+    "ノート",
+    "いす",
+    "かぎ",
+    "くるま"
+   ],
+   "answer": 0,
+   "en": "This is my Japanese notebook."
+  },
+  {
+   "id": "s-n5-l2-v12",
+   "word": "n5-l2-v12",
+   "q": "この （　）に ともだちの でんわばんごうを かきます。",
+   "choices": [
+    "てちょう",
+    "いす",
+    "コーヒー",
+    "とけい"
+   ],
+   "answer": 0,
+   "en": "I write my friend's phone number in this pocketbook."
+  },
+  {
+   "id": "s-n5-l2-v13",
+   "word": "n5-l2-v13",
+   "q": "はじめまして。ミラーです。これは わたしの （　）です。どうぞ。",
+   "choices": [
+    "めいし",
+    "くるま",
+    "つくえ",
+    "いす"
+   ],
+   "answer": 0,
+   "en": "How do you do. I'm Miller. This is my business card. Here you are."
+  },
+  {
+   "id": "s-n5-l2-v14",
+   "word": "n5-l2-v14",
+   "q": "これは ぎんこうの （　）です。",
+   "choices": [
+    "カード",
+    "いす",
+    "コーヒー",
+    "えんぴつ"
+   ],
+   "answer": 0,
+   "en": "This is a bank card."
+  },
+  {
+   "id": "s-n5-l2-v15",
+   "word": "n5-l2-v15",
+   "q": "それは ボールペンですか。…いいえ、（　）です。",
+   "choices": [
+    "えんぴつ",
+    "いす",
+    "かさ",
+    "テレビ"
+   ],
+   "answer": 0,
+   "en": "Is that a ballpoint pen? – No, it's a pencil."
+  },
+  {
+   "id": "s-n5-l2-v16",
+   "word": "n5-l2-v16",
+   "q": "これは えんぴつですか。…いいえ、（　）です。",
+   "choices": [
+    "ボールペン",
+    "いす",
+    "くるま",
+    "テレビ"
+   ],
+   "answer": 0,
+   "en": "Is this a pencil? – No, it's a ballpoint pen."
+  },
+  {
+   "id": "s-n5-l2-v17",
+   "word": "n5-l2-v17",
+   "q": "それは ボールペンですか。…いいえ、（　）です。",
+   "choices": [
+    "シャープペンシル",
+    "いす",
+    "コーヒー",
+    "くるま"
+   ],
+   "answer": 0,
+   "en": "Is that a ballpoint pen? – No, it's a mechanical pencil."
+  },
+  {
+   "id": "s-n5-l2-v18",
+   "word": "n5-l2-v18",
+   "q": "これは くるまの （　）です。",
+   "choices": [
+    "かぎ",
+    "いす",
+    "コーヒー",
+    "チョコレート"
+   ],
+   "answer": 0,
+   "en": "This is the car key."
+  },
+  {
+   "id": "s-n5-l2-v19",
+   "word": "n5-l2-v19",
+   "q": "あの （　）は いま ３じです。",
+   "choices": [
+    "とけい",
+    "くるま",
+    "いす",
+    "かさ"
+   ],
+   "answer": 0,
+   "en": "That clock says three o'clock now."
+  },
+  {
+   "id": "s-n5-l2-v20",
+   "word": "n5-l2-v20",
+   "q": "あめですね。（　）を どうぞ。",
+   "choices": [
+    "かさ",
+    "コーヒー",
+    "チョコレート",
+    "めいし"
+   ],
+   "answer": 0,
+   "en": "It's raining. Take an umbrella."
+  },
+  {
+   "id": "s-n5-l2-v21",
+   "word": "n5-l2-v21",
+   "q": "この （　）に ほんと じしょと ノートが あります。",
+   "choices": [
+    "かばん",
+    "えんぴつ",
+    "とけい",
+    "コーヒー"
+   ],
+   "answer": 0,
+   "en": "There are books, a dictionary and a notebook in this bag."
+  },
+  {
+   "id": "s-n5-l2-v22",
+   "word": "n5-l2-v22",
+   "q": "これは えいごの うたの （　）です。",
+   "choices": [
+    "CD",
+    "いす",
+    "くるま",
+    "かぎ"
+   ],
+   "answer": 0,
+   "en": "This is a CD of English songs."
+  },
+  {
+   "id": "s-n5-l2-v23",
+   "word": "n5-l2-v23",
+   "q": "まいばん （　）で ニュースを みます。",
+   "choices": [
+    "テレビ",
+    "いす",
+    "かぎ",
+    "かさ"
+   ],
+   "answer": 0,
+   "en": "I watch the news on TV every evening."
+  },
+  {
+   "id": "s-n5-l2-v24",
+   "word": "n5-l2-v24",
+   "q": "（　）で にほんごの ニュースを ききます。",
+   "choices": [
+    "ラジオ",
+    "いす",
+    "かさ",
+    "えんぴつ"
+   ],
+   "answer": 0,
+   "en": "I listen to the Japanese news on the radio."
+  },
+  {
+   "id": "s-n5-l2-v25",
+   "word": "n5-l2-v25",
+   "q": "この （　）で しゃしんを とります。",
+   "choices": [
+    "カメラ",
+    "いす",
+    "かさ",
+    "ノート"
+   ],
+   "answer": 0,
+   "en": "I take photos with this camera."
+  },
+  {
+   "id": "s-n5-l2-v26",
+   "word": "n5-l2-v26",
+   "q": "この （　）で メールを かきます。",
+   "choices": [
+    "コンピューター",
+    "いす",
+    "かさ",
+    "くつ"
+   ],
+   "answer": 0,
+   "en": "I write emails on this computer."
+  },
+  {
+   "id": "s-n5-l2-v27",
+   "word": "n5-l2-v27",
+   "q": "わたしは （　）で かいしゃへ いきます。",
+   "choices": [
+    "くるま",
+    "いす",
+    "つくえ",
+    "とけい"
+   ],
+   "answer": 0,
+   "en": "I go to the office by car."
+  },
+  {
+   "id": "s-n5-l2-v28",
+   "word": "n5-l2-v28",
+   "q": "（　）の うえに ほんが あります。",
+   "choices": [
+    "つくえ",
+    "コーヒー",
+    "えいご",
+    "なん"
+   ],
+   "answer": 0,
+   "en": "There's a book on the desk."
+  },
+  {
+   "id": "s-n5-l2-v29",
+   "word": "n5-l2-v29",
+   "q": "どうぞ、この （　）に すわって ください。",
+   "choices": [
+    "いす",
+    "かばん",
+    "コーヒー",
+    "とけい"
+   ],
+   "answer": 0,
+   "en": "Please sit on this chair."
+  },
+  {
+   "id": "s-n5-l2-v30",
+   "word": "n5-l2-v30",
+   "q": "これは スイスの （　）です。おいしいですよ。",
+   "choices": [
+    "チョコレート",
+    "いす",
+    "くるま",
+    "かぎ"
+   ],
+   "answer": 0,
+   "en": "This is Swiss chocolate. It's delicious."
+  },
+  {
+   "id": "s-n5-l2-v31",
+   "word": "n5-l2-v31",
+   "q": "まいあさ （　）を のみます。",
+   "choices": [
+    "コーヒー",
+    "いす",
+    "ほん",
+    "かぎ"
+   ],
+   "answer": 0,
+   "en": "I drink coffee every morning."
+  },
+  {
+   "id": "s-n5-l2-v32",
+   "word": "n5-l2-v32",
+   "q": "これは にほんの （　）です。どうぞ。…ありがとう ございます。",
+   "choices": [
+    "おみやげ",
+    "くるま",
+    "つくえ",
+    "えいご"
+   ],
+   "answer": 0,
+   "en": "This is a souvenir from Japan. Here you are. – Thank you."
+  },
+  {
+   "id": "s-n5-l2-v33",
+   "word": "n5-l2-v33",
+   "q": "ワットさんは （　）の せんせいです。イギリスじんです。",
+   "choices": [
+    "えいご",
+    "びょういん",
+    "いす",
+    "かばん"
+   ],
+   "answer": 0,
+   "en": "Mr Watt is an English teacher. He's British."
+  },
+  {
+   "id": "s-n5-l2-v34",
+   "word": "n5-l2-v34",
+   "q": "マリアさんは （　）を べんきょうします。にほんの ことばです。",
+   "choices": [
+    "にほんご",
+    "いす",
+    "くるま",
+    "とけい"
+   ],
+   "answer": 0,
+   "en": "Maria studies Japanese. It's the language of Japan."
+  },
+  {
+   "id": "s-n5-l2-v35",
+   "word": "n5-l2-v35",
+   "q": "ドイツじんは ドイツ（　）を はなします。",
+   "choices": [
+    "ご",
+    "じん",
+    "さん",
+    "さい"
+   ],
+   "answer": 0,
+   "en": "Germans speak German."
+  },
+  {
+   "id": "s-n5-l2-v36",
+   "word": "n5-l2-v36",
+   "q": "これは （　）ですか。…ほんです。",
+   "choices": [
+    "なん",
+    "だれ",
+    "なんさい",
+    "あなた"
+   ],
+   "answer": 0,
+   "en": "What is this? – It's a book."
+  },
+  {
+   "id": "s-n5-l2-v37",
+   "word": "n5-l2-v37",
+   "q": "これは ボールペンですか。…はい、（　）です。",
+   "choices": [
+    "そう",
+    "なん",
+    "だれ",
+    "あなた"
+   ],
+   "answer": 0,
+   "en": "Is this a ballpoint pen? – Yes, it is."
+  },
+  {
+   "id": "s-n5-l2-v38",
+   "word": "n5-l2-v38",
+   "q": "（　）、これは にほんごで なんですか。",
+   "choices": [
+    "あのう",
+    "そうですか",
+    "ありがとう",
+    "ちがいます"
+   ],
+   "answer": 0,
+   "en": "Um, what is this in Japanese?"
+  },
+  {
+   "id": "s-n5-l2-v39",
+   "word": "n5-l2-v39",
+   "q": "この とけいは １まんえんです。…（　）、１まんえんですか。たかいですね。",
+   "choices": [
+    "えっ",
+    "はい",
+    "どうぞ",
+    "ありがとう"
+   ],
+   "answer": 0,
+   "en": "This watch is 10,000 yen. – What, 10,000 yen? That's expensive."
+  },
+  {
+   "id": "s-n5-l2-v40",
+   "word": "n5-l2-v40",
+   "q": "これ、おみやげです。（　）。…ありがとう ございます。",
+   "choices": [
+    "どうぞ",
+    "ちがいます",
+    "そうですか",
+    "あのう"
+   ],
+   "answer": 0,
+   "en": "This is a present for you. Here you are. – Thank you."
+  },
+  {
+   "id": "s-n5-l2-v41",
+   "word": "n5-l2-v41",
+   "q": "これ、おみやげです。どうぞ。…（　）。",
+   "choices": [
+    "ありがとう ございます",
+    "どうぞ",
+    "ちがいます",
+    "はじめまして"
+   ],
+   "answer": 0,
+   "en": "This is a present for you. Here you are. – Thank you."
+  },
+  {
+   "id": "s-n5-l2-v42",
+   "word": "n5-l2-v42",
+   "q": "これは スイスの とけいです。…（　）。いい とけいですね。",
+   "choices": [
+    "そうですか",
+    "ちがいます",
+    "はじめまして",
+    "どうぞ"
+   ],
+   "answer": 0,
+   "en": "This is a Swiss watch. – I see. It's a nice watch."
+  },
+  {
+   "id": "s-n5-l2-v43",
+   "word": "n5-l2-v43",
+   "q": "これは あなたの かさですか。…いいえ、（　）。",
+   "choices": [
+    "ちがいます",
+    "そうです",
+    "ありがとう",
+    "どうぞ"
+   ],
+   "answer": 0,
+   "en": "Is this your umbrella? – No, it isn't."
+  },
+  {
+   "id": "s-n5-l2-v44",
+   "word": "n5-l2-v44",
+   "q": "（　）、これは わたしの かぎです。ありがとう ございます。",
+   "choices": [
+    "あ",
+    "いいえ",
+    "ちがいます",
+    "はじめまして"
+   ],
+   "answer": 0,
+   "en": "Oh, this is my key. Thank you."
+  },
+  {
+   "id": "s-n5-l2-v45",
+   "word": "n5-l2-v45",
+   "q": "きょうから となりの へやに すみます。サントスです。（　）。",
+   "choices": [
+    "これから おせわに なります",
+    "どう いたしまして",
+    "ちがいます",
+    "そうですか"
+   ],
+   "answer": 0,
+   "en": "I'm moving in next door from today. I'm Santos. I hope we'll get on well."
+  },
+  {
+   "id": "s-n5-l2-v46",
+   "word": "n5-l2-v46",
+   "q": "どうぞ よろしく おねがいします。…（　）。",
+   "choices": [
+    "こちらこそ よろしく おねがいします",
+    "どう いたしまして",
+    "ちがいます",
+    "いらっしゃいませ"
+   ],
+   "answer": 0,
+   "en": "Pleased to meet you. – Pleased to meet you too."
+  }
+ ]
+}

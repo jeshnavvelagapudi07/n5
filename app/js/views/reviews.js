@@ -37,6 +37,7 @@ async function session(root) {
   const needLessons = new Set(keys.filter((k) => k[0] === "v" || k[0] === "g").map((k) => Number(/-l(\d+)-/.exec(k)[1])));
   const [pool, ks] = await Promise.all([D.vocabRange(1, 25), D.kanji()]);
   const testsByLesson = Object.fromEntries(await Promise.all([...needLessons].map(async (n) => [n, await D.tests(n)])));
+  const sents = Object.assign({}, ...(await Promise.all([...needLessons].map((n) => D.sentences(n)))));
   const kanjiPool = pool.filter((w) => hasKanji(w.kanji));
   const qs = [];
   for (const key of keys) {
@@ -46,9 +47,10 @@ async function session(root) {
       const w = pool.find((x) => x.id === id);
       if (!w) continue;
       const kinds = ["meaning", "reverse"];
+      if (sents[w.id]) kinds.push("sentence", "sentence");
       if (!kanaOnly() && hasKanji(w.kanji) && !/[～〜…－]/.test(w.kanji)) kinds.push("reading");
       const k = pick(kinds, r);
-      q = k === "meaning" ? G.meaningQ(w, pool, r) : k === "reverse" ? G.reverseQ(w, pool, r) : G.readingQ(w, kanjiPool, r);
+      q = k === "meaning" ? G.meaningQ(w, pool, r) : k === "reverse" ? G.reverseQ(w, pool, r) : k === "sentence" ? G.sentenceQ(sents[w.id], w, r) : G.readingQ(w, kanjiPool, r);
       q.ref = { ...q.ref, part: w.part };
     } else if (key[0] === "n") {
       q = reviewQ(id, r);

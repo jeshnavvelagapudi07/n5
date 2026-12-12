@@ -8,6 +8,7 @@ import { kanaOnly, forQuestion, T } from "./kana.js";
 
 export const TYPE_LABELS = {
   meaning: "Word → meaning",
+  sentence: "Word in a sentence",
   "kana-read": "Read the character",
   "kana-write": "Pick the character",
   "kana-listen": "Listening",
@@ -255,14 +256,31 @@ export function generatedFor(words, allWords, kanjiSet, kanjiList, r, n = 10) {
 }
 
 /** Quiz for one vocabulary part: each word once, mixing directions. Kana only — kanji have their own tests. */
-export function vocabPartQuiz(words, pool, r) {
-  return shuffle(words, r).map((w, i) => (i % 2 ? reverseQ(w, pool, r) : meaningQ(w, pool, r)));
+/** Fill-in-the-blank sentence question for a word (data/n5/sentences). */
+export function sentenceQ(s, w, r) {
+  const right = s.choices[s.answer];
+  const choices = shuffle(s.choices, r);
+  return { id: s.id, section: "vocab", type: "sentence", label: "Which word fits in （　）?", prompt: s.q, choices, answer: choices.indexOf(right),
+    full: s.q.replace("（　）", `【${right}】`), why: s.en, ref: ref(w) };
 }
 
-/** Vocabulary questions for a lesson test: meaning and reverse, no kanji. */
-export function lessonVocabQs(words, pool, r, n = 10) {
+/** A part's quiz: one question per word. Mostly sentences (when written), plus meaning ↔ word. */
+export function vocabPartQuiz(words, pool, r, sentences = {}) {
+  let k = 0;
+  return shuffle(words, r).map((w, i) => {
+    if (sentences[w.id] && i % 3 !== 2) return sentenceQ(sentences[w.id], w, r);
+    return k++ % 2 ? reverseQ(w, pool, r) : meaningQ(w, pool, r);
+  });
+}
+
+/** Vocabulary questions for a lesson test: mostly sentences, some meaning ↔ word. No kanji. */
+export function lessonVocabQs(words, pool, r, n = 10, sentences = {}) {
   const ws = sample(words.filter((w) => w.type !== "name"), n, r);
-  return ws.map((w, i) => (i % 2 ? reverseQ(w, pool, r) : meaningQ(w, pool, r)));
+  const withS = ws.filter((w) => sentences[w.id]);
+  const nS = Math.min(withS.length, Math.round(n * 0.6));
+  const sIds = new Set(withS.slice(0, nS).map((w) => w.id));
+  let k = 0;
+  return ws.map((w) => (sIds.has(w.id) ? sentenceQ(sentences[w.id], w, r) : k++ % 2 ? reverseQ(w, pool, r) : meaningQ(w, pool, r)));
 }
 
 /** Kanji learned up to and including a lesson. */

@@ -1,0 +1,487 @@
+{
+ "lesson": 1,
+ "about": "Original fill-in-the-blank sentences, one per word. choices[answer] is right; shuffle when shown.",
+ "questions": [
+  {
+   "id": "s-n5-l1-v1",
+   "word": "n5-l1-v1",
+   "q": "はじめまして。（　）は たなかです。どうぞ よろしく。",
+   "choices": [
+    "わたし",
+    "だれ",
+    "なんさい",
+    "いいえ"
+   ],
+   "answer": 0,
+   "en": "Nice to meet you. I'm Tanaka. Pleased to meet you."
+  },
+  {
+   "id": "s-n5-l1-v2",
+   "word": "n5-l1-v2",
+   "q": "（　）は がくせいですか。…はい、がくせいです。",
+   "choices": [
+    "あなた",
+    "だれ",
+    "なんさい",
+    "いいえ"
+   ],
+   "answer": 0,
+   "en": "Are you a student? – Yes, I am."
+  },
+  {
+   "id": "s-n5-l1-v3",
+   "word": "n5-l1-v3",
+   "q": "（　）は だれですか。…ミラーさんです。",
+   "choices": [
+    "あの ひと",
+    "わたし",
+    "なんさい",
+    "いいえ"
+   ],
+   "answer": 0,
+   "en": "Who is that person? – It's Mr Miller."
+  },
+  {
+   "id": "s-n5-l1-v4",
+   "word": "n5-l1-v4",
+   "q": "あの ひとは ミラー（　）です。",
+   "choices": [
+    "さん",
+    "じん",
+    "さい",
+    "ご"
+   ],
+   "answer": 0,
+   "en": "That person is Mr Miller."
+  },
+  {
+   "id": "s-n5-l1-v5",
+   "word": "n5-l1-v5",
+   "q": "テレサ（　）は ９さいです。",
+   "choices": [
+    "ちゃん",
+    "じん",
+    "ご",
+    "えん"
+   ],
+   "answer": 0,
+   "en": "Teresa is nine years old."
+  },
+  {
+   "id": "s-n5-l1-v6",
+   "word": "n5-l1-v6",
+   "q": "ミラーさんは アメリカ（　）です。",
+   "choices": [
+    "じん",
+    "ご",
+    "さい",
+    "えん"
+   ],
+   "answer": 0,
+   "en": "Mr Miller is American."
+  },
+  {
+   "id": "s-n5-l1-v7",
+   "word": "n5-l1-v7",
+   "q": "ワットさんは さくらだいがくの えいごの （　）です。",
+   "choices": [
+    "せんせい",
+    "びょういん",
+    "なんさい",
+    "にほん"
+   ],
+   "answer": 0,
+   "en": "Mr Watt is an English teacher at Sakura University."
+  },
+  {
+   "id": "s-n5-l1-v8",
+   "word": "n5-l1-v8",
+   "q": "マリアさんは にほんごの （　）です。がくせいじゃ ありません。",
+   "choices": [
+    "きょうし",
+    "がくせい",
+    "びょういん",
+    "だいがく"
+   ],
+   "answer": 0,
+   "en": "Maria is a Japanese teacher. She isn't a student."
+  },
+  {
+   "id": "s-n5-l1-v9",
+   "word": "n5-l1-v9",
+   "q": "わたしは さくらだいがくの （　）です。",
+   "choices": [
+    "がくせい",
+    "びょういん",
+    "アメリカ",
+    "なんさい"
+   ],
+   "answer": 0,
+   "en": "I'm a student at Sakura University."
+  },
+  {
+   "id": "s-n5-l1-v10",
+   "word": "n5-l1-v10",
+   "q": "ミラーさんは パワーでんきの （　）です。",
+   "choices": [
+    "かいしゃいん",
+    "だいがく",
+    "びょういん",
+    "にほん"
+   ],
+   "answer": 0,
+   "en": "Mr Miller is an employee of Power Electric."
+  },
+  {
+   "id": "s-n5-l1-v11",
+   "word": "n5-l1-v11",
+   "q": "サントスさんは ブラジルエアーの （　）です。",
+   "choices": [
+    "しゃいん",
+    "だいがく",
+    "ちゅうごく",
+    "なんさい"
+   ],
+   "answer": 0,
+   "en": "Mr Santos is an employee of Brazil Air."
+  },
+  {
+   "id": "s-n5-l1-v12",
+   "word": "n5-l1-v12",
+   "q": "あの ひとは さくらぎんこうの （　）です。",
+   "choices": [
+    "ぎんこういん",
+    "だいがく",
+    "びょういん",
+    "がくせい"
+   ],
+   "answer": 0,
+   "en": "That person works for Sakura Bank."
+  },
+  {
+   "id": "s-n5-l1-v13",
+   "word": "n5-l1-v13",
+   "q": "ワンさんは こうべびょういんの （　）です。",
+   "choices": [
+    "いしゃ",
+    "がくせい",
+    "だいがく",
+    "アメリカ"
+   ],
+   "answer": 0,
+   "en": "Mr Wang is a doctor at Kobe Hospital."
+  },
+  {
+   "id": "s-n5-l1-v14",
+   "word": "n5-l1-v14",
+   "q": "カリナさんは ふじだいがくの （　）です。",
+   "choices": [
+    "けんきゅうしゃ",
+    "びょういん",
+    "にほんご",
+    "なんさい"
+   ],
+   "answer": 0,
+   "en": "Karina is a researcher at Fuji University."
+  },
+  {
+   "id": "s-n5-l1-v15",
+   "word": "n5-l1-v15",
+   "q": "わたしは ふじ（　）の がくせいです。",
+   "choices": [
+    "だいがく",
+    "びょういん",
+    "じん",
+    "さい"
+   ],
+   "answer": 0,
+   "en": "I'm a student at Fuji University."
+  },
+  {
+   "id": "s-n5-l1-v16",
+   "word": "n5-l1-v16",
+   "q": "ワンさんは こうべ（　）の いしゃです。",
+   "choices": [
+    "びょういん",
+    "じん",
+    "ちゃん",
+    "ご"
+   ],
+   "answer": 0,
+   "en": "Mr Wang is a doctor at Kobe Hospital."
+  },
+  {
+   "id": "s-n5-l1-v17",
+   "word": "n5-l1-v17",
+   "q": "あの ひとは （　）ですか。…きむらさんです。",
+   "choices": [
+    "だれ",
+    "なんさい",
+    "わたし",
+    "いいえ"
+   ],
+   "answer": 0,
+   "en": "Who is that person? – It's Ms Kimura."
+  },
+  {
+   "id": "s-n5-l1-v18",
+   "word": "n5-l1-v18",
+   "q": "わたしは にじゅう（　）です。",
+   "choices": [
+    "さい",
+    "じん",
+    "さん",
+    "ご"
+   ],
+   "answer": 0,
+   "en": "I'm twenty years old."
+  },
+  {
+   "id": "s-n5-l1-v19",
+   "word": "n5-l1-v19",
+   "q": "テレサちゃんは （　）ですか。…９さいです。",
+   "choices": [
+    "なんさい",
+    "だれ",
+    "あなた",
+    "いいえ"
+   ],
+   "answer": 0,
+   "en": "How old is Teresa? – She's nine."
+  },
+  {
+   "id": "s-n5-l1-v20",
+   "word": "n5-l1-v20",
+   "q": "あなたは がくせいですか。…（　）、がくせいです。",
+   "choices": [
+    "はい",
+    "いいえ",
+    "はじめまして",
+    "しつれいですが"
+   ],
+   "answer": 0,
+   "en": "Are you a student? – Yes, I am."
+  },
+  {
+   "id": "s-n5-l1-v21",
+   "word": "n5-l1-v21",
+   "q": "ミラーさんは がくせいですか。…（　）、がくせいじゃ ありません。",
+   "choices": [
+    "いいえ",
+    "はい",
+    "はじめまして",
+    "おなまえは"
+   ],
+   "answer": 0,
+   "en": "Is Mr Miller a student? – No, he isn't."
+  },
+  {
+   "id": "s-n5-l1-v22",
+   "word": "n5-l1-v22",
+   "q": "（　）。マイク・ミラーです。アメリカから きました。",
+   "choices": [
+    "はじめまして",
+    "いいえ",
+    "おなまえは",
+    "しつれいですが"
+   ],
+   "answer": 0,
+   "en": "How do you do. I'm Mike Miller. I'm from America."
+  },
+  {
+   "id": "s-n5-l1-v23",
+   "word": "n5-l1-v23",
+   "q": "わたしは アメリカ（　）。",
+   "choices": [
+    "から きました",
+    "さいです",
+    "ちゃんです",
+    "ごです"
+   ],
+   "answer": 0,
+   "en": "I'm from America."
+  },
+  {
+   "id": "s-n5-l1-v24",
+   "word": "n5-l1-v24",
+   "q": "はじめまして。サントスです。どうぞ （　）。",
+   "choices": [
+    "よろしく おねがいします",
+    "しつれいですが",
+    "おなまえは",
+    "いいえ"
+   ],
+   "answer": 0,
+   "en": "How do you do. I'm Santos. Pleased to meet you."
+  },
+  {
+   "id": "s-n5-l1-v25",
+   "word": "n5-l1-v25",
+   "q": "（　）、おなまえは？…イーです。",
+   "choices": [
+    "しつれいですが",
+    "はい",
+    "いいえ",
+    "よろしく おねがいします"
+   ],
+   "answer": 0,
+   "en": "Excuse me, but what's your name? – It's Lee."
+  },
+  {
+   "id": "s-n5-l1-v26",
+   "word": "n5-l1-v26",
+   "q": "しつれいですが、（　）？…マリア・サントスです。",
+   "choices": [
+    "おなまえは",
+    "なんさいですか",
+    "だれですか",
+    "がくせいですか"
+   ],
+   "answer": 0,
+   "en": "Excuse me, but what's your name? – Maria Santos."
+  },
+  {
+   "id": "s-n5-l1-v27",
+   "word": "n5-l1-v27",
+   "q": "ミラーさん、（　）。…はじめまして。やまだです。",
+   "choices": [
+    "こちらは やまださんです",
+    "はじめまして",
+    "しつれいですが",
+    "おなまえは"
+   ],
+   "answer": 0,
+   "en": "Mr Miller, this is Mr Yamada. – How do you do. I'm Yamada."
+  },
+  {
+   "id": "s-n5-l1-v28",
+   "word": "n5-l1-v28",
+   "q": "ミラーさんは （　）じんです。ニューヨークから きました。",
+   "choices": [
+    "アメリカ",
+    "タイ",
+    "ドイツ",
+    "インド"
+   ],
+   "answer": 0,
+   "en": "Mr Miller is American. He's from New York."
+  },
+  {
+   "id": "s-n5-l1-v29",
+   "word": "n5-l1-v29",
+   "q": "ワットさんは （　）じんです。ロンドンから きました。",
+   "choices": [
+    "イギリス",
+    "ブラジル",
+    "タイ",
+    "インド"
+   ],
+   "answer": 0,
+   "en": "Mr Watt is British. He's from London."
+  },
+  {
+   "id": "s-n5-l1-v30",
+   "word": "n5-l1-v30",
+   "q": "ラオさんは （　）じんです。ムンバイから きました。",
+   "choices": [
+    "インド",
+    "アメリカ",
+    "ドイツ",
+    "ブラジル"
+   ],
+   "answer": 0,
+   "en": "Mr Rao is Indian. He's from Mumbai."
+  },
+  {
+   "id": "s-n5-l1-v31",
+   "word": "n5-l1-v31",
+   "q": "スハルトさんは （　）じんです。ジャカルタから きました。",
+   "choices": [
+    "インドネシア",
+    "イギリス",
+    "ドイツ",
+    "ブラジル"
+   ],
+   "answer": 0,
+   "en": "Mr Suharto is Indonesian. He's from Jakarta."
+  },
+  {
+   "id": "s-n5-l1-v32",
+   "word": "n5-l1-v32",
+   "q": "イーさんは （　）じんです。ソウルから きました。",
+   "choices": [
+    "かんこく",
+    "アメリカ",
+    "インド",
+    "ドイツ"
+   ],
+   "answer": 0,
+   "en": "Ms Lee is Korean. She's from Seoul."
+  },
+  {
+   "id": "s-n5-l1-v33",
+   "word": "n5-l1-v33",
+   "q": "ポンさんは バンコクから きました。（　）じんです。",
+   "choices": [
+    "タイ",
+    "イギリス",
+    "ドイツ",
+    "ブラジル"
+   ],
+   "answer": 0,
+   "en": "Pon is from Bangkok. He's Thai."
+  },
+  {
+   "id": "s-n5-l1-v34",
+   "word": "n5-l1-v34",
+   "q": "ワンさんは ペキンから きました。（　）じんです。",
+   "choices": [
+    "ちゅうごく",
+    "アメリカ",
+    "ドイツ",
+    "イギリス"
+   ],
+   "answer": 0,
+   "en": "Mr Wang is from Beijing. He's Chinese."
+  },
+  {
+   "id": "s-n5-l1-v35",
+   "word": "n5-l1-v35",
+   "q": "シュミットさんは ベルリンから きました。（　）じんです。",
+   "choices": [
+    "ドイツ",
+    "タイ",
+    "かんこく",
+    "インド"
+   ],
+   "answer": 0,
+   "en": "Mr Schmidt is from Berlin. He's German."
+  },
+  {
+   "id": "s-n5-l1-v36",
+   "word": "n5-l1-v36",
+   "q": "やまださんは とうきょうから きました。（　）じんです。",
+   "choices": [
+    "にほん",
+    "アメリカ",
+    "ドイツ",
+    "タイ"
+   ],
+   "answer": 0,
+   "en": "Mr Yamada is from Tokyo. He's Japanese."
+  },
+  {
+   "id": "s-n5-l1-v37",
+   "word": "n5-l1-v37",
+   "q": "サントスさんは サンパウロから きました。（　）じんです。",
+   "choices": [
+    "ブラジル",
+    "かんこく",
+    "タイ",
+    "イギリス"
+   ],
+   "answer": 0,
+   "en": "Mr Santos is from São Paulo. He's Brazilian."
+  }
+ ]
+}

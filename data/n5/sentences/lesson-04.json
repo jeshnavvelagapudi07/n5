@@ -1,0 +1,734 @@
+{
+ "lesson": 4,
+ "about": "Original fill-in-the-blank sentences, one per word. choices[answer] is right; shuffle when shown.",
+ "questions": [
+  {
+   "id": "s-n5-l4-v1",
+   "word": "n5-l4-v1",
+   "q": "まいあさ ６じに （　）。",
+   "choices": [
+    "おきます",
+    "ねます",
+    "おわります",
+    "やすみます"
+   ],
+   "answer": 0,
+   "en": "I get up at six every morning."
+  },
+  {
+   "id": "s-n5-l4-v2",
+   "word": "n5-l4-v2",
+   "q": "まいばん １１じに （　）。",
+   "choices": [
+    "ねます",
+    "おきます",
+    "はたらきます",
+    "べんきょうします"
+   ],
+   "answer": 0,
+   "en": "I go to bed at eleven every night."
+  },
+  {
+   "id": "s-n5-l4-v3",
+   "word": "n5-l4-v3",
+   "q": "ちちは ぎんこうで （　）。",
+   "choices": [
+    "はたらきます",
+    "ねます",
+    "おきます",
+    "おわります"
+   ],
+   "answer": 0,
+   "en": "My father works at a bank."
+  },
+  {
+   "id": "s-n5-l4-v4",
+   "word": "n5-l4-v4",
+   "q": "きのうは びょうきでした。かいしゃを （　）。",
+   "choices": [
+    "やすみました",
+    "はたらきました",
+    "おわりました",
+    "べんきょうしました"
+   ],
+   "answer": 0,
+   "en": "I was ill yesterday. I took the day off work."
+  },
+  {
+   "id": "s-n5-l4-v5",
+   "word": "n5-l4-v5",
+   "q": "まいばん としょかんで にほんごを （　）。",
+   "choices": [
+    "べんきょうします",
+    "ねます",
+    "おわります",
+    "おきます"
+   ],
+   "answer": 0,
+   "en": "I study Japanese at the library every evening."
+  },
+  {
+   "id": "s-n5-l4-v6",
+   "word": "n5-l4-v6",
+   "q": "しごとは ５じに （　）。",
+   "choices": [
+    "おわります",
+    "ねます",
+    "べんきょうします",
+    "はたらきます"
+   ],
+   "answer": 0,
+   "en": "Work ends at five."
+  },
+  {
+   "id": "s-n5-l4-v7",
+   "word": "n5-l4-v7",
+   "q": "（　）で ネクタイと くつを かいました。",
+   "choices": [
+    "デパート",
+    "ゆうびんきょく",
+    "びじゅつかん",
+    "としょかん"
+   ],
+   "answer": 0,
+   "en": "I bought a tie and shoes at the department store."
+  },
+  {
+   "id": "s-n5-l4-v8",
+   "word": "n5-l4-v8",
+   "q": "（　）は ９じから ３じまでです。おかねを だします。",
+   "choices": [
+    "ぎんこう",
+    "びじゅつかん",
+    "としょかん",
+    "デパート"
+   ],
+   "answer": 0,
+   "en": "The bank is open from nine to three. I take out money."
+  },
+  {
+   "id": "s-n5-l4-v9",
+   "word": "n5-l4-v9",
+   "q": "（　）で きってを かいます。",
+   "choices": [
+    "ゆうびんきょく",
+    "びじゅつかん",
+    "ぎんこう",
+    "としょかん"
+   ],
+   "answer": 0,
+   "en": "I buy stamps at the post office."
+  },
+  {
+   "id": "s-n5-l4-v10",
+   "word": "n5-l4-v10",
+   "q": "（　）で ほんを よみます。しずかです。",
+   "choices": [
+    "としょかん",
+    "ゆうびんきょく",
+    "ぎんこう",
+    "デパート"
+   ],
+   "answer": 0,
+   "en": "I read books in the library. It's quiet."
+  },
+  {
+   "id": "s-n5-l4-v11",
+   "word": "n5-l4-v11",
+   "q": "にちようびに （　）で えを みました。",
+   "choices": [
+    "びじゅつかん",
+    "ゆうびんきょく",
+    "ぎんこう",
+    "うけつけ"
+   ],
+   "answer": 0,
+   "en": "On Sunday I looked at paintings at the art museum."
+  },
+  {
+   "id": "s-n5-l4-v12",
+   "word": "n5-l4-v12",
+   "q": "（　） なんじですか。…４じはんです。",
+   "choices": [
+    "いま",
+    "あした",
+    "きのう",
+    "まいにち"
+   ],
+   "answer": 0,
+   "en": "What time is it now? – Half past four."
+  },
+  {
+   "id": "s-n5-l4-v13",
+   "word": "n5-l4-v13",
+   "q": "ひるやすみは １２（　）からです。",
+   "choices": [
+    "じ",
+    "えん",
+    "さい",
+    "かい"
+   ],
+   "answer": 0,
+   "en": "Lunch break is from twelve o'clock."
+  },
+  {
+   "id": "s-n5-l4-v14",
+   "word": "n5-l4-v14",
+   "q": "いま ９じ １０（　）です。",
+   "choices": [
+    "ぷん",
+    "えん",
+    "さい",
+    "じん"
+   ],
+   "answer": 0,
+   "en": "It's ten past nine now."
+  },
+  {
+   "id": "s-n5-l4-v15",
+   "word": "n5-l4-v15",
+   "q": "まいあさ ６じ（　）に おきます。",
+   "choices": [
+    "はん",
+    "まん",
+    "せん",
+    "ひゃく"
+   ],
+   "answer": 0,
+   "en": "I get up at half past six every morning."
+  },
+  {
+   "id": "s-n5-l4-v16",
+   "word": "n5-l4-v16",
+   "q": "ニューヨークは いま （　）ですか。…ごぜん ７じです。",
+   "choices": [
+    "なんじ",
+    "なんがい",
+    "なんさい",
+    "いくら"
+   ],
+   "answer": 0,
+   "en": "What time is it in New York now? – 7 a.m."
+  },
+  {
+   "id": "s-n5-l4-v17",
+   "word": "n5-l4-v17",
+   "q": "いま ４じ （　）ですか。…４じ ２０ぷんです。",
+   "choices": [
+    "なんぷん",
+    "なんさい",
+    "なんがい",
+    "いくら"
+   ],
+   "answer": 0,
+   "en": "How many minutes past four is it? – Twenty past four."
+  },
+  {
+   "id": "s-n5-l4-v18",
+   "word": "n5-l4-v18",
+   "q": "ぎんこうは （　）９じから ごご ３じまでです。",
+   "choices": [
+    "ごぜん",
+    "ばん",
+    "こんばん",
+    "けさ"
+   ],
+   "answer": 0,
+   "en": "The bank is open from 9 a.m. to 3 p.m."
+  },
+  {
+   "id": "s-n5-l4-v19",
+   "word": "n5-l4-v19",
+   "q": "ごぜん ９じから （　）５じまで はたらきます。",
+   "choices": [
+    "ごご",
+    "ごぜん",
+    "あさ",
+    "けさ"
+   ],
+   "answer": 0,
+   "en": "I work from 9 a.m. to 5 p.m."
+  },
+  {
+   "id": "s-n5-l4-v20",
+   "word": "n5-l4-v20",
+   "q": "（　） ６じに おきます。",
+   "choices": [
+    "あさ",
+    "ばん",
+    "ひるやすみ",
+    "こんばん"
+   ],
+   "answer": 0,
+   "en": "I get up at six in the morning."
+  },
+  {
+   "id": "s-n5-l4-v21",
+   "word": "n5-l4-v21",
+   "q": "（　）は しょくどうで ごはんを たべます。",
+   "choices": [
+    "ひる",
+    "けさ",
+    "おととい",
+    "まいばん"
+   ],
+   "answer": 0,
+   "en": "At noon I eat in the cafeteria."
+  },
+  {
+   "id": "s-n5-l4-v22",
+   "word": "n5-l4-v22",
+   "q": "（　） １１じに ねます。",
+   "choices": [
+    "ばん",
+    "あさ",
+    "ごぜん",
+    "けさ"
+   ],
+   "answer": 0,
+   "en": "I go to bed at eleven at night."
+  },
+  {
+   "id": "s-n5-l4-v23",
+   "word": "n5-l4-v23",
+   "q": "きょうは すいようびです。（　）は げつようびでした。",
+   "choices": [
+    "おととい",
+    "きのう",
+    "あした",
+    "あさって"
+   ],
+   "answer": 0,
+   "en": "Today is Wednesday. The day before yesterday was Monday."
+  },
+  {
+   "id": "s-n5-l4-v24",
+   "word": "n5-l4-v24",
+   "q": "きょうは すいようびです。（　）は かようびでした。",
+   "choices": [
+    "きのう",
+    "おととい",
+    "あした",
+    "あさって"
+   ],
+   "answer": 0,
+   "en": "Today is Wednesday. Yesterday was Tuesday."
+  },
+  {
+   "id": "s-n5-l4-v25",
+   "word": "n5-l4-v25",
+   "q": "（　）は なんようびですか。…きんようびです。あしたは どようびですね。",
+   "choices": [
+    "きょう",
+    "きのう",
+    "おととい",
+    "あさって"
+   ],
+   "answer": 0,
+   "en": "What day is it today? – Friday. Tomorrow is Saturday, isn't it?"
+  },
+  {
+   "id": "s-n5-l4-v26",
+   "word": "n5-l4-v26",
+   "q": "きょうは きんようびです。（　）は どようびです。",
+   "choices": [
+    "あした",
+    "きのう",
+    "おととい",
+    "あさって"
+   ],
+   "answer": 0,
+   "en": "Today is Friday. Tomorrow is Saturday."
+  },
+  {
+   "id": "s-n5-l4-v27",
+   "word": "n5-l4-v27",
+   "q": "きょうは きんようびです。（　）は にちようびです。",
+   "choices": [
+    "あさって",
+    "あした",
+    "きのう",
+    "おととい"
+   ],
+   "answer": 0,
+   "en": "Today is Friday. The day after tomorrow is Sunday."
+  },
+  {
+   "id": "s-n5-l4-v28",
+   "word": "n5-l4-v28",
+   "q": "（　） ７じに おきました。いまは １０じです。",
+   "choices": [
+    "けさ",
+    "こんばん",
+    "あした",
+    "あさって"
+   ],
+   "answer": 0,
+   "en": "I got up at seven this morning. Now it's ten."
+  },
+  {
+   "id": "s-n5-l4-v29",
+   "word": "n5-l4-v29",
+   "q": "（　） ８じから テレビを みます。",
+   "choices": [
+    "こんばん",
+    "けさ",
+    "きのう",
+    "おととい"
+   ],
+   "answer": 0,
+   "en": "I'll watch TV from eight tonight."
+  },
+  {
+   "id": "s-n5-l4-v30",
+   "word": "n5-l4-v30",
+   "q": "あしたは （　）です。しごとが ありません。",
+   "choices": [
+    "やすみ",
+    "しけん",
+    "かいぎ",
+    "ばんごう"
+   ],
+   "answer": 0,
+   "en": "Tomorrow is a day off. There's no work."
+  },
+  {
+   "id": "s-n5-l4-v31",
+   "word": "n5-l4-v31",
+   "q": "（　）は １２じから １じまでです。",
+   "choices": [
+    "ひるやすみ",
+    "けさ",
+    "ばんごう",
+    "しけん"
+   ],
+   "answer": 0,
+   "en": "Lunch break is from twelve to one."
+  },
+  {
+   "id": "s-n5-l4-v32",
+   "word": "n5-l4-v32",
+   "q": "あしたは にほんごの （　）です。きょう べんきょうします。",
+   "choices": [
+    "しけん",
+    "やすみ",
+    "ひるやすみ",
+    "ばんごう"
+   ],
+   "answer": 0,
+   "en": "Tomorrow is the Japanese exam. I'll study today."
+  },
+  {
+   "id": "s-n5-l4-v33",
+   "word": "n5-l4-v33",
+   "q": "２じから かいぎしつで （　）が あります。",
+   "choices": [
+    "かいぎ",
+    "やすみ",
+    "ばんごう",
+    "ひるやすみ"
+   ],
+   "answer": 0,
+   "en": "There's a meeting in the conference room from two."
+  },
+  {
+   "id": "s-n5-l4-v34",
+   "word": "n5-l4-v34",
+   "q": "どようびに ともだちと （　）を みます。",
+   "choices": [
+    "えいが",
+    "ばんごう",
+    "しけん",
+    "やすみ"
+   ],
+   "answer": 0,
+   "en": "On Saturday I'll see a film with a friend."
+  },
+  {
+   "id": "s-n5-l4-v35",
+   "word": "n5-l4-v35",
+   "q": "（　） コーヒーを のみます。あさごはんは たべません。",
+   "choices": [
+    "まいあさ",
+    "まいばん",
+    "こんばん",
+    "おととい"
+   ],
+   "answer": 0,
+   "en": "Every morning I drink coffee. I don't eat breakfast."
+  },
+  {
+   "id": "s-n5-l4-v36",
+   "word": "n5-l4-v36",
+   "q": "（　） １１じに ねます。",
+   "choices": [
+    "まいばん",
+    "まいあさ",
+    "けさ",
+    "ごぜん"
+   ],
+   "answer": 0,
+   "en": "I go to bed at eleven every night."
+  },
+  {
+   "id": "s-n5-l4-v37",
+   "word": "n5-l4-v37",
+   "q": "（　） にほんごを べんきょうします。",
+   "choices": [
+    "まいにち",
+    "おととい",
+    "きのう",
+    "けさ"
+   ],
+   "answer": 0,
+   "en": "I study Japanese every day."
+  },
+  {
+   "id": "s-n5-l4-v38",
+   "word": "n5-l4-v38",
+   "q": "にちようびの つぎの ひは （　）です。",
+   "choices": [
+    "げつようび",
+    "かようび",
+    "すいようび",
+    "どようび"
+   ],
+   "answer": 0,
+   "en": "The day after Sunday is Monday."
+  },
+  {
+   "id": "s-n5-l4-v39",
+   "word": "n5-l4-v39",
+   "q": "げつようびの つぎの ひは （　）です。",
+   "choices": [
+    "かようび",
+    "もくようび",
+    "きんようび",
+    "にちようび"
+   ],
+   "answer": 0,
+   "en": "The day after Monday is Tuesday."
+  },
+  {
+   "id": "s-n5-l4-v40",
+   "word": "n5-l4-v40",
+   "q": "かようびの つぎの ひは （　）です。",
+   "choices": [
+    "すいようび",
+    "げつようび",
+    "きんようび",
+    "どようび"
+   ],
+   "answer": 0,
+   "en": "The day after Tuesday is Wednesday."
+  },
+  {
+   "id": "s-n5-l4-v41",
+   "word": "n5-l4-v41",
+   "q": "すいようびの つぎの ひは （　）です。",
+   "choices": [
+    "もくようび",
+    "げつようび",
+    "かようび",
+    "にちようび"
+   ],
+   "answer": 0,
+   "en": "The day after Wednesday is Thursday."
+  },
+  {
+   "id": "s-n5-l4-v42",
+   "word": "n5-l4-v42",
+   "q": "もくようびの つぎの ひは （　）です。",
+   "choices": [
+    "きんようび",
+    "げつようび",
+    "すいようび",
+    "にちようび"
+   ],
+   "answer": 0,
+   "en": "The day after Thursday is Friday."
+  },
+  {
+   "id": "s-n5-l4-v43",
+   "word": "n5-l4-v43",
+   "q": "きんようびの つぎの ひは （　）です。",
+   "choices": [
+    "どようび",
+    "げつようび",
+    "かようび",
+    "もくようび"
+   ],
+   "answer": 0,
+   "en": "The day after Friday is Saturday."
+  },
+  {
+   "id": "s-n5-l4-v44",
+   "word": "n5-l4-v44",
+   "q": "どようびの つぎの ひは （　）です。",
+   "choices": [
+    "にちようび",
+    "かようび",
+    "すいようび",
+    "きんようび"
+   ],
+   "answer": 0,
+   "en": "The day after Saturday is Sunday."
+  },
+  {
+   "id": "s-n5-l4-v45",
+   "word": "n5-l4-v45",
+   "q": "しけんは （　）ですか。…もくようびです。",
+   "choices": [
+    "なんようび",
+    "なんさい",
+    "なんがい",
+    "いくら"
+   ],
+   "answer": 0,
+   "en": "What day is the exam? – Thursday."
+  },
+  {
+   "id": "s-n5-l4-v46",
+   "word": "n5-l4-v46",
+   "q": "ぎんこうは ９じ（　） ３じまでです。",
+   "choices": [
+    "から",
+    "と",
+    "へ",
+    "も"
+   ],
+   "answer": 0,
+   "en": "The bank is open from nine until three."
+  },
+  {
+   "id": "s-n5-l4-v47",
+   "word": "n5-l4-v47",
+   "q": "デパートは １０じから ８じ（　）です。",
+   "choices": [
+    "まで",
+    "から",
+    "と",
+    "の"
+   ],
+   "answer": 0,
+   "en": "The department store is open from ten until eight."
+  },
+  {
+   "id": "s-n5-l4-v48",
+   "word": "n5-l4-v48",
+   "q": "やすみは どようび（　） にちようびです。",
+   "choices": [
+    "と",
+    "まで",
+    "から",
+    "の"
+   ],
+   "answer": 0,
+   "en": "The days off are Saturday and Sunday."
+  },
+  {
+   "id": "s-n5-l4-v49",
+   "word": "n5-l4-v49",
+   "q": "まいにち １０じまで はたらきます。…（　）。",
+   "choices": [
+    "たいへんですね",
+    "どう いたしまして",
+    "はじめまして",
+    "いらっしゃいませ"
+   ],
+   "answer": 0,
+   "en": "I work until ten every day. – That must be hard."
+  },
+  {
+   "id": "s-n5-l4-v50",
+   "word": "n5-l4-v50",
+   "q": "としょかんの でんわ（　）は なんばんですか。",
+   "choices": [
+    "ばんごう",
+    "しけん",
+    "やすみ",
+    "かいぎ"
+   ],
+   "answer": 0,
+   "en": "What's the library's phone number?"
+  },
+  {
+   "id": "s-n5-l4-v51",
+   "word": "n5-l4-v51",
+   "q": "ぎんこうの でんわばんごうは （　）ですか。…０３の １２３４です。",
+   "choices": [
+    "なんばん",
+    "なんさい",
+    "なんがい",
+    "なんようび"
+   ],
+   "answer": 0,
+   "en": "What's the bank's phone number? – 03-1234."
+  },
+  {
+   "id": "s-n5-l4-v52",
+   "word": "n5-l4-v52",
+   "q": "はい、やまとびじゅつかんです。…すみません、（　）は なんじまでですか。",
+   "choices": [
+    "そちら",
+    "わたし",
+    "あなた",
+    "これ"
+   ],
+   "answer": 0,
+   "en": "Hello, Yamato Art Museum. – Excuse me, until what time are you open?"
+  },
+  {
+   "id": "s-n5-l4-v53",
+   "word": "n5-l4-v53",
+   "q": "（　）は アメリカの まちです。いま ごぜん ２じです。",
+   "choices": [
+    "ニューヨーク",
+    "ロンドン",
+    "ペキン",
+    "ベルリン"
+   ],
+   "answer": 0,
+   "en": "New York is a city in America. It's 2 a.m. there now."
+  },
+  {
+   "id": "s-n5-l4-v54",
+   "word": "n5-l4-v54",
+   "q": "（　）は ちゅうごくの まちです。",
+   "choices": [
+    "ペキン",
+    "ロンドン",
+    "ニューヨーク",
+    "ロサンゼルス"
+   ],
+   "answer": 0,
+   "en": "Beijing is a city in China."
+  },
+  {
+   "id": "s-n5-l4-v55",
+   "word": "n5-l4-v55",
+   "q": "（　）は アメリカの まちです。えいがの まちです。",
+   "choices": [
+    "ロサンゼルス",
+    "ロンドン",
+    "ペキン",
+    "ベルリン"
+   ],
+   "answer": 0,
+   "en": "Los Angeles is a city in America. It's a city of films."
+  },
+  {
+   "id": "s-n5-l4-v56",
+   "word": "n5-l4-v56",
+   "q": "（　）は イギリスの まちです。",
+   "choices": [
+    "ロンドン",
+    "ペキン",
+    "ロサンゼルス",
+    "バンコク"
+   ],
+   "answer": 0,
+   "en": "London is a city in Britain."
+  }
+ ]
+}

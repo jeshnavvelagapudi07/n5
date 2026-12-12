@@ -119,8 +119,8 @@ export async function vocab({ n, p }) {
       store.stepDone(l.id, key) ? nextButton(l, key) : null));
 
   async function quiz() {
-    const pool = await D.vocabRange(1, Math.max(l.id, 3));
-    const qs = G.vocabPartQuiz(words, pool, rng()).map((q) => ({ ...q, ref: { ...q.ref, part: p } }));
+    const [pool, sents] = await Promise.all([D.vocabRange(1, Math.max(l.id, 3)), D.sentences(l.id)]);
+    const qs = G.vocabPartQuiz(words, pool, rng(), sents).map((q) => ({ ...q, ref: { ...q.ref, part: p } }));
     runQuiz(root, {
       title: `Lesson ${l.id} · Vocabulary ${p} quiz`, questions: qs, mode: "practice", passMark: PASS_STEP,
       onDone: (r) => {
@@ -278,10 +278,10 @@ export async function lessonTest({ n }) {
   async function start() {
     const { words, pool, tests } = await lessonPools(l);
     const r = rng();
-    const gen = G.lessonVocabQs(words, pool, r);
+    const gen = G.lessonVocabQs(words, pool, r, 10, await D.sentences(l.id));
     const hand = tests.map((t) => G.fromTest(t, r));
     // JLPT order: vocabulary first, then grammar. Kanji have their own test.
-    const order = { meaning: 0, reverse: 1, context: 2, grammar: 3, order: 4 };
+    const order = { sentence: 0, meaning: 1, reverse: 2, context: 3, grammar: 4, order: 5 };
     const qs = [...gen, ...hand].sort((a, b) => order[a.type] - order[b.type]);
     runQuiz(root, {
       title: `Lesson ${l.id} test`, questions: qs, mode: "exam", passMark: PASS_TEST,

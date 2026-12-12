@@ -1,0 +1,799 @@
+{
+ "lesson": 5,
+ "about": "Original fill-in-the-blank sentences, one per word. choices[answer] is right; shuffle when shown.",
+ "questions": [
+  {
+   "id": "s-n5-l5-v1",
+   "word": "n5-l5-v1",
+   "q": "あした きょうとへ （　）。",
+   "choices": [
+    "いきます",
+    "おきます",
+    "ねます",
+    "おわります"
+   ],
+   "answer": 0,
+   "en": "I'll go to Kyoto tomorrow."
+  },
+  {
+   "id": "s-n5-l5-v2",
+   "word": "n5-l5-v2",
+   "q": "ミラーさんは きょねん にほんへ （　）。",
+   "choices": [
+    "きました",
+    "ねました",
+    "おわりました",
+    "おきました"
+   ],
+   "answer": 0,
+   "en": "Mr Miller came to Japan last year."
+  },
+  {
+   "id": "s-n5-l5-v3",
+   "word": "n5-l5-v3",
+   "q": "しごとが おわりました。うちへ （　）。",
+   "choices": [
+    "かえります",
+    "おきます",
+    "はたらきます",
+    "やすみます"
+   ],
+   "answer": 0,
+   "en": "Work is over. I'll go home."
+  },
+  {
+   "id": "s-n5-l5-v4",
+   "word": "n5-l5-v4",
+   "q": "こどもは あさ ８じに （　）へ いきます。",
+   "choices": [
+    "がっこう",
+    "ゆうびんきょく",
+    "ぎんこう",
+    "かいぎ"
+   ],
+   "answer": 0,
+   "en": "The children go to school at eight in the morning."
+  },
+  {
+   "id": "s-n5-l5-v5",
+   "word": "n5-l5-v5",
+   "q": "（　）で やさいと パンを かいます。",
+   "choices": [
+    "スーパー",
+    "がっこう",
+    "えき",
+    "ひこうき"
+   ],
+   "answer": 0,
+   "en": "I buy vegetables and bread at the supermarket."
+  },
+  {
+   "id": "s-n5-l5-v6",
+   "word": "n5-l5-v6",
+   "q": "でんしゃで いきます。（　）は あそこです。",
+   "choices": [
+    "えき",
+    "スーパー",
+    "じてんしゃ",
+    "ふね"
+   ],
+   "answer": 0,
+   "en": "I'll go by train. The station is over there."
+  },
+  {
+   "id": "s-n5-l5-v7",
+   "word": "n5-l5-v7",
+   "q": "にほんから アメリカまで （　）で いきます。",
+   "choices": [
+    "ひこうき",
+    "じてんしゃ",
+    "ちかてつ",
+    "タクシー"
+   ],
+   "answer": 0,
+   "en": "I'll go from Japan to America by plane."
+  },
+  {
+   "id": "s-n5-l5-v8",
+   "word": "n5-l5-v8",
+   "q": "（　）で しまへ いきます。うみを みます。",
+   "choices": [
+    "ふね",
+    "ちかてつ",
+    "じてんしゃ",
+    "エレベーター"
+   ],
+   "answer": 0,
+   "en": "I'll go to the island by boat. I'll see the sea."
+  },
+  {
+   "id": "s-n5-l5-v9",
+   "word": "n5-l5-v9",
+   "q": "まいあさ （　）で かいしゃへ いきます。えきは ちかいです。",
+   "choices": [
+    "でんしゃ",
+    "ひこうき",
+    "ふね",
+    "エスカレーター"
+   ],
+   "answer": 0,
+   "en": "Every morning I go to work by train. The station is close."
+  },
+  {
+   "id": "s-n5-l5-v10",
+   "word": "n5-l5-v10",
+   "q": "とうきょうの （　）は ちかを はしります。",
+   "choices": [
+    "ちかてつ",
+    "ひこうき",
+    "ふね",
+    "じてんしゃ"
+   ],
+   "answer": 0,
+   "en": "Tokyo's subway runs underground."
+  },
+  {
+   "id": "s-n5-l5-v11",
+   "word": "n5-l5-v11",
+   "q": "とうきょうから おおさかまで （　）で ２じかん はんです。",
+   "choices": [
+    "しんかんせん",
+    "じてんしゃ",
+    "ふね",
+    "エレベーター"
+   ],
+   "answer": 0,
+   "en": "Tokyo to Osaka is two and a half hours by bullet train."
+  },
+  {
+   "id": "s-n5-l5-v12",
+   "word": "n5-l5-v12",
+   "q": "えきから だいがくまで （　）で いきます。１０ぷんです。",
+   "choices": [
+    "バス",
+    "ひこうき",
+    "ふね",
+    "エレベーター"
+   ],
+   "answer": 0,
+   "en": "From the station I go to the university by bus. It takes ten minutes."
+  },
+  {
+   "id": "s-n5-l5-v13",
+   "word": "n5-l5-v13",
+   "q": "おそく なりました。（　）で かえります。",
+   "choices": [
+    "タクシー",
+    "ふね",
+    "ひこうき",
+    "しんかんせん"
+   ],
+   "answer": 0,
+   "en": "It got late. I'll go home by taxi."
+  },
+  {
+   "id": "s-n5-l5-v14",
+   "word": "n5-l5-v14",
+   "q": "わたしは まいにち （　）で がっこうへ いきます。",
+   "choices": [
+    "じてんしゃ",
+    "ひこうき",
+    "ふね",
+    "しんかんせん"
+   ],
+   "answer": 0,
+   "en": "I go to school by bike every day."
+  },
+  {
+   "id": "s-n5-l5-v15",
+   "word": "n5-l5-v15",
+   "q": "うちから えきまで （　） いきます。５ふんです。",
+   "choices": [
+    "あるいて",
+    "ひとりで",
+    "いつ",
+    "どこ"
+   ],
+   "answer": 0,
+   "en": "I walk from home to the station. It's five minutes."
+  },
+  {
+   "id": "s-n5-l5-v16",
+   "word": "n5-l5-v16",
+   "q": "あの （　）は だれですか。…やまださんです。",
+   "choices": [
+    "ひと",
+    "えき",
+    "バス",
+    "がっこう"
+   ],
+   "answer": 0,
+   "en": "Who is that person? – Mr Yamada."
+  },
+  {
+   "id": "s-n5-l5-v17",
+   "word": "n5-l5-v17",
+   "q": "にちようびに （　）と えいがを みました。",
+   "choices": [
+    "ともだち",
+    "えき",
+    "スーパー",
+    "ひこうき"
+   ],
+   "answer": 0,
+   "en": "On Sunday I saw a film with a friend."
+  },
+  {
+   "id": "s-n5-l5-v18",
+   "word": "n5-l5-v18",
+   "q": "ミラーさんは わたしの ともだちです。（　）は アメリカじんです。",
+   "choices": [
+    "かれ",
+    "かのじょ",
+    "わたし",
+    "これ"
+   ],
+   "answer": 0,
+   "en": "Mr Miller is my friend. He's American."
+  },
+  {
+   "id": "s-n5-l5-v19",
+   "word": "n5-l5-v19",
+   "q": "マリアさんは わたしの ともだちです。（　）は ブラジルじんです。",
+   "choices": [
+    "かのじょ",
+    "かれ",
+    "わたし",
+    "これ"
+   ],
+   "answer": 0,
+   "en": "Maria is my friend. She's Brazilian."
+  },
+  {
+   "id": "s-n5-l5-v20",
+   "word": "n5-l5-v20",
+   "q": "なつやすみに （　）と ほっかいどうへ いきます。ちちと ははと いもうとです。",
+   "choices": [
+    "かぞく",
+    "ひこうき",
+    "えき",
+    "スーパー"
+   ],
+   "answer": 0,
+   "en": "In the summer holidays I'll go to Hokkaido with my family: my father, mother and sister."
+  },
+  {
+   "id": "s-n5-l5-v21",
+   "word": "n5-l5-v21",
+   "q": "ともだちと いきませんでした。（　） いきました。",
+   "choices": [
+    "ひとりで",
+    "あるいて",
+    "いつ",
+    "どこ"
+   ],
+   "answer": 0,
+   "en": "I didn't go with a friend. I went alone."
+  },
+  {
+   "id": "s-n5-l5-v22",
+   "word": "n5-l5-v22",
+   "q": "きょうは ３がつ １０かです。（　）の すいようびは ３がつ ２かでした。",
+   "choices": [
+    "せんしゅう",
+    "らいしゅう",
+    "らいげつ",
+    "らいねん"
+   ],
+   "answer": 0,
+   "en": "Today is March 10th. Last week's Wednesday was March 2nd."
+  },
+  {
+   "id": "s-n5-l5-v23",
+   "word": "n5-l5-v23",
+   "q": "（　）の どようびに きょうとへ いきます。あさってです。",
+   "choices": [
+    "こんしゅう",
+    "せんしゅう",
+    "せんげつ",
+    "きょねん"
+   ],
+   "answer": 0,
+   "en": "I'm going to Kyoto this Saturday – the day after tomorrow."
+  },
+  {
+   "id": "s-n5-l5-v24",
+   "word": "n5-l5-v24",
+   "q": "（　）の げつようびに しけんが あります。",
+   "choices": [
+    "らいしゅう",
+    "せんしゅう",
+    "きのう",
+    "おととい"
+   ],
+   "answer": 0,
+   "en": "There's an exam next Monday."
+  },
+  {
+   "id": "s-n5-l5-v25",
+   "word": "n5-l5-v25",
+   "q": "いまは ５がつです。（　）は ４がつでした。",
+   "choices": [
+    "せんげつ",
+    "らいげつ",
+    "らいねん",
+    "らいしゅう"
+   ],
+   "answer": 0,
+   "en": "It's May now. Last month was April."
+  },
+  {
+   "id": "s-n5-l5-v26",
+   "word": "n5-l5-v26",
+   "q": "（　）は ５がつです。らいげつは ６がつです。",
+   "choices": [
+    "こんげつ",
+    "せんげつ",
+    "せんしゅう",
+    "きょねん"
+   ],
+   "answer": 0,
+   "en": "This month is May. Next month is June."
+  },
+  {
+   "id": "s-n5-l5-v27",
+   "word": "n5-l5-v27",
+   "q": "いまは ５がつです。（　）は ６がつです。",
+   "choices": [
+    "らいげつ",
+    "せんげつ",
+    "きょねん",
+    "せんしゅう"
+   ],
+   "answer": 0,
+   "en": "It's May now. Next month is June."
+  },
+  {
+   "id": "s-n5-l5-v28",
+   "word": "n5-l5-v28",
+   "q": "わたしは （　） にほんへ きました。いま にほんで ２ねんめです。",
+   "choices": [
+    "きょねん",
+    "らいねん",
+    "らいげつ",
+    "らいしゅう"
+   ],
+   "answer": 0,
+   "en": "I came to Japan last year. This is my second year here."
+  },
+  {
+   "id": "s-n5-l5-v29",
+   "word": "n5-l5-v29",
+   "q": "（　）は ２０２６ねんです。",
+   "choices": [
+    "ことし",
+    "きょねん",
+    "せんげつ",
+    "せんしゅう"
+   ],
+   "answer": 0,
+   "en": "This year is 2026."
+  },
+  {
+   "id": "s-n5-l5-v30",
+   "word": "n5-l5-v30",
+   "q": "ことしは ２０２６ねんです。（　）は ２０２７ねんです。",
+   "choices": [
+    "らいねん",
+    "きょねん",
+    "せんげつ",
+    "らいしゅう"
+   ],
+   "answer": 0,
+   "en": "This year is 2026. Next year is 2027."
+  },
+  {
+   "id": "s-n5-l5-v31",
+   "word": "n5-l5-v31",
+   "q": "わたしは １９９９（　）に うまれました。",
+   "choices": [
+    "ねん",
+    "かい",
+    "えん",
+    "さい"
+   ],
+   "answer": 0,
+   "en": "I was born in 1999."
+  },
+  {
+   "id": "s-n5-l5-v32",
+   "word": "n5-l5-v32",
+   "q": "（　）に にほんへ きましたか。…２０２４ねんです。",
+   "choices": [
+    "なんねん",
+    "なんさい",
+    "なんがい",
+    "いくら"
+   ],
+   "answer": 0,
+   "en": "What year did you come to Japan? – 2024."
+  },
+  {
+   "id": "s-n5-l5-v33",
+   "word": "n5-l5-v33",
+   "q": "たんじょうびは ７（　） ７かです。",
+   "choices": [
+    "がつ",
+    "ねん",
+    "かい",
+    "えん"
+   ],
+   "answer": 0,
+   "en": "My birthday is July 7th."
+  },
+  {
+   "id": "s-n5-l5-v34",
+   "word": "n5-l5-v34",
+   "q": "たんじょうびは （　）ですか。…１０がつです。",
+   "choices": [
+    "なんがつ",
+    "なんがい",
+    "なんさい",
+    "いくら"
+   ],
+   "answer": 0,
+   "en": "Which month is your birthday? – October."
+  },
+  {
+   "id": "s-n5-l5-v35",
+   "word": "n5-l5-v35",
+   "q": "１がつ （　）は おしょうがつです。",
+   "choices": [
+    "ついたち",
+    "ふつか",
+    "とおか",
+    "はつか"
+   ],
+   "answer": 0,
+   "en": "January 1st is New Year's Day."
+  },
+  {
+   "id": "s-n5-l5-v36",
+   "word": "n5-l5-v36",
+   "q": "ついたちの つぎの ひは （　）です。",
+   "choices": [
+    "ふつか",
+    "みっか",
+    "よっか",
+    "むいか"
+   ],
+   "answer": 0,
+   "en": "The day after the 1st is the 2nd."
+  },
+  {
+   "id": "s-n5-l5-v37",
+   "word": "n5-l5-v37",
+   "q": "ふつかの つぎの ひは （　）です。",
+   "choices": [
+    "みっか",
+    "よっか",
+    "むいか",
+    "ようか"
+   ],
+   "answer": 0,
+   "en": "The day after the 2nd is the 3rd."
+  },
+  {
+   "id": "s-n5-l5-v38",
+   "word": "n5-l5-v38",
+   "q": "みっかの つぎの ひは （　）です。",
+   "choices": [
+    "よっか",
+    "いつか",
+    "むいか",
+    "ようか"
+   ],
+   "answer": 0,
+   "en": "The day after the 3rd is the 4th."
+  },
+  {
+   "id": "s-n5-l5-v39",
+   "word": "n5-l5-v39",
+   "q": "よっかの つぎの ひは （　）です。",
+   "choices": [
+    "いつか",
+    "むいか",
+    "みっか",
+    "ここのか"
+   ],
+   "answer": 0,
+   "en": "The day after the 4th is the 5th."
+  },
+  {
+   "id": "s-n5-l5-v40",
+   "word": "n5-l5-v40",
+   "q": "いつかの つぎの ひは （　）です。",
+   "choices": [
+    "むいか",
+    "なのか",
+    "ようか",
+    "みっか"
+   ],
+   "answer": 0,
+   "en": "The day after the 5th is the 6th."
+  },
+  {
+   "id": "s-n5-l5-v41",
+   "word": "n5-l5-v41",
+   "q": "むいかの つぎの ひは （　）です。",
+   "choices": [
+    "なのか",
+    "ようか",
+    "いつか",
+    "ここのか"
+   ],
+   "answer": 0,
+   "en": "The day after the 6th is the 7th."
+  },
+  {
+   "id": "s-n5-l5-v42",
+   "word": "n5-l5-v42",
+   "q": "なのかの つぎの ひは （　）です。",
+   "choices": [
+    "ようか",
+    "ここのか",
+    "むいか",
+    "よっか"
+   ],
+   "answer": 0,
+   "en": "The day after the 7th is the 8th."
+  },
+  {
+   "id": "s-n5-l5-v43",
+   "word": "n5-l5-v43",
+   "q": "ようかの つぎの ひは （　）です。",
+   "choices": [
+    "ここのか",
+    "とおか",
+    "なのか",
+    "いつか"
+   ],
+   "answer": 0,
+   "en": "The day after the 8th is the 9th."
+  },
+  {
+   "id": "s-n5-l5-v44",
+   "word": "n5-l5-v44",
+   "q": "ここのかの つぎの ひは （　）です。",
+   "choices": [
+    "とおか",
+    "ようか",
+    "はつか",
+    "なのか"
+   ],
+   "answer": 0,
+   "en": "The day after the 9th is the 10th."
+  },
+  {
+   "id": "s-n5-l5-v45",
+   "word": "n5-l5-v45",
+   "q": "じゅうさんにちの つぎの ひは （　）です。",
+   "choices": [
+    "じゅうよっか",
+    "はつか",
+    "よっか",
+    "とおか"
+   ],
+   "answer": 0,
+   "en": "The day after the 13th is the 14th."
+  },
+  {
+   "id": "s-n5-l5-v46",
+   "word": "n5-l5-v46",
+   "q": "じゅうくにちの つぎの ひは （　）です。",
+   "choices": [
+    "はつか",
+    "とおか",
+    "ふつか",
+    "ようか"
+   ],
+   "answer": 0,
+   "en": "The day after the 19th is the 20th."
+  },
+  {
+   "id": "s-n5-l5-v47",
+   "word": "n5-l5-v47",
+   "q": "にじゅうさんにちの つぎの ひは （　）です。",
+   "choices": [
+    "にじゅうよっか",
+    "じゅうよっか",
+    "はつか",
+    "よっか"
+   ],
+   "answer": 0,
+   "en": "The day after the 23rd is the 24th."
+  },
+  {
+   "id": "s-n5-l5-v48",
+   "word": "n5-l5-v48",
+   "q": "しけんは ６がつ １５（　）です。",
+   "choices": [
+    "にち",
+    "がつ",
+    "ねん",
+    "さい"
+   ],
+   "answer": 0,
+   "en": "The exam is on June 15th."
+  },
+  {
+   "id": "s-n5-l5-v49",
+   "word": "n5-l5-v49",
+   "q": "たんじょうびは （　）ですか。…６がつ １２にちです。",
+   "choices": [
+    "なんにち",
+    "なんさい",
+    "なんがい",
+    "いくら"
+   ],
+   "answer": 0,
+   "en": "What date is your birthday? – June 12th."
+  },
+  {
+   "id": "s-n5-l5-v50",
+   "word": "n5-l5-v50",
+   "q": "（　） にほんへ きましたか。…きょねんの ３がつです。",
+   "choices": [
+    "いつ",
+    "どこ",
+    "だれ",
+    "なん"
+   ],
+   "answer": 0,
+   "en": "When did you come to Japan? – March last year."
+  },
+  {
+   "id": "s-n5-l5-v51",
+   "word": "n5-l5-v51",
+   "q": "きょうは わたしの （　）です。ともだちから プレゼントを もらいました。",
+   "choices": [
+    "たんじょうび",
+    "やすみ",
+    "しけん",
+    "かいぎ"
+   ],
+   "answer": 0,
+   "en": "Today is my birthday. I got presents from friends."
+  },
+  {
+   "id": "s-n5-l5-v52",
+   "word": "n5-l5-v52",
+   "q": "あついですね。…（　）。ことしの なつは あついですね。",
+   "choices": [
+    "そうですね",
+    "どう いたしまして",
+    "はじめまして",
+    "いらっしゃいませ"
+   ],
+   "answer": 0,
+   "en": "It's hot, isn't it? – Yes, it is. This summer is hot."
+  },
+  {
+   "id": "s-n5-l5-v53",
+   "word": "n5-l5-v53",
+   "q": "いろいろ おせわに なりました。（　）。",
+   "choices": [
+    "ありがとう ございました",
+    "いらっしゃいませ",
+    "はじめまして",
+    "どう いたしまして"
+   ],
+   "answer": 0,
+   "en": "Thank you for everything you did for me."
+  },
+  {
+   "id": "s-n5-l5-v54",
+   "word": "n5-l5-v54",
+   "q": "ありがとう ございました。…（　）。",
+   "choices": [
+    "どう いたしまして",
+    "いらっしゃいませ",
+    "はじめまして",
+    "そうですね"
+   ],
+   "answer": 0,
+   "en": "Thank you very much. – You're welcome."
+  },
+  {
+   "id": "s-n5-l5-v55",
+   "word": "n5-l5-v55",
+   "q": "こうしえんへ いく でんしゃは ５（　）です。",
+   "choices": [
+    "ばんせん",
+    "がつ",
+    "ねん",
+    "かい"
+   ],
+   "answer": 0,
+   "en": "The train for Koshien leaves from platform 5."
+  },
+  {
+   "id": "s-n5-l5-v56",
+   "word": "n5-l5-v56",
+   "q": "この でんしゃは とまりません。（　） でんしゃに のって ください。",
+   "choices": [
+    "つぎの",
+    "あるいて",
+    "ひとりで",
+    "いつ"
+   ],
+   "answer": 0,
+   "en": "This train doesn't stop there. Please take the next train."
+  },
+  {
+   "id": "s-n5-l5-v57",
+   "word": "n5-l5-v57",
+   "q": "この でんしゃは （　）です。どの えきにも とまります。",
+   "choices": [
+    "ふつう",
+    "きゅうこう",
+    "とっきゅう",
+    "しんかんせん"
+   ],
+   "answer": 0,
+   "en": "This is a local train. It stops at every station."
+  },
+  {
+   "id": "s-n5-l5-v58",
+   "word": "n5-l5-v58",
+   "q": "（　）は ふつうより はやいです。おおきい えきに とまります。",
+   "choices": [
+    "きゅうこう",
+    "ふつう",
+    "じてんしゃ",
+    "ふね"
+   ],
+   "answer": 0,
+   "en": "The express is faster than the local train. It stops at the big stations."
+  },
+  {
+   "id": "s-n5-l5-v59",
+   "word": "n5-l5-v59",
+   "q": "（　）は いちばん はやい でんしゃです。きっぷが たかいです。",
+   "choices": [
+    "とっきゅう",
+    "ふつう",
+    "じてんしゃ",
+    "バス"
+   ],
+   "answer": 0,
+   "en": "The limited express is the fastest train. The tickets are expensive."
+  },
+  {
+   "id": "s-n5-l5-v60",
+   "word": "n5-l5-v60",
+   "q": "やきゅうを みに （　）へ いきます。",
+   "choices": [
+    "こうしえん",
+    "おおさかじょう",
+    "びじゅつかん",
+    "としょかん"
+   ],
+   "answer": 0,
+   "en": "I'm going to Koshien to watch baseball."
+  },
+  {
+   "id": "s-n5-l5-v61",
+   "word": "n5-l5-v61",
+   "q": "おおさかの おしろの なまえは （　）です。",
+   "choices": [
+    "おおさかじょう",
+    "こうしえん",
+    "しんおおさか",
+    "ペキン"
+   ],
+   "answer": 0,
+   "en": "The name of the castle in Osaka is Osaka Castle."
+  }
+ ]
+}

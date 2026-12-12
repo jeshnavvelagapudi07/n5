@@ -23,6 +23,9 @@ export const grammar = (n) => json(`grammar/lesson-${pad(n)}.json`).then((d) => 
 export const tests = (n) => json(`tests/lesson-${pad(n)}.json`).then((d) => d.questions);
 export const reading = (set) => json(`reading/${set}.json`);
 export const listening = (set) => json(`listening/${set}.json`);
+/** Sentence questions for a lesson's words, keyed by word id ({} if the lesson has none yet). */
+export const sentences = (n) => json(`sentences/lesson-${pad(n)}.json`).then((d) => Object.fromEntries(d.questions.map((q) => [q.word, q])), () => ({}));
+export const sentencesRange = async (a, b) => Object.assign({}, ...(await Promise.all(Array.from({ length: b - a + 1 }, (_, i) => sentences(a + i)))));
 
 const range = (a, b) => Array.from({ length: b - a + 1 }, (_, i) => a + i);
 const many = (f, a = 1, b = 25) => Promise.all(range(a, b).map(f)).then((x) => x.flat());
