@@ -1,5 +1,786 @@
 {
  "lesson": 8,
  "about": "Original fill-in-the-blank sentences, one per word. choices[answer] is right; shuffle when shown.",
- "questions": []
+ "questions": [
+  {
+   "id": "s-n5-l8-v1",
+   "word": "n5-l8-v1",
+   "q": "あの えいがの はいゆうは （　）ですね。",
+   "choices": [
+    "ハンサム",
+    "ひま",
+    "べんり",
+    "しずか"
+   ],
+   "answer": 0,
+   "en": "That movie actor is handsome, isn't he."
+  },
+  {
+   "id": "s-n5-l8-v2",
+   "word": "n5-l8-v2",
+   "q": "この こうえんの さくらは とても （　）です。",
+   "choices": [
+    "きれい",
+    "ひま",
+    "へた",
+    "べんり"
+   ],
+   "answer": 0,
+   "en": "The cherry blossoms in this park are very pretty."
+  },
+  {
+   "id": "s-n5-l8-v3",
+   "word": "n5-l8-v3",
+   "q": "としょかんは ひとが すくないですから、（　）です。",
+   "choices": [
+    "しずか",
+    "にぎやか",
+    "げんき",
+    "ハンサム"
+   ],
+   "answer": 0,
+   "en": "The library has few people, so it's quiet."
+  },
+  {
+   "id": "s-n5-l8-v4",
+   "word": "n5-l8-v4",
+   "q": "とうきょうは ひとが おおいですから、（　）です。",
+   "choices": [
+    "にぎやか",
+    "しずか",
+    "ひま",
+    "しんせつ"
+   ],
+   "answer": 0,
+   "en": "Tokyo has many people, so it's lively."
+  },
+  {
+   "id": "s-n5-l8-v5",
+   "word": "n5-l8-v5",
+   "q": "ふじさんは （　）な やまです。みんな しって います。",
+   "choices": [
+    "ゆうめい",
+    "ひま",
+    "へた",
+    "げんき"
+   ],
+   "answer": 0,
+   "en": "Mt. Fuji is a famous mountain. Everyone knows it."
+  },
+  {
+   "id": "s-n5-l8-v6",
+   "word": "n5-l8-v6",
+   "q": "やまださんは みちを おしえました。とても （　）な ひとです。",
+   "choices": [
+    "しんせつ",
+    "にぎやか",
+    "ゆうめい",
+    "ハンサム"
+   ],
+   "answer": 0,
+   "en": "Mr. Yamada showed me the way. He's a very kind person."
+  },
+  {
+   "id": "s-n5-l8-v7",
+   "word": "n5-l8-v7",
+   "q": "おばあさんは ９０さいですが、とても （　）です。",
+   "choices": [
+    "げんき",
+    "ひま",
+    "べんり",
+    "しずか"
+   ],
+   "answer": 0,
+   "en": "Grandma is 90, but she's very healthy."
+  },
+  {
+   "id": "s-n5-l8-v8",
+   "word": "n5-l8-v8",
+   "q": "きょうは しごとが ありませんから、（　）です。",
+   "choices": [
+    "ひま",
+    "いそがしい",
+    "にぎやか",
+    "ゆうめい"
+   ],
+   "answer": 0,
+   "en": "I have no work today, so I'm free."
+  },
+  {
+   "id": "s-n5-l8-v9",
+   "word": "n5-l8-v9",
+   "q": "えきの ちかくですから、この アパートは （　）です。",
+   "choices": [
+    "べんり",
+    "げんき",
+    "ハンサム",
+    "しんせつ"
+   ],
+   "answer": 0,
+   "en": "It's near the station, so this apartment is convenient."
+  },
+  {
+   "id": "s-n5-l8-v10",
+   "word": "n5-l8-v10",
+   "q": "あたらしい かばんですね。（　）ですね。",
+   "choices": [
+    "すてき",
+    "ひま",
+    "へた",
+    "しずか"
+   ],
+   "answer": 0,
+   "en": "That's a new bag. It's lovely."
+  },
+  {
+   "id": "s-n5-l8-v11",
+   "word": "n5-l8-v11",
+   "q": "ぞうは （　）です。ねずみは ちいさいです。",
+   "choices": [
+    "おおきい",
+    "ちいさい",
+    "やすい",
+    "ひくい"
+   ],
+   "answer": 0,
+   "en": "Elephants are big. Mice are small."
+  },
+  {
+   "id": "s-n5-l8-v12",
+   "word": "n5-l8-v12",
+   "q": "この けいたいは （　）ですから、べんりです。",
+   "choices": [
+    "ちいさい",
+    "おおきい",
+    "ふるい",
+    "あかい"
+   ],
+   "answer": 0,
+   "en": "This phone is small, so it's convenient."
+  },
+  {
+   "id": "s-n5-l8-v13",
+   "word": "n5-l8-v13",
+   "q": "きのう （　） くるまを かいました。",
+   "choices": [
+    "あたらしい",
+    "ふるい",
+    "わるい",
+    "ひくい"
+   ],
+   "answer": 0,
+   "en": "I bought a new car yesterday."
+  },
+  {
+   "id": "s-n5-l8-v14",
+   "word": "n5-l8-v14",
+   "q": "この おてらは とても （　）です。１０００ねんまえの おてらです。",
+   "choices": [
+    "ふるい",
+    "あたらしい",
+    "やすい",
+    "つめたい"
+   ],
+   "answer": 0,
+   "en": "This temple is very old. It's from 1000 years ago."
+  },
+  {
+   "id": "s-n5-l8-v15",
+   "word": "n5-l8-v15",
+   "q": "きょうは （　） てんきですね。",
+   "choices": [
+    "いい",
+    "わるい",
+    "ひくい",
+    "くろい"
+   ],
+   "answer": 0,
+   "en": "It's nice weather today, isn't it."
+  },
+  {
+   "id": "s-n5-l8-v16",
+   "word": "n5-l8-v16",
+   "q": "あめですね。てんきが （　）です。",
+   "choices": [
+    "わるい",
+    "いい",
+    "たのしい",
+    "おいしい"
+   ],
+   "answer": 0,
+   "en": "It's raining. The weather is bad."
+  },
+  {
+   "id": "s-n5-l8-v17",
+   "word": "n5-l8-v17",
+   "q": "８がつは とても （　）です。",
+   "choices": [
+    "あつい",
+    "さむい",
+    "つめたい",
+    "やさしい"
+   ],
+   "answer": 0,
+   "en": "August is very hot."
+  },
+  {
+   "id": "s-n5-l8-v18",
+   "word": "n5-l8-v18",
+   "q": "ほっかいどうの ふゆは （　）です。",
+   "choices": [
+    "さむい",
+    "あつい",
+    "たかい",
+    "おいしい"
+   ],
+   "answer": 0,
+   "en": "Winter in Hokkaido is cold."
+  },
+  {
+   "id": "s-n5-l8-v19",
+   "word": "n5-l8-v19",
+   "q": "（　） みずを のみます。",
+   "choices": [
+    "つめたい",
+    "さむい",
+    "ひくい",
+    "いそがしい"
+   ],
+   "answer": 0,
+   "en": "I drink cold water."
+  },
+  {
+   "id": "s-n5-l8-v20",
+   "word": "n5-l8-v20",
+   "q": "かんじは （　）ですが、おもしろいです。",
+   "choices": [
+    "むずかしい",
+    "やさしい",
+    "やすい",
+    "ちいさい"
+   ],
+   "answer": 0,
+   "en": "Kanji are difficult, but interesting."
+  },
+  {
+   "id": "s-n5-l8-v21",
+   "word": "n5-l8-v21",
+   "q": "ひらがなは （　）です。すぐ わかります。",
+   "choices": [
+    "やさしい",
+    "むずかしい",
+    "たかい",
+    "ふるい"
+   ],
+   "answer": 0,
+   "en": "Hiragana is easy. You understand it right away."
+  },
+  {
+   "id": "s-n5-l8-v22",
+   "word": "n5-l8-v22",
+   "q": "この とけいは １０まんえんです。とても （　）です。",
+   "choices": [
+    "たかい",
+    "やすい",
+    "ひくい",
+    "ちいさい"
+   ],
+   "answer": 0,
+   "en": "This watch is 100,000 yen. It's very expensive."
+  },
+  {
+   "id": "s-n5-l8-v23",
+   "word": "n5-l8-v23",
+   "q": "この パンは １００えんです。（　）ですね。",
+   "choices": [
+    "やすい",
+    "たかい",
+    "あつい",
+    "むずかしい"
+   ],
+   "answer": 0,
+   "en": "This bread is 100 yen. It's cheap, isn't it."
+  },
+  {
+   "id": "s-n5-l8-v24",
+   "word": "n5-l8-v24",
+   "q": "ふじさんは たかいですが、この やまは （　）です。",
+   "choices": [
+    "ひくい",
+    "おおきい",
+    "あたらしい",
+    "いそがしい"
+   ],
+   "answer": 0,
+   "en": "Mt. Fuji is high, but this mountain is low."
+  },
+  {
+   "id": "s-n5-l8-v25",
+   "word": "n5-l8-v25",
+   "q": "この ほんは （　）です。まいにち よみます。",
+   "choices": [
+    "おもしろい",
+    "ひくい",
+    "つめたい",
+    "わるい"
+   ],
+   "answer": 0,
+   "en": "This book is interesting. I read it every day."
+  },
+  {
+   "id": "s-n5-l8-v26",
+   "word": "n5-l8-v26",
+   "q": "はは の りょうりは とても （　）です。",
+   "choices": [
+    "おいしい",
+    "ひくい",
+    "いそがしい",
+    "さむい"
+   ],
+   "answer": 0,
+   "en": "My mother's cooking is very tasty."
+  },
+  {
+   "id": "s-n5-l8-v27",
+   "word": "n5-l8-v27",
+   "q": "せんせいは しごとが たくさん あります。いつも （　）です。",
+   "choices": [
+    "いそがしい",
+    "ひま",
+    "やさしい",
+    "しろい"
+   ],
+   "answer": 0,
+   "en": "The teacher has lots of work. They're always busy."
+  },
+  {
+   "id": "s-n5-l8-v28",
+   "word": "n5-l8-v28",
+   "q": "にほんの せいかつは どうですか。…（　）です。",
+   "choices": [
+    "たのしい",
+    "ひくい",
+    "くろい",
+    "つめたい"
+   ],
+   "answer": 0,
+   "en": "How is life in Japan? – It's fun."
+  },
+  {
+   "id": "s-n5-l8-v29",
+   "word": "n5-l8-v29",
+   "q": "ゆきは （　）です。",
+   "choices": [
+    "しろい",
+    "くろい",
+    "あかい",
+    "あおい"
+   ],
+   "answer": 0,
+   "en": "Snow is white."
+  },
+  {
+   "id": "s-n5-l8-v30",
+   "word": "n5-l8-v30",
+   "q": "よるの そらは （　）です。",
+   "choices": [
+    "くろい",
+    "しろい",
+    "あかい",
+    "やすい"
+   ],
+   "answer": 0,
+   "en": "The night sky is black."
+  },
+  {
+   "id": "s-n5-l8-v31",
+   "word": "n5-l8-v31",
+   "q": "りんごは （　）です。",
+   "choices": [
+    "あかい",
+    "あおい",
+    "くろい",
+    "しろい"
+   ],
+   "answer": 0,
+   "en": "Apples are red."
+  },
+  {
+   "id": "s-n5-l8-v32",
+   "word": "n5-l8-v32",
+   "q": "きょうは そらが （　）ですね。いい てんきです。",
+   "choices": [
+    "あおい",
+    "あかい",
+    "くろい",
+    "わるい"
+   ],
+   "answer": 0,
+   "en": "The sky is blue today. It's nice weather."
+  },
+  {
+   "id": "s-n5-l8-v33",
+   "word": "n5-l8-v33",
+   "q": "４がつに （　）が きれいです。",
+   "choices": [
+    "さくら",
+    "やま",
+    "まち",
+    "りょう"
+   ],
+   "answer": 0,
+   "en": "The cherry blossoms are pretty in April."
+  },
+  {
+   "id": "s-n5-l8-v34",
+   "word": "n5-l8-v34",
+   "q": "ふじさんは にほんで いちばん たかい （　）です。",
+   "choices": [
+    "やま",
+    "まち",
+    "さくら",
+    "レストラン"
+   ],
+   "answer": 0,
+   "en": "Mt. Fuji is the highest mountain in Japan."
+  },
+  {
+   "id": "s-n5-l8-v35",
+   "word": "n5-l8-v35",
+   "q": "きょうとは どんな （　）ですか。…ふるい まちです。",
+   "choices": [
+    "まち",
+    "やま",
+    "たべもの",
+    "せいかつ"
+   ],
+   "answer": 0,
+   "en": "What kind of town is Kyoto? – It's an old town."
+  },
+  {
+   "id": "s-n5-l8-v36",
+   "word": "n5-l8-v36",
+   "q": "にほんの （　）は おいしいです。すしや てんぷらが すきです。",
+   "choices": [
+    "たべもの",
+    "やま",
+    "まち",
+    "しごと"
+   ],
+   "answer": 0,
+   "en": "Japanese food is delicious. I like sushi and tempura."
+  },
+  {
+   "id": "s-n5-l8-v37",
+   "word": "n5-l8-v37",
+   "q": "ならは どんな （　）ですか。…しずかな ところです。",
+   "choices": [
+    "ところ",
+    "たべもの",
+    "しごと",
+    "さくら"
+   ],
+   "answer": 0,
+   "en": "What kind of place is Nara? – It's a quiet place."
+  },
+  {
+   "id": "s-n5-l8-v38",
+   "word": "n5-l8-v38",
+   "q": "がくせいは だいがくの （　）に すんで います。",
+   "choices": [
+    "りょう",
+    "やま",
+    "さくら",
+    "たべもの"
+   ],
+   "answer": 0,
+   "en": "The students live in the university dormitory."
+  },
+  {
+   "id": "s-n5-l8-v39",
+   "word": "n5-l8-v39",
+   "q": "この （　）の スパゲッティは おいしいです。",
+   "choices": [
+    "レストラン",
+    "やま",
+    "さくら",
+    "せいかつ"
+   ],
+   "answer": 0,
+   "en": "This restaurant's spaghetti is delicious."
+  },
+  {
+   "id": "s-n5-l8-v40",
+   "word": "n5-l8-v40",
+   "q": "にほんの （　）は どうですか。…たのしいです。",
+   "choices": [
+    "せいかつ",
+    "さくら",
+    "やま",
+    "りょう"
+   ],
+   "answer": 0,
+   "en": "How is your life in Japan? – It's fun."
+  },
+  {
+   "id": "s-n5-l8-v41",
+   "word": "n5-l8-v41",
+   "q": "おしごとは どうですか。…（　）は いそがしいですが、おもしろいです。",
+   "choices": [
+    "しごと",
+    "やま",
+    "さくら",
+    "たべもの"
+   ],
+   "answer": 0,
+   "en": "How is your work? – Work is busy, but interesting."
+  },
+  {
+   "id": "s-n5-l8-v42",
+   "word": "n5-l8-v42",
+   "q": "にほんの たべものは （　）ですか。…おいしいです。",
+   "choices": [
+    "どう",
+    "どんな",
+    "だれ",
+    "どこ"
+   ],
+   "answer": 0,
+   "en": "How is Japanese food? – It's delicious."
+  },
+  {
+   "id": "s-n5-l8-v43",
+   "word": "n5-l8-v43",
+   "q": "（　） ほんを よみますか。…まんがを よみます。",
+   "choices": [
+    "どんな",
+    "どう",
+    "どれ",
+    "どこ"
+   ],
+   "answer": 0,
+   "en": "What kind of books do you read? – I read manga."
+  },
+  {
+   "id": "s-n5-l8-v44",
+   "word": "n5-l8-v44",
+   "q": "この カレーは （　） からいです。",
+   "choices": [
+    "とても",
+    "あまり",
+    "ぜんぜん",
+    "そして"
+   ],
+   "answer": 0,
+   "en": "This curry is very spicy."
+  },
+  {
+   "id": "s-n5-l8-v45",
+   "word": "n5-l8-v45",
+   "q": "この えいがは （　） おもしろくないです。",
+   "choices": [
+    "あまり",
+    "とても",
+    "そして",
+    "もう"
+   ],
+   "answer": 0,
+   "en": "This movie isn't very interesting."
+  },
+  {
+   "id": "s-n5-l8-v46",
+   "word": "n5-l8-v46",
+   "q": "この へやは ひろいです。（　） あかるいです。",
+   "choices": [
+    "そして",
+    "が",
+    "でも",
+    "どう"
+   ],
+   "answer": 0,
+   "en": "This room is spacious. And it's bright."
+  },
+  {
+   "id": "s-n5-l8-v47",
+   "word": "n5-l8-v47",
+   "q": "にほんの たべものは おいしいです（　）、たかいです。",
+   "choices": [
+    "が",
+    "そして",
+    "から",
+    "と"
+   ],
+   "answer": 0,
+   "en": "Japanese food is delicious, but expensive."
+  },
+  {
+   "id": "s-n5-l8-v48",
+   "word": "n5-l8-v48",
+   "q": "ひさしぶりですね。（　）。…はい、げんきです。",
+   "choices": [
+    "おげんきですか",
+    "いいえ",
+    "そろそろ しつれいします",
+    "いらっしゃい"
+   ],
+   "answer": 0,
+   "en": "Long time no see. How are you? – Yes, I'm well."
+  },
+  {
+   "id": "s-n5-l8-v49",
+   "word": "n5-l8-v49",
+   "q": "どんな えいがが いいですか。…（　）…。アニメが いいです。",
+   "choices": [
+    "そうですね",
+    "けっこうです",
+    "いいえ",
+    "いらっしゃい"
+   ],
+   "answer": 0,
+   "en": "What kind of movie would be good? – Let me see… An anime would be good."
+  },
+  {
+   "id": "s-n5-l8-v50",
+   "word": "n5-l8-v50",
+   "q": "コーヒーを （　）。…いいえ、けっこうです。",
+   "choices": [
+    "もう いっぱい いかがですか",
+    "おげんきですか",
+    "そろそろ しつれいします",
+    "また いらっしゃって ください"
+   ],
+   "answer": 0,
+   "en": "Would you like another cup of coffee? – No, thank you."
+  },
+  {
+   "id": "s-n5-l8-v51",
+   "word": "n5-l8-v51",
+   "q": "おちゃを もう いっぱい いかがですか。…いいえ、（　）。",
+   "choices": [
+    "けっこうです",
+    "いただきます",
+    "いらっしゃい",
+    "おげんきですか"
+   ],
+   "answer": 0,
+   "en": "Would you like another cup of tea? – No, thank you."
+  },
+  {
+   "id": "s-n5-l8-v52",
+   "word": "n5-l8-v52",
+   "q": "あ、（　） ９じですね。そろそろ しつれいします。",
+   "choices": [
+    "もう",
+    "まだ",
+    "あまり",
+    "そして"
+   ],
+   "answer": 0,
+   "en": "Oh, it's already 9 o'clock. I must be going."
+  },
+  {
+   "id": "s-n5-l8-v53",
+   "word": "n5-l8-v53",
+   "q": "もう ９じですね。（　）。",
+   "choices": [
+    "そろそろ しつれいします",
+    "いただきます",
+    "おげんきですか",
+    "いいえ、けっこうです"
+   ],
+   "answer": 0,
+   "en": "It's already 9. I must be going now."
+  },
+  {
+   "id": "s-n5-l8-v54",
+   "word": "n5-l8-v54",
+   "q": "きょうは ありがとう ございました。…（　）。また いらっしゃって ください。",
+   "choices": [
+    "いいえ",
+    "はい",
+    "そうですね",
+    "けっこうです"
+   ],
+   "answer": 0,
+   "en": "Thank you for today. – Not at all. Please come again."
+  },
+  {
+   "id": "s-n5-l8-v55",
+   "word": "n5-l8-v55",
+   "q": "きょうは どうも ありがとう ございました。…いいえ、（　）。",
+   "choices": [
+    "また いらっしゃって ください",
+    "いただきます",
+    "おげんきですか",
+    "もう いっぱい いかがですか"
+   ],
+   "answer": 0,
+   "en": "Thank you very much for today. – Not at all. Please come again."
+  },
+  {
+   "id": "s-n5-l8-v56",
+   "word": "n5-l8-v56",
+   "q": "（　）は ちゅうごくの おおきい まちです。",
+   "choices": [
+    "シャンハイ",
+    "ふじさん",
+    "ならこうえん",
+    "きんかくじ"
+   ],
+   "answer": 0,
+   "en": "Shanghai is a big city in China."
+  },
+  {
+   "id": "s-n5-l8-v57",
+   "word": "n5-l8-v57",
+   "q": "きょうとの （　）は きんいろの おてらです。",
+   "choices": [
+    "きんかくじ",
+    "ふじさん",
+    "シャンハイ",
+    "ならこうえん"
+   ],
+   "answer": 0,
+   "en": "Kyoto's Kinkakuji is a golden temple."
+  },
+  {
+   "id": "s-n5-l8-v58",
+   "word": "n5-l8-v58",
+   "q": "（　）には しかが たくさん います。",
+   "choices": [
+    "ならこうえん",
+    "ふじさん",
+    "シャンハイ",
+    "きんかくじ"
+   ],
+   "answer": 0,
+   "en": "There are many deer in Nara Park."
+  },
+  {
+   "id": "s-n5-l8-v59",
+   "word": "n5-l8-v59",
+   "q": "（　）は たかくて、きれいな やまです。",
+   "choices": [
+    "ふじさん",
+    "きんかくじ",
+    "ならこうえん",
+    "シャンハイ"
+   ],
+   "answer": 0,
+   "en": "Mt. Fuji is a tall, beautiful mountain."
+  },
+  {
+   "id": "s-n5-l8-v60",
+   "word": "n5-l8-v60",
+   "q": "くろさわの えいが （　）は ゆうめいです。",
+   "choices": [
+    "「しちにんの さむらい」",
+    "ふじさん",
+    "きんかくじ",
+    "ならこうえん"
+   ],
+   "answer": 0,
+   "en": "Kurosawa's film \"Seven Samurai\" is famous."
+  }
+ ]
 }

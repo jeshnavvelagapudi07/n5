@@ -1,0 +1,113 @@
+# id | sentence with （　） | answer | wrong1 | wrong2 | wrong3 | English
+n5-l8-v1|あの えいがの はいゆうは （　）ですね。|ハンサム|ひま|べんり|しずか|That movie actor is handsome, isn't he.
+n5-l8-v2|この こうえんの さくらは とても （　）です。|きれい|ひま|へた|べんり|The cherry blossoms in this park are very pretty.
+n5-l8-v3|としょかんは ひとが すくないですから、（　）です。|しずか|にぎやか|げんき|ハンサム|The library has few people, so it's quiet.
+n5-l8-v4|とうきょうは ひとが おおいですから、（　）です。|にぎやか|しずか|ひま|しんせつ|Tokyo has many people, so it's lively.
+n5-l8-v5|ふじさんは （　）な やまです。みんな しって います。|ゆうめい|ひま|へた|げんき|Mt. Fuji is a famous mountain. Everyone knows it.
+n5-l8-v6|やまださんは みちを おしえました。とても （　）な ひとです。|しんせつ|にぎやか|ゆうめい|ハンサム|Mr. Yamada showed me the way. He's a very kind person.
+n5-l8-v7|おばあさんは ９０さいですが、とても （　）です。|げんき|ひま|べんり|しずか|Grandma is 90, but she's very healthy.
+n5-l8-v8|きょうは しごとが ありませんから、（　）です。|ひま|いそがしい|にぎやか|ゆうめい|I have no work today, so I'm free.
+n5-l8-v9|えきの ちかくですから、この アパートは （　）です。|べんり|げんき|ハンサム|しんせつ|It's near the station, so this apartment is convenient.
+n5-l8-v10|あたらしい かばんですね。（　）ですね。|すてき|ひま|へた|しずか|That's a new bag. It's lovely.
+n5-l8-v11|ぞうは （　）です。ねずみは ちいさいです。|おおきい|ちいさい|やすい|ひくい|Elephants are big. Mice are small.
+n5-l8-v12|この けいたいは （　）ですから、べんりです。|ちいさい|おおきい|ふるい|あかい|This phone is small, so it's convenient.
+n5-l8-v13|きのう （　） くるまを かいました。|あたらしい|ふるい|わるい|ひくい|I bought a new car yesterday.
+n5-l8-v14|この おてらは とても （　）です。１０００ねんまえの おてらです。|ふるい|あたらしい|やすい|つめたい|This temple is very old. It's from 1000 years ago.
+n5-l8-v15|きょうは （　） てんきですね。|いい|わるい|ひくい|くろい|It's nice weather today, isn't it.
+n5-l8-v16|あめですね。てんきが （　）です。|わるい|いい|たのしい|おいしい|It's raining. The weather is bad.
+n5-l8-v17|８がつは とても （　）です。|あつい|さむい|つめたい|やさしい|August is very hot.
+n5-l8-v18|ほっかいどうの ふゆは （　）です。|さむい|あつい|たかい|おいしい|Winter in Hokkaido is cold.
+n5-l8-v19|（　） みずを のみます。|つめたい|さむい|ひくい|いそがしい|I drink cold water.
+n5-l8-v20|かんじは （　）ですが、おもしろいです。|むずかしい|やさしい|やすい|ちいさい|Kanji are difficult, but interesting.
+n5-l8-v21|ひらがなは （　）です。すぐ わかります。|やさしい|むずかしい|たかい|ふるい|Hiragana is easy. You understand it right away.
+n5-l8-v22|この とけいは １０まんえんです。とても （　）です。|たかい|やすい|ひくい|ちいさい|This watch is 100,000 yen. It's very expensive.
+n5-l8-v23|この パンは １００えんです。（　）ですね。|やすい|たかい|あつい|むずかしい|This bread is 100 yen. It's cheap, isn't it.
+n5-l8-v24|ふじさんは たかいですが、この やまは （　）です。|ひくい|おおきい|あたらしい|いそがしい|Mt. Fuji is high, but this mountain is low.
+n5-l8-v25|この ほんは （　）です。まいにち よみます。|おもしろい|ひくい|つめたい|わるい|This book is interesting. I read it every day.
+n5-l8-v26|はは の りょうりは とても （　）です。|おいしい|ひくい|いそがしい|さむい|My mother's cooking is very tasty.
+n5-l8-v27|せんせいは しごとが たくさん あります。いつも （　）です。|いそがしい|ひま|やさしい|しろい|The teacher has lots of work. They're always busy.
+n5-l8-v28|にほんの せいかつは どうですか。…（　）です。|たのしい|ひくい|くろい|つめたい|How is life in Japan? – It's fun.
+n5-l8-v29|ゆきは （　）です。|しろい|くろい|あかい|あおい|Snow is white.
+n5-l8-v30|よるの そらは （　）です。|くろい|しろい|あかい|やすい|The night sky is black.
+n5-l8-v31|りんごは （　）です。|あかい|あおい|くろい|しろい|Apples are red.
+n5-l8-v32|きょうは そらが （　）ですね。いい てんきです。|あおい|あかい|くろい|わるい|The sky is blue today. It's nice weather.
+n5-l8-v33|４がつに （　）が きれいです。|さくら|やま|まち|りょう|The cherry blossoms are pretty in April.
+n5-l8-v34|ふじさんは にほんで いちばん たかい （　）です。|やま|まち|さくら|レストラン|Mt. Fuji is the highest mountain in Japan.
+n5-l8-v35|きょうとは どんな （　）ですか。…ふるい まちです。|まち|やま|たべもの|せいかつ|What kind of town is Kyoto? – It's an old town.
+n5-l8-v36|にほんの （　）は おいしいです。すしや てんぷらが すきです。|たべもの|やま|まち|しごと|Japanese food is delicious. I like sushi and tempura.
+n5-l8-v37|ならは どんな （　）ですか。…しずかな ところです。|ところ|たべもの|しごと|さくら|What kind of place is Nara? – It's a quiet place.
+n5-l8-v38|がくせいは だいがくの （　）に すんで います。|りょう|やま|さくら|たべもの|The students live in the university dormitory.
+n5-l8-v39|この （　）の スパゲッティは おいしいです。|レストラン|やま|さくら|せいかつ|This restaurant's spaghetti is delicious.
+n5-l8-v40|にほんの （　）は どうですか。…たのしいです。|せいかつ|さくら|やま|りょう|How is your life in Japan? – It's fun.
+n5-l8-v41|おしごとは どうですか。…（　）は いそがしいですが、おもしろいです。|しごと|やま|さくら|たべもの|How is your work? – Work is busy, but interesting.
+n5-l8-v42|にほんの たべものは （　）ですか。…おいしいです。|どう|どんな|だれ|どこ|How is Japanese food? – It's delicious.
+n5-l8-v43|（　） ほんを よみますか。…まんがを よみます。|どんな|どう|どれ|どこ|What kind of books do you read? – I read manga.
+n5-l8-v44|この カレーは （　） からいです。|とても|あまり|ぜんぜん|そして|This curry is very spicy.
+n5-l8-v45|この えいがは （　） おもしろくないです。|あまり|とても|そして|もう|This movie isn't very interesting.
+n5-l8-v46|この へやは ひろいです。（　） あかるいです。|そして|が|でも|どう|This room is spacious. And it's bright.
+n5-l8-v47|にほんの たべものは おいしいです（　）、たかいです。|が|そして|から|と|Japanese food is delicious, but expensive.
+n5-l8-v48|ひさしぶりですね。（　）。…はい、げんきです。|おげんきですか|いいえ|そろそろ しつれいします|いらっしゃい|Long time no see. How are you? – Yes, I'm well.
+n5-l8-v49|どんな えいがが いいですか。…（　）…。アニメが いいです。|そうですね|けっこうです|いいえ|いらっしゃい|What kind of movie would be good? – Let me see… An anime would be good.
+n5-l8-v50|コーヒーを （　）。…いいえ、けっこうです。|もう いっぱい いかがですか|おげんきですか|そろそろ しつれいします|また いらっしゃって ください|Would you like another cup of coffee? – No, thank you.
+n5-l8-v51|おちゃを もう いっぱい いかがですか。…いいえ、（　）。|けっこうです|いただきます|いらっしゃい|おげんきですか|Would you like another cup of tea? – No, thank you.
+n5-l8-v52|あ、（　） ９じですね。そろそろ しつれいします。|もう|まだ|あまり|そして|Oh, it's already 9 o'clock. I must be going.
+n5-l8-v53|もう ９じですね。（　）。|そろそろ しつれいします|いただきます|おげんきですか|いいえ、けっこうです|It's already 9. I must be going now.
+n5-l8-v54|きょうは ありがとう ございました。…（　）。また いらっしゃって ください。|いいえ|はい|そうですね|けっこうです|Thank you for today. – Not at all. Please come again.
+n5-l8-v55|きょうは どうも ありがとう ございました。…いいえ、（　）。|また いらっしゃって ください|いただきます|おげんきですか|もう いっぱい いかがですか|Thank you very much for today. – Not at all. Please come again.
+n5-l8-v56|（　）は ちゅうごくの おおきい まちです。|シャンハイ|ふじさん|ならこうえん|きんかくじ|Shanghai is a big city in China.
+n5-l8-v57|きょうとの （　）は きんいろの おてらです。|きんかくじ|ふじさん|シャンハイ|ならこうえん|Kyoto's Kinkakuji is a golden temple.
+n5-l8-v58|（　）には しかが たくさん います。|ならこうえん|ふじさん|シャンハイ|きんかくじ|There are many deer in Nara Park.
+n5-l8-v59|（　）は たかくて、きれいな やまです。|ふじさん|きんかくじ|ならこうえん|シャンハイ|Mt. Fuji is a tall, beautiful mountain.
+n5-l8-v60|くろさわの えいが （　）は ゆうめいです。|「しちにんの さむらい」|ふじさん|きんかくじ|ならこうえん|Kurosawa's film "Seven Samurai" is famous.
+n5-l9-v1|にほんごが （　）か。…はい、すこし わかります。|わかります|あります|すきです|じょうずです|Do you understand Japanese? – Yes, a little.
+n5-l9-v2|きょうは ようじが （　）から、いけません。|あります|わかります|すきです|へたです|I have an errand today, so I can't go.
+n5-l9-v3|わたしは にくが （　）です。まいにち たべます。|すき|きらい|へた|じょうず|I like meat. I eat it every day.
+n5-l9-v4|やさいが （　）ですから、たべません。|きらい|すき|じょうず|げんき|I dislike vegetables, so I don't eat them.
+n5-l9-v5|ミラーさんは りょうりが （　）です。とても おいしいです。|じょうず|へた|きらい|ひま|Mr. Miller is good at cooking. It's very tasty.
+n5-l9-v6|わたしは うたが （　）です。カラオケは ちょっと…。|へた|じょうず|すき|げんき|I'm bad at singing. Karaoke is a bit…
+n5-l9-v7|どんな （　）が すきですか。…コーヒーが すきです。|のみもの|スポーツ|おんがく|りょこう|What kind of drinks do you like? – I like coffee.
+n5-l9-v8|ははは （　）が じょうずです。|りょうり|じかん|ようじ|やくそく|My mother is good at cooking.
+n5-l9-v9|どんな （　）が すきですか。…サッカーが すきです。|スポーツ|のみもの|え|じ|What sports do you like? – I like soccer.
+n5-l9-v10|（　）の しあいを みに いきます。|やきゅう|かんじ|うた|じ|I'm going to watch a baseball game.
+n5-l9-v11|マリアさんは （　）が じょうずです。サルサが すきです。|ダンス|かんじ|じかん|ようじ|Maria is good at dancing. She likes salsa.
+n5-l9-v12|なつやすみに ほっかいどうへ （　）に いきます。|りょこう|ようじ|じかん|じ|I'll go on a trip to Hokkaido in the summer holidays.
+n5-l9-v13|どんな （　）が すきですか。…ジャズが すきです。|おんがく|たべもの|スポーツ|のみもの|What kind of music do you like? – I like jazz.
+n5-l9-v14|にほんの （　）を うたいます。|うた|え|じ|かんじ|I sing Japanese songs.
+n5-l9-v15|モーツァルトの （　）が すきです。|クラシック|やきゅう|カラオケ|ダンス|I like Mozart's classical music.
+n5-l9-v16|（　）の コンサートに いきます。サックスが すきです。|ジャズ|やきゅう|かぶき|りょうり|I'm going to a jazz concert. I like saxophone.
+n5-l9-v17|どようび ピアノの （　）に いきませんか。|コンサート|カラオケ|やきゅう|りょうり|Won't you go to a piano concert on Saturday?
+n5-l9-v18|ともだちと （　）で うたを うたいます。|カラオケ|コンサート|かぶき|やきゅう|I sing songs at karaoke with friends.
+n5-l9-v19|（　）は にほんの ふるい えんげきです。|かぶき|ジャズ|カラオケ|クラシック|Kabuki is a traditional Japanese theater.
+n5-l9-v20|マイクさんは （　）が じょうずです。はなの えを かきます。|え|うた|じ|やきゅう|Mike is good at pictures. He paints flowers.
+n5-l9-v21|せんせいの （　）は きれいですね。|じ|え|うた|おと|The teacher's handwriting is beautiful.
+n5-l9-v22|にほんじんは （　）を ２０００ぐらい しって います。|かんじ|ひらがな|かたかな|ローマじ|Japanese people know about 2000 kanji.
+n5-l9-v23|こどもは さいしょに （　）を ならいます。あいうえお…。|ひらがな|かんじ|かたかな|ローマじ|Children first learn hiragana. A, i, u, e, o…
+n5-l9-v24|「コーヒー」は （　）で かきます。|かたかな|かんじ|ひらがな|ローマじ|"Coffee" is written in katakana.
+n5-l9-v25|なまえを （　）で かいて ください。「Tanaka」です。|ローマじ|かたかな|ひらがな|かんじ|Please write your name in roman letters. "Tanaka".
+n5-l9-v26|すみません、（　）が ありません。１まんえんさつしか ありません。|こまかい おかね|チケット|ようじ|じかん|Sorry, I don't have small change. I only have a 10,000-yen bill.
+n5-l9-v27|コンサートの （　）が ２まい あります。いっしょに いきませんか。|チケット|じかん|ようじ|やくそく|I have two concert tickets. Won't you come with me?
+n5-l9-v28|きょうは いそがしいですから、（　）が ありません。|じかん|チケット|え|おんがく|I'm busy today, so I don't have time.
+n5-l9-v29|すみません、きょうは （　）が ありますから、さきに かえります。|ようじ|チケット|うた|え|Sorry, I have something to do today, so I'll go home first.
+n5-l9-v30|ともだちと （　）が ありますから、えきへ いきます。|やくそく|かんじ|うた|え|I have plans with a friend, so I'm going to the station.
+n5-l9-v31|わたしは よる コンビニで （　）を して います。|アルバイト|かぶき|やくそく|じ|I work part-time at a convenience store at night.
+n5-l9-v32|（　）は おげんきですか。…はい、おかげさまで。|ごしゅじん|おっと|つま|ちち|How is your husband? – He's well, thank you.
+n5-l9-v33|わたしの （　）は かいしゃいんです。|おっと|ごしゅじん|おくさん|おかあさん|My husband is a company employee.
+n5-l9-v34|やまださんの （　）は りょうりが じょうずです。|おくさん|つま|おっと|はは|Mr. Yamada's wife is good at cooking.
+n5-l9-v35|わたしの （　）は せんせいです。わたしは かいしゃいんです。|つま|おくさん|ごしゅじん|おとうさん|My wife is a teacher. I'm a company employee.
+n5-l9-v36|（　）は ２にん います。むすこと むすめです。|こども|おっと|つま|ちち|I have two children. A son and a daughter.
+n5-l9-v37|かんじが （　） わかります。|よく|ぜんぜん|あまり|どうして|I understand kanji well.
+n5-l9-v38|にほんごが わかりますか。…はい、（　） わかります。|だいたい|ぜんぜん|あまり|どうして|Do you understand Japanese? – Yes, more or less.
+n5-l9-v39|おかねが （　） あります。|たくさん|ぜんぜん|あまり|どうして|I have a lot of money.
+n5-l9-v40|えいごが （　） わかります。|すこし|ぜんぜん|あまり|どうして|I understand a little English.
+n5-l9-v41|ロシアごが （　） わかりません。|ぜんぜん|よく|たくさん|だいたい|I don't understand Russian at all.
+n5-l9-v42|ようじが ありますから、（　） かえります。|はやく|ぜんぜん|あまり|どうして|I have something to do, so I'll go home early.
+n5-l9-v43|じかんが ありません（　）、タクシーで いきます。|から|が|と|も|I don't have time, so I'll go by taxi.
+n5-l9-v44|（　） きのう がっこうへ きませんでしたか。…ようじが ありましたから。|どうして|どう|どんな|どこ|Why didn't you come to school yesterday? – Because I had something to do.
+n5-l9-v45|すみません、ペンを （　）。…はい、どうぞ。|かして ください|いいですよ|だめですか|ざんねんです|Excuse me, please lend me a pen. – Here you are.
+n5-l9-v46|けしゴムを かして ください。…（　）。どうぞ。|いいですよ|ざんねんです|だめですか|ちょっと|Please lend me your eraser. – Sure. Here.
+n5-l9-v47|あしたは ちょっと…。…そうですか。（　）。|ざんねんです|いいですよ|いただきます|かして ください|Tomorrow is a bit… – I see. That's a pity.
+n5-l9-v48|コンサートの チケットが あります。…（　）、いいですね。|ああ|いいえ|どうして|ちょっと|I have concert tickets. – Ah, nice!
+n5-l9-v49|あした カラオケに いきます。（　）。|いっしょに いかがですか|かして ください|だめですか|ざんねんです|I'm going to karaoke tomorrow. Would you like to join?
+n5-l9-v50|どようびは どうですか。…どようびは （　）。|ちょっと……|いいですよ|いただきます|ああ|How about Saturday? – Saturday is a bit…
+n5-l9-v51|どようびは ちょっと…。…そうですか。（　）。|だめですか|いいですよ|かして ください|いただきます|Saturday is a bit… – I see. Is it no good?
+n5-l9-v52|ざんねんですが、きょうは ようじが あります。（　）。|また こんど おねがいします|いっしょに いかがですか|かして ください|いいですよ|It's a pity, but I have something today. Please ask me again next time.

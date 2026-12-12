@@ -1,5 +1,682 @@
 {
  "lesson": 9,
  "about": "Original fill-in-the-blank sentences, one per word. choices[answer] is right; shuffle when shown.",
- "questions": []
+ "questions": [
+  {
+   "id": "s-n5-l9-v1",
+   "word": "n5-l9-v1",
+   "q": "にほんごが （　）か。…はい、すこし わかります。",
+   "choices": [
+    "わかります",
+    "あります",
+    "すきです",
+    "じょうずです"
+   ],
+   "answer": 0,
+   "en": "Do you understand Japanese? – Yes, a little."
+  },
+  {
+   "id": "s-n5-l9-v2",
+   "word": "n5-l9-v2",
+   "q": "きょうは ようじが （　）から、いけません。",
+   "choices": [
+    "あります",
+    "わかります",
+    "すきです",
+    "へたです"
+   ],
+   "answer": 0,
+   "en": "I have an errand today, so I can't go."
+  },
+  {
+   "id": "s-n5-l9-v3",
+   "word": "n5-l9-v3",
+   "q": "わたしは にくが （　）です。まいにち たべます。",
+   "choices": [
+    "すき",
+    "きらい",
+    "へた",
+    "じょうず"
+   ],
+   "answer": 0,
+   "en": "I like meat. I eat it every day."
+  },
+  {
+   "id": "s-n5-l9-v4",
+   "word": "n5-l9-v4",
+   "q": "やさいが （　）ですから、たべません。",
+   "choices": [
+    "きらい",
+    "すき",
+    "じょうず",
+    "げんき"
+   ],
+   "answer": 0,
+   "en": "I dislike vegetables, so I don't eat them."
+  },
+  {
+   "id": "s-n5-l9-v5",
+   "word": "n5-l9-v5",
+   "q": "ミラーさんは りょうりが （　）です。とても おいしいです。",
+   "choices": [
+    "じょうず",
+    "へた",
+    "きらい",
+    "ひま"
+   ],
+   "answer": 0,
+   "en": "Mr. Miller is good at cooking. It's very tasty."
+  },
+  {
+   "id": "s-n5-l9-v6",
+   "word": "n5-l9-v6",
+   "q": "わたしは うたが （　）です。カラオケは ちょっと…。",
+   "choices": [
+    "へた",
+    "じょうず",
+    "すき",
+    "げんき"
+   ],
+   "answer": 0,
+   "en": "I'm bad at singing. Karaoke is a bit…"
+  },
+  {
+   "id": "s-n5-l9-v7",
+   "word": "n5-l9-v7",
+   "q": "どんな （　）が すきですか。…コーヒーが すきです。",
+   "choices": [
+    "のみもの",
+    "スポーツ",
+    "おんがく",
+    "りょこう"
+   ],
+   "answer": 0,
+   "en": "What kind of drinks do you like? – I like coffee."
+  },
+  {
+   "id": "s-n5-l9-v8",
+   "word": "n5-l9-v8",
+   "q": "ははは （　）が じょうずです。",
+   "choices": [
+    "りょうり",
+    "じかん",
+    "ようじ",
+    "やくそく"
+   ],
+   "answer": 0,
+   "en": "My mother is good at cooking."
+  },
+  {
+   "id": "s-n5-l9-v9",
+   "word": "n5-l9-v9",
+   "q": "どんな （　）が すきですか。…サッカーが すきです。",
+   "choices": [
+    "スポーツ",
+    "のみもの",
+    "え",
+    "じ"
+   ],
+   "answer": 0,
+   "en": "What sports do you like? – I like soccer."
+  },
+  {
+   "id": "s-n5-l9-v10",
+   "word": "n5-l9-v10",
+   "q": "（　）の しあいを みに いきます。",
+   "choices": [
+    "やきゅう",
+    "かんじ",
+    "うた",
+    "じ"
+   ],
+   "answer": 0,
+   "en": "I'm going to watch a baseball game."
+  },
+  {
+   "id": "s-n5-l9-v11",
+   "word": "n5-l9-v11",
+   "q": "マリアさんは （　）が じょうずです。サルサが すきです。",
+   "choices": [
+    "ダンス",
+    "かんじ",
+    "じかん",
+    "ようじ"
+   ],
+   "answer": 0,
+   "en": "Maria is good at dancing. She likes salsa."
+  },
+  {
+   "id": "s-n5-l9-v12",
+   "word": "n5-l9-v12",
+   "q": "なつやすみに ほっかいどうへ （　）に いきます。",
+   "choices": [
+    "りょこう",
+    "ようじ",
+    "じかん",
+    "じ"
+   ],
+   "answer": 0,
+   "en": "I'll go on a trip to Hokkaido in the summer holidays."
+  },
+  {
+   "id": "s-n5-l9-v13",
+   "word": "n5-l9-v13",
+   "q": "どんな （　）が すきですか。…ジャズが すきです。",
+   "choices": [
+    "おんがく",
+    "たべもの",
+    "スポーツ",
+    "のみもの"
+   ],
+   "answer": 0,
+   "en": "What kind of music do you like? – I like jazz."
+  },
+  {
+   "id": "s-n5-l9-v14",
+   "word": "n5-l9-v14",
+   "q": "にほんの （　）を うたいます。",
+   "choices": [
+    "うた",
+    "え",
+    "じ",
+    "かんじ"
+   ],
+   "answer": 0,
+   "en": "I sing Japanese songs."
+  },
+  {
+   "id": "s-n5-l9-v15",
+   "word": "n5-l9-v15",
+   "q": "モーツァルトの （　）が すきです。",
+   "choices": [
+    "クラシック",
+    "やきゅう",
+    "カラオケ",
+    "ダンス"
+   ],
+   "answer": 0,
+   "en": "I like Mozart's classical music."
+  },
+  {
+   "id": "s-n5-l9-v16",
+   "word": "n5-l9-v16",
+   "q": "（　）の コンサートに いきます。サックスが すきです。",
+   "choices": [
+    "ジャズ",
+    "やきゅう",
+    "かぶき",
+    "りょうり"
+   ],
+   "answer": 0,
+   "en": "I'm going to a jazz concert. I like saxophone."
+  },
+  {
+   "id": "s-n5-l9-v17",
+   "word": "n5-l9-v17",
+   "q": "どようび ピアノの （　）に いきませんか。",
+   "choices": [
+    "コンサート",
+    "カラオケ",
+    "やきゅう",
+    "りょうり"
+   ],
+   "answer": 0,
+   "en": "Won't you go to a piano concert on Saturday?"
+  },
+  {
+   "id": "s-n5-l9-v18",
+   "word": "n5-l9-v18",
+   "q": "ともだちと （　）で うたを うたいます。",
+   "choices": [
+    "カラオケ",
+    "コンサート",
+    "かぶき",
+    "やきゅう"
+   ],
+   "answer": 0,
+   "en": "I sing songs at karaoke with friends."
+  },
+  {
+   "id": "s-n5-l9-v19",
+   "word": "n5-l9-v19",
+   "q": "（　）は にほんの ふるい えんげきです。",
+   "choices": [
+    "かぶき",
+    "ジャズ",
+    "カラオケ",
+    "クラシック"
+   ],
+   "answer": 0,
+   "en": "Kabuki is a traditional Japanese theater."
+  },
+  {
+   "id": "s-n5-l9-v20",
+   "word": "n5-l9-v20",
+   "q": "マイクさんは （　）が じょうずです。はなの えを かきます。",
+   "choices": [
+    "え",
+    "うた",
+    "じ",
+    "やきゅう"
+   ],
+   "answer": 0,
+   "en": "Mike is good at pictures. He paints flowers."
+  },
+  {
+   "id": "s-n5-l9-v21",
+   "word": "n5-l9-v21",
+   "q": "せんせいの （　）は きれいですね。",
+   "choices": [
+    "じ",
+    "え",
+    "うた",
+    "おと"
+   ],
+   "answer": 0,
+   "en": "The teacher's handwriting is beautiful."
+  },
+  {
+   "id": "s-n5-l9-v22",
+   "word": "n5-l9-v22",
+   "q": "にほんじんは （　）を ２０００ぐらい しって います。",
+   "choices": [
+    "かんじ",
+    "ひらがな",
+    "かたかな",
+    "ローマじ"
+   ],
+   "answer": 0,
+   "en": "Japanese people know about 2000 kanji."
+  },
+  {
+   "id": "s-n5-l9-v23",
+   "word": "n5-l9-v23",
+   "q": "こどもは さいしょに （　）を ならいます。あいうえお…。",
+   "choices": [
+    "ひらがな",
+    "かんじ",
+    "かたかな",
+    "ローマじ"
+   ],
+   "answer": 0,
+   "en": "Children first learn hiragana. A, i, u, e, o…"
+  },
+  {
+   "id": "s-n5-l9-v24",
+   "word": "n5-l9-v24",
+   "q": "「コーヒー」は （　）で かきます。",
+   "choices": [
+    "かたかな",
+    "かんじ",
+    "ひらがな",
+    "ローマじ"
+   ],
+   "answer": 0,
+   "en": "\"Coffee\" is written in katakana."
+  },
+  {
+   "id": "s-n5-l9-v25",
+   "word": "n5-l9-v25",
+   "q": "なまえを （　）で かいて ください。「Tanaka」です。",
+   "choices": [
+    "ローマじ",
+    "かたかな",
+    "ひらがな",
+    "かんじ"
+   ],
+   "answer": 0,
+   "en": "Please write your name in roman letters. \"Tanaka\"."
+  },
+  {
+   "id": "s-n5-l9-v26",
+   "word": "n5-l9-v26",
+   "q": "すみません、（　）が ありません。１まんえんさつしか ありません。",
+   "choices": [
+    "こまかい おかね",
+    "チケット",
+    "ようじ",
+    "じかん"
+   ],
+   "answer": 0,
+   "en": "Sorry, I don't have small change. I only have a 10,000-yen bill."
+  },
+  {
+   "id": "s-n5-l9-v27",
+   "word": "n5-l9-v27",
+   "q": "コンサートの （　）が ２まい あります。いっしょに いきませんか。",
+   "choices": [
+    "チケット",
+    "じかん",
+    "ようじ",
+    "やくそく"
+   ],
+   "answer": 0,
+   "en": "I have two concert tickets. Won't you come with me?"
+  },
+  {
+   "id": "s-n5-l9-v28",
+   "word": "n5-l9-v28",
+   "q": "きょうは いそがしいですから、（　）が ありません。",
+   "choices": [
+    "じかん",
+    "チケット",
+    "え",
+    "おんがく"
+   ],
+   "answer": 0,
+   "en": "I'm busy today, so I don't have time."
+  },
+  {
+   "id": "s-n5-l9-v29",
+   "word": "n5-l9-v29",
+   "q": "すみません、きょうは （　）が ありますから、さきに かえります。",
+   "choices": [
+    "ようじ",
+    "チケット",
+    "うた",
+    "え"
+   ],
+   "answer": 0,
+   "en": "Sorry, I have something to do today, so I'll go home first."
+  },
+  {
+   "id": "s-n5-l9-v30",
+   "word": "n5-l9-v30",
+   "q": "ともだちと （　）が ありますから、えきへ いきます。",
+   "choices": [
+    "やくそく",
+    "かんじ",
+    "うた",
+    "え"
+   ],
+   "answer": 0,
+   "en": "I have plans with a friend, so I'm going to the station."
+  },
+  {
+   "id": "s-n5-l9-v31",
+   "word": "n5-l9-v31",
+   "q": "わたしは よる コンビニで （　）を して います。",
+   "choices": [
+    "アルバイト",
+    "かぶき",
+    "やくそく",
+    "じ"
+   ],
+   "answer": 0,
+   "en": "I work part-time at a convenience store at night."
+  },
+  {
+   "id": "s-n5-l9-v32",
+   "word": "n5-l9-v32",
+   "q": "（　）は おげんきですか。…はい、おかげさまで。",
+   "choices": [
+    "ごしゅじん",
+    "おっと",
+    "つま",
+    "ちち"
+   ],
+   "answer": 0,
+   "en": "How is your husband? – He's well, thank you."
+  },
+  {
+   "id": "s-n5-l9-v33",
+   "word": "n5-l9-v33",
+   "q": "わたしの （　）は かいしゃいんです。",
+   "choices": [
+    "おっと",
+    "ごしゅじん",
+    "おくさん",
+    "おかあさん"
+   ],
+   "answer": 0,
+   "en": "My husband is a company employee."
+  },
+  {
+   "id": "s-n5-l9-v34",
+   "word": "n5-l9-v34",
+   "q": "やまださんの （　）は りょうりが じょうずです。",
+   "choices": [
+    "おくさん",
+    "つま",
+    "おっと",
+    "はは"
+   ],
+   "answer": 0,
+   "en": "Mr. Yamada's wife is good at cooking."
+  },
+  {
+   "id": "s-n5-l9-v35",
+   "word": "n5-l9-v35",
+   "q": "わたしの （　）は せんせいです。わたしは かいしゃいんです。",
+   "choices": [
+    "つま",
+    "おくさん",
+    "ごしゅじん",
+    "おとうさん"
+   ],
+   "answer": 0,
+   "en": "My wife is a teacher. I'm a company employee."
+  },
+  {
+   "id": "s-n5-l9-v36",
+   "word": "n5-l9-v36",
+   "q": "（　）は ２にん います。むすこと むすめです。",
+   "choices": [
+    "こども",
+    "おっと",
+    "つま",
+    "ちち"
+   ],
+   "answer": 0,
+   "en": "I have two children. A son and a daughter."
+  },
+  {
+   "id": "s-n5-l9-v37",
+   "word": "n5-l9-v37",
+   "q": "かんじが （　） わかります。",
+   "choices": [
+    "よく",
+    "ぜんぜん",
+    "あまり",
+    "どうして"
+   ],
+   "answer": 0,
+   "en": "I understand kanji well."
+  },
+  {
+   "id": "s-n5-l9-v38",
+   "word": "n5-l9-v38",
+   "q": "にほんごが わかりますか。…はい、（　） わかります。",
+   "choices": [
+    "だいたい",
+    "ぜんぜん",
+    "あまり",
+    "どうして"
+   ],
+   "answer": 0,
+   "en": "Do you understand Japanese? – Yes, more or less."
+  },
+  {
+   "id": "s-n5-l9-v39",
+   "word": "n5-l9-v39",
+   "q": "おかねが （　） あります。",
+   "choices": [
+    "たくさん",
+    "ぜんぜん",
+    "あまり",
+    "どうして"
+   ],
+   "answer": 0,
+   "en": "I have a lot of money."
+  },
+  {
+   "id": "s-n5-l9-v40",
+   "word": "n5-l9-v40",
+   "q": "えいごが （　） わかります。",
+   "choices": [
+    "すこし",
+    "ぜんぜん",
+    "あまり",
+    "どうして"
+   ],
+   "answer": 0,
+   "en": "I understand a little English."
+  },
+  {
+   "id": "s-n5-l9-v41",
+   "word": "n5-l9-v41",
+   "q": "ロシアごが （　） わかりません。",
+   "choices": [
+    "ぜんぜん",
+    "よく",
+    "たくさん",
+    "だいたい"
+   ],
+   "answer": 0,
+   "en": "I don't understand Russian at all."
+  },
+  {
+   "id": "s-n5-l9-v42",
+   "word": "n5-l9-v42",
+   "q": "ようじが ありますから、（　） かえります。",
+   "choices": [
+    "はやく",
+    "ぜんぜん",
+    "あまり",
+    "どうして"
+   ],
+   "answer": 0,
+   "en": "I have something to do, so I'll go home early."
+  },
+  {
+   "id": "s-n5-l9-v43",
+   "word": "n5-l9-v43",
+   "q": "じかんが ありません（　）、タクシーで いきます。",
+   "choices": [
+    "から",
+    "が",
+    "と",
+    "も"
+   ],
+   "answer": 0,
+   "en": "I don't have time, so I'll go by taxi."
+  },
+  {
+   "id": "s-n5-l9-v44",
+   "word": "n5-l9-v44",
+   "q": "（　） きのう がっこうへ きませんでしたか。…ようじが ありましたから。",
+   "choices": [
+    "どうして",
+    "どう",
+    "どんな",
+    "どこ"
+   ],
+   "answer": 0,
+   "en": "Why didn't you come to school yesterday? – Because I had something to do."
+  },
+  {
+   "id": "s-n5-l9-v45",
+   "word": "n5-l9-v45",
+   "q": "すみません、ペンを （　）。…はい、どうぞ。",
+   "choices": [
+    "かして ください",
+    "いいですよ",
+    "だめですか",
+    "ざんねんです"
+   ],
+   "answer": 0,
+   "en": "Excuse me, please lend me a pen. – Here you are."
+  },
+  {
+   "id": "s-n5-l9-v46",
+   "word": "n5-l9-v46",
+   "q": "けしゴムを かして ください。…（　）。どうぞ。",
+   "choices": [
+    "いいですよ",
+    "ざんねんです",
+    "だめですか",
+    "ちょっと"
+   ],
+   "answer": 0,
+   "en": "Please lend me your eraser. – Sure. Here."
+  },
+  {
+   "id": "s-n5-l9-v47",
+   "word": "n5-l9-v47",
+   "q": "あしたは ちょっと…。…そうですか。（　）。",
+   "choices": [
+    "ざんねんです",
+    "いいですよ",
+    "いただきます",
+    "かして ください"
+   ],
+   "answer": 0,
+   "en": "Tomorrow is a bit… – I see. That's a pity."
+  },
+  {
+   "id": "s-n5-l9-v48",
+   "word": "n5-l9-v48",
+   "q": "コンサートの チケットが あります。…（　）、いいですね。",
+   "choices": [
+    "ああ",
+    "いいえ",
+    "どうして",
+    "ちょっと"
+   ],
+   "answer": 0,
+   "en": "I have concert tickets. – Ah, nice!"
+  },
+  {
+   "id": "s-n5-l9-v49",
+   "word": "n5-l9-v49",
+   "q": "あした カラオケに いきます。（　）。",
+   "choices": [
+    "いっしょに いかがですか",
+    "かして ください",
+    "だめですか",
+    "ざんねんです"
+   ],
+   "answer": 0,
+   "en": "I'm going to karaoke tomorrow. Would you like to join?"
+  },
+  {
+   "id": "s-n5-l9-v50",
+   "word": "n5-l9-v50",
+   "q": "どようびは どうですか。…どようびは （　）。",
+   "choices": [
+    "ちょっと……",
+    "いいですよ",
+    "いただきます",
+    "ああ"
+   ],
+   "answer": 0,
+   "en": "How about Saturday? – Saturday is a bit…"
+  },
+  {
+   "id": "s-n5-l9-v51",
+   "word": "n5-l9-v51",
+   "q": "どようびは ちょっと…。…そうですか。（　）。",
+   "choices": [
+    "だめですか",
+    "いいですよ",
+    "かして ください",
+    "いただきます"
+   ],
+   "answer": 0,
+   "en": "Saturday is a bit… – I see. Is it no good?"
+  },
+  {
+   "id": "s-n5-l9-v52",
+   "word": "n5-l9-v52",
+   "q": "ざんねんですが、きょうは ようじが あります。（　）。",
+   "choices": [
+    "また こんど おねがいします",
+    "いっしょに いかがですか",
+    "かして ください",
+    "いいですよ"
+   ],
+   "answer": 0,
+   "en": "It's a pity, but I have something today. Please ask me again next time."
+  }
+ ]
 }
