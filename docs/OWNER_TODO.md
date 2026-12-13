@@ -3,7 +3,7 @@
 Everything else is built and tested. These steps need your Google, Firebase, GitHub or Brevo login.
 All of them are free. Do them in this order; each says how long it takes and what it unlocks.
 
-Already done by you: Google sign-in client ID, email links, database rules, notification keys, reminder secrets (Brevo), contact email, App ID, Firestore location (nam5), App Check (Fraud Defense key; Settings → Check shows "✓ Working"), Search Console tag. Minimum age decided: 13+.
+Already done by you: Google sign-in client ID, email links, database rules, notification keys, reminder secrets (Brevo), contact email, App ID, Firestore location (nam5), App Check (Fraud Defense key; Settings → Check shows "✓ Working"), Search Console (verified, sitemap submitted). Minimum age decided: 13+.
 
 ## Do now (about 30 minutes in total)
 
@@ -45,7 +45,7 @@ From then on, a push whose tests fail is not published.
 ✅ Done (Fraud Defense key; Settings → App → Check says "✓ Working"). Don't press "Enforce" until the App Check metrics show mostly verified requests for a few days. Firebase AI Logic enforces by itself on 21 Jan 2027.
 
 ### 8. Search engines — 5 min
-Google Search Console → add the property `https://jeshnavvelagapudi07.github.io/n5/` → Sitemaps → submit `sitemap.xml`.
+✅ Done (verified with the HTML tag; sitemap.xml submitted).
 
 ## Needs a decision or outside help
 
