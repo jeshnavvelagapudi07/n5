@@ -3,6 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self' https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://firestore.googleapis.com https://firebasevertexai.googleapis.com https://generativelanguage.googleapis.com; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Nihongo Michi · Learn Japanese</title>
 <meta name="description" content="Nihongo Michi (日本語の道): learn Japanese from hiragana and katakana to JLPT N5 and N4 — lessons in Minna no Nihongo order, spaced reviews and JLPT-style tests.">
 <meta name="theme-color" content="#f4efe6" media="(prefers-color-scheme: light)">
@@ -10,26 +12,13 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="app/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="app/icon-180.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400..800&family=Shippori+Mincho+B1:wght@500;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
+<link rel="preload" href="app/fonts/figtree-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="app/css/app.css">
-<script>
-  // Theme and motion before first paint (no flash). Reads the logged-in learner's copy when there is one.
-  try {
-    var sess = JSON.parse(localStorage.getItem("n5-session") || "null");
-    var raw = (sess && localStorage.getItem("n5-progress:" + sess.uid)) || localStorage.getItem("n5-progress") || "{}";
-    var st = JSON.parse(raw).settings || {};
-    var t = st.theme || "auto";
-    if (t === "auto") t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
-    document.documentElement.dataset.theme = t;
-    if (st.motion === "reduce") document.documentElement.dataset.motion = "reduce";
-  } catch (e) {}
-</script>
+<script src="app/js/boot.js"></script>
 <script type="module" src="app/js/main.js"></script>
 </head>
 <body>
-<a class="skip" href="#main" onclick="event.preventDefault();document.getElementById('main').focus()">Skip to content</a>
+<a class="skip" href="#main">Skip to content</a>
 <div class="app">
   <header class="topbar">
     <a class="brand" href="#/" aria-label="Nihongo Michi home"><img class="seal logo" src="app/icon.svg" alt="" width="34" height="34"><span class="name">Nihongo <span>Michi</span></span></a>

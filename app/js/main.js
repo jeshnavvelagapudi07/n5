@@ -220,3 +220,6 @@ Promise.all(ready).finally(() => { updateShell(); start(render); });
 if ("serviceWorker" in navigator && location.protocol !== "file:" && !/[?&]nosw\b/.test(location.search)) {
   navigator.serviceWorker.register("sw.js").catch(() => {});
 }
+
+// "Skip to content" moves focus without changing the hash route (kept out of index.html for the CSP).
+document.querySelector("a.skip")?.addEventListener("click", (e) => { e.preventDefault(); document.getElementById("main")?.focus(); });

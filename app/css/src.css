@@ -5,6 +5,7 @@
 @layer theme, base, components, utilities;
 @import "tailwindcss/preflight.css" layer(base);
 
+@import "./ds/fonts.css";
 @import "./ds/tokens.css";
 @import "./ds/base.css";
 @import "./ds/components.css";

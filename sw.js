@@ -1,8 +1,8 @@
 // Offline support. Network first (so updates show at once), cached copy when offline.
 // Bump VERSION when the list of app files changes so old caches are cleared.
-const VERSION = "n5-v41";
+const VERSION = "n5-v42";
 const SHELL = [
-  "./", "index.html", "manifest.webmanifest", "app/icon.svg", "app/css/app.css",
+  "./", "index.html", "manifest.webmanifest", "app/icon.svg", "app/css/app.css", "app/js/boot.js", "app/fonts/figtree-var.woff2", "app/fonts/zen-kaku-gothic-new-Regular.woff2",
   "app/js/main.js", "app/js/router.js", "app/js/ui.js", "app/js/util.js", "app/js/store.js", "app/js/srs.js",
   "app/js/gen.js", "app/js/data.js", "app/js/tts.js", "app/js/quiz.js", "app/js/theme.js", "app/js/kana.js", "app/js/kanacourse.js", "app/js/views/kana.js",
   "app/js/config.js", "app/js/auth.js", "app/js/cloud.js", "app/js/sync.js",

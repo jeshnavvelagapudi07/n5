@@ -15,7 +15,10 @@ async function newPage(opts = {}) {
   const ctx = await browser.newContext({ serviceWorkers: "block", reducedMotion: "reduce", ...opts });
   // Accounts off for most tests (the accounts test switches them on with a fake Firebase).
   await ctx.addInitScript(() => { globalThis.__N5_TEST__ = true; globalThis.__N5_FIREBASE__ = { apiKey: "", projectId: "" }; });
+  // Content Security Policy: any blocked script, style, font or request fails the test.
+  await ctx.addInitScript(() => document.addEventListener("securitypolicyviolation", (e) => console.error(`CSP violation: ${e.violatedDirective} ${e.blockedURI}`)));
   const p = await ctx.newPage();
+  p.on("request", (r) => { if (/fonts\.(googleapis|gstatic)\.com/.test(r.url())) errors.push(`third-party font request: ${r.url()}`); });
   p.on("pageerror", (e) => errors.push(`${p.url()}: ${e}`));
   p.on("console", (m) => { if (m.type() === "error") errors.push(`${p.url()}: ${m.text()}`); });
   p.on("dialog", (d) => d.accept());
@@ -68,6 +71,13 @@ await t("home: level picker, then the N5 path: 25 lessons, 5 checkpoints, mock",
   await p.locator(".path").waitFor();
   assert.equal(await p.locator(".path .node").count(), 31);
   assert.match(await p.locator(".card.next").innerText(), /Lesson 1/);
+  await p.close();
+});
+
+await t("robustness: a broken link shows Page not found", async () => {
+  const p = await newPage();
+  await p.goto(BASE + "#/%E0");
+  await p.locator("main h1:has-text('Page not found')").waitFor();
   await p.close();
 });
 

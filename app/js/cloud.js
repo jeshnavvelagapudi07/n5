@@ -46,8 +46,11 @@ export async function pull(uid) {
  * stamp=false leaves out the server-time stamp, for rules deployed before the stamp existed.
  */
 export async function push(uid, state, keepalive = false, updateTime = null, stamp = true) {
+  const json = JSON.stringify(state);
+  // Firestore documents are at most 1 MiB: refuse clearly instead of failing on the server.
+  if (json.length >= 890_000) throw new CloudError("Your progress is too large to save to the cloud. It stays on this device.", "TOO_LARGE", 413);
   const write = {
-    update: { name: docName(uid), fields: { progress: { stringValue: JSON.stringify(state) }, updated: { integerValue: String(Date.now()) } } },
+    update: { name: docName(uid), fields: { progress: { stringValue: json }, updated: { integerValue: String(Date.now()) } } },
     updateMask: { fieldPaths: ["progress", "updated"] },
     currentDocument: updateTime ? { updateTime } : { exists: false },
   };

@@ -338,3 +338,8 @@ test("reminders: one a day at most, none after studying, streak / daily / come-b
   assert.deepEqual(decide({ ...base, push: false, email: true, lastDay: "2027-03-09" }, now).channels, ["email"]);
   assert.equal(decide({ ...base, push: true, subs: {}, email: false, lastDay: "2027-03-09" }, now), null, "push on but no device subscribed");
 });
+
+test("robustness: a too-large progress file is refused before parsing", async () => {
+  const { importJSON, MAX_IMPORT } = await import("../app/js/store.js");
+  assert.throws(() => importJSON(" ".repeat(MAX_IMPORT + 1)), /too large to import/);
+});

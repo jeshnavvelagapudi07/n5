@@ -273,7 +273,9 @@ export function exportJSON() {
   return JSON.stringify({ app: "n5", exported: new Date().toISOString(), ...state }, null, 1);
 }
 
+export const MAX_IMPORT = 850_000;
 export function importJSON(text) {
+  if (text.length > MAX_IMPORT) throw new Error("This file is too large to import.");
   const d = JSON.parse(text);
   if (!d || d.app !== "n5" || typeof d.v !== "number" || typeof d.lessons !== "object" || typeof d.srs !== "object") {
     throw new Error("This file isn't an n5 progress export.");

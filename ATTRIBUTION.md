@@ -14,3 +14,9 @@
 ## Logo
 
 The 道 in the Nihongo Michi logo (`app/icon.svg` and the PNG icons) is drawn from the outline of the glyph in **IPAGothic** (IPA Font License Agreement v1.0, https://moji.or.jp/ipafont/license/). The outline is stored as a path (`tools/michi-glyph.path`), so no font file is shipped. The icons are made by `tools/make_icons.py` and `tools/make-icon-png.mjs`.
+
+## Fonts
+Self-hosted in `app/fonts/`, subset to the characters the site uses (`tools/subset-fonts.sh`), from github.com/google/fonts:
+- Figtree — Copyright 2022 The Figtree Project Authors, SIL Open Font License 1.1 (`app/fonts/OFL-Figtree.txt`)
+- Zen Kaku Gothic New — Copyright 2022 The Zen Kaku Gothic Project Authors, SIL Open Font License 1.1 (`app/fonts/OFL-ZenKakuGothicNew.txt`)
+- Shippori Mincho B1 — Copyright 2021 The Shippori Mincho Project Authors, SIL Open Font License 1.1 (`app/fonts/OFL-ShipporiMinchoB1.txt`)

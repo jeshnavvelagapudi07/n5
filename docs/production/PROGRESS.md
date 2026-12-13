@@ -2,6 +2,14 @@
 
 Updated incrementally. Newest entry first.
 
+## 2026-12-13 — session 6b: email links fixed, Phase 5 (CSP, fonts), T-07
+
+- **Email links:** checked: the API key's website restriction refuses Firebase's own action page (`…firebaseapp.com`, "Permission denied") while the site's origin works, so Firebase's page always says "expired or already used" though the link is unused. The confirm-email and reset pages now take the pasted link and use it on the site. Owner fix: set the action URL, or allow the firebaseapp.com origin on the key (docs/accounts.md).
+- **T-06:** meta CSP (no inline script: `app/js/boot.js`; skip-link handler in main.js), referrer policy, fonts self-hosted and subset (1.6 MB for 7 files, 970 kanji; `tools/subset-fonts.sh`), privacy.html CSP. e2e: any CSP violation or Google Fonts request fails the test.
+- **T-07:** broken hash → Page not found; import over 850,000 chars refused; cloud save over 890,000 chars refused with a clear message.
+- Tests: unit 22, all browser tests (CSP check on every page), pass.
+- App Check (T-09) still blocked on the owner (O-05).
+
 ## 2026-12-13 — session 6: Phase 4 (reminders) + sign-up confirms email
 
 - **Streak reminders:** Settings → time, notifications on this device (standard Web Push with VAPID keys, no Firebase Cloud Messaging needed), email. Saved to `remind/{uid}` (rules: field/type checks, ≤10 devices, the sender-only fields can't be written by the app, 10 s throttle). Hourly GitHub Actions workflow `reminders.yml` runs `tools/reminders.mjs`: streak at risk, daily nudge, come-back after 3/7/14 days, exam eve; one a day; email only to confirmed addresses (Brevo free plan). Dead push subscriptions are removed. Not done: milestone messages, weekly summary.

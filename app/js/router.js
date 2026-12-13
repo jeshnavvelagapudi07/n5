@@ -44,7 +44,9 @@ export function start(onRender) {
 }
 
 function dispatch() {
-  const path = decodeURIComponent(location.hash.replace(/^#/, "").split("?")[0]) || "/";
+  let path;
+  try { path = decodeURIComponent(location.hash.replace(/^#/, "").split("?")[0]) || "/"; }
+  catch { path = "/not-found"; } // a broken link like #/%E0: "Page not found", not a crash
   for (const r of routes) {
     const m = r.re.exec(path);
     if (m) return render(r.handler, Object.fromEntries(r.keys.map((k, i) => [k, m[i + 1]])), path);

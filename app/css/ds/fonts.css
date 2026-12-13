@@ -1,0 +1,9 @@
+/* Self-hosted fonts (SIL Open Font License, see app/fonts/OFL-*.txt). Subset to the characters the site uses:
+   tools/subset-fonts.sh. Any other character falls back to the system font. No requests to Google Fonts. */
+@font-face { font-family: "Figtree"; src: url("../fonts/figtree-var.woff2") format("woff2"); font-weight: 300 900; font-display: swap; }
+@font-face { font-family: "Zen Kaku Gothic New"; src: url("../fonts/zen-kaku-gothic-new-Regular.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Zen Kaku Gothic New"; src: url("../fonts/zen-kaku-gothic-new-Medium.woff2") format("woff2"); font-weight: 500; font-display: swap; }
+@font-face { font-family: "Zen Kaku Gothic New"; src: url("../fonts/zen-kaku-gothic-new-Bold.woff2") format("woff2"); font-weight: 600 900; font-display: swap; }
+@font-face { font-family: "Shippori Mincho B1"; src: url("../fonts/shippori-mincho-b1-Medium.woff2") format("woff2"); font-weight: 400 500; font-display: swap; }
+@font-face { font-family: "Shippori Mincho B1"; src: url("../fonts/shippori-mincho-b1-Bold.woff2") format("woff2"); font-weight: 600 700; font-display: swap; }
+@font-face { font-family: "Shippori Mincho B1"; src: url("../fonts/shippori-mincho-b1-ExtraBold.woff2") format("woff2"); font-weight: 800 900; font-display: swap; }

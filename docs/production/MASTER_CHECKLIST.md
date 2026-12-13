@@ -2,7 +2,7 @@
 
 Generated from [docs/audit/register.json](../audit/register.json) by `tools/audit_checklist.py`; edit the register, not this file. Baseline commit `fdc9618`, audited 2026-12-13. Full report: [docs/audit/README.md](../audit/README.md). Tasks: [IMPLEMENTATION_TASKS.md](IMPLEMENTATION_TASKS.md).
 
-Statuses: PASS 23, FAIL 18, PARTIAL 19, NOT VERIFIED 8, NOT APPLICABLE 5, BLOCKED 3 — 76 checkpoints.
+Statuses: PASS 27, FAIL 15, PARTIAL 18, NOT VERIFIED 8, NOT APPLICABLE 5, BLOCKED 3 — 76 checkpoints.
 
 ## Launch blockers (12 open)
 
@@ -27,10 +27,10 @@ Weighted share of applicable checkpoints that are proven: PASS = 1, PARTIAL = 0.
 
 | Area | Score | Applicable checkpoints | Open launch blockers |
 |---|---|---|---|
-| Application security | 0.38 | 12 | — |
+| Application security | 0.48 | 12 | — |
 | Authentication & sessions | 0.69 | 12 | AUTH-13 |
 | Authorization | 0.75 | 2 | AZ-02 |
-| API quality & data integrity | 0.86 | 7 | — |
+| API quality & data integrity | 1.00 | 7 | — |
 | Database | 0.29 | 3 | DB-02 |
 | Code maintainability & testing | 0.42 | 3 | — |
 | Exams & learning UX | 0.50 | 3 | — |
@@ -39,7 +39,7 @@ Weighted share of applicable checkpoints that are proven: PASS = 1, PARTIAL = 0.
 | Scalability | 0.36 | 4 | SCL-02 |
 | Infrastructure | 0.50 | 1 | — |
 | Deployment & operations | 0.08 | 5 | OPS-01, OPS-02, OPS-05 |
-| Privacy | 0.19 | 6 | PRV-01, PRV-02, PRV-03 (P0) |
+| Privacy | 0.25 | 6 | PRV-01, PRV-02, PRV-03 (P0) |
 | Content & IP | 0.31 | 7 | IP-01 (P0), IP-02 |
 | Mobile & stores | 0.50 | 1 | — |
 | SEO | 0.50 | 1 | — |
@@ -80,7 +80,7 @@ Weighted share of applicable checkpoints that are proven: PASS = 1, PARTIAL = 0.
 | [SCL-02](#scl-02) | Scalability | Capacity is proven by a representative load test | NOT VERIFIED | High | yes | - |
 | [SCL-03](#scl-03) | Scalability | Static hosting bandwidth fits the audience | PARTIAL | Medium | no | - |
 | [SEC-01](#sec-01) | Application security | No DOM/stored/reflected XSS sinks | PASS | Info | no | app/js/ui.js:2-35 |
-| [SEC-02](#sec-02) | Browser security | Content Security Policy | FAIL | Medium | no | index.html:1-30 |
+| [SEC-02](#sec-02) | Browser security | Content Security Policy | PASS | Medium | no | index.html:1-30 |
 | [SEC-04](#sec-04) | Secrets | No secrets in the repository or its history; secret scanning in CI | PARTIAL | Medium | no | app/js/config.js:4-7; .github/workflows/test.yml |
 | [SEC-05](#sec-05) | Secrets | The public Firebase web key is restricted to the site and to the APIs it needs | NOT VERIFIED | Medium | no | docs/accounts.md (step 7) |
 | [SEC-06](#sec-06) | AI / LLM | The shared AI quota cannot be drained by scripts | FAIL | Medium | no | app/js/ai.js:15-17,107-118,135 |
@@ -115,7 +115,7 @@ Weighted share of applicable checkpoints that are proven: PASS = 1, PARTIAL = 0.
 | [MOB-01](#mob-01) | Mobile | Store packages (Microsoft Store, Samsung) wrap the website | PARTIAL | Low | no | manifest.webmanifest; docs/stores.md |
 | [OPS-03](#ops-03) | DevSecOps | Separate development/staging and production backends | BLOCKED | Medium | no | app/js/config.js:4 |
 | [OPS-04](#ops-04) | DevSecOps | Firestore rules are deployed from the repository | PARTIAL | Medium | no | firebase.json; package.json test:rules |
-| [PRV-04](#prv-04) | Privacy | Third parties receive only what is needed | PARTIAL | Low | no | index.html:13-15 |
+| [PRV-04](#prv-04) | Privacy | Third parties receive only what is needed | PASS | Low | no | index.html:13-15 |
 | [PRV-05](#prv-05) | Privacy | Data export, correction and deletion are available to the learner | PASS | Low | no | app/js/views/settings.js:16-79; app/js/views/account.js |
 | [PRV-06](#prv-06) | Privacy | Retention schedule and breach response | FAIL | Medium | no | - |
 | [SCL-04](#scl-04) | Scalability | Auth and email quotas fit the audience | PARTIAL | Medium | no | - |
@@ -137,8 +137,8 @@ Weighted share of applicable checkpoints that are proven: PASS = 1, PARTIAL = 0.
 | [FE-02](#fe-02) | Frontend performance | Only the code a page needs is loaded | FAIL | Low | no | app/js/main.js:1-25 |
 | [FE-03](#fe-03) | Frontend | Unused files are removed | PASS | Low | no | n4para.png; n4usage.png |
 | [PAY-01](#pay-01) | Payments & ads | Payments, subscriptions, advertising | NOT APPLICABLE | Info | no | - |
-| [ROB-01](#rob-01) | Robustness | A malformed URL hash cannot blank the app | FAIL | Low | no | app/js/router.js:46 |
-| [ROB-02](#rob-02) | Robustness | Imported or merged progress that is too large for the cloud is reported clearly | FAIL | Low | no | app/js/store.js:236-245; firestore.rules:9 |
+| [ROB-01](#rob-01) | Robustness | A malformed URL hash cannot blank the app | PASS | Low | no | app/js/router.js:46 |
+| [ROB-02](#rob-02) | Robustness | Imported or merged progress that is too large for the cloud is reported clearly | PASS | Low | no | app/js/store.js:236-245; firestore.rules:9 |
 | [SEC-09](#sec-09) | Application security | Imported progress files cannot corrupt the app or pollute prototypes | PASS | Low | no | app/js/store.js:236-245, 84-128 |
 | [SEC-10](#sec-10) | Application security | Server-side injection classes (SQL/NoSQL injection, SSRF, RCE, path traversal, XXE, deserialization, request smuggling, host header, template injection) | NOT APPLICABLE | Info | no | tests/serve.mjs |
 | [SEO-01](#seo-01) | SEO | Public pages are discoverable; private pages are never indexed | PARTIAL | Low | no | index.html:6-7 |
@@ -875,11 +875,11 @@ Weighted share of applicable checkpoints that are proven: PASS = 1, PARTIAL = 0.
 
 ### PRV-04
 
-**Third parties receive only what is needed** — Privacy · P2 · PARTIAL · severity Low · does not block launch · complexity M
+**Third parties receive only what is needed** — Privacy · P2 · PASS · severity Low · does not block launch · complexity M
 
 - Reference: Data minimisation (GDPR Art 5; DPDP)
 - Where: index.html:13-15
-- Evidence: Google Fonts CSS and font files are fetched from Google on every cold load (≈0.8 MB, IP shared with Google); not mentioned in the privacy policy
+- Evidence: fonts self-hosted in app/fonts (OFL), no Google Fonts request (e2e asserts); referrer policy strict-origin-when-cross-origin
 - Existing: No analytics, ads or trackers
 - Missing: Self-hosted fonts or disclosure
 - Remediation: Self-host subsetted WOFF2 fonts (OFL allows), which also helps offline use and LCP
@@ -917,11 +917,11 @@ Weighted share of applicable checkpoints that are proven: PASS = 1, PARTIAL = 0.
 
 ### ROB-01
 
-**A malformed URL hash cannot blank the app** — Robustness · P3 · FAIL · severity Low · does not block launch · complexity S
+**A malformed URL hash cannot blank the app** — Robustness · P3 · PASS · severity Low · does not block launch · complexity S
 
 - Reference: Defensive coding
 - Where: app/js/router.js:46
-- Evidence: dispatch() calls decodeURIComponent on location.hash; a hash like #/%E0 throws URIError outside the render try/catch, leaving the skeleton on screen
+- Evidence: router.js: malformed hash shows Page not found (e2e "robustness: a broken link")
 - Existing: -
 - Missing: Safe decode
 - Remediation: Wrap decodeURIComponent in try/catch and render the 404 page on failure
@@ -931,11 +931,11 @@ Weighted share of applicable checkpoints that are proven: PASS = 1, PARTIAL = 0.
 
 ### ROB-02
 
-**Imported or merged progress that is too large for the cloud is reported clearly** — Robustness · P3 · FAIL · severity Low · does not block launch · complexity S
+**Imported or merged progress that is too large for the cloud is reported clearly** — Robustness · P3 · PASS · severity Low · does not block launch · complexity S
 
 - Reference: Defensive coding
 - Where: app/js/store.js:236-245; firestore.rules:9
-- Evidence: importJSON accepts any size; a progress JSON of 900,000+ characters is refused by the rules forever, so the sync dot stays red with a raw error. Note the rule counts characters, Firestore's 1 MiB limit counts bytes (Japanese text is 3 bytes/char).
+- Evidence: store.importJSON refuses > 850,000 chars (unit test); cloud.push refuses >= 890,000 chars with a clear message
 - Existing: Rules size cap
 - Missing: Size check on import and before push
 - Remediation: Refuse imports whose JSON.stringify length ≥ 850,000; in cloud.push, if the payload is too large show a clear message
@@ -1015,11 +1015,11 @@ Weighted share of applicable checkpoints that are proven: PASS = 1, PARTIAL = 0.
 
 ### SEC-02
 
-**Content Security Policy** — Browser security · P1 · FAIL · severity Medium · does not block launch · complexity M
+**Content Security Policy** — Browser security · P1 · PASS · severity Medium · does not block launch · complexity M
 
 - Reference: OWASP Secure Headers Project; ASVS Configuration chapter
 - Where: index.html:1-30
-- Evidence: No CSP. GitHub Pages cannot send headers, but a <meta http-equiv> CSP works (except frame-ancestors/report-uri). Inline theme script and inline onclick need hashes or moving to files.
+- Evidence: index.html meta CSP (script-src self, no inline script; connect-src only Firebase/AI hosts); e2e fails on any securitypolicyviolation
 - Existing: -
 - Missing: CSP limiting script-src to self, connect-src to the Google APIs used
 - Remediation: Move inline script/onclick to a file; add meta CSP: default-src 'self'; script-src 'self'; style-src 'self' fonts.googleapis.com 'unsafe-inline'? (check); font-src fonts.gstatic.com; connect-src 'self' identitytoolkit/securetoken/firestore/firebasevertexai/generativelanguage .googleapis.com; img-src 'self' data: blob:; media-src 'self' blob:; object-src 'none'; base-uri 'self'
