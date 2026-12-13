@@ -48,6 +48,7 @@ route("/lesson/:n/practice", L.practice);
 route("/lesson/:n/test", L.lessonTest);
 route("/lesson/:n/kanji-test", L.kanjiTest);
 route("/lesson/:n/self", L.selfCheck);
+route("/lesson/:n/talk", C.lessonTalk);
 route("/reviews", reviews);
 route("/checkpoint/:k", checkpoint);
 route("/mock", J.examList);

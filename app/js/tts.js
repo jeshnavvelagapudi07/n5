@@ -45,6 +45,16 @@ export function say(text) {
   return utter(text, { voice: voices[0] });
 }
 
+/** Speak as a character: "F" (a woman's voice if there is one, a little higher), "M", or the default voice. */
+export function sayAs(text, speaker = "F") {
+  if (!synth) return Promise.resolve();
+  stop();
+  const female = voices.find((v) => /female|kyoko|haruka|nanami|ayumi|o-ren|sayaka/i.test(v.name));
+  const male = voices.find((v) => /male|otoya|keita|ichiro|daichi/i.test(v.name) && !/female/i.test(v.name));
+  return speaker === "F" ? utter(text, { voice: female || voices[0], pitch: female ? 1 : 1.15 })
+    : speaker === "M" ? utter(text, { voice: male || voices[0], pitch: male ? 1 : 0.9 }) : utter(text, { voice: voices[0] });
+}
+
 /** Speak a sequence of {speaker, text} (or {pause: ms} for silence); men lower, women higher, narrator neutral. */
 export async function play(lines, onLine) {
   if (!synth) return;

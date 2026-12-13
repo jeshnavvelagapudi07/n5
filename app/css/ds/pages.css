@@ -547,3 +547,46 @@ a.level-card:hover .lc-rail { animation: rail-run 900ms var(--ease-out); }
 .fb-actions .btn, .mistakes .ai-btn { background: var(--surface); color: var(--ink); border: 1px solid var(--line-2); box-shadow: var(--shadow-1); }
 .fb-actions .btn:hover, .mistakes .ai-btn:hover { border-color: var(--ai); color: var(--ai); }
 .fb-actions .btn .ico, .fb-actions .btn svg { color: var(--ai); }
+
+/* ---------- Sora (AI tutor) ---------- */
+.sora-av { flex: none; border-radius: 50%; display: block; }
+.sora-card { display: flex; align-items: center; gap: var(--s-3); }
+.sora-card p { margin: 0; }
+.sora-intro { display: flex; gap: var(--s-5); align-items: flex-start; padding: var(--s-5) var(--s-6); margin-bottom: var(--s-6); }
+.sora-intro h2 { margin: 0 0 var(--s-2); }
+.sora-intro p { margin: 0 0 var(--s-2); }
+.chat-tools { flex-wrap: wrap; gap: var(--s-3); }
+.tog { margin: 0; gap: 8px; align-items: center; font-size: var(--fs-sm); }
+.bubble .who { background: none; width: auto; height: auto; }
+.b-tools { display: inline-flex; vertical-align: middle; margin-left: 4px; }
+.bubble.ai .body .jp { display: inline; }
+.bubble.ai .body .jp .ja { display: inline; }
+.coach { display: flex; gap: 6px; align-items: flex-start; margin-top: var(--s-2); padding: var(--s-2) var(--s-3); border-radius: var(--r-md); background: var(--ai-soft); color: var(--ink); font-size: var(--fs-sm); }
+.coach .ico, .coach svg { color: var(--ai); flex: none; margin-top: 3px; }
+.mission { margin: 0 0 var(--s-4); padding: var(--s-3) var(--s-5); border: 1px solid var(--line); border-radius: var(--r-lg); background: var(--surface); }
+.mission h2 { font-size: var(--fs-sm); text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin: var(--s-2) 0; display: flex; align-items: center; gap: 6px; }
+.goals { list-style: none; margin: 0 0 var(--s-2); padding: 0; display: grid; gap: 6px; }
+.goals li { display: flex; gap: var(--s-2); align-items: center; font-size: var(--fs-sm); }
+.goals .tick { flex: none; width: 22px; height: 22px; border-radius: 50%; display: grid; place-items: center; font-size: 12px; font-weight: 800; border: 1.5px solid var(--line-2); color: var(--muted); }
+.goals li.done .tick { background: var(--matcha); border-color: var(--matcha); color: #fff; }
+.goals li.done > span:nth-child(2) { color: var(--muted); text-decoration: line-through; text-decoration-color: color-mix(in oklab, var(--matcha) 60%, transparent); }
+.chat-form .mic { flex: none; width: 52px; padding: 0; justify-content: center; background: var(--surface); border: 1px solid var(--line-2); color: var(--ai); }
+.chat-form .mic.on { background: var(--shu); color: #fff; border-color: var(--shu); animation: micpulse 1.2s infinite; }
+@keyframes micpulse { 0%, 100% { box-shadow: 0 0 0 0 rgb(194 64 31 / .45); } 50% { box-shadow: 0 0 0 8px rgb(194 64 31 / 0); } }
+@media (prefers-reduced-motion: reduce) { .chat-form .mic.on { animation: none; } }
+.listening { display: flex; align-items: center; gap: 6px; color: var(--shu-text); }
+.talk-actions { gap: var(--s-2); margin: 0; }
+.talk-actions .btn[hidden] { display: none; }
+.report { padding: var(--s-5) var(--s-6); margin-top: var(--s-4); }
+.report h2 { margin: var(--s-2) 0; }
+.report h3 { font-size: var(--fs-sm); text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin: var(--s-4) 0 var(--s-2); }
+.report ul { margin: 0; padding-left: 1.2em; }
+.report .fixes { list-style: none; padding: 0; display: grid; gap: var(--s-2); }
+.report .fixes p { margin: 0; }
+.report .said { text-decoration: line-through; color: var(--muted); }
+.stars { font-size: 34px; letter-spacing: 4px; color: var(--line-2); line-height: 1; }
+.stars .on { color: var(--kin); }
+.talk-card { display: flex; align-items: center; gap: var(--s-4); padding: var(--s-4) var(--s-5); margin: var(--s-6) 0 0; text-decoration: none; color: inherit; transition: transform var(--dur-2) var(--ease-out), box-shadow var(--dur-2); }
+.talk-card:hover { transform: translateY(-2px); box-shadow: var(--shadow-2); }
+.talk-card > div { flex: 1; min-width: 0; }
+.talk-card p { margin: 2px 0 0; }

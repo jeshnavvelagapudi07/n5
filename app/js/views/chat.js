@@ -1,7 +1,9 @@
-// Talk in Japanese: role-play conversations with the AI at N5 level, with gentle corrections.
-import { h, page, crumbs, btn, jp, speakBtn, notFound, switchEl, icon } from "../ui.js";
+// Talk in Japanese with Sora: free role-play topics, and a mission for every lesson.
+import { h, page, crumbs, notFound, icon, chip } from "../ui.js";
 import * as ai from "../ai.js";
-import { aiError } from "../aiui.js";
+import * as D from "../data.js";
+import * as store from "../store.js";
+import { conversation, avatar, SORA } from "../tutor.js";
 
 // Each topic opens with a fixed line, so starting a conversation costs nothing.
 export const TOPICS = [
@@ -28,116 +30,49 @@ export const TOPICS = [
     first: { ja: "こんにちは。今日は 何を 話しましょうか。", kana: "こんにちは。きょうは なにを はなしましょうか。", en: "Hello. What shall we talk about today?" } },
 ];
 
-/** Learner messages per conversation: enough to practise, without spending the shared free quota. */
+/** Learner messages per conversation in the role-play topics. */
 export const MAX_TURNS = 15;
 
-const SCHEMA = {
-  type: "OBJECT",
-  properties: {
-    ja: { type: "STRING", description: "Your reply in Japanese. Only N5 kanji. Put a space after each word with its particles, as in beginner textbooks: わたしは がくせいです。" },
-    kana: { type: "STRING", description: "The same reply with kanji written in hiragana. Words normally written in katakana (ラーメン, コーヒー, names) stay in katakana. Same spaces." },
-    en: { type: "STRING", description: "A natural English translation of your reply." },
-    fix: { type: "STRING", description: "If the learner's last message had a mistake, a natural corrected version in kana with spaces. Otherwise empty." },
-    note: { type: "STRING", description: "If fix is not empty, one short English sentence explaining the mistake. If the learner wrote English, how to say it in Japanese. Otherwise empty." },
-    hints: { type: "ARRAY", items: { type: "STRING" }, description: "Two short things the learner could say next, in kana with spaces." },
-  },
-  required: ["ja", "kana", "en", "fix", "note", "hints"],
-};
-
-const system = (t) => `You are ${t.role}
-This is a role-play with a beginner learning Japanese for the JLPT N5 (Minna no Nihongo lessons 1–25).
-Your Japanese must be perfectly natural and grammatical: a learner copies what you say.
-Speak only Japanese the learner knows: polite です/ます forms, N5 vocabulary and grammar, at most two short sentences. No keigo such as いかがですか or ございます (except fixed greetings).
-Stay consistent with what you said before (prices, places, times).
-Keep the conversation going: usually end with one simple question.
-The learner may type in kana, kanji or romaji; understand all of them. Romaji or missing kanji is never a mistake.
-Fill "fix" only when the learner's Japanese is really wrong (wrong particle, verb form, word, or word order). If it is acceptable, fix and note must be empty strings.
-Stay in the role and keep everything friendly and suitable for all ages.`;
-
-/** No spaces around Japanese punctuation, single spaces elsewhere. */
-export const tidy = (s) => String(s || "").replace(/[ 　]+/g, " ").replace(/ ?([、。！？!?」』）]) ?/g, "$1").replace(/([「『（]) /g, "$1").trim();
-
-const KEY = (id) => `n5-chat-${id}`;
-const load = (id) => { try { return JSON.parse(sessionStorage.getItem(KEY(id))) || null; } catch { return null; } };
-const save = (id, msgs) => { try { sessionStorage.setItem(KEY(id), JSON.stringify(msgs)); } catch {} };
+const stars = (n) => n ? chip("★".repeat(n) + "☆".repeat(3 - n), "passed") : null;
 
 export function chatList() {
-  return page({ title: "Talk in Japanese", eyebrow: "会話 · AI practice", crumbs: crumbs(["#/", "Home"], "Talk") },
-    h("p", { class: "lead" }, "Short role-play conversations with an AI partner who speaks only N5 Japanese. Type in kana, kanji or romaji: it answers, and quietly fixes your mistakes."),
+  return page({ title: "Talk in Japanese", eyebrow: "会話 · with Sora", crumbs: crumbs(["#/", "Home"], "Talk") },
+    h("div", { class: "card sora-intro" }, avatar(64),
+      h("div", {}, h("h2", {}, `Meet ${SORA.name} `, h("span", { lang: "ja", class: "sub" }, `（${SORA.ja}）`)),
+        h("p", {}, "Sora is your AI conversation partner: a university student in Tokyo who loves trains, ramen and drawing. Sora talks in easy Japanese, speaks aloud, listens when you use the mic, helps in English when you're stuck, and gives you feedback at the end."),
+        h("p", { class: "sub" }, "Every lesson also has its own mission with Sora: open a lesson and choose “Talk with Sora”."))),
     ai.available() ? null : h("p", { class: "notice" }, icon("info", { size: 20 }), h("span", {}, "AI isn't set up on this site yet.")),
+    h("h2", {}, "Role-play topics"),
     h("div", { class: "drills topics" }, TOPICS.map((t) => h("a", { class: "card drill topic", href: `#/chat/${t.id}` },
       h("span", { class: "m", lang: "ja" }, icon(t.ico, { size: 18 }), " ", t.jp),
       h("span", { class: "t" }, t.en),
-      h("span", { class: "sub", lang: "ja" }, t.first.kana)))),
-    h("p", { class: "sub" }, "Uses Google's free Gemini AI, so it can stop for the day when the free limit is reached. Your messages are sent to Google to get a reply; don't type personal details."));
+      h("span", { class: "sub", lang: "ja" }, t.first.kana),
+      stars(store.talkStars(`topic-${t.id}`))))),
+    h("p", { class: "sub" }, "Uses Google's free Gemini AI, so it can stop for the day when the free limit is reached."));
 }
 
 export function chat({ id }) {
   const t = TOPICS.find((x) => x.id === id);
   if (!t) throw notFound("That conversation topic doesn't exist.");
-  let msgs = load(id) || [{ from: "ai", ...t.first, hints: [] }];
-  let showEn = sessionStorage.getItem("n5-chat-en") === "1";
-  let busy = false;
-
-  const log = h("ol", { class: "chat-log", "aria-live": "polite" });
-  const input = h("input", { type: "text", class: "answer-input", lang: "ja", maxlength: "120", autocomplete: "off", "aria-label": "Your message in Japanese", placeholder: "にほんごで どうぞ…" });
-  const sendBtn = h("button", { type: "submit", class: "btn btn-primary send" }, icon("send", { size: 18 }), h("span", {}, "Send"));
-  const status = h("div", { class: "chat-status" });
-  const hints = h("div", { class: "chat-hints" });
-  const form = h("form", { class: "chat-form", onsubmit: (e) => { e.preventDefault(); send(input.value); } }, input, sendBtn);
-
-  const turns = () => msgs.filter((m) => m.from === "me").length;
-  const bubble = (m) => m.from === "ai"
-    ? h("li", { class: "bubble ai" }, h("div", { class: "who", "aria-hidden": "true" }, "AI"),
-        h("div", { class: "body" }, jp(m.ja, m.kana, { speak: m.kana }), showEn ? h("p", { class: "en" }, m.en) : null))
-    : h("li", { class: "bubble me" }, h("div", { class: "body" }, h("p", { lang: "ja", class: "ja" }, m.text),
-        m.fix ? h("div", { class: "fix" }, h("p", {}, icon("sparkles", { size: 14 }), " Better: ", h("span", { lang: "ja" }, m.fix)), m.note ? h("p", { class: "sub" }, m.note) : null) : null));
-
-  function draw() {
-    log.replaceChildren(...msgs.map(bubble));
-    const last = msgs[msgs.length - 1];
-    hints.replaceChildren(...(last.from === "ai" && last.hints?.length ? [h("span", { class: "sub" }, "Ideas:"), ...last.hints.slice(0, 3).map((x) =>
-      h("button", { type: "button", class: "chip hint-chip", lang: "ja", onclick: () => { input.value = x; input.focus(); } }, x))] : []));
-    const done = turns() >= MAX_TURNS;
-    form.hidden = done;
-    if (done) status.replaceChildren(h("p", { class: "notice ok" }, icon("party-popper", { size: 20 }), h("span", {}, "Great practice! That's the end of this conversation. Start again or try another topic.")));
-  }
-
-  async function send(text) {
-    text = String(text).trim();
-    if (!text || busy) return;
-    busy = true; input.value = ""; sendBtn.disabled = true;
-    msgs.push({ from: "me", text });
-    draw();
-    const wait = h("li", { class: "bubble ai wait" }, h("div", { class: "who", "aria-hidden": "true" }, "AI"), h("div", { class: "body" }, h("span", { class: "dots", "aria-label": "Typing" }, h("i"), h("i"), h("i"))));
-    log.append(wait);
-    status.replaceChildren();
-    wait.scrollIntoView({ block: "nearest", behavior: "smooth" });
-    try {
-      const conv = msgs.map((m) => ({ role: m.from === "ai" ? "model" : "user", text: m.from === "ai" ? m.ja : m.text }));
-      const r = await ai.ask({ system: system(t), turns: conv, schema: SCHEMA, temperature: 0.6, maxTokens: 1500 });
-      if (!r?.ja) throw new ai.AIError("empty", "The AI gave an empty answer. Try again.");
-      const me = msgs[msgs.length - 1];
-      if (r.fix && r.note && r.fix.replace(/\s/g, "") !== text.replace(/\s/g, "")) { me.fix = tidy(r.fix); me.note = r.note || ""; }
-      msgs.push({ from: "ai", ja: tidy(r.ja), kana: tidy(r.kana || r.ja), en: r.en || "", hints: Array.isArray(r.hints) ? r.hints.map(tidy) : [] });
-      save(id, msgs);
-      draw();
-    } catch (err) {
-      msgs.pop();
-      input.value = text;
-      draw();
-      status.replaceChildren(aiError(err));
-    } finally {
-      busy = false; sendBtn.disabled = false;
-      input.focus({ preventScroll: true });
-    }
-  }
-
-  draw();
   return page({ title: t.en, eyebrow: `会話 · ${t.jp}`, crumbs: crumbs(["#/", "Home"], ["#/chat", "Talk"], t.en) },
-    h("div", { class: "row chat-tools" },
-      h("label", { class: "row", style: "margin:0;gap:8px" }, switchEl(showEn, (v) => { showEn = v; sessionStorage.setItem("n5-chat-en", v ? "1" : "0"); draw(); }, "Show English"), h("span", {}, "Show English")),
-      btn("Start again", () => { msgs = [{ from: "ai", ...t.first, hints: [] }]; sessionStorage.removeItem(KEY(id)); status.replaceChildren(); draw(); input.focus(); }, "ghost small", "rotate-ccw")),
-    h("div", { class: "chat" }, log, status, hints, form),
-    h("p", { class: "sub" }, `Up to ${MAX_TURNS} messages per conversation. Messages are sent to Google's Gemini AI to get a reply; don't type personal details.`));
+    conversation({ key: `topic-${t.id}`, scene: `In this role-play you play ${t.role}`, first: t.first, maxTurns: MAX_TURNS }));
+}
+
+/** Talk with Sora about one lesson: a short mission using only what the learner has met so far. */
+export async function lessonTalk({ n }) {
+  const lessons = await D.lessons();
+  const l = lessons.find((x) => x.id === Number(n));
+  if (!l) throw notFound("That lesson doesn't exist.");
+  const words = await D.vocab(l.id).catch(() => []);
+  const known = lessons.filter((x) => x.id <= l.id).flatMap((x) => x.grammar.map((g) => g.pattern));
+  const goals = [l.canDo, ...l.grammar.slice(0, 2).map((g) => `Use ${g.pattern} (${g.function})`)];
+  const scene = `You are chatting as yourself with a learner who has just studied lesson ${l.id} of Minna no Nihongo ("${l.theme}").
+Lesson goal: ${l.canDo}
+Grammar of this lesson: ${l.grammar.map((g) => `${g.pattern} (${g.function})`).join("; ")}.
+The learner only knows the grammar of lessons 1–${l.id}: ${known.join(" / ")}. Never use grammar from later lessons.
+Words of this lesson (use several of them, and simple words from earlier lessons): ${words.slice(0, 70).map((w) => `${w.kana} (${w.meaning.split(";")[0]})`).join(", ")}.
+Invent a small everyday situation that needs this lesson's Japanese, and play your part in it.`;
+  return page({ title: `Talk with Sora · Lesson ${l.id}`, eyebrow: `会話 · ${l.theme}`,
+    crumbs: crumbs(["#/", "Home"], ["#/n5", "N5"], [`#/lesson/${l.id}`, `Lesson ${l.id}`], "Talk with Sora") },
+    conversation({ key: `lesson-${l.id}`, scene, goals, maxTurns: 10 }));
 }

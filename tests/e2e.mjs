@@ -725,9 +725,11 @@ await t("AI: explain a wrong answer, ask about grammar, talk in Japanese, settin
     globalThis.__aiCalls = [];
     globalThis.__N5_AI__ = async ({ system, turns, schema }) => {
       globalThis.__aiCalls.push({ system, turns, schema: !!schema });
+      if (typeof turns === "string") turns = [{ role: "user", text: turns }];
       if (globalThis.__aiFail) throw { kind: globalThis.__aiFail };
       const last = turns[turns.length - 1].text;
-      if (schema) return { ja: "そうですか 。 いい ですね 。", kana: "そうですか。いいですね。", en: "I see. Nice.", fix: last.includes("を いきます") ? "がっこうへ いきます" : "", note: last.includes("を いきます") ? "Use へ or に with いきます." : "", hints: ["はい、そうです", "いいえ"] };
+      if (schema?.properties?.stars) return { stars: 2, summary: "Nice chat.", good: ["You answered in Japanese."], fixes: [{ said: "がっこうを いきます", better: "がっこうへ いきます", why: "Use へ with いきます." }], words: [{ ja: "がっこう", en: "school" }] };
+      if (schema) return { ja: "そうですか 。 いい ですね 。", kana: "そうですか。いいですね。", en: "I see. Nice.", fix: last.includes("を いきます") ? "がっこうへ いきます" : "", note: last.includes("を いきます") ? "Use へ or に with いきます." : "", coach: last === "HELP" ? "Try: わたしは がくせいです (watashi wa gakusei desu)." : "", hints: ["はい、そうです", "いいえ"], goals_done: turns.filter((x) => x.role === "user").length >= 3 ? [1] : [] };
       return `**Because** of the particle.\n\n- point one\n- point two`;
     };
   });
@@ -771,6 +773,25 @@ await t("AI: explain a wrong answer, ask about grammar, talk in Japanese, settin
   assert.equal(await p.locator(".bubble").count(), 3, "the conversation survives a reload");
   await p.click("text=Start again");
   assert.equal(await p.locator(".bubble").count(), 1);
+  // Talk with Sora about a lesson: Sora opens, goals tick, Help, the mic, then a feedback report with stars
+  await p.evaluate(() => { globalThis.__aiFail = null; globalThis.__N5_LISTEN__ = () => "わたしは がくせいです"; });
+  await go(p, "#/lesson/3");
+  await p.click(".talk-card");
+  await p.locator("main h1:has-text('Talk with Sora')").waitFor();
+  await p.locator(".bubble.ai").first().waitFor();
+  assert.equal(await p.locator(".bubble.me").count(), 0, "Sora's opener prompt is hidden");
+  assert.ok(await p.locator(".goals li").count() >= 2, "the mission has goals");
+  await p.click(".help-btn");
+  await p.locator(".bubble.ai .coach:has-text('Try:')").waitFor();
+  await p.click(".chat-form .mic");
+  await p.locator(".bubble.me:has-text('がくせいです')").waitFor();
+  await p.waitForFunction(() => document.querySelectorAll(".bubble.ai").length === 3);
+  await p.locator(".goals li.done").first().waitFor();
+  await p.click(".finish-btn");
+  await p.locator(".report .stars").waitFor();
+  assert.equal(await p.locator(".report .stars .on").count(), 2);
+  await go(p, "#/lesson/3");
+  await p.locator(".talk-card:has-text('★★☆')").waitFor();
   // Settings: a personal key is checked, saved only in this browser, and removable
   await go(p, "#/settings");
   await p.fill(".ai-key", "nope");

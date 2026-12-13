@@ -1,4 +1,5 @@
 import { askBox } from "../aiui.js";
+import { avatar } from "../tutor.js";
 import { strokeButton } from "../strokes.js";
 import { h, add, fill, notFound, jp, page, crumbs, btn, btnLink, link, chip, speakBtn, toast, STATUS_LABEL, bar, station, icon } from "../ui.js";
 import * as D from "../data.js";
@@ -78,6 +79,9 @@ export async function overview({ n }) {
         score != null ? chip(`${score}%`, score >= 70 ? "passed" : "started") : null,
         ok ? h("span", { class: "visually-hidden" }, " (done)") : null);
     })),
+    h("a", { class: "card talk-card", href: `#/lesson/${l.id}/talk` }, avatar(48),
+      h("div", {}, h("strong", {}, "Talk with Sora"), h("p", { class: "sub" }, `A short conversation mission using lesson ${l.id}'s Japanese. Speak or type; Sora helps and gives feedback.`)),
+      store.talkStars(`lesson-${l.id}`) ? chip("★".repeat(store.talkStars(`lesson-${l.id}`)) + "☆".repeat(3 - store.talkStars(`lesson-${l.id}`)), "passed") : chip("Optional", "new")),
     h("nav", { class: "row pager" },
       l.id > 1 ? link(`#/lesson/${l.id - 1}`, `← Lesson ${l.id - 1}`) : h("span"),
       l.checkpointAfter ? link(`#/checkpoint/${l.id / 5}`, `Checkpoint ${l.id / 5} →`) : null,

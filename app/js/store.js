@@ -18,7 +18,7 @@ export const DEFAULT_SETTINGS = {
 };
 
 function fresh() {
-  return { v: VERSION, created: Date.now(), settings: { ...DEFAULT_SETTINGS }, lessons: {}, srs: {}, tests: {}, drills: {}, streak: { last: null, count: 0 }, activity: {} };
+  return { v: VERSION, created: Date.now(), settings: { ...DEFAULT_SETTINGS }, lessons: {}, srs: {}, tests: {}, drills: {}, talks: {}, streak: { last: null, count: 0 }, activity: {} };
 }
 
 function migrate(d) {
@@ -110,6 +110,8 @@ export function merge(a, b) {
     const hist = [...x.history, ...y.history].filter((h, i, all) => all.findIndex((o) => o.date === h.date) === i).sort((p, q) => p.date - q.date).slice(-10);
     out.tests[k] = { best: Math.max(x.best, y.best), passed: x.passed || y.passed, history: hist };
   }
+  for (const [k, v] of [...Object.entries(a.talks || {}), ...Object.entries(b.talks || {})]) out.talks[k] = Math.max(out.talks[k] || 0, v);
+  for (const [k, v] of [...Object.entries(a.drills || {}), ...Object.entries(b.drills || {})]) out.drills[k] = Math.max(out.drills[k] ?? 0, v);
   out.streak = (a.streak.last || "") > (b.streak.last || "") ? a.streak : (b.streak.last || "") > (a.streak.last || "") ? b.streak
     : { last: a.streak.last, count: Math.max(a.streak.count, b.streak.count) };
   for (const [d, n] of [...Object.entries(a.activity), ...Object.entries(b.activity)]) out.activity[d] = Math.max(out.activity[d] || 0, n);
@@ -172,6 +174,14 @@ export function recordDrill(kind, pc) {
   activity(1);
   save();
 }
+
+/** Best stars (1–3) per conversation with Sora (key: "lesson-6", "topic-shop"). */
+export function recordTalk(key, stars) {
+  state.talks = { ...(state.talks || {}), [key]: Math.max(state.talks?.[key] ?? 0, stars) };
+  activity(1);
+  save();
+}
+export const talkStars = (key) => state.talks?.[key] ?? 0;
 
 /* ---- spaced repetition ---- */
 
