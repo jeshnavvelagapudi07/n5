@@ -14,4 +14,6 @@ jobs:
         run: npm run build:css && git diff --exit-code app/css/app.css
       - run: npm install --no-save playwright@1 && npx playwright install --with-deps chromium
       - run: npm run check:data
+      - name: audit checklist matches the register
+        run: python3 -I tools/audit_checklist.py --check
       - run: npm test

@@ -41,6 +41,10 @@ N4 continues the same way with lessons 26–50: 1,129 words, 97 grammar points, 
 | [tests/](tests/) | Unit tests and browser tests |
 | [tools/](tools/) | Scripts that regenerate the data (`build_vocab.py` → `vocab_finalize.py` → `build_n5.py`) |
 
+## Production readiness
+
+The audit of security, privacy, capacity, operations and licences is in [docs/audit/](docs/audit/README.md): a register of 72 checkpoints ([register.json](docs/audit/register.json), readable as [CHECKLIST.md](docs/audit/CHECKLIST.md)), the capacity and cost model, and the operations runbooks. Current classification: ready for a controlled beta, not for public launch.
+
 ## Decisions
 
 - **Vocabulary and grammar follow Minna no Nihongo, lesson by lesson.** Each lesson uses the book's word list in the book's order, split into parts of about 12 words. English meanings come from JMdict (a free dictionary) or are written by us. We don't copy the book's translations, example sentences or conversations.
