@@ -4,9 +4,14 @@ Three features use Google's Gemini AI, free of charge:
 
 - **Explain with AI** — under a wrong answer (practice questions, test results, mock exam review). Explains why the answer is wrong, with follow-up questions.
 - **Ask the AI about this grammar** — a question box on every grammar page.
-- **Talk** (`#/chat`) — short role-play conversations in N5 Japanese (shopping, restaurant, asking the way…), with gentle corrections and reply ideas.
+- **Sora, the AI tutor** — one conversation engine (`app/js/tutor.js`) used in two places:
+  - **Talk** (`#/chat`): role-play topics (shopping, restaurant, asking the way…).
+  - **Talk with Sora** on every lesson (`#/lesson/:n/talk`): a mission built from the lesson's can-do goal and first grammar points, using only words and grammar met so far. Goals tick off as the learner reaches them.
+  - Speak (browser speech recognition, ja-JP; Chrome, Edge, Safari) or type. Sora answers aloud (Voice switch), corrects real mistakes under the learner's message, and coaches in English when they press **Help** or write in English.
+  - **Finish & get feedback** gives 1–3 stars, what went well, up to 3 things to work on and words to remember (ideas from Duolingo Video Call, Speak and Praktika). Stars are saved with progress.
+  - Quality guards: replies with a dropped verb (テニスを ませんか) are asked again once; "corrections" that equal the original are dropped.
 
-Code: `app/js/ai.js` (the connection), `app/js/aiui.js` (explain button, ask box), `app/js/views/chat.js` (Talk).
+Code: `app/js/ai.js` (the connection), `app/js/aiui.js` (explain button, ask box), `app/js/tutor.js` (Sora), `app/js/voice.js` (speech recognition), `app/js/views/chat.js` (Talk pages).
 They take plain text describing the page, so a new level (N4…) gets them by calling the same functions.
 
 ## Where the answers come from
