@@ -175,7 +175,9 @@ async function buildExam(n, counts = {}, lv = "n5") {
       for (const x of [it.intro, it.situation, it.question, ...it.script]) if (x) furi.add(x.ja, x.kana);
       addTest(it);
     }
-    return { furi, sections: L.sections.map((s) => ({ ...s, mondai: s.mondai.map((m) => ({ ...m, qs: q[m.kind] })) })) };
+    // N4 booklets are printed without furigana, like the real N4 test: kanji only.
+    const noFuri = { segs: (t) => [{ t }] };
+    return { furi: lv === "n5" ? furi : noFuri, sections: L.sections.map((s) => ({ ...s, mondai: s.mondai.map((m) => ({ ...m, qs: q[m.kind] })) })) };
   } finally {
     kana.setMode(prevMode);
   }

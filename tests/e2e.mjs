@@ -514,6 +514,8 @@ await t("N4 mock exam: real N4 counts, usage questions, N4 pass mark, drills", a
     await p.locator(".eq").first().waitFor();
     counts.push(await p.locator(".eq").count());
     if (s === 0) assert.equal(await p.locator(".mondai").count(), 5, "vocabulary has もんだい1–5 (5 = usage)");
+    assert.equal(await p.locator(".exam ruby, .eq ruby, .passage ruby").count(), 0, "N4 booklet: kanji only, no furigana");
+    assert.ok(s === 2 || /[一-鿿]/.test(await p.locator(".eq").first().innerText()), "N4 booklet uses kanji");
     const opts = p.locator(".opt[data-correct]");
     const n = await opts.count();
     for (let i = 0; i < n; i++) await opts.nth(i).click();

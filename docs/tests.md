@@ -84,6 +84,7 @@ Check the sets with `python3 -I tools/check_sets.py`, and cross-check kana readi
   words in context 8, paraphrase 4, usage 4), grammar & reading 55 min (grammar 13, ★ order 4, text grammar,
   3 short passages, a mid-length passage with 3 questions, an information search with 2), listening 35 min
   (task 8, point 7, expressions 5, quick response 8). Scored 0–120 + 0–60; a pass needs 90/180 with at least 38 and 19.
+  The booklet is kanji only, with no furigana (the N5 booklet keeps furigana).
   The vocabulary questions are in `data/n4/vocab-questions.json` (source `tools/sets/n4/vocab-questions.py`);
   mock 1 has its own reading and listening (`tools/sets/n4/mock-1.py`), and the random exam mixes in the checkpoints' sets.
 - Audio: `tools/make-audio-aivis.py` reads both levels; N4 recordings play at a natural pace.
