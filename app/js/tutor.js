@@ -72,6 +72,9 @@ ${goals?.length ? `The learner's mission has these goals. Steer the conversation
 const tidy = (s) => String(s || "").replace(/[ 　]+/g, " ").replace(/ ?([、。！？!?」』）]) ?/g, "$1").replace(/([「『（]) /g, "$1").trim();
 export { tidy };
 
+/** A particle straight before a verb ending means the verb went missing: テニスを ませんか. */
+export const broken = (s) => /[をにへでがと][\s　]+(ます|ません|ましょう|ました)/u.test(String(s || ""));
+
 /**
  * A conversation with Sora.
  * @param {object} o
@@ -145,7 +148,14 @@ export function conversation({ key, scene, first = null, goals = [], maxTurns = 
     log.append(wait);
     status.replaceChildren();
     wait.scrollIntoView?.({ block: "nearest", behavior: "smooth" });
-    const r = await ask(convOf());
+    let r = await ask(convOf());
+    // the small model sometimes drops a verb (テニスを ませんか): ask once more, pointing at the slip
+    if (r?.ja && broken(r.ja)) {
+      try {
+        const again = await ask([...convOf(), { role: "model", text: r.ja }, { role: "user", text: `(Note from the app, not the learner: your reply "${r.ja}" is missing a verb before ます／ません／ましょう. Reply again with the corrected sentence.)` }]);
+        if (again?.ja && !broken(again.ja)) r = again;
+      } catch {}
+    }
     if (!r?.ja) throw new ai.AIError("empty", "The AI gave an empty answer. Try again.");
     const me = msgs[msgs.length - 1];
     if (me?.from === "me" && !me.hidden && r.fix && r.note && r.fix.replace(/\s/g, "") !== me.text.replace(/\s/g, "")) { me.fix = tidy(r.fix); me.note = r.note; }
