@@ -46,7 +46,7 @@ What learners get: 25 lessons in Minna no Nihongo order (vocabulary → grammar 
 ## Next
 
 - Switch on Firebase AI Logic for the site (see [docs/ai.md](docs/ai.md))
-- Level N4 (same structure as N5; the AI features take plain text, so they work for it too)
+- Level N4: in progress, see [docs/n4-plan.md](docs/n4-plan.md) and the outline in [docs/n4-syllabus.md](docs/n4-syllabus.md)
 
 ## Checking the data
 

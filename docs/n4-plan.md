@@ -1,0 +1,18 @@
+# N4 — build plan
+
+N4 reuses everything N5 has (lesson steps, reviews, tests, checkpoints, mock exams, pictures, audio, AI help).
+It is built in stages; each stage is tested and pushed on its own.
+
+| # | Stage | Status |
+|---|---|---|
+| 1 | Outline: themes, goals and grammar points for lessons 26–50 (`data/n4/outline.json`, [n4-syllabus.md](n4-syllabus.md)) | ✅ done |
+| 2 | Vocabulary for lessons 26–50 (book order from MinnaNoDS, meanings from JMdict), split into parts | next |
+| 3 | Site: N4 level unlocked on the level picker, N4 course page and lesson pages using the N4 data | |
+| 4 | Grammar explanations and original examples, 5 lessons at a time | |
+| 5 | N4 kanji (about 170 more) with example words, per lesson | |
+| 6 | Lesson tests (JLPT-style questions) for every grammar point | |
+| 7 | Checkpoints 1–5: reading passages and listening with pictures and audio | |
+| 8 | N4 mock exams in the real N4 format (timing, scoring) | |
+
+Rules as for N5: original sentences, questions, passages and recordings only; the book's word order is followed,
+but its translations, sentences and conversations are never copied.
