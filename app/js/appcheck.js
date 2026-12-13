@@ -9,15 +9,18 @@ let failedAt = 0; // after a failure, wait 10 minutes before trying again (saves
 let pending = null;
 let script = null;
 
+// provider "enterprise": Google Cloud Fraud Defense (reCAPTCHA Enterprise) key; otherwise a classic reCAPTCHA v3 key.
+const ENT = APP_CHECK.provider === "enterprise";
 const enabled = () => !!(APP_CHECK.siteKey && APP_CHECK.appId && FIREBASE.apiKey);
 
 function loadRecaptcha() {
-  if (globalThis.grecaptcha?.execute) return Promise.resolve(globalThis.grecaptcha);
+  const ready = ENT ? globalThis.grecaptcha?.enterprise : globalThis.grecaptcha;
+  if (ready?.execute) return Promise.resolve(ready);
   script ||= new Promise((resolve, reject) => {
     const s = document.createElement("script");
-    s.src = `https://www.google.com/recaptcha/api.js?render=${encodeURIComponent(APP_CHECK.siteKey)}`;
+    s.src = `https://www.google.com/recaptcha/${ENT ? "enterprise.js" : "api.js"}?render=${encodeURIComponent(APP_CHECK.siteKey)}`;
     s.async = true;
-    s.onload = () => globalThis.grecaptcha.ready(() => resolve(globalThis.grecaptcha));
+    s.onload = () => { const g = ENT ? globalThis.grecaptcha.enterprise : globalThis.grecaptcha; g.ready(() => resolve(g)); };
     s.onerror = () => { script = null; reject(new Error("reCAPTCHA didn't load")); };
     document.head.append(s);
   });
@@ -26,9 +29,10 @@ function loadRecaptcha() {
 
 async function fetchToken() {
   const g = await loadRecaptcha();
-  const recaptchaV3Token = await g.execute(APP_CHECK.siteKey, { action: "appcheck" });
-  const url = `https://firebaseappcheck.googleapis.com/v1/projects/${FIREBASE.projectId}/apps/${APP_CHECK.appId}:exchangeRecaptchaV3Token?key=${FIREBASE.apiKey}`;
-  const res = await fetch(url, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ recaptchaV3Token }), signal: AbortSignal.timeout?.(15_000) });
+  const rc = await g.execute(APP_CHECK.siteKey, { action: "appcheck" });
+  const how = ENT ? ["exchangeRecaptchaEnterpriseToken", { recaptchaEnterpriseToken: rc }] : ["exchangeRecaptchaV3Token", { recaptchaV3Token: rc }];
+  const url = `https://firebaseappcheck.googleapis.com/v1/projects/${FIREBASE.projectId}/apps/${APP_CHECK.appId}:${how[0]}?key=${FIREBASE.apiKey}`;
+  const res = await fetch(url, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(how[1]), signal: AbortSignal.timeout?.(15_000) });
   if (!res.ok) throw new Error(`App Check ${res.status}`);
   const d = await res.json();
   const ttl = parseFloat(d.ttl) || 3600;

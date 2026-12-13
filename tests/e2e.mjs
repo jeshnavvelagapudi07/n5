@@ -861,7 +861,7 @@ await t("theme: settings switch to dark, style guide renders", async () => {
 
 /** A browser context with accounts switched on, talking to a fake Firebase. */
 function fakeFirebase({ autoVerify = true } = {}) {
-  const appcheck = { exchanges: [], firestore: [] };
+  const appcheck = { exchanges: [], firestore: [], urls: [] };
   const users = {}, docs = {}, flaky = { gets: 0 }, writes = { n: 0 }, reminds = {}, calls = [], codes = {}, google = { email: "gina@example.com", name: "Gina" };
   const cors = { "access-control-allow-origin": "*", "access-control-allow-headers": "*", "access-control-allow-methods": "*" };
   const json = (route, status, body) => route.fulfill({ status, headers: { ...cors, "content-type": "application/json" }, body: JSON.stringify(body) });
@@ -932,7 +932,8 @@ function fakeFirebase({ autoVerify = true } = {}) {
       }
     }
     if (url.host === "firebaseappcheck.googleapis.com") {
-      appcheck.exchanges.push(body.recaptchaV3Token);
+      appcheck.exchanges.push(body.recaptchaV3Token ?? body.recaptchaEnterpriseToken);
+      appcheck.urls.push(url.pathname.split(":").pop());
       if (appcheck.fail) return json(route, 400, { error: { code: 400, message: "App not registered", status: "FAILED_PRECONDITION" } });
       return json(route, 200, { token: "ac-token-1", ttl: "3600s" });
     }
@@ -1015,8 +1016,28 @@ await t("accounts: App Check: cloud saves carry a token from reCAPTCHA, loaded o
   await until(() => fb.docs.u1, 20_000, "a cloud save");
   assert.equal(loads, 1);
   assert.deepEqual(fb.appcheck.exchanges, ["rc-site-key-appcheck"], "one exchange, then the token is reused");
+  assert.equal(fb.appcheck.urls[0], "exchangeRecaptchaV3Token");
   assert.ok(fb.appcheck.firestore.length >= 2 && fb.appcheck.firestore.every((h) => h === "ac-token-1"), `every Firestore request has the token: ${fb.appcheck.firestore}`);
   for (let i = errors.length - 1; i >= 0; i--) if (/status of 404/.test(errors[i])) errors.splice(i, 1); // a new account has no cloud copy yet
+  await p.close();
+});
+
+await t("accounts: App Check with a Fraud Defense (reCAPTCHA Enterprise) key", async () => {
+  const fb = fakeFirebase();
+  const p = await fb.page();
+  await p.context().addInitScript(() => { globalThis.__N5_APPCHECK__ = { siteKey: "ent-key", appId: "1:2:web:3", provider: "enterprise" }; });
+  await p.context().route(/www\.google\.com\/recaptcha\/enterprise\.js/, (r) => r.fulfill({ contentType: "text/javascript",
+    body: "window.grecaptcha = { enterprise: { ready: (f) => f(), execute: (k) => Promise.resolve('ent-' + k) } };" }));
+  await p.goto(BASE + "#/signup");
+  await p.click("button:has-text('Continue with email')");
+  await p.fill("#f-email", "eve@example.com");
+  await p.fill("#f-password", "pass word 42");
+  await p.click("button:has-text('Sign up')");
+  await p.locator(".levels").waitFor();
+  await until(() => fb.docs.u1, 20_000, "a cloud save");
+  assert.deepEqual([fb.appcheck.urls[0], fb.appcheck.exchanges[0]], ["exchangeRecaptchaEnterpriseToken", "ent-ent-key"]);
+  assert.ok(fb.appcheck.firestore.every((h) => h === "ac-token-1"));
+  for (let i = errors.length - 1; i >= 0; i--) if (/status of 404/.test(errors[i])) errors.splice(i, 1);
   await p.close();
 });
 
