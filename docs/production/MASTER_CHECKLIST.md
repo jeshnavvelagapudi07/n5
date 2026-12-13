@@ -1,8 +1,8 @@
 # Production readiness checklist
 
-Generated from [register.json](register.json) by `tools/audit_checklist.py`; edit the register, not this file. Baseline commit `fdc9618`, audited 2026-12-13. Full report: [README.md](README.md).
+Generated from [docs/audit/register.json](../audit/register.json) by `tools/audit_checklist.py`; edit the register, not this file. Baseline commit `fdc9618`, audited 2026-12-13. Full report: [docs/audit/README.md](../audit/README.md). Tasks: [IMPLEMENTATION_TASKS.md](IMPLEMENTATION_TASKS.md).
 
-Statuses: PASS 14, FAIL 22, PARTIAL 20, NOT VERIFIED 8, NOT APPLICABLE 5, BLOCKED 3 — 72 checkpoints.
+Statuses: PASS 15, FAIL 24, PARTIAL 21, NOT VERIFIED 8, NOT APPLICABLE 5, BLOCKED 3 — 76 checkpoints.
 
 ## Launch blockers (14 open)
 
@@ -32,7 +32,7 @@ Weighted share of applicable checkpoints that are proven: PASS = 1, PARTIAL = 0.
 | Application security | 0.38 | 12 | — |
 | Authentication & sessions | 0.43 | 12 | AUTH-13 |
 | Authorization | 0.25 | 2 | AZ-01, AZ-02 |
-| API quality | 0.57 | 3 | API-02 |
+| API quality & data integrity | 0.61 | 7 | API-02 |
 | Database | 0.29 | 3 | DB-02 |
 | Code maintainability & testing | 0.42 | 3 | — |
 | Exams & learning UX | 0.50 | 3 | — |
@@ -55,6 +55,7 @@ Weighted share of applicable checkpoints that are proven: PASS = 1, PARTIAL = 0.
 |---|---|---|---|---|---|---|
 | [IP-01](#ip-01) | Intellectual property | Every dataset used has a licence that allows this use | FAIL | High | yes | ATTRIBUTION.md; tools/build_vocab.py |
 | [PRV-03](#prv-03) | Privacy | Children: age requirements and parental consent where the law needs them | FAIL | High | yes | privacy.html (Children) |
+| [SYNC-01](#sync-01) | Data integrity | A device that has not read the cloud copy never pushes over it | PASS | High | no | app/js/sync.js (pulled, pullMerge, flush) |
 
 ### P1
 
@@ -133,10 +134,13 @@ Weighted share of applicable checkpoints that are proven: PASS = 1, PARTIAL = 0.
 | [ADM-01](#adm-01) | Admin | In-app admin panel | NOT APPLICABLE | Info | no | - |
 | [ARC-01](#arc-01) | Architecture | The architecture is documented and no more complex than the product needs | PASS | Info | no | docs/audit/README.md; docs/site.md |
 | [AUTH-11](#auth-11) | Authentication | Continue with Google | NOT APPLICABLE | Info | no | app/js/auth.js |
+| [CLK-01](#clk-01) | Data integrity | Merging does not depend on device clocks being right | PARTIAL | Low | no | app/js/store.js:84-90 (newer = updated) |
 | [EX-01](#ex-01) | Exam integrity | Server-authoritative timing, scoring and answer keys | NOT APPLICABLE | Info | no | app/js/views/jlpt.js:200; data/*/tests, reading, listening |
 | [FE-02](#fe-02) | Frontend performance | Only the code a page needs is loaded | FAIL | Low | no | app/js/main.js:1-25 |
 | [FE-03](#fe-03) | Frontend | Unused files are removed | PASS | Low | no | n4para.png; n4usage.png |
 | [PAY-01](#pay-01) | Payments & ads | Payments, subscriptions, advertising | NOT APPLICABLE | Info | no | - |
+| [ROB-01](#rob-01) | Robustness | A malformed URL hash cannot blank the app | FAIL | Low | no | app/js/router.js:46 |
+| [ROB-02](#rob-02) | Robustness | Imported or merged progress that is too large for the cloud is reported clearly | FAIL | Low | no | app/js/store.js:236-245; firestore.rules:9 |
 | [SEC-09](#sec-09) | Application security | Imported progress files cannot corrupt the app or pollute prototypes | PASS | Low | no | app/js/store.js:236-245, 84-128 |
 | [SEC-10](#sec-10) | Application security | Server-side injection classes (SQL/NoSQL injection, SSRF, RCE, path traversal, XXE, deserialization, request smuggling, host header, template injection) | NOT APPLICABLE | Info | no | tests/serve.mjs |
 | [SEO-01](#seo-01) | SEO | Public pages are discoverable; private pages are never indexed | PARTIAL | Low | no | index.html:6-7 |
@@ -437,6 +441,20 @@ Weighted share of applicable checkpoints that are proven: PASS = 1, PARTIAL = 0.
 - Accepted when: A second write within 10 s is refused by rules
 - Verified by: Emulator rules test
 
+### CLK-01
+
+**Merging does not depend on device clocks being right** — Data integrity · P3 · PARTIAL · severity Low · does not block launch · complexity S
+
+- Reference: Data integrity
+- Where: app/js/store.js:84-90 (newer = updated)
+- Evidence: Settings and the lesson self-check pick the copy with the larger client-side `updated` time; a device with a clock set in the future wins settings permanently. Learning data uses clock-independent rules (union, max, more reviews).
+- Existing: Clock-independent merge for learning data
+- Missing: Server time
+- Remediation: Optional: store Firestore updateTime with each pull and prefer it over client time (part of T-03)
+- Depends on: T-03
+- Accepted when: -
+- Verified by: -
+
 ### CNT-01
 
 **Content is automatically checked** — Content quality · P2 · PASS · severity Info · does not block launch · complexity S
@@ -505,7 +523,7 @@ Weighted share of applicable checkpoints that are proven: PASS = 1, PARTIAL = 0.
 - Remediation: Keep history capped (10 per test, already)
 - Depends on: -
 - Accepted when: -
-- Verified by: Size check script (in capacity.md)
+- Verified by: Size check script (in SCALABILITY_PLAN.md)
 
 ### DB-02
 
@@ -617,7 +635,7 @@ Weighted share of applicable checkpoints that are proven: PASS = 1, PARTIAL = 0.
 - Remediation: Dynamic import() per route; optional esbuild minify step (keep no-build dev mode)
 - Depends on: -
 - Accepted when: Cold load bytes halved
-- Verified by: weigh script (capacity.md)
+- Verified by: weigh script (../production/SCALABILITY_PLAN.md)
 
 ### FE-03
 
@@ -899,6 +917,34 @@ Weighted share of applicable checkpoints that are proven: PASS = 1, PARTIAL = 0.
 - Accepted when: Documents exist
 - Verified by: -
 
+### ROB-01
+
+**A malformed URL hash cannot blank the app** — Robustness · P3 · FAIL · severity Low · does not block launch · complexity S
+
+- Reference: Defensive coding
+- Where: app/js/router.js:46
+- Evidence: dispatch() calls decodeURIComponent on location.hash; a hash like #/%E0 throws URIError outside the render try/catch, leaving the skeleton on screen
+- Existing: -
+- Missing: Safe decode
+- Remediation: Wrap decodeURIComponent in try/catch and render the 404 page on failure
+- Depends on: -
+- Accepted when: #/%E0 shows the 404 page
+- Verified by: e2e
+
+### ROB-02
+
+**Imported or merged progress that is too large for the cloud is reported clearly** — Robustness · P3 · FAIL · severity Low · does not block launch · complexity S
+
+- Reference: Defensive coding
+- Where: app/js/store.js:236-245; firestore.rules:9
+- Evidence: importJSON accepts any size; a progress JSON of 900,000+ characters is refused by the rules forever, so the sync dot stays red with a raw error. Note the rule counts characters, Firestore's 1 MiB limit counts bytes (Japanese text is 3 bytes/char).
+- Existing: Rules size cap
+- Missing: Size check on import and before push
+- Remediation: Refuse imports whose JSON.stringify length ≥ 850,000; in cloud.push, if the payload is too large show a clear message
+- Depends on: -
+- Accepted when: Oversized import refused with a message
+- Verified by: unit + e2e
+
 ### SCL-01
 
 **Cloud saves stay within the free Firestore quota at the target audience** — Scalability · P1 · PARTIAL · severity High · does not block launch · complexity S
@@ -920,7 +966,7 @@ Weighted share of applicable checkpoints that are proven: PASS = 1, PARTIAL = 0.
 - Reference: SRE capacity planning
 - Where: -
 - Evidence: No load test has been run. Load-testing the production Firebase project would consume its daily quota (and is not authorised); GitHub Pages and Google APIs are third-party services.
-- Existing: Workload model (capacity.md)
+- Existing: Workload model (../production/SCALABILITY_PLAN.md)
 - Missing: Measured capacity
 - Remediation: Run k6 against the Firebase Emulator for the rules/write path; rely on provider SLAs for static delivery; run a staged beta with quota monitoring
 - Depends on: Emulator in CI; OPS-04 decision
@@ -1150,3 +1196,17 @@ Weighted share of applicable checkpoints that are proven: PASS = 1, PARTIAL = 0.
 - Depends on: -
 - Accepted when: Rich preview renders
 - Verified by: Card validator
+
+### SYNC-01
+
+**A device that has not read the cloud copy never pushes over it** — Data integrity · P0 · PASS · severity High · does not block launch · complexity S
+
+- Reference: Data integrity; OWASP A04 Insecure Design
+- Where: app/js/sync.js (pulled, pullMerge, flush)
+- Evidence: Found and fixed 2026-12-13: when the first cloud read failed (offline, 5xx, or the 50k/day read quota exhausted — which hits every learner at once), the retry pushed the device's local copy without merging, overwriting newer progress from other devices. Now flush() pulls and merges first until that has succeeded once in the session.
+- Existing: Pull-before-push guard; regression e2e
+- Missing: -
+- Remediation: -
+- Depends on: -
+- Accepted when: Cloud progress survives a device whose first read failed
+- Verified by: e2e 'a device that couldn't read the cloud never overwrites newer cloud progress' (fails on the old code)

@@ -688,7 +688,7 @@ await t("theme: settings switch to dark, style guide renders", async () => {
 
 /** A browser context with accounts switched on, talking to a fake Firebase. */
 function fakeFirebase() {
-  const users = {}, docs = {};
+  const users = {}, docs = {}, flaky = { gets: 0 };
   const cors = { "access-control-allow-origin": "*", "access-control-allow-headers": "*", "access-control-allow-methods": "*" };
   const json = (route, status, body) => route.fulfill({ status, headers: { ...cors, "content-type": "application/json" }, body: JSON.stringify(body) });
   const session = (u) => ({ localId: u.uid, email: u.email, displayName: u.name, idToken: `tok-${u.uid}`, refreshToken: "r", expiresIn: "3600" });
@@ -720,6 +720,7 @@ function fakeFirebase() {
     if (url.host === "firestore.googleapis.com") {
       const uid = decodeURIComponent(url.pathname.split("/").pop());
       if (req.headers().authorization !== `Bearer tok-${uid}`) return json(route, 403, { error: { message: "PERMISSION_DENIED" } });
+      if (req.method() === "GET" && flaky.gets > 0) { flaky.gets--; return json(route, 503, { error: { message: "UNAVAILABLE" } }); }
       if (req.method() === "GET") return docs[uid] ? json(route, 200, docs[uid]) : json(route, 404, { error: { message: "NOT_FOUND" } });
       if (req.method() === "PATCH") { docs[uid] = body; return json(route, 200, body); }
       if (req.method() === "DELETE") { delete docs[uid]; return json(route, 200, {}); }
@@ -727,7 +728,7 @@ function fakeFirebase() {
     return json(route, 404, { error: { message: "unexpected " + req.url() } });
   }
   return {
-    docs,
+    docs, flaky, users,
     progress: (uid) => docs[uid] && JSON.parse(docs[uid].fields.progress.stringValue),
     async page() {
       const p = await newPage();
@@ -892,6 +893,39 @@ await t("accounts: review answers are batched into at most one cloud save a minu
   assert.ok(writes - before <= 1, `6 review answers over ~20 s caused ${writes - before} cloud writes`);
   for (let i = errors.length - 1; i >= 0; i--) if (/Failed to load resource.*status of (400|404)/.test(errors[i])) errors.splice(i, 1);
   await p.close();
+});
+
+await t("accounts: a device that couldn't read the cloud never overwrites newer cloud progress", async () => {
+  const fb = fakeFirebase();
+  const p = await fb.page();
+  await p.goto(BASE + "#/signup");
+  await p.locator("main h1:has-text('Create your account')").waitFor();
+  await p.fill("#f-email", "fay@example.com");
+  await p.fill("#f-password", "pass word 42");
+  await p.click("button:has-text('Sign up')");
+  await p.locator(".levels").waitFor();
+  await go(p, "#/lesson/1/vocab/1");
+  await p.click("text=Take the quiz");
+  await answerAll(p, true);
+  await p.waitForTimeout(3500);
+  assert.ok(fb.progress("u1").lessons[1], "lesson 1 saved from the first device");
+  await p.close();
+  // a second device, already logged in with an old local copy, opens while the cloud read fails
+  const q = await fb.page();
+  await q.context().addInitScript(() => {
+    if (localStorage.getItem("n5-session")) return;
+    localStorage.setItem("n5-session", JSON.stringify({ uid: "u1", email: "fay@example.com", name: "", idToken: "tok-u1", refreshToken: "r", expires: Date.now() + 36e5 }));
+    localStorage.setItem("n5-progress:u1", JSON.stringify({ v: 1, created: 1, updated: 1, settings: {}, lessons: {}, srs: {}, tests: {}, activity: {}, streak: { last: null, count: 0 } }));
+  });
+  fb.flaky.gets = 1;
+  await q.goto(BASE + "#/account");
+  await q.waitForFunction(() => ["error", "offline"].includes(document.getElementById("sync-dot").dataset.status));
+  await q.click("main button:has-text('Save now')");
+  await q.waitForFunction(() => document.getElementById("sync-dot").dataset.status === "saved");
+  assert.ok(fb.progress("u1").lessons[1], "the cloud still has lesson 1 after the second device saved");
+  assert.ok(await q.evaluate(() => JSON.parse(localStorage.getItem("n5-progress:u1")).lessons[1]), "and the second device got it");
+  for (let i = errors.length - 1; i >= 0; i--) if (/Failed to load resource.*status of (400|404|503)/.test(errors[i])) errors.splice(i, 1);
+  await q.close();
 });
 
 await t("AI: explain a wrong answer, ask about grammar, talk in Japanese, settings (fake model)", async () => {

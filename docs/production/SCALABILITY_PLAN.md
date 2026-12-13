@@ -1,6 +1,6 @@
-# Capacity, workload model and cost
+# Scalability plan: capacity, workload model and cost
 
-Part of the [production readiness audit](README.md). Checkpoints: SCL-01…04, DB-01, INF-01.
+Part of the [production readiness audit](../audit/README.md). Checkpoints: SCL-01…04, DB-01, INF-01.
 
 **No load test has been run** (SCL-02). Every number below is either *measured* (marked **M**, with the command that produced it) or *estimated* from stated assumptions (marked **E**). Nothing here proves that the site supports a given number of users.
 
@@ -95,3 +95,20 @@ Authorised targets only: never the production Firebase project, GitHub Pages or 
 2. k6 script: N virtual learners, each signs in against the emulator and saves a 100 KB document at the measured rate (baseline, ramp to 2× expected peak, spike, 1-hour soak), with think times from §3.
 3. Record p50/p95/p99 latency, error rate, emulator CPU/memory. Note: the emulator is not a performance replica of production; it validates the client's retry/backoff and rules, not Google's capacity.
 4. Production evidence then comes from a staged beta while watching the Firebase usage dashboard.
+
+## 7. Exam submission spikes
+
+A mock exam has no server-side submission: answers are scored in the browser (EX-01) and the result is one milestone save (`store.recordTest` → `save(true)` → one Firestore write 2.5 s later). If 10,000 learners finish a timed mock at the same minute (e.g. a class or a "mock day" event), that is a spike of ~10,000 writes spread over a few seconds, each to a different document. Firestore handles this only on the paid plan and after gradual ramp-up (start of traffic at ≤ 500 writes/s, +50 % every 5 min); on the free plan it is half the day's quota at once.
+
+Mitigations, in order: (1) the result is already safe on the device — a failed write is retried with backoff (Batch 2) and never blocks the score report; (2) add 0–30 s random jitter to milestone saves that follow `recordTest` when the device has many peers (not needed below ~1,000 simultaneous finishers); (3) for organised events, pre-warm by ramping traffic, or stagger start times.
+
+## 8. Horizontal scaling, caching, CDN
+
+- **No servers to scale.** Static files come from a CDN (GitHub Pages / Fastly; Cloudflare Pages when headers or bandwidth matter). Firestore and Auth scale on Google's side; there are no database connections or pools to size (REST over HTTPS, one request per save).
+- **Caching:** content is immutable per deploy and cached by the browser + service worker (`sw.js`, network-first). Progress is private and never cached by the CDN (it is fetched cross-origin from Firestore with a Bearer token). A shared cache such as Redis is **not needed**: there is no server-side computation to cache.
+- **Media:** listening audio is static 64 kbps mono MP3 (3.9 MB per N5 mock), preloaded per section; served by the CDN with range requests. Consider Opus (~40 % smaller) only if bandwidth becomes a cost.
+- **AI:** cannot scale on the free tier; it degrades to a clear message. Scaling AI needs a paid tier with per-user quotas enforced server-side (a Cloud Function behind App Check), which the current free-only rule excludes.
+
+## 9. Acceptance criteria for "supports N concurrent learners"
+
+A capacity claim is accepted only with all of: (1) a load test at 1.5 × N on the emulator for the rules/write path with p95 save latency < 1 s and error rate < 0.1 %; (2) a staged beta at ≥ N/10 real learners with zero quota exhaustion for 7 days; (3) Firestore daily writes ≤ 70 % of the plan's quota at that size; (4) static bandwidth ≤ 70 % of the host's limit. **Verified capacity today: none.** Theoretical (free plan, after Batch 2): ~1,650 daily learners ≈ 90 concurrent.

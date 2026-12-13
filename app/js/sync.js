@@ -18,20 +18,27 @@ export async function begin(id) {
   store.load(uid);
   const guest = store.takeGuest();
   if (guest) { store.replace(store.merge(store.get(), guest)); store.dropGuest(); }
+  pulled = false;
+  dirty = true;
   try {
     set("saving");
-    const remote = await cloud.pull(uid);
-    const merged = store.merge(store.get(), remote);
-    paused = true;
-    store.replace(merged);
-    paused = false;
-    dirty = true;
-    await flush();
-  } catch (e) {
-    paused = false;
-    set(navigator.onLine === false ? "offline" : "error", e.message);
-    schedule(backoff(failures++));
+    await flush(); // pulls and merges the cloud copy first
+  } catch {
+    // flush() already set the status and scheduled a retry
   }
+}
+
+/** Has this session merged the cloud copy yet? Until it has, nothing may be pushed: a device that
+ * couldn't read the cloud (offline, error, read quota used up) would otherwise overwrite newer
+ * progress saved from another device with its own older copy. */
+let pulled = false;
+async function pullMerge() {
+  const id = uid;
+  const remote = await cloud.pull(id);
+  if (id !== uid) throw new Error("logged out");
+  paused = true;
+  try { store.replace(store.merge(store.get(), remote)); } finally { paused = false; }
+  pulled = true;
 }
 
 let paused = false, lastPush = 0, failures = 0;
@@ -63,12 +70,17 @@ export async function flush(keepalive = false) {
   clearTimeout(timer); timer = null; due = Infinity;
   if (pushing && !keepalive) return pushing;
   set("saving");
-  const sent = store.get().updated;
-  lastPush = Date.now();
-  const p = cloud.push(uid, store.get(), keepalive).then(
+  let sent = null;
+  const p = (async () => {
+    if (!pulled) await pullMerge();
+    sent = store.get().updated;
+    lastPush = Date.now();
+    await cloud.push(uid, store.get(), keepalive);
+  })().then(
     () => { if (store.get().updated === sent) dirty = false; set(dirty ? "saving" : "saved"); failures = 0; clearTimeout(retry); if (dirty) schedule(Math.max(500, lastPush + BATCH_MS - Date.now())); },
     (e) => { set(navigator.onLine === false ? "offline" : "error", e.message); clearTimeout(retry); retry = setTimeout(() => flush().catch(() => {}), backoff(failures++)); throw e; });
   pushing = p.finally(() => { pushing = null; });
+  pushing.catch(() => {}); // callers handle the error through p
   return p;
 }
 

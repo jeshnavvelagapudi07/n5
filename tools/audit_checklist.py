@@ -1,7 +1,7 @@
 """Production-readiness register → human-readable checklist.
 
 The register (docs/audit/register.json) is the source of truth. This script checks every item
-has all fields and valid values, then writes docs/audit/CHECKLIST.md.
+has all fields and valid values, then writes docs/production/MASTER_CHECKLIST.md.
 
   python3 -I tools/audit_checklist.py          # rewrite CHECKLIST.md
   python3 -I tools/audit_checklist.py --check  # fail if CHECKLIST.md is out of date (CI)
@@ -13,7 +13,7 @@ from collections import Counter
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 REG = os.path.join(ROOT, "docs", "audit", "register.json")
-OUT = os.path.join(ROOT, "docs", "audit", "CHECKLIST.md")
+OUT = os.path.join(ROOT, "docs", "production", "MASTER_CHECKLIST.md")
 FIELDS = ["id", "category", "requirement", "reference", "status", "priority", "severity", "launch_blocking", "location",
           "evidence", "existing", "missing", "remediation", "complexity", "dependencies", "acceptance", "verification"]
 SEVERITIES = ["Critical", "High", "Medium", "Low", "Info"]
@@ -48,7 +48,7 @@ def load():
 
 
 AREAS = [("Application security", ["SEC-"]), ("Authentication & sessions", ["AUTH-"]), ("Authorization", ["AZ-"]),
-         ("API quality", ["API-"]), ("Database", ["DB-"]), ("Code maintainability & testing", ["CQ-", "FE-03"]),
+         ("API quality & data integrity", ["API-", "SYNC-", "CLK-", "ROB-"]), ("Database", ["DB-"]), ("Code maintainability & testing", ["CQ-", "FE-03"]),
          ("Exams & learning UX", ["EX-"]), ("Accessibility", ["A11Y-"]), ("Performance", ["FE-01", "FE-02"]),
          ("Scalability", ["SCL-"]), ("Infrastructure", ["INF-"]), ("Deployment & operations", ["OPS-"]),
          ("Privacy", ["PRV-"]), ("Content & IP", ["IP-", "CNT-"]), ("Mobile & stores", ["MOB-"]), ("SEO", ["SEO-"]),
@@ -85,8 +85,8 @@ def render(d):
     lines = [
         "# Production readiness checklist",
         "",
-        f"Generated from [register.json](register.json) by `tools/audit_checklist.py`; edit the register, not this file. "
-        f"Baseline commit `{d['baseline_commit']}`, audited {d['audited']}. Full report: [README.md](README.md).",
+        f"Generated from [docs/audit/register.json](../audit/register.json) by `tools/audit_checklist.py`; edit the register, not this file. "
+        f"Baseline commit `{d['baseline_commit']}`, audited {d['audited']}. Full report: [docs/audit/README.md](../audit/README.md). Tasks: [IMPLEMENTATION_TASKS.md](IMPLEMENTATION_TASKS.md).",
         "",
         "Statuses: " + ", ".join(f"{s} {by_status.get(s, 0)}" for s in d["statuses"]) + f" — {len(items)} checkpoints.",
         "",
@@ -140,7 +140,7 @@ def main():
     if "--check" in sys.argv:
         current = open(OUT, encoding="utf-8").read() if os.path.exists(OUT) else ""
         if current != text:
-            sys.exit("docs/audit/CHECKLIST.md is out of date: run python3 -I tools/audit_checklist.py")
+            sys.exit("docs/production/MASTER_CHECKLIST.md is out of date: run python3 -I tools/audit_checklist.py")
         print("audit checklist up to date")
         return
     open(OUT, "w", encoding="utf-8").write(text)
