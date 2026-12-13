@@ -1003,6 +1003,43 @@ function fakeFirebase({ autoVerify = true } = {}) {
   };
 }
 
+/** Answers one practice quiz whose end screen is custom: the first `right` questions correctly, the rest wrong. */
+async function answerStage(p, right) {
+  for (let n = 1; ; n++) {
+    await p.locator(".q-card .choice").first().waitFor();
+    if (n <= right) await p.locator(".q-card .choice[data-correct]").click();
+    else await p.locator(".q-card .choice:not([data-correct])").first().click();
+    const next = p.locator(".quiz-nav .next, .quiz-nav button:has-text('Next →')").first();
+    const label = await next.innerText();
+    await next.click();
+    if (/See results/.test(label)) break;
+  }
+}
+
+await t("placement test: stages of 5 lessons, stops at the first stage not passed, sets the starting lesson", async () => {
+  const p = await newPage();
+  await go(p, "#/");
+  await p.click("a.placement-cta");
+  await p.locator("main h1:has-text('Placement test')").waitFor();
+  await p.click("button:has-text('Start the test')");
+  assert.match(await p.locator(".quiz-title").innerText(), /stage 1 of 10 \(lessons 1–5\)/);
+  assert.equal(await p.locator(".q-card .choice:has-text(\"I don't know\")").count(), 1, "an I-don't-know choice");
+  await answerStage(p, 5);
+  await p.locator(".placement-step h2:has-text('Stage 1: 5 of 5')").waitFor();
+  await p.click("button:has-text('Next stage')");
+  await p.locator(".quiz-title:has-text('lessons 6–10')").waitFor();
+  await answerStage(p, 3);
+  await p.locator(".placement-result h2:has-text('Start at lesson 6')").waitFor();
+  await p.click(".placement-apply");
+  await p.waitForFunction(() => location.hash === "#/lesson/6");
+  const s = await p.evaluate(() => JSON.parse(localStorage.getItem("n5-progress")).settings);
+  assert.equal(s.known, 5);
+  assert.equal(s.examLevel, "n5");
+  await go(p, "#/");
+  assert.equal(await p.locator("a.placement-cta").count(), 0, "no invitation once placed");
+  await p.close();
+});
+
 await t("admin: only the admin sees the dashboard; totals, charts with table views, item names", async () => {
   const { summarize } = await import("../tools/admin-stats-logic.mjs");
   const fb = fakeFirebase();

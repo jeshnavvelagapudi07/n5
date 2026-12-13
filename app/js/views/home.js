@@ -96,6 +96,8 @@ export async function levels() {
           due ? h("div", { class: "row" }, btnLink("#/reviews", "Review now →", "primary small")) : null),
         streakLine(),
         h("a", { class: "btn btn-block progress-btn", href: "#/progress" }, icon("chart-column", { size: 18 }), h("span", { class: "lbl" }, "See your progress"), h("span", { class: "arr", "aria-hidden": "true" }, "→")))),
+    !startedN5 && !store.settings().placed ? h("a", { class: "card placement-cta", href: "#/placement" },
+      icon("gauge", { size: 22 }), h("span", {}, h("strong", {}, "Studied Japanese before? "), "Take the placement test to skip what you know."), h("span", { class: "arr", "aria-hidden": "true" }, "→")) : null,
     planCard(),
     h("div", { class: "section-title" }, h("h2", {}, "Your route"), h("p", { class: "sub" }, "Start with kana, then ride the N5 line lesson by lesson.")),
     h("div", { class: "levels stagger" },

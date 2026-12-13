@@ -63,7 +63,7 @@ export async function settings() {
       row("JLPT level", "The exam you're studying for. Home plans the lessons it needs (N4 includes the N5 lessons).",
         h("select", { "aria-label": "JLPT level", onchange: (e) => { store.setSetting("examLevel", e.target.value || null); toast("Level saved."); } },
           [["", "Not chosen"], ["n5", "JLPT N5"], ["n4", "JLPT N4"]].map(([v, t]) => h("option", { value: v, selected: (s.examLevel || "") === v }, t)))),
-      row("Lessons studied before", "Lessons you studied elsewhere count as done here, and the plan skips them. Their tests stay open.",
+      row("Lessons studied before", ["Lessons you studied elsewhere count as done here, and the plan skips them. Their tests stay open. Not sure? ", link("#/placement", "Take the placement test"), "."],
         h("select", { "aria-label": "Lessons studied before", onchange: (e) => { store.setKnown(e.target.value); toast("Saved."); } },
           Array.from({ length: 51 }, (_, n) => h("option", { value: n, selected: (s.known || 0) === n }, n ? `Up to lesson ${n}` : "None")))),
       row("JLPT exam date", "Home counts down to it, shows the pace by day and week, and makes a study plan. Leave empty for no plan.",

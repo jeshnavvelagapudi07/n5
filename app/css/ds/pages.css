@@ -648,3 +648,10 @@ a.level-card:hover .lc-rail { animation: rail-run 900ms var(--ease-out); }
 .num-table td, .num-table th[scope="col"]:not(:first-child) { text-align: right; }
 .num-table td.item-name { text-align: left; }
 .admin-list { margin: 0 0 var(--s-4); padding-left: 1.2em; display: grid; gap: 4px; }
+
+/* ---------- placement test ---------- */
+.card.placement-cta { display: flex; align-items: center; gap: var(--s-3); margin: var(--s-4) 0 0; padding: var(--s-4) var(--s-5); text-decoration: none; color: var(--ink); }
+.card.placement-cta > span:nth-child(2) { flex: 1; }
+.card.placement-cta svg { color: var(--ai); flex: none; }
+.placement-intro ul { margin: var(--s-3) 0 var(--s-5); padding-left: 1.2em; display: grid; gap: 4px; }
+.placement-step h2, .placement-result h2 { margin: 0 0 var(--s-2); }
