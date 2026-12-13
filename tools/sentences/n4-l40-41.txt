@@ -1,0 +1,122 @@
+# id | sentence with （　） | answer | wrong1 | wrong2 | wrong3 | English
+n4-l40-v1|いすが いくつ あるか （　） ください。|かぞえて|はかって|よって|しゅっぱつして|Please count how many chairs there are.
+n4-l40-v2|ひこうきに のる まえに、にもつの おもさを （　）。|はかります|かぞえます|よいます|とうちゃくします|You weigh your luggage before getting on the plane.
+n4-l40-v3|まどが しまって いるか どうか、もう いちど （　） ください。|たしかめて|はかって|かぞえて|よって|Please check once more whether the windows are shut.
+n4-l40-v4|この くつは ちいさくて、サイズが （　）。|あいません|たしかめません|でません|よいません|These shoes are too small – they're not my size.
+n4-l40-v5|ひこうきは なんじに なりたを （　）か。|しゅっぱつします|とうちゃくします|よいます|はかります|What time does the plane leave Narita?
+n4-l40-v6|ひこうきは なんじに おおさかに （　）か。|とうちゃくします|かぞえます|はかります|そうだんします|What time does the plane arrive in Osaka?
+n4-l40-v7|おさけを のみすぎて、（　）しまいました。|よって|はかって|かぞえて|そうだんして|I drank too much and got drunk.
+n4-l40-v8|あたらしい しごとが （　）か どうか、しんぱいです。|うまく いく|よう|はかる|かぞえる|I'm worried about whether the new job will go well.
+n4-l40-v9|しけんに どんな もんだいが （　）か、わかりません。|でる|あう|よう|はかる|I don't know what kind of questions will come up in the exam.
+n4-l40-v10|しごとの ことで せんぱいに （　）。|そうだんしました|しゅっぱつしました|とうちゃくしました|よいました|I asked a senior colleague for advice about work.
+n4-l40-v11|りょこうに なにが （　）か、しらべて おきます。|ひつよう|おもて|うら|まちがい|I'll find out in advance what I need for the trip.
+n4-l40-v12|あしたの （　）を みましたか。…ええ、あめですよ。|てんきよほう|ぼうねんかい|にじかい|コンテスト|Did you see tomorrow's weather forecast? – Yes, it's going to rain.
+n4-l40-v13|いちねんの おわりに、かいしゃの ひとと （　）を します。|ぼうねんかい|しんねんかい|マラソン|てんきよほう|At the end of the year I have a year-end party with people from work.
+n4-l40-v14|いちがつに なったら、みんなで （　）を しましょう。|しんねんかい|ぼうねんかい|マラソン|まちがい|When January comes, let's all have a New Year party.
+n4-l40-v15|パーティーの あとで、（　）に いきませんか。|にじかい|マラソン|コンテスト|てんきよほう|Shall we go on to an after-party?
+n4-l40-v16|むすめの ピアノの （　）に いきました。|はっぴょうかい|にじかい|マラソン|てんきよほう|I went to my daughter's piano recital.
+n4-l40-v17|らいしゅう テニスの （　）に でます。|たいかい|にじかい|ぼうねんかい|てんきよほう|I'm entering a tennis tournament next week.
+n4-l40-v18|（　）で よんじゅうにキロ はしりました。|マラソン|てんきよほう|にじかい|ぼうねんかい|I ran 42 kilometres in a marathon.
+n4-l40-v19|スピーチ（　）で いちばんに なりました。|コンテスト|マラソン|にじかい|ぼうねんかい|I came first in the speech contest.
+n4-l40-v20|はがきの （　）に じゅうしょを かきます。|おもて|うら|まちがい|きず|You write the address on the front of a postcard.
+n4-l40-v21|この かみの （　）にも なにか かいて あります。|うら|まちがい|きず|ながさ|Something is written on the back of this paper too.
+n4-l40-v22|さくぶんの （　）を なおして ください。|まちがい|きず|うら|おもさ|Please correct the mistakes in my essay.
+n4-l40-v23|あしの （　）は もう なおりましたか。|きず|まちがい|ながさ|うら|Has the cut on your leg healed yet?
+n4-l40-v24|この （　）は ながいので、すこし みじかく して ください。|ズボン|きず|まちがい|てんきよほう|These trousers are too long, so please shorten them a little.
+n4-l40-v25|そふは もう はちじゅっさいの （　）ですが、まいにち さんぽします。|おとしより|まちがい|きず|ながさ|My grandfather is an old man of eighty, but he goes for a walk every day.
+n4-l40-v26|この ひもの （　）を はかって ください。|ながさ|まちがい|うら|きず|Please measure the length of this string.
+n4-l40-v27|にもつの （　）は にじゅっキロ いかです。|おもさ|ながさ|たかさ|うら|The luggage weighs 20 kilos or less.
+n4-l40-v28|ふじさんの （　）は さんぜんななひゃくななじゅうろくメートルです。|たかさ|おもさ|まちがい|うら|Mt Fuji is 3,776 metres high.
+n4-l40-v29|わたしの くつの （　）は にじゅうろくセンチです。|おおきさ|おもさ|まちがい|うら|My shoe size is 26 centimetres.
+n4-l40-v30|なりたから くる ごご ごじの （　）は おくれて います。|びん|こ|ほん|はい|The 5 p.m. flight from Narita is delayed.
+n4-l40-v31|りんごを ご（　） かいました。|こ|ほん|はい|びん|I bought five apples.
+n4-l40-v32|えんぴつを に（　） かして ください。|ほん|はい|こ|びん|Please lend me two pencils.
+n4-l40-v33|ごはんを もう いっ（　） ください。|ぱい|ぽん|こ|びん|Another bowl of rice, please.
+n4-l40-v34|この ズボンを ご（　） みじかく して ください。|センチ|グラム|はい|さつ|Please shorten these trousers by five centimetres.
+n4-l40-v35|きのうは あめが いちじかんに ごじゅう（　） ふりました。|ミリ|グラム|はい|さつ|Yesterday 50 millimetres of rain fell in an hour.
+n4-l40-v36|この にくは さんびゃく（　）で せんえんです。|グラム|センチ|はい|さつ|This meat is 1,000 yen for 300 grams.
+n4-l40-v37|はたち（　）の ひとは おさけが のめます。|いじょう|いか|ずつ|ほど|People aged twenty and over can drink alcohol.
+n4-l40-v38|にもつは にじゅっキロ（　）に して ください。|いか|いじょう|ずつ|せい|Please keep your luggage to 20 kilos or less.
+n4-l40-v39|（　）は きゅうしゅうに ある まちです。|ながさき|せんだい|とうしょうぐう|たなばたまつり|Nagasaki is a city in Kyushu.
+n4-l40-v40|（　）の たなばたまつりは ゆうめいです。|せんだい|とうしょうぐう|マラソン|てんきよほう|The Star Festival in Sendai is famous.
+n4-l40-v41|しちがつ なのかには （　）が あります。|たなばたまつり|しんねんかい|ぼうねんかい|マラソン|The Star Festival is held on 7 July.
+n4-l40-v42|にっこうの （　）を けんがくしました。|とうしょうぐう|ながさき|せんだい|たなばたまつり|I visited Toshogu Shrine in Nikko.
+n4-l40-v43|むすこの がっこうの ようすは （　）。…よく がんばって いますよ。|どうでしょうか|よかったですね|おつかれさまでした|あ、いけない|How is my son getting on at school? – He's working hard.
+n4-l40-v44|あした にほんごの （　）が あります。|テスト|ズボン|おもて|うら|I have a Japanese test tomorrow.
+n4-l40-v45|むすこの すうがくの （　）は どうですか。…はちじゅってんです。|せいせき|まちがい|てんきよほう|ながさ|How are my son's maths results? – He got 80 points.
+n4-l40-v46|しけんが おわりましたね。（　）、なつやすみは どこか いきますか。|ところで|すると|しかし|いまでも|The exams are over. By the way, are you going anywhere in the summer holidays?
+n4-l40-v47|せんせいは いま どちらに （　）か。|いらっしゃいます|よいます|はかります|かぞえます|Where is the teacher now?
+n4-l40-v48|むすめの がっこうでの （　）を せんせいに ききました。|ようす|てんきよほう|ながさ|おもさ|I asked the teacher how my daughter is getting on at school.
+n4-l40-v49|きのう この ちかくで （　）が ありました。けいさつが きて います。|じけん|コンテスト|にじかい|しんねんかい|Something happened near here yesterday. The police are here.
+n4-l40-v50|あには （　）で かいしゃに かよって います。|オートバイ|ばくだん|うんてんしゅ|はんにん|My older brother commutes to work by motorbike.
+n4-l40-v51|えきに （　）が あると いう でんわが ありました。|ばくだん|オートバイ|ズボン|ながさ|There was a phone call saying there was a bomb at the station.
+n4-l40-v52|トラックに にもつを （　）。|つみました|そうだんしました|よいました|かぞえました|I loaded the luggage onto the lorry.
+n4-l40-v53|バスの （　）に みちを ききました。|うんてんしゅ|はんにん|ばくだん|オートバイ|I asked the bus driver the way.
+n4-l40-v54|まちから （　） むらに すんで います。|はなれた|きゅうに|いまでも|いっしょうけんめい|I live in a village far from town.
+n4-l40-v55|そとで あそんで いたら、（　） あめが ふって きました。|きゅうに|はなれた|いまでも|ところで|While I was playing outside, it suddenly started to rain.
+n4-l40-v56|この つくえを すこし みぎへ （　） ください。|うごかして|よって|そうだんして|しゅっぱつして|Please move this desk a little to the right.
+n4-l40-v57|（　） はしりましたが、でんしゃに まにあいませんでした。|いっしょうけんめい|はなれた|いまでも|ところで|I ran as hard as I could, but I missed the train.
+n4-l40-v58|けいさつは じけんの （　）を さがして います。|はんにん|おとしより|まちがい|せいせき|The police are looking for the culprit.
+n4-l40-v59|しらない （　）が いえの まえに たって います。|おとこ|せいせき|まちがい|ながさ|A man I don't know is standing in front of the house.
+n4-l40-v60|ずっと ほしかった カメラを やっと （　）。|てに いれました|つみました|うごかしました|はかりました|I finally got hold of the camera I'd wanted for so long.
+n4-l40-v61|その みせは （　） むかしと おなじ ばしょに あります。|いまでも|きゅうに|はなれた|ところで|That shop is still in the same place as long ago.
+n4-l41-v1|せんせいに じしょを （　）。|いただきました|くださいました|やりました|さげました|I received a dictionary from the teacher.
+n4-l41-v2|せんせいが わたしに ほんを （　）。|くださいました|いただきました|やりました|さげました|The teacher gave me a book.
+n4-l41-v3|まいあさ いぬに えさを （　）。|やります|くださいます|いただきます|さげます|I feed the dog every morning.
+n4-l41-v4|さむいので、だんぼうの おんどを （　） ください。|あげて|さげて|やって|いただいて|It's cold, so please turn the heating up.
+n4-l41-v5|あついので、れいぼうの おんどを （　） ください。|さげて|あげて|やって|いただいて|It's hot, so please turn the air conditioning down.
+n4-l41-v6|おとしよりには （　） ください。|しんせつに して|いじめて|さげて|くらして|Please be kind to elderly people.
+n4-l41-v7|この あかちゃんは ほんとうに （　）ですね。|かわいい|めずらしい|まっしろ|なかみ|This baby is really cute, isn't it?
+n4-l41-v8|こんな ところに さるが いるのは （　）です。|めずらしい|まっしろ|ひとこと|なかみ|It's unusual for there to be monkeys in a place like this.
+n4-l41-v9|ともだちの けっこんの （　）に とけいを あげました。|おいわい|おみまい|おとしだま|きょうみ|I gave my friend a clock as a wedding present.
+n4-l41-v10|おしょうがつに こどもたちに （　）を あげます。|おとしだま|おみまい|じょうほう|ぶんぽう|At New Year I give the children New Year money.
+n4-l41-v11|ともだちが にゅういんしたので、（　）に いきました。|おみまい|おいわい|おとしだま|きょうみ|My friend went into hospital, so I went to visit them.
+n4-l41-v12|にほんの れきしに （　）が あります。|きょうみ|じょうほう|はつおん|ぶんぽう|I'm interested in Japanese history.
+n4-l41-v13|インターネットで りょこうの （　）を しらべました。|じょうほう|きょうみ|はつおん|ぶんぽう|I looked up travel information on the internet.
+n4-l41-v14|にほんごの （　）は むずかしいです。とくに じょしが…。|ぶんぽう|はつおん|じょうほう|きょうみ|Japanese grammar is difficult. Especially particles…
+n4-l41-v15|せんせいに （　）を なおして もらいました。いまは「つ」が ただしく いえます。|はつおん|ぶんぽう|じょうほう|きょうみ|The teacher corrected my pronunciation. Now I can say "tsu" properly.
+n4-l41-v16|どうぶつえんで （　）に バナナを やりました。|さる|えほん|えはがき|ドライバー|I gave a banana to a monkey at the zoo.
+n4-l41-v17|いぬに （　）を やるのを わすれないで ください。|えさ|えほん|えはがき|ドライバー|Don't forget to feed the dog.
+n4-l41-v18|むすこに あたらしい （　）を かって やりました。|おもちゃ|えさ|おんど|だんぼう|I bought my son a new toy.
+n4-l41-v19|ねる まえに こどもに （　）を よんで やります。|えほん|えはがき|ドライバー|くつした|I read picture books to my children before bed.
+n4-l41-v20|りょこうさきから ともだちに （　）を おくりました。|えはがき|えさ|ドライバー|ようちえん|I sent my friend a picture postcard from my trip.
+n4-l41-v21|いすを くみたてるので、（　）を かして ください。|ドライバー|ハンカチ|くつした|てぶくろ|I'm putting a chair together, so please lend me a screwdriver.
+n4-l41-v22|てを あらった あとで、（　）で ふきます。|ハンカチ|くつした|てぶくろ|ドライバー|After washing my hands I dry them with a handkerchief.
+n4-l41-v23|くつを はく まえに、（　）を はきます。|くつした|てぶくろ|ハンカチ|ドライバー|You put on socks before your shoes.
+n4-l41-v24|さむいので、（　）を して でかけます。|てぶくろ|くつした|ドライバー|えほん|It's cold, so I'll wear gloves when I go out.
+n4-l41-v25|むすめは よんさいで、（　）に かよって います。|ようちえん|ちゅうがっこう|しょうがっこう|かんりにん|My daughter is four and goes to kindergarten.
+n4-l41-v26|さむいですね。（　）を つけましょう。|だんぼう|れいぼう|おんど|かんりにん|It's cold. Let's turn on the heating.
+n4-l41-v27|あついですね。（　）を つけましょう。|れいぼう|だんぼう|おんど|かんりにん|It's hot. Let's turn on the air conditioning.
+n4-l41-v28|へやの （　）は にじゅうごどです。|おんど|だんぼう|れいぼう|ようちえん|The room temperature is 25 degrees.
+n4-l41-v29|ちちの ちちは わたしの （　）です。|そふ|そぼ|まご|おじ|My father's father is my grandfather.
+n4-l41-v30|ははの ははは わたしの （　）です。|そぼ|そふ|まご|おば|My mother's mother is my grandmother.
+n4-l41-v31|むすこの こどもは わたしの （　）です。|まご|おまごさん|おじ|おば|My son's child is my grandchild.
+n4-l41-v32|すずきさん、（　）は おいくつですか。|おまごさん|まご|そふ|おじ|Mr Suzuki, how old is your grandchild?
+n4-l41-v33|ちちの おとうとは わたしの （　）です。|おじ|おば|そふ|まご|My father's younger brother is my uncle.
+n4-l41-v34|たなかさん、（　）は おげんきですか。|おじさん|おじ|そふ|まご|Mr Tanaka, is your uncle well?
+n4-l41-v35|ははの いもうとは わたしの （　）です。|おば|おじ|そぼ|まご|My mother's younger sister is my aunt.
+n4-l41-v36|やまださん、（　）は どちらに すんで いらっしゃいますか。|おばさん|おば|そぼ|まご|Ms Yamada, where does your aunt live?
+n4-l41-v37|アパートの （　）に かぎを かりました。|かんりにん|ドライバー|えさ|おもちゃ|I borrowed a key from the apartment manager.
+n4-l41-v38|わからない ことは かんりにん（　）に きいて ください。|さん|ずつ|じゅう|せい|If there's anything you don't know, ask the manager.
+n4-l41-v39|（　）は ありがとう ございました。|このあいだ|ひとこと|ずつ|ふたり|Thank you for the other day.
+n4-l41-v40|みなさん、さいごに （　） おねがいします。|ひとこと|このあいだ|なかみ|けむり|Everyone, please say a few words to finish.
+n4-l41-v41|こどもたちに おかしを みっつ（　） あげました。|ずつ|さん|じゅう|せい|I gave the children three sweets each.
+n4-l41-v42|あの （　）は けっこんして、とうきょうで くらして います。|ふたり|ひとこと|なかみ|けむり|Those two got married and live in Tokyo.
+n4-l41-v43|（でんわで）たなかさんの （　）ですか。…はい、そうです。|おたく|ふたり|なかみ|けむり|(On the phone) Is this the Tanaka residence? – Yes, it is.
+n4-l41-v44|ごけっこん おめでとう ございます。（　）。|どうぞ おしあわせに|おつかれさまでした|あ、いけない|おさきに どうぞ|Congratulations on your wedding. I wish you every happiness.
+n4-l41-v45|うらしまたろうは にほんの ゆうめいな （　）です。|むかしばなし|おひめさま|かめ|けむり|Urashima Taro is a famous Japanese folk tale.
+n4-l41-v46|むかし （　） むらに、やさしい おとこが いました。|ある|まっしろ|めずらしく|ふたり|Long ago, in a certain village, there lived a kind man.
+n4-l41-v47|むかし、ある むらに やさしい （　）が すんで いました。|おとこ|けむり|なかみ|えさ|Long ago, a kind man lived in a certain village.
+n4-l41-v48|うみの ちかくで （　）が かめを いじめて いました。|こどもたち|けむり|なかみ|りく|Some children were bullying a turtle near the sea.
+n4-l41-v49|ちいさい こどもを （　）は いけません。|いじめて|たすけて|くらして|さげて|You mustn't bully small children.
+n4-l41-v50|うみで （　）を たすけました。|かめ|けむり|りく|なかみ|I rescued a turtle at the sea.
+n4-l41-v51|かわに おちた こどもを （　）。|たすけました|いじめました|くらしました|さげました|I rescued a child who had fallen in the river.
+n4-l41-v52|おばあさんは とても （　） ひとです。|やさしい|なかみ|りく|けむり|My grandmother is a very kind person.
+n4-l41-v53|うみの なかの おしろには きれいな （　）が いました。|おひめさま|けむり|なかみ|りく|There was a beautiful princess in the castle under the sea.
+n4-l41-v54|そふと そぼは いなかで しずかに （　）います。|くらして|たすけて|いじめて|さげて|My grandparents live quietly in the countryside.
+n4-l41-v55|ふねを おりて （　）に あがりました。|りく|けむり|なかみ|かめ|I got off the boat and went up onto land.
+n4-l41-v56|はこを あけました。（　）、しろい けむりが でて きました。|すると|このあいだ|ずつ|ある|I opened the box. Then white smoke came out.
+n4-l41-v57|はこから しろい （　）が でて きました。|けむり|りく|かめ|おとしだま|White smoke came out of the box.
+n4-l41-v58|けむりが でて、かみが （　）に なりました。|まっしろ|かわいい|やさしい|めずらしい|Smoke came out and his hair turned pure white.
+n4-l41-v59|この はこの （　）は なんですか。|なかみ|けむり|りく|さる|What's in this box?
+n4-l41-v60|（　）は かめを たすけて、うみの なかの おしろへ いきました。|うらしまたろう|おひめさま|かんりにん|ようちえん|Urashima Taro rescued a turtle and went to the castle under the sea.

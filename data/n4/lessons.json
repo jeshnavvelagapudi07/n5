@@ -800,7 +800,8 @@
   ],
   "files": [
    "grammar",
-   "tests"
+   "tests",
+   "sentences"
   ],
   "checkpointAfter": true
  },
@@ -858,7 +859,8 @@
   ],
   "files": [
    "grammar",
-   "tests"
+   "tests",
+   "sentences"
   ],
   "checkpointAfter": false
  },

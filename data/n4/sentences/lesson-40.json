@@ -1,0 +1,799 @@
+{
+ "lesson": 40,
+ "about": "Original fill-in-the-blank sentences, one per word. choices[answer] is right; shuffle when shown.",
+ "questions": [
+  {
+   "id": "s-n4-l40-v1",
+   "word": "n4-l40-v1",
+   "q": "いすが いくつ あるか （　） ください。",
+   "choices": [
+    "かぞえて",
+    "はかって",
+    "よって",
+    "しゅっぱつして"
+   ],
+   "answer": 0,
+   "en": "Please count how many chairs there are."
+  },
+  {
+   "id": "s-n4-l40-v2",
+   "word": "n4-l40-v2",
+   "q": "ひこうきに のる まえに、にもつの おもさを （　）。",
+   "choices": [
+    "はかります",
+    "かぞえます",
+    "よいます",
+    "とうちゃくします"
+   ],
+   "answer": 0,
+   "en": "You weigh your luggage before getting on the plane."
+  },
+  {
+   "id": "s-n4-l40-v3",
+   "word": "n4-l40-v3",
+   "q": "まどが しまって いるか どうか、もう いちど （　） ください。",
+   "choices": [
+    "たしかめて",
+    "はかって",
+    "かぞえて",
+    "よって"
+   ],
+   "answer": 0,
+   "en": "Please check once more whether the windows are shut."
+  },
+  {
+   "id": "s-n4-l40-v4",
+   "word": "n4-l40-v4",
+   "q": "この くつは ちいさくて、サイズが （　）。",
+   "choices": [
+    "あいません",
+    "たしかめません",
+    "でません",
+    "よいません"
+   ],
+   "answer": 0,
+   "en": "These shoes are too small – they're not my size."
+  },
+  {
+   "id": "s-n4-l40-v5",
+   "word": "n4-l40-v5",
+   "q": "ひこうきは なんじに なりたを （　）か。",
+   "choices": [
+    "しゅっぱつします",
+    "とうちゃくします",
+    "よいます",
+    "はかります"
+   ],
+   "answer": 0,
+   "en": "What time does the plane leave Narita?"
+  },
+  {
+   "id": "s-n4-l40-v6",
+   "word": "n4-l40-v6",
+   "q": "ひこうきは なんじに おおさかに （　）か。",
+   "choices": [
+    "とうちゃくします",
+    "かぞえます",
+    "はかります",
+    "そうだんします"
+   ],
+   "answer": 0,
+   "en": "What time does the plane arrive in Osaka?"
+  },
+  {
+   "id": "s-n4-l40-v7",
+   "word": "n4-l40-v7",
+   "q": "おさけを のみすぎて、（　）しまいました。",
+   "choices": [
+    "よって",
+    "はかって",
+    "かぞえて",
+    "そうだんして"
+   ],
+   "answer": 0,
+   "en": "I drank too much and got drunk."
+  },
+  {
+   "id": "s-n4-l40-v8",
+   "word": "n4-l40-v8",
+   "q": "あたらしい しごとが （　）か どうか、しんぱいです。",
+   "choices": [
+    "うまく いく",
+    "よう",
+    "はかる",
+    "かぞえる"
+   ],
+   "answer": 0,
+   "en": "I'm worried about whether the new job will go well."
+  },
+  {
+   "id": "s-n4-l40-v9",
+   "word": "n4-l40-v9",
+   "q": "しけんに どんな もんだいが （　）か、わかりません。",
+   "choices": [
+    "でる",
+    "あう",
+    "よう",
+    "はかる"
+   ],
+   "answer": 0,
+   "en": "I don't know what kind of questions will come up in the exam."
+  },
+  {
+   "id": "s-n4-l40-v10",
+   "word": "n4-l40-v10",
+   "q": "しごとの ことで せんぱいに （　）。",
+   "choices": [
+    "そうだんしました",
+    "しゅっぱつしました",
+    "とうちゃくしました",
+    "よいました"
+   ],
+   "answer": 0,
+   "en": "I asked a senior colleague for advice about work."
+  },
+  {
+   "id": "s-n4-l40-v11",
+   "word": "n4-l40-v11",
+   "q": "りょこうに なにが （　）か、しらべて おきます。",
+   "choices": [
+    "ひつよう",
+    "おもて",
+    "うら",
+    "まちがい"
+   ],
+   "answer": 0,
+   "en": "I'll find out in advance what I need for the trip."
+  },
+  {
+   "id": "s-n4-l40-v12",
+   "word": "n4-l40-v12",
+   "q": "あしたの （　）を みましたか。…ええ、あめですよ。",
+   "choices": [
+    "てんきよほう",
+    "ぼうねんかい",
+    "にじかい",
+    "コンテスト"
+   ],
+   "answer": 0,
+   "en": "Did you see tomorrow's weather forecast? – Yes, it's going to rain."
+  },
+  {
+   "id": "s-n4-l40-v13",
+   "word": "n4-l40-v13",
+   "q": "いちねんの おわりに、かいしゃの ひとと （　）を します。",
+   "choices": [
+    "ぼうねんかい",
+    "しんねんかい",
+    "マラソン",
+    "てんきよほう"
+   ],
+   "answer": 0,
+   "en": "At the end of the year I have a year-end party with people from work."
+  },
+  {
+   "id": "s-n4-l40-v14",
+   "word": "n4-l40-v14",
+   "q": "いちがつに なったら、みんなで （　）を しましょう。",
+   "choices": [
+    "しんねんかい",
+    "ぼうねんかい",
+    "マラソン",
+    "まちがい"
+   ],
+   "answer": 0,
+   "en": "When January comes, let's all have a New Year party."
+  },
+  {
+   "id": "s-n4-l40-v15",
+   "word": "n4-l40-v15",
+   "q": "パーティーの あとで、（　）に いきませんか。",
+   "choices": [
+    "にじかい",
+    "マラソン",
+    "コンテスト",
+    "てんきよほう"
+   ],
+   "answer": 0,
+   "en": "Shall we go on to an after-party?"
+  },
+  {
+   "id": "s-n4-l40-v16",
+   "word": "n4-l40-v16",
+   "q": "むすめの ピアノの （　）に いきました。",
+   "choices": [
+    "はっぴょうかい",
+    "にじかい",
+    "マラソン",
+    "てんきよほう"
+   ],
+   "answer": 0,
+   "en": "I went to my daughter's piano recital."
+  },
+  {
+   "id": "s-n4-l40-v17",
+   "word": "n4-l40-v17",
+   "q": "らいしゅう テニスの （　）に でます。",
+   "choices": [
+    "たいかい",
+    "にじかい",
+    "ぼうねんかい",
+    "てんきよほう"
+   ],
+   "answer": 0,
+   "en": "I'm entering a tennis tournament next week."
+  },
+  {
+   "id": "s-n4-l40-v18",
+   "word": "n4-l40-v18",
+   "q": "（　）で よんじゅうにキロ はしりました。",
+   "choices": [
+    "マラソン",
+    "てんきよほう",
+    "にじかい",
+    "ぼうねんかい"
+   ],
+   "answer": 0,
+   "en": "I ran 42 kilometres in a marathon."
+  },
+  {
+   "id": "s-n4-l40-v19",
+   "word": "n4-l40-v19",
+   "q": "スピーチ（　）で いちばんに なりました。",
+   "choices": [
+    "コンテスト",
+    "マラソン",
+    "にじかい",
+    "ぼうねんかい"
+   ],
+   "answer": 0,
+   "en": "I came first in the speech contest."
+  },
+  {
+   "id": "s-n4-l40-v20",
+   "word": "n4-l40-v20",
+   "q": "はがきの （　）に じゅうしょを かきます。",
+   "choices": [
+    "おもて",
+    "うら",
+    "まちがい",
+    "きず"
+   ],
+   "answer": 0,
+   "en": "You write the address on the front of a postcard."
+  },
+  {
+   "id": "s-n4-l40-v21",
+   "word": "n4-l40-v21",
+   "q": "この かみの （　）にも なにか かいて あります。",
+   "choices": [
+    "うら",
+    "まちがい",
+    "きず",
+    "ながさ"
+   ],
+   "answer": 0,
+   "en": "Something is written on the back of this paper too."
+  },
+  {
+   "id": "s-n4-l40-v22",
+   "word": "n4-l40-v22",
+   "q": "さくぶんの （　）を なおして ください。",
+   "choices": [
+    "まちがい",
+    "きず",
+    "うら",
+    "おもさ"
+   ],
+   "answer": 0,
+   "en": "Please correct the mistakes in my essay."
+  },
+  {
+   "id": "s-n4-l40-v23",
+   "word": "n4-l40-v23",
+   "q": "あしの （　）は もう なおりましたか。",
+   "choices": [
+    "きず",
+    "まちがい",
+    "ながさ",
+    "うら"
+   ],
+   "answer": 0,
+   "en": "Has the cut on your leg healed yet?"
+  },
+  {
+   "id": "s-n4-l40-v24",
+   "word": "n4-l40-v24",
+   "q": "この （　）は ながいので、すこし みじかく して ください。",
+   "choices": [
+    "ズボン",
+    "きず",
+    "まちがい",
+    "てんきよほう"
+   ],
+   "answer": 0,
+   "en": "These trousers are too long, so please shorten them a little."
+  },
+  {
+   "id": "s-n4-l40-v25",
+   "word": "n4-l40-v25",
+   "q": "そふは もう はちじゅっさいの （　）ですが、まいにち さんぽします。",
+   "choices": [
+    "おとしより",
+    "まちがい",
+    "きず",
+    "ながさ"
+   ],
+   "answer": 0,
+   "en": "My grandfather is an old man of eighty, but he goes for a walk every day."
+  },
+  {
+   "id": "s-n4-l40-v26",
+   "word": "n4-l40-v26",
+   "q": "この ひもの （　）を はかって ください。",
+   "choices": [
+    "ながさ",
+    "まちがい",
+    "うら",
+    "きず"
+   ],
+   "answer": 0,
+   "en": "Please measure the length of this string."
+  },
+  {
+   "id": "s-n4-l40-v27",
+   "word": "n4-l40-v27",
+   "q": "にもつの （　）は にじゅっキロ いかです。",
+   "choices": [
+    "おもさ",
+    "ながさ",
+    "たかさ",
+    "うら"
+   ],
+   "answer": 0,
+   "en": "The luggage weighs 20 kilos or less."
+  },
+  {
+   "id": "s-n4-l40-v28",
+   "word": "n4-l40-v28",
+   "q": "ふじさんの （　）は さんぜんななひゃくななじゅうろくメートルです。",
+   "choices": [
+    "たかさ",
+    "おもさ",
+    "まちがい",
+    "うら"
+   ],
+   "answer": 0,
+   "en": "Mt Fuji is 3,776 metres high."
+  },
+  {
+   "id": "s-n4-l40-v29",
+   "word": "n4-l40-v29",
+   "q": "わたしの くつの （　）は にじゅうろくセンチです。",
+   "choices": [
+    "おおきさ",
+    "おもさ",
+    "まちがい",
+    "うら"
+   ],
+   "answer": 0,
+   "en": "My shoe size is 26 centimetres."
+  },
+  {
+   "id": "s-n4-l40-v30",
+   "word": "n4-l40-v30",
+   "q": "なりたから くる ごご ごじの （　）は おくれて います。",
+   "choices": [
+    "びん",
+    "こ",
+    "ほん",
+    "はい"
+   ],
+   "answer": 0,
+   "en": "The 5 p.m. flight from Narita is delayed."
+  },
+  {
+   "id": "s-n4-l40-v31",
+   "word": "n4-l40-v31",
+   "q": "りんごを ご（　） かいました。",
+   "choices": [
+    "こ",
+    "ほん",
+    "はい",
+    "びん"
+   ],
+   "answer": 0,
+   "en": "I bought five apples."
+  },
+  {
+   "id": "s-n4-l40-v32",
+   "word": "n4-l40-v32",
+   "q": "えんぴつを に（　） かして ください。",
+   "choices": [
+    "ほん",
+    "はい",
+    "こ",
+    "びん"
+   ],
+   "answer": 0,
+   "en": "Please lend me two pencils."
+  },
+  {
+   "id": "s-n4-l40-v33",
+   "word": "n4-l40-v33",
+   "q": "ごはんを もう いっ（　） ください。",
+   "choices": [
+    "ぱい",
+    "ぽん",
+    "こ",
+    "びん"
+   ],
+   "answer": 0,
+   "en": "Another bowl of rice, please."
+  },
+  {
+   "id": "s-n4-l40-v34",
+   "word": "n4-l40-v34",
+   "q": "この ズボンを ご（　） みじかく して ください。",
+   "choices": [
+    "センチ",
+    "グラム",
+    "はい",
+    "さつ"
+   ],
+   "answer": 0,
+   "en": "Please shorten these trousers by five centimetres."
+  },
+  {
+   "id": "s-n4-l40-v35",
+   "word": "n4-l40-v35",
+   "q": "きのうは あめが いちじかんに ごじゅう（　） ふりました。",
+   "choices": [
+    "ミリ",
+    "グラム",
+    "はい",
+    "さつ"
+   ],
+   "answer": 0,
+   "en": "Yesterday 50 millimetres of rain fell in an hour."
+  },
+  {
+   "id": "s-n4-l40-v36",
+   "word": "n4-l40-v36",
+   "q": "この にくは さんびゃく（　）で せんえんです。",
+   "choices": [
+    "グラム",
+    "センチ",
+    "はい",
+    "さつ"
+   ],
+   "answer": 0,
+   "en": "This meat is 1,000 yen for 300 grams."
+  },
+  {
+   "id": "s-n4-l40-v37",
+   "word": "n4-l40-v37",
+   "q": "はたち（　）の ひとは おさけが のめます。",
+   "choices": [
+    "いじょう",
+    "いか",
+    "ずつ",
+    "ほど"
+   ],
+   "answer": 0,
+   "en": "People aged twenty and over can drink alcohol."
+  },
+  {
+   "id": "s-n4-l40-v38",
+   "word": "n4-l40-v38",
+   "q": "にもつは にじゅっキロ（　）に して ください。",
+   "choices": [
+    "いか",
+    "いじょう",
+    "ずつ",
+    "せい"
+   ],
+   "answer": 0,
+   "en": "Please keep your luggage to 20 kilos or less."
+  },
+  {
+   "id": "s-n4-l40-v39",
+   "word": "n4-l40-v39",
+   "q": "（　）は きゅうしゅうに ある まちです。",
+   "choices": [
+    "ながさき",
+    "せんだい",
+    "とうしょうぐう",
+    "たなばたまつり"
+   ],
+   "answer": 0,
+   "en": "Nagasaki is a city in Kyushu."
+  },
+  {
+   "id": "s-n4-l40-v40",
+   "word": "n4-l40-v40",
+   "q": "（　）の たなばたまつりは ゆうめいです。",
+   "choices": [
+    "せんだい",
+    "とうしょうぐう",
+    "マラソン",
+    "てんきよほう"
+   ],
+   "answer": 0,
+   "en": "The Star Festival in Sendai is famous."
+  },
+  {
+   "id": "s-n4-l40-v41",
+   "word": "n4-l40-v41",
+   "q": "しちがつ なのかには （　）が あります。",
+   "choices": [
+    "たなばたまつり",
+    "しんねんかい",
+    "ぼうねんかい",
+    "マラソン"
+   ],
+   "answer": 0,
+   "en": "The Star Festival is held on 7 July."
+  },
+  {
+   "id": "s-n4-l40-v42",
+   "word": "n4-l40-v42",
+   "q": "にっこうの （　）を けんがくしました。",
+   "choices": [
+    "とうしょうぐう",
+    "ながさき",
+    "せんだい",
+    "たなばたまつり"
+   ],
+   "answer": 0,
+   "en": "I visited Toshogu Shrine in Nikko."
+  },
+  {
+   "id": "s-n4-l40-v43",
+   "word": "n4-l40-v43",
+   "q": "むすこの がっこうの ようすは （　）。…よく がんばって いますよ。",
+   "choices": [
+    "どうでしょうか",
+    "よかったですね",
+    "おつかれさまでした",
+    "あ、いけない"
+   ],
+   "answer": 0,
+   "en": "How is my son getting on at school? – He's working hard."
+  },
+  {
+   "id": "s-n4-l40-v44",
+   "word": "n4-l40-v44",
+   "q": "あした にほんごの （　）が あります。",
+   "choices": [
+    "テスト",
+    "ズボン",
+    "おもて",
+    "うら"
+   ],
+   "answer": 0,
+   "en": "I have a Japanese test tomorrow."
+  },
+  {
+   "id": "s-n4-l40-v45",
+   "word": "n4-l40-v45",
+   "q": "むすこの すうがくの （　）は どうですか。…はちじゅってんです。",
+   "choices": [
+    "せいせき",
+    "まちがい",
+    "てんきよほう",
+    "ながさ"
+   ],
+   "answer": 0,
+   "en": "How are my son's maths results? – He got 80 points."
+  },
+  {
+   "id": "s-n4-l40-v46",
+   "word": "n4-l40-v46",
+   "q": "しけんが おわりましたね。（　）、なつやすみは どこか いきますか。",
+   "choices": [
+    "ところで",
+    "すると",
+    "しかし",
+    "いまでも"
+   ],
+   "answer": 0,
+   "en": "The exams are over. By the way, are you going anywhere in the summer holidays?"
+  },
+  {
+   "id": "s-n4-l40-v47",
+   "word": "n4-l40-v47",
+   "q": "せんせいは いま どちらに （　）か。",
+   "choices": [
+    "いらっしゃいます",
+    "よいます",
+    "はかります",
+    "かぞえます"
+   ],
+   "answer": 0,
+   "en": "Where is the teacher now?"
+  },
+  {
+   "id": "s-n4-l40-v48",
+   "word": "n4-l40-v48",
+   "q": "むすめの がっこうでの （　）を せんせいに ききました。",
+   "choices": [
+    "ようす",
+    "てんきよほう",
+    "ながさ",
+    "おもさ"
+   ],
+   "answer": 0,
+   "en": "I asked the teacher how my daughter is getting on at school."
+  },
+  {
+   "id": "s-n4-l40-v49",
+   "word": "n4-l40-v49",
+   "q": "きのう この ちかくで （　）が ありました。けいさつが きて います。",
+   "choices": [
+    "じけん",
+    "コンテスト",
+    "にじかい",
+    "しんねんかい"
+   ],
+   "answer": 0,
+   "en": "Something happened near here yesterday. The police are here."
+  },
+  {
+   "id": "s-n4-l40-v50",
+   "word": "n4-l40-v50",
+   "q": "あには （　）で かいしゃに かよって います。",
+   "choices": [
+    "オートバイ",
+    "ばくだん",
+    "うんてんしゅ",
+    "はんにん"
+   ],
+   "answer": 0,
+   "en": "My older brother commutes to work by motorbike."
+  },
+  {
+   "id": "s-n4-l40-v51",
+   "word": "n4-l40-v51",
+   "q": "えきに （　）が あると いう でんわが ありました。",
+   "choices": [
+    "ばくだん",
+    "オートバイ",
+    "ズボン",
+    "ながさ"
+   ],
+   "answer": 0,
+   "en": "There was a phone call saying there was a bomb at the station."
+  },
+  {
+   "id": "s-n4-l40-v52",
+   "word": "n4-l40-v52",
+   "q": "トラックに にもつを （　）。",
+   "choices": [
+    "つみました",
+    "そうだんしました",
+    "よいました",
+    "かぞえました"
+   ],
+   "answer": 0,
+   "en": "I loaded the luggage onto the lorry."
+  },
+  {
+   "id": "s-n4-l40-v53",
+   "word": "n4-l40-v53",
+   "q": "バスの （　）に みちを ききました。",
+   "choices": [
+    "うんてんしゅ",
+    "はんにん",
+    "ばくだん",
+    "オートバイ"
+   ],
+   "answer": 0,
+   "en": "I asked the bus driver the way."
+  },
+  {
+   "id": "s-n4-l40-v54",
+   "word": "n4-l40-v54",
+   "q": "まちから （　） むらに すんで います。",
+   "choices": [
+    "はなれた",
+    "きゅうに",
+    "いまでも",
+    "いっしょうけんめい"
+   ],
+   "answer": 0,
+   "en": "I live in a village far from town."
+  },
+  {
+   "id": "s-n4-l40-v55",
+   "word": "n4-l40-v55",
+   "q": "そとで あそんで いたら、（　） あめが ふって きました。",
+   "choices": [
+    "きゅうに",
+    "はなれた",
+    "いまでも",
+    "ところで"
+   ],
+   "answer": 0,
+   "en": "While I was playing outside, it suddenly started to rain."
+  },
+  {
+   "id": "s-n4-l40-v56",
+   "word": "n4-l40-v56",
+   "q": "この つくえを すこし みぎへ （　） ください。",
+   "choices": [
+    "うごかして",
+    "よって",
+    "そうだんして",
+    "しゅっぱつして"
+   ],
+   "answer": 0,
+   "en": "Please move this desk a little to the right."
+  },
+  {
+   "id": "s-n4-l40-v57",
+   "word": "n4-l40-v57",
+   "q": "（　） はしりましたが、でんしゃに まにあいませんでした。",
+   "choices": [
+    "いっしょうけんめい",
+    "はなれた",
+    "いまでも",
+    "ところで"
+   ],
+   "answer": 0,
+   "en": "I ran as hard as I could, but I missed the train."
+  },
+  {
+   "id": "s-n4-l40-v58",
+   "word": "n4-l40-v58",
+   "q": "けいさつは じけんの （　）を さがして います。",
+   "choices": [
+    "はんにん",
+    "おとしより",
+    "まちがい",
+    "せいせき"
+   ],
+   "answer": 0,
+   "en": "The police are looking for the culprit."
+  },
+  {
+   "id": "s-n4-l40-v59",
+   "word": "n4-l40-v59",
+   "q": "しらない （　）が いえの まえに たって います。",
+   "choices": [
+    "おとこ",
+    "せいせき",
+    "まちがい",
+    "ながさ"
+   ],
+   "answer": 0,
+   "en": "A man I don't know is standing in front of the house."
+  },
+  {
+   "id": "s-n4-l40-v60",
+   "word": "n4-l40-v60",
+   "q": "ずっと ほしかった カメラを やっと （　）。",
+   "choices": [
+    "てに いれました",
+    "つみました",
+    "うごかしました",
+    "はかりました"
+   ],
+   "answer": 0,
+   "en": "I finally got hold of the camera I'd wanted for so long."
+  },
+  {
+   "id": "s-n4-l40-v61",
+   "word": "n4-l40-v61",
+   "q": "その みせは （　） むかしと おなじ ばしょに あります。",
+   "choices": [
+    "いまでも",
+    "きゅうに",
+    "はなれた",
+    "ところで"
+   ],
+   "answer": 0,
+   "en": "That shop is still in the same place as long ago."
+  }
+ ]
+}

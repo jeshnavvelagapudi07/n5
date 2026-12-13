@@ -1,0 +1,786 @@
+{
+ "lesson": 41,
+ "about": "Original fill-in-the-blank sentences, one per word. choices[answer] is right; shuffle when shown.",
+ "questions": [
+  {
+   "id": "s-n4-l41-v1",
+   "word": "n4-l41-v1",
+   "q": "せんせいに じしょを （　）。",
+   "choices": [
+    "いただきました",
+    "くださいました",
+    "やりました",
+    "さげました"
+   ],
+   "answer": 0,
+   "en": "I received a dictionary from the teacher."
+  },
+  {
+   "id": "s-n4-l41-v2",
+   "word": "n4-l41-v2",
+   "q": "せんせいが わたしに ほんを （　）。",
+   "choices": [
+    "くださいました",
+    "いただきました",
+    "やりました",
+    "さげました"
+   ],
+   "answer": 0,
+   "en": "The teacher gave me a book."
+  },
+  {
+   "id": "s-n4-l41-v3",
+   "word": "n4-l41-v3",
+   "q": "まいあさ いぬに えさを （　）。",
+   "choices": [
+    "やります",
+    "くださいます",
+    "いただきます",
+    "さげます"
+   ],
+   "answer": 0,
+   "en": "I feed the dog every morning."
+  },
+  {
+   "id": "s-n4-l41-v4",
+   "word": "n4-l41-v4",
+   "q": "さむいので、だんぼうの おんどを （　） ください。",
+   "choices": [
+    "あげて",
+    "さげて",
+    "やって",
+    "いただいて"
+   ],
+   "answer": 0,
+   "en": "It's cold, so please turn the heating up."
+  },
+  {
+   "id": "s-n4-l41-v5",
+   "word": "n4-l41-v5",
+   "q": "あついので、れいぼうの おんどを （　） ください。",
+   "choices": [
+    "さげて",
+    "あげて",
+    "やって",
+    "いただいて"
+   ],
+   "answer": 0,
+   "en": "It's hot, so please turn the air conditioning down."
+  },
+  {
+   "id": "s-n4-l41-v6",
+   "word": "n4-l41-v6",
+   "q": "おとしよりには （　） ください。",
+   "choices": [
+    "しんせつに して",
+    "いじめて",
+    "さげて",
+    "くらして"
+   ],
+   "answer": 0,
+   "en": "Please be kind to elderly people."
+  },
+  {
+   "id": "s-n4-l41-v7",
+   "word": "n4-l41-v7",
+   "q": "この あかちゃんは ほんとうに （　）ですね。",
+   "choices": [
+    "かわいい",
+    "めずらしい",
+    "まっしろ",
+    "なかみ"
+   ],
+   "answer": 0,
+   "en": "This baby is really cute, isn't it?"
+  },
+  {
+   "id": "s-n4-l41-v8",
+   "word": "n4-l41-v8",
+   "q": "こんな ところに さるが いるのは （　）です。",
+   "choices": [
+    "めずらしい",
+    "まっしろ",
+    "ひとこと",
+    "なかみ"
+   ],
+   "answer": 0,
+   "en": "It's unusual for there to be monkeys in a place like this."
+  },
+  {
+   "id": "s-n4-l41-v9",
+   "word": "n4-l41-v9",
+   "q": "ともだちの けっこんの （　）に とけいを あげました。",
+   "choices": [
+    "おいわい",
+    "おみまい",
+    "おとしだま",
+    "きょうみ"
+   ],
+   "answer": 0,
+   "en": "I gave my friend a clock as a wedding present."
+  },
+  {
+   "id": "s-n4-l41-v10",
+   "word": "n4-l41-v10",
+   "q": "おしょうがつに こどもたちに （　）を あげます。",
+   "choices": [
+    "おとしだま",
+    "おみまい",
+    "じょうほう",
+    "ぶんぽう"
+   ],
+   "answer": 0,
+   "en": "At New Year I give the children New Year money."
+  },
+  {
+   "id": "s-n4-l41-v11",
+   "word": "n4-l41-v11",
+   "q": "ともだちが にゅういんしたので、（　）に いきました。",
+   "choices": [
+    "おみまい",
+    "おいわい",
+    "おとしだま",
+    "きょうみ"
+   ],
+   "answer": 0,
+   "en": "My friend went into hospital, so I went to visit them."
+  },
+  {
+   "id": "s-n4-l41-v12",
+   "word": "n4-l41-v12",
+   "q": "にほんの れきしに （　）が あります。",
+   "choices": [
+    "きょうみ",
+    "じょうほう",
+    "はつおん",
+    "ぶんぽう"
+   ],
+   "answer": 0,
+   "en": "I'm interested in Japanese history."
+  },
+  {
+   "id": "s-n4-l41-v13",
+   "word": "n4-l41-v13",
+   "q": "インターネットで りょこうの （　）を しらべました。",
+   "choices": [
+    "じょうほう",
+    "きょうみ",
+    "はつおん",
+    "ぶんぽう"
+   ],
+   "answer": 0,
+   "en": "I looked up travel information on the internet."
+  },
+  {
+   "id": "s-n4-l41-v14",
+   "word": "n4-l41-v14",
+   "q": "にほんごの （　）は むずかしいです。とくに じょしが…。",
+   "choices": [
+    "ぶんぽう",
+    "はつおん",
+    "じょうほう",
+    "きょうみ"
+   ],
+   "answer": 0,
+   "en": "Japanese grammar is difficult. Especially particles…"
+  },
+  {
+   "id": "s-n4-l41-v15",
+   "word": "n4-l41-v15",
+   "q": "せんせいに （　）を なおして もらいました。いまは「つ」が ただしく いえます。",
+   "choices": [
+    "はつおん",
+    "ぶんぽう",
+    "じょうほう",
+    "きょうみ"
+   ],
+   "answer": 0,
+   "en": "The teacher corrected my pronunciation. Now I can say \"tsu\" properly."
+  },
+  {
+   "id": "s-n4-l41-v16",
+   "word": "n4-l41-v16",
+   "q": "どうぶつえんで （　）に バナナを やりました。",
+   "choices": [
+    "さる",
+    "えほん",
+    "えはがき",
+    "ドライバー"
+   ],
+   "answer": 0,
+   "en": "I gave a banana to a monkey at the zoo."
+  },
+  {
+   "id": "s-n4-l41-v17",
+   "word": "n4-l41-v17",
+   "q": "いぬに （　）を やるのを わすれないで ください。",
+   "choices": [
+    "えさ",
+    "えほん",
+    "えはがき",
+    "ドライバー"
+   ],
+   "answer": 0,
+   "en": "Don't forget to feed the dog."
+  },
+  {
+   "id": "s-n4-l41-v18",
+   "word": "n4-l41-v18",
+   "q": "むすこに あたらしい （　）を かって やりました。",
+   "choices": [
+    "おもちゃ",
+    "えさ",
+    "おんど",
+    "だんぼう"
+   ],
+   "answer": 0,
+   "en": "I bought my son a new toy."
+  },
+  {
+   "id": "s-n4-l41-v19",
+   "word": "n4-l41-v19",
+   "q": "ねる まえに こどもに （　）を よんで やります。",
+   "choices": [
+    "えほん",
+    "えはがき",
+    "ドライバー",
+    "くつした"
+   ],
+   "answer": 0,
+   "en": "I read picture books to my children before bed."
+  },
+  {
+   "id": "s-n4-l41-v20",
+   "word": "n4-l41-v20",
+   "q": "りょこうさきから ともだちに （　）を おくりました。",
+   "choices": [
+    "えはがき",
+    "えさ",
+    "ドライバー",
+    "ようちえん"
+   ],
+   "answer": 0,
+   "en": "I sent my friend a picture postcard from my trip."
+  },
+  {
+   "id": "s-n4-l41-v21",
+   "word": "n4-l41-v21",
+   "q": "いすを くみたてるので、（　）を かして ください。",
+   "choices": [
+    "ドライバー",
+    "ハンカチ",
+    "くつした",
+    "てぶくろ"
+   ],
+   "answer": 0,
+   "en": "I'm putting a chair together, so please lend me a screwdriver."
+  },
+  {
+   "id": "s-n4-l41-v22",
+   "word": "n4-l41-v22",
+   "q": "てを あらった あとで、（　）で ふきます。",
+   "choices": [
+    "ハンカチ",
+    "くつした",
+    "てぶくろ",
+    "ドライバー"
+   ],
+   "answer": 0,
+   "en": "After washing my hands I dry them with a handkerchief."
+  },
+  {
+   "id": "s-n4-l41-v23",
+   "word": "n4-l41-v23",
+   "q": "くつを はく まえに、（　）を はきます。",
+   "choices": [
+    "くつした",
+    "てぶくろ",
+    "ハンカチ",
+    "ドライバー"
+   ],
+   "answer": 0,
+   "en": "You put on socks before your shoes."
+  },
+  {
+   "id": "s-n4-l41-v24",
+   "word": "n4-l41-v24",
+   "q": "さむいので、（　）を して でかけます。",
+   "choices": [
+    "てぶくろ",
+    "くつした",
+    "ドライバー",
+    "えほん"
+   ],
+   "answer": 0,
+   "en": "It's cold, so I'll wear gloves when I go out."
+  },
+  {
+   "id": "s-n4-l41-v25",
+   "word": "n4-l41-v25",
+   "q": "むすめは よんさいで、（　）に かよって います。",
+   "choices": [
+    "ようちえん",
+    "ちゅうがっこう",
+    "しょうがっこう",
+    "かんりにん"
+   ],
+   "answer": 0,
+   "en": "My daughter is four and goes to kindergarten."
+  },
+  {
+   "id": "s-n4-l41-v26",
+   "word": "n4-l41-v26",
+   "q": "さむいですね。（　）を つけましょう。",
+   "choices": [
+    "だんぼう",
+    "れいぼう",
+    "おんど",
+    "かんりにん"
+   ],
+   "answer": 0,
+   "en": "It's cold. Let's turn on the heating."
+  },
+  {
+   "id": "s-n4-l41-v27",
+   "word": "n4-l41-v27",
+   "q": "あついですね。（　）を つけましょう。",
+   "choices": [
+    "れいぼう",
+    "だんぼう",
+    "おんど",
+    "かんりにん"
+   ],
+   "answer": 0,
+   "en": "It's hot. Let's turn on the air conditioning."
+  },
+  {
+   "id": "s-n4-l41-v28",
+   "word": "n4-l41-v28",
+   "q": "へやの （　）は にじゅうごどです。",
+   "choices": [
+    "おんど",
+    "だんぼう",
+    "れいぼう",
+    "ようちえん"
+   ],
+   "answer": 0,
+   "en": "The room temperature is 25 degrees."
+  },
+  {
+   "id": "s-n4-l41-v29",
+   "word": "n4-l41-v29",
+   "q": "ちちの ちちは わたしの （　）です。",
+   "choices": [
+    "そふ",
+    "そぼ",
+    "まご",
+    "おじ"
+   ],
+   "answer": 0,
+   "en": "My father's father is my grandfather."
+  },
+  {
+   "id": "s-n4-l41-v30",
+   "word": "n4-l41-v30",
+   "q": "ははの ははは わたしの （　）です。",
+   "choices": [
+    "そぼ",
+    "そふ",
+    "まご",
+    "おば"
+   ],
+   "answer": 0,
+   "en": "My mother's mother is my grandmother."
+  },
+  {
+   "id": "s-n4-l41-v31",
+   "word": "n4-l41-v31",
+   "q": "むすこの こどもは わたしの （　）です。",
+   "choices": [
+    "まご",
+    "おまごさん",
+    "おじ",
+    "おば"
+   ],
+   "answer": 0,
+   "en": "My son's child is my grandchild."
+  },
+  {
+   "id": "s-n4-l41-v32",
+   "word": "n4-l41-v32",
+   "q": "すずきさん、（　）は おいくつですか。",
+   "choices": [
+    "おまごさん",
+    "まご",
+    "そふ",
+    "おじ"
+   ],
+   "answer": 0,
+   "en": "Mr Suzuki, how old is your grandchild?"
+  },
+  {
+   "id": "s-n4-l41-v33",
+   "word": "n4-l41-v33",
+   "q": "ちちの おとうとは わたしの （　）です。",
+   "choices": [
+    "おじ",
+    "おば",
+    "そふ",
+    "まご"
+   ],
+   "answer": 0,
+   "en": "My father's younger brother is my uncle."
+  },
+  {
+   "id": "s-n4-l41-v34",
+   "word": "n4-l41-v34",
+   "q": "たなかさん、（　）は おげんきですか。",
+   "choices": [
+    "おじさん",
+    "おじ",
+    "そふ",
+    "まご"
+   ],
+   "answer": 0,
+   "en": "Mr Tanaka, is your uncle well?"
+  },
+  {
+   "id": "s-n4-l41-v35",
+   "word": "n4-l41-v35",
+   "q": "ははの いもうとは わたしの （　）です。",
+   "choices": [
+    "おば",
+    "おじ",
+    "そぼ",
+    "まご"
+   ],
+   "answer": 0,
+   "en": "My mother's younger sister is my aunt."
+  },
+  {
+   "id": "s-n4-l41-v36",
+   "word": "n4-l41-v36",
+   "q": "やまださん、（　）は どちらに すんで いらっしゃいますか。",
+   "choices": [
+    "おばさん",
+    "おば",
+    "そぼ",
+    "まご"
+   ],
+   "answer": 0,
+   "en": "Ms Yamada, where does your aunt live?"
+  },
+  {
+   "id": "s-n4-l41-v37",
+   "word": "n4-l41-v37",
+   "q": "アパートの （　）に かぎを かりました。",
+   "choices": [
+    "かんりにん",
+    "ドライバー",
+    "えさ",
+    "おもちゃ"
+   ],
+   "answer": 0,
+   "en": "I borrowed a key from the apartment manager."
+  },
+  {
+   "id": "s-n4-l41-v38",
+   "word": "n4-l41-v38",
+   "q": "わからない ことは かんりにん（　）に きいて ください。",
+   "choices": [
+    "さん",
+    "ずつ",
+    "じゅう",
+    "せい"
+   ],
+   "answer": 0,
+   "en": "If there's anything you don't know, ask the manager."
+  },
+  {
+   "id": "s-n4-l41-v39",
+   "word": "n4-l41-v39",
+   "q": "（　）は ありがとう ございました。",
+   "choices": [
+    "このあいだ",
+    "ひとこと",
+    "ずつ",
+    "ふたり"
+   ],
+   "answer": 0,
+   "en": "Thank you for the other day."
+  },
+  {
+   "id": "s-n4-l41-v40",
+   "word": "n4-l41-v40",
+   "q": "みなさん、さいごに （　） おねがいします。",
+   "choices": [
+    "ひとこと",
+    "このあいだ",
+    "なかみ",
+    "けむり"
+   ],
+   "answer": 0,
+   "en": "Everyone, please say a few words to finish."
+  },
+  {
+   "id": "s-n4-l41-v41",
+   "word": "n4-l41-v41",
+   "q": "こどもたちに おかしを みっつ（　） あげました。",
+   "choices": [
+    "ずつ",
+    "さん",
+    "じゅう",
+    "せい"
+   ],
+   "answer": 0,
+   "en": "I gave the children three sweets each."
+  },
+  {
+   "id": "s-n4-l41-v42",
+   "word": "n4-l41-v42",
+   "q": "あの （　）は けっこんして、とうきょうで くらして います。",
+   "choices": [
+    "ふたり",
+    "ひとこと",
+    "なかみ",
+    "けむり"
+   ],
+   "answer": 0,
+   "en": "Those two got married and live in Tokyo."
+  },
+  {
+   "id": "s-n4-l41-v43",
+   "word": "n4-l41-v43",
+   "q": "（でんわで）たなかさんの （　）ですか。…はい、そうです。",
+   "choices": [
+    "おたく",
+    "ふたり",
+    "なかみ",
+    "けむり"
+   ],
+   "answer": 0,
+   "en": "(On the phone) Is this the Tanaka residence? – Yes, it is."
+  },
+  {
+   "id": "s-n4-l41-v44",
+   "word": "n4-l41-v44",
+   "q": "ごけっこん おめでとう ございます。（　）。",
+   "choices": [
+    "どうぞ おしあわせに",
+    "おつかれさまでした",
+    "あ、いけない",
+    "おさきに どうぞ"
+   ],
+   "answer": 0,
+   "en": "Congratulations on your wedding. I wish you every happiness."
+  },
+  {
+   "id": "s-n4-l41-v45",
+   "word": "n4-l41-v45",
+   "q": "うらしまたろうは にほんの ゆうめいな （　）です。",
+   "choices": [
+    "むかしばなし",
+    "おひめさま",
+    "かめ",
+    "けむり"
+   ],
+   "answer": 0,
+   "en": "Urashima Taro is a famous Japanese folk tale."
+  },
+  {
+   "id": "s-n4-l41-v46",
+   "word": "n4-l41-v46",
+   "q": "むかし （　） むらに、やさしい おとこが いました。",
+   "choices": [
+    "ある",
+    "まっしろ",
+    "めずらしく",
+    "ふたり"
+   ],
+   "answer": 0,
+   "en": "Long ago, in a certain village, there lived a kind man."
+  },
+  {
+   "id": "s-n4-l41-v47",
+   "word": "n4-l41-v47",
+   "q": "むかし、ある むらに やさしい （　）が すんで いました。",
+   "choices": [
+    "おとこ",
+    "けむり",
+    "なかみ",
+    "えさ"
+   ],
+   "answer": 0,
+   "en": "Long ago, a kind man lived in a certain village."
+  },
+  {
+   "id": "s-n4-l41-v48",
+   "word": "n4-l41-v48",
+   "q": "うみの ちかくで （　）が かめを いじめて いました。",
+   "choices": [
+    "こどもたち",
+    "けむり",
+    "なかみ",
+    "りく"
+   ],
+   "answer": 0,
+   "en": "Some children were bullying a turtle near the sea."
+  },
+  {
+   "id": "s-n4-l41-v49",
+   "word": "n4-l41-v49",
+   "q": "ちいさい こどもを （　）は いけません。",
+   "choices": [
+    "いじめて",
+    "たすけて",
+    "くらして",
+    "さげて"
+   ],
+   "answer": 0,
+   "en": "You mustn't bully small children."
+  },
+  {
+   "id": "s-n4-l41-v50",
+   "word": "n4-l41-v50",
+   "q": "うみで （　）を たすけました。",
+   "choices": [
+    "かめ",
+    "けむり",
+    "りく",
+    "なかみ"
+   ],
+   "answer": 0,
+   "en": "I rescued a turtle at the sea."
+  },
+  {
+   "id": "s-n4-l41-v51",
+   "word": "n4-l41-v51",
+   "q": "かわに おちた こどもを （　）。",
+   "choices": [
+    "たすけました",
+    "いじめました",
+    "くらしました",
+    "さげました"
+   ],
+   "answer": 0,
+   "en": "I rescued a child who had fallen in the river."
+  },
+  {
+   "id": "s-n4-l41-v52",
+   "word": "n4-l41-v52",
+   "q": "おばあさんは とても （　） ひとです。",
+   "choices": [
+    "やさしい",
+    "なかみ",
+    "りく",
+    "けむり"
+   ],
+   "answer": 0,
+   "en": "My grandmother is a very kind person."
+  },
+  {
+   "id": "s-n4-l41-v53",
+   "word": "n4-l41-v53",
+   "q": "うみの なかの おしろには きれいな （　）が いました。",
+   "choices": [
+    "おひめさま",
+    "けむり",
+    "なかみ",
+    "りく"
+   ],
+   "answer": 0,
+   "en": "There was a beautiful princess in the castle under the sea."
+  },
+  {
+   "id": "s-n4-l41-v54",
+   "word": "n4-l41-v54",
+   "q": "そふと そぼは いなかで しずかに （　）います。",
+   "choices": [
+    "くらして",
+    "たすけて",
+    "いじめて",
+    "さげて"
+   ],
+   "answer": 0,
+   "en": "My grandparents live quietly in the countryside."
+  },
+  {
+   "id": "s-n4-l41-v55",
+   "word": "n4-l41-v55",
+   "q": "ふねを おりて （　）に あがりました。",
+   "choices": [
+    "りく",
+    "けむり",
+    "なかみ",
+    "かめ"
+   ],
+   "answer": 0,
+   "en": "I got off the boat and went up onto land."
+  },
+  {
+   "id": "s-n4-l41-v56",
+   "word": "n4-l41-v56",
+   "q": "はこを あけました。（　）、しろい けむりが でて きました。",
+   "choices": [
+    "すると",
+    "このあいだ",
+    "ずつ",
+    "ある"
+   ],
+   "answer": 0,
+   "en": "I opened the box. Then white smoke came out."
+  },
+  {
+   "id": "s-n4-l41-v57",
+   "word": "n4-l41-v57",
+   "q": "はこから しろい （　）が でて きました。",
+   "choices": [
+    "けむり",
+    "りく",
+    "かめ",
+    "おとしだま"
+   ],
+   "answer": 0,
+   "en": "White smoke came out of the box."
+  },
+  {
+   "id": "s-n4-l41-v58",
+   "word": "n4-l41-v58",
+   "q": "けむりが でて、かみが （　）に なりました。",
+   "choices": [
+    "まっしろ",
+    "かわいい",
+    "やさしい",
+    "めずらしい"
+   ],
+   "answer": 0,
+   "en": "Smoke came out and his hair turned pure white."
+  },
+  {
+   "id": "s-n4-l41-v59",
+   "word": "n4-l41-v59",
+   "q": "この はこの （　）は なんですか。",
+   "choices": [
+    "なかみ",
+    "けむり",
+    "りく",
+    "さる"
+   ],
+   "answer": 0,
+   "en": "What's in this box?"
+  },
+  {
+   "id": "s-n4-l41-v60",
+   "word": "n4-l41-v60",
+   "q": "（　）は かめを たすけて、うみの なかの おしろへ いきました。",
+   "choices": [
+    "うらしまたろう",
+    "おひめさま",
+    "かんりにん",
+    "ようちえん"
+   ],
+   "answer": 0,
+   "en": "Urashima Taro rescued a turtle and went to the castle under the sea."
+  }
+ ]
+}
