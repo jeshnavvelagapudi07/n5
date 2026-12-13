@@ -4,7 +4,10 @@
 // If it can't load (blocked, offline), requests go without a token: fine until the owner turns on enforcement.
 import { FIREBASE, APP_CHECK } from "./config.js";
 
-let cached = null; // { token, expires }
+// The token is kept in this browser until 5 minutes before it expires, so a learner costs about one
+// Fraud Defense check per token lifetime (set to 1 day in Firebase), not one per page load. Free: 10,000 checks a month.
+const KEY = "n5-appcheck";
+let cached = (() => { try { return JSON.parse(localStorage.getItem(KEY)) || null; } catch { return null; } })(); // { token, expires }
 let failedAt = 0; // after a failure, wait 10 minutes before trying again (saves keep working without a token)
 let pending = null;
 let script = null;
@@ -37,6 +40,7 @@ async function fetchToken() {
   const d = await res.json();
   const ttl = parseFloat(d.ttl) || 3600;
   cached = { token: d.token, expires: Date.now() + ttl * 1000 };
+  try { localStorage.setItem(KEY, JSON.stringify(cached)); } catch {}
   return d.token;
 }
 

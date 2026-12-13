@@ -1017,6 +1017,11 @@ await t("accounts: App Check: cloud saves carry a token from reCAPTCHA, loaded o
   assert.equal(loads, 1);
   assert.deepEqual(fb.appcheck.exchanges, ["rc-site-key-appcheck"], "one exchange, then the token is reused");
   assert.equal(fb.appcheck.urls[0], "exchangeRecaptchaV3Token");
+  // the token is kept in the browser: a new page load doesn't cost another check
+  await p.reload();
+  await p.locator(".levels").waitFor();
+  await until(() => fb.appcheck.firestore.length >= 3, 20_000, "a cloud read after reload");
+  assert.equal(fb.appcheck.exchanges.length, 1, "no second exchange after a reload");
   assert.ok(fb.appcheck.firestore.length >= 2 && fb.appcheck.firestore.every((h) => h === "ac-token-1"), `every Firestore request has the token: ${fb.appcheck.firestore}`);
   for (let i = errors.length - 1; i >= 0; i--) if (/status of 404/.test(errors[i])) errors.splice(i, 1); // a new account has no cloud copy yet
   await p.close();
