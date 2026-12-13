@@ -6,6 +6,7 @@ import * as install from "../install.js";
 import * as ai from "../ai.js";
 import * as remind from "../remind.js";
 import * as auth from "../auth.js";
+import * as appcheck from "../appcheck.js";
 import { accountsEnabled } from "../config.js";
 
 export async function settings() {
@@ -76,7 +77,7 @@ export async function settings() {
     h("div", { class: "settings-group" }, aiRows(row)),
 
     h("h2", {}, "App"),
-    h("div", { class: "settings-group" }, installRow(row)),
+    h("div", { class: "settings-group" }, installRow(row), appCheckRow(row)),
 
     h("h2", {}, "Your progress"),
     h("p", {}, "Progress is saved in this browser, and in your account when you are logged in. Export it to keep your own backup."),
@@ -114,6 +115,18 @@ function installRow(row) {
   draw();
   const off = install.onChange(() => { if (!document.body.contains(ctrl)) return off(); draw(); });
   return row("Install the app", "Opens in its own window or from your home screen, and works offline.", ctrl);
+}
+
+/** Abuse protection: lets the owner see at once whether App Check gets a token in this browser. */
+function appCheckRow(row) {
+  const out = h("span", { class: "sub appcheck-state", role: "status" }, "Not checked yet.");
+  return row("Abuse protection (App Check)", "Proves to Firebase that requests come from this site. Press Check to test it in this browser.",
+    h("div", { class: "row", style: "margin:0" }, out,
+      btn("Check", async () => {
+        out.textContent = "Checking…";
+        const r = await appcheck.check();
+        out.textContent = r.state === "ok" ? "✓ Working" : r.state === "off" ? "Not set up on this site." : `✗ Not working: ${r.error}`;
+      }, "small")));
 }
 
 /** AI help: where answers come from, today's use, and an optional personal Gemini key. */

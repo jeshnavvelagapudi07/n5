@@ -11,6 +11,7 @@ let cached = (() => { try { return JSON.parse(localStorage.getItem(KEY)) || null
 let failedAt = 0; // after a failure, wait 10 minutes before trying again (saves keep working without a token)
 let pending = null;
 let script = null;
+let lastError = ""; // shown by the Settings check
 
 // provider "enterprise": Google Cloud Fraud Defense (reCAPTCHA Enterprise) key; otherwise a classic reCAPTCHA v3 key.
 const ENT = APP_CHECK.provider === "enterprise";
@@ -36,7 +37,11 @@ async function fetchToken() {
   const how = ENT ? ["exchangeRecaptchaEnterpriseToken", { recaptchaEnterpriseToken: rc }] : ["exchangeRecaptchaV3Token", { recaptchaV3Token: rc }];
   const url = `https://firebaseappcheck.googleapis.com/v1/projects/${FIREBASE.projectId}/apps/${APP_CHECK.appId}:${how[0]}?key=${FIREBASE.apiKey}`;
   const res = await fetch(url, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(how[1]), signal: AbortSignal.timeout?.(15_000) });
-  if (!res.ok) throw new Error(`App Check ${res.status}`);
+  if (!res.ok) {
+    let why = "";
+    try { why = (await res.json())?.error?.message || ""; } catch {}
+    throw new Error(`App Check ${res.status}${why ? `: ${why}` : ""}`);
+  }
   const d = await res.json();
   const ttl = parseFloat(d.ttl) || 3600;
   cached = { token: d.token, expires: Date.now() + ttl * 1000 };
@@ -49,7 +54,7 @@ export async function token() {
   if (!enabled()) return null;
   if (cached && Date.now() < cached.expires - 5 * 60_000) return cached.token;
   if (Date.now() - failedAt < 10 * 60_000) return null;
-  pending ||= fetchToken().catch(() => { failedAt = Date.now(); return null; }).finally(() => { pending = null; });
+  pending ||= fetchToken().then((t) => { lastError = ""; return t; }).catch((e) => { failedAt = Date.now(); lastError = e?.message || String(e); return null; }).finally(() => { pending = null; });
   return pending;
 }
 
@@ -57,4 +62,13 @@ export async function token() {
 export async function headers() {
   const t = await token();
   return t ? { "X-Firebase-AppCheck": t } : {};
+}
+
+/** For Settings: get a fresh token now. { state: "off" } when not set up, { state: "ok" } or { state: "failed", error }. */
+export async function check() {
+  if (!enabled()) return { state: "off" };
+  cached = null; failedAt = 0;
+  try { localStorage.removeItem(KEY); } catch {}
+  const t = await token();
+  return t ? { state: "ok" } : { state: "failed", error: lastError || "No token" };
 }

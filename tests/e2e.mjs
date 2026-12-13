@@ -1042,6 +1042,10 @@ await t("accounts: App Check with a Fraud Defense (reCAPTCHA Enterprise) key", a
   await until(() => fb.docs.u1, 20_000, "a cloud save");
   assert.deepEqual([fb.appcheck.urls[0], fb.appcheck.exchanges[0]], ["exchangeRecaptchaEnterpriseToken", "ent-ent-key"]);
   assert.ok(fb.appcheck.firestore.every((h) => h === "ac-token-1"));
+  await go(p, "#/settings");
+  await p.click(".settings-group button:has-text('Check')");
+  await p.locator(".appcheck-state:has-text('Working')").waitFor();
+  assert.equal(fb.appcheck.exchanges.length, 2, "Check gets a fresh token");
   for (let i = errors.length - 1; i >= 0; i--) if (/status of 404/.test(errors[i])) errors.splice(i, 1);
   await p.close();
 });
@@ -1062,6 +1066,10 @@ await t("accounts: App Check not set up in Firebase yet: saves still work, and i
   await until(() => fb.docs.u1, 20_000, "a cloud save");
   assert.equal(fb.appcheck.exchanges.length, 1, "one try, then a 10-minute pause");
   assert.ok(fb.appcheck.firestore.every((h) => h === null), "requests go without a token");
+  await go(p, "#/settings");
+  await p.click(".settings-group button:has-text('Check')");
+  await p.locator(".appcheck-state:has-text('App not registered')").waitFor();
+  assert.equal(fb.appcheck.exchanges.length, 2, "Check skips the 10-minute pause");
   for (let i = errors.length - 1; i >= 0; i--) if (/status of (400|404)/.test(errors[i])) errors.splice(i, 1);
   await p.close();
 });
