@@ -37,13 +37,23 @@ function after(l, key) {
 }
 
 async function meta(n) {
-  const ls = await D.lessons();
-  const l = ls.find((x) => x.id === Number(n));
+  const l = Number(n) >= 1 ? await D.lesson(n) : null;
   if (!l) throw notFound(`There is no lesson ${n}.`);
   return l;
 }
 
-const lessonCrumbs = (l, last) => crumbs(["#/", "Home"], ["#/n5", "N5"], [`#/lesson/${l.id}`, `Lesson ${l.id}`], last);
+/** "n5" or "n4", and that level's first and last lesson. */
+export const lineOf = (l) => D.levelOf(l.id);
+const span = (l) => D.LEVELS[lineOf(l)];
+const levelCrumb = (l) => [`#/${lineOf(l)}`, lineOf(l).toUpperCase()];
+const lessonCrumbs = (l, last) => crumbs(["#/", "Home"], levelCrumb(l), [`#/lesson/${l.id}`, `Lesson ${l.id}`], last);
+
+/** Where to go after finishing a lesson: its checkpoint, the next lesson, or the end of the line. */
+export function onward(l) {
+  if (l.checkpointAfter) return { href: `#/checkpoint/${l.id / 5}`, title: `Checkpoint ${l.id / 5}` };
+  if (l.id < span(l).last) return { href: `#/lesson/${l.id + 1}`, title: `Lesson ${l.id + 1}` };
+  return lineOf(l) === "n5" ? { href: "#/mock", title: "N5 mock exam" } : { href: "#/n4", title: "The N4 line" };
+}
 
 function nextButton(l, key) {
   const n = after(l, key);
@@ -59,9 +69,9 @@ export async function overview({ n }) {
   const st = steps(l);
   const done = st.filter((s) => store.stepDone(l.id, s.key)).length;
   const nx = nextStep(l);
-  return page({ title: `Lesson ${l.id}: ${l.theme}`, eyebrow: "The N5 line", crumbs: crumbs(["#/", "Home"], ["#/n5", "N5"], `Lesson ${l.id}`) },
+  return page({ title: `Lesson ${l.id}: ${l.theme}`, eyebrow: `The ${lineOf(l).toUpperCase()} line`, crumbs: crumbs(["#/", "Home"], levelCrumb(l), `Lesson ${l.id}`) },
     h("div", { class: "card lesson-hero" },
-      station("n5", l.id, `lg ${status === "passed" || status === "mastered" ? "done" : ""}`),
+      station(lineOf(l), l.id, `lg ${status === "passed" || status === "mastered" ? "done" : ""}`),
       h("div", { class: "lh-body" },
         h("p", { class: "lead" }, icon("target", { size: 20 }), " ", l.canDo),
         h("p", { class: "lh-meta" }, chip(STATUS_LABEL[status], status),
@@ -83,9 +93,9 @@ export async function overview({ n }) {
       h("div", {}, h("strong", {}, "Talk with Sora"), h("p", { class: "sub" }, `A short conversation mission using lesson ${l.id}'s Japanese. Speak or type; Sora helps and gives feedback.`)),
       store.talkStars(`lesson-${l.id}`) ? chip("★".repeat(store.talkStars(`lesson-${l.id}`)) + "☆".repeat(3 - store.talkStars(`lesson-${l.id}`)), "passed") : chip("Optional", "new")),
     h("nav", { class: "row pager" },
-      l.id > 1 ? link(`#/lesson/${l.id - 1}`, `← Lesson ${l.id - 1}`) : h("span"),
+      l.id > span(l).first ? link(`#/lesson/${l.id - 1}`, `← Lesson ${l.id - 1}`) : h("span"),
       l.checkpointAfter ? link(`#/checkpoint/${l.id / 5}`, `Checkpoint ${l.id / 5} →`) : null,
-      l.id < 25 ? link(`#/lesson/${l.id + 1}`, `Lesson ${l.id + 1} →`) : link("#/mock", "N5 mock exam →")));
+      l.id < span(l).last ? link(`#/lesson/${l.id + 1}`, `Lesson ${l.id + 1} →`) : lineOf(l) === "n5" ? link("#/mock", "N5 mock exam →") : link("#/n4", "The N4 line →")));
 }
 
 /* ---------- goal ---------- */
@@ -128,7 +138,7 @@ export async function vocab({ n, p }) {
       store.stepDone(l.id, key) ? nextButton(l, key) : null));
 
   async function quiz() {
-    const [pool, sents] = await Promise.all([D.vocabRange(1, Math.max(l.id, 3)), D.sentences(l.id)]);
+    const [pool, sents] = await Promise.all([vocabPool(l), D.sentences(l.id)]);
     const qs = G.vocabPartQuiz(words, pool, rng(), sents).map((q) => ({ ...q, ref: { ...q.ref, part: p } }));
     runQuiz(root, {
       title: `Lesson ${l.id} · Vocabulary ${p} quiz`, questions: qs, mode: "practice", passMark: PASS_STEP,
@@ -174,6 +184,7 @@ export async function grammar({ n, id }) {
   const l = await meta(n);
   const points = await D.grammar(l.id);
   const k = points.findIndex((g) => g.id === id);
+  if (k < 0 && l.grammar.some((g) => g.id === id)) return grammarSoon(l, id);
   if (k < 0) throw notFound("That grammar point doesn't exist.");
   const g = points[k];
   const key = `g:${g.id}`;
@@ -210,6 +221,25 @@ export async function grammar({ n, id }) {
     });
   }
   return page(`Grammar ${k + 1} of ${points.length}`, lessonCrumbs(l, `Grammar ${k + 1}`), root);
+}
+
+/** An N4 grammar point whose full explanation isn't written yet: the pattern, its use, and the AI to ask. */
+function grammarSoon(l, id) {
+  const k = l.grammar.findIndex((g) => g.id === id);
+  const g = l.grammar[k];
+  const key = `g:${g.id}`;
+  return page(`Grammar ${k + 1} of ${l.grammar.length}`, lessonCrumbs(l, `Grammar ${k + 1}`),
+    h("p", { class: "pattern", lang: "ja" }, T(g.pattern)),
+    h("p", { class: "lead" }, T(g.function)),
+    h("p", { class: "notice" }, icon("pen-line", { size: 20 }), h("span", {}, "The full explanation, examples and questions for this point are being written. Until then, ask the AI below for an explanation and examples.")),
+    askBox(`N4 grammar point from lesson ${l.id} (${l.theme}): ${g.pattern} — ${g.function}. The learner has finished N5 (Minna no Nihongo 1–25).`,
+      { label: "Ask the AI about this grammar", placeholder: "For example: explain this with 3 easy examples" }),
+    h("div", { class: "row sticky-actions" },
+      btn("Mark as understood ✓", () => { store.completeStep(l.id, key); go(after(l, key).href.slice(1)); }, "primary"),
+      store.stepDone(l.id, key) ? nextButton(l, key) : null),
+    h("nav", { class: "row pager" },
+      k > 0 ? link(`#/lesson/${l.id}/grammar/${l.grammar[k - 1].id}`, "← Previous point") : h("span"),
+      k < l.grammar.length - 1 ? link(`#/lesson/${l.id}/grammar/${l.grammar[k + 1].id}`, "Next point →") : h("span")));
 }
 
 /* ---------- kanji ---------- */
@@ -258,9 +288,13 @@ export async function kanji({ n }) {
 
 /* ---------- mixed practice & lesson test ---------- */
 
+/** Words for wrong answers: everything up to this lesson (at least 3 lessons' worth). */
+const vocabPool = (l) => D.vocabRange(1, Math.max(l.id, 3));
+
 async function lessonPools(l) {
-  const [words, pool, tests, ks] = await Promise.all([D.vocab(l.id), D.vocabRange(1, Math.max(l.id, 3)), D.tests(l.id), D.kanjiSet()]);
-  return { words, pool, tests, ks };
+  const [words, pl, tests, ks] = await Promise.all([D.vocab(l.id), vocabPool(l), D.tests(l.id), D.kanjiSet()]);
+  const pool_ = pl;
+  return { words, pool: pool_, tests, ks };
 }
 
 export async function practice({ n }) {
@@ -322,7 +356,7 @@ export async function kanjiTest({ n }) {
   const best = store.get().lessons[l.id]?.scores?.ktest;
   const root = h("div");
   async function start() {
-    const [all, words] = await Promise.all([D.kanji(), D.vocabRange(1, 25)]);
+    const [all, words] = await Promise.all([D.kanji(), D.vocabRange(1, span(l).last)]);
     const r = rng();
     const qs = G.kanjiTestQs(l.id, all, words, r);
     runQuiz(root, {
@@ -351,7 +385,7 @@ export async function selfCheck({ n }) {
   const choose = (v) => {
     store.lesson(l.id).self = v;
     store.completeStep(l.id, "self");
-    go(l.id < 25 ? (l.checkpointAfter ? `/checkpoint/${l.id / 5}` : `/lesson/${l.id + 1}`) : "/mock");
+    go(onward(l).href.slice(1));
   };
   return page(`Lesson ${l.id} · Self-check`, lessonCrumbs(l, "Self-check"),
     h("p", { class: "lead" }, "Can you do this now?"),

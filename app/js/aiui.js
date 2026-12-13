@@ -1,13 +1,13 @@
 // AI help on the page: "Explain with AI" on wrong answers, and an "Ask about this" box.
-// Shared by every level (N5 now, N4 later): callers pass plain text describing what's on screen.
+// Shared by every level (N5 and N4): callers pass plain text describing what's on screen.
 import { h, btn } from "./ui.js";
 import { icon } from "./icons.js";
 import * as ai from "./ai.js";
 
-const TEACHER = `You are a kind, clear Japanese teacher for an English-speaking beginner studying for the JLPT N5 (Minna no Nihongo lessons 1–25).
+const TEACHER = `You are a kind, clear Japanese teacher for an English-speaking beginner studying for the JLPT N5 and N4 (Minna no Nihongo lessons 1–25 are N5, 26–50 are N4).
 Write in plain English. Keep it short: under 120 words, two or three short paragraphs or a short list.
 Quote Japanese exactly as written in the question, and add romaji in brackets after Japanese you add yourself.
-Any example you make up must use only N5 grammar and vocabulary.
+Any example you make up must use only grammar and vocabulary up to the lesson in the question (N5 only for lessons 1–25).
 No headings, no greetings. Use **bold** for the one or two key words.`;
 
 /** Tiny safe formatter for model text: paragraphs, "- " lists and **bold**. Builds nodes, never HTML. */

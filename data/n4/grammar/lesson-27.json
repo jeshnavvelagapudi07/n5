@@ -1,0 +1,42 @@
+{"lesson": 27, "points": [
+ {"id": "n4-l27-g1", "pattern": "V-potential (書けます, 食べられます)", "title": "can do",
+  "formation": "Group 1: change the last -u to -e + る（書く → 書ける → 書けます）　Group 2: る → られる（食べる → 食べられます）　Group 3: する → できる、来る → 来られる",
+  "explanation": "The potential form says what someone can do. It is a shorter way of saying ～ことが できます. The potential form is itself a Group 2 verb, so it has ます, ない and て forms like any other: 書けます, 書けません, 書けて.",
+  "notes": ["The object usually takes が instead of を: 漢字が 書けます. を is also heard, especially with longer phrases.", "わかる and 見える／聞こえる already mean \"can\": don't make them potential."],
+  "examples": [
+   {"ja": "わたしは ピアノが 弾けます。", "kana": "わたしは ピアノが ひけます。", "en": "I can play the piano."},
+   {"ja": "この 店では カードが 使えません。", "kana": "この みせでは カードが つかえません。", "en": "You can't use cards at this shop."},
+   {"ja": "朝 早く 起きられないんです。", "kana": "あさ はやく おきられないんです。", "en": "The thing is, I can't get up early in the morning."}]},
+ {"id": "n4-l27-g2", "pattern": "見えます／聞こえます", "title": "can be seen / heard (on its own)",
+  "formation": "N が 見えます ／ N が 聞こえます",
+  "explanation": "見えます and 聞こえます describe something that comes into your eyes or ears naturally, without trying: \"is visible\", \"can be heard\". Compare 見られます／聞けます, which mean you are able to see or hear something because you have the chance (a film, a concert).",
+  "notes": ["窓から 海が 見えます (the sea is visible) vs. ここで 映画が 見られます (you can watch films here)."],
+  "examples": [
+   {"ja": "部屋から 富士山が 見えます。", "kana": "へやから ふじさんが みえます。", "en": "You can see Mt Fuji from the room."},
+   {"ja": "隣の 部屋から 音楽が 聞こえます。", "kana": "となりの へやから おんがくが きこえます。", "en": "I can hear music from the next room."},
+   {"ja": "すみません、後ろの 席は よく 聞こえないんですが…。", "kana": "すみません、うしろの せきは よく きこえないんですが…。", "en": "Excuse me, at the back we can't hear very well…"}]},
+ {"id": "n4-l27-g3", "pattern": "できます (completed)", "title": "something gets built or made",
+  "formation": "N が できます",
+  "explanation": "Besides \"can\", できます also means that something comes into being: a building is completed, a new shop opens, a meal is ready, a friend or a plan is made.",
+  "notes": ["ごはんが できましたよ (Dinner's ready!) is an everyday phrase."],
+  "examples": [
+   {"ja": "駅の 前に 大きい スーパーが できました。", "kana": "えきの まえに おおきい スーパーが できました。", "en": "A big supermarket has opened in front of the station."},
+   {"ja": "新しい 図書館は いつ できますか。", "kana": "あたらしい としょかんは いつ できますか。", "en": "When will the new library be finished?"},
+   {"ja": "日本に 来て、友達が たくさん できました。", "kana": "にほんに きて、ともだちが たくさん できました。", "en": "Since coming to Japan I've made lots of friends."}]},
+ {"id": "n4-l27-g4", "pattern": "N しか ～ない", "title": "only (with a negative verb)",
+  "formation": "N（＋particle）しか V-ない／V-ません",
+  "explanation": "しか means \"only\", but the verb is always negative: literally \"nothing except N\". It stresses that the amount is small or less than hoped for. だけ also means \"only\" but is neutral and uses a positive verb.",
+  "notes": ["しか replaces が and を, but stays after other particles: 日曜日にしか 休めません.", "1000円しか ありません (only 1000 yen – not enough) vs. 1000円だけ あります (just 1000 yen)."],
+  "examples": [
+   {"ja": "財布に 500円しか ありません。", "kana": "さいふに ごひゃくえんしか ありません。", "en": "I only have 500 yen in my wallet."},
+   {"ja": "ひらがなしか 読めません。", "kana": "ひらがなしか よめません。", "en": "I can only read hiragana."},
+   {"ja": "忙しくて、昨日は 4時間しか 寝なかったんです。", "kana": "いそがしくて、きのうは よじかんしか ねなかったんです。", "en": "I was so busy I only slept four hours last night."}]},
+ {"id": "n4-l27-g5", "pattern": "N は (contrast)", "title": "contrasting two things",
+  "formation": "N1 は ～が、N2 は ～",
+  "explanation": "は can mark contrast: \"as for this one… (but as for that one…)\". It often replaces を or が and follows other particles (では, には). Even with only one half said, は hints that something else is different.",
+  "notes": ["お酒は 飲みません (I don't drink alcohol – other drinks are fine).", "Stressing は in speech makes the contrast clearer."],
+  "examples": [
+   {"ja": "ひらがなは 書けますが、漢字は 書けません。", "kana": "ひらがなは かけますが、かんじは かけません。", "en": "I can write hiragana, but not kanji."},
+   {"ja": "肉は 食べますが、魚は あまり 食べません。", "kana": "にくは たべますが、さかなは あまり たべません。", "en": "I eat meat, but I don't eat much fish."},
+   {"ja": "東京には 行きましたが、大阪には まだ 行って いません。", "kana": "とうきょうには いきましたが、おおさかには まだ いって いません。", "en": "I've been to Tokyo, but I haven't been to Osaka yet."}]}
+]}

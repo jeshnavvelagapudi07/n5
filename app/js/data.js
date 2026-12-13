@@ -1,30 +1,42 @@
 // Loads the JSON data once and caches it in memory.
-const BASE = new URL("../../data/n5/", import.meta.url);
+// Lessons 1–25 are N5 (data/n5/), lessons 26–50 are N4 (data/n4/): per-lesson loaders pick the folder from the lesson number.
+const DATA = new URL("../../data/", import.meta.url);
 const cache = new Map();
 const pad = (n) => String(n).padStart(2, "0");
 
-export function json(path) {
-  if (!cache.has(path)) {
-    const p = fetch(new URL(path, BASE)).then((r) => {
+export const LEVELS = { n5: { first: 1, last: 25 }, n4: { first: 26, last: 50 } };
+/** "n5" or "n4" for a lesson number. */
+export const levelOf = (n) => (Number(n) > 25 ? "n4" : "n5");
+
+export function json(path, level = "n5") {
+  const key = `${level}/${path}`;
+  if (!cache.has(key)) {
+    const p = fetch(new URL(key, DATA)).then((r) => {
       if (!r.ok) throw new Error(`Couldn't load ${path} (${r.status})`);
       return r.json();
     });
-    p.catch(() => cache.delete(path)); // allow retry after a network error
-    cache.set(path, p);
+    p.catch(() => cache.delete(key)); // allow retry after a network error
+    cache.set(key, p);
   }
-  return cache.get(path);
+  return cache.get(key);
 }
 
-export const lessons = () => json("lessons.json");
+/** A level's lessons (N5 by default). */
+export const lessons = (level = "n5") => json("lessons.json", level);
+export const allLessons = () => Promise.all([lessons("n5"), lessons("n4")]).then(([a, b]) => [...a, ...b]);
+export const lesson = (n) => lessons(levelOf(n)).then((ls) => ls.find((l) => l.id === Number(n)));
 export const kanji = () => json("kanji.json");
 export const kanaTable = () => json("kana.json");
-export const vocab = (n) => json(`vocab/lesson-${pad(n)}.json`).then((d) => d.words.map((w) => ({ ...w, lesson: n })));
-export const grammar = (n) => json(`grammar/lesson-${pad(n)}.json`).then((d) => d.points);
-export const tests = (n) => json(`tests/lesson-${pad(n)}.json`).then((d) => d.questions);
+export const vocab = (n) => json(`vocab/lesson-${pad(n)}.json`, levelOf(n)).then((d) => d.words.map((w) => ({ ...w, lesson: n })));
+// N4 lessons get their grammar explanations, tests and sentence questions stage by stage;
+// lessons.json says which files exist so nothing missing is fetched.
+const has = async (n, kind) => levelOf(n) === "n5" || !!(await lesson(n))?.files?.includes(kind);
+export const grammar = async (n) => ((await has(n, "grammar")) ? json(`grammar/lesson-${pad(n)}.json`, levelOf(n)).then((d) => d.points) : []);
+export const tests = async (n) => ((await has(n, "tests")) ? json(`tests/lesson-${pad(n)}.json`, levelOf(n)).then((d) => d.questions) : []);
 export const reading = (set) => json(`reading/${set}.json`);
 export const listening = (set) => json(`listening/${set}.json`);
 /** Sentence questions for a lesson's words, keyed by word id ({} if the lesson has none yet). */
-export const sentences = (n) => json(`sentences/lesson-${pad(n)}.json`).then((d) => Object.fromEntries(d.questions.map((q) => [q.word, q])), () => ({}));
+export const sentences = async (n) => !(await has(n, "sentences")) ? {} : json(`sentences/lesson-${pad(n)}.json`, levelOf(n)).then((d) => Object.fromEntries(d.questions.map((q) => [q.word, q])), () => ({}));
 export const sentencesRange = async (a, b) => Object.assign({}, ...(await Promise.all(Array.from({ length: b - a + 1 }, (_, i) => sentences(a + i)))));
 
 const range = (a, b) => Array.from({ length: b - a + 1 }, (_, i) => a + i);

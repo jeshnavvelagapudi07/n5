@@ -1,0 +1,26 @@
+{"lesson": 26, "points": [
+ {"id": "n4-l26-g1", "pattern": "～んです", "title": "explaining, or asking for an explanation",
+  "formation": "plain form + んです（な-adj / N: ～なんです）　話す → 話すんです、行った → 行ったんです、静か → 静かなんです",
+  "explanation": "んです adds the feeling \"the thing is…\" or \"it's because…\". Use it to explain a situation, or in a question to ask about something you have noticed (\"Is it that…?\"). It sounds warmer and more involved than a plain です／ます sentence. In speech it is often shortened to ～んですか when asking.",
+  "notes": ["Don't overuse it: a simple fact with no background (今日は 月曜日です) doesn't need んです.", "Asking with んですか shows you have noticed something: 雨が 降って いるんですか (Is it raining? – you see a wet umbrella)."],
+  "examples": [
+   {"ja": "どうして 遅れたんですか。…バスが 来なかったんです。", "kana": "どうして おくれたんですか。…バスが こなかったんです。", "en": "Why were you late? — (It's that) the bus didn't come."},
+   {"ja": "きれいな かばんですね。どこで 買ったんですか。", "kana": "きれいな かばんですね。どこで かったんですか。", "en": "What a nice bag. Where did you buy it?"},
+   {"ja": "今日は 早く 帰ります。子どもが 病気なんです。", "kana": "きょうは はやく かえります。こどもが びょうきなんです。", "en": "I'm going home early today. My child is sick, you see."}]},
+ {"id": "n4-l26-g2", "pattern": "～んですが、～ていただけませんか", "title": "politely asking a favour after explaining",
+  "formation": "situation + んですが、V-て いただけませんか",
+  "explanation": "First explain your situation with ～んですが (the が softens it and leads in), then make the request with ～て いただけませんか (\"Could you possibly…?\"). This is much more polite than ～て ください and is the natural way to ask a stranger, a teacher or a co-worker for help.",
+  "notes": ["The explanation alone often works as a request: 道が わからないんですが… (I'm not sure of the way…) and the listener offers help.", "いただけませんか is more polite than くださいませんか, which is more polite than ～て ください."],
+  "examples": [
+   {"ja": "日本語で 手紙を 書いたんですが、ちょっと 見て いただけませんか。", "kana": "にほんごで てがみを かいたんですが、ちょっと みて いただけませんか。", "en": "I've written a letter in Japanese. Could you have a quick look at it?"},
+   {"ja": "この 機械の 使い方が わからないんですが、教えて いただけませんか。", "kana": "この きかいの つかいかたが わからないんですが、おしえて いただけませんか。", "en": "I don't know how to use this machine. Could you show me?"},
+   {"ja": "駅へ 行きたいんですが、地図を 書いて いただけませんか。", "kana": "えきへ いきたいんですが、ちずを かいて いただけませんか。", "en": "I want to get to the station. Could you draw me a map?"}]},
+ {"id": "n4-l26-g3", "pattern": "～たら いいですか", "title": "asking what you should do",
+  "formation": "question word + V-た形 + ら いいですか　どう → どうしたら いいですか",
+  "explanation": "Use a question word with ～たら いいですか to ask for advice: \"What should I…?\", \"Where should I…?\", \"How should I…?\". It's usually combined with ～んですが to explain the problem first.",
+  "notes": ["Make the たら form from the た form: 行った → 行ったら, 買った → 買ったら, した → したら.", "Answer with a suggestion: ～たら いいですよ or ～て ください."],
+  "examples": [
+   {"ja": "ごみは どこに 出したら いいですか。", "kana": "ごみは どこに だしたら いいですか。", "en": "Where should I put out the rubbish?"},
+   {"ja": "日本語が 上手に なりたいんですが、どうしたら いいですか。", "kana": "にほんごが じょうずに なりたいんですが、どうしたら いいですか。", "en": "I want to get good at Japanese. What should I do?"},
+   {"ja": "だれに 聞いたら いいですか。…受付の 人に 聞いたら いいですよ。", "kana": "だれに きいたら いいですか。…うけつけの ひとに きいたら いいですよ。", "en": "Who should I ask? — You could ask the person at reception."}]}
+]}

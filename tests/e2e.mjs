@@ -56,8 +56,8 @@ async function t(name, fn) {
 await t("home: level picker, then the N5 path: 25 lessons, 5 checkpoints, mock", async () => {
   const p = await newPage();
   await go(p, "#/");
-  assert.equal(await p.locator(".level-card").count(), 6, "kana, N5 and N4–N1");
-  assert.equal(await p.locator(".level-card.soon").count(), 4);
+  assert.equal(await p.locator(".level-card").count(), 6, "kana, N5, N4 and N3–N1");
+  assert.equal(await p.locator(".level-card.soon").count(), 3);
   await p.click(".level-card.n5");
   await p.locator(".path").waitFor();
   assert.equal(await p.locator(".path .node").count(), 31);
@@ -813,6 +813,32 @@ await t("AI: no buttons when no AI is set up", async () => {
   await p.click("text=Check yourself");
   await p.locator(".q-card .choice:not([data-correct])").first().click();
   assert.equal(await p.locator(".ai-btn").count(), 0);
+  await p.context().close();
+});
+
+await t("N4: the line, a lesson, its words, a grammar point still being written", async () => {
+  const p = await newPage();
+  await go(p, "#/");
+  await p.click(".level-card.n4");
+  await p.locator("main h1:has-text('JLPT N4')").waitFor();
+  assert.equal(await p.locator(".path .node").count(), 25, "25 N4 lessons, no checkpoints yet");
+  await p.click(".path .node >> nth=0");
+  await p.locator("main h1:has-text('Lesson 26')").waitFor();
+  await go(p, "#/lesson/26/vocab/1");
+  await p.locator(".cards .word").nth(7).waitFor();
+  await p.click("text=Take the quiz");
+  await p.locator(".q-card").waitFor();
+  await go(p, "#/lesson/27/grammar/n4-l27-g1");
+  await p.locator(".examples li").first().waitFor();
+  await go(p, "#/lesson/31/grammar/n4-l31-g1");
+  await p.locator(".notice:has-text('being written')").waitFor();
+  await p.click("text=Mark as understood");
+  await p.locator("main h1:has-text('Grammar 2')").waitFor();
+  await go(p, "#/lesson/26/test");
+  await p.click("text=Start the test");
+  await p.locator(".q-card").waitFor();
+  await go(p, "#/search?q=graduate");
+  await p.locator("main :text('lesson 31')").first().waitFor();
   await p.context().close();
 });
 

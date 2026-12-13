@@ -11,7 +11,7 @@ import * as D from "./data.js";
 import * as tts from "./tts.js";
 import * as fx from "./fx.js";
 import "./install.js"; // catches the browser's install prompt early
-import { home, levels } from "./views/home.js";
+import { home, homeN4, levels } from "./views/home.js";
 import * as KV from "./views/kana.js";
 import * as L from "./views/lesson.js";
 import { reviews } from "./views/reviews.js";
@@ -30,6 +30,7 @@ store.onChange((s) => kana.setMode(s.settings.script));
 
 route("/", levels);
 route("/n5", home);
+route("/n4", homeN4);
 route("/kana", KV.kanaHome);
 route("/kana/read", KV.readingList);
 route("/kana/read/:id", KV.readingSession);
@@ -67,7 +68,7 @@ route("/account", A.account);
 
 const PUBLIC = new Set(["/login", "/signup", "/reset"]);
 /** Skeleton shape while a page loads. */
-const SKELETON = [[/^\/$/, "dash"], [/^\/(n5|kana\/[hk]|mock|kana\/read)$/, "path"], [/\/(vocab|kanji)\b|^\/kana\/[hk]\/\d+$/, "cards"], [/\/(test|practice|final)$/, "quiz"]];
+const SKELETON = [[/^\/$/, "dash"], [/^\/(n5|n4|kana\/[hk]|mock|kana\/read)$/, "path"], [/\/(vocab|kanji)\b|^\/kana\/[hk]\/\d+$/, "cards"], [/\/(test|practice|final)$/, "quiz"]];
 
 const main = document.getElementById("main");
 const badge = document.getElementById("due-badge");
@@ -114,7 +115,7 @@ async function render(handler, params, path) {
   tts.stop();
   const section = path === "/" ? "/" : `/${path.split("/")[1]}`;
   // Courses are opened from Home, so their pages light up Home in the nav.
-  const navFor = ["/lesson", "/checkpoint", "/n5", "/kana"].includes(section) ? "/" : section;
+  const navFor = ["/lesson", "/checkpoint", "/n5", "/n4", "/kana"].includes(section) ? "/" : section;
   document.querySelectorAll(".site-nav a").forEach((a) => a.toggleAttribute("aria-current", a.getAttribute("href") === `#${navFor}`));
   if (!handler) {
     show(page({ title: "Page not found", eyebrow: "404" }, empty({ title: "This station doesn't exist", text: "The page you were looking for isn't on the line.", action: btnLink("#/", "Go home", "primary") })));

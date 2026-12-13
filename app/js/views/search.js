@@ -7,7 +7,7 @@ const norm = (s) => (s || "").toLowerCase().normalize("NFKC")
   .replace(/[ァ-ヶ]/g, (c) => String.fromCharCode(c.charCodeAt(0) - 0x60)).replace(/\s+/g, " ").trim();
 
 export async function search() {
-  const [words, grammar, kanji] = await Promise.all([D.vocabRange(1, 25), D.grammarRange(1, 25), D.kanji()]);
+  const [words, grammar, kanji] = await Promise.all([D.vocabRange(1, 50), D.grammarRange(1, 50), D.kanji()]);
   const idx = {
     words: words.map((w) => ({ w, t: norm([w.kanji, w.kana, w.romaji, w.meaning].join(" | ")) })),
     grammar: grammar.map((g) => ({ g, t: norm([g.pattern, g.title, g.formation].join(" | ")) })),

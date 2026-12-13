@@ -37,7 +37,7 @@ async function session(root) {
   const keys = store.dueKeys().slice(0, store.settings().batch);
   const r = rng();
   const needLessons = new Set(keys.filter((k) => k[0] === "v" || k[0] === "g").map((k) => Number(/-l(\d+)-/.exec(k)[1])));
-  const [pool, ks] = await Promise.all([D.vocabRange(1, 25), D.kanji()]);
+  const [pool, ks] = await Promise.all([D.vocabRange(1, Math.max(25, ...needLessons)), D.kanji()]);
   const testsByLesson = Object.fromEntries(await Promise.all([...needLessons].map(async (n) => [n, await D.tests(n)])));
   const sents = Object.assign({}, ...(await Promise.all([...needLessons].map((n) => D.sentences(n)))));
   const kanjiPool = pool.filter((w) => hasKanji(w.kanji));

@@ -60,7 +60,7 @@ export function chat({ id }) {
 
 /** Talk with Sora about one lesson: a short mission using only what the learner has met so far. */
 export async function lessonTalk({ n }) {
-  const lessons = await D.lessons();
+  const lessons = await D.allLessons();
   const l = lessons.find((x) => x.id === Number(n));
   if (!l) throw notFound("That lesson doesn't exist.");
   const words = await D.vocab(l.id).catch(() => []);
@@ -69,10 +69,10 @@ export async function lessonTalk({ n }) {
   const scene = `You are chatting as yourself with a learner who has just studied lesson ${l.id} of Minna no Nihongo ("${l.theme}").
 Lesson goal: ${l.canDo}
 Grammar of this lesson: ${l.grammar.map((g) => `${g.pattern} (${g.function})`).join("; ")}.
-The learner only knows the grammar of lessons 1–${l.id}: ${known.join(" / ")}. Never use grammar from later lessons.
+The learner only knows the grammar of lessons 1–${l.id}${l.id > 25 ? " (all of JLPT N5, and N4 up to this lesson)" : ""}: ${known.join(" / ")}. Never use grammar from later lessons.
 Words of this lesson (use several of them, and simple words from earlier lessons): ${words.slice(0, 70).map((w) => `${w.kana} (${w.meaning.split(";")[0]})`).join(", ")}.
 Invent a small everyday situation that needs this lesson's Japanese, and play your part in it.`;
   return page({ title: `Talk with Sora · Lesson ${l.id}`, eyebrow: `会話 · ${l.theme}`,
-    crumbs: crumbs(["#/", "Home"], ["#/n5", "N5"], [`#/lesson/${l.id}`, `Lesson ${l.id}`], "Talk with Sora") },
+    crumbs: crumbs(["#/", "Home"], [`#/${D.levelOf(l.id)}`, D.levelOf(l.id).toUpperCase()], [`#/lesson/${l.id}`, `Lesson ${l.id}`], "Talk with Sora") },
     conversation({ key: `lesson-${l.id}`, scene, goals, maxTurns: 10 }));
 }

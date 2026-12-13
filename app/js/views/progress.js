@@ -14,8 +14,9 @@ const fmtMonth = new Intl.DateTimeFormat("en", { month: "short" });
 const plural = (n, w) => `${n.toLocaleString("en")} ${w}${n === 1 ? "" : "s"}`;
 
 export async function progress() {
-  const lessons = await D.lessons();
+  const [lessons, n4] = await Promise.all([D.lessons(), D.lessons("n4")]);
   const s = store.get();
+  const n4Started = n4.some((l) => s.lessons[l.id]);
   const c = store.counts();
   const hp = kanaProgress("h"), kp = kanaProgress("k");
   const passed = lessons.filter((l) => ["passed", "mastered"].includes(store.lessonStatus(l.id))).length;
@@ -36,6 +37,7 @@ export async function progress() {
       stat({ label: "Study days", value: active.length, sub: `${recent} in the last 30 days`, ico: "calendar-days" })),
     heatCard(s.activity),
     h("div", { class: "viz-two" }, memoryCard(s.srs), lessonsCard(lessons)),
+    n4Started ? lessonsCard(n4, "N4 lessons") : null,
     testsCard());
 }
 
@@ -100,12 +102,12 @@ function memoryCard(srs) {
 
 /* ---------- lessons: status grid ---------- */
 
-function lessonsCard(lessons) {
+function lessonsCard(lessons, title = "N5 lessons") {
   const st = lessons.map((l) => store.lessonStatus(l.id));
   const n = (k) => st.filter((x) => x === k).length;
   return h("section", { class: "card viz-card" },
-    h("h2", {}, "N5 lessons"),
-    h("p", { class: "sub" }, `${n("passed") + n("mastered")} of 25 passed${n("mastered") ? ` · ${n("mastered")} mastered (90%+ on the test)` : ""}.`),
+    h("h2", {}, title),
+    h("p", { class: "sub" }, `${n("passed") + n("mastered")} of ${lessons.length} passed${n("mastered") ? ` · ${n("mastered")} mastered (90%+ on the test)` : ""}.`),
     h("div", { class: "mastery" }, lessons.map((l, i) => vizTip(h("a", { class: st[i], href: `#/lesson/${l.id}`, "aria-label": `Lesson ${l.id}, ${l.theme}: ${STATUS_LABEL[st[i]]}` }, l.id),
       () => [`Lesson ${l.id} · ${STATUS_LABEL[st[i]]}`, l.theme]))),
     h("ul", { class: "legend", "aria-label": "Legend" }, ["new", "started", "passed", "mastered"].map((k) => h("li", {}, h("span", { class: `sw st-${k}`, "aria-hidden": "true" }), `${STATUS_LABEL[k]} ${n(k)}`))),

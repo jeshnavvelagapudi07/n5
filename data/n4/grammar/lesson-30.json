@@ -1,0 +1,34 @@
+{"lesson": 30, "points": [
+ {"id": "n4-l30-g1", "pattern": "～て あります", "title": "has been done (on purpose) and stays so",
+  "formation": "N が transitive V-て あります　書く → 書いて あります、並べる → 並べて あります",
+  "explanation": "～て あります describes a state that someone created on purpose: something has been written, put, prepared or arranged, and stays that way. It uses a transitive verb (one that takes を) but the thing becomes the subject with が. Compare 窓が 開いて います (simply open) with 窓が 開けて あります (someone opened it, for a reason).",
+  "notes": ["The person who did it isn't mentioned; the focus is on the result.", "With a place: 机の 上に 花が 飾って あります."],
+  "examples": [
+   {"ja": "壁に カレンダーが 掛けて あります。", "kana": "かべに カレンダーが かけて あります。", "en": "A calendar has been hung on the wall."},
+   {"ja": "メモに 電話番号が 書いて あります。", "kana": "メモに でんわばんごうが かいて あります。", "en": "The phone number is written on the note."},
+   {"ja": "飲み物は もう 冷蔵庫に 入れて あります。", "kana": "のみものは もう れいぞうこに いれて あります。", "en": "The drinks have already been put in the fridge."}]},
+ {"id": "n4-l30-g2", "pattern": "～て おきます", "title": "do in advance / leave as it is",
+  "formation": "V-て おきます",
+  "explanation": "～て おきます has three common uses: (1) doing something in advance, to be ready for later; (2) doing something now that needs doing, as a measure; (3) leaving something as it is. The idea is \"do it and keep it that way for a purpose\".",
+  "notes": ["Casual: ～とく／～どく (買っとく, 読んどく).", "In a request: そのままに して おいて ください (Please leave it as it is)."],
+  "examples": [
+   {"ja": "旅行の 前に、ホテルを 予約して おきます。", "kana": "りょこうの まえに、ホテルを よやくして おきます。", "en": "Before the trip, I'll book the hotel in advance."},
+   {"ja": "使った コップは 洗って おいて ください。", "kana": "つかった コップは あらって おいて ください。", "en": "Please wash the cups you've used."},
+   {"ja": "暑いですから、窓を 開けて おきましょう。", "kana": "あついですから、まどを あけて おきましょう。", "en": "It's hot, so let's leave the window open."}]},
+ {"id": "n4-l30-g3", "pattern": "まだ ～ています", "title": "still (doing / in a state)",
+  "formation": "まだ V-て います",
+  "explanation": "まだ with ～ています means \"still\": an action or a state is continuing longer than expected. Remember that まだ with a negative ～て いません means \"not yet\".",
+  "notes": ["まだ 寝て います (still asleep) vs. まだ 起きて いません (not up yet)."],
+  "examples": [
+   {"ja": "もう 12時ですが、まだ 仕事を して います。", "kana": "もう じゅうにじですが、まだ しごとを して います。", "en": "It's already midnight, but I'm still working."},
+   {"ja": "雨は まだ 降って いますか。", "kana": "あめは まだ ふって いますか。", "en": "Is it still raining?"},
+   {"ja": "会議室の 電気が まだ ついて いますよ。", "kana": "かいぎしつの でんきが まだ ついて いますよ。", "en": "The lights in the meeting room are still on."}]},
+ {"id": "n4-l30-g4", "pattern": "それは ～ですね", "title": "reacting to what someone said",
+  "formation": "それは + い-adj／な-adj ですね（それは いいですね、それは 大変ですね）",
+  "explanation": "それは ～ですね is a short reaction that shows you've understood how the other person feels: good news, bad news or surprise. それは refers to the whole situation just described.",
+  "notes": ["Useful set: それは よかったですね (I'm glad), それは 大変ですね (That's tough), それは 残念ですね (That's a shame)."],
+  "examples": [
+   {"ja": "来月 結婚するんです。…それは おめでとうございます。", "kana": "らいげつ けっこんするんです。…それは おめでとうございます。", "en": "I'm getting married next month. — Congratulations!"},
+   {"ja": "財布を なくして しまったんです。…それは 大変ですね。", "kana": "さいふを なくして しまったんです。…それは たいへんですね。", "en": "I've lost my wallet. — Oh, that's awful."},
+   {"ja": "試験に 合格しました。…それは よかったですね。", "kana": "しけんに ごうかくしました。…それは よかったですね。", "en": "I passed the exam. — That's great news."}]}
+]}

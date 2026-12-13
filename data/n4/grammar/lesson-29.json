@@ -1,0 +1,34 @@
+{"lesson": 29, "points": [
+ {"id": "n4-l29-g1", "pattern": "～ています (result)", "title": "a state after a change: the door is open",
+  "formation": "N が intransitive V-て います　開く → 開いて います、壊れる → 壊れて います",
+  "explanation": "With verbs of change (open, close, break, turn on, get dirty…), ～ています describes the state that remains after the change: 窓が 開いて います = the window is open (it opened and stays open). You simply describe what you see; nobody's action is mentioned.",
+  "notes": ["Pairs to know: 開く／開ける, 閉まる／閉める, つく／つける, 消える／消す, 壊れる／壊す. The ～ています of state uses the first (intransitive) verb with が."],
+  "examples": [
+   {"ja": "窓が 開いて いますね。閉めましょうか。", "kana": "まどが あいて いますね。しめましょうか。", "en": "The window is open. Shall I close it?"},
+   {"ja": "この いすは 壊れて います。", "kana": "この いすは こわれて います。", "en": "This chair is broken."},
+   {"ja": "まだ 電気が ついて います。", "kana": "まだ でんきが ついて います。", "en": "The light is still on."}]},
+ {"id": "n4-l29-g2", "pattern": "～て しまいました", "title": "completely did / did by mistake (regret)",
+  "formation": "V-て しまいました　忘れて しまいました、なくして しまいました",
+  "explanation": "～て しまいました says that something happened that you didn't want and can't undo: you lost, broke or forgot something, often with a feeling of regret (\"oh no, I…\"). It can also simply stress that an action is completely finished.",
+  "notes": ["In casual speech: ～ちゃった／～じゃった (忘れちゃった, 飲んじゃった)."],
+  "examples": [
+   {"ja": "電車に 傘を 忘れて しまいました。", "kana": "でんしゃに かさを わすれて しまいました。", "en": "I left my umbrella on the train (oh no)."},
+   {"ja": "友達に 借りた 本を 汚して しまいました。", "kana": "ともだちに かりた ほんを よごして しまいました。", "en": "I got the book I borrowed from my friend dirty."},
+   {"ja": "おいしくて、ケーキを 全部 食べて しまいました。", "kana": "おいしくて、ケーキを ぜんぶ たべて しまいました。", "en": "It was so good that I ate the whole cake."}]},
+ {"id": "n4-l29-g3", "pattern": "～て しまいます", "title": "will get it done",
+  "formation": "V-て しまいます ／ V-て しまいましょう",
+  "explanation": "In the non-past, ～て しまいます means you'll finish something completely, usually soon or before something else: \"get it done\", \"finish it off\".",
+  "notes": ["Often with 先に (first) or ～までに (by…)."],
+  "examples": [
+   {"ja": "この 仕事は 今日 やって しまいます。", "kana": "この しごとは きょう やって しまいます。", "en": "I'll get this job done today."},
+   {"ja": "昼ごはんの 前に、宿題を して しまいましょう。", "kana": "ひるごはんの まえに、しゅくだいを して しまいましょう。", "en": "Let's get the homework done before lunch."},
+   {"ja": "旅行の 前に、レポートを 書いて しまいたいです。", "kana": "りょこうの まえに、レポートを かいて しまいたいです。", "en": "I want to finish writing my report before the trip."}]},
+ {"id": "n4-l29-g4", "pattern": "N(place) に 忘れました", "title": "left something somewhere",
+  "formation": "place に N を 忘れました",
+  "explanation": "忘れる means both \"forget\" and \"leave something behind\". The place where you left it takes に, not で. You can say where you lost or left something with this pattern.",
+  "notes": ["Lost and found staff will ask: 何を 忘れましたか, どこに 忘れましたか."],
+  "examples": [
+   {"ja": "タクシーに かばんを 忘れました。", "kana": "タクシーに かばんを わすれました。", "en": "I left my bag in a taxi."},
+   {"ja": "会議室に 携帯電話を 忘れて しまいました。", "kana": "かいぎしつに けいたいでんわを わすれて しまいました。", "en": "I've left my phone in the meeting room."},
+   {"ja": "すみません、2番の バスに 傘を 忘れたんですが…。", "kana": "すみません、にばんの バスに かさを わすれたんですが…。", "en": "Excuse me, I left my umbrella on the number 2 bus…"}]}
+]}

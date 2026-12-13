@@ -590,3 +590,6 @@ a.level-card:hover .lc-rail { animation: rail-run 900ms var(--ease-out); }
 .talk-card:hover { transform: translateY(-2px); box-shadow: var(--shadow-2); }
 .talk-card > div { flex: 1; min-width: 0; }
 .talk-card p { margin: 2px 0 0; }
+
+/* ---------- N4 line ---------- */
+.level-card.n4, .path.n4, .course.line-n4 { --c: var(--line-n4); }

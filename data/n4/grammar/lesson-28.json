@@ -1,0 +1,34 @@
+{"lesson": 28, "points": [
+ {"id": "n4-l28-g1", "pattern": "V-ます stem + ながら", "title": "while doing (two actions at once)",
+  "formation": "V1-ます stem + ながら V2　聞きます → 聞きながら、食べます → 食べながら",
+  "explanation": "ながら joins two actions done by the same person at the same time. The main action is the second verb (V2); the ながら action goes on in the background. It can also describe two things done over the same period, like working while studying.",
+  "notes": ["Both actions must be done by the same person.", "The tense goes on the last verb: 音楽を 聞きながら 勉強しました."],
+  "examples": [
+   {"ja": "音楽を 聞きながら 料理します。", "kana": "おんがくを ききながら りょうりします。", "en": "I cook while listening to music."},
+   {"ja": "スマホを 見ながら 歩かないで ください。", "kana": "スマホを みながら あるかないで ください。", "en": "Please don't walk while looking at your phone."},
+   {"ja": "兄は 働きながら 大学で 勉強して います。", "kana": "あには はたらきながら だいがくで べんきょうして います。", "en": "My older brother studies at university while working."}]},
+ {"id": "n4-l28-g2", "pattern": "～ています (habit)", "title": "doing something regularly",
+  "formation": "V-て います（often with 毎朝、毎週、いつも、時々）",
+  "explanation": "～ています can describe something you do repeatedly over a period: a habit, a routine, or your job. It shows the habit continues now.",
+  "notes": ["For a habit in the past, use ～て いました: 子どもの とき、毎日 泳いで いました."],
+  "examples": [
+   {"ja": "毎朝 公園を 走って います。", "kana": "まいあさ こうえんを はしって います。", "en": "I run in the park every morning."},
+   {"ja": "週に 2回 ピアノを 習って います。", "kana": "しゅうに にかい ピアノを ならって います。", "en": "I take piano lessons twice a week."},
+   {"ja": "高校生の とき、毎日 バスで 学校へ 通って いました。", "kana": "こうこうせいの とき、まいにち バスで がっこうへ かよって いました。", "en": "When I was in high school, I went to school by bus every day."}]},
+ {"id": "n4-l28-g3", "pattern": "～し、～し", "title": "listing reasons: and also…",
+  "formation": "plain form + し（な-adj / N: ～だし）　安いし、近いし、静かだし",
+  "explanation": "し lists several reasons or points, with the feeling \"not only this, but also that\". Often the conclusion comes after (それで, だから) or is left for the listener to understand. The last item can end with し and stop.",
+  "notes": ["Polite speech can use です／ます before し: 便利ですし、安いですし.", "Adding も stresses it: 値段も 安いし、味も いい."],
+  "examples": [
+   {"ja": "この 店は 安いし、おいしいし、よく 来ます。", "kana": "この みせは やすいし、おいしいし、よく きます。", "en": "This place is cheap and tasty, so I come here a lot."},
+   {"ja": "今日は 雨だし、寒いし、うちに いましょう。", "kana": "きょうは あめだし、さむいし、うちに いましょう。", "en": "It's raining and it's cold, so let's stay home today."},
+   {"ja": "田中さんは 親切だし、仕事も 速いです。", "kana": "たなかさんは しんせつだし、しごとも はやいです。", "en": "Tanaka-san is kind, and works fast too."}]},
+ {"id": "n4-l28-g4", "pattern": "それで", "title": "and so / that's why",
+  "formation": "Sentence 1。それで、Sentence 2。",
+  "explanation": "それで links a reason (sentence 1) to its result (sentence 2): \"and so\", \"that's why\". The second sentence states a fact or what happened, not an order or a request. In a conversation, それで？ also means \"And then?\".",
+  "notes": ["For a request or invitation after a reason, use だから: 寒いですから、窓を 閉めて ください."],
+  "examples": [
+   {"ja": "電車が 止まりました。それで、会社に 遅れました。", "kana": "でんしゃが とまりました。それで、かいしゃに おくれました。", "en": "The trains stopped. That's why I was late for work."},
+   {"ja": "日本の アニメが 好きです。それで、日本語を 勉強して います。", "kana": "にほんの アニメが すきです。それで、にほんごを べんきょうして います。", "en": "I like Japanese anime. That's why I'm studying Japanese."},
+   {"ja": "駅から 近いし、安いし…。それで、この アパートに 決めたんです。", "kana": "えきから ちかいし、やすいし…。それで、この アパートに きめたんです。", "en": "It's close to the station, it's cheap… so I decided on this apartment."}]}
+]}
