@@ -1,0 +1,812 @@
+{
+ "lesson": 37,
+ "about": "Original fill-in-the-blank sentences, one per word. choices[answer] is right; shuffle when shown.",
+ "questions": [
+  {
+   "id": "s-n4-l37-v1",
+   "word": "n4-l37-v1",
+   "q": "テストの てんが よくて、せんせいに （　）。",
+   "choices": [
+    "ほめられました",
+    "しかられました",
+    "さそわれました",
+    "ふまれました"
+   ],
+   "answer": 0,
+   "en": "I got a good mark in the test and was praised by the teacher."
+  },
+  {
+   "id": "s-n4-l37-v2",
+   "word": "n4-l37-v2",
+   "q": "しゅくだいを わすれて、せんせいに （　）。",
+   "choices": [
+    "しかられました",
+    "ほめられました",
+    "さそわれました",
+    "はつめいされました"
+   ],
+   "answer": 0,
+   "en": "I forgot my homework and was told off by the teacher."
+  },
+  {
+   "id": "s-n4-l37-v3",
+   "word": "n4-l37-v3",
+   "q": "ともだちに えいがに （　）。",
+   "choices": [
+    "さそわれました",
+    "しかられました",
+    "ふまれました",
+    "ほんやくされました"
+   ],
+   "answer": 0,
+   "en": "A friend invited me to a film."
+  },
+  {
+   "id": "s-n4-l37-v4",
+   "word": "n4-l37-v4",
+   "q": "ともだちの けっこんしきに （　）。",
+   "choices": [
+    "しょうたいされました",
+    "しかられました",
+    "ふまれました",
+    "ほめられました"
+   ],
+   "answer": 0,
+   "en": "I was invited to a friend's wedding."
+  },
+  {
+   "id": "s-n4-l37-v5",
+   "word": "n4-l37-v5",
+   "q": "ぶちょうに しごとを （　）。",
+   "choices": [
+    "たのまれました",
+    "しょうたいされました",
+    "ふまれました",
+    "はっけんされました"
+   ],
+   "answer": 0,
+   "en": "I was asked to do a job by the department head."
+  },
+  {
+   "id": "s-n4-l37-v6",
+   "word": "n4-l37-v6",
+   "q": "としょかんで はなして いたら、ひとに （　）。",
+   "choices": [
+    "ちゅういされました",
+    "ゆしゅつされました",
+    "はつめいされました",
+    "ふまれました"
+   ],
+   "answer": 0,
+   "en": "I was talking in the library and someone told me off."
+  },
+  {
+   "id": "s-n4-l37-v7",
+   "word": "n4-l37-v7",
+   "q": "でんしゃの なかで さいふを （　）。",
+   "choices": [
+    "とられました",
+    "ほめられました",
+    "しょうたいされました",
+    "ほんやくされました"
+   ],
+   "answer": 0,
+   "en": "My wallet was stolen on the train."
+  },
+  {
+   "id": "s-n4-l37-v8",
+   "word": "n4-l37-v8",
+   "q": "でんしゃの なかで あしを （　）。",
+   "choices": [
+    "ふまれました",
+    "ほめられました",
+    "ほんやくされました",
+    "はつめいされました"
+   ],
+   "answer": 0,
+   "en": "Someone stepped on my foot on the train."
+  },
+  {
+   "id": "s-n4-l37-v9",
+   "word": "n4-l37-v9",
+   "q": "おとうとに パソコンを （　）。",
+   "choices": [
+    "こわされました",
+    "しょうたいされました",
+    "ゆにゅうされました",
+    "はっけんされました"
+   ],
+   "answer": 0,
+   "en": "My younger brother broke my computer."
+  },
+  {
+   "id": "s-n4-l37-v10",
+   "word": "n4-l37-v10",
+   "q": "こどもに あたらしい ふくを （　）。",
+   "choices": [
+    "よごされました",
+    "しょうたいされました",
+    "ほんやくされました",
+    "はつめいされました"
+   ],
+   "answer": 0,
+   "en": "My child got my new clothes dirty."
+  },
+  {
+   "id": "s-n4-l37-v11",
+   "word": "n4-l37-v11",
+   "q": "オリンピックは よねんに いちど （　）。",
+   "choices": [
+    "おこなわれます",
+    "ゆしゅつされます",
+    "ほんやくされます",
+    "ふまれます"
+   ],
+   "answer": 0,
+   "en": "The Olympics are held once every four years."
+  },
+  {
+   "id": "s-n4-l37-v12",
+   "word": "n4-l37-v12",
+   "q": "にほんの くるまは せかいじゅうに （　）います。",
+   "choices": [
+    "ゆしゅつされて",
+    "ほめられて",
+    "ほんやくされて",
+    "しかられて"
+   ],
+   "answer": 0,
+   "en": "Japanese cars are exported all over the world."
+  },
+  {
+   "id": "s-n4-l37-v13",
+   "word": "n4-l37-v13",
+   "q": "にほんは せきゆを サウジアラビアなどから （　）います。",
+   "choices": [
+    "ゆにゅうして",
+    "ゆしゅつして",
+    "ほんやくして",
+    "はつめいして"
+   ],
+   "answer": 0,
+   "en": "Japan imports oil from countries such as Saudi Arabia."
+  },
+  {
+   "id": "s-n4-l37-v14",
+   "word": "n4-l37-v14",
+   "q": "この ほんは にじゅっかこくごに （　）います。",
+   "choices": [
+    "ほんやくされて",
+    "ゆにゅうされて",
+    "はつめいされて",
+    "ほめられて"
+   ],
+   "answer": 0,
+   "en": "This book has been translated into twenty languages."
+  },
+  {
+   "id": "s-n4-l37-v15",
+   "word": "n4-l37-v15",
+   "q": "でんわは ベルに よって （　）。",
+   "choices": [
+    "はつめいされました",
+    "はっけんされました",
+    "ふまれました",
+    "しかられました"
+   ],
+   "answer": 0,
+   "en": "The telephone was invented by Bell."
+  },
+  {
+   "id": "s-n4-l37-v16",
+   "word": "n4-l37-v16",
+   "q": "あたらしい ほしが （　）。",
+   "choices": [
+    "はっけんされました",
+    "はつめいされました",
+    "ほめられました",
+    "しょうたいされました"
+   ],
+   "answer": 0,
+   "en": "A new star has been discovered."
+  },
+  {
+   "id": "s-n4-l37-v17",
+   "word": "n4-l37-v17",
+   "q": "（　）から ごはんや おさけを つくります。",
+   "choices": [
+    "こめ",
+    "せきゆ",
+    "きん",
+    "ねずみ"
+   ],
+   "answer": 0,
+   "en": "Rice and sake are made from rice grains."
+  },
+  {
+   "id": "s-n4-l37-v18",
+   "word": "n4-l37-v18",
+   "q": "ビールは （　）から つくられます。",
+   "choices": [
+    "むぎ",
+    "せきゆ",
+    "きん",
+    "ねずみ"
+   ],
+   "answer": 0,
+   "en": "Beer is made from barley."
+  },
+  {
+   "id": "s-n4-l37-v19",
+   "word": "n4-l37-v19",
+   "q": "プラスチックは （　）から つくられます。",
+   "choices": [
+    "せきゆ",
+    "むぎ",
+    "こめ",
+    "きん"
+   ],
+   "answer": 0,
+   "en": "Plastic is made from oil."
+  },
+  {
+   "id": "s-n4-l37-v20",
+   "word": "n4-l37-v20",
+   "q": "かみの （　）は きです。",
+   "choices": [
+    "げんりょう",
+    "けいかん",
+    "なかま",
+    "どろぼう"
+   ],
+   "answer": 0,
+   "en": "The raw material of paper is wood."
+  },
+  {
+   "id": "s-n4-l37-v21",
+   "word": "n4-l37-v21",
+   "q": "おなかが すいたので、（　）を つくって たべました。",
+   "choices": [
+    "インスタントラーメン",
+    "デート",
+    "オリンピック",
+    "ワールドカップ"
+   ],
+   "answer": 0,
+   "en": "I was hungry, so I made some instant ramen and ate it."
+  },
+  {
+   "id": "s-n4-l37-v22",
+   "word": "n4-l37-v22",
+   "q": "にちようびに こいびとと （　）を します。",
+   "choices": [
+    "デート",
+    "オリンピック",
+    "どろぼう",
+    "けいかん"
+   ],
+   "answer": 0,
+   "en": "I'm going on a date with my partner on Sunday."
+  },
+  {
+   "id": "s-n4-l37-v23",
+   "word": "n4-l37-v23",
+   "q": "（　）に はいられて、おかねを とられました。",
+   "choices": [
+    "どろぼう",
+    "けいかん",
+    "なかま",
+    "みなさま"
+   ],
+   "answer": 0,
+   "en": "A burglar broke in and took my money."
+  },
+  {
+   "id": "s-n4-l37-v24",
+   "word": "n4-l37-v24",
+   "q": "みちが わからないので、こうばんの （　）に ききました。",
+   "choices": [
+    "けいかん",
+    "どろぼう",
+    "なかま",
+    "ねずみ"
+   ],
+   "answer": 0,
+   "en": "I didn't know the way, so I asked the police officer at the police box."
+  },
+  {
+   "id": "s-n4-l37-v25",
+   "word": "n4-l37-v25",
+   "q": "この アニメは （　）で みられて います。",
+   "choices": [
+    "せかいじゅう",
+    "そのご",
+    "しかし",
+    "だれか"
+   ],
+   "answer": 0,
+   "en": "This anime is watched all over the world."
+  },
+  {
+   "id": "s-n4-l37-v26",
+   "word": "n4-l37-v26",
+   "q": "にほん（　）を りょこうしたいです。",
+   "choices": [
+    "じゅう",
+    "せいき",
+    "キロ",
+    "ご"
+   ],
+   "answer": 0,
+   "en": "I want to travel all over Japan."
+  },
+  {
+   "id": "s-n4-l37-v27",
+   "word": "n4-l37-v27",
+   "q": "この おてらは はっ（　）に たてられました。",
+   "choices": [
+    "せいき",
+    "キロ",
+    "じゅう",
+    "ご"
+   ],
+   "answer": 0,
+   "en": "This temple was built in the eighth century."
+  },
+  {
+   "id": "s-n4-l37-v28",
+   "word": "n4-l37-v28",
+   "q": "この ほんは （　）に ほんやくされて いますか。",
+   "choices": [
+    "なにご",
+    "だれか",
+    "そのご",
+    "しかし"
+   ],
+   "answer": 0,
+   "en": "What languages has this book been translated into?"
+  },
+  {
+   "id": "s-n4-l37-v29",
+   "word": "n4-l37-v29",
+   "q": "（　）に さいふを とられました。",
+   "choices": [
+    "だれか",
+    "なにご",
+    "せかいじゅう",
+    "きんいろ"
+   ],
+   "answer": 0,
+   "en": "Someone stole my wallet."
+  },
+  {
+   "id": "s-n4-l37-v30",
+   "word": "n4-l37-v30",
+   "q": "しけんに ごうかくしました。…（　）。",
+   "choices": [
+    "よかったですね",
+    "それは いけませんね",
+    "いっぴきも いません",
+    "おさきに どうぞ"
+   ],
+   "answer": 0,
+   "en": "I passed the exam. – That's great!"
+  },
+  {
+   "id": "s-n4-l37-v31",
+   "word": "n4-l37-v31",
+   "q": "（　）は よねんに いちど おこなわれます。",
+   "choices": [
+    "オリンピック",
+    "インスタントラーメン",
+    "どろぼう",
+    "ねずみ"
+   ],
+   "answer": 0,
+   "en": "The Olympics are held once every four years."
+  },
+  {
+   "id": "s-n4-l37-v32",
+   "word": "n4-l37-v32",
+   "q": "サッカーの （　）は せかいじゅうで みられて います。",
+   "choices": [
+    "ワールドカップ",
+    "インスタントラーメン",
+    "デート",
+    "せきゆ"
+   ],
+   "answer": 0,
+   "en": "The football World Cup is watched all over the world."
+  },
+  {
+   "id": "s-n4-l37-v33",
+   "word": "n4-l37-v33",
+   "q": "ならの （　）には おおきい だいぶつが あります。",
+   "choices": [
+    "とうだいじ",
+    "とうしょうぐう",
+    "ポルトガル",
+    "ロシア"
+   ],
+   "answer": 0,
+   "en": "There's a huge statue of Buddha at Todai-ji in Nara."
+  },
+  {
+   "id": "s-n4-l37-v34",
+   "word": "n4-l37-v34",
+   "q": "とうだいじの （　）は とても おおきいです。",
+   "choices": [
+    "だいぶつ",
+    "ねずみ",
+    "どろぼう",
+    "けいかん"
+   ],
+   "answer": 0,
+   "en": "The great Buddha at Todai-ji is very big."
+  },
+  {
+   "id": "s-n4-l37-v35",
+   "word": "n4-l37-v35",
+   "q": "（　）は せんろっぴゃくさんねんに はじまりました。",
+   "choices": [
+    "えどじだい",
+    "せかいいさん",
+    "ちょうこく",
+    "いいつたえ"
+   ],
+   "answer": 0,
+   "en": "The Edo period began in 1603."
+  },
+  {
+   "id": "s-n4-l37-v36",
+   "word": "n4-l37-v36",
+   "q": "てんぷらは むかし （　）から つたえられた と いわれて います。",
+   "choices": [
+    "ポルトガル",
+    "ねずみ",
+    "だいぶつ",
+    "きん"
+   ],
+   "answer": 0,
+   "en": "Tempura is said to have come from Portugal long ago."
+  },
+  {
+   "id": "s-n4-l37-v37",
+   "word": "n4-l37-v37",
+   "q": "にほんは （　）から せきゆを ゆにゅうして います。",
+   "choices": [
+    "サウジアラビア",
+    "ポルトガル",
+    "とうだいじ",
+    "えどじだい"
+   ],
+   "answer": 0,
+   "en": "Japan imports oil from Saudi Arabia."
+  },
+  {
+   "id": "s-n4-l37-v38",
+   "word": "n4-l37-v38",
+   "q": "（　）は せかいで いちばん ひろい くにです。",
+   "choices": [
+    "ロシア",
+    "ポルトガル",
+    "サウジアラビア",
+    "ねずみ"
+   ],
+   "answer": 0,
+   "en": "Russia is the largest country in the world."
+  },
+  {
+   "id": "s-n4-l37-v39",
+   "word": "n4-l37-v39",
+   "q": "（　）、こんばんは。きょうは ようこそ いらっしゃいました。",
+   "choices": [
+    "みなさま",
+    "だれか",
+    "なにご",
+    "なかま"
+   ],
+   "answer": 0,
+   "en": "Good evening, everyone. Welcome today."
+  },
+  {
+   "id": "s-n4-l37-v40",
+   "word": "n4-l37-v40",
+   "q": "かじで いえが （　）。",
+   "choices": [
+    "やけました",
+    "ほめました",
+    "しかりました",
+    "ねむりました"
+   ],
+   "answer": 0,
+   "en": "The house burned down in a fire."
+  },
+  {
+   "id": "s-n4-l37-v41",
+   "word": "n4-l37-v41",
+   "q": "ゆうめいな おてらが かじで やけました。（　） また たてられました。",
+   "choices": [
+    "そのご",
+    "だれか",
+    "なにご",
+    "せかいじゅう"
+   ],
+   "answer": 0,
+   "en": "A famous temple burned down. Afterwards it was built again."
+  },
+  {
+   "id": "s-n4-l37-v42",
+   "word": "n4-l37-v42",
+   "q": "この おてらは （　）に えらばれました。",
+   "choices": [
+    "せかいいさん",
+    "えどじだい",
+    "ちょうこく",
+    "なかま"
+   ],
+   "answer": 0,
+   "en": "This temple was chosen as a World Heritage site."
+  },
+  {
+   "id": "s-n4-l37-v43",
+   "word": "n4-l37-v43",
+   "q": "とうだいじは ならの ゆうめいな おてらの （　）です。",
+   "choices": [
+    "ひとつ",
+    "きん",
+    "ほんもの",
+    "ちょうこく"
+   ],
+   "answer": 0,
+   "en": "Todai-ji is one of the famous temples in Nara."
+  },
+  {
+   "id": "s-n4-l37-v44",
+   "word": "n4-l37-v44",
+   "q": "この おてらは （　）で、とても きれいです。",
+   "choices": [
+    "きんいろ",
+    "ほんもの",
+    "ねずみ",
+    "なかま"
+   ],
+   "answer": 0,
+   "en": "This temple is golden and very beautiful."
+  },
+  {
+   "id": "s-n4-l37-v45",
+   "word": "n4-l37-v45",
+   "q": "この えは （　）ですか。…いいえ、コピーです。",
+   "choices": [
+    "ほんもの",
+    "きんいろ",
+    "ちょうこく",
+    "いいつたえ"
+   ],
+   "answer": 0,
+   "en": "Is this painting the real thing? – No, it's a copy."
+  },
+  {
+   "id": "s-n4-l37-v46",
+   "word": "n4-l37-v46",
+   "q": "この とけいは （　）で できて います。",
+   "choices": [
+    "きん",
+    "こめ",
+    "むぎ",
+    "ねずみ"
+   ],
+   "answer": 0,
+   "en": "This watch is made of gold."
+  },
+  {
+   "id": "s-n4-l37-v47",
+   "word": "n4-l37-v47",
+   "q": "ここから えきまで ご（　）です。",
+   "choices": [
+    "キロ",
+    "せいき",
+    "じゅう",
+    "ご"
+   ],
+   "answer": 0,
+   "en": "It's five kilometres from here to the station."
+  },
+  {
+   "id": "s-n4-l37-v48",
+   "word": "n4-l37-v48",
+   "q": "やまから みた けしきは とても （　）です。",
+   "choices": [
+    "うつくしい",
+    "ごうか",
+    "そのご",
+    "だれか"
+   ],
+   "answer": 0,
+   "en": "The view from the mountain is very beautiful."
+  },
+  {
+   "id": "s-n4-l37-v49",
+   "word": "n4-l37-v49",
+   "q": "この ホテルには （　）な へやが あります。",
+   "choices": [
+    "ごうか",
+    "ほんもの",
+    "だれか",
+    "そのご"
+   ],
+   "answer": 0,
+   "en": "This hotel has luxurious rooms."
+  },
+  {
+   "id": "s-n4-l37-v50",
+   "word": "n4-l37-v50",
+   "q": "この おてらには ゆうめいな （　）が あります。きで できた ねこです。",
+   "choices": [
+    "ちょうこく",
+    "いいつたえ",
+    "せかいいさん",
+    "えどじだい"
+   ],
+   "answer": 0,
+   "en": "This temple has a famous carving. It's a cat made of wood."
+  },
+  {
+   "id": "s-n4-l37-v51",
+   "word": "n4-l37-v51",
+   "q": "むかしから つたわる （　）を ききました。",
+   "choices": [
+    "いいつたえ",
+    "ちょうこく",
+    "きん",
+    "ねずみ"
+   ],
+   "answer": 0,
+   "en": "I heard a legend that has been passed down from long ago."
+  },
+  {
+   "id": "s-n4-l37-v52",
+   "word": "n4-l37-v52",
+   "q": "ねこが いすの うえで （　）います。",
+   "choices": [
+    "ねむって",
+    "ほって",
+    "しかって",
+    "ほめて"
+   ],
+   "answer": 0,
+   "en": "The cat is sleeping on the chair."
+  },
+  {
+   "id": "s-n4-l37-v53",
+   "word": "n4-l37-v53",
+   "q": "この ねこの ちょうこくは きを （　）つくられました。",
+   "choices": [
+    "ほって",
+    "ねむって",
+    "やけて",
+    "ほめて"
+   ],
+   "answer": 0,
+   "en": "This cat sculpture was made by carving wood."
+  },
+  {
+   "id": "s-n4-l37-v54",
+   "word": "n4-l37-v54",
+   "q": "しごとの （　）と いっしょに のみに いきました。",
+   "choices": [
+    "なかま",
+    "ねずみ",
+    "せきゆ",
+    "きん"
+   ],
+   "answer": 0,
+   "en": "I went for a drink with my colleagues."
+  },
+  {
+   "id": "s-n4-l37-v55",
+   "word": "n4-l37-v55",
+   "q": "この ほんは おもしろいです。（　）、すこし ながいです。",
+   "choices": [
+    "しかし",
+    "そのご",
+    "その あと",
+    "だれか"
+   ],
+   "answer": 0,
+   "en": "This book is interesting. However, it's a bit long."
+  },
+  {
+   "id": "s-n4-l37-v56",
+   "word": "n4-l37-v56",
+   "q": "しごとが おわりました。（　）、みんなで のみに いきました。",
+   "choices": [
+    "その あと",
+    "しかし",
+    "だれか",
+    "なにご"
+   ],
+   "answer": 0,
+   "en": "Work finished. After that, we all went for a drink."
+  },
+  {
+   "id": "s-n4-l37-v57",
+   "word": "n4-l37-v57",
+   "q": "しけんに ごうかくしたいので、（　） べんきょうして います。",
+   "choices": [
+    "いっしょうけんめい",
+    "ごうか",
+    "うつくしい",
+    "ほんもの"
+   ],
+   "answer": 0,
+   "en": "I want to pass the exam, so I'm studying as hard as I can."
+  },
+  {
+   "id": "s-n4-l37-v58",
+   "word": "n4-l37-v58",
+   "q": "だいどころに （　）が いて、こまって います。",
+   "choices": [
+    "ねずみ",
+    "なかま",
+    "けいかん",
+    "みなさま"
+   ],
+   "answer": 0,
+   "en": "There's a mouse in the kitchen and I don't know what to do."
+  },
+  {
+   "id": "s-n4-l37-v59",
+   "word": "n4-l37-v59",
+   "q": "ねこが いるので、この いえには ねずみが （　）。",
+   "choices": [
+    "いっぴきも いません",
+    "よかったですね",
+    "おさきに どうぞ",
+    "これで いいですか"
+   ],
+   "answer": 0,
+   "en": "There's a cat, so there isn't a single mouse in this house."
+  },
+  {
+   "id": "s-n4-l37-v60",
+   "word": "n4-l37-v60",
+   "q": "にっこうの （　）には ねむりねこが あります。",
+   "choices": [
+    "とうしょうぐう",
+    "とうだいじ",
+    "ポルトガル",
+    "ロシア"
+   ],
+   "answer": 0,
+   "en": "The Sleeping Cat is at Toshogu Shrine in Nikko."
+  },
+  {
+   "id": "s-n4-l37-v61",
+   "word": "n4-l37-v61",
+   "q": "とうしょうぐうの （　）は とても ゆうめいな ちょうこくです。",
+   "choices": [
+    "ねむりねこ",
+    "ねずみ",
+    "せきゆ",
+    "インスタントラーメン"
+   ],
+   "answer": 0,
+   "en": "The Sleeping Cat at Toshogu is a very famous carving."
+  },
+  {
+   "id": "s-n4-l37-v62",
+   "word": "n4-l37-v62",
+   "q": "ねむりねこは （　）が ほったと いわれて います。",
+   "choices": [
+    "ひだりじんごろう",
+    "ポルトガル",
+    "ロシア",
+    "みなさま"
+   ],
+   "answer": 0,
+   "en": "The Sleeping Cat is said to have been carved by Hidari Jingoro."
+  }
+ ]
+}

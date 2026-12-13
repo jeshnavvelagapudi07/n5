@@ -1,0 +1,526 @@
+{
+ "lesson": 36,
+ "about": "Original fill-in-the-blank sentences, one per word. choices[answer] is right; shuffle when shown.",
+ "questions": [
+  {
+   "id": "s-n4-l36-v1",
+   "word": "n4-l36-v1",
+   "q": "きのう じこに （　）、けがを しました。",
+   "choices": [
+    "あって",
+    "すぎて",
+    "なれて",
+    "くさって"
+   ],
+   "answer": 0,
+   "en": "I was in an accident yesterday and got hurt."
+  },
+  {
+   "id": "s-n4-l36-v2",
+   "word": "n4-l36-v2",
+   "q": "くるまを かいたいので、まいつき （　）して います。",
+   "choices": [
+    "ちょきん",
+    "りよう",
+    "すいえい",
+    "けんどう"
+   ],
+   "answer": 0,
+   "en": "I want to buy a car, so I'm saving money every month."
+  },
+  {
+   "id": "s-n4-l36-v3",
+   "word": "n4-l36-v3",
+   "q": "もう しちじを （　）いますよ。いそいで ください。",
+   "choices": [
+    "すぎて",
+    "なれて",
+    "あって",
+    "くさって"
+   ],
+   "answer": 0,
+   "en": "It's already past seven. Please hurry."
+  },
+  {
+   "id": "s-n4-l36-v4",
+   "word": "n4-l36-v4",
+   "q": "にほんの せいかつに もう （　）か。",
+   "choices": [
+    "なれました",
+    "すぎました",
+    "くさりました",
+    "あいました"
+   ],
+   "answer": 0,
+   "en": "Have you got used to life in Japan yet?"
+  },
+  {
+   "id": "s-n4-l36-v5",
+   "word": "n4-l36-v5",
+   "q": "なつは たべものが すぐ （　）から、れいぞうこに いれて ください。",
+   "choices": [
+    "くさります",
+    "なれます",
+    "すぎます",
+    "はこびます"
+   ],
+   "answer": 0,
+   "en": "Food goes bad quickly in summer, so please put it in the fridge."
+  },
+  {
+   "id": "s-n4-l36-v6",
+   "word": "n4-l36-v6",
+   "q": "（　）を ならって、つよく なりたいです。",
+   "choices": [
+    "けんどう",
+    "ラッシュ",
+    "うちゅう",
+    "きしゃ"
+   ],
+   "answer": 0,
+   "en": "I want to learn kendo and become strong."
+  },
+  {
+   "id": "s-n4-l36-v7",
+   "word": "n4-l36-v7",
+   "q": "オリンピックで （　）の しあいを みました。",
+   "choices": [
+    "じゅうどう",
+    "ラッシュ",
+    "きしゃ",
+    "きせん"
+   ],
+   "answer": 0,
+   "en": "I watched the judo matches at the Olympics."
+  },
+  {
+   "id": "s-n4-l36-v8",
+   "word": "n4-l36-v8",
+   "q": "あさの （　）の じかんは でんしゃが こみます。",
+   "choices": [
+    "ラッシュ",
+    "すいえい",
+    "けんどう",
+    "きょく"
+   ],
+   "answer": 0,
+   "en": "The trains are crowded during the morning rush hour."
+  },
+  {
+   "id": "s-n4-l36-v9",
+   "word": "n4-l36-v9",
+   "q": "いつか だれでも （　）へ いける ように なるでしょう。",
+   "choices": [
+    "うちゅう",
+    "ラッシュ",
+    "きょく",
+    "すいえい"
+   ],
+   "answer": 0,
+   "en": "Someday anyone will probably be able to go to space."
+  },
+  {
+   "id": "s-n4-l36-v10",
+   "word": "n4-l36-v10",
+   "q": "この （　）は ショパンが つくりました。",
+   "choices": [
+    "きょく",
+    "きしゃ",
+    "きせん",
+    "のりもの"
+   ],
+   "answer": 0,
+   "en": "Chopin wrote this piece of music."
+  },
+  {
+   "id": "s-n4-l36-v11",
+   "word": "n4-l36-v11",
+   "q": "（　） どようびに テニスを して います。",
+   "choices": [
+    "まいしゅう",
+    "やっと",
+    "かなり",
+    "ほとんど"
+   ],
+   "answer": 0,
+   "en": "I play tennis every Saturday."
+  },
+  {
+   "id": "s-n4-l36-v12",
+   "word": "n4-l36-v12",
+   "q": "でんきの おかねは （　） はらいます。",
+   "choices": [
+    "まいつき",
+    "やっと",
+    "じょうずに",
+    "とおく"
+   ],
+   "answer": 0,
+   "en": "I pay for electricity every month."
+  },
+  {
+   "id": "s-n4-l36-v13",
+   "word": "n4-l36-v13",
+   "q": "はちがつに （　） くにへ かえります。",
+   "choices": [
+    "まいとし",
+    "このごろ",
+    "じょうずに",
+    "とおく"
+   ],
+   "answer": 0,
+   "en": "Every year I go back to my country in August."
+  },
+  {
+   "id": "s-n4-l36-v14",
+   "word": "n4-l36-v14",
+   "q": "（　）、あさ はやく おきる ように して います。",
+   "choices": [
+    "このごろ",
+    "とおく",
+    "ほとんど",
+    "じょうずに"
+   ],
+   "answer": 0,
+   "en": "These days I try to get up early in the morning."
+  },
+  {
+   "id": "s-n4-l36-v15",
+   "word": "n4-l36-v15",
+   "q": "さんかいめの しけんで （　） ごうかくしました。",
+   "choices": [
+    "やっと",
+    "このごろ",
+    "かなり",
+    "とおく"
+   ],
+   "answer": 0,
+   "en": "I finally passed the exam on my third try."
+  },
+  {
+   "id": "s-n4-l36-v16",
+   "word": "n4-l36-v16",
+   "q": "にほんごが （　） じょうずに なりましたね。",
+   "choices": [
+    "かなり",
+    "まいつき",
+    "とおく",
+    "ぜったいに"
+   ],
+   "answer": 0,
+   "en": "Your Japanese has got quite good."
+  },
+  {
+   "id": "s-n4-l36-v17",
+   "word": "n4-l36-v17",
+   "q": "ねる まえに （　） はを みがく ように して います。",
+   "choices": [
+    "かならず",
+    "とおく",
+    "ほとんど",
+    "かなり"
+   ],
+   "answer": 0,
+   "en": "I make sure I always brush my teeth before bed."
+  },
+  {
+   "id": "s-n4-l36-v18",
+   "word": "n4-l36-v18",
+   "q": "この ことは （　） だれにも いわないで ください。",
+   "choices": [
+    "ぜったいに",
+    "ほとんど",
+    "とおく",
+    "かなり"
+   ],
+   "answer": 0,
+   "en": "Please don't tell anyone about this, whatever happens."
+  },
+  {
+   "id": "s-n4-l36-v19",
+   "word": "n4-l36-v19",
+   "q": "にほんごが （　） はなせる ように なりたいです。",
+   "choices": [
+    "じょうずに",
+    "まいつき",
+    "まいとし",
+    "とおく"
+   ],
+   "answer": 0,
+   "en": "I want to be able to speak Japanese well."
+  },
+  {
+   "id": "s-n4-l36-v20",
+   "word": "n4-l36-v20",
+   "q": "（　） やさいを たべる ように して います。",
+   "choices": [
+    "できるだけ",
+    "とおく",
+    "やっと",
+    "かなり"
+   ],
+   "answer": 0,
+   "en": "I try to eat as many vegetables as I can."
+  },
+  {
+   "id": "s-n4-l36-v21",
+   "word": "n4-l36-v21",
+   "q": "しゅくだいは （　） おわりました。あと すこしです。",
+   "choices": [
+    "ほとんど",
+    "ぜったいに",
+    "とおく",
+    "まいとし"
+   ],
+   "answer": 0,
+   "en": "I've almost finished my homework. Just a little more."
+  },
+  {
+   "id": "s-n4-l36-v22",
+   "word": "n4-l36-v22",
+   "q": "わたしは （　）の きょくが すきです。ピアノで よく ひきます。",
+   "choices": [
+    "ショパン",
+    "うちゅう",
+    "ラッシュ",
+    "きしゃ"
+   ],
+   "answer": 0,
+   "en": "I like Chopin's music. I often play it on the piano."
+  },
+  {
+   "id": "s-n4-l36-v23",
+   "word": "n4-l36-v23",
+   "q": "（　）、こちらへ どうぞ。",
+   "choices": [
+    "おきゃくさま",
+    "ショパン",
+    "うちゅう",
+    "きょく"
+   ],
+   "answer": 0,
+   "en": "This way, please, sir/madam."
+  },
+  {
+   "id": "s-n4-l36-v24",
+   "word": "n4-l36-v24",
+   "q": "きょうは （　）な ひですから、いい レストランへ いきましょう。",
+   "choices": [
+    "とくべつ",
+    "かなり",
+    "ほとんど",
+    "ぜったい"
+   ],
+   "answer": 0,
+   "en": "Today is a special day, so let's go to a nice restaurant."
+  },
+  {
+   "id": "s-n4-l36-v25",
+   "word": "n4-l36-v25",
+   "q": "せんせいは いま なにを （　）か。",
+   "choices": [
+    "して いらっしゃいます",
+    "ちょきんします",
+    "くさります",
+    "すぎます"
+   ],
+   "answer": 0,
+   "en": "What is the teacher doing now?"
+  },
+  {
+   "id": "s-n4-l36-v26",
+   "word": "n4-l36-v26",
+   "q": "わたしは （　）が すきで、まいにち プールに いきます。",
+   "choices": [
+    "すいえい",
+    "けんどう",
+    "じゅうどう",
+    "ラッシュ"
+   ],
+   "answer": 0,
+   "en": "I like swimming, so I go to the pool every day."
+  },
+  {
+   "id": "s-n4-l36-v27",
+   "word": "n4-l36-v27",
+   "q": "すみません、この でんわばんごうは （　）よ。",
+   "choices": [
+    "ちがいます",
+    "なれます",
+    "すぎます",
+    "くさります"
+   ],
+   "answer": 0,
+   "en": "Excuse me, this phone number is wrong."
+  },
+  {
+   "id": "s-n4-l36-v28",
+   "word": "n4-l36-v28",
+   "q": "おばあさん、スマホを （　）。…ええ、べんりですよ。",
+   "choices": [
+    "つかって いらっしゃるんですね",
+    "くさって いるんですね",
+    "すぎて いるんですね",
+    "なれて いるんですね"
+   ],
+   "answer": 0,
+   "en": "So you use a smartphone, I see. – Yes, it's handy."
+  },
+  {
+   "id": "s-n4-l36-v29",
+   "word": "n4-l36-v29",
+   "q": "あたらしい しごとに （　）つもりです。",
+   "choices": [
+    "チャレンジする",
+    "ちょきんする",
+    "くさる",
+    "すぎる"
+   ],
+   "answer": 0,
+   "en": "I intend to take on the challenge of a new job."
+  },
+  {
+   "id": "s-n4-l36-v30",
+   "word": "n4-l36-v30",
+   "q": "ありがとう。その （　）が うれしいです。",
+   "choices": [
+    "きもち",
+    "のりもの",
+    "きしゃ",
+    "きせん"
+   ],
+   "answer": 0,
+   "en": "Thank you. I'm happy you feel that way."
+  },
+  {
+   "id": "s-n4-l36-v31",
+   "word": "n4-l36-v31",
+   "q": "ひこうきや でんしゃなどの （　）が すきです。",
+   "choices": [
+    "のりもの",
+    "きょく",
+    "すいえい",
+    "ラッシュ"
+   ],
+   "answer": 0,
+   "en": "I like vehicles such as planes and trains."
+  },
+  {
+   "id": "s-n4-l36-v32",
+   "word": "n4-l36-v32",
+   "q": "にじゅういっ（　）に なって、せいかつが ずいぶん かわりました。",
+   "choices": [
+    "せいき",
+    "ごう",
+    "ぶん",
+    "か"
+   ],
+   "answer": 0,
+   "en": "Life has changed a lot in the 21st century."
+  },
+  {
+   "id": "s-n4-l36-v33",
+   "word": "n4-l36-v33",
+   "q": "（　）から ともだちが あいに きて くれました。",
+   "choices": [
+    "とおく",
+    "ほとんど",
+    "やっと",
+    "かなり"
+   ],
+   "answer": 0,
+   "en": "A friend came from far away to see me."
+  },
+  {
+   "id": "s-n4-l36-v34",
+   "word": "n4-l36-v34",
+   "q": "ここで ゆきが ふるのは （　）です。",
+   "choices": [
+    "めずらしい",
+    "じょうず",
+    "かならず",
+    "できるだけ"
+   ],
+   "answer": 0,
+   "en": "It's unusual for it to snow here."
+  },
+  {
+   "id": "s-n4-l36-v35",
+   "word": "n4-l36-v35",
+   "q": "むかしは （　）で りょこうしました。",
+   "choices": [
+    "きしゃ",
+    "うちゅう",
+    "きょく",
+    "ラッシュ"
+   ],
+   "answer": 0,
+   "en": "Long ago people travelled by steam train."
+  },
+  {
+   "id": "s-n4-l36-v36",
+   "word": "n4-l36-v36",
+   "q": "むかしは （　）で うみを わたりました。",
+   "choices": [
+    "きせん",
+    "きしゃ",
+    "きょく",
+    "ラッシュ"
+   ],
+   "answer": 0,
+   "en": "Long ago people crossed the sea by steamship."
+  },
+  {
+   "id": "s-n4-l36-v37",
+   "word": "n4-l36-v37",
+   "q": "こうえんに （　） ひとが あつまって います。",
+   "choices": [
+    "おおぜいの",
+    "かならず",
+    "やっと",
+    "ほとんど"
+   ],
+   "answer": 0,
+   "en": "A large crowd of people has gathered in the park."
+  },
+  {
+   "id": "s-n4-l36-v38",
+   "word": "n4-l36-v38",
+   "q": "この にもつを にかいまで （　） ください。",
+   "choices": [
+    "はこんで",
+    "ちょきんして",
+    "すぎて",
+    "くさって"
+   ],
+   "answer": 0,
+   "en": "Please carry this luggage up to the second floor."
+  },
+  {
+   "id": "s-n4-l36-v39",
+   "word": "n4-l36-v39",
+   "q": "この としょかんは だれでも （　）できます。",
+   "choices": [
+    "りよう",
+    "ちょきん",
+    "ラッシュ",
+    "うちゅう"
+   ],
+   "answer": 0,
+   "en": "Anyone can use this library."
+  },
+  {
+   "id": "s-n4-l36-v40",
+   "word": "n4-l36-v40",
+   "q": "インターネットで （　） しらべる ことが できます。",
+   "choices": [
+    "じゆうに",
+    "ほとんど",
+    "まいとし",
+    "おおぜいの"
+   ],
+   "answer": 0,
+   "en": "You can look things up freely on the internet."
+  }
+ ]
+}

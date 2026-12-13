@@ -1,0 +1,103 @@
+# id | sentence with （　） | answer | wrong1 | wrong2 | wrong3 | English
+n4-l36-v1|きのう じこに （　）、けがを しました。|あって|すぎて|なれて|くさって|I was in an accident yesterday and got hurt.
+n4-l36-v2|くるまを かいたいので、まいつき （　）して います。|ちょきん|りよう|すいえい|けんどう|I want to buy a car, so I'm saving money every month.
+n4-l36-v3|もう しちじを （　）いますよ。いそいで ください。|すぎて|なれて|あって|くさって|It's already past seven. Please hurry.
+n4-l36-v4|にほんの せいかつに もう （　）か。|なれました|すぎました|くさりました|あいました|Have you got used to life in Japan yet?
+n4-l36-v5|なつは たべものが すぐ （　）から、れいぞうこに いれて ください。|くさります|なれます|すぎます|はこびます|Food goes bad quickly in summer, so please put it in the fridge.
+n4-l36-v6|（　）を ならって、つよく なりたいです。|けんどう|ラッシュ|うちゅう|きしゃ|I want to learn kendo and become strong.
+n4-l36-v7|オリンピックで （　）の しあいを みました。|じゅうどう|ラッシュ|きしゃ|きせん|I watched the judo matches at the Olympics.
+n4-l36-v8|あさの （　）の じかんは でんしゃが こみます。|ラッシュ|すいえい|けんどう|きょく|The trains are crowded during the morning rush hour.
+n4-l36-v9|いつか だれでも （　）へ いける ように なるでしょう。|うちゅう|ラッシュ|きょく|すいえい|Someday anyone will probably be able to go to space.
+n4-l36-v10|この （　）は ショパンが つくりました。|きょく|きしゃ|きせん|のりもの|Chopin wrote this piece of music.
+n4-l36-v11|（　） どようびに テニスを して います。|まいしゅう|やっと|かなり|ほとんど|I play tennis every Saturday.
+n4-l36-v12|でんきの おかねは （　） はらいます。|まいつき|やっと|じょうずに|とおく|I pay for electricity every month.
+n4-l36-v13|はちがつに （　） くにへ かえります。|まいとし|このごろ|じょうずに|とおく|Every year I go back to my country in August.
+n4-l36-v14|（　）、あさ はやく おきる ように して います。|このごろ|とおく|ほとんど|じょうずに|These days I try to get up early in the morning.
+n4-l36-v15|さんかいめの しけんで （　） ごうかくしました。|やっと|このごろ|かなり|とおく|I finally passed the exam on my third try.
+n4-l36-v16|にほんごが （　） じょうずに なりましたね。|かなり|まいつき|とおく|ぜったいに|Your Japanese has got quite good.
+n4-l36-v17|ねる まえに （　） はを みがく ように して います。|かならず|とおく|ほとんど|かなり|I make sure I always brush my teeth before bed.
+n4-l36-v18|この ことは （　） だれにも いわないで ください。|ぜったいに|ほとんど|とおく|かなり|Please don't tell anyone about this, whatever happens.
+n4-l36-v19|にほんごが （　） はなせる ように なりたいです。|じょうずに|まいつき|まいとし|とおく|I want to be able to speak Japanese well.
+n4-l36-v20|（　） やさいを たべる ように して います。|できるだけ|とおく|やっと|かなり|I try to eat as many vegetables as I can.
+n4-l36-v21|しゅくだいは （　） おわりました。あと すこしです。|ほとんど|ぜったいに|とおく|まいとし|I've almost finished my homework. Just a little more.
+n4-l36-v22|わたしは （　）の きょくが すきです。ピアノで よく ひきます。|ショパン|うちゅう|ラッシュ|きしゃ|I like Chopin's music. I often play it on the piano.
+n4-l36-v23|（　）、こちらへ どうぞ。|おきゃくさま|ショパン|うちゅう|きょく|This way, please, sir/madam.
+n4-l36-v24|きょうは （　）な ひですから、いい レストランへ いきましょう。|とくべつ|かなり|ほとんど|ぜったい|Today is a special day, so let's go to a nice restaurant.
+n4-l36-v25|せんせいは いま なにを （　）か。|して いらっしゃいます|ちょきんします|くさります|すぎます|What is the teacher doing now?
+n4-l36-v26|わたしは （　）が すきで、まいにち プールに いきます。|すいえい|けんどう|じゅうどう|ラッシュ|I like swimming, so I go to the pool every day.
+n4-l36-v27|すみません、この でんわばんごうは （　）よ。|ちがいます|なれます|すぎます|くさります|Excuse me, this phone number is wrong.
+n4-l36-v28|おばあさん、スマホを （　）。…ええ、べんりですよ。|つかって いらっしゃるんですね|くさって いるんですね|すぎて いるんですね|なれて いるんですね|So you use a smartphone, I see. – Yes, it's handy.
+n4-l36-v29|あたらしい しごとに （　）つもりです。|チャレンジする|ちょきんする|くさる|すぎる|I intend to take on the challenge of a new job.
+n4-l36-v30|ありがとう。その （　）が うれしいです。|きもち|のりもの|きしゃ|きせん|Thank you. I'm happy you feel that way.
+n4-l36-v31|ひこうきや でんしゃなどの （　）が すきです。|のりもの|きょく|すいえい|ラッシュ|I like vehicles such as planes and trains.
+n4-l36-v32|にじゅういっ（　）に なって、せいかつが ずいぶん かわりました。|せいき|ごう|ぶん|か|Life has changed a lot in the 21st century.
+n4-l36-v33|（　）から ともだちが あいに きて くれました。|とおく|ほとんど|やっと|かなり|A friend came from far away to see me.
+n4-l36-v34|ここで ゆきが ふるのは （　）です。|めずらしい|じょうず|かならず|できるだけ|It's unusual for it to snow here.
+n4-l36-v35|むかしは （　）で りょこうしました。|きしゃ|うちゅう|きょく|ラッシュ|Long ago people travelled by steam train.
+n4-l36-v36|むかしは （　）で うみを わたりました。|きせん|きしゃ|きょく|ラッシュ|Long ago people crossed the sea by steamship.
+n4-l36-v37|こうえんに （　） ひとが あつまって います。|おおぜいの|かならず|やっと|ほとんど|A large crowd of people has gathered in the park.
+n4-l36-v38|この にもつを にかいまで （　） ください。|はこんで|ちょきんして|すぎて|くさって|Please carry this luggage up to the second floor.
+n4-l36-v39|この としょかんは だれでも （　）できます。|りよう|ちょきん|ラッシュ|うちゅう|Anyone can use this library.
+n4-l36-v40|インターネットで （　） しらべる ことが できます。|じゆうに|ほとんど|まいとし|おおぜいの|You can look things up freely on the internet.
+n4-l37-v1|テストの てんが よくて、せんせいに （　）。|ほめられました|しかられました|さそわれました|ふまれました|I got a good mark in the test and was praised by the teacher.
+n4-l37-v2|しゅくだいを わすれて、せんせいに （　）。|しかられました|ほめられました|さそわれました|はつめいされました|I forgot my homework and was told off by the teacher.
+n4-l37-v3|ともだちに えいがに （　）。|さそわれました|しかられました|ふまれました|ほんやくされました|A friend invited me to a film.
+n4-l37-v4|ともだちの けっこんしきに （　）。|しょうたいされました|しかられました|ふまれました|ほめられました|I was invited to a friend's wedding.
+n4-l37-v5|ぶちょうに しごとを （　）。|たのまれました|しょうたいされました|ふまれました|はっけんされました|I was asked to do a job by the department head.
+n4-l37-v6|としょかんで はなして いたら、ひとに （　）。|ちゅういされました|ゆしゅつされました|はつめいされました|ふまれました|I was talking in the library and someone told me off.
+n4-l37-v7|でんしゃの なかで さいふを （　）。|とられました|ほめられました|しょうたいされました|ほんやくされました|My wallet was stolen on the train.
+n4-l37-v8|でんしゃの なかで あしを （　）。|ふまれました|ほめられました|ほんやくされました|はつめいされました|Someone stepped on my foot on the train.
+n4-l37-v9|おとうとに パソコンを （　）。|こわされました|しょうたいされました|ゆにゅうされました|はっけんされました|My younger brother broke my computer.
+n4-l37-v10|こどもに あたらしい ふくを （　）。|よごされました|しょうたいされました|ほんやくされました|はつめいされました|My child got my new clothes dirty.
+n4-l37-v11|オリンピックは よねんに いちど （　）。|おこなわれます|ゆしゅつされます|ほんやくされます|ふまれます|The Olympics are held once every four years.
+n4-l37-v12|にほんの くるまは せかいじゅうに （　）います。|ゆしゅつされて|ほめられて|ほんやくされて|しかられて|Japanese cars are exported all over the world.
+n4-l37-v13|にほんは せきゆを サウジアラビアなどから （　）います。|ゆにゅうして|ゆしゅつして|ほんやくして|はつめいして|Japan imports oil from countries such as Saudi Arabia.
+n4-l37-v14|この ほんは にじゅっかこくごに （　）います。|ほんやくされて|ゆにゅうされて|はつめいされて|ほめられて|This book has been translated into twenty languages.
+n4-l37-v15|でんわは ベルに よって （　）。|はつめいされました|はっけんされました|ふまれました|しかられました|The telephone was invented by Bell.
+n4-l37-v16|あたらしい ほしが （　）。|はっけんされました|はつめいされました|ほめられました|しょうたいされました|A new star has been discovered.
+n4-l37-v17|（　）から ごはんや おさけを つくります。|こめ|せきゆ|きん|ねずみ|Rice and sake are made from rice grains.
+n4-l37-v18|ビールは （　）から つくられます。|むぎ|せきゆ|きん|ねずみ|Beer is made from barley.
+n4-l37-v19|プラスチックは （　）から つくられます。|せきゆ|むぎ|こめ|きん|Plastic is made from oil.
+n4-l37-v20|かみの （　）は きです。|げんりょう|けいかん|なかま|どろぼう|The raw material of paper is wood.
+n4-l37-v21|おなかが すいたので、（　）を つくって たべました。|インスタントラーメン|デート|オリンピック|ワールドカップ|I was hungry, so I made some instant ramen and ate it.
+n4-l37-v22|にちようびに こいびとと （　）を します。|デート|オリンピック|どろぼう|けいかん|I'm going on a date with my partner on Sunday.
+n4-l37-v23|（　）に はいられて、おかねを とられました。|どろぼう|けいかん|なかま|みなさま|A burglar broke in and took my money.
+n4-l37-v24|みちが わからないので、こうばんの （　）に ききました。|けいかん|どろぼう|なかま|ねずみ|I didn't know the way, so I asked the police officer at the police box.
+n4-l37-v25|この アニメは （　）で みられて います。|せかいじゅう|そのご|しかし|だれか|This anime is watched all over the world.
+n4-l37-v26|にほん（　）を りょこうしたいです。|じゅう|せいき|キロ|ご|I want to travel all over Japan.
+n4-l37-v27|この おてらは はっ（　）に たてられました。|せいき|キロ|じゅう|ご|This temple was built in the eighth century.
+n4-l37-v28|この ほんは （　）に ほんやくされて いますか。|なにご|だれか|そのご|しかし|What languages has this book been translated into?
+n4-l37-v29|（　）に さいふを とられました。|だれか|なにご|せかいじゅう|きんいろ|Someone stole my wallet.
+n4-l37-v30|しけんに ごうかくしました。…（　）。|よかったですね|それは いけませんね|いっぴきも いません|おさきに どうぞ|I passed the exam. – That's great!
+n4-l37-v31|（　）は よねんに いちど おこなわれます。|オリンピック|インスタントラーメン|どろぼう|ねずみ|The Olympics are held once every four years.
+n4-l37-v32|サッカーの （　）は せかいじゅうで みられて います。|ワールドカップ|インスタントラーメン|デート|せきゆ|The football World Cup is watched all over the world.
+n4-l37-v33|ならの （　）には おおきい だいぶつが あります。|とうだいじ|とうしょうぐう|ポルトガル|ロシア|There's a huge statue of Buddha at Todai-ji in Nara.
+n4-l37-v34|とうだいじの （　）は とても おおきいです。|だいぶつ|ねずみ|どろぼう|けいかん|The great Buddha at Todai-ji is very big.
+n4-l37-v35|（　）は せんろっぴゃくさんねんに はじまりました。|えどじだい|せかいいさん|ちょうこく|いいつたえ|The Edo period began in 1603.
+n4-l37-v36|てんぷらは むかし （　）から つたえられた と いわれて います。|ポルトガル|ねずみ|だいぶつ|きん|Tempura is said to have come from Portugal long ago.
+n4-l37-v37|にほんは （　）から せきゆを ゆにゅうして います。|サウジアラビア|ポルトガル|とうだいじ|えどじだい|Japan imports oil from Saudi Arabia.
+n4-l37-v38|（　）は せかいで いちばん ひろい くにです。|ロシア|ポルトガル|サウジアラビア|ねずみ|Russia is the largest country in the world.
+n4-l37-v39|（　）、こんばんは。きょうは ようこそ いらっしゃいました。|みなさま|だれか|なにご|なかま|Good evening, everyone. Welcome today.
+n4-l37-v40|かじで いえが （　）。|やけました|ほめました|しかりました|ねむりました|The house burned down in a fire.
+n4-l37-v41|ゆうめいな おてらが かじで やけました。（　） また たてられました。|そのご|だれか|なにご|せかいじゅう|A famous temple burned down. Afterwards it was built again.
+n4-l37-v42|この おてらは （　）に えらばれました。|せかいいさん|えどじだい|ちょうこく|なかま|This temple was chosen as a World Heritage site.
+n4-l37-v43|とうだいじは ならの ゆうめいな おてらの （　）です。|ひとつ|きん|ほんもの|ちょうこく|Todai-ji is one of the famous temples in Nara.
+n4-l37-v44|この おてらは （　）で、とても きれいです。|きんいろ|ほんもの|ねずみ|なかま|This temple is golden and very beautiful.
+n4-l37-v45|この えは （　）ですか。…いいえ、コピーです。|ほんもの|きんいろ|ちょうこく|いいつたえ|Is this painting the real thing? – No, it's a copy.
+n4-l37-v46|この とけいは （　）で できて います。|きん|こめ|むぎ|ねずみ|This watch is made of gold.
+n4-l37-v47|ここから えきまで ご（　）です。|キロ|せいき|じゅう|ご|It's five kilometres from here to the station.
+n4-l37-v48|やまから みた けしきは とても （　）です。|うつくしい|ごうか|そのご|だれか|The view from the mountain is very beautiful.
+n4-l37-v49|この ホテルには （　）な へやが あります。|ごうか|ほんもの|だれか|そのご|This hotel has luxurious rooms.
+n4-l37-v50|この おてらには ゆうめいな （　）が あります。きで できた ねこです。|ちょうこく|いいつたえ|せかいいさん|えどじだい|This temple has a famous carving. It's a cat made of wood.
+n4-l37-v51|むかしから つたわる （　）を ききました。|いいつたえ|ちょうこく|きん|ねずみ|I heard a legend that has been passed down from long ago.
+n4-l37-v52|ねこが いすの うえで （　）います。|ねむって|ほって|しかって|ほめて|The cat is sleeping on the chair.
+n4-l37-v53|この ねこの ちょうこくは きを （　）つくられました。|ほって|ねむって|やけて|ほめて|This cat sculpture was made by carving wood.
+n4-l37-v54|しごとの （　）と いっしょに のみに いきました。|なかま|ねずみ|せきゆ|きん|I went for a drink with my colleagues.
+n4-l37-v55|この ほんは おもしろいです。（　）、すこし ながいです。|しかし|そのご|その あと|だれか|This book is interesting. However, it's a bit long.
+n4-l37-v56|しごとが おわりました。（　）、みんなで のみに いきました。|その あと|しかし|だれか|なにご|Work finished. After that, we all went for a drink.
+n4-l37-v57|しけんに ごうかくしたいので、（　） べんきょうして います。|いっしょうけんめい|ごうか|うつくしい|ほんもの|I want to pass the exam, so I'm studying as hard as I can.
+n4-l37-v58|だいどころに （　）が いて、こまって います。|ねずみ|なかま|けいかん|みなさま|There's a mouse in the kitchen and I don't know what to do.
+n4-l37-v59|ねこが いるので、この いえには ねずみが （　）。|いっぴきも いません|よかったですね|おさきに どうぞ|これで いいですか|There's a cat, so there isn't a single mouse in this house.
+n4-l37-v60|にっこうの （　）には ねむりねこが あります。|とうしょうぐう|とうだいじ|ポルトガル|ロシア|The Sleeping Cat is at Toshogu Shrine in Nikko.
+n4-l37-v61|とうしょうぐうの （　）は とても ゆうめいな ちょうこくです。|ねむりねこ|ねずみ|せきゆ|インスタントラーメン|The Sleeping Cat at Toshogu is a very famous carving.
+n4-l37-v62|ねむりねこは （　）が ほったと いわれて います。|ひだりじんごろう|ポルトガル|ロシア|みなさま|The Sleeping Cat is said to have been carved by Hidari Jingoro.
