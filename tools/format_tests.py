@@ -2,11 +2,12 @@
 order deterministically (seeded by question id) so the answer isn't always first.
 Safe to run repeatedly: questions marked "shuffled": true are left alone.
 
-usage: python3 -I tools/format_tests.py [repo dir]
+usage: python3 -I tools/format_tests.py [repo dir] [n5|n4]
 """
 import json, random, sys, pathlib
 repo = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else ".")
-for f in sorted((repo / "data/n5/tests").glob("lesson-*.json")):
+LEVEL = sys.argv[2] if len(sys.argv) > 2 else "n5"
+for f in sorted((repo / f"data/{LEVEL}/tests").glob("lesson-*.json")):
     d = json.load(open(f, encoding="utf-8"))
     for q in d["questions"]:
         if q.get("shuffled"):

@@ -1,0 +1,14 @@
+{
+ "lesson": 30,
+ "questions": [
+  {"id": "n4-l30-q1", "type": "grammar", "grammar": ["n4-l30-g1"], "q": "カレンダーに 予定が 書いて（　）。", "choices": ["しまいます", "おきます", "あります", "います"], "answer": 2, "why": "Written on purpose, and still there: が + 書いて あります.", "shuffled": true},
+  {"id": "n4-l30-q2", "type": "grammar", "grammar": ["n4-l30-g1"], "q": "机の 上に 花が 飾って（　）。", "choices": ["います", "きます", "あります", "みます"], "answer": 2, "why": "Someone arranged it: が + transitive verb + て あります.", "shuffled": true},
+  {"id": "n4-l30-q3", "type": "grammar", "grammar": ["n4-l30-g2"], "q": "パーティーの 前に、飲み物を 買って（　）。", "choices": ["あります", "おきます", "なります", "できます"], "answer": 1, "why": "Doing something in advance (with を): ～て おきます.", "shuffled": true},
+  {"id": "n4-l30-q4", "type": "grammar", "grammar": ["n4-l30-g2"], "q": "使った はさみは 元の 所に 戻して（　）ください。", "choices": ["おいて", "なって", "あって", "できて"], "answer": 0, "why": "Please put it back (and leave it there): ～て おいて ください.", "shuffled": true},
+  {"id": "n4-l30-q5", "type": "grammar", "grammar": ["n4-l30-g3"], "q": "もう 11時ですが、子どもは（　）起きて います。", "choices": ["すぐ", "ぜひ", "まだ", "やっと"], "answer": 2, "why": "まだ + ～て います = still.", "shuffled": true},
+  {"id": "n4-l30-q6", "type": "grammar", "grammar": ["n4-l30-g4"], "q": "試験に 合格したんです。…それは（　）ですね。", "choices": ["大変", "残念", "よかった", "だめ"], "answer": 2, "why": "Good news: それは よかったですね.", "shuffled": true},
+  {"id": "n4-l30-q7", "type": "grammar", "grammar": ["n4-l30-g4"], "q": "かぜを ひいて しまって…。…それは（　）ね。お大事に。", "choices": ["すごい", "いけません", "よかった", "おめでとう"], "answer": 1, "why": "Sympathy for illness: それは いけませんね.", "shuffled": true},
+  {"id": "n4-l30-q8", "type": "order", "grammar": ["n4-l30-g1"], "q": "ドアの 前に ＿＿ ＿＿ ★ ＿＿。", "pieces": ["あります", "書いて", "と", "会議中"], "order": [3, 2, 1, 0], "star": 2, "why": "ドアの 前に 会議中 と 書いて あります。", "shuffled": true},
+  {"id": "n4-l30-q9", "type": "order", "grammar": ["n4-l30-g2"], "q": "お客さんが 来るので、 ＿＿ ＿＿ ＿＿ ★。", "pieces": ["飲み物を", "入れて", "冷蔵庫に", "おきます"], "order": [0, 2, 1, 3], "star": 3, "why": "飲み物を 冷蔵庫に 入れて おきます。", "shuffled": true}
+ ]
+}

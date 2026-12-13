@@ -1,0 +1,14 @@
+{
+ "lesson": 28,
+ "questions": [
+  {"id": "n4-l28-q1", "type": "grammar", "grammar": ["n4-l28-g1"], "q": "音楽を 聞き（　）勉強します。", "choices": ["ので", "てから", "ながら", "たら"], "answer": 2, "why": "Two actions at once: ます stem + ながら.", "shuffled": true},
+  {"id": "n4-l28-q2", "type": "grammar", "grammar": ["n4-l28-g1"], "q": "テレビを 見（　）ごはんを 食べないで ください。", "choices": ["ので", "けど", "から", "ながら"], "answer": 3, "why": "見ながら 食べる = eat while watching.", "shuffled": true},
+  {"id": "n4-l28-q3", "type": "grammar", "grammar": ["n4-l28-g2"], "q": "毎朝 ジョギングを して（　）。", "choices": ["あります", "ありません", "なります", "います"], "answer": 3, "why": "A habit: ～て います.", "shuffled": true},
+  {"id": "n4-l28-q4", "type": "grammar", "grammar": ["n4-l28-g3"], "q": "この アパートは 駅から 近い（　）、家賃も 安いです。", "choices": ["ながら", "まで", "たり", "し"], "answer": 3, "why": "Listing good points: ～し、～も.", "shuffled": true},
+  {"id": "n4-l28-q5", "type": "grammar", "grammar": ["n4-l28-g3"], "q": "今日は 雨（　）、寒いし、出かけたくないです。", "choices": ["し", "いし", "だし", "くて"], "answer": 2, "why": "Nouns and な-adjectives: ～だし.", "shuffled": true},
+  {"id": "n4-l28-q6", "type": "grammar", "grammar": ["n4-l28-g4"], "q": "父が 病気に なりました。（　）、国へ 帰ります。", "choices": ["それで", "でも", "しかし", "それに"], "answer": 0, "why": "Reason → result: それで.", "shuffled": true},
+  {"id": "n4-l28-q7", "type": "grammar", "grammar": ["n4-l28-g1"], "q": "兄は 働き（　）大学に 通って います。", "choices": ["ので", "し", "ために", "ながら"], "answer": 3, "why": "Doing two things over the same period: ～ながら.", "shuffled": true},
+  {"id": "n4-l28-q8", "type": "order", "grammar": ["n4-l28-g1"], "q": "わたしは いつも ＿＿ ＿＿ ★ ＿＿ 読みます。", "pieces": ["新聞を", "コーヒーを", "ながら", "飲み"], "order": [1, 3, 2, 0], "star": 2, "why": "コーヒーを 飲み ながら 新聞を 読みます。", "shuffled": true},
+  {"id": "n4-l28-q9", "type": "order", "grammar": ["n4-l28-g3"], "q": "この 店は ＿＿ ＿＿ ★ ＿＿ よく 来ます。", "pieces": ["おいしいので", "料理も", "わたしは", "安いし"], "order": [3, 1, 0, 2], "star": 2, "why": "この 店は 安いし 料理も おいしいので わたしは よく 来ます。", "shuffled": true}
+ ]
+}

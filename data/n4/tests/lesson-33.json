@@ -1,0 +1,15 @@
+{
+ "lesson": 33,
+ "questions": [
+  {"id": "n4-l33-q1", "type": "grammar", "grammar": ["n4-l33-g1"], "q": "あの 標識は「（　）」と いう 意味です。止まって ください。", "choices": ["止まる", "止まって", "止まろう", "止まれ"], "answer": 3, "why": "The imperative on signs: 止まる → 止まれ.", "shuffled": true},
+  {"id": "n4-l33-q2", "type": "grammar", "grammar": ["n4-l33-g1"], "q": "危ない！ここに 入る（　）！", "choices": ["な", "ろ", "よう", "れ"], "answer": 0, "why": "Don't!: V-dict + な.", "shuffled": true},
+  {"id": "n4-l33-q3", "type": "grammar", "grammar": ["n4-l33-g1"], "q": "サッカーの 試合で「がんば（　）！」と 応援しました。", "choices": ["れ", "れろ", "らろ", "りろ"], "answer": 0, "why": "Cheering: がんばる → がんばれ.", "shuffled": true},
+  {"id": "n4-l33-q4", "type": "grammar", "grammar": ["n4-l33-g2"], "q": "この 漢字は 何と（　）か。", "choices": ["あります", "言いましょう", "書きます", "読みます"], "answer": 3, "why": "Asking a reading: 何と 読みますか.", "shuffled": true},
+  {"id": "n4-l33-q5", "type": "grammar", "grammar": ["n4-l33-g2"], "q": "紙に 何と 書いて（　）か。", "choices": ["あれます", "ありす", "あります", "あるます"], "answer": 2, "why": "What does it say?: 何と 書いて ありますか.", "shuffled": true},
+  {"id": "n4-l33-q6", "type": "grammar", "grammar": ["n4-l33-g3"], "q": "「禁煙」は たばこを 吸っては いけない（　）意味です。", "choices": ["の", "が", "を", "と いう"], "answer": 3, "why": "X は Y と いう 意味です.", "shuffled": true},
+  {"id": "n4-l33-q7", "type": "grammar", "grammar": ["n4-l33-g3"], "q": "この マークは（　）意味ですか。", "choices": ["どれ", "どちら", "どういう", "どんなに"], "answer": 2, "why": "Asking a meaning: どういう 意味ですか.", "shuffled": true},
+  {"id": "n4-l33-q8", "type": "grammar", "grammar": ["n4-l33-g4"], "q": "すみませんが、明日は 休むと 先生に 伝えて（　）。", "choices": ["あげませんか", "いただきましたか", "いただけませんか", "おきましたか"], "answer": 2, "why": "Asking someone to pass on a message: ～と 伝えて いただけませんか.", "shuffled": true},
+  {"id": "n4-l33-q9", "type": "order", "grammar": ["n4-l33-g3"], "q": "「使用中」は ＿＿ ＿＿ ★ ＿＿です。", "pieces": ["意味", "と いう", "使って いる", "今"], "order": [3, 2, 1, 0], "star": 2, "why": "「使用中」は 今 使って いる と いう 意味 です。", "shuffled": true},
+  {"id": "n4-l33-q10", "type": "order", "grammar": ["n4-l33-g4"], "q": "山田さんに ＿＿ ＿＿ ★ ＿＿。", "pieces": ["3時からだと", "いただけませんか", "伝えて", "会議は"], "order": [3, 0, 2, 1], "star": 2, "why": "会議は 3時からだと 伝えて いただけませんか。", "shuffled": true}
+ ]
+}

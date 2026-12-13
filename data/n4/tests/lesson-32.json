@@ -1,0 +1,15 @@
+{
+ "lesson": 32,
+ "questions": [
+  {"id": "n4-l32-q1", "type": "grammar", "grammar": ["n4-l32-g1"], "q": "熱が ありますね。早く（　）ほうが いいですよ。", "choices": ["寝た", "寝れ", "寝ろ", "寝て"], "answer": 0, "why": "Advice to do something: V-た ほうが いい.", "shuffled": true},
+  {"id": "n4-l32-q2", "type": "grammar", "grammar": ["n4-l32-g1"], "q": "この 道は 夜 一人で 歩か（　）ほうが いいです。", "choices": ["なかった", "ず", "ない", "ないで"], "answer": 2, "why": "Advice not to: V-ない ほうが いい.", "shuffled": true},
+  {"id": "n4-l32-q3", "type": "grammar", "grammar": ["n4-l32-g2"], "q": "明日は たぶん 雨が 降る（　）。", "choices": ["つもりです", "ましょう", "でしょう", "ください"], "answer": 2, "why": "Probably: plain form + でしょう.", "shuffled": true},
+  {"id": "n4-l32-q4", "type": "grammar", "grammar": ["n4-l32-g2"], "q": "この 問題は 難しい（　）。", "choices": ["かでしょう", "だでしょう", "なでしょう", "でしょう"], "answer": 3, "why": "い-adjectives go straight before でしょう.", "shuffled": true},
+  {"id": "n4-l32-q5", "type": "grammar", "grammar": ["n4-l32-g3"], "q": "田中さんは 今日 来ない（　）。", "choices": ["ください", "かもしれません", "ましょう", "なさい"], "answer": 1, "why": "Possibility: かもしれません.", "shuffled": true},
+  {"id": "n4-l32-q6", "type": "grammar", "grammar": ["n4-l32-g3"], "q": "あの 人は 学生（　）しれません。", "choices": ["だかも", "なかも", "かも", "のかも"], "answer": 2, "why": "Nouns go straight before かもしれません (no だ).", "shuffled": true},
+  {"id": "n4-l32-q7", "type": "grammar", "grammar": ["n4-l32-g4"], "q": "毎日 練習して いますから、（　）上手に なるでしょう。", "choices": ["なかなか", "きっと", "あまり", "もしかしたら"], "answer": 1, "why": "Strong confidence with でしょう: きっと.", "shuffled": true},
+  {"id": "n4-l32-q8", "type": "grammar", "grammar": ["n4-l32-g4"], "q": "（　）道が 混んで いるかもしれません。", "choices": ["ぜひ", "きっと", "もしかしたら", "必ず"], "answer": 2, "why": "Possibility: もしかしたら ～かもしれません.", "shuffled": true},
+  {"id": "n4-l32-q9", "type": "order", "grammar": ["n4-l32-g1"], "q": "かぜの ときは ＿＿ ＿＿ ★ ＿＿ですよ。", "pieces": ["入らない", "お風呂に", "いい", "ほうが"], "order": [1, 0, 3, 2], "star": 2, "why": "お風呂に 入らない ほうが いい ですよ。", "shuffled": true},
+  {"id": "n4-l32-q10", "type": "order", "grammar": ["n4-l32-g3"], "q": "電話に 出ませんね。 ＿＿ ＿＿ ★ ＿＿。", "pieces": ["寝て いる", "かも", "もう", "しれません"], "order": [2, 0, 1, 3], "star": 2, "why": "もう 寝て いる かも しれません。", "shuffled": true}
+ ]
+}

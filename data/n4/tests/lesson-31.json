@@ -1,0 +1,15 @@
+{
+ "lesson": 31,
+ "questions": [
+  {"id": "n4-l31-q1", "type": "grammar", "grammar": ["n4-l31-g1"], "q": "疲れたね。ちょっと（　）。", "choices": ["休まろう", "休もう", "休めよう", "休むろう"], "answer": 1, "why": "Casual \"let's\": volitional 休む → 休もう.", "shuffled": true},
+  {"id": "n4-l31-q2", "type": "grammar", "grammar": ["n4-l31-g1"], "q": "荷物が 重そうだね。（　）か。", "choices": ["持てよう", "持たろう", "持ちよう", "持とう"], "answer": 3, "why": "Offering casually: 持つ → 持とう + か.", "shuffled": true},
+  {"id": "n4-l31-q3", "type": "grammar", "grammar": ["n4-l31-g2"], "q": "夏休みに 富士山に（　）と 思って います。", "choices": ["登れよう", "登らよう", "登りよう", "登ろう"], "answer": 3, "why": "Planning: volitional + と 思って います.", "shuffled": true},
+  {"id": "n4-l31-q4", "type": "grammar", "grammar": ["n4-l31-g2"], "q": "来年 日本の 大学に（　）と 思って います。", "choices": ["入りよう", "入ろう", "入るよう", "入らよう"], "answer": 1, "why": "入る (Group 1) → 入ろう.", "shuffled": true},
+  {"id": "n4-l31-q5", "type": "grammar", "grammar": ["n4-l31-g3"], "q": "もう お酒は 飲まない（　）です。", "choices": ["つもりの", "つもり", "なつもり", "のつもり"], "answer": 1, "why": "An intention not to do: V-ない つもりです.", "shuffled": true},
+  {"id": "n4-l31-q6", "type": "grammar", "grammar": ["n4-l31-g4"], "q": "飛行機は 3時に 着く（　）です。", "choices": ["ばかり", "予定", "つもり", "ため"], "answer": 1, "why": "A schedule (not a personal intention): 予定です.", "shuffled": true},
+  {"id": "n4-l31-q7", "type": "grammar", "grammar": ["n4-l31-g4"], "q": "来週は 大阪へ 出張（　）予定です。", "choices": ["な", "に", "を", "の"], "answer": 3, "why": "Noun + の + 予定です.", "shuffled": true},
+  {"id": "n4-l31-q8", "type": "grammar", "grammar": ["n4-l31-g5"], "q": "レポートは もう 出しましたか。…いいえ、まだ（　）。", "choices": ["出しませんでした", "出しました", "出しません", "出して いません"], "answer": 3, "why": "Not yet: まだ ～て いません.", "shuffled": true},
+  {"id": "n4-l31-q9", "type": "order", "grammar": ["n4-l31-g3"], "q": "大学を ＿＿ ＿＿ ★ ＿＿です。", "pieces": ["帰る", "卒業したら", "つもり", "国へ"], "order": [1, 3, 0, 2], "star": 2, "why": "卒業したら 国へ 帰る つもり です。", "shuffled": true},
+  {"id": "n4-l31-q10", "type": "order", "grammar": ["n4-l31-g2"], "q": "週末は ＿＿ ＿＿ ★ ＿＿ 思って います。", "pieces": ["と", "ゆっくり", "休もう", "家で"], "order": [3, 1, 2, 0], "star": 2, "why": "家で ゆっくり 休もう と 思って います。", "shuffled": true}
+ ]
+}

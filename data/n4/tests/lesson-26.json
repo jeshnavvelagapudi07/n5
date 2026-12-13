@@ -1,0 +1,15 @@
+{
+ "lesson": 26,
+ "questions": [
+  {"id": "n4-l26-q1", "type": "grammar", "grammar": ["n4-l26-g1"], "q": "どうして 遅れたんですか。…電車が 止まった（　）。", "choices": ["なんです", "ことです", "のでです", "んです"], "answer": 3, "why": "Explaining a reason in conversation: verb + んです (verbs don't take な).", "shuffled": true},
+  {"id": "n4-l26-q2", "type": "grammar", "grammar": ["n4-l26-g1"], "q": "顔色が 悪いですね。どう（　）か。", "choices": ["しません", "するんです", "しないんです", "したんです"], "answer": 3, "why": "Asking about something you notice: どうしたんですか (What's wrong?).", "shuffled": true},
+  {"id": "n4-l26-q3", "type": "grammar", "grammar": ["n4-l26-g1"], "q": "あした 休みます。母が 病気（　）。", "choices": ["だんです", "んです", "のです", "なんです"], "answer": 3, "why": "Nouns and な-adjectives take な before んです: 病気なんです.", "shuffled": true},
+  {"id": "n4-l26-q4", "type": "grammar", "grammar": ["n4-l26-g2"], "q": "パソコンが 動かないんですが、ちょっと 見て（　）。", "choices": ["くださいましたか", "もらいますか", "いただけませんか", "いただきますか"], "answer": 2, "why": "A polite request after explaining: ～て いただけませんか.", "shuffled": true},
+  {"id": "n4-l26-q5", "type": "grammar", "grammar": ["n4-l26-g2"], "q": "漢字の 読み方が（　）、教えて いただけませんか。", "choices": ["わからないんですが", "わかりませんでしたか", "わかったんですが", "わからないので ください"], "answer": 0, "why": "Explain first with ～んですが, then ask.", "shuffled": true},
+  {"id": "n4-l26-q6", "type": "grammar", "grammar": ["n4-l26-g3"], "q": "新しい 住所は どこに 書い（　）いいですか。", "choices": ["ば", "たら", "たり", "た"], "answer": 1, "why": "Asking what to do: question word + ～たら いいですか.", "shuffled": true},
+  {"id": "n4-l26-q7", "type": "grammar", "grammar": ["n4-l26-g3"], "q": "道が わからないんですが、だれに（　）いいですか。", "choices": ["聞くのは", "聞き", "聞くので", "聞いたら"], "answer": 3, "why": "だれに 聞いたら いいですか = Who should I ask?", "shuffled": true},
+  {"id": "n4-l26-q8", "type": "order", "grammar": ["n4-l26-g1"], "q": "すてきな 時計ですね。 ＿＿ ＿＿ ★ ＿＿。", "pieces": ["んです", "どこで", "買った", "か"], "order": [1, 2, 0, 3], "star": 2, "why": "どこで 買った んです か。 — Where did you buy it?", "shuffled": true},
+  {"id": "n4-l26-q9", "type": "order", "grammar": ["n4-l26-g2"], "q": "日本語で 手紙を 書いたんですが、 ＿＿ ＿＿ ★ ＿＿。", "pieces": ["見て", "ませんか", "ちょっと", "いただけ"], "order": [2, 0, 3, 1], "star": 2, "why": "ちょっと 見て いただけ ませんか。", "shuffled": true},
+  {"id": "n4-l26-q10", "type": "order", "grammar": ["n4-l26-g3"], "q": "燃えない ごみは ＿＿ ★ ＿＿ ＿＿。", "pieces": ["何曜日に", "出したら", "ですか", "いい"], "order": [0, 1, 3, 2], "star": 1, "why": "燃えない ごみは 何曜日に 出したら いい ですか。", "shuffled": true}
+ ]
+}

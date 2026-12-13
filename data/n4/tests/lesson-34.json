@@ -1,0 +1,14 @@
+{
+ "lesson": 34,
+ "questions": [
+  {"id": "n4-l34-q1", "type": "grammar", "grammar": ["n4-l34-g1"], "q": "わたしが やった（　）、やって ください。", "choices": ["うちに", "とおりに", "ながら", "までに"], "answer": 1, "why": "Exactly as I did: V-た とおりに.", "shuffled": true},
+  {"id": "n4-l34-q2", "type": "grammar", "grammar": ["n4-l34-g1"], "q": "地図（　）とおりに 行って ください。", "choices": ["を", "が", "の", "に"], "answer": 2, "why": "Noun + の + とおりに.", "shuffled": true},
+  {"id": "n4-l34-q3", "type": "grammar", "grammar": ["n4-l34-g2"], "q": "仕事が 終わった（　）、飲みに 行きませんか。", "choices": ["あとで", "とおりに", "ながら", "まえに"], "answer": 0, "why": "After: V-た あとで.", "shuffled": true},
+  {"id": "n4-l34-q4", "type": "grammar", "grammar": ["n4-l34-g2"], "q": "食事の（　）、この 薬を 飲んで ください。", "choices": ["ながら", "てから", "たら", "あとで"], "answer": 3, "why": "After a noun: N の あとで.", "shuffled": true},
+  {"id": "n4-l34-q5", "type": "grammar", "grammar": ["n4-l34-g3"], "q": "コーヒーに 砂糖を 入れ（　）飲みます。", "choices": ["なくて", "ないの", "なかった", "ないで"], "answer": 3, "why": "Without doing: V-ないで + main verb.", "shuffled": true},
+  {"id": "n4-l34-q6", "type": "grammar", "grammar": ["n4-l34-g3"], "q": "しょうゆを（　）食べて ください。", "choices": ["つけた", "つけ", "つけて", "つける"], "answer": 2, "why": "How you eat it: V-て + main verb.", "shuffled": true},
+  {"id": "n4-l34-q7", "type": "grammar", "grammar": ["n4-l34-g4"], "q": "日曜日は どこへも 行か（　）、家で 本を 読みました。", "choices": ["ないで", "ないの", "ない", "なかった"], "answer": 0, "why": "Instead of doing: V-ないで.", "shuffled": true},
+  {"id": "n4-l34-q8", "type": "order", "grammar": ["n4-l34-g1"], "q": "説明書に ＿＿ ＿＿ ★ ＿＿ ください。", "pieces": ["ある", "書いて", "とおりに", "組み立てて"], "order": [1, 0, 2, 3], "star": 2, "why": "説明書に 書いて ある とおりに 組み立てて ください。", "shuffled": true},
+  {"id": "n4-l34-q9", "type": "order", "grammar": ["n4-l34-g3"], "q": "傘を ＿＿ ＿＿ ＿＿ ★ ぬれました。", "pieces": ["出かけて", "雨に", "ないで", "持た"], "order": [3, 2, 0, 1], "star": 3, "why": "傘を 持た ないで 出かけて 雨に ぬれました。", "shuffled": true}
+ ]
+}

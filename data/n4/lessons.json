@@ -40,7 +40,8 @@
    "荷"
   ],
   "files": [
-   "grammar"
+   "grammar",
+   "tests"
   ],
   "checkpointAfter": false
  },
@@ -97,7 +98,8 @@
    "具"
   ],
   "files": [
-   "grammar"
+   "grammar",
+   "tests"
   ],
   "checkpointAfter": false
  },
@@ -148,7 +150,8 @@
    "説"
   ],
   "files": [
-   "grammar"
+   "grammar",
+   "tests"
   ],
   "checkpointAfter": false
  },
@@ -199,7 +202,8 @@
    "覚"
   ],
   "files": [
-   "grammar"
+   "grammar",
+   "tests"
   ],
   "checkpointAfter": false
  },
@@ -250,7 +254,8 @@
    "関"
   ],
   "files": [
-   "grammar"
+   "grammar",
+   "tests"
   ],
   "checkpointAfter": false
  },
@@ -307,7 +312,8 @@
    "婚"
   ],
   "files": [
-   "grammar"
+   "grammar",
+   "tests"
   ],
   "checkpointAfter": false
  },
@@ -358,7 +364,8 @@
    "失"
   ],
   "files": [
-   "grammar"
+   "grammar",
+   "tests"
   ],
   "checkpointAfter": false
  },
@@ -409,7 +416,8 @@
    "席"
   ],
   "files": [
-   "grammar"
+   "grammar",
+   "tests"
   ],
   "checkpointAfter": false
  },
@@ -460,7 +468,8 @@
    "忘"
   ],
   "files": [
-   "grammar"
+   "grammar",
+   "tests"
   ],
   "checkpointAfter": false
  },
@@ -511,7 +520,8 @@
    "昔"
   ],
   "files": [
-   "grammar"
+   "grammar",
+   "tests"
   ],
   "checkpointAfter": false
  },

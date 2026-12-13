@@ -1,0 +1,14 @@
+{
+ "lesson": 35,
+ "questions": [
+  {"id": "n4-l35-q1", "type": "grammar", "grammar": ["n4-l35-g1"], "q": "この ボタンを（　）、ドアが 開きます。", "choices": ["押すば", "押せば", "押さば", "押しば"], "answer": 1, "why": "The ば form of 押す: 押せば.", "shuffled": true},
+  {"id": "n4-l35-q2", "type": "grammar", "grammar": ["n4-l35-g1"], "q": "天気が（　）、ここから 富士山が 見えます。", "choices": ["よいば", "いければ", "よくば", "よければ"], "answer": 3, "why": "い-adjectives: い → ければ (いい → よければ).", "shuffled": true},
+  {"id": "n4-l35-q3", "type": "grammar", "grammar": ["n4-l35-g1"], "q": "急が（　）、電車に 間に合いませんよ。", "choices": ["なくば", "ないば", "ねば ならない", "なければ"], "answer": 3, "why": "Negative conditional: V-なければ.", "shuffled": true},
+  {"id": "n4-l35-q4", "type": "grammar", "grammar": ["n4-l35-g2"], "q": "温泉に 行きたいんですが。…温泉（　）、箱根が いいですよ。", "choices": ["なら", "ので", "から", "ても"], "answer": 0, "why": "Picking up the other person's topic: N なら.", "shuffled": true},
+  {"id": "n4-l35-q5", "type": "grammar", "grammar": ["n4-l35-g3"], "q": "チケットは どこで 買え（　）いいですか。", "choices": ["て", "ろ", "と", "ば"], "answer": 3, "why": "Asking for advice: question word + ～ば いいですか (買えば).", "shuffled": true},
+  {"id": "n4-l35-q6", "type": "grammar", "grammar": ["n4-l35-g4"], "q": "練習すれば（　）ほど、上手に なります。", "choices": ["すれ", "した", "する", "して"], "answer": 2, "why": "～ば ～ほど: repeat the dictionary form before ほど.", "shuffled": true},
+  {"id": "n4-l35-q7", "type": "grammar", "grammar": ["n4-l35-g4"], "q": "パソコンは 軽ければ（　）ほど いいです。", "choices": ["軽", "軽くて", "軽く", "軽い"], "answer": 3, "why": "い-adjectives: ～ければ ～い ほど.", "shuffled": true},
+  {"id": "n4-l35-q8", "type": "order", "grammar": ["n4-l35-g1"], "q": "時間が ★ ＿＿ ＿＿ ＿＿ 行きませんか。", "pieces": ["いっしょに", "映画を", "あれば", "見に"], "order": [2, 0, 1, 3], "star": 0, "why": "時間が あれば いっしょに 映画を 見に 行きませんか。", "shuffled": true},
+  {"id": "n4-l35-q9", "type": "order", "grammar": ["n4-l35-g4"], "q": "日本語は ＿＿ ＿＿ ★ ＿＿ おもしろく なります。", "pieces": ["すれば", "勉強", "する", "ほど"], "order": [1, 0, 2, 3], "star": 2, "why": "日本語は 勉強 すれば する ほど おもしろく なります。", "shuffled": true}
+ ]
+}

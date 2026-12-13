@@ -1,0 +1,14 @@
+{
+ "lesson": 29,
+ "questions": [
+  {"id": "n4-l29-q1", "type": "grammar", "grammar": ["n4-l29-g1"], "q": "あ、窓が 開い（　）よ。閉めましょうか。", "choices": ["て います", "て みます", "て おきます", "て あります"], "answer": 0, "why": "A state after a change (intransitive verb): 開いて います.", "shuffled": true},
+  {"id": "n4-l29-q2", "type": "grammar", "grammar": ["n4-l29-g1"], "q": "この 自転車は 壊れ（　）から、使わないで ください。", "choices": ["て みます", "て おきます", "て います", "て あります"], "answer": 2, "why": "The state of being broken: 壊れて います.", "shuffled": true},
+  {"id": "n4-l29-q3", "type": "grammar", "grammar": ["n4-l29-g1"], "q": "電気が（　）いますね。だれか いるんでしょうか。", "choices": ["つかせて", "つけさせて", "つけて", "ついて"], "answer": 3, "why": "Intransitive つく + ています: the light is on.", "shuffled": true},
+  {"id": "n4-l29-q4", "type": "grammar", "grammar": ["n4-l29-g2"], "q": "大切な 書類を 電車に 忘れて（　）。", "choices": ["みました", "しまいました", "おきました", "あげました"], "answer": 1, "why": "Regret: ～て しまいました.", "shuffled": true},
+  {"id": "n4-l29-q5", "type": "grammar", "grammar": ["n4-l29-g2"], "q": "友達の カメラを 落として、壊して（　）。", "choices": ["もらいます", "しまいました", "くれます", "あげます"], "answer": 1, "why": "Breaking something by accident: ～て しまいました.", "shuffled": true},
+  {"id": "n4-l29-q6", "type": "grammar", "grammar": ["n4-l29-g3"], "q": "この 仕事は 今日中に やって（　）。", "choices": ["しまいます", "くれます", "もらいます", "なります"], "answer": 0, "why": "Getting something completely done: ～て しまいます.", "shuffled": true},
+  {"id": "n4-l29-q7", "type": "grammar", "grammar": ["n4-l29-g4"], "q": "すみません、タクシー（　）かばんを 忘れたんですが…。", "choices": ["を", "が", "から", "に"], "answer": 3, "why": "Where you left something: place に 忘れました.", "shuffled": true},
+  {"id": "n4-l29-q8", "type": "order", "grammar": ["n4-l29-g2"], "q": "昨日 買った ＿＿ ＿＿ ★ ＿＿。", "pieces": ["しまい", "ました", "なくして", "傘を"], "order": [3, 2, 0, 1], "star": 2, "why": "昨日 買った 傘を なくして しまい ました。", "shuffled": true},
+  {"id": "n4-l29-q9", "type": "order", "grammar": ["n4-l29-g1"], "q": "会議室の ＿＿ ＿＿ ★ ＿＿から、入れません。", "pieces": ["かかって", "います", "ドアに", "かぎが"], "order": [2, 3, 0, 1], "star": 2, "why": "会議室の ドアに かぎが かかって います から…", "shuffled": true}
+ ]
+}
