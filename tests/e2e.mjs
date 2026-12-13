@@ -423,6 +423,44 @@ await t("quiz results: the study link back to the same lesson page shows the wor
   await p.close();
 });
 
+/** Answers one practice quiz whose end screen is custom: the first `right` questions correctly, the rest wrong. */
+async function answerStage(p, right) {
+  for (let n = 1; ; n++) {
+    await p.locator(".q-card .choice").first().waitFor();
+    if (n <= right) await p.locator(".q-card .choice[data-correct]").click();
+    else await p.locator(".q-card .choice:not([data-correct])").first().click();
+    const next = p.locator(".quiz-nav .next, .quiz-nav button:has-text('Next →')").first();
+    const label = await next.innerText();
+    await next.click();
+    if (/See results/.test(label)) break;
+  }
+}
+
+await t("mistake notebook: wrong answers are collected; two right answers clear them", async () => {
+  const p = await newPage();
+  await go(p, "#/lesson/1/vocab/1");
+  await p.click("text=Take the quiz");
+  await answerAll(p, false);
+  const n = await p.evaluate(() => Object.keys(JSON.parse(localStorage.getItem("n5-progress")).mistakes || {}).length);
+  assert.ok(n >= 3, `misses kept: ${n}`);
+  await go(p, "#/reviews");
+  await p.click("a.notebook-cta");
+  await p.locator(".mistake-list .card.mistake").first().waitFor();
+  assert.equal(await p.locator(".mistake-list .card.mistake").count(), n);
+  assert.match(await p.locator(".mistake-list .card.mistake").first().innerText(), /Answer:/);
+  for (const round of [1, 2]) {
+    await p.click("button:has-text('Practise')");
+    await answerStage(p, 99);
+    await p.locator(".results h2").waitFor();
+    if (round === 1) { assert.match(await p.locator(".results").innerText(), new RegExp(`${n} still in the notebook`)); await p.click("button:has-text('Practise again')"); }
+  }
+  assert.match(await p.locator(".results").innerText(), /notebook is empty/);
+  await go(p, "#/");
+  await go(p, "#/mistakes");
+  await p.locator("main:has-text('No mistakes to practise')").waitFor();
+  await p.close();
+});
+
 await t("settings: script choice, export and import round-trip, reset", async () => {
   const p = await newPage({ acceptDownloads: true });
   await go(p, "#/lesson/1/vocab/1");
@@ -1001,19 +1039,6 @@ function fakeFirebase({ autoVerify = true } = {}) {
       return p;
     },
   };
-}
-
-/** Answers one practice quiz whose end screen is custom: the first `right` questions correctly, the rest wrong. */
-async function answerStage(p, right) {
-  for (let n = 1; ; n++) {
-    await p.locator(".q-card .choice").first().waitFor();
-    if (n <= right) await p.locator(".q-card .choice[data-correct]").click();
-    else await p.locator(".q-card .choice:not([data-correct])").first().click();
-    const next = p.locator(".quiz-nav .next, .quiz-nav button:has-text('Next →')").first();
-    const label = await next.innerText();
-    await next.click();
-    if (/See results/.test(label)) break;
-  }
 }
 
 await t("placement test: stages of 5 lessons, stops at the first stage not passed, sets the starting lesson", async () => {

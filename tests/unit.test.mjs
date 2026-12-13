@@ -383,3 +383,27 @@ test("handwriting: a stroke matches in place, shape and direction; dots are forg
   assert.equal(matchStroke([[55, 28], [51, 21]], dot).ok, true, "a dot can go either way");
   assert.equal(matchStroke([[51, 22]], dot).ok, true, "a tap is a dot");
 });
+
+test("mistake notebook: misses are kept, two right answers clear them, merges keep the latest", async () => {
+  const store = await import("../app/js/store.js");
+  store.reset?.();
+  const q = { id: "t-1", label: "Pick", prompt: "これは（　）です。", choices: ["ほん", "が", "を", "に"], answer: 0, section: "grammar", type: "grammar", ref: { lesson: 2, grammar: "g1" } };
+  store.noteAnswer(q, true);
+  assert.equal(store.mistakes().length, 0, "a right answer to a question never missed adds nothing");
+  store.noteAnswer(q, false);
+  store.noteAnswer({ ...q, input: { check: () => true } , id: "typed" }, false);
+  store.noteAnswer({ ...q, id: "l", listening: {} }, false);
+  assert.deepEqual(store.mistakes().map((m) => m.id), ["t-1"], "typed and listening questions aren't kept");
+  assert.equal(store.mistakes()[0].q.ref.lesson, 2);
+  store.noteAnswer(q, true);
+  assert.equal(store.mistakes().length, 1);
+  store.noteAnswer(q, true);
+  assert.equal(store.mistakes().length, 0, "cleared after two right answers");
+  const a = { v: 1, settings: {}, lessons: {}, srs: {}, tests: {}, streak: {}, activity: {}, mistakes: { x: { q, wrong: 1, right: 0, last: 100 } } };
+  const b = { ...a, mistakes: {}, cleared: { x: 200 } };
+  assert.deepEqual(Object.keys(store.merge(a, b).mistakes), [], "cleared on another device after the miss");
+  const c = { ...a, mistakes: { x: { q, wrong: 2, right: 0, last: 300 } } };
+  assert.deepEqual(Object.keys(store.merge(c, b).mistakes), ["x"], "missed again after it was cleared");
+  for (let i = 0; i < store.MAX_MISTAKES + 5; i++) store.noteAnswer({ ...q, id: `n${i}` }, false);
+  assert.equal(store.mistakes().length, store.MAX_MISTAKES);
+});

@@ -1,5 +1,5 @@
 // Learner progress, saved in localStorage. One versioned JSON object.
-import { today } from "./util.js";
+import { today, hash } from "./util.js";
 import * as SRS from "./srs.js";
 
 const GUEST_KEY = "n5-progress";
@@ -20,7 +20,7 @@ export const DEFAULT_SETTINGS = {
 };
 
 function fresh() {
-  return { v: VERSION, created: Date.now(), settings: { ...DEFAULT_SETTINGS }, lessons: {}, srs: {}, tests: {}, drills: {}, talks: {}, streak: { last: null, count: 0 }, activity: {}, plan: null };
+  return { v: VERSION, created: Date.now(), settings: { ...DEFAULT_SETTINGS }, lessons: {}, srs: {}, tests: {}, drills: {}, talks: {}, streak: { last: null, count: 0 }, activity: {}, plan: null, mistakes: {} };
 }
 
 function migrate(d) {
@@ -120,6 +120,10 @@ export function merge(a, b, newerHint) {
     : { last: a.streak.last, count: Math.max(a.streak.count, b.streak.count) };
   for (const [d, n] of [...Object.entries(a.activity), ...Object.entries(b.activity)]) out.activity[d] = Math.max(out.activity[d] || 0, n);
   out.plan = (a.plan?.made || 0) >= (b.plan?.made || 0) ? a.plan || null : b.plan || null;
+  for (const [k, v] of [...Object.entries(a.mistakes || {}), ...Object.entries(b.mistakes || {})]) if (!out.mistakes[k] || v.last > out.mistakes[k].last) out.mistakes[k] = v;
+  // an entry cleared on one device (answered right twice) stays cleared only if it wasn't missed again since
+  for (const src of [a, b]) for (const [k, t] of Object.entries(src.cleared || {})) if (out.mistakes[k] && out.mistakes[k].last <= t) delete out.mistakes[k];
+  out.cleared = { ...(a.cleared || {}), ...(b.cleared || {}) };
   return out;
 }
 export const settings = () => state.settings;
@@ -206,6 +210,54 @@ export function recordTalk(key, stars) {
   save(true);
 }
 export const talkStars = (key) => state.talks?.[key] ?? 0;
+
+/* ---- mistake notebook ---- */
+
+export const MAX_MISTAKES = 150;
+const RIGHT_TO_CLEAR = 2;
+/** The parts of a question the notebook keeps (enough to ask it again). Typed and audio/passage questions aren't kept. */
+function snapshot(q) {
+  const keep = ["label", "prompt", "sub", "choices", "answer", "why", "type", "section", "speak", "full", "lang"];
+  const out = {};
+  for (const k of keep) if (q[k] != null) out[k] = q[k];
+  if (q.ref) out.ref = { lesson: q.ref.lesson ?? null, grammar: q.ref.grammar ?? null };
+  // mock exam questions ask about an underlined word in a sentence: keep the sentence, word marked 【 】
+  if (q.sentence && q.sentence !== q.prompt) {
+    out.prompt = q.underline && q.sentence.includes(q.underline) ? q.sentence.replace(q.underline, `【${q.underline}】`) : q.sentence;
+    if (q.underline && q.label == null) out.label = "About the word in 【 】:";
+  }
+  return out;
+}
+const noteId = (q) => q.id || `h:${hash(`${q.prompt}|${(q.choices || []).join("|")}`).toString(36)}`;
+const keepable = (q) => q && Array.isArray(q.choices) && q.choices.length > 1 && typeof q.prompt === "string" && !q.input && !q.listening && !q.listenOnly && !q.passage && !q.audio;
+
+/** Every answered question passes through here: misses go into the notebook; two right answers take one out. */
+export function noteAnswer(q, right) {
+  if (!keepable(q)) return;
+  const id = noteId(q);
+  const m = (state.mistakes ||= {});
+  if (right) {
+    if (!m[id]) return;
+    if (++m[id].right >= RIGHT_TO_CLEAR) { delete m[id]; (state.cleared ||= {})[id] = Date.now(); trimCleared(); }
+  } else {
+    m[id] = { q: snapshot(q), wrong: (m[id]?.wrong || 0) + 1, right: 0, last: Date.now() };
+    const ids = Object.keys(m);
+    if (ids.length > MAX_MISTAKES) for (const k of ids.sort((x, y) => m[x].last - m[y].last).slice(0, ids.length - MAX_MISTAKES)) delete m[k];
+  }
+  save();
+}
+function trimCleared() {
+  const c = state.cleared, ids = Object.keys(c);
+  if (ids.length > 300) for (const k of ids.sort((x, y) => c[x] - c[y]).slice(0, ids.length - 300)) delete c[k];
+}
+/** Notebook entries, most recent first: [{ id, q, wrong, right, last }]. */
+export const mistakes = () => Object.entries(state.mistakes || {}).map(([id, v]) => ({ id, ...v })).sort((a, b) => b.last - a.last);
+export function dropMistake(id) {
+  if (!state.mistakes?.[id]) return;
+  delete state.mistakes[id];
+  (state.cleared ||= {})[id] = Date.now();
+  save();
+}
 
 /* ---- spaced repetition ---- */
 

@@ -584,6 +584,7 @@ export function exam({ n, drill: dr = null }, lv = "n5") {
     setGuard(null);
     unsave();
     document.body.classList.remove("in-exam");
+    for (const s of sections) for (const m of s.mondai) m.qs.forEach((q, i) => { const a = answers[`${s.key}-${m.no}-${i}`]; if (a != null) store.noteAnswer(q, a === q.answer); });
     if (dr || practice) return drillDone();
     const sc = scoreExam(sections, answers, lv);
     store.recordTest(key, { score: sc.total, passed: sc.passed, lang: sc.lang, listen: sc.listen, minutes: Math.round((Date.now() - startedAt) / 60000) });

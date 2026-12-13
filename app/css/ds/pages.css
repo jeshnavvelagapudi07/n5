@@ -686,3 +686,11 @@ a.level-card:hover .lc-rail { animation: rail-run 900ms var(--ease-out); }
 .write-list li { display: grid; justify-items: center; min-width: 64px; padding: var(--s-2); border-radius: var(--r-sm); border: 1px solid var(--line); }
 .write-list li.ok { border-color: var(--st-passed); }
 .write-list li.bad { border-color: var(--danger); }
+
+/* ---------- mistake notebook ---------- */
+.notebook-cta { margin-top: var(--s-5); }
+.mistake-list { list-style: none; padding: 0; margin: var(--s-4) 0 0; display: grid; gap: var(--s-3); }
+.card.mistake { padding: var(--s-4) var(--s-5); }
+.card.mistake p { margin: 0 0 var(--s-2); }
+.m-prompt { font-size: var(--fs-lg); font-weight: 650; }
+.card.mistake .row { margin: var(--s-2) 0 0; align-items: center; justify-content: space-between; flex-wrap: wrap; }

@@ -11,6 +11,7 @@ import * as audio from "./audio.js";
 import { T } from "./kana.js";
 import { setGuard } from "./router.js";
 import { explainButton } from "./aiui.js";
+import * as store from "./store.js";
 
 const EN_TYPES = new Set(["meaning", "kanji-meaning", "kana-read"]);
 
@@ -29,7 +30,7 @@ export function studyLink(ref) {
 
 /**
  * opts: { title, questions, mode, timeLimit?, passMark?, onAnswer?(q, ok), onDone?(result) → element|void,
- *         onRetry?, backHref, backText, intro? }
+ *         onRetry?, backHref, backText, intro?, notebook? (false: answers don't go into the mistake notebook) }
  */
 export function runQuiz(root, opts) {
   const qs = opts.questions;
@@ -73,6 +74,7 @@ export function runQuiz(root, opts) {
     if (!exam) {
       locked[i] = true;
       opts.onAnswer?.(qs[i], isRight(qs[i], n));
+      if (opts.notebook !== false) store.noteAnswer(qs[i], isRight(qs[i], n));
     }
     render(true);
     if (!exam) react(isRight(qs[i], n));
@@ -98,7 +100,7 @@ export function runQuiz(root, opts) {
     }
     finished = true;
     cleanup();
-    if (exam) qs.forEach((q, k) => opts.onAnswer?.(q, isRight(q, picked[k])));
+    if (exam) qs.forEach((q, k) => { opts.onAnswer?.(q, isRight(q, picked[k])); if (opts.notebook !== false && picked[k] !== null) store.noteAnswer(q, isRight(q, picked[k])); });
     const result = summarize(qs, picked, opts.passMark);
     result.timeUp = timeUp;
     const custom = opts.onDone?.(result);

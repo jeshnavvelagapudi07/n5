@@ -30,6 +30,7 @@ const G = lazy(() => import("./views/styleguide.js"));
 const AD = lazy(() => import("./views/admin.js"));
 const PL = lazy(() => import("./views/placement.js"));
 const W = lazy(() => import("./views/write.js"));
+const MN = lazy(() => import("./views/mistakes.js"));
 const checkpoint = X.checkpoint, search = S.search, progress = P.progress, styleguide = G.styleguide;
 
 store.load();
@@ -72,6 +73,7 @@ route("/admin", AD.admin);
 route("/placement", PL.placement);
 route("/lesson/:n/write", W.lessonWrite);
 route("/kana/:s/:u/write", W.kanaWrite);
+route("/mistakes", MN.mistakes);
 route("/chat", C.chatList);
 route("/chat/:id", C.chat);
 route("/search", search);

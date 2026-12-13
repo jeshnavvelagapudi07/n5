@@ -22,14 +22,20 @@ export async function reviews() {
         text: has ? (nd ? `All caught up. Next review in ${fmtDuration(nd - Date.now())}.` : "Everything you've learned is mastered.") : "Words, grammar and kanji join your reviews when you pass their quiz in a lesson.",
         action: btnLink(has ? "#/progress" : "#/", has ? "See your progress →" : "Back home", has ? "" : "primary") }),
       Object.keys(byStage).length ? h("ul", { class: "legend stages", "aria-label": "Items by stage" }, Object.entries(byStage).map(([k, v]) => h("li", {}, `${k}: ${v}`))) : null);
-    return page("Reviews", crumbs(["#/", "Home"], "Reviews"), root);
+    return page("Reviews", crumbs(["#/", "Home"], "Reviews"), root, notebookLink());
   }
   add(root,
     h("div", { class: "card review-hero" },
       h("p", { class: "big-count" }, String(due.length), h("span", {}, `item${due.length > 1 ? "s" : ""} due`)),
       h("p", { class: "sub" }, `A session has up to ${store.settings().batch} items. A right answer moves an item to a longer wait (4 hours → 4 months); a wrong one brings it back sooner.`),
       btn("Start reviews →", () => session(root), "primary lg")));
-  return page("Reviews", crumbs(["#/", "Home"], "Reviews"), root);
+  return page("Reviews", crumbs(["#/", "Home"], "Reviews"), root, notebookLink());
+}
+
+/** The mistake notebook, when it has something in it. */
+function notebookLink() {
+  const n = store.mistakes().length;
+  return n ? h("a", { class: "card placement-cta notebook-cta", href: "#/mistakes" }, h("span", {}, h("strong", {}, "Mistake notebook: "), `${n} question${n > 1 ? "s" : ""} you got wrong in lessons, tests and mock exams.`), h("span", { class: "arr", "aria-hidden": "true" }, "→")) : null;
 }
 
 async function session(root) {
@@ -75,7 +81,7 @@ async function session(root) {
   }
   if (!qs.length) { root.replaceChildren(h("p", {}, "Nothing to review.")); return; }
   runQuiz(root, {
-    title: "Reviews", questions: shuffle(qs, r), mode: "practice", passMark: 0,
+    title: "Reviews", questions: shuffle(qs, r), mode: "practice", passMark: 0, notebook: false, // reviews have their own schedule
     onAnswer: (q, ok) => store.review(q.srsKey, ok),
     onDone: (res) => {
       const left = store.dueKeys().length;

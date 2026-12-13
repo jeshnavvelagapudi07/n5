@@ -47,7 +47,7 @@ export function placement() {
     runQuiz(root, {
       title: `Placement · stage ${i + 1} of ${STAGES.length} (lessons ${a}–${b})`,
       questions: questions.map((q) => ({ ...q, choices: [...q.choices, "I don't know"] })),
-      mode: "practice", passMark: 0,
+      mode: "practice", passMark: 0, notebook: false, // a placement guess isn't a mistake to practise
       onDone: (res) => {
         if (res.ok >= PASS) {
           known = b;
