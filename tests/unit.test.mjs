@@ -247,3 +247,15 @@ test("pictures: every illustration the listening pictures use is in app/pics", (
   const missing = names.filter((n) => { try { readFileSync(new URL(`../app/pics/${n}.svg`, import.meta.url)); return false; } catch { return true; } });
   assert.deepEqual(missing, []);
 });
+
+test("app code never builds HTML from strings (no XSS sinks: register SEC-01)", async () => {
+  const { readdir, readFile } = await import("node:fs/promises");
+  const dir = new URL("../app/js/", import.meta.url);
+  const files = [];
+  for (const sub of ["", "views/"]) for (const f of await readdir(new URL(sub, dir))) if (f.endsWith(".js")) files.push(sub + f);
+  const sink = /\.(innerHTML|outerHTML)\s*[+]?=|insertAdjacentHTML\s*\(|document\.write(ln)?\s*\(|\beval\s*\(|new\s+Function\s*\(|setTimeout\s*\(\s*["'`]|setInterval\s*\(\s*["'`]/;
+  const hits = [];
+  for (const f of files) (await readFile(new URL(f, dir), "utf8")).split("\n").forEach((line, i) => { if (sink.test(line)) hits.push(`app/js/${f}:${i + 1}: ${line.trim()}`); });
+  assert.deepEqual(hits, [], "use h()/textContent instead");
+  assert.ok(files.length > 30, "scanned the app modules");
+});

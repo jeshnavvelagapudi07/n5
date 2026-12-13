@@ -279,7 +279,7 @@ Computed by `tools/audit_checklist.py` from register.json (the table in [CHECKLI
 | Mobile & stores | 0.50 | — |
 | Monetization | n/a (none exists) | — |
 
-Scores at the baseline commit, before Batch 1.
+Scores at the baseline commit, before Batch 1. After Batch 1: application security 0.38, authentication & sessions 0.43, code maintainability & testing 0.42, exams & learning UX 0.50 (current values are always in CHECKLIST.md).
 
 ---
 
@@ -341,3 +341,15 @@ Batches are small, each with tests and a rollback (`git revert` of the batch com
 | **Owner / legal** | IP-01, IP-02, IP-03, PRV-01…03, PRV-06, AUTH-02, AUTH-03, AUTH-13, SEC-05, SEC-06, DB-02, OPS-03, INF-01 | Console settings, licences, legal review, billing decision | Owner, lawyer |
 
 Dependencies: Batch 2 before raising the beta size; Batch 4's throttle assumes Batch 2's lower write rate; SEC-06 (App Check) needs a reCAPTCHA site key from the owner; DB-02 and any capacity above ~1,650 DAU need the Blaze decision.
+
+---
+
+## 11. Batch log
+
+### Batch 1 — shared-device clean-up, honest score reports, guards (2026-12-13)
+
+- **Objective:** fix the verified High finding AUTH-08 and quick, safe items EX-02, SEC-01, SEC-13, FE-03.
+- **Changes:** `app/js/views/account.js` `forgetPerson()` (called on logout, account deletion and a server-ended session in `app/js/main.js`) clears the learner's own Gemini key, cached AI answers and Talk transcripts (`app/js/ai.js` `forget()`, `app/js/tutor.js` `forgetTalks()`); settings text says the key is kept "until you log out". Mock score reports carry a practice-estimate disclaimer (`app/js/views/jlpt.js`). Removed the unused old mock code from `app/js/views/exam.js` and two stray PNGs. Added `SECURITY.md`.
+- **Tests added:** e2e "accounts: logging out or deleting the account leaves nothing personal…" (fails on the old code with "own Gemini key removed on logout", passes now; also asserts the password is never stored in the browser); unit test that fails on any HTML/eval sink in `app/js`; disclaimer assertions in both mock tests; the fake Firebase now handles `accounts:delete`.
+- **Remaining risk:** a learner who relied on their saved Gemini key must paste it again after logging in. GitHub private vulnerability reporting must be switched on by the owner.
+- **Rollback:** `git revert` the Batch 1 commit; no data format changed.

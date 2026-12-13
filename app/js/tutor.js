@@ -69,6 +69,11 @@ If the learner writes HELP, or asks something in English, keep the Japanese repl
 ${goals?.length ? `The learner's mission has these goals. Steer the conversation so they can reach them, one at a time:\n${goals.map((g, i) => `${i + 1}. ${g}`).join("\n")}\nIn goals_done list every goal number the learner has already achieved in the conversation. Be strict: a goal counts only when the learner's OWN messages clearly did it (e.g. for an introduction: they actually said their name and at least one more detail). Your own words, HELP or a one-word answer don't count.` : "There are no mission goals: goals_done is always empty."}`;
 }
 
+/** On logout: drop every Talk conversation kept in this tab. */
+export function forgetTalks() {
+  try { Object.keys(sessionStorage).filter((k) => k.startsWith("n5-talk-") || k.startsWith("n5-chat-")).forEach((k) => sessionStorage.removeItem(k)); } catch {}
+}
+
 const tidy = (s) => String(s || "").replace(/[ 　]+/g, " ").replace(/ ?([、。！？!?」』）]) ?/g, "$1").replace(/([「『（]) /g, "$1").trim();
 export { tidy };
 

@@ -4,6 +4,15 @@ import * as sync from "../sync.js";
 import * as cloud from "../cloud.js";
 import * as store from "../store.js";
 import { go } from "../router.js";
+import * as ai from "../ai.js";
+import { forgetTalks } from "../tutor.js";
+
+/** Everything personal this browser holds besides progress: the next person here must not see or use it. */
+export function forgetPerson() {
+  ai.forget();
+  forgetTalks();
+  try { sessionStorage.removeItem("n5-after-login"); } catch {}
+}
 
 function field(label, attrs) {
   const id = `f-${attrs.name}`;
@@ -88,6 +97,7 @@ export async function logout() {
     return false;
   }
   auth.logOut();
+  forgetPerson();
   store.load(null);
   go("/login");
   return true;
@@ -120,6 +130,7 @@ export function account() {
         await cloud.remove(u.uid);
         await auth.deleteAccount();
         store.dropLocal(u.uid);
+        forgetPerson();
         store.load(null);
         toast("Account deleted.");
         go("/signup");

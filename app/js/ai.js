@@ -39,6 +39,9 @@ const today = () => new Date().toISOString().slice(0, 10);
 
 export const ownKey = () => ls.get(KEY, "") || "";
 export function setOwnKey(k) { ls.set(KEY, String(k || "").trim() || null); ls.set(OFF, null); }
+/** On logout: remove this person's own Gemini key and cached answers, so the next person in this browser can't use them.
+ * The daily count stays: it limits the browser, not the person. */
+export function forget() { ls.set(KEY, null); ls.set(CACHE, null); }
 export function usedToday() { const u = ls.get(USE); return u?.day === today() ? u.n : 0; }
 function count() { ls.set(USE, { day: today(), n: usedToday() + 1 }); }
 

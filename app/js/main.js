@@ -181,7 +181,7 @@ sync.onStatus((st) => {
   dot.title = { saved: "All progress saved", saving: "Saving…", offline: "Offline — will save later", error: "Problem saving — see Account", idle: "" }[st];
   dot.setAttribute("aria-label", dot.title);
 });
-auth.onAuth((u) => { if (!u && accountsEnabled()) { sync.end({ keepLocal: true }).finally(() => { store.load(null); updateShell(); go("/login"); }); } });
+auth.onAuth((u) => { if (!u && accountsEnabled()) { sync.end({ keepLocal: true }).finally(() => { A.forgetPerson(); store.load(null); updateShell(); go("/login"); }); } });
 
 // "/" jumps to search from anywhere (unless typing).
 document.addEventListener("keydown", (e) => {

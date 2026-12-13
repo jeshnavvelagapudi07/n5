@@ -2,7 +2,7 @@
 
 Generated from [register.json](register.json) by `tools/audit_checklist.py`; edit the register, not this file. Baseline commit `fdc9618`, audited 2026-12-13. Full report: [README.md](README.md).
 
-Statuses: PASS 10, FAIL 26, PARTIAL 20, NOT VERIFIED 8, NOT APPLICABLE 5, BLOCKED 3 — 72 checkpoints.
+Statuses: PASS 13, FAIL 23, PARTIAL 20, NOT VERIFIED 8, NOT APPLICABLE 5, BLOCKED 3 — 72 checkpoints.
 
 ## Launch blockers (15 open)
 
@@ -30,13 +30,13 @@ Weighted share of applicable checkpoints that are proven: PASS = 1, PARTIAL = 0.
 
 | Area | Score | Applicable checkpoints | Open launch blockers |
 |---|---|---|---|
-| Application security | 0.34 | 12 | — |
-| Authentication & sessions | 0.33 | 12 | AUTH-13 |
+| Application security | 0.38 | 12 | — |
+| Authentication & sessions | 0.43 | 12 | AUTH-13 |
 | Authorization | 0.25 | 2 | AZ-01, AZ-02 |
 | API quality | 0.43 | 3 | API-02 |
 | Database | 0.29 | 3 | DB-02 |
-| Code maintainability & testing | 0.25 | 3 | — |
-| Exams & learning UX | 0.33 | 3 | — |
+| Code maintainability & testing | 0.42 | 3 | — |
+| Exams & learning UX | 0.50 | 3 | — |
 | Accessibility | 0.00 | 1 | — |
 | Performance | 0.00 | 2 | — |
 | Scalability | 0.21 | 4 | SCL-01 (P0), SCL-02 |
@@ -65,7 +65,7 @@ Weighted share of applicable checkpoints that are proven: PASS = 1, PARTIAL = 0.
 | [API-02](#api-02) | API | Concurrent devices cannot overwrite each other's progress (lost updates) | FAIL | High | yes | app/js/sync.js:41-55; app/js/cloud.js:27-29 |
 | [AUTH-01](#auth-01) | Authentication | Passwords are hashed by a maintained provider and never stored, logged or returned by the app | PASS | Info | no | app/js/auth.js:44-80; app/js/views/account.js:17 |
 | [AUTH-02](#auth-02) | Authentication | Login and reset do not reveal whether an email has an account (enumeration protection) | NOT VERIFIED | Medium | no | app/js/auth.js:25-26 |
-| [AUTH-08](#auth-08) | Session management | No data leaks to the next person who uses the same browser after logout | FAIL | High | no | app/js/views/account.js:85-95; app/js/ai.js:15; app/js/tutor.js:88 |
+| [AUTH-08](#auth-08) | Session management | No data leaks to the next person who uses the same browser after logout | PASS | High | no | app/js/views/account.js (forgetPerson); app/js/ai.js (forget); app/js/tutor.js (forgetTalks); app/js/main.js (onAuth) |
 | [AUTH-10](#auth-10) | Account lifecycle | Account deletion is complete, re-authenticated and cannot be silently undone | PARTIAL | Medium | no | app/js/views/account.js:116-128 |
 | [AUTH-13](#auth-13) | Admin | Privileged accounts (Firebase/Google Cloud/GitHub owners) use strong MFA | BLOCKED | High | yes | - |
 | [AZ-01](#az-01) | Authorization | Each learner can read and write only their own data (deny by default) | PARTIAL | High | yes | firestore.rules:1-14; app/js/cloud.js:5 |
@@ -107,7 +107,7 @@ Weighted share of applicable checkpoints that are proven: PASS = 1, PARTIAL = 0.
 | [CQ-01](#cq-01) | Code quality | Linting, formatting and type checking run in CI | FAIL | Low | no | package.json |
 | [DB-01](#db-01) | Database | The data model fits the workload and limits | PASS | Info | no | firestore.rules:9; app/js/store.js:21 |
 | [DB-03](#db-03) | Database | Database location and encryption are known | NOT VERIFIED | Low | no | - |
-| [EX-02](#ex-02) | Exam integrity | Mock score reports say they are practice estimates, not official JLPT results | PARTIAL | Low | no | app/js/views/jlpt.js:579 |
+| [EX-02](#ex-02) | Exam integrity | Mock score reports say they are practice estimates, not official JLPT results | PASS | Low | no | app/js/views/jlpt.js:579 |
 | [EX-03](#ex-03) | Exam integrity | An accidental refresh or crash during a mock does not lose answers | FAIL | Medium | no | app/js/views/jlpt.js; app/js/router.js:42 |
 | [EX-04](#ex-04) | Listening | Listening audio is reliable and recovers from failures | PARTIAL | Low | no | app/js/audio.js:14-57 |
 | [FE-01](#fe-01) | Frontend performance | Field Core Web Vitals (LCP ≤ 2.5 s, INP ≤ 200 ms, CLS ≤ 0.1 at p75) | NOT VERIFIED | Low | no | - |
@@ -125,7 +125,7 @@ Weighted share of applicable checkpoints that are proven: PASS = 1, PARTIAL = 0.
 | [SEC-07](#sec-07) | AI / LLM | Prompt injection cannot reach private data or tools; AI output is treated as untrusted | PASS | Low | no | app/js/ai.js; app/js/tutor.js:30-80; app/js/ui.js:2 |
 | [SEC-11](#sec-11) | Supply chain | Dependencies are free of known vulnerabilities and updated | PARTIAL | Low | no | package.json; package-lock.json; app/vendor/motion.js |
 | [SEC-12](#sec-12) | Supply chain | CI actions and tools are pinned | FAIL | Low | no | .github/workflows/test.yml:7-17 |
-| [SEC-13](#sec-13) | Governance | Security contact and vulnerability disclosure policy | FAIL | Low | no | - |
+| [SEC-13](#sec-13) | Governance | Security contact and vulnerability disclosure policy | PARTIAL | Low | no | - |
 
 ### P3
 
@@ -136,7 +136,7 @@ Weighted share of applicable checkpoints that are proven: PASS = 1, PARTIAL = 0.
 | [AUTH-11](#auth-11) | Authentication | Continue with Google | NOT APPLICABLE | Info | no | app/js/auth.js |
 | [EX-01](#ex-01) | Exam integrity | Server-authoritative timing, scoring and answer keys | NOT APPLICABLE | Info | no | app/js/views/jlpt.js:200; data/*/tests, reading, listening |
 | [FE-02](#fe-02) | Frontend performance | Only the code a page needs is loaded | FAIL | Low | no | app/js/main.js:1-25 |
-| [FE-03](#fe-03) | Frontend | Unused files are removed | FAIL | Low | no | n4para.png; n4usage.png |
+| [FE-03](#fe-03) | Frontend | Unused files are removed | PASS | Low | no | n4para.png; n4usage.png |
 | [PAY-01](#pay-01) | Payments & ads | Payments, subscriptions, advertising | NOT APPLICABLE | Info | no | - |
 | [SEC-09](#sec-09) | Application security | Imported progress files cannot corrupt the app or pollute prototypes | PASS | Low | no | app/js/store.js:236-245, 84-128 |
 | [SEC-10](#sec-10) | Application security | Server-side injection classes (SQL/NoSQL injection, SSRF, RCE, path traversal, XXE, deserialization, request smuggling, host header, template injection) | NOT APPLICABLE | Info | no | tests/serve.mjs |
@@ -328,17 +328,17 @@ Weighted share of applicable checkpoints that are proven: PASS = 1, PARTIAL = 0.
 
 ### AUTH-08
 
-**No data leaks to the next person who uses the same browser after logout** — Session management · P1 · FAIL · severity High · does not block launch · complexity S
+**No data leaks to the next person who uses the same browser after logout** — Session management · P1 · PASS · severity High · does not block launch · complexity S
 
 - Reference: ASVS Session Management + Data Protection chapters; WSTG-SESS-06 (logout)
-- Where: app/js/views/account.js:85-95; app/js/ai.js:15; app/js/tutor.js:88
-- Evidence: Logout keeps n5-ai-key (the learner's personal Gemini API key), n5-ai-cache, n5-ai-use and sessionStorage n5-talk-* conversations. The next person in that browser uses the previous learner's Gemini key and sees their Talk transcript.
-- Existing: Per-user progress key is dropped on logout
-- Missing: Clearing of per-person keys
+- Where: app/js/views/account.js (forgetPerson); app/js/ai.js (forget); app/js/tutor.js (forgetTalks); app/js/main.js (onAuth)
+- Evidence: Fixed in Batch 1: logout, account deletion and a server-ended session call forgetPerson() (app/js/views/account.js), which removes n5-ai-key, n5-ai-cache, n5-after-login and every sessionStorage n5-talk-*/n5-chat-* key. The daily AI count stays on purpose. Regression test fails on the old code and passes now.
+- Existing: Per-person data cleared on logout/delete; password never stored (asserted)
+- Missing: -
 - Remediation: On logout and on account deletion clear n5-ai-key, n5-ai-cache, n5-ai-use and all sessionStorage n5-talk-*/n5-chat-* keys
 - Depends on: -
 - Accepted when: After logout none of those keys exist
-- Verified by: e2e regression test (Batch 1)
+- Verified by: e2e 'accounts: logging out or deleting the account leaves nothing personal…'
 
 ### AUTH-09
 
@@ -552,17 +552,17 @@ Weighted share of applicable checkpoints that are proven: PASS = 1, PARTIAL = 0.
 
 ### EX-02
 
-**Mock score reports say they are practice estimates, not official JLPT results** — Exam integrity · P2 · PARTIAL · severity Low · does not block launch · complexity S
+**Mock score reports say they are practice estimates, not official JLPT results** — Exam integrity · P2 · PASS · severity Low · does not block launch · complexity S
 
 - Reference: Consumer protection; JLPT trademark use
 - Where: app/js/views/jlpt.js:579
-- Evidence: Report follows the official notice format; the site footer says 'Not affiliated…' but the score report itself has no 'practice estimate' statement
-- Existing: Footer disclaimer
-- Missing: Disclaimer on the report
+- Evidence: Batch 1: every mock score report (N5 and N4) says 'Practice estimate … not an official JLPT result … scaled scores'; pass text softened to 'on track for'. The unused old mock code in app/js/views/exam.js (which said 'ready for the real JLPT') was removed.
+- Existing: Disclaimer on the report + footer
+- Missing: -
 - Remediation: Add 'Practice estimate — not an official JLPT result.' under the score
 - Depends on: -
 - Accepted when: Text visible on every mock result
-- Verified by: e2e (Batch 1)
+- Verified by: e2e N5 and N4 mock tests assert the text
 
 ### EX-03
 
@@ -622,11 +622,11 @@ Weighted share of applicable checkpoints that are proven: PASS = 1, PARTIAL = 0.
 
 ### FE-03
 
-**Unused files are removed** — Frontend · P3 · FAIL · severity Low · does not block launch · complexity S
+**Unused files are removed** — Frontend · P3 · PASS · severity Low · does not block launch · complexity S
 
 - Reference: Maintainability
 - Where: n4para.png; n4usage.png
-- Evidence: Two screenshots (490 KB) in the site root are referenced nowhere and are publicly served
+- Evidence: Batch 1: n4para.png and n4usage.png deleted; unused old mock code (88 lines) removed from app/js/views/exam.js
 - Existing: -
 - Missing: -
 - Remediation: Delete them
@@ -962,13 +962,13 @@ Weighted share of applicable checkpoints that are proven: PASS = 1, PARTIAL = 0.
 
 - Reference: OWASP Top 10 A03 Injection (XSS); ASVS Encoding/Sanitization chapter
 - Where: app/js/ui.js:2-35
-- Evidence: grep finds no innerHTML/outerHTML/insertAdjacentHTML/eval/new Function/document.write in app/js; all text (including AI output and imported progress) goes through textContent / createTextNode
-- Existing: h() helper sets text safely
-- Missing: A CI guard so it stays that way
+- Evidence: No HTML sinks in app/js; since Batch 1 a unit test scans every app module for innerHTML/outerHTML/insertAdjacentHTML/document.write/eval/new Function/string timers and fails on any hit
+- Existing: h() helper + unit-test guard
+- Missing: -
 - Remediation: Add a CI step that fails on those sinks in app/js
 - Depends on: -
 - Accepted when: CI fails if a sink is introduced
-- Verified by: CI grep step (Batch 1)
+- Verified by: unit test 'app code never builds HTML from strings'
 
 ### SEC-02
 
@@ -1126,13 +1126,13 @@ Weighted share of applicable checkpoints that are proven: PASS = 1, PARTIAL = 0.
 
 ### SEC-13
 
-**Security contact and vulnerability disclosure policy** — Governance · P2 · FAIL · severity Low · does not block launch · complexity S
+**Security contact and vulnerability disclosure policy** — Governance · P2 · PARTIAL · severity Low · does not block launch · complexity S
 
 - Reference: ISO/IEC 29147; RFC 9116
 - Where: -
-- Evidence: No SECURITY.md or security.txt. The privacy page sends all requests to public GitHub issues.
-- Existing: -
-- Missing: Private reporting channel
+- Evidence: Batch 1: SECURITY.md added (private reporting, scope, response times). GitHub private vulnerability reporting must still be switched on in the repo settings.
+- Existing: SECURITY.md
+- Missing: Private vulnerability reporting enabled (owner)
 - Remediation: Add SECURITY.md pointing to GitHub private vulnerability reporting (enable in repo settings)
 - Depends on: Owner enables private vulnerability reporting
 - Accepted when: SECURITY.md exists; private reporting on

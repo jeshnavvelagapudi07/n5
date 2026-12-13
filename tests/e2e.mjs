@@ -315,6 +315,7 @@ await t("JLPT mock exam: booklet with furigana, sections, official-style score r
   assert.match(txt, /120 \/ 120/);
   assert.match(txt, /合格/);
   assert.match(txt, /Test Candidate/);
+  assert.match(txt, /not an official JLPT result/, "the report says it is a practice estimate (register EX-02)");
   assert.match(txt, /文字・語彙\s*A/);
   const st = await p.evaluate(() => JSON.parse(localStorage.getItem("n5-progress")).tests["jlpt-n5-1"]);
   assert.equal(st.history.at(-1).lang, 120);
@@ -528,6 +529,7 @@ await t("N4 mock exam: real N4 counts, usage questions, N4 pass mark, drills", a
   const txt = await p.locator(".report").innerText();
   assert.match(txt, /180 \/ 180/);
   assert.match(txt, /合格点 90/);
+  assert.match(txt, /not an official JLPT result/);
   const st = await p.evaluate(() => JSON.parse(localStorage.getItem("n5-progress")).tests["jlpt-n4-1"]);
   assert.equal(st.passed, true);
   await go(p, "#/n4/mock/drill/usage");
@@ -708,6 +710,12 @@ function fakeFirebase() {
       }
       if (op === "update") return json(route, 200, {});
       if (op === "sendOobCode") return json(route, 200, { email: body.email });
+      if (op === "delete") {
+        const email = Object.keys(users).find((e) => `tok-${users[e].uid}` === body.idToken);
+        if (!email) return fail(route, "INVALID_ID_TOKEN");
+        delete users[email];
+        return json(route, 200, {});
+      }
     }
     if (url.host === "firestore.googleapis.com") {
       const uid = decodeURIComponent(url.pathname.split("/").pop());
@@ -798,6 +806,56 @@ await t("accounts: login required, sign up keeps guest progress, saves to the cl
   // a brand-new user's empty cloud copy (404) and the wrong password (400) are expected network errors
   for (let i = errors.length - 1; i >= 0; i--) if (/Failed to load resource.*status of (400|404)/.test(errors[i])) errors.splice(i, 1);
   await q.close();
+});
+
+await t("accounts: logging out or deleting the account leaves nothing personal for the next person in this browser", async () => {
+  const fb = fakeFirebase();
+  const p = await fb.page();
+  const personal = () => p.evaluate(() => ({
+    key: localStorage.getItem("n5-ai-key"), cache: localStorage.getItem("n5-ai-cache"), session: localStorage.getItem("n5-session"),
+    talk: Object.keys(sessionStorage).filter((k) => k.startsWith("n5-talk-") || k.startsWith("n5-chat-")),
+    password: JSON.stringify({ ...localStorage }).includes("pass word 42") || JSON.stringify({ ...sessionStorage }).includes("pass word 42"),
+    used: localStorage.getItem("n5-ai-use"),
+  }));
+  const signUp = async (email) => {
+    await go(p, "#/signup");
+    await p.locator("main h1:has-text('Create your account')").waitFor();
+    await p.fill("#f-email", email);
+    await p.fill("#f-password", "pass word 42");
+    await p.click("button:has-text('Sign up')");
+    await p.locator(".levels").waitFor();
+    // what a learner leaves behind while using the site: their own Gemini key, cached answers, a Talk conversation
+    await p.evaluate(() => {
+      localStorage.setItem("n5-ai-key", JSON.stringify("AIzaPersonalKeyOfThisLearner1234567"));
+      localStorage.setItem("n5-ai-cache", JSON.stringify({ q1: "explanation" }));
+      localStorage.setItem("n5-ai-use", JSON.stringify({ day: new Date().toISOString().slice(0, 10), n: 3 }));
+      sessionStorage.setItem("n5-talk-lesson-6", JSON.stringify({ msgs: [{ who: "me", text: "わたしは アキです。とうきょうに すんで います。" }] }));
+      sessionStorage.setItem("n5-chat-en", "1");
+    });
+    assert.equal((await personal()).password, false, "the password is never stored in the browser");
+  };
+  await p.goto(BASE + "#/");
+  await signUp("cam@example.com");
+  await go(p, "#/account");
+  await p.click("main button:has-text('Log out')");
+  await p.locator("main h1:has-text('Log in')").waitFor();
+  let left = await personal();
+  assert.equal(left.key, null, "own Gemini key removed on logout");
+  assert.equal(left.cache, null, "cached AI answers removed on logout");
+  assert.deepEqual(left.talk, [], "Talk conversations removed on logout");
+  assert.equal(left.session, null, "session tokens removed on logout");
+  assert.ok(left.used, "the browser's daily AI count stays (it limits the browser, not the person)");
+  // deleting the account clears the same things
+  await signUp("dee@example.com");
+  await go(p, "#/account");
+  await p.click("main button:has-text('Delete my account')"); // newPage() accepts the confirm dialog
+  await p.locator("main h1:has-text('Create your account')").waitFor();
+  left = await personal();
+  assert.equal(left.key, null, "own Gemini key removed on delete");
+  assert.deepEqual(left.talk, [], "Talk conversations removed on delete");
+  assert.equal(left.session, null);
+  for (let i = errors.length - 1; i >= 0; i--) if (/Failed to load resource.*status of (400|404)/.test(errors[i])) errors.splice(i, 1);
+  await p.close();
 });
 
 await t("AI: explain a wrong answer, ask about grammar, talk in Japanese, settings (fake model)", async () => {

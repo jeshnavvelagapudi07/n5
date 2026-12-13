@@ -119,7 +119,7 @@ function aiRows(row) {
   const input = h("input", { type: "password", class: "answer-input ai-key", autocomplete: "off", spellcheck: false, "aria-label": "Your Gemini API key", placeholder: st.own ? "Saved ✓ (paste a new key to replace it)" : "Paste your key (starts with AIza…)" });
   return [
     row("Where answers come from", "Explanations of wrong answers, questions about grammar, and the Talk conversations use Google's free Gemini AI.", state),
-    row("Your own Gemini key (optional)", "Free from Google AI Studio (aistudio.google.com → Get API key). Gives you your own daily limit. Kept only in this browser: never synced or sent anywhere except Google.",
+    row("Your own Gemini key (optional)", "Free from Google AI Studio (aistudio.google.com → Get API key). Gives you your own daily limit. Kept only in this browser until you log out: never synced or sent anywhere except Google.",
       h("div", { class: "row", style: "margin:0" }, input,
         btn("Save", () => { const v = input.value.trim(); if (!/^AIza[\w-]{20,}$/.test(v)) { toast("That doesn't look like a Gemini key (it starts with AIza)."); return; } ai.setOwnKey(v); input.value = ""; input.placeholder = "Saved ✓ (paste a new key to replace it)"; draw(); toast("Key saved in this browser."); }, "small primary", "key-round"),
         btn("Remove", () => { ai.setOwnKey(""); input.placeholder = "Paste your key (starts with AIza…)"; draw(); toast("Key removed."); }, "small ghost"))),

@@ -577,8 +577,9 @@ export function exam({ n, drill: dr = null }, lv = "n5") {
           h("div", {}, h("span", { lang: "ja" }, "文字・語彙"), h("span", { class: `grade g${sc.reference.vocab}` }, sc.reference.vocab)),
           h("div", {}, h("span", { lang: "ja" }, "文法"), h("span", { class: `grade g${sc.reference.grammar}` }, sc.reference.grammar))),
         h("p", { class: "sub" }, "A: 67% or more correct · B: 34–66% · C: under 34% (the same bands as the official notice)."),
-        h("p", {}, sc.passed ? `合格 — at this level you are ready for the real JLPT ${LV}.`
-          : `Not a pass yet. You need ${PASS.total}/180 in total, at least ${PASS.lang} in language knowledge & reading and at least ${PASS.listen} in listening.`)),
+        h("p", {}, sc.passed ? `合格 — a result like this suggests you are on track for the real JLPT ${LV}.`
+          : `Not a pass yet. You need ${PASS.total}/180 in total, at least ${PASS.lang} in language knowledge & reading and at least ${PASS.listen} in listening.`),
+        h("p", { class: "sub disclaimer" }, "Practice estimate from this mock's points — not an official JLPT result. The real test uses scaled scores, so a real score can differ. Not affiliated with the JLPT organisers.")),
       h("h3", {}, "Score by もんだい"),
       h("table", { class: "breakdown" }, h("thead", {}, h("tr", {}, h("th", {}, "Part"), h("th", {}, "Correct"), h("th", {}, "Points"))),
         h("tbody", {}, sc.rows.map((r) => h("tr", {}, h("td", {}, h("span", { lang: "ja" }, `${r.section === "s1" ? "文字・語彙" : r.section === "s2" ? "文法・読解" : "聴解"} もんだい${r.no}`), h("br"), h("span", { class: "sub" }, r.en)),
