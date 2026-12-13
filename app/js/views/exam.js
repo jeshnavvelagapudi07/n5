@@ -28,13 +28,15 @@ function grammarQs(tests, r, { form, order }) {
   // No two questions on the same grammar point if we can avoid it.
   const seen = new Set();
   const take = (list, n) => {
-    const out = [];
+    const out = [], skipped = [];
     for (const t of shuffle(list, r)) {
       if (out.length === n) break;
-      if (t.grammar.some((g) => seen.has(g)) && list.length > n * 2) continue;
+      if (t.grammar.some((g) => seen.has(g)) && list.length > n * 2) { skipped.push(t); continue; }
       t.grammar.forEach((g) => seen.add(g));
       out.push(G.fromTest(t, r));
     }
+    // Too few different points: top up with repeats rather than give a shorter test.
+    for (const t of skipped) if (out.length < n) out.push(G.fromTest(t, r));
     return out;
   };
   return [...take(tests.filter((t) => t.type === "grammar"), form), ...take(tests.filter((t) => t.type === "order"), order)];
@@ -74,9 +76,13 @@ export async function checkpoint({ k }) {
   async function start() {
     root.replaceChildren(h("p", { class: "loading-text", role: "status" }, "Preparing the test…"));
     const r = rng();
-    const [words, tests, ks, sets] = await Promise.all([D.vocabRange(a, b), D.testsRange(a, b), D.kanjiSet(a), setQs(`checkpoint-${k}`, r, level)]);
+    const [words, tests, ks, sets, sents] = await Promise.all([D.vocabRange(a, b), D.testsRange(a, b), D.kanjiSet(a), setQs(`checkpoint-${k}`, r, level), D.sentencesRange(a, b)]);
     const vocab = vocabQs(words, tests, ks, r, { reading: 3, ortho: 2, context: 5 }, b);
-    // N4 lessons have no word-in-context questions yet, so more grammar questions take their place.
+    // N4 lessons have no word-in-context test questions: use the words' fill-in sentences,
+    // and where those aren't written yet, more grammar questions take their place.
+    const byId = Object.fromEntries(words.map((w) => [w.id, w]));
+    const extra = 5 - vocab.filter((q) => q.section !== "kanji").length;
+    vocab.push(...sample(Object.values(sents).filter((s) => byId[s.word]), Math.max(0, extra), r).map((s) => G.sentenceQ(s, byId[s.word], r)));
     const missing = 5 - vocab.filter((q) => q.section !== "kanji").length;
     const qs = [...vocab, ...grammarQs(tests, r, { form: 7 + missing, order: 3 }), ...sets.reading, ...sets.listening];
     const next = k === 5 ? "#/mock" : k === 10 ? "#/n4" : `#/lesson/${b + 1}`;

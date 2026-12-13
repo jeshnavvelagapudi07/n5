@@ -1,0 +1,604 @@
+{
+ "lesson": 26,
+ "about": "Original fill-in-the-blank sentences, one per word. choices[answer] is right; shuffle when shown.",
+ "questions": [
+  {
+   "id": "s-n4-l26-v1",
+   "word": "n4-l26-v1",
+   "q": "くるまの おとが へんなので、しゅうりやさんに くるまを （　）もらいました。",
+   "choices": [
+    "みて",
+    "さがして",
+    "ひろって",
+    "おくれて"
+   ],
+   "answer": 0,
+   "en": "My car was making a strange noise, so I had the repair shop look at it."
+  },
+  {
+   "id": "s-n4-l26-v2",
+   "word": "n4-l26-v2",
+   "q": "さいふが ないんです。いっしょに （　）くれませんか。",
+   "choices": [
+    "さがして",
+    "ひろって",
+    "まにあって",
+    "おくれて"
+   ],
+   "answer": 0,
+   "en": "I can't find my wallet. Could you look for it with me?"
+  },
+  {
+   "id": "s-n4-l26-v3",
+   "word": "n4-l26-v3",
+   "q": "でんしゃが とまって、かいぎに （　）しまいました。",
+   "choices": [
+    "おくれて",
+    "ちがって",
+    "ひろって",
+    "さがして"
+   ],
+   "answer": 0,
+   "en": "The train stopped, and I ended up late for the meeting."
+  },
+  {
+   "id": "s-n4-l26-v4",
+   "word": "n4-l26-v4",
+   "q": "いそいで タクシーで いったので、くじの しけんに （　）。",
+   "choices": [
+    "まにあいました",
+    "ひろいました",
+    "さがしました",
+    "ちがいました"
+   ],
+   "answer": 0,
+   "en": "I hurried and took a taxi, so I made it to the nine o'clock exam in time."
+  },
+  {
+   "id": "s-n4-l26-v5",
+   "word": "n4-l26-v5",
+   "q": "しゅうまつは なにを するんですか。…ともだちと テニスを （　）んです。",
+   "choices": [
+    "やる",
+    "ひろう",
+    "さがす",
+    "おくれる"
+   ],
+   "answer": 0,
+   "en": "What are you doing at the weekend? – I'm playing tennis with a friend."
+  },
+  {
+   "id": "s-n4-l26-v6",
+   "word": "n4-l26-v6",
+   "q": "みちで さいふを （　）ので、こうばんに もって いきました。",
+   "choices": [
+    "ひろった",
+    "さがした",
+    "やった",
+    "おくれた"
+   ],
+   "answer": 0,
+   "en": "I picked up a wallet in the street, so I took it to the police box."
+  },
+  {
+   "id": "s-n4-l26-v7",
+   "word": "n4-l26-v7",
+   "q": "あしたの パーティーに いけない ときは、でんわで （　）ください。",
+   "choices": [
+    "れんらくして",
+    "ひろって",
+    "まにあって",
+    "さがして"
+   ],
+   "answer": 0,
+   "en": "If you can't come to the party tomorrow, please let me know by phone."
+  },
+  {
+   "id": "s-n4-l26-v8",
+   "word": "n4-l26-v8",
+   "q": "そらが あおくて、かぜも すずしくて、きょうは （　）です。",
+   "choices": [
+    "きぶんが いい",
+    "こわい",
+    "ずいぶん",
+    "ちょくせつ"
+   ],
+   "answer": 0,
+   "en": "The sky is blue, the wind is cool, and I feel good today."
+  },
+  {
+   "id": "s-n4-l26-v9",
+   "word": "n4-l26-v9",
+   "q": "どうしたんですか。かおが あおいですよ。…ちょっと （　）んです。",
+   "choices": [
+    "きぶんが わるい",
+    "いつでも",
+    "ちょくせつ",
+    "ずいぶん"
+   ],
+   "answer": 0,
+   "en": "What's wrong? You look pale. – I feel a bit sick."
+  },
+  {
+   "id": "s-n4-l26-v10",
+   "word": "n4-l26-v10",
+   "q": "あきに がっこうの （　）が あって、こどもが ひゃくメートル はしりました。",
+   "choices": [
+    "うんどうかい",
+    "ぼんおどり",
+    "フリーマーケット",
+    "うちゅう"
+   ],
+   "answer": 0,
+   "en": "There was a school sports day in autumn, and my child ran 100 metres."
+  },
+  {
+   "id": "s-n4-l26-v11",
+   "word": "n4-l26-v11",
+   "q": "なつまつりで ゆかたを きて、みんなで （　）を おどりました。",
+   "choices": [
+    "ぼんおどり",
+    "うんどうかい",
+    "フリーマーケット",
+    "ボランティア"
+   ],
+   "answer": 0,
+   "en": "At the summer festival we wore yukata and all did the Bon dance."
+  },
+  {
+   "id": "s-n4-l26-v12",
+   "word": "n4-l26-v12",
+   "q": "こうえんの （　）で、ふるい ほんを やすく かいました。",
+   "choices": [
+    "フリーマーケット",
+    "ぼんおどり",
+    "うんどうかい",
+    "ボランティア"
+   ],
+   "answer": 0,
+   "en": "I bought old books cheaply at the flea market in the park."
+  },
+  {
+   "id": "s-n4-l26-v13",
+   "word": "n4-l26-v13",
+   "q": "パーティーの （　）は どこですか。…えきの ちかくの レストランです。",
+   "choices": [
+    "ばしょ",
+    "さいふ",
+    "ごみ",
+    "よこ"
+   ],
+   "answer": 0,
+   "en": "Where is the party being held? – At a restaurant near the station."
+  },
+  {
+   "id": "s-n4-l26-v14",
+   "word": "n4-l26-v14",
+   "q": "にちようびに こうえんを そうじする （　）を して います。",
+   "choices": [
+    "ボランティア",
+    "フリーマーケット",
+    "ぼんおどり",
+    "うちゅう"
+   ],
+   "answer": 0,
+   "en": "On Sundays I volunteer cleaning the park."
+  },
+  {
+   "id": "s-n4-l26-v15",
+   "word": "n4-l26-v15",
+   "q": "（　）を わすれたので、かいものが できません。",
+   "choices": [
+    "さいふ",
+    "びん",
+    "ごみ",
+    "かん"
+   ],
+   "answer": 0,
+   "en": "I forgot my wallet, so I can't do any shopping."
+  },
+  {
+   "id": "s-n4-l26-v16",
+   "word": "n4-l26-v16",
+   "q": "（　）は げつようびと もくようびの あさに だして ください。",
+   "choices": [
+    "ごみ",
+    "さいふ",
+    "ばしょ",
+    "ボランティア"
+   ],
+   "answer": 0,
+   "en": "Please put the rubbish out on Monday and Thursday mornings."
+  },
+  {
+   "id": "s-n4-l26-v17",
+   "word": "n4-l26-v17",
+   "q": "とうきょうの （　）で、くにの せいじの かいぎが あります。",
+   "choices": [
+    "こっかいぎじどう",
+    "うちゅうステーション",
+    "フリーマーケット",
+    "ぼんおどり"
+   ],
+   "answer": 0,
+   "en": "The national political meetings are held at the Diet Building in Tokyo."
+  },
+  {
+   "id": "s-n4-l26-v18",
+   "word": "n4-l26-v18",
+   "q": "この びじゅつかんは （　）は すいて いますが、どようびと にちようびは こみます。",
+   "choices": [
+    "へいじつ",
+    "だれでも",
+    "なんでも",
+    "ちょくせつ"
+   ],
+   "answer": 0,
+   "en": "This museum is empty on weekdays, but it's crowded on Saturdays and Sundays."
+  },
+  {
+   "id": "s-n4-l26-v19",
+   "word": "n4-l26-v19",
+   "q": "おおさかの ひとは よく おおさか（　）で はなします。",
+   "choices": [
+    "べん",
+    "さま",
+    "がいしゃ",
+    "かん"
+   ],
+   "answer": 0,
+   "en": "People from Osaka often speak in Osaka dialect."
+  },
+  {
+   "id": "s-n4-l26-v20",
+   "word": "n4-l26-v20",
+   "q": "すみません、きょうは いそがしいんです。…じゃ、また （　） いっしょに のみましょう。",
+   "choices": [
+    "こんど",
+    "へいじつ",
+    "むかし",
+    "ちょくせつ"
+   ],
+   "answer": 0,
+   "en": "Sorry, I'm busy today. – Then let's have a drink together next time."
+  },
+  {
+   "id": "s-n4-l26-v21",
+   "word": "n4-l26-v21",
+   "q": "あたらしい へやは まえの へやより （　） ひろいですね。",
+   "choices": [
+    "ずいぶん",
+    "こんど",
+    "いつでも",
+    "ちょくせつ"
+   ],
+   "answer": 0,
+   "en": "Your new room is a lot bigger than the old one, isn't it?"
+  },
+  {
+   "id": "s-n4-l26-v22",
+   "word": "n4-l26-v22",
+   "q": "メールでは なくて、せんせいに （　） はなした ほうが いいですよ。",
+   "choices": [
+    "ちょくせつ",
+    "ずいぶん",
+    "へいじつ",
+    "だれでも"
+   ],
+   "answer": 0,
+   "en": "You'd better talk to the teacher in person rather than by email."
+  },
+  {
+   "id": "s-n4-l26-v23",
+   "word": "n4-l26-v23",
+   "q": "わたしは まいにち うちに いますから、（　） あそびに きて ください。",
+   "choices": [
+    "いつでも",
+    "ずいぶん",
+    "むかし",
+    "ごみ"
+   ],
+   "answer": 0,
+   "en": "I'm at home every day, so come and visit any time."
+  },
+  {
+   "id": "s-n4-l26-v24",
+   "word": "n4-l26-v24",
+   "q": "この カードは にほんの （　） つかえます。",
+   "choices": [
+    "どこでも",
+    "ずいぶん",
+    "へいじつ",
+    "こんど"
+   ],
+   "answer": 0,
+   "en": "This card can be used anywhere in Japan."
+  },
+  {
+   "id": "s-n4-l26-v25",
+   "word": "n4-l26-v25",
+   "q": "この プールは ひとり ごひゃくえんで、（　） はいれます。",
+   "choices": [
+    "だれでも",
+    "ずいぶん",
+    "ちょくせつ",
+    "むかし"
+   ],
+   "answer": 0,
+   "en": "Anyone can use this pool for 500 yen a person."
+  },
+  {
+   "id": "s-n4-l26-v26",
+   "word": "n4-l26-v26",
+   "q": "おなかが すきました。（　） いいですから、たべものを ください。",
+   "choices": [
+    "なんでも",
+    "ずいぶん",
+    "ちょくせつ",
+    "むかし"
+   ],
+   "answer": 0,
+   "en": "I'm hungry. Anything is fine, so please give me something to eat."
+  },
+  {
+   "id": "s-n4-l26-v27",
+   "word": "n4-l26-v27",
+   "q": "わあ、（　） おおきい ケーキ、はじめて みました。",
+   "choices": [
+    "こんな",
+    "へいじつ",
+    "どこでも",
+    "ちょくせつ"
+   ],
+   "answer": 0,
+   "en": "Wow, I've never seen a cake this big before."
+  },
+  {
+   "id": "s-n4-l26-v28",
+   "word": "n4-l26-v28",
+   "q": "きのう よる、こうえんで おばけを みたんです。…（　） ことは ないでしょう。",
+   "choices": [
+    "そんな",
+    "へいじつ",
+    "いつでも",
+    "ちょくせつ"
+   ],
+   "answer": 0,
+   "en": "I saw a ghost in the park last night. – Surely that's not possible."
+  },
+  {
+   "id": "s-n4-l26-v29",
+   "word": "n4-l26-v29",
+   "q": "あそこを みて ください。わたしも （　） くるまが ほしいです。",
+   "choices": [
+    "あんな",
+    "へいじつ",
+    "なんでも",
+    "ちょくせつ"
+   ],
+   "answer": 0,
+   "en": "Look over there. I want a car like that too."
+  },
+  {
+   "id": "s-n4-l26-v30",
+   "word": "n4-l26-v30",
+   "q": "ひっこしの にもつが やっと （　）。",
+   "choices": [
+    "かたづきました",
+    "ひろいました",
+    "さがしました",
+    "ちがいました"
+   ],
+   "answer": 0,
+   "en": "The things from the move have finally been put away."
+  },
+  {
+   "id": "s-n4-l26-v31",
+   "word": "n4-l26-v31",
+   "q": "あさ はちじまでに ごみを （　） ください。",
+   "choices": [
+    "だして",
+    "かたづいて",
+    "おくれて",
+    "まにあって"
+   ],
+   "answer": 0,
+   "en": "Please put the rubbish out by eight in the morning."
+  },
+  {
+   "id": "s-n4-l26-v32",
+   "word": "n4-l26-v32",
+   "q": "かみの ごみは （　）ですから、かようびに だして ください。",
+   "choices": [
+    "もえる ごみ",
+    "かん",
+    "うちゅう",
+    "ばしょ"
+   ],
+   "answer": 0,
+   "en": "Paper is burnable rubbish, so please put it out on Tuesday."
+  },
+  {
+   "id": "s-n4-l26-v33",
+   "word": "n4-l26-v33",
+   "q": "じてんしゃ（　）は どこですか。…えきの まえに あります。",
+   "choices": [
+    "おきば",
+    "うちゅう",
+    "さいふ",
+    "へいじつ"
+   ],
+   "answer": 0,
+   "en": "Where is the bicycle parking? – It's in front of the station."
+  },
+  {
+   "id": "s-n4-l26-v34",
+   "word": "n4-l26-v34",
+   "q": "びょういんの （　）に ゆうびんきょくが あります。",
+   "choices": [
+    "よこ",
+    "かん",
+    "びん",
+    "ごみ"
+   ],
+   "answer": 0,
+   "en": "There's a post office next to the hospital."
+  },
+  {
+   "id": "s-n4-l26-v35",
+   "word": "n4-l26-v35",
+   "q": "ワインの （　）は かんと いっしょに だして ください。",
+   "choices": [
+    "びん",
+    "さいふ",
+    "うちゅう",
+    "よこ"
+   ],
+   "answer": 0,
+   "en": "Please put out wine bottles together with cans."
+  },
+  {
+   "id": "s-n4-l26-v36",
+   "word": "n4-l26-v36",
+   "q": "ジュースの （　）は どこに すてますか。",
+   "choices": [
+    "かん",
+    "さいふ",
+    "うちゅう",
+    "べん"
+   ],
+   "answer": 0,
+   "en": "Where do I throw away juice cans?"
+  },
+  {
+   "id": "s-n4-l26-v37",
+   "word": "n4-l26-v37",
+   "q": "（　）が でないので、おゆが つかえません。",
+   "choices": [
+    "ガス",
+    "ごみ",
+    "びん",
+    "さいふ"
+   ],
+   "answer": 0,
+   "en": "The gas isn't coming on, so I can't use hot water."
+  },
+  {
+   "id": "s-n4-l26-v38",
+   "word": "n4-l26-v38",
+   "q": "ガスが つかないので、ガス（　）に でんわしました。",
+   "choices": [
+    "がいしゃ",
+    "さま",
+    "べん",
+    "おきば"
+   ],
+   "answer": 0,
+   "en": "The gas wouldn't light, so I phoned the gas company."
+  },
+  {
+   "id": "s-n4-l26-v39",
+   "word": "n4-l26-v39",
+   "q": "（　）には まだ わからない ことが たくさん あります。",
+   "choices": [
+    "うちゅう",
+    "ごみ",
+    "さいふ",
+    "よこ"
+   ],
+   "answer": 0,
+   "en": "There are still many things we don't know about space."
+  },
+  {
+   "id": "s-n4-l26-v40",
+   "word": "n4-l26-v40",
+   "q": "おきゃく（　）、こちらへ どうぞ。",
+   "choices": [
+    "さま",
+    "べん",
+    "がいしゃ",
+    "かん"
+   ],
+   "answer": 0,
+   "en": "This way, please, sir/madam."
+  },
+  {
+   "id": "s-n4-l26-v41",
+   "word": "n4-l26-v41",
+   "q": "いつか （　）に のって、つきへ いきたいです。",
+   "choices": [
+    "うちゅうせん",
+    "うちゅうひこうし",
+    "ボランティア",
+    "ぼんおどり"
+   ],
+   "answer": 0,
+   "en": "Someday I want to ride a spaceship to the moon."
+  },
+  {
+   "id": "s-n4-l26-v42",
+   "word": "n4-l26-v42",
+   "q": "よる ひとりで くらい みちを あるくのは （　）です。",
+   "choices": [
+    "こわい",
+    "ずいぶん",
+    "ちょくせつ",
+    "へいじつ"
+   ],
+   "answer": 0,
+   "en": "Walking alone down a dark road at night is scary."
+  },
+  {
+   "id": "s-n4-l26-v43",
+   "word": "n4-l26-v43",
+   "q": "うちゅうひこうしは うちゅうの （　）で ろっかげつ くらしました。",
+   "choices": [
+    "うちゅうステーション",
+    "フリーマーケット",
+    "うんどうかい",
+    "ぼんおどり"
+   ],
+   "answer": 0,
+   "en": "The astronaut lived on the space station for six months."
+  },
+  {
+   "id": "s-n4-l26-v44",
+   "word": "n4-l26-v44",
+   "q": "この かさは わたしのじゃ ありません。いろが （　）。",
+   "choices": [
+    "ちがいます",
+    "まにあいます",
+    "おくれます",
+    "かたづきます"
+   ],
+   "answer": 0,
+   "en": "This umbrella isn't mine. The colour is different."
+  },
+  {
+   "id": "s-n4-l26-v45",
+   "word": "n4-l26-v45",
+   "q": "ほしでさんは にほんの （　）です。うちゅうに いきました。",
+   "choices": [
+    "うちゅうひこうし",
+    "うちゅうせん",
+    "うちゅうステーション",
+    "ボランティア"
+   ],
+   "answer": 0,
+   "en": "Mr Hoshide is a Japanese astronaut. He went to space."
+  },
+  {
+   "id": "s-n4-l26-v46",
+   "word": "n4-l26-v46",
+   "q": "うちゅうひこうしの （　） あきひこさんは うちゅうステーションで しごとを しました。",
+   "choices": [
+    "ほしで",
+    "うちゅう",
+    "ばしょ",
+    "ガス"
+   ],
+   "answer": 0,
+   "en": "The astronaut Akihiko Hoshide worked on the space station."
+  }
+ ]
+}

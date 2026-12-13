@@ -1,0 +1,578 @@
+{
+ "lesson": 27,
+ "about": "Original fill-in-the-blank sentences, one per word. choices[answer] is right; shuffle when shown.",
+ "questions": [
+  {
+   "id": "s-n4-l27-v1",
+   "word": "n4-l27-v1",
+   "q": "いぬを （　）たいですが、この アパートでは だめなんです。",
+   "choices": [
+    "かい",
+    "はしり",
+    "みえ",
+    "ひらき"
+   ],
+   "answer": 0,
+   "en": "I'd like to keep a dog, but it's not allowed in this apartment."
+  },
+  {
+   "id": "s-n4-l27-v2",
+   "word": "n4-l27-v2",
+   "q": "この みちは くるまが たくさん （　）います。",
+   "choices": [
+    "はしって",
+    "とんで",
+    "みえて",
+    "ひらいて"
+   ],
+   "answer": 0,
+   "en": "Lots of cars drive along this road."
+  },
+  {
+   "id": "s-n4-l27-v3",
+   "word": "n4-l27-v3",
+   "q": "へやの まどから ふじさんが （　）。",
+   "choices": [
+    "みえます",
+    "きこえます",
+    "できます",
+    "はしります"
+   ],
+   "answer": 0,
+   "en": "You can see Mt Fuji from the window of the room."
+  },
+  {
+   "id": "s-n4-l27-v4",
+   "word": "n4-l27-v4",
+   "q": "となりの へやから ピアノの おとが （　）。",
+   "choices": [
+    "きこえます",
+    "みえます",
+    "ひらきます",
+    "とびます"
+   ],
+   "answer": 0,
+   "en": "I can hear a piano from the next room."
+  },
+  {
+   "id": "s-n4-l27-v5",
+   "word": "n4-l27-v5",
+   "q": "えきの まえに あたらしい スーパーが （　）。",
+   "choices": [
+    "できました",
+    "きこえました",
+    "かいました",
+    "とびました"
+   ],
+   "answer": 0,
+   "en": "A new supermarket has opened in front of the station."
+  },
+  {
+   "id": "s-n4-l27-v6",
+   "word": "n4-l27-v6",
+   "q": "あの せんせいは らいねん じぶんの にほんご きょうしつを （　）つもりです。",
+   "choices": [
+    "ひらく",
+    "とぶ",
+    "かう",
+    "はしる"
+   ],
+   "answer": 0,
+   "en": "That teacher plans to open their own Japanese class next year."
+  },
+  {
+   "id": "s-n4-l27-v7",
+   "word": "n4-l27-v7",
+   "q": "むすこが まだ かえらないので、（　）です。",
+   "choices": [
+    "しんぱい",
+    "だいすき",
+    "はっきり",
+    "じゆう"
+   ],
+   "answer": 0,
+   "en": "My son still isn't home, so I'm worried."
+  },
+  {
+   "id": "s-n4-l27-v8",
+   "word": "n4-l27-v8",
+   "q": "わたしの うちの （　）は ねこです。",
+   "choices": [
+    "ペット",
+    "かぐ",
+    "なみ",
+    "はなび"
+   ],
+   "answer": 0,
+   "en": "Our pet at home is a cat."
+  },
+  {
+   "id": "s-n4-l27-v9",
+   "word": "n4-l27-v9",
+   "q": "そらを しろい （　）が とんで います。",
+   "choices": [
+    "とり",
+    "なみ",
+    "はなび",
+    "かぐ"
+   ],
+   "answer": 0,
+   "en": "A white bird is flying in the sky."
+  },
+  {
+   "id": "s-n4-l27-v10",
+   "word": "n4-l27-v10",
+   "q": "おおきい （　）で はなして ください。",
+   "choices": [
+    "こえ",
+    "なみ",
+    "そら",
+    "かたち"
+   ],
+   "answer": 0,
+   "en": "Please speak in a loud voice."
+  },
+  {
+   "id": "s-n4-l27-v11",
+   "word": "n4-l27-v11",
+   "q": "きょうは うみの （　）が たかいですから、およがないで ください。",
+   "choices": [
+    "なみ",
+    "こえ",
+    "そら",
+    "かぐ"
+   ],
+   "answer": 0,
+   "en": "The waves are high today, so please don't swim."
+  },
+  {
+   "id": "s-n4-l27-v12",
+   "word": "n4-l27-v12",
+   "q": "なつの よる、かわの ちかくで きれいな （　）を みました。",
+   "choices": [
+    "はなび",
+    "かぐ",
+    "ほんだな",
+    "どうぐ"
+   ],
+   "answer": 0,
+   "en": "On a summer night I watched beautiful fireworks near the river."
+  },
+  {
+   "id": "s-n4-l27-v13",
+   "word": "n4-l27-v13",
+   "q": "この （　）を つかうと、かんたんに じてんしゃが なおせます。",
+   "choices": [
+    "どうぐ",
+    "なみ",
+    "こえ",
+    "はなび"
+   ],
+   "answer": 0,
+   "en": "With this tool you can repair a bicycle easily."
+  },
+  {
+   "id": "s-n4-l27-v14",
+   "word": "n4-l27-v14",
+   "q": "この シャツは （　）に だして、きれいに して もらいます。",
+   "choices": [
+    "クリーニング",
+    "キッチン",
+    "マンション",
+    "ペット"
+   ],
+   "answer": 0,
+   "en": "I'll take this shirt to the cleaner's and have it cleaned."
+  },
+  {
+   "id": "s-n4-l27-v15",
+   "word": "n4-l27-v15",
+   "q": "しょうらい、ひろい にわが ある （　）を たてたいです。",
+   "choices": [
+    "いえ",
+    "ペット",
+    "こえ",
+    "ポケット"
+   ],
+   "answer": 0,
+   "en": "In the future I want to build a house with a big garden."
+  },
+  {
+   "id": "s-n4-l27-v16",
+   "word": "n4-l27-v16",
+   "q": "わたしは えきの ちかくの （　）の じゅっかいに すんで います。",
+   "choices": [
+    "マンション",
+    "キッチン",
+    "ポケット",
+    "ほんだな"
+   ],
+   "answer": 0,
+   "en": "I live on the tenth floor of an apartment block near the station."
+  },
+  {
+   "id": "s-n4-l27-v17",
+   "word": "n4-l27-v17",
+   "q": "この アパートの （　）は ひろいので、りょうりが たのしいです。",
+   "choices": [
+    "キッチン",
+    "ポケット",
+    "クリーニング",
+    "ペット"
+   ],
+   "answer": 0,
+   "en": "The kitchen in this apartment is big, so cooking is fun."
+  },
+  {
+   "id": "s-n4-l27-v18",
+   "word": "n4-l27-v18",
+   "q": "まいしゅう どようびに りょうり（　）に いって います。",
+   "choices": [
+    "きょうしつ",
+    "ポケット",
+    "かぐ",
+    "どうぐ"
+   ],
+   "answer": 0,
+   "en": "Every Saturday I go to a cooking class."
+  },
+  {
+   "id": "s-n4-l27-v19",
+   "word": "n4-l27-v19",
+   "q": "この マンションには （　）が あって、ごじゅうにんで パーティーが できます。",
+   "choices": [
+    "パーティールーム",
+    "ポケット",
+    "ほんだな",
+    "クリーニング"
+   ],
+   "answer": 0,
+   "en": "This apartment block has a party room where 50 people can have a party."
+  },
+  {
+   "id": "s-n4-l27-v20",
+   "word": "n4-l27-v20",
+   "q": "あの （　）は どなたですか。…やまだせんせいです。",
+   "choices": [
+    "かた",
+    "かぐ",
+    "かたち",
+    "こえ"
+   ],
+   "answer": 0,
+   "en": "Who is that person? – It's Professor Yamada."
+  },
+  {
+   "id": "s-n4-l27-v21",
+   "word": "n4-l27-v21",
+   "q": "けっこんして いちねん（　）に こどもが うまれました。",
+   "choices": [
+    "ご",
+    "さま",
+    "べん",
+    "かん"
+   ],
+   "answer": 0,
+   "en": "Our child was born a year after we got married."
+  },
+  {
+   "id": "s-n4-l27-v22",
+   "word": "n4-l27-v22",
+   "q": "さいふに ひゃくえん（　） ありません。",
+   "choices": [
+    "しか",
+    "さま",
+    "べん",
+    "ご"
+   ],
+   "answer": 0,
+   "en": "I only have 100 yen in my wallet."
+  },
+  {
+   "id": "s-n4-l27-v23",
+   "word": "n4-l27-v23",
+   "q": "この ことは （　） ひとには いわないで ください。",
+   "choices": [
+    "ほかの",
+    "はっきり",
+    "じゆうに",
+    "いつか"
+   ],
+   "answer": 0,
+   "en": "Please don't tell other people about this."
+  },
+  {
+   "id": "s-n4-l27-v24",
+   "word": "n4-l27-v24",
+   "q": "めがねを かけると、じが （　） みえます。",
+   "choices": [
+    "はっきり",
+    "いつか",
+    "たとえば",
+    "むかし"
+   ],
+   "answer": 0,
+   "en": "When I wear glasses, I can see the letters clearly."
+  },
+  {
+   "id": "s-n4-l27-v25",
+   "word": "n4-l27-v25",
+   "q": "あたらしい いえに ひっこすので、（　）を かいました。",
+   "choices": [
+    "かぐ",
+    "なみ",
+    "こえ",
+    "そら"
+   ],
+   "answer": 0,
+   "en": "I bought furniture because I'm moving to a new house."
+  },
+  {
+   "id": "s-n4-l27-v26",
+   "word": "n4-l27-v26",
+   "q": "ほんが おおく なったので、（　）を ひとつ かいました。",
+   "choices": [
+    "ほんだな",
+    "そら",
+    "なみ",
+    "こえ"
+   ],
+   "answer": 0,
+   "en": "I had a lot more books, so I bought a bookshelf."
+  },
+  {
+   "id": "s-n4-l27-v27",
+   "word": "n4-l27-v27",
+   "q": "（　） ひとりで せかいを りょこうしたいです。",
+   "choices": [
+    "いつか",
+    "むかし",
+    "かたち",
+    "ほんだな"
+   ],
+   "answer": 0,
+   "en": "Someday I want to travel around the world on my own."
+  },
+  {
+   "id": "s-n4-l27-v28",
+   "word": "n4-l27-v28",
+   "q": "ここに あたらしい としょかんを （　）つもりです。",
+   "choices": [
+    "たてる",
+    "とぶ",
+    "はしる",
+    "きこえる"
+   ],
+   "answer": 0,
+   "en": "They plan to build a new library here."
+  },
+  {
+   "id": "s-n4-l27-v29",
+   "word": "n4-l27-v29",
+   "q": "きのうの コンサートは ほんとうに （　）。",
+   "choices": [
+    "すばらしかったです",
+    "ほかのです",
+    "はっきりです",
+    "じゆうにです"
+   ],
+   "answer": 0,
+   "en": "Yesterday's concert was truly wonderful."
+  },
+  {
+   "id": "s-n4-l27-v30",
+   "word": "n4-l27-v30",
+   "q": "こうえんで （　）が サッカーを して います。",
+   "choices": [
+    "こどもたち",
+    "かぐ",
+    "ほんだな",
+    "はなび"
+   ],
+   "answer": 0,
+   "en": "The children are playing football in the park."
+  },
+  {
+   "id": "s-n4-l27-v31",
+   "word": "n4-l27-v31",
+   "q": "わたしは あまい ものが （　）です。",
+   "choices": [
+    "だいすき",
+    "はっきり",
+    "いつか",
+    "じゆうに"
+   ],
+   "answer": 0,
+   "en": "I love sweet things."
+  },
+  {
+   "id": "s-n4-l27-v32",
+   "word": "n4-l27-v32",
+   "q": "この まんがの （　）は ちいさい ロボットです。",
+   "choices": [
+    "しゅじんこう",
+    "ポケット",
+    "そら",
+    "なみ"
+   ],
+   "answer": 0,
+   "en": "The main character of this manga is a small robot."
+  },
+  {
+   "id": "s-n4-l27-v33",
+   "word": "n4-l27-v33",
+   "q": "この ケーキは ねこの （　）を して います。",
+   "choices": [
+    "かたち",
+    "こえ",
+    "なみ",
+    "そら"
+   ],
+   "answer": 0,
+   "en": "This cake is shaped like a cat."
+  },
+  {
+   "id": "s-n4-l27-v34",
+   "word": "n4-l27-v34",
+   "q": "ポケットから （　）な どうぐが いろいろ でて きます。",
+   "choices": [
+    "ふしぎ",
+    "しんぱい",
+    "はっきり",
+    "むかし"
+   ],
+   "answer": 0,
+   "en": "All kinds of amazing tools come out of the pocket."
+  },
+  {
+   "id": "s-n4-l27-v35",
+   "word": "n4-l27-v35",
+   "q": "かぎは コートの （　）に いれました。",
+   "choices": [
+    "ポケット",
+    "そら",
+    "なみ",
+    "こえ"
+   ],
+   "answer": 0,
+   "en": "I put the key in my coat pocket."
+  },
+  {
+   "id": "s-n4-l27-v36",
+   "word": "n4-l27-v36",
+   "q": "わたしは にほんりょうり、（　） すしや てんぷらが すきです。",
+   "choices": [
+    "たとえば",
+    "いつか",
+    "はっきり",
+    "じゆうに"
+   ],
+   "answer": 0,
+   "en": "I like Japanese food, for example sushi and tempura."
+  },
+  {
+   "id": "s-n4-l27-v37",
+   "word": "n4-l27-v37",
+   "q": "かばんに なまえの カードを （　） ください。",
+   "choices": [
+    "つけて",
+    "たてて",
+    "かって",
+    "とんで"
+   ],
+   "answer": 0,
+   "en": "Please attach a name card to your bag."
+  },
+  {
+   "id": "s-n4-l27-v38",
+   "word": "n4-l27-v38",
+   "q": "この へやの ほんは （　） よんでも いいです。",
+   "choices": [
+    "じゆうに",
+    "むかし",
+    "ほかの",
+    "しょうらい"
+   ],
+   "answer": 0,
+   "en": "You may read the books in this room freely."
+  },
+  {
+   "id": "s-n4-l27-v39",
+   "word": "n4-l27-v39",
+   "q": "きょうは （　）が あおくて、きれいです。",
+   "choices": [
+    "そら",
+    "なみ",
+    "こえ",
+    "かぐ"
+   ],
+   "answer": 0,
+   "en": "The sky is blue and beautiful today."
+  },
+  {
+   "id": "s-n4-l27-v40",
+   "word": "n4-l27-v40",
+   "q": "とりのように そらを （　）たいです。",
+   "choices": [
+    "とび",
+    "かい",
+    "たて",
+    "ひらき"
+   ],
+   "answer": 0,
+   "en": "I want to fly through the sky like a bird."
+  },
+  {
+   "id": "s-n4-l27-v41",
+   "word": "n4-l27-v41",
+   "q": "（　）、この まちには おおきい かわが ありました。",
+   "choices": [
+    "むかし",
+    "しょうらい",
+    "たとえば",
+    "じゆうに"
+   ],
+   "answer": 0,
+   "en": "Long ago there was a big river in this town."
+  },
+  {
+   "id": "s-n4-l27-v42",
+   "word": "n4-l27-v42",
+   "q": "しゅくだいは （　）で して ください。",
+   "choices": [
+    "じぶん",
+    "そら",
+    "かたち",
+    "ポケット"
+   ],
+   "answer": 0,
+   "en": "Please do your homework by yourself."
+  },
+  {
+   "id": "s-n4-l27-v43",
+   "word": "n4-l27-v43",
+   "q": "（　）、なにに なりたいですか。…いしゃに なりたいです。",
+   "choices": [
+    "しょうらい",
+    "むかし",
+    "たとえば",
+    "じゆうに"
+   ],
+   "answer": 0,
+   "en": "What do you want to be in the future? – I want to be a doctor."
+  },
+  {
+   "id": "s-n4-l27-v44",
+   "word": "n4-l27-v44",
+   "q": "（　）は ポケットから ふしぎな どうぐを だす ロボットです。",
+   "choices": [
+    "ドラえもん",
+    "ほんだな",
+    "キッチン",
+    "はなび"
+   ],
+   "answer": 0,
+   "en": "Doraemon is a robot who takes amazing tools out of his pocket."
+  }
+ ]
+}

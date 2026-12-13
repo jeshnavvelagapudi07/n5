@@ -1,0 +1,91 @@
+# id | sentence with （　） | answer | wrong1 | wrong2 | wrong3 | English
+n4-l26-v1|くるまの おとが へんなので、しゅうりやさんに くるまを （　）もらいました。|みて|さがして|ひろって|おくれて|My car was making a strange noise, so I had the repair shop look at it.
+n4-l26-v2|さいふが ないんです。いっしょに （　）くれませんか。|さがして|ひろって|まにあって|おくれて|I can't find my wallet. Could you look for it with me?
+n4-l26-v3|でんしゃが とまって、かいぎに （　）しまいました。|おくれて|ちがって|ひろって|さがして|The train stopped, and I ended up late for the meeting.
+n4-l26-v4|いそいで タクシーで いったので、くじの しけんに （　）。|まにあいました|ひろいました|さがしました|ちがいました|I hurried and took a taxi, so I made it to the nine o'clock exam in time.
+n4-l26-v5|しゅうまつは なにを するんですか。…ともだちと テニスを （　）んです。|やる|ひろう|さがす|おくれる|What are you doing at the weekend? – I'm playing tennis with a friend.
+n4-l26-v6|みちで さいふを （　）ので、こうばんに もって いきました。|ひろった|さがした|やった|おくれた|I picked up a wallet in the street, so I took it to the police box.
+n4-l26-v7|あしたの パーティーに いけない ときは、でんわで （　）ください。|れんらくして|ひろって|まにあって|さがして|If you can't come to the party tomorrow, please let me know by phone.
+n4-l26-v8|そらが あおくて、かぜも すずしくて、きょうは （　）です。|きぶんが いい|こわい|ずいぶん|ちょくせつ|The sky is blue, the wind is cool, and I feel good today.
+n4-l26-v9|どうしたんですか。かおが あおいですよ。…ちょっと （　）んです。|きぶんが わるい|いつでも|ちょくせつ|ずいぶん|What's wrong? You look pale. – I feel a bit sick.
+n4-l26-v10|あきに がっこうの （　）が あって、こどもが ひゃくメートル はしりました。|うんどうかい|ぼんおどり|フリーマーケット|うちゅう|There was a school sports day in autumn, and my child ran 100 metres.
+n4-l26-v11|なつまつりで ゆかたを きて、みんなで （　）を おどりました。|ぼんおどり|うんどうかい|フリーマーケット|ボランティア|At the summer festival we wore yukata and all did the Bon dance.
+n4-l26-v12|こうえんの （　）で、ふるい ほんを やすく かいました。|フリーマーケット|ぼんおどり|うんどうかい|ボランティア|I bought old books cheaply at the flea market in the park.
+n4-l26-v13|パーティーの （　）は どこですか。…えきの ちかくの レストランです。|ばしょ|さいふ|ごみ|よこ|Where is the party being held? – At a restaurant near the station.
+n4-l26-v14|にちようびに こうえんを そうじする （　）を して います。|ボランティア|フリーマーケット|ぼんおどり|うちゅう|On Sundays I volunteer cleaning the park.
+n4-l26-v15|（　）を わすれたので、かいものが できません。|さいふ|びん|ごみ|かん|I forgot my wallet, so I can't do any shopping.
+n4-l26-v16|（　）は げつようびと もくようびの あさに だして ください。|ごみ|さいふ|ばしょ|ボランティア|Please put the rubbish out on Monday and Thursday mornings.
+n4-l26-v17|とうきょうの （　）で、くにの せいじの かいぎが あります。|こっかいぎじどう|うちゅうステーション|フリーマーケット|ぼんおどり|The national political meetings are held at the Diet Building in Tokyo.
+n4-l26-v18|この びじゅつかんは （　）は すいて いますが、どようびと にちようびは こみます。|へいじつ|だれでも|なんでも|ちょくせつ|This museum is empty on weekdays, but it's crowded on Saturdays and Sundays.
+n4-l26-v19|おおさかの ひとは よく おおさか（　）で はなします。|べん|さま|がいしゃ|かん|People from Osaka often speak in Osaka dialect.
+n4-l26-v20|すみません、きょうは いそがしいんです。…じゃ、また （　） いっしょに のみましょう。|こんど|へいじつ|むかし|ちょくせつ|Sorry, I'm busy today. – Then let's have a drink together next time.
+n4-l26-v21|あたらしい へやは まえの へやより （　） ひろいですね。|ずいぶん|こんど|いつでも|ちょくせつ|Your new room is a lot bigger than the old one, isn't it?
+n4-l26-v22|メールでは なくて、せんせいに （　） はなした ほうが いいですよ。|ちょくせつ|ずいぶん|へいじつ|だれでも|You'd better talk to the teacher in person rather than by email.
+n4-l26-v23|わたしは まいにち うちに いますから、（　） あそびに きて ください。|いつでも|ずいぶん|むかし|ごみ|I'm at home every day, so come and visit any time.
+n4-l26-v24|この カードは にほんの （　） つかえます。|どこでも|ずいぶん|へいじつ|こんど|This card can be used anywhere in Japan.
+n4-l26-v25|この プールは ひとり ごひゃくえんで、（　） はいれます。|だれでも|ずいぶん|ちょくせつ|むかし|Anyone can use this pool for 500 yen a person.
+n4-l26-v26|おなかが すきました。（　） いいですから、たべものを ください。|なんでも|ずいぶん|ちょくせつ|むかし|I'm hungry. Anything is fine, so please give me something to eat.
+n4-l26-v27|わあ、（　） おおきい ケーキ、はじめて みました。|こんな|へいじつ|どこでも|ちょくせつ|Wow, I've never seen a cake this big before.
+n4-l26-v28|きのう よる、こうえんで おばけを みたんです。…（　） ことは ないでしょう。|そんな|へいじつ|いつでも|ちょくせつ|I saw a ghost in the park last night. – Surely that's not possible.
+n4-l26-v29|あそこを みて ください。わたしも （　） くるまが ほしいです。|あんな|へいじつ|なんでも|ちょくせつ|Look over there. I want a car like that too.
+n4-l26-v30|ひっこしの にもつが やっと （　）。|かたづきました|ひろいました|さがしました|ちがいました|The things from the move have finally been put away.
+n4-l26-v31|あさ はちじまでに ごみを （　） ください。|だして|かたづいて|おくれて|まにあって|Please put the rubbish out by eight in the morning.
+n4-l26-v32|かみの ごみは （　）ですから、かようびに だして ください。|もえる ごみ|かん|うちゅう|ばしょ|Paper is burnable rubbish, so please put it out on Tuesday.
+n4-l26-v33|じてんしゃ（　）は どこですか。…えきの まえに あります。|おきば|うちゅう|さいふ|へいじつ|Where is the bicycle parking? – It's in front of the station.
+n4-l26-v34|びょういんの （　）に ゆうびんきょくが あります。|よこ|かん|びん|ごみ|There's a post office next to the hospital.
+n4-l26-v35|ワインの （　）は かんと いっしょに だして ください。|びん|さいふ|うちゅう|よこ|Please put out wine bottles together with cans.
+n4-l26-v36|ジュースの （　）は どこに すてますか。|かん|さいふ|うちゅう|べん|Where do I throw away juice cans?
+n4-l26-v37|（　）が でないので、おゆが つかえません。|ガス|ごみ|びん|さいふ|The gas isn't coming on, so I can't use hot water.
+n4-l26-v38|ガスが つかないので、ガス（　）に でんわしました。|がいしゃ|さま|べん|おきば|The gas wouldn't light, so I phoned the gas company.
+n4-l26-v39|（　）には まだ わからない ことが たくさん あります。|うちゅう|ごみ|さいふ|よこ|There are still many things we don't know about space.
+n4-l26-v40|おきゃく（　）、こちらへ どうぞ。|さま|べん|がいしゃ|かん|This way, please, sir/madam.
+n4-l26-v41|いつか （　）に のって、つきへ いきたいです。|うちゅうせん|うちゅうひこうし|ボランティア|ぼんおどり|Someday I want to ride a spaceship to the moon.
+n4-l26-v42|よる ひとりで くらい みちを あるくのは （　）です。|こわい|ずいぶん|ちょくせつ|へいじつ|Walking alone down a dark road at night is scary.
+n4-l26-v43|うちゅうひこうしは うちゅうの （　）で ろっかげつ くらしました。|うちゅうステーション|フリーマーケット|うんどうかい|ぼんおどり|The astronaut lived on the space station for six months.
+n4-l26-v44|この かさは わたしのじゃ ありません。いろが （　）。|ちがいます|まにあいます|おくれます|かたづきます|This umbrella isn't mine. The colour is different.
+n4-l26-v45|ほしでさんは にほんの （　）です。うちゅうに いきました。|うちゅうひこうし|うちゅうせん|うちゅうステーション|ボランティア|Mr Hoshide is a Japanese astronaut. He went to space.
+n4-l26-v46|うちゅうひこうしの （　） あきひこさんは うちゅうステーションで しごとを しました。|ほしで|うちゅう|ばしょ|ガス|The astronaut Akihiko Hoshide worked on the space station.
+n4-l27-v1|いぬを （　）たいですが、この アパートでは だめなんです。|かい|はしり|みえ|ひらき|I'd like to keep a dog, but it's not allowed in this apartment.
+n4-l27-v2|この みちは くるまが たくさん （　）います。|はしって|とんで|みえて|ひらいて|Lots of cars drive along this road.
+n4-l27-v3|へやの まどから ふじさんが （　）。|みえます|きこえます|できます|はしります|You can see Mt Fuji from the window of the room.
+n4-l27-v4|となりの へやから ピアノの おとが （　）。|きこえます|みえます|ひらきます|とびます|I can hear a piano from the next room.
+n4-l27-v5|えきの まえに あたらしい スーパーが （　）。|できました|きこえました|かいました|とびました|A new supermarket has opened in front of the station.
+n4-l27-v6|あの せんせいは らいねん じぶんの にほんご きょうしつを （　）つもりです。|ひらく|とぶ|かう|はしる|That teacher plans to open their own Japanese class next year.
+n4-l27-v7|むすこが まだ かえらないので、（　）です。|しんぱい|だいすき|はっきり|じゆう|My son still isn't home, so I'm worried.
+n4-l27-v8|わたしの うちの （　）は ねこです。|ペット|かぐ|なみ|はなび|Our pet at home is a cat.
+n4-l27-v9|そらを しろい （　）が とんで います。|とり|なみ|はなび|かぐ|A white bird is flying in the sky.
+n4-l27-v10|おおきい （　）で はなして ください。|こえ|なみ|そら|かたち|Please speak in a loud voice.
+n4-l27-v11|きょうは うみの （　）が たかいですから、およがないで ください。|なみ|こえ|そら|かぐ|The waves are high today, so please don't swim.
+n4-l27-v12|なつの よる、かわの ちかくで きれいな （　）を みました。|はなび|かぐ|ほんだな|どうぐ|On a summer night I watched beautiful fireworks near the river.
+n4-l27-v13|この （　）を つかうと、かんたんに じてんしゃが なおせます。|どうぐ|なみ|こえ|はなび|With this tool you can repair a bicycle easily.
+n4-l27-v14|この シャツは （　）に だして、きれいに して もらいます。|クリーニング|キッチン|マンション|ペット|I'll take this shirt to the cleaner's and have it cleaned.
+n4-l27-v15|しょうらい、ひろい にわが ある （　）を たてたいです。|いえ|ペット|こえ|ポケット|In the future I want to build a house with a big garden.
+n4-l27-v16|わたしは えきの ちかくの （　）の じゅっかいに すんで います。|マンション|キッチン|ポケット|ほんだな|I live on the tenth floor of an apartment block near the station.
+n4-l27-v17|この アパートの （　）は ひろいので、りょうりが たのしいです。|キッチン|ポケット|クリーニング|ペット|The kitchen in this apartment is big, so cooking is fun.
+n4-l27-v18|まいしゅう どようびに りょうり（　）に いって います。|きょうしつ|ポケット|かぐ|どうぐ|Every Saturday I go to a cooking class.
+n4-l27-v19|この マンションには （　）が あって、ごじゅうにんで パーティーが できます。|パーティールーム|ポケット|ほんだな|クリーニング|This apartment block has a party room where 50 people can have a party.
+n4-l27-v20|あの （　）は どなたですか。…やまだせんせいです。|かた|かぐ|かたち|こえ|Who is that person? – It's Professor Yamada.
+n4-l27-v21|けっこんして いちねん（　）に こどもが うまれました。|ご|さま|べん|かん|Our child was born a year after we got married.
+n4-l27-v22|さいふに ひゃくえん（　） ありません。|しか|さま|べん|ご|I only have 100 yen in my wallet.
+n4-l27-v23|この ことは （　） ひとには いわないで ください。|ほかの|はっきり|じゆうに|いつか|Please don't tell other people about this.
+n4-l27-v24|めがねを かけると、じが （　） みえます。|はっきり|いつか|たとえば|むかし|When I wear glasses, I can see the letters clearly.
+n4-l27-v25|あたらしい いえに ひっこすので、（　）を かいました。|かぐ|なみ|こえ|そら|I bought furniture because I'm moving to a new house.
+n4-l27-v26|ほんが おおく なったので、（　）を ひとつ かいました。|ほんだな|そら|なみ|こえ|I had a lot more books, so I bought a bookshelf.
+n4-l27-v27|（　） ひとりで せかいを りょこうしたいです。|いつか|むかし|かたち|ほんだな|Someday I want to travel around the world on my own.
+n4-l27-v28|ここに あたらしい としょかんを （　）つもりです。|たてる|とぶ|はしる|きこえる|They plan to build a new library here.
+n4-l27-v29|きのうの コンサートは ほんとうに （　）。|すばらしかったです|ほかのです|はっきりです|じゆうにです|Yesterday's concert was truly wonderful.
+n4-l27-v30|こうえんで （　）が サッカーを して います。|こどもたち|かぐ|ほんだな|はなび|The children are playing football in the park.
+n4-l27-v31|わたしは あまい ものが （　）です。|だいすき|はっきり|いつか|じゆうに|I love sweet things.
+n4-l27-v32|この まんがの （　）は ちいさい ロボットです。|しゅじんこう|ポケット|そら|なみ|The main character of this manga is a small robot.
+n4-l27-v33|この ケーキは ねこの （　）を して います。|かたち|こえ|なみ|そら|This cake is shaped like a cat.
+n4-l27-v34|ポケットから （　）な どうぐが いろいろ でて きます。|ふしぎ|しんぱい|はっきり|むかし|All kinds of amazing tools come out of the pocket.
+n4-l27-v35|かぎは コートの （　）に いれました。|ポケット|そら|なみ|こえ|I put the key in my coat pocket.
+n4-l27-v36|わたしは にほんりょうり、（　） すしや てんぷらが すきです。|たとえば|いつか|はっきり|じゆうに|I like Japanese food, for example sushi and tempura.
+n4-l27-v37|かばんに なまえの カードを （　） ください。|つけて|たてて|かって|とんで|Please attach a name card to your bag.
+n4-l27-v38|この へやの ほんは （　） よんでも いいです。|じゆうに|むかし|ほかの|しょうらい|You may read the books in this room freely.
+n4-l27-v39|きょうは （　）が あおくて、きれいです。|そら|なみ|こえ|かぐ|The sky is blue and beautiful today.
+n4-l27-v40|とりのように そらを （　）たいです。|とび|かい|たて|ひらき|I want to fly through the sky like a bird.
+n4-l27-v41|（　）、この まちには おおきい かわが ありました。|むかし|しょうらい|たとえば|じゆうに|Long ago there was a big river in this town.
+n4-l27-v42|しゅくだいは （　）で して ください。|じぶん|そら|かたち|ポケット|Please do your homework by yourself.
+n4-l27-v43|（　）、なにに なりたいですか。…いしゃに なりたいです。|しょうらい|むかし|たとえば|じゆうに|What do you want to be in the future? – I want to be a doctor.
+n4-l27-v44|（　）は ポケットから ふしぎな どうぐを だす ロボットです。|ドラえもん|ほんだな|キッチン|はなび|Doraemon is a robot who takes amazing tools out of his pocket.
