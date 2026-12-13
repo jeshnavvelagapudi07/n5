@@ -370,3 +370,16 @@ test("admin stats: totals, active days, lesson funnel, hardest items, streak buc
   assert.deepEqual(s.reminders, { push: 1, email: 1, sent24h: 1 });
   assert.deepEqual(s.storage, { totalBytes: 3000, maxBytes: 1000, limitBytes: 900_000 });
 });
+
+test("handwriting: a stroke matches in place, shape and direction; dots are forgiving", async () => {
+  const { matchStroke } = await import("../app/js/handwriting.js");
+  const line = [[20, 50], [90, 50]];
+  assert.deepEqual(matchStroke([[22, 52], [55, 49], [88, 51]], line), { ok: true, why: "" }, "a wobbly but right stroke");
+  assert.deepEqual(matchStroke([[88, 51], [22, 52]], line), { ok: false, why: "direction" });
+  assert.deepEqual(matchStroke([[54, 15], [54, 95]], line), { ok: false, why: "shape" }, "vertical instead of horizontal");
+  assert.deepEqual(matchStroke([[20, 80], [90, 80]], line), { ok: false, why: "shape" }, "right shape, wrong place");
+  const dot = [[50, 20], [54, 26]];
+  assert.equal(matchStroke([[51, 21], [55, 28]], dot).ok, true);
+  assert.equal(matchStroke([[55, 28], [51, 21]], dot).ok, true, "a dot can go either way");
+  assert.equal(matchStroke([[51, 22]], dot).ok, true, "a tap is a dot");
+});

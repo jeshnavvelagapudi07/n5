@@ -1040,6 +1040,50 @@ await t("placement test: stages of 5 lessons, stops at the first stage not passe
   await p.close();
 });
 
+/** Draws stroke i of the writing pad with the mouse: along the model stroke, or backwards. */
+async function drawStroke(p, i, { reverse = false, offset = 0 } = {}) {
+  const pts = await p.evaluate(([i, reverse, offset]) => {
+    const path = document.querySelectorAll(".wp-model path")[i];
+    const m = path.ownerSVGElement.getScreenCTM();
+    const n = 12, L = path.getTotalLength();
+    const out = Array.from({ length: n }, (_, k) => { const q = path.getPointAtLength((L * k) / (n - 1)); return [q.x * m.a + m.e, (q.y + offset) * m.d + m.f]; });
+    return reverse ? out.reverse() : out;
+  }, [i, reverse, offset]);
+  await p.mouse.move(...pts[0]);
+  await p.mouse.down();
+  for (const q of pts.slice(1)) await p.mouse.move(...q, { steps: 2 });
+  await p.mouse.up();
+}
+
+await t("writing practice: strokes are checked for direction and shape; summary and reviews", async () => {
+  const p = await newPage();
+  await go(p, "#/lesson/1/kanji");
+  assert.equal(await p.locator("a:has-text('Practise writing')").getAttribute("href"), "#/lesson/1/write");
+  await go(p, "#/kana/h/1");
+  await p.click("a:has-text('Practise writing')");
+  await p.locator(".write-head .write-char:has-text('あ')").waitFor();
+  await drawStroke(p, 0, { reverse: true }); // あ's first stroke is a long horizontal line
+  assert.match(await p.locator(".wp-msg").innerText(), /wrong direction/);
+  await drawStroke(p, 0, { offset: 40 });
+  assert.match(await p.locator(".wp-msg").innerText(), /highlighted stroke/);
+  assert.equal(await p.locator(".wp-hint path").count(), 1, "the hint shows after two misses");
+  const n = await p.locator(".wp-model path").count();
+  for (let i = 0; i < n; i++) await drawStroke(p, i);
+  await p.locator(".wp-msg:has-text('Done')").waitFor();
+  assert.equal(await p.locator(".wp-ink path").count(), n);
+  assert.equal(await p.locator(".wp-ink path.missed").count(), 0);
+  const total = Number((await p.locator(".write-head .count").innerText()).split("/")[1]);
+  await p.click("button:has-text('Next character')");
+  for (let c = 2; c < total; c++) await p.click("button:has-text('Skip')");
+  const m = await p.locator(".wp-model path").count();
+  for (let i = 0; i < m; i++) await drawStroke(p, i);
+  await p.click("button:has-text('See results')");
+  await p.locator(".write-summary h2").waitFor();
+  assert.equal(await p.locator(".write-list li.ok").count(), 1, "あ took 3 tries on stroke 1, so only the last one counts as well written");
+  assert.equal(await p.locator(".write-list li.skip").count(), total - 2);
+  await p.close();
+});
+
 await t("admin: only the admin sees the dashboard; totals, charts with table views, item names", async () => {
   const { summarize } = await import("../tools/admin-stats-logic.mjs");
   const fb = fakeFirebase();

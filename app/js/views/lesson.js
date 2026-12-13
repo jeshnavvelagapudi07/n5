@@ -268,6 +268,7 @@ export async function kanji({ n }) {
     h("p", {}, "Learn each kanji's meaning and readings through example words, then test yourself."),
     h("ul", { class: "cards kanji-grid" }, ks.map(kanjiCard)),
     h("div", { class: "row sticky-actions" }, btn(`Take the quiz (${ks.length * 2} questions) →`, () => quiz(), "primary"),
+      ks.length ? btnLink(`#/lesson/${l.id}/write`, "Practise writing", "ghost", "pen-line") : null,
       store.stepDone(l.id, "kanji") ? nextButton(l, "kanji") : null));
   async function quiz() {
     const r = rng();
