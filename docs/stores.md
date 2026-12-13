@@ -6,6 +6,18 @@ needed to change the app's name or icon.
 
 Packages are made with **PWABuilder** (free, by Microsoft) at <https://www.pwabuilder.com>, in your browser.
 
+## Where we are (13 Dec 2026)
+
+**Microsoft Store**
+- [x] Developer account made (individual, free)
+- [x] Name "Nihongo Michi" reserved — first made as a *Game* by mistake; check it was remade as **MSIX or PWA app** (overview page must say "App overview")
+- [x] PWABuilder Windows package downloaded: `Downloads\Nihongo Michi.zip` (Package ID `Jeshnav.NihongoMichi`, publisher display name `Jeshnav`)
+- [ ] Extract the zip (ignore `*.sideload.msix`, `install`, `utils` — those are only for testing)
+- [ ] Partner Center → **Start submission**: Pricing (Free) → Properties (Education, privacy URL) → Age ratings → Packages (`.msixbundle` + `.classic.appxbundle`) → Store listing (text below, `wide-*.png`) → Submit
+
+**Samsung Galaxy Store**
+- [ ] Not started. First check whether Seller Portal lets an individual get commercial seller status without a company number.
+
 Everything the stores ask for is ready in this repo:
 
 | Needed | Where |
