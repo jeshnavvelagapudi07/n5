@@ -43,7 +43,7 @@ N4 continues the same way with lessons 26–50: 1,129 words, 97 grammar points, 
 
 ## Production readiness
 
-The audit of security, privacy, capacity, operations and licences is in [docs/audit/](docs/audit/README.md) and, for the agents continuing the work, [docs/production/](docs/production/AGENT_HANDOVER.md): a register of 72 checkpoints ([register.json](docs/audit/register.json), readable as [MASTER_CHECKLIST.md](docs/production/MASTER_CHECKLIST.md)), the capacity and cost model, and the operations runbooks. Current classification: ready for a controlled beta, not for public launch.
+The audit of security, privacy, capacity, operations and licences is in [docs/audit/](docs/audit/README.md) and, for the agents continuing the work, [docs/production/](docs/production/AGENT_HANDOVER.md): a register of 76 checkpoints ([register.json](docs/audit/register.json), readable as [MASTER_CHECKLIST.md](docs/production/MASTER_CHECKLIST.md)), the capacity and cost model, and the operations runbooks. Current classification: ready for a controlled beta, not for public launch.
 
 ## Decisions
 

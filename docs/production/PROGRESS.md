@@ -4,12 +4,19 @@ Updated incrementally. Newest entry first.
 
 ## 2026-12-13 — session 3 (handover phase)
 
-- **Current task:** fix SYNC-PUSH-BEFORE-PULL (new data-loss finding), then write docs/production/* handover.
+- **Current task:** none — handover complete.
 - **Done earlier today:** audit + register (commit 12581f3), Batch 1 (3dfc890), Batch 2 (070197f). Baseline tests at fdc9618: 16 unit / 49 e2e pass. After Batch 2: 18 unit / 52 e2e pass, `npm run check:data` pass.
-- **Next action if this session stops:** open docs/production/AGENT_HANDOVER.md (or, if missing, docs/audit/HANDOFF.md) and continue with task T-01.
+- **Next action:** follow docs/production/AGENT_HANDOVER.md; continue from **T-03** (Prompt 1).
 
 ### 2026-12-13 — new finding fixed: SYNC-01 push before pull (data loss)
 - `app/js/sync.js`: if the first cloud read failed (offline, 5xx, read quota exhausted), the retry pushed this device's copy without merging the cloud copy, overwriting newer progress from other devices. Now nothing is pushed until a pull+merge succeeded in this session (`pulled`, `pullMerge()`); also fixed an unhandled rejection from the internal `pushing` promise.
 - Test: e2e "accounts: a device that couldn't read the cloud never overwrites newer cloud progress" — fails on the old code ("the cloud still has lesson 1 …"), passes now. Full suite running.
 - Docs written: CODEBASE_CONTEXT.md, SECURITY_AUDIT.md, SCALABILITY_PLAN.md (moved from docs/audit/capacity.md + §7–9). Checklist now generated as docs/production/MASTER_CHECKLIST.md. Next: ARCHITECTURE_BLUEPRINT, IMPLEMENTATION_TASKS, AGENT_HANDOVER.
 - Full suite after SYNC-01 fix: unit 18/18, all browser tests passed (EXIT 0). Committing now.
+
+### 2026-12-13 — handover complete
+- Added IMPLEMENTATION_TASKS.md (T-01…T-14, O-01…O-10, L-01…L-04), AGENT_HANDOVER.md (order, commands, 5 ready-to-use prompts). docs/audit/HANDOFF.md removed (superseded).
+- Modified files this session: app/js/{ai,auth,cloud,main,store,sync,tutor}.js, app/js/views/{account,exam,jlpt,settings}.js, tests/{e2e,unit.test}.mjs, tools/{audit_checklist.py,measure_sync.mjs}, docs/audit/*, docs/production/*, SECURITY.md, README.md, .github/workflows/test.yml.
+- Tests: last full run after the SYNC-01 fix — unit 18/18, browser 54/54 ("all browser tests passed"), check:data pass. Docs-only changes after that.
+- Blockers: owner console steps O-01…O-10; legal L-01…L-04; Blaze decision.
+- Remaining risks: API-02 lost updates across two open devices; quota drain by a script (AZ-02, SEC-06); no backups; no load test.
