@@ -1,0 +1,90 @@
+# id | sentence with （　） | answer | wrong1 | wrong2 | wrong3 | English
+n4-l48-v1|すみません、つぎの かどで （　） ください。|おろして|とどけて|ろくおんして|たのしんで|Excuse me, please let me off at the next corner.
+n4-l48-v2|ひろった さいふを こうばんに （　）。|とどけました|おろしました|ろくおんしました|たのしみました|I took the wallet I found to the police box.
+n4-l48-v3|むすこに いぬの （　）させます。|せわを|じゅくを|ファイルを|せいとを|I make my son look after the dog.
+n4-l48-v4|せんせいの はなしを （　）も いいですか。|ろくおんして|おろして|とどけて|たのしんで|May I record what you say, sir?
+n4-l48-v5|むすこは べんきょうするのを （　）がります。|いや|じゆう|ふつう|せいと|My son hates studying.
+n4-l48-v6|むすこを えいごの （　）に かよわせて います。|じゅく|せいと|ファイル|おや|I send my son to an English cram school.
+n4-l48-v7|この がっこうの （　）は ごひゃくにんです。|せいと|じゅく|ファイル|おや|This school has 500 pupils.
+n4-l48-v8|しょるいを （　）に いれて ください。|ファイル|じゅく|せいと|おや|Please put the papers in a file.
+n4-l48-v9|やすみじかんは こどもたちを （　） あそばせます。|じゆうに|ふつうの|その つぎ|それまでに|During break we let the children play freely.
+n4-l48-v10|いっしゅう（　） にほんを りょこうしました。|かん|さま|ばい|ごう|I travelled around Japan for a week.
+n4-l48-v11|まいあさ ジョギングを して います。…（　）。|いい ことですね|おいそがしいですか|かまいません|それまでに|I go jogging every morning. – That's a good thing.
+n4-l48-v12|すみません、いま （　）。…いいえ、だいじょうぶですよ。|おいそがしいですか|いい ことですね|かまいません|それまでに|Excuse me, are you busy now? – No, it's fine.
+n4-l48-v13|この みせの （　）じかんは じゅうじから はちじまでです。|えいぎょう|しゅうじ|ファイル|じゅく|This shop is open from ten until eight.
+n4-l48-v14|かいぎは さんじからです。（　） しょるいを よんで おいて ください。|それまでに|その つぎ|ふつうの|じゆうに|The meeting is from three. Please read the papers before then.
+n4-l48-v15|すこし おくれても いいですか。…ええ、（　）。|かまいません|いい ことですね|おいそがしいですか|その つぎ|Is it all right if I'm a little late? – Yes, that's no problem.
+n4-l48-v16|りょこうを （　） ください。|たのしんで|とどけて|おろして|ろくおんして|Please enjoy your trip.
+n4-l48-v17|（　）は いつも こどもの しょうらいを しんぱいします。|おや|せいと|ファイル|じゅく|Parents always worry about their children's future.
+n4-l48-v18|むすこは （　）で、まいにち げんきに がっこうへ いきます。|しょうがくせい|おや|ファイル|えいぎょう|My son is in primary school and goes to school happily every day.
+n4-l48-v19|にほんの ひとの にじゅうきゅう（　）は ろくじゅうごさい いじょうです。|パーセント|かん|さつ|ばい|Twenty-nine percent of people in Japan are 65 or over.
+n4-l48-v20|つぎの えきは しんじゅくです。（　）は しんおおくぼです。|その つぎ|それまでに|ふつうの|じゆうに|The next station is Shinjuku. The one after that is Shin-Okubo.
+n4-l48-v21|こどもに （　）を ならわせて います。ふでで じを かきます。|しゅうじ|じゅく|ファイル|えいぎょう|I have my child take calligraphy lessons. You write with a brush.
+n4-l48-v22|きゅうこうは この えきに とまりませんから、（　） でんしゃに のって ください。|ふつうの|じゆうに|その つぎ|それまでに|The express doesn't stop at this station, so please take a local train.
+n4-l49-v1|まいにち バスを （　） います。|りようして|すごして|かけて|かいはつして|I use the bus every day.
+n4-l49-v2|ちちは ぎんこうに （　）います。|つとめて|かけて|すごして|すすんで|My father works at a bank.
+n4-l49-v3|どうぞ いすに （　） ください。|かけて|つとめて|すごして|めざして|Please take a seat.
+n4-l49-v4|なつやすみは どう （　）か。…うみで およぎました。|すごしました|つとめました|かけました|すすみました|How did you spend the summer holidays? – I swam in the sea.
+n4-l49-v5|せんせいは きょう がっこうに （　）か。|いらっしゃいます|めしあがります|おっしゃいます|なさいます|Will the teacher be at school today?
+n4-l49-v6|せんせい、なにを （　）か。…コーヒーを おねがいします。|めしあがります|いらっしゃいます|おっしゃいます|ごらんに なります|What would you like to have, sir? – Coffee, please.
+n4-l49-v7|しゃちょうは あした やすむと （　）。|おっしゃいました|めしあがりました|ごらんに なりました|いらっしゃいました|The company president said they'd be off tomorrow.
+n4-l49-v8|しゅうまつは ゴルフを （　）か。|なさいます|めしあがります|おっしゃいます|いらっしゃいます|Do you play golf at the weekend?
+n4-l49-v9|もう この えいがを （　）か。|ごらんに なりました|めしあがりました|おっしゃいました|なさいました|Have you seen this film yet?
+n4-l49-v10|せんせいの でんわばんごうを （　）か。|ごぞんじです|めしあがります|いらっしゃいます|かけます|Do you know the teacher's phone number?
+n4-l49-v11|しゃちょうの （　）を ききました。|あいさつ|りょかん|バスてい|マウス|I listened to the company president's greeting.
+n4-l49-v12|きょうとの （　）に とまりました。|りょかん|バスてい|いがくぶ|マウス|I stayed at a Japanese inn in Kyoto.
+n4-l49-v13|（　）で バスを まって います。|バスてい|りょかん|いがくぶ|マウス|I'm waiting for the bus at the bus stop.
+n4-l49-v14|しゃちょうの （　）は ピアノが おじょうずです。|おくさま|マウス|ヒト|バスてい|The company president's wife plays the piano well.
+n4-l49-v15|やまだ（　）、さんばんの へやへ どうぞ。|さま|ずつ|かん|ごう|Mr/Ms Yamada, please go to room 3.
+n4-l49-v16|いつもは うちに いますが、（　） えいがを みに いきます。|たまに|どなたでも|こころから|はじめに|I'm usually at home, but once in a while I go to see a film.
+n4-l49-v17|この こうえんかいは （　） はいれます。|どなたでも|たまに|こころから|はじめに|Anyone may attend this lecture.
+n4-l49-v18|はじめまして。わたしは ミラー（　）。|と いいます|に よると|みたいに|ずつ|Nice to meet you. My name is Miller.
+n4-l49-v19|むすこは しょうがっこうの さんねん に（　）です。|くみ|さま|かん|ごう|My son is in year 3, class 2 at primary school.
+n4-l49-v20|こどもが ねつを （　）、がっこうを やすみました。|だして|かけて|すごして|つとめて|My child ran a fever and stayed home from school.
+n4-l49-v21|おくさまにも （　）。|よろしく おつたえ ください|しつれいいたします|ごぞんじです|と いいます|Please give my regards to your wife too.
+n4-l49-v22|でんわで：では、（　）。|しつれいいたします|ごぞんじです|と いいます|みたいに して ください|On the phone: Well then, goodbye.
+n4-l49-v23|やまなか せんせいの （　）を しょうかいします。|けいれき|あいさつ|りょかん|マウス|I'll introduce Professor Yamanaka's career.
+n4-l49-v24|だいがくの （　）で べんきょうして、いしゃに なりました。|いがくぶ|りょかん|バスてい|こうえんかい|I studied at the university's school of medicine and became a doctor.
+n4-l49-v25|いしゃを （　）、いっしょうけんめい べんきょうして います。|めざして|すごして|かけて|つとめて|I'm studying hard, aiming to become a doctor.
+n4-l49-v26|だいがくを でて、だいがくいんに （　）。|すすみました|すごしました|かけました|だしました|After university I went on to graduate school.
+n4-l49-v27|やまなか せんせいは （　）を つくりました。|iPSさいぼう|ノーベルしょう|マウス|バスてい|Professor Yamanaka created iPS cells.
+n4-l49-v28|あたらしい くすりを （　）して います。|かいはつ|じゅしょう|けいれき|あいさつ|We're developing a new medicine.
+n4-l49-v29|じっけんで （　）を つかいました。|マウス|りょかん|バスてい|あいさつ|Mice were used in the experiment.
+n4-l49-v30|マウスで せいこうした あと、（　）でも せいこうしました。|ヒト|りょかん|バスてい|あいさつ|After succeeding with mice, it also succeeded with humans.
+n4-l49-v31|やまなか せんせいは ノーベルしょうを （　）。|じゅしょうしました|かいはつしました|りようしました|すごしました|Professor Yamanaka received the Nobel Prize.
+n4-l49-v32|あした だいがくで やまなか せんせいの （　）が あります。|こうえんかい|いがくぶ|りょかん|バスてい|There's a lecture by Professor Yamanaka at the university tomorrow.
+n4-l49-v33|iPSさいぼうを つくったのは （　） せんせいです。|やまなかしんや|ノーベルしょう|マウス|ヒト|It was Professor Shinya Yamanaka who created iPS cells.
+n4-l49-v34|やまなか せんせいは にせんじゅうにねんに （　）を じゅしょうしました。|ノーベルしょう|こうえんかい|いがくぶ|iPSさいぼう|Professor Yamanaka received the Nobel Prize in 2012.
+n4-l50-v1|では、あした また （　）。|まいります|おります|いただきます|もうします|Well then, I'll come again tomorrow.
+n4-l50-v2|わたしは ずっと じむしょに （　）ので、なにか あったら よんで ください。|おります|まいります|もうします|いたします|I'll be in the office the whole time, so call me if anything comes up.
+n4-l50-v3|では、えんりょなく （　）。|いただきます|まいります|おります|もうします|Then I'll help myself, thank you.
+n4-l50-v4|はじめまして。ミラーと （　）。|もうします|いたします|まいります|おります|How do you do? My name is Miller.
+n4-l50-v5|おもい にもつですね。わたしが おもち （　）。|いたします|もうします|まいります|おります|That's heavy luggage. Let me carry it for you.
+n4-l50-v6|では、チケットを （　）。|はいけんします|もうします|まいります|おります|Now, may I see your ticket?
+n4-l50-v7|その かたの ことは よく （　）おります。|ぞんじて|はいけんして|いただいて|もうして|I know that person well.
+n4-l50-v8|あした さんじに せんせいの おたくに （　）。|うかがいます|はいけんします|ぞんじます|もうします|I'll call at your house at three tomorrow.
+n4-l50-v9|しゃちょうに いちど （　）たいです。|おめに かかり|もうし|いたし|まいり|I'd like to meet the company president once.
+n4-l50-v10|コーヒーを （　）ましょうか。|いれ|かない|ぞんじ|まいり|Shall I make some coffee?
+n4-l50-v11|かいぎの しょるいは もう （　）して あります。|ようい|きんちょう|かんしゃ|おうえん|The papers for the meeting have already been prepared.
+n4-l50-v12|（　）が ごあんない いたします。|わたくし|スケジュール|メールアドレス|きりん|I will show you around.
+n4-l50-v13|ツアーの （　）が おてらを あんないして くれました。|ガイド|スケジュール|メールアドレス|きりん|The tour guide showed us round the temple.
+n4-l50-v14|メールを おくりたいので、（　）を おしえて いただけませんか。|メールアドレス|スケジュール|ガイド|しょうきん|I'd like to send you an email, so could you tell me your email address?
+n4-l50-v15|らいしゅうの （　）を おしらせ します。|スケジュール|メールアドレス|ガイド|きりん|I'll let you know next week's schedule.
+n4-l50-v16|らいしゅうは いそがしいので、（　）に あいましょう。|さらいしゅう|はじめに|こころから|ころ|I'm busy next week, so let's meet the week after.
+n4-l50-v17|らいげつは いそがしいので、（　）に りょこうします。|さらいげつ|はじめに|こころから|ころ|I'm busy next month, so I'll travel the month after.
+n4-l50-v18|らいねん だいがくを そつぎょうして、（　）は だいがくいんに すすむ つもりです。|さらいねん|はじめに|こころから|ころ|I'll graduate next year, and the year after I plan to go to graduate school.
+n4-l50-v19|（　）、しゃちょうから あいさつが あります。|はじめに|ころ|こころから|さらいねん|First of all, there'll be a greeting from the company president.
+n4-l50-v20|（　）で むかしの とうきょうの せいかつを みました。|えどとうきょうはくぶつかん|ミュンヘン|きりん|ガイド|At the Edo-Tokyo Museum I saw how people lived in old Tokyo.
+n4-l50-v21|おおぜいの ひとの まえで はなす ときは、（　）します。|きんちょう|かんしゃ|おうえん|ようい|I get nervous when I speak in front of a lot of people.
+n4-l50-v22|スピーチ コンテストで ゆうしょうして、（　）を もらいました。|しょうきん|メールアドレス|スケジュール|ガイド|I won the speech contest and got prize money.
+n4-l50-v23|どうぶつえんで くびの ながい （　）を みました。|きりん|ガイド|ミュンヘン|しょうきん|I saw a long-necked giraffe at the zoo.
+n4-l50-v24|こどもの （　）、いしゃに なりたいと おもって いました。|ころ|はじめに|こころから|さらいねん|When I was a child, I wanted to become a doctor.
+n4-l50-v25|やっと ゆめが （　）。|かないました|おうえんしました|きんちょうしました|かんしゃしました|My dream has finally come true.
+n4-l50-v26|あした しあいに でます。…がんばって ください。（　）して います。|おうえん|きんちょう|かんしゃ|ようい|I'm playing in a match tomorrow. – Do your best. I'm cheering for you.
+n4-l50-v27|みなさまに （　） おれいを もうしあげます。|こころから|ころ|さらいねん|さらいげつ|I thank you all from the bottom of my heart.
+n4-l50-v28|みなさまの おうえんに （　）して おります。|かんしゃ|きんちょう|ようい|おうえん|I am grateful for everyone's support.
+n4-l50-v29|てつだって もらった （　）に、ケーキを あげました。|おれい|しょうきん|ガイド|スケジュール|I gave them a cake to thank them for their help.
+n4-l50-v30|てがみで：せんせい、ごぶさた して おります。（　）。|おげんきで いらっしゃいますか|めいわくを かけます|ごぞんじです|と いいます|In a letter: Professor, I'm sorry I haven't been in touch. Are you keeping well?
+n4-l50-v31|みなさまに （　）、もうしわけ ありませんでした。|めいわくを かけて|おうえんして|かんしゃして|よういして|I'm very sorry for causing everyone trouble.
+n4-l50-v32|にほんで ならった ことを しごとに （　）たいです。|いかし|きんちょうし|まいり|もうし|I want to make use of what I learned in Japan in my work.
+n4-l50-v33|ドイツの （　）で ビールを のみました。|ミュンヘン|きりん|ガイド|えどとうきょうはくぶつかん|I drank beer in Munich, Germany.

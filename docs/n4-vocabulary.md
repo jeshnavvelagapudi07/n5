@@ -1657,7 +1657,7 @@ Generated from `data/n4/vocab/` by `tools/vocab_finalize.py` — don't edit by h
 | iPS細胞 | iPSさいぼう | iPS cells (stem cells made from ordinary body cells) ✎ | noun |
 | 開発します | かいはつします | to develop (a product or technology) ✎ | verb |
 |  | マウス | mouse (esp. a laboratory mouse) | noun |
-|  | ヒト | human beings; mankind; man | noun |
+|  | ヒト | to receive a prize ✎ | verb |
 | 授賞します | じゅしょうします | to award a prize ✎ | verb |
 | 講演会 | こうえんかい | lecture (esp. special engagement by noted speaker); lecture meeting (event with one or more lectures) | noun |
 | 山中伸弥 | やまなかしんや | Shinya Yamanaka (Nobel prize-winning scientist) ✎ | name |
@@ -1670,7 +1670,7 @@ Generated from `data/n4/vocab/` by `tools/vocab_finalize.py` — don't edit by h
 | Kanji | Kana | Meaning | Type |
 |---|---|---|---|
 | 参ります | まいります | to go; to come | verb |
-|  | おります | to descend (e.g. a mountain); to go down; to come down | verb |
+|  | おります | to be (humble form of います) ✎ | verb |
 |  | いただきます | to eat; to drink | verb |
 | 申します | もうします | to say; to be called (humble form of いいます) ✎ | verb |
 |  | いたします | to do (humble form of します) ✎ | verb |

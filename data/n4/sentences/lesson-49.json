@@ -1,0 +1,448 @@
+{
+ "lesson": 49,
+ "about": "Original fill-in-the-blank sentences, one per word. choices[answer] is right; shuffle when shown.",
+ "questions": [
+  {
+   "id": "s-n4-l49-v1",
+   "word": "n4-l49-v1",
+   "q": "まいにち バスを （　） います。",
+   "choices": [
+    "りようして",
+    "すごして",
+    "かけて",
+    "かいはつして"
+   ],
+   "answer": 0,
+   "en": "I use the bus every day."
+  },
+  {
+   "id": "s-n4-l49-v2",
+   "word": "n4-l49-v2",
+   "q": "ちちは ぎんこうに （　）います。",
+   "choices": [
+    "つとめて",
+    "かけて",
+    "すごして",
+    "すすんで"
+   ],
+   "answer": 0,
+   "en": "My father works at a bank."
+  },
+  {
+   "id": "s-n4-l49-v3",
+   "word": "n4-l49-v3",
+   "q": "どうぞ いすに （　） ください。",
+   "choices": [
+    "かけて",
+    "つとめて",
+    "すごして",
+    "めざして"
+   ],
+   "answer": 0,
+   "en": "Please take a seat."
+  },
+  {
+   "id": "s-n4-l49-v4",
+   "word": "n4-l49-v4",
+   "q": "なつやすみは どう （　）か。…うみで およぎました。",
+   "choices": [
+    "すごしました",
+    "つとめました",
+    "かけました",
+    "すすみました"
+   ],
+   "answer": 0,
+   "en": "How did you spend the summer holidays? – I swam in the sea."
+  },
+  {
+   "id": "s-n4-l49-v5",
+   "word": "n4-l49-v5",
+   "q": "せんせいは きょう がっこうに （　）か。",
+   "choices": [
+    "いらっしゃいます",
+    "めしあがります",
+    "おっしゃいます",
+    "なさいます"
+   ],
+   "answer": 0,
+   "en": "Will the teacher be at school today?"
+  },
+  {
+   "id": "s-n4-l49-v6",
+   "word": "n4-l49-v6",
+   "q": "せんせい、なにを （　）か。…コーヒーを おねがいします。",
+   "choices": [
+    "めしあがります",
+    "いらっしゃいます",
+    "おっしゃいます",
+    "ごらんに なります"
+   ],
+   "answer": 0,
+   "en": "What would you like to have, sir? – Coffee, please."
+  },
+  {
+   "id": "s-n4-l49-v7",
+   "word": "n4-l49-v7",
+   "q": "しゃちょうは あした やすむと （　）。",
+   "choices": [
+    "おっしゃいました",
+    "めしあがりました",
+    "ごらんに なりました",
+    "いらっしゃいました"
+   ],
+   "answer": 0,
+   "en": "The company president said they'd be off tomorrow."
+  },
+  {
+   "id": "s-n4-l49-v8",
+   "word": "n4-l49-v8",
+   "q": "しゅうまつは ゴルフを （　）か。",
+   "choices": [
+    "なさいます",
+    "めしあがります",
+    "おっしゃいます",
+    "いらっしゃいます"
+   ],
+   "answer": 0,
+   "en": "Do you play golf at the weekend?"
+  },
+  {
+   "id": "s-n4-l49-v9",
+   "word": "n4-l49-v9",
+   "q": "もう この えいがを （　）か。",
+   "choices": [
+    "ごらんに なりました",
+    "めしあがりました",
+    "おっしゃいました",
+    "なさいました"
+   ],
+   "answer": 0,
+   "en": "Have you seen this film yet?"
+  },
+  {
+   "id": "s-n4-l49-v10",
+   "word": "n4-l49-v10",
+   "q": "せんせいの でんわばんごうを （　）か。",
+   "choices": [
+    "ごぞんじです",
+    "めしあがります",
+    "いらっしゃいます",
+    "かけます"
+   ],
+   "answer": 0,
+   "en": "Do you know the teacher's phone number?"
+  },
+  {
+   "id": "s-n4-l49-v11",
+   "word": "n4-l49-v11",
+   "q": "しゃちょうの （　）を ききました。",
+   "choices": [
+    "あいさつ",
+    "りょかん",
+    "バスてい",
+    "マウス"
+   ],
+   "answer": 0,
+   "en": "I listened to the company president's greeting."
+  },
+  {
+   "id": "s-n4-l49-v12",
+   "word": "n4-l49-v12",
+   "q": "きょうとの （　）に とまりました。",
+   "choices": [
+    "りょかん",
+    "バスてい",
+    "いがくぶ",
+    "マウス"
+   ],
+   "answer": 0,
+   "en": "I stayed at a Japanese inn in Kyoto."
+  },
+  {
+   "id": "s-n4-l49-v13",
+   "word": "n4-l49-v13",
+   "q": "（　）で バスを まって います。",
+   "choices": [
+    "バスてい",
+    "りょかん",
+    "いがくぶ",
+    "マウス"
+   ],
+   "answer": 0,
+   "en": "I'm waiting for the bus at the bus stop."
+  },
+  {
+   "id": "s-n4-l49-v14",
+   "word": "n4-l49-v14",
+   "q": "しゃちょうの （　）は ピアノが おじょうずです。",
+   "choices": [
+    "おくさま",
+    "マウス",
+    "ヒト",
+    "バスてい"
+   ],
+   "answer": 0,
+   "en": "The company president's wife plays the piano well."
+  },
+  {
+   "id": "s-n4-l49-v15",
+   "word": "n4-l49-v15",
+   "q": "やまだ（　）、さんばんの へやへ どうぞ。",
+   "choices": [
+    "さま",
+    "ずつ",
+    "かん",
+    "ごう"
+   ],
+   "answer": 0,
+   "en": "Mr/Ms Yamada, please go to room 3."
+  },
+  {
+   "id": "s-n4-l49-v16",
+   "word": "n4-l49-v16",
+   "q": "いつもは うちに いますが、（　） えいがを みに いきます。",
+   "choices": [
+    "たまに",
+    "どなたでも",
+    "こころから",
+    "はじめに"
+   ],
+   "answer": 0,
+   "en": "I'm usually at home, but once in a while I go to see a film."
+  },
+  {
+   "id": "s-n4-l49-v17",
+   "word": "n4-l49-v17",
+   "q": "この こうえんかいは （　） はいれます。",
+   "choices": [
+    "どなたでも",
+    "たまに",
+    "こころから",
+    "はじめに"
+   ],
+   "answer": 0,
+   "en": "Anyone may attend this lecture."
+  },
+  {
+   "id": "s-n4-l49-v18",
+   "word": "n4-l49-v18",
+   "q": "はじめまして。わたしは ミラー（　）。",
+   "choices": [
+    "と いいます",
+    "に よると",
+    "みたいに",
+    "ずつ"
+   ],
+   "answer": 0,
+   "en": "Nice to meet you. My name is Miller."
+  },
+  {
+   "id": "s-n4-l49-v19",
+   "word": "n4-l49-v19",
+   "q": "むすこは しょうがっこうの さんねん に（　）です。",
+   "choices": [
+    "くみ",
+    "さま",
+    "かん",
+    "ごう"
+   ],
+   "answer": 0,
+   "en": "My son is in year 3, class 2 at primary school."
+  },
+  {
+   "id": "s-n4-l49-v20",
+   "word": "n4-l49-v20",
+   "q": "こどもが ねつを （　）、がっこうを やすみました。",
+   "choices": [
+    "だして",
+    "かけて",
+    "すごして",
+    "つとめて"
+   ],
+   "answer": 0,
+   "en": "My child ran a fever and stayed home from school."
+  },
+  {
+   "id": "s-n4-l49-v21",
+   "word": "n4-l49-v21",
+   "q": "おくさまにも （　）。",
+   "choices": [
+    "よろしく おつたえ ください",
+    "しつれいいたします",
+    "ごぞんじです",
+    "と いいます"
+   ],
+   "answer": 0,
+   "en": "Please give my regards to your wife too."
+  },
+  {
+   "id": "s-n4-l49-v22",
+   "word": "n4-l49-v22",
+   "q": "でんわで：では、（　）。",
+   "choices": [
+    "しつれいいたします",
+    "ごぞんじです",
+    "と いいます",
+    "みたいに して ください"
+   ],
+   "answer": 0,
+   "en": "On the phone: Well then, goodbye."
+  },
+  {
+   "id": "s-n4-l49-v23",
+   "word": "n4-l49-v23",
+   "q": "やまなか せんせいの （　）を しょうかいします。",
+   "choices": [
+    "けいれき",
+    "あいさつ",
+    "りょかん",
+    "マウス"
+   ],
+   "answer": 0,
+   "en": "I'll introduce Professor Yamanaka's career."
+  },
+  {
+   "id": "s-n4-l49-v24",
+   "word": "n4-l49-v24",
+   "q": "だいがくの （　）で べんきょうして、いしゃに なりました。",
+   "choices": [
+    "いがくぶ",
+    "りょかん",
+    "バスてい",
+    "こうえんかい"
+   ],
+   "answer": 0,
+   "en": "I studied at the university's school of medicine and became a doctor."
+  },
+  {
+   "id": "s-n4-l49-v25",
+   "word": "n4-l49-v25",
+   "q": "いしゃを （　）、いっしょうけんめい べんきょうして います。",
+   "choices": [
+    "めざして",
+    "すごして",
+    "かけて",
+    "つとめて"
+   ],
+   "answer": 0,
+   "en": "I'm studying hard, aiming to become a doctor."
+  },
+  {
+   "id": "s-n4-l49-v26",
+   "word": "n4-l49-v26",
+   "q": "だいがくを でて、だいがくいんに （　）。",
+   "choices": [
+    "すすみました",
+    "すごしました",
+    "かけました",
+    "だしました"
+   ],
+   "answer": 0,
+   "en": "After university I went on to graduate school."
+  },
+  {
+   "id": "s-n4-l49-v27",
+   "word": "n4-l49-v27",
+   "q": "やまなか せんせいは （　）を つくりました。",
+   "choices": [
+    "iPSさいぼう",
+    "ノーベルしょう",
+    "マウス",
+    "バスてい"
+   ],
+   "answer": 0,
+   "en": "Professor Yamanaka created iPS cells."
+  },
+  {
+   "id": "s-n4-l49-v28",
+   "word": "n4-l49-v28",
+   "q": "あたらしい くすりを （　）して います。",
+   "choices": [
+    "かいはつ",
+    "じゅしょう",
+    "けいれき",
+    "あいさつ"
+   ],
+   "answer": 0,
+   "en": "We're developing a new medicine."
+  },
+  {
+   "id": "s-n4-l49-v29",
+   "word": "n4-l49-v29",
+   "q": "じっけんで （　）を つかいました。",
+   "choices": [
+    "マウス",
+    "りょかん",
+    "バスてい",
+    "あいさつ"
+   ],
+   "answer": 0,
+   "en": "Mice were used in the experiment."
+  },
+  {
+   "id": "s-n4-l49-v30",
+   "word": "n4-l49-v30",
+   "q": "マウスで せいこうした あと、（　）でも せいこうしました。",
+   "choices": [
+    "ヒト",
+    "りょかん",
+    "バスてい",
+    "あいさつ"
+   ],
+   "answer": 0,
+   "en": "After succeeding with mice, it also succeeded with humans."
+  },
+  {
+   "id": "s-n4-l49-v31",
+   "word": "n4-l49-v31",
+   "q": "やまなか せんせいは ノーベルしょうを （　）。",
+   "choices": [
+    "じゅしょうしました",
+    "かいはつしました",
+    "りようしました",
+    "すごしました"
+   ],
+   "answer": 0,
+   "en": "Professor Yamanaka received the Nobel Prize."
+  },
+  {
+   "id": "s-n4-l49-v32",
+   "word": "n4-l49-v32",
+   "q": "あした だいがくで やまなか せんせいの （　）が あります。",
+   "choices": [
+    "こうえんかい",
+    "いがくぶ",
+    "りょかん",
+    "バスてい"
+   ],
+   "answer": 0,
+   "en": "There's a lecture by Professor Yamanaka at the university tomorrow."
+  },
+  {
+   "id": "s-n4-l49-v33",
+   "word": "n4-l49-v33",
+   "q": "iPSさいぼうを つくったのは （　） せんせいです。",
+   "choices": [
+    "やまなかしんや",
+    "ノーベルしょう",
+    "マウス",
+    "ヒト"
+   ],
+   "answer": 0,
+   "en": "It was Professor Shinya Yamanaka who created iPS cells."
+  },
+  {
+   "id": "s-n4-l49-v34",
+   "word": "n4-l49-v34",
+   "q": "やまなか せんせいは にせんじゅうにねんに （　）を じゅしょうしました。",
+   "choices": [
+    "ノーベルしょう",
+    "こうえんかい",
+    "いがくぶ",
+    "iPSさいぼう"
+   ],
+   "answer": 0,
+   "en": "Professor Yamanaka received the Nobel Prize in 2012."
+  }
+ ]
+}

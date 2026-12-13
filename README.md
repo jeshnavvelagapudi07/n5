@@ -35,7 +35,7 @@ N4 continues the same way with lessons 26–50: 1,129 words, 97 grammar points, 
 | [data/n5/reading/](data/n5/reading/) | Original reading passages for checkpoints 1–5 and the N5 mock exam (text grammar, short, mid and information passages, 61 questions) |
 | [data/n5/listening/](data/n5/listening/) | Original listening scripts for checkpoints 1–5 and the mock exam (task, point, expression and quick-response; 69 items) |
 | [audio/listening/](audio/listening/) | Recorded audio for every listening item, plus the mock exam's spoken instructions (made with AivisSpeech by [tools/make-audio-aivis.py](tools/make-audio-aivis.py); voices AivisSpeech: morioki, まお, fumifumi) |
-| [data/n4/](data/n4/) | The N4 course (lessons 26–50): `lessons.json`, `vocab/`, `grammar/`, `kanji.json`, `tests/`, `reading/` and `listening/` (checkpoints 6–10 and mock 1), and `vocab-questions.json` for the mock exam. Sources for the hand-written parts are in [tools/n4tests/](tools/n4tests/) and [tools/sets/n4/](tools/sets/n4/) |
+| [data/n4/](data/n4/) | The N4 course (lessons 26–50): `lessons.json`, `vocab/`, `grammar/`, `kanji.json`, `tests/`, `sentences/` (a fill-in sentence for every word), `reading/` and `listening/` (checkpoints 6–10 and mock 1), and `vocab-questions.json` for the mock exam. Sources for the hand-written parts are in [tools/n4tests/](tools/n4tests/), [tools/sentences/](tools/sentences/) and [tools/sets/n4/](tools/sets/n4/) |
 | [docs/tests.md](docs/tests.md) | Test formats: lesson tests, generated questions, checkpoints, and how the N5 mock exam is put together and scored |
 | [index.html](index.html), [app/](app/) | The website (see [docs/site.md](docs/site.md)) |
 | [tests/](tests/) | Unit tests and browser tests |

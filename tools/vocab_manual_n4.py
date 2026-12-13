@@ -186,4 +186,6 @@ M = {
  "n4-l38-v33": ("noun", "circular (a notice passed from house to house)"),
  "n4-l42-v22": ("noun", "blender; food mixer"),
  "n4-l44-v12": ("i-adj", "thin; weak; light (of taste or colour)"),
+ "n4-l50-v2": ("verb", "to be (humble form of います)"),
+ "n4-l49-v31": ("verb", "to receive a prize"),
 }

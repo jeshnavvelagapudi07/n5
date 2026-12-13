@@ -1,0 +1,292 @@
+{
+ "lesson": 48,
+ "about": "Original fill-in-the-blank sentences, one per word. choices[answer] is right; shuffle when shown.",
+ "questions": [
+  {
+   "id": "s-n4-l48-v1",
+   "word": "n4-l48-v1",
+   "q": "すみません、つぎの かどで （　） ください。",
+   "choices": [
+    "おろして",
+    "とどけて",
+    "ろくおんして",
+    "たのしんで"
+   ],
+   "answer": 0,
+   "en": "Excuse me, please let me off at the next corner."
+  },
+  {
+   "id": "s-n4-l48-v2",
+   "word": "n4-l48-v2",
+   "q": "ひろった さいふを こうばんに （　）。",
+   "choices": [
+    "とどけました",
+    "おろしました",
+    "ろくおんしました",
+    "たのしみました"
+   ],
+   "answer": 0,
+   "en": "I took the wallet I found to the police box."
+  },
+  {
+   "id": "s-n4-l48-v3",
+   "word": "n4-l48-v3",
+   "q": "むすこに いぬの （　）させます。",
+   "choices": [
+    "せわを",
+    "じゅくを",
+    "ファイルを",
+    "せいとを"
+   ],
+   "answer": 0,
+   "en": "I make my son look after the dog."
+  },
+  {
+   "id": "s-n4-l48-v4",
+   "word": "n4-l48-v4",
+   "q": "せんせいの はなしを （　）も いいですか。",
+   "choices": [
+    "ろくおんして",
+    "おろして",
+    "とどけて",
+    "たのしんで"
+   ],
+   "answer": 0,
+   "en": "May I record what you say, sir?"
+  },
+  {
+   "id": "s-n4-l48-v5",
+   "word": "n4-l48-v5",
+   "q": "むすこは べんきょうするのを （　）がります。",
+   "choices": [
+    "いや",
+    "じゆう",
+    "ふつう",
+    "せいと"
+   ],
+   "answer": 0,
+   "en": "My son hates studying."
+  },
+  {
+   "id": "s-n4-l48-v6",
+   "word": "n4-l48-v6",
+   "q": "むすこを えいごの （　）に かよわせて います。",
+   "choices": [
+    "じゅく",
+    "せいと",
+    "ファイル",
+    "おや"
+   ],
+   "answer": 0,
+   "en": "I send my son to an English cram school."
+  },
+  {
+   "id": "s-n4-l48-v7",
+   "word": "n4-l48-v7",
+   "q": "この がっこうの （　）は ごひゃくにんです。",
+   "choices": [
+    "せいと",
+    "じゅく",
+    "ファイル",
+    "おや"
+   ],
+   "answer": 0,
+   "en": "This school has 500 pupils."
+  },
+  {
+   "id": "s-n4-l48-v8",
+   "word": "n4-l48-v8",
+   "q": "しょるいを （　）に いれて ください。",
+   "choices": [
+    "ファイル",
+    "じゅく",
+    "せいと",
+    "おや"
+   ],
+   "answer": 0,
+   "en": "Please put the papers in a file."
+  },
+  {
+   "id": "s-n4-l48-v9",
+   "word": "n4-l48-v9",
+   "q": "やすみじかんは こどもたちを （　） あそばせます。",
+   "choices": [
+    "じゆうに",
+    "ふつうの",
+    "その つぎ",
+    "それまでに"
+   ],
+   "answer": 0,
+   "en": "During break we let the children play freely."
+  },
+  {
+   "id": "s-n4-l48-v10",
+   "word": "n4-l48-v10",
+   "q": "いっしゅう（　） にほんを りょこうしました。",
+   "choices": [
+    "かん",
+    "さま",
+    "ばい",
+    "ごう"
+   ],
+   "answer": 0,
+   "en": "I travelled around Japan for a week."
+  },
+  {
+   "id": "s-n4-l48-v11",
+   "word": "n4-l48-v11",
+   "q": "まいあさ ジョギングを して います。…（　）。",
+   "choices": [
+    "いい ことですね",
+    "おいそがしいですか",
+    "かまいません",
+    "それまでに"
+   ],
+   "answer": 0,
+   "en": "I go jogging every morning. – That's a good thing."
+  },
+  {
+   "id": "s-n4-l48-v12",
+   "word": "n4-l48-v12",
+   "q": "すみません、いま （　）。…いいえ、だいじょうぶですよ。",
+   "choices": [
+    "おいそがしいですか",
+    "いい ことですね",
+    "かまいません",
+    "それまでに"
+   ],
+   "answer": 0,
+   "en": "Excuse me, are you busy now? – No, it's fine."
+  },
+  {
+   "id": "s-n4-l48-v13",
+   "word": "n4-l48-v13",
+   "q": "この みせの （　）じかんは じゅうじから はちじまでです。",
+   "choices": [
+    "えいぎょう",
+    "しゅうじ",
+    "ファイル",
+    "じゅく"
+   ],
+   "answer": 0,
+   "en": "This shop is open from ten until eight."
+  },
+  {
+   "id": "s-n4-l48-v14",
+   "word": "n4-l48-v14",
+   "q": "かいぎは さんじからです。（　） しょるいを よんで おいて ください。",
+   "choices": [
+    "それまでに",
+    "その つぎ",
+    "ふつうの",
+    "じゆうに"
+   ],
+   "answer": 0,
+   "en": "The meeting is from three. Please read the papers before then."
+  },
+  {
+   "id": "s-n4-l48-v15",
+   "word": "n4-l48-v15",
+   "q": "すこし おくれても いいですか。…ええ、（　）。",
+   "choices": [
+    "かまいません",
+    "いい ことですね",
+    "おいそがしいですか",
+    "その つぎ"
+   ],
+   "answer": 0,
+   "en": "Is it all right if I'm a little late? – Yes, that's no problem."
+  },
+  {
+   "id": "s-n4-l48-v16",
+   "word": "n4-l48-v16",
+   "q": "りょこうを （　） ください。",
+   "choices": [
+    "たのしんで",
+    "とどけて",
+    "おろして",
+    "ろくおんして"
+   ],
+   "answer": 0,
+   "en": "Please enjoy your trip."
+  },
+  {
+   "id": "s-n4-l48-v17",
+   "word": "n4-l48-v17",
+   "q": "（　）は いつも こどもの しょうらいを しんぱいします。",
+   "choices": [
+    "おや",
+    "せいと",
+    "ファイル",
+    "じゅく"
+   ],
+   "answer": 0,
+   "en": "Parents always worry about their children's future."
+  },
+  {
+   "id": "s-n4-l48-v18",
+   "word": "n4-l48-v18",
+   "q": "むすこは （　）で、まいにち げんきに がっこうへ いきます。",
+   "choices": [
+    "しょうがくせい",
+    "おや",
+    "ファイル",
+    "えいぎょう"
+   ],
+   "answer": 0,
+   "en": "My son is in primary school and goes to school happily every day."
+  },
+  {
+   "id": "s-n4-l48-v19",
+   "word": "n4-l48-v19",
+   "q": "にほんの ひとの にじゅうきゅう（　）は ろくじゅうごさい いじょうです。",
+   "choices": [
+    "パーセント",
+    "かん",
+    "さつ",
+    "ばい"
+   ],
+   "answer": 0,
+   "en": "Twenty-nine percent of people in Japan are 65 or over."
+  },
+  {
+   "id": "s-n4-l48-v20",
+   "word": "n4-l48-v20",
+   "q": "つぎの えきは しんじゅくです。（　）は しんおおくぼです。",
+   "choices": [
+    "その つぎ",
+    "それまでに",
+    "ふつうの",
+    "じゆうに"
+   ],
+   "answer": 0,
+   "en": "The next station is Shinjuku. The one after that is Shin-Okubo."
+  },
+  {
+   "id": "s-n4-l48-v21",
+   "word": "n4-l48-v21",
+   "q": "こどもに （　）を ならわせて います。ふでで じを かきます。",
+   "choices": [
+    "しゅうじ",
+    "じゅく",
+    "ファイル",
+    "えいぎょう"
+   ],
+   "answer": 0,
+   "en": "I have my child take calligraphy lessons. You write with a brush."
+  },
+  {
+   "id": "s-n4-l48-v22",
+   "word": "n4-l48-v22",
+   "q": "きゅうこうは この えきに とまりませんから、（　） でんしゃに のって ください。",
+   "choices": [
+    "ふつうの",
+    "じゆうに",
+    "その つぎ",
+    "それまでに"
+   ],
+   "answer": 0,
+   "en": "The express doesn't stop at this station, so please take a local train."
+  }
+ ]
+}

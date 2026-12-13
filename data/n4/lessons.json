@@ -1170,7 +1170,8 @@
   ],
   "files": [
    "grammar",
-   "tests"
+   "tests",
+   "sentences"
   ],
   "checkpointAfter": false
  },
@@ -1218,7 +1219,8 @@
   ],
   "files": [
    "grammar",
-   "tests"
+   "tests",
+   "sentences"
   ],
   "checkpointAfter": false
  },
@@ -1265,7 +1267,8 @@
   ],
   "files": [
    "grammar",
-   "tests"
+   "tests",
+   "sentences"
   ],
   "checkpointAfter": true
  }

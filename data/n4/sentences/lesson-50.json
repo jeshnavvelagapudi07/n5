@@ -1,0 +1,435 @@
+{
+ "lesson": 50,
+ "about": "Original fill-in-the-blank sentences, one per word. choices[answer] is right; shuffle when shown.",
+ "questions": [
+  {
+   "id": "s-n4-l50-v1",
+   "word": "n4-l50-v1",
+   "q": "では、あした また （　）。",
+   "choices": [
+    "まいります",
+    "おります",
+    "いただきます",
+    "もうします"
+   ],
+   "answer": 0,
+   "en": "Well then, I'll come again tomorrow."
+  },
+  {
+   "id": "s-n4-l50-v2",
+   "word": "n4-l50-v2",
+   "q": "わたしは ずっと じむしょに （　）ので、なにか あったら よんで ください。",
+   "choices": [
+    "おります",
+    "まいります",
+    "もうします",
+    "いたします"
+   ],
+   "answer": 0,
+   "en": "I'll be in the office the whole time, so call me if anything comes up."
+  },
+  {
+   "id": "s-n4-l50-v3",
+   "word": "n4-l50-v3",
+   "q": "では、えんりょなく （　）。",
+   "choices": [
+    "いただきます",
+    "まいります",
+    "おります",
+    "もうします"
+   ],
+   "answer": 0,
+   "en": "Then I'll help myself, thank you."
+  },
+  {
+   "id": "s-n4-l50-v4",
+   "word": "n4-l50-v4",
+   "q": "はじめまして。ミラーと （　）。",
+   "choices": [
+    "もうします",
+    "いたします",
+    "まいります",
+    "おります"
+   ],
+   "answer": 0,
+   "en": "How do you do? My name is Miller."
+  },
+  {
+   "id": "s-n4-l50-v5",
+   "word": "n4-l50-v5",
+   "q": "おもい にもつですね。わたしが おもち （　）。",
+   "choices": [
+    "いたします",
+    "もうします",
+    "まいります",
+    "おります"
+   ],
+   "answer": 0,
+   "en": "That's heavy luggage. Let me carry it for you."
+  },
+  {
+   "id": "s-n4-l50-v6",
+   "word": "n4-l50-v6",
+   "q": "では、チケットを （　）。",
+   "choices": [
+    "はいけんします",
+    "もうします",
+    "まいります",
+    "おります"
+   ],
+   "answer": 0,
+   "en": "Now, may I see your ticket?"
+  },
+  {
+   "id": "s-n4-l50-v7",
+   "word": "n4-l50-v7",
+   "q": "その かたの ことは よく （　）おります。",
+   "choices": [
+    "ぞんじて",
+    "はいけんして",
+    "いただいて",
+    "もうして"
+   ],
+   "answer": 0,
+   "en": "I know that person well."
+  },
+  {
+   "id": "s-n4-l50-v8",
+   "word": "n4-l50-v8",
+   "q": "あした さんじに せんせいの おたくに （　）。",
+   "choices": [
+    "うかがいます",
+    "はいけんします",
+    "ぞんじます",
+    "もうします"
+   ],
+   "answer": 0,
+   "en": "I'll call at your house at three tomorrow."
+  },
+  {
+   "id": "s-n4-l50-v9",
+   "word": "n4-l50-v9",
+   "q": "しゃちょうに いちど （　）たいです。",
+   "choices": [
+    "おめに かかり",
+    "もうし",
+    "いたし",
+    "まいり"
+   ],
+   "answer": 0,
+   "en": "I'd like to meet the company president once."
+  },
+  {
+   "id": "s-n4-l50-v10",
+   "word": "n4-l50-v10",
+   "q": "コーヒーを （　）ましょうか。",
+   "choices": [
+    "いれ",
+    "かない",
+    "ぞんじ",
+    "まいり"
+   ],
+   "answer": 0,
+   "en": "Shall I make some coffee?"
+  },
+  {
+   "id": "s-n4-l50-v11",
+   "word": "n4-l50-v11",
+   "q": "かいぎの しょるいは もう （　）して あります。",
+   "choices": [
+    "ようい",
+    "きんちょう",
+    "かんしゃ",
+    "おうえん"
+   ],
+   "answer": 0,
+   "en": "The papers for the meeting have already been prepared."
+  },
+  {
+   "id": "s-n4-l50-v12",
+   "word": "n4-l50-v12",
+   "q": "（　）が ごあんない いたします。",
+   "choices": [
+    "わたくし",
+    "スケジュール",
+    "メールアドレス",
+    "きりん"
+   ],
+   "answer": 0,
+   "en": "I will show you around."
+  },
+  {
+   "id": "s-n4-l50-v13",
+   "word": "n4-l50-v13",
+   "q": "ツアーの （　）が おてらを あんないして くれました。",
+   "choices": [
+    "ガイド",
+    "スケジュール",
+    "メールアドレス",
+    "きりん"
+   ],
+   "answer": 0,
+   "en": "The tour guide showed us round the temple."
+  },
+  {
+   "id": "s-n4-l50-v14",
+   "word": "n4-l50-v14",
+   "q": "メールを おくりたいので、（　）を おしえて いただけませんか。",
+   "choices": [
+    "メールアドレス",
+    "スケジュール",
+    "ガイド",
+    "しょうきん"
+   ],
+   "answer": 0,
+   "en": "I'd like to send you an email, so could you tell me your email address?"
+  },
+  {
+   "id": "s-n4-l50-v15",
+   "word": "n4-l50-v15",
+   "q": "らいしゅうの （　）を おしらせ します。",
+   "choices": [
+    "スケジュール",
+    "メールアドレス",
+    "ガイド",
+    "きりん"
+   ],
+   "answer": 0,
+   "en": "I'll let you know next week's schedule."
+  },
+  {
+   "id": "s-n4-l50-v16",
+   "word": "n4-l50-v16",
+   "q": "らいしゅうは いそがしいので、（　）に あいましょう。",
+   "choices": [
+    "さらいしゅう",
+    "はじめに",
+    "こころから",
+    "ころ"
+   ],
+   "answer": 0,
+   "en": "I'm busy next week, so let's meet the week after."
+  },
+  {
+   "id": "s-n4-l50-v17",
+   "word": "n4-l50-v17",
+   "q": "らいげつは いそがしいので、（　）に りょこうします。",
+   "choices": [
+    "さらいげつ",
+    "はじめに",
+    "こころから",
+    "ころ"
+   ],
+   "answer": 0,
+   "en": "I'm busy next month, so I'll travel the month after."
+  },
+  {
+   "id": "s-n4-l50-v18",
+   "word": "n4-l50-v18",
+   "q": "らいねん だいがくを そつぎょうして、（　）は だいがくいんに すすむ つもりです。",
+   "choices": [
+    "さらいねん",
+    "はじめに",
+    "こころから",
+    "ころ"
+   ],
+   "answer": 0,
+   "en": "I'll graduate next year, and the year after I plan to go to graduate school."
+  },
+  {
+   "id": "s-n4-l50-v19",
+   "word": "n4-l50-v19",
+   "q": "（　）、しゃちょうから あいさつが あります。",
+   "choices": [
+    "はじめに",
+    "ころ",
+    "こころから",
+    "さらいねん"
+   ],
+   "answer": 0,
+   "en": "First of all, there'll be a greeting from the company president."
+  },
+  {
+   "id": "s-n4-l50-v20",
+   "word": "n4-l50-v20",
+   "q": "（　）で むかしの とうきょうの せいかつを みました。",
+   "choices": [
+    "えどとうきょうはくぶつかん",
+    "ミュンヘン",
+    "きりん",
+    "ガイド"
+   ],
+   "answer": 0,
+   "en": "At the Edo-Tokyo Museum I saw how people lived in old Tokyo."
+  },
+  {
+   "id": "s-n4-l50-v21",
+   "word": "n4-l50-v21",
+   "q": "おおぜいの ひとの まえで はなす ときは、（　）します。",
+   "choices": [
+    "きんちょう",
+    "かんしゃ",
+    "おうえん",
+    "ようい"
+   ],
+   "answer": 0,
+   "en": "I get nervous when I speak in front of a lot of people."
+  },
+  {
+   "id": "s-n4-l50-v22",
+   "word": "n4-l50-v22",
+   "q": "スピーチ コンテストで ゆうしょうして、（　）を もらいました。",
+   "choices": [
+    "しょうきん",
+    "メールアドレス",
+    "スケジュール",
+    "ガイド"
+   ],
+   "answer": 0,
+   "en": "I won the speech contest and got prize money."
+  },
+  {
+   "id": "s-n4-l50-v23",
+   "word": "n4-l50-v23",
+   "q": "どうぶつえんで くびの ながい （　）を みました。",
+   "choices": [
+    "きりん",
+    "ガイド",
+    "ミュンヘン",
+    "しょうきん"
+   ],
+   "answer": 0,
+   "en": "I saw a long-necked giraffe at the zoo."
+  },
+  {
+   "id": "s-n4-l50-v24",
+   "word": "n4-l50-v24",
+   "q": "こどもの （　）、いしゃに なりたいと おもって いました。",
+   "choices": [
+    "ころ",
+    "はじめに",
+    "こころから",
+    "さらいねん"
+   ],
+   "answer": 0,
+   "en": "When I was a child, I wanted to become a doctor."
+  },
+  {
+   "id": "s-n4-l50-v25",
+   "word": "n4-l50-v25",
+   "q": "やっと ゆめが （　）。",
+   "choices": [
+    "かないました",
+    "おうえんしました",
+    "きんちょうしました",
+    "かんしゃしました"
+   ],
+   "answer": 0,
+   "en": "My dream has finally come true."
+  },
+  {
+   "id": "s-n4-l50-v26",
+   "word": "n4-l50-v26",
+   "q": "あした しあいに でます。…がんばって ください。（　）して います。",
+   "choices": [
+    "おうえん",
+    "きんちょう",
+    "かんしゃ",
+    "ようい"
+   ],
+   "answer": 0,
+   "en": "I'm playing in a match tomorrow. – Do your best. I'm cheering for you."
+  },
+  {
+   "id": "s-n4-l50-v27",
+   "word": "n4-l50-v27",
+   "q": "みなさまに （　） おれいを もうしあげます。",
+   "choices": [
+    "こころから",
+    "ころ",
+    "さらいねん",
+    "さらいげつ"
+   ],
+   "answer": 0,
+   "en": "I thank you all from the bottom of my heart."
+  },
+  {
+   "id": "s-n4-l50-v28",
+   "word": "n4-l50-v28",
+   "q": "みなさまの おうえんに （　）して おります。",
+   "choices": [
+    "かんしゃ",
+    "きんちょう",
+    "ようい",
+    "おうえん"
+   ],
+   "answer": 0,
+   "en": "I am grateful for everyone's support."
+  },
+  {
+   "id": "s-n4-l50-v29",
+   "word": "n4-l50-v29",
+   "q": "てつだって もらった （　）に、ケーキを あげました。",
+   "choices": [
+    "おれい",
+    "しょうきん",
+    "ガイド",
+    "スケジュール"
+   ],
+   "answer": 0,
+   "en": "I gave them a cake to thank them for their help."
+  },
+  {
+   "id": "s-n4-l50-v30",
+   "word": "n4-l50-v30",
+   "q": "てがみで：せんせい、ごぶさた して おります。（　）。",
+   "choices": [
+    "おげんきで いらっしゃいますか",
+    "めいわくを かけます",
+    "ごぞんじです",
+    "と いいます"
+   ],
+   "answer": 0,
+   "en": "In a letter: Professor, I'm sorry I haven't been in touch. Are you keeping well?"
+  },
+  {
+   "id": "s-n4-l50-v31",
+   "word": "n4-l50-v31",
+   "q": "みなさまに （　）、もうしわけ ありませんでした。",
+   "choices": [
+    "めいわくを かけて",
+    "おうえんして",
+    "かんしゃして",
+    "よういして"
+   ],
+   "answer": 0,
+   "en": "I'm very sorry for causing everyone trouble."
+  },
+  {
+   "id": "s-n4-l50-v32",
+   "word": "n4-l50-v32",
+   "q": "にほんで ならった ことを しごとに （　）たいです。",
+   "choices": [
+    "いかし",
+    "きんちょうし",
+    "まいり",
+    "もうし"
+   ],
+   "answer": 0,
+   "en": "I want to make use of what I learned in Japan in my work."
+  },
+  {
+   "id": "s-n4-l50-v33",
+   "word": "n4-l50-v33",
+   "q": "ドイツの （　）で ビールを のみました。",
+   "choices": [
+    "ミュンヘン",
+    "きりん",
+    "ガイド",
+    "えどとうきょうはくぶつかん"
+   ],
+   "answer": 0,
+   "en": "I drank beer in Munich, Germany."
+  }
+ ]
+}
