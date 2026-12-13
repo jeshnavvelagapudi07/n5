@@ -182,4 +182,6 @@ M = {
  "n4-l34-v35": ("noun", "ingredients; materials"),
  "n4-l34-v36": ("suffix", "portion for (よにんぶん = enough for four people)"),
  "n4-l35-v24": ("noun", "key (on a keyboard)"),
+ "n4-l38-v28": ("phrase", "Oh no! (when you notice a mistake)"),
+ "n4-l38-v33": ("noun", "circular (a notice passed from house to house)"),
 }

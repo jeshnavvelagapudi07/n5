@@ -1,0 +1,109 @@
+# id | sentence with （　） | answer | wrong1 | wrong2 | wrong3 | English
+n4-l38-v1|らいしゅうの かいしゃの りょこうに （　）つもりです。|さんかする|そだてる|はこぶ|にゅういんする|I plan to go on the company trip next week.
+n4-l38-v2|こどもを （　）のは たいへんです。|そだてる|たいいんする|きる|つく|Bringing up children is hard work.
+n4-l38-v3|おもい にもつを （　）のを てつだって ください。|はこぶ|そだてる|つく|いれる|Please help me carry this heavy luggage.
+n4-l38-v4|ちちは びょうきで らいしゅうまで （　）います。|にゅういんして|たいいんして|そだてて|さんかして|My father is ill and in hospital until next week.
+n4-l38-v5|けがが なおったので、あした （　）。|たいいんします|にゅういんします|はこびます|そだてます|My injury has healed, so I'm leaving hospital tomorrow.
+n4-l38-v6|パソコンを つかう まえに、でんげんを （　） ください。|いれて|きって|ついて|そだてて|Please switch the power on before using the computer.
+n4-l38-v7|つかわない ときは、でんげんを （　） ください。|きって|いれて|そだてて|はこんで|Please switch the power off when you're not using it.
+n4-l38-v8|でかける ときは、かぎを （　）のを わすれないで ください。|かける|きる|つく|いれる|Don't forget to lock the door when you go out.
+n4-l38-v9|うそを （　）のは よくないです。|つく|きる|かける|いれる|Telling lies is not good.
+n4-l38-v10|あつい ひに シャワーを あびるのは （　）です。|きもちが いい|おとなしい|ちいさな|おおきな|Taking a shower on a hot day feels good.
+n4-l38-v11|ふねに のって、すこし （　）なりました。|きもちが わるく|おとなしく|やさしく|ふしぎに|I got on a boat and started to feel a bit sick.
+n4-l38-v12|あの （　） たてものは なんですか。|おおきな|おととし|きちんと|ほうほう|What's that big building?
+n4-l38-v13|むらの （　） がっこうで べんきょうしました。|ちいさな|おととし|きちんと|ほうほう|I studied at a little school in the village.
+n4-l38-v14|となりの へやで （　）が ないて います。|あかちゃん|ゆびわ|でんげん|はんこ|A baby is crying in the next room.
+n4-l38-v15|むすこは ろくさいで、らいねん （　）に はいります。|しょうがっこう|ちゅうがっこう|けんきゅうしつ|こうじょう|My son is six and starts primary school next year.
+n4-l38-v16|しょうがっこうを そつぎょうして、（　）に はいりました。|ちゅうがっこう|しょうがっこう|こうじょう|かいがん|I finished primary school and went on to junior high school.
+n4-l38-v17|（　）に あたらしい ホテルが できました。|えきまえ|しゅうかん|せいかく|ほうほう|A new hotel has opened in front of the station.
+n4-l38-v18|なつは （　）を さんぽするのが すきです。うみが きれいです。|かいがん|こうじょう|けんきゅうしつ|しょうがっこう|In summer I like walking along the coast. The sea is beautiful.
+n4-l38-v19|この （　）では くるまを つくって います。|こうじょう|かいがん|むら|えきまえ|Cars are made at this factory.
+n4-l38-v20|そふは やまの なかの ちいさな （　）に すんで います。|むら|ゆびわ|はんこ|でんげん|My grandfather lives in a small village in the mountains.
+n4-l38-v21|にほんごの （　）は ひらがなと カタカナです。|かな|はんこ|ゆびわ|しゅうかん|Japanese kana are hiragana and katakana.
+n4-l38-v22|かれから けっこんの （　）を もらいました。|ゆびわ|はんこ|でんげん|かいらん|I got a wedding ring from him.
+n4-l38-v23|テレビが つかないんです。…（　）は はいって いますか。|でんげん|ゆびわ|はんこ|しゅうかん|The TV won't come on. – Is the power on?
+n4-l38-v24|まいあさ さんぽするのが （　）に なりました。|しゅうかん|せいかく|ほうほう|ゆびわ|Walking every morning has become a habit.
+n4-l38-v25|たばこは （　）に よく ないです。|けんこう|ゆびわ|かな|はんこ|Smoking is bad for your health.
+n4-l38-v26|この とけいは スイス（　）です。|せい|さつ|てん|だい|This watch is Swiss-made.
+n4-l38-v27|（　） だいがくを そつぎょうして、きょねん かいしゃに はいりました。|おととし|きちんと|ふしぎ|やさしく|I graduated from university the year before last and joined a company last year.
+n4-l38-v28|（　）。かさを でんしゃに わすれて しまいました。|あ、いけない|おさきに しつれいします|おつかれさまでした|よかったですね|Oh no! I've left my umbrella on the train.
+n4-l38-v29|じゃ、（　）。…おつかれさまでした。|おさきに しつれいします|あ、いけない|よかったですね|これで いいですか|Well, excuse me for leaving before you. – Thanks for your hard work.
+n4-l38-v30|ひろしまに ある （　）を みに いきました。|げんばくドーム|いずもたいしゃ|チェンマイ|けんきゅうしつ|I went to see the Atomic Bomb Dome in Hiroshima.
+n4-l38-v31|しまねの （　）は ふるい じんじゃです。|いずもたいしゃ|げんばくドーム|チェンマイ|こうじょう|Izumo Taisha in Shimane is an old shrine.
+n4-l38-v32|タイの （　）へ りょこうに いきました。|チェンマイ|げんばくドーム|いずもたいしゃ|しまい|I went on a trip to Chiang Mai in Thailand.
+n4-l38-v33|（　）を よんだら、となりの うちに まわして ください。|かいらん|ゆびわ|でんげん|ふたご|After reading the circular, please pass it on to the house next door.
+n4-l38-v34|せんせいの （　）は さんがいに あります。|けんきゅうしつ|かいがん|むら|こうじょう|The professor's office is on the third floor.
+n4-l38-v35|つかった ものは （　） かたづけて ください。|きちんと|おととし|ほうほう|せいかく|Please tidy away the things you used properly.
+n4-l38-v36|つくえの うえの しょるいを （　） ください。|せいりして|にゅういんして|たいいんして|さんかして|Please sort out the papers on the desk.
+n4-l38-v37|かんじを おぼえる いい （　）を しって いますか。|ほうほう|せいかく|しゅうかん|ねんれい|Do you know a good way to memorise kanji?
+n4-l38-v38|「ゆき」（　） えいがを みました。|と いう|の ひとつ|ほど|ちゅう|I saw a film called "Snow".
+n4-l38-v39|としょかんで ほんを さん（　） かりました。|さつ|せい|てん|だい|I borrowed three books from the library.
+n4-l38-v40|ここに （　）を おして ください。|はんこ|ゆびわ|でんげん|かな|Please stamp your seal here.
+n4-l38-v41|しょるいに はんこを （　） ください。|おして|ついて|きって|そだてて|Please stamp your seal on the document.
+n4-l38-v42|あの ふたりは （　）で、かおが よく にて います。|ふたご|ねんれい|せいかく|しゅうかん|Those two are twins, and their faces look very alike.
+n4-l38-v43|わたしたちは さんにん （　）です。わたしが いちばん うえです。|しまい|かいらん|はんこ|ゆびわ|We are three sisters. I'm the eldest.
+n4-l38-v44|むすめは しょうがっこうの （　）です。|ごねんせい|ふたご|しまい|あかちゃん|My daughter is in fifth grade at primary school.
+n4-l38-v45|あには ちちに よく （　）。|にて います|そだてます|けんかします|はこびます|My older brother looks a lot like my father.
+n4-l38-v46|あねは あかるい （　）で、ともだちが おおいです。|せいかく|ねんれい|しかた|ほうほう|My older sister has a cheerful personality and lots of friends.
+n4-l38-v47|いもうとは （　）て、あまり はなしません。|おとなしく|きもちが よく|おおきく|ちいさく|My younger sister is quiet and doesn't talk much.
+n4-l38-v48|すずきさんは （　）て、いつも てつだって くれます。|やさしく|おとなしく|おおきく|ちいさく|Ms Suzuki is kind and always helps me.
+n4-l38-v49|まいにち いぬの （　）のは たいへんです。|せわを する|けんかする|せいりする|さんかする|Looking after the dog every day is hard work.
+n4-l38-v50|たのしい ときは、はやく （　）。|じかんが たちます|せわを します|にて います|きが つよいです|When you're having fun, time passes quickly.
+n4-l38-v51|あには サッカーが （　）です。|だいすき|ふしぎ|きちんと|ねんれい|My older brother loves football.
+n4-l38-v52|しけんで ひゃく（　）を とりました。|てん|さつ|せい|だい|I got 100 points in the exam.
+n4-l38-v53|いもうとは （　）、いつも じぶんの いけんを はっきり いいます。|きが つよくて|おとなしくて|やさしくて|ちいさくて|My younger sister is strong-willed and always says clearly what she thinks.
+n4-l38-v54|きのう いもうとと （　）、まだ はなして いません。|けんかして|せわを して|にて|せいりして|I quarrelled with my younger sister yesterday and we still haven't spoken.
+n4-l38-v55|おなじ ゆめを なんかいも みるのは （　）です。|ふしぎ|きちんと|ほうほう|おととし|It's strange to have the same dream many times.
+n4-l38-v56|この かみに なまえと （　）を かいて ください。…はい。にじゅうごさいですね。|ねんれい|せいかく|しかた|しゅうかん|Please write your name and age on this paper. – Sure. Twenty-five, right?
+n4-l38-v57|にほんの あいさつの （　）を ならいました。|しかた|ねんれい|せいかく|しゅうかん|I learned how to greet people in Japan.
+n4-l39-v1|せんせいの しつもんに （　）。|こたえました|たおれました|とおりました|しにました|I answered the teacher's question.
+n4-l39-v2|じしんで ふるい ビルが （　）。|たおれました|とおりました|ふとりました|やせました|An old building collapsed in the earthquake.
+n4-l39-v3|まいにち この みちを （　）、がっこうへ いきます。|とおって|たおれて|しんで|ぶつかって|Every day I go along this road to school.
+n4-l39-v4|かって いた いぬが （　）、かなしいです。|しんで|あんしんして|がっかりして|とおって|The dog I had died, and I'm sad.
+n4-l39-v5|きゅうに おおきい おとが して、（　）。|びっくりしました|がっかりしました|あんしんしました|りこんしました|There was a sudden loud noise and I jumped.
+n4-l39-v6|しけんに おちて、（　）。|がっかりしました|あんしんしました|ふとりました|とおりました|I failed the exam and was disappointed.
+n4-l39-v7|こどもが げんきに かえって きて、（　）。|あんしんしました|がっかりしました|しにました|けんかしました|My child came home safe and sound, and I was relieved.
+n4-l39-v8|おとうとと （　）、はなしを して いません。|けんかして|りこんして|ふとって|やせて|I had a fight with my younger brother and we're not speaking.
+n4-l39-v9|あの ふたりは けっこんして ごねんで （　）。|りこんしました|ふとりました|たおれました|とおりました|Those two got divorced after five years of marriage.
+n4-l39-v10|たべすぎて、（　）しまいました。|ふとって|やせて|たおれて|とおって|I ate too much and put on weight.
+n4-l39-v11|びょうきで なにも たべられなくて、ごキロ （　）。|やせました|ふとりました|とおりました|こたえました|I was ill and couldn't eat anything, so I lost five kilos.
+n4-l39-v12|この きかいの そうさは （　）で、よく わかりません。|ふくざつ|じゃま|かたい|やわらかい|Operating this machine is complicated, and I don't really understand it.
+n4-l39-v13|ろうかに にもつを おくと、（　）です。|じゃま|ふくざつ|うれしい|やわらかい|If you leave luggage in the corridor, it gets in the way.
+n4-l39-v14|この にくは （　）て、たべられません。|かたく|やわらかく|はずかしく|うれしく|This meat is so tough I can't eat it.
+n4-l39-v15|この ふとんは （　）て、きもちが いいです。|やわらかく|かたく|きたなく|はずかしく|This futon is soft and comfortable.
+n4-l39-v16|へやが （　）て、ともだちを よべません。|きたなく|やわらかく|うれしく|かなしく|My room is so dirty I can't invite friends over.
+n4-l39-v17|ずっと ほしかった ほんを もらって、とても （　）です。|うれしい|かたい|きたない|やわらかい|I got the book I'd wanted for a long time, and I'm really happy.
+n4-l39-v18|ペットが しんで、（　）です。|かなしい|うれしい|かたい|やわらかい|My pet died and I'm sad.
+n4-l39-v19|みんなの まえで まちがえて、（　）です。|はずかしい|うれしい|やわらかい|かたい|I made a mistake in front of everyone, and I'm embarrassed.
+n4-l39-v20|（　）は くにの せいじの いちばん うえの ひとです。|しゅしょう|おとな|フロント|おおぜい|The prime minister is the person at the top of the country's government.
+n4-l39-v21|（　）で ビルが たおれました。|じしん|ハイキング|フロント|タオル|A building collapsed in the earthquake.
+n4-l39-v22|じしんの あとで、うみから （　）が くるかも しれません。|つなみ|かみなり|かじ|ハイキング|After an earthquake, a tsunami may come in from the sea.
+n4-l39-v23|あしたは （　）が くるので、あめも かぜも つよく なるでしょう。|たいふう|かじ|じこ|ハイキング|A typhoon is coming tomorrow, so the rain and wind will probably get strong.
+n4-l39-v24|そらが ひかって、（　）が なりました。|かみなり|たいふう|かじ|つなみ|The sky lit up and there was a clap of thunder.
+n4-l39-v25|（　）で いえが やけました。|かじ|ハイキング|フロント|タオル|The house burned down in a fire.
+n4-l39-v26|くるまの （　）で、みちが こんで います。|じこ|ハイキング|せっけん|タオル|There's been a car accident, so the road is congested.
+n4-l39-v27|にちようびに やまへ （　）に いきました。|ハイキング|おみあい|そうさ|かじ|On Sunday I went hiking in the mountains.
+n4-l39-v28|けっこんの あいてを さがして いて、きのう （　）を しました。|おみあい|ハイキング|そうさ|かじ|I'm looking for someone to marry, and yesterday I went to a matchmaking meeting.
+n4-l39-v29|この きかいの （　）は かんたんです。|そうさ|じこ|かじ|つなみ|This machine is easy to operate.
+n4-l39-v30|パーティーの （　）は どこですか。…ホテルの にかいです。|かいじょう|そうさ|タオル|せっけん|Where is the party venue? – On the second floor of the hotel.
+n4-l39-v31|でんき（　）は まいつき いくらぐらいですか。|だい|や|ごうしつ|せい|About how much is the electricity bill each month?
+n4-l39-v32|あの パン（　）の パンは おいしいです。|や|だい|ごうしつ|てん|The bread at that bakery is good.
+n4-l39-v33|ホテルの （　）で かぎを もらいます。|フロント|タオル|せっけん|トラック|You get the key at the hotel front desk.
+n4-l39-v34|わたしの へやは さんびゃくご（　）です。|ごうしつ|だい|や|せい|My room is number 305.
+n4-l39-v35|おふろの あとで、（　）で からだを ふきます。|タオル|せっけん|トラック|フロント|After the bath I dry myself with a towel.
+n4-l39-v36|しょくじの まえに、（　）で てを あらって ください。|せっけん|タオル|トラック|フロント|Please wash your hands with soap before eating.
+n4-l39-v37|（　）の まえで はなすのは はずかしいです。|おおぜい|タオル|せっけん|トラック|It's embarrassing to speak in front of a lot of people.
+n4-l39-v38|きょうの しごとは これで おわりです。みなさん、（　）。|おつかれさまでした|おさきに どうぞ|あ、いけない|よかったですね|That's all the work for today. Thank you for your hard work, everyone.
+n4-l39-v39|あした さんじに そちらに （　）。|うかがいます|ぶつかります|あいます|こたえます|I'll come and see you at three tomorrow.
+n4-l39-v40|がっこうへ いく （　） あめが ふって きました。|とちゅうで|いまでは|また|しかし|It started raining on my way to school.
+n4-l39-v41|おおきい （　）が にもつを はこんで います。|トラック|タオル|せっけん|フロント|A big lorry is carrying goods.
+n4-l39-v42|じてんしゃが くるまに （　）、けがを しました。|ぶつかって|とおって|こたえて|やせて|My bicycle hit a car and I was hurt.
+n4-l39-v43|この えいがは こどもは みられません。（　）だけです。|おとな|しゅしょう|おおぜい|タオル|Children can't see this film. Adults only.
+n4-l39-v44|にほんごは むずかしいです。（　）、おもしろいです。|しかし|いまでは|とちゅうで|おおぜい|Japanese is difficult. But it's interesting.
+n4-l39-v45|この ホテルは えきから ちかいです。（　）、へやも ひろいです。|また|しかし|とちゅうで|いまでは|This hotel is close to the station. Also, the rooms are big.
+n4-l39-v46|むかしは きものを きて いましたが、いまは （　）を きる ひとが おおいです。|ようふく|タオル|せっけん|おみあい|People used to wear kimono, but now most people wear Western clothes.
+n4-l39-v47|にほんの たべものも だんだん （　）しました。|せいようか|りこん|けんか|あんしん|Japanese food has gradually become westernised too.
+n4-l39-v48|この くつは わたしの あしに よく （　）。|あいます|ぶつかります|とおります|こたえます|These shoes fit my feet well.
+n4-l39-v49|むかしは きものを きましたが、（　） ようふくを きる ひとが ほとんどです。|いまでは|とちゅうで|しかし|また|People used to wear kimono, but nowadays almost everyone wears Western clothes.
+n4-l39-v50|いちがつに （　）が あって、きものを きて しゃしんを とりました。|せいじんしき|おみあい|ハイキング|かじ|In January there was my coming-of-age ceremony, and I wore a kimono for photos.
+n4-l39-v51|きものは にほんの （　）な ふくです。|でんとうてき|ふくざつ|じゃま|はずかしい|Kimono are traditional Japanese clothes.

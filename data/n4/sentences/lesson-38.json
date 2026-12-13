@@ -1,0 +1,747 @@
+{
+ "lesson": 38,
+ "about": "Original fill-in-the-blank sentences, one per word. choices[answer] is right; shuffle when shown.",
+ "questions": [
+  {
+   "id": "s-n4-l38-v1",
+   "word": "n4-l38-v1",
+   "q": "らいしゅうの かいしゃの りょこうに （　）つもりです。",
+   "choices": [
+    "さんかする",
+    "そだてる",
+    "はこぶ",
+    "にゅういんする"
+   ],
+   "answer": 0,
+   "en": "I plan to go on the company trip next week."
+  },
+  {
+   "id": "s-n4-l38-v2",
+   "word": "n4-l38-v2",
+   "q": "こどもを （　）のは たいへんです。",
+   "choices": [
+    "そだてる",
+    "たいいんする",
+    "きる",
+    "つく"
+   ],
+   "answer": 0,
+   "en": "Bringing up children is hard work."
+  },
+  {
+   "id": "s-n4-l38-v3",
+   "word": "n4-l38-v3",
+   "q": "おもい にもつを （　）のを てつだって ください。",
+   "choices": [
+    "はこぶ",
+    "そだてる",
+    "つく",
+    "いれる"
+   ],
+   "answer": 0,
+   "en": "Please help me carry this heavy luggage."
+  },
+  {
+   "id": "s-n4-l38-v4",
+   "word": "n4-l38-v4",
+   "q": "ちちは びょうきで らいしゅうまで （　）います。",
+   "choices": [
+    "にゅういんして",
+    "たいいんして",
+    "そだてて",
+    "さんかして"
+   ],
+   "answer": 0,
+   "en": "My father is ill and in hospital until next week."
+  },
+  {
+   "id": "s-n4-l38-v5",
+   "word": "n4-l38-v5",
+   "q": "けがが なおったので、あした （　）。",
+   "choices": [
+    "たいいんします",
+    "にゅういんします",
+    "はこびます",
+    "そだてます"
+   ],
+   "answer": 0,
+   "en": "My injury has healed, so I'm leaving hospital tomorrow."
+  },
+  {
+   "id": "s-n4-l38-v6",
+   "word": "n4-l38-v6",
+   "q": "パソコンを つかう まえに、でんげんを （　） ください。",
+   "choices": [
+    "いれて",
+    "きって",
+    "ついて",
+    "そだてて"
+   ],
+   "answer": 0,
+   "en": "Please switch the power on before using the computer."
+  },
+  {
+   "id": "s-n4-l38-v7",
+   "word": "n4-l38-v7",
+   "q": "つかわない ときは、でんげんを （　） ください。",
+   "choices": [
+    "きって",
+    "いれて",
+    "そだてて",
+    "はこんで"
+   ],
+   "answer": 0,
+   "en": "Please switch the power off when you're not using it."
+  },
+  {
+   "id": "s-n4-l38-v8",
+   "word": "n4-l38-v8",
+   "q": "でかける ときは、かぎを （　）のを わすれないで ください。",
+   "choices": [
+    "かける",
+    "きる",
+    "つく",
+    "いれる"
+   ],
+   "answer": 0,
+   "en": "Don't forget to lock the door when you go out."
+  },
+  {
+   "id": "s-n4-l38-v9",
+   "word": "n4-l38-v9",
+   "q": "うそを （　）のは よくないです。",
+   "choices": [
+    "つく",
+    "きる",
+    "かける",
+    "いれる"
+   ],
+   "answer": 0,
+   "en": "Telling lies is not good."
+  },
+  {
+   "id": "s-n4-l38-v10",
+   "word": "n4-l38-v10",
+   "q": "あつい ひに シャワーを あびるのは （　）です。",
+   "choices": [
+    "きもちが いい",
+    "おとなしい",
+    "ちいさな",
+    "おおきな"
+   ],
+   "answer": 0,
+   "en": "Taking a shower on a hot day feels good."
+  },
+  {
+   "id": "s-n4-l38-v11",
+   "word": "n4-l38-v11",
+   "q": "ふねに のって、すこし （　）なりました。",
+   "choices": [
+    "きもちが わるく",
+    "おとなしく",
+    "やさしく",
+    "ふしぎに"
+   ],
+   "answer": 0,
+   "en": "I got on a boat and started to feel a bit sick."
+  },
+  {
+   "id": "s-n4-l38-v12",
+   "word": "n4-l38-v12",
+   "q": "あの （　） たてものは なんですか。",
+   "choices": [
+    "おおきな",
+    "おととし",
+    "きちんと",
+    "ほうほう"
+   ],
+   "answer": 0,
+   "en": "What's that big building?"
+  },
+  {
+   "id": "s-n4-l38-v13",
+   "word": "n4-l38-v13",
+   "q": "むらの （　） がっこうで べんきょうしました。",
+   "choices": [
+    "ちいさな",
+    "おととし",
+    "きちんと",
+    "ほうほう"
+   ],
+   "answer": 0,
+   "en": "I studied at a little school in the village."
+  },
+  {
+   "id": "s-n4-l38-v14",
+   "word": "n4-l38-v14",
+   "q": "となりの へやで （　）が ないて います。",
+   "choices": [
+    "あかちゃん",
+    "ゆびわ",
+    "でんげん",
+    "はんこ"
+   ],
+   "answer": 0,
+   "en": "A baby is crying in the next room."
+  },
+  {
+   "id": "s-n4-l38-v15",
+   "word": "n4-l38-v15",
+   "q": "むすこは ろくさいで、らいねん （　）に はいります。",
+   "choices": [
+    "しょうがっこう",
+    "ちゅうがっこう",
+    "けんきゅうしつ",
+    "こうじょう"
+   ],
+   "answer": 0,
+   "en": "My son is six and starts primary school next year."
+  },
+  {
+   "id": "s-n4-l38-v16",
+   "word": "n4-l38-v16",
+   "q": "しょうがっこうを そつぎょうして、（　）に はいりました。",
+   "choices": [
+    "ちゅうがっこう",
+    "しょうがっこう",
+    "こうじょう",
+    "かいがん"
+   ],
+   "answer": 0,
+   "en": "I finished primary school and went on to junior high school."
+  },
+  {
+   "id": "s-n4-l38-v17",
+   "word": "n4-l38-v17",
+   "q": "（　）に あたらしい ホテルが できました。",
+   "choices": [
+    "えきまえ",
+    "しゅうかん",
+    "せいかく",
+    "ほうほう"
+   ],
+   "answer": 0,
+   "en": "A new hotel has opened in front of the station."
+  },
+  {
+   "id": "s-n4-l38-v18",
+   "word": "n4-l38-v18",
+   "q": "なつは （　）を さんぽするのが すきです。うみが きれいです。",
+   "choices": [
+    "かいがん",
+    "こうじょう",
+    "けんきゅうしつ",
+    "しょうがっこう"
+   ],
+   "answer": 0,
+   "en": "In summer I like walking along the coast. The sea is beautiful."
+  },
+  {
+   "id": "s-n4-l38-v19",
+   "word": "n4-l38-v19",
+   "q": "この （　）では くるまを つくって います。",
+   "choices": [
+    "こうじょう",
+    "かいがん",
+    "むら",
+    "えきまえ"
+   ],
+   "answer": 0,
+   "en": "Cars are made at this factory."
+  },
+  {
+   "id": "s-n4-l38-v20",
+   "word": "n4-l38-v20",
+   "q": "そふは やまの なかの ちいさな （　）に すんで います。",
+   "choices": [
+    "むら",
+    "ゆびわ",
+    "はんこ",
+    "でんげん"
+   ],
+   "answer": 0,
+   "en": "My grandfather lives in a small village in the mountains."
+  },
+  {
+   "id": "s-n4-l38-v21",
+   "word": "n4-l38-v21",
+   "q": "にほんごの （　）は ひらがなと カタカナです。",
+   "choices": [
+    "かな",
+    "はんこ",
+    "ゆびわ",
+    "しゅうかん"
+   ],
+   "answer": 0,
+   "en": "Japanese kana are hiragana and katakana."
+  },
+  {
+   "id": "s-n4-l38-v22",
+   "word": "n4-l38-v22",
+   "q": "かれから けっこんの （　）を もらいました。",
+   "choices": [
+    "ゆびわ",
+    "はんこ",
+    "でんげん",
+    "かいらん"
+   ],
+   "answer": 0,
+   "en": "I got a wedding ring from him."
+  },
+  {
+   "id": "s-n4-l38-v23",
+   "word": "n4-l38-v23",
+   "q": "テレビが つかないんです。…（　）は はいって いますか。",
+   "choices": [
+    "でんげん",
+    "ゆびわ",
+    "はんこ",
+    "しゅうかん"
+   ],
+   "answer": 0,
+   "en": "The TV won't come on. – Is the power on?"
+  },
+  {
+   "id": "s-n4-l38-v24",
+   "word": "n4-l38-v24",
+   "q": "まいあさ さんぽするのが （　）に なりました。",
+   "choices": [
+    "しゅうかん",
+    "せいかく",
+    "ほうほう",
+    "ゆびわ"
+   ],
+   "answer": 0,
+   "en": "Walking every morning has become a habit."
+  },
+  {
+   "id": "s-n4-l38-v25",
+   "word": "n4-l38-v25",
+   "q": "たばこは （　）に よく ないです。",
+   "choices": [
+    "けんこう",
+    "ゆびわ",
+    "かな",
+    "はんこ"
+   ],
+   "answer": 0,
+   "en": "Smoking is bad for your health."
+  },
+  {
+   "id": "s-n4-l38-v26",
+   "word": "n4-l38-v26",
+   "q": "この とけいは スイス（　）です。",
+   "choices": [
+    "せい",
+    "さつ",
+    "てん",
+    "だい"
+   ],
+   "answer": 0,
+   "en": "This watch is Swiss-made."
+  },
+  {
+   "id": "s-n4-l38-v27",
+   "word": "n4-l38-v27",
+   "q": "（　） だいがくを そつぎょうして、きょねん かいしゃに はいりました。",
+   "choices": [
+    "おととし",
+    "きちんと",
+    "ふしぎ",
+    "やさしく"
+   ],
+   "answer": 0,
+   "en": "I graduated from university the year before last and joined a company last year."
+  },
+  {
+   "id": "s-n4-l38-v28",
+   "word": "n4-l38-v28",
+   "q": "（　）。かさを でんしゃに わすれて しまいました。",
+   "choices": [
+    "あ、いけない",
+    "おさきに しつれいします",
+    "おつかれさまでした",
+    "よかったですね"
+   ],
+   "answer": 0,
+   "en": "Oh no! I've left my umbrella on the train."
+  },
+  {
+   "id": "s-n4-l38-v29",
+   "word": "n4-l38-v29",
+   "q": "じゃ、（　）。…おつかれさまでした。",
+   "choices": [
+    "おさきに しつれいします",
+    "あ、いけない",
+    "よかったですね",
+    "これで いいですか"
+   ],
+   "answer": 0,
+   "en": "Well, excuse me for leaving before you. – Thanks for your hard work."
+  },
+  {
+   "id": "s-n4-l38-v30",
+   "word": "n4-l38-v30",
+   "q": "ひろしまに ある （　）を みに いきました。",
+   "choices": [
+    "げんばくドーム",
+    "いずもたいしゃ",
+    "チェンマイ",
+    "けんきゅうしつ"
+   ],
+   "answer": 0,
+   "en": "I went to see the Atomic Bomb Dome in Hiroshima."
+  },
+  {
+   "id": "s-n4-l38-v31",
+   "word": "n4-l38-v31",
+   "q": "しまねの （　）は ふるい じんじゃです。",
+   "choices": [
+    "いずもたいしゃ",
+    "げんばくドーム",
+    "チェンマイ",
+    "こうじょう"
+   ],
+   "answer": 0,
+   "en": "Izumo Taisha in Shimane is an old shrine."
+  },
+  {
+   "id": "s-n4-l38-v32",
+   "word": "n4-l38-v32",
+   "q": "タイの （　）へ りょこうに いきました。",
+   "choices": [
+    "チェンマイ",
+    "げんばくドーム",
+    "いずもたいしゃ",
+    "しまい"
+   ],
+   "answer": 0,
+   "en": "I went on a trip to Chiang Mai in Thailand."
+  },
+  {
+   "id": "s-n4-l38-v33",
+   "word": "n4-l38-v33",
+   "q": "（　）を よんだら、となりの うちに まわして ください。",
+   "choices": [
+    "かいらん",
+    "ゆびわ",
+    "でんげん",
+    "ふたご"
+   ],
+   "answer": 0,
+   "en": "After reading the circular, please pass it on to the house next door."
+  },
+  {
+   "id": "s-n4-l38-v34",
+   "word": "n4-l38-v34",
+   "q": "せんせいの （　）は さんがいに あります。",
+   "choices": [
+    "けんきゅうしつ",
+    "かいがん",
+    "むら",
+    "こうじょう"
+   ],
+   "answer": 0,
+   "en": "The professor's office is on the third floor."
+  },
+  {
+   "id": "s-n4-l38-v35",
+   "word": "n4-l38-v35",
+   "q": "つかった ものは （　） かたづけて ください。",
+   "choices": [
+    "きちんと",
+    "おととし",
+    "ほうほう",
+    "せいかく"
+   ],
+   "answer": 0,
+   "en": "Please tidy away the things you used properly."
+  },
+  {
+   "id": "s-n4-l38-v36",
+   "word": "n4-l38-v36",
+   "q": "つくえの うえの しょるいを （　） ください。",
+   "choices": [
+    "せいりして",
+    "にゅういんして",
+    "たいいんして",
+    "さんかして"
+   ],
+   "answer": 0,
+   "en": "Please sort out the papers on the desk."
+  },
+  {
+   "id": "s-n4-l38-v37",
+   "word": "n4-l38-v37",
+   "q": "かんじを おぼえる いい （　）を しって いますか。",
+   "choices": [
+    "ほうほう",
+    "せいかく",
+    "しゅうかん",
+    "ねんれい"
+   ],
+   "answer": 0,
+   "en": "Do you know a good way to memorise kanji?"
+  },
+  {
+   "id": "s-n4-l38-v38",
+   "word": "n4-l38-v38",
+   "q": "「ゆき」（　） えいがを みました。",
+   "choices": [
+    "と いう",
+    "の ひとつ",
+    "ほど",
+    "ちゅう"
+   ],
+   "answer": 0,
+   "en": "I saw a film called \"Snow\"."
+  },
+  {
+   "id": "s-n4-l38-v39",
+   "word": "n4-l38-v39",
+   "q": "としょかんで ほんを さん（　） かりました。",
+   "choices": [
+    "さつ",
+    "せい",
+    "てん",
+    "だい"
+   ],
+   "answer": 0,
+   "en": "I borrowed three books from the library."
+  },
+  {
+   "id": "s-n4-l38-v40",
+   "word": "n4-l38-v40",
+   "q": "ここに （　）を おして ください。",
+   "choices": [
+    "はんこ",
+    "ゆびわ",
+    "でんげん",
+    "かな"
+   ],
+   "answer": 0,
+   "en": "Please stamp your seal here."
+  },
+  {
+   "id": "s-n4-l38-v41",
+   "word": "n4-l38-v41",
+   "q": "しょるいに はんこを （　） ください。",
+   "choices": [
+    "おして",
+    "ついて",
+    "きって",
+    "そだてて"
+   ],
+   "answer": 0,
+   "en": "Please stamp your seal on the document."
+  },
+  {
+   "id": "s-n4-l38-v42",
+   "word": "n4-l38-v42",
+   "q": "あの ふたりは （　）で、かおが よく にて います。",
+   "choices": [
+    "ふたご",
+    "ねんれい",
+    "せいかく",
+    "しゅうかん"
+   ],
+   "answer": 0,
+   "en": "Those two are twins, and their faces look very alike."
+  },
+  {
+   "id": "s-n4-l38-v43",
+   "word": "n4-l38-v43",
+   "q": "わたしたちは さんにん （　）です。わたしが いちばん うえです。",
+   "choices": [
+    "しまい",
+    "かいらん",
+    "はんこ",
+    "ゆびわ"
+   ],
+   "answer": 0,
+   "en": "We are three sisters. I'm the eldest."
+  },
+  {
+   "id": "s-n4-l38-v44",
+   "word": "n4-l38-v44",
+   "q": "むすめは しょうがっこうの （　）です。",
+   "choices": [
+    "ごねんせい",
+    "ふたご",
+    "しまい",
+    "あかちゃん"
+   ],
+   "answer": 0,
+   "en": "My daughter is in fifth grade at primary school."
+  },
+  {
+   "id": "s-n4-l38-v45",
+   "word": "n4-l38-v45",
+   "q": "あには ちちに よく （　）。",
+   "choices": [
+    "にて います",
+    "そだてます",
+    "けんかします",
+    "はこびます"
+   ],
+   "answer": 0,
+   "en": "My older brother looks a lot like my father."
+  },
+  {
+   "id": "s-n4-l38-v46",
+   "word": "n4-l38-v46",
+   "q": "あねは あかるい （　）で、ともだちが おおいです。",
+   "choices": [
+    "せいかく",
+    "ねんれい",
+    "しかた",
+    "ほうほう"
+   ],
+   "answer": 0,
+   "en": "My older sister has a cheerful personality and lots of friends."
+  },
+  {
+   "id": "s-n4-l38-v47",
+   "word": "n4-l38-v47",
+   "q": "いもうとは （　）て、あまり はなしません。",
+   "choices": [
+    "おとなしく",
+    "きもちが よく",
+    "おおきく",
+    "ちいさく"
+   ],
+   "answer": 0,
+   "en": "My younger sister is quiet and doesn't talk much."
+  },
+  {
+   "id": "s-n4-l38-v48",
+   "word": "n4-l38-v48",
+   "q": "すずきさんは （　）て、いつも てつだって くれます。",
+   "choices": [
+    "やさしく",
+    "おとなしく",
+    "おおきく",
+    "ちいさく"
+   ],
+   "answer": 0,
+   "en": "Ms Suzuki is kind and always helps me."
+  },
+  {
+   "id": "s-n4-l38-v49",
+   "word": "n4-l38-v49",
+   "q": "まいにち いぬの （　）のは たいへんです。",
+   "choices": [
+    "せわを する",
+    "けんかする",
+    "せいりする",
+    "さんかする"
+   ],
+   "answer": 0,
+   "en": "Looking after the dog every day is hard work."
+  },
+  {
+   "id": "s-n4-l38-v50",
+   "word": "n4-l38-v50",
+   "q": "たのしい ときは、はやく （　）。",
+   "choices": [
+    "じかんが たちます",
+    "せわを します",
+    "にて います",
+    "きが つよいです"
+   ],
+   "answer": 0,
+   "en": "When you're having fun, time passes quickly."
+  },
+  {
+   "id": "s-n4-l38-v51",
+   "word": "n4-l38-v51",
+   "q": "あには サッカーが （　）です。",
+   "choices": [
+    "だいすき",
+    "ふしぎ",
+    "きちんと",
+    "ねんれい"
+   ],
+   "answer": 0,
+   "en": "My older brother loves football."
+  },
+  {
+   "id": "s-n4-l38-v52",
+   "word": "n4-l38-v52",
+   "q": "しけんで ひゃく（　）を とりました。",
+   "choices": [
+    "てん",
+    "さつ",
+    "せい",
+    "だい"
+   ],
+   "answer": 0,
+   "en": "I got 100 points in the exam."
+  },
+  {
+   "id": "s-n4-l38-v53",
+   "word": "n4-l38-v53",
+   "q": "いもうとは （　）、いつも じぶんの いけんを はっきり いいます。",
+   "choices": [
+    "きが つよくて",
+    "おとなしくて",
+    "やさしくて",
+    "ちいさくて"
+   ],
+   "answer": 0,
+   "en": "My younger sister is strong-willed and always says clearly what she thinks."
+  },
+  {
+   "id": "s-n4-l38-v54",
+   "word": "n4-l38-v54",
+   "q": "きのう いもうとと （　）、まだ はなして いません。",
+   "choices": [
+    "けんかして",
+    "せわを して",
+    "にて",
+    "せいりして"
+   ],
+   "answer": 0,
+   "en": "I quarrelled with my younger sister yesterday and we still haven't spoken."
+  },
+  {
+   "id": "s-n4-l38-v55",
+   "word": "n4-l38-v55",
+   "q": "おなじ ゆめを なんかいも みるのは （　）です。",
+   "choices": [
+    "ふしぎ",
+    "きちんと",
+    "ほうほう",
+    "おととし"
+   ],
+   "answer": 0,
+   "en": "It's strange to have the same dream many times."
+  },
+  {
+   "id": "s-n4-l38-v56",
+   "word": "n4-l38-v56",
+   "q": "この かみに なまえと （　）を かいて ください。…はい。にじゅうごさいですね。",
+   "choices": [
+    "ねんれい",
+    "せいかく",
+    "しかた",
+    "しゅうかん"
+   ],
+   "answer": 0,
+   "en": "Please write your name and age on this paper. – Sure. Twenty-five, right?"
+  },
+  {
+   "id": "s-n4-l38-v57",
+   "word": "n4-l38-v57",
+   "q": "にほんの あいさつの （　）を ならいました。",
+   "choices": [
+    "しかた",
+    "ねんれい",
+    "せいかく",
+    "しゅうかん"
+   ],
+   "answer": 0,
+   "en": "I learned how to greet people in Japan."
+  }
+ ]
+}

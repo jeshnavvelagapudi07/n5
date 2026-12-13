@@ -944,12 +944,12 @@ Generated from `data/n4/vocab/` by `tools/vocab_finalize.py` — don't edit by h
 | 健康 | けんこう | health | noun |
 | ～製 | ～せい | make; manufacture; -made | noun |
 |  | おととし | year before last | adverb |
-|  | ［あ、］いけない。 | useless; no good; bad | i-adj |
+|  | ［あ、］いけない。 | Oh no! (when you notice a mistake) ✎ | phrase |
 | お先に［失礼します］。 | おさきに［しつれいします］。 | pardon me for leaving (before you) | phrase |
 | 原爆ドーム | げんばくドーム | the Atomic Bomb Dome (Hiroshima) ✎ | name |
 | 出雲大社 | いずもたいしゃ | Izumo Taisha (ancient shrine in Shimane) ✎ | name |
 |  | チェンマイ | Chiang Mai (city in Thailand) ✎ | name |
-| 回覧 | かいらん | circulation (esp. of documents); sending round | noun |
+| 回覧 | かいらん | circular (a notice passed from house to house) ✎ | noun |
 | 研究室 | けんきゅうしつ | professor's office | noun |
 |  | きちんと | neatly; tidily; orderly | adverb |
 | 整理します | せいりします | to sort out; to tidy up ✎ | verb |

@@ -305,10 +305,10 @@
    "kanji": null,
    "kana": "［あ、］いけない。",
    "romaji": "[a,] ikenai.",
-   "meaning": "useless; no good; bad",
-   "type": "i-adj",
-   "meaningSource": "jmdict",
-   "jmdict": "1000730"
+   "meaning": "Oh no! (when you notice a mistake)",
+   "type": "phrase",
+   "meaningSource": "own",
+   "jmdict": null
   },
   {
    "id": "n4-l38-v29",
@@ -360,10 +360,10 @@
    "kanji": "回覧",
    "kana": "かいらん",
    "romaji": "kairan",
-   "meaning": "circulation (esp. of documents); sending round",
+   "meaning": "circular (a notice passed from house to house)",
    "type": "noun",
-   "meaningSource": "jmdict",
-   "jmdict": "1199800"
+   "meaningSource": "own",
+   "jmdict": null
   },
   {
    "id": "n4-l38-v34",

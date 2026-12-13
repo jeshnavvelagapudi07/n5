@@ -1,0 +1,669 @@
+{
+ "lesson": 39,
+ "about": "Original fill-in-the-blank sentences, one per word. choices[answer] is right; shuffle when shown.",
+ "questions": [
+  {
+   "id": "s-n4-l39-v1",
+   "word": "n4-l39-v1",
+   "q": "せんせいの しつもんに （　）。",
+   "choices": [
+    "こたえました",
+    "たおれました",
+    "とおりました",
+    "しにました"
+   ],
+   "answer": 0,
+   "en": "I answered the teacher's question."
+  },
+  {
+   "id": "s-n4-l39-v2",
+   "word": "n4-l39-v2",
+   "q": "じしんで ふるい ビルが （　）。",
+   "choices": [
+    "たおれました",
+    "とおりました",
+    "ふとりました",
+    "やせました"
+   ],
+   "answer": 0,
+   "en": "An old building collapsed in the earthquake."
+  },
+  {
+   "id": "s-n4-l39-v3",
+   "word": "n4-l39-v3",
+   "q": "まいにち この みちを （　）、がっこうへ いきます。",
+   "choices": [
+    "とおって",
+    "たおれて",
+    "しんで",
+    "ぶつかって"
+   ],
+   "answer": 0,
+   "en": "Every day I go along this road to school."
+  },
+  {
+   "id": "s-n4-l39-v4",
+   "word": "n4-l39-v4",
+   "q": "かって いた いぬが （　）、かなしいです。",
+   "choices": [
+    "しんで",
+    "あんしんして",
+    "がっかりして",
+    "とおって"
+   ],
+   "answer": 0,
+   "en": "The dog I had died, and I'm sad."
+  },
+  {
+   "id": "s-n4-l39-v5",
+   "word": "n4-l39-v5",
+   "q": "きゅうに おおきい おとが して、（　）。",
+   "choices": [
+    "びっくりしました",
+    "がっかりしました",
+    "あんしんしました",
+    "りこんしました"
+   ],
+   "answer": 0,
+   "en": "There was a sudden loud noise and I jumped."
+  },
+  {
+   "id": "s-n4-l39-v6",
+   "word": "n4-l39-v6",
+   "q": "しけんに おちて、（　）。",
+   "choices": [
+    "がっかりしました",
+    "あんしんしました",
+    "ふとりました",
+    "とおりました"
+   ],
+   "answer": 0,
+   "en": "I failed the exam and was disappointed."
+  },
+  {
+   "id": "s-n4-l39-v7",
+   "word": "n4-l39-v7",
+   "q": "こどもが げんきに かえって きて、（　）。",
+   "choices": [
+    "あんしんしました",
+    "がっかりしました",
+    "しにました",
+    "けんかしました"
+   ],
+   "answer": 0,
+   "en": "My child came home safe and sound, and I was relieved."
+  },
+  {
+   "id": "s-n4-l39-v8",
+   "word": "n4-l39-v8",
+   "q": "おとうとと （　）、はなしを して いません。",
+   "choices": [
+    "けんかして",
+    "りこんして",
+    "ふとって",
+    "やせて"
+   ],
+   "answer": 0,
+   "en": "I had a fight with my younger brother and we're not speaking."
+  },
+  {
+   "id": "s-n4-l39-v9",
+   "word": "n4-l39-v9",
+   "q": "あの ふたりは けっこんして ごねんで （　）。",
+   "choices": [
+    "りこんしました",
+    "ふとりました",
+    "たおれました",
+    "とおりました"
+   ],
+   "answer": 0,
+   "en": "Those two got divorced after five years of marriage."
+  },
+  {
+   "id": "s-n4-l39-v10",
+   "word": "n4-l39-v10",
+   "q": "たべすぎて、（　）しまいました。",
+   "choices": [
+    "ふとって",
+    "やせて",
+    "たおれて",
+    "とおって"
+   ],
+   "answer": 0,
+   "en": "I ate too much and put on weight."
+  },
+  {
+   "id": "s-n4-l39-v11",
+   "word": "n4-l39-v11",
+   "q": "びょうきで なにも たべられなくて、ごキロ （　）。",
+   "choices": [
+    "やせました",
+    "ふとりました",
+    "とおりました",
+    "こたえました"
+   ],
+   "answer": 0,
+   "en": "I was ill and couldn't eat anything, so I lost five kilos."
+  },
+  {
+   "id": "s-n4-l39-v12",
+   "word": "n4-l39-v12",
+   "q": "この きかいの そうさは （　）で、よく わかりません。",
+   "choices": [
+    "ふくざつ",
+    "じゃま",
+    "かたい",
+    "やわらかい"
+   ],
+   "answer": 0,
+   "en": "Operating this machine is complicated, and I don't really understand it."
+  },
+  {
+   "id": "s-n4-l39-v13",
+   "word": "n4-l39-v13",
+   "q": "ろうかに にもつを おくと、（　）です。",
+   "choices": [
+    "じゃま",
+    "ふくざつ",
+    "うれしい",
+    "やわらかい"
+   ],
+   "answer": 0,
+   "en": "If you leave luggage in the corridor, it gets in the way."
+  },
+  {
+   "id": "s-n4-l39-v14",
+   "word": "n4-l39-v14",
+   "q": "この にくは （　）て、たべられません。",
+   "choices": [
+    "かたく",
+    "やわらかく",
+    "はずかしく",
+    "うれしく"
+   ],
+   "answer": 0,
+   "en": "This meat is so tough I can't eat it."
+  },
+  {
+   "id": "s-n4-l39-v15",
+   "word": "n4-l39-v15",
+   "q": "この ふとんは （　）て、きもちが いいです。",
+   "choices": [
+    "やわらかく",
+    "かたく",
+    "きたなく",
+    "はずかしく"
+   ],
+   "answer": 0,
+   "en": "This futon is soft and comfortable."
+  },
+  {
+   "id": "s-n4-l39-v16",
+   "word": "n4-l39-v16",
+   "q": "へやが （　）て、ともだちを よべません。",
+   "choices": [
+    "きたなく",
+    "やわらかく",
+    "うれしく",
+    "かなしく"
+   ],
+   "answer": 0,
+   "en": "My room is so dirty I can't invite friends over."
+  },
+  {
+   "id": "s-n4-l39-v17",
+   "word": "n4-l39-v17",
+   "q": "ずっと ほしかった ほんを もらって、とても （　）です。",
+   "choices": [
+    "うれしい",
+    "かたい",
+    "きたない",
+    "やわらかい"
+   ],
+   "answer": 0,
+   "en": "I got the book I'd wanted for a long time, and I'm really happy."
+  },
+  {
+   "id": "s-n4-l39-v18",
+   "word": "n4-l39-v18",
+   "q": "ペットが しんで、（　）です。",
+   "choices": [
+    "かなしい",
+    "うれしい",
+    "かたい",
+    "やわらかい"
+   ],
+   "answer": 0,
+   "en": "My pet died and I'm sad."
+  },
+  {
+   "id": "s-n4-l39-v19",
+   "word": "n4-l39-v19",
+   "q": "みんなの まえで まちがえて、（　）です。",
+   "choices": [
+    "はずかしい",
+    "うれしい",
+    "やわらかい",
+    "かたい"
+   ],
+   "answer": 0,
+   "en": "I made a mistake in front of everyone, and I'm embarrassed."
+  },
+  {
+   "id": "s-n4-l39-v20",
+   "word": "n4-l39-v20",
+   "q": "（　）は くにの せいじの いちばん うえの ひとです。",
+   "choices": [
+    "しゅしょう",
+    "おとな",
+    "フロント",
+    "おおぜい"
+   ],
+   "answer": 0,
+   "en": "The prime minister is the person at the top of the country's government."
+  },
+  {
+   "id": "s-n4-l39-v21",
+   "word": "n4-l39-v21",
+   "q": "（　）で ビルが たおれました。",
+   "choices": [
+    "じしん",
+    "ハイキング",
+    "フロント",
+    "タオル"
+   ],
+   "answer": 0,
+   "en": "A building collapsed in the earthquake."
+  },
+  {
+   "id": "s-n4-l39-v22",
+   "word": "n4-l39-v22",
+   "q": "じしんの あとで、うみから （　）が くるかも しれません。",
+   "choices": [
+    "つなみ",
+    "かみなり",
+    "かじ",
+    "ハイキング"
+   ],
+   "answer": 0,
+   "en": "After an earthquake, a tsunami may come in from the sea."
+  },
+  {
+   "id": "s-n4-l39-v23",
+   "word": "n4-l39-v23",
+   "q": "あしたは （　）が くるので、あめも かぜも つよく なるでしょう。",
+   "choices": [
+    "たいふう",
+    "かじ",
+    "じこ",
+    "ハイキング"
+   ],
+   "answer": 0,
+   "en": "A typhoon is coming tomorrow, so the rain and wind will probably get strong."
+  },
+  {
+   "id": "s-n4-l39-v24",
+   "word": "n4-l39-v24",
+   "q": "そらが ひかって、（　）が なりました。",
+   "choices": [
+    "かみなり",
+    "たいふう",
+    "かじ",
+    "つなみ"
+   ],
+   "answer": 0,
+   "en": "The sky lit up and there was a clap of thunder."
+  },
+  {
+   "id": "s-n4-l39-v25",
+   "word": "n4-l39-v25",
+   "q": "（　）で いえが やけました。",
+   "choices": [
+    "かじ",
+    "ハイキング",
+    "フロント",
+    "タオル"
+   ],
+   "answer": 0,
+   "en": "The house burned down in a fire."
+  },
+  {
+   "id": "s-n4-l39-v26",
+   "word": "n4-l39-v26",
+   "q": "くるまの （　）で、みちが こんで います。",
+   "choices": [
+    "じこ",
+    "ハイキング",
+    "せっけん",
+    "タオル"
+   ],
+   "answer": 0,
+   "en": "There's been a car accident, so the road is congested."
+  },
+  {
+   "id": "s-n4-l39-v27",
+   "word": "n4-l39-v27",
+   "q": "にちようびに やまへ （　）に いきました。",
+   "choices": [
+    "ハイキング",
+    "おみあい",
+    "そうさ",
+    "かじ"
+   ],
+   "answer": 0,
+   "en": "On Sunday I went hiking in the mountains."
+  },
+  {
+   "id": "s-n4-l39-v28",
+   "word": "n4-l39-v28",
+   "q": "けっこんの あいてを さがして いて、きのう （　）を しました。",
+   "choices": [
+    "おみあい",
+    "ハイキング",
+    "そうさ",
+    "かじ"
+   ],
+   "answer": 0,
+   "en": "I'm looking for someone to marry, and yesterday I went to a matchmaking meeting."
+  },
+  {
+   "id": "s-n4-l39-v29",
+   "word": "n4-l39-v29",
+   "q": "この きかいの （　）は かんたんです。",
+   "choices": [
+    "そうさ",
+    "じこ",
+    "かじ",
+    "つなみ"
+   ],
+   "answer": 0,
+   "en": "This machine is easy to operate."
+  },
+  {
+   "id": "s-n4-l39-v30",
+   "word": "n4-l39-v30",
+   "q": "パーティーの （　）は どこですか。…ホテルの にかいです。",
+   "choices": [
+    "かいじょう",
+    "そうさ",
+    "タオル",
+    "せっけん"
+   ],
+   "answer": 0,
+   "en": "Where is the party venue? – On the second floor of the hotel."
+  },
+  {
+   "id": "s-n4-l39-v31",
+   "word": "n4-l39-v31",
+   "q": "でんき（　）は まいつき いくらぐらいですか。",
+   "choices": [
+    "だい",
+    "や",
+    "ごうしつ",
+    "せい"
+   ],
+   "answer": 0,
+   "en": "About how much is the electricity bill each month?"
+  },
+  {
+   "id": "s-n4-l39-v32",
+   "word": "n4-l39-v32",
+   "q": "あの パン（　）の パンは おいしいです。",
+   "choices": [
+    "や",
+    "だい",
+    "ごうしつ",
+    "てん"
+   ],
+   "answer": 0,
+   "en": "The bread at that bakery is good."
+  },
+  {
+   "id": "s-n4-l39-v33",
+   "word": "n4-l39-v33",
+   "q": "ホテルの （　）で かぎを もらいます。",
+   "choices": [
+    "フロント",
+    "タオル",
+    "せっけん",
+    "トラック"
+   ],
+   "answer": 0,
+   "en": "You get the key at the hotel front desk."
+  },
+  {
+   "id": "s-n4-l39-v34",
+   "word": "n4-l39-v34",
+   "q": "わたしの へやは さんびゃくご（　）です。",
+   "choices": [
+    "ごうしつ",
+    "だい",
+    "や",
+    "せい"
+   ],
+   "answer": 0,
+   "en": "My room is number 305."
+  },
+  {
+   "id": "s-n4-l39-v35",
+   "word": "n4-l39-v35",
+   "q": "おふろの あとで、（　）で からだを ふきます。",
+   "choices": [
+    "タオル",
+    "せっけん",
+    "トラック",
+    "フロント"
+   ],
+   "answer": 0,
+   "en": "After the bath I dry myself with a towel."
+  },
+  {
+   "id": "s-n4-l39-v36",
+   "word": "n4-l39-v36",
+   "q": "しょくじの まえに、（　）で てを あらって ください。",
+   "choices": [
+    "せっけん",
+    "タオル",
+    "トラック",
+    "フロント"
+   ],
+   "answer": 0,
+   "en": "Please wash your hands with soap before eating."
+  },
+  {
+   "id": "s-n4-l39-v37",
+   "word": "n4-l39-v37",
+   "q": "（　）の まえで はなすのは はずかしいです。",
+   "choices": [
+    "おおぜい",
+    "タオル",
+    "せっけん",
+    "トラック"
+   ],
+   "answer": 0,
+   "en": "It's embarrassing to speak in front of a lot of people."
+  },
+  {
+   "id": "s-n4-l39-v38",
+   "word": "n4-l39-v38",
+   "q": "きょうの しごとは これで おわりです。みなさん、（　）。",
+   "choices": [
+    "おつかれさまでした",
+    "おさきに どうぞ",
+    "あ、いけない",
+    "よかったですね"
+   ],
+   "answer": 0,
+   "en": "That's all the work for today. Thank you for your hard work, everyone."
+  },
+  {
+   "id": "s-n4-l39-v39",
+   "word": "n4-l39-v39",
+   "q": "あした さんじに そちらに （　）。",
+   "choices": [
+    "うかがいます",
+    "ぶつかります",
+    "あいます",
+    "こたえます"
+   ],
+   "answer": 0,
+   "en": "I'll come and see you at three tomorrow."
+  },
+  {
+   "id": "s-n4-l39-v40",
+   "word": "n4-l39-v40",
+   "q": "がっこうへ いく （　） あめが ふって きました。",
+   "choices": [
+    "とちゅうで",
+    "いまでは",
+    "また",
+    "しかし"
+   ],
+   "answer": 0,
+   "en": "It started raining on my way to school."
+  },
+  {
+   "id": "s-n4-l39-v41",
+   "word": "n4-l39-v41",
+   "q": "おおきい （　）が にもつを はこんで います。",
+   "choices": [
+    "トラック",
+    "タオル",
+    "せっけん",
+    "フロント"
+   ],
+   "answer": 0,
+   "en": "A big lorry is carrying goods."
+  },
+  {
+   "id": "s-n4-l39-v42",
+   "word": "n4-l39-v42",
+   "q": "じてんしゃが くるまに （　）、けがを しました。",
+   "choices": [
+    "ぶつかって",
+    "とおって",
+    "こたえて",
+    "やせて"
+   ],
+   "answer": 0,
+   "en": "My bicycle hit a car and I was hurt."
+  },
+  {
+   "id": "s-n4-l39-v43",
+   "word": "n4-l39-v43",
+   "q": "この えいがは こどもは みられません。（　）だけです。",
+   "choices": [
+    "おとな",
+    "しゅしょう",
+    "おおぜい",
+    "タオル"
+   ],
+   "answer": 0,
+   "en": "Children can't see this film. Adults only."
+  },
+  {
+   "id": "s-n4-l39-v44",
+   "word": "n4-l39-v44",
+   "q": "にほんごは むずかしいです。（　）、おもしろいです。",
+   "choices": [
+    "しかし",
+    "いまでは",
+    "とちゅうで",
+    "おおぜい"
+   ],
+   "answer": 0,
+   "en": "Japanese is difficult. But it's interesting."
+  },
+  {
+   "id": "s-n4-l39-v45",
+   "word": "n4-l39-v45",
+   "q": "この ホテルは えきから ちかいです。（　）、へやも ひろいです。",
+   "choices": [
+    "また",
+    "しかし",
+    "とちゅうで",
+    "いまでは"
+   ],
+   "answer": 0,
+   "en": "This hotel is close to the station. Also, the rooms are big."
+  },
+  {
+   "id": "s-n4-l39-v46",
+   "word": "n4-l39-v46",
+   "q": "むかしは きものを きて いましたが、いまは （　）を きる ひとが おおいです。",
+   "choices": [
+    "ようふく",
+    "タオル",
+    "せっけん",
+    "おみあい"
+   ],
+   "answer": 0,
+   "en": "People used to wear kimono, but now most people wear Western clothes."
+  },
+  {
+   "id": "s-n4-l39-v47",
+   "word": "n4-l39-v47",
+   "q": "にほんの たべものも だんだん （　）しました。",
+   "choices": [
+    "せいようか",
+    "りこん",
+    "けんか",
+    "あんしん"
+   ],
+   "answer": 0,
+   "en": "Japanese food has gradually become westernised too."
+  },
+  {
+   "id": "s-n4-l39-v48",
+   "word": "n4-l39-v48",
+   "q": "この くつは わたしの あしに よく （　）。",
+   "choices": [
+    "あいます",
+    "ぶつかります",
+    "とおります",
+    "こたえます"
+   ],
+   "answer": 0,
+   "en": "These shoes fit my feet well."
+  },
+  {
+   "id": "s-n4-l39-v49",
+   "word": "n4-l39-v49",
+   "q": "むかしは きものを きましたが、（　） ようふくを きる ひとが ほとんどです。",
+   "choices": [
+    "いまでは",
+    "とちゅうで",
+    "しかし",
+    "また"
+   ],
+   "answer": 0,
+   "en": "People used to wear kimono, but nowadays almost everyone wears Western clothes."
+  },
+  {
+   "id": "s-n4-l39-v50",
+   "word": "n4-l39-v50",
+   "q": "いちがつに （　）が あって、きものを きて しゃしんを とりました。",
+   "choices": [
+    "せいじんしき",
+    "おみあい",
+    "ハイキング",
+    "かじ"
+   ],
+   "answer": 0,
+   "en": "In January there was my coming-of-age ceremony, and I wore a kimono for photos."
+  },
+  {
+   "id": "s-n4-l39-v51",
+   "word": "n4-l39-v51",
+   "q": "きものは にほんの （　）な ふくです。",
+   "choices": [
+    "でんとうてき",
+    "ふくざつ",
+    "じゃま",
+    "はずかしい"
+   ],
+   "answer": 0,
+   "en": "Kimono are traditional Japanese clothes."
+  }
+ ]
+}
