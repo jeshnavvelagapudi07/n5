@@ -438,7 +438,7 @@
    "kana": "せいかつ",
    "romaji": "seikatsu",
    "meaning": "life; living",
-   "type": "verb",
+   "type": "noun",
    "meaningSource": "jmdict",
    "jmdict": "1378860"
   },
@@ -449,7 +449,7 @@
    "kana": "［お］しごと",
    "romaji": "[o] shigoto",
    "meaning": "work; job; labor",
-   "type": "verb",
+   "type": "noun",
    "meaningSource": "jmdict",
    "jmdict": "1304970"
   },

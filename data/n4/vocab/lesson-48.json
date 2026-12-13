@@ -1,0 +1,248 @@
+{
+ "lesson": 48,
+ "parts": 2,
+ "words": [
+  {
+   "id": "n4-l48-v1",
+   "part": 1,
+   "kanji": "降ろします、下ろします",
+   "kana": "おろします",
+   "romaji": "oroshimasu",
+   "meaning": "to let (someone) off; to take down",
+   "type": "verb",
+   "meaningSource": "own",
+   "jmdict": null
+  },
+  {
+   "id": "n4-l48-v2",
+   "part": 1,
+   "kanji": "届けます",
+   "kana": "とどけます",
+   "romaji": "todokemasu",
+   "meaning": "to deliver; to forward; to send",
+   "type": "verb",
+   "meaningSource": "jmdict",
+   "jmdict": "1457210"
+  },
+  {
+   "id": "n4-l48-v3",
+   "part": 1,
+   "kanji": "世話を します",
+   "kana": "せわを します",
+   "romaji": "sewawo shimasu",
+   "meaning": "to take care of",
+   "type": "verb",
+   "meaningSource": "jmdict",
+   "jmdict": "2253800"
+  },
+  {
+   "id": "n4-l48-v4",
+   "part": 1,
+   "kanji": "録音します",
+   "kana": "ろくおんします",
+   "romaji": "rokuonshimasu",
+   "meaning": "to record (sound)",
+   "type": "verb",
+   "meaningSource": "own",
+   "jmdict": null
+  },
+  {
+   "id": "n4-l48-v5",
+   "part": 1,
+   "kanji": "嫌［な］",
+   "kana": "いや［な］",
+   "romaji": "iya [na]",
+   "meaning": "disliking; not wanting; unwilling (to do)",
+   "type": "na-adj",
+   "meaningSource": "jmdict",
+   "jmdict": "1587610"
+  },
+  {
+   "id": "n4-l48-v6",
+   "part": 1,
+   "kanji": "塾",
+   "kana": "じゅく",
+   "romaji": "juku",
+   "meaning": "cram school; private tutoring school; juku",
+   "type": "noun",
+   "meaningSource": "jmdict",
+   "jmdict": "1337780"
+  },
+  {
+   "id": "n4-l48-v7",
+   "part": 1,
+   "kanji": "生徒",
+   "kana": "せいと",
+   "romaji": "seito",
+   "meaning": "pupil; student; schoolchild",
+   "type": "noun",
+   "meaningSource": "jmdict",
+   "jmdict": "1379380"
+  },
+  {
+   "id": "n4-l48-v8",
+   "part": 1,
+   "kanji": null,
+   "kana": "ファイル",
+   "romaji": "fairu",
+   "meaning": "file (for holding papers)",
+   "type": "noun",
+   "meaningSource": "jmdict",
+   "jmdict": "1107800"
+  },
+  {
+   "id": "n4-l48-v9",
+   "part": 1,
+   "kanji": "自由に",
+   "kana": "じゆうに",
+   "romaji": "jiyūni",
+   "meaning": "freely; at liberty; at will",
+   "type": "adverb",
+   "meaningSource": "jmdict",
+   "jmdict": "1318740"
+  },
+  {
+   "id": "n4-l48-v10",
+   "part": 1,
+   "kanji": "～間",
+   "kana": "～かん",
+   "romaji": "~kan",
+   "meaning": "interval; period of time",
+   "type": "suffix",
+   "meaningSource": "jmdict",
+   "jmdict": "2067900"
+  },
+  {
+   "id": "n4-l48-v11",
+   "part": 1,
+   "kanji": null,
+   "kana": "いい ことですね。",
+   "romaji": "ii kotodesune.",
+   "meaning": "That's a good thing. / That's nice to hear.",
+   "type": "phrase",
+   "meaningSource": "own",
+   "jmdict": null
+  },
+  {
+   "id": "n4-l48-v12",
+   "part": 2,
+   "kanji": "お忙しいですか。",
+   "kana": "おいそがしいですか。",
+   "romaji": "oisogashiidesuka.",
+   "meaning": "Are you busy? (polite)",
+   "type": "phrase",
+   "meaningSource": "own",
+   "jmdict": null
+  },
+  {
+   "id": "n4-l48-v13",
+   "part": 2,
+   "kanji": "営業",
+   "kana": "えいぎょう",
+   "romaji": "eigyō",
+   "meaning": "business; trade; operations",
+   "type": "noun",
+   "meaningSource": "jmdict",
+   "jmdict": "1173430"
+  },
+  {
+   "id": "n4-l48-v14",
+   "part": 2,
+   "kanji": null,
+   "kana": "それまでに",
+   "romaji": "soremadeni",
+   "meaning": "by then; before that time",
+   "type": "phrase",
+   "meaningSource": "own",
+   "jmdict": null
+  },
+  {
+   "id": "n4-l48-v15",
+   "part": 2,
+   "kanji": null,
+   "kana": "かまいません。",
+   "romaji": "kamaimasen.",
+   "meaning": "no problem; it doesn't matter",
+   "type": "phrase",
+   "meaningSource": "jmdict",
+   "jmdict": "1279670"
+  },
+  {
+   "id": "n4-l48-v16",
+   "part": 2,
+   "kanji": "楽しみます",
+   "kana": "たのしみます",
+   "romaji": "tanoshimimasu",
+   "meaning": "to enjoy; to take pleasure in; to have a good time",
+   "type": "verb",
+   "meaningSource": "jmdict",
+   "jmdict": "1207270"
+  },
+  {
+   "id": "n4-l48-v17",
+   "part": 2,
+   "kanji": "親",
+   "kana": "おや",
+   "romaji": "oya",
+   "meaning": "parent; parents; mother and father",
+   "type": "noun",
+   "meaningSource": "jmdict",
+   "jmdict": "1365040"
+  },
+  {
+   "id": "n4-l48-v18",
+   "part": 2,
+   "kanji": "小学生",
+   "kana": "しょうがくせい",
+   "romaji": "shōgakusei",
+   "meaning": "elementary school student; primary school student; grade school student",
+   "type": "noun",
+   "meaningSource": "jmdict",
+   "jmdict": "1347880"
+  },
+  {
+   "id": "n4-l48-v19",
+   "part": 2,
+   "kanji": null,
+   "kana": "－パーセント",
+   "romaji": "-pāsento",
+   "meaning": "percent; per cent; percentage",
+   "type": "noun",
+   "meaningSource": "jmdict",
+   "jmdict": "1100610"
+  },
+  {
+   "id": "n4-l48-v20",
+   "part": 2,
+   "kanji": "その 次",
+   "kana": "その つぎ",
+   "romaji": "sono tsugi",
+   "meaning": "the next one (after that)",
+   "type": "phrase",
+   "meaningSource": "own",
+   "jmdict": null
+  },
+  {
+   "id": "n4-l48-v21",
+   "part": 2,
+   "kanji": "習字",
+   "kana": "しゅうじ",
+   "romaji": "shūji",
+   "meaning": "penmanship; calligraphy",
+   "type": "noun",
+   "meaningSource": "jmdict",
+   "jmdict": "1333110"
+  },
+  {
+   "id": "n4-l48-v22",
+   "part": 2,
+   "kanji": "普通の",
+   "kana": "ふつうの",
+   "romaji": "futsūno",
+   "meaning": "ordinary; usual (ふつうの でんしゃ = a local train)",
+   "type": "pre-noun adj",
+   "meaningSource": "own",
+   "jmdict": null
+  }
+ ]
+}

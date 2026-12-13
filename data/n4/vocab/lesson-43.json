@@ -1,0 +1,281 @@
+{
+ "lesson": 43,
+ "parts": 3,
+ "words": [
+  {
+   "id": "n4-l43-v1",
+   "part": 1,
+   "kanji": "増えます［輸出が～］",
+   "kana": "ふえます［ゆしゅつが～］",
+   "romaji": "fuemasu [yushutsuga~]",
+   "meaning": "to increase; to multiply",
+   "type": "verb",
+   "meaningSource": "jmdict",
+   "jmdict": "1602440"
+  },
+  {
+   "id": "n4-l43-v2",
+   "part": 1,
+   "kanji": "減ります［輸出が～］",
+   "kana": "へります［ゆしゅつが～］",
+   "romaji": "herimasu [yushutsuga~]",
+   "meaning": "to decrease (in size or number); to diminish; to abate",
+   "type": "verb",
+   "meaningSource": "jmdict",
+   "jmdict": "1263120"
+  },
+  {
+   "id": "n4-l43-v3",
+   "part": 1,
+   "kanji": "上がります［値段が～］",
+   "kana": "あがります［ねだんが～］",
+   "romaji": "agarimasu [nedanga~]",
+   "meaning": "to rise; to go up; to come up",
+   "type": "verb",
+   "meaningSource": "jmdict",
+   "jmdict": "1352290"
+  },
+  {
+   "id": "n4-l43-v4",
+   "part": 1,
+   "kanji": "下がります［値段が～］",
+   "kana": "さがります［ねだんが～］",
+   "romaji": "sagarimasu [nedanga~]",
+   "meaning": "to come down; to go down; to fall",
+   "type": "verb",
+   "meaningSource": "jmdict",
+   "jmdict": "1184160"
+  },
+  {
+   "id": "n4-l43-v5",
+   "part": 1,
+   "kanji": "切れます［ひもが～］",
+   "kana": "きれます［ひもが～］",
+   "romaji": "kiremasu [himoga~]",
+   "meaning": "to break; to snap; to be cut",
+   "type": "verb",
+   "meaningSource": "jmdict",
+   "jmdict": "1384860"
+  },
+  {
+   "id": "n4-l43-v6",
+   "part": 1,
+   "kanji": null,
+   "kana": "とれます［ボタンが～］",
+   "romaji": "toremasu [botanga~]",
+   "meaning": "to come off (of a button, handle, lid, etc.)",
+   "type": "verb",
+   "meaningSource": "jmdict",
+   "jmdict": "1326990"
+  },
+  {
+   "id": "n4-l43-v7",
+   "part": 1,
+   "kanji": "落ちます［荷物が～］",
+   "kana": "おちます［にもつが～］",
+   "romaji": "ochimasu [nimotsuga~]",
+   "meaning": "to fall; to drop; to come down",
+   "type": "verb",
+   "meaningSource": "jmdict",
+   "jmdict": "1548550"
+  },
+  {
+   "id": "n4-l43-v8",
+   "part": 1,
+   "kanji": null,
+   "kana": "なくなります［ガソリンが～］",
+   "romaji": "nakunarimasu [gasoringa~]",
+   "meaning": "to be used up; to be run out; to be exhausted",
+   "type": "verb",
+   "meaningSource": "jmdict",
+   "jmdict": "1529550"
+  },
+  {
+   "id": "n4-l43-v9",
+   "part": 1,
+   "kanji": "変［な］",
+   "kana": "へん［な］",
+   "romaji": "hen [na]",
+   "meaning": "strange; odd; peculiar",
+   "type": "na-adj",
+   "meaningSource": "jmdict",
+   "jmdict": "1510640"
+  },
+  {
+   "id": "n4-l43-v10",
+   "part": 2,
+   "kanji": "幸せ［な］",
+   "kana": "しあわせ［な］",
+   "romaji": "shiawase [na]",
+   "meaning": "happiness; good fortune; luck",
+   "type": "na-adj",
+   "meaningSource": "jmdict",
+   "jmdict": "1594060"
+  },
+  {
+   "id": "n4-l43-v11",
+   "part": 2,
+   "kanji": "楽［な］",
+   "kana": "らく［な］",
+   "romaji": "raku [na]",
+   "meaning": "easy; simple; without trouble",
+   "type": "na-adj",
+   "meaningSource": "jmdict",
+   "jmdict": "1207230"
+  },
+  {
+   "id": "n4-l43-v12",
+   "part": 2,
+   "kanji": null,
+   "kana": "うまい",
+   "romaji": "umai",
+   "meaning": "delicious; tasty; good",
+   "type": "i-adj",
+   "meaningSource": "jmdict",
+   "jmdict": "1310460"
+  },
+  {
+   "id": "n4-l43-v13",
+   "part": 2,
+   "kanji": null,
+   "kana": "まずい",
+   "romaji": "mazui",
+   "meaning": "bad(-tasting); unpalatable; unsavoury",
+   "type": "i-adj",
+   "meaningSource": "jmdict",
+   "jmdict": "1495000"
+  },
+  {
+   "id": "n4-l43-v14",
+   "part": 2,
+   "kanji": null,
+   "kana": "つまらない",
+   "romaji": "tsumaranai",
+   "meaning": "dull; uninteresting; boring",
+   "type": "i-adj",
+   "meaningSource": "jmdict",
+   "jmdict": "1008190"
+  },
+  {
+   "id": "n4-l43-v15",
+   "part": 2,
+   "kanji": "優しい",
+   "kana": "やさしい",
+   "romaji": "yasashii",
+   "meaning": "tender; kind; gentle",
+   "type": "i-adj",
+   "meaningSource": "jmdict",
+   "jmdict": "1539040"
+  },
+  {
+   "id": "n4-l43-v16",
+   "part": 2,
+   "kanji": null,
+   "kana": "ガソリン",
+   "romaji": "gasorin",
+   "meaning": "gasoline; petrol",
+   "type": "noun",
+   "meaningSource": "jmdict",
+   "jmdict": "1040250"
+  },
+  {
+   "id": "n4-l43-v17",
+   "part": 2,
+   "kanji": "火",
+   "kana": "ひ",
+   "romaji": "hi",
+   "meaning": "fire; flame; blaze",
+   "type": "noun",
+   "meaningSource": "jmdict",
+   "jmdict": "1193610"
+  },
+  {
+   "id": "n4-l43-v18",
+   "part": 2,
+   "kanji": null,
+   "kana": "パンフレット",
+   "romaji": "panfuretto",
+   "meaning": "pamphlet; brochure; leaflet",
+   "type": "noun",
+   "meaningSource": "jmdict",
+   "jmdict": "1103450"
+  },
+  {
+   "id": "n4-l43-v19",
+   "part": 3,
+   "kanji": "今にも",
+   "kana": "いまにも",
+   "romaji": "imanimo",
+   "meaning": "at any moment (now); at any minute; on the verge of (doing)",
+   "type": "adverb",
+   "meaningSource": "jmdict",
+   "jmdict": "1288950"
+  },
+  {
+   "id": "n4-l43-v20",
+   "part": 3,
+   "kanji": null,
+   "kana": "わあ",
+   "romaji": "wā",
+   "meaning": "wow!; oh!; eek!",
+   "type": "interjection",
+   "meaningSource": "jmdict",
+   "jmdict": "2087950"
+  },
+  {
+   "id": "n4-l43-v21",
+   "part": 3,
+   "kanji": null,
+   "kana": "ばら",
+   "romaji": "bara",
+   "meaning": "rose",
+   "type": "noun",
+   "meaningSource": "jmdict",
+   "jmdict": "1571760"
+  },
+  {
+   "id": "n4-l43-v22",
+   "part": 3,
+   "kanji": null,
+   "kana": "ドライブ",
+   "romaji": "doraibu",
+   "meaning": "drive; trip by car; driving",
+   "type": "noun",
+   "meaningSource": "jmdict",
+   "jmdict": "1088580"
+  },
+  {
+   "id": "n4-l43-v23",
+   "part": 3,
+   "kanji": "理由",
+   "kana": "りゆう",
+   "romaji": "riyū",
+   "meaning": "reason; grounds; pretext",
+   "type": "noun",
+   "meaningSource": "jmdict",
+   "jmdict": "1550140"
+  },
+  {
+   "id": "n4-l43-v24",
+   "part": 3,
+   "kanji": "謝ります",
+   "kana": "あやまります",
+   "romaji": "ayamarimasu",
+   "meaning": "to apologize (apologise)",
+   "type": "verb",
+   "meaningSource": "jmdict",
+   "jmdict": "1323010"
+  },
+  {
+   "id": "n4-l43-v25",
+   "part": 3,
+   "kanji": "知り合います",
+   "kana": "しりあいます",
+   "romaji": "shiriaimasu",
+   "meaning": "to get to know each other; to make acquaintance",
+   "type": "verb",
+   "meaningSource": "jmdict",
+   "jmdict": "1420450"
+  }
+ ]
+}

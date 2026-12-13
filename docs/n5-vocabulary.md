@@ -167,7 +167,7 @@ Generated from `data/n5/vocab/` by `tools/vocab_finalize.py` — don't edit by h
 
 | Kanji | Kana | Meaning | Type |
 |---|---|---|---|
-| 電話 | でんわ | telephone call; phone call | verb |
+| 電話 | でんわ | telephone call; phone call | noun |
 | ［お］国 | ［お］くに | country; state | noun |
 | 会社 | かいしゃ | company; corporation; firm | noun |
 |  | うち | one's house; one's home; one's family | noun |
@@ -254,8 +254,8 @@ Generated from `data/n5/vocab/` by `tools/vocab_finalize.py` — don't edit by h
 | 今晩 | こんばん | tonight; this evening | adverb |
 | 休み | やすみ | rest; recess; respite | noun |
 | 昼休み | ひるやすみ | lunch break; noon recess; noon rest period | adverb |
-| 試験 | しけん | examination; exam; test | verb |
-| 会議 | かいぎ | meeting; conference; session | verb |
+| 試験 | しけん | examination; exam; test | noun |
+| 会議 | かいぎ | meeting; conference; session | noun |
 | 映画 | えいが | movie; film; motion picture | noun |
 | 毎朝 | まいあさ | every morning | adverb |
 | 毎晩 | まいばん | every night | adverb |
@@ -429,7 +429,7 @@ Generated from `data/n5/vocab/` by `tools/vocab_finalize.py` — don't edit by h
 | ［お］酒 | ［お］さけ | alcohol; sake | noun |
 |  | たばこ | tobacco; cigarette; cigar | noun |
 | 手紙 | てがみ | letter; note | noun |
-|  | レポート | report; paper | verb |
+|  | レポート | report; paper | noun |
 | 写真 | しゃしん | photograph; photo; picture | noun |
 |  | ビデオ | video (esp. a televised image) | noun |
 
@@ -442,7 +442,7 @@ Generated from `data/n5/vocab/` by `tools/vocab_finalize.py` — don't edit by h
 | 宿題 | しゅくだい | homework; assignment | noun |
 |  | テニス | tennis | noun |
 |  | サッカー | soccer; (association) football | noun |
-| ［お］花見 | ［お］はなみ | cherry blossom viewing; flower viewing | verb |
+| ［お］花見 | ［お］はなみ | cherry blossom viewing; flower viewing | noun |
 | 何 | なに | what | pronoun |
 |  | いっしょに | together (with) | adverb |
 |  | ちょっと | a little; a bit; slightly | adverb |
@@ -491,7 +491,7 @@ Generated from `data/n5/vocab/` by `tools/vocab_finalize.py` — don't edit by h
 |  | ケータイ | mobile phone; cell phone | noun |
 |  | メール | mail; post | noun |
 | 年賀状 | ねんがじょう | New Year's card | noun |
-|  | パンチ | punch (with the fist) | verb |
+|  | パンチ | punch (with the fist) | noun |
 |  | ホッチキス | stapler; paper fastener | noun |
 |  | セロテープ | cellophane tape; adhesive tape; Sellotape | noun |
 | 消しゴム | けしゴム | eraser; rubber | noun |
@@ -503,7 +503,7 @@ Generated from `data/n5/vocab/` by `tools/vocab_finalize.py` — don't edit by h
 |---|---|---|---|
 | 花 | はな | flower; blossom; bloom | noun |
 |  | シャツ | shirt (undergarment); undershirt; singlet | noun |
-|  | プレゼント | present; gift | verb |
+|  | プレゼント | present; gift | noun |
 | 荷物 | にもつ | luggage; baggage; package | noun |
 | お金 | おかね | money | noun |
 | 切符 | きっぷ | ticket (for travel, admission, etc.) | noun |
@@ -589,8 +589,8 @@ Generated from `data/n5/vocab/` by `tools/vocab_finalize.py` — don't edit by h
 | 所 | ところ | place; spot; scene | noun |
 | 寮 | りょう | hostel; dormitory | noun |
 |  | レストラン | restaurant (esp. Western-style) | noun |
-| 生活 | せいかつ | life; living | verb |
-| ［お］仕事 | ［お］しごと | work; job; labor | verb |
+| 生活 | せいかつ | life; living | noun |
+| ［お］仕事 | ［お］しごと | work; job; labor | noun |
 |  | どう | how; in what way; how about | adverb |
 |  | どんな ～ | what kind of; what sort of; what | pre-noun adj |
 |  | とても | very; awfully; exceedingly | adverb |
@@ -629,16 +629,16 @@ Generated from `data/n5/vocab/` by `tools/vocab_finalize.py` — don't edit by h
 | 上手［な］ | じょうず［な］ | good at; skilful ✎ | na-adj |
 | 下手［な］ | へた［な］ | bad at; poor at ✎ | na-adj |
 | 飲み物 | のみもの | drink; beverage | noun |
-| 料理 | りょうり | cooking; cookery; cuisine | verb |
+| 料理 | りょうり | cooking; cookery; cuisine | noun |
 |  | スポーツ | sport; sports | noun |
 | 野球 | やきゅう | baseball | noun |
-|  | ダンス | dance; dancing | verb |
+|  | ダンス | dance; dancing | noun |
 
 ### Part 2
 
 | Kanji | Kana | Meaning | Type |
 |---|---|---|---|
-| 旅行 | りょこう | travel; trip; journey | verb |
+| 旅行 | りょこう | travel; trip; journey | noun |
 | 音楽 | おんがく | music | noun |
 | 歌 | うた | song; singing | noun |
 |  | クラシック | classical music | noun |
@@ -661,8 +661,8 @@ Generated from `data/n5/vocab/` by `tools/vocab_finalize.py` — don't edit by h
 |  | チケット | ticket | noun |
 | 時間 | じかん | time | noun |
 | 用事 | ようじ | business; things to do; engagement | noun |
-| 約束 | やくそく | promise; agreement; arrangement | verb |
-|  | アルバイト | part-time job; side job | verb |
+| 約束 | やくそく | promise; agreement; arrangement | noun |
+|  | アルバイト | part-time job; side job | noun |
 | ご主人 | ごしゅじん | your husband; her husband | noun |
 | 夫／主人 | おっと／しゅじん | husband | noun |
 
@@ -917,7 +917,7 @@ Generated from `data/n5/vocab/` by `tools/vocab_finalize.py` — don't edit by h
 | 牛肉 | ぎゅうにく | beef | noun |
 |  | レモン | lemon | noun |
 | 生け花 | いけばな | ikebana; Japanese art of flower arrangement | noun |
-| 紅葉 | もみじ | red leaves (of autumn); autumn colors; leaves changing color | verb |
+| 紅葉 | もみじ | red leaves (of autumn); autumn colors; leaves changing color | noun |
 |  | どちら | which one (esp. of two alternatives) | pronoun |
 |  | どちらも | both | phrase |
 |  | いちばん | best; most | adverb |
@@ -1034,7 +1034,7 @@ Generated from `data/n5/vocab/` by `tools/vocab_finalize.py` — don't edit by h
 | 読み方 | よみかた | way of reading (out loud) | noun |
 | ～方 | ～かた | direction; way | noun |
 |  | まっすぐ | straight (ahead); direct; upright | na-adj |
-|  | ゆっくり | slowly; unhurriedly; without haste | verb |
+|  | ゆっくり | slowly; unhurriedly; without haste | adverb |
 |  | すぐ | immediately; at once; right away | adverb |
 
 ### Part 4
@@ -1133,8 +1133,8 @@ Generated from `data/n5/vocab/` by `tools/vocab_finalize.py` — don't edit by h
 |  | おなか | belly; abdomen; stomach | noun |
 | 足 | あし | foot; paw; arm (of an octopus, squid, etc.) | noun |
 | 背 | せ | height; stature | noun |
-|  | サービス | service; help; assistance | verb |
-|  | ジョギング | jogging | verb |
+|  | サービス | service; help; assistance | noun |
+|  | ジョギング | jogging | noun |
 |  | シャワー | shower | noun |
 | 緑 | みどり | green | noun |
 | ［お］寺 | ［お］てら | temple (Buddhist) | noun |
@@ -1161,7 +1161,7 @@ Generated from `data/n5/vocab/` by `tools/vocab_finalize.py` — don't edit by h
 | Kanji | Kana | Meaning | Type |
 |---|---|---|---|
 | 金額 | きんがく | amount of money; sum | noun |
-| 確認 | かくにん | confirmation; verification; validation | verb |
+| 確認 | かくにん | confirmation; verification; validation | noun |
 |  | ボタン | button (clothing) | noun |
 |  | JR | JR (Japan Railways) ✎ | name |
 | 雪祭り | ゆきまつり | snow festival | noun |
@@ -1283,7 +1283,7 @@ Generated from `data/n5/vocab/` by `tools/vocab_finalize.py` — don't edit by h
 | 眠い | ねむい | sleepy; drowsy; somnolent | i-adj |
 | 強い | つよい | strong; potent; competent | i-adj |
 | 弱い | よわい | weak; frail; delicate | i-adj |
-| 練習 | れんしゅう | practice; training; drill | verb |
+| 練習 | れんしゅう | practice; training; drill | noun |
 
 ### Part 2
 
@@ -1306,7 +1306,7 @@ Generated from `data/n5/vocab/` by `tools/vocab_finalize.py` — don't edit by h
 |  | おかげさまで | thankfully; fortunately; luckily | phrase |
 |  | でも | but; however; though | conjunction |
 | 乾杯 | かんぱい | cheers; bottoms-up; prosit | interjection |
-|  | ダイエット | diet; dieting | verb |
+|  | ダイエット | diet; dieting | noun |
 | 無理［な］ | むり［な］ | impossible | na-adj |
 | 体に いい | からだに いい | good for the body; good for the health | phrase |
 | 東京スカイツリー | とうきょうスカイツリー | Tokyo Skytree (broadcasting and observation tower in Sumida, Tokyo) | noun |
@@ -1373,9 +1373,9 @@ Generated from `data/n5/vocab/` by `tools/vocab_finalize.py` — don't edit by h
 |  | ほんとう | true; real (ほんとうですか: really?) ✎ | noun |
 |  | うそ | lie; fib; falsehood | noun |
 | 自動車 | じどうしゃ | car; automobile; motorcar | noun |
-| 交通 | こうつう | traffic; transportation | verb |
+| 交通 | こうつう | traffic; transportation | noun |
 | 物価 | ぶっか | prices of commodities; prices (in general); cost-of-living | noun |
-| 放送 | ほうそう | broadcasting; broadcast; program | verb |
+| 放送 | ほうそう | broadcasting; broadcast; program | noun |
 |  | ニュース | news | noun |
 
 ### Part 3
@@ -1384,10 +1384,10 @@ Generated from `data/n5/vocab/` by `tools/vocab_finalize.py` — don't edit by h
 |---|---|---|---|
 |  | アニメ | animation; animated film; animated cartoon | noun |
 |  | マンガ | cartoon; comic; comic strip | noun |
-|  | デザイン | design | verb |
+|  | デザイン | design | noun |
 | 夢 | ゆめ | dream | noun |
 | 天才 | てんさい | genius; prodigy; natural gift | noun |
-| 試合 | しあい | match; game; bout | verb |
+| 試合 | しあい | match; game; bout | noun |
 | 意見 | いけん | opinion; view; comment | noun |
 | 話 | はなし | talk; speech; chat | noun |
 | 地球 | ちきゅう | Earth; the globe | noun |
@@ -1494,7 +1494,7 @@ Generated from `data/n5/vocab/` by `tools/vocab_finalize.py` — don't edit by h
 | ［お］湯 | ［お］ゆ | hot water | noun |
 | 音 | おと | sound; noise | noun |
 |  | サイズ | size | noun |
-| 故障 | こしょう | fault; trouble; breakdown | verb |
+| 故障 | こしょう | fault; trouble; breakdown | noun |
 | 道 | みち | road; path; street | noun |
 | 交差点 | こうさてん | crossing; intersection | noun |
 | 信号 | しんごう | traffic light; traffic signal | noun |
@@ -1533,8 +1533,8 @@ Generated from `data/n5/vocab/` by `tools/vocab_finalize.py` — don't edit by h
 | Kanji | Kana | Meaning | Type |
 |---|---|---|---|
 |  | おばあさん／おばあちゃん | old woman; female senior citizen | noun |
-| 準備 | じゅんび | preparation; arrangements; getting ready | verb |
-| 引っ越し | ひっこし | moving (dwelling, office, etc.); changing residence | verb |
+| 準備 | じゅんび | preparation; arrangements; getting ready | noun |
+| 引っ越し | ひっこし | moving (dwelling, office, etc.); changing residence | noun |
 | ［お］菓子 | ［お］かし | confectionery; sweets; candy | noun |
 |  | ホームステイ | homestay | noun |
 | 全部 | ぜんぶ | all; entire; whole | adverb |
@@ -1556,14 +1556,14 @@ Generated from `data/n5/vocab/` by `tools/vocab_finalize.py` — don't edit by h
 |  | チャンス | chance; opportunity | noun |
 | 億 | おく | hundred million; 100,000,000; 10^8 | num |
 |  | もし［～たら］ | if; in case; supposing | adverb |
-| 意味 | いみ | meaning; significance; sense | verb |
+| 意味 | いみ | meaning; significance; sense | noun |
 
 ### Part 2
 
 | Kanji | Kana | Meaning | Type |
 |---|---|---|---|
 |  | もしもし | hello (e.g. on phone) | interjection |
-| 転勤 | てんきん | job transfer; job relocation; intra-company transfer | verb |
+| 転勤 | てんきん | job transfer; job relocation; intra-company transfer | noun |
 |  | こと | thing; matter | noun |
 | 暇 | ひま | spare time; free time; leisure | noun |
 | ［いろいろ］お世話に なりました。 | ［いろいろ］おせわに なりました。 | Thank you for everything (you did for me). ✎ | phrase |

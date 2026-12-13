@@ -1,6 +1,7 @@
 """Build per-lesson vocabulary: word list + order from MinnaNoDS, meanings from JMdict.
 
-usage: python3 -I vocab.py <minna-no-ds.yaml> <jmdict-eng.json> <out.json> [unmatched.txt]
+usage: python3 -I vocab.py <minna-no-ds.yaml> <jmdict-eng.json> <out.json> [unmatched.txt] [n5|n4]
+n5 = lessons 1–25 (default), n4 = lessons 26–50.
 The MinnaNoDS English text is only used to pick the right JMdict entry/sense;
 it is never written to the output.
 """
@@ -8,6 +9,8 @@ import json, re, sys, yaml, math, collections
 
 src, jmpath, outpath = sys.argv[1:4]
 unmatched_path = sys.argv[4] if len(sys.argv) > 4 else None
+LEVEL = sys.argv[5] if len(sys.argv) > 5 else "n5"
+FIRST, LAST = (26, 50) if LEVEL == "n4" else (1, 25)
 ds = yaml.safe_load(open(src, encoding="utf-8"))
 jm = json.load(open(jmpath, encoding="utf-8"))
 
@@ -114,14 +117,14 @@ def gloss(sense, pos):
     return "; ".join(gs)
 
 out, misses = [], []
-for i in range(1, 26):
+for i in range(FIRST, LAST + 1):
     words = [w for w in ds[f"lesson-{i:02d}"] if 2 in w.get("edition", [])]
     parts = max(1, math.ceil(len(words) / 12))
     size = math.ceil(len(words) / parts)
     for n, w in enumerate(words):
         r, pos = lookup(w)
         item = {
-            "id": f"n5-l{i}-v{n+1}", "lesson": i, "part": n // size + 1, "order": n + 1,
+            "id": f"{LEVEL}-l{i}-v{n+1}", "lesson": i, "part": n // size + 1, "order": n + 1,
             "kanji": w["kanji"], "kana": w["kana"], "romaji": w.get("romaji"),
             "meaning": None, "pos": None, "jmdict": None,
         }

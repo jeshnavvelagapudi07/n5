@@ -350,7 +350,7 @@
    "kana": "サービス",
    "romaji": "sābisu",
    "meaning": "service; help; assistance",
-   "type": "verb",
+   "type": "noun",
    "meaningSource": "jmdict",
    "jmdict": "1055000"
   },
@@ -361,7 +361,7 @@
    "kana": "ジョギング",
    "romaji": "jogingu",
    "meaning": "jogging",
-   "type": "verb",
+   "type": "noun",
    "meaningSource": "jmdict",
    "jmdict": "1066360"
   },
@@ -548,7 +548,7 @@
    "kana": "かくにん",
    "romaji": "kakunin",
    "meaning": "confirmation; verification; validation",
-   "type": "verb",
+   "type": "noun",
    "meaningSource": "jmdict",
    "jmdict": "1205900"
   },

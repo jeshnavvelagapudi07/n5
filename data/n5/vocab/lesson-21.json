@@ -185,7 +185,7 @@
    "kana": "こうつう",
    "romaji": "kōtsū",
    "meaning": "traffic; transportation",
-   "type": "verb",
+   "type": "noun",
    "meaningSource": "jmdict",
    "jmdict": "1272280"
   },
@@ -207,7 +207,7 @@
    "kana": "ほうそう",
    "romaji": "hōsō",
    "meaning": "broadcasting; broadcast; program",
-   "type": "verb",
+   "type": "noun",
    "meaningSource": "jmdict",
    "jmdict": "1516750"
   },
@@ -251,7 +251,7 @@
    "kana": "デザイン",
    "romaji": "dezain",
    "meaning": "design",
-   "type": "verb",
+   "type": "noun",
    "meaningSource": "jmdict",
    "jmdict": "1082900"
   },
@@ -284,7 +284,7 @@
    "kana": "しあい",
    "romaji": "shiai",
    "meaning": "match; game; bout",
-   "type": "verb",
+   "type": "noun",
    "meaningSource": "jmdict",
    "jmdict": "1312420"
   },

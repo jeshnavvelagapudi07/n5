@@ -218,7 +218,7 @@
    "kana": "パンチ",
    "romaji": "panchi",
    "meaning": "punch (with the fist)",
-   "type": "verb",
+   "type": "noun",
    "meaningSource": "jmdict",
    "jmdict": "1103220"
   },
@@ -295,7 +295,7 @@
    "kana": "プレゼント",
    "romaji": "purezento",
    "meaning": "present; gift",
-   "type": "verb",
+   "type": "noun",
    "meaningSource": "jmdict",
    "jmdict": "1116840"
   },

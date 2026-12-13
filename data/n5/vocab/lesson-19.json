@@ -97,7 +97,7 @@
    "kana": "れんしゅう",
    "romaji": "renshū",
    "meaning": "practice; training; drill",
-   "type": "verb",
+   "type": "noun",
    "meaningSource": "jmdict",
    "jmdict": "1559160"
   },
@@ -240,7 +240,7 @@
    "kana": "ダイエット",
    "romaji": "daietto",
    "meaning": "diet; dieting",
-   "type": "verb",
+   "type": "noun",
    "meaningSource": "jmdict",
    "jmdict": "1076730"
   },

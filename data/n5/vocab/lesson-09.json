@@ -86,7 +86,7 @@
    "kana": "りょうり",
    "romaji": "ryōri",
    "meaning": "cooking; cookery; cuisine",
-   "type": "verb",
+   "type": "noun",
    "meaningSource": "jmdict",
    "jmdict": "1554310"
   },
@@ -119,7 +119,7 @@
    "kana": "ダンス",
    "romaji": "dansu",
    "meaning": "dance; dancing",
-   "type": "verb",
+   "type": "noun",
    "meaningSource": "jmdict",
    "jmdict": "1077250"
   },
@@ -130,7 +130,7 @@
    "kana": "りょこう",
    "romaji": "ryokō",
    "meaning": "travel; trip; journey",
-   "type": "verb",
+   "type": "noun",
    "meaningSource": "jmdict",
    "jmdict": "1553170"
   },
@@ -328,7 +328,7 @@
    "kana": "やくそく",
    "romaji": "yakusoku",
    "meaning": "promise; agreement; arrangement",
-   "type": "verb",
+   "type": "noun",
    "meaningSource": "jmdict",
    "jmdict": "1538130"
   },
@@ -339,7 +339,7 @@
    "kana": "アルバイト",
    "romaji": "arubaito",
    "meaning": "part-time job; side job",
-   "type": "verb",
+   "type": "noun",
    "meaningSource": "jmdict",
    "jmdict": "1019420"
   },

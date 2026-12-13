@@ -6,8 +6,8 @@ It is built in stages; each stage is tested and pushed on its own.
 | # | Stage | Status |
 |---|---|---|
 | 1 | Outline: themes, goals and grammar points for lessons 26–50 (`data/n4/outline.json`, [n4-syllabus.md](n4-syllabus.md)) | ✅ done |
-| 2 | Vocabulary for lessons 26–50 (book order from MinnaNoDS, meanings from JMdict), split into parts | next |
-| 3 | Site: N4 level unlocked on the level picker, N4 course page and lesson pages using the N4 data | |
+| 2 | Vocabulary for lessons 26–50 (book order from MinnaNoDS, meanings from JMdict), split into parts (`data/n4/vocab/`, [n4-vocabulary.md](n4-vocabulary.md)) | ✅ done — 1129 words |
+| 3 | Site: N4 level unlocked on the level picker, N4 course page and lesson pages using the N4 data | next |
 | 4 | Grammar explanations and original examples, 5 lessons at a time | |
 | 5 | N4 kanji (about 170 more) with example words, per lesson | |
 | 6 | Lesson tests (JLPT-style questions) for every grammar point | |
