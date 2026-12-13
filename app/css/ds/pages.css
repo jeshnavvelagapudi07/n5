@@ -694,3 +694,20 @@ a.level-card:hover .lc-rail { animation: rail-run 900ms var(--ease-out); }
 .card.mistake p { margin: 0 0 var(--s-2); }
 .m-prompt { font-size: var(--fs-lg); font-weight: 650; }
 .card.mistake .row { margin: var(--s-2) 0 0; align-items: center; justify-content: space-between; flex-wrap: wrap; }
+
+/* ---------- speaking practice ---------- */
+.speak-ico { display: grid; place-items: center; width: 48px; height: 48px; border-radius: 50%; background: var(--ai-soft); color: var(--ai); flex: none; }
+.speak-card { display: grid; gap: var(--s-2); padding: var(--s-6); }
+.speak-card p { margin: 0; }
+.speak-ja { font-size: clamp(1.4rem, 4vw, 2rem); font-weight: 700; line-height: 1.5; }
+.speak-en { color: var(--ink-2); }
+.speak-card .row { margin: var(--s-3) 0 0; flex-wrap: wrap; }
+.speak-card .listening { animation: pulse 1.2s infinite; }
+@keyframes pulse { 50% { opacity: .65; } }
+.heard { min-height: 1.5em; font-weight: 600; }
+.speak-score { font-size: var(--fs-lg); }
+.speak-score.ok strong { color: var(--st-passed); }
+.speak-score.good strong { color: var(--ai); }
+.speak-score.bad strong { color: var(--danger); }
+.speak-list { list-style: none; padding: 0; display: grid; gap: 6px; margin: var(--s-3) 0; }
+.speak-list li { display: flex; justify-content: space-between; gap: var(--s-3); border-bottom: 1px solid var(--line); padding: 6px 0; }

@@ -461,6 +461,36 @@ await t("mistake notebook: wrong answers are collected; two right answers clear 
   await p.close();
 });
 
+await t("speaking practice: listen, say it, see the match; summary; works only with speech recognition", async () => {
+  const p = await newPage();
+  await p.addInitScript(() => { globalThis.__N5_LISTEN__ = () => (globalThis.__N5_SAY_WRONG__ ? "おはようございます" : document.querySelector(".speak-ja").textContent); });
+  await go(p, "#/lesson/3");
+  await p.click("a:has-text('Speaking practice')");
+  await p.locator(".speak-card .speak-ja").waitFor();
+  const total = Number((await p.locator(".speak-card .count").innerText()).match(/\/ (\d+)/)[1]);
+  assert.ok(total >= 3);
+  await p.click("button:has-text('Say it')");
+  await p.locator(".speak-score.ok:has-text('100%')").waitFor();
+  await p.click("button:has-text('Next sentence')");
+  await p.evaluate(() => { globalThis.__N5_SAY_WRONG__ = true; });
+  await p.click("button:has-text('Say it')");
+  await p.locator(".speak-score.bad").waitFor();
+  for (let i = 2; i < total; i++) await p.click("button:has-text('Skip')");
+  await p.evaluate(() => { globalThis.__N5_SAY_WRONG__ = false; });
+  await p.click("button:has-text('Say it')");
+  await p.click("button:has-text('See results')");
+  await p.locator(".speak-summary h2:has-text('Average match')").waitFor();
+  assert.equal(await p.locator(".speak-list li").count(), total);
+  await go(p, "#/lesson/3");
+  assert.match(await p.locator("a.speak-card-link").innerText(), /\d+%/);
+  await p.close();
+  const q = await newPage();
+  await q.addInitScript(() => { window.SpeechRecognition = undefined; window.webkitSpeechRecognition = undefined; }); // like Firefox
+  await go(q, "#/lesson/3/speak");
+  await q.locator("main .notice:has-text('speech recognition')").waitFor();
+  await q.close();
+});
+
 await t("settings: script choice, export and import round-trip, reset", async () => {
   const p = await newPage({ acceptDownloads: true });
   await go(p, "#/lesson/1/vocab/1");

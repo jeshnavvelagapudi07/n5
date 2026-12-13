@@ -25,12 +25,12 @@ export function stop() {
   synth?.cancel();
 }
 
-function utter(text, { pitch = 1, voice } = {}) {
+function utter(text, { pitch = 1, voice, rate = null } = {}) {
   return new Promise((res) => {
     // Spaces between words help learners read but make voices pause (話して います): drop them when speaking.
     const u = new SpeechSynthesisUtterance(String(text).replace(/(?<=[^\x00-\x7f])[ 　]+|[ 　]+(?=[^\x00-\x7f])/g, ""));
     u.lang = "ja-JP";
-    u.rate = settings().rate;
+    u.rate = rate ?? settings().rate;
     u.pitch = pitch;
     if (voice) u.voice = voice;
     u.onend = u.onerror = () => res();
@@ -43,6 +43,13 @@ export function say(text) {
   if (!synth) return Promise.resolve();
   stop();
   return utter(text, { voice: voices[0] });
+}
+
+/** Speak one string at 70% of the chosen speed (shadowing practice). */
+export function saySlow(text) {
+  if (!synth) return Promise.resolve();
+  stop();
+  return utter(text, { voice: voices[0], rate: Math.max(0.5, settings().rate * 0.7) });
 }
 
 /** Speak as a character: "F" (a woman's voice if there is one, a little higher), "M", or the default voice. */

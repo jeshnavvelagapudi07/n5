@@ -407,3 +407,17 @@ test("mistake notebook: misses are kept, two right answers clear them, merges ke
   for (let i = 0; i < store.MAX_MISTAKES + 5; i++) store.noteAnswer({ ...q, id: `n${i}` }, false);
   assert.equal(store.mistakes().length, store.MAX_MISTAKES);
 });
+
+test("shadowing: what was heard is compared with the sentence or its reading, ignoring punctuation", async () => {
+  const { shadowScore, verdict } = await import("../app/js/shadow.js");
+  const ja = "ここは 教室です。", kana = "ここは きょうしつです。";
+  assert.equal(shadowScore("ここは教室です", ja, kana), 100, "kanji as written");
+  assert.equal(shadowScore("ここはきょうしつです", ja, kana), 100, "all kana");
+  assert.equal(shadowScore("ココハキョウシツデス", ja, kana), 100, "katakana reads as hiragana");
+  assert.ok(shadowScore("そこは教室です", ja, kana) >= 80, "one word off");
+  assert.ok(shadowScore("おはようございます", ja, kana) < 40, "a different sentence");
+  assert.equal(shadowScore("", ja, kana), 0);
+  assert.equal(verdict(90).tone, "ok");
+  assert.equal(verdict(70).tone, "good");
+  assert.equal(verdict(20).tone, "bad");
+});
