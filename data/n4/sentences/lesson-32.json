@@ -1,0 +1,760 @@
+{
+ "lesson": 32,
+ "about": "Original fill-in-the-blank sentences, one per word. choices[answer] is right; shuffle when shown.",
+ "questions": [
+  {
+   "id": "s-n4-l32-v1",
+   "word": "n4-l32-v1",
+   "q": "まいにち すこし （　）した ほうが いいですよ。",
+   "choices": [
+    "うんどう",
+    "しっぱい",
+    "ごうかく",
+    "せいこう"
+   ],
+   "answer": 0,
+   "en": "You should get a little exercise every day."
+  },
+  {
+   "id": "s-n4-l32-v2",
+   "word": "n4-l32-v2",
+   "q": "まいにち がんばって いるから、きっと （　）するでしょう。",
+   "choices": [
+    "せいこう",
+    "しっぱい",
+    "うんどう",
+    "ごうかく"
+   ],
+   "answer": 0,
+   "en": "You're working hard every day, so I'm sure you'll succeed."
+  },
+  {
+   "id": "s-n4-l32-v3",
+   "word": "n4-l32-v3",
+   "q": "べんきょうしなかったので、しけんに （　）かも しれません。",
+   "choices": [
+    "しっぱいする",
+    "ごうかくする",
+    "うんどうする",
+    "せいこうする"
+   ],
+   "answer": 0,
+   "en": "I didn't study, so I might fail the exam."
+  },
+  {
+   "id": "s-n4-l32-v4",
+   "word": "n4-l32-v4",
+   "q": "まいにち べんきょうしたので、きっと しけんに （　）でしょう。",
+   "choices": [
+    "ごうかくする",
+    "しっぱいする",
+    "やむ",
+    "くもる"
+   ],
+   "answer": 0,
+   "en": "You studied every day, so I'm sure you'll pass the exam."
+  },
+  {
+   "id": "s-n4-l32-v5",
+   "word": "n4-l32-v5",
+   "q": "あめが （　）から、でかけましょう。",
+   "choices": [
+    "やんで",
+    "くもって",
+    "ひやして",
+    "すいて"
+   ],
+   "answer": 0,
+   "en": "Let's go out once the rain stops."
+  },
+  {
+   "id": "s-n4-l32-v6",
+   "word": "n4-l32-v6",
+   "q": "あしたは （　）でしょう。そとで あそべますよ。",
+   "choices": [
+    "はれる",
+    "ひやす",
+    "ひく",
+    "でる"
+   ],
+   "answer": 0,
+   "en": "It will probably be sunny tomorrow. You'll be able to play outside."
+  },
+  {
+   "id": "s-n4-l32-v7",
+   "word": "n4-l32-v7",
+   "q": "そらが （　）きましたね。あめが ふるかも しれません。",
+   "choices": [
+    "くもって",
+    "はれて",
+    "やんで",
+    "すいて"
+   ],
+   "answer": 0,
+   "en": "The sky has clouded over. It might rain."
+  },
+  {
+   "id": "s-n4-l32-v8",
+   "word": "n4-l32-v8",
+   "q": "ねつが みっか （　）います。",
+   "choices": [
+    "つづいて",
+    "すいて",
+    "はれて",
+    "ひやして"
+   ],
+   "answer": 0,
+   "en": "I've had a fever for three days."
+  },
+  {
+   "id": "s-n4-l32-v9",
+   "word": "n4-l32-v9",
+   "q": "かぜを （　）、がっこうを やすみました。",
+   "choices": [
+    "ひいて",
+    "ひやして",
+    "つづいて",
+    "でて"
+   ],
+   "answer": 0,
+   "en": "I caught a cold and stayed home from school."
+  },
+  {
+   "id": "s-n4-l32-v10",
+   "word": "n4-l32-v10",
+   "q": "ビールを れいぞうこで （　）おきます。",
+   "choices": [
+    "ひやして",
+    "はれて",
+    "くもって",
+    "すいて"
+   ],
+   "answer": 0,
+   "en": "I'll chill the beer in the fridge."
+  },
+  {
+   "id": "s-n4-l32-v11",
+   "word": "n4-l32-v11",
+   "q": "あさは みちが （　）いますから、はやく でた ほうが いいです。",
+   "choices": [
+    "こんで",
+    "すいて",
+    "はれて",
+    "ひやして"
+   ],
+   "answer": 0,
+   "en": "The roads are busy in the morning, so you should leave early."
+  },
+  {
+   "id": "s-n4-l32-v12",
+   "word": "n4-l32-v12",
+   "q": "にちようびの あさは みちが （　）いますから、くるまで いきましょう。",
+   "choices": [
+    "すいて",
+    "こんで",
+    "くもって",
+    "ひいて"
+   ],
+   "answer": 0,
+   "en": "The roads are empty on Sunday mornings, so let's go by car."
+  },
+  {
+   "id": "s-n4-l32-v13",
+   "word": "n4-l32-v13",
+   "q": "らいしゅう サッカーの しあいに （　）。",
+   "choices": [
+    "でます",
+    "ひきます",
+    "ひやします",
+    "やみます"
+   ],
+   "answer": 0,
+   "en": "I'm playing in a football match next week."
+  },
+  {
+   "id": "s-n4-l32-v14",
+   "word": "n4-l32-v14",
+   "q": "かいしゃの パーティーには （　）つもりです。",
+   "choices": [
+    "でる",
+    "ひく",
+    "やむ",
+    "くもる"
+   ],
+   "answer": 0,
+   "en": "I plan to go to the company party."
+  },
+  {
+   "id": "s-n4-l32-v15",
+   "word": "n4-l32-v15",
+   "q": "ねつが あるなら、（　）しないで、はやく かえった ほうが いいですよ。",
+   "choices": [
+    "むりを",
+    "ごうかく",
+    "せいこう",
+    "しっぱい"
+   ],
+   "answer": 0,
+   "en": "If you have a fever, don't push yourself – you'd better go home early."
+  },
+  {
+   "id": "s-n4-l32-v16",
+   "word": "n4-l32-v16",
+   "q": "じかんは （　） ありますから、ゆっくり たべて ください。",
+   "choices": [
+    "じゅうぶん",
+    "おかしい",
+    "うるさい",
+    "げんき"
+   ],
+   "answer": 0,
+   "en": "There's plenty of time, so please eat slowly."
+  },
+  {
+   "id": "s-n4-l32-v17",
+   "word": "n4-l32-v17",
+   "q": "この ぎゅうにゅうは あじが （　）です。のまない ほうが いいですよ。",
+   "choices": [
+    "おかしい",
+    "うるさい",
+    "じゅうぶん",
+    "げんき"
+   ],
+   "answer": 0,
+   "en": "This milk tastes funny. You'd better not drink it."
+  },
+  {
+   "id": "s-n4-l32-v18",
+   "word": "n4-l32-v18",
+   "q": "となりの へやが （　）て、ねられません。",
+   "choices": [
+    "うるさく",
+    "じゅうぶん",
+    "げんき",
+    "まえ"
+   ],
+   "answer": 0,
+   "en": "The room next door is so noisy I can't sleep."
+  },
+  {
+   "id": "s-n4-l32-v19",
+   "word": "n4-l32-v19",
+   "q": "（　）、のどが いたいんです。…かぜですね。",
+   "choices": [
+    "せんせい",
+    "ほし",
+    "そら",
+    "チーム"
+   ],
+   "answer": 0,
+   "en": "Doctor, I have a sore throat. – It's a cold."
+  },
+  {
+   "id": "s-n4-l32-v20",
+   "word": "n4-l32-v20",
+   "q": "あつい なべに さわって、（　）を しました。",
+   "choices": [
+    "やけど",
+    "せき",
+    "インフルエンザ",
+    "ストレス"
+   ],
+   "answer": 0,
+   "en": "I touched a hot pan and burned myself."
+  },
+  {
+   "id": "s-n4-l32-v21",
+   "word": "n4-l32-v21",
+   "q": "サッカーで あしに （　）を しました。",
+   "choices": [
+    "けが",
+    "せき",
+    "ほし",
+    "たいよう"
+   ],
+   "answer": 0,
+   "en": "I hurt my leg playing football."
+  },
+  {
+   "id": "s-n4-l32-v22",
+   "word": "n4-l32-v22",
+   "q": "かぜで （　）が でます。",
+   "choices": [
+    "せき",
+    "ほし",
+    "チーム",
+    "エンジン"
+   ],
+   "answer": 0,
+   "en": "I'm coughing because of my cold."
+  },
+  {
+   "id": "s-n4-l32-v23",
+   "word": "n4-l32-v23",
+   "q": "（　）に かかったので、いっしゅうかん かいしゃを やすみます。",
+   "choices": [
+    "インフルエンザ",
+    "エンジン",
+    "チーム",
+    "すいどう"
+   ],
+   "answer": 0,
+   "en": "I've got the flu, so I'm taking a week off work."
+  },
+  {
+   "id": "s-n4-l32-v24",
+   "word": "n4-l32-v24",
+   "q": "くもって いて、（　）が くらいです。",
+   "choices": [
+    "そら",
+    "い",
+    "いし",
+    "ほし"
+   ],
+   "answer": 0,
+   "en": "It's cloudy and the sky is dark."
+  },
+  {
+   "id": "s-n4-l32-v25",
+   "word": "n4-l32-v25",
+   "q": "（　）が でて、あたたかく なりました。",
+   "choices": [
+    "たいよう",
+    "ほし",
+    "せき",
+    "いし"
+   ],
+   "answer": 0,
+   "en": "The sun came out and it got warm."
+  },
+  {
+   "id": "s-n4-l32-v26",
+   "word": "n4-l32-v26",
+   "q": "よるの そらに （　）が たくさん みえます。",
+   "choices": [
+    "ほし",
+    "たいよう",
+    "いし",
+    "い"
+   ],
+   "answer": 0,
+   "en": "You can see lots of stars in the night sky."
+  },
+  {
+   "id": "s-n4-l32-v27",
+   "word": "n4-l32-v27",
+   "q": "（　）が つよくて、きの えだが おれました。",
+   "choices": [
+    "かぜ",
+    "せき",
+    "ほし",
+    "い"
+   ],
+   "answer": 0,
+   "en": "The wind was so strong that a branch snapped."
+  },
+  {
+   "id": "s-n4-l32-v28",
+   "word": "n4-l32-v28",
+   "q": "たいようは （　）から でます。",
+   "choices": [
+    "ひがし",
+    "にし",
+    "みなみ",
+    "きた"
+   ],
+   "answer": 0,
+   "en": "The sun rises in the east."
+  },
+  {
+   "id": "s-n4-l32-v29",
+   "word": "n4-l32-v29",
+   "q": "ゆうがた、たいようが （　）の そらに みえます。",
+   "choices": [
+    "にし",
+    "ひがし",
+    "い",
+    "いし"
+   ],
+   "answer": 0,
+   "en": "In the evening you can see the sun in the western sky."
+  },
+  {
+   "id": "s-n4-l32-v30",
+   "word": "n4-l32-v30",
+   "q": "ふゆは あたたかい （　）の くにへ りょこうに いきたいです。",
+   "choices": [
+    "みなみ",
+    "きた",
+    "い",
+    "いし"
+   ],
+   "answer": 0,
+   "en": "In winter I want to travel to a warm country in the south."
+  },
+  {
+   "id": "s-n4-l32-v31",
+   "word": "n4-l32-v31",
+   "q": "ほっかいどうは にほんの いちばん （　）に あります。",
+   "choices": [
+    "きた",
+    "みなみ",
+    "にし",
+    "そら"
+   ],
+   "answer": 0,
+   "en": "Hokkaido is in the far north of Japan."
+  },
+  {
+   "id": "s-n4-l32-v32",
+   "word": "n4-l32-v32",
+   "q": "なりたに （　）くうこうが あります。",
+   "choices": [
+    "こくさい",
+    "すいどう",
+    "エンジン",
+    "チーム"
+   ],
+   "answer": 0,
+   "en": "There's an international airport at Narita."
+  },
+  {
+   "id": "s-n4-l32-v33",
+   "word": "n4-l32-v33",
+   "q": "（　）の みずは のめますか。…ええ、のめますよ。",
+   "choices": [
+    "すいどう",
+    "エンジン",
+    "チーム",
+    "ほし"
+   ],
+   "answer": 0,
+   "en": "Can you drink the tap water? – Yes, you can."
+  },
+  {
+   "id": "s-n4-l32-v34",
+   "word": "n4-l32-v34",
+   "q": "くるまの （　）の おとが おかしいです。",
+   "choices": [
+    "エンジン",
+    "すいどう",
+    "チーム",
+    "せき"
+   ],
+   "answer": 0,
+   "en": "The car's engine is making a strange noise."
+  },
+  {
+   "id": "s-n4-l32-v35",
+   "word": "n4-l32-v35",
+   "q": "だいがくで サッカーの （　）に はいって います。",
+   "choices": [
+    "チーム",
+    "エンジン",
+    "すいどう",
+    "ほし"
+   ],
+   "answer": 0,
+   "en": "I'm on the football team at university."
+  },
+  {
+   "id": "s-n4-l32-v36",
+   "word": "n4-l32-v36",
+   "q": "（　）は あめが ふるかも しれません。",
+   "choices": [
+    "こんや",
+    "まえ",
+    "こんなに",
+    "そんなに"
+   ],
+   "answer": 0,
+   "en": "It might rain tonight."
+  },
+  {
+   "id": "s-n4-l32-v37",
+   "word": "n4-l32-v37",
+   "q": "（　）から あめが ふるでしょう。",
+   "choices": [
+    "ゆうがた",
+    "こんなに",
+    "あんなに",
+    "おそく"
+   ],
+   "answer": 0,
+   "en": "It will probably rain from early evening."
+  },
+  {
+   "id": "s-n4-l32-v38",
+   "word": "n4-l32-v38",
+   "q": "えきの （　）で まって います。",
+   "choices": [
+    "まえ",
+    "そら",
+    "ほし",
+    "い"
+   ],
+   "answer": 0,
+   "en": "I'll be waiting in front of the station."
+  },
+  {
+   "id": "s-n4-l32-v39",
+   "word": "n4-l32-v39",
+   "q": "よる （　）まで しごとを しないで ください。",
+   "choices": [
+    "おそく",
+    "こんなに",
+    "そんなに",
+    "ゆうがた"
+   ],
+   "answer": 0,
+   "en": "Please don't work until late at night."
+  },
+  {
+   "id": "s-n4-l32-v40",
+   "word": "n4-l32-v40",
+   "q": "わあ、（　） たくさん ケーキを つくったんですか。",
+   "choices": [
+    "こんなに",
+    "ゆうがた",
+    "こんや",
+    "おそく"
+   ],
+   "answer": 0,
+   "en": "Wow, you made this many cakes?"
+  },
+  {
+   "id": "s-n4-l32-v41",
+   "word": "n4-l32-v41",
+   "q": "しけんは （　） むずかしく なかったですよ。",
+   "choices": [
+    "そんなに",
+    "こんや",
+    "ゆうがた",
+    "まえ"
+   ],
+   "answer": 0,
+   "en": "The exam wasn't that difficult."
+  },
+  {
+   "id": "s-n4-l32-v42",
+   "word": "n4-l32-v42",
+   "q": "あの ひとは どうして （　） いそいで いるんでしょう。",
+   "choices": [
+    "あんなに",
+    "こんや",
+    "ゆうがた",
+    "まえ"
+   ],
+   "answer": 0,
+   "en": "I wonder why that person is in such a hurry."
+  },
+  {
+   "id": "s-n4-l32-v43",
+   "word": "n4-l32-v43",
+   "q": "なつやすみに （　）を りょこうしたいです。",
+   "choices": [
+    "ヨーロッパ",
+    "チーム",
+    "エンジン",
+    "すいどう"
+   ],
+   "answer": 0,
+   "en": "I want to travel around Europe in the summer holidays."
+  },
+  {
+   "id": "s-n4-l32-v44",
+   "word": "n4-l32-v44",
+   "q": "ははは もう はちじゅっさいですが、とても （　）です。",
+   "choices": [
+    "げんき",
+    "すいどう",
+    "こんや",
+    "ゆうがた"
+   ],
+   "answer": 0,
+   "en": "My mother is already 80, but she's very lively."
+  },
+  {
+   "id": "s-n4-l32-v45",
+   "word": "n4-l32-v45",
+   "q": "たべすぎて、（　）が いたいです。",
+   "choices": [
+    "い",
+    "いし",
+    "ほし",
+    "そら"
+   ],
+   "answer": 0,
+   "en": "I ate too much and my stomach hurts."
+  },
+  {
+   "id": "s-n4-l32-v46",
+   "word": "n4-l32-v46",
+   "q": "しごとが いそがしくて、（　）が おおいです。",
+   "choices": [
+    "ストレス",
+    "チーム",
+    "エンジン",
+    "すいどう"
+   ],
+   "answer": 0,
+   "en": "My job is busy and I'm under a lot of stress."
+  },
+  {
+   "id": "s-n4-l32-v47",
+   "word": "n4-l32-v47",
+   "q": "あしを けがしたんです。…（　）。",
+   "choices": [
+    "それは いけませんね",
+    "おさきに どうぞ",
+    "じゅうぶんです",
+    "げんきです"
+   ],
+   "answer": 0,
+   "en": "I hurt my leg. – Oh, that's too bad."
+  },
+  {
+   "id": "s-n4-l32-v48",
+   "word": "n4-l32-v48",
+   "q": "ざっしで （　）を よむのが すきです。",
+   "choices": [
+    "ほしうらない",
+    "インフルエンザ",
+    "すいどう",
+    "エンジン"
+   ],
+   "answer": 0,
+   "en": "I like reading horoscopes in magazines."
+  },
+  {
+   "id": "s-n4-l32-v49",
+   "word": "n4-l32-v49",
+   "q": "わたしは ごがつ いつか うまれで、（　）です。",
+   "choices": [
+    "おうしざ",
+    "ほしうらない",
+    "ストレス",
+    "チーム"
+   ],
+   "answer": 0,
+   "en": "I was born on 5 May, so I'm a Taurus."
+  },
+  {
+   "id": "s-n4-l32-v50",
+   "word": "n4-l32-v50",
+   "q": "（　）で びょうきに なりました。すこし やすんだ ほうが いいですよ。",
+   "choices": [
+    "はたらきすぎ",
+    "おうしざ",
+    "けんこう",
+    "れんあい"
+   ],
+   "answer": 0,
+   "en": "You got ill from overwork. You should rest for a while."
+  },
+  {
+   "id": "s-n4-l32-v51",
+   "word": "n4-l32-v51",
+   "q": "かさを わすれて、あめが ふって きて （　）。",
+   "choices": [
+    "こまりました",
+    "あたりました",
+    "はれました",
+    "ひやしました"
+   ],
+   "answer": 0,
+   "en": "I forgot my umbrella, it started raining, and I didn't know what to do."
+  },
+  {
+   "id": "s-n4-l32-v52",
+   "word": "n4-l32-v52",
+   "q": "（　）を かいましたが、あたりませんでした。",
+   "choices": [
+    "たからくじ",
+    "ほし",
+    "ストレス",
+    "けんこう"
+   ],
+   "answer": 0,
+   "en": "I bought a lottery ticket, but it didn't win."
+  },
+  {
+   "id": "s-n4-l32-v53",
+   "word": "n4-l32-v53",
+   "q": "たからくじが （　）、いえを かいました。",
+   "choices": [
+    "あたって",
+    "こまって",
+    "くもって",
+    "やんで"
+   ],
+   "answer": 0,
+   "en": "I won the lottery and bought a house."
+  },
+  {
+   "id": "s-n4-l32-v54",
+   "word": "n4-l32-v54",
+   "q": "（　）に いいですから、やさいを たくさん たべます。",
+   "choices": [
+    "けんこう",
+    "ストレス",
+    "れんあい",
+    "たからくじ"
+   ],
+   "answer": 0,
+   "en": "I eat lots of vegetables because they're good for my health."
+  },
+  {
+   "id": "s-n4-l32-v55",
+   "word": "n4-l32-v55",
+   "q": "この えいがは わかい ふたりの （　）の はなしです。",
+   "choices": [
+    "れんあい",
+    "けんこう",
+    "ストレス",
+    "すいどう"
+   ],
+   "answer": 0,
+   "en": "This film is a love story about two young people."
+  },
+  {
+   "id": "s-n4-l32-v56",
+   "word": "n4-l32-v56",
+   "q": "（　）と いっしょに はなびを みに いきました。",
+   "choices": [
+    "こいびと",
+    "ほし",
+    "いし",
+    "い"
+   ],
+   "answer": 0,
+   "en": "I went to see the fireworks with my boyfriend/girlfriend."
+  },
+  {
+   "id": "s-n4-l32-v57",
+   "word": "n4-l32-v57",
+   "q": "ほしうらないの （　）は きいろい ハンカチです。",
+   "choices": [
+    "ラッキーアイテム",
+    "けんこう",
+    "れんあい",
+    "ストレス"
+   ],
+   "answer": 0,
+   "en": "The horoscope's lucky item is a yellow handkerchief."
+  },
+  {
+   "id": "s-n4-l32-v58",
+   "word": "n4-l32-v58",
+   "q": "かわで ちいさい （　）を ひろいました。",
+   "choices": [
+    "いし",
+    "い",
+    "ほし",
+    "そら"
+   ],
+   "answer": 0,
+   "en": "I picked up a small stone by the river."
+  }
+ ]
+}

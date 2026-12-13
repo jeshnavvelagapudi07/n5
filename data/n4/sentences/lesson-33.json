@@ -1,0 +1,656 @@
+{
+ "lesson": 33,
+ "about": "Original fill-in-the-blank sentences, one per word. choices[answer] is right; shuffle when shown.",
+ "questions": [
+  {
+   "id": "s-n4-l33-v1",
+   "word": "n4-l33-v1",
+   "q": "おおきい いぬが きたので、こわくて （　）。",
+   "choices": [
+    "にげました",
+    "なげました",
+    "まもりました",
+    "つたえました"
+   ],
+   "answer": 0,
+   "en": "A big dog came, so I got scared and ran away."
+  },
+  {
+   "id": "s-n4-l33-v2",
+   "word": "n4-l33-v2",
+   "q": "としょかんの なかで （　）な。",
+   "choices": [
+    "さわぐ",
+    "まもる",
+    "つたえる",
+    "もどる"
+   ],
+   "answer": 0,
+   "en": "Don't make noise in the library."
+  },
+  {
+   "id": "s-n4-l33-v3",
+   "word": "n4-l33-v3",
+   "q": "さいごまで （　）な。",
+   "choices": [
+    "あきらめる",
+    "つたえる",
+    "もどる",
+    "しゅっせきする"
+   ],
+   "answer": 0,
+   "en": "Don't give up until the very end."
+  },
+  {
+   "id": "s-n4-l33-v4",
+   "word": "n4-l33-v4",
+   "q": "ボールを （　）。",
+   "choices": [
+    "なげろ",
+    "もどれ",
+    "さわげ",
+    "にげろ"
+   ],
+   "answer": 0,
+   "en": "Throw the ball!"
+  },
+  {
+   "id": "s-n4-l33-v5",
+   "word": "n4-l33-v5",
+   "q": "やくそくは （　） ください。",
+   "choices": [
+    "まもって",
+    "なげて",
+    "にげて",
+    "さわいで"
+   ],
+   "answer": 0,
+   "en": "Please keep your promises."
+  },
+  {
+   "id": "s-n4-l33-v6",
+   "word": "n4-l33-v6",
+   "q": "しきは じゅうじに （　）。",
+   "choices": [
+    "はじまります",
+    "つたえます",
+    "まもります",
+    "なげます"
+   ],
+   "answer": 0,
+   "en": "The ceremony starts at ten."
+  },
+  {
+   "id": "s-n4-l33-v7",
+   "word": "n4-l33-v7",
+   "q": "あしたの かいぎに （　）か。",
+   "choices": [
+    "しゅっせきします",
+    "ちゅういします",
+    "はずします",
+    "もどります"
+   ],
+   "answer": 0,
+   "en": "Will you attend tomorrow's meeting?"
+  },
+  {
+   "id": "s-n4-l33-v8",
+   "word": "n4-l33-v8",
+   "q": "たなかさんに あした やすむと （　） ください。",
+   "choices": [
+    "つたえて",
+    "まもって",
+    "なげて",
+    "にげて"
+   ],
+   "answer": 0,
+   "en": "Please tell Mr Tanaka I'll be off tomorrow."
+  },
+  {
+   "id": "s-n4-l33-v9",
+   "word": "n4-l33-v9",
+   "q": "みちを わたる ときは くるまに （　） ください。",
+   "choices": [
+    "ちゅういして",
+    "しゅっせきして",
+    "まもって",
+    "はじまって"
+   ],
+   "answer": 0,
+   "en": "When you cross the road, watch out for cars."
+  },
+  {
+   "id": "s-n4-l33-v10",
+   "word": "n4-l33-v10",
+   "q": "すみません、たなかは いま せきを （　）います。",
+   "choices": [
+    "はずして",
+    "もどって",
+    "まもって",
+    "なげて"
+   ],
+   "answer": 0,
+   "en": "I'm sorry, Tanaka is away from the desk right now."
+  },
+  {
+   "id": "s-n4-l33-v11",
+   "word": "n4-l33-v11",
+   "q": "かちょうは さんじに かいしゃに （　）。",
+   "choices": [
+    "もどります",
+    "はずします",
+    "なげます",
+    "あきらめます"
+   ],
+   "answer": 0,
+   "en": "The section chief will be back at the office at three."
+  },
+  {
+   "id": "s-n4-l33-v12",
+   "word": "n4-l33-v12",
+   "q": "やまださんから でんわが （　）よ。",
+   "choices": [
+    "ありました",
+    "はじまりました",
+    "まもりました",
+    "つたえました"
+   ],
+   "answer": 0,
+   "en": "There was a phone call from Mr Yamada."
+  },
+  {
+   "id": "s-n4-l33-v13",
+   "word": "n4-l33-v13",
+   "q": "この びんは （　）できます。",
+   "choices": [
+    "リサイクル",
+    "ちゅうい",
+    "しゅっせき",
+    "あいさつ"
+   ],
+   "answer": 0,
+   "en": "This bottle can be recycled."
+  },
+  {
+   "id": "s-n4-l33-v14",
+   "word": "n4-l33-v14",
+   "q": "ここで たばこを すっては （　）です。",
+   "choices": [
+    "だめ",
+    "おなじ",
+    "もともと",
+    "もっと"
+   ],
+   "answer": 0,
+   "en": "You mustn't smoke here."
+  },
+  {
+   "id": "s-n4-l33-v15",
+   "word": "n4-l33-v15",
+   "q": "わたしと あねは （　） かいしゃで はたらいて います。",
+   "choices": [
+    "おなじ",
+    "だめな",
+    "きけんな",
+    "かなしい"
+   ],
+   "answer": 0,
+   "en": "My sister and I work at the same company."
+  },
+  {
+   "id": "s-n4-l33-v16",
+   "word": "n4-l33-v16",
+   "q": "さいふを ひろったので、（　）に もって いきました。",
+   "choices": [
+    "けいさつ",
+    "しめきり",
+    "マーク",
+    "ボール"
+   ],
+   "answer": 0,
+   "en": "I found a wallet, so I took it to the police."
+  },
+  {
+   "id": "s-n4-l33-v17",
+   "word": "n4-l33-v17",
+   "q": "すみません、この （　）は あいて いますか。",
+   "choices": [
+    "せき",
+    "マーク",
+    "ボール",
+    "きそく"
+   ],
+   "answer": 0,
+   "en": "Excuse me, is this seat free?"
+  },
+  {
+   "id": "s-n4-l33-v18",
+   "word": "n4-l33-v18",
+   "q": "この （　）は 「たちいりきんし」と いう いみです。",
+   "choices": [
+    "マーク",
+    "せき",
+    "ボール",
+    "しめきり"
+   ],
+   "answer": 0,
+   "en": "This sign means \"No Entry\"."
+  },
+  {
+   "id": "s-n4-l33-v19",
+   "word": "n4-l33-v19",
+   "q": "こうえんで こどもたちが （　）を なげて あそんで います。",
+   "choices": [
+    "ボール",
+    "マーク",
+    "せき",
+    "きそく"
+   ],
+   "answer": 0,
+   "en": "The children are playing catch with a ball in the park."
+  },
+  {
+   "id": "s-n4-l33-v20",
+   "word": "n4-l33-v20",
+   "q": "レポートの （　）は らいしゅうの きんようびです。",
+   "choices": [
+    "しめきり",
+    "きそく",
+    "マーク",
+    "わりびき"
+   ],
+   "answer": 0,
+   "en": "The deadline for the report is next Friday."
+  },
+  {
+   "id": "s-n4-l33-v21",
+   "word": "n4-l33-v21",
+   "q": "がっこうの （　）は まもらなければ なりません。",
+   "choices": [
+    "きそく",
+    "ボール",
+    "わりびき",
+    "いりぐち"
+   ],
+   "answer": 0,
+   "en": "You must follow the school rules."
+  },
+  {
+   "id": "s-n4-l33-v22",
+   "word": "n4-l33-v22",
+   "q": "この かわで およぐのは （　）です。",
+   "choices": [
+    "きけん",
+    "おなじ",
+    "むりょう",
+    "わりびき"
+   ],
+   "answer": 0,
+   "en": "Swimming in this river is dangerous."
+  },
+  {
+   "id": "s-n4-l33-v23",
+   "word": "n4-l33-v23",
+   "q": "この エレベーターは （　）です。かいだんを つかって ください。",
+   "choices": [
+    "しようきんし",
+    "わりびき",
+    "のみほうだい",
+    "ぼしゅうちゅう"
+   ],
+   "answer": 0,
+   "en": "This lift is out of use. Please use the stairs."
+  },
+  {
+   "id": "s-n4-l33-v24",
+   "word": "n4-l33-v24",
+   "q": "「（　）」と かいて ありますから、この なかに はいっては いけません。",
+   "choices": [
+    "たちいりきんし",
+    "わりびき",
+    "のみほうだい",
+    "ぼしゅうちゅう"
+   ],
+   "answer": 0,
+   "en": "It says \"No Entry\", so you mustn't go in here."
+  },
+  {
+   "id": "s-n4-l33-v25",
+   "word": "n4-l33-v25",
+   "q": "「（　）」は くるまを ゆっくり うんてんしろと いう いみです。",
+   "choices": [
+    "じょこう",
+    "わりびき",
+    "むりょう",
+    "でぐち"
+   ],
+   "answer": 0,
+   "en": "\"Joko\" means drive slowly."
+  },
+  {
+   "id": "s-n4-l33-v26",
+   "word": "n4-l33-v26",
+   "q": "えいがかんの （　）で チケットを みせて ください。",
+   "choices": [
+    "いりぐち",
+    "でぐち",
+    "ひじょうぐち",
+    "しめきり"
+   ],
+   "answer": 0,
+   "en": "Please show your ticket at the cinema entrance."
+  },
+  {
+   "id": "s-n4-l33-v27",
+   "word": "n4-l33-v27",
+   "q": "えいがが おわったら、みぎの （　）から でて ください。",
+   "choices": [
+    "でぐち",
+    "いりぐち",
+    "せき",
+    "ボール"
+   ],
+   "answer": 0,
+   "en": "When the film ends, please leave by the exit on the right."
+  },
+  {
+   "id": "s-n4-l33-v28",
+   "word": "n4-l33-v28",
+   "q": "じしんの ときは （　）から にげて ください。",
+   "choices": [
+    "ひじょうぐち",
+    "しめきり",
+    "マーク",
+    "ボール"
+   ],
+   "answer": 0,
+   "en": "In an earthquake, escape through the emergency exit."
+  },
+  {
+   "id": "s-n4-l33-v29",
+   "word": "n4-l33-v29",
+   "q": "こどもは （　）ですから、おかねは いりません。",
+   "choices": [
+    "むりょう",
+    "わりびき",
+    "しめきり",
+    "きけん"
+   ],
+   "answer": 0,
+   "en": "It's free for children, so you don't need any money."
+  },
+  {
+   "id": "s-n4-l33-v30",
+   "word": "n4-l33-v30",
+   "q": "きょうは ぜんぶの しなものが さんじゅっパーセント （　）です。",
+   "choices": [
+    "わりびき",
+    "むりょう",
+    "しようきんし",
+    "のみほうだい"
+   ],
+   "answer": 0,
+   "en": "Everything is 30 percent off today."
+  },
+  {
+   "id": "s-n4-l33-v31",
+   "word": "n4-l33-v31",
+   "q": "この みせは にせんえんで ビールが （　）です。",
+   "choices": [
+    "のみほうだい",
+    "しようちゅう",
+    "ぼしゅうちゅう",
+    "たちいりきんし"
+   ],
+   "answer": 0,
+   "en": "At this bar it's all-you-can-drink beer for 2,000 yen."
+  },
+  {
+   "id": "s-n4-l33-v32",
+   "word": "n4-l33-v32",
+   "q": "トイレは いま （　）です。ちょっと まって ください。",
+   "choices": [
+    "しようちゅう",
+    "ぼしゅうちゅう",
+    "のみほうだい",
+    "わりびき"
+   ],
+   "answer": 0,
+   "en": "The toilet is occupied at the moment. Please wait a little."
+  },
+  {
+   "id": "s-n4-l33-v33",
+   "word": "n4-l33-v33",
+   "q": "あの みせは アルバイトを （　）です。",
+   "choices": [
+    "ぼしゅうちゅう",
+    "しようちゅう",
+    "のみほうだい",
+    "たちいりきんし"
+   ],
+   "answer": 0,
+   "en": "That shop is looking for part-time workers."
+  },
+  {
+   "id": "s-n4-l33-v34",
+   "word": "n4-l33-v34",
+   "q": "かちょうは いま かいぎ（　）です。",
+   "choices": [
+    "ちゅう",
+    "ほど",
+    "ごう",
+    "しき"
+   ],
+   "answer": 0,
+   "en": "The section chief is in a meeting right now."
+  },
+  {
+   "id": "s-n4-l33-v35",
+   "word": "n4-l33-v35",
+   "q": "この マークは （　） いみですか。",
+   "choices": [
+    "どういう",
+    "おなじ",
+    "もっと",
+    "いくら"
+   ],
+   "answer": 0,
+   "en": "What does this sign mean?"
+  },
+  {
+   "id": "s-n4-l33-v36",
+   "word": "n4-l33-v36",
+   "q": "（　） でんわしても、でません。",
+   "choices": [
+    "いくら",
+    "おなじ",
+    "もともと",
+    "あと"
+   ],
+   "answer": 0,
+   "en": "No matter how many times I call, nobody answers."
+  },
+  {
+   "id": "s-n4-l33-v37",
+   "word": "n4-l33-v37",
+   "q": "しめきりは （　） すぎました。",
+   "choices": [
+    "もう",
+    "あと",
+    "もっと",
+    "いくら"
+   ],
+   "answer": 0,
+   "en": "The deadline has already passed."
+  },
+  {
+   "id": "s-n4-l33-v38",
+   "word": "n4-l33-v38",
+   "q": "しめきりまで （　） みっかです。",
+   "choices": [
+    "あと",
+    "もっと",
+    "いくら",
+    "もともと"
+   ],
+   "answer": 0,
+   "en": "There are three more days until the deadline."
+  },
+  {
+   "id": "s-n4-l33-v39",
+   "word": "n4-l33-v39",
+   "q": "えきまで あるいて じゅっぷん（　）です。",
+   "choices": [
+    "ほど",
+    "ちゅう",
+    "ごう",
+    "しき"
+   ],
+   "answer": 0,
+   "en": "It's about ten minutes' walk to the station."
+  },
+  {
+   "id": "s-n4-l33-v40",
+   "word": "n4-l33-v40",
+   "q": "ここに くるまを とめるのは （　）ですよ。",
+   "choices": [
+    "ちゅうしゃいはん",
+    "わりびき",
+    "しめきり",
+    "あいさつ"
+   ],
+   "answer": 0,
+   "en": "Parking your car here is a parking violation."
+  },
+  {
+   "id": "s-n4-l33-v41",
+   "word": "n4-l33-v41",
+   "q": "ちゅうしゃいはんで いちまんえんの （　）を はらいました。",
+   "choices": [
+    "ばっきん",
+    "わりびき",
+    "しめきり",
+    "あいさつ"
+   ],
+   "answer": 0,
+   "en": "I paid a 10,000-yen fine for illegal parking."
+  },
+  {
+   "id": "s-n4-l33-v42",
+   "word": "n4-l33-v42",
+   "q": "（　）の ときは、エレベーターを つかわないで ください。",
+   "choices": [
+    "じしん",
+    "ボール",
+    "マーク",
+    "せき"
+   ],
+   "answer": 0,
+   "en": "In an earthquake, please don't use the lift."
+  },
+  {
+   "id": "s-n4-l33-v43",
+   "word": "n4-l33-v43",
+   "q": "にもつは ここに （　） ください。",
+   "choices": [
+    "おいて",
+    "にげて",
+    "まもって",
+    "さわいで"
+   ],
+   "answer": 0,
+   "en": "Please put your luggage here."
+  },
+  {
+   "id": "s-n4-l33-v44",
+   "word": "n4-l33-v44",
+   "q": "じしんの ときは みんなで （　）ましょう。",
+   "choices": [
+    "たすけあい",
+    "さわぎ",
+    "なげ",
+    "あきらめ"
+   ],
+   "answer": 0,
+   "en": "In an earthquake, let's all help each other."
+  },
+  {
+   "id": "s-n4-l33-v45",
+   "word": "n4-l33-v45",
+   "q": "この たてものは （　） ぎんこうでした。",
+   "choices": [
+    "もともと",
+    "もっと",
+    "あと",
+    "いくら"
+   ],
+   "answer": 0,
+   "en": "This building was originally a bank."
+  },
+  {
+   "id": "s-n4-l33-v46",
+   "word": "n4-l33-v46",
+   "q": "すきな ひとと わかれて、（　）です。",
+   "choices": [
+    "かなしい",
+    "おなじ",
+    "きけん",
+    "むりょう"
+   ],
+   "answer": 0,
+   "en": "I broke up with the person I love, and I'm sad."
+  },
+  {
+   "id": "s-n4-l33-v47",
+   "word": "n4-l33-v47",
+   "q": "すみません、（　） ゆっくり はなして ください。",
+   "choices": [
+    "もっと",
+    "もう",
+    "あと",
+    "もともと"
+   ],
+   "answer": 0,
+   "en": "Excuse me, please speak more slowly."
+  },
+  {
+   "id": "s-n4-l33-v48",
+   "word": "n4-l33-v48",
+   "q": "あさ ひとに あったら、「おはよう ございます」と （　）を します。",
+   "choices": [
+    "あいさつ",
+    "あいて",
+    "きもち",
+    "きそく"
+   ],
+   "answer": 0,
+   "en": "When you meet someone in the morning, you greet them with \"Ohayō gozaimasu\"."
+  },
+  {
+   "id": "s-n4-l33-v49",
+   "word": "n4-l33-v49",
+   "q": "でんわの （　）の なまえを きいて ください。",
+   "choices": [
+    "あいて",
+    "あいさつ",
+    "きもち",
+    "きそく"
+   ],
+   "answer": 0,
+   "en": "Please ask the caller's name."
+  },
+  {
+   "id": "s-n4-l33-v50",
+   "word": "n4-l33-v50",
+   "q": "あいての （　）を かんがえて はなしましょう。",
+   "choices": [
+    "きもち",
+    "ボール",
+    "マーク",
+    "せき"
+   ],
+   "answer": 0,
+   "en": "Let's think about the other person's feelings when we speak."
+  }
+ ]
+}

@@ -175,4 +175,7 @@ M = {
  "n4-l30-v1": ("verb", "to put up; to stick (e.g. a poster on a wall)"),
  "n4-l30-v32": ("noun", "around; surroundings (いけの まわり = around the pond)"),
  "n4-l31-v25": ("name", "Bali (island in Indonesia)"),
+ "n4-l32-v19": ("noun", "doctor (used when talking to a doctor)"),
+ "n4-l32-v20": ("noun", "burn (on the skin)"),
+ "n4-l33-v16": ("noun", "police"),
 }

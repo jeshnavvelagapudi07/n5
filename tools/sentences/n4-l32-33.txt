@@ -1,0 +1,109 @@
+# id | sentence with （　） | answer | wrong1 | wrong2 | wrong3 | English
+n4-l32-v1|まいにち すこし （　）した ほうが いいですよ。|うんどう|しっぱい|ごうかく|せいこう|You should get a little exercise every day.
+n4-l32-v2|まいにち がんばって いるから、きっと （　）するでしょう。|せいこう|しっぱい|うんどう|ごうかく|You're working hard every day, so I'm sure you'll succeed.
+n4-l32-v3|べんきょうしなかったので、しけんに （　）かも しれません。|しっぱいする|ごうかくする|うんどうする|せいこうする|I didn't study, so I might fail the exam.
+n4-l32-v4|まいにち べんきょうしたので、きっと しけんに （　）でしょう。|ごうかくする|しっぱいする|やむ|くもる|You studied every day, so I'm sure you'll pass the exam.
+n4-l32-v5|あめが （　）から、でかけましょう。|やんで|くもって|ひやして|すいて|Let's go out once the rain stops.
+n4-l32-v6|あしたは （　）でしょう。そとで あそべますよ。|はれる|ひやす|ひく|でる|It will probably be sunny tomorrow. You'll be able to play outside.
+n4-l32-v7|そらが （　）きましたね。あめが ふるかも しれません。|くもって|はれて|やんで|すいて|The sky has clouded over. It might rain.
+n4-l32-v8|ねつが みっか （　）います。|つづいて|すいて|はれて|ひやして|I've had a fever for three days.
+n4-l32-v9|かぜを （　）、がっこうを やすみました。|ひいて|ひやして|つづいて|でて|I caught a cold and stayed home from school.
+n4-l32-v10|ビールを れいぞうこで （　）おきます。|ひやして|はれて|くもって|すいて|I'll chill the beer in the fridge.
+n4-l32-v11|あさは みちが （　）いますから、はやく でた ほうが いいです。|こんで|すいて|はれて|ひやして|The roads are busy in the morning, so you should leave early.
+n4-l32-v12|にちようびの あさは みちが （　）いますから、くるまで いきましょう。|すいて|こんで|くもって|ひいて|The roads are empty on Sunday mornings, so let's go by car.
+n4-l32-v13|らいしゅう サッカーの しあいに （　）。|でます|ひきます|ひやします|やみます|I'm playing in a football match next week.
+n4-l32-v14|かいしゃの パーティーには （　）つもりです。|でる|ひく|やむ|くもる|I plan to go to the company party.
+n4-l32-v15|ねつが あるなら、（　）しないで、はやく かえった ほうが いいですよ。|むりを|ごうかく|せいこう|しっぱい|If you have a fever, don't push yourself – you'd better go home early.
+n4-l32-v16|じかんは （　） ありますから、ゆっくり たべて ください。|じゅうぶん|おかしい|うるさい|げんき|There's plenty of time, so please eat slowly.
+n4-l32-v17|この ぎゅうにゅうは あじが （　）です。のまない ほうが いいですよ。|おかしい|うるさい|じゅうぶん|げんき|This milk tastes funny. You'd better not drink it.
+n4-l32-v18|となりの へやが （　）て、ねられません。|うるさく|じゅうぶん|げんき|まえ|The room next door is so noisy I can't sleep.
+n4-l32-v19|（　）、のどが いたいんです。…かぜですね。|せんせい|ほし|そら|チーム|Doctor, I have a sore throat. – It's a cold.
+n4-l32-v20|あつい なべに さわって、（　）を しました。|やけど|せき|インフルエンザ|ストレス|I touched a hot pan and burned myself.
+n4-l32-v21|サッカーで あしに （　）を しました。|けが|せき|ほし|たいよう|I hurt my leg playing football.
+n4-l32-v22|かぜで （　）が でます。|せき|ほし|チーム|エンジン|I'm coughing because of my cold.
+n4-l32-v23|（　）に かかったので、いっしゅうかん かいしゃを やすみます。|インフルエンザ|エンジン|チーム|すいどう|I've got the flu, so I'm taking a week off work.
+n4-l32-v24|くもって いて、（　）が くらいです。|そら|い|いし|ほし|It's cloudy and the sky is dark.
+n4-l32-v25|（　）が でて、あたたかく なりました。|たいよう|ほし|せき|いし|The sun came out and it got warm.
+n4-l32-v26|よるの そらに （　）が たくさん みえます。|ほし|たいよう|いし|い|You can see lots of stars in the night sky.
+n4-l32-v27|（　）が つよくて、きの えだが おれました。|かぜ|せき|ほし|い|The wind was so strong that a branch snapped.
+n4-l32-v28|たいようは （　）から でます。|ひがし|にし|みなみ|きた|The sun rises in the east.
+n4-l32-v29|ゆうがた、たいようが （　）の そらに みえます。|にし|ひがし|い|いし|In the evening you can see the sun in the western sky.
+n4-l32-v30|ふゆは あたたかい （　）の くにへ りょこうに いきたいです。|みなみ|きた|い|いし|In winter I want to travel to a warm country in the south.
+n4-l32-v31|ほっかいどうは にほんの いちばん （　）に あります。|きた|みなみ|にし|そら|Hokkaido is in the far north of Japan.
+n4-l32-v32|なりたに （　）くうこうが あります。|こくさい|すいどう|エンジン|チーム|There's an international airport at Narita.
+n4-l32-v33|（　）の みずは のめますか。…ええ、のめますよ。|すいどう|エンジン|チーム|ほし|Can you drink the tap water? – Yes, you can.
+n4-l32-v34|くるまの （　）の おとが おかしいです。|エンジン|すいどう|チーム|せき|The car's engine is making a strange noise.
+n4-l32-v35|だいがくで サッカーの （　）に はいって います。|チーム|エンジン|すいどう|ほし|I'm on the football team at university.
+n4-l32-v36|（　）は あめが ふるかも しれません。|こんや|まえ|こんなに|そんなに|It might rain tonight.
+n4-l32-v37|（　）から あめが ふるでしょう。|ゆうがた|こんなに|あんなに|おそく|It will probably rain from early evening.
+n4-l32-v38|えきの （　）で まって います。|まえ|そら|ほし|い|I'll be waiting in front of the station.
+n4-l32-v39|よる （　）まで しごとを しないで ください。|おそく|こんなに|そんなに|ゆうがた|Please don't work until late at night.
+n4-l32-v40|わあ、（　） たくさん ケーキを つくったんですか。|こんなに|ゆうがた|こんや|おそく|Wow, you made this many cakes?
+n4-l32-v41|しけんは （　） むずかしく なかったですよ。|そんなに|こんや|ゆうがた|まえ|The exam wasn't that difficult.
+n4-l32-v42|あの ひとは どうして （　） いそいで いるんでしょう。|あんなに|こんや|ゆうがた|まえ|I wonder why that person is in such a hurry.
+n4-l32-v43|なつやすみに （　）を りょこうしたいです。|ヨーロッパ|チーム|エンジン|すいどう|I want to travel around Europe in the summer holidays.
+n4-l32-v44|ははは もう はちじゅっさいですが、とても （　）です。|げんき|すいどう|こんや|ゆうがた|My mother is already 80, but she's very lively.
+n4-l32-v45|たべすぎて、（　）が いたいです。|い|いし|ほし|そら|I ate too much and my stomach hurts.
+n4-l32-v46|しごとが いそがしくて、（　）が おおいです。|ストレス|チーム|エンジン|すいどう|My job is busy and I'm under a lot of stress.
+n4-l32-v47|あしを けがしたんです。…（　）。|それは いけませんね|おさきに どうぞ|じゅうぶんです|げんきです|I hurt my leg. – Oh, that's too bad.
+n4-l32-v48|ざっしで （　）を よむのが すきです。|ほしうらない|インフルエンザ|すいどう|エンジン|I like reading horoscopes in magazines.
+n4-l32-v49|わたしは ごがつ いつか うまれで、（　）です。|おうしざ|ほしうらない|ストレス|チーム|I was born on 5 May, so I'm a Taurus.
+n4-l32-v50|（　）で びょうきに なりました。すこし やすんだ ほうが いいですよ。|はたらきすぎ|おうしざ|けんこう|れんあい|You got ill from overwork. You should rest for a while.
+n4-l32-v51|かさを わすれて、あめが ふって きて （　）。|こまりました|あたりました|はれました|ひやしました|I forgot my umbrella, it started raining, and I didn't know what to do.
+n4-l32-v52|（　）を かいましたが、あたりませんでした。|たからくじ|ほし|ストレス|けんこう|I bought a lottery ticket, but it didn't win.
+n4-l32-v53|たからくじが （　）、いえを かいました。|あたって|こまって|くもって|やんで|I won the lottery and bought a house.
+n4-l32-v54|（　）に いいですから、やさいを たくさん たべます。|けんこう|ストレス|れんあい|たからくじ|I eat lots of vegetables because they're good for my health.
+n4-l32-v55|この えいがは わかい ふたりの （　）の はなしです。|れんあい|けんこう|ストレス|すいどう|This film is a love story about two young people.
+n4-l32-v56|（　）と いっしょに はなびを みに いきました。|こいびと|ほし|いし|い|I went to see the fireworks with my boyfriend/girlfriend.
+n4-l32-v57|ほしうらないの （　）は きいろい ハンカチです。|ラッキーアイテム|けんこう|れんあい|ストレス|The horoscope's lucky item is a yellow handkerchief.
+n4-l32-v58|かわで ちいさい （　）を ひろいました。|いし|い|ほし|そら|I picked up a small stone by the river.
+n4-l33-v1|おおきい いぬが きたので、こわくて （　）。|にげました|なげました|まもりました|つたえました|A big dog came, so I got scared and ran away.
+n4-l33-v2|としょかんの なかで （　）な。|さわぐ|まもる|つたえる|もどる|Don't make noise in the library.
+n4-l33-v3|さいごまで （　）な。|あきらめる|つたえる|もどる|しゅっせきする|Don't give up until the very end.
+n4-l33-v4|ボールを （　）。|なげろ|もどれ|さわげ|にげろ|Throw the ball!
+n4-l33-v5|やくそくは （　） ください。|まもって|なげて|にげて|さわいで|Please keep your promises.
+n4-l33-v6|しきは じゅうじに （　）。|はじまります|つたえます|まもります|なげます|The ceremony starts at ten.
+n4-l33-v7|あしたの かいぎに （　）か。|しゅっせきします|ちゅういします|はずします|もどります|Will you attend tomorrow's meeting?
+n4-l33-v8|たなかさんに あした やすむと （　） ください。|つたえて|まもって|なげて|にげて|Please tell Mr Tanaka I'll be off tomorrow.
+n4-l33-v9|みちを わたる ときは くるまに （　） ください。|ちゅういして|しゅっせきして|まもって|はじまって|When you cross the road, watch out for cars.
+n4-l33-v10|すみません、たなかは いま せきを （　）います。|はずして|もどって|まもって|なげて|I'm sorry, Tanaka is away from the desk right now.
+n4-l33-v11|かちょうは さんじに かいしゃに （　）。|もどります|はずします|なげます|あきらめます|The section chief will be back at the office at three.
+n4-l33-v12|やまださんから でんわが （　）よ。|ありました|はじまりました|まもりました|つたえました|There was a phone call from Mr Yamada.
+n4-l33-v13|この びんは （　）できます。|リサイクル|ちゅうい|しゅっせき|あいさつ|This bottle can be recycled.
+n4-l33-v14|ここで たばこを すっては （　）です。|だめ|おなじ|もともと|もっと|You mustn't smoke here.
+n4-l33-v15|わたしと あねは （　） かいしゃで はたらいて います。|おなじ|だめな|きけんな|かなしい|My sister and I work at the same company.
+n4-l33-v16|さいふを ひろったので、（　）に もって いきました。|けいさつ|しめきり|マーク|ボール|I found a wallet, so I took it to the police.
+n4-l33-v17|すみません、この （　）は あいて いますか。|せき|マーク|ボール|きそく|Excuse me, is this seat free?
+n4-l33-v18|この （　）は 「たちいりきんし」と いう いみです。|マーク|せき|ボール|しめきり|This sign means "No Entry".
+n4-l33-v19|こうえんで こどもたちが （　）を なげて あそんで います。|ボール|マーク|せき|きそく|The children are playing catch with a ball in the park.
+n4-l33-v20|レポートの （　）は らいしゅうの きんようびです。|しめきり|きそく|マーク|わりびき|The deadline for the report is next Friday.
+n4-l33-v21|がっこうの （　）は まもらなければ なりません。|きそく|ボール|わりびき|いりぐち|You must follow the school rules.
+n4-l33-v22|この かわで およぐのは （　）です。|きけん|おなじ|むりょう|わりびき|Swimming in this river is dangerous.
+n4-l33-v23|この エレベーターは （　）です。かいだんを つかって ください。|しようきんし|わりびき|のみほうだい|ぼしゅうちゅう|This lift is out of use. Please use the stairs.
+n4-l33-v24|「（　）」と かいて ありますから、この なかに はいっては いけません。|たちいりきんし|わりびき|のみほうだい|ぼしゅうちゅう|It says "No Entry", so you mustn't go in here.
+n4-l33-v25|「（　）」は くるまを ゆっくり うんてんしろと いう いみです。|じょこう|わりびき|むりょう|でぐち|"Joko" means drive slowly.
+n4-l33-v26|えいがかんの （　）で チケットを みせて ください。|いりぐち|でぐち|ひじょうぐち|しめきり|Please show your ticket at the cinema entrance.
+n4-l33-v27|えいがが おわったら、みぎの （　）から でて ください。|でぐち|いりぐち|せき|ボール|When the film ends, please leave by the exit on the right.
+n4-l33-v28|じしんの ときは （　）から にげて ください。|ひじょうぐち|しめきり|マーク|ボール|In an earthquake, escape through the emergency exit.
+n4-l33-v29|こどもは （　）ですから、おかねは いりません。|むりょう|わりびき|しめきり|きけん|It's free for children, so you don't need any money.
+n4-l33-v30|きょうは ぜんぶの しなものが さんじゅっパーセント （　）です。|わりびき|むりょう|しようきんし|のみほうだい|Everything is 30 percent off today.
+n4-l33-v31|この みせは にせんえんで ビールが （　）です。|のみほうだい|しようちゅう|ぼしゅうちゅう|たちいりきんし|At this bar it's all-you-can-drink beer for 2,000 yen.
+n4-l33-v32|トイレは いま （　）です。ちょっと まって ください。|しようちゅう|ぼしゅうちゅう|のみほうだい|わりびき|The toilet is occupied at the moment. Please wait a little.
+n4-l33-v33|あの みせは アルバイトを （　）です。|ぼしゅうちゅう|しようちゅう|のみほうだい|たちいりきんし|That shop is looking for part-time workers.
+n4-l33-v34|かちょうは いま かいぎ（　）です。|ちゅう|ほど|ごう|しき|The section chief is in a meeting right now.
+n4-l33-v35|この マークは （　） いみですか。|どういう|おなじ|もっと|いくら|What does this sign mean?
+n4-l33-v36|（　） でんわしても、でません。|いくら|おなじ|もともと|あと|No matter how many times I call, nobody answers.
+n4-l33-v37|しめきりは （　） すぎました。|もう|あと|もっと|いくら|The deadline has already passed.
+n4-l33-v38|しめきりまで （　） みっかです。|あと|もっと|いくら|もともと|There are three more days until the deadline.
+n4-l33-v39|えきまで あるいて じゅっぷん（　）です。|ほど|ちゅう|ごう|しき|It's about ten minutes' walk to the station.
+n4-l33-v40|ここに くるまを とめるのは （　）ですよ。|ちゅうしゃいはん|わりびき|しめきり|あいさつ|Parking your car here is a parking violation.
+n4-l33-v41|ちゅうしゃいはんで いちまんえんの （　）を はらいました。|ばっきん|わりびき|しめきり|あいさつ|I paid a 10,000-yen fine for illegal parking.
+n4-l33-v42|（　）の ときは、エレベーターを つかわないで ください。|じしん|ボール|マーク|せき|In an earthquake, please don't use the lift.
+n4-l33-v43|にもつは ここに （　） ください。|おいて|にげて|まもって|さわいで|Please put your luggage here.
+n4-l33-v44|じしんの ときは みんなで （　）ましょう。|たすけあい|さわぎ|なげ|あきらめ|In an earthquake, let's all help each other.
+n4-l33-v45|この たてものは （　） ぎんこうでした。|もともと|もっと|あと|いくら|This building was originally a bank.
+n4-l33-v46|すきな ひとと わかれて、（　）です。|かなしい|おなじ|きけん|むりょう|I broke up with the person I love, and I'm sad.
+n4-l33-v47|すみません、（　） ゆっくり はなして ください。|もっと|もう|あと|もともと|Excuse me, please speak more slowly.
+n4-l33-v48|あさ ひとに あったら、「おはよう ございます」と （　）を します。|あいさつ|あいて|きもち|きそく|When you meet someone in the morning, you greet them with "Ohayō gozaimasu".
+n4-l33-v49|でんわの （　）の なまえを きいて ください。|あいて|あいさつ|きもち|きそく|Please ask the caller's name.
+n4-l33-v50|あいての （　）を かんがえて はなしましょう。|きもち|ボール|マーク|せき|Let's think about the other person's feelings when we speak.

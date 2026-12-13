@@ -459,8 +459,8 @@ Generated from `data/n4/vocab/` by `tools/vocab_finalize.py` — don't edit by h
 | 十分［な］ | じゅうぶん［な］ | enough; sufficient; plenty | na-adj |
 |  | おかしい | strange; odd; funny | i-adj |
 |  | うるさい | noisy; loud | i-adj |
-| 先生 | せんせい | sensei; title or form of address for a teacher, master, doctor, lawyer, etc. | noun |
-|  | やけど | getting one's fingers burned (e.g. poor investment, mixing with the wrong people) | noun |
+| 先生 | せんせい | doctor (used when talking to a doctor) ✎ | noun |
+|  | やけど | burn (on the skin) ✎ | noun |
 |  | けが | injury; wound | noun |
 |  | せき | cough; coughing; tussis | noun |
 |  | インフルエンザ | influenza; flu | noun |
@@ -541,7 +541,7 @@ Generated from `data/n4/vocab/` by `tools/vocab_finalize.py` — don't edit by h
 |  | リサイクルします | to recycle ✎ | verb |
 |  | だめ［な］ | no good; not serving its purpose; useless | na-adj |
 | 同じ | おなじ | same; identical; equal | na-adj |
-| 警察 | けいさつ | police station | noun |
+| 警察 | けいさつ | police ✎ | noun |
 | 席 | せき | seat | noun |
 |  | マーク | mark; sign; symbol | noun |
 |  | ボール | ball | noun |
