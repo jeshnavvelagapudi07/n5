@@ -847,31 +847,38 @@
    {
     "id": "n4-l46-g1",
     "pattern": "V-dict ところです",
-    "function": "about to do"
+    "function": "about to do",
+    "file": "grammar/lesson-46.json"
    },
    {
     "id": "n4-l46-g2",
     "pattern": "V-て いる ところです",
-    "function": "in the middle of doing"
+    "function": "in the middle of doing",
+    "file": "grammar/lesson-46.json"
    },
    {
     "id": "n4-l46-g3",
     "pattern": "V-た ところです",
-    "function": "have just done"
+    "function": "have just done",
+    "file": "grammar/lesson-46.json"
    },
    {
     "id": "n4-l46-g4",
     "pattern": "V-た ばかりです",
-    "function": "only just did (feels recent)"
+    "function": "only just did (feels recent)",
+    "file": "grammar/lesson-46.json"
    },
    {
     "id": "n4-l46-g5",
     "pattern": "～はずです",
-    "function": "should be / it's expected"
+    "function": "should be / it's expected",
+    "file": "grammar/lesson-46.json"
    }
   ],
   "kanji": [],
-  "files": [],
+  "files": [
+   "grammar"
+  ],
   "checkpointAfter": false
  },
  {
@@ -888,21 +895,26 @@
    {
     "id": "n4-l47-g1",
     "pattern": "plain form + そうです (hearsay)",
-    "function": "I heard that"
+    "function": "I heard that",
+    "file": "grammar/lesson-47.json"
    },
    {
     "id": "n4-l47-g2",
     "pattern": "～ようです",
-    "function": "it seems (from what I see)"
+    "function": "it seems (from what I see)",
+    "file": "grammar/lesson-47.json"
    },
    {
     "id": "n4-l47-g3",
     "pattern": "声／音／におい／味 が します",
-    "function": "I can hear / smell / taste"
+    "function": "I can hear / smell / taste",
+    "file": "grammar/lesson-47.json"
    }
   ],
   "kanji": [],
-  "files": [],
+  "files": [
+   "grammar"
+  ],
   "checkpointAfter": false
  },
  {
@@ -919,16 +931,20 @@
    {
     "id": "n4-l48-g1",
     "pattern": "Causative verbs (行かせます)",
-    "function": "make / let someone do"
+    "function": "make / let someone do",
+    "file": "grammar/lesson-48.json"
    },
    {
     "id": "n4-l48-g2",
     "pattern": "～させて いただけませんか",
-    "function": "please let me (very polite)"
+    "function": "please let me (very polite)",
+    "file": "grammar/lesson-48.json"
    }
   ],
   "kanji": [],
-  "files": [],
+  "files": [
+   "grammar"
+  ],
   "checkpointAfter": false
  },
  {
@@ -945,26 +961,32 @@
    {
     "id": "n4-l49-g1",
     "pattern": "Respectful verbs (いらっしゃいます, 召し上がります)",
-    "function": "special respectful verbs"
+    "function": "special respectful verbs",
+    "file": "grammar/lesson-49.json"
    },
    {
     "id": "n4-l49-g2",
     "pattern": "お V-ます stem に なります",
-    "function": "respectful form of most verbs"
+    "function": "respectful form of most verbs",
+    "file": "grammar/lesson-49.json"
    },
    {
     "id": "n4-l49-g3",
     "pattern": "～(ら)れます (respect)",
-    "function": "respectful passive-looking form"
+    "function": "respectful passive-looking form",
+    "file": "grammar/lesson-49.json"
    },
    {
     "id": "n4-l49-g4",
     "pattern": "お／ご ～ください",
-    "function": "polite request"
+    "function": "polite request",
+    "file": "grammar/lesson-49.json"
    }
   ],
   "kanji": [],
-  "files": [],
+  "files": [
+   "grammar"
+  ],
   "checkpointAfter": false
  },
  {
@@ -981,26 +1003,32 @@
    {
     "id": "n4-l50-g1",
     "pattern": "Humble verbs (参ります, いただきます, 申します)",
-    "function": "special humble verbs"
+    "function": "special humble verbs",
+    "file": "grammar/lesson-50.json"
    },
    {
     "id": "n4-l50-g2",
     "pattern": "お V-ます stem します",
-    "function": "humble form of most verbs"
+    "function": "humble form of most verbs",
+    "file": "grammar/lesson-50.json"
    },
    {
     "id": "n4-l50-g3",
     "pattern": "ご N します",
-    "function": "humble form of する nouns"
+    "function": "humble form of する nouns",
+    "file": "grammar/lesson-50.json"
    },
    {
     "id": "n4-l50-g4",
     "pattern": "～で ございます",
-    "function": "very polite です"
+    "function": "very polite です",
+    "file": "grammar/lesson-50.json"
    }
   ],
   "kanji": [],
-  "files": [],
+  "files": [
+   "grammar"
+  ],
   "checkpointAfter": false
  }
 ]

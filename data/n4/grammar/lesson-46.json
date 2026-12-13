@@ -1,0 +1,42 @@
+{"lesson": 46, "points": [
+ {"id": "n4-l46-g1", "pattern": "V-dict ところです", "title": "about to do",
+  "formation": "V-dict + ところです（これから 出かける ところです）",
+  "explanation": "ところ means a point in time. With the dictionary form, ところです says you're just about to do something. Often with これから or 今から.",
+  "notes": ["The three ところ: 食べる ところ (about to eat) → 食べて いる ところ (eating now) → 食べた ところ (just ate)."],
+  "examples": [
+   {"ja": "今から 昼ごはんを 食べる ところです。", "kana": "いまから ひるごはんを たべる ところです。", "en": "I'm just about to have lunch."},
+   {"ja": "ちょうど 電話しようと 思って いた ところです。", "kana": "ちょうど でんわしようと おもって いた ところです。", "en": "I was just about to call you."},
+   {"ja": "これから 会議が 始まる ところです。", "kana": "これから かいぎが はじまる ところです。", "en": "The meeting is just about to start."}]},
+ {"id": "n4-l46-g2", "pattern": "V-て いる ところです", "title": "in the middle of doing",
+  "formation": "V-て いる ところです",
+  "explanation": "～て いる ところです stresses that you're right in the middle of an action at this moment — useful for explaining why you can't do something else now.",
+  "notes": ["Often with 今: 今 調べて いる ところです."],
+  "examples": [
+   {"ja": "今 晩ごはんを 作って いる ところです。", "kana": "いま ばんごはんを つくって いる ところです。", "en": "I'm in the middle of making dinner."},
+   {"ja": "原因を 調べて いる ところですから、少し 待って ください。", "kana": "げんいんを しらべて いる ところですから、すこし まって ください。", "en": "We're looking into the cause now, so please wait a little."},
+   {"ja": "すみません、今 運転して いる ところなんです。", "kana": "すみません、いま うんてんして いる ところなんです。", "en": "Sorry, I'm driving right now."}]},
+ {"id": "n4-l46-g3", "pattern": "V-た ところです", "title": "have just done",
+  "formation": "V-た + ところです",
+  "explanation": "～た ところです says an action has just finished, a moment ago. It's about the exact time, so you can't use it for something long ago.",
+  "notes": ["Often with 今 or たった今: 今 帰った ところです."],
+  "examples": [
+   {"ja": "今 駅に 着いた ところです。", "kana": "いま えきに ついた ところです。", "en": "I've just arrived at the station."},
+   {"ja": "会議は たった今 終わった ところです。", "kana": "かいぎは たったいま おわった ところです。", "en": "The meeting has only just ended."},
+   {"ja": "ちょうど 掃除が 終わった ところです。", "kana": "ちょうど そうじが おわった ところです。", "en": "I've just finished cleaning."}]},
+ {"id": "n4-l46-g4", "pattern": "V-た ばかりです", "title": "only just did (feels recent)",
+  "formation": "V-た + ばかりです",
+  "explanation": "～た ばかりです also means \"just did\", but it's about how it feels to the speaker: it can be days or months ago if it still feels recent. It often explains a situation: \"I only just started, so…\".",
+  "notes": ["Before a noun: 買った ばかりの 傘 (an umbrella I just bought)."],
+  "examples": [
+   {"ja": "先月 日本へ 来た ばかりです。", "kana": "せんげつ にほんへ きた ばかりです。", "en": "I only came to Japan last month."},
+   {"ja": "この パソコンは 買った ばかりなのに、もう 壊れました。", "kana": "この パソコンは かった ばかりなのに、もう こわれました。", "en": "I only just bought this computer, and it's already broken."},
+   {"ja": "さっき 食べた ばかりですから、まだ おなかが いっぱいです。", "kana": "さっき たべた ばかりですから、まだ おなかが いっぱいです。", "en": "I've only just eaten, so I'm still full."}]},
+ {"id": "n4-l46-g5", "pattern": "～はずです", "title": "should be / it's expected",
+  "formation": "plain form（な-adj な／N の）+ はずです",
+  "explanation": "はずです states what you firmly expect from what you know: \"should\", \"is supposed to\". It's a logical conclusion, not advice. For \"you should do\", use ～た ほうが いい.",
+  "notes": ["Negative expectation: 来ない はずです (He's not supposed to come)."],
+  "examples": [
+   {"ja": "荷物は 今日 届く はずです。", "kana": "にもつは きょう とどく はずです。", "en": "The parcel should arrive today."},
+   {"ja": "毎日 練習して いますから、上手な はずです。", "kana": "まいにち れんしゅうして いますから、じょうずな はずです。", "en": "She practises every day, so she should be good."},
+   {"ja": "店は 10時に 開く はずですが、まだ 閉まって います。", "kana": "みせは じゅうじに あく はずですが、まだ しまって います。", "en": "The shop is supposed to open at ten, but it's still closed."}]}
+]}

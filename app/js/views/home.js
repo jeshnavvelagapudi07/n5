@@ -108,7 +108,7 @@ export async function levels() {
         h("span", { class: "art", lang: "ja", "aria-hidden": "true" }, "四"),
         h("p", { class: "eyebrow" }, "Line 2 · JLPT N4"),
         h("p", { class: "big-title" }, "Elementary Japanese"),
-        h("p", { class: "sub" }, `Lessons 26–50 in Minna no Nihongo order: ${n4.reduce((a, l) => a + l.vocab.count, 0).toLocaleString("en")} words and ${n4.reduce((a, l) => a + l.grammar.length, 0)} grammar points. Grammar explanations, kanji, checkpoints and mock exams are being added.`),
+        h("p", { class: "sub" }, `Lessons 26–50 in Minna no Nihongo order: ${n4.reduce((a, l) => a + l.vocab.count, 0).toLocaleString("en")} words and ${n4.reduce((a, l) => a + l.grammar.length, 0)} grammar points. Kanji, tests, checkpoints and mock exams are being added.`),
         h("div", { class: "lc-foot" },
           ring(n4Passed / n4.length, { size: 44, stroke: 9, label: `${n4Passed} of ${n4.length} lessons passed` }),
           h("span", { class: "lc-n" }, h("strong", {}, `${n4Passed}/${n4.length}`), "lessons passed"),
@@ -168,7 +168,7 @@ export function planCard(lessonsLeft) {
 
 const LINE = {
   n5: { title: "JLPT N5", eyebrow: "The N5 line · Basic Japanese", lead: "25 short lessons that follow the Minna no Nihongo order: words, then grammar, then kanji. After each lesson there's a JLPT-style test, plus spaced reviews so you don't forget." },
-  n4: { title: "JLPT N4", eyebrow: "The N4 line · Elementary Japanese", lead: "Lessons 26–50 follow on from N5 in the Minna no Nihongo order: plain form, giving and receiving, conditionals, passive, causative and polite speech. Words are ready now; grammar explanations, kanji, checkpoints and the N4 mock exam are being added lesson by lesson." },
+  n4: { title: "JLPT N4", eyebrow: "The N4 line · Elementary Japanese", lead: "Lessons 26–50 follow on from N5 in the Minna no Nihongo order: plain form, giving and receiving, conditionals, passive, causative and polite speech. Words and grammar are ready; kanji, lesson tests, checkpoints and the N4 mock exam are being added." },
 };
 
 /** Counts of learned items that belong to a level: words and grammar by id, kanji by lesson. */

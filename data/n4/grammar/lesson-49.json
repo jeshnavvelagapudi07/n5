@@ -1,0 +1,34 @@
+{"lesson": 49, "points": [
+ {"id": "n4-l49-g1", "pattern": "Respectful verbs (いらっしゃいます, 召し上がります)", "title": "special respectful verbs",
+  "formation": "いらっしゃいます（行く・来る・いる）　召し上がります（食べる・飲む）　おっしゃいます（言う）　なさいます（する）　ご覧に なります（見る）　ご存じです（知って いる）　くださいます（くれる）",
+  "explanation": "Respectful language (尊敬語) raises the person who does the action: a customer, a teacher, a boss. A few common verbs have their own special respectful forms, which you should learn as words. Never use them about yourself.",
+  "notes": ["いらっしゃいます, おっしゃいます, なさいます, くださいます: the ます form uses い (not り).", "Shops: いらっしゃいませ comes from いらっしゃいます."],
+  "examples": [
+   {"ja": "社長は 何時ごろ いらっしゃいますか。", "kana": "しゃちょうは なんじごろ いらっしゃいますか。", "en": "About what time will the president come?"},
+   {"ja": "どうぞ 温かい うちに 召し上がって ください。", "kana": "どうぞ あたたかい うちに めしあがって ください。", "en": "Please eat it while it's warm."},
+   {"ja": "先生が おっしゃった ことを メモしました。", "kana": "せんせいが おっしゃった ことを メモしました。", "en": "I wrote down what the teacher said."}]},
+ {"id": "n4-l49-g2", "pattern": "お V-ます stem に なります", "title": "respectful form of most verbs",
+  "formation": "お + V-ます stem + に なります（読みます → お読みに なります、帰ります → お帰りに なります）",
+  "explanation": "For verbs with no special respectful form, put お before the ます stem and add に なります. It shows high respect for the person doing the action.",
+  "notes": ["Not for one-syllable stems (見ます, います) or する verbs: use the special forms (ご覧に なります, いらっしゃいます, なさいます)."],
+  "examples": [
+   {"ja": "部長は もう お帰りに なりました。", "kana": "ぶちょうは もう おかえりに なりました。", "en": "The manager has already gone home."},
+   {"ja": "この 本を お読みに なりましたか。", "kana": "この ほんを およみに なりましたか。", "en": "Have you read this book?"},
+   {"ja": "先生は 何時に お出かけに なりますか。", "kana": "せんせいは なんじに おでかけに なりますか。", "en": "What time will you be going out, sensei?"}]},
+ {"id": "n4-l49-g3", "pattern": "～(ら)れます (respect)", "title": "respectful passive-looking form",
+  "formation": "same shape as the passive: 書かれます、来られます、されます、話されます",
+  "explanation": "The passive form can also be used as a lighter respectful form for others' actions. It's less formal than お～に なります and very common in offices and the news. Context tells you whether it's passive or respect.",
+  "notes": ["部長は 毎朝 新聞を 読まれます (respect: the manager reads) — nobody is being acted upon."],
+  "examples": [
+   {"ja": "社長は 明日 アメリカへ 行かれます。", "kana": "しゃちょうは あした アメリカへ いかれます。", "en": "The president is going to America tomorrow."},
+   {"ja": "先生は いつ 日本へ 来られましたか。", "kana": "せんせいは いつ にほんへ こられましたか。", "en": "When did you come to Japan, sensei?"},
+   {"ja": "部長は 毎朝 早く 会社に 来られます。", "kana": "ぶちょうは まいあさ はやく かいしゃに こられます。", "en": "The manager comes to the office early every morning."}]},
+ {"id": "n4-l49-g4", "pattern": "お／ご ～ください", "title": "polite request",
+  "formation": "お + V-ます stem + ください（お待ち ください）　ご + する-noun + ください（ご注意 ください）",
+  "explanation": "お～ください is a very polite request heard in shops, stations and announcements: \"Please wait\", \"Please take care\". It's more polite than ～て ください. する verbs from Chinese-style words use ご.",
+  "notes": ["Fixed phrases: お入り ください, お座り ください, ご遠慮 ください (please refrain)."],
+  "examples": [
+   {"ja": "少々 お待ち ください。", "kana": "しょうしょう おまち ください。", "en": "Please wait a moment."},
+   {"ja": "こちらに お名前を お書き ください。", "kana": "こちらに おなまえを おかき ください。", "en": "Please write your name here."},
+   {"ja": "電車が 参ります。ご注意 ください。", "kana": "でんしゃが まいります。ごちゅうい ください。", "en": "A train is approaching. Please take care."}]}
+]}

@@ -816,7 +816,7 @@ await t("AI: no buttons when no AI is set up", async () => {
   await p.context().close();
 });
 
-await t("N4: the line, a lesson, its words, a grammar point still being written", async () => {
+await t("N4: the line, a lesson, its words and grammar", async () => {
   const p = await newPage();
   await go(p, "#/");
   await p.click(".level-card.n4");
@@ -830,10 +830,10 @@ await t("N4: the line, a lesson, its words, a grammar point still being written"
   await p.locator(".q-card").waitFor();
   await go(p, "#/lesson/27/grammar/n4-l27-g1");
   await p.locator(".examples li").first().waitFor();
-  await go(p, "#/lesson/31/grammar/n4-l31-g1");
-  await p.locator(".notice:has-text('being written')").waitFor();
+  await go(p, "#/lesson/50/grammar/n4-l50-g4");
+  await p.locator(".examples li").first().waitFor();
   await p.click("text=Mark as understood");
-  await p.locator("main h1:has-text('Grammar 2')").waitFor();
+  await p.locator("main h1:has-text('Mixed practice')").waitFor();
   await go(p, "#/lesson/26/test");
   await p.click("text=Start the test");
   await p.locator(".q-card").waitFor();

@@ -1,0 +1,18 @@
+{"lesson": 48, "points": [
+ {"id": "n4-l48-g1", "pattern": "Causative verbs (行かせます)", "title": "make / let someone do",
+  "formation": "Group 1: -u → -aseru（行く → 行かせる、読む → 読ませる）　Group 2: る → させる（食べる → 食べさせる）　Group 3: する → させる、来る → 来させる",
+  "explanation": "The causative means making or letting someone do something. A higher person (parent, teacher, boss) is the subject. With a verb that has an object, the person made to act takes に; with a movement verb on its own, they usually take を.",
+  "notes": ["Forcing or allowing depends on context: 子どもに 野菜を 食べさせます (make) / 子どもに 好きな 物を 食べさせます (let).", "Causative verbs are Group 2: 行かせます, 行かせて."],
+  "examples": [
+   {"ja": "母は 毎日 わたしに 部屋を 掃除させました。", "kana": "ははは まいにち わたしに へやを そうじさせました。", "en": "My mother made me clean my room every day."},
+   {"ja": "先生は 学生に 作文を 書かせます。", "kana": "せんせいは がくせいに さくぶんを かかせます。", "en": "The teacher has the students write an essay."},
+   {"ja": "子どもが 行きたいと 言ったので、友達の 家へ 行かせました。", "kana": "こどもが いきたいと いったので、ともだちの いえへ いかせました。", "en": "My child wanted to go, so I let him go to his friend's house."}]},
+ {"id": "n4-l48-g2", "pattern": "～させて いただけませんか", "title": "please let me (very polite)",
+  "formation": "V-causative て + いただけませんか（休ませて いただけませんか）",
+  "explanation": "Causative て form + いただけませんか asks a superior for permission in a very polite way: \"Would you allow me to…?\". It's the standard way to ask a boss or teacher for time off or to do something yourself.",
+  "notes": ["Often after an explanation with ～んですが.", "Shorter and still polite: ～させて ください."],
+  "examples": [
+   {"ja": "熱が あるので、今日は 早く 帰らせて いただけませんか。", "kana": "ねつが あるので、きょうは はやく かえらせて いただけませんか。", "en": "I have a fever. Could you let me go home early today?"},
+   {"ja": "来週 一日 休ませて いただけませんか。", "kana": "らいしゅう いちにち やすませて いただけませんか。", "en": "Would you allow me to take a day off next week?"},
+   {"ja": "その 仕事、わたしに やらせて いただけませんか。", "kana": "その しごと、わたしに やらせて いただけませんか。", "en": "Would you let me do that job?"}]}
+]}

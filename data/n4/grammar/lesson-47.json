@@ -1,0 +1,26 @@
+{"lesson": 47, "points": [
+ {"id": "n4-l47-g1", "pattern": "plain form + そうです (hearsay)", "title": "I heard that",
+  "formation": "plain form（な-adj / N: ～だ）+ そうです　降るそうです、高いそうです、静かだそうです、雨だそうです",
+  "explanation": "Plain form + そうです passes on information you heard or read: \"I hear that…\", \"They say…\". Name the source with によると: 天気予報に よると (according to the forecast).",
+  "notes": ["Don't confuse with the \"looks like\" そう (lesson 43): 降りそうです (looks like rain) / 降るそうです (I heard it will rain).", "No past or negative of そうです itself in this use."],
+  "examples": [
+   {"ja": "天気予報に よると、明日は 雪が 降るそうです。", "kana": "てんきよほうに よると、あしたは ゆきが ふるそうです。", "en": "According to the forecast, it's going to snow tomorrow."},
+   {"ja": "田中さんの お子さんは 先週 生まれたそうです。", "kana": "たなかさんの おこさんは せんしゅう うまれたそうです。", "en": "I hear Tanaka-san's baby was born last week."},
+   {"ja": "あの レストランは とても 有名だそうです。", "kana": "あの レストランは とても ゆうめいだそうです。", "en": "They say that restaurant is very famous."}]},
+ {"id": "n4-l47-g2", "pattern": "～ようです", "title": "it seems (from what I see)",
+  "formation": "plain form（な-adj な／N の）+ ようです",
+  "explanation": "ようです gives your judgement from what you see, hear or notice around you: \"it seems\", \"it looks as if\". It's based on your own clues, not on what someone told you.",
+  "notes": ["Casual speech uses みたいです: 留守みたいです."],
+  "examples": [
+   {"ja": "電気が 消えて いますね。だれも いないようです。", "kana": "でんきが きえて いますね。だれも いないようです。", "en": "The lights are off. It seems nobody's in."},
+   {"ja": "外が 騒がしいですね。何か あったようです。", "kana": "そとが さわがしいですね。なにか あったようです。", "en": "It's noisy outside. Something seems to have happened."},
+   {"ja": "顔が 赤いですよ。熱が あるようですね。", "kana": "かおが あかいですよ。ねつが あるようですね。", "en": "Your face is red. You seem to have a fever."}]},
+ {"id": "n4-l47-g3", "pattern": "声／音／におい／味 が します", "title": "I can hear / smell / taste",
+  "formation": "声／音／におい／味 が します",
+  "explanation": "～が します describes something you sense without trying: a voice or a sound you hear, a smell, a taste. It's the natural way to say \"there's a smell of…\", \"I can hear a noise\".",
+  "notes": ["Describe it with an adjective or N の: 変な 音, 甘い におい, 魚の におい."],
+  "examples": [
+   {"ja": "台所から いい においが します。", "kana": "だいどころから いい においが します。", "en": "There's a nice smell coming from the kitchen."},
+   {"ja": "車から 変な 音が します。", "kana": "くるまから へんな おとが します。", "en": "The car's making a strange noise."},
+   {"ja": "この スープは しょうがの 味が しますね。", "kana": "この スープは しょうがの あじが しますね。", "en": "This soup tastes of ginger."}]}
+]}

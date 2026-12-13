@@ -1,0 +1,34 @@
+{"lesson": 50, "points": [
+ {"id": "n4-l50-g1", "pattern": "Humble verbs (参ります, いただきます, 申します)", "title": "special humble verbs",
+  "formation": "参ります（行く・来る）　おります（いる）　いただきます（食べる・飲む・もらう）　申します（言う）　いたします（する）　拝見します（見る）　存じて おります（知って いる）",
+  "explanation": "Humble language (謙譲語) lowers yourself or your group (your family, your company) to show respect to the listener. A few common verbs have special humble forms. Use them only about yourself and your side, never about the other person.",
+  "notes": ["申します is how you give your name politely: ミラーと 申します.", "おります sounds polite and formal: 父は 今 出かけて おります."],
+  "examples": [
+   {"ja": "はじめまして。マリアと 申します。", "kana": "はじめまして。マリアと もうします。", "en": "How do you do. My name is Maria."},
+   {"ja": "明日 3時に そちらへ 参ります。", "kana": "あした さんじに そちらへ まいります。", "en": "I'll come to your office at three tomorrow."},
+   {"ja": "資料を 拝見しました。", "kana": "しりょうを はいけんしました。", "en": "I've looked over the materials."}]},
+ {"id": "n4-l50-g2", "pattern": "お V-ます stem します", "title": "humble form of most verbs",
+  "formation": "お + V-ます stem + します（持ちます → お持ちします、待ちます → お待ちします）",
+  "explanation": "For your own actions done for someone you respect, put お before the ます stem and add します (or いたします, even more humble). It's typical when offering help: \"Let me carry that for you\".",
+  "notes": ["Offering: お持ちしましょうか (Shall I carry it for you?).", "Not for actions that don't involve the other person (✗ お寝します)."],
+  "examples": [
+   {"ja": "重そうですね。お持ちしましょうか。", "kana": "おもそうですね。おもちしましょうか。", "en": "That looks heavy. Shall I carry it for you?"},
+   {"ja": "駅まで お送りします。", "kana": "えきまで おおくりします。", "en": "I'll see you to the station."},
+   {"ja": "では、あした お電話いたします。", "kana": "では、あした おでんわいたします。", "en": "Then I'll call you tomorrow."}]},
+ {"id": "n4-l50-g3", "pattern": "ご N します", "title": "humble form of する nouns",
+  "formation": "ご + Chinese-style する noun + します／いたします（ご案内します、ご説明します、ご連絡します）",
+  "explanation": "With する verbs made from Chinese-style words, the humble form uses ご instead of お: ご案内します (I'll show you around), ご説明します (I'll explain). Exceptions: お電話します, お約束します.",
+  "notes": ["Respectful (for the other person) is different: ご覧ください, ご注意ください."],
+  "examples": [
+   {"ja": "会議室へ ご案内します。", "kana": "かいぎしつへ ごあんないします。", "en": "Let me show you to the meeting room."},
+   {"ja": "新しい 計画に ついて ご説明いたします。", "kana": "あたらしい けいかくに ついて ごせつめいいたします。", "en": "I'll explain the new plan."},
+   {"ja": "結果が わかったら、すぐ ご連絡します。", "kana": "けっかが わかったら、すぐ ごれんらくします。", "en": "I'll contact you as soon as we know the results."}]},
+ {"id": "n4-l50-g4", "pattern": "～で ございます", "title": "very polite です",
+  "formation": "N／な-adj + で ございます　ある → ございます",
+  "explanation": "で ございます is a very polite form of です, and ございます of あります. You'll hear them from shop staff, receptionists and on the phone at companies. Learners mostly need to understand them.",
+  "notes": ["Phone: はい、さくら銀行で ございます. Shop: トイレは 2階に ございます."],
+  "examples": [
+   {"ja": "お手洗いは あちらで ございます。", "kana": "おてあらいは あちらで ございます。", "en": "The restroom is over there."},
+   {"ja": "はい、ひまわりホテルで ございます。", "kana": "はい、ひまわりホテルで ございます。", "en": "Hello, this is the Himawari Hotel."},
+   {"ja": "もう 少し 大きい サイズも ございます。", "kana": "もう すこし おおきい サイズも ございます。", "en": "We also have a slightly larger size."}]}
+]}
