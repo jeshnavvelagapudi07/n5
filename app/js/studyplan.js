@@ -1,6 +1,6 @@
-// The study plan for the learner's JLPT goal: which lessons to do each week until the exam.
-// Made once by the AI from the learner's real progress (or by a simple even pace when the AI is off),
-// then kept until the goal changes (level, date, lessons studied before) or the learner asks for a new one.
+// The study plan for the learner's JLPT goal: a prediction from their own pace on the site, and which lessons
+// to do each week until the exam. Made once by the AI from the learner's real progress (or by a simple even pace
+// when the AI is off), then kept until the goal changes (level, date) or the learner asks for a new one.
 
 import * as ai from "./ai.js";
 import * as store from "./store.js";
@@ -36,6 +36,34 @@ export function evenWeeks(left, perWeek) {
   return weeks;
 }
 
+/**
+ * The learner's own pace on this site, from their history: lessons passed here (not ones marked as studied before)
+ * since their first day of study. Returns { done, weeks, perWeek, finish } (finish: Date at that pace, or null).
+ */
+export function currentPace(level, left, now = new Date()) {
+  const s = store.get();
+  const days = Object.keys(s.activity).sort();
+  const known = s.settings.known || 0;
+  let done = 0;
+  for (let n = known + 1; n <= lastLesson(level); n++) if (["passed", "mastered"].includes(store.lessonStatus(n))) done++;
+  const first = days[0] ? parseIso(days[0]) : null;
+  const weeks = first ? Math.max(1, (midnight(now) - first) / (7 * DAY)) : 0;
+  const perWeek = weeks ? done / weeks : 0;
+  const finish = perWeek > 0 ? new Date(midnight(now).getTime() + Math.ceil((left / perWeek) * 7) * DAY) : null;
+  return { done, weeks, perWeek, finish, activeDays: days.filter((d) => +parseIso(d) >= +now - 30 * DAY).length };
+}
+
+/** A plain prediction from the pace so far, for when the AI is off. */
+export function predictText(pace, p, left) {
+  if (!left) return "All lessons done: you're ready for the mock exams.";
+  if (!pace.done || !pace.finish) return "Pass a lesson or two and the plan will predict, from your own pace, whether you'll be ready in time.";
+  const short = (d) => d.toLocaleDateString("en", { day: "numeric", month: "long" });
+  const rate = pace.perWeek >= 1 ? `about ${Math.round(pace.perWeek)} lesson${Math.round(pace.perWeek) > 1 ? "s" : ""} a week` : `about 1 lesson every ${Math.round(7 / pace.perWeek)} days`;
+  const late = Math.ceil((pace.finish - p.finishBy) / (7 * DAY));
+  return late <= 0 ? `At your pace so far (${rate}) you'd finish the lessons around ${short(pace.finish)}: on track.`
+    : `At your pace so far (${rate}) you'd finish around ${short(pace.finish)}, about ${late} week${late > 1 ? "s" : ""} late. Speed up to ${p.perWeek} a week to be ready.`;
+}
+
 const clip = (s, n) => String(s ?? "").replace(/\s+/g, " ").trim().slice(0, n);
 
 /**
@@ -50,6 +78,7 @@ export function validate(raw, left, maxWeeks) {
   if (flat.length !== left.length || flat.some((n, i) => n !== left[i])) return null;
   while (weeks.length && !weeks[weeks.length - 1].lessons.length) weeks.pop();
   return {
+    prediction: clip(raw.prediction, 400),
     summary: clip(raw.summary, 600),
     weeks,
     mocks: clip(raw.mocks, 300),
@@ -60,21 +89,24 @@ export function validate(raw, left, maxWeeks) {
 const SCHEMA = {
   type: "OBJECT",
   properties: {
+    prediction: { type: "STRING" },
     summary: { type: "STRING" },
     weeks: { type: "ARRAY", items: { type: "OBJECT", properties: { lessons: { type: "ARRAY", items: { type: "INTEGER" } }, focus: { type: "STRING" } }, required: ["lessons", "focus"] } },
     mocks: { type: "STRING" },
     tips: { type: "ARRAY", items: { type: "STRING" } },
   },
-  required: ["summary", "weeks", "mocks", "tips"],
+  required: ["prediction", "summary", "weeks", "mocks", "tips"],
 };
 
 const SYSTEM = `You plan study for a learner of Japanese using a website course that follows the Minna no Nihongo lesson order
 (lessons 1–25 cover JLPT N5, lessons 26–50 cover N4). Each lesson has words, grammar, kanji, a lesson test and a kanji test,
 and takes about 1–2 hours. There is a checkpoint test after every 5 lessons, and mock exams in the real JLPT format.
-Make a week-by-week plan from the data you get.
+First predict, from the learner's own pace on the site so far, whether they will finish the lessons and be ready by the exam,
+and when they would finish if they keep going like this. Then make a week-by-week plan from the data you get.
 Rules: put every lesson left into exactly one week, in the same order as given (the course builds on itself; never reorder or skip).
 Use no more weeks than the study weeks given. Spread the load evenly, lighter if the learner has been inactive, and put
 lessons with heavy grammar (for example the て-form, plain forms, conditionals, passive and causative) where there is room.
+"prediction" is 1–2 sentences with the predicted finish date at their current pace and whether that is in time (say plainly if there is too little history to tell).
 "focus" is one short sentence on what that week is about. "summary" is 2–3 friendly sentences: where the learner is,
 what the pace means day to day, and whether it is realistic. "mocks" says how to use the weeks before the exam for mock exams
 and reviews. "tips" are 2–4 short, practical tips based on the data (weak test scores, reviews due, inactivity).
@@ -82,6 +114,7 @@ Plain English, no Japanese script, no markdown.`;
 
 async function facts(level, date, left, p) {
   const s = store.get();
+  const pace = currentPace(level, left.length);
   const all = await (level === "n4" ? D.allLessons() : D.lessons("n5"));
   const theme = Object.fromEntries(all.map((l) => [l.id, l.theme]));
   const scores = Object.entries(s.lessons).filter(([, l]) => l.scores?.test != null)
@@ -92,9 +125,11 @@ async function facts(level, date, left, p) {
   return [
     `Today: ${iso(new Date())}. Exam: JLPT ${level.toUpperCase()} on ${iso(date)} (${p.days} days away).`,
     `Study weeks before the mock-exam period: ${Math.max(1, Math.ceil(p.studyDays / 7))} (lessons should be finished by ${iso(p.finishBy)}).`,
-    `Lessons needed for this level: 1–${lastLesson(level)}. Studied before joining the site: up to lesson ${s.settings.known || 0}.`,
+    `Lessons needed for this level: 1–${lastLesson(level)}.${s.settings.known ? ` Marked in Settings as studied before joining: up to lesson ${s.settings.known}.` : ""}`,
     `Lessons done: ${lastLesson(level) - left.length}. Lessons left (${left.length}), in order:`,
     ...left.map((n) => `- ${n}: ${theme[n] || ""}`),
+    `Pace so far on this site: ${pace.done} lessons passed in ${pace.weeks.toFixed(1)} weeks since the first study day (${pace.perWeek.toFixed(2)} a week)${pace.finish ? `; at that pace the lessons left would be finished on ${iso(pace.finish)}` : ""}. Days active in the last 30: ${pace.activeDays}.`,
+    `Pace needed: ${p.perWeek} lessons a week.`,
     `Reviews due now: ${store.dueKeys().length}. Days active in the last 14: ${activeDays}. Streak: ${store.streak()} days.`,
     scores.length ? `Recent lesson test scores: ${scores.join("; ")}.` : "No lesson tests taken on the site yet.",
     tests.length ? `Checkpoints and mock exams: ${tests.join("; ")}.` : "No checkpoints or mock exams taken yet.",
@@ -120,7 +155,7 @@ export async function make() {
     catch (e) { error = e; }
   }
   const plan = got ? { ...base, source: "ai", ...got }
-    : { ...base, source: "pace", summary: "", weeks: evenWeeks(left, p.perWeek), mocks: "", tips: [] };
+    : { ...base, source: "pace", prediction: "", summary: "", weeks: evenWeeks(left, p.perWeek), mocks: "", tips: [] };
   store.setPlan(plan);
   return { plan, error };
 }

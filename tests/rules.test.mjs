@@ -1,0 +1,55 @@
+// Firestore security rules tests (run on the emulator): npm run test:rules
+import { test, before, after, beforeEach } from "node:test";
+import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+import { initializeTestEnvironment, assertSucceeds, assertFails } from "@firebase/rules-unit-testing";
+import { doc, getDoc, setDoc, updateDoc, deleteDoc, serverTimestamp, Timestamp } from "firebase/firestore";
+
+let env;
+before(async () => {
+  env = await initializeTestEnvironment({ projectId: "demo-n5", firestore: { rules: readFileSync(new URL("../firestore.rules", import.meta.url), "utf8"), host: "127.0.0.1", port: 8080 } });
+});
+after(() => env?.cleanup());
+beforeEach(() => env.clearFirestore());
+
+const db = (uid) => (uid ? env.authenticatedContext(uid) : env.unauthenticatedContext()).firestore();
+const good = (extra = {}) => ({ progress: "{}", updated: Date.now(), at: serverTimestamp(), ...extra });
+/** Puts a document in place without the rules (as if saved `ago` ms earlier). */
+const seed = (uid, data) => env.withSecurityRulesDisabled((c) => setDoc(doc(c.firestore(), "users", uid), data));
+const ago = (ms) => Timestamp.fromMillis(Date.now() - ms);
+
+test("a learner can create, read, update (after 10 s) and delete their own document", async () => {
+  await assertSucceeds(setDoc(doc(db("A"), "users", "A"), good()));
+  await assertSucceeds(getDoc(doc(db("A"), "users", "A")));
+  await seed("A", { progress: "{}", updated: 1, at: ago(11_000) });
+  await assertSucceeds(updateDoc(doc(db("A"), "users", "A"), { progress: "{\"x\":1}", updated: 2, at: serverTimestamp() }));
+  await assertSucceeds(deleteDoc(doc(db("A"), "users", "A")));
+});
+
+test("nobody can read, write or delete another learner's document; logged-out requests are refused", async () => {
+  await seed("B", { progress: "{}", updated: 1, at: ago(60_000) });
+  await assertFails(getDoc(doc(db("A"), "users", "B")));
+  await assertFails(setDoc(doc(db("A"), "users", "B"), good()));
+  await assertFails(updateDoc(doc(db("A"), "users", "B"), { updated: 2, at: serverTimestamp() }));
+  await assertFails(deleteDoc(doc(db("A"), "users", "B")));
+  await assertFails(getDoc(doc(db(null), "users", "B")));
+  await assertFails(setDoc(doc(db(null), "users", "C"), good()));
+});
+
+test("only progress (a string under 900,000 characters), updated (an int) and the server time are allowed", async () => {
+  const me = doc(db("A"), "users", "A");
+  await assertFails(setDoc(me, good({ admin: true })), "extra field");
+  await assertFails(setDoc(me, good({ progress: "x".repeat(900_000) })), "too big");
+  await assertFails(setDoc(me, good({ progress: 5 })), "progress not a string");
+  await assertFails(setDoc(me, good({ updated: "now" })), "updated not an int");
+  await assertFails(setDoc(me, good({ at: Timestamp.fromMillis(Date.now()) })), "at is not the server's time");
+  await assertFails(setDoc(me, { progress: "{}", updated: 1 }), "no server-time stamp");
+});
+
+test("a second save within 10 seconds is refused; documents from before the stamp can be updated once", async () => {
+  await seed("A", { progress: "{}", updated: 1, at: ago(3_000) });
+  await assertFails(updateDoc(doc(db("A"), "users", "A"), { updated: 2, at: serverTimestamp() }));
+  await seed("A", { progress: "{}", updated: 1 });
+  await assertSucceeds(updateDoc(doc(db("A"), "users", "A"), { updated: 2, at: serverTimestamp() }));
+  await assertFails(updateDoc(doc(db("A"), "users", "A"), { updated: 3, at: serverTimestamp() }), "and then the 10 s rule applies");
+});

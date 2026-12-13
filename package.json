@@ -11,11 +11,15 @@
     "check:data": "python3 tools/check_grammar.py && python3 tools/check_tests.py && python3 -I tools/check_sets.py && python3 -I tools/build_sentences.py",
     "build:css": "tailwindcss -i app/css/src.css -o app/css/app.css --minify",
     "watch:css": "tailwindcss -i app/css/src.css -o app/css/app.css --watch",
-    "vendor:motion": "esbuild tools/vendor/motion-entry.js --bundle --format=esm --minify --legal-comments=none --outfile=app/vendor/motion.js \"--banner:js=/*! Motion 12.43.0 (animate + spring, from \\\"motion/mini\\\" and \\\"motion\\\") — MIT License, (c) 2024 Motion B.V., https://motion.dev\n    Rebuild: npm run vendor:motion */\""
+    "vendor:motion": "esbuild tools/vendor/motion-entry.js --bundle --format=esm --minify --legal-comments=none --outfile=app/vendor/motion.js \"--banner:js=/*! Motion 12.43.0 (animate + spring, from \\\"motion/mini\\\" and \\\"motion\\\") \u2014 MIT License, (c) 2024 Motion B.V., https://motion.dev\n    Rebuild: npm run vendor:motion */\"",
+    "test:rules": "firebase emulators:exec --only firestore --project demo-n5 \"node --test tests/rules.test.mjs\""
   },
   "devDependencies": {
+    "@firebase/rules-unit-testing": "^5.0.2",
     "@tailwindcss/cli": "^4.3.5",
     "esbuild": "^0.25.12",
+    "firebase": "^12.19.0",
+    "firebase-tools": "^15.39.0",
     "motion": "12.43.0",
     "tailwindcss": "^4.3.5"
   }

@@ -180,7 +180,6 @@ export function planCard() {
         onchange: (e) => e.target.value && set("examDate", e.target.value) });
       return setup(p?.past ? "Your exam day has passed" : `Exam goal · JLPT ${LV}`, `When is your JLPT ${LV}?`,
         "The JLPT is held on the first Sunday of July and December (dates can differ outside Japan).",
-        knownPicker(total, () => draw()),
         h("div", { class: "row" },
           [a, b].map((d) => h("button", { type: "button", class: "btn small", onclick: () => set("examDate", iso(d)) }, longDate(d))),
           h("label", { class: "plan-other" }, "or ", other)),
@@ -212,23 +211,16 @@ export function planCard() {
   return card;
 }
 
-/** "I already studied up to lesson …": those lessons count as done (their tests stay open). */
-function knownPicker(total, after) {
-  const known = store.settings().known || 0;
-  const opts = [h("option", { value: "0" }, "None: I'm starting fresh")];
-  for (let n = 1; n <= total; n++) opts.push(h("option", { value: String(n) }, `Up to lesson ${n}`));
-  const sel = h("select", { class: "answer-input", "aria-label": "Lessons studied before", onchange: (e) => { store.setKnown(e.target.value); after(); } }, opts);
-  sel.value = String(Math.min(known, total));
-  return h("label", { class: "plan-other" }, "Studied some lessons already (for example with the book)? ", sel);
-}
-
 function planView(plan, left) {
   const { i, from } = SP.weekOf(plan);
   const todo = new Set(left);
   const now = plan.weeks[i] ? plan.weeks[i].lessons.filter((n) => todo.has(n)) : [];
   const later = plan.weeks.slice(0, i).flatMap((w) => w.lessons).filter((n) => todo.has(n));
   const list = [...later, ...now];
+  const p = makePlan(parseIso(plan.date), left.length, new Date(), SP.lastLesson(plan.level));
+  const prediction = plan.prediction || SP.predictText(SP.currentPace(plan.level, left.length), p, left.length);
   return h("div", { class: "study-plan" },
+    h("p", { class: "plan-predict" }, h("strong", {}, "Prediction: "), prediction),
     plan.summary ? h("p", {}, plan.summary) : null,
     list.length
       ? h("p", { class: "plan-week" }, h("strong", {}, "This week: "), `lesson${list.length > 1 ? "s" : ""} ${range(list)}`, later.length ? ` (${later.length} carried over)` : "", plan.weeks[i]?.focus ? ` · ${plan.weeks[i].focus}` : "")

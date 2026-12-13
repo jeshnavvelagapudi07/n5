@@ -2,6 +2,15 @@
 
 Updated incrementally. Newest entry first.
 
+## 2026-12-13 — session 5: Phase 2 (data integrity) + plan prediction
+
+- Study goal: the card no longer asks "studied before" (still optional in Settings). The plan gets the learner's own pace on the site (lessons passed since first study day) and shows a **Prediction** (AI, or a plain one from the pace when AI is off).
+- **Phase 2 done (T-03 + T-04):** saves are `documents:commit` with a version precondition (`currentDocument.updateTime`/`exists:false`) and a server-time stamp `at`; on conflict or a too-early save the app pulls, merges and saves again after 10.5 s (≤3, then backoff); waits out the 10 s gap instead of being refused; skips saves that would change nothing; remembers the last save time across reloads; settings merge by server time (CLK-01).
+- Rules: only own doc; keys progress/updated/at; `at == request.time`; updates only > 10 s after the last; legacy docs without `at` allowed once. `tests/rules.test.mjs` on the emulator (`npm run test:rules`, in CI with Java 21): 4 tests pass. REST request shape and error statuses checked against the emulator.
+- Tests: unit 20, all browser tests (new "two devices open at once keep both devices' progress"), rules 4 — all pass.
+- **Owner must deploy the rules (O-07):** `npx firebase-tools deploy --only firestore:rules --project n5-japanese-38ab9`. Until then the app falls back to saving without the stamp (old rules refuse the `at` field).
+- Next: Phase 3 (accounts).
+
 ## 2026-12-13 — session 4b: logo, 5 N4 mocks, streak freeze, IP note
 
 - New logo for site and app: 道 seal on a three-station line (`app/icon.svg`, PNGs, maskable), drawn from the IPAGothic outline so no font is needed (`tools/make_icons.py`, `tools/make-icon-png.mjs`; ATTRIBUTION.md). Manifest name/description now say N5 and N4.

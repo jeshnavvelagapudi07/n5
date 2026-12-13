@@ -1,30 +1,59 @@
 // Saves each user's progress to Firestore (REST API): one document per user, users/{uid}.
+// Saves are conditional: a save only lands if the document is still the version this device last saw
+// (its updateTime), so two open devices can't overwrite each other's progress. A save that loses the race
+// fails with a conflict; sync.js then pulls, merges and saves again. Each save also stamps the server time
+// (`at`), which the security rules use to refuse more than one write every 10 seconds per learner.
 import { FIREBASE } from "./config.js";
 import * as auth from "./auth.js";
 
-const docUrl = (uid) => `https://firestore.googleapis.com/v1/projects/${encodeURIComponent(FIREBASE.projectId)}/databases/(default)/documents/users/${encodeURIComponent(uid)}`;
+const base = () => `https://firestore.googleapis.com/v1/projects/${encodeURIComponent(FIREBASE.projectId)}/databases/(default)/documents`;
+const docName = (uid) => `projects/${FIREBASE.projectId}/databases/(default)/documents/users/${uid}`;
+const docUrl = (uid) => `${base()}/users/${encodeURIComponent(uid)}`;
 
-async function req(method, uid, body, keepalive = false) {
+/** An error from Firestore, with its status ("FAILED_PRECONDITION", "PERMISSION_DENIED", …). */
+export class CloudError extends Error {
+  constructor(message, status, http) { super(message); this.status = status; this.http = http; }
+  /** Another device saved first (or the document was deleted): pull, merge and try again. */
+  get conflict() { return ["FAILED_PRECONDITION", "ALREADY_EXISTS", "NOT_FOUND"].includes(this.status); }
+}
+
+async function call(url, { method = "GET", body, keepalive = false } = {}) {
   const t = await auth.token();
-  const url = method === "PATCH" ? `${docUrl(uid)}?updateMask.fieldPaths=progress&updateMask.fieldPaths=updated` : docUrl(uid);
-  const res = await fetch(url, { method, keepalive, headers: { authorization: `Bearer ${t}`, "content-type": "application/json" }, body: body ? JSON.stringify(body) : undefined, signal: AbortSignal.timeout?.(20_000) });
+  const payload = body ? JSON.stringify(body) : undefined;
+  // keepalive requests (sent as the tab closes) are limited to 64 KB; larger saves go as normal requests.
+  const ka = keepalive && (payload?.length || 0) < 60_000;
+  const res = await fetch(url, { method, keepalive: ka, headers: { authorization: `Bearer ${t}`, "content-type": "application/json" }, body: payload, signal: AbortSignal.timeout?.(20_000) });
   if (res.status === 404 && method === "GET") return null;
   if (!res.ok) {
     const d = await res.json().catch(() => ({}));
-    throw new Error(d.error?.message || `Cloud save failed (${res.status})`);
+    const status = d.error?.status || (/FAILED_PRECONDITION|ALREADY_EXISTS|PERMISSION_DENIED|NOT_FOUND/.exec(d.error?.message || "") || [])[0] || "";
+    throw new CloudError(d.error?.message || `Cloud save failed (${res.status})`, status, res.status);
   }
   return method === "DELETE" ? null : res.json();
 }
 
-/** The user's saved progress object, or null if none yet. */
+/** The user's saved progress, the version it is at and when it was saved: { progress, updateTime, at } (null/0 if none yet). */
 export async function pull(uid) {
-  const d = await req("GET", uid);
+  const d = await call(docUrl(uid));
   const s = d?.fields?.progress?.stringValue;
-  return s ? JSON.parse(s) : null;
+  const at = Date.parse(d?.fields?.at?.timestampValue || "") || 0; // when it was last saved, by the server's clock
+  return { progress: s ? JSON.parse(s) : null, updateTime: d?.updateTime || null, at };
 }
 
-export async function push(uid, state, keepalive = false) {
-  await req("PATCH", uid, { fields: { progress: { stringValue: JSON.stringify(state) }, updated: { integerValue: String(Date.now()) } } }, keepalive);
+/**
+ * Saves the progress if the cloud copy is still at `updateTime` (null: only if there is no document yet).
+ * Returns the new updateTime. Throws CloudError (`.conflict` when another device saved first).
+ * stamp=false leaves out the server-time stamp, for rules deployed before the stamp existed.
+ */
+export async function push(uid, state, keepalive = false, updateTime = null, stamp = true) {
+  const write = {
+    update: { name: docName(uid), fields: { progress: { stringValue: JSON.stringify(state) }, updated: { integerValue: String(Date.now()) } } },
+    updateMask: { fieldPaths: ["progress", "updated"] },
+    currentDocument: updateTime ? { updateTime } : { exists: false },
+  };
+  if (stamp) write.updateTransforms = [{ fieldPath: "at", setToServerValue: "REQUEST_TIME" }];
+  const r = await call(`${base()}:commit`, { method: "POST", body: { writes: [write] }, keepalive });
+  return r?.writeResults?.[0]?.updateTime || r?.commitTime || null;
 }
 
-export const remove = (uid) => req("DELETE", uid);
+export const remove = (uid) => call(docUrl(uid), { method: "DELETE" });

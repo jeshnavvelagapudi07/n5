@@ -84,11 +84,12 @@ export function dropLocal(uid) { try { localStorage.removeItem(`${GUEST_KEY}:${u
  * Combine two copies of progress (e.g. this device and the cloud) without losing anything:
  * steps done are united, best scores kept, each review item keeps the copy with more reviews.
  */
-export function merge(a, b) {
+/** Merges two copies of the progress. newer: "a" or "b" when it is known which copy was saved last (settings come from it). */
+export function merge(a, b, newerHint) {
   if (!a) return migrate(b);
   if (!b) return migrate(a);
   a = migrate(a); b = migrate(b);
-  const newer = (b.updated || 0) > (a.updated || 0) ? b : a;
+  const newer = newerHint === "a" ? a : newerHint === "b" ? b : (b.updated || 0) > (a.updated || 0) ? b : a;
   const out = fresh();
   out.created = Math.min(a.created || Infinity, b.created || Infinity);
   out.updated = Math.max(a.updated || 0, b.updated || 0);

@@ -21,6 +21,11 @@ async function newPage(opts = {}) {
   p.on("dialog", (d) => d.accept());
   return p;
 }
+/** Waits (in Node) until fn() is truthy, e.g. for the fake cloud to receive a save. */
+async function until(fn, ms = 30_000, what = "condition") {
+  for (const end = Date.now() + ms; Date.now() < end; await new Promise((r) => setTimeout(r, 250))) if (fn()) return;
+  throw new Error(`timed out waiting for ${what}`);
+}
 const go = async (p, hash) => { await p.goto(BASE + hash); await p.locator("main h1").first().waitFor(); };
 
 /** Answer every question. right: true/false/fraction (0–1, first share right). */
@@ -634,6 +639,7 @@ await t("exam goal: pick a JLPT date, see the countdown and pace; install row in
   await card.locator(".study-plan").waitFor();
   assert.match(await card.innerText(), /This week: lessons? 1/);
   assert.match(await card.innerText(), /An even pace/);
+  assert.match(await card.innerText(), /Prediction: Pass a lesson or two/, "without history there is no pace to predict from yet");
   const saved = await p.evaluate(() => JSON.parse(localStorage.getItem("n5-progress")).settings.examDate);
   assert.match(saved, /^\d{4}-\d{2}-\d{2}$/);
   // the setting shows the same date and can clear it
@@ -657,24 +663,29 @@ await t("exam goal: N4 with 12 lessons studied before; the AI plans once and the
       const left = [...text.matchAll(/^- (\d+):/gm)].map((m) => Number(m[1]));
       const weeks = [];
       for (let i = 0; i < left.length; i += 3) weeks.push({ lessons: left.slice(i, i + 3), focus: `Focus ${weeks.length + 1}` });
-      return { summary: "You are off to a strong start.", weeks, mocks: "Two mock exams a week.", tips: ["Keep reviews short."] };
+      return { prediction: "At your pace you would finish by May 1: on track.", summary: "You are off to a strong start.", weeks, mocks: "Two mock exams a week.", tips: ["Keep reviews short."] };
     };
   });
+  // lessons studied elsewhere are set in Settings (the goal card asks only for the level and the date)
+  await go(p, "#/settings");
+  await p.locator("select[aria-label='Lessons studied before']").selectOption("12");
   await go(p, "#/");
   const card = p.locator(".card.plan");
+  assert.equal(await card.locator("select").count(), 0, "no 'studied before' question on the goal card");
   await card.locator("button:has-text('JLPT N4')").click();
-  await card.locator("select[aria-label='Lessons studied before']").selectOption("12");
   await card.locator(".row button").first().click();
   await card.locator(".study-plan").waitFor();
   const txt = await card.innerText();
   assert.match(txt, /to JLPT N4 ·/i);
   assert.match(txt, /the 38 left/, "50 lessons for N4, less the 12 studied before");
+  assert.match(txt, /Prediction: At your pace you would finish by May 1: on track\./);
   assert.match(txt, /You are off to a strong start\./);
   assert.match(txt, /This week: lessons 13–15 · Focus 1/);
   assert.match(txt, /Planned by AI/);
   const asked = await p.evaluate(() => globalThis.__aiCalls);
   assert.equal(asked.length, 1);
-  assert.match(asked[0], /Studied before joining the site: up to lesson 12/);
+  assert.match(asked[0], /Pace so far on this site: 0 lessons passed/, "the AI gets the learner's own pace");
+  assert.match(asked[0], /studied before joining: up to lesson 12/);
   assert.match(asked[0], /^- 13: /m, "the AI gets the lessons left");
   assert.doesNotMatch(asked[0], /^- 12: /m, "and not the ones studied before");
   // lessons 1–12 count as studied before, and the next lesson is 13
@@ -762,7 +773,7 @@ await t("theme: settings switch to dark, style guide renders", async () => {
 
 /** A browser context with accounts switched on, talking to a fake Firebase. */
 function fakeFirebase() {
-  const users = {}, docs = {}, flaky = { gets: 0 };
+  const users = {}, docs = {}, flaky = { gets: 0 }, writes = { n: 0 };
   const cors = { "access-control-allow-origin": "*", "access-control-allow-headers": "*", "access-control-allow-methods": "*" };
   const json = (route, status, body) => route.fulfill({ status, headers: { ...cors, "content-type": "application/json" }, body: JSON.stringify(body) });
   const session = (u) => ({ localId: u.uid, email: u.email, displayName: u.name, idToken: `tok-${u.uid}`, refreshToken: "r", expiresIn: "3600" });
@@ -791,18 +802,33 @@ function fakeFirebase() {
         return json(route, 200, {});
       }
     }
+    if (url.host === "firestore.googleapis.com" && url.pathname.endsWith(":commit")) {
+      // Like Firestore: a write with a precondition fails if the document has changed (or exists) since.
+      const w = body.writes[0];
+      const uid = w.update.name.split("/").pop();
+      if (req.headers().authorization !== `Bearer tok-${uid}`) return json(route, 403, { error: { status: "PERMISSION_DENIED", message: "Missing or insufficient permissions." } });
+      const cur = docs[uid];
+      // Like the rules: one save every 10 seconds per learner (checked before the version).
+      if (cur?.atMs && Date.now() - cur.atMs < 10_000) return json(route, 403, { error: { status: "PERMISSION_DENIED", message: "Missing or insufficient permissions." } });
+      if (w.currentDocument?.exists === false && cur) return json(route, 409, { error: { status: "ALREADY_EXISTS", message: "Document already exists" } });
+      if (w.currentDocument?.updateTime && (!cur || cur.updateTime !== w.currentDocument.updateTime)) return json(route, 400, { error: { status: "FAILED_PRECONDITION", message: "the stored version does not match the required base version" } });
+      writes.n++;
+      const updateTime = new Date(Date.now() + writes.n).toISOString();
+      docs[uid] = { name: w.update.name, fields: { ...w.update.fields, ...(w.updateTransforms ? { at: { timestampValue: updateTime } } : {}) }, updateTime };
+      Object.defineProperty(docs[uid], "atMs", { value: Date.now(), enumerable: false });
+      return json(route, 200, { writeResults: [{ updateTime }], commitTime: updateTime });
+    }
     if (url.host === "firestore.googleapis.com") {
       const uid = decodeURIComponent(url.pathname.split("/").pop());
       if (req.headers().authorization !== `Bearer tok-${uid}`) return json(route, 403, { error: { message: "PERMISSION_DENIED" } });
       if (req.method() === "GET" && flaky.gets > 0) { flaky.gets--; return json(route, 503, { error: { message: "UNAVAILABLE" } }); }
       if (req.method() === "GET") return docs[uid] ? json(route, 200, docs[uid]) : json(route, 404, { error: { message: "NOT_FOUND" } });
-      if (req.method() === "PATCH") { docs[uid] = body; return json(route, 200, body); }
       if (req.method() === "DELETE") { delete docs[uid]; return json(route, 200, {}); }
     }
     return json(route, 404, { error: { message: "unexpected " + req.url() } });
   }
   return {
-    docs, flaky, users,
+    docs, flaky, users, writes,
     progress: (uid) => docs[uid] && JSON.parse(docs[uid].fields.progress.stringValue),
     async page() {
       const p = await newPage();
@@ -841,8 +867,7 @@ await t("accounts: login required, sign up keeps guest progress, saves to the cl
   await p.click("text=Take the quiz");
   await answerAll(p, true);
   await p.waitForFunction(() => document.getElementById("sync-dot").dataset.status === "saved" && JSON.parse(localStorage.getItem("n5-progress:u1")).lessons[2]);
-  await p.waitForTimeout(3500);
-  assert.ok(fb.progress("u1").lessons[2], "lesson 2 progress in the cloud");
+  await until(() => fb.progress("u1")?.lessons[2], 15_000, "lesson 2 progress in the cloud");
   const cloudWords = Object.keys(fb.progress("u1").srs).length;
   assert.ok(cloudWords > 1);
   // log out: back to the login page, this device's copy removed
@@ -937,7 +962,7 @@ await t("accounts: review answers are batched into at most one cloud save a minu
   const fb = fakeFirebase();
   const p = await fb.page();
   let writes = 0;
-  p.on("request", (r) => { if (r.url().includes("firestore.googleapis.com") && r.method() === "PATCH") writes++; });
+  p.on("request", (r) => { if (r.url().includes("firestore.googleapis.com") && r.url().endsWith(":commit")) writes++; });
   await p.goto(BASE + "#/signup");
   await p.locator("main h1:has-text('Create your account')").waitFor();
   await p.fill("#f-email", "eve@example.com");
@@ -950,8 +975,7 @@ await t("accounts: review answers are batched into at most one cloud save a minu
   await p.click("text=Take the quiz");
   await answerAll(p, true);
   await p.waitForFunction(() => document.getElementById("sync-dot").dataset.status === "saved");
-  await p.waitForTimeout(3500);
-  assert.ok(fb.progress("u1").lessons[1], "finished step saved at once");
+  await until(() => fb.progress("u1")?.lessons[1], 15_000, "finished step saved at once");
   // reviews at a normal pace: no cloud write per answer
   await p.evaluate(() => { const k = "n5-progress:u1", s = JSON.parse(localStorage.getItem(k)); for (const id of Object.keys(s.srs)) { s.srs[id].due = Date.now() - 1000; s.srs[id].ok += 1; } localStorage.setItem(k, JSON.stringify(s)); });
   await p.reload();
@@ -969,6 +993,45 @@ await t("accounts: review answers are batched into at most one cloud save a minu
   await p.close();
 });
 
+await t("accounts: two devices open at once keep both devices' progress", async () => {
+  const fb = fakeFirebase();
+  const p = await fb.page();
+  await p.goto(BASE + "#/signup");
+  await p.locator("main h1:has-text('Create your account')").waitFor();
+  await p.fill("#f-email", "gus@example.com");
+  await p.fill("#f-password", "pass word 42");
+  await p.click("button:has-text('Sign up')");
+  await p.locator(".levels").waitFor();
+  await p.waitForFunction(() => document.getElementById("sync-dot").dataset.status === "saved");
+  // a second device logs in while the first stays open
+  const q = await fb.page();
+  await q.goto(BASE + "#/login");
+  await q.locator("main h1:has-text('Log in')").waitFor();
+  await q.fill("#f-email", "gus@example.com");
+  await q.fill("#f-password", "pass word 42");
+  await q.click("main button:has-text('Log in')");
+  await q.locator(".levels").waitFor();
+  await q.waitForFunction(() => document.getElementById("sync-dot").dataset.status === "saved");
+  // each device finishes a different lesson step; neither has seen the other's
+  for (const [dev, n] of [[p, 1], [q, 2]]) {
+    await go(dev, `#/lesson/${n}/vocab/1`);
+    await dev.click("text=Take the quiz");
+    await answerAll(dev, true);
+  }
+  // the later save loses the race, merges the cloud copy and saves again
+  await until(() => fb.progress("u1")?.lessons[1] && fb.progress("u1")?.lessons[2], 60_000, "both lessons in the cloud");
+  // and both devices have both after a reload
+  for (const dev of [p, q]) {
+    await go(dev, "#/");
+    await dev.reload();
+    await dev.locator(".levels").waitFor();
+    await dev.waitForFunction(() => { const s = JSON.parse(localStorage.getItem("n5-progress:u1")); return s.lessons[1] && s.lessons[2]; }, null, { timeout: 15_000 });
+  }
+  // the losing device's refused saves (403 within 10 s of the other's, 400 conflict) show as console errors
+  for (let i = errors.length - 1; i >= 0; i--) if (/Failed to load resource.*status of (400|403|404|409)/.test(errors[i])) errors.splice(i, 1);
+  await p.close(); await q.close();
+});
+
 await t("accounts: a device that couldn't read the cloud never overwrites newer cloud progress", async () => {
   const fb = fakeFirebase();
   const p = await fb.page();
@@ -981,8 +1044,7 @@ await t("accounts: a device that couldn't read the cloud never overwrites newer 
   await go(p, "#/lesson/1/vocab/1");
   await p.click("text=Take the quiz");
   await answerAll(p, true);
-  await p.waitForTimeout(3500);
-  assert.ok(fb.progress("u1").lessons[1], "lesson 1 saved from the first device");
+  await until(() => fb.progress("u1")?.lessons[1], 15_000, "lesson 1 saved from the first device");
   await p.close();
   // a second device, already logged in with an old local copy, opens while the cloud read fails
   const q = await fb.page();

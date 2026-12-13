@@ -2,18 +2,16 @@
 
 Generated from [docs/audit/register.json](../audit/register.json) by `tools/audit_checklist.py`; edit the register, not this file. Baseline commit `fdc9618`, audited 2026-12-13. Full report: [docs/audit/README.md](../audit/README.md). Tasks: [IMPLEMENTATION_TASKS.md](IMPLEMENTATION_TASKS.md).
 
-Statuses: PASS 15, FAIL 24, PARTIAL 21, NOT VERIFIED 8, NOT APPLICABLE 5, BLOCKED 3 — 76 checkpoints.
+Statuses: PASS 18, FAIL 21, PARTIAL 21, NOT VERIFIED 8, NOT APPLICABLE 5, BLOCKED 3 — 76 checkpoints.
 
-## Launch blockers (14 open)
+## Launch blockers (12 open)
 
 | ID | Priority | Status | Requirement | Next step |
 |---|---|---|---|---|
 | IP-01 | P0 | FAIL | Every dataset used has a licence that allows this use | Legal review. Options: ask the MinnaNoDS author for a licence; or rebuild the lesson lists independently from the learner's own copy of the book (facts of which words appear are less protected than expression, but this is a legal judgement); or reorganise lessons around a self-made syllabus |
 | PRV-03 | P0 | FAIL | Children: age requirements and parental consent where the law needs them | Legal decision first; then an age confirmation at sign-up and policy text |
-| API-02 | P1 | FAIL | Concurrent devices cannot overwrite each other's progress (lost updates) | Store the document updateTime from each read/write; PATCH with currentDocument.updateTime; on FAILED_PRECONDITION pull, merge, retry (bounded) |
 | AUTH-13 | P1 | BLOCKED | Privileged accounts (Firebase/Google Cloud/GitHub owners) use strong MFA | Turn on 2SV with passkeys on both accounts; keep recovery codes offline |
-| AZ-01 | P1 | PARTIAL | Each learner can read and write only their own data (deny by default) | Add @firebase/rules-unit-testing tests (user A cannot read/write B, unknown fields refused, oversize refused, unauthenticated refused); deploy rules with firebase-tools from the repo |
-| AZ-02 | P1 | FAIL | A single account cannot exhaust shared cloud quota | Rules: require a server-time field (request.resource.data.at == request.time) and request.time > resource.data.at + duration.value(10,'s'); App Check (SEC-06) |
+| AZ-02 | P1 | PARTIAL | A single account cannot exhaust shared cloud quota | Rules: require a server-time field (request.resource.data.at == request.time) and request.time > resource.data.at + duration.value(10,'s'); App Check (SEC-06) |
 | DB-02 | P1 | BLOCKED | Automated backups and tested restore | Decision: enable Blaze with a budget alert to use daily backups (7-day retention) and PITR, or accept the risk and document it |
 | IP-02 | P1 | PARTIAL | Use of third-party trademarks (Minna no Nihongo, JLPT, NAT) does not imply affiliation | Legal review; keep the book name out of the app name and icons; keep the disclaimer next to every use |
 | OPS-01 | P1 | FAIL | Uptime, errors and quota usage are monitored with alerts | Free: scheduled GitHub Action that loads the site and a data file daily (and opens an issue on failure); weekly look at Firebase Usage dashboard; consider a privacy-preserving error beacon later |
@@ -31,8 +29,8 @@ Weighted share of applicable checkpoints that are proven: PASS = 1, PARTIAL = 0.
 |---|---|---|---|
 | Application security | 0.38 | 12 | — |
 | Authentication & sessions | 0.43 | 12 | AUTH-13 |
-| Authorization | 0.25 | 2 | AZ-01, AZ-02 |
-| API quality & data integrity | 0.61 | 7 | API-02 |
+| Authorization | 0.75 | 2 | AZ-02 |
+| API quality & data integrity | 0.86 | 7 | — |
 | Database | 0.29 | 3 | DB-02 |
 | Code maintainability & testing | 0.42 | 3 | — |
 | Exams & learning UX | 0.50 | 3 | — |
@@ -40,7 +38,7 @@ Weighted share of applicable checkpoints that are proven: PASS = 1, PARTIAL = 0.
 | Performance | 0.00 | 2 | — |
 | Scalability | 0.36 | 4 | SCL-02 |
 | Infrastructure | 0.50 | 1 | — |
-| Deployment & operations | 0.00 | 5 | OPS-01, OPS-02, OPS-05 |
+| Deployment & operations | 0.08 | 5 | OPS-01, OPS-02, OPS-05 |
 | Privacy | 0.12 | 6 | PRV-01, PRV-02, PRV-03 (P0) |
 | Content & IP | 0.31 | 7 | IP-01 (P0), IP-02 |
 | Mobile & stores | 0.50 | 1 | — |
@@ -61,14 +59,14 @@ Weighted share of applicable checkpoints that are proven: PASS = 1, PARTIAL = 0.
 
 | ID | Category | Requirement | Status | Severity | Blocks launch | Where |
 |---|---|---|---|---|---|---|
-| [API-02](#api-02) | API | Concurrent devices cannot overwrite each other's progress (lost updates) | FAIL | High | yes | app/js/sync.js:41-55; app/js/cloud.js:27-29 |
+| [API-02](#api-02) | API | Concurrent devices cannot overwrite each other's progress (lost updates) | PASS | High | no | app/js/cloud.js (push: documents:commit with currentDocument.updateTime/exists); app/js/sync.js (conflict → pull, merge, save again, ≤3 then backoff) |
 | [AUTH-01](#auth-01) | Authentication | Passwords are hashed by a maintained provider and never stored, logged or returned by the app | PASS | Info | no | app/js/auth.js:44-80; app/js/views/account.js:17 |
 | [AUTH-02](#auth-02) | Authentication | Login and reset do not reveal whether an email has an account (enumeration protection) | NOT VERIFIED | Medium | no | app/js/auth.js:25-26 |
 | [AUTH-08](#auth-08) | Session management | No data leaks to the next person who uses the same browser after logout | PASS | High | no | app/js/views/account.js (forgetPerson); app/js/ai.js (forget); app/js/tutor.js (forgetTalks); app/js/main.js (onAuth) |
 | [AUTH-10](#auth-10) | Account lifecycle | Account deletion is complete, re-authenticated and cannot be silently undone | PARTIAL | Medium | no | app/js/views/account.js:116-128 |
 | [AUTH-13](#auth-13) | Admin | Privileged accounts (Firebase/Google Cloud/GitHub owners) use strong MFA | BLOCKED | High | yes | - |
-| [AZ-01](#az-01) | Authorization | Each learner can read and write only their own data (deny by default) | PARTIAL | High | yes | firestore.rules:1-14; app/js/cloud.js:5 |
-| [AZ-02](#az-02) | Authorization | A single account cannot exhaust shared cloud quota | FAIL | High | yes | firestore.rules:7-11 |
+| [AZ-01](#az-01) | Authorization | Each learner can read and write only their own data (deny by default) | PASS | High | no | firestore.rules; tests/rules.test.mjs |
+| [AZ-02](#az-02) | Authorization | A single account cannot exhaust shared cloud quota | PARTIAL | High | yes | firestore.rules (at == request.time; update only > at + 10 s); app/js/sync.js (MIN_GAP_MS) |
 | [CQ-02](#cq-02) | Testing | Critical flows have automated tests | PARTIAL | Medium | no | tests/unit.test.mjs; tests/e2e.mjs |
 | [DB-02](#db-02) | Database | Automated backups and tested restore | BLOCKED | High | yes | - |
 | [IP-02](#ip-02) | Intellectual property | Use of third-party trademarks (Minna no Nihongo, JLPT, NAT) does not imply affiliation | PARTIAL | Medium | yes | index.html:7,55; README.md |
@@ -116,7 +114,7 @@ Weighted share of applicable checkpoints that are proven: PASS = 1, PARTIAL = 0.
 | [IP-05](#ip-05) | Intellectual property | The project states its own licence and has a takedown/complaint route | FAIL | Low | no | - |
 | [MOB-01](#mob-01) | Mobile | Store packages (Microsoft Store, Samsung) wrap the website | PARTIAL | Low | no | manifest.webmanifest; docs/stores.md |
 | [OPS-03](#ops-03) | DevSecOps | Separate development/staging and production backends | BLOCKED | Medium | no | app/js/config.js:4 |
-| [OPS-04](#ops-04) | DevSecOps | Firestore rules are deployed from the repository | FAIL | Medium | no | docs/accounts.md (step 4) |
+| [OPS-04](#ops-04) | DevSecOps | Firestore rules are deployed from the repository | PARTIAL | Medium | no | firebase.json; package.json test:rules |
 | [PRV-04](#prv-04) | Privacy | Third parties receive only what is needed | PARTIAL | Low | no | index.html:13-15 |
 | [PRV-05](#prv-05) | Privacy | Data export, correction and deletion are available to the learner | PARTIAL | Low | no | app/js/views/settings.js:16-79; app/js/views/account.js |
 | [PRV-06](#prv-06) | Privacy | Retention schedule and breach response | FAIL | Medium | no | - |
@@ -134,7 +132,7 @@ Weighted share of applicable checkpoints that are proven: PASS = 1, PARTIAL = 0.
 | [ADM-01](#adm-01) | Admin | In-app admin panel | NOT APPLICABLE | Info | no | - |
 | [ARC-01](#arc-01) | Architecture | The architecture is documented and no more complex than the product needs | PASS | Info | no | docs/audit/README.md; docs/site.md |
 | [AUTH-11](#auth-11) | Authentication | Continue with Google | NOT APPLICABLE | Info | no | app/js/auth.js |
-| [CLK-01](#clk-01) | Data integrity | Merging does not depend on device clocks being right | PARTIAL | Low | no | app/js/store.js:84-90 (newer = updated) |
+| [CLK-01](#clk-01) | Data integrity | Merging does not depend on device clocks being right | PASS | Low | no | app/js/store.js merge(a, b, newerHint); app/js/sync.js pullMerge |
 | [EX-01](#ex-01) | Exam integrity | Server-authoritative timing, scoring and answer keys | NOT APPLICABLE | Info | no | app/js/views/jlpt.js:200; data/*/tests, reading, listening |
 | [FE-02](#fe-02) | Frontend performance | Only the code a page needs is loaded | FAIL | Low | no | app/js/main.js:1-25 |
 | [FE-03](#fe-03) | Frontend | Unused files are removed | PASS | Low | no | n4para.png; n4usage.png |
@@ -191,11 +189,11 @@ Weighted share of applicable checkpoints that are proven: PASS = 1, PARTIAL = 0.
 
 ### API-02
 
-**Concurrent devices cannot overwrite each other's progress (lost updates)** — API · P1 · FAIL · severity High · blocks launch · complexity M
+**Concurrent devices cannot overwrite each other's progress (lost updates)** — API · P1 · PASS · severity High · does not block launch · complexity M
 
 - Reference: Data integrity; Firestore REST preconditions (currentDocument.updateTime)
-- Where: app/js/sync.js:41-55; app/js/cloud.js:27-29
-- Evidence: Merge happens only at login/page load. After that every save PATCHes this device's whole state with no precondition. With phone and laptop open at once, the later save overwrites the other's new progress.
+- Where: app/js/cloud.js (push: documents:commit with currentDocument.updateTime/exists); app/js/sync.js (conflict → pull, merge, save again, ≤3 then backoff)
+- Evidence: Saves are conditional on the version this device last saw. Verified: e2e "accounts: two devices open at once keep both devices' progress" (fake Firestore enforces preconditions and the 10 s rule); request shape and FAILED_PRECONDITION/ALREADY_EXISTS replies checked against the Firestore emulator REST API.
 - Existing: Union merge at login (unit-tested)
 - Missing: Optimistic concurrency
 - Remediation: Store the document updateTime from each read/write; PATCH with currentDocument.updateTime; on FAILED_PRECONDITION pull, merge, retry (bounded)
@@ -415,11 +413,11 @@ Weighted share of applicable checkpoints that are proven: PASS = 1, PARTIAL = 0.
 
 ### AZ-01
 
-**Each learner can read and write only their own data (deny by default)** — Authorization · P1 · PARTIAL · severity High · blocks launch · complexity M
+**Each learner can read and write only their own data (deny by default)** — Authorization · P1 · PASS · severity High · does not block launch · complexity M
 
 - Reference: ASVS Authorization chapter; OWASP API1:2023 BOLA
-- Where: firestore.rules:1-14; app/js/cloud.js:5
-- Evidence: Rules match only users/{uid} with request.auth.uid == uid; whitelist of fields, size cap, type checks; everything else denied. Not yet tested against the rules engine, and the deployed rules cannot be compared from here.
+- Where: firestore.rules; tests/rules.test.mjs
+- Evidence: Rules tested on the Firestore emulator (npm run test:rules, CI): own read/create/update/delete allowed; other user, logged-out, extra field, oversize, wrong types, client-supplied time all refused. Deployed rules: owner step O-07 (NOT VERIFIED until deployed).
 - Existing: Owner-only rules in the repo
 - Missing: Automated rules tests (Firebase Emulator); proof that the deployed rules equal the repo
 - Remediation: Add @firebase/rules-unit-testing tests (user A cannot read/write B, unknown fields refused, oversize refused, unauthenticated refused); deploy rules with firebase-tools from the repo
@@ -429,11 +427,11 @@ Weighted share of applicable checkpoints that are proven: PASS = 1, PARTIAL = 0.
 
 ### AZ-02
 
-**A single account cannot exhaust shared cloud quota** — Authorization · P1 · FAIL · severity High · blocks launch · complexity M
+**A single account cannot exhaust shared cloud quota** — Authorization · P1 · PARTIAL · severity High · blocks launch · complexity M
 
 - Reference: OWASP API4:2023 Unrestricted Resource Consumption
-- Where: firestore.rules:7-11
-- Evidence: No write-rate limit: one logged-in script can write its own document in a loop and use the whole Spark quota (20,000 writes/day), stopping cloud saves for everyone until the daily reset
+- Where: firestore.rules (at == request.time; update only > at + 10 s); app/js/sync.js (MIN_GAP_MS)
+- Evidence: One save per 10 s per learner, enforced by rules with server time (≤ 8,640 writes/day per account; limits but does not fully prevent one account using a large share of the 20k/day). Tested on the emulator. Stays PARTIAL until the owner deploys the rules (O-07) and App Check (T-09) is on.
 - Existing: Size cap only
 - Missing: Per-user write throttle
 - Remediation: Rules: require a server-time field (request.resource.data.at == request.time) and request.time > resource.data.at + duration.value(10,'s'); App Check (SEC-06)
@@ -443,11 +441,11 @@ Weighted share of applicable checkpoints that are proven: PASS = 1, PARTIAL = 0.
 
 ### CLK-01
 
-**Merging does not depend on device clocks being right** — Data integrity · P3 · PARTIAL · severity Low · does not block launch · complexity S
+**Merging does not depend on device clocks being right** — Data integrity · P3 · PASS · severity Low · does not block launch · complexity S
 
 - Reference: Data integrity
-- Where: app/js/store.js:84-90 (newer = updated)
-- Evidence: Settings and the lesson self-check pick the copy with the larger client-side `updated` time; a device with a clock set in the future wins settings permanently. Learning data uses clock-independent rules (union, max, more reviews).
+- Where: app/js/store.js merge(a, b, newerHint); app/js/sync.js pullMerge
+- Evidence: Settings come from the copy saved last by the server's clock when known (cloud updateTime differs from this device's last save → cloud newer).
 - Existing: Clock-independent merge for learning data
 - Missing: Server time
 - Remediation: Optional: store Firestore updateTime with each pull and prefer it over client time (part of T-03)
@@ -793,11 +791,11 @@ Weighted share of applicable checkpoints that are proven: PASS = 1, PARTIAL = 0.
 
 ### OPS-04
 
-**Firestore rules are deployed from the repository** — DevSecOps · P2 · FAIL · severity Medium · does not block launch · complexity M
+**Firestore rules are deployed from the repository** — DevSecOps · P2 · PARTIAL · severity Medium · does not block launch · complexity M
 
 - Reference: Configuration management
-- Where: docs/accounts.md (step 4)
-- Evidence: Rules are copied by hand into the console; drift is invisible
+- Where: firebase.json; package.json test:rules
+- Evidence: firebase.json added; rules tested in CI. Deploy is still a manual owner step: npx firebase-tools deploy --only firestore:rules (O-07).
 - Existing: -
 - Missing: firebase.json + deploy job
 - Remediation: Add firebase.json; deploy rules in CI with a least-privilege service account (secret in GitHub Actions secrets)
