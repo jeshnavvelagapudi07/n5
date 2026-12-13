@@ -53,3 +53,21 @@ test("a second save within 10 seconds is refused; documents from before the stam
   await assertSucceeds(updateDoc(doc(db("A"), "users", "A"), { updated: 2, at: serverTimestamp() }));
   await assertFails(updateDoc(doc(db("A"), "users", "A"), { updated: 3, at: serverTimestamp() }), "and then the 10 s rule applies");
 });
+
+const remind = (extra = {}) => ({ push: false, email: true, utcHour: 10, tz: "Asia/Tokyo", lastDay: "2027-03-09", streak: 3, freezes: 0, exam: "", level: "n5", at: serverTimestamp(), ...extra });
+
+test("reminders: own record only, valid fields, the sender's fields can't be changed by the learner", async () => {
+  await assertSucceeds(setDoc(doc(db("A"), "remind", "A"), remind()));
+  await assertFails(getDoc(doc(db("B"), "remind", "A")), "another learner");
+  await assertFails(setDoc(doc(db("B"), "remind", "B"), remind({ utcHour: 24 })), "hour out of range");
+  await assertFails(setDoc(doc(db("B"), "remind", "B"), remind({ email: "yes" })), "not a bool");
+  await assertFails(setDoc(doc(db("B"), "remind", "B"), remind({ lastSent: "2027-03-10" })), "the sender's field");
+  await assertFails(setDoc(doc(db("B"), "remind", "B"), remind({ admin: 1 })), "extra field");
+  await seed2("A", { ...remind(), at: ago(11_000), lastSent: "2027-03-09" });
+  await assertSucceeds(updateDoc(doc(db("A"), "remind", "A"), { email: false, at: serverTimestamp() }));
+  await seed2("A", { ...remind(), at: ago(11_000), lastSent: "2027-03-09" });
+  await assertFails(updateDoc(doc(db("A"), "remind", "A"), { lastSent: "", at: serverTimestamp() }), "can't reset lastSent");
+  await seed2("A", { ...remind(), at: ago(2_000) });
+  await assertFails(updateDoc(doc(db("A"), "remind", "A"), { email: false, at: serverTimestamp() }), "within 10 s");
+});
+const seed2 = (uid, data) => env.withSecurityRulesDisabled((c) => setDoc(doc(c.firestore(), "remind", uid), data));

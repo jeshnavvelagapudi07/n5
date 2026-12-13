@@ -57,3 +57,24 @@ export async function push(uid, state, keepalive = false, updateTime = null, sta
 }
 
 export const remove = (uid) => call(docUrl(uid), { method: "DELETE" });
+
+/** A Firestore REST value for a plain JS value (booleans, integers, strings, objects). */
+const value = (v) => (typeof v === "boolean" ? { booleanValue: v } : Number.isInteger(v) ? { integerValue: String(v) }
+  : v && typeof v === "object" ? { mapValue: { fields: Object.fromEntries(Object.entries(v).map(([k, x]) => [k, value(x)])) } } : { stringValue: String(v ?? "") });
+
+/**
+ * Saves the reminder record remind/{uid} (see app/js/remind.js). device: { key, sub } adds this device's push
+ * subscription (sub null removes it) without touching other devices'.
+ */
+export async function saveRemind(uid, rec, device = null) {
+  const name = `projects/${FIREBASE.projectId}/databases/(default)/documents/remind/${uid}`;
+  const fields = Object.fromEntries(Object.entries(rec).map(([k, v]) => [k, value(v)]));
+  const paths = Object.keys(rec);
+  if (device) {
+    paths.push(`subs.${device.key}`);
+    if (device.sub) fields.subs = { mapValue: { fields: { [device.key]: value(device.sub) } } };
+  }
+  await call(`${base()}:commit`, { method: "POST", body: { writes: [{ update: { name, fields }, updateMask: { fieldPaths: paths },
+    updateTransforms: [{ fieldPath: "at", setToServerValue: "REQUEST_TIME" }] }] } });
+}
+export const removeRemind = (uid) => call(`${base()}/remind/${encodeURIComponent(uid)}`, { method: "DELETE" });

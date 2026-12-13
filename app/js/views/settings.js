@@ -4,6 +4,9 @@ import * as tts from "../tts.js";
 import { applyTheme, switchTheme } from "../theme.js";
 import * as install from "../install.js";
 import * as ai from "../ai.js";
+import * as remind from "../remind.js";
+import * as auth from "../auth.js";
+import { accountsEnabled } from "../config.js";
 
 export async function settings() {
   const s = store.settings();
@@ -65,6 +68,9 @@ export async function settings() {
       row("JLPT exam date", "Home counts down to it, shows the pace by day and week, and makes a study plan. Leave empty for no plan.",
         h("input", { type: "date", class: "answer-input set-date", "aria-label": "JLPT exam date", value: s.examDate || "",
           onchange: (e) => { store.setSetting("examDate", e.target.value || null); toast(e.target.value ? "Exam date saved." : "Exam date cleared."); } }))),
+
+    h("h2", { id: "reminders" }, "Streak reminders"),
+    h("div", { class: "settings-group" }, remindRows(row)),
 
     h("h2", {}, "AI help"),
     h("div", { class: "settings-group" }, aiRows(row)),
@@ -129,5 +135,28 @@ function aiRows(row) {
       h("div", { class: "row", style: "margin:0" }, input,
         btn("Save", () => { const v = input.value.trim(); if (!/^AIza[\w-]{20,}$/.test(v)) { toast("That doesn't look like a Gemini key (it starts with AIza)."); return; } ai.setOwnKey(v); input.value = ""; input.placeholder = "Saved ✓ (paste a new key to replace it)"; draw(); toast("Key saved in this browser."); }, "small primary", "key-round"),
         btn("Remove", () => { ai.setOwnKey(""); input.placeholder = "Paste your key (starts with AIza…)"; draw(); toast("Key removed."); }, "small ghost"))),
+  ];
+}
+
+/** Streak reminders: a time, notifications on this device, email. At most one a day, never after studying that day. */
+function remindRows(row) {
+  const u = accountsEnabled() && auth.user();
+  if (!u) return [row("Reminders", "Log in to get a daily reminder by notification or email.")];
+  const p = remind.prefs();
+  const fail = (el, prev) => (e) => { el.checked = prev; toast(e.message); };
+  const push = h("input", { type: "checkbox", class: "switch", role: "switch", "aria-label": "Notifications on this device", checked: p.push && remind.pushReady(), disabled: !remind.pushReady(),
+    onchange: (e) => (e.target.checked ? remind.enablePush() : remind.disablePush()).then(() => toast(e.target.checked ? "Notifications on." : "Notifications off."), fail(e.target, !e.target.checked)) });
+  const email = h("input", { type: "checkbox", class: "switch", role: "switch", "aria-label": "Email reminders", checked: p.email,
+    onchange: (e) => remind.setEmail(e.target.checked).then(() => toast(e.target.checked ? "Email reminders on." : "Email reminders off."), fail(e.target, !e.target.checked)) });
+  const hours = Array.from({ length: 18 }, (_, i) => `${String(i + 6).padStart(2, "0")}:00`);
+  return [
+    h("p", { class: "sub remind-note" }, "If you haven't studied by this time, we remind you once: to keep your streak, a few days before your exam, and after a few days away (then we stop). Never more than one a day."),
+    row("Reminder time", `Your time zone: ${remind.tz()}.`,
+      h("select", { "aria-label": "Reminder time", onchange: (e) => remind.setTime(e.target.value).then(() => toast("Reminder time saved."), (err) => toast(err.message)) },
+        hours.map((t) => h("option", { value: t, selected: p.time === t }, t)))),
+    row("Notifications on this device", !remind.pushSupported()
+      ? "This browser can't show notifications. On iPhone or iPad, add the site to your Home Screen first (Share → Add to Home Screen), then open it from there."
+      : !remind.pushReady() ? "Coming soon: notifications are being set up for this site." : "For phones and the installed app. Turn on in each device you use.", push),
+    row("Email reminders", `To ${u.email}, once it's confirmed (see Account). Every email has a link to turn them off.`, email),
   ];
 }

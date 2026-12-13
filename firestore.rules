@@ -19,5 +19,29 @@ service cloud.firestore {
       allow update: if own() && valid()
         && (!("at" in resource.data) || request.time > resource.data.at + duration.value(10, "s"));
     }
+    // Streak reminders (app/js/remind.js): what the hourly sender needs. lastSent/sentAt are written by the sender
+    // (server credentials, not these rules); the learner can't change them.
+    match /remind/{uid} {
+      function mine() { return request.auth != null && request.auth.uid == uid; }
+      function ok() {
+        let d = request.resource.data;
+        return d.keys().hasOnly(["push", "email", "utcHour", "tz", "lastDay", "streak", "freezes", "exam", "level", "subs", "at", "lastSent", "sentAt"])
+          && d.push is bool && d.email is bool
+          && d.utcHour is int && d.utcHour >= 0 && d.utcHour < 24
+          && d.tz is string && d.tz.size() < 64
+          && d.lastDay is string && d.lastDay.size() <= 10
+          && d.streak is int && d.freezes is int
+          && d.exam is string && d.exam.size() <= 10
+          && d.level is string && d.level.size() <= 4
+          && (!("subs" in d) || (d.subs is map && d.subs.size() <= 10))
+          && d.at == request.time;
+      }
+      allow read, delete: if mine();
+      allow create: if mine() && ok() && !("lastSent" in request.resource.data) && !("sentAt" in request.resource.data);
+      allow update: if mine() && ok()
+        && request.resource.data.get("lastSent", null) == resource.data.get("lastSent", null)
+        && request.resource.data.get("sentAt", null) == resource.data.get("sentAt", null)
+        && request.time > resource.data.at + duration.value(10, "s");
+    }
   }
 }

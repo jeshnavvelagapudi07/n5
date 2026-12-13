@@ -211,6 +211,7 @@ export function account() {
         if (pw) await auth.logIn(u.email, value); // a fresh login: proves it's you, and the server needs it for deleting
         await sync.end({ keepLocal: true });
         await cloud.remove(u.uid);
+        await cloud.removeRemind(u.uid).catch(() => {});
         await auth.deleteAccount();
         store.dropLocal(u.uid);
         forgetPerson();

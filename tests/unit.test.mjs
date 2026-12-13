@@ -319,3 +319,22 @@ test("streak freezes: earned every 7 days (2 at most) and used up on missed days
   store.completeStep(1, "reading");
   assert.equal(store.freezes(), 2);
 });
+
+test("reminders: one a day at most, none after studying, streak / daily / come-back / exam-eve messages", async () => {
+  const { decide } = await import("../tools/reminders-logic.mjs");
+  const now = new Date("2027-03-10T10:00:00Z"); // 19:00 in Tokyo
+  const base = { tz: "Asia/Tokyo", push: true, subs: { d1: {} }, email: false, streak: 5, exam: "", level: "n5" };
+  assert.equal(decide({ ...base, lastDay: "2027-03-10" }, now), null, "studied today");
+  assert.equal(decide({ ...base, lastDay: "2027-03-09" }, now).kind, "streak");
+  assert.match(decide({ ...base, lastDay: "2027-03-09" }, now).title, /5-day streak/);
+  assert.equal(decide({ ...base, lastDay: "2027-03-09", lastSent: "2027-03-10" }, now), null, "already sent today");
+  assert.equal(decide({ ...base, streak: 0, lastDay: "2027-03-08" }, now).kind, "daily");
+  assert.equal(decide({ ...base, lastDay: "2027-03-07" }, now).kind, "comeback");
+  assert.equal(decide({ ...base, lastDay: "2027-03-05" }, now), null, "quiet between come-back days");
+  assert.equal(decide({ ...base, lastDay: "2027-02-24" }, now).kind, "comeback", "14 days");
+  assert.equal(decide({ ...base, lastDay: "2027-02-01" }, now), null, "stops after 14 days");
+  assert.equal(decide({ ...base, lastDay: "2027-03-10", exam: "2027-03-11" }, now).kind, "exam", "the evening before the exam, even after studying");
+  assert.match(decide({ ...base, lastDay: "2027-03-09", exam: "2027-07-04" }, now).body, /116 days to your JLPT N5/);
+  assert.deepEqual(decide({ ...base, push: false, email: true, lastDay: "2027-03-09" }, now).channels, ["email"]);
+  assert.equal(decide({ ...base, push: true, subs: {}, email: false, lastDay: "2027-03-09" }, now), null, "push on but no device subscribed");
+});

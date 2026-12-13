@@ -790,7 +790,7 @@ await t("theme: settings switch to dark, style guide renders", async () => {
 
 /** A browser context with accounts switched on, talking to a fake Firebase. */
 function fakeFirebase() {
-  const users = {}, docs = {}, flaky = { gets: 0 }, writes = { n: 0 }, calls = [], codes = {}, google = { email: "gina@example.com", name: "Gina" };
+  const users = {}, docs = {}, flaky = { gets: 0 }, writes = { n: 0 }, reminds = {}, calls = [], codes = {}, google = { email: "gina@example.com", name: "Gina" };
   const cors = { "access-control-allow-origin": "*", "access-control-allow-headers": "*", "access-control-allow-methods": "*" };
   const json = (route, status, body) => route.fulfill({ status, headers: { ...cors, "content-type": "application/json" }, body: JSON.stringify(body) });
   const session = (u) => ({ localId: u.uid, email: u.email, displayName: u.name, idToken: `tok-${u.uid}`, refreshToken: "r", expiresIn: "3600" });
@@ -862,6 +862,17 @@ function fakeFirebase() {
       // Like Firestore: a write with a precondition fails if the document has changed (or exists) since.
       const w = body.writes[0];
       const uid = w.update.name.split("/").pop();
+      if (w.update.name.includes("/remind/")) {
+        if (req.headers().authorization !== `Bearer tok-${uid}`) return json(route, 403, { error: { status: "PERMISSION_DENIED" } });
+        const plain = (v) => ("booleanValue" in v ? v.booleanValue : "integerValue" in v ? Number(v.integerValue) : "mapValue" in v ? Object.fromEntries(Object.entries(v.mapValue.fields || {}).map(([k, x]) => [k, plain(x)])) : v.stringValue);
+        const r = reminds[uid] ||= { subs: {} };
+        for (const path of w.updateMask.fieldPaths) {
+          const [top, sub] = path.split(".");
+          if (sub) { const v = w.update.fields[top]?.mapValue?.fields?.[sub]; if (v) r.subs[sub] = plain(v); else delete r.subs[sub]; }
+          else r[top] = plain(w.update.fields[top]);
+        }
+        return json(route, 200, { writeResults: [{ updateTime: new Date().toISOString() }] });
+      }
       if (req.headers().authorization !== `Bearer tok-${uid}`) return json(route, 403, { error: { status: "PERMISSION_DENIED", message: "Missing or insufficient permissions." } });
       const cur = docs[uid];
       // Like the rules: one save every 10 seconds per learner (checked before the version).
@@ -874,6 +885,10 @@ function fakeFirebase() {
       Object.defineProperty(docs[uid], "atMs", { value: Date.now(), enumerable: false });
       return json(route, 200, { writeResults: [{ updateTime }], commitTime: updateTime });
     }
+    if (url.host === "firestore.googleapis.com" && url.pathname.includes("/remind/")) {
+      const uid = decodeURIComponent(url.pathname.split("/").pop());
+      if (req.method() === "DELETE") { delete reminds[uid]; return json(route, 200, {}); }
+    }
     if (url.host === "firestore.googleapis.com") {
       const uid = decodeURIComponent(url.pathname.split("/").pop());
       if (req.headers().authorization !== `Bearer tok-${uid}`) return json(route, 403, { error: { message: "PERMISSION_DENIED" } });
@@ -884,7 +899,7 @@ function fakeFirebase() {
     return json(route, 404, { error: { message: "unexpected " + req.url() } });
   }
   return {
-    docs, flaky, users, writes, calls, codes, google,
+    docs, flaky, users, writes, reminds, calls, codes, google,
     progress: (uid) => docs[uid] && JSON.parse(docs[uid].fields.progress.stringValue),
     async page() {
       const p = await newPage();
@@ -1171,6 +1186,41 @@ await t("accounts: logging in asks before adding this device's guest progress to
   assert.ok(!(await p.evaluate(() => JSON.parse(localStorage.getItem("n5-progress:u9")).lessons[3])), "declined: not added");
   assert.ok(await p.evaluate(() => JSON.parse(localStorage.getItem("n5-progress")).lessons[3]), "and the guest copy is kept on the device");
   for (let i = errors.length - 1; i >= 0; i--) if (/Failed to load resource.*status of (400|404)/.test(errors[i])) errors.splice(i, 1);
+  await p.close();
+});
+
+await t("accounts: streak reminders by email at a chosen time; studying updates the record; deleting the account removes it", async () => {
+  const fb = fakeFirebase();
+  const p = await fb.page();
+  await p.goto(BASE + "#/signup");
+  await p.locator("main h1:has-text('Create your account')").waitFor();
+  await p.fill("#f-email", "rae@example.com");
+  await p.fill("#f-password", "pass word 42");
+  await p.click("button:has-text('Sign up')");
+  await p.locator(".levels").waitFor();
+  await go(p, "#/settings");
+  await p.locator("#reminders").waitFor();
+  assert.ok(await p.locator("input[aria-label='Notifications on this device']").isDisabled(), "push needs the site's key first");
+  await p.selectOption("select[aria-label='Reminder time']", "20:00");
+  await p.check("input[aria-label='Email reminders']");
+  await until(() => fb.reminds.u1?.email === true, 30_000, "the reminder record");
+  const hour = await p.evaluate(() => new Date(new Date().setHours(20, 0, 0, 0)).getUTCHours());
+  const r = fb.reminds.u1;
+  assert.equal(r.utcHour, hour, "the hour is saved in UTC");
+  assert.equal(r.push, false);
+  assert.ok(r.tz && typeof r.streak === "number");
+  // studying today updates the last study day the sender checks
+  await go(p, "#/lesson/1/vocab/1");
+  await p.click("text=Take the quiz");
+  await answerAll(p, true);
+  const today = await p.evaluate(() => { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`; });
+  await until(() => fb.reminds.u1?.lastDay === today && fb.reminds.u1.streak === 1, 30_000, "lastDay updated");
+  await go(p, "#/account");
+  await p.fill("input[aria-label^='Type your password']", "pass word 42");
+  await p.click("main button:has-text('Delete my account')");
+  await p.locator("main h1:has-text('Create your account')").waitFor();
+  assert.equal(fb.reminds.u1, undefined, "reminder record deleted with the account");
+  for (let i = errors.length - 1; i >= 0; i--) if (/Failed to load resource.*status of (400|403|404)/.test(errors[i])) errors.splice(i, 1);
   await p.close();
 });
 

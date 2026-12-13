@@ -12,3 +12,7 @@ export const accountsEnabled = () => !!(FIREBASE.apiKey && FIREBASE.projectId);
  * was turned on (Firebase console → Authentication → Sign-in method → Google → Web SDK configuration).
  * Public, like the API key. Empty: the Google button is hidden. See docs/accounts.md. */
 export const GOOGLE_CLIENT_ID = globalThis.__N5_GOOGLE__ ?? "";
+
+/** Web push for streak reminders: the VAPID public key (the private key is a GitHub Actions secret).
+ * Make a pair with `npx web-push generate-vapid-keys`. Empty: the notifications option says it's coming soon. */
+export const VAPID_PUBLIC_KEY = globalThis.__N5_VAPID__ ?? "";

@@ -1,6 +1,6 @@
 // Offline support. Network first (so updates show at once), cached copy when offline.
 // Bump VERSION when the list of app files changes so old caches are cleared.
-const VERSION = "n5-v38";
+const VERSION = "n5-v39";
 const SHELL = [
   "./", "index.html", "manifest.webmanifest", "app/icon.svg", "app/css/app.css",
   "app/js/main.js", "app/js/router.js", "app/js/ui.js", "app/js/util.js", "app/js/store.js", "app/js/srs.js",
@@ -8,7 +8,7 @@ const SHELL = [
   "app/js/config.js", "app/js/auth.js", "app/js/cloud.js", "app/js/sync.js",
   "app/js/views/home.js", "app/js/views/lesson.js", "app/js/views/reviews.js", "app/js/views/exam.js",
   "app/js/views/search.js", "app/js/views/settings.js", "app/js/views/account.js", "app/js/views/jlpt.js",
-  "app/js/views/progress.js", "app/js/views/styleguide.js", "app/js/icons.js", "app/js/fx.js", "app/js/furigana.js", "app/js/audio.js", "app/js/plan.js", "app/js/studyplan.js", "app/js/install.js", "app/js/strokes.js", "app/js/ai.js", "app/js/aiui.js", "app/js/views/chat.js", "app/js/tutor.js", "app/js/voice.js", "data/strokes.json", "app/vendor/motion.js", "data/n5/paraphrase.json",
+  "app/js/views/progress.js", "app/js/views/styleguide.js", "app/js/icons.js", "app/js/fx.js", "app/js/furigana.js", "app/js/audio.js", "app/js/plan.js", "app/js/studyplan.js", "app/js/remind.js", "app/js/install.js", "app/js/strokes.js", "app/js/ai.js", "app/js/aiui.js", "app/js/views/chat.js", "app/js/tutor.js", "app/js/voice.js", "data/strokes.json", "app/vendor/motion.js", "data/n5/paraphrase.json",
   "data/n5/lessons.json", "data/n4/lessons.json", "data/n5/kanji.json", "data/n5/kana.json", "data/kana-reading.json",
 ];
 
@@ -34,5 +34,21 @@ self.addEventListener("fetch", (e) => {
       if (hit) return hit;
       throw err;
     }
+  }));
+});
+
+// Streak reminders (tools/reminders.mjs sends them; app/js/remind.js subscribes).
+self.addEventListener("push", (e) => {
+  let d = {};
+  try { d = e.data ? e.data.json() : {}; } catch { d = { body: e.data?.text() || "" }; }
+  e.waitUntil(self.registration.showNotification(d.title || "Nihongo Michi", {
+    body: d.body || "Time for Japanese.", icon: "app/icon-192.png", badge: "app/icon-192.png", tag: "streak", data: { url: d.url || "./" },
+  }));
+});
+self.addEventListener("notificationclick", (e) => {
+  e.notification.close();
+  e.waitUntil(self.clients.matchAll({ type: "window", includeUncontrolled: true }).then((list) => {
+    const open = list.find((c) => "focus" in c);
+    return open ? open.focus() : self.clients.openWindow(e.notification.data?.url || "./");
   }));
 });

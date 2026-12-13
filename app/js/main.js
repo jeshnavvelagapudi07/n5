@@ -3,6 +3,7 @@ import { accountsEnabled } from "./config.js";
 import * as auth from "./auth.js";
 import * as sync from "./sync.js";
 import * as A from "./views/account.js";
+import * as remind from "./remind.js";
 import { h, page, btnLink, errorBox, skeleton, icon, empty } from "./ui.js";
 import * as store from "./store.js";
 import { applyTheme } from "./theme.js";
@@ -202,6 +203,7 @@ if (q.get("mode") && q.get("oobCode")) {
 // Back from Google's sign-in page.
 const googleBack = accountsEnabled() ? auth.googleReturn() : null;
 
+remind.watch();
 updateShell();
 // The kana table is small; load it before the first page so text never flips script.
 const ready = [D.kanaTable().then(kana.setTable, () => {})];
