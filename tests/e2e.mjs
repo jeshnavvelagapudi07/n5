@@ -555,6 +555,23 @@ await t("N4 mock exam: real N4 counts, usage questions, N4 pass mark, drills", a
   await p.close();
 });
 
+await t("listening pictures: every もんだい1 question in the N5 and N4 sets has a picture for each choice", async () => {
+  const p = await newPage();
+  await go(p, "#/");
+  const missing = await p.evaluate(async () => {
+    const P = await import("./app/js/pictures.js");
+    const sets = { n5: ["mock-1", "mock-2", "mock-3", "mock-4", "mock-5", "checkpoint-1", "checkpoint-2", "checkpoint-3", "checkpoint-4", "checkpoint-5"], n4: ["mock-1", "checkpoint-6", "checkpoint-7", "checkpoint-8", "checkpoint-9", "checkpoint-10"] };
+    const out = [];
+    for (const [lv, files] of Object.entries(sets)) for (const f of files) {
+      const d = await (await fetch(`data/${lv}/listening/${f}.json`)).json();
+      for (const it of d.items.filter((i) => i.type === "task")) if (!P.choicePanel(it.choices.map((c) => c.ja ?? c), it.question?.ja || "")) out.push(it.id);
+    }
+    return out;
+  });
+  assert.deepEqual(missing, []);
+  await p.close();
+});
+
 await t("leaving an exam by Home or Back brings the sidebar back", async () => {
   const p = await newPage();
   for (const how of ["home", "back"]) {
@@ -773,7 +790,7 @@ await t("theme: settings switch to dark, style guide renders", async () => {
 
 /** A browser context with accounts switched on, talking to a fake Firebase. */
 function fakeFirebase() {
-  const users = {}, docs = {}, flaky = { gets: 0 }, writes = { n: 0 };
+  const users = {}, docs = {}, flaky = { gets: 0 }, writes = { n: 0 }, calls = [], codes = {}, google = { email: "gina@example.com", name: "Gina" };
   const cors = { "access-control-allow-origin": "*", "access-control-allow-headers": "*", "access-control-allow-methods": "*" };
   const json = (route, status, body) => route.fulfill({ status, headers: { ...cors, "content-type": "application/json" }, body: JSON.stringify(body) });
   const session = (u) => ({ localId: u.uid, email: u.email, displayName: u.name, idToken: `tok-${u.uid}`, refreshToken: "r", expiresIn: "3600" });
@@ -793,8 +810,47 @@ function fakeFirebase() {
         const u = users[body.email];
         return u && u.password === body.password ? json(route, 200, session(u)) : fail(route, "INVALID_LOGIN_CREDENTIALS");
       }
-      if (op === "update") return json(route, 200, {});
-      if (op === "sendOobCode") return json(route, 200, { email: body.email });
+      calls.push({ op, ...body });
+      const byToken = (t) => Object.values(users).find((u) => `tok-${u.uid}` === t);
+      if (op === "update") {
+        if (body.oobCode) {
+          const c = codes[body.oobCode];
+          if (!c) return fail(route, "INVALID_OOB_CODE");
+          delete codes[body.oobCode];
+          if (c.type === "VERIFY_EMAIL") users[c.email].verified = true;
+          return json(route, 200, { email: c.email });
+        }
+        const u = byToken(body.idToken);
+        if (!u) return fail(route, "INVALID_ID_TOKEN");
+        if (body.displayName !== undefined) u.name = body.displayName;
+        if (body.password) { u.password = body.password; return json(route, 200, session(u)); }
+        return json(route, 200, {});
+      }
+      if (op === "sendOobCode") {
+        const code = `code${Object.keys(codes).length + 1}`;
+        const email = body.email || byToken(body.idToken)?.email;
+        codes[code] = { type: body.requestType, email, newEmail: body.newEmail };
+        return json(route, 200, { email });
+      }
+      if (op === "lookup") {
+        const u = byToken(body.idToken);
+        return json(route, 200, { users: [{ email: u.email, emailVerified: !!u.verified, providerUserInfo: [...(u.password ? [{ providerId: "password" }] : []), ...(u.google ? [{ providerId: "google.com" }] : [])] }] });
+      }
+      if (op === "resetPassword") {
+        const c = codes[body.oobCode];
+        if (!c || c.type !== "PASSWORD_RESET") return fail(route, "INVALID_OOB_CODE");
+        if (body.newPassword) { users[c.email].password = body.newPassword; delete codes[body.oobCode]; }
+        return json(route, 200, { email: c.email, requestType: "PASSWORD_RESET" });
+      }
+      if (op === "signInWithIdp") {
+        const g = JSON.parse(Buffer.from(new URLSearchParams(body.postBody).get("id_token").split(".")[1], "base64url").toString());
+        if (body.idToken) { const u = byToken(body.idToken); u.google = true; return json(route, 200, session(u)); }
+        const u = users[g.email];
+        if (u && !u.google) return json(route, 200, { needConfirmation: true, email: g.email });
+        if (u) return json(route, 200, session(u));
+        const n = users[g.email] = { uid: `u${Object.keys(users).length + 1}`, email: g.email, name: g.name, google: true, verified: true };
+        return json(route, 200, { ...session(n), displayName: g.name, isNewUser: true });
+      }
       if (op === "delete") {
         const email = Object.keys(users).find((e) => `tok-${users[e].uid}` === body.idToken);
         if (!email) return fail(route, "INVALID_ID_TOKEN");
@@ -828,12 +884,20 @@ function fakeFirebase() {
     return json(route, 404, { error: { message: "unexpected " + req.url() } });
   }
   return {
-    docs, flaky, users, writes,
+    docs, flaky, users, writes, calls, codes, google,
     progress: (uid) => docs[uid] && JSON.parse(docs[uid].fields.progress.stringValue),
     async page() {
       const p = await newPage();
       await p.context().addInitScript(() => { globalThis.__N5_FIREBASE__ = { apiKey: "test-key", projectId: "demo" }; });
+      await p.context().addInitScript(() => { globalThis.__N5_GOOGLE__ = "test-client.apps.googleusercontent.com"; });
       await p.context().route(/googleapis\.com/, handle);
+      // Google's sign-in page: sends the learner straight back with an ID token for the fake Google account.
+      await p.context().route(/accounts\.google\.com/, (route) => {
+        const q = new URL(route.request().url()).searchParams;
+        const b64 = (o) => Buffer.from(JSON.stringify(o)).toString("base64url");
+        const tok = `${b64({ alg: "RS256" })}.${b64({ email: google.email, name: google.name, nonce: q.get("nonce"), aud: q.get("client_id") })}.sig`;
+        return route.fulfill({ status: 302, headers: { location: `${q.get("redirect_uri")}#id_token=${tok}&state=${q.get("state")}` } });
+      });
       return p;
     },
   };
@@ -948,6 +1012,7 @@ await t("accounts: logging out or deleting the account leaves nothing personal f
   // deleting the account clears the same things
   await signUp("dee@example.com");
   await go(p, "#/account");
+  await p.fill("input[aria-label^='Type your password']", "pass word 42");
   await p.click("main button:has-text('Delete my account')"); // newPage() accepts the confirm dialog
   await p.locator("main h1:has-text('Create your account')").waitFor();
   left = await personal();
@@ -989,6 +1054,122 @@ await t("accounts: review answers are batched into at most one cloud save a minu
     await p.locator(".quiz-nav .next, .quiz-nav button:has-text('Next →')").first().click();
   }
   assert.ok(writes - before <= 1, `6 review answers over ~20 s caused ${writes - before} cloud writes`);
+  for (let i = errors.length - 1; i >= 0; i--) if (/Failed to load resource.*status of (400|404)/.test(errors[i])) errors.splice(i, 1);
+  await p.close();
+});
+
+await t("accounts: continue with Google; an existing password account is never taken over by Google", async () => {
+  const fb = fakeFirebase();
+  const p = await fb.page();
+  await p.goto(BASE + "#/login");
+  await p.locator("main h1:has-text('Log in')").waitFor();
+  await p.click("button:has-text('Continue with Google')");
+  await p.locator(".levels").waitFor();
+  assert.match(await p.locator("main h1").innerText(), /Gina/, "signed up with the Google name");
+  assert.equal(fb.users["gina@example.com"].google, true);
+  assert.ok(!(await p.evaluate(() => location.hash.includes("id_token"))), "the token is cleaned from the address");
+  await go(p, "#/account");
+  await p.click("main button:has-text('Log out')");
+  await p.locator("main h1:has-text('Log in')").waitFor();
+  // a password account with the same email as a Google account: Google can't sign in to it…
+  await p.click("text=Create an account");
+  await p.locator("main h1:has-text('Create your account')").waitFor();
+  await p.fill("#f-email", "kim@example.com");
+  await p.fill("#f-password", "pass word 42");
+  await p.click("button:has-text('Sign up')");
+  await p.locator(".levels").waitFor();
+  await go(p, "#/account");
+  await p.click("main button:has-text('Log out')");
+  await p.locator("main h1:has-text('Log in')").waitFor();
+  fb.google.email = "kim@example.com"; fb.google.name = "Kim";
+  await p.click("button:has-text('Continue with Google')");
+  await p.locator(".auth-google .form-msg.error:has-text('already have an account')").waitFor();
+  assert.ok(!fb.users["kim@example.com"].google, "not linked automatically");
+  // …until the owner logs in with the password and connects Google
+  await p.fill("#f-email", "kim@example.com");
+  await p.fill("#f-password", "pass word 42");
+  await p.click("main button:has-text('Log in')");
+  await p.locator(".levels").waitFor({ timeout: 8000 }).catch(async (e) => { throw new Error(`${e.message}\n${await p.locator("main").innerText()}\n${p.url()}`); });
+  await go(p, "#/account");
+  await p.click("button:has-text('Connect Google')");
+  await p.locator("text=You can log in with Google").waitFor();
+  assert.equal(fb.users["kim@example.com"].google, true);
+  for (let i = errors.length - 1; i >= 0; i--) if (/Failed to load resource.*status of (400|404)/.test(errors[i])) errors.splice(i, 1);
+  await p.close();
+});
+
+await t("accounts: confirm email, reset password by link, change name, email and password; deleting needs the password", async () => {
+  const fb = fakeFirebase();
+  const p = await fb.page();
+  await p.goto(BASE + "#/signup");
+  await p.locator("main h1:has-text('Create your account')").waitFor();
+  await p.fill("#f-email", "lee@example.com");
+  await p.fill("#f-password", "pass word 42");
+  await p.click("button:has-text('Sign up')");
+  await p.locator(".levels").waitFor();
+  await until(() => fb.calls.some((c) => c.op === "sendOobCode" && c.requestType === "VERIFY_EMAIL"), 5000, "a confirm-email email");
+  await go(p, "#/account");
+  await p.locator("text=isn't confirmed yet").waitFor();
+  // the link in the email
+  const verify = Object.keys(fb.codes).find((k) => fb.codes[k].type === "VERIFY_EMAIL");
+  await p.goto(`${BASE}?mode=verifyEmail&oobCode=${verify}`);
+  await p.locator("main h1:has-text('Email confirmed')").waitFor();
+  await go(p, "#/account");
+  await p.locator("text=Email address confirmed").waitFor();
+  // name, email, password
+  await p.fill("input[aria-label='Name']", "Lee");
+  await p.click("button:has-text('Save name')");
+  await p.locator("text=Name saved.").waitFor();
+  assert.equal(fb.users["lee@example.com"].name, "Lee");
+  await p.fill("input[aria-label='New email address']", "lee.new@example.com");
+  await p.click("button:has-text('Change email')");
+  await p.locator("text=We sent a link to lee.new@example.com").waitFor();
+  assert.ok(fb.calls.some((c) => c.requestType === "VERIFY_AND_CHANGE_EMAIL" && c.newEmail === "lee.new@example.com"));
+  await p.fill("input[aria-label^='New password']", "new pass 123");
+  await p.click("button:has-text('Change password')");
+  await p.locator("text=Password changed.").waitFor();
+  assert.equal(fb.users["lee@example.com"].password, "new pass 123");
+  // forgot password: the emailed link opens our own page
+  await p.click("button:has-text('Email me a reset link')");
+  await until(() => Object.values(fb.codes).some((c) => c.type === "PASSWORD_RESET"), 5000, "a reset email");
+  const reset = Object.keys(fb.codes).find((k) => fb.codes[k].type === "PASSWORD_RESET");
+  await p.goto(`${BASE}?mode=resetPassword&oobCode=${reset}&apiKey=x`);
+  await p.locator("main h1:has-text('Choose a new password')").waitFor();
+  assert.match(await p.locator("main").innerText(), /lee@example\.com/);
+  await p.fill("#f-password", "reset pass 456");
+  await p.click("button:has-text('Save new password')");
+  await p.locator("text=Your password is changed").waitFor();
+  assert.equal(fb.users["lee@example.com"].password, "reset pass 456");
+  // deleting: a wrong password changes nothing; the right one deletes the account and its progress
+  await go(p, "#/account");
+  await p.fill("input[aria-label^='Type your password']", "wrong");
+  await p.click("main button:has-text('Delete my account')");
+  await p.locator(".form-msg.error:has-text('wrong')").waitFor();
+  assert.ok(fb.users["lee@example.com"] && fb.docs.u1, "nothing deleted after a wrong password");
+  await p.fill("input[aria-label^='Type your password']", "reset pass 456");
+  await p.click("main button:has-text('Delete my account')");
+  await p.locator("main h1:has-text('Create your account')").waitFor();
+  assert.ok(!fb.users["lee@example.com"] && !fb.docs.u1, "account and progress deleted");
+  for (let i = errors.length - 1; i >= 0; i--) if (/Failed to load resource.*status of (400|404)/.test(errors[i])) errors.splice(i, 1);
+  await p.close();
+});
+
+await t("accounts: logging in asks before adding this device's guest progress to the account", async () => {
+  const fb = fakeFirebase();
+  fb.users["max@example.com"] = { uid: "u9", email: "max@example.com", password: "pass word 42", name: "" };
+  const p = await fb.page();
+  await p.goto(BASE + "#/login");
+  await p.evaluate(() => localStorage.setItem("n5-progress", JSON.stringify({ v: 1, settings: {}, lessons: { 3: { done: { goal: 1 }, scores: {} } }, tests: {}, srs: {} })));
+  p.removeAllListeners("dialog");
+  let asked = "";
+  p.on("dialog", (d) => { asked = d.message(); d.dismiss(); });
+  await p.fill("#f-email", "max@example.com");
+  await p.fill("#f-password", "pass word 42");
+  await p.click("main button:has-text('Log in')");
+  await p.locator(".levels").waitFor();
+  assert.match(asked, /Add the progress made on this device without an account to max@example\.com\?/);
+  assert.ok(!(await p.evaluate(() => JSON.parse(localStorage.getItem("n5-progress:u9")).lessons[3])), "declined: not added");
+  assert.ok(await p.evaluate(() => JSON.parse(localStorage.getItem("n5-progress")).lessons[3]), "and the guest copy is kept on the device");
   for (let i = errors.length - 1; i >= 0; i--) if (/Failed to load resource.*status of (400|404)/.test(errors[i])) errors.splice(i, 1);
   await p.close();
 });

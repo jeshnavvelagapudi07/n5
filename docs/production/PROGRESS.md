@@ -2,6 +2,15 @@
 
 Updated incrementally. Newest entry first.
 
+## 2026-12-13 — session 5b: Phase 3 (accounts) + N4 listening pictures
+
+- **Continue with Google** (no SDK): Google's sign-in page → ID token (state + nonce checked) → `accounts:signInWithIdp`. An existing password account is never taken over: the learner logs in with the password, then **Connect Google** on Account. Button appears once the owner sets `GOOGLE_CLIENT_ID` (docs/accounts.md).
+- Own pages for Firebase email links (`?mode=resetPassword|verifyEmail|verifyAndChangeEmail&oobCode=…` → `#/action`): choose a new password, email confirmed.
+- Account page: email-confirmed status + resend; change name, email (verified link), password; Google connect; delete now needs the password (or the email for Google-only accounts) and changes nothing if wrong (T-05). Logging in asks before adding guest progress to an existing account (T-05). Confirm-email sent on sign-up (T-10).
+- N4 listening: all 18 もんだい1 questions now have pictures (was 3); 10 more Fluent Emoji (MIT) added. New e2e checks every もんだい1 question in N5 and N4 has a picture panel.
+- Tests: 20 unit, all browser tests (3 new account tests + pictures), 4 rules tests — pass.
+- Owner: steps in docs/accounts.md "Extra setup" (deploy rules, Google provider + client ID, email action URL).
+
 ## 2026-12-13 — session 5: Phase 2 (data integrity) + plan prediction
 
 - Study goal: the card no longer asks "studied before" (still optional in Settings). The plan gets the learner's own pace on the site (lessons passed since first study day) and shows a **Prediction** (AI, or a plain one from the pace when AI is off).

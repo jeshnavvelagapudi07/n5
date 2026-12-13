@@ -69,8 +69,9 @@ route("/login", A.login);
 route("/signup", A.signup);
 route("/reset", A.reset);
 route("/account", A.account);
+route("/action", A.action);
 
-const PUBLIC = new Set(["/login", "/signup", "/reset"]);
+const PUBLIC = new Set(["/login", "/signup", "/reset", "/action"]);
 /** Skeleton shape while a page loads. */
 const SKELETON = [[/^\/$/, "dash"], [/^\/(n5|n4|kana\/[hk]|mock|kana\/read)$/, "path"], [/\/(vocab|kanji)\b|^\/kana\/[hk]\/\d+$/, "cards"], [/\/(test|practice|final)$/, "quiz"]];
 
@@ -114,7 +115,7 @@ async function render(handler, params, path) {
       if (!["#/login", "#/", ""].includes(location.hash)) sessionStorage.setItem("n5-after-login", location.hash);
       return go("/login");
     }
-    if (u && PUBLIC.has(path)) return go("/");
+    if (u && PUBLIC.has(path) && path !== "/action") return go("/");
   } else if (PUBLIC.has(path) || path === "/account") return go("/");
   document.body.classList.toggle("signed-out", accountsEnabled() && !auth.user());
   updateAccount();
@@ -192,10 +193,24 @@ document.addEventListener("keydown", (e) => {
   else go("/search");
 });
 
+// Links in Firebase's emails (reset password, confirm email) come back as ?mode=…&oobCode=…: open the action page.
+const q = new URLSearchParams(location.search);
+if (q.get("mode") && q.get("oobCode")) {
+  sessionStorage.setItem("n5-action", location.search);
+  history.replaceState(null, "", `${location.pathname}#/action`);
+}
+// Back from Google's sign-in page.
+const googleBack = accountsEnabled() ? auth.googleReturn() : null;
+
 updateShell();
 // The kana table is small; load it before the first page so text never flips script.
 const ready = [D.kanaTable().then(kana.setTable, () => {})];
-if (accountsEnabled() && auth.user()) ready.push(sync.begin(auth.user().uid).catch(() => {}));
+if (googleBack) ready.push((async () => {
+  if (auth.user()) await sync.begin(auth.user().uid).catch(() => {}); // adding Google to the logged-in account
+  const to = await A.finishGoogle(googleBack);
+  history.replaceState(null, "", `${location.pathname}#${to}`);
+})());
+else if (accountsEnabled() && auth.user()) ready.push(sync.begin(auth.user().uid).catch(() => {}));
 Promise.all(ready).finally(() => { updateShell(); start(render); });
 
 if ("serviceWorker" in navigator && location.protocol !== "file:" && !/[?&]nosw\b/.test(location.search)) {

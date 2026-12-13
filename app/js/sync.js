@@ -13,14 +13,18 @@ export const getStatus = () => ({ status, error: lastError });
 export const onStatus = (f) => (listeners.add(f), () => listeners.delete(f));
 
 /** Start syncing for a user: load their local copy, merge guest + cloud progress. */
-export async function begin(id) {
+/** askGuest: when logging in to an existing account, ask before adding this device's guest progress to it
+ * (signing up adds it without asking: the new account is the learner's own). */
+export async function begin(id, { askGuest = false, email = "" } = {}) {
   uid = id;
   version = pushedVersion = null; conflicts = 0;
   // When this browser last saved for this learner (other tabs and reloads count for the 10 s rule too).
   try { lastPush = Number(localStorage.getItem(`n5-lastpush:${uid}`)) || 0; } catch { lastPush = 0; }
   store.load(uid);
   const guest = store.takeGuest();
-  if (guest) { store.replace(store.merge(store.get(), guest)); store.dropGuest(); }
+  if (guest && (!askGuest || confirm(`Add the progress made on this device without an account to ${email || "this account"}?`))) {
+    store.replace(store.merge(store.get(), guest)); store.dropGuest();
+  }
   pulled = false;
   dirty = true;
   try {

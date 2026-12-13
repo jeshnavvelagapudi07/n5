@@ -32,6 +32,36 @@ switched off and the site works without login (progress stays in the browser).
    "Browser key" of the project, set **Application restrictions → Websites** and
    add `https://jeshnavvelagapudi07.github.io/*` and `http://localhost:*/*`.
 
+## Extra setup for the new account features (owner, free)
+
+### 1. Deploy the security rules (needed for the 10-second save limit)
+Run this once from the repo folder, on your computer:
+```
+npx firebase-tools login
+npx firebase-tools deploy --only firestore:rules --project n5-japanese-38ab9
+```
+Until you do, the site still saves, but without the server-time stamp, so the save limit isn't enforced.
+
+### 2. Continue with Google
+1. Firebase console → **Authentication → Sign-in method → Add new provider → Google → Enable**. Choose a support email and save.
+2. Open the Google provider again and expand **Web SDK configuration**. Copy the **Web client ID** (it ends in `.apps.googleusercontent.com`).
+3. Google Cloud console (same project) → **APIs & Services → Credentials** → open that OAuth client:
+   - **Authorized JavaScript origins:** add `https://jeshnavvelagapudi07.github.io`
+   - **Authorized redirect URIs:** add `https://jeshnavvelagapudi07.github.io/n5/` (with the slash at the end)
+4. **APIs & Services → OAuth consent screen:** app name "Nihongo Michi", your support email, and the logo. The scopes are `openid`, `email` and `profile` only. Publish the app; with these basic scopes, Google doesn't need to review it.
+5. Paste the client ID into `app/js/config.js`: `export const GOOGLE_CLIENT_ID = globalThis.__N5_GOOGLE__ ?? "…your id…";` and push. The button appears on the login and sign-up pages.
+
+Keep the Firebase setting **One account per email address** (the default). With it, a Google sign-in never takes over an existing password account: the learner is asked to log in with the password first and then press **Connect Google** on the Account page.
+
+### 3. Email action link (our own "new password" and "email confirmed" pages)
+Firebase console → **Authentication → Templates**. For each template (Password reset, Email address verification, Email address change), choose **Customize action URL** and set it to:
+```
+https://jeshnavvelagapudi07.github.io/n5/
+```
+Firebase adds `?mode=…&oobCode=…`, and the site opens its own page for it. Until you change this, the links still work, but they open Firebase's own page.
+
+Optional: in each template, set the sender name to "Nihongo Michi". The free plan sends about 150 password-reset emails a day.
+
 ## How it works
 
 - `app/js/auth.js` – sign up / log in / password reset through the Firebase Auth

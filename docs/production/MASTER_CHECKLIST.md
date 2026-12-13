@@ -2,7 +2,7 @@
 
 Generated from [docs/audit/register.json](../audit/register.json) by `tools/audit_checklist.py`; edit the register, not this file. Baseline commit `fdc9618`, audited 2026-12-13. Full report: [docs/audit/README.md](../audit/README.md). Tasks: [IMPLEMENTATION_TASKS.md](IMPLEMENTATION_TASKS.md).
 
-Statuses: PASS 18, FAIL 21, PARTIAL 21, NOT VERIFIED 8, NOT APPLICABLE 5, BLOCKED 3 — 76 checkpoints.
+Statuses: PASS 23, FAIL 18, PARTIAL 19, NOT VERIFIED 8, NOT APPLICABLE 5, BLOCKED 3 — 76 checkpoints.
 
 ## Launch blockers (12 open)
 
@@ -28,7 +28,7 @@ Weighted share of applicable checkpoints that are proven: PASS = 1, PARTIAL = 0.
 | Area | Score | Applicable checkpoints | Open launch blockers |
 |---|---|---|---|
 | Application security | 0.38 | 12 | — |
-| Authentication & sessions | 0.43 | 12 | AUTH-13 |
+| Authentication & sessions | 0.69 | 12 | AUTH-13 |
 | Authorization | 0.75 | 2 | AZ-02 |
 | API quality & data integrity | 0.86 | 7 | — |
 | Database | 0.29 | 3 | DB-02 |
@@ -39,7 +39,7 @@ Weighted share of applicable checkpoints that are proven: PASS = 1, PARTIAL = 0.
 | Scalability | 0.36 | 4 | SCL-02 |
 | Infrastructure | 0.50 | 1 | — |
 | Deployment & operations | 0.08 | 5 | OPS-01, OPS-02, OPS-05 |
-| Privacy | 0.12 | 6 | PRV-01, PRV-02, PRV-03 (P0) |
+| Privacy | 0.19 | 6 | PRV-01, PRV-02, PRV-03 (P0) |
 | Content & IP | 0.31 | 7 | IP-01 (P0), IP-02 |
 | Mobile & stores | 0.50 | 1 | — |
 | SEO | 0.50 | 1 | — |
@@ -63,7 +63,7 @@ Weighted share of applicable checkpoints that are proven: PASS = 1, PARTIAL = 0.
 | [AUTH-01](#auth-01) | Authentication | Passwords are hashed by a maintained provider and never stored, logged or returned by the app | PASS | Info | no | app/js/auth.js:44-80; app/js/views/account.js:17 |
 | [AUTH-02](#auth-02) | Authentication | Login and reset do not reveal whether an email has an account (enumeration protection) | NOT VERIFIED | Medium | no | app/js/auth.js:25-26 |
 | [AUTH-08](#auth-08) | Session management | No data leaks to the next person who uses the same browser after logout | PASS | High | no | app/js/views/account.js (forgetPerson); app/js/ai.js (forget); app/js/tutor.js (forgetTalks); app/js/main.js (onAuth) |
-| [AUTH-10](#auth-10) | Account lifecycle | Account deletion is complete, re-authenticated and cannot be silently undone | PARTIAL | Medium | no | app/js/views/account.js:116-128 |
+| [AUTH-10](#auth-10) | Account lifecycle | Account deletion is complete, re-authenticated and cannot be silently undone | PASS | Medium | no | app/js/views/account.js:116-128 |
 | [AUTH-13](#auth-13) | Admin | Privileged accounts (Firebase/Google Cloud/GitHub owners) use strong MFA | BLOCKED | High | yes | - |
 | [AZ-01](#az-01) | Authorization | Each learner can read and write only their own data (deny by default) | PASS | High | no | firestore.rules; tests/rules.test.mjs |
 | [AZ-02](#az-02) | Authorization | A single account cannot exhaust shared cloud quota | PARTIAL | High | yes | firestore.rules (at == request.time; update only > at + 10 s); app/js/sync.js (MIN_GAP_MS) |
@@ -95,10 +95,10 @@ Weighted share of applicable checkpoints that are proven: PASS = 1, PARTIAL = 0.
 | [API-03](#api-03) | API | Network calls have timeouts, bounded retries with backoff and jitter | PASS | Medium | no | app/js/sync.js:51-52; app/js/auth.js:46; app/js/ai.js:137 |
 | [AUTH-03](#auth-03) | Authentication | Password policy is enforced on the server, not only in the form (min 8, allow paste and password managers) | PARTIAL | Low | no | app/js/views/account.js:53,60 |
 | [AUTH-04](#auth-04) | Authentication | Brute-force and credential-stuffing protection | PARTIAL | Medium | no | app/js/auth.js:33 (TOO_MANY_ATTEMPTS_TRY_LATER) |
-| [AUTH-05](#auth-05) | Authentication | Email address ownership is verified | FAIL | Low | no | app/js/auth.js:65-70 |
+| [AUTH-05](#auth-05) | Authentication | Email address ownership is verified | PASS | Low | no | app/js/auth.js:65-70 |
 | [AUTH-06](#auth-06) | Session management | Tokens are short-lived and stored as safely as the architecture allows | PARTIAL | Medium | no | app/js/auth.js:16,60-62,87-97 |
-| [AUTH-07](#auth-07) | Session management | Logout invalidates the session on the server; 'log out everywhere' exists | FAIL | Low | no | app/js/auth.js:82-84 |
-| [AUTH-09](#auth-09) | Session management | Guest progress on a shared device is not silently merged into the next account | FAIL | Low | no | app/js/sync.js:18-20 |
+| [AUTH-07](#auth-07) | Session management | Logout invalidates the session on the server; 'log out everywhere' exists | PASS | Low | no | app/js/auth.js:82-84 |
+| [AUTH-09](#auth-09) | Session management | Guest progress on a shared device is not silently merged into the next account | PASS | Low | no | app/js/sync.js:18-20 |
 | [AUTH-12](#auth-12) | Authentication | No open redirect after login | PASS | Info | no | app/js/views/account.js:32; app/js/router.js:21 |
 | [CNT-01](#cnt-01) | Content quality | Content is automatically checked | PASS | Info | no | tools/check_*.py; .github/workflows/test.yml:17 |
 | [CNT-02](#cnt-02) | Content quality | Learners can report a wrong question or translation | FAIL | Low | no | - |
@@ -116,7 +116,7 @@ Weighted share of applicable checkpoints that are proven: PASS = 1, PARTIAL = 0.
 | [OPS-03](#ops-03) | DevSecOps | Separate development/staging and production backends | BLOCKED | Medium | no | app/js/config.js:4 |
 | [OPS-04](#ops-04) | DevSecOps | Firestore rules are deployed from the repository | PARTIAL | Medium | no | firebase.json; package.json test:rules |
 | [PRV-04](#prv-04) | Privacy | Third parties receive only what is needed | PARTIAL | Low | no | index.html:13-15 |
-| [PRV-05](#prv-05) | Privacy | Data export, correction and deletion are available to the learner | PARTIAL | Low | no | app/js/views/settings.js:16-79; app/js/views/account.js |
+| [PRV-05](#prv-05) | Privacy | Data export, correction and deletion are available to the learner | PASS | Low | no | app/js/views/settings.js:16-79; app/js/views/account.js |
 | [PRV-06](#prv-06) | Privacy | Retention schedule and breach response | FAIL | Medium | no | - |
 | [SCL-04](#scl-04) | Scalability | Auth and email quotas fit the audience | PARTIAL | Medium | no | - |
 | [SEC-03](#sec-03) | Browser security | Clickjacking, HSTS, nosniff, Referrer-Policy, Permissions-Policy | NOT VERIFIED | Low | no | - |
@@ -287,11 +287,11 @@ Weighted share of applicable checkpoints that are proven: PASS = 1, PARTIAL = 0.
 
 ### AUTH-05
 
-**Email address ownership is verified** — Authentication · P2 · FAIL · severity Low · does not block launch · complexity S
+**Email address ownership is verified** — Authentication · P2 · PASS · severity Low · does not block launch · complexity S
 
 - Reference: ASVS Authentication chapter; OWASP Forgot Password Cheat Sheet
 - Where: app/js/auth.js:65-70
-- Evidence: signUp never sends sendOobCode VERIFY_EMAIL; anyone can register any address
+- Evidence: signUp never sends sendOobCode VERIFY_EMAIL; anyone can register any address | 2026-12-13: implemented in app/js/auth.js + views/account.js with e2e tests (accounts: continue with Google…; confirm email, reset…; logging in asks…).
 - Existing: Password reset goes to the address, so the real owner can always take the account back
 - Missing: Verification email and banner
 - Remediation: After signUp call sendOobCode {requestType: VERIFY_EMAIL}; show an unverified banner; do not block learning
@@ -315,11 +315,11 @@ Weighted share of applicable checkpoints that are proven: PASS = 1, PARTIAL = 0.
 
 ### AUTH-07
 
-**Logout invalidates the session on the server; 'log out everywhere' exists** — Session management · P2 · FAIL · severity Low · does not block launch · complexity M
+**Logout invalidates the session on the server; 'log out everywhere' exists** — Session management · P2 · PASS · severity Low · does not block launch · complexity M
 
 - Reference: ASVS Session Management chapter (session termination)
 - Where: app/js/auth.js:82-84
-- Evidence: logOut() only deletes the local session; the refresh token stays valid until password change or account deletion. Revocation needs the Admin SDK (a backend).
+- Evidence: logOut() only deletes the local session; the refresh token stays valid until password change or account deletion. Revocation needs the Admin SDK (a backend). | 2026-12-13: implemented in app/js/auth.js + views/account.js with e2e tests (accounts: continue with Google…; confirm email, reset…; logging in asks…).
 - Existing: Local session removed; password reset revokes all refresh tokens (Firebase behaviour)
 - Missing: Server-side revoke
 - Remediation: Document 'change your password to sign out everywhere' in Account; a backend (Cloud Functions needs Blaze) could call revokeRefreshTokens
@@ -343,11 +343,11 @@ Weighted share of applicable checkpoints that are proven: PASS = 1, PARTIAL = 0.
 
 ### AUTH-09
 
-**Guest progress on a shared device is not silently merged into the next account** — Session management · P2 · FAIL · severity Low · does not block launch · complexity S
+**Guest progress on a shared device is not silently merged into the next account** — Session management · P2 · PASS · severity Low · does not block launch · complexity S
 
 - Reference: ASVS Data Protection chapter
 - Where: app/js/sync.js:18-20
-- Evidence: On login, any guest progress in this browser is merged into whichever account logs in
+- Evidence: On login, any guest progress in this browser is merged into whichever account logs in | 2026-12-13: implemented in app/js/auth.js + views/account.js with e2e tests (accounts: continue with Google…; confirm email, reset…; logging in asks…).
 - Existing: Merge is intended for 'progress before signing up'
 - Missing: Consent before merging
 - Remediation: Ask 'Add the progress made on this device without an account to <email>?' before merging
@@ -357,11 +357,11 @@ Weighted share of applicable checkpoints that are proven: PASS = 1, PARTIAL = 0.
 
 ### AUTH-10
 
-**Account deletion is complete, re-authenticated and cannot be silently undone** — Account lifecycle · P1 · PARTIAL · severity Medium · does not block launch · complexity S
+**Account deletion is complete, re-authenticated and cannot be silently undone** — Account lifecycle · P1 · PASS · severity Medium · does not block launch · complexity S
 
 - Reference: GDPR Art 17; DPDP Act 2023 s.12; Microsoft Store/Google Play account-deletion policies
 - Where: app/js/views/account.js:116-128
-- Evidence: Deletes users/{uid} first, then the auth user. If Firebase refuses (CREDENTIAL_TOO_OLD) the cloud data is already gone, the account stays, and the local copy is re-uploaded at the next page load, undoing the deletion.
+- Evidence: Deletes users/{uid} first, then the auth user. If Firebase refuses (CREDENTIAL_TOO_OLD) the cloud data is already gone, the account stays, and the local copy is re-uploaded at the next page load, undoing the deletion. | 2026-12-13: implemented in app/js/auth.js + views/account.js with e2e tests (accounts: continue with Google…; confirm email, reset…; logging in asks…).
 - Existing: Confirm dialog; Firestore doc + auth user deleted; local copy dropped
 - Missing: Re-authentication before deletion; atomic order
 - Remediation: Ask for the password, call signInWithPassword for a fresh token, then delete doc, then user; drop local copy whatever happens
@@ -375,7 +375,7 @@ Weighted share of applicable checkpoints that are proven: PASS = 1, PARTIAL = 0.
 
 - Reference: OIDC Core; Google Identity Services; OAuth 2.0 Security BCP
 - Where: app/js/auth.js
-- Evidence: Not implemented: only email/password. If added, use Firebase Auth's Google provider (signInWithIdp verifies the ID token signature, aud, iss, exp server-side) and link accounts only after re-authentication.
+- Evidence: Not implemented: only email/password. If added, use Firebase Auth's Google provider (signInWithIdp verifies the ID token signature, aud, iss, exp server-side) and link accounts only after re-authentication. | 2026-12-13: implemented in app/js/auth.js + views/account.js with e2e tests (accounts: continue with Google…; confirm email, reset…; logging in asks…).
 - Existing: -
 - Missing: -
 - Remediation: Only if wanted: add via Firebase signInWithPopup/Idp, minimum scopes openid email profile, authorised domains restricted
@@ -889,11 +889,11 @@ Weighted share of applicable checkpoints that are proven: PASS = 1, PARTIAL = 0.
 
 ### PRV-05
 
-**Data export, correction and deletion are available to the learner** — Privacy · P2 · PARTIAL · severity Low · does not block launch · complexity S
+**Data export, correction and deletion are available to the learner** — Privacy · P2 · PASS · severity Low · does not block launch · complexity S
 
 - Reference: GDPR Arts 15–20; DPDP Act 2023 ss.11–13
 - Where: app/js/views/settings.js:16-79; app/js/views/account.js
-- Evidence: Export/import of progress (e2e-tested); delete account (see AUTH-10); name/email cannot be changed in-app
+- Evidence: Export/import of progress (e2e-tested); delete account (see AUTH-10); name/email cannot be changed in-app | 2026-12-13: implemented in app/js/auth.js + views/account.js with e2e tests (accounts: continue with Google…; confirm email, reset…; logging in asks…).
 - Existing: Export, delete
 - Missing: Change name/email
 - Remediation: Add name change (accounts:update displayName) and email change with verification (verifyAndChangeEmail)

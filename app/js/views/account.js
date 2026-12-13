@@ -19,7 +19,7 @@ function field(label, attrs) {
   return h("div", { class: "field" }, h("label", { for: id }, label), h("input", { id, ...attrs }));
 }
 
-function form(title, intro, fields, submitText, onSubmit, footer) {
+function form(title, intro, fields, submitText, onSubmit, footer, above = null) {
   const msg = h("p", { class: "form-msg", role: "alert", "aria-live": "assertive" });
   const submit = h("button", { type: "submit", class: "btn btn-primary btn-block primary wide" }, submitText);
   const el = h("form", { class: "auth-form", novalidate: true, onsubmit: async (e) => {
@@ -35,7 +35,33 @@ function form(title, intro, fields, submitText, onSubmit, footer) {
   return h("section", { class: "page auth" },
     h("div", { class: "auth-card" },
       h("p", { class: "auth-brand brand" }, h("img", { class: "seal logo", src: "app/icon.svg", alt: "", width: "34", height: "34" }), h("span", { class: "name" }, "Nihongo ", h("span", {}, "Michi"))),
-      h("h1", { tabindex: "-1" }, title), intro ? h("p", { class: "sub" }, intro) : null, el, h("div", { class: "auth-foot" }, footer)));
+      h("h1", { tabindex: "-1" }, title), intro ? h("p", { class: "sub" }, intro) : null, above, el, h("div", { class: "auth-foot" }, footer)));
+}
+
+/** "Continue with Google", with any error from the last try (Google sends the learner back to the site). */
+function googleBlock() {
+  if (!auth.googleEnabled()) return null;
+  const err = sessionStorage.getItem("n5-google-error");
+  sessionStorage.removeItem("n5-google-error");
+  return h("div", { class: "auth-google" },
+    err ? h("p", { class: "form-msg error", role: "alert" }, err) : null,
+    h("button", { type: "button", class: "btn btn-block google-btn", onclick: () => auth.googleStart("login") },
+      h("img", { src: "app/pics/google-g.svg", alt: "", width: "18", height: "18" }), "Continue with Google"),
+    h("p", { class: "or" }, h("span", {}, "or")));
+}
+
+/** Back from Google's sign-in page: sign in (or up), or add Google to the account. Returns the page to open. */
+export async function finishGoogle(back) {
+  if (back.error) { sessionStorage.setItem("n5-google-error", back.error); return auth.user() ? "/account" : "/login"; }
+  try {
+    if (back.mode === "link") { await auth.googleSignIn(back.idToken, "link"); toast("Google is now connected to your account."); return "/account"; }
+    const u = await auth.googleSignIn(back.idToken, "login");
+    await sync.begin(u.uid, { askGuest: !u.isNew, email: u.email });
+    return after();
+  } catch (e) {
+    sessionStorage.setItem("n5-google-error", e.message);
+    return auth.user() ? "/account" : "/login";
+  }
 }
 
 const after = () => { const t = sessionStorage.getItem("n5-after-login") || "#/"; sessionStorage.removeItem("n5-after-login"); return t.slice(1); };
@@ -49,10 +75,10 @@ export function login() {
     async ({ email, password }) => {
       if (!email || !password) throw new Error("Enter your email and password.");
       const u = await auth.logIn(email, password);
-      await sync.begin(u.uid);
+      await sync.begin(u.uid, { askGuest: true, email: u.email });
       go(after());
     },
-    [h("p", {}, "New here? ", link("#/signup", "Create an account")), h("p", {}, link("#/reset", "Forgot your password?"))]);
+    [h("p", {}, "New here? ", link("#/signup", "Create an account")), h("p", {}, link("#/reset", "Forgot your password?"))], googleBlock());
 }
 
 export function signup() {
@@ -66,10 +92,11 @@ export function signup() {
       if (!email) throw new Error("Enter your email.");
       if (password.length < 8) throw new Error("Use a password of at least 8 characters.");
       const u = await auth.signUp(email, password, name);
+      auth.sendVerify().catch(() => {}); // "confirm your email": the account works meanwhile
       await sync.begin(u.uid);
       go(after());
     },
-    h("p", {}, "Already have an account? ", link("#/login", "Log in")));
+    h("p", {}, "Already have an account? ", link("#/login", "Log in")), googleBlock());
 }
 
 export function reset() {
@@ -83,6 +110,37 @@ export function reset() {
       msg.classList.add("ok");
     },
     h("p", {}, link("#/login", "← Back to log in")));
+}
+
+/** Links in Firebase's emails open this page: choose a new password, or confirm an email address. */
+export async function action() {
+  const q = new URLSearchParams(sessionStorage.getItem("n5-action") || "");
+  const mode = q.get("mode"), code = q.get("oobCode");
+  const done = (title, text, ok = true) => form(title, null, [h("p", { class: `form-msg ${ok ? "ok" : "error"}`, role: "status" }, text)], "Continue",
+    async () => { sessionStorage.removeItem("n5-action"); go(auth.user() ? "/" : "/login"); }, h("p", {}, link("#/login", "Log in")));
+  if (!code) return done("Nothing to do here", "This link is incomplete. Open it again from the email.", false);
+  if (mode === "resetPassword") {
+    let email;
+    try { email = await auth.checkResetCode(code); } catch (e) { return done("Reset your password", e.message, false); }
+    return form("Choose a new password", `For ${email}.`,
+      [field("New password (at least 8 characters)", { name: "password", type: "password", autocomplete: "new-password", required: true, minlength: 8, autofocus: true }), showPassword()],
+      "Save new password",
+      async ({ password }, msg) => {
+        if (password.length < 8) throw new Error("Use a password of at least 8 characters.");
+        await auth.confirmReset(code, password);
+        sessionStorage.removeItem("n5-action");
+        msg.textContent = "Your password is changed. You can log in with it now."; msg.classList.add("ok");
+        setTimeout(() => go("/login"), 1500);
+      }, h("p", {}, link("#/login", "← Back to log in")));
+  }
+  if (["verifyEmail", "verifyAndChangeEmail", "recoverEmail"].includes(mode)) {
+    try { await auth.applyCode(code); } catch (e) { return done("Confirm your email", e.message, false); }
+    sessionStorage.removeItem("n5-action");
+    if (mode !== "verifyEmail" && auth.user()) auth.logOut(); // the email changed: log in with the new one
+    return done(mode === "verifyEmail" ? "Email confirmed" : "Email address changed",
+      mode === "verifyEmail" ? "Thanks! Your email address is confirmed." : "Done. Log in with your email address.");
+  }
+  return done("Nothing to do here", "This link isn't one this site knows.", false);
 }
 
 function showPassword() {
@@ -103,6 +161,18 @@ export async function logout() {
   return true;
 }
 
+/** A small inline form on the Account page. */
+function mini(label, attrs, button, onSubmit) {
+  const msg = h("p", { class: "form-msg", role: "status", "aria-live": "polite" });
+  const input = h("input", { class: "answer-input", "aria-label": label, ...attrs });
+  const f = h("form", { class: "mini-form", onsubmit: async (e) => {
+    e.preventDefault(); msg.textContent = ""; msg.className = "form-msg";
+    try { msg.textContent = await onSubmit(input.value.trim(), input) || "Saved."; msg.classList.add("ok"); }
+    catch (err) { msg.textContent = err.message; msg.classList.add("error"); }
+  } }, input, h("button", { type: "submit", class: "btn small" }, button));
+  return h("div", {}, h("label", { class: "mini-label" }, label), f, msg);
+}
+
 export function account() {
   const u = auth.user();
   const st = h("p", {});
@@ -112,20 +182,33 @@ export function account() {
   };
   showStatus();
   const off = sync.onStatus(() => (document.body.contains(st) ? showStatus() : off()));
-  return page("Your account",
-    h("dl", { class: "account" }, h("dt", {}, "Name"), h("dd", {}, u.name || "—"), h("dt", {}, "Email"), h("dd", {}, u.email)),
-    st,
-    h("div", { class: "row" },
-      btn("Save now", () => sync.flush().then(() => toast("Saved ✓"), (e) => toast(`Couldn't save: ${e.message}`))),
-      btn("Log out", () => logout(), "primary")),
-    h("h2", {}, "Password"),
-    h("p", {}, "We'll email you a link to set a new password."),
-    btn("Send password reset email", () => auth.sendReset(u.email).then(() => toast("Reset email sent."), (e) => toast(e.message))),
-    h("h2", {}, "Delete account"),
-    h("p", {}, "Deletes your account and all saved progress. This can't be undone."),
-    btn("Delete my account", async () => {
-      if (!confirm("Delete your account and all your progress? This can't be undone.")) return;
-      try {
+  const verify = h("div", { class: "verify" });
+  const google = h("div", {});
+  const delBox = h("div", {});
+  let providers = ["password"];
+  const gErr = sessionStorage.getItem("n5-google-error");
+  sessionStorage.removeItem("n5-google-error");
+  auth.lookup().then((info) => {
+    providers = info.providers.length ? info.providers : providers;
+    fill(verify, info.emailVerified ? h("p", { class: "sub" }, "✓ Email address confirmed.")
+      : h("p", { class: "notice" }, "Your email address isn't confirmed yet. ",
+        h("button", { type: "button", class: "btn small", onclick: (e) => auth.sendVerify().then(() => { e.target.replaceWith("Email sent: check your inbox (and spam)."); }, (err) => toast(err.message)) }, "Send the link again")));
+    if (auth.googleEnabled()) {
+      fill(google, h("h2", {}, "Google"), providers.includes("google.com") ? h("p", {}, "✓ You can log in with Google.")
+        : h("div", {}, h("p", {}, "Log in with your Google account as well as your password."), gErr ? h("p", { class: "form-msg error" }, gErr) : null, btn("Connect Google", () => auth.googleStart("link"))));
+    }
+    drawDelete();
+  }, () => drawDelete());
+
+  function drawDelete() {
+    const pw = providers.includes("password");
+    fill(delBox, mini(pw ? "Type your password to delete your account" : `Type your email (${u.email}) to delete your account`,
+      { type: pw ? "password" : "email", autocomplete: pw ? "current-password" : "off", required: true }, "Delete my account",
+      async (value) => {
+        if (!value) throw new Error(pw ? "Enter your password." : "Type your email.");
+        if (!pw && value.toLowerCase() !== u.email.toLowerCase()) throw new Error("That isn't your email address.");
+        if (!confirm("Delete your account and all your progress? This can't be undone.")) return "Not deleted.";
+        if (pw) await auth.logIn(u.email, value); // a fresh login: proves it's you, and the server needs it for deleting
         await sync.end({ keepLocal: true });
         await cloud.remove(u.uid);
         await auth.deleteAccount();
@@ -134,8 +217,45 @@ export function account() {
         store.load(null);
         toast("Account deleted.");
         go("/signup");
-      } catch (e) {
-        alert(`Couldn't delete the account: ${e.message}${/RECENT|CREDENTIAL_TOO_OLD/.test(e.message) ? " — log out and in again, then retry." : ""}`);
-      }
-    }, "danger"));
+        return "Deleted.";
+      }));
+  }
+  drawDelete();
+
+  return page("Your account",
+    h("dl", { class: "account" }, h("dt", {}, "Name"), h("dd", {}, u.name || "—"), h("dt", {}, "Email"), h("dd", {}, u.email)),
+    verify,
+    st,
+    h("div", { class: "row" },
+      btn("Save now", () => sync.flush().then(() => toast("Saved ✓"), (e) => toast(`Couldn't save: ${e.message}`))),
+      btn("Log out", () => logout(), "primary")),
+    h("h2", {}, "Your details"),
+    h("div", { class: "account-forms" },
+      mini("Name", { type: "text", maxlength: 40, value: u.name || "", autocomplete: "nickname" }, "Save name", async (v) => { await auth.setName(v); updateName(v); return "Name saved."; }),
+      mini("New email address", { type: "email", autocomplete: "email" }, "Change email", async (v) => {
+        if (!v) throw new Error("Enter the new email address.");
+        await auth.changeEmail(v);
+        return `We sent a link to ${v}. Your email changes when you click it.`;
+      })),
+    h("h2", {}, "Password"),
+    h("div", { class: "account-forms" },
+      mini("New password (at least 8 characters)", { type: "password", autocomplete: "new-password", minlength: 8 }, "Change password", async (v, input) => {
+        if (v.length < 8) throw new Error("Use a password of at least 8 characters.");
+        await auth.changePassword(v);
+        input.value = "";
+        return "Password changed. Other devices will need to log in again.";
+      })),
+    h("p", { class: "sub" }, "Forgot it? ", h("button", { type: "button", class: "btn-link", onclick: () => auth.sendReset(u.email).then(() => toast("Reset email sent."), (e) => toast(e.message)) }, "Email me a reset link"),
+      ". To sign out on all your devices, change your password."),
+    google,
+    h("h2", {}, "Delete account"),
+    h("p", {}, "Deletes your account and all saved progress. This can't be undone."),
+    delBox);
+}
+
+function updateName(v) {
+  const el = document.querySelector("#account-link .name");
+  if (el) el.textContent = v || "Account";
+  const dd = document.querySelector("dl.account dd");
+  if (dd) dd.textContent = v || "—";
 }

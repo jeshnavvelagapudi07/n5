@@ -172,7 +172,7 @@ function umbrella(color, long, handle) {
 
 const NOUN = { ジュース: "cup-with-straw", ワイン: "wine-glass", ビール: "beer-mug", 鉛筆: "pencil", ボールペン: "pen", 消しゴム: "eraser", 辞書: "blue-book", お弁当: "bento-box",
   水: "bottle", 帽子: "billed-cap", 傘: "closed-umbrella", 花: "bouquet", ケーキ: "shortcake", 本: "open-book", 牛乳: "glass-of-milk", 卵: "egg", サンドイッチ: "sandwich",
-  そば: "steaming-bowl", カレー: "curry-rice", りんご: "red-apple", かばん: "handbag", かぎ: "key", 財布: "purse", 携帯電話: "mobile-phone" };
+  レインコート: "coat", 水筒: "bottle", パン: "bread", そば: "steaming-bowl", カレー: "curry-rice", りんご: "red-apple", かばん: "handbag", かぎ: "key", 財布: "purse", 携帯電話: "mobile-phone" };
 const PLACE = { 入り口: "door", 駅の前: "station" };
 // Activities and weather: the words → one or two illustrations.
 const SCENE_CHOICE = {
@@ -213,6 +213,18 @@ const IDEA = {
   晴れ: [["sun"]], 雨: [["cloud-with-rain"]], 雪: [["cloud-with-snow"]], くもり: [["cloud"]],
   写真を撮ること: [["camera"]], テニスをすること: [["tennis"]], 音楽を聞くこと: [["headphone"]], 料理を作ること: [["cooking"]],
   自転車で: [["bicycle"]], バスで: [["bus"]], 歩いて: [["person-walking-light"]], 電車で: [["train"]],
+  // N4 もんだい1
+  会議室を予約する: [["office-building"], ["spiral-calendar"]], 資料を会議室に運ぶ: [["package"], ["office-building"]], 部長に資料を渡す: [["page-facing-up"], ["man-office-worker"]], 資料をコピーする: [["printer"]],
+  本屋: [["open-book"], ["yen-banknote"]], 駅の前: [["station"]], 喫茶店: [["hot-beverage"]], 改札: [["ticket"], ["station"]],
+  木曜日までにメールで送る: [["envelope"], "木曜日まで"], 金曜日までにメールで送る: [["envelope"], "金曜日まで"],
+  木曜日までに研究室に持って行く: [["page-facing-up"], ["school"], "木曜日まで"], 金曜日までに研究室に持って行く: [["page-facing-up"], ["school"], "金曜日まで"],
+  レストランの予約: [["fork-and-knife-with-plate"], ["mobile-phone"]], プレゼント: [["wrapped-gift"]], 歓迎会の案内: [["envelope"], ["busts-in-silhouette"]],
+  待合室で待つ: [["chair"], ["hourglass-done"]], 紙に名前と住所を書く: [["writing-hand-light"], ["page-facing-up"]], 熱を測る: [["face-with-thermometer"]], 保険証を取りに帰る: [["identification-card"], ["house"]],
+  飲み物を買う: [["cup-with-straw"], ["yen-banknote"]], テーブルを拭く: [["sponge"]], 料理を作る: [["cooking"]], お皿を並べる: [["fork-and-knife-with-plate"]],
+  出張に行く: [["briefcase"], ["high-speed-train"]], ホテルを予約する: [["hotel"], ["mobile-phone"]], お祭りに行く: [["fireworks"]],
+  プロジェクター: [["film-projector"]], 会議の時間: [["mantelpiece-clock"], ["busts-in-silhouette"]], 会議室の予約: [["office-building"], ["spiral-calendar"]], 会議室とプロジェクター: [["office-building"], ["film-projector"]],
+  朝と昼と夜: [["sunrise"], ["sun"], ["crescent-moon"]], 朝ご飯のあとと寝る前: [["sunrise"], ["bed"]], 朝ご飯のあとと晩ご飯のあと: [["sunrise"], ["crescent-moon"]], 寝る前だけ: [["bed"]],
+  お客様に資料を渡す: [["page-facing-up"], ["handshake"]], お客様にお茶を出す: [["teacup-without-handle"]], お客様を迎えに行く: [["person-walking-light"], ["station"]],
 };
 function idea(spec) {
   const icons = spec.filter((x) => Array.isArray(x)), word = spec.find((x) => typeof x === "string");
@@ -261,7 +273,8 @@ export function picture(choice, ctx = {}) {
     return svg(...week(marks, weeks ? m[1] === "来週の" : null));
   }
   if ((m = c.match(/^(\d+)月(\d+)日$/))) return svg(...dateCard(num(m[1]), num(m[2])));
-  if ((m = c.match(/^(\d+)番$/))) return svg(...sign(num(m[1]), /バス/.test(q)));
+  if ((m = c.match(/^(\d+)番線?$/))) return svg(...sign(num(m[1]), /バス/.test(q)));
+  if ((m = c.match(/^(白|黒)の(S|M|L)$/))) return svg(...shirt(m[1] === "白" ? "white" : "black"), text(60, 62, m[2], 18, { "font-weight": 800, class: `pic-t${m[1] === "黒" ? " inv" : ""}` }));
   if ((m = c.match(/^(\d+)ページ(?:(だけ)|と(\d+)ページ)$/))) {
     const all = [...new Set((ctx.all || [choice]).flatMap((x) => [...String(x).matchAll(/(\d+)ページ/g)].map((y) => num(y[1]))))].sort((a, b) => a - b);
     return svg(...pages(all, [num(m[1]), m[3] ? num(m[3]) : null].filter((x) => x != null)));
@@ -280,7 +293,7 @@ export function picture(choice, ctx = {}) {
     return svg(...umbrella(color, !/短い/.test(c), handle));
   }
   const parts = c.split("と").map((p) => p.match(/^(.+?)(?:(\d+)(?:本|個|つ|枚))?$/)).map((x) => (x && NOUN[x[1]] ? { icon: NOUN[x[1]], count: x[2] ? num(x[2]) : 1 } : null));
-  if (parts.length <= 2 && parts.every(Boolean)) return svg(...things(parts));
+  if (parts.length <= 3 && parts.every(Boolean)) return svg(...things(parts));
   return null;
 }
 
