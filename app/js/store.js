@@ -123,7 +123,8 @@ export function merge(a, b, newerHint) {
   for (const [k, v] of [...Object.entries(a.mistakes || {}), ...Object.entries(b.mistakes || {})]) if (!out.mistakes[k] || v.last > out.mistakes[k].last) out.mistakes[k] = v;
   // an entry cleared on one device (answered right twice) stays cleared only if it wasn't missed again since
   for (const src of [a, b]) for (const [k, t] of Object.entries(src.cleared || {})) if (out.mistakes[k] && out.mistakes[k].last <= t) delete out.mistakes[k];
-  out.cleared = { ...(a.cleared || {}), ...(b.cleared || {}) };
+  const cleared = { ...(a.cleared || {}), ...(b.cleared || {}) };
+  if (Object.keys(cleared).length) out.cleared = cleared;
   return out;
 }
 export const settings = () => state.settings;

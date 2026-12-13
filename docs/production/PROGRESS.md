@@ -2,6 +2,16 @@
 
 Updated incrementally. Newest entry first.
 
+## 2026-12-13 — session 8: admin dashboard + four learner features
+
+- **Admin dashboard** (`#/admin`, docs/admin.md): `tools/admin-stats.mjs` (GitHub Actions every 6 h) writes totals only to `admin/stats`; the `ADMIN_EMAIL` secret marks `admins/{uid}`; rules let only that account read. Charts: active learners and sign-ups per day, lesson funnel, streaks, goals, tests, hardest items, site health. Tests: unit (logic), emulator (job + rules), e2e.
+- **Placement test** (`#/placement`): 10 stages × 5 questions; stops at the first stage below 4/5; sets "studied before" and the level. Linked from Home (new learners) and Settings.
+- **Writing practice** (`#/lesson/:n/write`, `#/kana/:s/:u/write`): draw each stroke; checked for place, shape, direction, order (`app/js/handwriting.js`, unit-tested matcher).
+- **Mistake notebook** (`#/mistakes`): misses from lesson quizzes, tests, checkpoints and mocks (`store.noteAnswer`, 150 max, synced and merged); two right answers clear one. Placement and reviews don't add to it.
+- **Speaking practice** (`#/lesson/:n/speak`): shadowing the lesson's grammar examples with browser speech recognition; match score from `app/js/shadow.js`.
+- Also: App Check status check in Settings; accounts 13+; Search Console tag; voice licences saved (IP-03 PASS); password-policy error message.
+- Owner steps added: paste the new `firestore.rules`, add `ADMIN_EMAIL`, run "admin stats" (OWNER_TODO 8b).
+
 ## 2026-12-13 — session 7b: owner setup, App Check
 
 - Owner: rules deployed, reminder secrets added (both test runs green), Brevo sender set, notification key live.
