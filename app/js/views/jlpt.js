@@ -75,7 +75,7 @@ const LEVELS = {
   n5: { lv: "n5", LV: "N5", base: "#/mock", home: "#/n5", lessons: [1, 25], checkpoints: [1, 2, 3, 4, 5], exams: 5, own: 5,
     sections: N5_SECTIONS, pass: { total: 80, lang: 38, listen: 19 }, hours: "about 1 hour 40 minutes",
     counts: { kreading: 7, ortho: 5, context: 6, paraphrase: 3, usage: 0, grammar: 9, order: 4, "text-grammar": 1, short: 3, mid: 1, info: 1, task: 7, point: 6, expression: 5, response: 6 } },
-  n4: { lv: "n4", LV: "N4", base: "#/n4/mock", home: "#/n4", lessons: [26, 50], checkpoints: [6, 7, 8, 9, 10], exams: 1, own: 1,
+  n4: { lv: "n4", LV: "N4", base: "#/n4/mock", home: "#/n4", lessons: [26, 50], checkpoints: [6, 7, 8, 9, 10], exams: 5, own: 1,
     sections: N4_SECTIONS, pass: { total: 90, lang: 38, listen: 19 }, hours: "about 2 hours",
     counts: { kreading: 7, ortho: 5, context: 8, paraphrase: 4, usage: 4, grammar: 13, order: 4, "text-grammar": 1, short: 3, mid: 1, info: 1, task: 8, point: 7, expression: 5, response: 8 } },
 };
@@ -247,7 +247,8 @@ export function examList(_params, lv = "n5") {
         h("td", {}, s.mondai.map((m) => `もんだい${m.no}: ${m.count}`).join(" · ")))))),
     h("p", {}, `Scored on the JLPT scale: language knowledge and reading 0–120, listening 0–60, total 0–180. You pass with ${PASS.total} or more, as long as you also reach ${PASS.lang} and ${PASS.listen} in the two parts.`),
     h("ol", { class: "path" },
-      Array.from({ length: L.exams }, (_, i) => row(i + 1, `Mock exam ${i + 1}`, "Its own questions and recordings: retake it to see your progress")),
+      Array.from({ length: L.exams }, (_, i) => row(i + 1, `Mock exam ${i + 1}`, i < L.own ? "Its own questions and recordings: retake it to see your progress"
+        : `Its own language questions; reading and listening from checkpoint ${L.checkpoints[i]} plus a mix. Retake it to see your progress`)),
       row("random", "Random exam", "New questions every time, drawn from all the material")),
     h("h2", {}, "Drills · 練習"),
     h("p", {}, "Practise one もんだい type at a time, in exam format with a timer. New questions every time; answers and explanations straight after."),

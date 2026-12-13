@@ -1,8 +1,8 @@
 {
  "id": "/n5/",
- "name": "Nihongo Michi — Japanese for JLPT N5",
+ "name": "Nihongo Michi — Japanese for JLPT N5 and N4",
  "short_name": "Nihongo Michi",
- "description": "Learn Japanese from zero to the JLPT N5: hiragana and katakana, 25 lessons in Minna no Nihongo order, spaced reviews, five full N5 mock exams with recorded listening, and AI help that explains your mistakes and lets you practise conversations.",
+ "description": "Learn Japanese from zero to the JLPT N5 and N4: hiragana and katakana, 50 lessons in Minna no Nihongo order, spaced reviews, full N5 and N4 mock exams with recorded listening, a study plan for your exam date, and AI help that explains your mistakes and lets you practise conversations.",
  "lang": "en",
  "dir": "ltr",
  "start_url": "./",
@@ -14,7 +14,7 @@
  ],
  "orientation": "any",
  "background_color": "#fafaf7",
- "theme_color": "#c0392b",
+ "theme_color": "#c2401f",
  "categories": [
   "education"
  ],

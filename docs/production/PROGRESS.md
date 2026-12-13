@@ -2,6 +2,14 @@
 
 Updated incrementally. Newest entry first.
 
+## 2026-12-13 — session 4b: logo, 5 N4 mocks, streak freeze, IP note
+
+- New logo for site and app: 道 seal on a three-station line (`app/icon.svg`, PNGs, maskable), drawn from the IPAGothic outline so no font is needed (`tools/make_icons.py`, `tools/make-icon-png.mjs`; ATTRIBUTION.md). Manifest name/description now say N5 and N4.
+- N4 mock exams: 5 fixed + random (was 1 + random). Format checked against jlpt.jp (115 min: vocabulary 25, grammar/reading 55, listening 35). Mock 1 has its own reading/listening; mocks 2–5 have their own language-knowledge questions and use checkpoint 7–10's reading/listening plus a mix. **Open:** own reading + recorded listening for N4 mocks 2–5 (needs AivisSpeech engine for audio).
+- Streak freezes: earned every 7 days (max 2), each covers one missed day; shown on Home and course pages. Unit test added (20 unit tests).
+- docs/legal/PATENT_AND_IP.md: honest patent assessment (likely not grantable; already public) + invention disclosure + better options (copyright, trademark).
+- Phase 2 (T-03/T-04) not started this prompt: deferred to keep within the owner's token budget.
+
 ## 2026-12-13 — session 4: phase plan + Phase 1 (study goal)
 
 - Remaining work is now split into phases, one per owner prompt: see [PHASES.md](PHASES.md).

@@ -291,3 +291,31 @@ test("study plan: the AI's weeks are used only if every lesson left appears once
   assert.equal(P.paceWords(P.makePlan(new Date(2027, 6, 4), 13, now)), "1 lesson every 14 days (less than 1 a week)");
   assert.equal(P.paceWords(P.makePlan(new Date(2027, 6, 4), 0, now)), "");
 });
+
+test("streak freezes: earned every 7 days (2 at most) and used up on missed days", async () => {
+  globalThis.localStorage ??= { _: {}, getItem(k) { return this._[k] ?? null; }, setItem(k, v) { this._[k] = String(v); }, removeItem(k) { delete this._[k]; } };
+  const store = await import("../app/js/store.js");
+  const iso = (back) => { const d = new Date(); d.setDate(d.getDate() - back); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`; };
+  const s = store.get();
+  // a 6-day streak that ended yesterday: today makes 7 and earns a freeze
+  s.streak = { last: iso(1), count: 6, freezes: 0 };
+  store.completeStep(1, "vocab");
+  assert.equal(store.streak(), 7);
+  assert.equal(store.freezes(), 1);
+  // missed one day: the freeze covers it, and the streak goes on
+  s.streak = { last: iso(2), count: 9, freezes: 1 };
+  assert.equal(store.streak(), 9, "still alive before studying today");
+  store.completeStep(1, "grammar");
+  assert.equal(store.streak(), 10);
+  assert.equal(store.freezes(), 0);
+  assert.equal(store.freezeSaved(), 1);
+  // missed two days with one freeze: the streak starts again
+  s.streak = { last: iso(3), count: 9, freezes: 1 };
+  assert.equal(store.streak(), 0);
+  store.completeStep(1, "kanji");
+  assert.equal(store.streak(), 1);
+  // never more than 2
+  s.streak = { last: iso(1), count: 13, freezes: 2 };
+  store.completeStep(1, "reading");
+  assert.equal(store.freezes(), 2);
+});

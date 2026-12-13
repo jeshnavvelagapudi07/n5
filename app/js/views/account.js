@@ -34,7 +34,7 @@ function form(title, intro, fields, submitText, onSubmit, footer) {
   } }, fields, msg, submit);
   return h("section", { class: "page auth" },
     h("div", { class: "auth-card" },
-      h("p", { class: "auth-brand brand" }, h("span", { class: "seal", lang: "ja" }, "道"), h("span", { class: "name" }, "Nihongo ", h("span", {}, "Michi"))),
+      h("p", { class: "auth-brand brand" }, h("img", { class: "seal logo", src: "app/icon.svg", alt: "", width: "34", height: "34" }), h("span", { class: "name" }, "Nihongo ", h("span", {}, "Michi"))),
       h("h1", { tabindex: "-1" }, title), intro ? h("p", { class: "sub" }, intro) : null, el, h("div", { class: "auth-foot" }, footer)));
 }
 

@@ -30,6 +30,19 @@ export function recommend(lessons) {
   return { href: "#/n4", title: "On to N4", sub: "N5 complete: start lesson 26", no: "N4" };
 }
 
+/* ---------- streak and streak freezes ---------- */
+
+const streakText = (n) => {
+  const f = store.freezes();
+  return `${n}-day streak${f ? ` · ${f} streak freeze${f > 1 ? "s" : ""}` : ""}`;
+};
+function streakLine() {
+  const n = store.streak(), saved = store.freezeSaved();
+  return h("p", { class: "sub streak-line" + (n ? " lit" : ""), title: "Every 7 days in a row earns a streak freeze (2 at most). A freeze keeps your streak going over a missed day." },
+    icon("flame", { size: 16 }), " ",
+    saved ? `A streak freeze saved your streak: ${n} days!` : n ? streakText(n) : "Study today to start a streak. Every 7 days earns a streak freeze.");
+}
+
 /* ---------- home: dashboard + the route of levels ---------- */
 
 const LEVELS = [
@@ -81,6 +94,7 @@ export async function levels() {
           h("p", { class: "big" }, due ? String(due) : icon("circle-check", { size: 40, label: "All caught up" })),
           h("p", { class: "sub" }, due ? `${due === 1 ? "item is" : "items are"} due. A few minutes keeps them fresh.` : nd ? `All caught up. Next review in ${fmtDuration(nd - Date.now())}.` : "Finish a lesson step or kana unit to start your reviews."),
           due ? h("div", { class: "row" }, btnLink("#/reviews", "Review now →", "primary small")) : null),
+        streakLine(),
         h("a", { class: "btn btn-block progress-btn", href: "#/progress" }, icon("chart-column", { size: 18 }), h("span", { class: "lbl" }, "See your progress"), h("span", { class: "arr", "aria-hidden": "true" }, "→")))),
     planCard(),
     h("div", { class: "section-title" }, h("h2", {}, "Your route"), h("p", { class: "sub" }, "Start with kana, then ride the N5 line lesson by lesson.")),
@@ -281,7 +295,7 @@ async function course(lv) {
       h("div", { class: "card course-stats" },
         ring(passed / lessons.length, { size: 104, stroke: 8, label: `${passed} of ${lessons.length} lessons done`, center: [String(passed), h("small", {}, `of ${lessons.length}`)] }),
         h("div", { class: "stat-rows" }, statRow("Words", c.vocab, total.vocab), total.kanji ? statRow("Kanji", c.kanji, total.kanji) : null, statRow("Grammar", c.grammar, total.grammar)),
-        h("div", { class: "foot today-foot" + (streak ? " lit" : "") }, icon("flame", { size: 18 }), streak ? `${streak}-day streak` : "Study today to start a streak.",
+        h("div", { class: "foot today-foot" + (streak ? " lit" : "") }, icon("flame", { size: 18 }), streak ? streakText(streak) : "Study today to start a streak.",
           h("span", { style: "margin-left:auto" }, due ? link("#/reviews", `${due} reviews due`) : nd ? `Next review in ${fmtDuration(nd - Date.now())}` : null)))),
     h("div", { class: "section-title" }, h("h2", {}, `The ${lv.toUpperCase()} line`), h("p", { class: "sub" }, lv === "n5" ? "25 stations · 5 checkpoints · the mock exam" : "25 stations · checkpoints and the mock exam are coming")),
     pathView(lessons, rec.lesson));

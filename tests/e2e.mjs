@@ -505,8 +505,19 @@ await t("progress dashboard: empty state, then charts with tooltips and table vi
 await t("N4 mock exam: real N4 counts, usage questions, N4 pass mark, drills", async () => {
   const p = await newPage();
   await go(p, "#/n4/mock");
-  assert.equal(await p.locator(".path .node").count(), 2, "1 fixed exam + random");
+  assert.equal(await p.locator(".path .node").count(), 6, "5 fixed exams + random");
   assert.match(await p.locator("main").innerText(), /90 or more/);
+  // mocks 2–5 build full-size exams with their own questions (reading and listening partly borrowed from the checkpoints)
+  const firstQ = [];
+  for (const m of [2, 5]) {
+    await go(p, `#/n4/mock/${m}`);
+    await p.click("text=I'm ready");
+    await p.locator(".eq").first().waitFor();
+    assert.equal(await p.locator(".eq").count(), 28, `mock ${m}: N4 vocabulary has 28 questions`);
+    firstQ.push(await p.locator(".eq").first().innerText());
+  }
+  assert.notEqual(firstQ[0], firstQ[1], "different mocks ask different questions");
+  await go(p, "#/n4/mock");
   await p.click("a[href='#/n4/mock/1']");
   assert.match(await p.locator(".ticket").innerText(), /N4/);
   await p.click("text=I'm ready");

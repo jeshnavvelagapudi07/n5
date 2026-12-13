@@ -11,11 +11,12 @@ Rule for every phase: everything stays **free**, with no billing, no second proj
 | 1 | Study goal: level, lessons studied before, pace per day and per week, AI study plan | **Done** (this commit) |
 | 2 | Data integrity: two devices at once (T-03) and Firestore rules tests with a write throttle (T-04) | Next |
 | 3 | Accounts: Continue with Google, a branded password-reset page, email verification, name and email change, safe delete, guest consent (T-12, T-10, T-05) | |
-| 4 | Streaks and reminders: streak freeze, push notifications for the installed app, email for laptop-only learners | |
+| 4 | Streaks and reminders: streak freeze (**done early**), push notifications for the installed app, email for laptop-only learners | |
 | 5 | Security hardening: CSP, self-hosted fonts, App Check (T-06, T-09) | |
 | 6 | CI/CD and monitoring: deploy checks, uptime, error reports (T-08) | |
 | 7 | Exams UX, accessibility, performance, SEO, robustness (T-11, T-13, T-07, T-01) | |
-| 8 | Privacy policy, terms and legal (T-14, L-01…L-04) | |
+| 8 | Privacy policy, terms and legal (T-14, L-01…L-04); see also [../legal/PATENT_AND_IP.md](../legal/PATENT_AND_IP.md) | |
+| + | Own reading and recorded listening for N4 mocks 2–5 (mocks 2–5 exist; they borrow checkpoint sets for now) | |
 
 ---
 

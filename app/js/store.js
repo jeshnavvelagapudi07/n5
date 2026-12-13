@@ -234,21 +234,37 @@ export function counts() {
 
 /* ---- streak ---- */
 
+const daysSince = (iso) => {
+  if (!iso) return Infinity;
+  const [y, m, d] = iso.split("-").map(Number);
+  const now = new Date();
+  return Math.round((new Date(now.getFullYear(), now.getMonth(), now.getDate()) - new Date(y, m - 1, d)) / 86400000);
+};
+/** Streak freezes: one is earned every 7 days of streak (2 at most); each covers one missed day. */
+export const MAX_FREEZES = 2;
+
 function activity(n) {
   const d = today();
   state.activity[d] = (state.activity[d] || 0) + n;
-  if (state.streak.last !== d) {
-    const y = new Date(); y.setDate(y.getDate() - 1);
-    state.streak.count = state.streak.last === today(y) ? state.streak.count + 1 : 1;
-    state.streak.last = d;
+  const s = state.streak;
+  if (s.last !== d) {
+    const missed = daysSince(s.last) - 1;
+    if (missed === 0) s.count += 1;
+    else if (missed > 0 && missed <= (s.freezes || 0) && s.count) { s.freezes -= missed; s.saved = { day: d, used: missed }; s.count += 1; }
+    else s.count = 1;
+    s.last = d;
+    if (s.count % 7 === 0) s.freezes = Math.min(MAX_FREEZES, (s.freezes || 0) + 1);
   }
 }
 
+/** The streak in days; still alive while the freezes cover the days missed. */
 export function streak() {
-  const y = new Date(); y.setDate(y.getDate() - 1);
-  const alive = state.streak.last === today() || state.streak.last === today(y);
-  return alive ? state.streak.count : 0;
+  const missed = daysSince(state.streak.last) - 1;
+  return missed <= 0 || missed <= (state.streak.freezes || 0) ? state.streak.count : 0;
 }
+export const freezes = () => (streak() ? state.streak.freezes || 0 : 0);
+/** Set on the day a freeze kept the streak going: { day, used }. */
+export const freezeSaved = () => (state.streak.saved?.day === today() ? state.streak.saved.used : 0);
 
 /* ---- export / import / reset ---- */
 
