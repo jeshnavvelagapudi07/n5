@@ -2,6 +2,13 @@
 
 Updated incrementally. Newest entry first.
 
+## 2026-12-13 — session 4: phase plan + Phase 1 (study goal)
+
+- Remaining work is now split into phases, one per owner prompt: see [PHASES.md](PHASES.md).
+- **Phase 1 done:** pick the JLPT level (N5/N4), then the date; "studied before up to lesson n" (those lessons count as done and show "Studied before"); pace by the day and by the week; an AI week-by-week study plan, made once per goal and checked (each lesson left exactly once, in order), with an even-pace fallback. New: `app/js/studyplan.js`; changed: store.js (settings.examLevel, settings.known, plan), plan.js (paceWords), views/home.js, settings.js, progress.js, CSS.
+- Tests: unit 19 (new "study plan: …"); e2e: exam goal test updated + new "exam goal: N4 with 12 lessons studied before; the AI plans once …".
+- **Next:** Phase 2 (T-03 + T-04).
+
 ## 2026-12-13 — session 3 (handover phase)
 
 - **Current task:** none — handover complete.

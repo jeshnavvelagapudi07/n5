@@ -611,11 +611,18 @@ await t("exam goal: pick a JLPT date, see the countdown and pace; install row in
   const p = await newPage();
   await go(p, "#/");
   const card = p.locator(".card.plan");
-  await card.locator("button").first().click();
+  await card.locator("button:has-text('JLPT N5')").click();
+  await card.locator("text=When is your JLPT N5?").waitFor();
+  await card.locator(".row button").first().click();
   await card.locator(".plan-count").waitFor();
   const days = Number(await card.locator(".plan-count .n").innerText());
   assert.ok(days > 0 && days < 400, `days left: ${days}`);
-  assert.match(await card.innerText(), /Pace: \d+ lessons? a week/);
+  assert.match(await card.innerText(), /Pace: (about \d+ lessons a day|1 lesson a day|1 lesson every \d+ days) \((\d+|less than 1) a week\)/);
+  assert.match(await card.innerText(), /to JLPT N5 ·/i);
+  // without the AI the plan is an even pace through the 25 lessons
+  await card.locator(".study-plan").waitFor();
+  assert.match(await card.innerText(), /This week: lessons? 1/);
+  assert.match(await card.innerText(), /An even pace/);
   const saved = await p.evaluate(() => JSON.parse(localStorage.getItem("n5-progress")).settings.examDate);
   assert.match(saved, /^\d{4}-\d{2}-\d{2}$/);
   // the setting shows the same date and can clear it
@@ -626,6 +633,62 @@ await t("exam goal: pick a JLPT date, see the countdown and pace; install row in
   assert.ok(await p.locator(".set-row:has-text('Install the app')").isVisible());
   await go(p, "#/");
   await p.locator(".card.plan .plan-ico").waitFor();
+  await p.close();
+});
+
+await t("exam goal: N4 with 12 lessons studied before; the AI plans once and the plan is kept until the goal changes", async () => {
+  const p = await newPage();
+  await p.context().addInitScript(() => {
+    globalThis.__aiCalls = [];
+    globalThis.__N5_AI__ = async ({ system, turns, schema }) => {
+      const text = turns[0].text;
+      globalThis.__aiCalls.push(text);
+      const left = [...text.matchAll(/^- (\d+):/gm)].map((m) => Number(m[1]));
+      const weeks = [];
+      for (let i = 0; i < left.length; i += 3) weeks.push({ lessons: left.slice(i, i + 3), focus: `Focus ${weeks.length + 1}` });
+      return { summary: "You are off to a strong start.", weeks, mocks: "Two mock exams a week.", tips: ["Keep reviews short."] };
+    };
+  });
+  await go(p, "#/");
+  const card = p.locator(".card.plan");
+  await card.locator("button:has-text('JLPT N4')").click();
+  await card.locator("select[aria-label='Lessons studied before']").selectOption("12");
+  await card.locator(".row button").first().click();
+  await card.locator(".study-plan").waitFor();
+  const txt = await card.innerText();
+  assert.match(txt, /to JLPT N4 ·/i);
+  assert.match(txt, /the 38 left/, "50 lessons for N4, less the 12 studied before");
+  assert.match(txt, /You are off to a strong start\./);
+  assert.match(txt, /This week: lessons 13–15 · Focus 1/);
+  assert.match(txt, /Planned by AI/);
+  const asked = await p.evaluate(() => globalThis.__aiCalls);
+  assert.equal(asked.length, 1);
+  assert.match(asked[0], /Studied before joining the site: up to lesson 12/);
+  assert.match(asked[0], /^- 13: /m, "the AI gets the lessons left");
+  assert.doesNotMatch(asked[0], /^- 12: /m, "and not the ones studied before");
+  // lessons 1–12 count as studied before, and the next lesson is 13
+  await go(p, "#/n5");
+  assert.equal(await p.locator(".node.skipped").count(), 12);
+  assert.match(await p.locator(".node.skipped").first().innerText(), /Studied before/);
+  assert.match(await p.locator(".card.next").innerText(), /Lesson 13/);
+  // a reload keeps the plan without asking the AI again
+  await go(p, "#/");
+  await p.reload();
+  await p.locator("main h1").first().waitFor();
+  await card.locator(".study-plan").waitFor();
+  assert.equal(await p.evaluate(() => globalThis.__aiCalls.length), 0, "the plan is reused (calls counted since reload)");
+  // asking for a new plan asks again; so does changing the goal
+  await card.locator("button:has-text('Make a new plan')").click();
+  await p.waitForFunction(() => globalThis.__aiCalls.length === 1);
+  await card.locator("button:has-text('Make a new plan')").waitFor();
+  await card.locator("button:has-text('Change goal')").click();
+  await card.locator(".row button").nth(1).click();
+  await card.locator(".study-plan").waitFor();
+  await p.waitForFunction(() => globalThis.__aiCalls.length === 2);
+  // an answer that drops a lesson isn't used: the even pace is
+  await p.evaluate(() => { globalThis.__N5_AI__ = async () => ({ summary: "x", weeks: [{ lessons: [13], focus: "" }], mocks: "", tips: [] }); });
+  await card.locator("button:has-text('Make a new plan')").click();
+  await card.locator("text=An even pace").waitFor();
   await p.close();
 });
 

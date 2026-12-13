@@ -19,7 +19,7 @@ export async function progress() {
   const n4Started = n4.some((l) => s.lessons[l.id]);
   const c = store.counts();
   const hp = kanaProgress("h"), kp = kanaProgress("k");
-  const passed = lessons.filter((l) => ["passed", "mastered"].includes(store.lessonStatus(l.id))).length;
+  const passed = lessons.filter((l) => store.lessonDone(l.id)).length;
   const active = Object.entries(s.activity).filter(([, n]) => n > 0);
   const month = new Date(); month.setDate(month.getDate() - 29);
   const recent = active.filter(([d]) => d >= today(month)).length;
@@ -107,10 +107,10 @@ function lessonsCard(lessons, title = "N5 lessons") {
   const n = (k) => st.filter((x) => x === k).length;
   return h("section", { class: "card viz-card" },
     h("h2", {}, title),
-    h("p", { class: "sub" }, `${n("passed") + n("mastered")} of ${lessons.length} passed${n("mastered") ? ` · ${n("mastered")} mastered (90%+ on the test)` : ""}.`),
+    h("p", { class: "sub" }, `${n("passed") + n("mastered")} of ${lessons.length} passed${n("mastered") ? ` · ${n("mastered")} mastered (90%+ on the test)` : ""}${n("skipped") ? ` · ${n("skipped")} studied before` : ""}.`),
     h("div", { class: "mastery" }, lessons.map((l, i) => vizTip(h("a", { class: st[i], href: `#/lesson/${l.id}`, "aria-label": `Lesson ${l.id}, ${l.theme}: ${STATUS_LABEL[st[i]]}` }, l.id),
       () => [`Lesson ${l.id} · ${STATUS_LABEL[st[i]]}`, l.theme]))),
-    h("ul", { class: "legend", "aria-label": "Legend" }, ["new", "started", "passed", "mastered"].map((k) => h("li", {}, h("span", { class: `sw st-${k}`, "aria-hidden": "true" }), `${STATUS_LABEL[k]} ${n(k)}`))),
+    h("ul", { class: "legend", "aria-label": "Legend" }, ["new", "started", "skipped", "passed", "mastered"].filter((k) => k !== "skipped" || n(k)).map((k) => h("li", {}, h("span", { class: `sw st-${k}`, "aria-hidden": "true" }), `${STATUS_LABEL[k]} ${n(k)}`))),
     tableView(["Lesson", "Theme", "Status", "Best test"], lessons.map((l, i) => [l.id, l.theme, STATUS_LABEL[st[i]], store.lesson(l.id).scores.test != null ? `${store.lesson(l.id).scores.test}%` : "—"])));
 }
 

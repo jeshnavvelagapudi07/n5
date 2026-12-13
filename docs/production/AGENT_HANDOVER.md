@@ -31,7 +31,7 @@ Static hosting + Firebase, no own backend (ADR-1); exams are client-scored self-
 1. **T-03** (multi-device lost updates) together with **T-04** (rules tests + throttle; both change the save request — use `documents:commit`). Have Claude or a careful reviewer check the diff: this is the highest-risk change.
 2. **T-05** safe delete + guest consent. 3. **T-08** CI/CD. 4. **T-06** CSP + fonts. 5. **T-14** privacy/terms drafts. 6. **T-09** App Check (after O-05). 7. **T-11**, **T-10**, **T-13**, **T-07**, **T-01**.
 
-**Continue from:** T-03.
+**Continue from:** T-03 (Phase 2 in [PHASES.md](PHASES.md); Claude now does one phase per owner prompt).
 
 ## Commands
 

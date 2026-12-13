@@ -267,7 +267,7 @@ export function vizTip(mark, read) {
 }
 export const hideTip = () => tipEl?.classList.remove("on");
 
-export const STATUS_LABEL = { new: "Not started", started: "In progress", passed: "Passed", mastered: "Mastered" };
+export const STATUS_LABEL = { new: "Not started", started: "In progress", passed: "Passed", mastered: "Mastered", skipped: "Studied before" };
 
 /** An error for links to things that don't exist: shown as "not found", not logged. */
 export const notFound = (msg) => Object.assign(new Error(msg), { notFound: true });

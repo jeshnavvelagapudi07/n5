@@ -40,5 +40,15 @@ export function makePlan(examDate, lessonsLeft, now = new Date(), total = 25) {
   const perWeek = lessonsLeft ? Math.max(1, Math.ceil(lessonsLeft / Math.max(weeks, 1 / 7))) : 0;
   // Where you'd be on an even pace from 25 lessons over the full study time: are you behind?
   const tight = lessonsLeft / Math.max(weeks, 1 / 7) > 4; // more than 4 lessons a week is a lot
-  return { days, weeks: Math.floor(days / 7), finishBy, perWeek, lessonsLeft, done: total - lessonsLeft, tight, mocksFrom: buffer ? finishBy : null };
+  const perDay = lessonsLeft / studyDays; // lessons a day on an even pace
+  return { days, weeks: Math.floor(days / 7), studyDays, finishBy, perWeek, perDay, lessonsLeft, done: total - lessonsLeft, tight, mocksFrom: buffer ? finishBy : null };
+}
+
+/** The pace in words, by the day and by the week: "2 lessons a day (14 a week)", "1 lesson every 3 days (3 a week)". */
+export function paceWords(p) {
+  if (!p?.lessonsLeft) return "";
+  if (p.perDay > 1) return `about ${Math.ceil(p.perDay)} lessons a day (${p.perWeek} a week)`;
+  const every = Math.max(1, Math.floor(1 / p.perDay));
+  const week = every > 7 ? "(less than 1 a week)" : `(${p.perWeek} a week)`;
+  return every === 1 ? `1 lesson a day ${week}` : `1 lesson every ${every} days ${week}`;
 }

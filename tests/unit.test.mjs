@@ -269,3 +269,25 @@ test("failed cloud saves back off exponentially with jitter, capped at 10 minute
   assert.ok(backoff(0, 0.999) < 45_000);
   assert.equal(BATCH_MS, 60_000, "everyday changes are saved at most once a minute (SCL-01)");
 });
+
+test("study plan: the AI's weeks are used only if every lesson left appears once, in order; else an even pace", async () => {
+  const SP = await import("../app/js/studyplan.js");
+  const P = await import("../app/js/plan.js");
+  const left = [13, 14, 15, 16, 17];
+  const ok = SP.validate({ summary: " Good  start. ", weeks: [{ lessons: [13, 14], focus: "て-form" }, { lessons: [15, 16, 17], focus: "" }, { lessons: [], focus: "" }], mocks: "Mocks.", tips: ["a", "", "b"] }, left, 4);
+  assert.deepEqual(ok.weeks.map((w) => w.lessons), [[13, 14], [15, 16, 17]], "empty weeks at the end are dropped");
+  assert.equal(ok.summary, "Good start.");
+  assert.deepEqual(ok.tips, ["a", "b"]);
+  assert.equal(SP.validate({ weeks: [{ lessons: [13, 15, 14, 16, 17] }] }, left, 4), null, "reordered");
+  assert.equal(SP.validate({ weeks: [{ lessons: [13, 14, 15, 16] }] }, left, 4), null, "a lesson missing");
+  assert.equal(SP.validate({ weeks: [{ lessons: [13, 13, 14, 15, 16, 17] }] }, left, 4), null, "a lesson twice");
+  assert.equal(SP.validate({ weeks: left.map((n) => ({ lessons: [n] })) }, left, 4), null, "more weeks than there are");
+  assert.equal(SP.validate("nonsense", left, 4), null);
+  assert.deepEqual(SP.evenWeeks(left, 2).map((w) => w.lessons), [[13, 14], [15, 16], [17]]);
+  // the pace in words, by the day and by the week
+  const now = new Date(2026, 11, 13);
+  assert.equal(P.paceWords(P.makePlan(new Date(2027, 0, 7), 25, now)), "about 2 lessons a day (10 a week)");
+  assert.equal(P.paceWords(P.makePlan(new Date(2027, 6, 4), 50, now)), "1 lesson every 3 days (2 a week)");
+  assert.equal(P.paceWords(P.makePlan(new Date(2027, 6, 4), 13, now)), "1 lesson every 14 days (less than 1 a week)");
+  assert.equal(P.paceWords(P.makePlan(new Date(2027, 6, 4), 0, now)), "");
+});

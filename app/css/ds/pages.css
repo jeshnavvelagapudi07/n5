@@ -100,6 +100,7 @@ a.level-card:hover .lc-rail { animation: rail-run 900ms var(--ease-out); }
 .node .num { justify-self: center; position: relative; z-index: 1; display: grid; place-items: center; width: var(--stop); height: var(--stop); border-radius: 50%; background: var(--surface); border: 5px solid var(--c); color: var(--ink); font-weight: 850; font-size: 15px; font-variant-numeric: tabular-nums; transition: transform var(--dur-3) var(--ease-spring); }
 .node.started .num { box-shadow: 0 0 0 4px color-mix(in oklab, var(--c) 22%, transparent); }
 .node.passed .num, .node.mastered .num { background: var(--c); color: #fff; }
+.node.skipped .num { background: color-mix(in oklab, var(--c) 45%, transparent); color: #fff; }
 .node.mastered .num::after { content: ""; position: absolute; right: -5px; top: -5px; width: 16px; height: 16px; border-radius: 50%; background: var(--kin) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23fff'%3E%3Cpath d='M12 3.5l2.6 5.3 5.9.9-4.2 4.1 1 5.8L12 16.9l-5.3 2.7 1-5.8-4.2-4.1 5.9-.9z'/%3E%3C/svg%3E") center / 11px no-repeat; border: 2px solid var(--paper); }
 .node.locked > a { opacity: .55; }
 .node.locked .num { border-style: dashed; background: var(--paper); color: var(--muted); }
@@ -434,6 +435,8 @@ a.level-card:hover .lc-rail { animation: rail-run 900ms var(--ease-out); }
 .mastery a.mastered { background: var(--st-mastered); color: #fff !important; border-color: transparent; }
 [data-theme="dark"] .mastery a.mastered, [data-theme="dark"] .mastery a.passed { color: #10160b !important; }
 .sw.st-new { background: var(--st-new); border: 1px solid var(--line); } .sw.st-started { background: var(--st-started); } .sw.st-passed { background: var(--st-passed); } .sw.st-mastered { background: var(--st-mastered); }
+.sw.st-skipped { background: transparent; border: 2px solid var(--st-passed); }
+.mastery a.skipped { background: transparent; border: 2px solid var(--st-passed); }
 /* meter list for test scores */
 .meters { list-style: none; padding: 0; margin: 0; display: grid; gap: var(--s-3); }
 .meters li { display: grid; grid-template-columns: minmax(110px, 160px) 1fr auto; gap: var(--s-3); align-items: center; font-size: var(--fs-sm); }
@@ -486,6 +489,18 @@ a.level-card:hover .lc-rail { animation: rail-run 900ms var(--ease-out); }
 .plan-msg { margin: 0; font-size: var(--fs-lg); font-weight: 600; }
 .plan-other { display: inline-flex; gap: var(--s-2); align-items: center; color: var(--muted); font-size: var(--fs-sm); }
 .plan-other input { width: auto; padding: 6px 10px; font-size: var(--fs-sm); }
+.plan-other select { width: auto; padding: 6px 10px; font-size: var(--fs-sm); }
+.card.plan .plan-body > .plan-other { display: flex; flex-wrap: wrap; margin-top: var(--s-3); }
+.card.plan .plan-body { flex: 1; min-width: 0; }
+.card.plan .plan-count { align-self: flex-start; }
+.study-plan { margin-top: var(--s-3); padding-top: var(--s-3); border-top: 1px solid var(--line); }
+.study-plan p { margin: 0 0 var(--s-2); }
+.study-plan details summary { cursor: pointer; font-weight: 700; font-size: var(--fs-sm); }
+.plan-weeks { margin: var(--s-2) 0; padding-left: 0; list-style: none; font-size: var(--fs-sm); display: grid; gap: 4px; }
+.plan-weeks li.past { color: var(--muted); }
+.plan-weeks li.now { font-weight: 700; }
+.plan-tips { margin: var(--s-2) 0; font-size: var(--fs-sm); }
+.study-plan .ai-note { font-size: var(--fs-xs, 0.8rem); display: flex; gap: 4px; align-items: center; }
 @media (max-width: 560px) { .card.plan { flex-direction: column; align-items: flex-start; } }
 .set-date { width: auto; padding: 8px 12px; }
 .install-ctrl { max-width: 320px; text-align: right; }

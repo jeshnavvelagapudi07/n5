@@ -14,11 +14,13 @@ export const DEFAULT_SETTINGS = {
   batch: 20,         // reviews per session
   sfx: true,         // sound effects in quizzes
   examDate: null,    // "yyyy-mm-dd": the JLPT date the study plan counts down to
+  examLevel: null,   // "n5" | "n4": which JLPT the learner is taking
+  known: 0,          // "I already studied up to lesson n" before joining (those lessons count as done)
   motion: "auto",    // auto | reduce — animations
 };
 
 function fresh() {
-  return { v: VERSION, created: Date.now(), settings: { ...DEFAULT_SETTINGS }, lessons: {}, srs: {}, tests: {}, drills: {}, talks: {}, streak: { last: null, count: 0 }, activity: {} };
+  return { v: VERSION, created: Date.now(), settings: { ...DEFAULT_SETTINGS }, lessons: {}, srs: {}, tests: {}, drills: {}, talks: {}, streak: { last: null, count: 0 }, activity: {}, plan: null };
 }
 
 function migrate(d) {
@@ -116,6 +118,7 @@ export function merge(a, b) {
   out.streak = (a.streak.last || "") > (b.streak.last || "") ? a.streak : (b.streak.last || "") > (a.streak.last || "") ? b.streak
     : { last: a.streak.last, count: Math.max(a.streak.count, b.streak.count) };
   for (const [d, n] of [...Object.entries(a.activity), ...Object.entries(b.activity)]) out.activity[d] = Math.max(out.activity[d] || 0, n);
+  out.plan = (a.plan?.made || 0) >= (b.plan?.made || 0) ? a.plan || null : b.plan || null;
   return out;
 }
 export const settings = () => state.settings;
@@ -148,12 +151,31 @@ export function completeStep(n, key, score = null, passed = true) {
 
 /** A lesson is passed when both its lesson test and its kanji test are passed (70%); mastered at 90%. */
 export function lessonStatus(n) {
+  const st = ownStatus(n);
+  // Lessons the learner studied before joining count as done until they take the tests here.
+  return (st === "new" || st === "started") && n <= (state.settings.known || 0) ? "skipped" : st;
+}
+function ownStatus(n) {
   const sc = state.lessons[n]?.scores || {};
   if (sc.test == null || sc.ktest == null) return Object.keys(state.lessons[n]?.done || {}).length ? "started" : "new";
   const best = Math.min(sc.test, sc.ktest);
   if (best >= 90) return "mastered";
   if (best >= 70) return "passed";
   return "started";
+}
+/** Passed, mastered or studied before joining. */
+export const lessonDone = (n) => ["passed", "mastered", "skipped"].includes(lessonStatus(n));
+
+/** "I already studied up to lesson n" (0 = none). */
+export function setKnown(n) {
+  state.settings.known = Math.max(0, Math.min(50, Math.floor(Number(n)) || 0));
+  save(true);
+}
+
+/** The study plan made for the current goal (kept until the goal changes or the learner asks for a new one). */
+export function setPlan(plan) {
+  state.plan = plan;
+  save(true);
 }
 
 /* ---- tests (checkpoints, mock) ---- */
