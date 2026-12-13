@@ -25,7 +25,12 @@ export function json(path, level = "n5") {
 export const lessons = (level = "n5") => json("lessons.json", level);
 export const allLessons = () => Promise.all([lessons("n5"), lessons("n4")]).then(([a, b]) => [...a, ...b]);
 export const lesson = (n) => lessons(levelOf(n)).then((ls) => ls.find((l) => l.id === Number(n)));
+/** N5 kanji (what N5 tests and mocks use). */
 export const kanji = () => json("kanji.json");
+/** N5 and N4 kanji together (each knows its lesson). */
+export const kanjiAll = () => Promise.all([json("kanji.json"), json("kanji.json", "n4")]).then(([a, b]) => [...a, ...b]);
+/** The kanji a lesson's pages need: N5 lessons see the N5 set, N4 lessons both. */
+export const kanjiFor = (n) => (levelOf(n) === "n4" ? kanjiAll() : kanji());
 export const kanaTable = () => json("kana.json");
 export const vocab = (n) => json(`vocab/lesson-${pad(n)}.json`, levelOf(n)).then((d) => d.words.map((w) => ({ ...w, lesson: n })));
 // N4 lessons get their grammar explanations, tests and sentence questions stage by stage;
@@ -45,15 +50,15 @@ export const vocabRange = (a, b) => many(vocab, a, b);
 export const grammarRange = (a, b) => many(grammar, a, b);
 export const testsRange = (a, b) => many(tests, a, b);
 
-export async function kanjiSet() {
-  const k = await kanji();
+export async function kanjiSet(n = 1) {
+  const k = await kanjiFor(n);
   return { list: k, set: new Set(k.map((x) => x.char)), chars: k.map((x) => x.char) };
 }
 
 /** Find a word / grammar point / kanji by its review key ("v:id", "g:id", "k:字"). */
 export async function byKey(key) {
   const [t, id] = [key[0], key.slice(2)];
-  if (t === "k") return (await kanji()).find((k) => k.char === id);
+  if (t === "k") return (await kanjiAll()).find((k) => k.char === id);
   const n = Number(/-l(\d+)-/.exec(id)[1]);
   const list = t === "v" ? await vocab(n) : await grammar(n);
   return list.find((x) => x.id === id);

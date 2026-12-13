@@ -29,7 +29,16 @@
     "file": "grammar/lesson-26.json"
    }
   ],
-  "kanji": [],
+  "kanji": [
+   "場",
+   "度",
+   "運",
+   "動",
+   "悪",
+   "堂",
+   "連",
+   "荷"
+  ],
   "files": [
    "grammar"
   ],
@@ -77,7 +86,16 @@
     "file": "grammar/lesson-27.json"
    }
   ],
-  "kanji": [],
+  "kanji": [
+   "公",
+   "主",
+   "不",
+   "走",
+   "思",
+   "鳥",
+   "建",
+   "具"
+  ],
   "files": [
    "grammar"
   ],
@@ -119,7 +137,16 @@
     "file": "grammar/lesson-28.json"
    }
   ],
-  "kanji": [],
+  "kanji": [
+   "力",
+   "台",
+   "体",
+   "売",
+   "通",
+   "品",
+   "形",
+   "説"
+  ],
   "files": [
    "grammar"
   ],
@@ -161,7 +188,16 @@
     "file": "grammar/lesson-29.json"
    }
   ],
-  "kanji": [],
+  "kanji": [
+   "止",
+   "地",
+   "紙",
+   "服",
+   "開",
+   "員",
+   "付",
+   "覚"
+  ],
   "files": [
    "grammar"
   ],
@@ -203,7 +239,16 @@
     "file": "grammar/lesson-30.json"
    }
   ],
-  "kanji": [],
+  "kanji": [
+   "元",
+   "習",
+   "業",
+   "真",
+   "所",
+   "表",
+   "予",
+   "関"
+  ],
   "files": [
    "grammar"
   ],
@@ -251,7 +296,16 @@
     "file": "grammar/lesson-31.json"
    }
   ],
-  "kanji": [],
+  "kanji": [
+   "作",
+   "画",
+   "院",
+   "映",
+   "試",
+   "式",
+   "申",
+   "婚"
+  ],
   "files": [
    "grammar"
   ],
@@ -293,7 +347,16 @@
     "file": "grammar/lesson-32.json"
    }
   ],
-  "kanji": [],
+  "kanji": [
+   "夕",
+   "牛",
+   "夜",
+   "風",
+   "験",
+   "無",
+   "熱",
+   "失"
+  ],
   "files": [
    "grammar"
   ],
@@ -335,7 +398,16 @@
     "file": "grammar/lesson-33.json"
    }
   ],
-  "kanji": [],
+  "kanji": [
+   "同",
+   "使",
+   "始",
+   "持",
+   "集",
+   "注",
+   "題",
+   "席"
+  ],
   "files": [
    "grammar"
   ],
@@ -377,7 +449,16 @@
     "file": "grammar/lesson-34.json"
    }
   ],
-  "kanji": [],
+  "kanji": [
+   "赤",
+   "図",
+   "青",
+   "明",
+   "黒",
+   "質",
+   "組",
+   "忘"
+  ],
   "files": [
    "grammar"
   ],
@@ -419,7 +500,16 @@
     "file": "grammar/lesson-35.json"
    }
   ],
-  "kanji": [],
+  "kanji": [
+   "正",
+   "近",
+   "海",
+   "終",
+   "病",
+   "旅",
+   "飯",
+   "昔"
+  ],
   "files": [
    "grammar"
   ],
@@ -461,7 +551,16 @@
     "file": "grammar/lesson-36.json"
    }
   ],
-  "kanji": [],
+  "kanji": [
+   "用",
+   "世",
+   "仕",
+   "別",
+   "特",
+   "様",
+   "由",
+   "必"
+  ],
   "files": [
    "grammar"
   ],
@@ -503,7 +602,16 @@
     "file": "grammar/lesson-37.json"
    }
   ],
-  "kanji": [],
+  "kanji": [
+   "代",
+   "色",
+   "待",
+   "界",
+   "意",
+   "料",
+   "伝",
+   "命"
+  ],
   "files": [
    "grammar"
   ],
@@ -551,7 +659,16 @@
     "file": "grammar/lesson-38.json"
    }
   ],
-  "kanji": [],
+  "kanji": [
+   "工",
+   "妹",
+   "姉",
+   "室",
+   "強",
+   "究",
+   "研",
+   "参"
+  ],
   "files": [
    "grammar"
   ],
@@ -593,7 +710,16 @@
     "file": "grammar/lesson-39.json"
    }
   ],
-  "kanji": [],
+  "kanji": [
+   "死",
+   "答",
+   "洋",
+   "問",
+   "成",
+   "太",
+   "相",
+   "化"
+  ],
   "files": [
    "grammar"
   ],
@@ -635,7 +761,15 @@
     "file": "grammar/lesson-40.json"
    }
   ],
-  "kanji": [],
+  "kanji": [
+   "以",
+   "発",
+   "重",
+   "転",
+   "着",
+   "急",
+   "合"
+  ],
   "files": [
    "grammar"
   ],
@@ -683,7 +817,16 @@
     "file": "grammar/lesson-41.json"
    }
   ],
-  "kanji": [],
+  "kanji": [
+   "文",
+   "兄",
+   "弟",
+   "音",
+   "親",
+   "味",
+   "族",
+   "温"
+  ],
   "files": [
    "grammar"
   ],
@@ -719,7 +862,14 @@
     "file": "grammar/lesson-42.json"
    }
   ],
-  "kanji": [],
+  "kanji": [
+   "切",
+   "広",
+   "楽",
+   "計",
+   "育",
+   "調"
+  ],
   "files": [
    "grammar"
   ],
@@ -755,7 +905,12 @@
     "file": "grammar/lesson-43.json"
    }
   ],
-  "kanji": [],
+  "kanji": [
+   "考",
+   "知",
+   "理",
+   "漢"
+  ],
   "files": [
    "grammar"
   ],
@@ -797,7 +952,14 @@
     "file": "grammar/lesson-44.json"
    }
   ],
-  "kanji": [],
+  "kanji": [
+   "心",
+   "冬",
+   "夏",
+   "起",
+   "春",
+   "秋"
+  ],
   "files": [
    "grammar"
   ],
@@ -827,7 +989,12 @@
     "file": "grammar/lesson-45.json"
    }
   ],
-  "kanji": [],
+  "kanji": [
+   "借",
+   "貸",
+   "番",
+   "係"
+  ],
   "files": [
    "grammar"
   ],
@@ -875,7 +1042,12 @@
     "file": "grammar/lesson-46.json"
    }
   ],
-  "kanji": [],
+  "kanji": [
+   "犬",
+   "写",
+   "有",
+   "勉"
+  ],
   "files": [
    "grammar"
   ],
@@ -911,7 +1083,12 @@
     "file": "grammar/lesson-47.json"
    }
   ],
-  "kanji": [],
+  "kanji": [
+   "去",
+   "京",
+   "医",
+   "野"
+  ],
   "files": [
    "grammar"
   ],
@@ -941,7 +1118,12 @@
     "file": "grammar/lesson-48.json"
    }
   ],
-  "kanji": [],
+  "kanji": [
+   "田",
+   "早",
+   "住",
+   "銀"
+  ],
   "files": [
    "grammar"
   ],
@@ -983,7 +1165,12 @@
     "file": "grammar/lesson-49.json"
    }
   ],
-  "kanji": [],
+  "kanji": [
+   "者",
+   "英",
+   "指",
+   "礼"
+  ],
   "files": [
    "grammar"
   ],
@@ -1025,7 +1212,11 @@
     "file": "grammar/lesson-50.json"
    }
   ],
-  "kanji": [],
+  "kanji": [
+   "町",
+   "送",
+   "私"
+  ],
   "files": [
    "grammar"
   ],

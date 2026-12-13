@@ -262,7 +262,7 @@ export function kanjiCard(k) {
 
 export async function kanji({ n }) {
   const l = await meta(n);
-  const all = await D.kanji();
+  const all = await D.kanjiFor(l.id);
   const ks = l.kanji.map((c) => all.find((k) => k.char === c)).filter(Boolean);
   const root = h("div", {},
     h("p", {}, "Learn each kanji's meaning and readings through example words, then test yourself."),
@@ -292,7 +292,7 @@ export async function kanji({ n }) {
 const vocabPool = (l) => D.vocabRange(1, Math.max(l.id, 3));
 
 async function lessonPools(l) {
-  const [words, pl, tests, ks] = await Promise.all([D.vocab(l.id), vocabPool(l), D.tests(l.id), D.kanjiSet()]);
+  const [words, pl, tests, ks] = await Promise.all([D.vocab(l.id), vocabPool(l), D.tests(l.id), D.kanjiSet(l.id)]);
   const pool_ = pl;
   return { words, pool: pool_, tests, ks };
 }
@@ -356,7 +356,7 @@ export async function kanjiTest({ n }) {
   const best = store.get().lessons[l.id]?.scores?.ktest;
   const root = h("div");
   async function start() {
-    const [all, words] = await Promise.all([D.kanji(), D.vocabRange(1, span(l).last)]);
+    const [all, words] = await Promise.all([D.kanjiFor(l.id), D.vocabRange(1, span(l).last)]);
     const r = rng();
     const qs = G.kanjiTestQs(l.id, all, words, r);
     runQuiz(root, {

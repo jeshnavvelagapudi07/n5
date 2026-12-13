@@ -1,0 +1,6395 @@
+[
+  {
+    "char": "場",
+    "lesson": 26,
+    "list": "core",
+    "strokes": 12,
+    "meanings": [
+      "Location",
+      "Place"
+    ],
+    "on": [
+      "じょう",
+      "ちょう"
+    ],
+    "kun": [
+      "ば"
+    ],
+    "examples": [
+      {
+        "word": "売り場",
+        "kana": "うりば",
+        "meaning": "selling area",
+        "lesson": 3,
+        "vocabId": "n5-l3-v28"
+      },
+      {
+        "word": "乗り場",
+        "kana": "のりば",
+        "meaning": "place for boarding vehicles",
+        "lesson": 10,
+        "vocabId": "n5-l10-v30"
+      },
+      {
+        "word": "駐車場",
+        "kana": "ちゅうしゃじょう",
+        "meaning": "parking lot",
+        "lesson": 23,
+        "vocabId": "n5-l23-v20"
+      }
+    ]
+  },
+  {
+    "char": "度",
+    "lesson": 26,
+    "list": "core",
+    "strokes": 9,
+    "meanings": [
+      "Degrees",
+      "Occurrence",
+      "Time",
+      "Counter For Occurrences"
+    ],
+    "on": [
+      "ど",
+      "と",
+      "たく"
+    ],
+    "kun": [
+      "たび",
+      "-た.い"
+    ],
+    "examples": [
+      {
+        "word": "一度",
+        "kana": "いちど",
+        "meaning": "once",
+        "lesson": 19,
+        "vocabId": "n5-l19-v15"
+      },
+      {
+        "word": "今度",
+        "kana": "こんど",
+        "meaning": "next time",
+        "lesson": 26,
+        "vocabId": "n4-l26-v20"
+      },
+      {
+        "word": "温度",
+        "kana": "おんど",
+        "meaning": "temperature",
+        "lesson": 41,
+        "vocabId": "n4-l41-v28"
+      }
+    ]
+  },
+  {
+    "char": "運",
+    "lesson": 26,
+    "list": "core",
+    "strokes": 12,
+    "meanings": [
+      "Carry",
+      "Luck",
+      "Destiny",
+      "Fate"
+    ],
+    "on": [
+      "うん"
+    ],
+    "kun": [
+      "はこ.ぶ"
+    ],
+    "examples": [
+      {
+        "word": "運動会",
+        "kana": "うんどうかい",
+        "meaning": "athletic meet (esp. at a school)",
+        "lesson": 26,
+        "vocabId": "n4-l26-v10"
+      },
+      {
+        "word": "運転手",
+        "kana": "うんてんしゅ",
+        "meaning": "driver",
+        "lesson": 40,
+        "vocabId": "n4-l40-v53"
+      },
+      {
+        "word": "運びます",
+        "kana": "はこびます",
+        "meaning": "to carry",
+        "lesson": 36,
+        "vocabId": "n4-l36-v38"
+      }
+    ]
+  },
+  {
+    "char": "動",
+    "lesson": 26,
+    "list": "core",
+    "strokes": 11,
+    "meanings": [
+      "Move",
+      "Motion",
+      "Change",
+      "Confusion"
+    ],
+    "on": [
+      "どう"
+    ],
+    "kun": [
+      "うご.く",
+      "うご.かす"
+    ],
+    "examples": [
+      {
+        "word": "動物",
+        "kana": "どうぶつ",
+        "meaning": "animal",
+        "lesson": 18,
+        "vocabId": "n5-l18-v19"
+      },
+      {
+        "word": "自動車",
+        "kana": "じどうしゃ",
+        "meaning": "car",
+        "lesson": 21,
+        "vocabId": "n5-l21-v16"
+      },
+      {
+        "word": "運動会",
+        "kana": "うんどうかい",
+        "meaning": "athletic meet (esp. at a school)",
+        "lesson": 26,
+        "vocabId": "n4-l26-v10"
+      }
+    ]
+  },
+  {
+    "char": "悪",
+    "lesson": 26,
+    "list": "core",
+    "strokes": 11,
+    "meanings": [
+      "Bad",
+      "Vice",
+      "Rascal",
+      "False"
+    ],
+    "on": [
+      "あく",
+      "お"
+    ],
+    "kun": [
+      "わる.い",
+      "わる-",
+      "あ.し",
+      "にく.い",
+      "-にく.い",
+      "ああ",
+      "いずくに",
+      "いずくんぞ",
+      "にく.む"
+    ],
+    "examples": [
+      {
+        "word": "悪い",
+        "kana": "わるい",
+        "meaning": "bad",
+        "lesson": 8,
+        "vocabId": "n5-l8-v16"
+      },
+      {
+        "word": "気分が悪い",
+        "kana": "きぶんがわるい",
+        "meaning": "feeling sick",
+        "lesson": 26,
+        "vocabId": "n4-l26-v9"
+      }
+    ]
+  },
+  {
+    "char": "堂",
+    "lesson": 26,
+    "list": "core",
+    "strokes": 11,
+    "meanings": [
+      "Public Chamber",
+      "Hall"
+    ],
+    "on": [
+      "どう"
+    ],
+    "kun": [],
+    "examples": [
+      {
+        "word": "食堂",
+        "kana": "しょくどう",
+        "meaning": "dining room",
+        "lesson": 3,
+        "vocabId": "n5-l3-v10"
+      },
+      {
+        "word": "国会議事堂",
+        "kana": "こっかいぎじどう",
+        "meaning": "parliament building",
+        "lesson": 26,
+        "vocabId": "n4-l26-v17"
+      }
+    ]
+  },
+  {
+    "char": "連",
+    "lesson": 26,
+    "list": "extra",
+    "strokes": 10,
+    "meanings": [
+      "Take Along",
+      "Lead",
+      "Join",
+      "Connect"
+    ],
+    "on": [
+      "れん"
+    ],
+    "kun": [
+      "つら.なる",
+      "つら.ねる",
+      "つ.れる",
+      "-づ.れ"
+    ],
+    "examples": [
+      {
+        "word": "連休",
+        "kana": "れんきゅう",
+        "meaning": "consecutive holidays",
+        "lesson": 31,
+        "vocabId": "n4-l31-v7"
+      },
+      {
+        "word": "国連",
+        "kana": "こくれん",
+        "meaning": "United Nations",
+        "lesson": 42,
+        "vocabId": "n4-l42-v37"
+      },
+      {
+        "word": "連絡します",
+        "kana": "れんらくします",
+        "meaning": "to contact",
+        "lesson": 26,
+        "vocabId": "n4-l26-v7"
+      }
+    ]
+  },
+  {
+    "char": "荷",
+    "lesson": 26,
+    "list": "extra",
+    "strokes": 10,
+    "meanings": [
+      "Baggage",
+      "Shoulder-pole Load",
+      "Bear (a Burden)",
+      "Shoulder (a Gun)"
+    ],
+    "on": [
+      "か"
+    ],
+    "kun": [
+      "に"
+    ],
+    "examples": [
+      {
+        "word": "荷物",
+        "kana": "にもつ",
+        "meaning": "luggage",
+        "lesson": 7,
+        "vocabId": "n5-l7-v28"
+      },
+      {
+        "word": "手荷物",
+        "kana": "てにもつ",
+        "meaning": "hand luggage",
+        "lesson": null,
+        "vocabId": null
+      }
+    ]
+  },
+  {
+    "char": "公",
+    "lesson": 27,
+    "list": "core",
+    "strokes": 4,
+    "meanings": [
+      "Public",
+      "Prince",
+      "Official",
+      "Governmental"
+    ],
+    "on": [
+      "こう",
+      "く"
+    ],
+    "kun": [
+      "おおやけ"
+    ],
+    "examples": [
+      {
+        "word": "公園",
+        "kana": "こうえん",
+        "meaning": "(public) park",
+        "lesson": 10,
+        "vocabId": "n5-l10-v27"
+      },
+      {
+        "word": "主人公",
+        "kana": "しゅじんこう",
+        "meaning": "protagonist",
+        "lesson": 27,
+        "vocabId": "n4-l27-v32"
+      }
+    ]
+  },
+  {
+    "char": "主",
+    "lesson": 27,
+    "list": "core",
+    "strokes": 5,
+    "meanings": [
+      "Lord",
+      "Chief",
+      "Master",
+      "Main Thing"
+    ],
+    "on": [
+      "しゅ",
+      "す",
+      "しゅう"
+    ],
+    "kun": [
+      "ぬし",
+      "おも",
+      "あるじ"
+    ],
+    "examples": [
+      {
+        "word": "ご主人",
+        "kana": "ごしゅじん",
+        "meaning": "your husband",
+        "lesson": 9,
+        "vocabId": "n5-l9-v32"
+      },
+      {
+        "word": "主人公",
+        "kana": "しゅじんこう",
+        "meaning": "protagonist",
+        "lesson": 27,
+        "vocabId": "n4-l27-v32"
+      }
+    ]
+  },
+  {
+    "char": "不",
+    "lesson": 27,
+    "list": "core",
+    "strokes": 4,
+    "meanings": [
+      "Negative",
+      "Non-",
+      "Bad",
+      "Ugly"
+    ],
+    "on": [
+      "ふ",
+      "ぶ"
+    ],
+    "kun": [],
+    "examples": [
+      {
+        "word": "不便",
+        "kana": "ふべん",
+        "meaning": "inconvenient",
+        "lesson": 21,
+        "vocabId": "n5-l21-v12"
+      },
+      {
+        "word": "不思議",
+        "kana": "ふしぎ",
+        "meaning": "wonderful",
+        "lesson": 27,
+        "vocabId": "n4-l27-v34"
+      }
+    ]
+  },
+  {
+    "char": "走",
+    "lesson": 27,
+    "list": "core",
+    "strokes": 7,
+    "meanings": [
+      "Run"
+    ],
+    "on": [
+      "そう"
+    ],
+    "kun": [
+      "はし.る"
+    ],
+    "examples": [
+      {
+        "word": "走ります",
+        "kana": "はしります",
+        "meaning": "to run (of a vehicle)",
+        "lesson": 27,
+        "vocabId": "n4-l27-v2"
+      },
+      {
+        "word": "走る",
+        "kana": "はしる",
+        "meaning": "to run",
+        "lesson": null,
+        "vocabId": null
+      }
+    ]
+  },
+  {
+    "char": "思",
+    "lesson": 27,
+    "list": "core",
+    "strokes": 9,
+    "meanings": [
+      "Think"
+    ],
+    "on": [
+      "し"
+    ],
+    "kun": [
+      "おも.う",
+      "おもえら.く",
+      "おぼ.す"
+    ],
+    "examples": [
+      {
+        "word": "不思議",
+        "kana": "ふしぎ",
+        "meaning": "wonderful",
+        "lesson": 27,
+        "vocabId": "n4-l27-v34"
+      },
+      {
+        "word": "思います",
+        "kana": "おもいます",
+        "meaning": "to think",
+        "lesson": 21,
+        "vocabId": "n5-l21-v1"
+      }
+    ]
+  },
+  {
+    "char": "鳥",
+    "lesson": 27,
+    "list": "core",
+    "strokes": 11,
+    "meanings": [
+      "Bird",
+      "Chicken"
+    ],
+    "on": [
+      "ちょう"
+    ],
+    "kun": [
+      "とり"
+    ],
+    "examples": [
+      {
+        "word": "鳥",
+        "kana": "とり",
+        "meaning": "bird",
+        "lesson": 27,
+        "vocabId": "n4-l27-v9"
+      },
+      {
+        "word": "小鳥",
+        "kana": "ことり",
+        "meaning": "small bird",
+        "lesson": null,
+        "vocabId": null
+      },
+      {
+        "word": "焼き鳥",
+        "kana": "やきとり",
+        "meaning": "grilled chicken skewers",
+        "lesson": null,
+        "vocabId": null
+      }
+    ]
+  },
+  {
+    "char": "建",
+    "lesson": 27,
+    "list": "core",
+    "strokes": 9,
+    "meanings": [
+      "Build"
+    ],
+    "on": [
+      "けん",
+      "こん"
+    ],
+    "kun": [
+      "た.てる",
+      "た.て",
+      "-だ.て",
+      "た.つ"
+    ],
+    "examples": [
+      {
+        "word": "建物",
+        "kana": "たてもの",
+        "meaning": "building",
+        "lesson": 23,
+        "vocabId": "n5-l23-v21"
+      },
+      {
+        "word": "建てます",
+        "kana": "たてます",
+        "meaning": "to build",
+        "lesson": 27,
+        "vocabId": "n4-l27-v28"
+      }
+    ]
+  },
+  {
+    "char": "具",
+    "lesson": 27,
+    "list": "extra",
+    "strokes": 8,
+    "meanings": [
+      "Tool",
+      "Utensil",
+      "Means",
+      "Possess"
+    ],
+    "on": [
+      "ぐ"
+    ],
+    "kun": [
+      "そな.える",
+      "つぶさ.に"
+    ],
+    "examples": [
+      {
+        "word": "道具",
+        "kana": "どうぐ",
+        "meaning": "tool",
+        "lesson": 27,
+        "vocabId": "n4-l27-v13"
+      },
+      {
+        "word": "家具",
+        "kana": "かぐ",
+        "meaning": "furniture",
+        "lesson": 27,
+        "vocabId": "n4-l27-v25"
+      },
+      {
+        "word": "具合",
+        "kana": "ぐあい",
+        "meaning": "condition",
+        "lesson": 46,
+        "vocabId": "n4-l46-v20"
+      }
+    ]
+  },
+  {
+    "char": "力",
+    "lesson": 28,
+    "list": "core",
+    "strokes": 2,
+    "meanings": [
+      "Power",
+      "Strength",
+      "Strong",
+      "Strain"
+    ],
+    "on": [
+      "りょく",
+      "りき",
+      "りい"
+    ],
+    "kun": [
+      "ちから"
+    ],
+    "examples": [
+      {
+        "word": "力",
+        "kana": "ちから",
+        "meaning": "power",
+        "lesson": 28,
+        "vocabId": "n4-l28-v15"
+      },
+      {
+        "word": "入力します",
+        "kana": "にゅうりょくします",
+        "meaning": "to type in",
+        "lesson": 35,
+        "vocabId": "n4-l35-v8"
+      }
+    ]
+  },
+  {
+    "char": "台",
+    "lesson": 28,
+    "list": "core",
+    "strokes": 5,
+    "meanings": [
+      "Pedestal",
+      "A Stand",
+      "Counter For Machines And Vehicles"
+    ],
+    "on": [
+      "だい",
+      "たい"
+    ],
+    "kun": [
+      "うてな",
+      "われ",
+      "つかさ"
+    ],
+    "examples": [
+      {
+        "word": "台所",
+        "kana": "だいどころ",
+        "meaning": "kitchen",
+        "lesson": 28,
+        "vocabId": "n4-l28-v13"
+      },
+      {
+        "word": "台風",
+        "kana": "たいふう",
+        "meaning": "typhoon",
+        "lesson": 39,
+        "vocabId": "n4-l39-v23"
+      },
+      {
+        "word": "仙台",
+        "kana": "せんだい",
+        "meaning": "Sendai (city in Miyagi)",
+        "lesson": 40,
+        "vocabId": "n4-l40-v40"
+      }
+    ]
+  },
+  {
+    "char": "体",
+    "lesson": 28,
+    "list": "core",
+    "strokes": 7,
+    "meanings": [
+      "Body",
+      "Substance",
+      "Object",
+      "Reality"
+    ],
+    "on": [
+      "たい",
+      "てい"
+    ],
+    "kun": [
+      "からだ",
+      "かたち"
+    ],
+    "examples": [
+      {
+        "word": "体",
+        "kana": "からだ",
+        "meaning": "body",
+        "lesson": 16,
+        "vocabId": "n5-l16-v20"
+      },
+      {
+        "word": "体育館",
+        "kana": "たいいくかん",
+        "meaning": "gymnasium",
+        "lesson": 28,
+        "vocabId": "n4-l28-v51"
+      },
+      {
+        "word": "体温計",
+        "kana": "たいおんけい",
+        "meaning": "(clinical) thermometer",
+        "lesson": 42,
+        "vocabId": "n4-l42-v31"
+      }
+    ]
+  },
+  {
+    "char": "売",
+    "lesson": 28,
+    "list": "core",
+    "strokes": 7,
+    "meanings": [
+      "Sell"
+    ],
+    "on": [
+      "ばい"
+    ],
+    "kun": [
+      "う.る",
+      "う.れる"
+    ],
+    "examples": [
+      {
+        "word": "売り場",
+        "kana": "うりば",
+        "meaning": "selling area",
+        "lesson": 3,
+        "vocabId": "n5-l3-v28"
+      },
+      {
+        "word": "売ります",
+        "kana": "うります",
+        "meaning": "to sell",
+        "lesson": 15,
+        "vocabId": "n5-l15-v3"
+      },
+      {
+        "word": "売れます",
+        "kana": "うれます",
+        "meaning": "to sell (well)",
+        "lesson": 28,
+        "vocabId": "n4-l28-v1"
+      }
+    ]
+  },
+  {
+    "char": "通",
+    "lesson": 28,
+    "list": "core",
+    "strokes": 10,
+    "meanings": [
+      "Traffic",
+      "Pass Through",
+      "Avenue",
+      "Commute"
+    ],
+    "on": [
+      "つう",
+      "つ"
+    ],
+    "kun": [
+      "とお.る",
+      "とお.り",
+      "-とお.り",
+      "-どお.り",
+      "とお.す",
+      "とお.し",
+      "-どお.し",
+      "かよ.う"
+    ],
+    "examples": [
+      {
+        "word": "普通",
+        "kana": "ふつう",
+        "meaning": "local train",
+        "lesson": 5,
+        "vocabId": "n5-l5-v57"
+      },
+      {
+        "word": "交通",
+        "kana": "こうつう",
+        "meaning": "traffic",
+        "lesson": 21,
+        "vocabId": "n5-l21-v17"
+      },
+      {
+        "word": "通います",
+        "kana": "かよいます",
+        "meaning": "to go to and from (a place)",
+        "lesson": 28,
+        "vocabId": "n4-l28-v5"
+      }
+    ]
+  },
+  {
+    "char": "品",
+    "lesson": 28,
+    "list": "core",
+    "strokes": 9,
+    "meanings": [
+      "Goods",
+      "Refinement",
+      "Dignity",
+      "Article"
+    ],
+    "on": [
+      "ひん",
+      "ほん"
+    ],
+    "kun": [
+      "しな"
+    ],
+    "examples": [
+      {
+        "word": "製品",
+        "kana": "せいひん",
+        "meaning": "manufactured goods",
+        "lesson": 15,
+        "vocabId": "n5-l15-v11"
+      },
+      {
+        "word": "品物",
+        "kana": "しなもの",
+        "meaning": "article",
+        "lesson": 28,
+        "vocabId": "n4-l28-v21"
+      }
+    ]
+  },
+  {
+    "char": "形",
+    "lesson": 28,
+    "list": "extra",
+    "strokes": 7,
+    "meanings": [
+      "Shape",
+      "Form",
+      "Style"
+    ],
+    "on": [
+      "けい",
+      "ぎょう"
+    ],
+    "kun": [
+      "かた",
+      "-がた",
+      "かたち",
+      "なり"
+    ],
+    "examples": [
+      {
+        "word": "形",
+        "kana": "かたち",
+        "meaning": "(physical) form",
+        "lesson": 27,
+        "vocabId": "n4-l27-v33"
+      },
+      {
+        "word": "人形",
+        "kana": "にんぎょう",
+        "meaning": "doll",
+        "lesson": 30,
+        "vocabId": "n4-l30-v23"
+      }
+    ]
+  },
+  {
+    "char": "説",
+    "lesson": 28,
+    "list": "extra",
+    "strokes": 14,
+    "meanings": [
+      "Opinion",
+      "Theory",
+      "Explanation",
+      "Rumor"
+    ],
+    "on": [
+      "せつ",
+      "ぜい"
+    ],
+    "kun": [
+      "と.く"
+    ],
+    "examples": [
+      {
+        "word": "小説",
+        "kana": "しょうせつ",
+        "meaning": "novel",
+        "lesson": 28,
+        "vocabId": "n4-l28-v29"
+      },
+      {
+        "word": "小説家",
+        "kana": "しょうせつか",
+        "meaning": "novelist",
+        "lesson": 28,
+        "vocabId": "n4-l28-v30"
+      },
+      {
+        "word": "説明書",
+        "kana": "せつめいしょ",
+        "meaning": "(printed) instructions",
+        "lesson": 34,
+        "vocabId": "n4-l34-v11"
+      }
+    ]
+  },
+  {
+    "char": "止",
+    "lesson": 29,
+    "list": "core",
+    "strokes": 4,
+    "meanings": [
+      "Stop",
+      "Halt"
+    ],
+    "on": [
+      "し"
+    ],
+    "kun": [
+      "と.まる",
+      "-ど.まり",
+      "と.める",
+      "-と.める",
+      "-ど.め",
+      "とど.める",
+      "とど.め",
+      "とど.まる",
+      "や.める",
+      "や.む",
+      "-や.む",
+      "よ.す",
+      "-さ.す",
+      "-さ.し"
+    ],
+    "examples": [
+      {
+        "word": "止めます",
+        "kana": "とめます",
+        "meaning": "to stop",
+        "lesson": 14,
+        "vocabId": "n5-l14-v13"
+      },
+      {
+        "word": "中止",
+        "kana": "ちゅうし",
+        "meaning": "cancellation (of a planned event)",
+        "lesson": 45,
+        "vocabId": "n4-l45-v7"
+      },
+      {
+        "word": "使用禁止",
+        "kana": "しようきんし",
+        "meaning": "prohibition of use (of)",
+        "lesson": 33,
+        "vocabId": "n4-l33-v23"
+      }
+    ]
+  },
+  {
+    "char": "地",
+    "lesson": 29,
+    "list": "core",
+    "strokes": 6,
+    "meanings": [
+      "Ground",
+      "Earth"
+    ],
+    "on": [
+      "ち",
+      "じ"
+    ],
+    "kun": [],
+    "examples": [
+      {
+        "word": "地下",
+        "kana": "ちか",
+        "meaning": "underground",
+        "lesson": 3,
+        "vocabId": "n5-l3-v29"
+      },
+      {
+        "word": "地下鉄",
+        "kana": "ちかてつ",
+        "meaning": "subway",
+        "lesson": 5,
+        "vocabId": "n5-l5-v10"
+      },
+      {
+        "word": "地図",
+        "kana": "ちず",
+        "meaning": "map",
+        "lesson": 14,
+        "vocabId": "n5-l14-v27"
+      }
+    ]
+  },
+  {
+    "char": "紙",
+    "lesson": 29,
+    "list": "core",
+    "strokes": 10,
+    "meanings": [
+      "Paper"
+    ],
+    "on": [
+      "し"
+    ],
+    "kun": [
+      "かみ"
+    ],
+    "examples": [
+      {
+        "word": "手紙",
+        "kana": "てがみ",
+        "meaning": "letter",
+        "lesson": 6,
+        "vocabId": "n5-l6-v30"
+      },
+      {
+        "word": "紙",
+        "kana": "かみ",
+        "meaning": "paper",
+        "lesson": 7,
+        "vocabId": "n5-l7-v24"
+      }
+    ]
+  },
+  {
+    "char": "服",
+    "lesson": 29,
+    "list": "core",
+    "strokes": 8,
+    "meanings": [
+      "Clothing",
+      "Admit",
+      "Obey",
+      "Discharge"
+    ],
+    "on": [
+      "ふく"
+    ],
+    "kun": [],
+    "examples": [
+      {
+        "word": "服",
+        "kana": "ふく",
+        "meaning": "clothes (esp. Western clothes)",
+        "lesson": 15,
+        "vocabId": "n5-l15-v10"
+      },
+      {
+        "word": "洋服",
+        "kana": "ようふく",
+        "meaning": "Western-style clothes (cf. traditional Japanese clothes)",
+        "lesson": 39,
+        "vocabId": "n4-l39-v46"
+      }
+    ]
+  },
+  {
+    "char": "開",
+    "lesson": 29,
+    "list": "core",
+    "strokes": 12,
+    "meanings": [
+      "Open",
+      "Unfold",
+      "Unseal"
+    ],
+    "on": [
+      "かい"
+    ],
+    "kun": [
+      "ひら.く",
+      "ひら.き",
+      "-びら.き",
+      "ひら.ける",
+      "あ.く",
+      "あ.ける"
+    ],
+    "examples": [
+      {
+        "word": "開けます",
+        "kana": "あけます",
+        "meaning": "to open (a door, etc.)",
+        "lesson": 14,
+        "vocabId": "n5-l14-v3"
+      },
+      {
+        "word": "開きます",
+        "kana": "ひらきます",
+        "meaning": "to found (nation, dynasty, sect, etc.)",
+        "lesson": 27,
+        "vocabId": "n4-l27-v6"
+      },
+      {
+        "word": "開発します",
+        "kana": "かいはつします",
+        "meaning": "to develop (a product or technology)",
+        "lesson": 49,
+        "vocabId": "n4-l49-v28"
+      }
+    ]
+  },
+  {
+    "char": "員",
+    "lesson": 29,
+    "list": "core",
+    "strokes": 10,
+    "meanings": [
+      "Employee",
+      "Member",
+      "Number",
+      "The One In Charge"
+    ],
+    "on": [
+      "いん"
+    ],
+    "kun": [],
+    "examples": [
+      {
+        "word": "会社員",
+        "kana": "かいしゃいん",
+        "meaning": "company employee",
+        "lesson": 1,
+        "vocabId": "n5-l1-v10"
+      },
+      {
+        "word": "社員",
+        "kana": "しゃいん",
+        "meaning": "company employee",
+        "lesson": 1,
+        "vocabId": "n5-l1-v11"
+      },
+      {
+        "word": "銀行員",
+        "kana": "ぎんこういん",
+        "meaning": "bank employee",
+        "lesson": 1,
+        "vocabId": "n5-l1-v12"
+      }
+    ]
+  },
+  {
+    "char": "付",
+    "lesson": 29,
+    "list": "extra",
+    "strokes": 5,
+    "meanings": [
+      "Adhere",
+      "Attach",
+      "Refer To",
+      "Append"
+    ],
+    "on": [
+      "ふ"
+    ],
+    "kun": [
+      "つ.ける",
+      "-つ.ける",
+      "-づ.ける",
+      "つ.け",
+      "つ.け-",
+      "-つ.け",
+      "-づ.け",
+      "-づけ",
+      "つ.く",
+      "-づ.く",
+      "つ.き",
+      "-つ.き",
+      "-つき",
+      "-づ.き",
+      "-づき"
+    ],
+    "examples": [
+      {
+        "word": "受付",
+        "kana": "うけつけ",
+        "meaning": "reception (desk)",
+        "lesson": 3,
+        "vocabId": "n5-l3-v13"
+      },
+      {
+        "word": "付けます",
+        "kana": "つけます",
+        "meaning": "to attach",
+        "lesson": 27,
+        "vocabId": "n4-l27-v37"
+      },
+      {
+        "word": "付きます",
+        "kana": "つきます",
+        "meaning": "to be attached",
+        "lesson": 29,
+        "vocabId": "n4-l29-v10"
+      }
+    ]
+  },
+  {
+    "char": "覚",
+    "lesson": 29,
+    "list": "extra",
+    "strokes": 12,
+    "meanings": [
+      "Memorize",
+      "Learn",
+      "Remember",
+      "Awake"
+    ],
+    "on": [
+      "かく"
+    ],
+    "kun": [
+      "おぼ.える",
+      "さ.ます",
+      "さ.める",
+      "さと.る"
+    ],
+    "examples": [
+      {
+        "word": "覚えます",
+        "kana": "おぼえます",
+        "meaning": "to memorize",
+        "lesson": 17,
+        "vocabId": "n5-l17-v1"
+      },
+      {
+        "word": "目覚まし",
+        "kana": "めざまし",
+        "meaning": "alarm clock",
+        "lesson": 45,
+        "vocabId": "n4-l45-v22"
+      }
+    ]
+  },
+  {
+    "char": "元",
+    "lesson": 30,
+    "list": "core",
+    "strokes": 4,
+    "meanings": [
+      "Beginning",
+      "Former Time",
+      "Origin"
+    ],
+    "on": [
+      "げん",
+      "がん"
+    ],
+    "kun": [
+      "もと"
+    ],
+    "examples": [
+      {
+        "word": "元気",
+        "kana": "げんき",
+        "meaning": "lively",
+        "lesson": 8,
+        "vocabId": "n5-l8-v7"
+      },
+      {
+        "word": "地元",
+        "kana": "じもと",
+        "meaning": "home town; local area",
+        "lesson": null,
+        "vocabId": null
+      }
+    ]
+  },
+  {
+    "char": "習",
+    "lesson": 30,
+    "list": "core",
+    "strokes": 11,
+    "meanings": [
+      "Learn"
+    ],
+    "on": [
+      "しゅう",
+      "じゅ"
+    ],
+    "kun": [
+      "なら.う",
+      "なら.い"
+    ],
+    "examples": [
+      {
+        "word": "練習",
+        "kana": "れんしゅう",
+        "meaning": "practice",
+        "lesson": 19,
+        "vocabId": "n5-l19-v9"
+      },
+      {
+        "word": "習います",
+        "kana": "ならいます",
+        "meaning": "to take lessons in",
+        "lesson": 7,
+        "vocabId": "n5-l7-v8"
+      },
+      {
+        "word": "習慣",
+        "kana": "しゅうかん",
+        "meaning": "habit",
+        "lesson": 38,
+        "vocabId": "n4-l38-v24"
+      }
+    ]
+  },
+  {
+    "char": "業",
+    "lesson": 30,
+    "list": "core",
+    "strokes": 13,
+    "meanings": [
+      "Business",
+      "Vocation",
+      "Arts",
+      "Performance"
+    ],
+    "on": [
+      "ぎょう",
+      "ごう"
+    ],
+    "kun": [
+      "わざ"
+    ],
+    "examples": [
+      {
+        "word": "授業",
+        "kana": "じゅぎょう",
+        "meaning": "lesson",
+        "lesson": 30,
+        "vocabId": "n4-l30-v13"
+      },
+      {
+        "word": "営業",
+        "kana": "えいぎょう",
+        "meaning": "business",
+        "lesson": 48,
+        "vocabId": "n4-l48-v13"
+      },
+      {
+        "word": "残業します",
+        "kana": "ざんぎょうします",
+        "meaning": "to work overtime",
+        "lesson": 17,
+        "vocabId": "n5-l17-v11"
+      }
+    ]
+  },
+  {
+    "char": "真",
+    "lesson": 30,
+    "list": "core",
+    "strokes": 10,
+    "meanings": [
+      "True",
+      "Reality",
+      "Buddhist Sect"
+    ],
+    "on": [
+      "しん"
+    ],
+    "kun": [
+      "ま",
+      "ま-",
+      "まこと"
+    ],
+    "examples": [
+      {
+        "word": "写真",
+        "kana": "しゃしん",
+        "meaning": "photograph",
+        "lesson": 6,
+        "vocabId": "n5-l6-v32"
+      },
+      {
+        "word": "真ん中",
+        "kana": "まんなか",
+        "meaning": "middle",
+        "lesson": 30,
+        "vocabId": "n4-l30-v33"
+      },
+      {
+        "word": "真っ白",
+        "kana": "まっしろ",
+        "meaning": "pure white",
+        "lesson": 41,
+        "vocabId": "n4-l41-v58"
+      }
+    ]
+  },
+  {
+    "char": "所",
+    "lesson": 30,
+    "list": "extra",
+    "strokes": 8,
+    "meanings": [
+      "Place",
+      "Extent"
+    ],
+    "on": [
+      "しょ"
+    ],
+    "kun": [
+      "ところ",
+      "-ところ",
+      "どころ",
+      "とこ"
+    ],
+    "examples": [
+      {
+        "word": "事務所",
+        "kana": "じむしょ",
+        "meaning": "office",
+        "lesson": 3,
+        "vocabId": "n5-l3-v11"
+      },
+      {
+        "word": "住所",
+        "kana": "じゅうしょ",
+        "meaning": "address (of a home, business, etc.)",
+        "lesson": 14,
+        "vocabId": "n5-l14-v26"
+      },
+      {
+        "word": "市役所",
+        "kana": "しやくしょ",
+        "meaning": "municipal office",
+        "lesson": 15,
+        "vocabId": "n5-l15-v15"
+      }
+    ]
+  },
+  {
+    "char": "表",
+    "lesson": 30,
+    "list": "extra",
+    "strokes": 8,
+    "meanings": [
+      "Surface",
+      "Table",
+      "Chart",
+      "Diagram"
+    ],
+    "on": [
+      "ひょう"
+    ],
+    "kun": [
+      "おもて",
+      "-おもて",
+      "あらわ.す",
+      "あらわ.れる",
+      "あら.わす"
+    ],
+    "examples": [
+      {
+        "word": "時刻表",
+        "kana": "じこくひょう",
+        "meaning": "timetable",
+        "lesson": 15,
+        "vocabId": "n5-l15-v9"
+      },
+      {
+        "word": "予定表",
+        "kana": "よていひょう",
+        "meaning": "schedule",
+        "lesson": 30,
+        "vocabId": "n4-l30-v21"
+      },
+      {
+        "word": "発表",
+        "kana": "はっぴょう",
+        "meaning": "announcement",
+        "lesson": 31,
+        "vocabId": "n4-l31-v9"
+      }
+    ]
+  },
+  {
+    "char": "予",
+    "lesson": 30,
+    "list": "extra",
+    "strokes": 4,
+    "meanings": [
+      "Beforehand",
+      "Previous",
+      "Myself",
+      "I"
+    ],
+    "on": [
+      "よ",
+      "しゃ"
+    ],
+    "kun": [
+      "あらかじ.め"
+    ],
+    "examples": [
+      {
+        "word": "予定",
+        "kana": "よてい",
+        "meaning": "plans",
+        "lesson": 30,
+        "vocabId": "n4-l30-v16"
+      },
+      {
+        "word": "予定表",
+        "kana": "よていひょう",
+        "meaning": "schedule",
+        "lesson": 30,
+        "vocabId": "n4-l30-v21"
+      },
+      {
+        "word": "天気予報",
+        "kana": "てんきよほう",
+        "meaning": "weather forecast",
+        "lesson": 40,
+        "vocabId": "n4-l40-v12"
+      }
+    ]
+  },
+  {
+    "char": "関",
+    "lesson": 30,
+    "list": "extra",
+    "strokes": 14,
+    "meanings": [
+      "Connection",
+      "Barrier",
+      "Gateway",
+      "Involve"
+    ],
+    "on": [
+      "かん"
+    ],
+    "kun": [
+      "せき",
+      "-ぜき",
+      "かか.わる",
+      "からくり",
+      "かんぬき"
+    ],
+    "examples": [
+      {
+        "word": "玄関",
+        "kana": "げんかん",
+        "meaning": "entrance",
+        "lesson": 30,
+        "vocabId": "n4-l30-v27"
+      },
+      {
+        "word": "関係",
+        "kana": "かんけい",
+        "meaning": "relation",
+        "lesson": 35,
+        "vocabId": "n4-l35-v48"
+      }
+    ]
+  },
+  {
+    "char": "作",
+    "lesson": 31,
+    "list": "core",
+    "strokes": 7,
+    "meanings": [
+      "Make",
+      "Production",
+      "Prepare",
+      "Build"
+    ],
+    "on": [
+      "さく",
+      "さ"
+    ],
+    "kun": [
+      "つく.る",
+      "つく.り",
+      "-づく.り"
+    ],
+    "examples": [
+      {
+        "word": "作文",
+        "kana": "さくぶん",
+        "meaning": "writing (an essay, prose, etc.)",
+        "lesson": 31,
+        "vocabId": "n4-l31-v8"
+      },
+      {
+        "word": "作ります",
+        "kana": "つくります",
+        "meaning": "to make",
+        "lesson": 15,
+        "vocabId": "n5-l15-v2"
+      },
+      {
+        "word": "操作",
+        "kana": "そうさ",
+        "meaning": "operation",
+        "lesson": 39,
+        "vocabId": "n4-l39-v29"
+      }
+    ]
+  },
+  {
+    "char": "画",
+    "lesson": 31,
+    "list": "core",
+    "strokes": 8,
+    "meanings": [
+      "Brush-stroke",
+      "Picture"
+    ],
+    "on": [
+      "が",
+      "かく",
+      "え",
+      "かい"
+    ],
+    "kun": [
+      "えが.く",
+      "かく.する",
+      "かぎ.る",
+      "はかりごと",
+      "はか.る"
+    ],
+    "examples": [
+      {
+        "word": "映画",
+        "kana": "えいが",
+        "meaning": "movie",
+        "lesson": 4,
+        "vocabId": "n5-l4-v34"
+      },
+      {
+        "word": "映画館",
+        "kana": "えいがかん",
+        "meaning": "movie theatre",
+        "lesson": 31,
+        "vocabId": "n4-l31-v34"
+      }
+    ]
+  },
+  {
+    "char": "院",
+    "lesson": 31,
+    "list": "core",
+    "strokes": 10,
+    "meanings": [
+      "Inst.",
+      "Institution",
+      "Temple",
+      "Mansion"
+    ],
+    "on": [
+      "いん"
+    ],
+    "kun": [],
+    "examples": [
+      {
+        "word": "病院",
+        "kana": "びょういん",
+        "meaning": "hospital",
+        "lesson": 1,
+        "vocabId": "n5-l1-v16"
+      },
+      {
+        "word": "美容院",
+        "kana": "びよういん",
+        "meaning": "beauty parlour",
+        "lesson": 28,
+        "vocabId": "n4-l28-v12"
+      },
+      {
+        "word": "大学院",
+        "kana": "だいがくいん",
+        "meaning": "graduate school",
+        "lesson": 31,
+        "vocabId": "n4-l31-v17"
+      }
+    ]
+  },
+  {
+    "char": "映",
+    "lesson": 31,
+    "list": "core",
+    "strokes": 9,
+    "meanings": [
+      "Reflect",
+      "Reflection",
+      "Projection"
+    ],
+    "on": [
+      "えい"
+    ],
+    "kun": [
+      "うつ.る",
+      "うつ.す",
+      "は.える",
+      "-ば.え"
+    ],
+    "examples": [
+      {
+        "word": "映画",
+        "kana": "えいが",
+        "meaning": "movie",
+        "lesson": 4,
+        "vocabId": "n5-l4-v34"
+      },
+      {
+        "word": "映画館",
+        "kana": "えいがかん",
+        "meaning": "movie theatre",
+        "lesson": 31,
+        "vocabId": "n4-l31-v34"
+      }
+    ]
+  },
+  {
+    "char": "試",
+    "lesson": 31,
+    "list": "core",
+    "strokes": 13,
+    "meanings": [
+      "Test",
+      "Try",
+      "Attempt",
+      "Experiment"
+    ],
+    "on": [
+      "し"
+    ],
+    "kun": [
+      "こころ.みる",
+      "ため.す"
+    ],
+    "examples": [
+      {
+        "word": "試験",
+        "kana": "しけん",
+        "meaning": "examination",
+        "lesson": 4,
+        "vocabId": "n5-l4-v32"
+      },
+      {
+        "word": "試合",
+        "kana": "しあい",
+        "meaning": "match",
+        "lesson": 21,
+        "vocabId": "n5-l21-v26"
+      },
+      {
+        "word": "入学試験",
+        "kana": "にゅうがくしけん",
+        "meaning": "entrance examination",
+        "lesson": 31,
+        "vocabId": "n4-l31-v30"
+      }
+    ]
+  },
+  {
+    "char": "式",
+    "lesson": 31,
+    "list": "extra",
+    "strokes": 6,
+    "meanings": [
+      "Style",
+      "Ceremony",
+      "Rite",
+      "Function"
+    ],
+    "on": [
+      "しき"
+    ],
+    "kun": [],
+    "examples": [
+      {
+        "word": "結婚式",
+        "kana": "けっこんしき",
+        "meaning": "marriage ceremony",
+        "lesson": 31,
+        "vocabId": "n4-l31-v11"
+      },
+      {
+        "word": "葬式",
+        "kana": "そうしき",
+        "meaning": "funeral",
+        "lesson": 31,
+        "vocabId": "n4-l31-v12"
+      },
+      {
+        "word": "成人式",
+        "kana": "せいじんしき",
+        "meaning": "coming-of-age ceremony",
+        "lesson": 39,
+        "vocabId": "n4-l39-v50"
+      }
+    ]
+  },
+  {
+    "char": "申",
+    "lesson": 31,
+    "list": "extra",
+    "strokes": 5,
+    "meanings": [
+      "Have The Honor To",
+      "Sign Of The Monkey",
+      "3-5pm",
+      "Ninth Sign Of Chinese Zodiac"
+    ],
+    "on": [
+      "しん"
+    ],
+    "kun": [
+      "もう.す",
+      "もう.し-",
+      "さる"
+    ],
+    "examples": [
+      {
+        "word": "申します",
+        "kana": "もうします",
+        "meaning": "to say",
+        "lesson": 50,
+        "vocabId": "n4-l50-v4"
+      },
+      {
+        "word": "申し込み",
+        "kana": "もうしこみ",
+        "meaning": "application",
+        "lesson": null,
+        "vocabId": null
+      }
+    ]
+  },
+  {
+    "char": "婚",
+    "lesson": 31,
+    "list": "extra",
+    "strokes": 11,
+    "meanings": [
+      "Marriage"
+    ],
+    "on": [
+      "こん"
+    ],
+    "kun": [],
+    "examples": [
+      {
+        "word": "結婚式",
+        "kana": "けっこんしき",
+        "meaning": "marriage ceremony",
+        "lesson": 31,
+        "vocabId": "n4-l31-v11"
+      },
+      {
+        "word": "結婚します",
+        "kana": "けっこんします",
+        "meaning": "to get married",
+        "lesson": 13,
+        "vocabId": "n5-l13-v5"
+      },
+      {
+        "word": "離婚します",
+        "kana": "りこんします",
+        "meaning": "to get divorced",
+        "lesson": 39,
+        "vocabId": "n4-l39-v9"
+      }
+    ]
+  },
+  {
+    "char": "夕",
+    "lesson": 32,
+    "list": "core",
+    "strokes": 3,
+    "meanings": [
+      "Evening"
+    ],
+    "on": [
+      "せき"
+    ],
+    "kun": [
+      "ゆう"
+    ],
+    "examples": [
+      {
+        "word": "夕方",
+        "kana": "ゆうがた",
+        "meaning": "early evening (usu. from 3pm to 6pm)",
+        "lesson": 32,
+        "vocabId": "n4-l32-v37"
+      },
+      {
+        "word": "七夕祭り",
+        "kana": "たなばたまつり",
+        "meaning": "Star Festival (held in July or August)",
+        "lesson": 40,
+        "vocabId": "n4-l40-v41"
+      }
+    ]
+  },
+  {
+    "char": "牛",
+    "lesson": 32,
+    "list": "core",
+    "strokes": 4,
+    "meanings": [
+      "Cow"
+    ],
+    "on": [
+      "ぎゅう"
+    ],
+    "kun": [
+      "うし"
+    ],
+    "examples": [
+      {
+        "word": "牛乳",
+        "kana": "ぎゅうにゅう",
+        "meaning": "(cow's) milk",
+        "lesson": 6,
+        "vocabId": "n5-l6-v25"
+      },
+      {
+        "word": "牛肉",
+        "kana": "ぎゅうにく",
+        "meaning": "beef",
+        "lesson": 12,
+        "vocabId": "n5-l12-v36"
+      },
+      {
+        "word": "牛どん",
+        "kana": "ぎゅうどん",
+        "meaning": "gyudon",
+        "lesson": 13,
+        "vocabId": "n5-l13-v28"
+      }
+    ]
+  },
+  {
+    "char": "夜",
+    "lesson": 32,
+    "list": "core",
+    "strokes": 8,
+    "meanings": [
+      "Night",
+      "Evening"
+    ],
+    "on": [
+      "や"
+    ],
+    "kun": [
+      "よ",
+      "よる"
+    ],
+    "examples": [
+      {
+        "word": "今夜",
+        "kana": "こんや",
+        "meaning": "this evening",
+        "lesson": 32,
+        "vocabId": "n4-l32-v36"
+      },
+      {
+        "word": "夜行バス",
+        "kana": "やこうバス",
+        "meaning": "overnight bus",
+        "lesson": 35,
+        "vocabId": "n4-l35-v38"
+      }
+    ]
+  },
+  {
+    "char": "風",
+    "lesson": 32,
+    "list": "core",
+    "strokes": 9,
+    "meanings": [
+      "Wind",
+      "Air",
+      "Style",
+      "Manner"
+    ],
+    "on": [
+      "ふう",
+      "ふ"
+    ],
+    "kun": [
+      "かぜ",
+      "かざ-",
+      "-かぜ"
+    ],
+    "examples": [
+      {
+        "word": "風",
+        "kana": "かぜ",
+        "meaning": "wind",
+        "lesson": 32,
+        "vocabId": "n4-l32-v27"
+      },
+      {
+        "word": "台風",
+        "kana": "たいふう",
+        "meaning": "typhoon",
+        "lesson": 39,
+        "vocabId": "n4-l39-v23"
+      }
+    ]
+  },
+  {
+    "char": "験",
+    "lesson": 32,
+    "list": "core",
+    "strokes": 18,
+    "meanings": [
+      "Verification",
+      "Effect",
+      "Testing"
+    ],
+    "on": [
+      "けん",
+      "げん"
+    ],
+    "kun": [
+      "あかし",
+      "しるし",
+      "ため.す",
+      "ためし"
+    ],
+    "examples": [
+      {
+        "word": "試験",
+        "kana": "しけん",
+        "meaning": "examination",
+        "lesson": 4,
+        "vocabId": "n5-l4-v32"
+      },
+      {
+        "word": "経験",
+        "kana": "けいけん",
+        "meaning": "experience",
+        "lesson": 28,
+        "vocabId": "n4-l28-v14"
+      },
+      {
+        "word": "入学試験",
+        "kana": "にゅうがくしけん",
+        "meaning": "entrance examination",
+        "lesson": 31,
+        "vocabId": "n4-l31-v30"
+      }
+    ]
+  },
+  {
+    "char": "無",
+    "lesson": 32,
+    "list": "extra",
+    "strokes": 12,
+    "meanings": [
+      "Nothingness",
+      "None",
+      "Ain't",
+      "Nothing"
+    ],
+    "on": [
+      "む",
+      "ぶ"
+    ],
+    "kun": [
+      "な.い"
+    ],
+    "examples": [
+      {
+        "word": "無理",
+        "kana": "むり",
+        "meaning": "impossible",
+        "lesson": 19,
+        "vocabId": "n5-l19-v23"
+      },
+      {
+        "word": "無料",
+        "kana": "むりょう",
+        "meaning": "free (of charge)",
+        "lesson": 28,
+        "vocabId": "n4-l28-v52"
+      },
+      {
+        "word": "無理に",
+        "kana": "むりに",
+        "meaning": "forcibly",
+        "lesson": 45,
+        "vocabId": "n4-l45-v13"
+      }
+    ]
+  },
+  {
+    "char": "熱",
+    "lesson": 32,
+    "list": "extra",
+    "strokes": 15,
+    "meanings": [
+      "Heat",
+      "Temperature",
+      "Fever",
+      "Mania"
+    ],
+    "on": [
+      "ねつ"
+    ],
+    "kun": [
+      "あつ.い"
+    ],
+    "examples": [
+      {
+        "word": "熱",
+        "kana": "ねつ",
+        "meaning": "fever",
+        "lesson": 17,
+        "vocabId": "n5-l17-v20"
+      },
+      {
+        "word": "熱心",
+        "kana": "ねっしん",
+        "meaning": "zealous",
+        "lesson": 28,
+        "vocabId": "n4-l28-v8"
+      }
+    ]
+  },
+  {
+    "char": "失",
+    "lesson": 32,
+    "list": "extra",
+    "strokes": 5,
+    "meanings": [
+      "Lose",
+      "Error",
+      "Fault",
+      "Disadvantage"
+    ],
+    "on": [
+      "しつ"
+    ],
+    "kun": [
+      "うしな.う",
+      "う.せる"
+    ],
+    "examples": [
+      {
+        "word": "失敗します",
+        "kana": "しっぱいします",
+        "meaning": "to fail (an exam)",
+        "lesson": 32,
+        "vocabId": "n4-l32-v3"
+      },
+      {
+        "word": "失礼",
+        "kana": "しつれい",
+        "meaning": "rude; excuse me",
+        "lesson": null,
+        "vocabId": null
+      }
+    ]
+  },
+  {
+    "char": "同",
+    "lesson": 33,
+    "list": "core",
+    "strokes": 6,
+    "meanings": [
+      "Same",
+      "Agree",
+      "Equal"
+    ],
+    "on": [
+      "どう"
+    ],
+    "kun": [
+      "おな.じ"
+    ],
+    "examples": [
+      {
+        "word": "同じ",
+        "kana": "おなじ",
+        "meaning": "same",
+        "lesson": 33,
+        "vocabId": "n4-l33-v15"
+      },
+      {
+        "word": "同時",
+        "kana": "どうじ",
+        "meaning": "at the same time",
+        "lesson": null,
+        "vocabId": null
+      }
+    ]
+  },
+  {
+    "char": "使",
+    "lesson": 33,
+    "list": "core",
+    "strokes": 8,
+    "meanings": [
+      "Use",
+      "Send On A Mission",
+      "Order",
+      "Messenger"
+    ],
+    "on": [
+      "し"
+    ],
+    "kun": [
+      "つか.う",
+      "つか.い",
+      "-つか.い",
+      "-づか.い"
+    ],
+    "examples": [
+      {
+        "word": "使います",
+        "kana": "つかいます",
+        "meaning": "to use (a tool, method, etc.)",
+        "lesson": 14,
+        "vocabId": "n5-l14-v12"
+      },
+      {
+        "word": "使用禁止",
+        "kana": "しようきんし",
+        "meaning": "prohibition of use (of)",
+        "lesson": 33,
+        "vocabId": "n4-l33-v23"
+      }
+    ]
+  },
+  {
+    "char": "始",
+    "lesson": 33,
+    "list": "core",
+    "strokes": 8,
+    "meanings": [
+      "Commence",
+      "Begin"
+    ],
+    "on": [
+      "し"
+    ],
+    "kun": [
+      "はじ.める",
+      "-はじ.める",
+      "はじ.まる"
+    ],
+    "examples": [
+      {
+        "word": "始めます",
+        "kana": "はじめます",
+        "meaning": "to start",
+        "lesson": 16,
+        "vocabId": "n5-l16-v12"
+      },
+      {
+        "word": "始まります",
+        "kana": "はじまります",
+        "meaning": "to begin",
+        "lesson": 33,
+        "vocabId": "n4-l33-v6"
+      }
+    ]
+  },
+  {
+    "char": "持",
+    "lesson": 33,
+    "list": "core",
+    "strokes": 9,
+    "meanings": [
+      "Hold",
+      "Have"
+    ],
+    "on": [
+      "じ"
+    ],
+    "kun": [
+      "も.つ",
+      "-も.ち",
+      "も.てる"
+    ],
+    "examples": [
+      {
+        "word": "気持ち",
+        "kana": "きもち",
+        "meaning": "feeling",
+        "lesson": 33,
+        "vocabId": "n4-l33-v50"
+      },
+      {
+        "word": "持ちます",
+        "kana": "もちます",
+        "meaning": "to hold (in one's hand)",
+        "lesson": 14,
+        "vocabId": "n5-l14-v7"
+      }
+    ]
+  },
+  {
+    "char": "集",
+    "lesson": 33,
+    "list": "core",
+    "strokes": 12,
+    "meanings": [
+      "Gather",
+      "Meet",
+      "Congregate",
+      "Swarm"
+    ],
+    "on": [
+      "しゅう"
+    ],
+    "kun": [
+      "あつ.まる",
+      "あつ.める",
+      "つど.う"
+    ],
+    "examples": [
+      {
+        "word": "募集中",
+        "kana": "ぼしゅうちゅう",
+        "meaning": "now recruiting",
+        "lesson": 33,
+        "vocabId": "n4-l33-v33"
+      },
+      {
+        "word": "集めます",
+        "kana": "あつめます",
+        "meaning": "to gather",
+        "lesson": 18,
+        "vocabId": "n5-l18-v5"
+      },
+      {
+        "word": "集まります",
+        "kana": "あつまります",
+        "meaning": "to gather",
+        "lesson": 47,
+        "vocabId": "n4-l47-v4"
+      }
+    ]
+  },
+  {
+    "char": "注",
+    "lesson": 33,
+    "list": "core",
+    "strokes": 8,
+    "meanings": [
+      "Pour",
+      "Irrigate",
+      "Shed (tears)",
+      "Flow Into"
+    ],
+    "on": [
+      "ちゅう"
+    ],
+    "kun": [
+      "そそ.ぐ",
+      "さ.す",
+      "つ.ぐ"
+    ],
+    "examples": [
+      {
+        "word": "注ぎます",
+        "kana": "そそぎます",
+        "meaning": "to pour (into)",
+        "lesson": 42,
+        "vocabId": "n4-l42-v51"
+      },
+      {
+        "word": "注意します",
+        "kana": "ちゅういします",
+        "meaning": "to watch out for",
+        "lesson": 33,
+        "vocabId": "n4-l33-v9"
+      }
+    ]
+  },
+  {
+    "char": "題",
+    "lesson": 33,
+    "list": "core",
+    "strokes": 18,
+    "meanings": [
+      "Topic",
+      "Subject"
+    ],
+    "on": [
+      "だい"
+    ],
+    "kun": [],
+    "examples": [
+      {
+        "word": "宿題",
+        "kana": "しゅくだい",
+        "meaning": "homework",
+        "lesson": 6,
+        "vocabId": "n5-l6-v36"
+      },
+      {
+        "word": "問題",
+        "kana": "もんだい",
+        "meaning": "question (e.g. on a test)",
+        "lesson": 14,
+        "vocabId": "n5-l14-v30"
+      }
+    ]
+  },
+  {
+    "char": "席",
+    "lesson": 33,
+    "list": "extra",
+    "strokes": 10,
+    "meanings": [
+      "Seat",
+      "Mat",
+      "Occasion",
+      "Place"
+    ],
+    "on": [
+      "せき"
+    ],
+    "kun": [
+      "むしろ"
+    ],
+    "examples": [
+      {
+        "word": "席",
+        "kana": "せき",
+        "meaning": "seat",
+        "lesson": 33,
+        "vocabId": "n4-l33-v17"
+      },
+      {
+        "word": "出席します",
+        "kana": "しゅっせきします",
+        "meaning": "to attend (a meeting)",
+        "lesson": 33,
+        "vocabId": "n4-l33-v7"
+      }
+    ]
+  },
+  {
+    "char": "赤",
+    "lesson": 34,
+    "list": "core",
+    "strokes": 7,
+    "meanings": [
+      "Red"
+    ],
+    "on": [
+      "せき",
+      "しゃく"
+    ],
+    "kun": [
+      "あか",
+      "あか-",
+      "あか.い",
+      "あか.らむ",
+      "あか.らめる"
+    ],
+    "examples": [
+      {
+        "word": "赤い",
+        "kana": "あかい",
+        "meaning": "red",
+        "lesson": 8,
+        "vocabId": "n5-l8-v31"
+      },
+      {
+        "word": "赤",
+        "kana": "あか",
+        "meaning": "red",
+        "lesson": 34,
+        "vocabId": "n4-l34-v17"
+      },
+      {
+        "word": "赤ちゃん",
+        "kana": "あかちゃん",
+        "meaning": "baby",
+        "lesson": 38,
+        "vocabId": "n4-l38-v14"
+      }
+    ]
+  },
+  {
+    "char": "図",
+    "lesson": 34,
+    "list": "core",
+    "strokes": 7,
+    "meanings": [
+      "Map",
+      "Drawing",
+      "Plan",
+      "Extraordinary"
+    ],
+    "on": [
+      "ず",
+      "と"
+    ],
+    "kun": [
+      "え",
+      "はか.る"
+    ],
+    "examples": [
+      {
+        "word": "図書館",
+        "kana": "としょかん",
+        "meaning": "library",
+        "lesson": 4,
+        "vocabId": "n5-l4-v10"
+      },
+      {
+        "word": "地図",
+        "kana": "ちず",
+        "meaning": "map",
+        "lesson": 14,
+        "vocabId": "n5-l14-v27"
+      },
+      {
+        "word": "図",
+        "kana": "ず",
+        "meaning": "drawing",
+        "lesson": 34,
+        "vocabId": "n4-l34-v12"
+      }
+    ]
+  },
+  {
+    "char": "青",
+    "lesson": 34,
+    "list": "core",
+    "strokes": 8,
+    "meanings": [
+      "Blue",
+      "Green"
+    ],
+    "on": [
+      "せい",
+      "しょう"
+    ],
+    "kun": [
+      "あお",
+      "あお-",
+      "あお.い"
+    ],
+    "examples": [
+      {
+        "word": "青い",
+        "kana": "あおい",
+        "meaning": "blue",
+        "lesson": 8,
+        "vocabId": "n5-l8-v32"
+      },
+      {
+        "word": "青",
+        "kana": "あお",
+        "meaning": "blue",
+        "lesson": 34,
+        "vocabId": "n4-l34-v18"
+      }
+    ]
+  },
+  {
+    "char": "明",
+    "lesson": 34,
+    "list": "core",
+    "strokes": 8,
+    "meanings": [
+      "Bright",
+      "Light"
+    ],
+    "on": [
+      "めい",
+      "みょう",
+      "みん"
+    ],
+    "kun": [
+      "あ.かり",
+      "あか.るい",
+      "あか.るむ",
+      "あか.らむ",
+      "あき.らか",
+      "あ.ける",
+      "-あ.け",
+      "あ.く",
+      "あ.くる",
+      "あ.かす"
+    ],
+    "examples": [
+      {
+        "word": "明るい",
+        "kana": "あかるい",
+        "meaning": "light",
+        "lesson": 16,
+        "vocabId": "n5-l16-v18"
+      },
+      {
+        "word": "説明書",
+        "kana": "せつめいしょ",
+        "meaning": "(printed) instructions",
+        "lesson": 34,
+        "vocabId": "n4-l34-v11"
+      },
+      {
+        "word": "説明します",
+        "kana": "せつめいします",
+        "meaning": "to explain",
+        "lesson": 24,
+        "vocabId": "n5-l24-v8"
+      }
+    ]
+  },
+  {
+    "char": "黒",
+    "lesson": 34,
+    "list": "core",
+    "strokes": 11,
+    "meanings": [
+      "Black"
+    ],
+    "on": [
+      "こく"
+    ],
+    "kun": [
+      "くろ",
+      "くろ.ずむ",
+      "くろ.い"
+    ],
+    "examples": [
+      {
+        "word": "黒い",
+        "kana": "くろい",
+        "meaning": "black",
+        "lesson": 8,
+        "vocabId": "n5-l8-v30"
+      },
+      {
+        "word": "黒",
+        "kana": "くろ",
+        "meaning": "black",
+        "lesson": 34,
+        "vocabId": "n4-l34-v15"
+      }
+    ]
+  },
+  {
+    "char": "質",
+    "lesson": 34,
+    "list": "core",
+    "strokes": 15,
+    "meanings": [
+      "Substance",
+      "Quality",
+      "Matter",
+      "Temperament"
+    ],
+    "on": [
+      "しつ",
+      "しち",
+      "ち"
+    ],
+    "kun": [
+      "たち",
+      "ただ.す",
+      "もと",
+      "わりふ"
+    ],
+    "examples": [
+      {
+        "word": "質問します",
+        "kana": "しつもんします",
+        "meaning": "to ask a question",
+        "lesson": 34,
+        "vocabId": "n4-l34-v7"
+      },
+      {
+        "word": "品質",
+        "kana": "ひんしつ",
+        "meaning": "quality",
+        "lesson": null,
+        "vocabId": null
+      }
+    ]
+  },
+  {
+    "char": "組",
+    "lesson": 34,
+    "list": "extra",
+    "strokes": 11,
+    "meanings": [
+      "Association",
+      "Braid",
+      "Plait",
+      "Construct"
+    ],
+    "on": [
+      "そ"
+    ],
+    "kun": [
+      "く.む",
+      "くみ",
+      "-ぐみ"
+    ],
+    "examples": [
+      {
+        "word": "番組",
+        "kana": "ばんぐみ",
+        "meaning": "program (e.g. TV)",
+        "lesson": 28,
+        "vocabId": "n4-l28-v26"
+      },
+      {
+        "word": "組み立てる",
+        "kana": "くみたてる",
+        "meaning": "to assemble",
+        "lesson": null,
+        "vocabId": null
+      }
+    ]
+  },
+  {
+    "char": "忘",
+    "lesson": 34,
+    "list": "extra",
+    "strokes": 7,
+    "meanings": [
+      "Forget"
+    ],
+    "on": [
+      "ぼう"
+    ],
+    "kun": [
+      "わす.れる"
+    ],
+    "examples": [
+      {
+        "word": "忘れ物",
+        "kana": "わすれもの",
+        "meaning": "lost article",
+        "lesson": 29,
+        "vocabId": "n4-l29-v33"
+      },
+      {
+        "word": "忘れます",
+        "kana": "わすれます",
+        "meaning": "to forget",
+        "lesson": 17,
+        "vocabId": "n5-l17-v2"
+      },
+      {
+        "word": "忘年会",
+        "kana": "ぼうねんかい",
+        "meaning": "year-end party",
+        "lesson": 40,
+        "vocabId": "n4-l40-v13"
+      }
+    ]
+  },
+  {
+    "char": "正",
+    "lesson": 35,
+    "list": "core",
+    "strokes": 5,
+    "meanings": [
+      "Correct",
+      "Justice",
+      "Righteous",
+      "10**40"
+    ],
+    "on": [
+      "せい",
+      "しょう"
+    ],
+    "kun": [
+      "ただ.しい",
+      "ただ.す",
+      "まさ",
+      "まさ.に"
+    ],
+    "examples": [
+      {
+        "word": "正月",
+        "kana": "しょうがつ",
+        "meaning": "New Year (esp. first three days)",
+        "lesson": 13,
+        "vocabId": "n5-l13-v19"
+      },
+      {
+        "word": "正しい",
+        "kana": "ただしい",
+        "meaning": "right",
+        "lesson": 35,
+        "vocabId": "n4-l35-v9"
+      }
+    ]
+  },
+  {
+    "char": "近",
+    "lesson": 35,
+    "list": "core",
+    "strokes": 7,
+    "meanings": [
+      "Near",
+      "Early",
+      "Akin",
+      "Tantamount"
+    ],
+    "on": [
+      "きん",
+      "こん"
+    ],
+    "kun": [
+      "ちか.い"
+    ],
+    "examples": [
+      {
+        "word": "近く",
+        "kana": "ちかく",
+        "meaning": "near",
+        "lesson": 10,
+        "vocabId": "n5-l10-v41"
+      },
+      {
+        "word": "近い",
+        "kana": "ちかい",
+        "meaning": "near",
+        "lesson": 12,
+        "vocabId": "n5-l12-v2"
+      },
+      {
+        "word": "最近",
+        "kana": "さいきん",
+        "meaning": "recently",
+        "lesson": 21,
+        "vocabId": "n5-l21-v31"
+      }
+    ]
+  },
+  {
+    "char": "海",
+    "lesson": 35,
+    "list": "core",
+    "strokes": 9,
+    "meanings": [
+      "Sea",
+      "Ocean"
+    ],
+    "on": [
+      "かい"
+    ],
+    "kun": [
+      "うみ"
+    ],
+    "examples": [
+      {
+        "word": "海",
+        "kana": "うみ",
+        "meaning": "sea",
+        "lesson": 12,
+        "vocabId": "n5-l12-v26"
+      },
+      {
+        "word": "海外",
+        "kana": "かいがい",
+        "meaning": "foreign",
+        "lesson": 35,
+        "vocabId": "n4-l35-v15"
+      },
+      {
+        "word": "海岸",
+        "kana": "かいがん",
+        "meaning": "seashore",
+        "lesson": 38,
+        "vocabId": "n4-l38-v18"
+      }
+    ]
+  },
+  {
+    "char": "終",
+    "lesson": 35,
+    "list": "core",
+    "strokes": 11,
+    "meanings": [
+      "End",
+      "Finish"
+    ],
+    "on": [
+      "しゅう"
+    ],
+    "kun": [
+      "お.わる",
+      "-お.わる",
+      "おわ.る",
+      "お.える",
+      "つい",
+      "つい.に"
+    ],
+    "examples": [
+      {
+        "word": "終わり",
+        "kana": "おわり",
+        "meaning": "end",
+        "lesson": 20,
+        "vocabId": "n5-l20-v13"
+      },
+      {
+        "word": "終わります",
+        "kana": "おわります",
+        "meaning": "to end",
+        "lesson": 4,
+        "vocabId": "n5-l4-v6"
+      }
+    ]
+  },
+  {
+    "char": "病",
+    "lesson": 35,
+    "list": "core",
+    "strokes": 10,
+    "meanings": [
+      "Ill",
+      "Sick"
+    ],
+    "on": [
+      "びょう",
+      "へい"
+    ],
+    "kun": [
+      "や.む",
+      "-や.み",
+      "やまい"
+    ],
+    "examples": [
+      {
+        "word": "病院",
+        "kana": "びょういん",
+        "meaning": "hospital",
+        "lesson": 1,
+        "vocabId": "n5-l1-v16"
+      },
+      {
+        "word": "病気",
+        "kana": "びょうき",
+        "meaning": "illness (usu. excluding minor ailments, e.g. common cold)",
+        "lesson": 17,
+        "vocabId": "n5-l17-v21"
+      }
+    ]
+  },
+  {
+    "char": "旅",
+    "lesson": 35,
+    "list": "core",
+    "strokes": 10,
+    "meanings": [
+      "Trip",
+      "Travel"
+    ],
+    "on": [
+      "りょ"
+    ],
+    "kun": [
+      "たび"
+    ],
+    "examples": [
+      {
+        "word": "旅行",
+        "kana": "りょこう",
+        "meaning": "travel",
+        "lesson": 9,
+        "vocabId": "n5-l9-v12"
+      },
+      {
+        "word": "旅行社",
+        "kana": "りょこうしゃ",
+        "meaning": "travel agent",
+        "lesson": 35,
+        "vocabId": "n4-l35-v40"
+      },
+      {
+        "word": "旅館",
+        "kana": "りょかん",
+        "meaning": "ryokan",
+        "lesson": 49,
+        "vocabId": "n4-l49-v12"
+      }
+    ]
+  },
+  {
+    "char": "飯",
+    "lesson": 35,
+    "list": "core",
+    "strokes": 12,
+    "meanings": [
+      "Meal",
+      "Boiled Rice"
+    ],
+    "on": [
+      "はん"
+    ],
+    "kun": [
+      "めし"
+    ],
+    "examples": [
+      {
+        "word": "炊飯器",
+        "kana": "すいはんき",
+        "meaning": "rice cooker",
+        "lesson": 35,
+        "vocabId": "n4-l35-v27"
+      },
+      {
+        "word": "ご飯",
+        "kana": "ごはん",
+        "meaning": "cooked rice; meal",
+        "lesson": null,
+        "vocabId": null
+      },
+      {
+        "word": "朝ご飯",
+        "kana": "あさごはん",
+        "meaning": "breakfast",
+        "lesson": null,
+        "vocabId": null
+      }
+    ]
+  },
+  {
+    "char": "昔",
+    "lesson": 35,
+    "list": "extra",
+    "strokes": 8,
+    "meanings": [
+      "Once Upon A Time",
+      "Antiquity",
+      "Old Times"
+    ],
+    "on": [
+      "せき",
+      "しゃく"
+    ],
+    "kun": [
+      "むかし"
+    ],
+    "examples": [
+      {
+        "word": "昔",
+        "kana": "むかし",
+        "meaning": "the old days",
+        "lesson": 27,
+        "vocabId": "n4-l27-v41"
+      },
+      {
+        "word": "昔話",
+        "kana": "むかしばなし",
+        "meaning": "old tale",
+        "lesson": 41,
+        "vocabId": "n4-l41-v45"
+      }
+    ]
+  },
+  {
+    "char": "用",
+    "lesson": 36,
+    "list": "core",
+    "strokes": 5,
+    "meanings": [
+      "Utilize",
+      "Business",
+      "Service",
+      "Use"
+    ],
+    "on": [
+      "よう"
+    ],
+    "kun": [
+      "もち.いる"
+    ],
+    "examples": [
+      {
+        "word": "用事",
+        "kana": "ようじ",
+        "meaning": "business",
+        "lesson": 9,
+        "vocabId": "n5-l9-v29"
+      },
+      {
+        "word": "使用禁止",
+        "kana": "しようきんし",
+        "meaning": "prohibition of use (of)",
+        "lesson": 33,
+        "vocabId": "n4-l33-v23"
+      },
+      {
+        "word": "利用します",
+        "kana": "りようします",
+        "meaning": "to use",
+        "lesson": 36,
+        "vocabId": "n4-l36-v39"
+      }
+    ]
+  },
+  {
+    "char": "世",
+    "lesson": 36,
+    "list": "core",
+    "strokes": 5,
+    "meanings": [
+      "Generation",
+      "World",
+      "Society",
+      "Public"
+    ],
+    "on": [
+      "せい",
+      "せ",
+      "そう"
+    ],
+    "kun": [
+      "よ"
+    ],
+    "examples": [
+      {
+        "word": "世界",
+        "kana": "せかい",
+        "meaning": "the world",
+        "lesson": 12,
+        "vocabId": "n5-l12-v27"
+      },
+      {
+        "word": "ー世紀",
+        "kana": "ーせいき",
+        "meaning": "~ century (２１せいき = the 21st century)",
+        "lesson": 36,
+        "vocabId": "n4-l36-v32"
+      },
+      {
+        "word": "世界中",
+        "kana": "せかいじゅう",
+        "meaning": "around the world",
+        "lesson": 37,
+        "vocabId": "n4-l37-v25"
+      }
+    ]
+  },
+  {
+    "char": "仕",
+    "lesson": 36,
+    "list": "core",
+    "strokes": 5,
+    "meanings": [
+      "Attend",
+      "Doing",
+      "Official",
+      "Serve"
+    ],
+    "on": [
+      "し",
+      "じ"
+    ],
+    "kun": [
+      "つか.える"
+    ],
+    "examples": [
+      {
+        "word": "仕事",
+        "kana": "しごと",
+        "meaning": "work",
+        "lesson": 8,
+        "vocabId": "n5-l8-v41"
+      },
+      {
+        "word": "仕方",
+        "kana": "しかた",
+        "meaning": "way of doing",
+        "lesson": null,
+        "vocabId": null
+      }
+    ]
+  },
+  {
+    "char": "別",
+    "lesson": 36,
+    "list": "core",
+    "strokes": 7,
+    "meanings": [
+      "Separate",
+      "Branch Off",
+      "Diverge",
+      "Fork"
+    ],
+    "on": [
+      "べつ"
+    ],
+    "kun": [
+      "わか.れる",
+      "わ.ける"
+    ],
+    "examples": [
+      {
+        "word": "別々に",
+        "kana": "べつべつに",
+        "meaning": "separately",
+        "lesson": 13,
+        "vocabId": "n5-l13-v31"
+      },
+      {
+        "word": "特別",
+        "kana": "とくべつ",
+        "meaning": "special",
+        "lesson": 36,
+        "vocabId": "n4-l36-v24"
+      },
+      {
+        "word": "別れます",
+        "kana": "わかれます",
+        "meaning": "to part (usu. of people)",
+        "lesson": 44,
+        "vocabId": "n4-l44-v42"
+      }
+    ]
+  },
+  {
+    "char": "特",
+    "lesson": 36,
+    "list": "core",
+    "strokes": 10,
+    "meanings": [
+      "Special"
+    ],
+    "on": [
+      "とく"
+    ],
+    "kun": [],
+    "examples": [
+      {
+        "word": "特急",
+        "kana": "とっきゅう",
+        "meaning": "limited express (train for which a limited-express ticket is required)",
+        "lesson": 5,
+        "vocabId": "n5-l5-v59"
+      },
+      {
+        "word": "特に",
+        "kana": "とくに",
+        "meaning": "particularly",
+        "lesson": 18,
+        "vocabId": "n5-l18-v22"
+      },
+      {
+        "word": "特別",
+        "kana": "とくべつ",
+        "meaning": "special",
+        "lesson": 36,
+        "vocabId": "n4-l36-v24"
+      }
+    ]
+  },
+  {
+    "char": "様",
+    "lesson": 36,
+    "list": "extra",
+    "strokes": 14,
+    "meanings": [
+      "Esq.",
+      "Way",
+      "Manner",
+      "Situation"
+    ],
+    "on": [
+      "よう",
+      "しょう"
+    ],
+    "kun": [
+      "さま",
+      "さん"
+    ],
+    "examples": [
+      {
+        "word": "お客様",
+        "kana": "おきゃくさま",
+        "meaning": "guest",
+        "lesson": 36,
+        "vocabId": "n4-l36-v23"
+      },
+      {
+        "word": "皆様",
+        "kana": "みなさま",
+        "meaning": "everyone",
+        "lesson": 37,
+        "vocabId": "n4-l37-v39"
+      },
+      {
+        "word": "様子",
+        "kana": "ようす",
+        "meaning": "state (of affairs)",
+        "lesson": 40,
+        "vocabId": "n4-l40-v48"
+      }
+    ]
+  },
+  {
+    "char": "由",
+    "lesson": 36,
+    "list": "extra",
+    "strokes": 5,
+    "meanings": [
+      "Wherefore",
+      "A Reason"
+    ],
+    "on": [
+      "ゆ",
+      "ゆう",
+      "ゆい"
+    ],
+    "kun": [
+      "よし",
+      "よ.る"
+    ],
+    "examples": [
+      {
+        "word": "自由に",
+        "kana": "じゆうに",
+        "meaning": "freely",
+        "lesson": 27,
+        "vocabId": "n4-l27-v38"
+      },
+      {
+        "word": "理由",
+        "kana": "りゆう",
+        "meaning": "reason",
+        "lesson": 43,
+        "vocabId": "n4-l43-v23"
+      }
+    ]
+  },
+  {
+    "char": "必",
+    "lesson": 36,
+    "list": "extra",
+    "strokes": 5,
+    "meanings": [
+      "Invariably",
+      "Certain",
+      "Inevitable"
+    ],
+    "on": [
+      "ひつ"
+    ],
+    "kun": [
+      "かなら.ず"
+    ],
+    "examples": [
+      {
+        "word": "必要",
+        "kana": "ひつよう",
+        "meaning": "necessary",
+        "lesson": 35,
+        "vocabId": "n4-l35-v50"
+      },
+      {
+        "word": "必ず",
+        "kana": "かならず",
+        "meaning": "always",
+        "lesson": 36,
+        "vocabId": "n4-l36-v17"
+      }
+    ]
+  },
+  {
+    "char": "代",
+    "lesson": 37,
+    "list": "core",
+    "strokes": 5,
+    "meanings": [
+      "Substitute",
+      "Change",
+      "Convert",
+      "Replace"
+    ],
+    "on": [
+      "だい",
+      "たい"
+    ],
+    "kun": [
+      "か.わる",
+      "かわ.る",
+      "かわ.り",
+      "か.わり",
+      "-がわ.り",
+      "-が.わり",
+      "か.える",
+      "よ",
+      "しろ"
+    ],
+    "examples": [
+      {
+        "word": "江戸時代",
+        "kana": "えどじだい",
+        "meaning": "Edo period (1603-1868)",
+        "lesson": 37,
+        "vocabId": "n4-l37-v35"
+      },
+      {
+        "word": "時代",
+        "kana": "じだい",
+        "meaning": "era; period",
+        "lesson": null,
+        "vocabId": null
+      },
+      {
+        "word": "電気代",
+        "kana": "でんきだい",
+        "meaning": "electricity bill",
+        "lesson": null,
+        "vocabId": null
+      }
+    ]
+  },
+  {
+    "char": "色",
+    "lesson": 37,
+    "list": "core",
+    "strokes": 6,
+    "meanings": [
+      "Color"
+    ],
+    "on": [
+      "しょく",
+      "しき"
+    ],
+    "kun": [
+      "いろ"
+    ],
+    "examples": [
+      {
+        "word": "景色",
+        "kana": "けしき",
+        "meaning": "scenery",
+        "lesson": 28,
+        "vocabId": "n4-l28-v11"
+      },
+      {
+        "word": "黄色",
+        "kana": "きいろ",
+        "meaning": "yellow",
+        "lesson": 34,
+        "vocabId": "n4-l34-v20"
+      },
+      {
+        "word": "茶色",
+        "kana": "ちゃいろ",
+        "meaning": "brown",
+        "lesson": 34,
+        "vocabId": "n4-l34-v21"
+      }
+    ]
+  },
+  {
+    "char": "待",
+    "lesson": 37,
+    "list": "core",
+    "strokes": 9,
+    "meanings": [
+      "Wait",
+      "Depend On"
+    ],
+    "on": [
+      "たい"
+    ],
+    "kun": [
+      "ま.つ",
+      "-ま.ち"
+    ],
+    "examples": [
+      {
+        "word": "待ちます",
+        "kana": "まちます",
+        "meaning": "to wait",
+        "lesson": 14,
+        "vocabId": "n5-l14-v6"
+      },
+      {
+        "word": "招待します",
+        "kana": "しょうたいします",
+        "meaning": "to invite",
+        "lesson": 37,
+        "vocabId": "n4-l37-v4"
+      }
+    ]
+  },
+  {
+    "char": "界",
+    "lesson": 37,
+    "list": "core",
+    "strokes": 9,
+    "meanings": [
+      "World",
+      "Boundary"
+    ],
+    "on": [
+      "かい"
+    ],
+    "kun": [],
+    "examples": [
+      {
+        "word": "世界",
+        "kana": "せかい",
+        "meaning": "the world",
+        "lesson": 12,
+        "vocabId": "n5-l12-v27"
+      },
+      {
+        "word": "世界中",
+        "kana": "せかいじゅう",
+        "meaning": "around the world",
+        "lesson": 37,
+        "vocabId": "n4-l37-v25"
+      },
+      {
+        "word": "世界遺産",
+        "kana": "せかいいさん",
+        "meaning": "World Heritage (site)",
+        "lesson": 37,
+        "vocabId": "n4-l37-v42"
+      }
+    ]
+  },
+  {
+    "char": "意",
+    "lesson": 37,
+    "list": "core",
+    "strokes": 13,
+    "meanings": [
+      "Idea",
+      "Mind",
+      "Heart",
+      "Taste"
+    ],
+    "on": [
+      "い"
+    ],
+    "kun": [],
+    "examples": [
+      {
+        "word": "意見",
+        "kana": "いけん",
+        "meaning": "opinion",
+        "lesson": 21,
+        "vocabId": "n5-l21-v27"
+      },
+      {
+        "word": "意味",
+        "kana": "いみ",
+        "meaning": "meaning",
+        "lesson": 25,
+        "vocabId": "n5-l25-v9"
+      },
+      {
+        "word": "注意します",
+        "kana": "ちゅういします",
+        "meaning": "to watch out for",
+        "lesson": 33,
+        "vocabId": "n4-l33-v9"
+      }
+    ]
+  },
+  {
+    "char": "料",
+    "lesson": 37,
+    "list": "core",
+    "strokes": 10,
+    "meanings": [
+      "Fee",
+      "Materials"
+    ],
+    "on": [
+      "りょう"
+    ],
+    "kun": [],
+    "examples": [
+      {
+        "word": "料理",
+        "kana": "りょうり",
+        "meaning": "cooking",
+        "lesson": 9,
+        "vocabId": "n5-l9-v8"
+      },
+      {
+        "word": "資料",
+        "kana": "しりょう",
+        "meaning": "material",
+        "lesson": 15,
+        "vocabId": "n5-l15-v7"
+      },
+      {
+        "word": "給料",
+        "kana": "きゅうりょう",
+        "meaning": "salary",
+        "lesson": 28,
+        "vocabId": "n4-l28-v23"
+      }
+    ]
+  },
+  {
+    "char": "伝",
+    "lesson": 37,
+    "list": "extra",
+    "strokes": 6,
+    "meanings": [
+      "Transmit",
+      "Go Along",
+      "Walk Along",
+      "Follow"
+    ],
+    "on": [
+      "でん",
+      "てん"
+    ],
+    "kun": [
+      "つた.わる",
+      "つた.える",
+      "つた.う",
+      "つだ.う",
+      "-づた.い",
+      "つて"
+    ],
+    "examples": [
+      {
+        "word": "伝えます",
+        "kana": "つたえます",
+        "meaning": "to convey",
+        "lesson": 33,
+        "vocabId": "n4-l33-v8"
+      },
+      {
+        "word": "言い伝え",
+        "kana": "いいつたえ",
+        "meaning": "tradition",
+        "lesson": 37,
+        "vocabId": "n4-l37-v51"
+      },
+      {
+        "word": "伝統的",
+        "kana": "でんとうてき",
+        "meaning": "traditional",
+        "lesson": 39,
+        "vocabId": "n4-l39-v51"
+      }
+    ]
+  },
+  {
+    "char": "命",
+    "lesson": 37,
+    "list": "extra",
+    "strokes": 8,
+    "meanings": [
+      "Fate",
+      "Command",
+      "Decree",
+      "Destiny"
+    ],
+    "on": [
+      "めい",
+      "みょう"
+    ],
+    "kun": [
+      "いのち"
+    ],
+    "examples": [
+      {
+        "word": "一生懸命",
+        "kana": "いっしょうけんめい",
+        "meaning": "very hard",
+        "lesson": 37,
+        "vocabId": "n4-l37-v57"
+      },
+      {
+        "word": "命",
+        "kana": "いのち",
+        "meaning": "life",
+        "lesson": null,
+        "vocabId": null
+      }
+    ]
+  },
+  {
+    "char": "工",
+    "lesson": 38,
+    "list": "core",
+    "strokes": 3,
+    "meanings": [
+      "Craft",
+      "Construction"
+    ],
+    "on": [
+      "こう",
+      "く",
+      "ぐ"
+    ],
+    "kun": [],
+    "examples": [
+      {
+        "word": "工場",
+        "kana": "こうじょう",
+        "meaning": "factory",
+        "lesson": 38,
+        "vocabId": "n4-l38-v19"
+      },
+      {
+        "word": "工事",
+        "kana": "こうじ",
+        "meaning": "construction work",
+        "lesson": null,
+        "vocabId": null
+      }
+    ]
+  },
+  {
+    "char": "妹",
+    "lesson": 38,
+    "list": "core",
+    "strokes": 8,
+    "meanings": [
+      "Younger Sister"
+    ],
+    "on": [
+      "まい"
+    ],
+    "kun": [
+      "いもうと"
+    ],
+    "examples": [
+      {
+        "word": "妹",
+        "kana": "いもうと",
+        "meaning": "younger sister",
+        "lesson": 11,
+        "vocabId": "n5-l11-v38"
+      },
+      {
+        "word": "妹さん",
+        "kana": "いもうとさん",
+        "meaning": "younger sister",
+        "lesson": 11,
+        "vocabId": "n5-l11-v39"
+      },
+      {
+        "word": "姉妹",
+        "kana": "しまい",
+        "meaning": "sisters",
+        "lesson": 38,
+        "vocabId": "n4-l38-v43"
+      }
+    ]
+  },
+  {
+    "char": "姉",
+    "lesson": 38,
+    "list": "core",
+    "strokes": 8,
+    "meanings": [
+      "Elder Sister"
+    ],
+    "on": [
+      "し"
+    ],
+    "kun": [
+      "あね",
+      "はは"
+    ],
+    "examples": [
+      {
+        "word": "姉",
+        "kana": "あね",
+        "meaning": "older sister",
+        "lesson": 11,
+        "vocabId": "n5-l11-v34"
+      },
+      {
+        "word": "姉妹",
+        "kana": "しまい",
+        "meaning": "sisters",
+        "lesson": 38,
+        "vocabId": "n4-l38-v43"
+      },
+      {
+        "word": "お姉さん",
+        "kana": "おねえさん",
+        "meaning": "older sister",
+        "lesson": 11,
+        "vocabId": "n5-l11-v35"
+      }
+    ]
+  },
+  {
+    "char": "室",
+    "lesson": 38,
+    "list": "core",
+    "strokes": 9,
+    "meanings": [
+      "Room",
+      "Apartment",
+      "Chamber",
+      "Greenhouse"
+    ],
+    "on": [
+      "しつ"
+    ],
+    "kun": [
+      "むろ"
+    ],
+    "examples": [
+      {
+        "word": "教室",
+        "kana": "きょうしつ",
+        "meaning": "classroom",
+        "lesson": 3,
+        "vocabId": "n5-l3-v9"
+      },
+      {
+        "word": "会議室",
+        "kana": "かいぎしつ",
+        "meaning": "conference room",
+        "lesson": 3,
+        "vocabId": "n5-l3-v12"
+      },
+      {
+        "word": "和室",
+        "kana": "わしつ",
+        "meaning": "Japanese-style room",
+        "lesson": 22,
+        "vocabId": "n5-l22-v26"
+      }
+    ]
+  },
+  {
+    "char": "強",
+    "lesson": 38,
+    "list": "core",
+    "strokes": 11,
+    "meanings": [
+      "Strong"
+    ],
+    "on": [
+      "きょう",
+      "ごう"
+    ],
+    "kun": [
+      "つよ.い",
+      "つよ.まる",
+      "つよ.める",
+      "し.いる",
+      "こわ.い"
+    ],
+    "examples": [
+      {
+        "word": "強い",
+        "kana": "つよい",
+        "meaning": "strong",
+        "lesson": 19,
+        "vocabId": "n5-l19-v7"
+      },
+      {
+        "word": "気が強い",
+        "kana": "きがつよい",
+        "meaning": "strong-willed",
+        "lesson": 38,
+        "vocabId": "n4-l38-v53"
+      },
+      {
+        "word": "勉強します",
+        "kana": "べんきょうします",
+        "meaning": "to study",
+        "lesson": 4,
+        "vocabId": "n5-l4-v5"
+      }
+    ]
+  },
+  {
+    "char": "究",
+    "lesson": 38,
+    "list": "core",
+    "strokes": 7,
+    "meanings": [
+      "Research",
+      "Study"
+    ],
+    "on": [
+      "きゅう",
+      "く"
+    ],
+    "kun": [
+      "きわ.める"
+    ],
+    "examples": [
+      {
+        "word": "研究者",
+        "kana": "けんきゅうしゃ",
+        "meaning": "researcher",
+        "lesson": 1,
+        "vocabId": "n5-l1-v14"
+      },
+      {
+        "word": "研究室",
+        "kana": "けんきゅうしつ",
+        "meaning": "professor's office",
+        "lesson": 38,
+        "vocabId": "n4-l38-v34"
+      },
+      {
+        "word": "研究します",
+        "kana": "けんきゅうします",
+        "meaning": "to do research",
+        "lesson": 15,
+        "vocabId": "n5-l15-v6"
+      }
+    ]
+  },
+  {
+    "char": "研",
+    "lesson": 38,
+    "list": "core",
+    "strokes": 9,
+    "meanings": [
+      "Polish",
+      "Study Of",
+      "Sharpen"
+    ],
+    "on": [
+      "けん"
+    ],
+    "kun": [
+      "と.ぐ"
+    ],
+    "examples": [
+      {
+        "word": "研究者",
+        "kana": "けんきゅうしゃ",
+        "meaning": "researcher",
+        "lesson": 1,
+        "vocabId": "n5-l1-v14"
+      },
+      {
+        "word": "研究室",
+        "kana": "けんきゅうしつ",
+        "meaning": "professor's office",
+        "lesson": 38,
+        "vocabId": "n4-l38-v34"
+      },
+      {
+        "word": "研究します",
+        "kana": "けんきゅうします",
+        "meaning": "to do research",
+        "lesson": 15,
+        "vocabId": "n5-l15-v6"
+      }
+    ]
+  },
+  {
+    "char": "参",
+    "lesson": 38,
+    "list": "extra",
+    "strokes": 8,
+    "meanings": [
+      "Nonplussed",
+      "Three (in Documents)",
+      "Going",
+      "Coming"
+    ],
+    "on": [
+      "さん",
+      "しん"
+    ],
+    "kun": [
+      "まい.る",
+      "まい-",
+      "まじわる",
+      "みつ"
+    ],
+    "examples": [
+      {
+        "word": "参ります",
+        "kana": "まいります",
+        "meaning": "to go",
+        "lesson": 50,
+        "vocabId": "n4-l50-v1"
+      },
+      {
+        "word": "参加します",
+        "kana": "さんかします",
+        "meaning": "to take part",
+        "lesson": 28,
+        "vocabId": "n4-l28-v48"
+      }
+    ]
+  },
+  {
+    "char": "死",
+    "lesson": 39,
+    "list": "core",
+    "strokes": 6,
+    "meanings": [
+      "Death",
+      "Die"
+    ],
+    "on": [
+      "し"
+    ],
+    "kun": [
+      "し.ぬ",
+      "し.に-"
+    ],
+    "examples": [
+      {
+        "word": "死にます",
+        "kana": "しにます",
+        "meaning": "to die",
+        "lesson": 39,
+        "vocabId": "n4-l39-v4"
+      },
+      {
+        "word": "必死",
+        "kana": "ひっし",
+        "meaning": "desperate; frantic",
+        "lesson": null,
+        "vocabId": null
+      }
+    ]
+  },
+  {
+    "char": "答",
+    "lesson": 39,
+    "list": "core",
+    "strokes": 12,
+    "meanings": [
+      "Solution",
+      "Answer"
+    ],
+    "on": [
+      "とう"
+    ],
+    "kun": [
+      "こた.える",
+      "こた.え"
+    ],
+    "examples": [
+      {
+        "word": "答え",
+        "kana": "こたえ",
+        "meaning": "answer",
+        "lesson": 14,
+        "vocabId": "n5-l14-v31"
+      },
+      {
+        "word": "答えます",
+        "kana": "こたえます",
+        "meaning": "to answer",
+        "lesson": 39,
+        "vocabId": "n4-l39-v1"
+      },
+      {
+        "word": "回答",
+        "kana": "かいとう",
+        "meaning": "reply",
+        "lesson": 45,
+        "vocabId": "n4-l45-v25"
+      }
+    ]
+  },
+  {
+    "char": "洋",
+    "lesson": 39,
+    "list": "core",
+    "strokes": 9,
+    "meanings": [
+      "Ocean",
+      "Sea",
+      "Foreign",
+      "Western Style"
+    ],
+    "on": [
+      "よう"
+    ],
+    "kun": [],
+    "examples": [
+      {
+        "word": "洋服",
+        "kana": "ようふく",
+        "meaning": "Western-style clothes (cf. traditional Japanese clothes)",
+        "lesson": 39,
+        "vocabId": "n4-l39-v46"
+      },
+      {
+        "word": "洋食",
+        "kana": "ようしょく",
+        "meaning": "Western food",
+        "lesson": 44,
+        "vocabId": "n4-l44-v19"
+      }
+    ]
+  },
+  {
+    "char": "問",
+    "lesson": 39,
+    "list": "core",
+    "strokes": 11,
+    "meanings": [
+      "Question",
+      "Ask",
+      "Problem"
+    ],
+    "on": [
+      "もん"
+    ],
+    "kun": [
+      "と.う",
+      "と.い",
+      "とん"
+    ],
+    "examples": [
+      {
+        "word": "問題",
+        "kana": "もんだい",
+        "meaning": "question (e.g. on a test)",
+        "lesson": 14,
+        "vocabId": "n5-l14-v30"
+      },
+      {
+        "word": "質問します",
+        "kana": "しつもんします",
+        "meaning": "to ask a question",
+        "lesson": 34,
+        "vocabId": "n4-l34-v7"
+      }
+    ]
+  },
+  {
+    "char": "成",
+    "lesson": 39,
+    "list": "extra",
+    "strokes": 6,
+    "meanings": [
+      "Turn Into",
+      "Become",
+      "Get",
+      "Grow"
+    ],
+    "on": [
+      "せい",
+      "じょう"
+    ],
+    "kun": [
+      "な.る",
+      "な.す",
+      "-な.す"
+    ],
+    "examples": [
+      {
+        "word": "成人式",
+        "kana": "せいじんしき",
+        "meaning": "coming-of-age ceremony",
+        "lesson": 39,
+        "vocabId": "n4-l39-v50"
+      },
+      {
+        "word": "成績",
+        "kana": "せいせき",
+        "meaning": "results",
+        "lesson": 40,
+        "vocabId": "n4-l40-v45"
+      },
+      {
+        "word": "賛成",
+        "kana": "さんせい",
+        "meaning": "approval",
+        "lesson": 47,
+        "vocabId": "n4-l47-v21"
+      }
+    ]
+  },
+  {
+    "char": "太",
+    "lesson": 39,
+    "list": "extra",
+    "strokes": 4,
+    "meanings": [
+      "Plump",
+      "Thick",
+      "Big Around"
+    ],
+    "on": [
+      "たい",
+      "た"
+    ],
+    "kun": [
+      "ふと.い",
+      "ふと.る"
+    ],
+    "examples": [
+      {
+        "word": "太陽",
+        "kana": "たいよう",
+        "meaning": "Sun",
+        "lesson": 32,
+        "vocabId": "n4-l32-v25"
+      },
+      {
+        "word": "太ります",
+        "kana": "ふとります",
+        "meaning": "to put on weight",
+        "lesson": 39,
+        "vocabId": "n4-l39-v10"
+      },
+      {
+        "word": "太い",
+        "kana": "ふとい",
+        "meaning": "fat",
+        "lesson": 44,
+        "vocabId": "n4-l44-v14"
+      }
+    ]
+  },
+  {
+    "char": "相",
+    "lesson": 39,
+    "list": "extra",
+    "strokes": 9,
+    "meanings": [
+      "Inter-",
+      "Mutual",
+      "Together",
+      "Each Other"
+    ],
+    "on": [
+      "そう",
+      "しょう"
+    ],
+    "kun": [
+      "あい-"
+    ],
+    "examples": [
+      {
+        "word": "相撲",
+        "kana": "すもう",
+        "meaning": "sumo (wrestling)",
+        "lesson": 19,
+        "vocabId": "n5-l19-v11"
+      },
+      {
+        "word": "相手",
+        "kana": "あいて",
+        "meaning": "other party",
+        "lesson": 33,
+        "vocabId": "n4-l33-v49"
+      },
+      {
+        "word": "首相",
+        "kana": "しゅしょう",
+        "meaning": "prime minister",
+        "lesson": 39,
+        "vocabId": "n4-l39-v20"
+      }
+    ]
+  },
+  {
+    "char": "化",
+    "lesson": 39,
+    "list": "extra",
+    "strokes": 4,
+    "meanings": [
+      "Change",
+      "Take The Form Of",
+      "Influence",
+      "Enchant"
+    ],
+    "on": [
+      "か",
+      "け"
+    ],
+    "kun": [
+      "ば.ける",
+      "ば.かす",
+      "ふ.ける",
+      "け.する"
+    ],
+    "examples": [
+      {
+        "word": "文化",
+        "kana": "ぶんか",
+        "meaning": "culture",
+        "lesson": 42,
+        "vocabId": "n4-l42-v13"
+      },
+      {
+        "word": "化粧",
+        "kana": "けしょう",
+        "meaning": "make-up",
+        "lesson": 47,
+        "vocabId": "n4-l47-v30"
+      }
+    ]
+  },
+  {
+    "char": "以",
+    "lesson": 40,
+    "list": "core",
+    "strokes": 5,
+    "meanings": [
+      "By Means Of",
+      "Because",
+      "In View Of",
+      "Compared With"
+    ],
+    "on": [
+      "い"
+    ],
+    "kun": [
+      "もっ.て"
+    ],
+    "examples": [
+      {
+        "word": "以上",
+        "kana": "いじょう",
+        "meaning": "or more; that's all",
+        "lesson": null,
+        "vocabId": null
+      },
+      {
+        "word": "以下",
+        "kana": "いか",
+        "meaning": "or less",
+        "lesson": null,
+        "vocabId": null
+      },
+      {
+        "word": "以外",
+        "kana": "いがい",
+        "meaning": "except",
+        "lesson": null,
+        "vocabId": null
+      }
+    ]
+  },
+  {
+    "char": "発",
+    "lesson": 40,
+    "list": "core",
+    "strokes": 9,
+    "meanings": [
+      "Departure",
+      "Discharge",
+      "Publish",
+      "Emit"
+    ],
+    "on": [
+      "はつ",
+      "ほつ"
+    ],
+    "kun": [
+      "た.つ",
+      "あば.く",
+      "おこ.る",
+      "つか.わす",
+      "はな.つ"
+    ],
+    "examples": [
+      {
+        "word": "発表",
+        "kana": "はっぴょう",
+        "meaning": "announcement",
+        "lesson": 31,
+        "vocabId": "n4-l31-v9"
+      },
+      {
+        "word": "発表会",
+        "kana": "はっぴょうかい",
+        "meaning": "(school) recital",
+        "lesson": 40,
+        "vocabId": "n4-l40-v16"
+      },
+      {
+        "word": "発音",
+        "kana": "はつおん",
+        "meaning": "pronunciation",
+        "lesson": 41,
+        "vocabId": "n4-l41-v15"
+      }
+    ]
+  },
+  {
+    "char": "重",
+    "lesson": 40,
+    "list": "core",
+    "strokes": 9,
+    "meanings": [
+      "Heavy",
+      "Important",
+      "Esteem",
+      "Respect"
+    ],
+    "on": [
+      "じゅう",
+      "ちょう"
+    ],
+    "kun": [
+      "え",
+      "おも.い",
+      "おも.り",
+      "おも.なう",
+      "かさ.ねる",
+      "かさ.なる",
+      "おも"
+    ],
+    "examples": [
+      {
+        "word": "重い",
+        "kana": "おもい",
+        "meaning": "heavy",
+        "lesson": 12,
+        "vocabId": "n5-l12-v12"
+      },
+      {
+        "word": "重さ",
+        "kana": "おもさ",
+        "meaning": "weight",
+        "lesson": 40,
+        "vocabId": "n4-l40-v27"
+      }
+    ]
+  },
+  {
+    "char": "転",
+    "lesson": 40,
+    "list": "core",
+    "strokes": 11,
+    "meanings": [
+      "Revolve",
+      "Turn Around",
+      "Change"
+    ],
+    "on": [
+      "てん"
+    ],
+    "kun": [
+      "ころ.がる",
+      "ころ.げる",
+      "ころ.がす",
+      "ころ.ぶ",
+      "まろ.ぶ",
+      "うたた",
+      "うつ.る",
+      "くる.めく"
+    ],
+    "examples": [
+      {
+        "word": "自転車",
+        "kana": "じてんしゃ",
+        "meaning": "bicycle",
+        "lesson": 5,
+        "vocabId": "n5-l5-v14"
+      },
+      {
+        "word": "転勤",
+        "kana": "てんきん",
+        "meaning": "job transfer",
+        "lesson": 25,
+        "vocabId": "n5-l25-v11"
+      },
+      {
+        "word": "運転手",
+        "kana": "うんてんしゅ",
+        "meaning": "driver",
+        "lesson": 40,
+        "vocabId": "n4-l40-v53"
+      }
+    ]
+  },
+  {
+    "char": "着",
+    "lesson": 40,
+    "list": "core",
+    "strokes": 12,
+    "meanings": [
+      "Don",
+      "Arrive",
+      "Wear",
+      "Counter For Suits Of Clothing"
+    ],
+    "on": [
+      "ちゃく",
+      "じゃく"
+    ],
+    "kun": [
+      "き.る",
+      "-ぎ",
+      "き.せる",
+      "-き.せ",
+      "つ.く",
+      "つ.ける"
+    ],
+    "examples": [
+      {
+        "word": "上着",
+        "kana": "うわぎ",
+        "meaning": "coat",
+        "lesson": 17,
+        "vocabId": "n5-l17-v24"
+      },
+      {
+        "word": "下着",
+        "kana": "したぎ",
+        "meaning": "underwear",
+        "lesson": 17,
+        "vocabId": "n5-l17-v25"
+      },
+      {
+        "word": "着物",
+        "kana": "きもの",
+        "meaning": "kimono",
+        "lesson": 20,
+        "vocabId": "n5-l20-v10"
+      }
+    ]
+  },
+  {
+    "char": "急",
+    "lesson": 40,
+    "list": "core",
+    "strokes": 9,
+    "meanings": [
+      "Hurry",
+      "Emergency",
+      "Sudden",
+      "Steep"
+    ],
+    "on": [
+      "きゅう"
+    ],
+    "kun": [
+      "いそ.ぐ",
+      "いそ.ぎ",
+      "せ.く"
+    ],
+    "examples": [
+      {
+        "word": "急行",
+        "kana": "きゅうこう",
+        "meaning": "express (train)",
+        "lesson": 5,
+        "vocabId": "n5-l5-v58"
+      },
+      {
+        "word": "特急",
+        "kana": "とっきゅう",
+        "meaning": "limited express (train for which a limited-express ticket is required)",
+        "lesson": 5,
+        "vocabId": "n5-l5-v59"
+      },
+      {
+        "word": "急に",
+        "kana": "きゅうに",
+        "meaning": "suddenly",
+        "lesson": 40,
+        "vocabId": "n4-l40-v55"
+      }
+    ]
+  },
+  {
+    "char": "合",
+    "lesson": 40,
+    "list": "extra",
+    "strokes": 6,
+    "meanings": [
+      "Fit",
+      "Suit",
+      "Join",
+      "0.1"
+    ],
+    "on": [
+      "ごう",
+      "がっ",
+      "かっ"
+    ],
+    "kun": [
+      "あ.う",
+      "-あ.う",
+      "あ.い",
+      "あい-",
+      "-あ.い",
+      "-あい",
+      "あ.わす",
+      "あ.わせる",
+      "-あ.わせる"
+    ],
+    "examples": [
+      {
+        "word": "試合",
+        "kana": "しあい",
+        "meaning": "match",
+        "lesson": 21,
+        "vocabId": "n5-l21-v26"
+      },
+      {
+        "word": "都合",
+        "kana": "つごう",
+        "meaning": "circumstances",
+        "lesson": 22,
+        "vocabId": "n5-l22-v17"
+      },
+      {
+        "word": "見合い",
+        "kana": "みあい",
+        "meaning": "(formal) meeting with a view to marriage",
+        "lesson": 39,
+        "vocabId": "n4-l39-v28"
+      }
+    ]
+  },
+  {
+    "char": "文",
+    "lesson": 41,
+    "list": "core",
+    "strokes": 4,
+    "meanings": [
+      "Sentence",
+      "Literature",
+      "Style",
+      "Art"
+    ],
+    "on": [
+      "ぶん",
+      "もん"
+    ],
+    "kun": [
+      "ふみ",
+      "あや"
+    ],
+    "examples": [
+      {
+        "word": "作文",
+        "kana": "さくぶん",
+        "meaning": "writing (an essay, prose, etc.)",
+        "lesson": 31,
+        "vocabId": "n4-l31-v8"
+      },
+      {
+        "word": "文法",
+        "kana": "ぶんぽう",
+        "meaning": "grammar",
+        "lesson": 41,
+        "vocabId": "n4-l41-v14"
+      },
+      {
+        "word": "文化",
+        "kana": "ぶんか",
+        "meaning": "culture",
+        "lesson": 42,
+        "vocabId": "n4-l42-v13"
+      }
+    ]
+  },
+  {
+    "char": "兄",
+    "lesson": 41,
+    "list": "core",
+    "strokes": 5,
+    "meanings": [
+      "Elder Brother",
+      "Big Brother"
+    ],
+    "on": [
+      "けい",
+      "きょう"
+    ],
+    "kun": [
+      "あに"
+    ],
+    "examples": [
+      {
+        "word": "兄弟",
+        "kana": "きょうだい",
+        "meaning": "brothers and sisters",
+        "lesson": 11,
+        "vocabId": "n5-l11-v31"
+      },
+      {
+        "word": "兄",
+        "kana": "あに",
+        "meaning": "older brother",
+        "lesson": 11,
+        "vocabId": "n5-l11-v32"
+      },
+      {
+        "word": "お兄さん",
+        "kana": "おにいさん",
+        "meaning": "older brother",
+        "lesson": 11,
+        "vocabId": "n5-l11-v33"
+      }
+    ]
+  },
+  {
+    "char": "弟",
+    "lesson": 41,
+    "list": "core",
+    "strokes": 7,
+    "meanings": [
+      "Younger Brother",
+      "Faithful Service To Elders"
+    ],
+    "on": [
+      "てい",
+      "だい",
+      "で"
+    ],
+    "kun": [
+      "おとうと"
+    ],
+    "examples": [
+      {
+        "word": "兄弟",
+        "kana": "きょうだい",
+        "meaning": "brothers and sisters",
+        "lesson": 11,
+        "vocabId": "n5-l11-v31"
+      },
+      {
+        "word": "弟",
+        "kana": "おとうと",
+        "meaning": "younger brother",
+        "lesson": 11,
+        "vocabId": "n5-l11-v36"
+      },
+      {
+        "word": "弟さん",
+        "kana": "おとうとさん",
+        "meaning": "younger brother",
+        "lesson": 11,
+        "vocabId": "n5-l11-v37"
+      }
+    ]
+  },
+  {
+    "char": "音",
+    "lesson": 41,
+    "list": "core",
+    "strokes": 9,
+    "meanings": [
+      "Sound",
+      "Noise"
+    ],
+    "on": [
+      "おん",
+      "いん",
+      "-のん"
+    ],
+    "kun": [
+      "おと",
+      "ね"
+    ],
+    "examples": [
+      {
+        "word": "音楽",
+        "kana": "おんがく",
+        "meaning": "music",
+        "lesson": 9,
+        "vocabId": "n5-l9-v13"
+      },
+      {
+        "word": "発音",
+        "kana": "はつおん",
+        "meaning": "pronunciation",
+        "lesson": 41,
+        "vocabId": "n4-l41-v15"
+      },
+      {
+        "word": "音楽家",
+        "kana": "おんがくか",
+        "meaning": "musician",
+        "lesson": 42,
+        "vocabId": "n4-l42-v9"
+      }
+    ]
+  },
+  {
+    "char": "親",
+    "lesson": 41,
+    "list": "core",
+    "strokes": 16,
+    "meanings": [
+      "Parent",
+      "Intimacy",
+      "Relative",
+      "Familiarity"
+    ],
+    "on": [
+      "しん"
+    ],
+    "kun": [
+      "おや",
+      "おや-",
+      "した.しい",
+      "した.しむ"
+    ],
+    "examples": [
+      {
+        "word": "親切",
+        "kana": "しんせつ",
+        "meaning": "kind",
+        "lesson": 8,
+        "vocabId": "n5-l8-v6"
+      },
+      {
+        "word": "両親",
+        "kana": "りょうしん",
+        "meaning": "parents",
+        "lesson": 11,
+        "vocabId": "n5-l11-v30"
+      },
+      {
+        "word": "親",
+        "kana": "おや",
+        "meaning": "parent",
+        "lesson": 48,
+        "vocabId": "n4-l48-v17"
+      }
+    ]
+  },
+  {
+    "char": "味",
+    "lesson": 41,
+    "list": "core",
+    "strokes": 8,
+    "meanings": [
+      "Flavor",
+      "Taste"
+    ],
+    "on": [
+      "み"
+    ],
+    "kun": [
+      "あじ",
+      "あじ.わう"
+    ],
+    "examples": [
+      {
+        "word": "趣味",
+        "kana": "しゅみ",
+        "meaning": "hobby",
+        "lesson": 18,
+        "vocabId": "n5-l18-v13"
+      },
+      {
+        "word": "意味",
+        "kana": "いみ",
+        "meaning": "meaning",
+        "lesson": 25,
+        "vocabId": "n5-l25-v9"
+      },
+      {
+        "word": "調味料",
+        "kana": "ちょうみりょう",
+        "meaning": "seasoning",
+        "lesson": 34,
+        "vocabId": "n4-l34-v41"
+      }
+    ]
+  },
+  {
+    "char": "族",
+    "lesson": 41,
+    "list": "core",
+    "strokes": 11,
+    "meanings": [
+      "Tribe",
+      "Family"
+    ],
+    "on": [
+      "ぞく"
+    ],
+    "kun": [],
+    "examples": [
+      {
+        "word": "家族",
+        "kana": "かぞく",
+        "meaning": "family",
+        "lesson": 5,
+        "vocabId": "n5-l5-v20"
+      },
+      {
+        "word": "民族",
+        "kana": "みんぞく",
+        "meaning": "ethnic group",
+        "lesson": null,
+        "vocabId": null
+      }
+    ]
+  },
+  {
+    "char": "温",
+    "lesson": 41,
+    "list": "extra",
+    "strokes": 12,
+    "meanings": [
+      "Warm"
+    ],
+    "on": [
+      "おん"
+    ],
+    "kun": [
+      "あたた.か",
+      "あたた.かい",
+      "あたた.まる",
+      "あたた.める",
+      "ぬく"
+    ],
+    "examples": [
+      {
+        "word": "温泉",
+        "kana": "おんせん",
+        "meaning": "onsen",
+        "lesson": 31,
+        "vocabId": "n4-l31-v19"
+      },
+      {
+        "word": "温度",
+        "kana": "おんど",
+        "meaning": "temperature",
+        "lesson": 41,
+        "vocabId": "n4-l41-v28"
+      },
+      {
+        "word": "体温計",
+        "kana": "たいおんけい",
+        "meaning": "(clinical) thermometer",
+        "lesson": 42,
+        "vocabId": "n4-l42-v31"
+      }
+    ]
+  },
+  {
+    "char": "切",
+    "lesson": 42,
+    "list": "core",
+    "strokes": 4,
+    "meanings": [
+      "Cut",
+      "Cutoff",
+      "Be Sharp"
+    ],
+    "on": [
+      "せつ",
+      "さい"
+    ],
+    "kun": [
+      "き.る",
+      "-き.る",
+      "き.り",
+      "-き.り",
+      "-ぎ.り",
+      "き.れる",
+      "-き.れる",
+      "き.れ",
+      "-き.れ",
+      "-ぎ.れ"
+    ],
+    "examples": [
+      {
+        "word": "切符",
+        "kana": "きっぷ",
+        "meaning": "ticket (for travel, admission, etc.)",
+        "lesson": 7,
+        "vocabId": "n5-l7-v30"
+      },
+      {
+        "word": "親切",
+        "kana": "しんせつ",
+        "meaning": "kind",
+        "lesson": 8,
+        "vocabId": "n5-l8-v6"
+      },
+      {
+        "word": "切手",
+        "kana": "きって",
+        "meaning": "stamp (postage)",
+        "lesson": 11,
+        "vocabId": "n5-l11-v27"
+      }
+    ]
+  },
+  {
+    "char": "広",
+    "lesson": 42,
+    "list": "core",
+    "strokes": 5,
+    "meanings": [
+      "Wide",
+      "Broad",
+      "Spacious"
+    ],
+    "on": [
+      "こう"
+    ],
+    "kun": [
+      "ひろ.い",
+      "ひろ.まる",
+      "ひろ.める",
+      "ひろ.がる",
+      "ひろ.げる"
+    ],
+    "examples": [
+      {
+        "word": "広い",
+        "kana": "ひろい",
+        "meaning": "spacious",
+        "lesson": 13,
+        "vocabId": "n5-l13-v11"
+      },
+      {
+        "word": "広めます",
+        "kana": "ひろめます",
+        "meaning": "to spread",
+        "lesson": 42,
+        "vocabId": "n4-l42-v48"
+      }
+    ]
+  },
+  {
+    "char": "楽",
+    "lesson": 42,
+    "list": "core",
+    "strokes": 13,
+    "meanings": [
+      "Music",
+      "Comfort",
+      "Ease"
+    ],
+    "on": [
+      "がく",
+      "らく",
+      "ごう"
+    ],
+    "kun": [
+      "たの.しい",
+      "たの.しむ",
+      "この.む"
+    ],
+    "examples": [
+      {
+        "word": "楽しい",
+        "kana": "たのしい",
+        "meaning": "enjoyable",
+        "lesson": 8,
+        "vocabId": "n5-l8-v28"
+      },
+      {
+        "word": "音楽",
+        "kana": "おんがく",
+        "meaning": "music",
+        "lesson": 9,
+        "vocabId": "n5-l9-v13"
+      },
+      {
+        "word": "音楽家",
+        "kana": "おんがくか",
+        "meaning": "musician",
+        "lesson": 42,
+        "vocabId": "n4-l42-v9"
+      }
+    ]
+  },
+  {
+    "char": "計",
+    "lesson": 42,
+    "list": "core",
+    "strokes": 9,
+    "meanings": [
+      "Plot",
+      "Plan",
+      "Scheme",
+      "Measure"
+    ],
+    "on": [
+      "けい"
+    ],
+    "kun": [
+      "はか.る",
+      "はか.らう"
+    ],
+    "examples": [
+      {
+        "word": "時計",
+        "kana": "とけい",
+        "meaning": "clock",
+        "lesson": 2,
+        "vocabId": "n5-l2-v19"
+      },
+      {
+        "word": "体温計",
+        "kana": "たいおんけい",
+        "meaning": "(clinical) thermometer",
+        "lesson": 42,
+        "vocabId": "n4-l42-v31"
+      },
+      {
+        "word": "計算します",
+        "kana": "けいさんします",
+        "meaning": "to calculate",
+        "lesson": 42,
+        "vocabId": "n4-l42-v4"
+      }
+    ]
+  },
+  {
+    "char": "育",
+    "lesson": 42,
+    "list": "extra",
+    "strokes": 8,
+    "meanings": [
+      "Bring Up",
+      "Grow Up",
+      "Raise",
+      "Rear"
+    ],
+    "on": [
+      "いく"
+    ],
+    "kun": [
+      "そだ.つ",
+      "そだ.ち",
+      "そだ.てる",
+      "はぐく.む"
+    ],
+    "examples": [
+      {
+        "word": "体育館",
+        "kana": "たいいくかん",
+        "meaning": "gymnasium",
+        "lesson": 28,
+        "vocabId": "n4-l28-v51"
+      },
+      {
+        "word": "教育",
+        "kana": "きょういく",
+        "meaning": "education",
+        "lesson": 42,
+        "vocabId": "n4-l42-v12"
+      },
+      {
+        "word": "育てます",
+        "kana": "そだてます",
+        "meaning": "to raise",
+        "lesson": 38,
+        "vocabId": "n4-l38-v2"
+      }
+    ]
+  },
+  {
+    "char": "調",
+    "lesson": 42,
+    "list": "extra",
+    "strokes": 15,
+    "meanings": [
+      "Tune",
+      "Tone",
+      "Meter",
+      "Key (music)"
+    ],
+    "on": [
+      "ちょう"
+    ],
+    "kun": [
+      "しら.べる",
+      "しら.べ",
+      "ととの.う",
+      "ととの.える"
+    ],
+    "examples": [
+      {
+        "word": "調子",
+        "kana": "ちょうし",
+        "meaning": "condition",
+        "lesson": 19,
+        "vocabId": "n5-l19-v14"
+      },
+      {
+        "word": "調味料",
+        "kana": "ちょうみりょう",
+        "meaning": "seasoning",
+        "lesson": 34,
+        "vocabId": "n4-l34-v41"
+      },
+      {
+        "word": "調べます",
+        "kana": "しらべます",
+        "meaning": "to examine",
+        "lesson": 20,
+        "vocabId": "n5-l20-v2"
+      }
+    ]
+  },
+  {
+    "char": "考",
+    "lesson": 43,
+    "list": "core",
+    "strokes": 6,
+    "meanings": [
+      "Consider",
+      "Think Over"
+    ],
+    "on": [
+      "こう"
+    ],
+    "kun": [
+      "かんが.える",
+      "かんが.え"
+    ],
+    "examples": [
+      {
+        "word": "考えます",
+        "kana": "かんがえます",
+        "meaning": "to think (about, of)",
+        "lesson": 25,
+        "vocabId": "n5-l25-v1"
+      },
+      {
+        "word": "考え",
+        "kana": "かんがえ",
+        "meaning": "idea; thought",
+        "lesson": null,
+        "vocabId": null
+      }
+    ]
+  },
+  {
+    "char": "知",
+    "lesson": 43,
+    "list": "core",
+    "strokes": 8,
+    "meanings": [
+      "Know",
+      "Wisdom"
+    ],
+    "on": [
+      "ち"
+    ],
+    "kun": [
+      "し.る",
+      "し.らせる"
+    ],
+    "examples": [
+      {
+        "word": "知ります",
+        "kana": "しります",
+        "meaning": "to get acquainted with (a person)",
+        "lesson": 15,
+        "vocabId": "n5-l15-v4"
+      },
+      {
+        "word": "お知らせ",
+        "kana": "おしらせ",
+        "meaning": "notice",
+        "lesson": 28,
+        "vocabId": "n4-l28-v47"
+      },
+      {
+        "word": "知らせます",
+        "kana": "しらせます",
+        "meaning": "to notify",
+        "lesson": 45,
+        "vocabId": "n4-l45-v3"
+      }
+    ]
+  },
+  {
+    "char": "理",
+    "lesson": 43,
+    "list": "core",
+    "strokes": 11,
+    "meanings": [
+      "Logic",
+      "Arrangement",
+      "Reason",
+      "Justice"
+    ],
+    "on": [
+      "り"
+    ],
+    "kun": [
+      "ことわり"
+    ],
+    "examples": [
+      {
+        "word": "料理",
+        "kana": "りょうり",
+        "meaning": "cooking",
+        "lesson": 9,
+        "vocabId": "n5-l9-v8"
+      },
+      {
+        "word": "無理",
+        "kana": "むり",
+        "meaning": "impossible",
+        "lesson": 19,
+        "vocabId": "n5-l19-v23"
+      },
+      {
+        "word": "管理人",
+        "kana": "かんりにん",
+        "meaning": "administrator",
+        "lesson": 41,
+        "vocabId": "n4-l41-v37"
+      }
+    ]
+  },
+  {
+    "char": "漢",
+    "lesson": 43,
+    "list": "core",
+    "strokes": 13,
+    "meanings": [
+      "Sino-",
+      "China"
+    ],
+    "on": [
+      "かん"
+    ],
+    "kun": [],
+    "examples": [
+      {
+        "word": "漢字",
+        "kana": "かんじ",
+        "meaning": "kanji",
+        "lesson": 9,
+        "vocabId": "n5-l9-v22"
+      },
+      {
+        "word": "漢和辞典",
+        "kana": "かんわじてん",
+        "meaning": "kanji dictionary",
+        "lesson": null,
+        "vocabId": null
+      }
+    ]
+  },
+  {
+    "char": "心",
+    "lesson": 44,
+    "list": "core",
+    "strokes": 4,
+    "meanings": [
+      "Heart",
+      "Mind",
+      "Spirit"
+    ],
+    "on": [
+      "しん"
+    ],
+    "kun": [
+      "こころ",
+      "-ごころ"
+    ],
+    "examples": [
+      {
+        "word": "心配",
+        "kana": "しんぱい",
+        "meaning": "worry",
+        "lesson": 27,
+        "vocabId": "n4-l27-v7"
+      },
+      {
+        "word": "熱心",
+        "kana": "ねっしん",
+        "meaning": "zealous",
+        "lesson": 28,
+        "vocabId": "n4-l28-v8"
+      },
+      {
+        "word": "安心",
+        "kana": "あんしん",
+        "meaning": "peace of mind",
+        "lesson": 44,
+        "vocabId": "n4-l44-v39"
+      }
+    ]
+  },
+  {
+    "char": "冬",
+    "lesson": 44,
+    "list": "core",
+    "strokes": 5,
+    "meanings": [
+      "Winter"
+    ],
+    "on": [
+      "とう"
+    ],
+    "kun": [
+      "ふゆ"
+    ],
+    "examples": [
+      {
+        "word": "冬",
+        "kana": "ふゆ",
+        "meaning": "winter",
+        "lesson": 12,
+        "vocabId": "n5-l12-v19"
+      },
+      {
+        "word": "冬休み",
+        "kana": "ふゆやすみ",
+        "meaning": "winter holidays",
+        "lesson": null,
+        "vocabId": null
+      }
+    ]
+  },
+  {
+    "char": "夏",
+    "lesson": 44,
+    "list": "core",
+    "strokes": 10,
+    "meanings": [
+      "Summer"
+    ],
+    "on": [
+      "か",
+      "が",
+      "げ"
+    ],
+    "kun": [
+      "なつ"
+    ],
+    "examples": [
+      {
+        "word": "夏",
+        "kana": "なつ",
+        "meaning": "summer",
+        "lesson": 12,
+        "vocabId": "n5-l12-v17"
+      },
+      {
+        "word": "夏休み",
+        "kana": "なつやすみ",
+        "meaning": "summer holidays",
+        "lesson": null,
+        "vocabId": null
+      }
+    ]
+  },
+  {
+    "char": "起",
+    "lesson": 44,
+    "list": "core",
+    "strokes": 10,
+    "meanings": [
+      "Rouse",
+      "Wake Up",
+      "Get Up"
+    ],
+    "on": [
+      "き"
+    ],
+    "kun": [
+      "お.きる",
+      "お.こる",
+      "お.こす",
+      "おこ.す",
+      "た.つ"
+    ],
+    "examples": [
+      {
+        "word": "起きます",
+        "kana": "おきます",
+        "meaning": "to get up",
+        "lesson": 4,
+        "vocabId": "n5-l4-v1"
+      },
+      {
+        "word": "起こす",
+        "kana": "おこす",
+        "meaning": "to wake (someone)",
+        "lesson": null,
+        "vocabId": null
+      }
+    ]
+  },
+  {
+    "char": "春",
+    "lesson": 44,
+    "list": "core",
+    "strokes": 9,
+    "meanings": [
+      "Springtime",
+      "Spring (season)"
+    ],
+    "on": [
+      "しゅん"
+    ],
+    "kun": [
+      "はる"
+    ],
+    "examples": [
+      {
+        "word": "春",
+        "kana": "はる",
+        "meaning": "spring",
+        "lesson": 12,
+        "vocabId": "n5-l12-v16"
+      },
+      {
+        "word": "春休み",
+        "kana": "はるやすみ",
+        "meaning": "spring holidays",
+        "lesson": null,
+        "vocabId": null
+      }
+    ]
+  },
+  {
+    "char": "秋",
+    "lesson": 44,
+    "list": "core",
+    "strokes": 9,
+    "meanings": [
+      "Autumn"
+    ],
+    "on": [
+      "しゅう"
+    ],
+    "kun": [
+      "あき",
+      "とき"
+    ],
+    "examples": [
+      {
+        "word": "秋",
+        "kana": "あき",
+        "meaning": "autumn",
+        "lesson": 12,
+        "vocabId": "n5-l12-v18"
+      },
+      {
+        "word": "秋祭り",
+        "kana": "あきまつり",
+        "meaning": "autumn festival",
+        "lesson": null,
+        "vocabId": null
+      }
+    ]
+  },
+  {
+    "char": "借",
+    "lesson": 45,
+    "list": "core",
+    "strokes": 10,
+    "meanings": [
+      "Borrow",
+      "Rent"
+    ],
+    "on": [
+      "しゃく"
+    ],
+    "kun": [
+      "か.りる"
+    ],
+    "examples": [
+      {
+        "word": "借ります",
+        "kana": "かります",
+        "meaning": "to borrow",
+        "lesson": 7,
+        "vocabId": "n5-l7-v6"
+      },
+      {
+        "word": "借金",
+        "kana": "しゃっきん",
+        "meaning": "debt",
+        "lesson": null,
+        "vocabId": null
+      }
+    ]
+  },
+  {
+    "char": "貸",
+    "lesson": 45,
+    "list": "core",
+    "strokes": 12,
+    "meanings": [
+      "Lend"
+    ],
+    "on": [
+      "たい"
+    ],
+    "kun": [
+      "か.す",
+      "か.し-",
+      "かし-"
+    ],
+    "examples": [
+      {
+        "word": "貸します",
+        "kana": "かします",
+        "meaning": "to lend",
+        "lesson": 7,
+        "vocabId": "n5-l7-v5"
+      },
+      {
+        "word": "貸し出し",
+        "kana": "かしだし",
+        "meaning": "lending (e.g. library)",
+        "lesson": null,
+        "vocabId": null
+      }
+    ]
+  },
+  {
+    "char": "番",
+    "lesson": 45,
+    "list": "extra",
+    "strokes": 12,
+    "meanings": [
+      "Turn",
+      "Number In A Series"
+    ],
+    "on": [
+      "ばん"
+    ],
+    "kun": [
+      "つが.い"
+    ],
+    "examples": [
+      {
+        "word": "番号",
+        "kana": "ばんごう",
+        "meaning": "number",
+        "lesson": 4,
+        "vocabId": "n5-l4-v50"
+      },
+      {
+        "word": "何番",
+        "kana": "なんばん",
+        "meaning": "what number",
+        "lesson": 4,
+        "vocabId": "n5-l4-v51"
+      },
+      {
+        "word": "番組",
+        "kana": "ばんぐみ",
+        "meaning": "program (e.g. TV)",
+        "lesson": 28,
+        "vocabId": "n4-l28-v26"
+      }
+    ]
+  },
+  {
+    "char": "係",
+    "lesson": 45,
+    "list": "extra",
+    "strokes": 9,
+    "meanings": [
+      "Person In Charge",
+      "Connection",
+      "Duty",
+      "Concern Oneself"
+    ],
+    "on": [
+      "けい"
+    ],
+    "kun": [
+      "かか.る",
+      "かかり",
+      "-がかり",
+      "かか.わる"
+    ],
+    "examples": [
+      {
+        "word": "関係",
+        "kana": "かんけい",
+        "meaning": "relation",
+        "lesson": 35,
+        "vocabId": "n4-l35-v48"
+      },
+      {
+        "word": "係員",
+        "kana": "かかりいん",
+        "meaning": "person in charge",
+        "lesson": 45,
+        "vocabId": "n4-l45-v16"
+      }
+    ]
+  },
+  {
+    "char": "犬",
+    "lesson": 46,
+    "list": "core",
+    "strokes": 4,
+    "meanings": [
+      "Dog"
+    ],
+    "on": [
+      "けん"
+    ],
+    "kun": [
+      "いぬ",
+      "いぬ-"
+    ],
+    "examples": [
+      {
+        "word": "犬",
+        "kana": "いぬ",
+        "meaning": "dog (Canis (lupus) familiaris)",
+        "lesson": 10,
+        "vocabId": "n5-l10-v8"
+      },
+      {
+        "word": "子犬",
+        "kana": "こいぬ",
+        "meaning": "puppy",
+        "lesson": null,
+        "vocabId": null
+      }
+    ]
+  },
+  {
+    "char": "写",
+    "lesson": 46,
+    "list": "core",
+    "strokes": 5,
+    "meanings": [
+      "Copy",
+      "Be Photographed",
+      "Describe"
+    ],
+    "on": [
+      "しゃ",
+      "じゃ"
+    ],
+    "kun": [
+      "うつ.す",
+      "うつ.る",
+      "うつ-",
+      "うつ.し"
+    ],
+    "examples": [
+      {
+        "word": "写真",
+        "kana": "しゃしん",
+        "meaning": "photograph",
+        "lesson": 6,
+        "vocabId": "n5-l6-v32"
+      },
+      {
+        "word": "写す",
+        "kana": "うつす",
+        "meaning": "to copy; to take (a photo)",
+        "lesson": null,
+        "vocabId": null
+      }
+    ]
+  },
+  {
+    "char": "有",
+    "lesson": 46,
+    "list": "core",
+    "strokes": 6,
+    "meanings": [
+      "Possess",
+      "Have",
+      "Exist",
+      "Happen"
+    ],
+    "on": [
+      "ゆう",
+      "う"
+    ],
+    "kun": [
+      "あ.る"
+    ],
+    "examples": [
+      {
+        "word": "有名",
+        "kana": "ゆうめい",
+        "meaning": "famous",
+        "lesson": 8,
+        "vocabId": "n5-l8-v5"
+      },
+      {
+        "word": "有料",
+        "kana": "ゆうりょう",
+        "meaning": "paid; with a fee",
+        "lesson": null,
+        "vocabId": null
+      }
+    ]
+  },
+  {
+    "char": "勉",
+    "lesson": 46,
+    "list": "core",
+    "strokes": 10,
+    "meanings": [
+      "Exertion",
+      "Endeavour",
+      "Encourage",
+      "Strive"
+    ],
+    "on": [
+      "べん"
+    ],
+    "kun": [
+      "つと.める"
+    ],
+    "examples": [
+      {
+        "word": "勉強します",
+        "kana": "べんきょうします",
+        "meaning": "to study",
+        "lesson": 4,
+        "vocabId": "n5-l4-v5"
+      },
+      {
+        "word": "勉強会",
+        "kana": "べんきょうかい",
+        "meaning": "study group",
+        "lesson": null,
+        "vocabId": null
+      }
+    ]
+  },
+  {
+    "char": "去",
+    "lesson": 47,
+    "list": "core",
+    "strokes": 5,
+    "meanings": [
+      "Gone",
+      "Past",
+      "Quit",
+      "Leave"
+    ],
+    "on": [
+      "きょ",
+      "こ"
+    ],
+    "kun": [
+      "さ.る",
+      "-さ.る"
+    ],
+    "examples": [
+      {
+        "word": "去年",
+        "kana": "きょねん",
+        "meaning": "last year",
+        "lesson": 5,
+        "vocabId": "n5-l5-v28"
+      },
+      {
+        "word": "過去",
+        "kana": "かこ",
+        "meaning": "the past",
+        "lesson": null,
+        "vocabId": null
+      }
+    ]
+  },
+  {
+    "char": "京",
+    "lesson": 47,
+    "list": "core",
+    "strokes": 8,
+    "meanings": [
+      "Capital",
+      "10**16"
+    ],
+    "on": [
+      "きょう",
+      "けい",
+      "きん"
+    ],
+    "kun": [
+      "みやこ"
+    ],
+    "examples": [
+      {
+        "word": "東京",
+        "kana": "とうきょう",
+        "meaning": "Tokyo",
+        "lesson": null,
+        "vocabId": null
+      },
+      {
+        "word": "京都",
+        "kana": "きょうと",
+        "meaning": "Kyoto",
+        "lesson": null,
+        "vocabId": null
+      }
+    ]
+  },
+  {
+    "char": "医",
+    "lesson": 47,
+    "list": "core",
+    "strokes": 7,
+    "meanings": [
+      "Doctor",
+      "Medicine"
+    ],
+    "on": [
+      "い"
+    ],
+    "kun": [
+      "い.やす",
+      "い.する",
+      "くすし"
+    ],
+    "examples": [
+      {
+        "word": "医者",
+        "kana": "いしゃ",
+        "meaning": "doctor",
+        "lesson": 1,
+        "vocabId": "n5-l1-v13"
+      },
+      {
+        "word": "歯医者",
+        "kana": "はいしゃ",
+        "meaning": "dentist",
+        "lesson": 15,
+        "vocabId": "n5-l15-v17"
+      },
+      {
+        "word": "医学",
+        "kana": "いがく",
+        "meaning": "medicine",
+        "lesson": 47,
+        "vocabId": "n4-l47-v17"
+      }
+    ]
+  },
+  {
+    "char": "野",
+    "lesson": 47,
+    "list": "core",
+    "strokes": 11,
+    "meanings": [
+      "Plains",
+      "Field",
+      "Rustic",
+      "Civilian Life"
+    ],
+    "on": [
+      "や",
+      "しょ"
+    ],
+    "kun": [
+      "の",
+      "の-"
+    ],
+    "examples": [
+      {
+        "word": "野菜",
+        "kana": "やさい",
+        "meaning": "vegetable",
+        "lesson": 6,
+        "vocabId": "n5-l6-v20"
+      },
+      {
+        "word": "野球",
+        "kana": "やきゅう",
+        "meaning": "baseball",
+        "lesson": 9,
+        "vocabId": "n5-l9-v10"
+      }
+    ]
+  },
+  {
+    "char": "田",
+    "lesson": 48,
+    "list": "core",
+    "strokes": 5,
+    "meanings": [
+      "Rice Field",
+      "Rice Paddy"
+    ],
+    "on": [
+      "でん"
+    ],
+    "kun": [
+      "た"
+    ],
+    "examples": [
+      {
+        "word": "田舎",
+        "kana": "いなか",
+        "meaning": "rural area",
+        "lesson": 25,
+        "vocabId": "n5-l25-v5"
+      },
+      {
+        "word": "田んぼ",
+        "kana": "たんぼ",
+        "meaning": "rice paddy",
+        "lesson": null,
+        "vocabId": null
+      }
+    ]
+  },
+  {
+    "char": "早",
+    "lesson": 48,
+    "list": "core",
+    "strokes": 6,
+    "meanings": [
+      "Early",
+      "Fast"
+    ],
+    "on": [
+      "そう",
+      "さっ"
+    ],
+    "kun": [
+      "はや.い",
+      "はや",
+      "はや-",
+      "はや.まる",
+      "はや.める",
+      "さ-"
+    ],
+    "examples": [
+      {
+        "word": "早く",
+        "kana": "はやく",
+        "meaning": "quickly",
+        "lesson": 9,
+        "vocabId": "n5-l9-v42"
+      },
+      {
+        "word": "早い",
+        "kana": "はやい",
+        "meaning": "early",
+        "lesson": null,
+        "vocabId": null
+      }
+    ]
+  },
+  {
+    "char": "住",
+    "lesson": 48,
+    "list": "core",
+    "strokes": 7,
+    "meanings": [
+      "Dwell",
+      "Reside",
+      "Live",
+      "Inhabit"
+    ],
+    "on": [
+      "じゅう",
+      "ぢゅう",
+      "ちゅう"
+    ],
+    "kun": [
+      "す.む",
+      "す.まう",
+      "-ず.まい"
+    ],
+    "examples": [
+      {
+        "word": "住所",
+        "kana": "じゅうしょ",
+        "meaning": "address (of a home, business, etc.)",
+        "lesson": 14,
+        "vocabId": "n5-l14-v26"
+      },
+      {
+        "word": "住みます",
+        "kana": "すみます",
+        "meaning": "to live (of humans)",
+        "lesson": 15,
+        "vocabId": "n5-l15-v5"
+      }
+    ]
+  },
+  {
+    "char": "銀",
+    "lesson": 48,
+    "list": "core",
+    "strokes": 14,
+    "meanings": [
+      "Silver"
+    ],
+    "on": [
+      "ぎん"
+    ],
+    "kun": [
+      "しろがね"
+    ],
+    "examples": [
+      {
+        "word": "銀行員",
+        "kana": "ぎんこういん",
+        "meaning": "bank employee",
+        "lesson": 1,
+        "vocabId": "n5-l1-v12"
+      },
+      {
+        "word": "銀行",
+        "kana": "ぎんこう",
+        "meaning": "bank",
+        "lesson": 4,
+        "vocabId": "n5-l4-v8"
+      }
+    ]
+  },
+  {
+    "char": "者",
+    "lesson": 49,
+    "list": "core",
+    "strokes": 8,
+    "meanings": [
+      "Someone",
+      "Person"
+    ],
+    "on": [
+      "しゃ"
+    ],
+    "kun": [
+      "もの"
+    ],
+    "examples": [
+      {
+        "word": "医者",
+        "kana": "いしゃ",
+        "meaning": "doctor",
+        "lesson": 1,
+        "vocabId": "n5-l1-v13"
+      },
+      {
+        "word": "研究者",
+        "kana": "けんきゅうしゃ",
+        "meaning": "researcher",
+        "lesson": 1,
+        "vocabId": "n5-l1-v14"
+      },
+      {
+        "word": "歯医者",
+        "kana": "はいしゃ",
+        "meaning": "dentist",
+        "lesson": 15,
+        "vocabId": "n5-l15-v17"
+      }
+    ]
+  },
+  {
+    "char": "英",
+    "lesson": 49,
+    "list": "core",
+    "strokes": 8,
+    "meanings": [
+      "England",
+      "English",
+      "Hero",
+      "Outstanding"
+    ],
+    "on": [
+      "えい"
+    ],
+    "kun": [
+      "はなぶさ"
+    ],
+    "examples": [
+      {
+        "word": "英語",
+        "kana": "えいご",
+        "meaning": "English (language)",
+        "lesson": 2,
+        "vocabId": "n5-l2-v33"
+      },
+      {
+        "word": "英会話",
+        "kana": "えいかいわ",
+        "meaning": "English conversation",
+        "lesson": null,
+        "vocabId": null
+      }
+    ]
+  },
+  {
+    "char": "指",
+    "lesson": 49,
+    "list": "extra",
+    "strokes": 9,
+    "meanings": [
+      "Finger",
+      "Point To",
+      "Indicate",
+      "Put Into"
+    ],
+    "on": [
+      "し"
+    ],
+    "kun": [
+      "ゆび",
+      "さ.す",
+      "-さ.し"
+    ],
+    "examples": [
+      {
+        "word": "指輪",
+        "kana": "ゆびわ",
+        "meaning": "(finger) ring",
+        "lesson": 38,
+        "vocabId": "n4-l38-v22"
+      },
+      {
+        "word": "指します",
+        "kana": "さします",
+        "meaning": "to point",
+        "lesson": 29,
+        "vocabId": "n4-l29-v46"
+      },
+      {
+        "word": "目指します",
+        "kana": "めざします",
+        "meaning": "to aim at (for, to do, to become)",
+        "lesson": 49,
+        "vocabId": "n4-l49-v25"
+      }
+    ]
+  },
+  {
+    "char": "礼",
+    "lesson": 49,
+    "list": "extra",
+    "strokes": 5,
+    "meanings": [
+      "Salute",
+      "Bow",
+      "Ceremony",
+      "Thanks"
+    ],
+    "on": [
+      "れい",
+      "らい"
+    ],
+    "kun": [],
+    "examples": [
+      {
+        "word": "お礼",
+        "kana": "おれい",
+        "meaning": "thanks",
+        "lesson": 50,
+        "vocabId": "n4-l50-v29"
+      },
+      {
+        "word": "失礼",
+        "kana": "しつれい",
+        "meaning": "rude; excuse me",
+        "lesson": null,
+        "vocabId": null
+      }
+    ]
+  },
+  {
+    "char": "町",
+    "lesson": 50,
+    "list": "core",
+    "strokes": 7,
+    "meanings": [
+      "Town",
+      "Village",
+      "Block",
+      "Street"
+    ],
+    "on": [
+      "ちょう"
+    ],
+    "kun": [
+      "まち"
+    ],
+    "examples": [
+      {
+        "word": "町",
+        "kana": "まち",
+        "meaning": "town",
+        "lesson": 8,
+        "vocabId": "n5-l8-v35"
+      },
+      {
+        "word": "下町",
+        "kana": "したまち",
+        "meaning": "old downtown",
+        "lesson": null,
+        "vocabId": null
+      }
+    ]
+  },
+  {
+    "char": "送",
+    "lesson": 50,
+    "list": "core",
+    "strokes": 9,
+    "meanings": [
+      "Escort",
+      "Send"
+    ],
+    "on": [
+      "そう"
+    ],
+    "kun": [
+      "おく.る"
+    ],
+    "examples": [
+      {
+        "word": "放送",
+        "kana": "ほうそう",
+        "meaning": "broadcasting",
+        "lesson": 21,
+        "vocabId": "n5-l21-v19"
+      },
+      {
+        "word": "送ります",
+        "kana": "おくります",
+        "meaning": "to send",
+        "lesson": 7,
+        "vocabId": "n5-l7-v2"
+      }
+    ]
+  },
+  {
+    "char": "私",
+    "lesson": 50,
+    "list": "core",
+    "strokes": 7,
+    "meanings": [
+      "Private",
+      "I",
+      "Me"
+    ],
+    "on": [
+      "し"
+    ],
+    "kun": [
+      "わたくし",
+      "わたし"
+    ],
+    "examples": [
+      {
+        "word": "私",
+        "kana": "わたくし",
+        "meaning": "I",
+        "lesson": 50,
+        "vocabId": "n4-l50-v12"
+      },
+      {
+        "word": "私立",
+        "kana": "しりつ",
+        "meaning": "private (school)",
+        "lesson": null,
+        "vocabId": null
+      }
+    ]
+  }
+]

@@ -837,6 +837,11 @@ await t("N4: the line, a lesson, its words and grammar", async () => {
   await go(p, "#/lesson/26/test");
   await p.click("text=Start the test");
   await p.locator(".q-card").waitFor();
+  await go(p, "#/lesson/26/kanji");
+  assert.equal(await p.locator(".kanji-grid .card").count(), 8);
+  await go(p, "#/lesson/26/kanji-test");
+  await p.click("text=Start the kanji test");
+  await p.locator(".q-card").waitFor();
   await go(p, "#/search?q=graduate");
   await p.locator("main :text('lesson 31')").first().waitFor();
   await p.context().close();
