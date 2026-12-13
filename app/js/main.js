@@ -14,16 +14,20 @@ import * as audio from "./audio.js";
 import * as fx from "./fx.js";
 import "./install.js"; // catches the browser's install prompt early
 import { home, homeN4, levels } from "./views/home.js";
-import * as KV from "./views/kana.js";
-import * as L from "./views/lesson.js";
 import { reviews } from "./views/reviews.js";
-import { checkpoint } from "./views/exam.js";
-import * as J from "./views/jlpt.js";
-import { search } from "./views/search.js";
 import { settings } from "./views/settings.js";
-import { progress } from "./views/progress.js";
-import { styleguide } from "./views/styleguide.js";
-import * as C from "./views/chat.js";
+
+// Bigger pages load their code the first time they're opened (the service worker keeps them for offline use).
+const lazy = (load) => new Proxy({}, { get: (_, name) => (...args) => load().then((m) => m[name](...args)) });
+const KV = lazy(() => import("./views/kana.js"));
+const L = lazy(() => import("./views/lesson.js"));
+const J = lazy(() => import("./views/jlpt.js"));
+const C = lazy(() => import("./views/chat.js"));
+const X = lazy(() => import("./views/exam.js"));
+const S = lazy(() => import("./views/search.js"));
+const P = lazy(() => import("./views/progress.js"));
+const G = lazy(() => import("./views/styleguide.js"));
+const checkpoint = X.checkpoint, search = S.search, progress = P.progress, styleguide = G.styleguide;
 
 store.load();
 applyTheme();

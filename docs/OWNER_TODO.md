@@ -3,7 +3,7 @@
 Everything else is built and tested. These steps need your Google, Firebase, GitHub or Brevo login.
 All of them are free. Do them in this order; each says how long it takes and what it unlocks.
 
-Already done by you: Google sign-in client ID, email links, database rules, notification keys, reminder secrets (Brevo), contact email, reCAPTCHA site key, Search Console tag. Still to send: the Firebase **App ID** (turns App Check on) and the Firestore location.
+Already done by you: Google sign-in client ID, email links, database rules, notification keys, reminder secrets (Brevo), contact email, reCAPTCHA site key, Search Console tag. App ID and Firestore location also received. Still to do: save the reCAPTCHA secret key in Firebase App Check (the site gets "App not registered" until then).
 
 ## Do now (about 30 minutes in total)
 

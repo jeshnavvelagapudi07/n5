@@ -5,6 +5,7 @@
 import { FIREBASE, APP_CHECK } from "./config.js";
 
 let cached = null; // { token, expires }
+let failedAt = 0; // after a failure, wait 10 minutes before trying again (saves keep working without a token)
 let pending = null;
 let script = null;
 
@@ -39,7 +40,8 @@ async function fetchToken() {
 export async function token() {
   if (!enabled()) return null;
   if (cached && Date.now() < cached.expires - 5 * 60_000) return cached.token;
-  pending ||= fetchToken().catch(() => null).finally(() => { pending = null; });
+  if (Date.now() - failedAt < 10 * 60_000) return null;
+  pending ||= fetchToken().catch(() => { failedAt = Date.now(); return null; }).finally(() => { pending = null; });
   return pending;
 }
 

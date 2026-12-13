@@ -2,7 +2,7 @@
 
 Generated from [docs/audit/register.json](../audit/register.json) by `tools/audit_checklist.py`; edit the register, not this file. Baseline commit `fdc9618`, audited 2026-12-13. Full report: [docs/audit/README.md](../audit/README.md). Tasks: [IMPLEMENTATION_TASKS.md](IMPLEMENTATION_TASKS.md).
 
-Statuses: PASS 34, FAIL 7, PARTIAL 20, NOT VERIFIED 7, NOT APPLICABLE 5, BLOCKED 3 — 76 checkpoints.
+Statuses: PASS 35, FAIL 5, PARTIAL 22, NOT VERIFIED 6, NOT APPLICABLE 5, BLOCKED 3 — 76 checkpoints.
 
 ## Launch blockers (12 open)
 
@@ -27,15 +27,15 @@ Weighted share of applicable checkpoints that are proven: PASS = 1, PARTIAL = 0.
 
 | Area | Score | Applicable checkpoints | Open launch blockers |
 |---|---|---|---|
-| Application security | 0.60 | 12 | — |
+| Application security | 0.66 | 12 | — |
 | Authentication & sessions | 0.69 | 12 | AUTH-13 |
 | Authorization | 0.75 | 2 | AZ-02 |
 | API quality & data integrity | 1.00 | 7 | — |
-| Database | 0.29 | 3 | DB-02 |
+| Database | 0.57 | 3 | DB-02 |
 | Code maintainability & testing | 0.58 | 3 | — |
 | Exams & learning UX | 1.00 | 3 | — |
 | Accessibility | 0.50 | 1 | — |
-| Performance | 0.00 | 2 | — |
+| Performance | 0.17 | 2 | — |
 | Scalability | 0.50 | 4 | SCL-02 |
 | Infrastructure | 0.50 | 1 | — |
 | Deployment & operations | 0.31 | 5 | OPS-01, OPS-02, OPS-05 |
@@ -83,7 +83,7 @@ Weighted share of applicable checkpoints that are proven: PASS = 1, PARTIAL = 0.
 | [SEC-02](#sec-02) | Browser security | Content Security Policy | PASS | Medium | no | index.html:1-30 |
 | [SEC-04](#sec-04) | Secrets | No secrets in the repository or its history; secret scanning in CI | PARTIAL | Medium | no | app/js/config.js:4-7; .github/workflows/test.yml |
 | [SEC-05](#sec-05) | Secrets | The public Firebase web key is restricted to the site and to the APIs it needs | NOT VERIFIED | Medium | no | docs/accounts.md (step 7) |
-| [SEC-06](#sec-06) | AI / LLM | The shared AI quota cannot be drained by scripts | FAIL | Medium | no | app/js/ai.js:15-17,107-118,135 |
+| [SEC-06](#sec-06) | AI / LLM | The shared AI quota cannot be drained by scripts | PARTIAL | Medium | no | app/js/ai.js:15-17,107-118,135 |
 | [SEC-08](#sec-08) | AI / LLM | Learners are told AI answers can be wrong; data sent to the AI provider is minimal and disclosed | PASS | Medium | no | privacy.html; app/js/aiui.js |
 
 ### P2
@@ -104,7 +104,7 @@ Weighted share of applicable checkpoints that are proven: PASS = 1, PARTIAL = 0.
 | [CNT-02](#cnt-02) | Content quality | Learners can report a wrong question or translation | PASS | Low | no | - |
 | [CQ-01](#cq-01) | Code quality | Linting, formatting and type checking run in CI | PARTIAL | Low | no | package.json |
 | [DB-01](#db-01) | Database | The data model fits the workload and limits | PASS | Info | no | firestore.rules:9; app/js/store.js:21 |
-| [DB-03](#db-03) | Database | Database location and encryption are known | NOT VERIFIED | Low | no | - |
+| [DB-03](#db-03) | Database | Database location and encryption are known | PASS | Low | no | - |
 | [EX-02](#ex-02) | Exam integrity | Mock score reports say they are practice estimates, not official JLPT results | PASS | Low | no | app/js/views/jlpt.js:579 |
 | [EX-03](#ex-03) | Exam integrity | An accidental refresh or crash during a mock does not lose answers | PASS | Medium | no | app/js/views/jlpt.js; app/js/router.js:42 |
 | [EX-04](#ex-04) | Listening | Listening audio is reliable and recovers from failures | PASS | Low | no | app/js/audio.js:14-57 |
@@ -134,7 +134,7 @@ Weighted share of applicable checkpoints that are proven: PASS = 1, PARTIAL = 0.
 | [AUTH-11](#auth-11) | Authentication | Continue with Google | NOT APPLICABLE | Info | no | app/js/auth.js |
 | [CLK-01](#clk-01) | Data integrity | Merging does not depend on device clocks being right | PASS | Low | no | app/js/store.js merge(a, b, newerHint); app/js/sync.js pullMerge |
 | [EX-01](#ex-01) | Exam integrity | Server-authoritative timing, scoring and answer keys | NOT APPLICABLE | Info | no | app/js/views/jlpt.js:200; data/*/tests, reading, listening |
-| [FE-02](#fe-02) | Frontend performance | Only the code a page needs is loaded | FAIL | Low | no | app/js/main.js:1-25 |
+| [FE-02](#fe-02) | Frontend performance | Only the code a page needs is loaded | PARTIAL | Low | no | app/js/main.js:1-25 |
 | [FE-03](#fe-03) | Frontend | Unused files are removed | PASS | Low | no | n4para.png; n4usage.png |
 | [PAY-01](#pay-01) | Payments & ads | Payments, subscriptions, advertising | NOT APPLICABLE | Info | no | - |
 | [ROB-01](#rob-01) | Robustness | A malformed URL hash cannot blank the app | PASS | Low | no | app/js/router.js:46 |
@@ -539,11 +539,11 @@ Weighted share of applicable checkpoints that are proven: PASS = 1, PARTIAL = 0.
 
 ### DB-03
 
-**Database location and encryption are known** — Database · P2 · NOT VERIFIED · severity Low · does not block launch · complexity S
+**Database location and encryption are known** — Database · P2 · PASS · severity Low · does not block launch · complexity S
 
 - Reference: DPDP cross-border; GDPR Ch. V
 - Where: -
-- Evidence: Firestore encrypts at rest by default (Google docs). The database region cannot be read from here.
+- Evidence: Firestore location nam5 (United States), stated in privacy.html.
 - Existing: -
 - Missing: Region recorded in docs
 - Remediation: Record the region from Firestore → Settings in docs/audit/README.md
@@ -623,11 +623,11 @@ Weighted share of applicable checkpoints that are proven: PASS = 1, PARTIAL = 0.
 
 ### FE-02
 
-**Only the code a page needs is loaded** — Frontend performance · P3 · FAIL · severity Low · does not block launch · complexity M
+**Only the code a page needs is loaded** — Frontend performance · P3 · PARTIAL · severity Low · does not block launch · complexity M
 
 - Reference: Bundle hygiene
 - Where: app/js/main.js:1-25
-- Evidence: main.js statically imports all 12 views and every module: 57 requests / 660–680 KB uncompressed same-origin on a cold load, unminified
+- Evidence: Lesson, kana, mock exam, chat, checkpoint, search, progress and style-guide pages load on first visit (main.js lazy()). Home loads 41 JS files / 418 KB instead of 46 / 450 KB; most code is shared, so the gain is small.
 - Existing: Service worker caches the shell
 - Missing: Lazy views, minification
 - Remediation: Dynamic import() per route; optional esbuild minify step (keep no-build dev mode)
@@ -1071,11 +1071,11 @@ Weighted share of applicable checkpoints that are proven: PASS = 1, PARTIAL = 0.
 
 ### SEC-06
 
-**The shared AI quota cannot be drained by scripts** — AI / LLM · P1 · FAIL · severity Medium · does not block launch · complexity M
+**The shared AI quota cannot be drained by scripts** — AI / LLM · P1 · PARTIAL · severity Medium · does not block launch · complexity M
 
 - Reference: OWASP LLM10 Unbounded Consumption; API4
 - Where: app/js/ai.js:15-17,107-118,135
-- Evidence: The 60-a-day limit is counted in each browser's localStorage, and the only server credential is the public web key (Referer is spoofable outside browsers). No App Check. Impact: AI features off for everyone for the day; no money at risk while no billing account is linked.
+- Evidence: App Check wired (app/js/appcheck.js, site key + app ID set, header on Firestore and AI Logic requests, e2e). Exchange currently answers "App not registered": the owner must save the reCAPTCHA secret in Firebase App Check; then monitor and enforce.
 - Existing: Per-browser soft cap; graceful 'limit reached' message
 - Missing: Server-enforced limit
 - Remediation: Turn on App Check (reCAPTCHA v3) for the web app and enforce it for Firebase AI Logic (currently docs/ai.md says not to, because the site sends no token — add the App Check token header via the REST exchange)
