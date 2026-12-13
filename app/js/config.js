@@ -15,4 +15,4 @@ export const GOOGLE_CLIENT_ID = globalThis.__N5_GOOGLE__ ?? "549391498236-qbk1dq
 
 /** Web push for streak reminders: the VAPID public key (the private key is a GitHub Actions secret).
  * Make a pair with `npx web-push generate-vapid-keys`. Empty: the notifications option says it's coming soon. */
-export const VAPID_PUBLIC_KEY = globalThis.__N5_VAPID__ ?? "";
+export const VAPID_PUBLIC_KEY = globalThis.__N5_VAPID__ ?? "BLaeD6CNSwljHGDiHk6BW6OKm5IPdQqgW8HGG3z3Ggycd89vTKJ-0kPMLccrTTEW1wSJr5s0MuYSoh7uDDjMOI4";

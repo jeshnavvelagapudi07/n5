@@ -1288,6 +1288,7 @@ await t("accounts: logging in asks before adding this device's guest progress to
 await t("accounts: streak reminders by email at a chosen time; studying updates the record; deleting the account removes it", async () => {
   const fb = fakeFirebase();
   const p = await fb.page();
+  await p.context().addInitScript(() => { globalThis.__N5_VAPID__ = ""; }); // as before the owner set the key
   await p.goto(BASE + "#/signup");
   await p.locator("main h1:has-text('Create your account')").waitFor();
   await p.click("button:has-text('Continue with email')");
@@ -1298,6 +1299,12 @@ await t("accounts: streak reminders by email at a chosen time; studying updates 
   await go(p, "#/settings");
   await p.locator("#reminders").waitFor();
   assert.ok(await p.locator("input[aria-label='Notifications on this device']").isDisabled(), "push needs the site's key first");
+  // with the site's key (as on the live site), the switch can be used where the browser supports push
+  const q = await newPage();
+  await q.goto(BASE + "#/");
+  const live = await q.evaluate(async () => (await import("./app/js/config.js")).VAPID_PUBLIC_KEY);
+  assert.equal(live.length, 87, "the live site has a public key (87 characters)");
+  await q.close();
   await p.selectOption("select[aria-label='Reminder time']", "20:00");
   await p.check("input[aria-label='Email reminders']");
   await until(() => fb.reminds.u1?.email === true, 30_000, "the reminder record");
