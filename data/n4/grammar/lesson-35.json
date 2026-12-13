@@ -1,0 +1,34 @@
+{"lesson": 35, "points": [
+ {"id": "n4-l35-g1", "pattern": "Conditional ～ば", "title": "if (condition)",
+  "formation": "V: last -u → -eba（行く → 行けば、食べる → 食べれば、する → すれば、来る → 来れば）　い-adj: い → ければ（安ければ）　な-adj / N: なら（静かなら、雨なら）　negative: ～なければ",
+  "explanation": "The ば form states a condition needed for something: \"if (and only if)…\". The main clause usually tells a result, not an order or a wish of the speaker — except when the ば clause is about a state or ability (時間が あれば、来て ください is fine).",
+  "notes": ["Negative: 行かなければ, 安くなければ.", "Compare たら (any \"if/when\") — たら is the safest all-round choice."],
+  "examples": [
+   {"ja": "この ボタンを 押せば、ドアが 開きます。", "kana": "この ボタンを おせば、ドアが あきます。", "en": "If you press this button, the door opens."},
+   {"ja": "天気が よければ、ここから 海が 見えます。", "kana": "てんきが よければ、ここから うみが みえます。", "en": "If the weather's good, you can see the sea from here."},
+   {"ja": "急がなければ、電車に 間に合いませんよ。", "kana": "いそがなければ、でんしゃに まにあいませんよ。", "en": "If we don't hurry, we won't make the train."}]},
+ {"id": "n4-l35-g2", "pattern": "N なら", "title": "if it's about N / as for N",
+  "formation": "N なら、～",
+  "explanation": "なら picks up a topic the other person just mentioned and gives information or advice about it: \"If it's N you want, …\", \"As for N, …\".",
+  "notes": ["Typical: A: パソコンを 買いたいんですが。B: パソコンなら、駅前の 店が 安いですよ."],
+  "examples": [
+   {"ja": "温泉に 行きたいんですが。…温泉なら、箱根が いいですよ。", "kana": "おんせんに いきたいんですが。…おんせんなら、はこねが いいですよ。", "en": "I'd like to go to a hot spring. — If it's hot springs, Hakone is good."},
+   {"ja": "日本語の 本なら、あの 本屋に たくさん ありますよ。", "kana": "にほんごの ほんなら、あの ほんやに たくさん ありますよ。", "en": "If you want Japanese books, that bookshop has lots."},
+   {"ja": "テニスなら、木村さんが 上手です。", "kana": "テニスなら、きむらさんが じょうずです。", "en": "As for tennis, Kimura-san is good at it."}]},
+ {"id": "n4-l35-g3", "pattern": "question word + ～ば いいですか", "title": "what / where should I…?",
+  "formation": "question word + V-ば いいですか",
+  "explanation": "Like ～たら いいですか (lesson 26), this asks for advice about what to do: どう すれば いいですか (What should I do?). Both are common; ～ば sounds a little more formal.",
+  "notes": ["Answer: ～ば いいですよ ／ ～たら いいですよ."],
+  "examples": [
+   {"ja": "チケットは どこで 買えば いいですか。", "kana": "チケットは どこで かえば いいですか。", "en": "Where should I buy the ticket?"},
+   {"ja": "この 機械は どう 使えば いいですか。", "kana": "この きかいは どう つかえば いいですか。", "en": "How should I use this machine?"},
+   {"ja": "何時までに 来れば いいですか。…9時までに 来れば いいですよ。", "kana": "なんじまでに くれば いいですか。…くじまでに くれば いいですよ。", "en": "By what time should I come? — By nine is fine."}]},
+ {"id": "n4-l35-g4", "pattern": "～ば ～ほど", "title": "the more…, the more…",
+  "formation": "V-ば V-dict ほど ／ い-adj-ければ い-adj ほど ／ な-adj なら な-adj な ほど",
+  "explanation": "Repeat the same word in the ば form and then before ほど: \"the more you…, the more…\". It shows that one thing increases together with another.",
+  "notes": ["安ければ 安い ほど いい (the cheaper the better)."],
+  "examples": [
+   {"ja": "練習すれば する ほど、上手に なります。", "kana": "れんしゅうすれば する ほど、じょうずに なります。", "en": "The more you practise, the better you get."},
+   {"ja": "パソコンは 軽ければ 軽い ほど いいです。", "kana": "パソコンは かるければ かるい ほど いいです。", "en": "With laptops, the lighter the better."},
+   {"ja": "日本語は 勉強すれば する ほど おもしろく なります。", "kana": "にほんごは べんきょうすれば する ほど おもしろく なります。", "en": "The more you study Japanese, the more interesting it gets."}]}
+]}

@@ -1,0 +1,34 @@
+{"lesson": 34, "points": [
+ {"id": "n4-l34-g1", "pattern": "V-た／N の とおりに", "title": "exactly as (shown, said)",
+  "formation": "V-た form / V-dict + とおりに V ／ N の とおりに V",
+  "explanation": "とおりに means doing something exactly the way it was shown, said or written: \"as I showed you\", \"according to the recipe\". V-た とおりに refers to something already done (what I said); V-dict とおりに to something you're about to do (as I say now).",
+  "notes": ["With a noun: 説明の とおりに, 地図の とおりに, 矢印の とおりに."],
+  "examples": [
+   {"ja": "わたしが やった とおりに、やって ください。", "kana": "わたしが やった とおりに、やって ください。", "en": "Please do it just the way I did."},
+   {"ja": "地図の とおりに 行ったら、すぐ わかりました。", "kana": "ちずの とおりに いったら、すぐ わかりました。", "en": "When I went as the map showed, I found it right away."},
+   {"ja": "説明書に 書いて ある とおりに 組み立てました。", "kana": "せつめいしょに かいて ある とおりに くみたてました。", "en": "I put it together exactly as the manual says."}]},
+ {"id": "n4-l34-g2", "pattern": "V-た／N の あとで", "title": "after",
+  "formation": "V-た form + あとで ／ N の あとで",
+  "explanation": "あとで means \"after\": the first action finishes, then the second one happens. The verb before あとで is always in the た form, even if the sentence is about the future. あとで on its own means \"later\".",
+  "notes": ["～てから stresses order more tightly (\"once…, then\"); あとで is a looser \"after\".", "On its own: じゃ、あとで (See you later)."],
+  "examples": [
+   {"ja": "仕事が 終わった あとで、ジムへ 行きます。", "kana": "しごとが おわった あとで、ジムへ いきます。", "en": "After work finishes, I go to the gym."},
+   {"ja": "食事の あとで、薬を 飲んで ください。", "kana": "しょくじの あとで、くすりを のんで ください。", "en": "Please take the medicine after meals."},
+   {"ja": "映画を 見た あとで、カフェで 話しました。", "kana": "えいがを みた あとで、カフェで はなしました。", "en": "After seeing the film, we talked in a café."}]},
+ {"id": "n4-l34-g3", "pattern": "V-て／V-ないで (manner)", "title": "doing it with / without…",
+  "formation": "V1-て V2 ／ V1-ないで V2",
+  "explanation": "The て form of a verb can describe how the main action (V2) is done: in what state or with what. The ないで form says it's done without that: \"without…\".",
+  "notes": ["傘を 持って 出かけます (go out with an umbrella) / 傘を 持たないで 出かけます (go out without one)."],
+  "examples": [
+   {"ja": "しょうゆを つけて 食べて ください。", "kana": "しょうゆを つけて たべて ください。", "en": "Please eat it dipped in soy sauce."},
+   {"ja": "砂糖を 入れないで コーヒーを 飲みます。", "kana": "さとうを いれないで コーヒーを のみます。", "en": "I drink my coffee without sugar."},
+   {"ja": "急いで いたので、朝ごはんを 食べないで 家を 出ました。", "kana": "いそいで いたので、あさごはんを たべないで いえを でました。", "en": "I was in a hurry, so I left home without eating breakfast."}]},
+ {"id": "n4-l34-g4", "pattern": "V-ないで (instead)", "title": "instead of doing",
+  "formation": "V1-ないで、V2",
+  "explanation": "V1-ないで, V2 can also mean \"instead of doing V1, do V2\": you choose one action in place of another.",
+  "notes": ["Context tells you whether it's \"without\" (manner) or \"instead of\"."],
+  "examples": [
+   {"ja": "日曜日は どこへも 行かないで、うちで 休みました。", "kana": "にちようびは どこへも いかないで、うちで やすみました。", "en": "On Sunday I didn't go anywhere; I rested at home instead."},
+   {"ja": "バスに 乗らないで、駅まで 歩きました。", "kana": "バスに のらないで、えきまで あるきました。", "en": "Instead of taking the bus, I walked to the station."},
+   {"ja": "外で 食べないで、自分で 作る ことに しました。", "kana": "そとで たべないで、じぶんで つくる ことに しました。", "en": "I decided to cook for myself instead of eating out."}]}
+]}

@@ -223,31 +223,38 @@
    {
     "id": "n4-l31-g1",
     "pattern": "Volitional form (行こう, 食べよう)",
-    "function": "let's… (casual)"
+    "function": "let's… (casual)",
+    "file": "grammar/lesson-31.json"
    },
    {
     "id": "n4-l31-g2",
     "pattern": "～(よ)う と 思っています",
-    "function": "I'm thinking of doing"
+    "function": "I'm thinking of doing",
+    "file": "grammar/lesson-31.json"
    },
    {
     "id": "n4-l31-g3",
     "pattern": "V-dict／V-ない つもりです",
-    "function": "I intend to / not to"
+    "function": "I intend to / not to",
+    "file": "grammar/lesson-31.json"
    },
    {
     "id": "n4-l31-g4",
     "pattern": "N の／V-dict 予定です",
-    "function": "it's planned / scheduled"
+    "function": "it's planned / scheduled",
+    "file": "grammar/lesson-31.json"
    },
    {
     "id": "n4-l31-g5",
     "pattern": "まだ ～ていません",
-    "function": "haven't done yet"
+    "function": "haven't done yet",
+    "file": "grammar/lesson-31.json"
    }
   ],
   "kanji": [],
-  "files": [],
+  "files": [
+   "grammar"
+  ],
   "checkpointAfter": false
  },
  {
@@ -264,26 +271,32 @@
    {
     "id": "n4-l32-g1",
     "pattern": "V-た／V-ない ほうが いいです",
-    "function": "you'd better (not)"
+    "function": "you'd better (not)",
+    "file": "grammar/lesson-32.json"
    },
    {
     "id": "n4-l32-g2",
     "pattern": "～でしょう",
-    "function": "probably / I expect"
+    "function": "probably / I expect",
+    "file": "grammar/lesson-32.json"
    },
    {
     "id": "n4-l32-g3",
     "pattern": "～かもしれません",
-    "function": "might / maybe"
+    "function": "might / maybe",
+    "file": "grammar/lesson-32.json"
    },
    {
     "id": "n4-l32-g4",
     "pattern": "きっと／たぶん／もしかしたら",
-    "function": "how sure you are"
+    "function": "how sure you are",
+    "file": "grammar/lesson-32.json"
    }
   ],
   "kanji": [],
-  "files": [],
+  "files": [
+   "grammar"
+  ],
   "checkpointAfter": false
  },
  {
@@ -300,26 +313,32 @@
    {
     "id": "n4-l33-g1",
     "pattern": "Imperative and prohibitive forms (行け, 行くな)",
-    "function": "orders and 'don't' (signs, sports, emergencies)"
+    "function": "orders and 'don't' (signs, sports, emergencies)",
+    "file": "grammar/lesson-33.json"
    },
    {
     "id": "n4-l33-g2",
     "pattern": "～と 読みます／～と 書いて あります",
-    "function": "it reads / it says"
+    "function": "it reads / it says",
+    "file": "grammar/lesson-33.json"
    },
    {
     "id": "n4-l33-g3",
     "pattern": "X は Y という 意味です",
-    "function": "X means Y"
+    "function": "X means Y",
+    "file": "grammar/lesson-33.json"
    },
    {
     "id": "n4-l33-g4",
     "pattern": "～と 伝えて いただけませんか",
-    "function": "could you pass on that…"
+    "function": "could you pass on that…",
+    "file": "grammar/lesson-33.json"
    }
   ],
   "kanji": [],
-  "files": [],
+  "files": [
+   "grammar"
+  ],
   "checkpointAfter": false
  },
  {
@@ -336,26 +355,32 @@
    {
     "id": "n4-l34-g1",
     "pattern": "V-た／N の とおりに",
-    "function": "exactly as (shown, said)"
+    "function": "exactly as (shown, said)",
+    "file": "grammar/lesson-34.json"
    },
    {
     "id": "n4-l34-g2",
     "pattern": "V-た／N の あとで",
-    "function": "after"
+    "function": "after",
+    "file": "grammar/lesson-34.json"
    },
    {
     "id": "n4-l34-g3",
     "pattern": "V-て／V-ないで (manner)",
-    "function": "doing it with / without…"
+    "function": "doing it with / without…",
+    "file": "grammar/lesson-34.json"
    },
    {
     "id": "n4-l34-g4",
     "pattern": "V-ないで (instead)",
-    "function": "instead of doing"
+    "function": "instead of doing",
+    "file": "grammar/lesson-34.json"
    }
   ],
   "kanji": [],
-  "files": [],
+  "files": [
+   "grammar"
+  ],
   "checkpointAfter": false
  },
  {
@@ -372,26 +397,32 @@
    {
     "id": "n4-l35-g1",
     "pattern": "Conditional ～ば",
-    "function": "if (condition)"
+    "function": "if (condition)",
+    "file": "grammar/lesson-35.json"
    },
    {
     "id": "n4-l35-g2",
     "pattern": "N なら",
-    "function": "if it's about N / as for N"
+    "function": "if it's about N / as for N",
+    "file": "grammar/lesson-35.json"
    },
    {
     "id": "n4-l35-g3",
     "pattern": "question word + ～ば いいですか",
-    "function": "what / where should I…?"
+    "function": "what / where should I…?",
+    "file": "grammar/lesson-35.json"
    },
    {
     "id": "n4-l35-g4",
     "pattern": "～ば ～ほど",
-    "function": "the more…, the more…"
+    "function": "the more…, the more…",
+    "file": "grammar/lesson-35.json"
    }
   ],
   "kanji": [],
-  "files": [],
+  "files": [
+   "grammar"
+  ],
   "checkpointAfter": false
  },
  {

@@ -1,0 +1,34 @@
+{"lesson": 32, "points": [
+ {"id": "n4-l32-g1", "pattern": "V-た／V-ない ほうが いいです", "title": "you'd better (not)",
+  "formation": "V-た form + ほうが いいです ／ V-ない form + ほうが いいです",
+  "explanation": "Use this to give clear advice: \"you'd better…\", \"you shouldn't…\". The positive uses the た form even though the advice is about the future. It's quite direct, so with superiors add a softener like ～と 思いますよ.",
+  "notes": ["V-dict + ほうが いい is used for general comparisons; for advice, use the た form.", "Soften: ～ほうが いいと 思いますよ."],
+  "examples": [
+   {"ja": "熱が ありますね。早く 寝た ほうが いいですよ。", "kana": "ねつが ありますね。はやく ねた ほうが いいですよ。", "en": "You have a fever. You'd better go to bed early."},
+   {"ja": "この 水は 飲まない ほうが いいです。", "kana": "この みずは のまない ほうが いいです。", "en": "You'd better not drink this water."},
+   {"ja": "雨が 降りそうですから、傘を 持って 行った ほうが いいですよ。", "kana": "あめが ふりそうですから、かさを もって いった ほうが いいですよ。", "en": "It looks like rain, so you'd better take an umbrella."}]},
+ {"id": "n4-l32-g2", "pattern": "～でしょう", "title": "probably / I expect",
+  "formation": "plain form + でしょう（な-adj / N: drop だ）　降るでしょう、高いでしょう、雨でしょう",
+  "explanation": "でしょう says what you think is likely, without being certain: \"probably\", \"I expect\". It's common in weather forecasts. With a rising tone, でしょう？ asks the listener to agree: \"…right?\".",
+  "notes": ["Often with たぶん or きっと in front.", "Question: ～でしょうか is a polite way to ask: 駅は どちらでしょうか."],
+  "examples": [
+   {"ja": "明日は 晴れるでしょう。", "kana": "あしたは はれるでしょう。", "en": "It will probably be sunny tomorrow."},
+   {"ja": "この 時間なら、道は すいて いるでしょう。", "kana": "この じかんなら、みちは すいて いるでしょう。", "en": "At this time the roads will probably be empty."},
+   {"ja": "試験は 難しかったでしょう？", "kana": "しけんは むずかしかったでしょう？", "en": "The exam was hard, wasn't it?"}]},
+ {"id": "n4-l32-g3", "pattern": "～かもしれません", "title": "might / maybe",
+  "formation": "plain form + かもしれません（な-adj / N: drop だ）　来ないかもしれません、病気かもしれません",
+  "explanation": "かもしれません expresses a possibility: \"might\", \"may\", \"perhaps\". The speaker is less sure than with でしょう: it could be about 50% or less.",
+  "notes": ["Casual: かもしれない, or just かも.", "Often with もしかしたら: もしかしたら 遅れるかもしれません."],
+  "examples": [
+   {"ja": "午後から 雪が 降るかもしれません。", "kana": "ごごから ゆきが ふるかもしれません。", "en": "It might snow from the afternoon."},
+   {"ja": "電話に 出ませんね。もう 寝て いるかもしれません。", "kana": "でんわに でませんね。もう ねて いるかもしれません。", "en": "She's not answering. She might be asleep already."},
+   {"ja": "この 計算は 間違って いるかもしれません。", "kana": "この けいさんは まちがって いるかもしれません。", "en": "This calculation may be wrong."}]},
+ {"id": "n4-l32-g4", "pattern": "きっと／たぶん／もしかしたら", "title": "how sure you are",
+  "formation": "きっと ～でしょう（very sure）　たぶん ～でしょう（fairly sure）　もしかしたら ～かもしれません（not sure）",
+  "explanation": "These adverbs show how sure you are and usually pair with an ending: きっと (surely) and たぶん (probably) with でしょう, and もしかしたら (possibly) with かもしれません.",
+  "notes": ["きっと is also used for strong hopes and wishes: きっと 合格しますよ (I'm sure you'll pass)."],
+  "examples": [
+   {"ja": "毎日 練習して いますから、きっと 上手に なるでしょう。", "kana": "まいにち れんしゅうして いますから、きっと じょうずに なるでしょう。", "en": "You practise every day, so you'll surely get good at it."},
+   {"ja": "たぶん 田中さんも パーティーに 来るでしょう。", "kana": "たぶん たなかさんも パーティーに くるでしょう。", "en": "Tanaka-san will probably come to the party too."},
+   {"ja": "もしかしたら 電車が 遅れるかもしれません。", "kana": "もしかしたら でんしゃが おくれるかもしれません。", "en": "The train might possibly be late."}]}
+]}

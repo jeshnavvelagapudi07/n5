@@ -1,0 +1,34 @@
+{"lesson": 33, "points": [
+ {"id": "n4-l33-g1", "pattern": "Imperative and prohibitive forms (行け, 行くな)", "title": "orders and 'don't' (signs, sports, emergencies)",
+  "formation": "Imperative: Group 1 -u → -e（行く → 行け）、Group 2 る → ろ（食べる → 食べろ）、する → しろ、来る → 来い　Prohibitive: V-dict + な（行くな、触るな）",
+  "explanation": "The imperative gives a strong order (\"Go!\") and the prohibitive forbids (\"Don't…!\"). They are very blunt, so in daily life they appear mainly on signs, in emergencies, when cheering at sports, or from men talking to close friends. Learners mostly need to understand them, not use them.",
+  "notes": ["Cheering: がんばれ！ (Go for it!), 走れ！ (Run!).", "Signs: 止まれ (Stop), 入るな (Keep out). A softer order is ～なさい (parents, teachers)."],
+  "examples": [
+   {"ja": "危ない！逃げろ！", "kana": "あぶない！にげろ！", "en": "Look out! Run!"},
+   {"ja": "あの 標識は「止まれ」と いう 意味です。", "kana": "あの ひょうしきは「とまれ」と いう いみです。", "en": "That sign means \"Stop\"."},
+   {"ja": "ここに「車を 止めるな」と 書いて あります。", "kana": "ここに「くるまを とめるな」と かいて あります。", "en": "It says \"Don't park here\"."}]},
+ {"id": "n4-l33-g2", "pattern": "～と 読みます／～と 書いて あります", "title": "it reads / it says",
+  "formation": "\"quote\" と 読みます ／ \"quote\" と 書いて あります",
+  "explanation": "と marks exactly what is read or written. Use と 読みます to ask or explain how a kanji or word is read, and と 書いて あります to say what a sign, a note or a letter says.",
+  "notes": ["Asking: この 漢字は 何と 読みますか. What does it say?: 何と 書いて ありますか."],
+  "examples": [
+   {"ja": "この 漢字は 何と 読みますか。…「いりぐち」と 読みます。", "kana": "この かんじは なんと よみますか。…「いりぐち」と よみます。", "en": "How do you read this kanji? — It's read \"iriguchi\"."},
+   {"ja": "あの 紙に 何と 書いて ありますか。", "kana": "あの かみに なんと かいて ありますか。", "en": "What does that paper say?"},
+   {"ja": "ドアに「押す」と 書いて あります。", "kana": "ドアに「おす」と かいて あります。", "en": "It says \"Push\" on the door."}]},
+ {"id": "n4-l33-g3", "pattern": "X は Y という 意味です", "title": "X means Y",
+  "formation": "X は Y と いう 意味です　(question: X は どういう 意味ですか)",
+  "explanation": "Use this to explain or ask what a word, a sign or a symbol means. という (\"called / saying\") links the meaning to 意味.",
+  "notes": ["どういう 意味ですか is the most useful question for learners."],
+  "examples": [
+   {"ja": "「禁煙」は たばこを 吸っては いけないと いう 意味です。", "kana": "「きんえん」は たばこを すっては いけないと いう いみです。", "en": "\"Kin'en\" means you mustn't smoke."},
+   {"ja": "この マークは どういう 意味ですか。", "kana": "この マークは どういう いみですか。", "en": "What does this mark mean?"},
+   {"ja": "「使用中」は 今 使って いると いう 意味です。", "kana": "「しようちゅう」は いま つかって いると いう いみです。", "en": "\"Shiyōchū\" means it's in use now."}]},
+ {"id": "n4-l33-g4", "pattern": "～と 伝えて いただけませんか", "title": "could you pass on that…",
+  "formation": "message（plain form）+ と 伝えて いただけませんか",
+  "explanation": "Use this when someone isn't there and you want a message passed on, for example on the phone. The message is in plain form before と. The person receiving it often answers with はい、わかりました。お伝えします.",
+  "notes": ["Asking to take a message: 何か お伝えしましょうか."],
+  "examples": [
+   {"ja": "すみませんが、山田さんに 会議は 3時からだと 伝えて いただけませんか。", "kana": "すみませんが、やまださんに かいぎは さんじからだと つたえて いただけませんか。", "en": "Sorry, but could you tell Yamada-san the meeting is from three?"},
+   {"ja": "明日 休むと 先生に 伝えて いただけませんか。", "kana": "あした やすむと せんせいに つたえて いただけませんか。", "en": "Could you tell the teacher I'll be absent tomorrow?"},
+   {"ja": "あとで 電話すると 伝えて いただけませんか。", "kana": "あとで でんわすると つたえて いただけませんか。", "en": "Could you tell them I'll call back later?"}]}
+]}

@@ -1,0 +1,42 @@
+{"lesson": 31, "points": [
+ {"id": "n4-l31-g1", "pattern": "Volitional form (行こう, 食べよう)", "title": "let's… (casual)",
+  "formation": "Group 1: last -u → -ō（行く → 行こう、飲む → 飲もう）　Group 2: る → よう（食べる → 食べよう）　Group 3: する → しよう、来る → 来よう",
+  "explanation": "The volitional form is the plain (casual) version of ～ましょう. Use it with friends and family to suggest doing something together, or to say \"I'll…\" to yourself. Ask with ～(よ)うか: 手伝おうか (Shall I help?).",
+  "notes": ["Polite: 行きましょう → plain: 行こう. Polite: 手伝いましょうか → plain: 手伝おうか."],
+  "examples": [
+   {"ja": "疲れたね。ちょっと 休もう。", "kana": "つかれたね。ちょっと やすもう。", "en": "I'm tired. Let's take a short break."},
+   {"ja": "週末、いっしょに 映画を 見に 行こう。", "kana": "しゅうまつ、いっしょに えいがを みに いこう。", "en": "Let's go and see a film together this weekend."},
+   {"ja": "荷物、重そうだね。持とうか。", "kana": "にもつ、おもそうだね。もとうか。", "en": "Your bags look heavy. Shall I carry them?"}]},
+ {"id": "n4-l31-g2", "pattern": "～(よ)う と 思っています", "title": "I'm thinking of doing",
+  "formation": "V-volitional + と 思って います ／ と 思います",
+  "explanation": "Volitional + と 思って います says what you've been planning or thinking of doing for some time. と 思います (without て います) is a decision made at the moment of speaking. For a third person, only ～と 思って います can be used.",
+  "notes": ["It's softer and less fixed than つもりです."],
+  "examples": [
+   {"ja": "夏休みに 北海道へ 行こうと 思って います。", "kana": "なつやすみに ほっかいどうへ いこうと おもって います。", "en": "I'm thinking of going to Hokkaido in the summer holidays."},
+   {"ja": "来年、新しい 仕事を 探そうと 思って います。", "kana": "らいねん、あたらしい しごとを さがそうと おもって います。", "en": "I'm thinking of looking for a new job next year."},
+   {"ja": "今晩は 早く 寝ようと 思います。", "kana": "こんばんは はやく ねようと おもいます。", "en": "I think I'll go to bed early tonight."}]},
+ {"id": "n4-l31-g3", "pattern": "V-dict／V-ない つもりです", "title": "I intend to / not to",
+  "formation": "V-dictionary form + つもりです ／ V-ない + つもりです",
+  "explanation": "つもりです states a firm intention or plan: \"I intend to…\", \"I'm going to…\". It's stronger than ～(よ)うと 思って います. For \"I don't intend to\", use V-ない つもりです.",
+  "notes": ["Asking a superior about their plans with つもりですか can sound rude; ask with ご予定は？ instead."],
+  "examples": [
+   {"ja": "大学を 卒業したら、日本で 働く つもりです。", "kana": "だいがくを そつぎょうしたら、にほんで はたらく つもりです。", "en": "After I graduate from university, I intend to work in Japan."},
+   {"ja": "もう たばこは 吸わない つもりです。", "kana": "もう たばこは すわない つもりです。", "en": "I don't intend to smoke any more."},
+   {"ja": "日曜日は どこへも 出かけない つもりです。", "kana": "にちようびは どこへも でかけない つもりです。", "en": "I'm not planning to go anywhere on Sunday."}]},
+ {"id": "n4-l31-g4", "pattern": "N の／V-dict 予定です", "title": "it's planned / scheduled",
+  "formation": "N の 予定です ／ V-dictionary form + 予定です",
+  "explanation": "予定です talks about a fixed plan or schedule, often decided by others or by circumstances: trips, meetings, arrivals, events. It sounds more official than つもりです, which is personal intention.",
+  "notes": ["Dates and times go before: 3時に 着く 予定です.", "With a noun: 来週は 出張の 予定です."],
+  "examples": [
+   {"ja": "会議は 2時に 始まる 予定です。", "kana": "かいぎは にじに はじまる よていです。", "en": "The meeting is scheduled to start at two."},
+   {"ja": "来月 京都へ 出張の 予定です。", "kana": "らいげつ きょうとへ しゅっちょうの よていです。", "en": "I'm due to go on a business trip to Kyoto next month."},
+   {"ja": "飛行機は 7時半に 着く 予定です。", "kana": "ひこうきは しちじはんに つく よていです。", "en": "The plane is due to arrive at half past seven."}]},
+ {"id": "n4-l31-g5", "pattern": "まだ ～ていません", "title": "haven't done yet",
+  "formation": "まだ V-て いません",
+  "explanation": "\"Not yet\" uses まだ with the ～て いません form, not the simple past negative: 昼ごはんは まだ 食べて いません. It means something hasn't happened up to now but you expect it to. The short answer is いいえ、まだです.",
+  "notes": ["もう ～ましたか (Have you … yet?) → はい、もう ～ました ／ いいえ、まだ ～て いません.", "食べませんでした means \"I didn't eat (at that time)\" — a different meaning."],
+  "examples": [
+   {"ja": "レポートは もう 出しましたか。…いいえ、まだ 出して いません。", "kana": "レポートは もう だしましたか。…いいえ、まだ だして いません。", "en": "Have you handed in the report yet? — No, not yet."},
+   {"ja": "旅行の 予定は まだ 決めて いません。", "kana": "りょこうの よていは まだ きめて いません。", "en": "I haven't decided on the trip plans yet."},
+   {"ja": "荷物は まだ 届いて いません。", "kana": "にもつは まだ とどいて いません。", "en": "The parcel hasn't arrived yet."}]}
+]}
