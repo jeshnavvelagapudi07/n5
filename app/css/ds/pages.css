@@ -540,3 +540,10 @@ a.level-card:hover .lc-rail { animation: rail-run 900ms var(--ease-out); }
 .chat-form .answer-input { flex: 1; min-width: 0; }
 .chat-status:empty { display: none; }
 .ai-warn { text-transform: none; letter-spacing: 0; font-weight: 500; color: var(--muted); }
+.fb-actions { display: flex; flex-wrap: wrap; gap: var(--s-2); align-items: flex-start; margin-top: var(--s-3); }
+.fb-actions .ai-holder { margin: 0; display: contents; }
+.fb-actions .ai-box { flex-basis: 100%; margin-top: 0; }
+.feedback a.btn { font-size: var(--fs-sm); text-decoration: none; }
+.fb-actions .btn, .mistakes .ai-btn { background: var(--surface); color: var(--ink); border: 1px solid var(--line-2); box-shadow: var(--shadow-1); }
+.fb-actions .btn:hover, .mistakes .ai-btn:hover { border-color: var(--ai); color: var(--ai); }
+.fb-actions .btn .ico, .fb-actions .btn svg { color: var(--ai); }

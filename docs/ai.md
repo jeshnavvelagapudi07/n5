@@ -34,6 +34,11 @@ Until this is done, the site's AI answers "permission denied", and the features 
 5. Only if the site's browser key has an *API restrictions* list (Google Cloud console → APIs & Services → Credentials →
    "Browser key (auto created by Firebase)"): add **Firebase AI Logic API** to that list. Keep the website restriction.
 
+6. **Don't enforce App Check for Firebase AI Logic.** The site doesn't use App Check, so enforcing it
+   makes every answer fail with "Firebase App Check token is invalid" (401). If it was turned on:
+   Firebase console → **App Check** → **APIs** tab → **Firebase AI Logic** → **Unenforce**.
+   The API key's website restriction already stops other sites from using the key.
+
 Never link the project to a billing account: the free tier only applies while it has none.
 
 ## Privacy

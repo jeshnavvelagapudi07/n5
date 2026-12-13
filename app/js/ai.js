@@ -141,7 +141,8 @@ async function post(route, model, body) {
     const reason = JSON.stringify(data.error || {});
     if (res.status === 429) throw fail("quota");
     if (route === "own" && (res.status === 400 || res.status === 403) && /API_KEY|api key/i.test(reason)) throw fail("key");
-    if (route === "site" && (res.status === 403 || res.status === 404)) { ls.set(OFF, Date.now() + 3600e3); throw fail("off"); }
+    // 401: App Check is enforced for AI Logic (the site doesn't use App Check). 403/404: AI Logic is off.
+    if (route === "site" && (res.status === 401 || res.status === 403 || res.status === 404)) { ls.set(OFF, Date.now() + 600e3); throw fail("off"); }
     if (res.status >= 500) throw fail("net");
     throw fail("blocked");
   }

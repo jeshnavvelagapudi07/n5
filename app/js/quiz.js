@@ -218,8 +218,9 @@ function feedback(q, p) {
     h("p", { class: "verdict" }, icon(ok ? "circle-check" : "circle-x", { size: 22 }), h("span", {}, ok ? pick(PRAISE) : q.input ? `The answer is: ${q.input.show}` : `The answer is ${q.answer + 1}: ${q.choices[q.answer]}`)),
     q.full ? h("p", { lang: "ja", class: "ja-line" }, q.full) : null,
     q.why ? h("p", { class: "why" }, q.why) : null,
-    !ok && study ? h("p", {}, h("a", { href: study[0] }, study[1])) : null,
-    ok ? null : explainButton(q, p));
+    ok ? null : h("div", { class: "fb-actions" },
+      study ? h("a", { href: study[0], class: "btn btn-soft btn-sm study-link" }, icon("book-open", { size: 16 }), study[1]) : null,
+      explainButton(q, p)));
 }
 
 export function passageView(p, showEn) {

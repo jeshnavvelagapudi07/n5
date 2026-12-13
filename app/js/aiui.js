@@ -64,7 +64,7 @@ function thread(context, first, cacheKey) {
 export function explainButton(q, picked) {
   if (!ai.available()) return null;
   const holder = h("div", { class: "ai-holder" });
-  const b = btn("Explain with AI", () => { b.remove(); holder.append(thread(describe(q, picked), "Explain why my answer is wrong and the correct answer is right.", explainKey(q, picked))); }, "ghost small ai-btn", "sparkles");
+  const b = btn("Explain with AI", () => { b.remove(); holder.append(thread(describe(q, picked), "Explain why my answer is wrong and the correct answer is right.", explainKey(q, picked))); }, "soft small ai-btn", "sparkles");
   holder.append(b);
   return holder;
 }
