@@ -54,7 +54,9 @@ Until you do, the site still saves, but without the server-time stamp, so the sa
 Keep the Firebase setting **One account per email address** (the default). With it, a Google sign-in never takes over an existing password account: the learner is asked to log in with the password first and then press **Connect Google** on the Account page.
 
 ### 3. Email action link (our own "new password" and "email confirmed" pages)
-Firebase console → **Authentication → Templates**. For each template (Password reset, Email address verification, Email address change), choose **Customize action URL** and set it to:
+First add the site to **Authentication → Settings → Authorized domains → Add domain**: `jeshnavvelagapudi07.github.io` (without https:// or /n5). Otherwise saving the action URL fails with "An error occurred when updating action URL".
+
+Then Firebase console → **Authentication → Templates**. For each template (Password reset, Email address verification, Email address change), choose **Customize action URL** and set it to:
 ```
 https://jeshnavvelagapudi07.github.io/n5/
 ```
