@@ -1,0 +1,12 @@
+{
+ "lesson": 48,
+ "questions": [
+  {"id": "n4-l48-q1", "type": "grammar", "grammar": ["n4-l48-g1"], "q": "母は 弟に 野菜を（　）。", "choices": ["食べらせました", "食べさせりました", "食べさせました", "食べました"], "answer": 2, "why": "Make someone do: Group 2 る → させる.", "shuffled": true},
+  {"id": "n4-l48-q2", "type": "grammar", "grammar": ["n4-l48-g1"], "q": "部長は 木村さん（　）大阪へ 出張させました。", "choices": ["へ", "で", "が", "を"], "answer": 3, "why": "With a verb that takes no object, the person made to act takes を.", "shuffled": true},
+  {"id": "n4-l48-q3", "type": "grammar", "grammar": ["n4-l48-g1"], "q": "子どもに 好きな ことを（　）。", "choices": ["やらせります", "やらせます", "やらさせます", "やりさせます"], "answer": 1, "why": "Group 1: -u → -aseru: やる → やらせる.", "shuffled": true},
+  {"id": "n4-l48-q4", "type": "grammar", "grammar": ["n4-l48-g2"], "q": "気分が 悪いので、早く 帰ら（　）いただけませんか。", "choices": ["せて", "さて", "なくて", "れて"], "answer": 0, "why": "Please let me: causative て + いただけませんか.", "shuffled": true},
+  {"id": "n4-l48-q5", "type": "grammar", "grammar": ["n4-l48-g2"], "q": "わたしに この 仕事を（　）いただけませんか。", "choices": ["やられて", "やらせて", "やらさせて", "やって"], "answer": 1, "why": "Asking to be allowed: ～させて いただけませんか.", "shuffled": true},
+  {"id": "n4-l48-q6", "type": "order", "grammar": ["n4-l48-g1"], "q": "母は 子どもに ＿＿ ★ ＿＿ ＿＿。", "pieces": ["しました", "習わせる", "ピアノを", "ことに"], "order": [2, 1, 3, 0], "star": 1, "why": "母は 子どもに ピアノを 習わせる ことに しました。", "shuffled": true},
+  {"id": "n4-l48-q7", "type": "order", "grammar": ["n4-l48-g2"], "q": "すみませんが、明日 ＿＿ ★ ＿＿ ＿＿。", "pieces": ["いただけ", "休ませて", "会社を", "ませんか"], "order": [2, 1, 0, 3], "star": 1, "why": "すみませんが、明日 会社を 休ませて いただけ ませんか。", "shuffled": true}
+ ]
+}

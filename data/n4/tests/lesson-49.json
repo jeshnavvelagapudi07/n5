@@ -1,0 +1,15 @@
+{
+ "lesson": 49,
+ "questions": [
+  {"id": "n4-l49-q1", "type": "grammar", "grammar": ["n4-l49-g1"], "q": "社長は 何時に 会社に（　）か。", "choices": ["いたします", "いらっしゃいます", "参ります", "おります"], "answer": 1, "why": "Respectful 来る／いる: いらっしゃいます.", "shuffled": true},
+  {"id": "n4-l49-q2", "type": "grammar", "grammar": ["n4-l49-g1"], "q": "先生、どうぞ（　）ください。", "choices": ["いただいて", "申して", "召し上がって", "参って"], "answer": 2, "why": "Respectful 食べる: 召し上がって ください.", "shuffled": true},
+  {"id": "n4-l49-q3", "type": "grammar", "grammar": ["n4-l49-g1"], "q": "部長が 明日 休むと（　）。", "choices": ["おっしゃいました", "おっしゃりました", "参りました", "申し上げました"], "answer": 0, "why": "Respectful 言う: おっしゃいました (ます form is おっしゃいます).", "shuffled": true},
+  {"id": "n4-l49-q4", "type": "grammar", "grammar": ["n4-l49-g2"], "q": "先生は もう お（　）に なりました。", "choices": ["帰ら", "帰る", "帰って", "帰り"], "answer": 3, "why": "お + V-ます stem + に なります.", "shuffled": true},
+  {"id": "n4-l49-q5", "type": "grammar", "grammar": ["n4-l49-g2"], "q": "社長は この 本を もう お読み（　）か。", "choices": ["いたしました", "に なりました", "で ございました", "しました"], "answer": 1, "why": "Respect for the boss's action: お読みに なりました.", "shuffled": true},
+  {"id": "n4-l49-q6", "type": "grammar", "grammar": ["n4-l49-g3"], "q": "部長は 何時に（　）か。", "choices": ["来れられます", "来さられます", "来られます", "来られり"], "answer": 2, "why": "Respect with the passive shape: 来られます.", "shuffled": true},
+  {"id": "n4-l49-q7", "type": "grammar", "grammar": ["n4-l49-g4"], "q": "少々 お（　）ください。", "choices": ["待つ", "待って", "待ち", "待た"], "answer": 2, "why": "Polite request: お + V-ます stem + ください.", "shuffled": true},
+  {"id": "n4-l49-q8", "type": "grammar", "grammar": ["n4-l49-g4"], "q": "足元に ご（　）ください。", "choices": ["注意する", "注意", "注意し", "注意して"], "answer": 1, "why": "ご + する-noun + ください.", "shuffled": true},
+  {"id": "n4-l49-q9", "type": "order", "grammar": ["n4-l49-g1"], "q": "部長、明日の パーティーに ＿＿ ★ ＿＿ ＿＿。", "pieces": ["奥様も", "か", "ます", "いらっしゃい"], "order": [0, 3, 2, 1], "star": 1, "why": "部長、明日の パーティーに 奥様も いらっしゃい ます か。", "shuffled": true},
+  {"id": "n4-l49-q10", "type": "order", "grammar": ["n4-l49-g2"], "q": "先生は ＿＿ ★ ＿＿ ＿＿ なりました。", "pieces": ["に", "もう", "お", "帰り"], "order": [1, 2, 3, 0], "star": 1, "why": "先生は もう お 帰り に なりました。", "shuffled": true}
+ ]
+}

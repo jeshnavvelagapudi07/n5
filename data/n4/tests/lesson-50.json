@@ -1,0 +1,14 @@
+{
+ "lesson": 50,
+ "questions": [
+  {"id": "n4-l50-q1", "type": "grammar", "grammar": ["n4-l50-g1"], "q": "明日 わたしが そちらへ（　）。", "choices": ["いらっしゃいます", "おいでに なります", "なさいます", "参ります"], "answer": 3, "why": "Humble 行く: 参ります.", "shuffled": true},
+  {"id": "n4-l50-q2", "type": "grammar", "grammar": ["n4-l50-g1"], "q": "はじめまして。田中と（　）。", "choices": ["申し上げます", "なさいます", "申します", "おっしゃいます"], "answer": 2, "why": "Humble 言う when giving your name: 申します.", "shuffled": true},
+  {"id": "n4-l50-q3", "type": "grammar", "grammar": ["n4-l50-g1"], "q": "先生の 作品を（　）。", "choices": ["拝見しました", "ご覧に なりました", "いらっしゃいました", "召し上がりました"], "answer": 0, "why": "Humble 見る: 拝見しました.", "shuffled": true},
+  {"id": "n4-l50-q4", "type": "grammar", "grammar": ["n4-l50-g2"], "q": "重そうですね。お（　）しましょうか。", "choices": ["持ち", "持つ", "持って", "持た"], "answer": 0, "why": "Humble offer: お + V-ます stem + します.", "shuffled": true},
+  {"id": "n4-l50-q5", "type": "grammar", "grammar": ["n4-l50-g3"], "q": "わたしが 会場を ご（　）します。", "choices": ["案内する", "案内し", "案内", "案内して"], "answer": 2, "why": "ご + する-noun + します.", "shuffled": true},
+  {"id": "n4-l50-q6", "type": "grammar", "grammar": ["n4-l50-g4"], "q": "こちらが 会議室（　）。", "choices": ["で いらっしゃいます", "で 参ります", "で おります", "で ございます"], "answer": 3, "why": "Very polite です for things: で ございます.", "shuffled": true},
+  {"id": "n4-l50-q7", "type": "grammar", "grammar": ["n4-l50-g4"], "q": "お手洗いは 2階に（　）。", "choices": ["参ります", "ございます", "おります", "いらっしゃいます"], "answer": 1, "why": "Very polite ある: ございます.", "shuffled": true},
+  {"id": "n4-l50-q8", "type": "order", "grammar": ["n4-l50-g2"], "q": "先生、その 荷物は ＿＿ ＿＿ ★ ＿＿か。", "pieces": ["持ち", "わたしが", "お", "しましょう"], "order": [1, 2, 0, 3], "star": 2, "why": "先生、その 荷物は わたしが お 持ち しましょう か。", "shuffled": true},
+  {"id": "n4-l50-q9", "type": "order", "grammar": ["n4-l50-g3"], "q": "結果は 後ほど ＿＿ ★ ＿＿ ＿＿。", "pieces": ["ご", "いたします", "連絡", "メールで"], "order": [3, 0, 2, 1], "star": 1, "why": "結果は 後ほど メールで ご 連絡 いたします。", "shuffled": true}
+ ]
+}

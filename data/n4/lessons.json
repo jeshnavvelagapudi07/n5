@@ -1069,7 +1069,8 @@
    "勉"
   ],
   "files": [
-   "grammar"
+   "grammar",
+   "tests"
   ],
   "checkpointAfter": false
  },
@@ -1110,7 +1111,8 @@
    "野"
   ],
   "files": [
-   "grammar"
+   "grammar",
+   "tests"
   ],
   "checkpointAfter": false
  },
@@ -1145,7 +1147,8 @@
    "銀"
   ],
   "files": [
-   "grammar"
+   "grammar",
+   "tests"
   ],
   "checkpointAfter": false
  },
@@ -1192,7 +1195,8 @@
    "礼"
   ],
   "files": [
-   "grammar"
+   "grammar",
+   "tests"
   ],
   "checkpointAfter": false
  },
@@ -1238,7 +1242,8 @@
    "私"
   ],
   "files": [
-   "grammar"
+   "grammar",
+   "tests"
   ],
   "checkpointAfter": false
  }

@@ -832,8 +832,10 @@ await t("N4: the line, a lesson, its words and grammar", async () => {
   await p.locator(".examples li").first().waitFor();
   await go(p, "#/lesson/50/grammar/n4-l50-g4");
   await p.locator(".examples li").first().waitFor();
-  await p.click("text=Mark as understood");
-  await p.locator("main h1:has-text('Mixed practice')").waitFor();
+  await p.click("text=Check yourself");
+  await answerAll(p, true);
+  const st = await p.evaluate(() => JSON.parse(localStorage.getItem("n5-progress")));
+  assert.ok(st.lessons[50].done["g:n4-l50-g4"], "N4 grammar step done");
   await go(p, "#/lesson/26/test");
   await p.click("text=Start the test");
   await p.locator(".q-card").waitFor();

@@ -1,0 +1,13 @@
+{
+ "lesson": 46,
+ "questions": [
+  {"id": "n4-l46-q1", "type": "grammar", "grammar": ["n4-l46-g1"], "q": "これから 晩ご飯を（　）ところです。", "choices": ["作る", "作って いた", "作った", "作り"], "answer": 0, "why": "About to: V-dict ところです (これから).", "shuffled": true},
+  {"id": "n4-l46-q2", "type": "grammar", "grammar": ["n4-l46-g2"], "q": "今 ちょうど レポートを（　）ところです。もう 半分 書きました。", "choices": ["書いた", "書き", "書いて いる", "書く"], "answer": 2, "why": "In the middle of: V-て いる ところです.", "shuffled": true},
+  {"id": "n4-l46-q3", "type": "grammar", "grammar": ["n4-l46-g3"], "q": "たった今 駅に（　）ところです。", "choices": ["着いた", "着いて いる", "着く", "着き"], "answer": 0, "why": "Have just done: V-た ところです.", "shuffled": true},
+  {"id": "n4-l46-q4", "type": "grammar", "grammar": ["n4-l46-g4"], "q": "この パソコンは 先週 買った（　）なのに、もう 壊れました。", "choices": ["ばかり", "ところ", "ほど", "ため"], "answer": 0, "why": "Only recently (a week ago still feels new): V-た ばかり.", "shuffled": true},
+  {"id": "n4-l46-q5", "type": "grammar", "grammar": ["n4-l46-g5"], "q": "木村さんは 3時に 来ると 言って いましたから、もうすぐ 来る（　）です。", "choices": ["ように", "ばかり", "ため", "はず"], "answer": 3, "why": "Expected from what you know: ～はずです.", "shuffled": true},
+  {"id": "n4-l46-q6", "type": "grammar", "grammar": ["n4-l46-g5"], "q": "かぎは かばんに 入れた（　）なのに、見つかりません。", "choices": ["ため", "こと", "ほど", "はず"], "answer": 3, "why": "It should be (I'm sure I did): ～はずなのに.", "shuffled": true},
+  {"id": "n4-l46-q7", "type": "order", "grammar": ["n4-l46-g1"], "q": "ちょうど 今 ＿＿ ＿＿ ★ ＿＿ 電話します。", "pieces": ["出かける", "なので", "あとで", "ところ"], "order": [0, 3, 1, 2], "star": 2, "why": "ちょうど 今 出かける ところ なので あとで 電話します。", "shuffled": true},
+  {"id": "n4-l46-q8", "type": "order", "grammar": ["n4-l46-g4"], "q": "日本に ＿＿ ★ ＿＿ ＿＿ 日本語が 下手です。", "pieces": ["まだ", "なので", "来た", "ばかり"], "order": [2, 3, 1, 0], "star": 1, "why": "日本に 来た ばかり なので まだ 日本語が 下手です。", "shuffled": true}
+ ]
+}
