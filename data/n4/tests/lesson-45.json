@@ -1,0 +1,13 @@
+{
+ "lesson": 45,
+ "questions": [
+  {"id": "n4-l45-q1", "type": "grammar", "grammar": ["n4-l45-g1"], "q": "火事の（　）は、エレベーターを 使わないで ください。", "choices": ["場合", "ため", "ほど", "ところ"], "answer": 0, "why": "In case of: N の 場合は.", "shuffled": true},
+  {"id": "n4-l45-q2", "type": "grammar", "grammar": ["n4-l45-g1"], "q": "会議に 間に 合わない（　）は、連絡して ください。", "choices": ["ために", "場合", "ので", "ところ"], "answer": 1, "why": "If it happens: V-ない 場合は.", "shuffled": true},
+  {"id": "n4-l45-q3", "type": "grammar", "grammar": ["n4-l45-g1"], "q": "雨（　）場合は、中止です。", "choices": ["な", "の", "だ", "で"], "answer": 1, "why": "Noun + の + 場合.", "shuffled": true},
+  {"id": "n4-l45-q4", "type": "grammar", "grammar": ["n4-l45-g2"], "q": "約束した（　）、彼は 来ませんでした。", "choices": ["ので", "ために", "から", "のに"], "answer": 3, "why": "Even though (complaint): ～のに.", "shuffled": true},
+  {"id": "n4-l45-q5", "type": "grammar", "grammar": ["n4-l45-g2"], "q": "日曜日（　）のに、会社へ 行かなければ なりません。", "choices": ["だ", "の", "で", "な"], "answer": 3, "why": "Nouns before のに take な.", "shuffled": true},
+  {"id": "n4-l45-q6", "type": "grammar", "grammar": ["n4-l45-g2"], "q": "この 店は 安い（　）、とても おいしいです。", "choices": ["ので", "から", "のに", "のが"], "answer": 2, "why": "Surprise: cheap, yet tasty: ～のに.", "shuffled": true},
+  {"id": "n4-l45-q7", "type": "order", "grammar": ["n4-l45-g1"], "q": "地震の ＿＿ ＿＿ ★ ＿＿ ください。", "pieces": ["入って", "場合は", "下に", "机の"], "order": [1, 3, 2, 0], "star": 2, "why": "地震の 場合は 机の 下に 入って ください。", "shuffled": true},
+  {"id": "n4-l45-q8", "type": "order", "grammar": ["n4-l45-g2"], "q": "一生懸命 ＿＿ ★ ＿＿ ＿＿ しまいました。", "pieces": ["落ちて", "勉強した", "のに", "試験に"], "order": [1, 2, 3, 0], "star": 1, "why": "一生懸命 勉強した のに 試験に 落ちて しまいました。", "shuffled": true}
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "lesson": 44,
+ "questions": [
+  {"id": "n4-l44-q1", "type": "grammar", "grammar": ["n4-l44-g1"], "q": "昨日 飲み（　）、頭が 痛いです。", "choices": ["すぎに", "すぎで", "すぎて", "すぎた"], "answer": 2, "why": "Too much: V-ます stem + すぎて.", "shuffled": true},
+  {"id": "n4-l44-q2", "type": "grammar", "grammar": ["n4-l44-g1"], "q": "この 部屋は 静か（　）、ちょっと 寂しいです。", "choices": ["だすぎて", "なすぎて", "すぎて", "にすぎて"], "answer": 2, "why": "な-adjective + すぎて.", "shuffled": true},
+  {"id": "n4-l44-q3", "type": "grammar", "grammar": ["n4-l44-g1"], "q": "この 問題は 難し（　）、わかりません。", "choices": ["いすぎて", "さすぎて", "すぎて", "くすぎて"], "answer": 2, "why": "い-adjective: drop い + すぎて.", "shuffled": true},
+  {"id": "n4-l44-q4", "type": "grammar", "grammar": ["n4-l44-g2"], "q": "この ペンは とても 書き（　）です。", "choices": ["かた", "やすい", "やすく", "にくく"], "answer": 1, "why": "Easy to: V-ます stem + やすい.", "shuffled": true},
+  {"id": "n4-l44-q5", "type": "grammar", "grammar": ["n4-l44-g2"], "q": "この 薬は 苦くて 飲み（　）です。", "choices": ["たく", "にくく", "にくい", "やすい"], "answer": 2, "why": "Hard to: V-ます stem + にくい.", "shuffled": true},
+  {"id": "n4-l44-q6", "type": "grammar", "grammar": ["n4-l44-g3"], "q": "音が 大きいですね。もう 少し 小さ（　）ください。", "choices": ["いして", "くなって", "にして", "くして"], "answer": 3, "why": "Make it (い-adj): ～く して.", "shuffled": true},
+  {"id": "n4-l44-q7", "type": "grammar", "grammar": ["n4-l44-g3"], "q": "部屋を きれい（　）しましょう。", "choices": ["く", "な", "に", "で"], "answer": 2, "why": "Make it (な-adj): ～に します.", "shuffled": true},
+  {"id": "n4-l44-q8", "type": "grammar", "grammar": ["n4-l44-g4"], "q": "飲み物は 何に しますか。…コーヒー（　）します。", "choices": ["で", "が", "を", "に"], "answer": 3, "why": "Decide on: N に します.", "shuffled": true},
+  {"id": "n4-l44-q9", "type": "order", "grammar": ["n4-l44-g2"], "q": "この 町は ＿＿ ＿＿ ★ ＿＿ です。", "pieces": ["便利で", "住み", "やすい", "交通が"], "order": [3, 0, 1, 2], "star": 2, "why": "この 町は 交通が 便利で 住み やすい です。", "shuffled": true},
+  {"id": "n4-l44-q10", "type": "order", "grammar": ["n4-l44-g3"], "q": "暑いので、 ＿＿ ＿＿ ★ ＿＿ ください。", "pieces": ["温度を", "して", "低く", "エアコンの"], "order": [3, 0, 2, 1], "star": 2, "why": "暑いので、エアコンの 温度を 低く して ください。", "shuffled": true}
+ ]
+}

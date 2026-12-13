@@ -1,0 +1,14 @@
+{
+ "lesson": 41,
+ "questions": [
+  {"id": "n4-l41-q1", "type": "grammar", "grammar": ["n4-l41-g1"], "q": "先生に 辞書を（　）。", "choices": ["くださいました", "いただきました", "くれました", "もらわれました"], "answer": 1, "why": "From a higher person (に): いただきました.", "shuffled": true},
+  {"id": "n4-l41-q2", "type": "grammar", "grammar": ["n4-l41-g1"], "q": "社長が わたしに 時計を（　）。", "choices": ["くださいました", "さしあげました", "やりました", "いただきました"], "answer": 0, "why": "A higher person (が) gives to me: くださいました.", "shuffled": true},
+  {"id": "n4-l41-q3", "type": "grammar", "grammar": ["n4-l41-g1"], "q": "毎朝 犬に えさを（　）。", "choices": ["やります", "くれます", "くださいます", "いただきます"], "answer": 0, "why": "Giving to an animal: やります.", "shuffled": true},
+  {"id": "n4-l41-q4", "type": "grammar", "grammar": ["n4-l41-g2"], "q": "部長に 書類を（　）いただきました。", "choices": ["チェックして", "チェックし", "チェックしに", "チェックする"], "answer": 0, "why": "Have a higher person do: V-て いただきました.", "shuffled": true},
+  {"id": "n4-l41-q5", "type": "grammar", "grammar": ["n4-l41-g3"], "q": "先生が 作文を 直して（　）。", "choices": ["さしあげました", "いただきました", "くださいました", "やりました"], "answer": 2, "why": "A higher person (が) kindly did it: ～て くださいました.", "shuffled": true},
+  {"id": "n4-l41-q6", "type": "grammar", "grammar": ["n4-l41-g4"], "q": "わたしは 弟の 宿題を 手伝って（　）。", "choices": ["やりました", "くださいました", "やらせました", "くれました"], "answer": 0, "why": "I do something for a younger person: ～て やりました.", "shuffled": true},
+  {"id": "n4-l41-q7", "type": "grammar", "grammar": ["n4-l41-g5"], "q": "結婚の お祝い（　）、時計を あげました。", "choices": ["へ", "が", "を", "に"], "answer": 3, "why": "As a present for: N に.", "shuffled": true},
+  {"id": "n4-l41-q8", "type": "order", "grammar": ["n4-l41-g3"], "q": "道に 迷った とき、 ＿＿ ＿＿ ★ ＿＿。", "pieces": ["人が", "案内して", "くださいました", "親切な"], "order": [3, 0, 1, 2], "star": 2, "why": "道に 迷った とき、親切な 人が 案内して くださいました。", "shuffled": true},
+  {"id": "n4-l41-q9", "type": "order", "grammar": ["n4-l41-g4"], "q": "毎晩 子どもに ＿＿ ★ ＿＿ ＿＿ 楽しみです。", "pieces": ["のが", "本を", "やる", "読んで"], "order": [1, 3, 2, 0], "star": 1, "why": "毎晩 子どもに 本を 読んで やる のが 楽しみです。", "shuffled": true}
+ ]
+}

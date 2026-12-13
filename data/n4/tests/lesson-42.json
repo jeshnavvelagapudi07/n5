@@ -1,0 +1,13 @@
+{
+ "lesson": 42,
+ "questions": [
+  {"id": "n4-l42-q1", "type": "grammar", "grammar": ["n4-l42-g1"], "q": "家を 買う（　）、貯金して います。", "choices": ["ように", "ので", "ために", "ところ"], "answer": 2, "why": "A goal you work towards with a verb you control: ために.", "shuffled": true},
+  {"id": "n4-l42-q2", "type": "grammar", "grammar": ["n4-l42-g1"], "q": "家族の（　）、一生懸命 働きます。", "choices": ["ので", "ために", "のに", "ほうに"], "answer": 1, "why": "For the sake of a person: N の ために.", "shuffled": true},
+  {"id": "n4-l42-q3", "type": "grammar", "grammar": ["n4-l42-g2"], "q": "この はさみは 紙を 切る（　）便利です。", "choices": ["のを", "のに", "ために", "ように"], "answer": 1, "why": "Useful for: V-dict のに 便利です.", "shuffled": true},
+  {"id": "n4-l42-q4", "type": "grammar", "grammar": ["n4-l42-g2"], "q": "駅まで 歩いて 行く（　）30分 かかります。", "choices": ["ことを", "のに", "のが", "のを"], "answer": 1, "why": "It takes (time) to do: V-dict のに かかります.", "shuffled": true},
+  {"id": "n4-l42-q5", "type": "grammar", "grammar": ["n4-l42-g3"], "q": "この 仕事は 少なくとも 3日（　）かかります。", "choices": ["は", "が", "を", "で"], "answer": 0, "why": "At least: number + は.", "shuffled": true},
+  {"id": "n4-l42-q6", "type": "grammar", "grammar": ["n4-l42-g3"], "q": "えっ、パーティーに 100人（　）来たんですか。すごいですね。", "choices": ["を", "の", "も", "に"], "answer": 2, "why": "Surprise at a large number: number + も.", "shuffled": true},
+  {"id": "n4-l42-q7", "type": "order", "grammar": ["n4-l42-g1"], "q": "将来 ＿＿ ＿＿ ＿＿ ★ 毎日 働いて います。", "pieces": ["店を", "自分の", "ために", "持つ"], "order": [1, 0, 3, 2], "star": 3, "why": "将来 自分の 店を 持つ ために 毎日 働いて います。", "shuffled": true},
+  {"id": "n4-l42-q8", "type": "order", "grammar": ["n4-l42-g2"], "q": "この 辞書は ＿＿ ＿＿ ★ ＿＿ 立ちます。", "pieces": ["漢字を", "のに", "調べる", "役に"], "order": [0, 2, 1, 3], "star": 2, "why": "この 辞書は 漢字を 調べる のに 役に 立ちます。", "shuffled": true}
+ ]
+}
