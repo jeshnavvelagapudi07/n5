@@ -10,7 +10,7 @@ It is built in stages; each stage is tested and pushed on its own.
 | 3 | Site: N4 level unlocked on the level picker, N4 course page and lesson pages using the N4 data | ✅ done — lessons 26–50 load from `data/n4/`; `tools/n4_lessons.py` rebuilds `lessons.json` |
 | 4 | Grammar explanations and original examples, 5 lessons at a time | ✅ done — all 97 points (checked by `tools/check_grammar.py`) |
 | 5 | N4 kanji (about 170 more) with example words, per lesson | ✅ done — 166 kanji (`tools/n4_kanji.py`, examples by `tools/kanji_examples.py . n4`) |
-| 6 | Lesson tests (JLPT-style questions) for every grammar point | in progress — lessons 26–35 (`tools/n4tests/`, built by `tools/n4_tests.py`) |
+| 6 | Lesson tests (JLPT-style questions) for every grammar point | in progress — lessons 26–40 (`tools/n4tests/`, built by `tools/n4_tests.py`) |
 | 7 | Checkpoints 1–5: reading passages and listening with pictures and audio | |
 | 8 | N4 mock exams in the real N4 format (timing, scoring) | |
 

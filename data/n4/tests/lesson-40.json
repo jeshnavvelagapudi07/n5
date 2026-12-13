@@ -1,0 +1,15 @@
+{
+ "lesson": 40,
+ "questions": [
+  {"id": "n4-l40-q1", "type": "grammar", "grammar": ["n4-l40-g1"], "q": "会議が 何時に 終わる（　）、わかりません。", "choices": ["が", "か", "かどうか", "と"], "answer": 1, "why": "Embedded question with a question word: ～か.", "shuffled": true},
+  {"id": "n4-l40-q2", "type": "grammar", "grammar": ["n4-l40-g1"], "q": "どこで 降りたら いい（　）、教えて ください。", "choices": ["かどうか", "か", "のを", "のに"], "answer": 1, "why": "Question word + ～か inside a sentence.", "shuffled": true},
+  {"id": "n4-l40-q3", "type": "grammar", "grammar": ["n4-l40-g2"], "q": "明日 晴れる（　）、わかりません。", "choices": ["のか どこ", "か 何", "が どうか", "かどうか"], "answer": 3, "why": "Yes/no question inside a sentence: ～か どうか.", "shuffled": true},
+  {"id": "n4-l40-q4", "type": "grammar", "grammar": ["n4-l40-g2"], "q": "かぎを かけた（　）、確かめて ください。", "choices": ["のかどう", "かどう", "どうか", "かどうか"], "answer": 3, "why": "Whether or not: ～か どうか.", "shuffled": true},
+  {"id": "n4-l40-q5", "type": "grammar", "grammar": ["n4-l40-g3"], "q": "この 靴、はいて（　）も いいですか。", "choices": ["おき", "しまい", "み", "あり"], "answer": 2, "why": "Trying on: ～て みても いいですか.", "shuffled": true},
+  {"id": "n4-l40-q6", "type": "grammar", "grammar": ["n4-l40-g3"], "q": "いつか 富士山に 登って（　）です。", "choices": ["おきたい", "みたい", "ありたい", "しまいたい"], "answer": 1, "why": "Want to try: ～て みたいです.", "shuffled": true},
+  {"id": "n4-l40-q7", "type": "grammar", "grammar": ["n4-l40-g4"], "q": "この 川の 長（　）は どのくらいですか。", "choices": ["さ", "く", "み", "い"], "answer": 0, "why": "Nouns of measurement: 長い → 長さ.", "shuffled": true},
+  {"id": "n4-l40-q8", "type": "grammar", "grammar": ["n4-l40-g4"], "q": "荷物の 重（　）を 量って ください。", "choices": ["さ", "い", "く", "て"], "answer": 0, "why": "重い → 重さ (weight).", "shuffled": true},
+  {"id": "n4-l40-q9", "type": "order", "grammar": ["n4-l40-g1"], "q": "パーティーに ＿＿ ★ ＿＿ ＿＿。", "pieces": ["何人", "か", "わかりません", "来る"], "order": [0, 3, 1, 2], "star": 1, "why": "パーティーに 何人 来る か わかりません。", "shuffled": true},
+  {"id": "n4-l40-q10", "type": "order", "grammar": ["n4-l40-g2"], "q": "その 話が ＿＿ ＿＿ ★ ＿＿ みます。", "pieces": ["か", "聞いて", "本当", "どうか"], "order": [2, 0, 3, 1], "star": 2, "why": "その 話が 本当 か どうか 聞いて みます。", "shuffled": true}
+ ]
+}

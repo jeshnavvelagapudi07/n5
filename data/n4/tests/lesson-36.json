@@ -1,0 +1,13 @@
+{
+ "lesson": 36,
+ "questions": [
+  {"id": "n4-l36-q1", "type": "grammar", "grammar": ["n4-l36-g1"], "q": "後ろの 席の 人も 見える（　）、大きい 字で 書きます。", "choices": ["ために", "ように", "ながら", "とおりに"], "answer": 1, "why": "The aim is a state (見える): ように. ために needs a verb you control.", "shuffled": true},
+  {"id": "n4-l36-q2", "type": "grammar", "grammar": ["n4-l36-g1"], "q": "かぜを ひか（　）ように、手を 洗います。", "choices": ["ない", "ないで", "ず", "なく"], "answer": 0, "why": "So as not to: V-ない + ように.", "shuffled": true},
+  {"id": "n4-l36-q3", "type": "grammar", "grammar": ["n4-l36-g2"], "q": "毎日 練習して、やっと 泳げる（　）なりました。", "choices": ["ように", "ことに", "ために", "ほうに"], "answer": 0, "why": "A change in ability: V-dict ように なりました.", "shuffled": true},
+  {"id": "n4-l36-q4", "type": "grammar", "grammar": ["n4-l36-g2"], "q": "日本に 来て、納豆が 食べられる（　）。", "choices": ["ように なりました", "ために なりました", "ことに しました", "ように しました"], "answer": 0, "why": "Came to be able to: ～ように なりました.", "shuffled": true},
+  {"id": "n4-l36-q5", "type": "grammar", "grammar": ["n4-l36-g3"], "q": "健康の ために、毎日 野菜を 食べる ように（　）。", "choices": ["あって います", "いって います", "なって います", "して います"], "answer": 3, "why": "Making a point of doing: ～ように して います.", "shuffled": true},
+  {"id": "n4-l36-q6", "type": "grammar", "grammar": ["n4-l36-g4"], "q": "授業に 遅れない ように（　）ください。", "choices": ["なって", "いて", "あって", "して"], "answer": 3, "why": "Please try to (not): ～ように して ください.", "shuffled": true},
+  {"id": "n4-l36-q7", "type": "order", "grammar": ["n4-l36-g1"], "q": "大事な ことは ＿＿ ★ ＿＿ ＿＿。", "pieces": ["ように", "忘れない", "おきます", "メモして"], "order": [1, 0, 3, 2], "star": 1, "why": "大事な ことは 忘れない ように メモして おきます。", "shuffled": true},
+  {"id": "n4-l36-q8", "type": "order", "grammar": ["n4-l36-g2"], "q": "練習して、ピアノが ＿＿ ＿＿ ★ ＿＿。", "pieces": ["少し", "弾ける", "ように", "なりました"], "order": [0, 1, 2, 3], "star": 2, "why": "練習して、ピアノが 少し 弾ける ように なりました。", "shuffled": true}
+ ]
+}

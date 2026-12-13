@@ -1,0 +1,14 @@
+{
+ "lesson": 38,
+ "questions": [
+  {"id": "n4-l38-q1", "type": "grammar", "grammar": ["n4-l38-g1"], "q": "友達と 料理を 作る（　）は 楽しいです。", "choices": ["こと が", "ところ", "の", "もの"], "answer": 2, "why": "Turning a verb into a noun: V-dict の は ～です.", "shuffled": true},
+  {"id": "n4-l38-q2", "type": "grammar", "grammar": ["n4-l38-g2"], "q": "わたしは 写真を 撮る（　）好きです。", "choices": ["ので", "のが", "のを", "のに"], "answer": 1, "why": "Like doing: V-dict の が 好きです.", "shuffled": true},
+  {"id": "n4-l38-q3", "type": "grammar", "grammar": ["n4-l38-g2"], "q": "姉は 絵を かくのが（　）です。", "choices": ["上手な", "上手に", "上手", "上手の"], "answer": 2, "why": "Good at doing: ～のが 上手です.", "shuffled": true},
+  {"id": "n4-l38-q4", "type": "grammar", "grammar": ["n4-l38-g3"], "q": "電気を 消す（　）忘れました。", "choices": ["のは", "のが", "のを", "のに"], "answer": 2, "why": "Forgot to do: V-dict の を 忘れました.", "shuffled": true},
+  {"id": "n4-l38-q5", "type": "grammar", "grammar": ["n4-l38-g4"], "q": "木村さんが 結婚した（　）知って いますか。", "choices": ["ので", "のに", "のが", "のを"], "answer": 3, "why": "Do you know that…: plain form の を 知って いますか.", "shuffled": true},
+  {"id": "n4-l38-q6", "type": "grammar", "grammar": ["n4-l38-g4"], "q": "駅前に 新しい 店が できたのを 知って いますか。…いいえ、（　）。", "choices": ["知りましょう", "知りませんでした", "知って いませんでした", "知って ください"], "answer": 1, "why": "\"I didn't know\" (I've just found out): 知りませんでした.", "shuffled": true},
+  {"id": "n4-l38-q7", "type": "grammar", "grammar": ["n4-l38-g5"], "q": "この 写真を 撮った（　）父です。", "choices": ["のは", "のに", "のが", "のを"], "answer": 0, "why": "Stressing who: plain form の は N です.", "shuffled": true},
+  {"id": "n4-l38-q8", "type": "order", "grammar": ["n4-l38-g1"], "q": "毎朝 ＿＿ ＿＿ ★ ＿＿です。", "pieces": ["起きる", "早く", "のは", "大変"], "order": [1, 0, 2, 3], "star": 2, "why": "毎朝 早く 起きる のは 大変 です。", "shuffled": true},
+  {"id": "n4-l38-q9", "type": "order", "grammar": ["n4-l38-g3"], "q": "すみません、 ＿＿ ＿＿ ＿＿ ★ いました。", "pieces": ["忘れて", "のを", "メールを", "送る"], "order": [2, 3, 1, 0], "star": 3, "why": "メールを 送る のを 忘れて いました。", "shuffled": true}
+ ]
+}
