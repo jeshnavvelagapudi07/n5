@@ -1,0 +1,264 @@
+{
+ "set": "checkpoint-9",
+ "uptoLesson": 45,
+ "passages": [
+  {
+   "id": "n4-cp9-r1",
+   "type": "text-grammar",
+   "title": "結婚の お祝い",
+   "text": [
+    "先週、部長［１］ 結婚の お祝いに お皿を いただきました。",
+    "軽くて、とても 使い［２］ です。",
+    "でも、妻は「高［３］だから、毎日は 使わない」と 言って います。",
+    "部長の［４］、何か お礼を したいと 思って います。",
+    "お礼は ワイン［５］ しようと 思います。"
+   ],
+   "kana": [
+    "せんしゅう、ぶちょう［１］ けっこんの おいわいに おさらを いただきました。",
+    "かるくて、とても つかい［２］ です。",
+    "でも、つまは「たか［３］だから、まいにちは つかわない」と いって います。",
+    "ぶちょうの［４］、なにか おれいを したいと おもって います。",
+    "おれいは ワイン［５］ しようと おもいます。"
+   ],
+   "en": [
+    "Last week my manager gave us plates as a wedding present.",
+    "They're light and very easy to use.",
+    "But my wife says, \"They look expensive, so I won't use them every day.\"",
+    "I'd like to do something for my manager to say thank you.",
+    "I think I'll make the thank-you gift wine."
+   ],
+   "questions": [
+    {
+     "id": "n4-cp9-r1-q1",
+     "q": "［１］",
+     "choices": [
+      "に",
+      "を",
+      "で",
+      "と"
+     ],
+     "answer": 0,
+     "why": "Receiving from someone higher: N に いただきます.",
+     "shuffled": true
+    },
+    {
+     "id": "n4-cp9-r1-q2",
+     "q": "［２］",
+     "choices": [
+      "やすく",
+      "たく",
+      "やすい",
+      "かた"
+     ],
+     "answer": 2,
+     "why": "Easy to: V-ます stem + やすい.",
+     "shuffled": true
+    },
+    {
+     "id": "n4-cp9-r1-q3",
+     "q": "［３］",
+     "choices": [
+      "そう",
+      "なそう",
+      "くそう",
+      "さそう"
+     ],
+     "answer": 0,
+     "why": "Looks: い-adjective without い + そう.",
+     "shuffled": true
+    },
+    {
+     "id": "n4-cp9-r1-q4",
+     "q": "［４］",
+     "choices": [
+      "のに",
+      "ために",
+      "ので",
+      "ほど"
+     ],
+     "answer": 1,
+     "why": "For someone's sake: N の ために.",
+     "shuffled": true
+    },
+    {
+     "id": "n4-cp9-r1-q5",
+     "q": "［５］",
+     "choices": [
+      "が",
+      "で",
+      "に",
+      "を"
+     ],
+     "answer": 2,
+     "why": "Deciding on: N に します.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n4-cp9-r2",
+   "type": "short",
+   "title": "ホテルの お知らせ",
+   "text": [
+    "お客様へ",
+    "地震や 火事の 場合は、エレベーターを 使わないで、階段を 使って ください。",
+    "係の 人の 言う とおりに 外へ 出て ください。"
+   ],
+   "kana": [
+    "おきゃくさまへ",
+    "じしんや かじの ばあいは、エレベーターを つかわないで、かいだんを つかって ください。",
+    "かかりの ひとの いう とおりに そとへ でて ください。"
+   ],
+   "en": [
+    "To our guests",
+    "In an earthquake or fire, do not use the lifts; use the stairs.",
+    "Go outside as the staff tell you."
+   ],
+   "questions": [
+    {
+     "id": "n4-cp9-r2-q1",
+     "q": "火事の とき、どう しますか。",
+     "choices": [
+      "受付に 電話する",
+      "部屋で 係の 人を 待つ",
+      "階段を 使って 外へ 出る",
+      "エレベーターで 外へ 出る"
+     ],
+     "answer": 2,
+     "why": "エレベーターを 使わないで、階段を 使って ください.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n4-cp9-r3",
+   "type": "short",
+   "title": "友達からの メッセージ",
+   "text": [
+    "明日の 映画、楽しみに して いたのに、熱が 出て しまいました。",
+    "本当に ごめんなさい。",
+    "チケットは 2枚 あるので、だれかと 行って ください。"
+   ],
+   "kana": [
+    "あしたの えいが、たのしみに して いたのに、ねつが でて しまいました。",
+    "ほんとうに ごめんなさい。",
+    "チケットは にまい あるので、だれかと いって ください。"
+   ],
+   "en": [
+    "I was looking forward to tomorrow's film, but I've come down with a fever.",
+    "I'm really sorry.",
+    "There are two tickets, so please go with someone."
+   ],
+   "questions": [
+    {
+     "id": "n4-cp9-r3-q1",
+     "q": "この 人は どうして 映画に 行きませんか。",
+     "choices": [
+      "仕事が あるから",
+      "映画が 好きじゃないから",
+      "熱が 出たから",
+      "チケットが ないから"
+     ],
+     "answer": 2,
+     "why": "熱が 出て しまいました.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n4-cp9-r4",
+   "type": "mid",
+   "title": "うちの ポチ",
+   "text": [
+    "わたしは 犬を 飼って います。名前は ポチです。",
+    "毎朝 ポチに えさを やってから、会社に 行きます。",
+    "夜は 散歩に 連れて 行って やります。ポチは 散歩が 大好きです。",
+    "先月、わたしが 出張で 家に いなかった ときは、隣の 山田さんが ポチの 世話を して くださいました。",
+    "山田さんの ために、出張先で お土産を 買って 来ました。"
+   ],
+   "kana": [
+    "わたしは いぬを かって います。なまえは ポチです。",
+    "まいあさ ポチに えさを やってから、かいしゃに いきます。",
+    "よるは さんぽに つれて いって やります。ポチは さんぽが だいすきです。",
+    "せんげつ、わたしが しゅっちょうで いえに いなかった ときは、となりの やまださんが ポチの せわを して くださいました。",
+    "やまださんの ために、しゅっちょうさきで おみやげを かって きました。"
+   ],
+   "en": [
+    "I have a dog. Her name is Pochi.",
+    "Every morning I feed Pochi before going to work.",
+    "In the evening I take her for a walk. Pochi loves walks.",
+    "Last month, while I was away on business, Yamada-san next door kindly looked after Pochi.",
+    "I bought a present for Yamada-san where I was working."
+   ],
+   "questions": [
+    {
+     "id": "n4-cp9-r4-q1",
+     "q": "この 人は いつ ポチと 散歩しますか。",
+     "choices": [
+      "夜",
+      "朝",
+      "会社に 行く 前",
+      "出張の とき"
+     ],
+     "answer": 0,
+     "why": "夜は 散歩に 連れて 行って やります.",
+     "shuffled": true
+    },
+    {
+     "id": "n4-cp9-r4-q2",
+     "q": "出張の とき、だれが ポチの 世話を しましたか。",
+     "choices": [
+      "会社の 人",
+      "この 人の 家族",
+      "この 人",
+      "隣の 山田さん"
+     ],
+     "answer": 3,
+     "why": "隣の 山田さんが ポチの 世話を して くださいました.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n4-cp9-r5",
+   "type": "info",
+   "title": "ランチメニュー",
+   "text": [
+    "レストラン みどり　ランチ（11時～2時）",
+    "Aランチ（魚）　900円",
+    "Bランチ（肉）　1,100円",
+    "ご飯を 大盛りに する 場合は 無料です。",
+    "スープを つける 場合は 200円 プラスです。"
+   ],
+   "kana": [
+    "レストラン みどり　ランチ（じゅういちじ～にじ）",
+    "エーランチ（さかな）　きゅうひゃくえん",
+    "ビーランチ（にく）　せんひゃくえん",
+    "ごはんを おおもりに する ばあいは むりょうです。",
+    "スープを つける ばあいは にひゃくえん プラスです。"
+   ],
+   "en": [
+    "Restaurant Midori: lunch (11–2)",
+    "Lunch A (fish): 900 yen",
+    "Lunch B (meat): 1,100 yen",
+    "A large portion of rice is free.",
+    "Adding soup costs 200 yen more."
+   ],
+   "questions": [
+    {
+     "id": "n4-cp9-r5-q1",
+     "q": "Bランチに スープを つけて、ご飯を 大盛りに します。いくらですか。",
+     "choices": [
+      "1,300円",
+      "1,100円",
+      "1,200円",
+      "1,500円"
+     ],
+     "answer": 0,
+     "why": "1,100 + soup 200; large rice is free: 1,300 yen.",
+     "shuffled": true
+    }
+   ]
+  }
+ ]
+}

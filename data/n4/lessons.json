@@ -1018,7 +1018,7 @@
    "grammar",
    "tests"
   ],
-  "checkpointAfter": false
+  "checkpointAfter": true
  },
  {
   "id": 46,
