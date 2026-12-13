@@ -1,0 +1,474 @@
+{
+ "lesson": 47,
+ "about": "Original fill-in-the-blank sentences, one per word. choices[answer] is right; shuffle when shown.",
+ "questions": [
+  {
+   "id": "s-n4-l47-v1",
+   "word": "n4-l47-v1",
+   "q": "きょうは かぜが つよく （　）います。",
+   "choices": [
+    "ふいて",
+    "もえて",
+    "あつまって",
+    "わかれて"
+   ],
+   "answer": 0,
+   "en": "The wind is blowing hard today."
+  },
+  {
+   "id": "s-n4-l47-v2",
+   "word": "n4-l47-v2",
+   "q": "これは （　） ごみですから、かようびに だして ください。",
+   "choices": [
+    "もえる",
+    "ふく",
+    "わかれる",
+    "あつまる"
+   ],
+   "answer": 0,
+   "en": "This is burnable rubbish, so please put it out on Tuesday."
+  },
+  {
+   "id": "s-n4-l47-v3",
+   "word": "n4-l47-v3",
+   "q": "そふは きょねん びょうきで （　）。",
+   "choices": [
+    "なくなりました",
+    "あつまりました",
+    "ふきました",
+    "もえました"
+   ],
+   "answer": 0,
+   "en": "My grandfather died of an illness last year."
+  },
+  {
+   "id": "s-n4-l47-v4",
+   "word": "n4-l47-v4",
+   "q": "ひろばに ひとが おおぜい （　）います。",
+   "choices": [
+    "あつまって",
+    "わかれて",
+    "ふいて",
+    "もえて"
+   ],
+   "answer": 0,
+   "en": "A lot of people have gathered in the square."
+  },
+  {
+   "id": "s-n4-l47-v5",
+   "word": "n4-l47-v5",
+   "q": "えきの まえで ともだちと （　）、うちへ かえりました。",
+   "choices": [
+    "わかれて",
+    "あつまって",
+    "ふいて",
+    "もえて"
+   ],
+   "answer": 0,
+   "en": "I said goodbye to my friend in front of the station and went home."
+  },
+  {
+   "id": "s-n4-l47-v6",
+   "word": "n4-l47-v6",
+   "q": "となりの へやから へんな おとが （　）。",
+   "choices": [
+    "します",
+    "ふきます",
+    "もえます",
+    "あつまります"
+   ],
+   "answer": 0,
+   "en": "There's a strange noise coming from the next room."
+  },
+  {
+   "id": "s-n4-l47-v7",
+   "word": "n4-l47-v7",
+   "q": "この ケーキは レモンの あじが （　）。",
+   "choices": [
+    "します",
+    "ふきます",
+    "もえます",
+    "わかれます"
+   ],
+   "answer": 0,
+   "en": "This cake tastes of lemon."
+  },
+  {
+   "id": "s-n4-l47-v8",
+   "word": "n4-l47-v8",
+   "q": "だいどころから いい においが （　）。",
+   "choices": [
+    "します",
+    "ふきます",
+    "あつまります",
+    "わかれます"
+   ],
+   "answer": 0,
+   "en": "There's a nice smell coming from the kitchen."
+  },
+  {
+   "id": "s-n4-l47-v9",
+   "word": "n4-l47-v9",
+   "q": "あの せんせいは じかんに （　）です。おくれると しかられます。",
+   "choices": [
+    "きびしい",
+    "ひどい",
+    "こわい",
+    "はんたい"
+   ],
+   "answer": 0,
+   "en": "That teacher is strict about time. If you're late, you get told off."
+  },
+  {
+   "id": "s-n4-l47-v10",
+   "word": "n4-l47-v10",
+   "q": "きのうは （　） あめで、どこにも いけませんでした。",
+   "choices": [
+    "ひどい",
+    "きびしい",
+    "はんたいの",
+    "さんせいの"
+   ],
+   "answer": 0,
+   "en": "It rained terribly yesterday, so I couldn't go anywhere."
+  },
+  {
+   "id": "s-n4-l47-v11",
+   "word": "n4-l47-v11",
+   "q": "この えいがは とても （　）そうですよ。おばけの はなしですから。",
+   "choices": [
+    "こわい",
+    "きびしい",
+    "はんたい",
+    "さんせい"
+   ],
+   "answer": 0,
+   "en": "They say this film is really scary. It's a ghost story."
+  },
+  {
+   "id": "s-n4-l47-v12",
+   "word": "n4-l47-v12",
+   "q": "だいがくで かがくの （　）を して います。",
+   "choices": [
+    "じっけん",
+    "じんこう",
+    "におい",
+    "パトカー"
+   ],
+   "answer": 0,
+   "en": "I'm doing science experiments at university."
+  },
+  {
+   "id": "s-n4-l47-v13",
+   "word": "n4-l47-v13",
+   "q": "じっけんの （　）を まとめて ください。",
+   "choices": [
+    "データ",
+    "じんこう",
+    "におい",
+    "パトカー"
+   ],
+   "answer": 0,
+   "en": "Please put the experiment data together."
+  },
+  {
+   "id": "s-n4-l47-v14",
+   "word": "n4-l47-v14",
+   "q": "とうきょうの （　）は ふえて います。",
+   "choices": [
+    "じんこう",
+    "データ",
+    "におい",
+    "けしょう"
+   ],
+   "answer": 0,
+   "en": "Tokyo's population is growing."
+  },
+  {
+   "id": "s-n4-l47-v15",
+   "word": "n4-l47-v15",
+   "q": "この はなは いい （　）が します。",
+   "choices": [
+    "におい",
+    "じんこう",
+    "データ",
+    "かがく"
+   ],
+   "answer": 0,
+   "en": "This flower smells nice."
+  },
+  {
+   "id": "s-n4-l47-v16",
+   "word": "n4-l47-v16",
+   "q": "（　）が すすんで、くるまが じぶんで はしる ように なりました。",
+   "choices": [
+    "かがく",
+    "いがく",
+    "ぶんがく",
+    "じんこう"
+   ],
+   "answer": 0,
+   "en": "Science has advanced, and now cars can drive themselves."
+  },
+  {
+   "id": "s-n4-l47-v17",
+   "word": "n4-l47-v17",
+   "q": "いしゃに なりたいので、だいがくで （　）を べんきょうして います。",
+   "choices": [
+    "いがく",
+    "ぶんがく",
+    "じんこう",
+    "けしょう"
+   ],
+   "answer": 0,
+   "en": "I want to be a doctor, so I'm studying medicine at university."
+  },
+  {
+   "id": "s-n4-l47-v18",
+   "word": "n4-l47-v18",
+   "q": "しょうせつが すきなので、だいがくで （　）を べんきょうして います。",
+   "choices": [
+    "ぶんがく",
+    "いがく",
+    "かがく",
+    "じんこう"
+   ],
+   "answer": 0,
+   "en": "I like novels, so I'm studying literature at university."
+  },
+  {
+   "id": "s-n4-l47-v19",
+   "word": "n4-l47-v19",
+   "q": "けいさつの （　）が はしって いきました。",
+   "choices": [
+    "パトカー",
+    "きゅうきゅうしゃ",
+    "データ",
+    "におい"
+   ],
+   "answer": 0,
+   "en": "A police car drove past."
+  },
+  {
+   "id": "s-n4-l47-v20",
+   "word": "n4-l47-v20",
+   "q": "けがを した ひとが （　）で びょういんへ はこばれました。",
+   "choices": [
+    "きゅうきゅうしゃ",
+    "パトカー",
+    "じんこう",
+    "におい"
+   ],
+   "answer": 0,
+   "en": "The injured person was taken to hospital by ambulance."
+  },
+  {
+   "id": "s-n4-l47-v21",
+   "word": "n4-l47-v21",
+   "q": "その けいかくに わたしは （　）です。いい けいかくだと おもいます。",
+   "choices": [
+    "さんせい",
+    "はんたい",
+    "きびしい",
+    "こわい"
+   ],
+   "answer": 0,
+   "en": "I agree with that plan. I think it's a good plan."
+  },
+  {
+   "id": "s-n4-l47-v22",
+   "word": "n4-l47-v22",
+   "q": "その けいかくには （　）です。おかねが かかりすぎます。",
+   "choices": [
+    "はんたい",
+    "さんせい",
+    "きびしい",
+    "こわい"
+   ],
+   "answer": 0,
+   "en": "I'm against that plan. It costs too much money."
+  },
+  {
+   "id": "s-n4-l47-v23",
+   "word": "n4-l47-v23",
+   "q": "アメリカの （　）が にほんに きました。",
+   "choices": [
+    "だいとうりょう",
+    "じんこう",
+    "パトカー",
+    "におい"
+   ],
+   "answer": 0,
+   "en": "The President of the United States came to Japan."
+  },
+  {
+   "id": "s-n4-l47-v24",
+   "word": "n4-l47-v24",
+   "q": "てんきよほう（　）、あしたは ゆきが ふるそうです。",
+   "choices": [
+    "に よると",
+    "に よって",
+    "ずつ",
+    "いじょう"
+   ],
+   "answer": 0,
+   "en": "According to the weather forecast, it will snow tomorrow."
+  },
+  {
+   "id": "s-n4-l47-v25",
+   "word": "n4-l47-v25",
+   "q": "あねは ことし （　）、らいねん けっこんします。",
+   "choices": [
+    "こんやくして",
+    "わかれて",
+    "なくなって",
+    "ふいて"
+   ],
+   "answer": 0,
+   "en": "My older sister got engaged this year and is getting married next year."
+  },
+  {
+   "id": "s-n4-l47-v26",
+   "word": "n4-l47-v26",
+   "q": "たなかさんは （　） かぜを ひいた ようです。",
+   "choices": [
+    "どうも",
+    "ちょうど",
+    "たったいま",
+    "あわてて"
+   ],
+   "answer": 0,
+   "en": "It seems Mr Tanaka has caught a cold."
+  },
+  {
+   "id": "s-n4-l47-v27",
+   "word": "n4-l47-v27",
+   "q": "あねの （　）は べんごしだそうです。",
+   "choices": [
+    "こいびと",
+    "じんこう",
+    "データ",
+    "かがく"
+   ],
+   "answer": 0,
+   "en": "I hear my sister's boyfriend is a lawyer."
+  },
+  {
+   "id": "s-n4-l47-v28",
+   "word": "n4-l47-v28",
+   "q": "けっこんの （　）は どんな ひとですか。",
+   "choices": [
+    "あいて",
+    "じんこう",
+    "データ",
+    "におい"
+   ],
+   "answer": 0,
+   "en": "What kind of person are you marrying?"
+  },
+  {
+   "id": "s-n4-l47-v29",
+   "word": "n4-l47-v29",
+   "q": "ふたりは だいがくで （　）そうです。",
+   "choices": [
+    "しりあった",
+    "ふいた",
+    "もえた",
+    "あつまった"
+   ],
+   "answer": 0,
+   "en": "I hear the two of them met at university."
+  },
+  {
+   "id": "s-n4-l47-v30",
+   "word": "n4-l47-v30",
+   "q": "あさ （　）を するのに じゅっぷん かかります。",
+   "choices": [
+    "けしょう",
+    "じっけん",
+    "データ",
+    "じんこう"
+   ],
+   "answer": 0,
+   "en": "It takes me ten minutes to put on make-up in the morning."
+  },
+  {
+   "id": "s-n4-l47-v31",
+   "word": "n4-l47-v31",
+   "q": "まいにち はなの （　）のは たのしいです。",
+   "choices": [
+    "せわを する",
+    "けしょうする",
+    "じっけんする",
+    "さんせいする"
+   ],
+   "answer": 0,
+   "en": "Looking after the flowers every day is fun."
+  },
+  {
+   "id": "s-n4-l47-v32",
+   "word": "n4-l47-v32",
+   "q": "（　）の ほうが だんせいより ながいきだそうです。",
+   "choices": [
+    "じょせい",
+    "だんせい",
+    "じんこう",
+    "データ"
+   ],
+   "answer": 0,
+   "en": "They say women live longer than men."
+  },
+  {
+   "id": "s-n4-l47-v33",
+   "word": "n4-l47-v33",
+   "q": "この かいしゃは （　）が おおいです。じょせいは すくないです。",
+   "choices": [
+    "だんせい",
+    "じょせい",
+    "ながいき",
+    "におい"
+   ],
+   "answer": 0,
+   "en": "There are many men at this company. There are few women."
+  },
+  {
+   "id": "s-n4-l47-v34",
+   "word": "n4-l47-v34",
+   "q": "にほんじんは （　）だと いわれて います。",
+   "choices": [
+    "ながいき",
+    "けしょう",
+    "じっけん",
+    "におい"
+   ],
+   "answer": 0,
+   "en": "Japanese people are said to live long lives."
+  },
+  {
+   "id": "s-n4-l47-v35",
+   "word": "n4-l47-v35",
+   "q": "じょせいが ながいきな （　）は なんですか。",
+   "choices": [
+    "りゆう",
+    "におい",
+    "パトカー",
+    "けしょう"
+   ],
+   "answer": 0,
+   "en": "What's the reason women live longer?"
+  },
+  {
+   "id": "s-n4-l47-v36",
+   "word": "n4-l47-v36",
+   "q": "けしょうと ながいきは （　）が あるそうです。",
+   "choices": [
+    "かんけい",
+    "におい",
+    "じんこう",
+    "パトカー"
+   ],
+   "answer": 0,
+   "en": "They say make-up and a long life are connected."
+  }
+ ]
+}

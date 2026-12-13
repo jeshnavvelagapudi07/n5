@@ -1,0 +1,97 @@
+# id | sentence with （　） | answer | wrong1 | wrong2 | wrong3 | English
+n4-l45-v1|かれの はなしは うそだと おもいます。（　）ことが できません。|しんじる|キャンセルする|しらせる|セットする|I think his story is a lie. I can't believe it.
+n4-l45-v2|かぜを ひいたので、ホテルの よやくを （　）しました。|キャンセル|セット|ゆうしょう|スタート|I caught a cold, so I cancelled the hotel booking.
+n4-l45-v3|しけんの けっかは メールで （　）。|しらせます|しんじます|キャンセルします|ゆうしょうします|We'll let you know the exam results by email.
+n4-l45-v4|とけいが こわれた ばあいは、この （　）を もって きて ください。|ほしょうしょ|キャンプ|コース|なやみ|If the watch breaks, please bring this guarantee.
+n4-l45-v5|かいしゃの おかねで かったので、（　）を ください。|りょうしゅうしょ|ほしょうしょ|キャンプ|コース|I bought this with company money, so please give me a receipt.
+n4-l45-v6|なつやすみに やまで （　）を しました。|キャンプ|ちゅうし|てん|かいとう|In the summer holidays I went camping in the mountains.
+n4-l45-v7|あめの ばあいは、うんどうかいは （　）です。|ちゅうし|キャンプ|スタート|てん|If it rains, sports day will be cancelled.
+n4-l45-v8|サッカーの しあいで わたしたちの チームが さん（　） とりました。|てん|い|ばん|ぶん|Our team scored three goals in the football match.
+n4-l45-v9|にわの （　）の はなが さきました。|うめ|てん|コース|なやみ|The plum blossom in the garden has come out.
+n4-l45-v10|じこや どろぼうの ときは、（　）に でんわして ください。|１１０ばん|１１９ばん|かいとう|コース|In case of an accident or a burglary, call 110.
+n4-l45-v11|かじの ときは、（　）に でんわして ください。|１１９ばん|１１０ばん|かいとう|コース|In case of a fire, call 119.
+n4-l45-v12|（　） でんきが きえました。|きゅうに|むりに|それでも|たのしみに|Suddenly the lights went out.
+n4-l45-v13|ぐあいが わるい ときは、（　） たべないで ください。|むりに|きゅうに|それでも|ちょうど|When you feel unwell, don't force yourself to eat.
+n4-l45-v14|らいしゅうの りょこうを （　）。|たのしみに して います|しらせて います|しんじて います|セットして います|I'm looking forward to next week's trip.
+n4-l45-v15|スピーチの おわりに：わたしの はなしは （　）。|いじょうです|もうしわけありません|おまたせしました|どちらさまでしょうか|At the end of a speech: That's all from me.
+n4-l45-v16|わからない ことは （　）に きいて ください。|かかりいん|コース|スタート|うめ|Please ask the person in charge if there's anything you don't understand.
+n4-l45-v17|マラソンの （　）は まちの なかを とおります。|コース|スタート|ちゅうし|うめ|The marathon course goes through the town.
+n4-l45-v18|マラソンの （　）は くじです。|スタート|うめ|なやみ|かいとう|The marathon starts at nine.
+n4-l45-v19|マラソン たいかいで さん（　）に なりました。|い|てん|ばん|さつ|I came third in the marathon.
+n4-l45-v20|わたしたちの チームが たいかいで （　）しました。|ゆうしょう|キャンセル|セット|ちゅうし|Our team won the tournament.
+n4-l45-v21|なにか （　）が あったら、いつでも そうだんして ください。|なやみ|かいとう|コース|うめ|If you have any worries, come and talk to me any time.
+n4-l45-v22|（　）が なったのに、おきられませんでした。|めざまし|ほしょうしょ|コース|うめ|The alarm went off, but I couldn't get up.
+n4-l45-v23|あさ ごじに （　）しまいました。|めが さめて|ゆうしょうして|しんじて|しらせて|I woke up at five in the morning.
+n4-l45-v24|あには （　）で、ぶんがくを べんきょうして います。|だいがくせい|かかりいん|コース|うめ|My older brother is a university student studying literature.
+n4-l45-v25|しつもんの （　）を ここに かいて ください。|かいとう|なやみ|コース|スタート|Please write your answers to the questions here.
+n4-l45-v26|めざましどけいが （　）のに、きが つきませんでした。|なった|しんじた|しらせた|キャンセルした|The alarm clock rang, but I didn't notice.
+n4-l45-v27|めざましどけいを ろくじに （　）。|セットしました|なりました|しんじました|ゆうしょうしました|I set the alarm clock for six.
+n4-l45-v28|あめが ふって います。（　）、しあいは おこなわれます。|それでも|きゅうに|むりに|ちょうど|It's raining. Even so, the match will go ahead.
+n4-l46-v1|この しょるいを たなかさんに （　） ください。|わたして|とどいて|やけて|ころんで|Please hand these papers to Mr Tanaka.
+n4-l46-v2|ちちは もうすぐ （　）。|かえって きます|とどきます|やけます|ころびます|My father will be back soon.
+n4-l46-v3|バスは もう （　）しまいました。|でて|とどいて|やけて|むかって|The bus has already left.
+n4-l46-v4|きのう おくった にもつは もう （　）か。|とどきました|やけました|ころびました|むかいました|Has the parcel I sent yesterday arrived yet?
+n4-l46-v5|らいねんの しがつに だいがくに （　）。|にゅうがくします|そつぎょうします|やけます|ころびます|I'll start university next April.
+n4-l46-v6|らいねんの さんがつに だいがくを （　）。|そつぎょうします|にゅうがくします|とどきます|むかいます|I'll graduate from university next March.
+n4-l46-v7|にわで にくを （　） たべましょう。|やいて|やけて|とどいて|わたして|Let's grill some meat in the garden and eat it.
+n4-l46-v8|パンが （　）、いい においが します。|やけて|やいて|わたして|むかって|The bread has baked and it smells good.
+n4-l46-v9|にくが よく （　）から、たべて ください。|やけました|やきました|わたしました|とどきました|The meat is well done, so please eat.
+n4-l46-v10|きのう たなかさんの うちに いきましたが、（　）でした。|るす|げんいん|ぐあい|ゆか|I went to Mr Tanaka's house yesterday, but nobody was home.
+n4-l46-v11|にもつを （　）で おくりました。|たくはいびん|ガスレンジ|ベル|ゆか|I sent the parcel by home delivery service.
+n4-l46-v12|じこの （　）は まだ わかりません。|げんいん|るす|ゆか|ベル|The cause of the accident isn't known yet.
+n4-l46-v13|（　）へ どうぞ。|こちら|るす|ゆか|ベル|This way, please.
+n4-l46-v14|あした わたしの （　）へ あそびに きませんか。|ところ|るす|げんいん|ぐあい|Would you like to come over to my place tomorrow?
+n4-l46-v15|にほんに きて （　）に なります。|はんとし|たったいま|あわてて|じゅんばんに|It's been six months since I came to Japan.
+n4-l46-v16|いま （　） じゅうにじです。|ちょうど|たったいま|はんとし|あわてて|It's exactly twelve o'clock now.
+n4-l46-v17|たなかさんは （　） かえった ところです。|たったいま|はんとし|じゅんばんに|あわてて|Mr Tanaka has just this minute gone home.
+n4-l46-v18|でんわで：（　）。…はい、だいじょうぶですよ。|いま いいですか|おまたせしました|もうしわけありません|どちらさまでしょうか|On the phone: Do you have a moment now? – Yes, that's fine.
+n4-l46-v19|（　）の ひが つかないんです。|ガスレンジ|たくはいびん|ベル|ゆか|The gas cooker won't light.
+n4-l46-v20|ガスレンジの （　）が おかしいので、みに きて ください。|ぐあい|るす|げんいん|できごと|Something is wrong with the gas cooker, so please come and look at it.
+n4-l46-v21|おくれて しまって、（　）。|もうしわけありません|いま いいですか|どちらさまでしょうか|いじょうです|I'm terribly sorry for being late.
+n4-l46-v22|でんわで：もしもし、（　）。…たなかです。|どちらさまでしょうか|もうしわけありません|おまたせしました|いま いいですか|On the phone: Hello, may I ask who's calling? – It's Tanaka.
+n4-l46-v23|みせで：（　）。コーヒーです。|おまたせしました|どちらさまでしょうか|いま いいですか|いじょうです|In a café: Sorry to keep you waiting. Here's your coffee.
+n4-l46-v24|いま そちらに （　）います。じゅっぷんで つきます。|むかって|ころんで|とどいて|やけて|I'm on my way to you now. I'll be there in ten minutes.
+n4-l46-v25|きょうは いい ことが たくさん あって、（　）。|ついて います|ころんで います|やけて います|とどいて います|Lots of good things happened today – I'm in luck.
+n4-l46-v26|（　）に おちた ものを ひろいました。|ゆか|ベル|げんいん|るす|I picked up the things that had fallen on the floor.
+n4-l46-v27|あめの ひに みちで （　）、けがを しました。|ころんで|むかって|わたして|とどいて|I fell over in the street on a rainy day and hurt myself.
+n4-l46-v28|じゅぎょうの はじまりの （　）が なりました。|ベル|ゆか|げんいん|るす|The bell for the start of class rang.
+n4-l46-v29|でんわが （　）いますよ。|なって|ころんで|むかって|やけて|The phone is ringing.
+n4-l46-v30|ねぼうして、（　） うちを でました。|あわてて|じゅんばんに|ちょうど|たったいま|I overslept and rushed out of the house.
+n4-l46-v31|ひとりずつ （　） はなして ください。|じゅんばんに|あわてて|たったいま|はんとし|Please speak one at a time, in turn.
+n4-l46-v32|きょうの （　）を にっきに かきます。|できごと|げんいん|ぐあい|るす|I write the day's events in my diary.
+n4-l47-v1|きょうは かぜが つよく （　）います。|ふいて|もえて|あつまって|わかれて|The wind is blowing hard today.
+n4-l47-v2|これは （　） ごみですから、かようびに だして ください。|もえる|ふく|わかれる|あつまる|This is burnable rubbish, so please put it out on Tuesday.
+n4-l47-v3|そふは きょねん びょうきで （　）。|なくなりました|あつまりました|ふきました|もえました|My grandfather died of an illness last year.
+n4-l47-v4|ひろばに ひとが おおぜい （　）います。|あつまって|わかれて|ふいて|もえて|A lot of people have gathered in the square.
+n4-l47-v5|えきの まえで ともだちと （　）、うちへ かえりました。|わかれて|あつまって|ふいて|もえて|I said goodbye to my friend in front of the station and went home.
+n4-l47-v6|となりの へやから へんな おとが （　）。|します|ふきます|もえます|あつまります|There's a strange noise coming from the next room.
+n4-l47-v7|この ケーキは レモンの あじが （　）。|します|ふきます|もえます|わかれます|This cake tastes of lemon.
+n4-l47-v8|だいどころから いい においが （　）。|します|ふきます|あつまります|わかれます|There's a nice smell coming from the kitchen.
+n4-l47-v9|あの せんせいは じかんに （　）です。おくれると しかられます。|きびしい|ひどい|こわい|はんたい|That teacher is strict about time. If you're late, you get told off.
+n4-l47-v10|きのうは （　） あめで、どこにも いけませんでした。|ひどい|きびしい|はんたいの|さんせいの|It rained terribly yesterday, so I couldn't go anywhere.
+n4-l47-v11|この えいがは とても （　）そうですよ。おばけの はなしですから。|こわい|きびしい|はんたい|さんせい|They say this film is really scary. It's a ghost story.
+n4-l47-v12|だいがくで かがくの （　）を して います。|じっけん|じんこう|におい|パトカー|I'm doing science experiments at university.
+n4-l47-v13|じっけんの （　）を まとめて ください。|データ|じんこう|におい|パトカー|Please put the experiment data together.
+n4-l47-v14|とうきょうの （　）は ふえて います。|じんこう|データ|におい|けしょう|Tokyo's population is growing.
+n4-l47-v15|この はなは いい （　）が します。|におい|じんこう|データ|かがく|This flower smells nice.
+n4-l47-v16|（　）が すすんで、くるまが じぶんで はしる ように なりました。|かがく|いがく|ぶんがく|じんこう|Science has advanced, and now cars can drive themselves.
+n4-l47-v17|いしゃに なりたいので、だいがくで （　）を べんきょうして います。|いがく|ぶんがく|じんこう|けしょう|I want to be a doctor, so I'm studying medicine at university.
+n4-l47-v18|しょうせつが すきなので、だいがくで （　）を べんきょうして います。|ぶんがく|いがく|かがく|じんこう|I like novels, so I'm studying literature at university.
+n4-l47-v19|けいさつの （　）が はしって いきました。|パトカー|きゅうきゅうしゃ|データ|におい|A police car drove past.
+n4-l47-v20|けがを した ひとが （　）で びょういんへ はこばれました。|きゅうきゅうしゃ|パトカー|じんこう|におい|The injured person was taken to hospital by ambulance.
+n4-l47-v21|その けいかくに わたしは （　）です。いい けいかくだと おもいます。|さんせい|はんたい|きびしい|こわい|I agree with that plan. I think it's a good plan.
+n4-l47-v22|その けいかくには （　）です。おかねが かかりすぎます。|はんたい|さんせい|きびしい|こわい|I'm against that plan. It costs too much money.
+n4-l47-v23|アメリカの （　）が にほんに きました。|だいとうりょう|じんこう|パトカー|におい|The President of the United States came to Japan.
+n4-l47-v24|てんきよほう（　）、あしたは ゆきが ふるそうです。|に よると|に よって|ずつ|いじょう|According to the weather forecast, it will snow tomorrow.
+n4-l47-v25|あねは ことし （　）、らいねん けっこんします。|こんやくして|わかれて|なくなって|ふいて|My older sister got engaged this year and is getting married next year.
+n4-l47-v26|たなかさんは （　） かぜを ひいた ようです。|どうも|ちょうど|たったいま|あわてて|It seems Mr Tanaka has caught a cold.
+n4-l47-v27|あねの （　）は べんごしだそうです。|こいびと|じんこう|データ|かがく|I hear my sister's boyfriend is a lawyer.
+n4-l47-v28|けっこんの （　）は どんな ひとですか。|あいて|じんこう|データ|におい|What kind of person are you marrying?
+n4-l47-v29|ふたりは だいがくで （　）そうです。|しりあった|ふいた|もえた|あつまった|I hear the two of them met at university.
+n4-l47-v30|あさ （　）を するのに じゅっぷん かかります。|けしょう|じっけん|データ|じんこう|It takes me ten minutes to put on make-up in the morning.
+n4-l47-v31|まいにち はなの （　）のは たのしいです。|せわを する|けしょうする|じっけんする|さんせいする|Looking after the flowers every day is fun.
+n4-l47-v32|（　）の ほうが だんせいより ながいきだそうです。|じょせい|だんせい|じんこう|データ|They say women live longer than men.
+n4-l47-v33|この かいしゃは （　）が おおいです。じょせいは すくないです。|だんせい|じょせい|ながいき|におい|There are many men at this company. There are few women.
+n4-l47-v34|にほんじんは （　）だと いわれて います。|ながいき|けしょう|じっけん|におい|Japanese people are said to live long lives.
+n4-l47-v35|じょせいが ながいきな （　）は なんですか。|りゆう|におい|パトカー|けしょう|What's the reason women live longer?
+n4-l47-v36|けしょうと ながいきは （　）が あるそうです。|かんけい|におい|じんこう|パトカー|They say make-up and a long life are connected.

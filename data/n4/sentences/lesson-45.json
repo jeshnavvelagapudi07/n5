@@ -1,0 +1,370 @@
+{
+ "lesson": 45,
+ "about": "Original fill-in-the-blank sentences, one per word. choices[answer] is right; shuffle when shown.",
+ "questions": [
+  {
+   "id": "s-n4-l45-v1",
+   "word": "n4-l45-v1",
+   "q": "かれの はなしは うそだと おもいます。（　）ことが できません。",
+   "choices": [
+    "しんじる",
+    "キャンセルする",
+    "しらせる",
+    "セットする"
+   ],
+   "answer": 0,
+   "en": "I think his story is a lie. I can't believe it."
+  },
+  {
+   "id": "s-n4-l45-v2",
+   "word": "n4-l45-v2",
+   "q": "かぜを ひいたので、ホテルの よやくを （　）しました。",
+   "choices": [
+    "キャンセル",
+    "セット",
+    "ゆうしょう",
+    "スタート"
+   ],
+   "answer": 0,
+   "en": "I caught a cold, so I cancelled the hotel booking."
+  },
+  {
+   "id": "s-n4-l45-v3",
+   "word": "n4-l45-v3",
+   "q": "しけんの けっかは メールで （　）。",
+   "choices": [
+    "しらせます",
+    "しんじます",
+    "キャンセルします",
+    "ゆうしょうします"
+   ],
+   "answer": 0,
+   "en": "We'll let you know the exam results by email."
+  },
+  {
+   "id": "s-n4-l45-v4",
+   "word": "n4-l45-v4",
+   "q": "とけいが こわれた ばあいは、この （　）を もって きて ください。",
+   "choices": [
+    "ほしょうしょ",
+    "キャンプ",
+    "コース",
+    "なやみ"
+   ],
+   "answer": 0,
+   "en": "If the watch breaks, please bring this guarantee."
+  },
+  {
+   "id": "s-n4-l45-v5",
+   "word": "n4-l45-v5",
+   "q": "かいしゃの おかねで かったので、（　）を ください。",
+   "choices": [
+    "りょうしゅうしょ",
+    "ほしょうしょ",
+    "キャンプ",
+    "コース"
+   ],
+   "answer": 0,
+   "en": "I bought this with company money, so please give me a receipt."
+  },
+  {
+   "id": "s-n4-l45-v6",
+   "word": "n4-l45-v6",
+   "q": "なつやすみに やまで （　）を しました。",
+   "choices": [
+    "キャンプ",
+    "ちゅうし",
+    "てん",
+    "かいとう"
+   ],
+   "answer": 0,
+   "en": "In the summer holidays I went camping in the mountains."
+  },
+  {
+   "id": "s-n4-l45-v7",
+   "word": "n4-l45-v7",
+   "q": "あめの ばあいは、うんどうかいは （　）です。",
+   "choices": [
+    "ちゅうし",
+    "キャンプ",
+    "スタート",
+    "てん"
+   ],
+   "answer": 0,
+   "en": "If it rains, sports day will be cancelled."
+  },
+  {
+   "id": "s-n4-l45-v8",
+   "word": "n4-l45-v8",
+   "q": "サッカーの しあいで わたしたちの チームが さん（　） とりました。",
+   "choices": [
+    "てん",
+    "い",
+    "ばん",
+    "ぶん"
+   ],
+   "answer": 0,
+   "en": "Our team scored three goals in the football match."
+  },
+  {
+   "id": "s-n4-l45-v9",
+   "word": "n4-l45-v9",
+   "q": "にわの （　）の はなが さきました。",
+   "choices": [
+    "うめ",
+    "てん",
+    "コース",
+    "なやみ"
+   ],
+   "answer": 0,
+   "en": "The plum blossom in the garden has come out."
+  },
+  {
+   "id": "s-n4-l45-v10",
+   "word": "n4-l45-v10",
+   "q": "じこや どろぼうの ときは、（　）に でんわして ください。",
+   "choices": [
+    "１１０ばん",
+    "１１９ばん",
+    "かいとう",
+    "コース"
+   ],
+   "answer": 0,
+   "en": "In case of an accident or a burglary, call 110."
+  },
+  {
+   "id": "s-n4-l45-v11",
+   "word": "n4-l45-v11",
+   "q": "かじの ときは、（　）に でんわして ください。",
+   "choices": [
+    "１１９ばん",
+    "１１０ばん",
+    "かいとう",
+    "コース"
+   ],
+   "answer": 0,
+   "en": "In case of a fire, call 119."
+  },
+  {
+   "id": "s-n4-l45-v12",
+   "word": "n4-l45-v12",
+   "q": "（　） でんきが きえました。",
+   "choices": [
+    "きゅうに",
+    "むりに",
+    "それでも",
+    "たのしみに"
+   ],
+   "answer": 0,
+   "en": "Suddenly the lights went out."
+  },
+  {
+   "id": "s-n4-l45-v13",
+   "word": "n4-l45-v13",
+   "q": "ぐあいが わるい ときは、（　） たべないで ください。",
+   "choices": [
+    "むりに",
+    "きゅうに",
+    "それでも",
+    "ちょうど"
+   ],
+   "answer": 0,
+   "en": "When you feel unwell, don't force yourself to eat."
+  },
+  {
+   "id": "s-n4-l45-v14",
+   "word": "n4-l45-v14",
+   "q": "らいしゅうの りょこうを （　）。",
+   "choices": [
+    "たのしみに して います",
+    "しらせて います",
+    "しんじて います",
+    "セットして います"
+   ],
+   "answer": 0,
+   "en": "I'm looking forward to next week's trip."
+  },
+  {
+   "id": "s-n4-l45-v15",
+   "word": "n4-l45-v15",
+   "q": "スピーチの おわりに：わたしの はなしは （　）。",
+   "choices": [
+    "いじょうです",
+    "もうしわけありません",
+    "おまたせしました",
+    "どちらさまでしょうか"
+   ],
+   "answer": 0,
+   "en": "At the end of a speech: That's all from me."
+  },
+  {
+   "id": "s-n4-l45-v16",
+   "word": "n4-l45-v16",
+   "q": "わからない ことは （　）に きいて ください。",
+   "choices": [
+    "かかりいん",
+    "コース",
+    "スタート",
+    "うめ"
+   ],
+   "answer": 0,
+   "en": "Please ask the person in charge if there's anything you don't understand."
+  },
+  {
+   "id": "s-n4-l45-v17",
+   "word": "n4-l45-v17",
+   "q": "マラソンの （　）は まちの なかを とおります。",
+   "choices": [
+    "コース",
+    "スタート",
+    "ちゅうし",
+    "うめ"
+   ],
+   "answer": 0,
+   "en": "The marathon course goes through the town."
+  },
+  {
+   "id": "s-n4-l45-v18",
+   "word": "n4-l45-v18",
+   "q": "マラソンの （　）は くじです。",
+   "choices": [
+    "スタート",
+    "うめ",
+    "なやみ",
+    "かいとう"
+   ],
+   "answer": 0,
+   "en": "The marathon starts at nine."
+  },
+  {
+   "id": "s-n4-l45-v19",
+   "word": "n4-l45-v19",
+   "q": "マラソン たいかいで さん（　）に なりました。",
+   "choices": [
+    "い",
+    "てん",
+    "ばん",
+    "さつ"
+   ],
+   "answer": 0,
+   "en": "I came third in the marathon."
+  },
+  {
+   "id": "s-n4-l45-v20",
+   "word": "n4-l45-v20",
+   "q": "わたしたちの チームが たいかいで （　）しました。",
+   "choices": [
+    "ゆうしょう",
+    "キャンセル",
+    "セット",
+    "ちゅうし"
+   ],
+   "answer": 0,
+   "en": "Our team won the tournament."
+  },
+  {
+   "id": "s-n4-l45-v21",
+   "word": "n4-l45-v21",
+   "q": "なにか （　）が あったら、いつでも そうだんして ください。",
+   "choices": [
+    "なやみ",
+    "かいとう",
+    "コース",
+    "うめ"
+   ],
+   "answer": 0,
+   "en": "If you have any worries, come and talk to me any time."
+  },
+  {
+   "id": "s-n4-l45-v22",
+   "word": "n4-l45-v22",
+   "q": "（　）が なったのに、おきられませんでした。",
+   "choices": [
+    "めざまし",
+    "ほしょうしょ",
+    "コース",
+    "うめ"
+   ],
+   "answer": 0,
+   "en": "The alarm went off, but I couldn't get up."
+  },
+  {
+   "id": "s-n4-l45-v23",
+   "word": "n4-l45-v23",
+   "q": "あさ ごじに （　）しまいました。",
+   "choices": [
+    "めが さめて",
+    "ゆうしょうして",
+    "しんじて",
+    "しらせて"
+   ],
+   "answer": 0,
+   "en": "I woke up at five in the morning."
+  },
+  {
+   "id": "s-n4-l45-v24",
+   "word": "n4-l45-v24",
+   "q": "あには （　）で、ぶんがくを べんきょうして います。",
+   "choices": [
+    "だいがくせい",
+    "かかりいん",
+    "コース",
+    "うめ"
+   ],
+   "answer": 0,
+   "en": "My older brother is a university student studying literature."
+  },
+  {
+   "id": "s-n4-l45-v25",
+   "word": "n4-l45-v25",
+   "q": "しつもんの （　）を ここに かいて ください。",
+   "choices": [
+    "かいとう",
+    "なやみ",
+    "コース",
+    "スタート"
+   ],
+   "answer": 0,
+   "en": "Please write your answers to the questions here."
+  },
+  {
+   "id": "s-n4-l45-v26",
+   "word": "n4-l45-v26",
+   "q": "めざましどけいが （　）のに、きが つきませんでした。",
+   "choices": [
+    "なった",
+    "しんじた",
+    "しらせた",
+    "キャンセルした"
+   ],
+   "answer": 0,
+   "en": "The alarm clock rang, but I didn't notice."
+  },
+  {
+   "id": "s-n4-l45-v27",
+   "word": "n4-l45-v27",
+   "q": "めざましどけいを ろくじに （　）。",
+   "choices": [
+    "セットしました",
+    "なりました",
+    "しんじました",
+    "ゆうしょうしました"
+   ],
+   "answer": 0,
+   "en": "I set the alarm clock for six."
+  },
+  {
+   "id": "s-n4-l45-v28",
+   "word": "n4-l45-v28",
+   "q": "あめが ふって います。（　）、しあいは おこなわれます。",
+   "choices": [
+    "それでも",
+    "きゅうに",
+    "むりに",
+    "ちょうど"
+   ],
+   "answer": 0,
+   "en": "It's raining. Even so, the match will go ahead."
+  }
+ ]
+}

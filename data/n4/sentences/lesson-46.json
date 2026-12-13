@@ -1,0 +1,422 @@
+{
+ "lesson": 46,
+ "about": "Original fill-in-the-blank sentences, one per word. choices[answer] is right; shuffle when shown.",
+ "questions": [
+  {
+   "id": "s-n4-l46-v1",
+   "word": "n4-l46-v1",
+   "q": "この しょるいを たなかさんに （　） ください。",
+   "choices": [
+    "わたして",
+    "とどいて",
+    "やけて",
+    "ころんで"
+   ],
+   "answer": 0,
+   "en": "Please hand these papers to Mr Tanaka."
+  },
+  {
+   "id": "s-n4-l46-v2",
+   "word": "n4-l46-v2",
+   "q": "ちちは もうすぐ （　）。",
+   "choices": [
+    "かえって きます",
+    "とどきます",
+    "やけます",
+    "ころびます"
+   ],
+   "answer": 0,
+   "en": "My father will be back soon."
+  },
+  {
+   "id": "s-n4-l46-v3",
+   "word": "n4-l46-v3",
+   "q": "バスは もう （　）しまいました。",
+   "choices": [
+    "でて",
+    "とどいて",
+    "やけて",
+    "むかって"
+   ],
+   "answer": 0,
+   "en": "The bus has already left."
+  },
+  {
+   "id": "s-n4-l46-v4",
+   "word": "n4-l46-v4",
+   "q": "きのう おくった にもつは もう （　）か。",
+   "choices": [
+    "とどきました",
+    "やけました",
+    "ころびました",
+    "むかいました"
+   ],
+   "answer": 0,
+   "en": "Has the parcel I sent yesterday arrived yet?"
+  },
+  {
+   "id": "s-n4-l46-v5",
+   "word": "n4-l46-v5",
+   "q": "らいねんの しがつに だいがくに （　）。",
+   "choices": [
+    "にゅうがくします",
+    "そつぎょうします",
+    "やけます",
+    "ころびます"
+   ],
+   "answer": 0,
+   "en": "I'll start university next April."
+  },
+  {
+   "id": "s-n4-l46-v6",
+   "word": "n4-l46-v6",
+   "q": "らいねんの さんがつに だいがくを （　）。",
+   "choices": [
+    "そつぎょうします",
+    "にゅうがくします",
+    "とどきます",
+    "むかいます"
+   ],
+   "answer": 0,
+   "en": "I'll graduate from university next March."
+  },
+  {
+   "id": "s-n4-l46-v7",
+   "word": "n4-l46-v7",
+   "q": "にわで にくを （　） たべましょう。",
+   "choices": [
+    "やいて",
+    "やけて",
+    "とどいて",
+    "わたして"
+   ],
+   "answer": 0,
+   "en": "Let's grill some meat in the garden and eat it."
+  },
+  {
+   "id": "s-n4-l46-v8",
+   "word": "n4-l46-v8",
+   "q": "パンが （　）、いい においが します。",
+   "choices": [
+    "やけて",
+    "やいて",
+    "わたして",
+    "むかって"
+   ],
+   "answer": 0,
+   "en": "The bread has baked and it smells good."
+  },
+  {
+   "id": "s-n4-l46-v9",
+   "word": "n4-l46-v9",
+   "q": "にくが よく （　）から、たべて ください。",
+   "choices": [
+    "やけました",
+    "やきました",
+    "わたしました",
+    "とどきました"
+   ],
+   "answer": 0,
+   "en": "The meat is well done, so please eat."
+  },
+  {
+   "id": "s-n4-l46-v10",
+   "word": "n4-l46-v10",
+   "q": "きのう たなかさんの うちに いきましたが、（　）でした。",
+   "choices": [
+    "るす",
+    "げんいん",
+    "ぐあい",
+    "ゆか"
+   ],
+   "answer": 0,
+   "en": "I went to Mr Tanaka's house yesterday, but nobody was home."
+  },
+  {
+   "id": "s-n4-l46-v11",
+   "word": "n4-l46-v11",
+   "q": "にもつを （　）で おくりました。",
+   "choices": [
+    "たくはいびん",
+    "ガスレンジ",
+    "ベル",
+    "ゆか"
+   ],
+   "answer": 0,
+   "en": "I sent the parcel by home delivery service."
+  },
+  {
+   "id": "s-n4-l46-v12",
+   "word": "n4-l46-v12",
+   "q": "じこの （　）は まだ わかりません。",
+   "choices": [
+    "げんいん",
+    "るす",
+    "ゆか",
+    "ベル"
+   ],
+   "answer": 0,
+   "en": "The cause of the accident isn't known yet."
+  },
+  {
+   "id": "s-n4-l46-v13",
+   "word": "n4-l46-v13",
+   "q": "（　）へ どうぞ。",
+   "choices": [
+    "こちら",
+    "るす",
+    "ゆか",
+    "ベル"
+   ],
+   "answer": 0,
+   "en": "This way, please."
+  },
+  {
+   "id": "s-n4-l46-v14",
+   "word": "n4-l46-v14",
+   "q": "あした わたしの （　）へ あそびに きませんか。",
+   "choices": [
+    "ところ",
+    "るす",
+    "げんいん",
+    "ぐあい"
+   ],
+   "answer": 0,
+   "en": "Would you like to come over to my place tomorrow?"
+  },
+  {
+   "id": "s-n4-l46-v15",
+   "word": "n4-l46-v15",
+   "q": "にほんに きて （　）に なります。",
+   "choices": [
+    "はんとし",
+    "たったいま",
+    "あわてて",
+    "じゅんばんに"
+   ],
+   "answer": 0,
+   "en": "It's been six months since I came to Japan."
+  },
+  {
+   "id": "s-n4-l46-v16",
+   "word": "n4-l46-v16",
+   "q": "いま （　） じゅうにじです。",
+   "choices": [
+    "ちょうど",
+    "たったいま",
+    "はんとし",
+    "あわてて"
+   ],
+   "answer": 0,
+   "en": "It's exactly twelve o'clock now."
+  },
+  {
+   "id": "s-n4-l46-v17",
+   "word": "n4-l46-v17",
+   "q": "たなかさんは （　） かえった ところです。",
+   "choices": [
+    "たったいま",
+    "はんとし",
+    "じゅんばんに",
+    "あわてて"
+   ],
+   "answer": 0,
+   "en": "Mr Tanaka has just this minute gone home."
+  },
+  {
+   "id": "s-n4-l46-v18",
+   "word": "n4-l46-v18",
+   "q": "でんわで：（　）。…はい、だいじょうぶですよ。",
+   "choices": [
+    "いま いいですか",
+    "おまたせしました",
+    "もうしわけありません",
+    "どちらさまでしょうか"
+   ],
+   "answer": 0,
+   "en": "On the phone: Do you have a moment now? – Yes, that's fine."
+  },
+  {
+   "id": "s-n4-l46-v19",
+   "word": "n4-l46-v19",
+   "q": "（　）の ひが つかないんです。",
+   "choices": [
+    "ガスレンジ",
+    "たくはいびん",
+    "ベル",
+    "ゆか"
+   ],
+   "answer": 0,
+   "en": "The gas cooker won't light."
+  },
+  {
+   "id": "s-n4-l46-v20",
+   "word": "n4-l46-v20",
+   "q": "ガスレンジの （　）が おかしいので、みに きて ください。",
+   "choices": [
+    "ぐあい",
+    "るす",
+    "げんいん",
+    "できごと"
+   ],
+   "answer": 0,
+   "en": "Something is wrong with the gas cooker, so please come and look at it."
+  },
+  {
+   "id": "s-n4-l46-v21",
+   "word": "n4-l46-v21",
+   "q": "おくれて しまって、（　）。",
+   "choices": [
+    "もうしわけありません",
+    "いま いいですか",
+    "どちらさまでしょうか",
+    "いじょうです"
+   ],
+   "answer": 0,
+   "en": "I'm terribly sorry for being late."
+  },
+  {
+   "id": "s-n4-l46-v22",
+   "word": "n4-l46-v22",
+   "q": "でんわで：もしもし、（　）。…たなかです。",
+   "choices": [
+    "どちらさまでしょうか",
+    "もうしわけありません",
+    "おまたせしました",
+    "いま いいですか"
+   ],
+   "answer": 0,
+   "en": "On the phone: Hello, may I ask who's calling? – It's Tanaka."
+  },
+  {
+   "id": "s-n4-l46-v23",
+   "word": "n4-l46-v23",
+   "q": "みせで：（　）。コーヒーです。",
+   "choices": [
+    "おまたせしました",
+    "どちらさまでしょうか",
+    "いま いいですか",
+    "いじょうです"
+   ],
+   "answer": 0,
+   "en": "In a café: Sorry to keep you waiting. Here's your coffee."
+  },
+  {
+   "id": "s-n4-l46-v24",
+   "word": "n4-l46-v24",
+   "q": "いま そちらに （　）います。じゅっぷんで つきます。",
+   "choices": [
+    "むかって",
+    "ころんで",
+    "とどいて",
+    "やけて"
+   ],
+   "answer": 0,
+   "en": "I'm on my way to you now. I'll be there in ten minutes."
+  },
+  {
+   "id": "s-n4-l46-v25",
+   "word": "n4-l46-v25",
+   "q": "きょうは いい ことが たくさん あって、（　）。",
+   "choices": [
+    "ついて います",
+    "ころんで います",
+    "やけて います",
+    "とどいて います"
+   ],
+   "answer": 0,
+   "en": "Lots of good things happened today – I'm in luck."
+  },
+  {
+   "id": "s-n4-l46-v26",
+   "word": "n4-l46-v26",
+   "q": "（　）に おちた ものを ひろいました。",
+   "choices": [
+    "ゆか",
+    "ベル",
+    "げんいん",
+    "るす"
+   ],
+   "answer": 0,
+   "en": "I picked up the things that had fallen on the floor."
+  },
+  {
+   "id": "s-n4-l46-v27",
+   "word": "n4-l46-v27",
+   "q": "あめの ひに みちで （　）、けがを しました。",
+   "choices": [
+    "ころんで",
+    "むかって",
+    "わたして",
+    "とどいて"
+   ],
+   "answer": 0,
+   "en": "I fell over in the street on a rainy day and hurt myself."
+  },
+  {
+   "id": "s-n4-l46-v28",
+   "word": "n4-l46-v28",
+   "q": "じゅぎょうの はじまりの （　）が なりました。",
+   "choices": [
+    "ベル",
+    "ゆか",
+    "げんいん",
+    "るす"
+   ],
+   "answer": 0,
+   "en": "The bell for the start of class rang."
+  },
+  {
+   "id": "s-n4-l46-v29",
+   "word": "n4-l46-v29",
+   "q": "でんわが （　）いますよ。",
+   "choices": [
+    "なって",
+    "ころんで",
+    "むかって",
+    "やけて"
+   ],
+   "answer": 0,
+   "en": "The phone is ringing."
+  },
+  {
+   "id": "s-n4-l46-v30",
+   "word": "n4-l46-v30",
+   "q": "ねぼうして、（　） うちを でました。",
+   "choices": [
+    "あわてて",
+    "じゅんばんに",
+    "ちょうど",
+    "たったいま"
+   ],
+   "answer": 0,
+   "en": "I overslept and rushed out of the house."
+  },
+  {
+   "id": "s-n4-l46-v31",
+   "word": "n4-l46-v31",
+   "q": "ひとりずつ （　） はなして ください。",
+   "choices": [
+    "じゅんばんに",
+    "あわてて",
+    "たったいま",
+    "はんとし"
+   ],
+   "answer": 0,
+   "en": "Please speak one at a time, in turn."
+  },
+  {
+   "id": "s-n4-l46-v32",
+   "word": "n4-l46-v32",
+   "q": "きょうの （　）を にっきに かきます。",
+   "choices": [
+    "できごと",
+    "げんいん",
+    "ぐあい",
+    "るす"
+   ],
+   "answer": 0,
+   "en": "I write the day's events in my diary."
+  }
+ ]
+}
