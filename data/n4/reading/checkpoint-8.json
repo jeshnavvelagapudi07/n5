@@ -1,0 +1,264 @@
+{
+ "set": "checkpoint-8",
+ "uptoLesson": 40,
+ "passages": [
+  {
+   "id": "n4-cp8-r1",
+   "type": "text-grammar",
+   "title": "朝の ジョギング",
+   "text": [
+    "太らない ように、毎朝 ジョギングを する［１］ して います。",
+    "最初は 1キロも 走れませんでしたが、今は 5キロ 走れる［２］ なりました。",
+    "朝 早く 走る［３］は 気持ちが いいです。",
+    "でも 先週、走って いる 途中で、犬に 足を［４］ しまいました。",
+    "明日から また 走れる［５］ どうか、医者に 聞いて みます。"
+   ],
+   "kana": [
+    "ふとらない ように、まいあさ ジョギングを する［１］ して います。",
+    "さいしょは いちキロも はしれませんでしたが、いまは ごキロ はしれる［２］ なりました。",
+    "あさ はやく はしる［３］は きもちが いいです。",
+    "でも せんしゅう、はしって いる とちゅうで、いぬに あしを［４］ しまいました。",
+    "あしたから また はしれる［５］ どうか、いしゃに きいて みます。"
+   ],
+   "en": [
+    "So as not to put on weight, I make a point of jogging every morning.",
+    "At first I couldn't run even 1 km, but now I can run 5 km.",
+    "Running early in the morning feels good.",
+    "But last week, while I was running, a dog bit my leg.",
+    "I'll ask the doctor whether I can run again from tomorrow."
+   ],
+   "questions": [
+    {
+     "id": "n4-cp8-r1-q1",
+     "q": "［１］",
+     "choices": [
+      "のを",
+      "ために",
+      "そうに",
+      "ように"
+     ],
+     "answer": 3,
+     "why": "Making a habit of: V-dict ように して います.",
+     "shuffled": true
+    },
+    {
+     "id": "n4-cp8-r1-q2",
+     "q": "［２］",
+     "choices": [
+      "ほうに",
+      "ように",
+      "ために",
+      "ことに"
+     ],
+     "answer": 1,
+     "why": "A change in ability: V-potential ように なりました.",
+     "shuffled": true
+    },
+    {
+     "id": "n4-cp8-r1-q3",
+     "q": "［３］",
+     "choices": [
+      "もの",
+      "ところ",
+      "の",
+      "ほう"
+     ],
+     "answer": 2,
+     "why": "Turning a verb into a noun: V-dict の は ～.",
+     "shuffled": true
+    },
+    {
+     "id": "n4-cp8-r1-q4",
+     "q": "［４］",
+     "choices": [
+      "かみて",
+      "かんで",
+      "かめて",
+      "かまれて"
+     ],
+     "answer": 3,
+     "why": "Something done to me: passive かまれて しまいました.",
+     "shuffled": true
+    },
+    {
+     "id": "n4-cp8-r1-q5",
+     "q": "［５］",
+     "choices": [
+      "が",
+      "と",
+      "の",
+      "か"
+     ],
+     "answer": 3,
+     "why": "Whether or not: ～か どうか.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n4-cp8-r2",
+   "type": "short",
+   "title": "駐車場の お知らせ",
+   "text": [
+    "駐車場を 使う 皆さんへ",
+    "駐車場の 入口は 夜 10時に 閉められます。",
+    "10時より 遅く 車を 出したい 人は、その 日の 5時までに 受付に 連絡して ください。"
+   ],
+   "kana": [
+    "ちゅうしゃじょうを つかう みなさんへ",
+    "ちゅうしゃじょうの いりぐちは よる じゅうじに しめられます。",
+    "じゅうじより おそく くるまを だしたい ひとは、その ひの ごじまでに うけつけに れんらくして ください。"
+   ],
+   "en": [
+    "To everyone using the car park",
+    "The car park entrance is closed at 10 p.m.",
+    "If you want to take your car out after 10, please tell reception by 5 p.m. that day."
+   ],
+   "questions": [
+    {
+     "id": "n4-cp8-r2-q1",
+     "q": "夜 11時に 車を 出したい 人は どう しますか。",
+     "choices": [
+      "次の 日に 車を 出す",
+      "5時までに 受付に 連絡する",
+      "11時に 受付に 行く",
+      "10時に 入口を 閉める"
+     ],
+     "answer": 1,
+     "why": "その 日の 5時までに 受付に 連絡して ください.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n4-cp8-r3",
+   "type": "short",
+   "title": "林さんへの メール",
+   "text": [
+    "林さん、先週 借りた 本、全部 読みました。",
+    "とても おもしろくて、特に 最後の 話を 読んで、泣いて しまいました。",
+    "来週の 授業の ときに 返しますね。　マリア"
+   ],
+   "kana": [
+    "はやしさん、せんしゅう かりた ほん、ぜんぶ よみました。",
+    "とても おもしろくて、とくに さいごの はなしを よんで、ないて しまいました。",
+    "らいしゅうの じゅぎょうの ときに かえしますね。　マリア"
+   ],
+   "en": [
+    "Hayashi-san, I read all of the book I borrowed last week.",
+    "It was really interesting, and the last story in particular made me cry.",
+    "I'll give it back at next week's class. — Maria"
+   ],
+   "questions": [
+    {
+     "id": "n4-cp8-r3-q1",
+     "q": "マリアさんは 本を 読んで どう でしたか。",
+     "choices": [
+      "最後まで 読まなかった",
+      "本を なくして 困った",
+      "つまらなかった",
+      "最後の 話で 泣いた"
+     ],
+     "answer": 3,
+     "why": "最後の 話を 読んで、泣いて しまいました.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n4-cp8-r4",
+   "type": "mid",
+   "title": "わたしの 町の お寺",
+   "text": [
+    "わたしの 町には 古い お寺が あります。",
+    "この お寺は 400年前に 建てられました。",
+    "毎年 春に お祭りが 開かれて、たくさんの 人が 来ます。",
+    "去年、わたしは お祭りで 外国人の 観光客に 道を 聞かれました。",
+    "でも、英語で 上手に 説明できなくて、残念でした。",
+    "それで、今年は 簡単な 英語で 案内が できる ように、毎日 練習して います。"
+   ],
+   "kana": [
+    "わたしの まちには ふるい おてらが あります。",
+    "この おてらは よんひゃくねんまえに たてられました。",
+    "まいとし はるに おまつりが ひらかれて、たくさんの ひとが きます。",
+    "きょねん、わたしは おまつりで がいこくじんの かんこうきゃくに みちを きかれました。",
+    "でも、えいごで じょうずに せつめいできなくて、ざんねんでした。",
+    "それで、ことしは かんたんな えいごで あんないが できる ように、まいにち れんしゅうして います。"
+   ],
+   "en": [
+    "There is an old temple in my town.",
+    "This temple was built 400 years ago.",
+    "Every spring a festival is held and many people come.",
+    "Last year, a foreign tourist asked me the way at the festival.",
+    "But I couldn't explain well in English, which was a shame.",
+    "So this year I'm practising every day so that I can show people around in simple English."
+   ],
+   "questions": [
+    {
+     "id": "n4-cp8-r4-q1",
+     "q": "お祭りは いつ ありますか。",
+     "choices": [
+      "400年に 一度",
+      "毎年 秋",
+      "毎年 春",
+      "去年だけ"
+     ],
+     "answer": 2,
+     "why": "毎年 春に お祭りが 開かれます.",
+     "shuffled": true
+    },
+    {
+     "id": "n4-cp8-r4-q2",
+     "q": "この 人は どうして 英語を 練習して いますか。",
+     "choices": [
+      "英語の 試験が あるから",
+      "外国へ 行くから",
+      "観光客に 案内したいから",
+      "お寺で 働くから"
+     ],
+     "answer": 2,
+     "why": "簡単な 英語で 案内が できる ように 練習して います.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n4-cp8-r5",
+   "type": "info",
+   "title": "スーツケースの レンタル",
+   "text": [
+    "スーツケース　レンタル料金（1回）",
+    "S　高さ 55cm　3泊まで　2,000円",
+    "M　高さ 65cm　6泊まで　3,000円",
+    "L　高さ 75cm　何泊でも　4,000円"
+   ],
+   "kana": [
+    "スーツケース　レンタルりょうきん（いっかい）",
+    "エス　たかさ ごじゅうごセンチ　さんぱくまで　にせんえん",
+    "エム　たかさ ろくじゅうごセンチ　ろっぱくまで　さんぜんえん",
+    "エル　たかさ ななじゅうごセンチ　なんぱくでも　よんせんえん"
+   ],
+   "en": [
+    "Suitcase rental: price per rental",
+    "S: 55 cm high, up to 3 nights, 2,000 yen",
+    "M: 65 cm high, up to 6 nights, 3,000 yen",
+    "L: 75 cm high, any number of nights, 4,000 yen"
+   ],
+   "questions": [
+    {
+     "id": "n4-cp8-r5-q1",
+     "q": "5泊の 旅行に 行きます。高さが 60cmより 高い スーツケースが 必要です。いちばん 安いのは どれですか。",
+     "choices": [
+      "M　4,000円",
+      "S　2,000円",
+      "M　3,000円",
+      "L　4,000円"
+     ],
+     "answer": 2,
+     "why": "S is too small; M (65 cm, up to 6 nights) is cheaper than L.",
+     "shuffled": true
+    }
+   ]
+  }
+ ]
+}
