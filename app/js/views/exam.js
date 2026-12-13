@@ -40,8 +40,8 @@ function grammarQs(tests, r, { form, order }) {
   return [...take(tests.filter((t) => t.type === "grammar"), form), ...take(tests.filter((t) => t.type === "order"), order)];
 }
 
-async function setQs(set, r) {
-  const [rd, ls] = await Promise.all([D.reading(set), D.listening(set)]);
+async function setQs(set, r, level = "n5") {
+  const [rd, ls] = await Promise.all([D.reading(set, level), D.listening(set, level)]);
   return {
     reading: rd.passages.flatMap((p) => p.questions.map((q) => G.fromReading(rd, p, q, r))),
     listening: ls.items.map((it) => G.fromListening(ls, it)),
@@ -66,34 +66,36 @@ function audioCheck() {
 
 export async function checkpoint({ k }) {
   k = Number(k);
-  if (!(k >= 1 && k <= 5)) throw notFound("There are checkpoints 1 to 5.");
+  if (!(Number.isInteger(k) && k >= 1 && k <= 10)) throw notFound("There are checkpoints 1 to 10.");
   const a = k * 5 - 4, b = k * 5;
+  const level = k <= 5 ? "n5" : "n4", LV = level.toUpperCase();
   const info = store.testInfo(`cp${k}`);
   const root = h("div");
   async function start() {
     root.replaceChildren(h("p", { class: "loading-text", role: "status" }, "Preparing the test…"));
     const r = rng();
-    const [words, tests, ks, sets] = await Promise.all([D.vocabRange(a, b), D.testsRange(a, b), D.kanjiSet(), setQs(`checkpoint-${k}`, r)]);
-    const qs = [
-      ...vocabQs(words, tests, ks, r, { reading: 3, ortho: 2, context: 5 }, b),
-      ...grammarQs(tests, r, { form: 7, order: 3 }),
-      ...sets.reading, ...sets.listening,
-    ];
+    const [words, tests, ks, sets] = await Promise.all([D.vocabRange(a, b), D.testsRange(a, b), D.kanjiSet(a), setQs(`checkpoint-${k}`, r, level)]);
+    const vocab = vocabQs(words, tests, ks, r, { reading: 3, ortho: 2, context: 5 }, b);
+    // N4 lessons have no word-in-context questions yet, so more grammar questions take their place.
+    const missing = 5 - vocab.filter((q) => q.section !== "kanji").length;
+    const qs = [...vocab, ...grammarQs(tests, r, { form: 7 + missing, order: 3 }), ...sets.reading, ...sets.listening];
+    const next = k === 5 ? "#/mock" : k === 10 ? "#/n4" : `#/lesson/${b + 1}`;
+    const nextText = k === 5 ? "On to the mock exam →" : k === 10 ? "Back to N4 →" : `On to lesson ${b + 1} →`;
     runQuiz(root, {
       title: `Checkpoint ${k}`, questions: qs, mode: "exam", timeLimit: 50 * 60, passMark: 70,
       onDone: (res) => {
         store.recordTest(`cp${k}`, { score: res.score, passed: res.passed, sections: res.bySection });
-        const el = results(res, { onRetry: start, backHref: res.passed ? (k < 5 ? `#/lesson/${b + 1}` : "#/mock") : "#/n5", backText: res.passed ? (k < 5 ? `On to lesson ${b + 1} →` : "On to the mock exam →") : "Back home", resultTitle: `Checkpoint ${k} results` });
+        const el = results(res, { onRetry: start, backHref: res.passed ? next : `#/${level}`, backText: res.passed ? nextText : `Back to ${LV}`, resultTitle: `Checkpoint ${k} results` });
         el.insertBefore(sectionTable(res.bySection), el.querySelector("table"));
         return el;
       },
     });
   }
-  add(root, 
+  add(root,
     h("p", { class: "lead" }, `Lessons ${a}–${b}, mixed together the way the JLPT does it.`),
     h("ul", {},
       h("li", {}, "Kanji: 5 questions (reading and writing, only kanji from these lessons and earlier)"),
-      h("li", {}, "Vocabulary: 5 questions (words in context)"),
+      h("li", {}, level === "n5" ? "Vocabulary: 5 questions (words in context)" : "Vocabulary and grammar: 5 more questions"),
       h("li", {}, "Grammar: 10 questions (forms and ★ sentence order)"),
       h("li", {}, "Reading: 5 passages, 10 questions"),
       h("li", {}, "Listening: 9 questions")),
@@ -101,7 +103,7 @@ export async function checkpoint({ k }) {
     audioCheck(),
     info ? h("p", {}, "Best so far: ", h("strong", {}, `${info.best}%`), " ", info.passed ? chip("Passed", "passed") : null) : null,
     btn("Start the checkpoint →", start, "primary"));
-  return page(`Checkpoint ${k}`, crumbs(["#/", "Home"], ["#/n5", "N5"], `Checkpoint ${k}`), root);
+  return page(`Checkpoint ${k}`, crumbs(["#/", "Home"], [`#/${level}`, LV], `Checkpoint ${k}`), root);
 }
 
 /* ---------- N5 mock exam ---------- */

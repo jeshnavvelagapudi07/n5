@@ -1,4 +1,4 @@
-"""Make the listening audio (audio/listening/*.mp3) with AivisSpeech, from the scripts in data/n5/listening.
+"""Make the listening audio (audio/listening/*.mp3) with AivisSpeech, from the scripts in data/n5/listening and data/n4/listening.
 
 Voices (AivisHub models, ACML 1.0 licence, credit required — see ATTRIBUTION.md):
   narrator  morioki ノーマル      "AivisSpeech: morioki"
@@ -19,6 +19,8 @@ OUT = os.environ.get("OUT_DIR") or os.path.join(ROOT, "audio", "listening")
 API = os.environ.get("AIVIS", "http://127.0.0.1:10101")
 VOICES = {"N": ("morioki", "ノーマル"), "F": ("まお", "おちつき"), "M": ("fumifumi", "ノーマル")}
 SPEED = {"N": 0.92, "F": 0.95, "M": 0.95}  # N5 recordings are slow and clear
+N4_SPEED = 1.0  # N4 conversations go at a natural pace
+level_speed = 1.0  # set per item in main()
 SR = 24000
 
 def call(path, body=None, **params):
@@ -71,7 +73,7 @@ def query(ja, kana, who):
     if kana and not same_reading(heard, kana):
         misread.append((ja, heard, kana))
         q = json.loads(call("/audio_query", text=kana, speaker=STYLE[who]))
-    q["speedScale"] = SPEED[who]
+    q["speedScale"] = SPEED[who] * level_speed
     q["prePhonemeLength"] = 0.05
     q["postPhonemeLength"] = 0.05
     q["outputSamplingRate"] = SR
@@ -134,7 +136,7 @@ def main():
     os.makedirs(OUT, exist_ok=True)
     kana = json.load(open(os.path.join(ROOT, "data", "n5", "kana.json"), encoding="utf-8"))["tests"]
     jobs = []
-    for f in sorted(glob.glob(os.path.join(ROOT, "data", "n5", "listening", "*.json"))):
+    for f in sorted(glob.glob(os.path.join(ROOT, "data", "n[45]", "listening", "*.json"))):
         for it in json.load(open(f, encoding="utf-8"))["items"]:
             jobs.append((it["id"], item_parts(it, (kana.get(it["id"]) or {}).get("choices"))))
     for kind, (no, text) in MONDAI.items():
@@ -146,9 +148,11 @@ def main():
         skip = set(open(sys.argv[sys.argv.index("--skip") + 1]).read().split())
         only = [o for o in only if o != sys.argv[sys.argv.index("--skip") + 1]]
     made = 0
+    global level_speed
     for name, parts in jobs:
         if (only and name not in only) or name in skip:
             continue
+        level_speed = N4_SPEED / SPEED["F"] if name.startswith("n4-") else 1.0
         print(name, flush=True)
         render(parts, os.path.join(OUT, f"{name}.mp3"))
         made += 1

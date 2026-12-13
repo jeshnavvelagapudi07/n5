@@ -1,0 +1,276 @@
+{
+ "set": "checkpoint-6",
+ "uptoLesson": 30,
+ "passages": [
+  {
+   "id": "n4-cp6-r1",
+   "type": "text-grammar",
+   "title": "新しい 部屋",
+   "text": [
+    "先月、新しい アパートに 引っ越しました。",
+    "窓から 山が［１］、とても 気に 入って います。",
+    "駅から 少し 遠いですが、静か［２］、近くに スーパーも あります。",
+    "窓には もう 新しい カーテンが かけて［３］。",
+    "でも、引っ越しの 日に 大切な お皿を 1枚 割って［４］。",
+    "週末、友達が 片づけを 手伝いに 来て くれる［５］。楽しみです。"
+   ],
+   "kana": [
+    "せんげつ、あたらしい アパートに ひっこしました。",
+    "まどから やまが［１］、とても きに いって います。",
+    "えきから すこし とおいですが、しずか［２］、ちかくに スーパーも あります。",
+    "まどには もう あたらしい カーテンが かけて［３］。",
+    "でも、ひっこしの ひに たいせつな おさらを いちまい わって［４］。",
+    "しゅうまつ、ともだちが かたづけを てつだいに きて くれる［５］。たのしみです。"
+   ],
+   "en": [
+    "Last month I moved to a new flat.",
+    "I can see the mountains from the window, and I really like it.",
+    "It's a little far from the station, but it's quiet and there's a supermarket nearby.",
+    "New curtains are already hung on the windows.",
+    "But on moving day I broke one of my precious plates.",
+    "My friend is coming to help me tidy up at the weekend. I'm looking forward to it."
+   ],
+   "questions": [
+    {
+     "id": "n4-cp6-r1-q1",
+     "q": "［１］",
+     "choices": [
+      "見つけて",
+      "見に",
+      "見せて",
+      "見えて"
+     ],
+     "answer": 3,
+     "why": "Something comes into view by itself: 山が 見えます.",
+     "shuffled": true
+    },
+    {
+     "id": "n4-cp6-r1-q2",
+     "q": "［２］",
+     "choices": [
+      "にし",
+      "でし",
+      "だし",
+      "なし"
+     ],
+     "answer": 2,
+     "why": "Listing reasons: な-adjective + だし.",
+     "shuffled": true
+    },
+    {
+     "id": "n4-cp6-r1-q3",
+     "q": "［３］",
+     "choices": [
+      "あります",
+      "しまいます",
+      "おきます",
+      "います"
+     ],
+     "answer": 0,
+     "why": "A state someone has set up: が V-て あります.",
+     "shuffled": true
+    },
+    {
+     "id": "n4-cp6-r1-q4",
+     "q": "［４］",
+     "choices": [
+      "おきました",
+      "いました",
+      "しまいました",
+      "ありました"
+     ],
+     "answer": 2,
+     "why": "An accident you regret: V-て しまいました.",
+     "shuffled": true
+    },
+    {
+     "id": "n4-cp6-r1-q5",
+     "q": "［５］",
+     "choices": [
+      "んです",
+      "なんです",
+      "んだです",
+      "のんです"
+     ],
+     "answer": 0,
+     "why": "Explaining your situation: plain form + んです.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n4-cp6-r2",
+   "type": "short",
+   "title": "山本さんの メモ",
+   "text": [
+    "田中さんへ",
+    "明日の 会議の 資料は もう コピーして、机の 上に 置いて あります。",
+    "会議室の エアコンが 壊れて いるので、会議の 前に 窓を 開けて おいて ください。",
+    "修理の 人は あさって 来ます。　山本"
+   ],
+   "kana": [
+    "たなかさんへ",
+    "あしたの かいぎの しりょうは もう コピーして、つくえの うえに おいて あります。",
+    "かいぎしつの エアコンが こわれて いるので、かいぎの まえに まどを あけて おいて ください。",
+    "しゅうりの ひとは あさって きます。　やまもと"
+   ],
+   "en": [
+    "To Tanaka-san",
+    "I've already copied the papers for tomorrow's meeting; they're on the desk.",
+    "The air conditioner in the meeting room is broken, so please open the windows before the meeting.",
+    "The repair person is coming the day after tomorrow. — Yamamoto"
+   ],
+   "questions": [
+    {
+     "id": "n4-cp6-r2-q1",
+     "q": "田中さんは 明日 何を しなければ なりませんか。",
+     "choices": [
+      "会議の 前に 窓を 開ける",
+      "資料を コピーする",
+      "エアコンを 直す",
+      "修理の 人に 連絡する"
+     ],
+     "answer": 0,
+     "why": "Copies are done and the repair person comes later: Tanaka-san only opens the windows.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n4-cp6-r3",
+   "type": "short",
+   "title": "マンションの お知らせ",
+   "text": [
+    "マンションの 皆さんへ",
+    "来週の 火曜日、10時から 3時まで 水道の 工事が あります。",
+    "その 間、水が 使えません。",
+    "水が 必要な 人は、前の 日に ペットボトルなどに 入れて おいて ください。"
+   ],
+   "kana": [
+    "マンションの みなさんへ",
+    "らいしゅうの かようび、じゅうじから さんじまで すいどうの こうじが あります。",
+    "その あいだ、みずが つかえません。",
+    "みずが ひつような ひとは、まえの ひに ペットボトルなどに いれて おいて ください。"
+   ],
+   "en": [
+    "To everyone in the building",
+    "Next Tuesday there is work on the water pipes from 10 to 3.",
+    "During that time, you can't use water.",
+    "If you need water, please put some in bottles the day before."
+   ],
+   "questions": [
+    {
+     "id": "n4-cp6-r3-q1",
+     "q": "工事の 日に 水が 必要な 人は どう しますか。",
+     "choices": [
+      "工事の 人に 水を もらう",
+      "10時から 3時まで 水を 使う",
+      "前の 日に 水を 入れて おく",
+      "水曜日に 水を 入れる"
+     ],
+     "answer": 2,
+     "why": "前の 日に ペットボトルなどに 入れて おいて ください.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n4-cp6-r4",
+   "type": "mid",
+   "title": "日本に 来て 半年",
+   "text": [
+    "日本に 来て、半年に なります。",
+    "最初は 日本語が あまり 話せなくて、大変でした。",
+    "駅で 切符の 買い方が わからなくて、困った ことも あります。",
+    "それで、毎晩 テレビの ニュースを 見ながら、言葉を 覚えました。",
+    "今は 簡単な 会話は できます。先週は 一人で 病院に 行きましたが、医者の 話も だいたい わかりました。",
+    "来年は 日本の 会社で 働きたいと 思って います。"
+   ],
+   "kana": [
+    "にほんに きて、はんとしに なります。",
+    "さいしょは にほんごが あまり はなせなくて、たいへんでした。",
+    "えきで きっぷの かいかたが わからなくて、こまった ことも あります。",
+    "それで、まいばん テレビの ニュースを みながら、ことばを おぼえました。",
+    "いまは かんたんな かいわは できます。せんしゅうは ひとりで びょういんに いきましたが、いしゃの はなしも だいたい わかりました。",
+    "らいねんは にほんの かいしゃで はたらきたいと おもって います。"
+   ],
+   "en": [
+    "It's been six months since I came to Japan.",
+    "At first I couldn't speak much Japanese, and it was hard.",
+    "Once I didn't know how to buy a ticket at the station and was stuck.",
+    "So every evening I learned words while watching the TV news.",
+    "Now I can manage simple conversations. Last week I went to hospital alone and understood most of what the doctor said.",
+    "Next year I'd like to work for a Japanese company."
+   ],
+   "questions": [
+    {
+     "id": "n4-cp6-r4-q1",
+     "q": "この 人は どうやって 言葉を 覚えましたか。",
+     "choices": [
+      "病院で 聞いて",
+      "ニュースを 見ながら",
+      "学校に 通って",
+      "友達に 習って"
+     ],
+     "answer": 1,
+     "why": "毎晩 テレビの ニュースを 見ながら 言葉を 覚えました.",
+     "shuffled": true
+    },
+    {
+     "id": "n4-cp6-r4-q2",
+     "q": "この 人に ついて 正しい ものは どれですか。",
+     "choices": [
+      "今 日本の 会社で 働いて いる",
+      "今は 簡単な 会話が できる",
+      "先週 友達と 病院に 行った",
+      "駅で 切符を なくした"
+     ],
+     "answer": 1,
+     "why": "簡単な 会話は できます. They want to work next year, went to hospital alone, and didn't lose a ticket.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n4-cp6-r5",
+   "type": "info",
+   "title": "料理教室の ご案内",
+   "text": [
+    "さくら料理教室　クラスの ご案内",
+    "月曜日　和食　午前10時～12時　3,000円",
+    "水曜日　パン　午後7時～9時　2,500円",
+    "土曜日　ケーキ　午後1時～4時　3,500円",
+    "※エプロンを 持って 来て ください。"
+   ],
+   "kana": [
+    "さくらりょうりきょうしつ　クラスの ごあんない",
+    "げつようび　わしょく　ごぜん じゅうじ～じゅうにじ　さんぜんえん",
+    "すいようび　パン　ごご しちじ～くじ　にせんごひゃくえん",
+    "どようび　ケーキ　ごご いちじ～よじ　さんぜんごひゃくえん",
+    "※エプロンを もって きて ください。"
+   ],
+   "en": [
+    "Sakura Cooking School: classes",
+    "Monday: Japanese food, 10 a.m.–12, 3,000 yen",
+    "Wednesday: bread, 7–9 p.m., 2,500 yen",
+    "Saturday: cakes, 1–4 p.m., 3,500 yen",
+    "* Please bring an apron."
+   ],
+   "questions": [
+    {
+     "id": "n4-cp6-r5-q1",
+     "q": "リーさんは 月曜日から 金曜日まで、午後6時まで 仕事です。週末は アルバイトが あります。リーさんが 行ける クラスは どれですか。",
+     "choices": [
+      "土曜日の ケーキ　3,500円",
+      "水曜日の パン　3,000円",
+      "水曜日の パン　2,500円",
+      "月曜日の 和食　3,000円"
+     ],
+     "answer": 2,
+     "why": "Weekday daytimes and weekends are busy: only the Wednesday evening class, 2,500 yen.",
+     "shuffled": true
+    }
+   ]
+  }
+ ]
+}

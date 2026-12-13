@@ -117,7 +117,7 @@ function lessonsCard(lessons, title = "N5 lessons") {
 /* ---------- tests: best scores against the pass mark ---------- */
 
 function testsCard() {
-  const rows = [1, 2, 3, 4, 5].map((k) => ({ name: `Checkpoint ${k}`, t: store.testInfo(`cp${k}`), href: `#/checkpoint/${k}` }));
+  const rows = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10].filter((k) => k <= 5 || store.testInfo(`cp${k}`)).map((k) => ({ name: `Checkpoint ${k}`, t: store.testInfo(`cp${k}`), href: `#/checkpoint/${k}` }));
   const mock = bestMock();
   const meter = (value, ref, label) => h("div", { class: "meter", role: "img", "aria-label": label },
     h("span", { style: `width:${Math.max(0, Math.min(100, value))}%` }), h("i", { class: "ref", style: `left:${ref}%`, "aria-hidden": "true" }));

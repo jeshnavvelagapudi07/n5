@@ -1,6 +1,7 @@
 // Browser tests. Run: node tests/e2e.mjs   (needs Playwright + Chromium)
 import { createRequire } from "node:module";
 import assert from "node:assert/strict";
+import { readdirSync } from "node:fs";
 import { serve } from "./serve.mjs";
 
 const { chromium } = createRequire(import.meta.url)("playwright");
@@ -246,6 +247,26 @@ await t("checkpoint 1: all sections; listening has recorded audio and no script 
   for (const s of ["Vocabulary", "Grammar", "Reading", "Listening"]) assert.match(txt, new RegExp(s));
   const st = await p.evaluate(() => JSON.parse(localStorage.getItem("n5-progress")).tests);
   assert.equal(st.cp1.passed, true);
+  await p.close();
+});
+
+await t("N4 checkpoint 6: lessons 26-30 with its own reading and recorded listening", async () => {
+  const p = await newPage();
+  await go(p, "#/checkpoint/6");
+  assert.match(await p.locator(".crumbs").first().innerText(), /N4/);
+  await p.click("text=Start the checkpoint");
+  await p.locator(".timer").waitFor();
+  for (let k = 0; k < 80 && !(await p.locator(".listening").count()); k++) await p.click(".quiz-nav button:has-text('Next →')");
+  assert.equal(await p.locator(".listening button:has-text('Play')").count(), 1, "play button");
+  await p.reload();
+  await p.click("text=Start the checkpoint");
+  await p.locator(".timer").waitFor();
+  await answerAll(p, true);
+  const txt = await p.locator(".results").innerText();
+  for (const s of ["Kanji", "Grammar", "Reading", "Listening"]) assert.match(txt, new RegExp(s));
+  assert.match(txt, /lesson 31/i);
+  const st = await p.evaluate(() => JSON.parse(localStorage.getItem("n5-progress")).tests);
+  assert.equal(st.cp6.passed, true);
   await p.close();
 });
 
@@ -821,7 +842,8 @@ await t("N4: the line, a lesson, its words and grammar", async () => {
   await go(p, "#/");
   await p.click(".level-card.n4");
   await p.locator("main h1:has-text('JLPT N4')").waitFor();
-  assert.equal(await p.locator(".path .node").count(), 25, "25 N4 lessons, no checkpoints yet");
+  const n4cps = readdirSync("data/n4/reading").filter((f) => f.startsWith("checkpoint-")).length;
+  assert.equal(await p.locator(".path .node").count(), 25 + n4cps, "25 N4 lessons and the checkpoints written so far");
   await p.click(".path .node >> nth=0");
   await p.locator("main h1:has-text('Lesson 26')").waitFor();
   await go(p, "#/lesson/26/vocab/1");

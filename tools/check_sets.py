@@ -1,4 +1,4 @@
-"""Validate data/n5/reading/*.json and data/n5/listening/*.json.
+"""Validate data/{n5,n4}/reading/*.json and data/{n5,n4}/listening/*.json.
 With --shuffle, also shuffle choices once per question (seeded by id).
 
 usage: python3 -I tools/check_sets.py [--shuffle]
@@ -27,7 +27,7 @@ def check_q(q, n):
 def kana_ok(where, s):
     if KANJI.search(s): errors.append(f"{where}: kanji in kana line: {s}")
 
-for f in sorted((repo / "data/n5/reading").glob("*.json")):
+for f in sorted(repo.glob("data/n[45]/reading/*.json")):
     d = json.load(open(f, encoding="utf-8"))
     for p in d["passages"]:
         counts["passages"] += 1
@@ -41,7 +41,7 @@ for f in sorted((repo / "data/n5/reading").glob("*.json")):
             check_q(q, 4); mix(q)
     if shuffle: f.write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding="utf-8")
 
-for f in sorted((repo / "data/n5/listening").glob("*.json")):
+for f in sorted(repo.glob("data/n[45]/listening/*.json")):
     d = json.load(open(f, encoding="utf-8"))
     for it in d["items"]:
         counts["listening items"] += 1
