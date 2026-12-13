@@ -501,6 +501,40 @@ await t("progress dashboard: empty state, then charts with tooltips and table vi
   await p.close();
 });
 
+await t("N4 mock exam: real N4 counts, usage questions, N4 pass mark, drills", async () => {
+  const p = await newPage();
+  await go(p, "#/n4/mock");
+  assert.equal(await p.locator(".path .node").count(), 2, "1 fixed exam + random");
+  assert.match(await p.locator("main").innerText(), /90 or more/);
+  await p.click("a[href='#/n4/mock/1']");
+  assert.match(await p.locator(".ticket").innerText(), /N4/);
+  await p.click("text=I'm ready");
+  const counts = [];
+  for (let s = 0; s < 3; s++) {
+    await p.locator(".eq").first().waitFor();
+    counts.push(await p.locator(".eq").count());
+    if (s === 0) assert.equal(await p.locator(".mondai").count(), 5, "vocabulary has もんだい1–5 (5 = usage)");
+    const opts = p.locator(".opt[data-correct]");
+    const n = await opts.count();
+    for (let i = 0; i < n; i++) await opts.nth(i).click();
+    await p.click(".exam-bar button:has-text('Hand in')");
+    if (s < 2) { await p.locator(".break h2").waitFor(); await p.click(`text=Start section ${s + 2}`); }
+  }
+  assert.equal(counts[0], 28, "N4 vocabulary: 7 + 5 + 8 + 4 + 4");
+  assert.ok(counts[1] >= 28 && counts[1] <= 30, `N4 grammar & reading: ${counts[1]}`);
+  assert.equal(counts[2], 28, "N4 listening: 8 + 7 + 5 + 8");
+  const txt = await p.locator(".report").innerText();
+  assert.match(txt, /180 \/ 180/);
+  assert.match(txt, /合格点 90/);
+  const st = await p.evaluate(() => JSON.parse(localStorage.getItem("n5-progress")).tests["jlpt-n4-1"]);
+  assert.equal(st.passed, true);
+  await go(p, "#/n4/mock/drill/usage");
+  await p.click("text=Start the drill");
+  await p.locator(".eq").first().waitFor();
+  assert.equal(await p.locator(".eq").count(), 6);
+  await p.close();
+});
+
 await t("mock exam listening: one recorded audio for the whole section, no scripts, no per-question play buttons", async () => {
   const p = await newPage();
   // Record which audio files are fetched, and make playback finish at once.
@@ -850,7 +884,7 @@ await t("N4: the line, a lesson, its words and grammar", async () => {
   await p.click(".level-card.n4");
   await p.locator("main h1:has-text('JLPT N4')").waitFor();
   const n4cps = readdirSync("data/n4/reading").filter((f) => f.startsWith("checkpoint-")).length;
-  assert.equal(await p.locator(".path .node").count(), 25 + n4cps, "25 N4 lessons and the checkpoints written so far");
+  assert.equal(await p.locator(".path .node").count(), 25 + n4cps + 1, "25 N4 lessons, the checkpoints and the mock exam");
   await p.click(".path .node >> nth=0");
   await p.locator("main h1:has-text('Lesson 26')").waitFor();
   await go(p, "#/lesson/26/vocab/1");

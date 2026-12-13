@@ -23,7 +23,8 @@ export function recommend(lessons) {
       return { href: `#/checkpoint/${l.id / 5}`, title: `Checkpoint test ${l.id / 5}`, sub: `Lessons ${l.id - 4}–${l.id}`, no: `C${l.id / 5}` };
     }
   }
-  if (lv === "n4") return { href: "#/reviews", title: "Keep reviewing", sub: "N4 lessons complete: checkpoints and the N4 mock exam are on the way", no: "✓" };
+  if (lv === "n4") return bestMock("n4")?.passed ? { href: "#/reviews", title: "Keep reviewing", sub: "N4 complete: keep your words and kanji fresh", no: "✓" }
+    : { href: "#/n4/mock", title: "JLPT N4 mock exam", sub: "The full exam format, timing and scoring", no: "試" };
   if (!bestMock()?.passed) return { href: "#/mock", title: "JLPT N5 mock exam", sub: "The full exam format, timing and scoring", no: "試" };
   return { href: "#/n4", title: "On to N4", sub: "N5 complete: start lesson 26", no: "N4" };
 }
@@ -242,7 +243,7 @@ export function pathView(lessons, current = null) {
         h("span", { class: "state" }, chip(STATUS_LABEL[st], st), done && st !== "passed" && st !== "mastered" ? h("span", { class: "sub" }, `${done}/${all.length} steps`) : null)));
     }),
     ls.at(-1)?.checkpointAfter || lv === "n5" ? checkpointNode(ls.at(-1).id / 5, n++) : null,
-  ]), lv === "n5" ? mockNode(n) : null);
+  ]), mockNode(n, lv));
 }
 
 function checkpointNode(k, n) {
@@ -253,10 +254,10 @@ function checkpointNode(k, n) {
     h("span", { class: "state" }, t ? chip(`Best ${t.best}%`, t.passed ? "passed" : "started") : chip("Not taken", "new"))));
 }
 
-function mockNode(n) {
-  const t = bestMock();
-  return h("li", { class: `node test mock ${t?.passed ? "passed" : ""}`, style: `--n:${n}` }, h("a", { href: "#/mock" },
+function mockNode(n, lv = "n5") {
+  const t = bestMock(lv);
+  return h("li", { class: `node test mock ${t?.passed ? "passed" : ""}`, style: `--n:${n}` }, h("a", { href: lv === "n5" ? "#/mock" : `#/${lv}/mock` },
     h("span", { class: "num" }, icon("graduation-cap", { size: 22 })),
-    h("span", { class: "info" }, h("span", { class: "t" }, "JLPT N5 mock exams"), h("span", { class: "sub" }, "5 full exams + random: real format, timing and scoring")),
+    h("span", { class: "info" }, h("span", { class: "t" }, `JLPT ${lv.toUpperCase()} mock exams`), h("span", { class: "sub" }, lv === "n5" ? "5 full exams + random: real format, timing and scoring" : "A full exam + random: real N4 format, timing and scoring")),
     h("span", { class: "state" }, t ? chip(`Best ${t.best}/180`, t.passed ? "passed" : "started") : chip("Not taken", "new"))));
 }

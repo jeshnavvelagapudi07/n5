@@ -1,4 +1,4 @@
-// JLPT N5 mock exams, run like the paper test at an exam centre:
+// JLPT N5 and N4 mock exams, run like the paper test at an exam centre:
 // three timed sections, a question booklet grouped by もんだい with furigana over kanji,
 // listening played once, and a score report in the format of the official result notice.
 import { h, add, fill, page, crumbs, btn, btnLink, chip, ring, notFound, icon } from "../ui.js";
@@ -17,14 +17,11 @@ import { dictionary, rubyNodes } from "../furigana.js";
 import { choicePanel, scene } from "../pictures.js";
 import { explainButton } from "../aiui.js";
 
-export const EXAMS = 5;
-/** Mock exams 1..OWN_SETS have reading and listening written just for them (data/n5/reading/mock-N.json and data/n5/listening/mock-N.json). */
-const OWN_SETS = 5;
 const CIRCLED = ["①", "②", "③", "④"];
 
 /* Points per もんだい. The JLPT uses scaled scores and doesn't publish per-question points;
    these weights give 120 for language knowledge + reading and 60 for listening, like the real scale. */
-const SECTIONS = [
+const N5_SECTIONS = [
   { key: "s1", jp: "言語知識（文字・語彙）", en: "Language knowledge: vocabulary", minutes: 20, mondai: [
     { no: 1, kind: "kreading", count: 7, points: 14, area: "vocab", jp: "＿＿＿の ことばは ひらがなで どう かきますか。１・２・３・４から いちばん いい ものを ひとつ えらんで ください。", en: "How is the underlined word written in hiragana?" },
     { no: 2, kind: "ortho", count: 5, points: 10, area: "vocab", jp: "＿＿＿の ことばは どう かきますか。１・２・３・４から いちばん いい ものを ひとつ えらんで ください。", en: "How is the underlined word written?" },
@@ -46,34 +43,78 @@ const SECTIONS = [
     { no: 4, kind: "response", count: 6, points: 12, area: "listening", jp: "もんだい４は、えなどが ありません。ぶんを きいて、１から３の なかから、いちばん いい ものを 一つ えらんで ください。", en: "Quick response: choose the best reply." },
   ] },
 ];
-const PASS = { total: 80, lang: 38, listen: 19 };
+
+/* N4: the same three sections, longer, with もんだい5 (usage) in vocabulary. */
+const N4_SECTIONS = [
+  { key: "s1", jp: "言語知識（文字・語彙）", en: "Language knowledge: vocabulary", minutes: 25, mondai: [
+    { no: 1, kind: "kreading", count: 7, points: 14, area: "vocab", jp: "＿＿＿の ことばは ひらがなで どう 書きますか。１・２・３・４から いちばん いい ものを 一つ えらんで ください。", en: "How is the underlined word written in hiragana?" },
+    { no: 2, kind: "ortho", count: 5, points: 10, area: "vocab", jp: "＿＿＿の ことばは どう 書きますか。１・２・３・４から いちばん いい ものを 一つ えらんで ください。", en: "How is the underlined word written?" },
+    { no: 3, kind: "context", count: 8, points: 16, area: "vocab", jp: "（　　）に 何を 入れますか。１・２・３・４から いちばん いい ものを 一つ えらんで ください。", en: "What goes in the brackets?" },
+    { no: 4, kind: "paraphrase", count: 4, points: 8, area: "vocab", jp: "＿＿＿の 文と だいたい 同じ いみの 文が あります。１・２・３・４から いちばん いい ものを 一つ えらんで ください。", en: "Which sentence means about the same as the underlined part?" },
+    { no: 5, kind: "usage", count: 4, points: 8, area: "vocab", jp: "つぎの ことばの 使いかたで いちばん いい ものを １・２・３・４から 一つ えらんで ください。", en: "Which sentence uses the word correctly?" },
+  ] },
+  { key: "s2", jp: "言語知識（文法）・読解", en: "Language knowledge: grammar · Reading", minutes: 55, mondai: [
+    { no: 1, kind: "grammar", count: 13, points: 20, area: "grammar", jp: "（　　）に 何を 入れますか。１・２・３・４から いちばん いい ものを 一つ えらんで ください。", en: "Choose what goes in the brackets." },
+    { no: 2, kind: "order", count: 4, points: 8, area: "grammar", jp: "＿★＿に 入る ものは どれですか。１・２・３・４から いちばん いい ものを 一つ えらんで ください。", en: "Put the pieces in order. Which one goes in ★?" },
+    { no: 3, kind: "text-grammar", count: 5, points: 8, area: "grammar", jp: "（１）から（５）に 何を 入れますか。文章の いみを 考えて、１・２・３・４から いちばん いい ものを 一つ えらんで ください。", en: "Read the text and choose what goes in each numbered gap." },
+    { no: 4, kind: "short", count: 3, points: 12, area: "reading", jp: "つぎの 文章を 読んで、しつもんに こたえて ください。こたえは、１・２・３・４から いちばん いい ものを 一つ えらんで ください。", en: "Short passages: read and answer." },
+    { no: 5, kind: "mid", count: 3, points: 9, area: "reading", jp: "つぎの 文章を 読んで、しつもんに こたえて ください。こたえは、１・２・３・４から いちばん いい ものを 一つ えらんで ください。", en: "Mid-length passage: read and answer." },
+    { no: 6, kind: "info", count: 2, points: 7, area: "reading", jp: "右の ページを 見て、下の しつもんに こたえて ください。こたえは、１・２・３・４から いちばん いい ものを 一つ えらんで ください。", en: "Information search: find the answers in the notice." },
+  ] },
+  { key: "s3", jp: "聴解", en: "Listening", minutes: 35, mondai: [
+    { no: 1, kind: "task", count: 8, points: 18, area: "listening", jp: "もんだい１では、はじめに しつもんを 聞いて ください。それから 話を 聞いて、もんだいようしの １から４の 中から、いちばん いい ものを 一つ えらんで ください。", en: "Task: listen, then choose what the person will do." },
+    { no: 2, kind: "point", count: 7, points: 14, area: "listening", jp: "もんだい２では、はじめに しつもんを 聞いて ください。それから 話を 聞いて、もんだいようしの １から４の 中から、いちばん いい ものを 一つ えらんで ください。", en: "Point: listen for the key information." },
+    { no: 3, kind: "expression", count: 5, points: 12, area: "listening", jp: "もんだい３では、絵を 見ながら しつもんを 聞いて ください。→（やじるし）の 人は 何と 言いますか。１から３の 中から、いちばん いい ものを 一つ えらんで ください。", en: "Expressions: look at the picture. What does the person with the arrow (→) say?" },
+    { no: 4, kind: "response", count: 8, points: 16, area: "listening", jp: "もんだい４は、絵などが ありません。文を 聞いて、１から３の 中から、いちばん いい ものを 一つ えらんで ください。", en: "Quick response: choose the best reply." },
+  ] },
+];
+
+/* Everything that differs between the levels. own: mock exams with reading and listening written just for them
+   (data/<level>/reading/mock-N.json and listening/mock-N.json); the others borrow the checkpoints' sets. */
+const LEVELS = {
+  n5: { lv: "n5", LV: "N5", base: "#/mock", home: "#/n5", lessons: [1, 25], checkpoints: [1, 2, 3, 4, 5], exams: 5, own: 5,
+    sections: N5_SECTIONS, pass: { total: 80, lang: 38, listen: 19 }, hours: "about 1 hour 40 minutes",
+    counts: { kreading: 7, ortho: 5, context: 6, paraphrase: 3, usage: 0, grammar: 9, order: 4, "text-grammar": 1, short: 3, mid: 1, info: 1, task: 7, point: 6, expression: 5, response: 6 } },
+  n4: { lv: "n4", LV: "N4", base: "#/n4/mock", home: "#/n4", lessons: [26, 50], checkpoints: [6, 7, 8, 9, 10], exams: 1, own: 0,
+    sections: N4_SECTIONS, pass: { total: 90, lang: 38, listen: 19 }, hours: "about 2 hours",
+    counts: { kreading: 7, ortho: 5, context: 8, paraphrase: 4, usage: 4, grammar: 13, order: 4, "text-grammar": 1, short: 3, mid: 1, info: 1, task: 8, point: 7, expression: 5, response: 8 } },
+};
+const cfg = (lv) => LEVELS[lv] || LEVELS.n5;
 
 /* ---------- building an exam ---------- */
 
-const examSeed = (n) => (n === "random" ? Date.now() : `jlpt-n5-${n}`);
+const examSeed = (n, lv) => (n === "random" ? Date.now() : `jlpt-${lv}-${n}`);
 
 /* Drills: one もんだい type, more questions, a little over the real time per question. */
 const DRILL = {
-  kreading: { n: 10, min: 6 }, ortho: { n: 10, min: 6 }, context: { n: 10, min: 7 }, paraphrase: { n: 6, min: 5 },
+  kreading: { n: 10, min: 6 }, ortho: { n: 10, min: 6 }, context: { n: 10, min: 7 }, paraphrase: { n: 6, min: 5 }, usage: { n: 6, min: 7 },
   grammar: { n: 12, min: 12 }, order: { n: 6, min: 9 }, "text-grammar": { p: 2, min: 12 }, short: { p: 5, min: 12 }, mid: { p: 2, min: 14 }, info: { p: 4, min: 12 },
   task: { n: 7, min: 9 }, point: { n: 6, min: 8 }, expression: { n: 5, min: 5 }, response: { n: 6, min: 5 },
 };
-export const drillKinds = () => SECTIONS.flatMap((s) => s.mondai.map((m) => ({ ...m, section: s, drill: DRILL[m.kind] })));
+export const drillKinds = (lv = "n5") => cfg(lv).sections.flatMap((s) => s.mondai.map((m) => ({ ...m, section: s, drill: DRILL[m.kind] })));
+/** Drill bests are stored per kind; N4 ones carry the level so they don't mix with N5's. */
+const drillKey = (lv, kind) => (lv === "n5" ? kind : `${lv}-${kind}`);
 
 /** counts: questions per kind (passages for reading kinds); defaults are the real exam's. */
-async function buildExam(n, counts = {}) {
-  const C = { kreading: 7, ortho: 5, context: 6, paraphrase: 3, grammar: 9, order: 4, "text-grammar": 1, short: 3, mid: 1, info: 1, task: 7, point: 6, expression: 5, response: 6, ...counts };
-  const r = rng(examSeed(n));
+async function buildExam(n, counts = {}, lv = "n5") {
+  const L = cfg(lv);
+  const C = { ...L.counts, ...counts };
+  const r = rng(examSeed(n, lv));
   const prevMode = kana.getMode();
   kana.setMode("kanji"); // like the real test: kanji are used, not kana-only
   try {
     // Mocks with their own reading and listening; the others borrow a checkpoint's set.
-    const mocks = Array.from({ length: OWN_SETS }, (_, i) => `mock-${i + 1}`);
-    const sets = [...mocks, ...[1, 2, 3, 4, 5].map((k) => `checkpoint-${k}`)];
-    const [words, tests, ks, grammar, para, reads, listens] = await Promise.all([
-      D.vocabRange(1, 25), D.testsRange(1, 25), D.kanjiSet(), D.grammarRange(1, 25), D.json("paraphrase.json"),
-      Promise.all(sets.map((s) => D.reading(s))), Promise.all(sets.map((s) => D.listening(s)))]);
-    const learned = G.learnedKanji(ks.list, 25);
+    const [a, b] = L.lessons;
+    const mocks = Array.from({ length: L.own }, (_, i) => `mock-${i + 1}`);
+    const sets = [...mocks, ...L.checkpoints.map((k) => `checkpoint-${k}`)];
+    const [words, tests, ks, grammar, vq, reads, listens] = await Promise.all([
+      D.vocabRange(a, b), D.testsRange(a, b), D.kanjiSet(a), D.grammarRange(a, b), lv === "n5" ? D.json("paraphrase.json") : D.json("vocab-questions.json", lv),
+      Promise.all(sets.map((s) => D.reading(s, lv))), Promise.all(sets.map((s) => D.listening(s, lv)))]);
+    const para = lv === "n5" ? vq : { questions: vq.paraphrase };
+    // Words-in-context questions: N5 has them in the lesson tests, N4 in vocab-questions.json.
+    const contextPool = lv === "n5" ? tests.filter((t) => t.type === "vocab") : vq.context.map((t) => ({ ...t, type: "vocab", grammar: [] }));
+    const learned = G.learnedKanji(ks.list, b);
+    // Kanji questions use this level's words: N4 exams test N4 words (their kanji may be from N5 or N4).
     const eligible = G.wordsWithLearnedKanji(words, learned).filter((w) => !/[～〜…－]/.test(w.kanji));
     // Real sentences only (not conjugation tables like "食べます → 食べて").
     const examples = grammar.flatMap((g) => g.examples.map((e) => e.ja)).filter((s) => !/[→／]/.test(s));
@@ -83,7 +124,7 @@ async function buildExam(n, counts = {}) {
     const kr = withSentence.slice(0, C.kreading), or = withSentence.slice(C.kreading, C.kreading + C.ortho);
 
     // Reading and listening: a mock with its own set uses it; otherwise mock n takes checkpoint n's set, plus a mix.
-    const k = n === "random" ? Math.floor(r() * sets.length) : sets.indexOf(Number(n) <= OWN_SETS ? `mock-${n}` : `checkpoint-${n}`);
+    const k = n === "random" ? Math.floor(r() * sets.length) : sets.indexOf(Number(n) <= L.own ? `mock-${n}` : `checkpoint-${L.checkpoints[Number(n) - 1]}`);
     const passagesOf = (type, i) => reads[i].passages.filter((p) => p.type === type).map((p) => ({ set: reads[i], p }));
     const allPassages = (type) => reads.flatMap((_, i) => passagesOf(type, i));
     const pickP = (type, count) => {
@@ -100,8 +141,9 @@ async function buildExam(n, counts = {}) {
     const q = {
       kreading: kr.map(({ w, s }) => ({ ...G.readingQ(w, eligible, r), sentence: s || w.kanji, underline: w.kanji })),
       ortho: or.map(({ w, s }) => ({ ...G.orthographyQ(w, [...learned], r), sentence: s ? s.replace(w.kanji, w.kana) : w.kana, underline: w.kana, orig: s || w.kanji, word: w })),
-      context: sample(tests.filter((t) => t.type === "vocab"), C.context, r).map((t) => G.fromTest(t, r)),
+      context: sample(contextPool, C.context, r).map((t) => G.fromTest(t, r)),
       paraphrase: sample(para.questions, C.paraphrase, r).map((p) => { const ch = shuffle(p.choices, r); return { id: p.id, type: "paraphrase", section: "vocab", prompt: p.q, sentence: p.q, underline: p.u, choices: ch, answer: ch.indexOf(p.choices[p.answer]), why: p.why }; }),
+      usage: sample(lv === "n5" ? [] : vq.usage, C.usage, r).map((u) => { const ch = shuffle(u.choices, r); return { id: u.id, type: "usage", section: "vocab", prompt: u.word, sentence: u.word, choices: ch, answer: ch.indexOf(u.choices[u.answer]), why: u.why }; }),
       grammar: pickTests(tests.filter((t) => t.type === "grammar"), C.grammar, r),
       order: pickTests(tests.filter((t) => t.type === "order"), C.order, r),
       "text-grammar": pickP("text-grammar", C["text-grammar"]).flatMap(({ set, p }) => p.questions.map((x) => G.fromReading(set, p, x, r))),
@@ -110,7 +152,6 @@ async function buildExam(n, counts = {}) {
       info: pickP("info", C.info).flatMap(({ set, p }) => p.questions.map((x) => G.fromReading(set, p, x, r))),
     };
     for (const kind of ["task", "point", "expression", "response"]) {
-      const m = SECTIONS[2].mondai.find((x) => x.kind === kind);
       q[kind] = listenPool(kind).slice(0, C[kind]).map(({ set, it }) => G.fromListening(set, it));
     }
     // Furigana: every stored kanji text paired with its kana version.
@@ -126,12 +167,15 @@ async function buildExam(n, counts = {}) {
       (t.pieces || []).forEach((c, i) => furi.add(c, k.pieces?.[i]));
     };
     tests.forEach(addTest);
+    for (const t of contextPool) { furi.add(t.q, t.kana?.q); (t.choices || []).forEach((c, i) => furi.add(c, t.kana?.choices?.[i])); }
+    for (const p of para.questions) { furi.add(p.q, p.kana?.q); p.choices.forEach((c, i) => furi.add(c, p.kana?.choices?.[i])); }
+    for (const u of lv === "n5" ? [] : vq.usage) { furi.add(u.word, u.kana?.word); u.choices.forEach((c, i) => furi.add(c, u.kana?.choices?.[i])); }
     for (const set of reads) for (const p of set.passages) { p.text.forEach((t, i) => furi.add(t, p.kana?.[i])); p.questions.forEach(addTest); }
     for (const set of listens) for (const it of set.items) {
       for (const x of [it.intro, it.situation, it.question, ...it.script]) if (x) furi.add(x.ja, x.kana);
       addTest(it);
     }
-    return { furi, sections: SECTIONS.map((s) => ({ ...s, mondai: s.mondai.map((m) => ({ ...m, qs: q[m.kind] })) })) };
+    return { furi, sections: L.sections.map((s) => ({ ...s, mondai: s.mondai.map((m) => ({ ...m, qs: q[m.kind] })) })) };
   } finally {
     kana.setMode(prevMode);
   }
@@ -151,7 +195,8 @@ function pickTests(list, n, r) {
 /* ---------- scoring ---------- */
 
 /** answers: { "s1-1-0": choiceIndex, ... } → scores like the official notice. */
-export function scoreExam(sections, answers) {
+export function scoreExam(sections, answers, lv = "n5") {
+  const PASS = cfg(lv).pass;
   const rows = [];
   let lang = 0, listen = 0;
   const area = {};
@@ -175,39 +220,40 @@ export function scoreExam(sections, answers) {
 }
 
 /** Best result across all mock exams (for the home page). */
-export function bestMock() {
-  const all = Object.entries(store.get().tests).filter(([k]) => /^jlpt-n5-/.test(k) || k === "mock1").map(([, t]) => t);
+export function bestMock(lv = "n5") {
+  const all = Object.entries(store.get().tests).filter(([k]) => k.startsWith(`jlpt-${lv}-`) || (lv === "n5" && k === "mock1")).map(([, t]) => t);
   if (!all.length) return null;
   return { best: Math.max(...all.map((t) => t.best)), passed: all.some((t) => t.passed) };
 }
 
 /* ---------- pages ---------- */
 
-export function examList() {
+export function examList(_params, lv = "n5") {
+  const L = cfg(lv), { LV, pass: PASS } = L;
   const row = (n, title, sub) => {
-    const t = store.testInfo(`jlpt-n5-${n}`);
-    return h("li", { class: `node test ${t?.passed ? "passed" : ""}` }, h("a", { href: `#/mock/${n}` },
+    const t = store.testInfo(`jlpt-${lv}-${n}`);
+    return h("li", { class: `node test ${t?.passed ? "passed" : ""}` }, h("a", { href: `${L.base}/${n}` },
       h("span", { class: "num" }, n === "random" ? "🎲" : n),
       h("span", { class: "info" }, h("span", { class: "t" }, title), h("span", { class: "sub" }, sub)),
       h("span", { class: "state" }, t ? chip(`Best ${t.best}/180 ${t.passed ? "合格" : ""}`, t.passed ? "passed" : "started") : chip("Not taken", "new"))));
   };
-  return page("JLPT N5 mock exams",
-    crumbs(["#/", "Home"], ["#/n5", "N5"], "Mock exams"),
-    h("p", { class: "lead" }, "Full practice exams in the real JLPT N5 format, timing and scoring. Take one when you've finished the 25 lessons."),
+  return page(`JLPT ${LV} mock exams`,
+    crumbs(["#/", "Home"], [L.home, LV], "Mock exams"),
+    h("p", { class: "lead" }, `Full practice exams in the real JLPT ${LV} format, timing and scoring. Take one when you've finished lessons ${L.lessons[0]}–${L.lessons[1]}.`),
     h("table", { class: "breakdown" }, h("thead", {}, h("tr", {}, h("th", {}, "Section"), h("th", {}, "Time"), h("th", {}, "Questions"))),
-      h("tbody", {}, SECTIONS.map((s) => h("tr", {}, h("td", {}, h("span", { lang: "ja" }, s.jp), h("br"), h("span", { class: "sub" }, s.en)), h("td", {}, `${s.minutes} min`),
+      h("tbody", {}, L.sections.map((s) => h("tr", {}, h("td", {}, h("span", { lang: "ja" }, s.jp), h("br"), h("span", { class: "sub" }, s.en)), h("td", {}, `${s.minutes} min`),
         h("td", {}, s.mondai.map((m) => `もんだい${m.no}: ${m.count}`).join(" · ")))))),
-    h("p", {}, "Scored on the JLPT scale: language knowledge and reading 0–120, listening 0–60, total 0–180. You pass with 80 or more, as long as you also reach 38 and 19 in the two parts."),
+    h("p", {}, `Scored on the JLPT scale: language knowledge and reading 0–120, listening 0–60, total 0–180. You pass with ${PASS.total} or more, as long as you also reach ${PASS.lang} and ${PASS.listen} in the two parts.`),
     h("ol", { class: "path" },
-      Array.from({ length: EXAMS }, (_, i) => row(i + 1, `Mock exam ${i + 1}`, "Its own questions and recordings: retake it to see your progress")),
+      Array.from({ length: L.exams }, (_, i) => row(i + 1, `Mock exam ${i + 1}`, "Its own questions and recordings: retake it to see your progress")),
       row("random", "Random exam", "New questions every time, drawn from all the material")),
     h("h2", {}, "Drills · 練習"),
     h("p", {}, "Practise one もんだい type at a time, in exam format with a timer. New questions every time; answers and explanations straight after."),
-    SECTIONS.map((s) => h("div", { class: "drill-group" },
+    L.sections.map((s) => h("div", { class: "drill-group" },
       h("h3", { lang: "ja" }, s.jp, h("span", { class: "sub" }, ` ${s.en}`)),
-      h("div", { class: "drills" }, drillKinds().filter((d) => d.section.key === s.key).map((d) => {
-        const best = store.get().drills?.[d.kind];
-        return h("a", { class: "card drill", href: `#/mock/drill/${d.kind}` },
+      h("div", { class: "drills" }, drillKinds(lv).filter((d) => d.section.key === s.key).map((d) => {
+        const best = store.get().drills?.[drillKey(lv, d.kind)];
+        return h("a", { class: "card drill", href: `${L.base}/drill/${d.kind}` },
           h("span", { class: "m", lang: "ja" }, `もんだい${d.no}`),
           h("span", { class: "t" }, d.en.replace(/ \(.*\)$/, "")),
           h("span", { class: "sub" }, `${d.drill.n ? `${d.drill.n} questions` : `${d.drill.p} passages`} · ${d.drill.min} min`),
@@ -216,18 +262,19 @@ export function examList() {
 }
 
 /** A drill: one もんだい type in exam format, new questions each time. */
-export function drill({ kind }) {
-  const d = drillKinds().find((x) => x.kind === kind);
+export function drill({ kind }, lv = "n5") {
+  const d = drillKinds(lv).find((x) => x.kind === kind);
   if (!d) throw notFound("There is no drill of that kind.");
-  return exam({ n: "random", drill: d });
+  return exam({ n: "random", drill: d }, lv);
 }
 
-export function exam({ n, drill: dr = null }) {
-  if (!(n === "random" || (Number(n) >= 1 && Number(n) <= EXAMS))) throw notFound(`There are mock exams 1 to ${EXAMS}.`);
+export function exam({ n, drill: dr = null }, lv = "n5") {
+  const L = cfg(lv), { LV, pass: PASS } = L;
+  if (!(n === "random" || (Number(n) >= 1 && Number(n) <= L.exams))) throw notFound(L.exams === 1 ? "There is one fixed mock exam, and a random one." : `There are mock exams 1 to ${L.exams}.`);
   const root = h("div", { class: "exam-root" });
-  const key = `jlpt-n5-${n}`;
+  const key = `jlpt-${lv}-${n}`;
   const title = dr ? `Drill: ${dr.section.key === "s3" ? "聴解" : dr.section.key === "s1" ? "文字・語彙" : "文法・読解"} もんだい${dr.no}` : n === "random" ? "Random mock exam" : `Mock exam ${n}`;
-  const candidate = { name: (accountsEnabled() && auth.user()?.name) || "", no: `N5-${String(Math.abs(hash(`${Date.now()}`)) % 1e8).padStart(8, "0")}` };
+  const candidate = { name: (accountsEnabled() && auth.user()?.name) || "", no: `${LV}-${String(Math.abs(hash(`${Date.now()}`)) % 1e8).padStart(8, "0")}` };
 
   // 受験票 + rules
   const nameInput = h("input", { type: "text", class: "answer-input", value: candidate.name, placeholder: "Your name", "aria-label": "Your name", maxlength: 40 });
@@ -241,19 +288,19 @@ export function exam({ n, drill: dr = null }) {
       h("p", {}, dr.en),
       h("p", { class: "m-inst", lang: "ja" }, dr.jp),
       h("p", { class: "sub" }, `${dr.drill.n ? `${dr.drill.n} questions` : `${dr.drill.p} passages`} · ${dr.drill.min} minutes · new questions every time${dr.section.key === "s3" ? " · the recording plays once" : ""}`),
-      h("div", { class: "row" }, btn("Start the drill →", () => begin(), "primary"), btnLink("#/mock", "Back", "ghost"))));
+      h("div", { class: "row" }, btn("Start the drill →", () => begin(), "primary"), btnLink(L.base, "Back", "ghost"))));
   else root.replaceChildren(
     h("div", { class: "card ticket" },
       h("p", { class: "eyebrow" }, "受験票 · Admission ticket"),
-      h("p", { class: "big-title", lang: "ja" }, "日本語能力試験 N5 （模擬試験）"),
+      h("p", { class: "big-title", lang: "ja" }, `日本語能力試験 ${LV} （模擬試験）`),
       h("dl", { class: "account" }, h("dt", {}, "Exam"), h("dd", {}, title), h("dt", {}, "No."), h("dd", {}, candidate.no), h("dt", {}, "Name"), h("dd", {}, nameInput))),
     h("h2", {}, "受験上の注意 · Rules"),
     h("ul", {},
-      h("li", {}, "Three sections, each with its own timer: vocabulary 20 min, grammar & reading 40 min, listening 30 min. When time runs out, the section is handed in automatically."),
+      h("li", {}, `Three sections, each with its own timer: vocabulary ${L.sections[0].minutes} min, grammar & reading ${L.sections[1].minutes} min, listening ${L.sections[2].minutes} min. When time runs out, the section is handed in automatically.`),
       h("li", {}, "Choose an answer by clicking it. You can change answers and mark questions 見直し (to check) until you hand the section in."),
       h("li", {}, "Once a section is handed in you can't go back to it, just like the real exam."),
       h("li", {}, "Listening is one recording for the whole section, like the test centre: it starts by itself, plays once without stopping, and pauses after each question so you can answer. The script is not shown until the exam is over."),
-      h("li", {}, "No dictionaries or notes. Find a quiet place for about 1 hour 40 minutes, with short breaks between sections."),
+      h("li", {}, `No dictionaries or notes. Find a quiet place for ${L.hours}, with short breaks between sections.`),
       h("li", {}, "Like the real test, kanji have their reading (ふりがな) printed above them, except in the questions that test how a kanji word is read.")),
     voice,
     info ? h("p", {}, "Your best on this exam: ", h("strong", {}, `${info.best} / 180`), info.passed ? " 合格 ✓" : "") : null,
@@ -266,7 +313,7 @@ export function exam({ n, drill: dr = null }) {
   async function begin() {
     root.replaceChildren(h("p", { class: "loading-text", role: "status" }, "Preparing your question booklet…"));
     try {
-      ({ sections, furi } = await buildExam(n, dr ? { [dr.kind]: dr.drill.n ?? dr.drill.p } : {}));
+      ({ sections, furi } = await buildExam(n, dr ? { [dr.kind]: dr.drill.n ?? dr.drill.p } : {}, lv));
       if (dr) { const s = sections.find((x) => x.key === dr.section.key); sections = [{ ...s, minutes: dr.drill.min, mondai: s.mondai.filter((m) => m.kind === dr.kind) }]; }
     } catch (e) { root.replaceChildren(h("p", { class: "notice error" }, `Couldn't prepare the exam: ${e.message}`)); return; }
     document.body.classList.add("in-exam");
@@ -371,7 +418,7 @@ export function exam({ n, drill: dr = null }) {
           h("div", { class: "eq-prompt", lang: "ja" }, promptOf(m, q)),
           h("button", { type: "button", class: `flag-btn ${flags.has(id) ? "on" : ""}`, title: "Mark to check later (見直し)", onclick: (e) => flag(id, e.currentTarget) }, "見直し")),
         pic,
-        h("div", { class: `eq-opts${showChoiceText ? "" : " nums"}`, role: "group", "aria-label": `Question ${numberOf[id]} choices` },
+        h("div", { class: `eq-opts${showChoiceText ? "" : " nums"}${showChoiceText && q.choices.some((c) => c.length > 14) ? " long" : ""}`, role: "group", "aria-label": `Question ${numberOf[id]} choices` },
           q.choices.map((c, k) => h("button", { type: "button", class: `opt ${answers[id] === k ? "on" : ""}`, lang: "ja", "aria-pressed": String(answers[id] === k),
             "data-correct": globalThis.__N5_TEST__ && k === q.answer ? "1" : null, onclick: () => mark(id, k) },
             h("span", { class: "c" }, panel ? String(k + 1) : CIRCLED[k]), showChoiceText ? [" ", choiceOf(m, c)] : null))));
@@ -499,7 +546,7 @@ export function exam({ n, drill: dr = null }) {
     setGuard(null);
     document.body.classList.remove("in-exam");
     if (dr || practice) return drillDone();
-    const sc = scoreExam(sections, answers);
+    const sc = scoreExam(sections, answers, lv);
     store.recordTest(key, { score: sc.total, passed: sc.passed, lang: sc.lang, listen: sc.listen, minutes: Math.round((Date.now() - startedAt) / 60000) });
     root.replaceChildren(report(sc));
     root.querySelector("h2")?.focus();
@@ -513,7 +560,7 @@ export function exam({ n, drill: dr = null }) {
         h("p", { class: "eyebrow" }, "合否結果通知書 · Score report (practice)"),
         h("div", { class: "report-head" },
           h("dl", { class: "account" }, h("dt", {}, "Name"), h("dd", {}, candidate.name || "—"), h("dt", {}, "No."), h("dd", {}, candidate.no),
-            h("dt", {}, "Exam"), h("dd", {}, `${title} · N5`), h("dt", {}, "Date"), h("dd", {}, new Date().toLocaleDateString())),
+            h("dt", {}, "Exam"), h("dd", {}, `${title} · ${LV}`), h("dt", {}, "Date"), h("dd", {}, new Date().toLocaleDateString())),
           h("div", { class: `stamp ${sc.passed ? "pass" : "fail"}`, lang: "ja" }, sc.passed ? "合格" : "不合格", h("span", {}, sc.passed ? "PASSED" : "NOT PASSED"))),
         h("h2", { tabindex: "-1" }, `総合得点 Total: ${sc.total} / 180`),
         h("table", { class: "breakdown score-table" },
@@ -529,7 +576,7 @@ export function exam({ n, drill: dr = null }) {
           h("div", {}, h("span", { lang: "ja" }, "文字・語彙"), h("span", { class: `grade g${sc.reference.vocab}` }, sc.reference.vocab)),
           h("div", {}, h("span", { lang: "ja" }, "文法"), h("span", { class: `grade g${sc.reference.grammar}` }, sc.reference.grammar))),
         h("p", { class: "sub" }, "A: 67% or more correct · B: 34–66% · C: under 34% (the same bands as the official notice)."),
-        h("p", {}, sc.passed ? "合格 — at this level you are ready for the real JLPT N5."
+        h("p", {}, sc.passed ? `合格 — at this level you are ready for the real JLPT ${LV}.`
           : `Not a pass yet. You need ${PASS.total}/180 in total, at least ${PASS.lang} in language knowledge & reading and at least ${PASS.listen} in listening.`)),
       h("h3", {}, "Score by もんだい"),
       h("table", { class: "breakdown" }, h("thead", {}, h("tr", {}, h("th", {}, "Part"), h("th", {}, "Correct"), h("th", {}, "Points"))),
@@ -542,8 +589,8 @@ export function exam({ n, drill: dr = null }) {
       h("div", { class: "row no-print" },
         wrongCount() ? btn(`Practise your ${wrongCount()} mistakes →`, practiseMistakes, "primary") : null,
         btn("🖨 Print / save as PDF", () => window.print()),
-        btnLink(`#/mock/${n}`, "Retake", ""),
-        btnLink("#/mock", "All mock exams", "")));
+        btnLink(`${L.base}/${n}`, "Retake", ""),
+        btnLink(L.base, "All mock exams", "")));
   }
 
   const wrongIn = (s, m) => m.qs.filter((q, i) => answers[`${s.key}-${m.no}-${i}`] !== q.answer);
@@ -569,8 +616,8 @@ export function exam({ n, drill: dr = null }) {
     const total = sections.reduce((a, s) => a + s.mondai.reduce((b, m) => b + m.qs.length, 0), 0);
     const ok = total - wrongCount();
     const pc = Math.round((ok / total) * 100);
-    const best = dr ? store.get().drills?.[dr.kind] : null;
-    if (dr) store.recordDrill(dr.kind, pc);
+    const best = dr ? store.get().drills?.[drillKey(lv, dr.kind)] : null;
+    if (dr) store.recordDrill(drillKey(lv, dr.kind), pc);
     root.replaceChildren(h("div", { class: "results report" },
       h("div", { class: "card result-hero" },
         ring(ok / total, { size: 96, stroke: 10, label: `${ok} of ${total} correct` }),
@@ -585,8 +632,8 @@ export function exam({ n, drill: dr = null }) {
       reviewList(true),
       h("div", { class: "row" },
         practice && wrongCount() ? btn(`Try the ${wrongCount()} still wrong →`, practiseMistakes, "primary") : null,
-        dr ? btn("Another set →", () => { const here = location.hash; history.replaceState(null, "", "#/mock"); location.hash = here; }, "primary") : btnLink(`#/mock/${n}`, "Retake the exam", ""),
-        btnLink("#/mock", "All drills and exams", ""))));
+        dr ? btn("Another set →", () => { const here = location.hash; history.replaceState(null, "", L.base); location.hash = here; }, "primary") : btnLink(`${L.base}/${n}`, "Retake the exam", ""),
+        btnLink(L.base, "All drills and exams", ""))));
     root.querySelector("h2")?.focus();
   }
 
@@ -608,7 +655,7 @@ export function exam({ n, drill: dr = null }) {
         }))))));
   }
 
-  return page(title, crumbs(["#/", "Home"], ["#/mock", "Mock exams"], dr ? "Drill" : title), root);
+  return page(title, crumbs(["#/", "Home"], [L.home, LV], [L.base, "Mock exams"], dr ? "Drill" : title), root);
 }
 
 /** What is spoken for a listening item: intro, conversation, question, and (for some types) the choices. */
