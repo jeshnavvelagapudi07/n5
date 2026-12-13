@@ -75,7 +75,7 @@ const LEVELS = {
   n5: { lv: "n5", LV: "N5", base: "#/mock", home: "#/n5", lessons: [1, 25], checkpoints: [1, 2, 3, 4, 5], exams: 5, own: 5,
     sections: N5_SECTIONS, pass: { total: 80, lang: 38, listen: 19 }, hours: "about 1 hour 40 minutes",
     counts: { kreading: 7, ortho: 5, context: 6, paraphrase: 3, usage: 0, grammar: 9, order: 4, "text-grammar": 1, short: 3, mid: 1, info: 1, task: 7, point: 6, expression: 5, response: 6 } },
-  n4: { lv: "n4", LV: "N4", base: "#/n4/mock", home: "#/n4", lessons: [26, 50], checkpoints: [6, 7, 8, 9, 10], exams: 1, own: 0,
+  n4: { lv: "n4", LV: "N4", base: "#/n4/mock", home: "#/n4", lessons: [26, 50], checkpoints: [6, 7, 8, 9, 10], exams: 1, own: 1,
     sections: N4_SECTIONS, pass: { total: 90, lang: 38, listen: 19 }, hours: "about 2 hours",
     counts: { kreading: 7, ortho: 5, context: 8, paraphrase: 4, usage: 4, grammar: 13, order: 4, "text-grammar": 1, short: 3, mid: 1, info: 1, task: 8, point: 7, expression: 5, response: 8 } },
 };

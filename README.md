@@ -7,7 +7,7 @@ It follows the lesson order of *Minna no Nihongo*. In each lesson you learn the
 
 ## Status
 
-**N5 data is complete and the website works.** It runs from these files with no build step.
+**N5 and N4 are complete and the website works.** It runs from these files with no build step.
 
 ### Use it
 
@@ -18,6 +18,8 @@ It follows the lesson order of *Minna no Nihongo*. In each lesson you learn the
 - **On your computer:** run `npm start` (or `python3 -m http.server 8000`) in this folder and open http://localhost:8000/.
 
 What learners get: 25 lessons in Minna no Nihongo order (vocabulary → grammar → practice → lesson test → kanji → kanji test → self-check). Words, grammar and the lesson tests are in hiragana and katakana only; kanji are taught and tested separately in each lesson's kanji step (a setting can show kanji everywhere). Also: spaced-repetition reviews, 5 timed checkpoints with reading and listening, a full N5 mock exam with real scoring, search across all words, grammar and kanji, Japanese audio, dark mode, offline use, and progress export/import. How it's built: [docs/site.md](docs/site.md).
+
+N4 continues the same way with lessons 26–50: 1,129 words, 97 grammar points, 166 new kanji, 228 lesson-test questions, checkpoints 6–10 with their own reading and recorded listening, and a JLPT N4 mock exam in the real N4 format (with もんだい5 usage questions, pass mark 90/180).
 
 | File | What's in it |
 |---|---|
@@ -33,6 +35,7 @@ What learners get: 25 lessons in Minna no Nihongo order (vocabulary → grammar 
 | [data/n5/reading/](data/n5/reading/) | Original reading passages for checkpoints 1–5 and the N5 mock exam (text grammar, short, mid and information passages, 61 questions) |
 | [data/n5/listening/](data/n5/listening/) | Original listening scripts for checkpoints 1–5 and the mock exam (task, point, expression and quick-response; 69 items) |
 | [audio/listening/](audio/listening/) | Recorded audio for every listening item, plus the mock exam's spoken instructions (made with AivisSpeech by [tools/make-audio-aivis.py](tools/make-audio-aivis.py); voices AivisSpeech: morioki, まお, fumifumi) |
+| [data/n4/](data/n4/) | The N4 course (lessons 26–50): `lessons.json`, `vocab/`, `grammar/`, `kanji.json`, `tests/`, `reading/` and `listening/` (checkpoints 6–10 and mock 1), and `vocab-questions.json` for the mock exam. Sources for the hand-written parts are in [tools/n4tests/](tools/n4tests/) and [tools/sets/n4/](tools/sets/n4/) |
 | [docs/tests.md](docs/tests.md) | Test formats: lesson tests, generated questions, checkpoints, and how the N5 mock exam is put together and scored |
 | [index.html](index.html), [app/](app/) | The website (see [docs/site.md](docs/site.md)) |
 | [tests/](tests/) | Unit tests and browser tests |
@@ -46,7 +49,7 @@ What learners get: 25 lessons in Minna no Nihongo order (vocabulary → grammar 
 ## Next
 
 - Switch on Firebase AI Logic for the site (see [docs/ai.md](docs/ai.md))
-- Level N4: in progress, see [docs/n4-plan.md](docs/n4-plan.md) and the outline in [docs/n4-syllabus.md](docs/n4-syllabus.md)
+- Level N4: more mock exams with their own reading and listening, and word-in-context questions for the lesson tests (see [docs/n4-plan.md](docs/n4-plan.md))
 
 ## Checking the data
 

@@ -1,0 +1,349 @@
+{
+ "set": "mock-1",
+ "uptoLesson": 50,
+ "passages": [
+  {
+   "id": "n4-mock1-r1",
+   "type": "text-grammar",
+   "title": "公園の ボランティア",
+   "text": [
+    "先月から、週末に 公園の 掃除の ボランティアに 参加して います。",
+    "最初は 朝 早く 起きる［１］ 大変でしたが、今は 慣れました。",
+    "公園は 掃除を すれ［２］ するほど、きれいに なります。",
+    "先週は、近所の おばあさんが「いつも ありがとう」と 言って［３］、とても うれしかったです。",
+    "これからも ずっと 続けよう［４］ 思います。",
+    "友達にも 参加する［５］ 勧めて みます。"
+   ],
+   "kana": [
+    "せんげつから、しゅうまつに こうえんの そうじの ボランティアに さんかして います。",
+    "さいしょは あさ はやく おきる［１］ たいへんでしたが、いまは なれました。",
+    "こうえんは そうじを すれ［２］ するほど、きれいに なります。",
+    "せんしゅうは、きんじょの おばあさんが「いつも ありがとう」と いって［３］、とても うれしかったです。",
+    "これからも ずっと つづけよう［４］ おもいます。",
+    "ともだちにも さんかする［５］ すすめて みます。"
+   ],
+   "en": [
+    "Since last month I've been volunteering to clean the park at weekends.",
+    "At first getting up early was hard, but now I'm used to it.",
+    "The more we clean the park, the nicer it gets.",
+    "Last week an old lady from the neighbourhood kindly said \"Thank you as always\", which made me very happy.",
+    "I mean to keep on doing it.",
+    "I'll try encouraging my friends to join too."
+   ],
+   "questions": [
+    {
+     "id": "n4-mock1-r1-q1",
+     "q": "［１］",
+     "choices": [
+      "ことを",
+      "ように",
+      "のが",
+      "のを"
+     ],
+     "answer": 2,
+     "why": "Turning a verb into a noun as the subject: V-dict の が 大変でした.",
+     "shuffled": true
+    },
+    {
+     "id": "n4-mock1-r1-q2",
+     "q": "［２］",
+     "choices": [
+      "て",
+      "と",
+      "ば",
+      "たら"
+     ],
+     "answer": 2,
+     "why": "The more…: V-ば V-dict ほど.",
+     "shuffled": true
+    },
+    {
+     "id": "n4-mock1-r1-q3",
+     "q": "［３］",
+     "choices": [
+      "やって",
+      "さしあげて",
+      "いただいて",
+      "くださって"
+     ],
+     "answer": 3,
+     "why": "Someone older (が) kindly did it for me: ～て くださって.",
+     "shuffled": true
+    },
+    {
+     "id": "n4-mock1-r1-q4",
+     "q": "［４］",
+     "choices": [
+      "を",
+      "と",
+      "が",
+      "に"
+     ],
+     "answer": 1,
+     "why": "Volitional + と 思います.",
+     "shuffled": true
+    },
+    {
+     "id": "n4-mock1-r1-q5",
+     "q": "［５］",
+     "choices": [
+      "ことに",
+      "そうに",
+      "ように",
+      "ために"
+     ],
+     "answer": 2,
+     "why": "Encouraging someone to do: V-dict ように 勧めます.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n4-mock1-r2",
+   "type": "short",
+   "title": "先生からの メール",
+   "text": [
+    "リンさん、来週の スピーチ大会の 原稿を 読みました。",
+    "とても よく 書けて います。",
+    "ただ、少し 長すぎるので、3分ぐらいで 話せる ように 短く して ください。",
+    "金曜日までに もう 一度 送って ください。　山下"
+   ],
+   "kana": [
+    "リンさん、らいしゅうの スピーチたいかいの げんこうを よみました。",
+    "とても よく かけて います。",
+    "ただ、すこし ながすぎるので、さんぷんぐらいで はなせる ように みじかく して ください。",
+    "きんようびまでに もう いちど おくって ください。　やました"
+   ],
+   "en": [
+    "Lin-san, I've read your script for next week's speech contest.",
+    "It's very well written.",
+    "But it's a little too long, so please make it shorter so you can say it in about three minutes.",
+    "Please send it again by Friday. — Yamashita"
+   ],
+   "questions": [
+    {
+     "id": "n4-mock1-r2-q1",
+     "q": "リンさんは 何を しなければ なりませんか。",
+     "choices": [
+      "原稿を 短く して、もう 一度 送る",
+      "金曜日に スピーチを する",
+      "原稿を 長く して、もう 一度 送る",
+      "3分で 新しい 原稿を 書く"
+     ],
+     "answer": 0,
+     "why": "短く して ください… 金曜日までに もう 一度 送って ください.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n4-mock1-r3",
+   "type": "short",
+   "title": "図書館からの お知らせ",
+   "text": [
+    "図書館からの お知らせ",
+    "3月から、本を 借りる 場合は 図書館カードが 必要に なります。",
+    "カードは 受付で 作る ことが できます。",
+    "作る ときは、住所が わかる もの（運転免許証など）を 持って 来て ください。"
+   ],
+   "kana": [
+    "としょかんからの おしらせ",
+    "さんがつから、ほんを かりる ばあいは としょかんカードが ひつようになります。",
+    "カードは うけつけで つくる ことが できます。",
+    "つくる ときは、じゅうしょが わかる もの（うんてんめんきょしょうなど）を もって きて ください。"
+   ],
+   "en": [
+    "A notice from the library",
+    "From March you will need a library card to borrow books.",
+    "You can get a card at reception.",
+    "When you do, please bring something that shows your address (a driving licence, for example)."
+   ],
+   "questions": [
+    {
+     "id": "n4-mock1-r3-q1",
+     "q": "3月から 本を 借りたい 人は、まず 何を しますか。",
+     "choices": [
+      "受付で カードを 作る",
+      "受付に 本を 返す",
+      "住所を 書いた 手紙を 送る",
+      "運転免許証を 作る"
+     ],
+     "answer": 0,
+     "why": "本を 借りる 場合は 図書館カードが 必要… 受付で 作る ことが できます.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n4-mock1-r4",
+   "type": "short",
+   "title": "佐藤さんへの メモ",
+   "text": [
+    "佐藤さんへ",
+    "午後、みどり商事の 木村様から お電話が ありました。",
+    "明日の 打ち合わせを 2時からでは なく、3時からに して いただきたいそうです。",
+    "木村様に お電話して、3時で 大丈夫か どうか 伝えて ください。　鈴木"
+   ],
+   "kana": [
+    "さとうさんへ",
+    "ごご、みどりしょうじの きむらさまから おでんわが ありました。",
+    "あしたの うちあわせを にじからでは なく、さんじからに して いただきたいそうです。",
+    "きむらさまに おでんわして、さんじで だいじょうぶか どうか つたえて ください。　すずき"
+   ],
+   "en": [
+    "To Sato-san",
+    "This afternoon Mr Kimura of Midori Trading phoned.",
+    "He'd like tomorrow's meeting to start at 3 instead of 2.",
+    "Please phone him and let him know whether 3 o'clock is all right. — Suzuki"
+   ],
+   "questions": [
+    {
+     "id": "n4-mock1-r4-q1",
+     "q": "佐藤さんは このあと 何を しますか。",
+     "choices": [
+      "明日 2時に 打ち合わせを する",
+      "鈴木さんに 電話を する",
+      "木村さんに 電話を する",
+      "木村さんに 会いに 行く"
+     ],
+     "answer": 2,
+     "why": "木村様に お電話して… 伝えて ください.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n4-mock1-r5",
+   "type": "mid",
+   "title": "一人で 旅行して",
+   "text": [
+    "去年の 夏、初めて 一人で 旅行しました。",
+    "行く 前は、一人で 大丈夫か どうか 心配でした。",
+    "でも、行って みると、一人の 旅行には いい ことが たくさん ありました。",
+    "まず、自分の 好きな 時間に 起きて、好きな 所へ 行けます。",
+    "それに、一人だと 町の 人に よく 話しかけられます。",
+    "ある 町では、食堂の おじさんが おいしい 店を 教えて くれたり、駅まで 車で 送って くれたり しました。",
+    "困った ことは、写真を 撮って くれる 人が いない ことぐらいでした。",
+    "今年も また 一人で 出かけようと 思って います。"
+   ],
+   "kana": [
+    "きょねんの なつ、はじめて ひとりで りょこうしました。",
+    "いく まえは、ひとりで だいじょうぶか どうか しんぱいでした。",
+    "でも、いって みると、ひとりの りょこうには いい ことが たくさん ありました。",
+    "まず、じぶんの すきな じかんに おきて、すきな ところへ いけます。",
+    "それに、ひとりだと まちの ひとに よく はなしかけられます。",
+    "ある まちでは、しょくどうの おじさんが おいしい みせを おしえて くれたり、えきまで くるまで おくって くれたり しました。",
+    "こまった ことは、しゃしんを とって くれる ひとが いない ことぐらいでした。",
+    "ことしも また ひとりで でかけようと おもって います。"
+   ],
+   "en": [
+    "Last summer I travelled alone for the first time.",
+    "Before I went, I was worried whether I'd be all right on my own.",
+    "But when I actually went, travelling alone had lots of good points.",
+    "First, you can get up when you like and go where you like.",
+    "Also, when you're alone, local people often talk to you.",
+    "In one town, the man at a diner told me about good places to eat and even drove me to the station.",
+    "The only trouble was that there was no one to take my photo.",
+    "I'm thinking of going off alone again this year."
+   ],
+   "questions": [
+    {
+     "id": "n4-mock1-r5-q1",
+     "q": "旅行に 行く 前、この 人は どう 思って いましたか。",
+     "choices": [
+      "早く 行きたくて 楽しみだった",
+      "写真を たくさん 撮りたかった",
+      "友達と 行きたかった",
+      "一人で 大丈夫か 心配だった"
+     ],
+     "answer": 3,
+     "why": "一人で 大丈夫か どうか 心配でした.",
+     "shuffled": true
+    },
+    {
+     "id": "n4-mock1-r5-q2",
+     "q": "この 人は、一人の 旅行の いい ことは 何だと 言って いますか。",
+     "choices": [
+      "食堂で 働ける こと",
+      "安く 旅行できる こと",
+      "写真を 撮って もらえる こと",
+      "好きな 時間に 好きな 所へ 行ける こと"
+     ],
+     "answer": 3,
+     "why": "好きな 時間に 起きて、好きな 所へ 行けます.",
+     "shuffled": true
+    },
+    {
+     "id": "n4-mock1-r5-q3",
+     "q": "困った ことは 何でしたか。",
+     "choices": [
+      "自分の 写真を 撮って もらえなかった こと",
+      "早く 起きなければ ならなかった こと",
+      "駅まで 遠かった こと",
+      "町の 人と 話せなかった こと"
+     ],
+     "answer": 0,
+     "why": "写真を 撮って くれる 人が いない ことぐらいでした.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n4-mock1-r6",
+   "type": "info",
+   "title": "市民センター 春の 教室",
+   "text": [
+    "さくら市民センター　春の 教室（4月～5月）",
+    "英会話（初級）　火曜日　午後7時～8時半　全8回　8,000円",
+    "書道　水曜日　午前10時～12時　全6回　6,000円（道具代 1,000円は 別）",
+    "ヨガ　土曜日　午前9時～10時　全8回　4,000円",
+    "料理　日曜日　午後1時～4時　全4回　6,000円（材料費を 含む）",
+    "申し込みは 3月20日までに、電話か 受付で お願いします。"
+   ],
+   "kana": [
+    "さくらしみんセンター　はるの きょうしつ（しがつ～ごがつ）",
+    "えいかいわ（しょきゅう）　かようび　ごご しちじ～はちじはん　ぜんはっかい　はっせんえん",
+    "しょどう　すいようび　ごぜん じゅうじ～じゅうにじ　ぜんろっかい　ろくせんえん（どうぐだい せんえんは べつ）",
+    "ヨガ　どようび　ごぜん くじ～じゅうじ　ぜんはっかい　よんせんえん",
+    "りょうり　にちようび　ごご いちじ～よじ　ぜんよんかい　ろくせんえん（ざいりょうひを ふくむ）",
+    "もうしこみは さんがつ はつかまでに、でんわか うけつけで おねがいします。"
+   ],
+   "en": [
+    "Sakura Community Centre: spring classes (April–May)",
+    "English conversation (beginners): Tuesdays 7–8:30 p.m., 8 lessons, 8,000 yen",
+    "Calligraphy: Wednesdays 10 a.m.–12, 6 lessons, 6,000 yen (tools 1,000 yen extra)",
+    "Yoga: Saturdays 9–10 a.m., 8 lessons, 4,000 yen",
+    "Cooking: Sundays 1–4 p.m., 4 lessons, 6,000 yen (ingredients included)",
+    "Please apply by 20 March, by phone or at reception."
+   ],
+   "questions": [
+    {
+     "id": "n4-mock1-r6-q1",
+     "q": "中村さんは 平日は 夜 8時まで 働いて います。週末の 午前中に 行ける 教室は どれですか。",
+     "choices": [
+      "書道",
+      "料理",
+      "ヨガ",
+      "英会話"
+     ],
+     "answer": 2,
+     "why": "The only weekend morning class is yoga (Saturday 9–10).",
+     "shuffled": true
+    },
+    {
+     "id": "n4-mock1-r6-q2",
+     "q": "書道の 教室に 申し込みます。全部で いくら 払いますか。",
+     "choices": [
+      "6,000円",
+      "7,000円",
+      "8,000円",
+      "1,000円"
+     ],
+     "answer": 1,
+     "why": "6,000 yen plus 1,000 yen for tools.",
+     "shuffled": true
+    }
+   ]
+  }
+ ]
+}

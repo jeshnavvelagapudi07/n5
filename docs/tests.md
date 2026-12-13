@@ -71,3 +71,19 @@ Mock exam scoring, like the real N5: 文字・語彙 + 文法・読解 is worth 
 Audio is planned as text-to-speech from `ja`, with one voice per speaker. Until audio exists, the site can play the script line by line as text.
 
 Check the sets with `python3 -I tools/check_sets.py`, and cross-check kana readings with `python3 tools/check_set_readings.py 'data/n5/*/*.json'`.
+
+## N4 (lessons 26–50)
+
+- **Lesson tests:** `data/n4/tests/lesson-NN.json`, the same format as N5, built from `tools/n4tests/lNN.py` by
+  `tools/n4_tests.py` (then `tools/format_tests.py . n4` adds the kana versions). Every grammar point has questions;
+  each wrong choice is checked to be ungrammatical or clearly wrong in its context.
+- **Checkpoints 6–10:** the same layout as checkpoints 1–5. Their reading and listening come from
+  `tools/sets/n4/checkpoint-K.py` (helpers in `setlib.py`) and are saved in `data/n4/reading/` and
+  `data/n4/listening/`. The N4 lesson tests have no word-in-context questions yet, so grammar questions take their place.
+- **N4 mock exam** (`#/n4/mock`): the real N4 layout — vocabulary 25 min (もんだい1–5: kanji reading 7, writing 5,
+  words in context 8, paraphrase 4, usage 4), grammar & reading 55 min (grammar 13, ★ order 4, text grammar,
+  3 short passages, a mid-length passage with 3 questions, an information search with 2), listening 35 min
+  (task 8, point 7, expressions 5, quick response 8). Scored 0–120 + 0–60; a pass needs 90/180 with at least 38 and 19.
+  The vocabulary questions are in `data/n4/vocab-questions.json` (source `tools/sets/n4/vocab-questions.py`);
+  mock 1 has its own reading and listening (`tools/sets/n4/mock-1.py`), and the random exam mixes in the checkpoints' sets.
+- Audio: `tools/make-audio-aivis.py` reads both levels; N4 recordings play at a natural pace.
