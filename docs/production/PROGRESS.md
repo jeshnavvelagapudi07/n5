@@ -2,6 +2,15 @@
 
 Updated incrementally. Newest entry first.
 
+## 2026-12-13 — session 7: Phases 7 and 8, owner to-do list
+
+- **Exams (T-11):** a refresh or closed tab resumes the mock (answers, 見直し marks, section, timer; 2 h; this tab only); missing listening clips are announced before the recording with Retry / Start anyway; "Report a problem with this question" (GitHub issue, question only).
+- **Accessibility (T-13):** axe-core in e2e on 12 pages in light and dark, no serious/critical issues; the import file input got a label. **SEO:** canonical, Open Graph, robots.txt, sitemap.xml. Lazy views not done.
+- **Privacy and terms (T-14):** privacy.html rewritten (reminders, Brevo, push, Google sign-in, Gemini free-tier use, microphone, retention, rights, children); new terms.html; linked from footer, sign-up and Settings; both marked draft until legal review.
+- **Deploy gate:** deploy job after tests in test.yml, off until the owner sets Pages → GitHub Actions and `DEPLOY_FROM_ACTIONS=true`.
+- Removed a committed emulator log. New: docs/OWNER_TODO.md (everything only the owner can do, in order).
+- Tests: unit 22; all browser tests incl. new exam-resume and accessibility tests — pass.
+
 ## 2026-12-13 — session 6c: Phase 6 (CI and monitoring)
 
 - Actions pinned to commit SHAs, `permissions: contents: read`, Playwright pinned (1.63.0), `npm run lint` (ESLint 9: undefined names, unused code, no innerHTML) in CI; 13 unused imports/variables removed.

@@ -16,7 +16,7 @@ export async function settings() {
   const row = (label, sub, ...ctrl) => h("div", { class: "set-row" }, h("div", { class: "label" }, h("strong", {}, label), sub ? h("p", { class: "sub" }, sub) : null), ...ctrl);
   const sw = (key, aria) => switchEl(s[key], (v) => store.setSetting(key, v), aria);
   const rateOut = h("output", {}, `${s.rate}×`);
-  const fileInput = h("input", { type: "file", accept: "application/json,.json", class: "visually-hidden", onchange: async (e) => {
+  const fileInput = h("input", { type: "file", accept: "application/json,.json", class: "visually-hidden", "aria-label": "Import progress from a file", tabindex: "-1", onchange: async (e) => {
     const f = e.target.files[0];
     if (!f) return;
     try {
@@ -79,7 +79,7 @@ export async function settings() {
     h("div", { class: "settings-group" }, installRow(row)),
 
     h("h2", {}, "Your progress"),
-    h("p", {}, "Progress is saved only in this browser. Export it to keep a backup or move to another device."),
+    h("p", {}, "Progress is saved in this browser, and in your account when you are logged in. Export it to keep your own backup."),
     store.lastSaveError() ? h("p", { class: "notice error" }, store.lastSaveError()) : null,
     h("div", { class: "row" },
       btn("Export progress", () => {
@@ -96,7 +96,7 @@ export async function settings() {
       }, "danger")),
 
     h("h2", {}, "About"),
-    h("p", {}, link("privacy.html", "Privacy policy"), " — what is stored about you, and how to delete it."),
+    h("p", {}, link("privacy.html", "Privacy policy"), " — what is stored about you, and how to delete it. ", link("terms.html", "Terms of use"), "."),
     h("p", {}, link("#/styleguide", "Design system"), " — the colours, type and components this site is built from."),
     h("p", {}, "This course follows the lesson order of Minna no Nihongo Shokyu I (lessons 1–25), so you can use it with the book. All explanations, example sentences, tests, reading passages and listening scripts are original, and this site is not affiliated with 3A Corporation or the JLPT."),
     h("p", {}, "Word meanings come from JMdict and kanji data from KANJIDIC (both © EDRDG, CC BY-SA 4.0). ",

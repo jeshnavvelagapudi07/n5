@@ -2,7 +2,7 @@
 
 Generated from [docs/audit/register.json](../audit/register.json) by `tools/audit_checklist.py`; edit the register, not this file. Baseline commit `fdc9618`, audited 2026-12-13. Full report: [docs/audit/README.md](../audit/README.md). Tasks: [IMPLEMENTATION_TASKS.md](IMPLEMENTATION_TASKS.md).
 
-Statuses: PASS 28, FAIL 11, PARTIAL 21, NOT VERIFIED 8, NOT APPLICABLE 5, BLOCKED 3 — 76 checkpoints.
+Statuses: PASS 34, FAIL 7, PARTIAL 20, NOT VERIFIED 7, NOT APPLICABLE 5, BLOCKED 3 — 76 checkpoints.
 
 ## Launch blockers (12 open)
 
@@ -17,8 +17,8 @@ Statuses: PASS 28, FAIL 11, PARTIAL 21, NOT VERIFIED 8, NOT APPLICABLE 5, BLOCKE
 | OPS-01 | P1 | PARTIAL | Uptime, errors and quota usage are monitored with alerts | Free: scheduled GitHub Action that loads the site and a data file daily (and opens an issue on failure); weekly look at Firebase Usage dashboard; consider a privacy-preserving error beacon later |
 | OPS-02 | P1 | PARTIAL | Production deploys only after tests pass; rollback is documented | Switch Pages source to 'GitHub Actions' and deploy with actions/deploy-pages after the test job; rollback = git revert + push (documented) |
 | OPS-05 | P1 | FAIL | Incident response, recovery objectives and runbooks exist | docs/audit/operations.md: severity levels, owner contacts, quota-exhaustion, credential-compromise, bad-deploy, data-loss runbooks; RPO/RTO |
-| PRV-01 | P1 | FAIL | Privacy policy is accurate and complete | Rewrite with the data inventory (docs/audit/README.md §Privacy); add a private contact; then legal review |
-| PRV-02 | P1 | FAIL | Terms of service | Draft terms; legal review |
+| PRV-01 | P1 | PARTIAL | Privacy policy is accurate and complete | Rewrite with the data inventory (docs/audit/README.md §Privacy); add a private contact; then legal review |
+| PRV-02 | P1 | PARTIAL | Terms of service | Draft terms; legal review |
 | SCL-02 | P1 | NOT VERIFIED | Capacity is proven by a representative load test | Run k6 against the Firebase Emulator for the rules/write path; rely on provider SLAs for static delivery; run a staged beta with quota monitoring |
 
 ## Readiness scores
@@ -27,22 +27,22 @@ Weighted share of applicable checkpoints that are proven: PASS = 1, PARTIAL = 0.
 
 | Area | Score | Applicable checkpoints | Open launch blockers |
 |---|---|---|---|
-| Application security | 0.55 | 12 | — |
+| Application security | 0.60 | 12 | — |
 | Authentication & sessions | 0.69 | 12 | AUTH-13 |
 | Authorization | 0.75 | 2 | AZ-02 |
 | API quality & data integrity | 1.00 | 7 | — |
 | Database | 0.29 | 3 | DB-02 |
 | Code maintainability & testing | 0.58 | 3 | — |
-| Exams & learning UX | 0.50 | 3 | — |
-| Accessibility | 0.00 | 1 | — |
+| Exams & learning UX | 1.00 | 3 | — |
+| Accessibility | 0.50 | 1 | — |
 | Performance | 0.00 | 2 | — |
-| Scalability | 0.36 | 4 | SCL-02 |
+| Scalability | 0.50 | 4 | SCL-02 |
 | Infrastructure | 0.50 | 1 | — |
 | Deployment & operations | 0.31 | 5 | OPS-01, OPS-02, OPS-05 |
-| Privacy | 0.25 | 6 | PRV-01, PRV-02, PRV-03 (P0) |
-| Content & IP | 0.31 | 7 | IP-01 (P0), IP-02 |
+| Privacy | 0.44 | 6 | PRV-01, PRV-02, PRV-03 (P0) |
+| Content & IP | 0.42 | 7 | IP-01 (P0), IP-02 |
 | Mobile & stores | 0.50 | 1 | — |
-| SEO | 0.50 | 1 | — |
+| SEO | 1.00 | 1 | — |
 | Monetization | n/a | 1 | — |
 
 ## All checkpoints by priority
@@ -74,9 +74,9 @@ Weighted share of applicable checkpoints that are proven: PASS = 1, PARTIAL = 0.
 | [OPS-01](#ops-01) | Observability | Uptime, errors and quota usage are monitored with alerts | PARTIAL | Medium | yes | - |
 | [OPS-02](#ops-02) | DevSecOps | Production deploys only after tests pass; rollback is documented | PARTIAL | Medium | yes | .github/workflows/test.yml |
 | [OPS-05](#ops-05) | Operations | Incident response, recovery objectives and runbooks exist | FAIL | Medium | yes | - |
-| [PRV-01](#prv-01) | Privacy | Privacy policy is accurate and complete | FAIL | Medium | yes | privacy.html |
-| [PRV-02](#prv-02) | Privacy | Terms of service | FAIL | Medium | yes | - |
-| [SCL-01](#scl-01) | Scalability | Cloud saves stay within the free Firestore quota at the target audience | PARTIAL | High | no | app/js/sync.js:38; app/js/main.js:198 |
+| [PRV-01](#prv-01) | Privacy | Privacy policy is accurate and complete | PARTIAL | Medium | yes | privacy.html |
+| [PRV-02](#prv-02) | Privacy | Terms of service | PARTIAL | Medium | yes | - |
+| [SCL-01](#scl-01) | Scalability | Cloud saves stay within the free Firestore quota at the target audience | PASS | High | no | app/js/sync.js:38; app/js/main.js:198 |
 | [SCL-02](#scl-02) | Scalability | Capacity is proven by a representative load test | NOT VERIFIED | High | yes | - |
 | [SCL-03](#scl-03) | Scalability | Static hosting bandwidth fits the audience | PARTIAL | Medium | no | - |
 | [SEC-01](#sec-01) | Application security | No DOM/stored/reflected XSS sinks | PASS | Info | no | app/js/ui.js:2-35 |
@@ -84,13 +84,13 @@ Weighted share of applicable checkpoints that are proven: PASS = 1, PARTIAL = 0.
 | [SEC-04](#sec-04) | Secrets | No secrets in the repository or its history; secret scanning in CI | PARTIAL | Medium | no | app/js/config.js:4-7; .github/workflows/test.yml |
 | [SEC-05](#sec-05) | Secrets | The public Firebase web key is restricted to the site and to the APIs it needs | NOT VERIFIED | Medium | no | docs/accounts.md (step 7) |
 | [SEC-06](#sec-06) | AI / LLM | The shared AI quota cannot be drained by scripts | FAIL | Medium | no | app/js/ai.js:15-17,107-118,135 |
-| [SEC-08](#sec-08) | AI / LLM | Learners are told AI answers can be wrong; data sent to the AI provider is minimal and disclosed | PARTIAL | Medium | no | privacy.html; app/js/aiui.js |
+| [SEC-08](#sec-08) | AI / LLM | Learners are told AI answers can be wrong; data sent to the AI provider is minimal and disclosed | PASS | Medium | no | privacy.html; app/js/aiui.js |
 
 ### P2
 
 | ID | Category | Requirement | Status | Severity | Blocks launch | Where |
 |---|---|---|---|---|---|---|
-| [A11Y-01](#a11y-01) | Accessibility | WCAG 2.2 AA is checked automatically and manually | NOT VERIFIED | Medium | no | index.html:33; app/js/main.js:150-153 |
+| [A11Y-01](#a11y-01) | Accessibility | WCAG 2.2 AA is checked automatically and manually | PARTIAL | Medium | no | index.html:33; app/js/main.js:150-153 |
 | [API-01](#api-01) | API | Inventory of every endpoint with permissions and limits | PASS | Info | no | docs/audit/README.md (API inventory) |
 | [API-03](#api-03) | API | Network calls have timeouts, bounded retries with backoff and jitter | PASS | Medium | no | app/js/sync.js:51-52; app/js/auth.js:46; app/js/ai.js:137 |
 | [AUTH-03](#auth-03) | Authentication | Password policy is enforced on the server, not only in the form (min 8, allow paste and password managers) | PARTIAL | Low | no | app/js/views/account.js:53,60 |
@@ -101,13 +101,13 @@ Weighted share of applicable checkpoints that are proven: PASS = 1, PARTIAL = 0.
 | [AUTH-09](#auth-09) | Session management | Guest progress on a shared device is not silently merged into the next account | PASS | Low | no | app/js/sync.js:18-20 |
 | [AUTH-12](#auth-12) | Authentication | No open redirect after login | PASS | Info | no | app/js/views/account.js:32; app/js/router.js:21 |
 | [CNT-01](#cnt-01) | Content quality | Content is automatically checked | PASS | Info | no | tools/check_*.py; .github/workflows/test.yml:17 |
-| [CNT-02](#cnt-02) | Content quality | Learners can report a wrong question or translation | FAIL | Low | no | - |
+| [CNT-02](#cnt-02) | Content quality | Learners can report a wrong question or translation | PASS | Low | no | - |
 | [CQ-01](#cq-01) | Code quality | Linting, formatting and type checking run in CI | PARTIAL | Low | no | package.json |
 | [DB-01](#db-01) | Database | The data model fits the workload and limits | PASS | Info | no | firestore.rules:9; app/js/store.js:21 |
 | [DB-03](#db-03) | Database | Database location and encryption are known | NOT VERIFIED | Low | no | - |
 | [EX-02](#ex-02) | Exam integrity | Mock score reports say they are practice estimates, not official JLPT results | PASS | Low | no | app/js/views/jlpt.js:579 |
-| [EX-03](#ex-03) | Exam integrity | An accidental refresh or crash during a mock does not lose answers | FAIL | Medium | no | app/js/views/jlpt.js; app/js/router.js:42 |
-| [EX-04](#ex-04) | Listening | Listening audio is reliable and recovers from failures | PARTIAL | Low | no | app/js/audio.js:14-57 |
+| [EX-03](#ex-03) | Exam integrity | An accidental refresh or crash during a mock does not lose answers | PASS | Medium | no | app/js/views/jlpt.js; app/js/router.js:42 |
+| [EX-04](#ex-04) | Listening | Listening audio is reliable and recovers from failures | PASS | Low | no | app/js/audio.js:14-57 |
 | [FE-01](#fe-01) | Frontend performance | Field Core Web Vitals (LCP ≤ 2.5 s, INP ≤ 200 ms, CLS ≤ 0.1 at p75) | NOT VERIFIED | Low | no | - |
 | [INF-01](#inf-01) | Infrastructure | Hosting choice supports security headers and the target traffic at no cost | PARTIAL | Medium | no | - |
 | [IP-04](#ip-04) | Intellectual property | Open data and software licences are honoured (JMdict/KANJIDIC CC BY-SA 4.0, KanjiVG CC BY-SA 3.0, Lucide ISC, Fluent Emoji MIT, Motion MIT, fonts OFL) | PASS | Info | no | ATTRIBUTION.md; index.html:55 |
@@ -141,17 +141,17 @@ Weighted share of applicable checkpoints that are proven: PASS = 1, PARTIAL = 0.
 | [ROB-02](#rob-02) | Robustness | Imported or merged progress that is too large for the cloud is reported clearly | PASS | Low | no | app/js/store.js:236-245; firestore.rules:9 |
 | [SEC-09](#sec-09) | Application security | Imported progress files cannot corrupt the app or pollute prototypes | PASS | Low | no | app/js/store.js:236-245, 84-128 |
 | [SEC-10](#sec-10) | Application security | Server-side injection classes (SQL/NoSQL injection, SSRF, RCE, path traversal, XXE, deserialization, request smuggling, host header, template injection) | NOT APPLICABLE | Info | no | tests/serve.mjs |
-| [SEO-01](#seo-01) | SEO | Public pages are discoverable; private pages are never indexed | PARTIAL | Low | no | index.html:6-7 |
+| [SEO-01](#seo-01) | SEO | Public pages are discoverable; private pages are never indexed | PASS | Low | no | index.html:6-7 |
 
 ## Details
 
 ### A11Y-01
 
-**WCAG 2.2 AA is checked automatically and manually** — Accessibility · P2 · NOT VERIFIED · severity Medium · does not block launch · complexity M
+**WCAG 2.2 AA is checked automatically and manually** — Accessibility · P2 · PARTIAL · severity Medium · does not block launch · complexity M
 
 - Reference: WCAG 2.2 Level AA
 - Where: index.html:33; app/js/main.js:150-153
-- Evidence: Skip link, focus moves to each page's h1, aria labels on icon buttons, reduced-motion setting, table views for charts (e2e). No automated axe scan; no screen-reader test.
+- Evidence: axe-core e2e on 12 pages, light and dark: no serious/critical issues (one decorative aria-hidden watermark excluded). Manual screen-reader check not done.
 - Existing: Many good patterns
 - Missing: axe-core in e2e; manual NVDA/VoiceOver pass
 - Remediation: Inject axe-core in e2e for key pages; fail on serious/critical
@@ -469,11 +469,11 @@ Weighted share of applicable checkpoints that are proven: PASS = 1, PARTIAL = 0.
 
 ### CNT-02
 
-**Learners can report a wrong question or translation** — Content quality · P2 · FAIL · severity Low · does not block launch · complexity S
+**Learners can report a wrong question or translation** — Content quality · P2 · PASS · severity Low · does not block launch · complexity S
 
 - Reference: Content review workflow
 - Where: -
-- Evidence: No in-app report link
+- Evidence: "Report a problem with this question" under each reviewed mock question: a GitHub issue with the question only (no learner data). e2e checks the link.
 - Existing: -
 - Missing: Report mechanism
 - Remediation: Add 'Report a problem with this question' opening a prefilled GitHub issue (no personal data) — or a form on a free service
@@ -581,11 +581,11 @@ Weighted share of applicable checkpoints that are proven: PASS = 1, PARTIAL = 0.
 
 ### EX-03
 
-**An accidental refresh or crash during a mock does not lose answers** — Exam integrity · P2 · FAIL · severity Medium · does not block launch · complexity M
+**An accidental refresh or crash during a mock does not lose answers** — Exam integrity · P2 · PASS · severity Medium · does not block launch · complexity M
 
 - Reference: Product reliability
 - Where: app/js/views/jlpt.js; app/js/router.js:42
-- Evidence: Leaving by link asks for confirmation and beforeunload warns, but answers live only in memory: a crash, closed tab or reload loses the attempt
+- Evidence: Exam state in sessionStorage (answers, flags, section, timer) on every answer and every 15 s; "Resume where you left off" within 2 h; cleared on hand-in or leaving. e2e "a refresh resumes where you left off".
 - Existing: Leave guard
 - Missing: Autosave/resume
 - Remediation: Save answers + remaining time to sessionStorage per exam on every change; offer resume on reopen within 2 h
@@ -595,11 +595,11 @@ Weighted share of applicable checkpoints that are proven: PASS = 1, PARTIAL = 0.
 
 ### EX-04
 
-**Listening audio is reliable and recovers from failures** — Listening · P2 · PARTIAL · severity Low · does not block launch · complexity S
+**Listening audio is reliable and recovers from failures** — Listening · P2 · PASS · severity Low · does not block launch · complexity S
 
 - Reference: Product reliability
 - Where: app/js/audio.js:14-57
-- Evidence: Clips are preloaded as blobs, a broken file does not stop playback (onerror resolves); 64 kbps mono MP3, 3.9 MB per N5 mock; served by GitHub Pages CDN
+- Evidence: audio.preload counts failed clips; listening shows "Some audio couldn't load" with Retry / Start anyway before the recording. e2e routes a clip to 404.
 - Existing: Preload, error tolerance, e2e coverage
 - Missing: Visible message when a clip failed to load; retry button
 - Remediation: Show 'Some audio could not load — check your connection' with Retry before the section starts
@@ -767,7 +767,7 @@ Weighted share of applicable checkpoints that are proven: PASS = 1, PARTIAL = 0.
 
 - Reference: NIST SSDF PS.3/PW.9; SRE release engineering
 - Where: .github/workflows/test.yml
-- Evidence: CI runs lint, data checks, unit, browser and rules tests on every push. Deploy still from the branch: gating needs the owner to switch Pages to GitHub Actions (O-06). Rollback: git revert + push.
+- Evidence: Deploy job in test.yml runs only after all tests pass; on once the owner switches Pages to GitHub Actions and sets DEPLOY_FROM_ACTIONS=true (docs/OWNER_TODO.md step 6). Rollback: git revert + push.
 - Existing: CI tests on every push
 - Missing: Gated deploy; documented rollback
 - Remediation: Switch Pages source to 'GitHub Actions' and deploy with actions/deploy-pages after the test job; rollback = git revert + push (documented)
@@ -833,11 +833,11 @@ Weighted share of applicable checkpoints that are proven: PASS = 1, PARTIAL = 0.
 
 ### PRV-01
 
-**Privacy policy is accurate and complete** — Privacy · P1 · FAIL · severity Medium · blocks launch · complexity S
+**Privacy policy is accurate and complete** — Privacy · P1 · PARTIAL · severity Medium · blocks launch · complexity S
 
 - Reference: GDPR Art 13; DPDP s.5; Play/Microsoft Store policy
 - Where: privacy.html
-- Evidence: Inaccurate: 'Only you can read it' (project owners can read Firestore). Missing: Google Fonts (sends IP to Google), Gemini free-tier data use, data location, retention, legal basis, grievance contact. Requests go to public GitHub issues.
+- Evidence: privacy.html rewritten from the data inventory (accounts, progress, reminders, Brevo, push, Gemini free-tier use, microphone, retention, rights, children). Marked draft until legal review (L-04); Firestore location and a private contact still to add (owner).
 - Existing: Readable policy covering accounts, progress, AI, deletion
 - Missing: Corrections and missing sections
 - Remediation: Rewrite with the data inventory (docs/audit/README.md §Privacy); add a private contact; then legal review
@@ -847,11 +847,11 @@ Weighted share of applicable checkpoints that are proven: PASS = 1, PARTIAL = 0.
 
 ### PRV-02
 
-**Terms of service** — Privacy · P1 · FAIL · severity Medium · blocks launch · complexity S
+**Terms of service** — Privacy · P1 · PARTIAL · severity Medium · blocks launch · complexity S
 
 - Reference: Consumer law; store requirements
 - Where: -
-- Evidence: No terms
+- Evidence: terms.html drafted (no warranty, unofficial scores, AI may be wrong, fair use, licences, copyright complaints), linked from footer, sign-up and Settings. Draft until legal review.
 - Existing: -
 - Missing: Terms (no warranty, acceptable use, AI disclaimer, content licences, governing law)
 - Remediation: Draft terms; legal review
@@ -945,11 +945,11 @@ Weighted share of applicable checkpoints that are proven: PASS = 1, PARTIAL = 0.
 
 ### SCL-01
 
-**Cloud saves stay within the free Firestore quota at the target audience** — Scalability · P1 · PARTIAL · severity High · does not block launch · complexity S
+**Cloud saves stay within the free Firestore quota at the target audience** — Scalability · P1 · PASS · severity High · does not block launch · complexity S
 
 - Reference: Firestore quotas (Spark: 50k reads, 20k writes, 20k deletes per day)
 - Where: app/js/sync.js:38; app/js/main.js:198
-- Evidence: Batch 2: everyday changes (review answers, learned items, settings) are saved to the cloud at most once every 60 s; milestones (finished step/test/drill/talk, import, reset) 2.5 s after they happen; tab hide, logout and Save now save at once. Measured with tools/measure_sync.mjs: 12 reviews at 3 s each went from 12 writes to 0 within the measured window (one write per minute at most). Estimated ~12 writes per daily learner, so the free 20,000 writes/day cover ~1,650 daily learners (was ~240). Beyond that needs Blaze (owner decision) — no load test yet.
+- Evidence: Phase 2: a push is skipped when the merge equals the cloud copy (no write on an unchanged page load); e2e two-device and reload tests.
 - Existing: Write batching + milestone saves; regression e2e (fails on the old code with 5 writes for 6 answers)
 - Missing: Skip the write on an unchanged page load; Blaze decision for > ~1,650 DAU
 - Remediation: Save at most once per 60 s while active, plus immediately on finishing a step/test, on tab hide and on logout; no write on page load when nothing changed. Expected ~5–10× fewer writes. Beyond ~1,500 DAU: Blaze plan (owner decision).
@@ -1099,11 +1099,11 @@ Weighted share of applicable checkpoints that are proven: PASS = 1, PARTIAL = 0.
 
 ### SEC-08
 
-**Learners are told AI answers can be wrong; data sent to the AI provider is minimal and disclosed** — AI / LLM · P1 · PARTIAL · severity Medium · does not block launch · complexity S
+**Learners are told AI answers can be wrong; data sent to the AI provider is minimal and disclosed** — AI / LLM · P1 · PASS · severity Medium · does not block launch · complexity S
 
 - Reference: OWASP LLM09 Misinformation; privacy
 - Where: privacy.html; app/js/aiui.js
-- Evidence: Privacy page discloses Gemini use and asks not to type personal details. It does not say that Google may use free-tier (unpaid) Gemini API prompts to improve products, with human review (Gemini API Additional Terms).
+- Evidence: Privacy policy and terms say AI answers can be wrong and what is sent to Gemini, including free-tier data use.
 - Existing: Disclosure of AI use
 - Missing: Disclosure of provider data use; 'AI can make mistakes' label near answers
 - Remediation: Update privacy page after checking the current Gemini API terms; add a one-line caveat under AI answers
@@ -1183,11 +1183,11 @@ Weighted share of applicable checkpoints that are proven: PASS = 1, PARTIAL = 0.
 
 ### SEO-01
 
-**Public pages are discoverable; private pages are never indexed** — SEO · P3 · PARTIAL · severity Low · does not block launch · complexity S
+**Public pages are discoverable; private pages are never indexed** — SEO · P3 · PASS · severity Low · does not block launch · complexity S
 
 - Reference: Google Search Central
 - Where: index.html:6-7
-- Evidence: Title and description exist; hash routes mean only the home page is indexable; no robots.txt, sitemap, canonical or Open Graph tags. No private data is server-rendered, so nothing private can be indexed.
+- Evidence: Canonical, Open Graph, description (N5 and N4), robots.txt, sitemap.xml; app pages are hash routes, not indexed separately. Owner: submit the sitemap in Search Console.
 - Existing: Meta description
 - Missing: OG tags, robots.txt, sitemap; description mentions only N5
 - Remediation: Add og:title/description/image, canonical, robots.txt, sitemap.xml with index.html and privacy.html

@@ -96,10 +96,10 @@ export const drillKinds = (lv = "n5") => cfg(lv).sections.flatMap((s) => s.monda
 const drillKey = (lv, kind) => (lv === "n5" ? kind : `${lv}-${kind}`);
 
 /** counts: questions per kind (passages for reading kinds); defaults are the real exam's. */
-async function buildExam(n, counts = {}, lv = "n5") {
+async function buildExam(n, counts = {}, lv = "n5", seed = null) {
   const L = cfg(lv);
   const C = { ...L.counts, ...counts };
-  const r = rng(examSeed(n, lv));
+  const r = rng(seed ?? examSeed(n, lv));
   const prevMode = kana.getMode();
   kana.setMode("kanji"); // like the real test: kanji are used, not kana-only
   try {
@@ -309,25 +309,49 @@ export function exam({ n, drill: dr = null }, lv = "n5") {
     info ? h("p", {}, "Your best on this exam: ", h("strong", {}, `${info.best} / 180`), info.passed ? " 合格 ✓" : "") : null,
     h("div", { class: "row" }, btn("I'm ready — start section 1 →", () => { candidate.name = nameInput.value.trim(); begin(); }, "primary")));
 
+  // An exam left by a refresh or a closed tab (same browser tab, within 2 hours): offer to carry on.
+  const SAVE = `n5-exam-${lv}-${n}`;
+  const saved = (() => { try { const v = JSON.parse(sessionStorage.getItem(SAVE)); return v && Date.now() - v.savedAt < 2 * 3600_000 ? v : null; } catch { return null; } })();
+  if (!dr && saved) {
+    const done = Object.values(saved.answers).filter((a) => a != null).length;
+    root.prepend(h("div", { class: "card resume", role: "region", "aria-label": "Unfinished exam" },
+      h("h2", {}, "Resume where you left off?"),
+      h("p", {}, `You were in section ${saved.si + 1} of 3 with ${done} answers. ${saved.left != null ? `${Math.ceil(saved.left / 60)} minutes were left on that section's timer.` : "You were on the break before it."}`),
+      h("div", { class: "row" },
+        btn("Resume where you left off", () => { Object.assign(candidate, saved.candidate || {}); begin(saved); }, "primary"),
+        btn("Start again", (e) => { sessionStorage.removeItem(SAVE); e.target.closest(".resume").remove(); }, ""))));
+  }
+
   let sections = null, furi = null, practice = false;
   const answers = {}, flags = new Set();
-  const startedAt = Date.now();
+  let startedAt = Date.now(), seed = null, saveAt = 0;
+  /** Keeps the exam in this tab's session storage, so a refresh can resume it. left: seconds on the section timer. */
+  const save = (si, left) => {
+    if (dr || practice) return;
+    saveAt = Date.now();
+    try { sessionStorage.setItem(SAVE, JSON.stringify({ seed, si, left, answers, flags: [...flags], candidate, startedAt, savedAt: Date.now() })); } catch {}
+  };
+  const unsave = () => { try { sessionStorage.removeItem(SAVE); } catch {} };
 
-  async function begin() {
+  async function begin(from = null) {
+    seed = from?.seed ?? (n === "random" ? Date.now() : null);
+    if (from) { Object.assign(answers, from.answers); from.flags.forEach((f) => flags.add(f)); startedAt = from.startedAt || startedAt; }
     root.replaceChildren(h("p", { class: "loading-text", role: "status" }, "Preparing your question booklet…"));
     try {
-      ({ sections, furi } = await buildExam(n, dr ? { [dr.kind]: dr.drill.n ?? dr.drill.p } : {}, lv));
+      ({ sections, furi } = await buildExam(n, dr ? { [dr.kind]: dr.drill.n ?? dr.drill.p } : {}, lv, seed));
       if (dr) { const s = sections.find((x) => x.key === dr.section.key); sections = [{ ...s, minutes: dr.drill.min, mondai: s.mondai.filter((m) => m.kind === dr.kind) }]; }
     } catch (e) { root.replaceChildren(h("p", { class: "notice error" }, `Couldn't prepare the exam: ${e.message}`)); return; }
     document.body.classList.add("in-exam");
     setGuard(() => "Leave the exam? Your answers will be lost.");
-    runSection(0);
+    if (from && from.left == null && from.si > 0) breakScreen(from.si - 1, false);
+    else runSection(from?.si ?? 0, from?.left ?? null);
   }
 
-  function runSection(si) {
+  function runSection(si, leftSec = null) {
     const s = sections[si];
     const ids = s.mondai.flatMap((m) => m.qs.map((_, i) => `${s.key}-${m.no}-${i}`));
-    const endsAt = Date.now() + s.minutes * 60 * 1000;
+    const endsAt = Date.now() + (leftSec ?? s.minutes * 60) * 1000;
+    const leftNow = () => Math.max(0, Math.round((endsAt - Date.now()) / 1000));
     let timer = null;
 
     const clock = h("span", { class: "timer", role: "timer" });
@@ -337,6 +361,7 @@ export function exam({ n, drill: dr = null }, lv = "n5") {
       clock.textContent = `${Math.floor(left / 60)}:${String(Math.floor(left % 60)).padStart(2, "0")}`;
       clock.classList.toggle("low", left < 120);
       if (left <= 0) handIn(true);
+      else if (Date.now() - saveAt > 15_000) save(si, leftNow());
     };
     const updateCount = () => { count.textContent = `${ids.filter((id) => answers[id] != null).length}/${ids.length} answered`; };
 
@@ -362,9 +387,9 @@ export function exam({ n, drill: dr = null }, lv = "n5") {
     const mark = (id, c) => {
       answers[id] = answers[id] === c ? null : c;
       document.querySelectorAll(`[data-q="${id}"] .opt`).forEach((b, k) => { b.classList.toggle("on", answers[id] === k); b.setAttribute("aria-pressed", String(answers[id] === k)); });
-      updateCount(); syncNav(id);
+      updateCount(); syncNav(id); save(si, leftNow());
     };
-    const flag = (id, b) => { flags.has(id) ? flags.delete(id) : flags.add(id); b.classList.toggle("on", flags.has(id)); syncNav(id); };
+    const flag = (id, b) => { flags.has(id) ? flags.delete(id) : flags.add(id); b.classList.toggle("on", flags.has(id)); syncNav(id); save(si, leftNow()); };
 
     // Text with furigana over its kanji. range: [start, end) to underline; noRead: no furigana there (the word being tested).
     const R = (text, { u = null, noRead = false } = {}) => {
@@ -491,8 +516,17 @@ export function exam({ n, drill: dr = null }, lv = "n5") {
       };
       // Download the whole recording before it starts, then play it from memory without gaps.
       const t0 = Date.now();
-      audio.preload(steps.filter((x) => x.file).map((x) => x.file), (d, n) => { if (!started) msg.textContent = `Loading the recording… ${d}/${n}`; })
-        .then(() => setTimeout(() => { if (document.body.contains(deck)) { msg.textContent = "The recording starts now and plays once, without stopping."; start(); } }, Math.max(0, 2500 - (Date.now() - t0))));
+      const files = steps.filter((x) => x.file).map((x) => x.file);
+      const startSoon = () => setTimeout(() => { if (document.body.contains(deck)) { msg.textContent = "The recording starts now and plays once, without stopping."; start(); } }, Math.max(0, 2500 - (Date.now() - t0)));
+      const load = () => audio.preload(files, (d, n) => { if (!started) msg.textContent = `Loading the recording… ${d}/${n}`; }).then((failed) => {
+        if (!failed) return startSoon();
+        // Some clips didn't download: say so before the recording starts, instead of playing gaps.
+        msg.textContent = `Some audio couldn't load (${failed} of ${new Set(files).size} clips). Check your connection.`;
+        deck.append(h("span", { class: "row audio-retry" },
+          btn("Retry", (e) => { e.target.closest(".audio-retry").remove(); load(); }, "primary small"),
+          btn("Start anyway", (e) => { e.target.closest(".audio-retry").remove(); start(); }, "small")));
+      });
+      load();
     }
 
     const handIn = (timeUp = false) => {
@@ -523,7 +557,8 @@ export function exam({ n, drill: dr = null }, lv = "n5") {
       h("div", { class: "exam-layout" }, nav, booklet));
     updateCount(); tick();
     timer = setInterval(tick, 500);
-    window.addEventListener("hashchange", () => { clearInterval(timer); tts.stop(); audio.stop(); }, { once: true });
+    window.addEventListener("hashchange", () => { clearInterval(timer); tts.stop(); audio.stop(); unsave(); }, { once: true });
+    save(si, leftNow());
     root.scrollIntoView();
   }
 
@@ -532,6 +567,7 @@ export function exam({ n, drill: dr = null }, lv = "n5") {
     const s = sections[si];
     const answered = s.mondai.reduce((a, m) => a + m.qs.filter((_, i) => answers[`${s.key}-${m.no}-${i}`] != null).length, 0);
     const total = s.mondai.reduce((a, m) => a + m.qs.length, 0);
+    save(si + 1, null);
     root.replaceChildren(h("div", { class: "card break" },
       h("p", { class: "eyebrow" }, "休憩 · Break"),
       h("h2", { tabindex: "-1" }, `Section ${si + 1} handed in`),
@@ -546,6 +582,7 @@ export function exam({ n, drill: dr = null }, lv = "n5") {
 
   function finish() {
     setGuard(null);
+    unsave();
     document.body.classList.remove("in-exam");
     if (dr || practice) return drillDone();
     const sc = scoreExam(sections, answers, lv);
@@ -654,11 +691,19 @@ export function exam({ n, drill: dr = null }, lv = "n5") {
             h("p", {}, ok ? "✓ " : "✗ ", "Your answer: ", a == null ? "—" : `${CIRCLED[a]} ${q.choices[a]}`, " · Correct: ", h("strong", {}, `${CIRCLED[q.answer]} ${q.choices[q.answer]}`)),
             q.why ? h("p", { class: "why" }, q.why) : null,
             !ok && study ? h("p", { class: "study" }, h("a", { href: study[0], class: "btn ghost small" }, study[1], " →")) : null,
-            ok ? null : explainButton(q, a ?? null));
+            ok ? null : explainButton(q, a ?? null),
+            reportLink(q, `${title} · ${s.key}-${m.no}-${i + 1}`));
         }))))));
   }
 
   return page(title, crumbs(["#/", "Home"], [L.home, LV], [L.base, "Mock exams"], dr ? "Drill" : title), root);
+}
+
+/** "Report a problem" with this question: a new GitHub issue with the question only (nothing about the learner). */
+function reportLink(q, where) {
+  const text = [q.sentence || q.prompt || q.passage?.title || "", ...(q.choices || []).map((c, k) => `${CIRCLED[k]} ${c}`)].join("\n");
+  const url = `https://github.com/jeshnavvelagapudi07/n5/issues/new?${new URLSearchParams({ title: `Problem in ${q.id || where}`, body: `Question: ${where}${q.id ? ` (${q.id})` : ""}\n\n${text}\n\nWhat's wrong:\n` })}`;
+  return h("p", { class: "report-q" }, h("a", { href: url, target: "_blank", rel: "noopener", class: "sub" }, "Report a problem with this question"));
 }
 
 /** What is spoken for a listening item: intro, conversation, question, and (for some types) the choices. */

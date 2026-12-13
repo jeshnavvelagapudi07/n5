@@ -1,7 +1,7 @@
 // Browser tests. Run: node tests/e2e.mjs   (needs Playwright + Chromium)
 import { createRequire } from "node:module";
 import assert from "node:assert/strict";
-import { readdirSync } from "node:fs";
+import { readdirSync, readFileSync } from "node:fs";
 import { serve } from "./serve.mjs";
 
 const { chromium } = createRequire(import.meta.url)("playwright");
@@ -78,6 +78,27 @@ await t("robustness: a broken link shows Page not found", async () => {
   const p = await newPage();
   await p.goto(BASE + "#/%E0");
   await p.locator("main h1:has-text('Page not found')").waitFor();
+  await p.close();
+});
+
+await t("accessibility: no serious or critical axe problems on the main pages, light and dark", async () => {
+  const axeSrc = readFileSync(createRequire(import.meta.url).resolve("axe-core/axe.min.js"), "utf8");
+  const p = await newPage();
+  const found = [];
+  for (const theme of ["light", "dark"]) {
+    await p.goto(BASE + "#/");
+    await p.evaluate((t) => localStorage.setItem("n5-progress", JSON.stringify({ v: 1, settings: { theme: t } })), theme);
+    for (const hash of ["#/", "#/n5", "#/n4", "#/kana", "#/lesson/1", "#/lesson/1/vocab/1", "#/reviews", "#/mock", "#/mock/1", "#/progress", "#/settings", "#/search"]) {
+      await p.goto(BASE + hash); await p.reload();
+      await p.locator("main h1").first().waitFor();
+      await p.evaluate(axeSrc); // evaluated through DevTools, so the page's CSP isn't involved
+      const v = await p.evaluate(async () => (await globalThis.axe.run(document)).violations
+        .map((x) => ({ ...x, nodes: x.nodes.filter((n) => !n.target.join(" ").includes(".art")) })) // the decorative, aria-hidden watermark
+        .filter((x) => x.nodes.length && ["serious", "critical"].includes(x.impact)).map((x) => `${x.id}: ${x.nodes.slice(0, 2).map((n) => n.target.join(" ")).join(", ")}`));
+      found.push(...v.map((x) => `${theme} ${hash} ${x}`));
+    }
+  }
+  assert.deepEqual(found, []);
   await p.close();
 });
 
@@ -647,6 +668,46 @@ await t("mock exam listening: one recorded audio for the whole section, no scrip
     const r = await p.request.get(`${BASE}audio/listening/${f}.mp3`);
     assert.equal(r.status(), 200, f);
   }
+  await p.close();
+});
+
+await t("mock exam: a refresh resumes where you left off; missing audio is announced; report a question", async () => {
+  const p = await newPage();
+  await p.context().addInitScript(() => { HTMLMediaElement.prototype.play = function () { setTimeout(() => this.dispatchEvent(new Event("ended")), 5); return Promise.resolve(); }; });
+  await p.route("**/audio/listening/ban-2.mp3", (r) => r.fulfill({ status: 404, body: "" }));
+  await go(p, "#/mock/3");
+  await p.click("text=I'm ready");
+  await p.locator(".eq").first().waitFor();
+  const opts = p.locator(".opt[data-correct]");
+  for (let i = 0; i < 3; i++) await opts.nth(i).click();
+  const ids = await p.locator(".opt.on").evaluateAll((os) => os.map((o) => o.closest("[data-q]").dataset.q));
+  await p.reload();
+  await p.locator("text=Resume where you left off?").waitFor();
+  assert.match(await p.locator(".resume").innerText(), /section 1 of 3 with 3 answers/);
+  await p.click("button:has-text('Resume where you left off')");
+  await p.locator(".eq").first().waitFor();
+  assert.deepEqual(await p.locator(".opt.on").evaluateAll((os) => os.map((o) => o.closest("[data-q]").dataset.q)), ids, "answers kept");
+  assert.match(await p.locator(".exam-bar").innerText(), /3\/\d+ answered/);
+  // section 2 after a refresh on the break screen
+  await p.click(".exam-bar button:has-text('Hand in')");
+  await p.locator(".break h2").waitFor();
+  await p.reload();
+  await p.click("button:has-text('Resume where you left off')");
+  await p.locator(".break h2:has-text('Section 1 handed in')").waitFor();
+  await p.click("text=Start section 2");
+  await p.locator(".eq").first().waitFor();
+  await p.click(".exam-bar button:has-text('Hand in')");
+  await p.click("text=Start section 3");
+  // listening: a clip that didn't download is announced before the recording starts
+  await p.locator("text=Some audio couldn't load").waitFor();
+  await p.click("button:has-text('Start anyway')");
+  await p.click(".exam-bar button:has-text('Hand in')");
+  await p.locator(".report").waitFor();
+  assert.equal(await p.evaluate(() => Object.keys(sessionStorage).filter((k) => k.startsWith("n5-exam-")).length), 0, "nothing left to resume after handing in");
+  await p.locator("details.review-sec").first().evaluate((d) => { d.open = true; });
+  const href = await p.locator(".report-q a").first().getAttribute("href");
+  assert.match(href, /^https:\/\/github\.com\/jeshnavvelagapudi07\/n5\/issues\/new\?title=Problem\+in\+/);
+  for (let i = errors.length - 1; i >= 0; i--) if (/status of 404/.test(errors[i])) errors.splice(i, 1);
   await p.close();
 });
 

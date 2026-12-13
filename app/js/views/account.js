@@ -98,7 +98,8 @@ export function signup() {
       await sync.begin(u.uid);
       go("/verify");
     },
-    h("p", {}, "Already have an account? ", link("#/login", "Log in")), googleBlock());
+    [h("p", {}, "Already have an account? ", link("#/login", "Log in")),
+     h("p", { class: "sub small" }, "By signing up you agree to the ", h("a", { href: "terms.html" }, "Terms of use"), " and the ", h("a", { href: "privacy.html" }, "Privacy policy"), ".")], googleBlock());
   const f = el.querySelector(".auth-form");
   f.hidden = true;
   const choose = h("button", { type: "button", class: "btn btn-block email-btn", onclick: () => { choose.remove(); f.hidden = false; f.querySelector("input").focus(); } }, "✉ Continue with email");

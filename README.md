@@ -13,6 +13,7 @@ It follows the lesson order of *Minna no Nihongo*. In each lesson you learn the
 
 - **Online:** https://jeshnavvelagapudi07.github.io/n5/ (GitHub Pages, `main` / root).
 - **Accounts:** learners sign up and log in; each person's progress is saved to their own account (Firebase). Setup: [docs/accounts.md](docs/accounts.md). Firebase project: `n5-japanese-38ab9`.
+- **Owner to-do:** the steps only the site owner can do (Firebase, GitHub, legal), in order: [docs/OWNER_TODO.md](docs/OWNER_TODO.md).
 - **Styles:** the Michi design system in `app/css/ds/*.css` (tokens, base, components, shell, pages, exam, motion), described in [docs/design-system.md](docs/design-system.md) and shown live at `#/styleguide`. Tailwind v4 provides only the CSS reset. Run `npm install` once and `npm run build:css` after editing (the compiled `app/css/app.css` is committed, so the site still needs no build to run).
 - **AI help:** explanations of wrong answers, questions about grammar, and Sora, an AI conversation tutor you can speak to (Talk topics and a mission for every lesson), using Google's free Gemini through Firebase AI Logic or a learner's own free key. Setup: [docs/ai.md](docs/ai.md).
 - **On your computer:** run `npm start` (or `python3 -m http.server 8000`) in this folder and open http://localhost:8000/.
