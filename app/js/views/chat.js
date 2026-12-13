@@ -35,7 +35,7 @@ const SCHEMA = {
   type: "OBJECT",
   properties: {
     ja: { type: "STRING", description: "Your reply in Japanese. Only N5 kanji. Put a space after each word with its particles, as in beginner textbooks: わたしは がくせいです。" },
-    kana: { type: "STRING", description: "The same reply written only in hiragana and katakana, with the same spaces." },
+    kana: { type: "STRING", description: "The same reply with kanji written in hiragana. Words normally written in katakana (ラーメン, コーヒー, names) stay in katakana. Same spaces." },
     en: { type: "STRING", description: "A natural English translation of your reply." },
     fix: { type: "STRING", description: "If the learner's last message had a mistake, a natural corrected version in kana with spaces. Otherwise empty." },
     note: { type: "STRING", description: "If fix is not empty, one short English sentence explaining the mistake. If the learner wrote English, how to say it in Japanese. Otherwise empty." },
