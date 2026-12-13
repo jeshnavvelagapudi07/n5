@@ -106,6 +106,18 @@ export function signup() {
   return el;
 }
 
+/** Paste the link from a Firebase email: our own page uses it (Firebase's own page can't, because the API key only works on this site). */
+function pasteLink(label) {
+  return mini(label, { type: "url", placeholder: "https://…", autocomplete: "off" }, "Use this link", async (v) => {
+    let q;
+    try { q = new URL(v).searchParams; } catch { q = new URLSearchParams(v.includes("?") ? v.slice(v.indexOf("?")) : ""); }
+    if (!q.get("oobCode") || !q.get("mode")) throw new Error("That isn't the link from the email. Copy the whole link and paste it here.");
+    sessionStorage.setItem("n5-action", new URLSearchParams({ mode: q.get("mode"), oobCode: q.get("oobCode") }).toString());
+    setTimeout(() => go("/action"));
+    return "Opening…";
+  });
+}
+
 /** A new email account confirms its address here before going on. */
 export function verify() {
   const u = auth.user();
@@ -139,6 +151,8 @@ export function verify() {
       msg,
       h("button", { type: "button", class: "btn btn-primary btn-block primary wide", onclick: () => check(false) }, "I've confirmed it"),
       again,
+      h("div", { class: "paste-link" }, h("p", { class: "sub" }, "Did the link open a page saying it \"expired or has already been used\"? Copy the link from the email (the newest one) and paste it here instead:"),
+        pasteLink("Paste the link from the email")),
       h("div", { class: "auth-foot" }, h("p", {}, "Wrong address? ", h("button", { type: "button", class: "linklike", onclick: () => logout() }, "Log out"), " and sign up again."))));
 }
 
@@ -151,6 +165,8 @@ export function reset() {
       await auth.sendReset(email);
       msg.textContent = "If an account exists for that email, a reset link is on its way. Check your inbox (and spam).";
       msg.classList.add("ok");
+      const f = msg.closest("form");
+      if (!f.nextElementSibling?.classList.contains("paste-link")) f.after(h("div", { class: "paste-link" }, h("p", { class: "sub" }, "If the link says it expired, paste it here:"), pasteLink("Paste the link from the email")));
     },
     h("p", {}, link("#/login", "← Back to log in")));
 }

@@ -60,7 +60,11 @@ https://jeshnavvelagapudi07.github.io/n5/
 ```
 Firebase adds `?mode=…&oobCode=…`, and the site opens its own page for it. Until you change this, the links still work, but they open Firebase's own page.
 
-**"Try verifying your email again — expired or already used"** is Firebase's own page saying the link was spent. Usual causes: the link was opened twice (the first open already confirmed it), "Send the link again" was pressed so only the newest email's link works, or a mail scanner (common on school and work email) opened the link first. With the action URL above, the site's own page checks the account instead: if the address is already confirmed, it just says so.
+**"Try verifying your email again — expired or already used"** on Firebase's own page (`…firebaseapp.com/__/auth/action`): checked on 2026-12-13, the real cause is the API key's **website restriction**. The key only works from `jeshnavvelagapudi07.github.io`, so Firebase's own page (on `n5-japanese-38ab9.firebaseapp.com`) is refused and shows this generic message. The link was **not** used. Two fixes (pick one; the first is better):
+1. Set the action URL above, so links open the site's own page, or
+2. Google Cloud console → APIs & Services → Credentials → the browser key → Website restrictions → add `https://n5-japanese-38ab9.firebaseapp.com/*`.
+
+Until then, learners can paste the link on the site: the "Confirm your email" page and the "Reset your password" page have a **Paste the link from the email** box. Only the newest email's link is sure to work.
 
 ### New email accounts confirm their address
 Sign-up asks **Continue with Google** or **Continue with email**. After an email sign-up, the learner sees "Confirm your email" and can't go on until the link is clicked ("I've confirmed it", "Send the link again" with a 60-second wait). Google accounts are already confirmed. Accounts made before 13 December 2026 are not asked.

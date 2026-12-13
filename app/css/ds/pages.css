@@ -623,3 +623,5 @@ a.level-card:hover .lc-rail { animation: rail-run 900ms var(--ease-out); }
 .btn-link { background: none; border: 0; padding: 0; color: var(--shu-text); text-decoration: underline; cursor: pointer; font: inherit; }
 .email-btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; margin-bottom: 4px; }
 .linklike { background: none; border: 0; padding: 0; color: inherit; text-decoration: underline; cursor: pointer; font: inherit; }
+.paste-link { margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--color-base-300, #ddd); }
+.paste-link .sub { margin-bottom: 6px; font-size: .9rem; }

@@ -1140,9 +1140,13 @@ await t("accounts: confirm email, reset password by link, change name, email and
   await p.click("button:has-text('Send the link again')");
   await p.locator("text=Only the newest link works").waitFor();
   assert.ok(await p.locator("button:has-text('Send the link again')").isDisabled(), "a wait before sending again");
-  // the newest link in the email
+  // the newest link in the email, pasted (Firebase's own page can't use it: the API key only works on this site)
   const verify = Object.keys(fb.codes).filter((k) => fb.codes[k].type === "VERIFY_EMAIL").pop();
-  await p.goto(`${BASE}?mode=verifyEmail&oobCode=${verify}`);
+  await p.fill("input[aria-label='Paste the link from the email']", "https://example.com/nothing");
+  await p.click("button:has-text('Use this link')");
+  await p.locator("text=isn't the link from the email").waitFor();
+  await p.fill("input[aria-label='Paste the link from the email']", `https://n5-japanese-38ab9.firebaseapp.com/__/auth/action?mode=verifyEmail&oobCode=${verify}&apiKey=x&lang=en`);
+  await p.click("button:has-text('Use this link')");
   await p.locator("main h1:has-text('Email confirmed')").waitFor();
   await p.click("button:has-text('Continue')");
   await p.locator(".levels").waitFor();
