@@ -1,0 +1,656 @@
+{
+ "lesson": 35,
+ "about": "Original fill-in-the-blank sentences, one per word. choices[answer] is right; shuffle when shown.",
+ "questions": [
+  {
+   "id": "s-n4-l35-v1",
+   "word": "n4-l35-v1",
+   "q": "はるに なると、さくらが （　）。",
+   "choices": [
+    "さきます",
+    "なおります",
+    "こまります",
+    "まじわります"
+   ],
+   "answer": 0,
+   "en": "When spring comes, the cherry trees blossom."
+  },
+  {
+   "id": "s-n4-l35-v2",
+   "word": "n4-l35-v2",
+   "q": "あきに なると、はの いろが （　）。",
+   "choices": [
+    "かわります",
+    "なおります",
+    "こまります",
+    "クリックします"
+   ],
+   "answer": 0,
+   "en": "When autumn comes, the leaves change colour."
+  },
+  {
+   "id": "s-n4-l35-v3",
+   "word": "n4-l35-v3",
+   "q": "かぎが なくて、（　）います。",
+   "choices": [
+    "こまって",
+    "なおって",
+    "かわって",
+    "さいて"
+   ],
+   "answer": 0,
+   "en": "I can't find my key and I don't know what to do."
+  },
+  {
+   "id": "s-n4-l35-v4",
+   "word": "n4-l35-v4",
+   "q": "ただしい こたえに まるを （　） ください。",
+   "choices": [
+    "つけて",
+    "さいて",
+    "なおって",
+    "かわって"
+   ],
+   "answer": 0,
+   "en": "Please circle the correct answer."
+  },
+  {
+   "id": "s-n4-l35-v5",
+   "word": "n4-l35-v5",
+   "q": "くすりを のめば、かぜは すぐ （　）。",
+   "choices": [
+    "なおります",
+    "かわります",
+    "さきます",
+    "こまります"
+   ],
+   "answer": 0,
+   "en": "If you take the medicine, your cold will soon get better."
+  },
+  {
+   "id": "s-n4-l35-v6",
+   "word": "n4-l35-v6",
+   "q": "パソコンが こわれましたが、もう （　）。",
+   "choices": [
+    "なおりました",
+    "さきました",
+    "まじわりました",
+    "にゅうりょくしました"
+   ],
+   "answer": 0,
+   "en": "The computer broke, but it's already been fixed."
+  },
+  {
+   "id": "s-n4-l35-v7",
+   "word": "n4-l35-v7",
+   "q": "ここを （　）と、つぎの ページが ひらきます。",
+   "choices": [
+    "クリックする",
+    "なおる",
+    "こまる",
+    "さく"
+   ],
+   "answer": 0,
+   "en": "If you click here, the next page opens."
+  },
+  {
+   "id": "s-n4-l35-v8",
+   "word": "n4-l35-v8",
+   "q": "なまえと じゅうしょを （　） ください。",
+   "choices": [
+    "にゅうりょくして",
+    "クリックして",
+    "さいて",
+    "なおって"
+   ],
+   "answer": 0,
+   "en": "Please type in your name and address."
+  },
+  {
+   "id": "s-n4-l35-v9",
+   "word": "n4-l35-v9",
+   "q": "（　） こたえは どれですか。",
+   "choices": [
+    "ただしい",
+    "にがい",
+    "やこう",
+    "さあ"
+   ],
+   "answer": 0,
+   "en": "Which is the correct answer?"
+  },
+  {
+   "id": "s-n4-l35-v10",
+   "word": "n4-l35-v10",
+   "q": "かわの （　）に たかい ビルが みえます。",
+   "choices": [
+    "むこう",
+    "おくじょう",
+    "れきし",
+    "きょか"
+   ],
+   "answer": 0,
+   "en": "You can see tall buildings on the other side of the river."
+  },
+  {
+   "id": "s-n4-l35-v11",
+   "word": "n4-l35-v11",
+   "q": "ふねで （　）へ いきます。",
+   "choices": [
+    "しま",
+    "おくじょう",
+    "れきし",
+    "きかい"
+   ],
+   "answer": 0,
+   "en": "I'm going to the island by boat."
+  },
+  {
+   "id": "s-n4-l35-v12",
+   "word": "n4-l35-v12",
+   "q": "ふねが （　）に つきました。",
+   "choices": [
+    "みなと",
+    "おくじょう",
+    "れきし",
+    "きょか"
+   ],
+   "answer": 0,
+   "en": "The boat arrived at the harbour."
+  },
+  {
+   "id": "s-n4-l35-v13",
+   "word": "n4-l35-v13",
+   "q": "（　）に おいしい パンやが あります。",
+   "choices": [
+    "きんじょ",
+    "れきし",
+    "きかい",
+    "きょか"
+   ],
+   "answer": 0,
+   "en": "There's a good bakery in the neighbourhood."
+  },
+  {
+   "id": "s-n4-l35-v14",
+   "word": "n4-l35-v14",
+   "q": "デパートの （　）から ふじさんが みえます。",
+   "choices": [
+    "おくじょう",
+    "れきし",
+    "きかい",
+    "まる"
+   ],
+   "answer": 0,
+   "en": "You can see Mt Fuji from the roof of the department store."
+  },
+  {
+   "id": "s-n4-l35-v15",
+   "word": "n4-l35-v15",
+   "q": "らいねん （　）りょこうに いきたいです。",
+   "choices": [
+    "かいがい",
+    "れきし",
+    "きょか",
+    "まる"
+   ],
+   "answer": 0,
+   "en": "I want to travel abroad next year."
+  },
+  {
+   "id": "s-n4-l35-v16",
+   "word": "n4-l35-v16",
+   "q": "なつは （　）に いきます。ふじさんに のぼります。",
+   "choices": [
+    "やまのぼり",
+    "かいがい",
+    "きょか",
+    "まる"
+   ],
+   "answer": 0,
+   "en": "In summer I'm going mountain climbing. I'm climbing Mt Fuji."
+  },
+  {
+   "id": "s-n4-l35-v17",
+   "word": "n4-l35-v17",
+   "q": "だいがくで にほんの （　）を べんきょうして います。",
+   "choices": [
+    "れきし",
+    "きかい",
+    "きょか",
+    "まる"
+   ],
+   "answer": 0,
+   "en": "I'm studying Japanese history at university."
+  },
+  {
+   "id": "s-n4-l35-v18",
+   "word": "n4-l35-v18",
+   "q": "いまの しごとでは、にほんごを はなす （　）が ありません。",
+   "choices": [
+    "きかい",
+    "れきし",
+    "まる",
+    "ひも"
+   ],
+   "answer": 0,
+   "en": "In my current job I have no chance to speak Japanese."
+  },
+  {
+   "id": "s-n4-l35-v19",
+   "word": "n4-l35-v19",
+   "q": "ここで しゃしんを とる ときは、（　）が いります。",
+   "choices": [
+    "きょか",
+    "きかい",
+    "れきし",
+    "まる"
+   ],
+   "answer": 0,
+   "en": "You need permission to take photos here."
+  },
+  {
+   "id": "s-n4-l35-v20",
+   "word": "n4-l35-v20",
+   "q": "ただしい こたえに （　）を つけて ください。",
+   "choices": [
+    "まる",
+    "ひも",
+    "は",
+    "しゅ"
+   ],
+   "answer": 0,
+   "en": "Please put a circle round the correct answer."
+  },
+  {
+   "id": "s-n4-l35-v21",
+   "word": "n4-l35-v21",
+   "q": "かんじに （　）を つけて ください。",
+   "choices": [
+    "ふりがな",
+    "せつび",
+    "レバー",
+    "すいはんき"
+   ],
+   "answer": 0,
+   "en": "Please add furigana to the kanji."
+  },
+  {
+   "id": "s-n4-l35-v22",
+   "word": "n4-l35-v22",
+   "q": "この ホテルは あたらしくて、（　）が いいです。",
+   "choices": [
+    "せつび",
+    "ひも",
+    "レバー",
+    "は"
+   ],
+   "answer": 0,
+   "en": "This hotel is new and has good facilities."
+  },
+  {
+   "id": "s-n4-l35-v23",
+   "word": "n4-l35-v23",
+   "q": "この （　）を ひけば、みずが でます。",
+   "choices": [
+    "レバー",
+    "キー",
+    "は",
+    "しま"
+   ],
+   "answer": 0,
+   "en": "If you pull this lever, water comes out."
+  },
+  {
+   "id": "s-n4-l35-v24",
+   "word": "n4-l35-v24",
+   "q": "パソコンの エンターの （　）を おして ください。",
+   "choices": [
+    "キー",
+    "レバー",
+    "ひも",
+    "カーテン"
+   ],
+   "answer": 0,
+   "en": "Please press the Enter key on the computer."
+  },
+  {
+   "id": "s-n4-l35-v25",
+   "word": "n4-l35-v25",
+   "q": "まどの （　）を しめて ください。",
+   "choices": [
+    "カーテン",
+    "キー",
+    "は",
+    "しま"
+   ],
+   "answer": 0,
+   "en": "Please close the window curtains."
+  },
+  {
+   "id": "s-n4-l35-v26",
+   "word": "n4-l35-v26",
+   "q": "ふるい しんぶんは （　）で まとめて だします。",
+   "choices": [
+    "ひも",
+    "キー",
+    "は",
+    "まる"
+   ],
+   "answer": 0,
+   "en": "Old newspapers are tied together with string and put out."
+  },
+  {
+   "id": "s-n4-l35-v27",
+   "word": "n4-l35-v27",
+   "q": "（　）で ごはんを たきます。",
+   "choices": [
+    "すいはんき",
+    "カーテン",
+    "レバー",
+    "キー"
+   ],
+   "answer": 0,
+   "en": "I cook rice in the rice cooker."
+  },
+  {
+   "id": "s-n4-l35-v28",
+   "word": "n4-l35-v28",
+   "q": "あきに なると、きの （　）が あかく なります。",
+   "choices": [
+    "は",
+    "ひも",
+    "しま",
+    "まる"
+   ],
+   "answer": 0,
+   "en": "In autumn the leaves on the trees turn red."
+  },
+  {
+   "id": "s-n4-l35-v29",
+   "word": "n4-l35-v29",
+   "q": "（　）は この へんに みなとが ありました。",
+   "choices": [
+    "むかし",
+    "もっと",
+    "さあ",
+    "それなら"
+   ],
+   "answer": 0,
+   "en": "Long ago there was a harbour around here."
+  },
+  {
+   "id": "s-n4-l35-v30",
+   "word": "n4-l35-v30",
+   "q": "（　） おおきい こえで はなして ください。",
+   "choices": [
+    "もっと",
+    "むかし",
+    "さあ",
+    "それなら"
+   ],
+   "answer": 0,
+   "en": "Please speak more loudly."
+  },
+  {
+   "id": "s-n4-l35-v31",
+   "word": "n4-l35-v31",
+   "q": "じゃ、きょうは （　）。…ありがとう ございました。",
+   "choices": [
+    "これで おわりましょう",
+    "これで いいですか",
+    "それは いけませんね",
+    "おさきに どうぞ"
+   ],
+   "answer": 0,
+   "en": "Well, let's finish here for today. – Thank you very much."
+  },
+  {
+   "id": "s-n4-l35-v32",
+   "word": "n4-l35-v32",
+   "q": "とうきょうから ちかい おんせんなら、（　）が いいですよ。",
+   "choices": [
+    "はこね",
+    "アフリカ",
+    "マンガミュージアム",
+    "やこうバス"
+   ],
+   "answer": 0,
+   "en": "If you want a hot spring near Tokyo, Hakone is good."
+  },
+  {
+   "id": "s-n4-l35-v33",
+   "word": "n4-l35-v33",
+   "q": "（　）には ふるい おてらや じんじゃが たくさん あります。",
+   "choices": [
+    "にっこう",
+    "アフリカ",
+    "やこうバス",
+    "すいはんき"
+   ],
+   "answer": 0,
+   "en": "There are many old temples and shrines in Nikko."
+  },
+  {
+   "id": "s-n4-l35-v34",
+   "word": "n4-l35-v34",
+   "q": "（　）で ライオンや ぞうを みたいです。",
+   "choices": [
+    "アフリカ",
+    "はこね",
+    "にっこう",
+    "くさつ"
+   ],
+   "answer": 0,
+   "en": "I want to see lions and elephants in Africa."
+  },
+  {
+   "id": "s-n4-l35-v35",
+   "word": "n4-l35-v35",
+   "q": "きょうとの （　）で、ふるい まんがを よみました。",
+   "choices": [
+    "マンガミュージアム",
+    "スキーじょう",
+    "りょこうしゃ",
+    "やこうバス"
+   ],
+   "answer": 0,
+   "en": "I read old manga at the manga museum in Kyoto."
+  },
+  {
+   "id": "s-n4-l35-v36",
+   "word": "n4-l35-v36",
+   "q": "（　）に なると、さくらが さきます。",
+   "choices": [
+    "はる",
+    "むかし",
+    "もっと",
+    "さあ"
+   ],
+   "answer": 0,
+   "en": "When spring comes, the cherry trees blossom."
+  },
+  {
+   "id": "s-n4-l35-v37",
+   "word": "n4-l35-v37",
+   "q": "あたたかい ところに いきたいです。…（　）、おきなわは どうですか。",
+   "choices": [
+    "それなら",
+    "むかし",
+    "もっと",
+    "くわしい"
+   ],
+   "answer": 0,
+   "en": "I want to go somewhere warm. – In that case, how about Okinawa?"
+  },
+  {
+   "id": "s-n4-l35-v38",
+   "word": "n4-l35-v38",
+   "q": "（　）は よる とうきょうを でて、あさ おおさかに つきます。",
+   "choices": [
+    "やこうバス",
+    "すいはんき",
+    "りょこうしゃ",
+    "スキーじょう"
+   ],
+   "answer": 0,
+   "en": "The night bus leaves Tokyo at night and arrives in Osaka in the morning."
+  },
+  {
+   "id": "s-n4-l35-v39",
+   "word": "n4-l35-v39",
+   "q": "いい ホテルを しって いますか。…（　）、わかりません。",
+   "choices": [
+    "さあ",
+    "それなら",
+    "もっと",
+    "むかし"
+   ],
+   "answer": 0,
+   "en": "Do you know a good hotel? – Hmm, I don't know."
+  },
+  {
+   "id": "s-n4-l35-v40",
+   "word": "n4-l35-v40",
+   "q": "ホテルの よやくは （　）で できます。",
+   "choices": [
+    "りょこうしゃ",
+    "スキーじょう",
+    "みなと",
+    "しま"
+   ],
+   "answer": 0,
+   "en": "You can book hotels at a travel agency."
+  },
+  {
+   "id": "s-n4-l35-v41",
+   "word": "n4-l35-v41",
+   "q": "もっと （　） せつめいして ください。",
+   "choices": [
+    "くわしく",
+    "にがく",
+    "むかし",
+    "はる"
+   ],
+   "answer": 0,
+   "en": "Please explain in more detail."
+  },
+  {
+   "id": "s-n4-l35-v42",
+   "word": "n4-l35-v42",
+   "q": "ふゆやすみに ながのの （　）で スキーを します。",
+   "choices": [
+    "スキーじょう",
+    "りょこうしゃ",
+    "みなと",
+    "おくじょう"
+   ],
+   "answer": 0,
+   "en": "I'm going skiing at a ski resort in Nagano in the winter holidays."
+  },
+  {
+   "id": "s-n4-l35-v43",
+   "word": "n4-l35-v43",
+   "q": "（　）は ぐんまに ある ゆうめいな おんせんです。",
+   "choices": [
+    "くさつ",
+    "しがこうげん",
+    "アフリカ",
+    "マンガミュージアム"
+   ],
+   "answer": 0,
+   "en": "Kusatsu is a famous hot-spring town in Gunma."
+  },
+  {
+   "id": "s-n4-l35-v44",
+   "word": "n4-l35-v44",
+   "q": "ながのの （　）で スキーを しました。",
+   "choices": [
+    "しがこうげん",
+    "くさつ",
+    "アフリカ",
+    "にっこう"
+   ],
+   "answer": 0,
+   "en": "I went skiing at Shiga Kogen in Nagano."
+  },
+  {
+   "id": "s-n4-l35-v45",
+   "word": "n4-l35-v45",
+   "q": "「（　）に まじわれば あかく なる」は ことわざです。",
+   "choices": [
+    "しゅ",
+    "は",
+    "ひも",
+    "まる"
+   ],
+   "answer": 0,
+   "en": "\"If you mix with vermilion, you turn red\" is a proverb."
+  },
+  {
+   "id": "s-n4-l35-v46",
+   "word": "n4-l35-v46",
+   "q": "いい ひとと （　）ば、じぶんも いい ひとに なります。",
+   "choices": [
+    "まじわれ",
+    "さけ",
+    "かわれ",
+    "こまれ"
+   ],
+   "answer": 0,
+   "en": "If you mix with good people, you become a good person too."
+  },
+  {
+   "id": "s-n4-l35-v47",
+   "word": "n4-l35-v47",
+   "q": "「はなより だんご」は にほんの （　）です。",
+   "choices": [
+    "ことわざ",
+    "かんけい",
+    "せつび",
+    "きょか"
+   ],
+   "answer": 0,
+   "en": "\"Dumplings rather than flowers\" is a Japanese proverb."
+  },
+  {
+   "id": "s-n4-l35-v48",
+   "word": "n4-l35-v48",
+   "q": "ふたりは どういう （　）ですか。…きょうだいです。",
+   "choices": [
+    "かんけい",
+    "ことわざ",
+    "せつび",
+    "きょか"
+   ],
+   "answer": 0,
+   "en": "How are the two of them related? – They're siblings."
+  },
+  {
+   "id": "s-n4-l35-v49",
+   "word": "n4-l35-v49",
+   "q": "ともだちと （　） ください。",
+   "choices": [
+    "なかよく して",
+    "こまって",
+    "なおって",
+    "さいて"
+   ],
+   "answer": 0,
+   "en": "Please get along well with your friends."
+  },
+  {
+   "id": "s-n4-l35-v50",
+   "word": "n4-l35-v50",
+   "q": "ビザは （　）ですか。…いいえ、いりません。",
+   "choices": [
+    "ひつよう",
+    "ただしい",
+    "くわしい",
+    "にがい"
+   ],
+   "answer": 0,
+   "en": "Do I need a visa? – No, you don't."
+  }
+ ]
+}

@@ -272,10 +272,10 @@
    "kanji": null,
    "kana": "～か ～",
    "romaji": "~ka ~",
-   "meaning": "department (of a university or hospital)",
-   "type": "noun",
-   "meaningSource": "jmdict",
-   "jmdict": "1192680"
+   "meaning": "~ or ~ (くろか しろ = black or white)",
+   "type": "conjunction",
+   "meaningSource": "own",
+   "jmdict": null
   },
   {
    "id": "n4-l34-v26",
@@ -382,10 +382,10 @@
    "kanji": "材料",
    "kana": "ざいりょう",
    "romaji": "zairyō",
-   "meaning": "material (for a novel, experiment, etc.); subject matter",
+   "meaning": "ingredients; materials",
    "type": "noun",
-   "meaningSource": "jmdict",
-   "jmdict": "1296670"
+   "meaningSource": "own",
+   "jmdict": null
   },
   {
    "id": "n4-l34-v36",
@@ -393,10 +393,10 @@
    "kanji": "～分",
    "kana": "～ぶん",
    "romaji": "~bun",
-   "meaning": "part; portion; share",
-   "type": "noun",
-   "meaningSource": "jmdict",
-   "jmdict": "1502860"
+   "meaning": "portion for (よにんぶん = enough for four people)",
+   "type": "suffix",
+   "meaningSource": "own",
+   "jmdict": null
   },
   {
    "id": "n4-l34-v37",

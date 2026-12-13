@@ -632,7 +632,7 @@ Generated from `data/n4/vocab/` by `tools/vocab_finalize.py` — don't edit by h
 |  | しょうゆ | soy sauce; soya sauce; shoyu | noun |
 |  | ソース | Worcestershire sauce | noun |
 | お客［さん］ | おきゃく［さん］ | guest; visitor; customer | noun |
-|  | ～か ～ | department (of a university or hospital) | noun |
+|  | ～か ～ | ~ or ~ (くろか しろ = black or white) ✎ | conjunction |
 |  | ゆうべ | last night; yesterday evening | adverb |
 |  | さっき | a short while ago; a moment ago; just now | adverb |
 | 茶道 | さどう | tea ceremony; Way of Tea; sadō | noun |
@@ -647,8 +647,8 @@ Generated from `data/n4/vocab/` by `tools/vocab_finalize.py` — don't edit by h
 |  | これで いいですか。 | Is this all right? / Is this OK like this? ✎ | phrase |
 | 苦い | にがい | bitter (taste) | i-adj |
 | 親子どんぶり | おやこどんぶり | oyakodon; bowl of rice topped with chicken and egg (or other parent-child ingredient pairing) | noun |
-| 材料 | ざいりょう | material (for a novel, experiment, etc.); subject matter | noun |
-| ～分 | ～ぶん | part; portion; share | noun |
+| 材料 | ざいりょう | ingredients; materials ✎ | noun |
+| ～分 | ～ぶん | portion for (よにんぶん = enough for four people) ✎ | suffix |
 |  | －グラム | gram; gramme | noun |
 | ー個 | ーこ | counter for small round things (ふたつ = にこ) ✎ | counter |
 |  | たまねぎ | onion (Allium cepa) | noun |
@@ -707,7 +707,7 @@ Generated from `data/n4/vocab/` by `tools/vocab_finalize.py` — don't edit by h
 |  | ふりがな | furigana; kana printed above or next to kanji to indicate pronunciation | noun |
 | 設備 | せつび | equipment; facilities; installation | noun |
 |  | レバー | lever | noun |
-|  | キー | key (for a lock) | noun |
+|  | キー | key (on a keyboard) ✎ | noun |
 |  | カーテン | curtain; curtains | noun |
 |  | ひも | string; cord | noun |
 | 炊飯器 | すいはんき | rice cooker | noun |

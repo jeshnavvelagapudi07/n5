@@ -178,4 +178,8 @@ M = {
  "n4-l32-v19": ("noun", "doctor (used when talking to a doctor)"),
  "n4-l32-v20": ("noun", "burn (on the skin)"),
  "n4-l33-v16": ("noun", "police"),
+ "n4-l34-v25": ("conjunction", "~ or ~ (くろか しろ = black or white)"),
+ "n4-l34-v35": ("noun", "ingredients; materials"),
+ "n4-l34-v36": ("suffix", "portion for (よにんぶん = enough for four people)"),
+ "n4-l35-v24": ("noun", "key (on a keyboard)"),
 }

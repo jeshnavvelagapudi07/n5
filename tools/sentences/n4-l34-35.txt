@@ -1,0 +1,100 @@
+# id | sentence with （　） | answer | wrong1 | wrong2 | wrong3 | English
+n4-l34-v1|ねる まえに はを （　） ください。|みがいて|くみたてて|さして|のせて|Please brush your teeth before going to bed.
+n4-l34-v2|せつめいしょの とおりに、つくえを （　）ました。|くみたて|みがき|おり|さし|I put the desk together following the instructions.
+n4-l34-v3|こうえんの きの えだを （　）は いけません。|おって|みがいて|くみたてて|のせて|You mustn't break branches off the trees in the park.
+n4-l34-v4|わすれものに （　）、すぐ とりに もどりました。|きが ついて|しつもんして|くみたてて|おって|I noticed I'd left something behind and went straight back for it.
+n4-l34-v5|さしみは しょうゆを （　）たべます。|つけて|さして|おって|みがいて|You eat sashimi dipped in soy sauce.
+n4-l34-v6|なくした かぎは （　）か。|みつかりました|みがきました|くみたてました|しつもんしました|Has the key you lost been found?
+n4-l34-v7|わからない ことが あったら、せんせいに （　） ください。|しつもんして|くみたてて|おって|みつかって|If there's anything you don't understand, ask the teacher.
+n4-l34-v8|あめが ふって きたので、かさを （　）。|さしました|おりました|のせました|みがきました|It started raining, so I put up my umbrella.
+n4-l34-v9|しごとの あとで、（　）で およぎます。|スポーツクラブ|せつめいしょ|やじるし|どんぶり|After work I go swimming at the gym.
+n4-l34-v10|ひめじの （　）を みに いきました。|おしろ|ず|せん|なべ|I went to see Himeji Castle.
+n4-l34-v11|あたらしい カメラの （　）を よんで ください。|せつめいしょ|やじるし|ざいりょう|ちょうみりょう|Please read the instructions for the new camera.
+n4-l34-v12|みちが わからないので、（　）を かいて ください。|ず|ひ|なべ|どんぶり|I don't know the way, so please draw me a map.
+n4-l34-v13|しろい （　）の まえで とまって ください。|せん|ひ|なべ|どんぶり|Please stop in front of the white line.
+n4-l34-v14|（　）の ほうへ いって ください。|やじるし|なべ|どんぶり|ひ|Please go the way the arrow points.
+n4-l34-v15|そうしきには （　）の ふくを きて いきます。|くろ|あか|きいろ|しょうゆ|You wear black clothes to a funeral.
+n4-l34-v16|ゆきは （　）です。|しろ|くろ|あか|ちゃいろ|Snow is white.
+n4-l34-v17|しんごうが （　）の ときは、わたっては いけません。|あか|あお|しろ|こん|You mustn't cross when the light is red.
+n4-l34-v18|しんごうが （　）に なったら、わたって ください。|あお|あか|くろ|ちゃいろ|Cross when the light turns green.
+n4-l34-v19|（　）は くらい あおい いろです。|こん|きいろ|ちゃいろ|しろ|Navy is a dark blue colour.
+n4-l34-v20|バナナは （　）です。|きいろ|あお|こん|しろ|Bananas are yellow.
+n4-l34-v21|この いぬは （　）で、チョコレートのような いろです。|ちゃいろ|あお|こん|しろ|This dog is brown, the colour of chocolate.
+n4-l34-v22|さしみに （　）を つけて たべます。|しょうゆ|なべ|どんぶり|ひ|You eat sashimi with soy sauce.
+n4-l34-v23|とんかつに （　）を かけて たべます。|ソース|なべ|ひ|せん|You eat tonkatsu with sauce poured over it.
+n4-l34-v24|みせの ひとは （　）に「いらっしゃいませ」と いいます。|おきゃくさん|ず|せん|なべ|Shop staff say "Irasshaimase" to customers.
+n4-l34-v25|くろ（　） しろの かさが ほしいです。|か|ぶん|こ|さま|I want a black or a white umbrella.
+n4-l34-v26|（　）は おそくまで おきて いたので、ねむいです。|ゆうべ|さきに|さっき|はる|I stayed up late last night, so I'm sleepy.
+n4-l34-v27|やまださんなら、（　） かえりましたよ。|さっき|あした|こんど|ずっと|Mr Yamada? He went home a moment ago.
+n4-l34-v28|（　）は にほんの ふるい ぶんかの ひとつです。|さどう|ざいりょう|ちょうみりょう|せつめいしょ|The tea ceremony is part of Japan's traditional culture.
+n4-l34-v29|さどうの せんせいが （　）くれました。|おちゃを たてて|おちゃを のせて|おちゃを おって|おちゃを くみたてて|The tea ceremony teacher made tea for us.
+n4-l34-v30|すみません、（　） かえります。|さきに|さっき|ゆうべ|ずっと|Excuse me, I'll be going home before you.
+n4-l34-v31|ごはんの うえに たまごを （　）。|のせます|さします|おります|みがきます|I put an egg on top of the rice.
+n4-l34-v32|せつめいしょの とおりに やって みました。（　）。…ええ、だいじょうぶです。|これで いいですか|それは いけませんね|おさきに どうぞ|おぼえて いません|I did it following the instructions. Is this all right? – Yes, that's fine.
+n4-l34-v33|この くすりは （　）ですが、のんで ください。|にがい|ただしい|くわしい|まるい|This medicine is bitter, but please take it.
+n4-l34-v34|（　）は とりにくと たまごを ごはんに のせた りょうりです。|おやこどんぶり|ちょうみりょう|たまねぎ|ソース|Oyakodon is a dish of chicken and egg on rice.
+n4-l34-v35|カレーの （　）を かいに いきます。|ざいりょう|せつめいしょ|やじるし|ず|I'm going to buy the ingredients for curry.
+n4-l34-v36|よにん（　）の カレーを つくります。|ぶん|か|こ|さま|I'll make enough curry for four people.
+n4-l34-v37|ぎゅうにく にひゃく（　）を かいました。|グラム|ぶん|か|さま|I bought 200 grams of beef.
+n4-l34-v38|たまごを に（　） かって きて ください。|こ|グラム|ぶん|か|Please go and buy two eggs.
+n4-l34-v39|（　）を きると、なみだが でます。|たまねぎ|しょうゆ|ソース|なべ|Cutting onions makes your eyes water.
+n4-l34-v40|ピザを よにんで わけたので、ひとり （　）です。|よんぶんのいち|さきに|さっき|ゆうべ|We shared the pizza between four, so it's a quarter each.
+n4-l34-v41|しおや さとうや しょうゆは （　）です。|ちょうみりょう|せつめいしょ|やじるし|どんぶり|Salt, sugar and soy sauce are seasonings.
+n4-l34-v42|やさいを （　） きって ください。|てきとうな おおきさに|にがい|ただしい|おきゃくさん|Please cut the vegetables to a suitable size.
+n4-l34-v43|（　）に みずを いれて、ひに かけます。|なべ|ず|せん|やじるし|Put water in the pan and put it on the heat.
+n4-l34-v44|なべを （　）に かけます。|ひ|ず|せん|しろ|Put the pan on the heat.
+n4-l34-v45|なべに みずを いれて、（　）。|ひに かけます|おります|みがきます|さします|Put water in the pan and put it on the heat.
+n4-l34-v46|やさいを じゅっぷん （　） ください。|にて|にえて|おって|さして|Please simmer the vegetables for ten minutes.
+n4-l34-v47|じゃがいもが やわらかく （　）。|にえました|にました|おりました|さしました|The potatoes have cooked until soft.
+n4-l34-v48|ごはんを （　）に いれて、その うえに たまごを のせます。|どんぶり|せん|やじるし|ず|Put the rice in a bowl and put the egg on top.
+n4-l34-v49|にほんに きて もう いちねん （　）。|たちました|にえました|のせました|おりました|A year has already passed since I came to Japan.
+n4-l35-v1|はるに なると、さくらが （　）。|さきます|なおります|こまります|まじわります|When spring comes, the cherry trees blossom.
+n4-l35-v2|あきに なると、はの いろが （　）。|かわります|なおります|こまります|クリックします|When autumn comes, the leaves change colour.
+n4-l35-v3|かぎが なくて、（　）います。|こまって|なおって|かわって|さいて|I can't find my key and I don't know what to do.
+n4-l35-v4|ただしい こたえに まるを （　） ください。|つけて|さいて|なおって|かわって|Please circle the correct answer.
+n4-l35-v5|くすりを のめば、かぜは すぐ （　）。|なおります|かわります|さきます|こまります|If you take the medicine, your cold will soon get better.
+n4-l35-v6|パソコンが こわれましたが、もう （　）。|なおりました|さきました|まじわりました|にゅうりょくしました|The computer broke, but it's already been fixed.
+n4-l35-v7|ここを （　）と、つぎの ページが ひらきます。|クリックする|なおる|こまる|さく|If you click here, the next page opens.
+n4-l35-v8|なまえと じゅうしょを （　） ください。|にゅうりょくして|クリックして|さいて|なおって|Please type in your name and address.
+n4-l35-v9|（　） こたえは どれですか。|ただしい|にがい|やこう|さあ|Which is the correct answer?
+n4-l35-v10|かわの （　）に たかい ビルが みえます。|むこう|おくじょう|れきし|きょか|You can see tall buildings on the other side of the river.
+n4-l35-v11|ふねで （　）へ いきます。|しま|おくじょう|れきし|きかい|I'm going to the island by boat.
+n4-l35-v12|ふねが （　）に つきました。|みなと|おくじょう|れきし|きょか|The boat arrived at the harbour.
+n4-l35-v13|（　）に おいしい パンやが あります。|きんじょ|れきし|きかい|きょか|There's a good bakery in the neighbourhood.
+n4-l35-v14|デパートの （　）から ふじさんが みえます。|おくじょう|れきし|きかい|まる|You can see Mt Fuji from the roof of the department store.
+n4-l35-v15|らいねん （　）りょこうに いきたいです。|かいがい|れきし|きょか|まる|I want to travel abroad next year.
+n4-l35-v16|なつは （　）に いきます。ふじさんに のぼります。|やまのぼり|かいがい|きょか|まる|In summer I'm going mountain climbing. I'm climbing Mt Fuji.
+n4-l35-v17|だいがくで にほんの （　）を べんきょうして います。|れきし|きかい|きょか|まる|I'm studying Japanese history at university.
+n4-l35-v18|いまの しごとでは、にほんごを はなす （　）が ありません。|きかい|れきし|まる|ひも|In my current job I have no chance to speak Japanese.
+n4-l35-v19|ここで しゃしんを とる ときは、（　）が いります。|きょか|きかい|れきし|まる|You need permission to take photos here.
+n4-l35-v20|ただしい こたえに （　）を つけて ください。|まる|ひも|は|しゅ|Please put a circle round the correct answer.
+n4-l35-v21|かんじに （　）を つけて ください。|ふりがな|せつび|レバー|すいはんき|Please add furigana to the kanji.
+n4-l35-v22|この ホテルは あたらしくて、（　）が いいです。|せつび|ひも|レバー|は|This hotel is new and has good facilities.
+n4-l35-v23|この （　）を ひけば、みずが でます。|レバー|キー|は|しま|If you pull this lever, water comes out.
+n4-l35-v24|パソコンの エンターの （　）を おして ください。|キー|レバー|ひも|カーテン|Please press the Enter key on the computer.
+n4-l35-v25|まどの （　）を しめて ください。|カーテン|キー|は|しま|Please close the window curtains.
+n4-l35-v26|ふるい しんぶんは （　）で まとめて だします。|ひも|キー|は|まる|Old newspapers are tied together with string and put out.
+n4-l35-v27|（　）で ごはんを たきます。|すいはんき|カーテン|レバー|キー|I cook rice in the rice cooker.
+n4-l35-v28|あきに なると、きの （　）が あかく なります。|は|ひも|しま|まる|In autumn the leaves on the trees turn red.
+n4-l35-v29|（　）は この へんに みなとが ありました。|むかし|もっと|さあ|それなら|Long ago there was a harbour around here.
+n4-l35-v30|（　） おおきい こえで はなして ください。|もっと|むかし|さあ|それなら|Please speak more loudly.
+n4-l35-v31|じゃ、きょうは （　）。…ありがとう ございました。|これで おわりましょう|これで いいですか|それは いけませんね|おさきに どうぞ|Well, let's finish here for today. – Thank you very much.
+n4-l35-v32|とうきょうから ちかい おんせんなら、（　）が いいですよ。|はこね|アフリカ|マンガミュージアム|やこうバス|If you want a hot spring near Tokyo, Hakone is good.
+n4-l35-v33|（　）には ふるい おてらや じんじゃが たくさん あります。|にっこう|アフリカ|やこうバス|すいはんき|There are many old temples and shrines in Nikko.
+n4-l35-v34|（　）で ライオンや ぞうを みたいです。|アフリカ|はこね|にっこう|くさつ|I want to see lions and elephants in Africa.
+n4-l35-v35|きょうとの （　）で、ふるい まんがを よみました。|マンガミュージアム|スキーじょう|りょこうしゃ|やこうバス|I read old manga at the manga museum in Kyoto.
+n4-l35-v36|（　）に なると、さくらが さきます。|はる|むかし|もっと|さあ|When spring comes, the cherry trees blossom.
+n4-l35-v37|あたたかい ところに いきたいです。…（　）、おきなわは どうですか。|それなら|むかし|もっと|くわしい|I want to go somewhere warm. – In that case, how about Okinawa?
+n4-l35-v38|（　）は よる とうきょうを でて、あさ おおさかに つきます。|やこうバス|すいはんき|りょこうしゃ|スキーじょう|The night bus leaves Tokyo at night and arrives in Osaka in the morning.
+n4-l35-v39|いい ホテルを しって いますか。…（　）、わかりません。|さあ|それなら|もっと|むかし|Do you know a good hotel? – Hmm, I don't know.
+n4-l35-v40|ホテルの よやくは （　）で できます。|りょこうしゃ|スキーじょう|みなと|しま|You can book hotels at a travel agency.
+n4-l35-v41|もっと （　） せつめいして ください。|くわしく|にがく|むかし|はる|Please explain in more detail.
+n4-l35-v42|ふゆやすみに ながのの （　）で スキーを します。|スキーじょう|りょこうしゃ|みなと|おくじょう|I'm going skiing at a ski resort in Nagano in the winter holidays.
+n4-l35-v43|（　）は ぐんまに ある ゆうめいな おんせんです。|くさつ|しがこうげん|アフリカ|マンガミュージアム|Kusatsu is a famous hot-spring town in Gunma.
+n4-l35-v44|ながのの （　）で スキーを しました。|しがこうげん|くさつ|アフリカ|にっこう|I went skiing at Shiga Kogen in Nagano.
+n4-l35-v45|「（　）に まじわれば あかく なる」は ことわざです。|しゅ|は|ひも|まる|"If you mix with vermilion, you turn red" is a proverb.
+n4-l35-v46|いい ひとと （　）ば、じぶんも いい ひとに なります。|まじわれ|さけ|かわれ|こまれ|If you mix with good people, you become a good person too.
+n4-l35-v47|「はなより だんご」は にほんの （　）です。|ことわざ|かんけい|せつび|きょか|"Dumplings rather than flowers" is a Japanese proverb.
+n4-l35-v48|ふたりは どういう （　）ですか。…きょうだいです。|かんけい|ことわざ|せつび|きょか|How are the two of them related? – They're siblings.
+n4-l35-v49|ともだちと （　） ください。|なかよく して|こまって|なおって|さいて|Please get along well with your friends.
+n4-l35-v50|ビザは （　）ですか。…いいえ、いりません。|ひつよう|ただしい|くわしい|にがい|Do I need a visa? – No, you don't.

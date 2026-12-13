@@ -1,0 +1,643 @@
+{
+ "lesson": 34,
+ "about": "Original fill-in-the-blank sentences, one per word. choices[answer] is right; shuffle when shown.",
+ "questions": [
+  {
+   "id": "s-n4-l34-v1",
+   "word": "n4-l34-v1",
+   "q": "ねる まえに はを （　） ください。",
+   "choices": [
+    "みがいて",
+    "くみたてて",
+    "さして",
+    "のせて"
+   ],
+   "answer": 0,
+   "en": "Please brush your teeth before going to bed."
+  },
+  {
+   "id": "s-n4-l34-v2",
+   "word": "n4-l34-v2",
+   "q": "せつめいしょの とおりに、つくえを （　）ました。",
+   "choices": [
+    "くみたて",
+    "みがき",
+    "おり",
+    "さし"
+   ],
+   "answer": 0,
+   "en": "I put the desk together following the instructions."
+  },
+  {
+   "id": "s-n4-l34-v3",
+   "word": "n4-l34-v3",
+   "q": "こうえんの きの えだを （　）は いけません。",
+   "choices": [
+    "おって",
+    "みがいて",
+    "くみたてて",
+    "のせて"
+   ],
+   "answer": 0,
+   "en": "You mustn't break branches off the trees in the park."
+  },
+  {
+   "id": "s-n4-l34-v4",
+   "word": "n4-l34-v4",
+   "q": "わすれものに （　）、すぐ とりに もどりました。",
+   "choices": [
+    "きが ついて",
+    "しつもんして",
+    "くみたてて",
+    "おって"
+   ],
+   "answer": 0,
+   "en": "I noticed I'd left something behind and went straight back for it."
+  },
+  {
+   "id": "s-n4-l34-v5",
+   "word": "n4-l34-v5",
+   "q": "さしみは しょうゆを （　）たべます。",
+   "choices": [
+    "つけて",
+    "さして",
+    "おって",
+    "みがいて"
+   ],
+   "answer": 0,
+   "en": "You eat sashimi dipped in soy sauce."
+  },
+  {
+   "id": "s-n4-l34-v6",
+   "word": "n4-l34-v6",
+   "q": "なくした かぎは （　）か。",
+   "choices": [
+    "みつかりました",
+    "みがきました",
+    "くみたてました",
+    "しつもんしました"
+   ],
+   "answer": 0,
+   "en": "Has the key you lost been found?"
+  },
+  {
+   "id": "s-n4-l34-v7",
+   "word": "n4-l34-v7",
+   "q": "わからない ことが あったら、せんせいに （　） ください。",
+   "choices": [
+    "しつもんして",
+    "くみたてて",
+    "おって",
+    "みつかって"
+   ],
+   "answer": 0,
+   "en": "If there's anything you don't understand, ask the teacher."
+  },
+  {
+   "id": "s-n4-l34-v8",
+   "word": "n4-l34-v8",
+   "q": "あめが ふって きたので、かさを （　）。",
+   "choices": [
+    "さしました",
+    "おりました",
+    "のせました",
+    "みがきました"
+   ],
+   "answer": 0,
+   "en": "It started raining, so I put up my umbrella."
+  },
+  {
+   "id": "s-n4-l34-v9",
+   "word": "n4-l34-v9",
+   "q": "しごとの あとで、（　）で およぎます。",
+   "choices": [
+    "スポーツクラブ",
+    "せつめいしょ",
+    "やじるし",
+    "どんぶり"
+   ],
+   "answer": 0,
+   "en": "After work I go swimming at the gym."
+  },
+  {
+   "id": "s-n4-l34-v10",
+   "word": "n4-l34-v10",
+   "q": "ひめじの （　）を みに いきました。",
+   "choices": [
+    "おしろ",
+    "ず",
+    "せん",
+    "なべ"
+   ],
+   "answer": 0,
+   "en": "I went to see Himeji Castle."
+  },
+  {
+   "id": "s-n4-l34-v11",
+   "word": "n4-l34-v11",
+   "q": "あたらしい カメラの （　）を よんで ください。",
+   "choices": [
+    "せつめいしょ",
+    "やじるし",
+    "ざいりょう",
+    "ちょうみりょう"
+   ],
+   "answer": 0,
+   "en": "Please read the instructions for the new camera."
+  },
+  {
+   "id": "s-n4-l34-v12",
+   "word": "n4-l34-v12",
+   "q": "みちが わからないので、（　）を かいて ください。",
+   "choices": [
+    "ず",
+    "ひ",
+    "なべ",
+    "どんぶり"
+   ],
+   "answer": 0,
+   "en": "I don't know the way, so please draw me a map."
+  },
+  {
+   "id": "s-n4-l34-v13",
+   "word": "n4-l34-v13",
+   "q": "しろい （　）の まえで とまって ください。",
+   "choices": [
+    "せん",
+    "ひ",
+    "なべ",
+    "どんぶり"
+   ],
+   "answer": 0,
+   "en": "Please stop in front of the white line."
+  },
+  {
+   "id": "s-n4-l34-v14",
+   "word": "n4-l34-v14",
+   "q": "（　）の ほうへ いって ください。",
+   "choices": [
+    "やじるし",
+    "なべ",
+    "どんぶり",
+    "ひ"
+   ],
+   "answer": 0,
+   "en": "Please go the way the arrow points."
+  },
+  {
+   "id": "s-n4-l34-v15",
+   "word": "n4-l34-v15",
+   "q": "そうしきには （　）の ふくを きて いきます。",
+   "choices": [
+    "くろ",
+    "あか",
+    "きいろ",
+    "しょうゆ"
+   ],
+   "answer": 0,
+   "en": "You wear black clothes to a funeral."
+  },
+  {
+   "id": "s-n4-l34-v16",
+   "word": "n4-l34-v16",
+   "q": "ゆきは （　）です。",
+   "choices": [
+    "しろ",
+    "くろ",
+    "あか",
+    "ちゃいろ"
+   ],
+   "answer": 0,
+   "en": "Snow is white."
+  },
+  {
+   "id": "s-n4-l34-v17",
+   "word": "n4-l34-v17",
+   "q": "しんごうが （　）の ときは、わたっては いけません。",
+   "choices": [
+    "あか",
+    "あお",
+    "しろ",
+    "こん"
+   ],
+   "answer": 0,
+   "en": "You mustn't cross when the light is red."
+  },
+  {
+   "id": "s-n4-l34-v18",
+   "word": "n4-l34-v18",
+   "q": "しんごうが （　）に なったら、わたって ください。",
+   "choices": [
+    "あお",
+    "あか",
+    "くろ",
+    "ちゃいろ"
+   ],
+   "answer": 0,
+   "en": "Cross when the light turns green."
+  },
+  {
+   "id": "s-n4-l34-v19",
+   "word": "n4-l34-v19",
+   "q": "（　）は くらい あおい いろです。",
+   "choices": [
+    "こん",
+    "きいろ",
+    "ちゃいろ",
+    "しろ"
+   ],
+   "answer": 0,
+   "en": "Navy is a dark blue colour."
+  },
+  {
+   "id": "s-n4-l34-v20",
+   "word": "n4-l34-v20",
+   "q": "バナナは （　）です。",
+   "choices": [
+    "きいろ",
+    "あお",
+    "こん",
+    "しろ"
+   ],
+   "answer": 0,
+   "en": "Bananas are yellow."
+  },
+  {
+   "id": "s-n4-l34-v21",
+   "word": "n4-l34-v21",
+   "q": "この いぬは （　）で、チョコレートのような いろです。",
+   "choices": [
+    "ちゃいろ",
+    "あお",
+    "こん",
+    "しろ"
+   ],
+   "answer": 0,
+   "en": "This dog is brown, the colour of chocolate."
+  },
+  {
+   "id": "s-n4-l34-v22",
+   "word": "n4-l34-v22",
+   "q": "さしみに （　）を つけて たべます。",
+   "choices": [
+    "しょうゆ",
+    "なべ",
+    "どんぶり",
+    "ひ"
+   ],
+   "answer": 0,
+   "en": "You eat sashimi with soy sauce."
+  },
+  {
+   "id": "s-n4-l34-v23",
+   "word": "n4-l34-v23",
+   "q": "とんかつに （　）を かけて たべます。",
+   "choices": [
+    "ソース",
+    "なべ",
+    "ひ",
+    "せん"
+   ],
+   "answer": 0,
+   "en": "You eat tonkatsu with sauce poured over it."
+  },
+  {
+   "id": "s-n4-l34-v24",
+   "word": "n4-l34-v24",
+   "q": "みせの ひとは （　）に「いらっしゃいませ」と いいます。",
+   "choices": [
+    "おきゃくさん",
+    "ず",
+    "せん",
+    "なべ"
+   ],
+   "answer": 0,
+   "en": "Shop staff say \"Irasshaimase\" to customers."
+  },
+  {
+   "id": "s-n4-l34-v25",
+   "word": "n4-l34-v25",
+   "q": "くろ（　） しろの かさが ほしいです。",
+   "choices": [
+    "か",
+    "ぶん",
+    "こ",
+    "さま"
+   ],
+   "answer": 0,
+   "en": "I want a black or a white umbrella."
+  },
+  {
+   "id": "s-n4-l34-v26",
+   "word": "n4-l34-v26",
+   "q": "（　）は おそくまで おきて いたので、ねむいです。",
+   "choices": [
+    "ゆうべ",
+    "さきに",
+    "さっき",
+    "はる"
+   ],
+   "answer": 0,
+   "en": "I stayed up late last night, so I'm sleepy."
+  },
+  {
+   "id": "s-n4-l34-v27",
+   "word": "n4-l34-v27",
+   "q": "やまださんなら、（　） かえりましたよ。",
+   "choices": [
+    "さっき",
+    "あした",
+    "こんど",
+    "ずっと"
+   ],
+   "answer": 0,
+   "en": "Mr Yamada? He went home a moment ago."
+  },
+  {
+   "id": "s-n4-l34-v28",
+   "word": "n4-l34-v28",
+   "q": "（　）は にほんの ふるい ぶんかの ひとつです。",
+   "choices": [
+    "さどう",
+    "ざいりょう",
+    "ちょうみりょう",
+    "せつめいしょ"
+   ],
+   "answer": 0,
+   "en": "The tea ceremony is part of Japan's traditional culture."
+  },
+  {
+   "id": "s-n4-l34-v29",
+   "word": "n4-l34-v29",
+   "q": "さどうの せんせいが （　）くれました。",
+   "choices": [
+    "おちゃを たてて",
+    "おちゃを のせて",
+    "おちゃを おって",
+    "おちゃを くみたてて"
+   ],
+   "answer": 0,
+   "en": "The tea ceremony teacher made tea for us."
+  },
+  {
+   "id": "s-n4-l34-v30",
+   "word": "n4-l34-v30",
+   "q": "すみません、（　） かえります。",
+   "choices": [
+    "さきに",
+    "さっき",
+    "ゆうべ",
+    "ずっと"
+   ],
+   "answer": 0,
+   "en": "Excuse me, I'll be going home before you."
+  },
+  {
+   "id": "s-n4-l34-v31",
+   "word": "n4-l34-v31",
+   "q": "ごはんの うえに たまごを （　）。",
+   "choices": [
+    "のせます",
+    "さします",
+    "おります",
+    "みがきます"
+   ],
+   "answer": 0,
+   "en": "I put an egg on top of the rice."
+  },
+  {
+   "id": "s-n4-l34-v32",
+   "word": "n4-l34-v32",
+   "q": "せつめいしょの とおりに やって みました。（　）。…ええ、だいじょうぶです。",
+   "choices": [
+    "これで いいですか",
+    "それは いけませんね",
+    "おさきに どうぞ",
+    "おぼえて いません"
+   ],
+   "answer": 0,
+   "en": "I did it following the instructions. Is this all right? – Yes, that's fine."
+  },
+  {
+   "id": "s-n4-l34-v33",
+   "word": "n4-l34-v33",
+   "q": "この くすりは （　）ですが、のんで ください。",
+   "choices": [
+    "にがい",
+    "ただしい",
+    "くわしい",
+    "まるい"
+   ],
+   "answer": 0,
+   "en": "This medicine is bitter, but please take it."
+  },
+  {
+   "id": "s-n4-l34-v34",
+   "word": "n4-l34-v34",
+   "q": "（　）は とりにくと たまごを ごはんに のせた りょうりです。",
+   "choices": [
+    "おやこどんぶり",
+    "ちょうみりょう",
+    "たまねぎ",
+    "ソース"
+   ],
+   "answer": 0,
+   "en": "Oyakodon is a dish of chicken and egg on rice."
+  },
+  {
+   "id": "s-n4-l34-v35",
+   "word": "n4-l34-v35",
+   "q": "カレーの （　）を かいに いきます。",
+   "choices": [
+    "ざいりょう",
+    "せつめいしょ",
+    "やじるし",
+    "ず"
+   ],
+   "answer": 0,
+   "en": "I'm going to buy the ingredients for curry."
+  },
+  {
+   "id": "s-n4-l34-v36",
+   "word": "n4-l34-v36",
+   "q": "よにん（　）の カレーを つくります。",
+   "choices": [
+    "ぶん",
+    "か",
+    "こ",
+    "さま"
+   ],
+   "answer": 0,
+   "en": "I'll make enough curry for four people."
+  },
+  {
+   "id": "s-n4-l34-v37",
+   "word": "n4-l34-v37",
+   "q": "ぎゅうにく にひゃく（　）を かいました。",
+   "choices": [
+    "グラム",
+    "ぶん",
+    "か",
+    "さま"
+   ],
+   "answer": 0,
+   "en": "I bought 200 grams of beef."
+  },
+  {
+   "id": "s-n4-l34-v38",
+   "word": "n4-l34-v38",
+   "q": "たまごを に（　） かって きて ください。",
+   "choices": [
+    "こ",
+    "グラム",
+    "ぶん",
+    "か"
+   ],
+   "answer": 0,
+   "en": "Please go and buy two eggs."
+  },
+  {
+   "id": "s-n4-l34-v39",
+   "word": "n4-l34-v39",
+   "q": "（　）を きると、なみだが でます。",
+   "choices": [
+    "たまねぎ",
+    "しょうゆ",
+    "ソース",
+    "なべ"
+   ],
+   "answer": 0,
+   "en": "Cutting onions makes your eyes water."
+  },
+  {
+   "id": "s-n4-l34-v40",
+   "word": "n4-l34-v40",
+   "q": "ピザを よにんで わけたので、ひとり （　）です。",
+   "choices": [
+    "よんぶんのいち",
+    "さきに",
+    "さっき",
+    "ゆうべ"
+   ],
+   "answer": 0,
+   "en": "We shared the pizza between four, so it's a quarter each."
+  },
+  {
+   "id": "s-n4-l34-v41",
+   "word": "n4-l34-v41",
+   "q": "しおや さとうや しょうゆは （　）です。",
+   "choices": [
+    "ちょうみりょう",
+    "せつめいしょ",
+    "やじるし",
+    "どんぶり"
+   ],
+   "answer": 0,
+   "en": "Salt, sugar and soy sauce are seasonings."
+  },
+  {
+   "id": "s-n4-l34-v42",
+   "word": "n4-l34-v42",
+   "q": "やさいを （　） きって ください。",
+   "choices": [
+    "てきとうな おおきさに",
+    "にがい",
+    "ただしい",
+    "おきゃくさん"
+   ],
+   "answer": 0,
+   "en": "Please cut the vegetables to a suitable size."
+  },
+  {
+   "id": "s-n4-l34-v43",
+   "word": "n4-l34-v43",
+   "q": "（　）に みずを いれて、ひに かけます。",
+   "choices": [
+    "なべ",
+    "ず",
+    "せん",
+    "やじるし"
+   ],
+   "answer": 0,
+   "en": "Put water in the pan and put it on the heat."
+  },
+  {
+   "id": "s-n4-l34-v44",
+   "word": "n4-l34-v44",
+   "q": "なべを （　）に かけます。",
+   "choices": [
+    "ひ",
+    "ず",
+    "せん",
+    "しろ"
+   ],
+   "answer": 0,
+   "en": "Put the pan on the heat."
+  },
+  {
+   "id": "s-n4-l34-v45",
+   "word": "n4-l34-v45",
+   "q": "なべに みずを いれて、（　）。",
+   "choices": [
+    "ひに かけます",
+    "おります",
+    "みがきます",
+    "さします"
+   ],
+   "answer": 0,
+   "en": "Put water in the pan and put it on the heat."
+  },
+  {
+   "id": "s-n4-l34-v46",
+   "word": "n4-l34-v46",
+   "q": "やさいを じゅっぷん （　） ください。",
+   "choices": [
+    "にて",
+    "にえて",
+    "おって",
+    "さして"
+   ],
+   "answer": 0,
+   "en": "Please simmer the vegetables for ten minutes."
+  },
+  {
+   "id": "s-n4-l34-v47",
+   "word": "n4-l34-v47",
+   "q": "じゃがいもが やわらかく （　）。",
+   "choices": [
+    "にえました",
+    "にました",
+    "おりました",
+    "さしました"
+   ],
+   "answer": 0,
+   "en": "The potatoes have cooked until soft."
+  },
+  {
+   "id": "s-n4-l34-v48",
+   "word": "n4-l34-v48",
+   "q": "ごはんを （　）に いれて、その うえに たまごを のせます。",
+   "choices": [
+    "どんぶり",
+    "せん",
+    "やじるし",
+    "ず"
+   ],
+   "answer": 0,
+   "en": "Put the rice in a bowl and put the egg on top."
+  },
+  {
+   "id": "s-n4-l34-v49",
+   "word": "n4-l34-v49",
+   "q": "にほんに きて もう いちねん （　）。",
+   "choices": [
+    "たちました",
+    "にえました",
+    "のせました",
+    "おりました"
+   ],
+   "answer": 0,
+   "en": "A year has already passed since I came to Japan."
+  }
+ ]
+}
