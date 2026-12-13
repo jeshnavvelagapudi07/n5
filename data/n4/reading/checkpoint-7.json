@@ -1,0 +1,264 @@
+{
+ "set": "checkpoint-7",
+ "uptoLesson": 35,
+ "passages": [
+  {
+   "id": "n4-cp7-r1",
+   "type": "text-grammar",
+   "title": "夏休みの 計画",
+   "text": [
+    "夏休みに 北海道へ 行こう［１］ 思って います。",
+    "最初は 一人で 行く［２］でしたが、姉も 行きたいと 言いました。",
+    "北海道は 夏でも 夜は 寒い［３］から、セーターを 持って 行きます。",
+    "ホテルは まだ 予約して［４］。",
+    "インターネットで 調べれ［５］、安い ホテルが 見つかるでしょう。"
+   ],
+   "kana": [
+    "なつやすみに ほっかいどうへ いこう［１］ おもって います。",
+    "さいしょは ひとりで いく［２］でしたが、あねも いきたいと いいました。",
+    "ほっかいどうは なつでも よるは さむい［３］から、セーターを もって いきます。",
+    "ホテルは まだ よやくして［４］。",
+    "インターネットで しらべれ［５］、やすい ホテルが みつかるでしょう。"
+   ],
+   "en": [
+    "I'm thinking of going to Hokkaido in the summer holidays.",
+    "At first I meant to go alone, but my sister said she wants to come too.",
+    "Hokkaido may be cold at night even in summer, so I'll take a sweater.",
+    "I haven't booked a hotel yet.",
+    "If I search online, I'll probably find a cheap hotel."
+   ],
+   "questions": [
+    {
+     "id": "n4-cp7-r1-q1",
+     "q": "［１］",
+     "choices": [
+      "が",
+      "を",
+      "に",
+      "と"
+     ],
+     "answer": 3,
+     "why": "Volitional + と 思って います.",
+     "shuffled": true
+    },
+    {
+     "id": "n4-cp7-r1-q2",
+     "q": "［２］",
+     "choices": [
+      "ため",
+      "ほう",
+      "こと",
+      "つもり"
+     ],
+     "answer": 3,
+     "why": "What you planned: V-dict つもりでした.",
+     "shuffled": true
+    },
+    {
+     "id": "n4-cp7-r1-q3",
+     "q": "［３］",
+     "choices": [
+      "ないでです",
+      "つもりです",
+      "予定です",
+      "かもしれません"
+     ],
+     "answer": 3,
+     "why": "A possibility: plain form + かもしれません.",
+     "shuffled": true
+    },
+    {
+     "id": "n4-cp7-r1-q4",
+     "q": "［４］",
+     "choices": [
+      "みません",
+      "しまいません",
+      "いません",
+      "おきません"
+     ],
+     "answer": 2,
+     "why": "Not done yet: まだ V-て いません.",
+     "shuffled": true
+    },
+    {
+     "id": "n4-cp7-r1-q5",
+     "q": "［５］",
+     "choices": [
+      "ば",
+      "て",
+      "と",
+      "ない"
+     ],
+     "answer": 0,
+     "why": "Conditional: 調べる → 調べれば.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n4-cp7-r2",
+   "type": "short",
+   "title": "工事の 看板",
+   "text": [
+    "駅の 近くの 工事を して いる 所に、「立入禁止」と 書いて あります。",
+    "これは「中に 入るな」と いう 意味です。",
+    "危ないですから、気を つけて ください。"
+   ],
+   "kana": [
+    "えきの ちかくの こうじを して いる ところに、「たちいりきんし」と かいて あります。",
+    "これは「なかに はいるな」と いう いみです。",
+    "あぶないですから、きを つけて ください。"
+   ],
+   "en": [
+    "At the building work near the station, a sign says 立入禁止.",
+    "It means \"Do not go in\".",
+    "It's dangerous, so please be careful."
+   ],
+   "questions": [
+    {
+     "id": "n4-cp7-r2-q1",
+     "q": "「立入禁止」は どういう 意味ですか。",
+     "choices": [
+      "立って 待って ください",
+      "止まっては いけない",
+      "入っては いけない",
+      "入口は こちら"
+     ],
+     "answer": 2,
+     "why": "「中に 入るな」と いう 意味です.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n4-cp7-r3",
+   "type": "short",
+   "title": "高橋さんへの メモ",
+   "text": [
+    "高橋さんへ",
+    "土曜日は 駅前の 店で 会いましょう。地図の とおりに 来て ください。",
+    "昼ご飯は 食べないで 来て ください。店で いっしょに 食べましょう。　木村"
+   ],
+   "kana": [
+    "たかはしさんへ",
+    "どようびは えきまえの みせで あいましょう。ちずの とおりに きて ください。",
+    "ひるごはんは たべないで きて ください。みせで いっしょに たべましょう。　きむら"
+   ],
+   "en": [
+    "To Takahashi-san",
+    "Let's meet at the shop by the station on Saturday. Come the way the map shows.",
+    "Come without eating lunch. Let's eat together at the shop. — Kimura"
+   ],
+   "questions": [
+    {
+     "id": "n4-cp7-r3-q1",
+     "q": "高橋さんは 土曜日 どう しますか。",
+     "choices": [
+      "昼ご飯を 食べないで 店に 行く",
+      "駅で 木村さんを 待つ",
+      "昼ご飯を 食べてから 店に 行く",
+      "店で 地図を もらう"
+     ],
+     "answer": 0,
+     "why": "食べないで 来て ください: go without eating.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n4-cp7-r4",
+   "type": "mid",
+   "title": "漢字の 覚え方",
+   "text": [
+    "日本語の 先生に、漢字の 覚え方を 聞きました。",
+    "先生は「見るだけでは だめです。書けば 書くほど よく 覚えられます。」と 言いました。",
+    "それから、新しい 言葉は 寝る 前に もう 一度 見た ほうが いいと 言いました。",
+    "わたしは 先生の 言った とおりに、毎晩 ノートに 漢字を 10回ずつ 書いて います。",
+    "まだ 一か月ですが、前より 速く 読めます。来月の テストに 合格できるかもしれません。"
+   ],
+   "kana": [
+    "にほんごの せんせいに、かんじの おぼえかたを ききました。",
+    "せんせいは「みるだけでは だめです。かけば かくほど よく おぼえられます。」と いいました。",
+    "それから、あたらしい ことばは ねる まえに もう いちど みた ほうが いいと いいました。",
+    "わたしは せんせいの いった とおりに、まいばん ノートに かんじを じゅっかいずつ かいて います。",
+    "まだ いっかげつですが、まえより はやく よめます。らいげつの テストに ごうかくできるかもしれません。"
+   ],
+   "en": [
+    "I asked my Japanese teacher how to remember kanji.",
+    "The teacher said, \"Just looking is no good. The more you write, the better you remember.\"",
+    "And she said it's good to look at new words once more before going to bed.",
+    "Just as the teacher said, every evening I write each kanji ten times in my notebook.",
+    "It's only been a month, but I read faster than before. I might pass next month's test."
+   ],
+   "questions": [
+    {
+     "id": "n4-cp7-r4-q1",
+     "q": "先生は 漢字を どう やって 覚えると いいと 言いましたか。",
+     "choices": [
+      "テストを たくさん する",
+      "たくさん 見る",
+      "寝る 前に 書く",
+      "たくさん 書く"
+     ],
+     "answer": 3,
+     "why": "書けば 書くほど よく 覚えられます.",
+     "shuffled": true
+    },
+    {
+     "id": "n4-cp7-r4-q2",
+     "q": "この 人は 今 毎晩 何を して いますか。",
+     "choices": [
+      "寝る 前に テストを して いる",
+      "先生に 漢字を 聞いて いる",
+      "ノートに 漢字を 書いて いる",
+      "漢字を 見るだけ"
+     ],
+     "answer": 2,
+     "why": "毎晩 ノートに 漢字を 10回ずつ 書いて います.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n4-cp7-r5",
+   "type": "info",
+   "title": "市民プールの ご案内",
+   "text": [
+    "みどり市民プール　ご案内",
+    "料金　大人 400円　中学生以下 200円",
+    "水泳帽を かぶって ください。",
+    "帽子が ない 人は 受付で 買えます（300円）。",
+    "休み　毎週 木曜日"
+   ],
+   "kana": [
+    "みどりしみんプール　ごあんない",
+    "りょうきん　おとな よんひゃくえん　ちゅうがくせいいか にひゃくえん",
+    "すいえいぼうを かぶって ください。",
+    "ぼうしが ない ひとは うけつけで かえます（さんびゃくえん）。",
+    "やすみ　まいしゅう もくようび"
+   ],
+   "en": [
+    "Midori City Pool: information",
+    "Prices: adults 400 yen, junior high school age and under 200 yen",
+    "Please wear a swimming cap.",
+    "If you have no cap, you can buy one at reception (300 yen).",
+    "Closed every Thursday."
+   ],
+   "questions": [
+    {
+     "id": "n4-cp7-r5-q1",
+     "q": "水泳帽を 持って いない 大人が 一人で プールに 入ります。全部で いくら 払いますか。",
+     "choices": [
+      "700円",
+      "600円",
+      "400円",
+      "500円"
+     ],
+     "answer": 0,
+     "why": "Adult 400 yen + a cap 300 yen = 700 yen.",
+     "shuffled": true
+    }
+   ]
+  }
+ ]
+}
