@@ -1,0 +1,526 @@
+{
+ "lesson": 31,
+ "about": "Original fill-in-the-blank sentences, one per word. choices[answer] is right; shuffle when shown.",
+ "questions": [
+  {
+   "id": "s-n4-l31-v1",
+   "word": "n4-l31-v1",
+   "q": "むずかしいですが、にほんごの べんきょうを （　）つもりです。",
+   "choices": [
+    "つづける",
+    "とじる",
+    "のこる",
+    "もうしこむ"
+   ],
+   "answer": 0,
+   "en": "It's hard, but I intend to keep studying Japanese."
+  },
+  {
+   "id": "s-n4-l31-v2",
+   "word": "n4-l31-v2",
+   "q": "なくした かぎを やっと （　）ました。",
+   "choices": [
+    "みつけ",
+    "つづけ",
+    "うけ",
+    "とじ"
+   ],
+   "answer": 0,
+   "en": "I finally found the key I'd lost."
+  },
+  {
+   "id": "s-n4-l31-v3",
+   "word": "n4-l31-v3",
+   "q": "らいしゅう いっしゅうかん やすみを （　）つもりです。",
+   "choices": [
+    "とる",
+    "うける",
+    "のこる",
+    "とじる"
+   ],
+   "answer": 0,
+   "en": "I'm planning to take a week off next week."
+  },
+  {
+   "id": "s-n4-l31-v4",
+   "word": "n4-l31-v4",
+   "q": "らいねん だいがくの しけんを （　）つもりです。",
+   "choices": [
+    "うける",
+    "のこる",
+    "とじる",
+    "みつける"
+   ],
+   "answer": 0,
+   "en": "I plan to take a university exam next year."
+  },
+  {
+   "id": "s-n4-l31-v5",
+   "word": "n4-l31-v5",
+   "q": "インターネットで にほんごの クラスに （　）ました。",
+   "choices": [
+    "もうしこみ",
+    "とじ",
+    "のこり",
+    "みつけ"
+   ],
+   "answer": 0,
+   "en": "I applied for a Japanese class online."
+  },
+  {
+   "id": "s-n4-l31-v6",
+   "word": "n4-l31-v6",
+   "q": "つかれましたから、ちょっと （　）しましょう。",
+   "choices": [
+    "きゅうけい",
+    "そつぎょう",
+    "はっぴょう",
+    "さくぶん"
+   ],
+   "answer": 0,
+   "en": "We're tired, so let's take a short break."
+  },
+  {
+   "id": "s-n4-l31-v7",
+   "word": "n4-l31-v7",
+   "q": "ごがつの （　）に おんせんへ いこうと おもって います。",
+   "choices": [
+    "れんきゅう",
+    "さくぶん",
+    "しき",
+    "ほんしゃ"
+   ],
+   "answer": 0,
+   "en": "I'm thinking of going to a hot spring during the May holidays."
+  },
+  {
+   "id": "s-n4-l31-v8",
+   "word": "n4-l31-v8",
+   "q": "「わたしの かぞく」と いう （　）を かきました。",
+   "choices": [
+    "さくぶん",
+    "おんせん",
+    "かえり",
+    "むら"
+   ],
+   "answer": 0,
+   "en": "I wrote an essay called \"My Family\"."
+  },
+  {
+   "id": "s-n4-l31-v9",
+   "word": "n4-l31-v9",
+   "q": "あしたの クラスで にほんごで （　）を します。",
+   "choices": [
+    "はっぴょう",
+    "おんせん",
+    "むら",
+    "かえり"
+   ],
+   "answer": 0,
+   "en": "I'm giving a presentation in Japanese in tomorrow's class."
+  },
+  {
+   "id": "s-n4-l31-v10",
+   "word": "n4-l31-v10",
+   "q": "びじゅつかんで ピカソの えの （　）が あります。",
+   "choices": [
+    "てんらんかい",
+    "けっこんしき",
+    "おそうしき",
+    "れんきゅう"
+   ],
+   "answer": 0,
+   "en": "There's an exhibition of Picasso's paintings at the art museum."
+  },
+  {
+   "id": "s-n4-l31-v11",
+   "word": "n4-l31-v11",
+   "q": "らいげつ あねが けっこんします。（　）で スピーチを します。",
+   "choices": [
+    "けっこんしき",
+    "おそうしき",
+    "てんらんかい",
+    "にゅうがくしけん"
+   ],
+   "answer": 0,
+   "en": "My older sister is getting married next month. I'm giving a speech at the wedding."
+  },
+  {
+   "id": "s-n4-l31-v12",
+   "word": "n4-l31-v12",
+   "q": "そふが なくなったので、（　）に いきました。",
+   "choices": [
+    "おそうしき",
+    "けっこんしき",
+    "てんらんかい",
+    "おんせん"
+   ],
+   "answer": 0,
+   "en": "My grandfather died, so I went to the funeral."
+  },
+  {
+   "id": "s-n4-l31-v13",
+   "word": "n4-l31-v13",
+   "q": "そつぎょう（　）は さんがつ はつかです。",
+   "choices": [
+    "しき",
+    "ごう",
+    "かん",
+    "べん"
+   ],
+   "answer": 0,
+   "en": "The graduation ceremony is on 20 March."
+  },
+  {
+   "id": "s-n4-l31-v14",
+   "word": "n4-l31-v14",
+   "q": "（　）は とうきょうに あって、してんは おおさかと ふくおかに あります。",
+   "choices": [
+    "ほんしゃ",
+    "してん",
+    "むら",
+    "きょうかい"
+   ],
+   "answer": 0,
+   "en": "The head office is in Tokyo, and there are branches in Osaka and Fukuoka."
+  },
+  {
+   "id": "s-n4-l31-v15",
+   "word": "n4-l31-v15",
+   "q": "ほんしゃは とうきょうですが、わたしは おおさかの （　）で はたらいて います。",
+   "choices": [
+    "してん",
+    "ほんしゃ",
+    "どうぶつえん",
+    "おんせん"
+   ],
+   "answer": 0,
+   "en": "The head office is in Tokyo, but I work at the Osaka branch."
+  },
+  {
+   "id": "s-n4-l31-v16",
+   "word": "n4-l31-v16",
+   "q": "ふたりは まちの ちいさい （　）で けっこんしきを しました。",
+   "choices": [
+    "きょうかい",
+    "どうぶつえん",
+    "えいがかん",
+    "おんせん"
+   ],
+   "answer": 0,
+   "en": "The two of them got married at a small church in town."
+  },
+  {
+   "id": "s-n4-l31-v17",
+   "word": "n4-l31-v17",
+   "q": "だいがくを そつぎょうしてから、（　）で けんきゅうを つづける つもりです。",
+   "choices": [
+    "だいがくいん",
+    "どうぶつえん",
+    "えいがかん",
+    "おんせん"
+   ],
+   "answer": 0,
+   "en": "After graduating I plan to continue my research at graduate school."
+  },
+  {
+   "id": "s-n4-l31-v18",
+   "word": "n4-l31-v18",
+   "q": "（　）で パンダを みました。",
+   "choices": [
+    "どうぶつえん",
+    "えいがかん",
+    "きょうかい",
+    "だいがくいん"
+   ],
+   "answer": 0,
+   "en": "I saw a panda at the zoo."
+  },
+  {
+   "id": "s-n4-l31-v19",
+   "word": "n4-l31-v19",
+   "q": "れんきゅうに やまの （　）に はいりに いきます。",
+   "choices": [
+    "おんせん",
+    "どうぶつえん",
+    "えいがかん",
+    "きょうかい"
+   ],
+   "answer": 0,
+   "en": "During the holidays I'm going to bathe in a hot spring in the mountains."
+  },
+  {
+   "id": "s-n4-l31-v20",
+   "word": "n4-l31-v20",
+   "q": "しごとの （　）に スーパーで かいものを します。",
+   "choices": [
+    "かえり",
+    "れんきゅう",
+    "さくぶん",
+    "しき"
+   ],
+   "answer": 0,
+   "en": "I do my shopping at the supermarket on my way home from work."
+  },
+  {
+   "id": "s-n4-l31-v21",
+   "word": "n4-l31-v21",
+   "q": "すずきさん、（　）は なんにんですか。…ふたりです。",
+   "choices": [
+    "おこさん",
+    "はっぴょう",
+    "むら",
+    "とかい"
+   ],
+   "answer": 0,
+   "en": "Mr Suzuki, how many children do you have? – Two."
+  },
+  {
+   "id": "s-n4-l31-v22",
+   "word": "n4-l31-v22",
+   "q": "のぞみ ひゃくにじゅう（　）は なんじに でますか。",
+   "choices": [
+    "ごう",
+    "しき",
+    "か",
+    "がわ"
+   ],
+   "answer": 0,
+   "en": "What time does Nozomi number 120 leave?"
+  },
+  {
+   "id": "s-n4-l31-v23",
+   "word": "n4-l31-v23",
+   "q": "やまの （　）へ あるいて いきましょう。",
+   "choices": [
+    "ほう",
+    "しき",
+    "ごう",
+    "はっぴょう"
+   ],
+   "answer": 0,
+   "en": "Let's walk towards the mountains."
+  },
+  {
+   "id": "s-n4-l31-v24",
+   "word": "n4-l31-v24",
+   "q": "あさから よるまで （　） うちに いました。",
+   "choices": [
+    "ずっと",
+    "しょうらい",
+    "じゆうに",
+    "ある"
+   ],
+   "answer": 0,
+   "en": "I was at home the whole time from morning till night."
+  },
+  {
+   "id": "s-n4-l31-v25",
+   "word": "n4-l31-v25",
+   "q": "なつやすみに インドネシアの （　）へ いきたいです。",
+   "choices": [
+    "バリ",
+    "しんこうべ",
+    "ピカソ",
+    "のぞみ"
+   ],
+   "answer": 0,
+   "en": "I want to go to Bali in Indonesia in the summer holidays."
+  },
+  {
+   "id": "s-n4-l31-v26",
+   "word": "n4-l31-v26",
+   "q": "この えは （　）が かいた えです。",
+   "choices": [
+    "ピカソ",
+    "バリ",
+    "のぞみ",
+    "しんこうべ"
+   ],
+   "answer": 0,
+   "en": "This picture was painted by Picasso."
+  },
+  {
+   "id": "s-n4-l31-v27",
+   "word": "n4-l31-v27",
+   "q": "しんかんせんの （　）で おおさかへ いきます。",
+   "choices": [
+    "のぞみ",
+    "ピカソ",
+    "バリ",
+    "むら"
+   ],
+   "answer": 0,
+   "en": "I'm going to Osaka on the Nozomi bullet train."
+  },
+  {
+   "id": "s-n4-l31-v28",
+   "word": "n4-l31-v28",
+   "q": "こうべへ いく ときは、（　）えきで しんかんせんを おります。",
+   "choices": [
+    "しんこうべ",
+    "バリ",
+    "ピカソ",
+    "むら"
+   ],
+   "answer": 0,
+   "en": "When you go to Kobe, you get off the bullet train at Shin-Kobe station."
+  },
+  {
+   "id": "s-n4-l31-v29",
+   "word": "n4-l31-v29",
+   "q": "ばんごはんの りょうりが すこし （　）います。",
+   "choices": [
+    "のこって",
+    "とじて",
+    "つづけて",
+    "みつけて"
+   ],
+   "answer": 0,
+   "en": "A little of the food from dinner is left over."
+  },
+  {
+   "id": "s-n4-l31-v30",
+   "word": "n4-l31-v30",
+   "q": "らいねん だいがくの （　）を うけます。",
+   "choices": [
+    "にゅうがくしけん",
+    "てんらんかい",
+    "けっこんしき",
+    "れんきゅう"
+   ],
+   "answer": 0,
+   "en": "I'm taking the university entrance exam next year."
+  },
+  {
+   "id": "s-n4-l31-v31",
+   "word": "n4-l31-v31",
+   "q": "いつか ロケットで （　） いきたいです。",
+   "choices": [
+    "つきに",
+    "ピカソに",
+    "しきに",
+    "はっぴょうに"
+   ],
+   "answer": 0,
+   "en": "Someday I want to go to the moon in a rocket."
+  },
+  {
+   "id": "s-n4-l31-v32",
+   "word": "n4-l31-v32",
+   "q": "わたしが うまれた （　）は やまの なかに あって、ひとが すくないです。",
+   "choices": [
+    "むら",
+    "とかい",
+    "ほんしゃ",
+    "はっぴょう"
+   ],
+   "answer": 0,
+   "en": "The village where I was born is in the mountains and has few people."
+  },
+  {
+   "id": "s-n4-l31-v33",
+   "word": "n4-l31-v33",
+   "q": "らいねんの さんがつに だいがくを （　）。",
+   "choices": [
+    "そつぎょうします",
+    "きゅうけいします",
+    "のこります",
+    "とじます"
+   ],
+   "answer": 0,
+   "en": "I'll graduate from university next March."
+  },
+  {
+   "id": "s-n4-l31-v34",
+   "word": "n4-l31-v34",
+   "q": "むらには （　）が ないので、えいがが みられません。",
+   "choices": [
+    "えいがかん",
+    "どうぶつえん",
+    "きょうかい",
+    "おんせん"
+   ],
+   "answer": 0,
+   "en": "There's no cinema in the village, so you can't see films."
+  },
+  {
+   "id": "s-n4-l31-v35",
+   "word": "n4-l31-v35",
+   "q": "まいにち おなじ ものを たべるのは （　）です。",
+   "choices": [
+    "いや",
+    "ずっと",
+    "つきに",
+    "かえり"
+   ],
+   "answer": 0,
+   "en": "I don't like eating the same thing every day."
+  },
+  {
+   "id": "s-n4-l31-v36",
+   "word": "n4-l31-v36",
+   "q": "よる、（　）に ほしが たくさん みえます。",
+   "choices": [
+    "そら",
+    "かえり",
+    "しき",
+    "はっぴょう"
+   ],
+   "answer": 0,
+   "en": "At night you can see lots of stars in the sky."
+  },
+  {
+   "id": "s-n4-l31-v37",
+   "word": "n4-l31-v37",
+   "q": "めを （　） ください。",
+   "choices": [
+    "とじて",
+    "のこって",
+    "つづけて",
+    "みつけて"
+   ],
+   "answer": 0,
+   "en": "Please close your eyes."
+  },
+  {
+   "id": "s-n4-l31-v38",
+   "word": "n4-l31-v38",
+   "q": "わかい ひとは むらを でて、（　）で はたらきます。",
+   "choices": [
+    "とかい",
+    "むら",
+    "しき",
+    "かえり"
+   ],
+   "answer": 0,
+   "en": "Young people leave the village and work in the city."
+  },
+  {
+   "id": "s-n4-l31-v39",
+   "word": "n4-l31-v39",
+   "q": "むらの （　）は かわで あそびます。",
+   "choices": [
+    "こどもたち",
+    "しき",
+    "かえり",
+    "はっぴょう"
+   ],
+   "answer": 0,
+   "en": "The village children play in the river."
+  },
+  {
+   "id": "s-n4-l31-v40",
+   "word": "n4-l31-v40",
+   "q": "こどもたちは こうえんで （　） あそんで います。",
+   "choices": [
+    "じゆうに",
+    "しょうらい",
+    "つきに",
+    "いや"
+   ],
+   "answer": 0,
+   "en": "The children are playing freely in the park."
+  }
+ ]
+}

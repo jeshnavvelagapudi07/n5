@@ -1,0 +1,89 @@
+# id | sentence with （　） | answer | wrong1 | wrong2 | wrong3 | English
+n4-l30-v1|かべに えいがの ポスターを （　）ました。|はり|うえ|もどし|きめ|I put a film poster up on the wall.
+n4-l30-v2|コートは ハンガーに （　） ください。|かけて|うえて|きめて|まとめて|Please hang your coat on a hanger.
+n4-l30-v3|げんかんに きれいな はなが （　）あります。|かざって|きめて|まとめて|もどして|Pretty flowers have been put in the entrance as decoration.
+n4-l30-v4|テーブルに おさらが （　）あります。|ならべて|うえて|はって|きめて|Plates have been set out on the table.
+n4-l30-v5|にわに さくらの きを （　）ました。|うえ|はり|もどし|きめ|I planted a cherry tree in the garden.
+n4-l30-v6|つかった はさみは もとの ところに （　） ください。|もどして|うえて|はって|きめて|Please put the scissors back where they were after using them.
+n4-l30-v7|ごみは ふくろに いれて、ここに （　）おいて ください。|まとめて|うえて|はって|かざって|Please put the rubbish in bags and leave it all together here.
+n4-l30-v8|パスポートは ひきだしに （　）あります。|しまって|うえて|きめて|かざって|The passport is put away in the drawer.
+n4-l30-v9|りょこうの よていは もう （　）か。|きめました|うえました|はりました|ならべました|Have you decided on your travel plans yet?
+n4-l30-v10|あした じゅぎょうで ならう ところを （　）して おきます。|よしゅう|ふくしゅう|じゅぎょう|よてい|I'll prepare the part we'll learn in class tomorrow.
+n4-l30-v11|きょう ならった ことを うちで （　）します。|ふくしゅう|よしゅう|じゅぎょう|よてい|I'll review what I learned today at home.
+n4-l30-v12|まだ つかいますから、はさみは （　）おいて ください。|そのままに して|もどして|しまって|うえて|I'm still using them, so please leave the scissors as they are.
+n4-l30-v13|きょうは かぜで （　）を やすみました。|じゅぎょう|ポスター|かびん|いけ|I missed class today because of a cold.
+n4-l30-v14|だいがくで やまだせんせいの （　）を ききました。|こうぎ|カレンダー|かがみ|すみ|I attended Professor Yamada's lecture at university.
+n4-l30-v15|ごご にじから かいしゃで （　）が あります。|ミーティング|かびん|かがみ|すみ|There's a meeting at the office from 2 p.m.
+n4-l30-v16|あしたの （　）は どうですか。…ごぜんちゅうは ひまです。|よてい|かびん|かがみ|いけ|What are your plans for tomorrow? – I'm free in the morning.
+n4-l30-v17|かべに りょこうの （　）が はって あります。|おしらせ|かがみ|かびん|いけ|A notice about the trip has been put up on the wall.
+n4-l30-v18|きょうとへ いく まえに、（　）を かって よんで おきます。|ガイドブック|カレンダー|ポスター|かびん|Before going to Kyoto, I'll buy a guidebook and read it.
+n4-l30-v19|かべの （　）を みると、きょうは じゅうごにちです。|カレンダー|ポスター|かびん|ごみばこ|Looking at the calendar on the wall, today is the 15th.
+n4-l30-v20|えいがの （　）が えきに はって あります。|ポスター|かびん|にんぎょう|ひきだし|A film poster has been put up at the station.
+n4-l30-v21|りょこうの （　）を つくって、みんなに わたしました。|よていひょう|かびん|かがみ|ひきだし|I made a schedule for the trip and handed it out to everyone.
+n4-l30-v22|ごみは （　）に すてて ください。|ごみばこ|かびん|ひきだし|かがみ|Please throw rubbish in the bin.
+n4-l30-v23|むすめの へやには （　）が たくさん かざって あります。|にんぎょう|ごみばこ|ろうか|いけ|Lots of dolls are on display in my daughter's room.
+n4-l30-v24|はなを かって、（　）に いれました。|かびん|かがみ|ろうか|すみ|I bought some flowers and put them in a vase.
+n4-l30-v25|でかける まえに （　）を みて、かみを なおします。|かがみ|かびん|カレンダー|ひきだし|Before going out I look in the mirror and fix my hair.
+n4-l30-v26|はさみは つくえの （　）に しまって あります。|ひきだし|かびん|かがみ|いけ|The scissors are put away in the desk drawer.
+n4-l30-v27|くつは （　）で ぬいで ください。|げんかん|いけ|かべ|まんなか|Please take your shoes off at the entrance.
+n4-l30-v28|（　）を はしらないで ください。|ろうか|かびん|かがみ|ひきだし|Please don't run in the corridor.
+n4-l30-v29|（　）に カレンダーが かけて あります。|かべ|いけ|ごみばこ|リュック|A calendar is hanging on the wall.
+n4-l30-v30|こうえんの （　）に さかなが たくさん います。|いけ|かべ|ろうか|げんかん|There are lots of fish in the pond in the park.
+n4-l30-v31|つかった ものは （　）に もどして ください。|もとの ところ|いけ|ろうか|かびん|Please put things back where they were after using them.
+n4-l30-v32|いけの （　）に はなが うえて あります。|まわり|ひきだし|かがみ|リュック|Flowers have been planted around the pond.
+n4-l30-v33|まるい テーブルが へやの （　）に あって、その まわりに いすが ならべて あります。|まんなか|かがみ|ポスター|いけ|A round table is in the middle of the room, with chairs set out around it.
+n4-l30-v34|へやの （　）に ふるい いすが おいて あります。|すみ|いけ|ゆめ|カレンダー|An old chair has been put in the corner of the room.
+n4-l30-v35|もう じゅういちじですが、こどもは （　） ねて います。|まだ|すると|ある|まるい|It's already eleven, but the children are still asleep.
+n4-l30-v36|やまに のぼるので、（　）に のみものを いれました。|リュック|いけ|ろうか|げんかん|I'm climbing a mountain, so I put drinks in my rucksack.
+n4-l30-v37|（　）には みずや かいちゅうでんとうが いれて あります。|ひじょうぶくろ|ごみばこ|かびん|いけ|The emergency bag has water and a torch in it.
+n4-l30-v38|（　）は エレベーターを つかわないで ください。|ひじょうじ|まんなか|まわり|すみ|Please don't use the lift in an emergency.
+n4-l30-v39|かぞくと いっしょに にほんで （　）います。|せいかつして|はって|ならべて|かざって|I'm living in Japan with my family.
+n4-l30-v40|よる、でんきが つかない ときは （　）を つかって ください。|かいちゅうでんとう|ひじょうじ|かがみ|かびん|At night, if the lights don't work, please use a torch.
+n4-l30-v41|ひじょうぶくろには みずとか、かいちゅうでんとう（　）が いれて あります。|とか|でも|しか|さま|The emergency bag has things like water and a torch in it.
+n4-l30-v42|（　） テーブルの まわりに いすを ならべました。|まるい|うれしい|いやな|まだ|I set out chairs around the round table.
+n4-l30-v43|（　） ひ、まちで むかしの ともだちに あいました。|ある|まるい|まだ|すると|One day I met an old friend in town.
+n4-l30-v44|よる、こわい （　）ました。|ゆめを み|せいかつし|うえ|はり|I had a scary dream last night.
+n4-l30-v45|しけんの てんが よくて、とても （　）です。|うれしい|まるい|ある|まだ|I got a good mark in the exam, so I'm really happy.
+n4-l30-v46|あめの ひに そとに でるのは （　）です。|いや|まるい|まだ|ある|I don't like going out on rainy days.
+n4-l30-v47|ボタンを おしました。（　）、ドアが あきました。|すると|まだ|ある|とか|I pressed the button. Then the door opened.
+n4-l30-v48|あさ ろくじに （　）、もう ねられませんでした。|めが さめて|せいかつして|うえて|もどして|I woke up at six in the morning and couldn't get back to sleep.
+n4-l31-v1|むずかしいですが、にほんごの べんきょうを （　）つもりです。|つづける|とじる|のこる|もうしこむ|It's hard, but I intend to keep studying Japanese.
+n4-l31-v2|なくした かぎを やっと （　）ました。|みつけ|つづけ|うけ|とじ|I finally found the key I'd lost.
+n4-l31-v3|らいしゅう いっしゅうかん やすみを （　）つもりです。|とる|うける|のこる|とじる|I'm planning to take a week off next week.
+n4-l31-v4|らいねん だいがくの しけんを （　）つもりです。|うける|のこる|とじる|みつける|I plan to take a university exam next year.
+n4-l31-v5|インターネットで にほんごの クラスに （　）ました。|もうしこみ|とじ|のこり|みつけ|I applied for a Japanese class online.
+n4-l31-v6|つかれましたから、ちょっと （　）しましょう。|きゅうけい|そつぎょう|はっぴょう|さくぶん|We're tired, so let's take a short break.
+n4-l31-v7|ごがつの （　）に おんせんへ いこうと おもって います。|れんきゅう|さくぶん|しき|ほんしゃ|I'm thinking of going to a hot spring during the May holidays.
+n4-l31-v8|「わたしの かぞく」と いう （　）を かきました。|さくぶん|おんせん|かえり|むら|I wrote an essay called "My Family".
+n4-l31-v9|あしたの クラスで にほんごで （　）を します。|はっぴょう|おんせん|むら|かえり|I'm giving a presentation in Japanese in tomorrow's class.
+n4-l31-v10|びじゅつかんで ピカソの えの （　）が あります。|てんらんかい|けっこんしき|おそうしき|れんきゅう|There's an exhibition of Picasso's paintings at the art museum.
+n4-l31-v11|らいげつ あねが けっこんします。（　）で スピーチを します。|けっこんしき|おそうしき|てんらんかい|にゅうがくしけん|My older sister is getting married next month. I'm giving a speech at the wedding.
+n4-l31-v12|そふが なくなったので、（　）に いきました。|おそうしき|けっこんしき|てんらんかい|おんせん|My grandfather died, so I went to the funeral.
+n4-l31-v13|そつぎょう（　）は さんがつ はつかです。|しき|ごう|かん|べん|The graduation ceremony is on 20 March.
+n4-l31-v14|（　）は とうきょうに あって、してんは おおさかと ふくおかに あります。|ほんしゃ|してん|むら|きょうかい|The head office is in Tokyo, and there are branches in Osaka and Fukuoka.
+n4-l31-v15|ほんしゃは とうきょうですが、わたしは おおさかの （　）で はたらいて います。|してん|ほんしゃ|どうぶつえん|おんせん|The head office is in Tokyo, but I work at the Osaka branch.
+n4-l31-v16|ふたりは まちの ちいさい （　）で けっこんしきを しました。|きょうかい|どうぶつえん|えいがかん|おんせん|The two of them got married at a small church in town.
+n4-l31-v17|だいがくを そつぎょうしてから、（　）で けんきゅうを つづける つもりです。|だいがくいん|どうぶつえん|えいがかん|おんせん|After graduating I plan to continue my research at graduate school.
+n4-l31-v18|（　）で パンダを みました。|どうぶつえん|えいがかん|きょうかい|だいがくいん|I saw a panda at the zoo.
+n4-l31-v19|れんきゅうに やまの （　）に はいりに いきます。|おんせん|どうぶつえん|えいがかん|きょうかい|During the holidays I'm going to bathe in a hot spring in the mountains.
+n4-l31-v20|しごとの （　）に スーパーで かいものを します。|かえり|れんきゅう|さくぶん|しき|I do my shopping at the supermarket on my way home from work.
+n4-l31-v21|すずきさん、（　）は なんにんですか。…ふたりです。|おこさん|はっぴょう|むら|とかい|Mr Suzuki, how many children do you have? – Two.
+n4-l31-v22|のぞみ ひゃくにじゅう（　）は なんじに でますか。|ごう|しき|か|がわ|What time does Nozomi number 120 leave?
+n4-l31-v23|やまの （　）へ あるいて いきましょう。|ほう|しき|ごう|はっぴょう|Let's walk towards the mountains.
+n4-l31-v24|あさから よるまで （　） うちに いました。|ずっと|しょうらい|じゆうに|ある|I was at home the whole time from morning till night.
+n4-l31-v25|なつやすみに インドネシアの （　）へ いきたいです。|バリ|しんこうべ|ピカソ|のぞみ|I want to go to Bali in Indonesia in the summer holidays.
+n4-l31-v26|この えは （　）が かいた えです。|ピカソ|バリ|のぞみ|しんこうべ|This picture was painted by Picasso.
+n4-l31-v27|しんかんせんの （　）で おおさかへ いきます。|のぞみ|ピカソ|バリ|むら|I'm going to Osaka on the Nozomi bullet train.
+n4-l31-v28|こうべへ いく ときは、（　）えきで しんかんせんを おります。|しんこうべ|バリ|ピカソ|むら|When you go to Kobe, you get off the bullet train at Shin-Kobe station.
+n4-l31-v29|ばんごはんの りょうりが すこし （　）います。|のこって|とじて|つづけて|みつけて|A little of the food from dinner is left over.
+n4-l31-v30|らいねん だいがくの （　）を うけます。|にゅうがくしけん|てんらんかい|けっこんしき|れんきゅう|I'm taking the university entrance exam next year.
+n4-l31-v31|いつか ロケットで （　） いきたいです。|つきに|ピカソに|しきに|はっぴょうに|Someday I want to go to the moon in a rocket.
+n4-l31-v32|わたしが うまれた （　）は やまの なかに あって、ひとが すくないです。|むら|とかい|ほんしゃ|はっぴょう|The village where I was born is in the mountains and has few people.
+n4-l31-v33|らいねんの さんがつに だいがくを （　）。|そつぎょうします|きゅうけいします|のこります|とじます|I'll graduate from university next March.
+n4-l31-v34|むらには （　）が ないので、えいがが みられません。|えいがかん|どうぶつえん|きょうかい|おんせん|There's no cinema in the village, so you can't see films.
+n4-l31-v35|まいにち おなじ ものを たべるのは （　）です。|いや|ずっと|つきに|かえり|I don't like eating the same thing every day.
+n4-l31-v36|よる、（　）に ほしが たくさん みえます。|そら|かえり|しき|はっぴょう|At night you can see lots of stars in the sky.
+n4-l31-v37|めを （　） ください。|とじて|のこって|つづけて|みつけて|Please close your eyes.
+n4-l31-v38|わかい ひとは むらを でて、（　）で はたらきます。|とかい|むら|しき|かえり|Young people leave the village and work in the city.
+n4-l31-v39|むらの （　）は かわで あそびます。|こどもたち|しき|かえり|はっぴょう|The village children play in the river.
+n4-l31-v40|こどもたちは こうえんで （　） あそんで います。|じゆうに|しょうらい|つきに|いや|The children are playing freely in the park.

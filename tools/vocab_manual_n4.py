@@ -172,4 +172,7 @@ M = {
  "n4-l40-v9": ("verb", "to come up (of a question in a test)"),
  "n4-l46-v8": ("verb", "to be baked; to be toasted (of bread)"),
  "n4-l49-v20": ("verb", "to run (a fever)"),
+ "n4-l30-v1": ("verb", "to put up; to stick (e.g. a poster on a wall)"),
+ "n4-l30-v32": ("noun", "around; surroundings (いけの まわり = around the pond)"),
+ "n4-l31-v25": ("name", "Bali (island in Indonesia)"),
 }

@@ -304,7 +304,7 @@ Generated from `data/n4/vocab/` by `tools/vocab_finalize.py` — don't edit by h
 
 | Kanji | Kana | Meaning | Type |
 |---|---|---|---|
-|  | はります | to stretch; to spread; to strain | verb |
+|  | はります | to put up; to stick (e.g. a poster on a wall) ✎ | verb |
 | 掛けます | かけます | to hang up (e.g. a coat, a picture on the wall); to let hang; to suspend (from) | verb |
 | 飾ります | かざります | to decorate; to ornament; to adorn | verb |
 | 並べます | ならべます | to line up; to set up; to arrange in a line | verb |
@@ -345,7 +345,7 @@ Generated from `data/n4/vocab/` by `tools/vocab_finalize.py` — don't edit by h
 | 壁 | かべ | wall; partition | noun |
 | 池 | いけ | pond | noun |
 | 元の 所 | もとの ところ | the original place (where it was before) ✎ | phrase |
-| 周り | まわり | circumference; girth | noun |
+| 周り | まわり | around; surroundings (いけの まわり = around the pond) ✎ | noun |
 | 真ん中 | まんなか | middle; centre; center | noun |
 | 隅 | すみ | corner; nook; recess | noun |
 |  | まだ | still; as yet; only | adverb |
@@ -408,7 +408,7 @@ Generated from `data/n4/vocab/` by `tools/vocab_finalize.py` — don't edit by h
 | －号 | －ごう | number; edition; make | noun |
 | ～の 方 | ～の ほう | the direction of ~; around ~ ✎ | phrase |
 |  | ずっと | continuously; the whole time; all the way | adverb |
-|  | バリ | burr (e.g. on a machined edge) | noun |
+|  | バリ | Bali (island in Indonesia) ✎ | name |
 |  | ピカソ | Picasso | noun |
 |  | のぞみ | Nozomi; fastest Tōkaidō and Sanyō-line Shinkansen train service (stopping only at largest stations) | noun |
 | 新神戸 | しんこうべ | Shin-Kobe (Shinkansen station in Kobe) ✎ | name |

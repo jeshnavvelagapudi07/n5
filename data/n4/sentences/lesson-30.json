@@ -1,0 +1,630 @@
+{
+ "lesson": 30,
+ "about": "Original fill-in-the-blank sentences, one per word. choices[answer] is right; shuffle when shown.",
+ "questions": [
+  {
+   "id": "s-n4-l30-v1",
+   "word": "n4-l30-v1",
+   "q": "かべに えいがの ポスターを （　）ました。",
+   "choices": [
+    "はり",
+    "うえ",
+    "もどし",
+    "きめ"
+   ],
+   "answer": 0,
+   "en": "I put a film poster up on the wall."
+  },
+  {
+   "id": "s-n4-l30-v2",
+   "word": "n4-l30-v2",
+   "q": "コートは ハンガーに （　） ください。",
+   "choices": [
+    "かけて",
+    "うえて",
+    "きめて",
+    "まとめて"
+   ],
+   "answer": 0,
+   "en": "Please hang your coat on a hanger."
+  },
+  {
+   "id": "s-n4-l30-v3",
+   "word": "n4-l30-v3",
+   "q": "げんかんに きれいな はなが （　）あります。",
+   "choices": [
+    "かざって",
+    "きめて",
+    "まとめて",
+    "もどして"
+   ],
+   "answer": 0,
+   "en": "Pretty flowers have been put in the entrance as decoration."
+  },
+  {
+   "id": "s-n4-l30-v4",
+   "word": "n4-l30-v4",
+   "q": "テーブルに おさらが （　）あります。",
+   "choices": [
+    "ならべて",
+    "うえて",
+    "はって",
+    "きめて"
+   ],
+   "answer": 0,
+   "en": "Plates have been set out on the table."
+  },
+  {
+   "id": "s-n4-l30-v5",
+   "word": "n4-l30-v5",
+   "q": "にわに さくらの きを （　）ました。",
+   "choices": [
+    "うえ",
+    "はり",
+    "もどし",
+    "きめ"
+   ],
+   "answer": 0,
+   "en": "I planted a cherry tree in the garden."
+  },
+  {
+   "id": "s-n4-l30-v6",
+   "word": "n4-l30-v6",
+   "q": "つかった はさみは もとの ところに （　） ください。",
+   "choices": [
+    "もどして",
+    "うえて",
+    "はって",
+    "きめて"
+   ],
+   "answer": 0,
+   "en": "Please put the scissors back where they were after using them."
+  },
+  {
+   "id": "s-n4-l30-v7",
+   "word": "n4-l30-v7",
+   "q": "ごみは ふくろに いれて、ここに （　）おいて ください。",
+   "choices": [
+    "まとめて",
+    "うえて",
+    "はって",
+    "かざって"
+   ],
+   "answer": 0,
+   "en": "Please put the rubbish in bags and leave it all together here."
+  },
+  {
+   "id": "s-n4-l30-v8",
+   "word": "n4-l30-v8",
+   "q": "パスポートは ひきだしに （　）あります。",
+   "choices": [
+    "しまって",
+    "うえて",
+    "きめて",
+    "かざって"
+   ],
+   "answer": 0,
+   "en": "The passport is put away in the drawer."
+  },
+  {
+   "id": "s-n4-l30-v9",
+   "word": "n4-l30-v9",
+   "q": "りょこうの よていは もう （　）か。",
+   "choices": [
+    "きめました",
+    "うえました",
+    "はりました",
+    "ならべました"
+   ],
+   "answer": 0,
+   "en": "Have you decided on your travel plans yet?"
+  },
+  {
+   "id": "s-n4-l30-v10",
+   "word": "n4-l30-v10",
+   "q": "あした じゅぎょうで ならう ところを （　）して おきます。",
+   "choices": [
+    "よしゅう",
+    "ふくしゅう",
+    "じゅぎょう",
+    "よてい"
+   ],
+   "answer": 0,
+   "en": "I'll prepare the part we'll learn in class tomorrow."
+  },
+  {
+   "id": "s-n4-l30-v11",
+   "word": "n4-l30-v11",
+   "q": "きょう ならった ことを うちで （　）します。",
+   "choices": [
+    "ふくしゅう",
+    "よしゅう",
+    "じゅぎょう",
+    "よてい"
+   ],
+   "answer": 0,
+   "en": "I'll review what I learned today at home."
+  },
+  {
+   "id": "s-n4-l30-v12",
+   "word": "n4-l30-v12",
+   "q": "まだ つかいますから、はさみは （　）おいて ください。",
+   "choices": [
+    "そのままに して",
+    "もどして",
+    "しまって",
+    "うえて"
+   ],
+   "answer": 0,
+   "en": "I'm still using them, so please leave the scissors as they are."
+  },
+  {
+   "id": "s-n4-l30-v13",
+   "word": "n4-l30-v13",
+   "q": "きょうは かぜで （　）を やすみました。",
+   "choices": [
+    "じゅぎょう",
+    "ポスター",
+    "かびん",
+    "いけ"
+   ],
+   "answer": 0,
+   "en": "I missed class today because of a cold."
+  },
+  {
+   "id": "s-n4-l30-v14",
+   "word": "n4-l30-v14",
+   "q": "だいがくで やまだせんせいの （　）を ききました。",
+   "choices": [
+    "こうぎ",
+    "カレンダー",
+    "かがみ",
+    "すみ"
+   ],
+   "answer": 0,
+   "en": "I attended Professor Yamada's lecture at university."
+  },
+  {
+   "id": "s-n4-l30-v15",
+   "word": "n4-l30-v15",
+   "q": "ごご にじから かいしゃで （　）が あります。",
+   "choices": [
+    "ミーティング",
+    "かびん",
+    "かがみ",
+    "すみ"
+   ],
+   "answer": 0,
+   "en": "There's a meeting at the office from 2 p.m."
+  },
+  {
+   "id": "s-n4-l30-v16",
+   "word": "n4-l30-v16",
+   "q": "あしたの （　）は どうですか。…ごぜんちゅうは ひまです。",
+   "choices": [
+    "よてい",
+    "かびん",
+    "かがみ",
+    "いけ"
+   ],
+   "answer": 0,
+   "en": "What are your plans for tomorrow? – I'm free in the morning."
+  },
+  {
+   "id": "s-n4-l30-v17",
+   "word": "n4-l30-v17",
+   "q": "かべに りょこうの （　）が はって あります。",
+   "choices": [
+    "おしらせ",
+    "かがみ",
+    "かびん",
+    "いけ"
+   ],
+   "answer": 0,
+   "en": "A notice about the trip has been put up on the wall."
+  },
+  {
+   "id": "s-n4-l30-v18",
+   "word": "n4-l30-v18",
+   "q": "きょうとへ いく まえに、（　）を かって よんで おきます。",
+   "choices": [
+    "ガイドブック",
+    "カレンダー",
+    "ポスター",
+    "かびん"
+   ],
+   "answer": 0,
+   "en": "Before going to Kyoto, I'll buy a guidebook and read it."
+  },
+  {
+   "id": "s-n4-l30-v19",
+   "word": "n4-l30-v19",
+   "q": "かべの （　）を みると、きょうは じゅうごにちです。",
+   "choices": [
+    "カレンダー",
+    "ポスター",
+    "かびん",
+    "ごみばこ"
+   ],
+   "answer": 0,
+   "en": "Looking at the calendar on the wall, today is the 15th."
+  },
+  {
+   "id": "s-n4-l30-v20",
+   "word": "n4-l30-v20",
+   "q": "えいがの （　）が えきに はって あります。",
+   "choices": [
+    "ポスター",
+    "かびん",
+    "にんぎょう",
+    "ひきだし"
+   ],
+   "answer": 0,
+   "en": "A film poster has been put up at the station."
+  },
+  {
+   "id": "s-n4-l30-v21",
+   "word": "n4-l30-v21",
+   "q": "りょこうの （　）を つくって、みんなに わたしました。",
+   "choices": [
+    "よていひょう",
+    "かびん",
+    "かがみ",
+    "ひきだし"
+   ],
+   "answer": 0,
+   "en": "I made a schedule for the trip and handed it out to everyone."
+  },
+  {
+   "id": "s-n4-l30-v22",
+   "word": "n4-l30-v22",
+   "q": "ごみは （　）に すてて ください。",
+   "choices": [
+    "ごみばこ",
+    "かびん",
+    "ひきだし",
+    "かがみ"
+   ],
+   "answer": 0,
+   "en": "Please throw rubbish in the bin."
+  },
+  {
+   "id": "s-n4-l30-v23",
+   "word": "n4-l30-v23",
+   "q": "むすめの へやには （　）が たくさん かざって あります。",
+   "choices": [
+    "にんぎょう",
+    "ごみばこ",
+    "ろうか",
+    "いけ"
+   ],
+   "answer": 0,
+   "en": "Lots of dolls are on display in my daughter's room."
+  },
+  {
+   "id": "s-n4-l30-v24",
+   "word": "n4-l30-v24",
+   "q": "はなを かって、（　）に いれました。",
+   "choices": [
+    "かびん",
+    "かがみ",
+    "ろうか",
+    "すみ"
+   ],
+   "answer": 0,
+   "en": "I bought some flowers and put them in a vase."
+  },
+  {
+   "id": "s-n4-l30-v25",
+   "word": "n4-l30-v25",
+   "q": "でかける まえに （　）を みて、かみを なおします。",
+   "choices": [
+    "かがみ",
+    "かびん",
+    "カレンダー",
+    "ひきだし"
+   ],
+   "answer": 0,
+   "en": "Before going out I look in the mirror and fix my hair."
+  },
+  {
+   "id": "s-n4-l30-v26",
+   "word": "n4-l30-v26",
+   "q": "はさみは つくえの （　）に しまって あります。",
+   "choices": [
+    "ひきだし",
+    "かびん",
+    "かがみ",
+    "いけ"
+   ],
+   "answer": 0,
+   "en": "The scissors are put away in the desk drawer."
+  },
+  {
+   "id": "s-n4-l30-v27",
+   "word": "n4-l30-v27",
+   "q": "くつは （　）で ぬいで ください。",
+   "choices": [
+    "げんかん",
+    "いけ",
+    "かべ",
+    "まんなか"
+   ],
+   "answer": 0,
+   "en": "Please take your shoes off at the entrance."
+  },
+  {
+   "id": "s-n4-l30-v28",
+   "word": "n4-l30-v28",
+   "q": "（　）を はしらないで ください。",
+   "choices": [
+    "ろうか",
+    "かびん",
+    "かがみ",
+    "ひきだし"
+   ],
+   "answer": 0,
+   "en": "Please don't run in the corridor."
+  },
+  {
+   "id": "s-n4-l30-v29",
+   "word": "n4-l30-v29",
+   "q": "（　）に カレンダーが かけて あります。",
+   "choices": [
+    "かべ",
+    "いけ",
+    "ごみばこ",
+    "リュック"
+   ],
+   "answer": 0,
+   "en": "A calendar is hanging on the wall."
+  },
+  {
+   "id": "s-n4-l30-v30",
+   "word": "n4-l30-v30",
+   "q": "こうえんの （　）に さかなが たくさん います。",
+   "choices": [
+    "いけ",
+    "かべ",
+    "ろうか",
+    "げんかん"
+   ],
+   "answer": 0,
+   "en": "There are lots of fish in the pond in the park."
+  },
+  {
+   "id": "s-n4-l30-v31",
+   "word": "n4-l30-v31",
+   "q": "つかった ものは （　）に もどして ください。",
+   "choices": [
+    "もとの ところ",
+    "いけ",
+    "ろうか",
+    "かびん"
+   ],
+   "answer": 0,
+   "en": "Please put things back where they were after using them."
+  },
+  {
+   "id": "s-n4-l30-v32",
+   "word": "n4-l30-v32",
+   "q": "いけの （　）に はなが うえて あります。",
+   "choices": [
+    "まわり",
+    "ひきだし",
+    "かがみ",
+    "リュック"
+   ],
+   "answer": 0,
+   "en": "Flowers have been planted around the pond."
+  },
+  {
+   "id": "s-n4-l30-v33",
+   "word": "n4-l30-v33",
+   "q": "まるい テーブルが へやの （　）に あって、その まわりに いすが ならべて あります。",
+   "choices": [
+    "まんなか",
+    "かがみ",
+    "ポスター",
+    "いけ"
+   ],
+   "answer": 0,
+   "en": "A round table is in the middle of the room, with chairs set out around it."
+  },
+  {
+   "id": "s-n4-l30-v34",
+   "word": "n4-l30-v34",
+   "q": "へやの （　）に ふるい いすが おいて あります。",
+   "choices": [
+    "すみ",
+    "いけ",
+    "ゆめ",
+    "カレンダー"
+   ],
+   "answer": 0,
+   "en": "An old chair has been put in the corner of the room."
+  },
+  {
+   "id": "s-n4-l30-v35",
+   "word": "n4-l30-v35",
+   "q": "もう じゅういちじですが、こどもは （　） ねて います。",
+   "choices": [
+    "まだ",
+    "すると",
+    "ある",
+    "まるい"
+   ],
+   "answer": 0,
+   "en": "It's already eleven, but the children are still asleep."
+  },
+  {
+   "id": "s-n4-l30-v36",
+   "word": "n4-l30-v36",
+   "q": "やまに のぼるので、（　）に のみものを いれました。",
+   "choices": [
+    "リュック",
+    "いけ",
+    "ろうか",
+    "げんかん"
+   ],
+   "answer": 0,
+   "en": "I'm climbing a mountain, so I put drinks in my rucksack."
+  },
+  {
+   "id": "s-n4-l30-v37",
+   "word": "n4-l30-v37",
+   "q": "（　）には みずや かいちゅうでんとうが いれて あります。",
+   "choices": [
+    "ひじょうぶくろ",
+    "ごみばこ",
+    "かびん",
+    "いけ"
+   ],
+   "answer": 0,
+   "en": "The emergency bag has water and a torch in it."
+  },
+  {
+   "id": "s-n4-l30-v38",
+   "word": "n4-l30-v38",
+   "q": "（　）は エレベーターを つかわないで ください。",
+   "choices": [
+    "ひじょうじ",
+    "まんなか",
+    "まわり",
+    "すみ"
+   ],
+   "answer": 0,
+   "en": "Please don't use the lift in an emergency."
+  },
+  {
+   "id": "s-n4-l30-v39",
+   "word": "n4-l30-v39",
+   "q": "かぞくと いっしょに にほんで （　）います。",
+   "choices": [
+    "せいかつして",
+    "はって",
+    "ならべて",
+    "かざって"
+   ],
+   "answer": 0,
+   "en": "I'm living in Japan with my family."
+  },
+  {
+   "id": "s-n4-l30-v40",
+   "word": "n4-l30-v40",
+   "q": "よる、でんきが つかない ときは （　）を つかって ください。",
+   "choices": [
+    "かいちゅうでんとう",
+    "ひじょうじ",
+    "かがみ",
+    "かびん"
+   ],
+   "answer": 0,
+   "en": "At night, if the lights don't work, please use a torch."
+  },
+  {
+   "id": "s-n4-l30-v41",
+   "word": "n4-l30-v41",
+   "q": "ひじょうぶくろには みずとか、かいちゅうでんとう（　）が いれて あります。",
+   "choices": [
+    "とか",
+    "でも",
+    "しか",
+    "さま"
+   ],
+   "answer": 0,
+   "en": "The emergency bag has things like water and a torch in it."
+  },
+  {
+   "id": "s-n4-l30-v42",
+   "word": "n4-l30-v42",
+   "q": "（　） テーブルの まわりに いすを ならべました。",
+   "choices": [
+    "まるい",
+    "うれしい",
+    "いやな",
+    "まだ"
+   ],
+   "answer": 0,
+   "en": "I set out chairs around the round table."
+  },
+  {
+   "id": "s-n4-l30-v43",
+   "word": "n4-l30-v43",
+   "q": "（　） ひ、まちで むかしの ともだちに あいました。",
+   "choices": [
+    "ある",
+    "まるい",
+    "まだ",
+    "すると"
+   ],
+   "answer": 0,
+   "en": "One day I met an old friend in town."
+  },
+  {
+   "id": "s-n4-l30-v44",
+   "word": "n4-l30-v44",
+   "q": "よる、こわい （　）ました。",
+   "choices": [
+    "ゆめを み",
+    "せいかつし",
+    "うえ",
+    "はり"
+   ],
+   "answer": 0,
+   "en": "I had a scary dream last night."
+  },
+  {
+   "id": "s-n4-l30-v45",
+   "word": "n4-l30-v45",
+   "q": "しけんの てんが よくて、とても （　）です。",
+   "choices": [
+    "うれしい",
+    "まるい",
+    "ある",
+    "まだ"
+   ],
+   "answer": 0,
+   "en": "I got a good mark in the exam, so I'm really happy."
+  },
+  {
+   "id": "s-n4-l30-v46",
+   "word": "n4-l30-v46",
+   "q": "あめの ひに そとに でるのは （　）です。",
+   "choices": [
+    "いや",
+    "まるい",
+    "まだ",
+    "ある"
+   ],
+   "answer": 0,
+   "en": "I don't like going out on rainy days."
+  },
+  {
+   "id": "s-n4-l30-v47",
+   "word": "n4-l30-v47",
+   "q": "ボタンを おしました。（　）、ドアが あきました。",
+   "choices": [
+    "すると",
+    "まだ",
+    "ある",
+    "とか"
+   ],
+   "answer": 0,
+   "en": "I pressed the button. Then the door opened."
+  },
+  {
+   "id": "s-n4-l30-v48",
+   "word": "n4-l30-v48",
+   "q": "あさ ろくじに （　）、もう ねられませんでした。",
+   "choices": [
+    "めが さめて",
+    "せいかつして",
+    "うえて",
+    "もどして"
+   ],
+   "answer": 0,
+   "en": "I woke up at six in the morning and couldn't get back to sleep."
+  }
+ ]
+}
