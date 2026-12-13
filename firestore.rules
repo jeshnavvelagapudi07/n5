@@ -4,6 +4,18 @@ rules_version = '2';
 // account (or a script with its token) can't use up the project's free daily write quota.
 service cloud.firestore {
   match /databases/{database}/documents {
+    // The owner's admin dashboard: totals written by tools/admin-stats.mjs (server credentials), readable only by
+    // the admin, an account with a confirmed email that the same job marks in admins/{uid}. Nobody can write either.
+    function isAdmin() {
+      return request.auth != null && request.auth.token.email_verified == true
+        && exists(/databases/$(database)/documents/admins/$(request.auth.uid));
+    }
+    match /admins/{uid} {
+      allow read: if request.auth != null && request.auth.uid == uid;
+    }
+    match /admin/{doc} {
+      allow read: if isAdmin();
+    }
     match /users/{uid} {
       function own() { return request.auth != null && request.auth.uid == uid; }
       function valid() {

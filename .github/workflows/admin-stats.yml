@@ -1,0 +1,27 @@
+name: admin stats
+# Every 6 hours: totals for the owner's admin dashboard (#/admin), and marks the admin account (ADMIN_EMAIL secret).
+# Free: GitHub Actions minutes on a public repo; one Firestore read per learner per run.
+on:
+  schedule:
+    - cron: "23 */6 * * *"
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: admin-stats
+  cancel-in-progress: false
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with: { node-version: 22 }
+      - name: install only what the job needs
+        run: npm install --no-save --no-package-lock --ignore-scripts firebase-admin@14
+      - name: build the stats
+        run: node tools/admin-stats.mjs
+        env:
+          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+          ADMIN_EMAIL: ${{ secrets.ADMIN_EMAIL }}

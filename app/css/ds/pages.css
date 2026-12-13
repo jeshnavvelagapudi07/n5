@@ -628,3 +628,23 @@ a.level-card:hover .lc-rail { animation: rail-run 900ms var(--ease-out); }
 .card.resume { margin-bottom: 18px; border-left: 4px solid var(--shu, #c2401f); }
 .report-q { margin-top: 4px; font-size: .85rem; }
 .audio-retry { display: inline-flex; gap: 8px; margin-left: 8px; }
+
+/* ---------- admin dashboard ---------- */
+.admin-bar { justify-content: space-between; align-items: center; flex-wrap: wrap; margin: 0 0 var(--s-4); }
+/* column chart: one baseline, columns no wider than 24px with a 2px gap, 4px rounded tops */
+.cols { position: relative; display: flex; align-items: flex-end; gap: 2px; height: 160px; padding-top: 18px; border-bottom: 1px solid var(--line-2); }
+.cols .col { flex: 1 1 0; max-width: 24px; height: 100%; display: flex; flex-direction: column; justify-content: flex-end; gap: 2px; margin: 0 auto; border-radius: 4px 4px 0 0; outline-offset: 2px; }
+.cols.wide .col { max-width: 48px; }
+.cols .col i { display: block; min-height: 0; background: var(--series-1); border-radius: 4px 4px 0 0; transform-origin: bottom; animation: grow-y 700ms var(--ease-out) both; }
+.cols .col i + i { border-radius: 0; }
+.cols .col:hover i { filter: brightness(1.12); }
+.cols .col:focus-visible { outline: 2px solid var(--ink); }
+.cols-max { position: absolute; top: 0; left: 0; font-size: var(--fs-xs); color: var(--muted); font-variant-numeric: tabular-nums; border-bottom: 1px solid var(--line); width: 100%; line-height: 16px; pointer-events: none; }
+.cols-axis { display: flex; justify-content: space-between; font-size: var(--fs-xs); color: var(--muted); margin-top: 4px; font-variant-numeric: tabular-nums; }
+.lessons-cols .col i.s-started { background: var(--st-started); }
+.lessons-cols .col i.s-passed { background: var(--st-passed); }
+@keyframes grow-y { from { transform: scaleY(0); } }
+.num-table td, .num-table th[scope="col"]:not(:first-child) { font-variant-numeric: tabular-nums; }
+.num-table td, .num-table th[scope="col"]:not(:first-child) { text-align: right; }
+.num-table td.item-name { text-align: left; }
+.admin-list { margin: 0 0 var(--s-4); padding-left: 1.2em; display: grid; gap: 4px; }

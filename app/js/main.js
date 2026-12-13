@@ -27,6 +27,7 @@ const X = lazy(() => import("./views/exam.js"));
 const S = lazy(() => import("./views/search.js"));
 const P = lazy(() => import("./views/progress.js"));
 const G = lazy(() => import("./views/styleguide.js"));
+const AD = lazy(() => import("./views/admin.js"));
 const checkpoint = X.checkpoint, search = S.search, progress = P.progress, styleguide = G.styleguide;
 
 store.load();
@@ -65,6 +66,7 @@ route("/n4/mock", (p) => J.examList(p, "n4"));
 route("/n4/mock/drill/:kind", (p) => J.drill(p, "n4"));
 route("/n4/mock/:n", (p) => J.exam(p, "n4"));
 route("/progress", progress);
+route("/admin", AD.admin);
 route("/chat", C.chatList);
 route("/chat/:id", C.chat);
 route("/search", search);

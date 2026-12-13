@@ -862,6 +862,7 @@ await t("theme: settings switch to dark, style guide renders", async () => {
 /** A browser context with accounts switched on, talking to a fake Firebase. */
 function fakeFirebase({ autoVerify = true } = {}) {
   const appcheck = { exchanges: [], firestore: [], urls: [] };
+  const admin = { uid: null, stats: null };
   const users = {}, docs = {}, flaky = { gets: 0 }, writes = { n: 0 }, reminds = {}, calls = [], codes = {}, google = { email: "gina@example.com", name: "Gina" };
   const cors = { "access-control-allow-origin": "*", "access-control-allow-headers": "*", "access-control-allow-methods": "*" };
   const json = (route, status, body) => route.fulfill({ status, headers: { ...cors, "content-type": "application/json" }, body: JSON.stringify(body) });
@@ -965,6 +966,10 @@ function fakeFirebase({ autoVerify = true } = {}) {
       Object.defineProperty(docs[uid], "atMs", { value: Date.now(), enumerable: false });
       return json(route, 200, { writeResults: [{ updateTime }], commitTime: updateTime });
     }
+    if (url.host === "firestore.googleapis.com" && url.pathname.endsWith("/admin/stats")) {
+      if (!admin.uid || req.headers().authorization !== `Bearer tok-${admin.uid}`) return json(route, 403, { error: { status: "PERMISSION_DENIED", message: "Missing or insufficient permissions." } });
+      return admin.stats ? json(route, 200, { fields: { json: { stringValue: JSON.stringify(admin.stats) } } }) : json(route, 404, { error: { status: "NOT_FOUND" } });
+    }
     if (url.host === "firestore.googleapis.com" && url.pathname.includes("/remind/")) {
       const uid = decodeURIComponent(url.pathname.split("/").pop());
       if (req.method() === "DELETE") { delete reminds[uid]; return json(route, 200, {}); }
@@ -979,7 +984,7 @@ function fakeFirebase({ autoVerify = true } = {}) {
     return json(route, 404, { error: { message: "unexpected " + req.url() } });
   }
   return {
-    docs, flaky, users, writes, reminds, calls, codes, google, appcheck,
+    docs, flaky, users, writes, reminds, calls, codes, google, appcheck, admin,
     progress: (uid) => docs[uid] && JSON.parse(docs[uid].fields.progress.stringValue),
     async page() {
       const p = await newPage();
@@ -997,6 +1002,42 @@ function fakeFirebase({ autoVerify = true } = {}) {
     },
   };
 }
+
+await t("admin: only the admin sees the dashboard; totals, charts with table views, item names", async () => {
+  const { summarize } = await import("../tools/admin-stats-logic.mjs");
+  const fb = fakeFirebase();
+  const p = await fb.page();
+  await p.goto(BASE + "#/signup");
+  await p.click("button:has-text('Continue with email')");
+  await p.fill("#f-email", "owner@example.com");
+  await p.fill("#f-password", "pass word 42");
+  await p.click("button:has-text('Sign up')");
+  await p.locator(".levels").waitFor();
+  await go(p, "#/admin");
+  await p.locator("main .notice:has-text('for the site owner')").waitFor();
+  fb.admin.uid = "u1";
+  await p.reload();
+  await p.locator("main .notice:has-text('No totals yet')").waitFor();
+  const now = Date.now(), today = new Date(now).toISOString().slice(0, 10);
+  const learner = (bad) => ({ state: { settings: { examLevel: "n5" }, lessons: { 1: { done: { a: 1 }, scores: { test: 90, ktest: 80 } }, 2: { done: { a: 1 }, scores: {} } }, activity: { [today]: 2 }, streak: { last: today, count: 3 }, tests: { "jlpt-n5-1": { best: 120, passed: true, history: [{}] } }, srs: { "v:n5-l1-v1": { s: 1, ok: 1, bad } } }, bytes: 2000 });
+  fb.admin.stats = summarize({ now, users: [{ created: now, lastSignIn: now, verified: true, providers: ["password"] }], progress: [learner(3), learner(4), learner(5)], remind: [] });
+  await p.reload();
+  await p.locator(".kpis .stat").first().waitFor();
+  const kpis = await p.locator(".kpis").innerText();
+  assert.match(kpis, /Accounts\s*1/);
+  assert.match(kpis, /Active today\s*3/);
+  assert.equal(await p.locator(".lessons-cols .col").count(), 50);
+  assert.equal(await p.locator(".lessons-cols .col").first().getAttribute("aria-label"), "Lesson 1: 3 started, 3 passed");
+  await p.locator(".lessons-cols .col").nth(1).hover();
+  await p.locator(".viz-tip.on:has-text('Lesson 2')").waitFor();
+  await p.locator("td.item-name:has-text('Word: わたし')").waitFor();
+  assert.match(await p.locator("table.num-table").first().innerText(), /N5 mock 1\s+3\s+3\s+100%\s+120\/180/);
+  assert.ok(await p.locator("details.table-view").count() >= 4, "table views under the charts");
+  assert.doesNotMatch(await p.locator("main").innerText(), /owner@example/);
+  if (process.env.SHOT) for (const th of ["light", "dark"]) { await p.evaluate((x) => document.documentElement.setAttribute("data-theme", x), th); await p.waitForTimeout(900); await p.screenshot({ path: `${process.env.SHOT}/admin-${th}.png`, fullPage: true }); }
+  for (let i = errors.length - 1; i >= 0; i--) if (/status of (403|404)/.test(errors[i])) errors.splice(i, 1);
+  await p.close();
+});
 
 await t("accounts: App Check: cloud saves carry a token from reCAPTCHA, loaded only once someone logs in", async () => {
   const fb = fakeFirebase();

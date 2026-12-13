@@ -35,6 +35,13 @@ async function call(url, { method = "GET", body, keepalive = false } = {}) {
 }
 
 /** The user's saved progress, the version it is at and when it was saved: { progress, updateTime, at } (null/0 if none yet). */
+/** The admin dashboard's totals (admin/stats), or null when they haven't been made yet. Refused unless you are the admin. */
+export async function adminStats() {
+  const d = await call(`${base()}/admin/stats`);
+  const s = d?.fields?.json?.stringValue;
+  return s ? JSON.parse(s) : null;
+}
+
 export async function pull(uid) {
   const d = await call(docUrl(uid));
   const s = d?.fields?.progress?.stringValue;

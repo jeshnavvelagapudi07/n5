@@ -47,6 +47,9 @@ From then on, a push whose tests fail is not published.
 ### 8. Search engines — 5 min
 ✅ Done (verified with the HTML tag; sitemap.xml submitted).
 
+### 8b. Admin dashboard — 5 min
+Follow [admin.md](admin.md): paste the new `firestore.rules` in Firebase, add the `ADMIN_EMAIL` secret on GitHub, run the **admin stats** workflow, then open `#/admin`.
+
 ## Needs a decision or outside help
 
 ### 9. Legal (before advertising the site widely)

@@ -343,3 +343,30 @@ test("robustness: a too-large progress file is refused before parsing", async ()
   const { importJSON, MAX_IMPORT } = await import("../app/js/store.js");
   assert.throws(() => importJSON(" ".repeat(MAX_IMPORT + 1)), /too large to import/);
 });
+
+test("admin stats: totals, active days, lesson funnel, hardest items, streak buckets", async () => {
+  const { summarize } = await import("../tools/admin-stats-logic.mjs");
+  const now = Date.parse("2027-03-10T12:00:00Z");
+  const srs = (bad, ok) => ({ "v:n5-l1-v1": { s: 1, due: 0, ok, bad } });
+  const learner = (extra) => ({ state: { settings: {}, lessons: {}, tests: {}, srs: srs(3, 1), activity: {}, streak: {}, ...extra }, bytes: 1000 });
+  const s = summarize({
+    now,
+    users: [{ created: now - 3_600_000, lastSignIn: now, verified: true, providers: ["google.com"] }, { created: now - 40 * 86_400_000, lastSignIn: 0, verified: false, providers: ["password"] }],
+    progress: [
+      learner({ activity: { "2027-03-10": 2 }, streak: { last: "2027-03-10", count: 8 }, lessons: { 2: { done: { a: 1 }, scores: { test: 95, ktest: 70 } } }, tests: { "jlpt-n5-1": { best: 80, passed: true, history: [{}, {}] }, "kread-1": { best: 300 } } }),
+      learner({ activity: { "2027-03-05": 1 }, streak: { last: "2027-03-05", count: 9 }, lessons: { 2: { done: { a: 1 }, scores: { test: 50 } } }, tests: { "jlpt-n5-1": { best: 40, passed: false, history: [{}] } } }),
+      learner({ activity: {}, settings: { examLevel: "n4", examDate: "2027-07-05" } }),
+    ],
+    remind: [{ push: true, email: false, subs: { d1: {} }, sentAt: now - 3_600_000 }, { push: true, email: true, subs: {}, sentAt: null }],
+  });
+  assert.deepEqual(s.accounts, { total: 2, verified: 1, google: 1, email: 1, new7: 1, signedIn7: 1 });
+  assert.deepEqual([s.learners.active1, s.learners.active7, s.learners.active30, s.learners.examDates], [1, 2, 2, 1]);
+  assert.deepEqual(s.active.at(-1), ["2027-03-10", 1]);
+  assert.deepEqual(s.lessons[1], { n: 2, started: 2, passed: 1 });
+  assert.deepEqual(s.levels, { n5: 0, n4: 1, none: 2 });
+  assert.deepEqual(Object.fromEntries(s.streaks), { "0": 2, "1–2": 0, "3–6": 0, "7–29": 1, "30+": 0 }, "a streak last active 5 days ago is over");
+  assert.deepEqual(s.tests, [{ id: "jlpt-n5-1", group: "Mock exams", learners: 2, passed: 1, attempts: 3, avgBest: 60 }], "speed reading is left out");
+  assert.deepEqual(s.hardest, [{ key: "v:n5-l1-v1", learners: 3, ok: 3, bad: 9, missRate: 75 }]);
+  assert.deepEqual(s.reminders, { push: 1, email: 1, sent24h: 1 });
+  assert.deepEqual(s.storage, { totalBytes: 3000, maxBytes: 1000, limitBytes: 900_000 });
+});

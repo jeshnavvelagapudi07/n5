@@ -70,3 +70,19 @@ test("reminders: own record only, valid fields, the sender's fields can't be cha
   await assertFails(updateDoc(doc(db("A"), "remind", "A"), { email: false, at: serverTimestamp() }), "within 10 s");
 });
 const seed2 = (uid, data) => env.withSecurityRulesDisabled((c) => setDoc(doc(c.firestore(), "remind", uid), data));
+
+test("admin dashboard: only a marked admin with a confirmed email reads admin/stats; nobody writes it", async () => {
+  await env.withSecurityRulesDisabled(async (c) => {
+    await setDoc(doc(c.firestore(), "admin", "stats"), { json: "{}" });
+    await setDoc(doc(c.firestore(), "admins", "boss"), { at: Timestamp.now() });
+  });
+  const as = (uid, verified) => env.authenticatedContext(uid, { email_verified: verified }).firestore();
+  await assertSucceeds(getDoc(doc(as("boss", true), "admin", "stats")));
+  await assertFails(getDoc(doc(as("boss", false), "admin", "stats")), "email not confirmed");
+  await assertFails(getDoc(doc(as("A", true), "admin", "stats")), "a learner");
+  await assertFails(getDoc(doc(db(null), "admin", "stats")), "logged out");
+  await assertFails(setDoc(doc(as("boss", true), "admin", "stats"), { json: "{\"x\":1}" }), "not even the admin writes");
+  await assertFails(setDoc(doc(as("A", true), "admins", "A"), { at: Timestamp.now() }), "nobody can make themselves admin");
+  await assertSucceeds(getDoc(doc(as("boss", true), "admins", "boss")), "the admin sees their own mark");
+  await assertFails(getDoc(doc(as("A", true), "admins", "boss")), "but not others'");
+});
