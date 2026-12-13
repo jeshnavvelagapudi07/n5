@@ -2,6 +2,12 @@
 
 Updated incrementally. Newest entry first.
 
+## 2026-12-13 — session 6c: Phase 6 (CI and monitoring)
+
+- Actions pinned to commit SHAs, `permissions: contents: read`, Playwright pinned (1.63.0), `npm run lint` (ESLint 9: undefined names, unused code, no innerHTML) in CI; 13 unused imports/variables removed.
+- `.github/dependabot.yml` (npm + actions, monthly); `.github/workflows/uptime.yml` (daily; opens one issue when the live site or its lesson data fails).
+- Not done: gated deploy (owner O-06), client error reports.
+
 ## 2026-12-13 — session 6b: email links fixed, Phase 5 (CSP, fonts), T-07
 
 - **Email links:** checked: the API key's website restriction refuses Firebase's own action page (`…firebaseapp.com`, "Permission denied") while the site's origin works, so Firebase's page always says "expired or already used" though the link is unused. The confirm-email and reset pages now take the pasted link and use it on the site. Owner fix: set the action URL, or allow the firebaseapp.com origin on the key (docs/accounts.md).

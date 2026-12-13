@@ -1,4 +1,4 @@
-import { h, add, fill, page, crumbs, btnLink, btn, bar, empty, icon, skeleton } from "../ui.js";
+import { h, add, page, crumbs, btnLink, btn, bar, empty, skeleton } from "../ui.js";
 import * as D from "../data.js";
 import * as G from "../gen.js";
 import * as store from "../store.js";

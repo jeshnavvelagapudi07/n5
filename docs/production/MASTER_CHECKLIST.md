@@ -2,7 +2,7 @@
 
 Generated from [docs/audit/register.json](../audit/register.json) by `tools/audit_checklist.py`; edit the register, not this file. Baseline commit `fdc9618`, audited 2026-12-13. Full report: [docs/audit/README.md](../audit/README.md). Tasks: [IMPLEMENTATION_TASKS.md](IMPLEMENTATION_TASKS.md).
 
-Statuses: PASS 27, FAIL 15, PARTIAL 18, NOT VERIFIED 8, NOT APPLICABLE 5, BLOCKED 3 — 76 checkpoints.
+Statuses: PASS 28, FAIL 11, PARTIAL 21, NOT VERIFIED 8, NOT APPLICABLE 5, BLOCKED 3 — 76 checkpoints.
 
 ## Launch blockers (12 open)
 
@@ -14,8 +14,8 @@ Statuses: PASS 27, FAIL 15, PARTIAL 18, NOT VERIFIED 8, NOT APPLICABLE 5, BLOCKE
 | AZ-02 | P1 | PARTIAL | A single account cannot exhaust shared cloud quota | Rules: require a server-time field (request.resource.data.at == request.time) and request.time > resource.data.at + duration.value(10,'s'); App Check (SEC-06) |
 | DB-02 | P1 | BLOCKED | Automated backups and tested restore | Decision: enable Blaze with a budget alert to use daily backups (7-day retention) and PITR, or accept the risk and document it |
 | IP-02 | P1 | PARTIAL | Use of third-party trademarks (Minna no Nihongo, JLPT, NAT) does not imply affiliation | Legal review; keep the book name out of the app name and icons; keep the disclaimer next to every use |
-| OPS-01 | P1 | FAIL | Uptime, errors and quota usage are monitored with alerts | Free: scheduled GitHub Action that loads the site and a data file daily (and opens an issue on failure); weekly look at Firebase Usage dashboard; consider a privacy-preserving error beacon later |
-| OPS-02 | P1 | FAIL | Production deploys only after tests pass; rollback is documented | Switch Pages source to 'GitHub Actions' and deploy with actions/deploy-pages after the test job; rollback = git revert + push (documented) |
+| OPS-01 | P1 | PARTIAL | Uptime, errors and quota usage are monitored with alerts | Free: scheduled GitHub Action that loads the site and a data file daily (and opens an issue on failure); weekly look at Firebase Usage dashboard; consider a privacy-preserving error beacon later |
+| OPS-02 | P1 | PARTIAL | Production deploys only after tests pass; rollback is documented | Switch Pages source to 'GitHub Actions' and deploy with actions/deploy-pages after the test job; rollback = git revert + push (documented) |
 | OPS-05 | P1 | FAIL | Incident response, recovery objectives and runbooks exist | docs/audit/operations.md: severity levels, owner contacts, quota-exhaustion, credential-compromise, bad-deploy, data-loss runbooks; RPO/RTO |
 | PRV-01 | P1 | FAIL | Privacy policy is accurate and complete | Rewrite with the data inventory (docs/audit/README.md §Privacy); add a private contact; then legal review |
 | PRV-02 | P1 | FAIL | Terms of service | Draft terms; legal review |
@@ -27,18 +27,18 @@ Weighted share of applicable checkpoints that are proven: PASS = 1, PARTIAL = 0.
 
 | Area | Score | Applicable checkpoints | Open launch blockers |
 |---|---|---|---|
-| Application security | 0.48 | 12 | — |
+| Application security | 0.55 | 12 | — |
 | Authentication & sessions | 0.69 | 12 | AUTH-13 |
 | Authorization | 0.75 | 2 | AZ-02 |
 | API quality & data integrity | 1.00 | 7 | — |
 | Database | 0.29 | 3 | DB-02 |
-| Code maintainability & testing | 0.42 | 3 | — |
+| Code maintainability & testing | 0.58 | 3 | — |
 | Exams & learning UX | 0.50 | 3 | — |
 | Accessibility | 0.00 | 1 | — |
 | Performance | 0.00 | 2 | — |
 | Scalability | 0.36 | 4 | SCL-02 |
 | Infrastructure | 0.50 | 1 | — |
-| Deployment & operations | 0.08 | 5 | OPS-01, OPS-02, OPS-05 |
+| Deployment & operations | 0.31 | 5 | OPS-01, OPS-02, OPS-05 |
 | Privacy | 0.25 | 6 | PRV-01, PRV-02, PRV-03 (P0) |
 | Content & IP | 0.31 | 7 | IP-01 (P0), IP-02 |
 | Mobile & stores | 0.50 | 1 | — |
@@ -71,8 +71,8 @@ Weighted share of applicable checkpoints that are proven: PASS = 1, PARTIAL = 0.
 | [DB-02](#db-02) | Database | Automated backups and tested restore | BLOCKED | High | yes | - |
 | [IP-02](#ip-02) | Intellectual property | Use of third-party trademarks (Minna no Nihongo, JLPT, NAT) does not imply affiliation | PARTIAL | Medium | yes | index.html:7,55; README.md |
 | [IP-03](#ip-03) | Intellectual property | Voice-model licences allow publishing the generated audio (and commercial use if planned) | NOT VERIFIED | Medium | no | ATTRIBUTION.md (Listening audio) |
-| [OPS-01](#ops-01) | Observability | Uptime, errors and quota usage are monitored with alerts | FAIL | Medium | yes | - |
-| [OPS-02](#ops-02) | DevSecOps | Production deploys only after tests pass; rollback is documented | FAIL | Medium | yes | .github/workflows/test.yml |
+| [OPS-01](#ops-01) | Observability | Uptime, errors and quota usage are monitored with alerts | PARTIAL | Medium | yes | - |
+| [OPS-02](#ops-02) | DevSecOps | Production deploys only after tests pass; rollback is documented | PARTIAL | Medium | yes | .github/workflows/test.yml |
 | [OPS-05](#ops-05) | Operations | Incident response, recovery objectives and runbooks exist | FAIL | Medium | yes | - |
 | [PRV-01](#prv-01) | Privacy | Privacy policy is accurate and complete | FAIL | Medium | yes | privacy.html |
 | [PRV-02](#prv-02) | Privacy | Terms of service | FAIL | Medium | yes | - |
@@ -102,7 +102,7 @@ Weighted share of applicable checkpoints that are proven: PASS = 1, PARTIAL = 0.
 | [AUTH-12](#auth-12) | Authentication | No open redirect after login | PASS | Info | no | app/js/views/account.js:32; app/js/router.js:21 |
 | [CNT-01](#cnt-01) | Content quality | Content is automatically checked | PASS | Info | no | tools/check_*.py; .github/workflows/test.yml:17 |
 | [CNT-02](#cnt-02) | Content quality | Learners can report a wrong question or translation | FAIL | Low | no | - |
-| [CQ-01](#cq-01) | Code quality | Linting, formatting and type checking run in CI | FAIL | Low | no | package.json |
+| [CQ-01](#cq-01) | Code quality | Linting, formatting and type checking run in CI | PARTIAL | Low | no | package.json |
 | [DB-01](#db-01) | Database | The data model fits the workload and limits | PASS | Info | no | firestore.rules:9; app/js/store.js:21 |
 | [DB-03](#db-03) | Database | Database location and encryption are known | NOT VERIFIED | Low | no | - |
 | [EX-02](#ex-02) | Exam integrity | Mock score reports say they are practice estimates, not official JLPT results | PASS | Low | no | app/js/views/jlpt.js:579 |
@@ -122,7 +122,7 @@ Weighted share of applicable checkpoints that are proven: PASS = 1, PARTIAL = 0.
 | [SEC-03](#sec-03) | Browser security | Clickjacking, HSTS, nosniff, Referrer-Policy, Permissions-Policy | NOT VERIFIED | Low | no | - |
 | [SEC-07](#sec-07) | AI / LLM | Prompt injection cannot reach private data or tools; AI output is treated as untrusted | PASS | Low | no | app/js/ai.js; app/js/tutor.js:30-80; app/js/ui.js:2 |
 | [SEC-11](#sec-11) | Supply chain | Dependencies are free of known vulnerabilities and updated | PARTIAL | Low | no | package.json; package-lock.json; app/vendor/motion.js |
-| [SEC-12](#sec-12) | Supply chain | CI actions and tools are pinned | FAIL | Low | no | .github/workflows/test.yml:7-17 |
+| [SEC-12](#sec-12) | Supply chain | CI actions and tools are pinned | PASS | Low | no | .github/workflows/test.yml:7-17 |
 | [SEC-13](#sec-13) | Governance | Security contact and vulnerability disclosure policy | PARTIAL | Low | no | - |
 
 ### P3
@@ -483,11 +483,11 @@ Weighted share of applicable checkpoints that are proven: PASS = 1, PARTIAL = 0.
 
 ### CQ-01
 
-**Linting, formatting and type checking run in CI** — Code quality · P2 · FAIL · severity Low · does not block launch · complexity M
+**Linting, formatting and type checking run in CI** — Code quality · P2 · PARTIAL · severity Low · does not block launch · complexity M
 
 - Reference: NIST SSDF PW.7
 - Where: package.json
-- Evidence: No ESLint/Prettier/tsc. Modules carry JSDoc in places.
+- Evidence: ESLint (eslint.config.js: undefined names, unused code, no innerHTML) runs in CI via npm run lint. No formatter or type checking.
 - Existing: Consistent hand style; tests
 - Missing: Static checks
 - Remediation: Add ESLint (flat config, browser globals, no-restricted-properties for innerHTML) and tsc --checkJs --noEmit on app/js gradually
@@ -749,11 +749,11 @@ Weighted share of applicable checkpoints that are proven: PASS = 1, PARTIAL = 0.
 
 ### OPS-01
 
-**Uptime, errors and quota usage are monitored with alerts** — Observability · P1 · FAIL · severity Medium · blocks launch · complexity S
+**Uptime, errors and quota usage are monitored with alerts** — Observability · P1 · PARTIAL · severity Medium · blocks launch · complexity S
 
 - Reference: SRE monitoring; ASVS 7
 - Where: -
-- Evidence: No uptime check, no error tracking, no quota alert. Budget alerts need a billing account.
+- Evidence: Daily uptime check opens an issue (.github/workflows/uptime.yml). Not yet: client error reports, quota alerts (owner: Firebase console budget/usage alerts).
 - Existing: Sync status shown to the learner
 - Missing: Owner-facing monitoring
 - Remediation: Free: scheduled GitHub Action that loads the site and a data file daily (and opens an issue on failure); weekly look at Firebase Usage dashboard; consider a privacy-preserving error beacon later
@@ -763,11 +763,11 @@ Weighted share of applicable checkpoints that are proven: PASS = 1, PARTIAL = 0.
 
 ### OPS-02
 
-**Production deploys only after tests pass; rollback is documented** — DevSecOps · P1 · FAIL · severity Medium · blocks launch · complexity S
+**Production deploys only after tests pass; rollback is documented** — DevSecOps · P1 · PARTIAL · severity Medium · blocks launch · complexity S
 
 - Reference: NIST SSDF PS.3/PW.9; SRE release engineering
 - Where: .github/workflows/test.yml
-- Evidence: GitHub Pages publishes main directly; the test workflow runs in parallel and cannot stop a bad deploy
+- Evidence: CI runs lint, data checks, unit, browser and rules tests on every push. Deploy still from the branch: gating needs the owner to switch Pages to GitHub Actions (O-06). Rollback: git revert + push.
 - Existing: CI tests on every push
 - Missing: Gated deploy; documented rollback
 - Remediation: Switch Pages source to 'GitHub Actions' and deploy with actions/deploy-pages after the test job; rollback = git revert + push (documented)
@@ -1145,7 +1145,7 @@ Weighted share of applicable checkpoints that are proven: PASS = 1, PARTIAL = 0.
 
 - Reference: NIST SSDF PW.4; OWASP Top 10 A06 Vulnerable Components
 - Where: package.json; package-lock.json; app/vendor/motion.js
-- Evidence: npm audit: 0 vulnerabilities (at fdc9618). Runtime ships no npm packages except vendored Motion 12.43.0. No Dependabot/Renovate.
+- Evidence: Shipped site has no npm dependencies (npm audit --omit=dev: 0). Dev tools (firebase-tools, firebase-admin) have advisories; Dependabot monthly (.github/dependabot.yml) proposes updates.
 - Existing: Lockfile, dev-only deps
 - Missing: Automated update PRs
 - Remediation: Add .github/dependabot.yml for npm and github-actions
@@ -1155,11 +1155,11 @@ Weighted share of applicable checkpoints that are proven: PASS = 1, PARTIAL = 0.
 
 ### SEC-12
 
-**CI actions and tools are pinned** — Supply chain · P2 · FAIL · severity Low · does not block launch · complexity S
+**CI actions and tools are pinned** — Supply chain · P2 · PASS · severity Low · does not block launch · complexity S
 
 - Reference: OpenSSF Scorecard (Pinned-Dependencies)
 - Where: .github/workflows/test.yml:7-17
-- Evidence: Actions pinned by tag (@v4/@v5); playwright@1 installed unpinned; workflow has default token permissions
+- Evidence: All actions pinned to commit SHAs (tag in comment); Playwright pinned to 1.63.0; workflow permissions contents: read.
 - Existing: -
 - Missing: SHA pins; least-privilege token
 - Remediation: Pin actions to commit SHAs; pin playwright version; add 'permissions: contents: read'

@@ -2,7 +2,7 @@ import { h, add, fill, notFound, page, crumbs, btn, chip, bar } from "../ui.js";
 import * as D from "../data.js";
 import * as G from "../gen.js";
 import * as store from "../store.js";
-import { runQuiz, results, breakdown } from "../quiz.js";
+import { runQuiz, results } from "../quiz.js";
 import { rng, sample, shuffle, pct } from "../util.js";
 import * as tts from "../tts.js";
 

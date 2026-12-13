@@ -76,7 +76,7 @@ function start(d, name, extra = {}) {
 const VERIFY_SINCE = Date.UTC(2026, 11, 13);
 /** True while this email account still has to confirm its address. */
 export const needsVerify = () => !!session?.verify;
-export function markVerified() { if (session?.verify) { const { verify, ...rest } = session; write(rest); } }
+export function markVerified() { if (session?.verify) { const rest = { ...session }; delete rest.verify; write(rest); } }
 /** After a password log-in: a new account that hasn't confirmed its address yet goes to the confirm page. */
 export async function checkVerified() {
   const info = await lookup().catch(() => null);

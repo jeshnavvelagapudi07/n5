@@ -1,7 +1,7 @@
 import { askBox } from "../aiui.js";
 import { avatar } from "../tutor.js";
 import { strokeButton } from "../strokes.js";
-import { h, add, fill, notFound, jp, page, crumbs, btn, btnLink, link, chip, speakBtn, toast, STATUS_LABEL, bar, station, icon } from "../ui.js";
+import { h, add, notFound, jp, page, crumbs, btn, btnLink, link, chip, speakBtn, toast, STATUS_LABEL, bar, station, icon } from "../ui.js";
 import * as D from "../data.js";
 import * as G from "../gen.js";
 import * as store from "../store.js";
@@ -301,9 +301,8 @@ export async function practice({ n }) {
   const l = await meta(n);
   const root = h("div");
   async function start() {
-    const { words, pool, tests, ks } = await lessonPools(l);
+    const { words, pool, tests } = await lessonPools(l);
     const r = rng();
-    const mine = ks.list.filter((k) => k.lesson === l.id);
     // Kanji come after practice in the lesson, so practice is words and grammar only.
     const kq = [];
     const gq = sample(tests, 4, r).map((t) => G.fromTest(t, r));

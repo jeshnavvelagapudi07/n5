@@ -6,7 +6,6 @@ import { choicePanel, scene } from "./pictures.js";
 import * as fx from "./fx.js";
 import { TYPE_LABELS } from "./gen.js";
 import { pct, fmtClock } from "./util.js";
-import { settings } from "./store.js";
 import * as tts from "./tts.js";
 import * as audio from "./audio.js";
 import { T } from "./kana.js";
@@ -18,7 +17,6 @@ const EN_TYPES = new Set(["meaning", "kanji-meaning", "kana-read"]);
 /** Is answer p right? Typed questions (q.input) check the text; others compare the choice index. */
 export const isRight = (q, p) => (q.input ? p !== null && p !== "" && q.input.check(p) : p === q.answer);
 const correctText = (q) => (q.input ? q.input.show : q.choices[q.answer]);
-const NUM = ["１", "２", "３", "４"];
 
 export function studyLink(ref) {
   if (!ref?.lesson) return null;

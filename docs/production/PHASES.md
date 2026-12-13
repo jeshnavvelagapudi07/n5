@@ -13,7 +13,7 @@ Rule for every phase: everything stays **free**, with no billing, no second proj
 | 3 | Accounts: Continue with Google, a branded password-reset page, email verification, name and email change, safe delete, guest consent (T-12, T-10, T-05) | **Done** (owner: docs/accounts.md "Extra setup") |
 | 4 | Streaks and reminders: streak freeze (**done early**), push notifications for the installed app, email for laptop-only learners | **Done** (owner: docs/reminders.md). Not yet: milestone messages, weekly summary email |
 | 5 | Security hardening: CSP, self-hosted fonts, App Check (T-06, T-09) | CSP, fonts, referrer policy, T-07 robustness **done**; App Check waits for the owner (O-05: reCAPTCHA key + app registration) |
-| 6 | CI/CD and monitoring: deploy checks, uptime, error reports (T-08) | |
+| 6 | CI/CD and monitoring: deploy checks, uptime, error reports (T-08) | Pinned actions, permissions, Dependabot, ESLint in CI, daily uptime check **done**; gated deploy waits for the owner (O-06: Pages → GitHub Actions) |
 | 7 | Exams UX, accessibility, performance, SEO, robustness (T-11, T-13, T-07, T-01) | |
 | 8 | Privacy policy, terms and legal (T-14, L-01…L-04); see also [../legal/PATENT_AND_IP.md](../legal/PATENT_AND_IP.md) | |
 | + | Own reading and recorded listening for N4 mocks 2–5 (mocks 2–5 exist; they borrow checkpoint sets for now) | |

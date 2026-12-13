@@ -52,7 +52,7 @@ export function shortMeaning(m0, max = 70) {
 
 /** Words whose every kanji is one of the N5 kanji (what the JLPT N5 actually tests). */
 export function n5KanjiWord(w, kanjiSet) {
-  if (!hasKanji(w.kanji) || /[～〜…－\-]/.test(w.kanji) || w.type === "phrase") return false;
+  if (!hasKanji(w.kanji) || /[～〜…－-]/.test(w.kanji) || w.type === "phrase") return false;
   return [...w.kanji].every((c) => !KANJI_RE.test(c) || kanjiSet.has(c));
 }
 
@@ -308,7 +308,6 @@ export function kanjiTestQs(lessonId, kanjiList, allWords, r) {
   const pool = [...known, ...wordsWithLearnedKanji(examples, learned)].filter((w) => !seen.has(w.kanji) && seen.add(w.kanji));
   const target = shuffle(pool.filter((w) => [...w.kanji].some((c) => chars.has(c))), r);
   const nWords = Math.min(target.length, Math.max(4, 12 - mine.length));
-  const half = Math.ceil(nWords / 2);
   const readPool = pool.length >= 6 ? pool : allWords.filter((w) => hasKanji(w.kanji));
   const kref = (w) => ({ lesson: lessonId, kanji: [...w.kanji].find((c) => chars.has(c)) || [...w.kanji].find((c) => learned.has(c)) });
   // Lessons with few new kanji are topped up with review words from earlier lessons' kanji.

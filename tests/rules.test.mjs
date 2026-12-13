@@ -1,6 +1,5 @@
 // Firestore security rules tests (run on the emulator): npm run test:rules
 import { test, before, after, beforeEach } from "node:test";
-import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { initializeTestEnvironment, assertSucceeds, assertFails } from "@firebase/rules-unit-testing";
 import { doc, getDoc, setDoc, updateDoc, deleteDoc, serverTimestamp, Timestamp } from "firebase/firestore";

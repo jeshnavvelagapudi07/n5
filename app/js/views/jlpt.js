@@ -1,7 +1,7 @@
 // JLPT N5 and N4 mock exams, run like the paper test at an exam centre:
 // three timed sections, a question booklet grouped by もんだい with furigana over kanji,
 // listening played once, and a score report in the format of the official result notice.
-import { h, add, fill, page, crumbs, btn, btnLink, chip, ring, notFound, icon } from "../ui.js";
+import { h, page, crumbs, btn, btnLink, chip, ring, notFound, icon } from "../ui.js";
 import * as D from "../data.js";
 import * as G from "../gen.js";
 import * as store from "../store.js";

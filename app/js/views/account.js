@@ -1,4 +1,4 @@
-import { h, add, fill, page, btn, btnLink, link, toast } from "../ui.js";
+import { h, fill, page, btn, link, toast } from "../ui.js";
 import * as auth from "../auth.js";
 import * as sync from "../sync.js";
 import * as cloud from "../cloud.js";

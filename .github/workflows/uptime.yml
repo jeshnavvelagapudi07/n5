@@ -1,0 +1,33 @@
+name: uptime
+# Once a day: is the live site up and serving its lesson data? If not, open an issue (once).
+on:
+  schedule:
+    - cron: "23 5 * * *"
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: check the live site
+        id: check
+        continue-on-error: true
+        run: |
+          set -e
+          base=https://jeshnavvelagapudi07.github.io/n5
+          for path in / /index.html /data/n5/lessons.json /data/n4/lessons.json /app/js/main.js; do
+            curl -fsS --retry 3 --retry-delay 20 -o /dev/null "$base$path"
+          done
+          curl -fsS "$base/data/n5/lessons.json" | python3 -c "import json,sys; d=json.load(sys.stdin); assert d, 'empty lessons'"
+      - name: open an issue when it is down
+        if: steps.check.outcome == 'failure'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -z "$(gh issue list --repo "$GITHUB_REPOSITORY" --state open --search 'Site check failed in:title' --json number --jq '.[].number')" ]; then
+            gh issue create --repo "$GITHUB_REPOSITORY" --title "Site check failed" --body "The daily uptime check could not load the live site or its lesson data. Run: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+          fi
+          exit 1
