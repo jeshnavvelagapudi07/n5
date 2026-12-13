@@ -3,7 +3,7 @@
 Everything else is built and tested. These steps need your Google, Firebase, GitHub or Brevo login.
 All of them are free. Do them in this order; each says how long it takes and what it unlocks.
 
-Already done by you: Google sign-in client ID, email links, database rules, notification keys, reminder secrets (Brevo), contact email, reCAPTCHA site key, Search Console tag. App ID and Firestore location also received. Still to do: save the reCAPTCHA secret key in Firebase App Check (the site gets "App not registered" until then).
+Already done by you: Google sign-in client ID, email links, database rules, notification keys, reminder secrets (Brevo), contact email, App ID, Firestore location (nam5), App Check (Fraud Defense key; Settings → Check shows "✓ Working"), Search Console tag. Minimum age decided: 13+.
 
 ## Do now (about 30 minutes in total)
 
@@ -42,7 +42,7 @@ GitHub → Settings → Pages → Source: **GitHub Actions**. Then Settings → 
 From then on, a push whose tests fail is not published.
 
 ### 7. App Check (stops other people's scripts from using your free AI and database quota) — 10 min
-Firebase → App Check → register the web app with **reCAPTCHA v3** → send me the **site key** (it's public). Don't press "Enforce" yet; I'll wire it up and tell you when it's safe.
+✅ Done (Fraud Defense key; Settings → App → Check says "✓ Working"). Don't press "Enforce" until the App Check metrics show mostly verified requests for a few days. Firebase AI Logic enforces by itself on 21 Jan 2027.
 
 ### 8. Search engines — 5 min
 Google Search Console → add the property `https://jeshnavvelagapudi07.github.io/n5/` → Sitemaps → submit `sitemap.xml`.
@@ -50,8 +50,8 @@ Google Search Console → add the property `https://jeshnavvelagapudi07.github.i
 ## Needs a decision or outside help
 
 ### 9. Legal (before advertising the site widely)
-- **Word lists (most important):** the lesson word lists came from the MinnaNoDS project, which has no licence. Ask its author for permission (or a licence), or I replace the data with my own lists.
-- **Children:** decide the minimum age and whether parents must agree (India's DPDP Act; COPPA/GDPR if you have learners there). The policy now asks under-13s to ask a parent first.
+- **Word lists (most important):** decided: keep the current lists (every word, in the book's order) and ask the MinnaNoDS author for permission in a GitHub issue at github.com/vitto4/MinnaNoDS/issues/new. If there's no answer or the answer is no, the fallback is to check each lesson's list against your own copy of the book and record that the lists were made from it. Either way, which words a commercial textbook uses is a legal question that a lawyer should confirm before the site is advertised.
+- **Children:** ✅ decided: accounts are for 13 or older (sign-up page, terms and privacy policy say so).
 - **Voices:** save a copy of each AivisHub voice model's licence page (morioki, まお, fumifumi).
 - **Review:** have someone with legal knowledge read `privacy.html` and `terms.html` (both say "Draft" until then).
 
