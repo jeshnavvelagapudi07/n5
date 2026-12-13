@@ -118,8 +118,11 @@ async function render(handler, params, path) {
   tts.stop();
   const section = path === "/" ? "/" : `/${path.split("/")[1]}`;
   // Courses are opened from Home, so their pages light up Home in the nav.
-  const navFor = ["/lesson", "/checkpoint", "/n5", "/n4", "/kana"].includes(section) ? "/" : section;
-  document.querySelectorAll(".site-nav a").forEach((a) => a.toggleAttribute("aria-current", a.getAttribute("href") === `#${navFor}`));
+  // The Mock tab opens the mock exams of the level being studied: N4 once an N4 lesson is started.
+  const n4 = Array.from({ length: 25 }, (_, i) => 26 + i).some((n) => store.lessonStatus(n) !== "new");
+  document.querySelectorAll('.site-nav a[data-mock]').forEach((a) => a.setAttribute("href", n4 ? "#/n4/mock" : "#/mock"));
+  const navFor = path.startsWith("/n4/mock") ? "/n4/mock" : ["/lesson", "/checkpoint", "/n5", "/n4", "/kana"].includes(section) ? "/" : section;
+  document.querySelectorAll(".site-nav a").forEach((a) => a.toggleAttribute("aria-current", a.getAttribute("href") === `#${navFor}` || (a.hasAttribute("data-mock") && /^\/(n4\/)?mock/.test(path))));
   if (!handler) {
     show(page({ title: "Page not found", eyebrow: "404" }, empty({ title: "This station doesn't exist", text: "The page you were looking for isn't on the line.", action: btnLink("#/", "Go home", "primary") })));
     return;

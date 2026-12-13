@@ -909,6 +909,7 @@ await t("N4: the line, a lesson, its words and grammar", async () => {
   await p.locator(".q-card").waitFor();
   await go(p, "#/search?q=graduate");
   await p.locator("main :text('lesson 31')").first().waitFor();
+  assert.equal(await p.locator(".site-nav a[data-mock]").first().getAttribute("href"), "#/n4/mock", "the Mock tab follows the level being studied");
   await p.context().close();
 });
 
