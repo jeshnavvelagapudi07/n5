@@ -1,3 +1,4 @@
+import { askBox } from "../aiui.js";
 import { strokeButton } from "../strokes.js";
 import { h, add, fill, notFound, jp, page, crumbs, btn, btnLink, link, chip, speakBtn, toast, STATUS_LABEL, bar, station, icon } from "../ui.js";
 import * as D from "../data.js";
@@ -182,6 +183,8 @@ export async function grammar({ n, id }) {
     g.notes?.length ? h("ul", { class: "notes" }, g.notes.map((x) => h("li", {}, T(x)))) : null,
     h("h2", {}, "Examples"),
     h("ol", { class: "examples" }, g.examples.map((e) => h("li", {}, jp(e.ja, e.kana, { speak: e.kana }), h("p", { class: "en" }, e.en)))),
+    askBox(`Grammar point from lesson ${l.id}: ${g.pattern} — ${g.title}\nHow to make it: ${g.formation}\nExplanation: ${g.explanation}\nExamples:\n${g.examples.map((e) => `${e.ja} (${e.en})`).join("\n")}`,
+      { label: "Ask the AI about this grammar", placeholder: "For example: can I use this with past tense?" }),
     h("div", { class: "row sticky-actions" },
       tests.length ? btn(`Check yourself (${tests.length} question${tests.length > 1 ? "s" : ""}) →`, () => quiz(), "primary")
         : btn("Mark as understood ✓", () => { store.completeStep(l.id, key); store.learnItems([`g:${g.id}`]); go(after(l, key).href.slice(1)); }, "primary"),

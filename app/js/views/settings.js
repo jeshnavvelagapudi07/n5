@@ -3,6 +3,7 @@ import * as store from "../store.js";
 import * as tts from "../tts.js";
 import { applyTheme, switchTheme } from "../theme.js";
 import * as install from "../install.js";
+import * as ai from "../ai.js";
 
 export async function settings() {
   const s = store.settings();
@@ -59,6 +60,9 @@ export async function settings() {
         h("input", { type: "date", class: "answer-input set-date", "aria-label": "JLPT exam date", value: s.examDate || "",
           onchange: (e) => { store.setSetting("examDate", e.target.value || null); toast(e.target.value ? "Exam date saved." : "Exam date cleared."); } }))),
 
+    h("h2", {}, "AI help"),
+    h("div", { class: "settings-group" }, aiRows(row)),
+
     h("h2", {}, "App"),
     h("div", { class: "settings-group" }, installRow(row)),
 
@@ -97,4 +101,26 @@ function installRow(row) {
   draw();
   const off = install.onChange(() => { if (!document.body.contains(ctrl)) return off(); draw(); });
   return row("Install the app", "Opens in its own window or from your home screen, and works offline.", ctrl);
+}
+
+/** AI help: where answers come from, today's use, and an optional personal Gemini key. */
+function aiRows(row) {
+  const st = ai.status();
+  const state = h("span", { class: "sub ai-state" });
+  const draw = () => {
+    const s = ai.status();
+    state.textContent = s.own ? "Using your own Gemini key (only in this browser)."
+      : s.site && !s.siteOff ? `Using the site's free AI: ${s.used} of ${s.limit} answers used today on this device.`
+      : s.site ? "The site's free AI isn't switched on yet. Add your own key below to use AI help now."
+      : "No AI is set up. Add your own free Gemini key below.";
+  };
+  draw();
+  const input = h("input", { type: "password", class: "answer-input ai-key", autocomplete: "off", spellcheck: false, "aria-label": "Your Gemini API key", placeholder: st.own ? "Saved ✓ (paste a new key to replace it)" : "Paste your key (starts with AIza…)" });
+  return [
+    row("Where answers come from", "Explanations of wrong answers, questions about grammar, and the Talk conversations use Google's free Gemini AI.", state),
+    row("Your own Gemini key (optional)", "Free from Google AI Studio (aistudio.google.com → Get API key). Gives you your own daily limit. Kept only in this browser: never synced or sent anywhere except Google.",
+      h("div", { class: "row", style: "margin:0" }, input,
+        btn("Save", () => { const v = input.value.trim(); if (!/^AIza[\w-]{20,}$/.test(v)) { toast("That doesn't look like a Gemini key (it starts with AIza)."); return; } ai.setOwnKey(v); input.value = ""; input.placeholder = "Saved ✓ (paste a new key to replace it)"; draw(); toast("Key saved in this browser."); }, "small primary", "key-round"),
+        btn("Remove", () => { ai.setOwnKey(""); input.placeholder = "Paste your key (starts with AIza…)"; draw(); toast("Key removed."); }, "small ghost"))),
+  ];
 }

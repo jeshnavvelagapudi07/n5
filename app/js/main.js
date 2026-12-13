@@ -21,6 +21,7 @@ import { search } from "./views/search.js";
 import { settings } from "./views/settings.js";
 import { progress } from "./views/progress.js";
 import { styleguide } from "./views/styleguide.js";
+import * as C from "./views/chat.js";
 
 store.load();
 applyTheme();
@@ -53,6 +54,8 @@ route("/mock", J.examList);
 route("/mock/drill/:kind", J.drill);
 route("/mock/:n", J.exam);
 route("/progress", progress);
+route("/chat", C.chatList);
+route("/chat/:id", C.chat);
 route("/search", search);
 route("/settings", settings);
 route("/styleguide", styleguide);

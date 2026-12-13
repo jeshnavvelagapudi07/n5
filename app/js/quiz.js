@@ -11,6 +11,7 @@ import * as tts from "./tts.js";
 import * as audio from "./audio.js";
 import { T } from "./kana.js";
 import { setGuard } from "./router.js";
+import { explainButton } from "./aiui.js";
 
 const EN_TYPES = new Set(["meaning", "kanji-meaning", "kana-read"]);
 
@@ -217,7 +218,8 @@ function feedback(q, p) {
     h("p", { class: "verdict" }, icon(ok ? "circle-check" : "circle-x", { size: 22 }), h("span", {}, ok ? pick(PRAISE) : q.input ? `The answer is: ${q.input.show}` : `The answer is ${q.answer + 1}: ${q.choices[q.answer]}`)),
     q.full ? h("p", { lang: "ja", class: "ja-line" }, q.full) : null,
     q.why ? h("p", { class: "why" }, q.why) : null,
-    !ok && study ? h("p", {}, h("a", { href: study[0] }, study[1])) : null);
+    !ok && study ? h("p", {}, h("a", { href: study[0] }, study[1])) : null,
+    ok ? null : explainButton(q, p));
 }
 
 export function passageView(p, showEn) {
@@ -299,5 +301,6 @@ function mistake({ q, picked }) {
     h("p", {}, "Your answer: ", picked === null ? "—" : q.input ? picked : q.choices[picked], " · Correct: ", h("strong", {}, correctText(q))),
     q.full ? h("p", { lang: "ja" }, q.full) : null,
     q.why ? h("p", { class: "why" }, q.why) : null,
-    study ? h("p", { class: "study" }, h("a", { href: study[0], class: "btn ghost small" }, icon("book-open", { size: 16 }), " ", study[1], " →")) : null);
+    study ? h("p", { class: "study" }, h("a", { href: study[0], class: "btn ghost small" }, icon("book-open", { size: 16 }), " ", study[1], " →")) : null,
+    explainButton(q, picked));
 }

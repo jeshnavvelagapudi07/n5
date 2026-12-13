@@ -719,6 +719,82 @@ await t("accounts: login required, sign up keeps guest progress, saves to the cl
   await q.close();
 });
 
+await t("AI: explain a wrong answer, ask about grammar, talk in Japanese, settings (fake model)", async () => {
+  const p = await newPage();
+  await p.context().addInitScript(() => {
+    globalThis.__aiCalls = [];
+    globalThis.__N5_AI__ = async ({ system, turns, schema }) => {
+      globalThis.__aiCalls.push({ system, turns, schema: !!schema });
+      if (globalThis.__aiFail) throw { kind: globalThis.__aiFail };
+      const last = turns[turns.length - 1].text;
+      if (schema) return { ja: "そうですか 。 いい ですね 。", kana: "そうですか。いいですね。", en: "I see. Nice.", fix: last.includes("を いきます") ? "がっこうへ いきます" : "", note: last.includes("を いきます") ? "Use へ or に with いきます." : "", hints: ["はい、そうです", "いいえ"] };
+      return `**Because** of the particle.\n\n- point one\n- point two`;
+    };
+  });
+  // a wrong answer in practice mode: "Explain with AI" shows the answer, a follow-up works
+  await go(p, "#/lesson/3/grammar/n5-l3-g1");
+  await p.click("text=Check yourself");
+  await p.locator(".q-card .choice:not([data-correct])").first().click();
+  await p.click(".feedback .ai-btn");
+  await p.locator(".feedback .ai-a strong:has-text('Because')").waitFor();
+  assert.equal(await p.locator(".feedback .ai-a li").count(), 2, "lists are formatted");
+  const ctx = await p.evaluate(() => globalThis.__aiCalls[0].turns[0].text);
+  assert.match(ctx, /Correct answer: \d\. \S/, "the AI is told the correct answer");
+  assert.match(ctx, /Learner chose: /, "and what the learner chose");
+  await p.fill(".feedback .ai-ask input", "One more example?");
+  await p.click(".feedback .ai-ask button");
+  await p.locator(".feedback .ai-q:has-text('One more example?')").waitFor();
+  await p.waitForFunction(() => document.querySelectorAll(".feedback .ai-a").length === 2);
+  // the grammar page's ask box
+  await go(p, "#/lesson/3/grammar/n5-l3-g2");
+  await p.fill(".ai-panel input", "Why?");
+  await p.click(".ai-panel button[type=submit]");
+  await p.locator(".ai-panel .ai-a").waitFor();
+  // Talk: a reply, a correction, ideas, and a friendly message when the free limit is reached
+  await go(p, "#/chat");
+  assert.equal(await p.locator(".topic").count(), 7);
+  await p.click(".topic:has-text('Your weekend')");
+  await p.locator("main h1:has-text('Your weekend')").waitFor();
+  await p.fill(".chat-form input", "がっこうを いきます");
+  await p.click(".chat-form .send");
+  await p.locator(".bubble.ai").nth(1).waitFor();
+  assert.equal((await p.locator(".bubble.ai").nth(1).locator(".ja").innerText()).trim(), "そうですか。いいですね。", "spaces around punctuation are tidied");
+  await p.locator(".bubble.me .fix:has-text('がっこうへ いきます')").waitFor();
+  await p.click(".hint-chip >> nth=0");
+  assert.equal(await p.inputValue(".chat-form input"), "はい、そうです");
+  await p.evaluate(() => { globalThis.__aiFail = "quota"; });
+  await p.click(".chat-form .send");
+  await p.locator(".chat-status .ai-err:has-text('today')").waitFor();
+  assert.equal(await p.inputValue(".chat-form input"), "はい、そうです", "the message is kept to send again");
+  assert.equal(await p.locator(".bubble.me").count(), 1);
+  await p.reload(); await p.locator("main h1").waitFor();
+  assert.equal(await p.locator(".bubble").count(), 3, "the conversation survives a reload");
+  await p.click("text=Start again");
+  assert.equal(await p.locator(".bubble").count(), 1);
+  // Settings: a personal key is checked, saved only in this browser, and removable
+  await go(p, "#/settings");
+  await p.fill(".ai-key", "nope");
+  await p.click(".set-row button:has-text('Save')");
+  assert.equal(await p.evaluate(() => localStorage.getItem("n5-ai-key")), null);
+  await p.fill(".ai-key", "AIzaSyTESTTESTTESTTESTTESTTESTTEST12");
+  await p.click(".set-row button:has-text('Save')");
+  await p.locator(".ai-state:has-text('your own Gemini key')").waitFor();
+  assert.ok(!(await p.evaluate(() => Object.keys(localStorage).filter((k) => k !== "n5-ai-key").map((k) => localStorage.getItem(k)).join(""))).includes("AIzaSyTEST"), "the key is kept apart from progress");
+  await p.click(".set-row button:has-text('Remove')");
+  assert.equal(await p.evaluate(() => localStorage.getItem("n5-ai-key")), null);
+  await p.context().close();
+});
+
+await t("AI: no buttons when no AI is set up", async () => {
+  const p = await newPage();
+  await go(p, "#/lesson/3/grammar/n5-l3-g1");
+  assert.equal(await p.locator(".ai-panel").count(), 0);
+  await p.click("text=Check yourself");
+  await p.locator(".q-card .choice:not([data-correct])").first().click();
+  assert.equal(await p.locator(".ai-btn").count(), 0);
+  await p.context().close();
+});
+
 await t("offline: the service worker serves pages visited before", async () => {
   const ctx = await browser.newContext();
   await ctx.addInitScript(() => { globalThis.__N5_FIREBASE__ = { apiKey: "", projectId: "" }; });

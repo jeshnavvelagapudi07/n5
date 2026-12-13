@@ -15,6 +15,7 @@ import { setGuard } from "../router.js";
 import { studyLink } from "../quiz.js";
 import { dictionary, rubyNodes } from "../furigana.js";
 import { choicePanel, scene } from "../pictures.js";
+import { explainButton } from "../aiui.js";
 
 export const EXAMS = 5;
 /** Mock exams 1..OWN_SETS have reading and listening written just for them (data/n5/reading/mock-N.json and data/n5/listening/mock-N.json). */
@@ -602,7 +603,8 @@ export function exam({ n, drill: dr = null }) {
             h("p", { lang: "ja", class: "ja" }, q.sentence || q.prompt || (q.passage ? `「${q.passage.title}」` : "")),
             h("p", {}, ok ? "✓ " : "✗ ", "Your answer: ", a == null ? "—" : `${CIRCLED[a]} ${q.choices[a]}`, " · Correct: ", h("strong", {}, `${CIRCLED[q.answer]} ${q.choices[q.answer]}`)),
             q.why ? h("p", { class: "why" }, q.why) : null,
-            !ok && study ? h("p", { class: "study" }, h("a", { href: study[0], class: "btn ghost small" }, study[1], " →")) : null);
+            !ok && study ? h("p", { class: "study" }, h("a", { href: study[0], class: "btn ghost small" }, study[1], " →")) : null,
+            ok ? null : explainButton(q, a ?? null));
         }))))));
   }
 

@@ -14,6 +14,7 @@ It follows the lesson order of *Minna no Nihongo*. In each lesson you learn the
 - **Online:** https://jeshnavvelagapudi07.github.io/n5/ (GitHub Pages, `main` / root).
 - **Accounts:** learners sign up and log in; each person's progress is saved to their own account (Firebase). Setup: [docs/accounts.md](docs/accounts.md). Firebase project: `n5-japanese-38ab9`.
 - **Styles:** the Michi design system in `app/css/ds/*.css` (tokens, base, components, shell, pages, exam, motion), described in [docs/design-system.md](docs/design-system.md) and shown live at `#/styleguide`. Tailwind v4 provides only the CSS reset. Run `npm install` once and `npm run build:css` after editing (the compiled `app/css/app.css` is committed, so the site still needs no build to run).
+- **AI help:** explanations of wrong answers, questions about grammar, and a Japanese practice chat (Talk), using Google's free Gemini through Firebase AI Logic or a learner's own free key. Setup: [docs/ai.md](docs/ai.md).
 - **On your computer:** run `npm start` (or `python3 -m http.server 8000`) in this folder and open http://localhost:8000/.
 
 What learners get: 25 lessons in Minna no Nihongo order (vocabulary → grammar → practice → lesson test → kanji → kanji test → self-check). Words, grammar and the lesson tests are in hiragana and katakana only; kanji are taught and tested separately in each lesson's kanji step (a setting can show kanji everywhere). Also: spaced-repetition reviews, 5 timed checkpoints with reading and listening, a full N5 mock exam with real scoring, search across all words, grammar and kanji, Japanese audio, dark mode, offline use, and progress export/import. How it's built: [docs/site.md](docs/site.md).
@@ -44,8 +45,8 @@ What learners get: 25 lessons in Minna no Nihongo order (vocabulary → grammar 
 
 ## Next
 
-- Recorded audio (the site uses the browser's Japanese voice for now)
-- Level N4
+- Switch on Firebase AI Logic for the site (see [docs/ai.md](docs/ai.md))
+- Level N4 (same structure as N5; the AI features take plain text, so they work for it too)
 
 ## Checking the data
 

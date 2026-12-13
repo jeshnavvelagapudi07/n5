@@ -488,3 +488,55 @@ a.level-card:hover .lc-rail { animation: rail-run 900ms var(--ease-out); }
 .install-ctrl { max-width: 320px; text-align: right; }
 .mistakes .study { margin-top: var(--s-3); }
 .listening .pic-panel, .listening .scene-box { margin: 0 0 var(--s-3); }
+
+/* ---------- AI help (explanations, ask box, Talk) ---------- */
+.ai-holder { margin-top: var(--s-2); }
+.ai-box { margin-top: var(--s-3); padding: var(--s-3) var(--s-4); border-radius: var(--r-md); background: var(--ai-soft); border: 1px solid color-mix(in oklab, var(--ai) 18%, transparent); color: var(--ink); font-size: var(--fs-sm); text-align: left; }
+.ai-tag { display: flex; align-items: center; gap: 6px; margin: 0 0 var(--s-2) !important; font-size: var(--fs-xs); font-weight: 750; text-transform: uppercase; letter-spacing: .06em; color: var(--ai); }
+.ai-a p, .ai-a ul { margin: 0 0 var(--s-2); }
+.ai-a ul { padding-left: 1.2em; }
+.ai-q { margin: var(--s-3) 0 var(--s-2); font-weight: 700; }
+.ai-q::before { content: "You: "; color: var(--muted); font-weight: 600; }
+.ai-wait { color: var(--muted); display: flex; align-items: center; gap: 8px; }
+.ai-ask { display: flex; gap: var(--s-2); margin-top: var(--s-2); }
+.ai-ask .answer-input { flex: 1; min-width: 0; font-size: var(--fs-sm); padding: 8px 12px; }
+.ai-ask[hidden] { display: none; }
+.ai-err { margin: var(--s-2) 0; font-size: var(--fs-sm); }
+.ai-panel { margin: var(--s-8) 0 var(--s-4); padding: var(--s-4) var(--s-5); border: 1px dashed color-mix(in oklab, var(--ai) 35%, transparent); border-radius: var(--r-lg); }
+.ai-panel h2 { display: flex; align-items: center; gap: 8px; font-size: var(--fs-md); margin: 0 0 var(--s-2); color: var(--ai); }
+.ai-key { width: min(100%, 22rem); }
+.dots { display: inline-flex; gap: 4px; align-items: center; }
+.dots i { width: 6px; height: 6px; border-radius: 50%; background: currentColor; opacity: .35; animation: dot 1.2s infinite ease-in-out; }
+.dots i:nth-child(2) { animation-delay: .15s; }
+.dots i:nth-child(3) { animation-delay: .3s; }
+@keyframes dot { 0%, 80%, 100% { opacity: .25; transform: translateY(0); } 40% { opacity: .9; transform: translateY(-3px); } }
+@media (prefers-reduced-motion: reduce) { .dots i { animation: none; opacity: .6; } }
+
+.topics .m { display: inline-flex; align-items: center; gap: 6px; font-weight: 750; color: var(--shu-text); }
+.topics .sub { font-size: var(--fs-xs); }
+.chat-tools { justify-content: space-between; align-items: center; margin-bottom: var(--s-4); }
+.chat { display: grid; gap: var(--s-3); }
+.chat-log { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s-3); }
+.bubble { display: flex; gap: var(--s-2); align-items: flex-start; max-width: min(36rem, 92%); margin: 0; }
+.bubble .body { padding: var(--s-3) var(--s-4); border-radius: 18px; background: var(--surface); border: 1px solid var(--line); box-shadow: var(--shadow-1); min-width: 0; }
+.bubble .body .jp, .bubble .body p { margin: 0; }
+.bubble .body .ja { font-size: var(--fs-lg); }
+.bubble .en { color: var(--muted); font-size: var(--fs-sm); margin-top: 4px !important; }
+.bubble .who { flex: none; width: 32px; height: 32px; border-radius: 50%; display: grid; place-items: center; font-size: 11px; font-weight: 800; background: var(--ai-soft); color: var(--ai); }
+.bubble.ai .body { border-top-left-radius: 6px; }
+.bubble.me { margin-left: auto; justify-content: flex-end; }
+.bubble.me .body { background: var(--shu-soft); border-color: color-mix(in oklab, var(--shu) 22%, transparent); border-top-right-radius: 6px; }
+.bubble .fix { margin-top: var(--s-2); padding-top: var(--s-2); border-top: 1px dashed color-mix(in oklab, var(--shu) 30%, transparent); font-size: var(--fs-sm); }
+.bubble .fix p { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; }
+.bubble .fix .sub { display: block; }
+.bubble.wait .body { color: var(--muted); }
+.chat-hints { display: flex; flex-wrap: wrap; gap: var(--s-2); align-items: center; }
+.chat-hints:empty { display: none; }
+.hint-chip { cursor: pointer; font-size: var(--fs-sm); }
+.hint-chip:hover { background: var(--ai-soft); color: var(--ai); }
+.chat-form { display: flex; gap: var(--s-2); position: sticky; bottom: 0; padding: var(--s-3) 0; background: linear-gradient(to bottom, transparent, var(--paper) 30%); }
+@media (max-width: 1023.98px) { .chat-form { bottom: calc(var(--tabbar-h) + env(safe-area-inset-bottom)); } }
+.chat-form[hidden] { display: none; }
+.chat-form .answer-input { flex: 1; min-width: 0; }
+.chat-status:empty { display: none; }
+.ai-warn { text-transform: none; letter-spacing: 0; font-weight: 500; color: var(--muted); }
