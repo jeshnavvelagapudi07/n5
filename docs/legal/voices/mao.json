@@ -1,0 +1,44 @@
+{
+ "aivm_model_uuid": "a59cb814-0083-4369-8542-f51a29e72af7",
+ "name": "まお",
+ "description": "いたずらっ子な小悪魔ボイス。卯畑まお（©Oz Chat/Trippy）（CV: ねゆたろ / https://x.com/___neyu_zzz）\nクレジットして頂ける際は「AivisSpeech: まお」をご利用ください。",
+ "detailed_description": "",
+ "category": "OriginalCharacter",
+ "voice_timbre": "YouthfulFemale",
+ "created_at": "2025-10-18T22:27:24.681983+09:00",
+ "updated_at": "2026-12-14T03:38:53.940481+09:00",
+ "user": {
+  "handle": "ozchat",
+  "name": "オズチャット -Oz Chat-"
+ },
+ "model_files": [
+  {
+   "model_type": "AIVM",
+   "version": "1.2.0",
+   "license_type": "ACML 1.0",
+   "license_text": null,
+   "creators": [
+    "オズチャット -Oz Chat- <cs@tr1ppy.com> (https://0z.chat)",
+    "Trippy <cs@tr1ppy.com> (https://tr1ppy.com)",
+    "ねゆたろ (https://x.com/___neyu_zzz)"
+   ],
+   "description": "いたずらっ子な小悪魔ボイス。卯畑まお（©Oz Chat/Trippy）（CV: ねゆたろ / https://x.com/___neyu_zzz）\nクレジットして頂ける際は「AivisSpeech: まお」をご利用ください。",
+   "checksum": "1c8ec3160c80b14eb25e216a981d066a029f41f5594862ea4b5f063a59575846",
+   "updated_at": "2026-12-14T00:40:52.407071+09:00"
+  },
+  {
+   "model_type": "AIVMX",
+   "version": "1.2.0",
+   "license_type": "ACML 1.0",
+   "license_text": null,
+   "creators": [
+    "オズチャット -Oz Chat- <cs@tr1ppy.com> (https://0z.chat)",
+    "Trippy <cs@tr1ppy.com> (https://tr1ppy.com)",
+    "ねゆたろ (https://x.com/___neyu_zzz)"
+   ],
+   "description": "いたずらっ子な小悪魔ボイス。卯畑まお（©Oz Chat/Trippy）（CV: ねゆたろ / https://x.com/___neyu_zzz）\nクレジットして頂ける際は「AivisSpeech: まお」をご利用ください。",
+   "checksum": "f87ccea2e8e2de0e0bfe52e803945af903b4086bf25621a015111628f00e4119",
+   "updated_at": "2026-12-14T03:38:53.940481+09:00"
+  }
+ ]
+}

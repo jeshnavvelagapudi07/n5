@@ -52,7 +52,7 @@ From then on, a push whose tests fail is not published.
 ### 9. Legal (before advertising the site widely)
 - **Word lists (most important):** decided: keep the current lists (every word, in the book's order) and ask the MinnaNoDS author for permission in a GitHub issue at github.com/vitto4/MinnaNoDS/issues/new. If there's no answer or the answer is no, the fallback is to check each lesson's list against your own copy of the book and record that the lists were made from it. Either way, which words a commercial textbook uses is a legal question that a lawyer should confirm before the site is advertised.
 - **Children:** ✅ decided: accounts are for 13 or older (sign-up page, terms and privacy policy say so).
-- **Voices:** save a copy of each AivisHub voice model's licence page (morioki, まお, fumifumi).
+- **Voices:** ✅ done: licence records, page PDFs and the ACML 1.0 text are saved in `docs/legal/voices/`.
 - **Review:** have someone with legal knowledge read `privacy.html` and `terms.html` (both say "Draft" until then).
 
 ### 10. If the site grows past about 1,500 learners a day

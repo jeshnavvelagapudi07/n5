@@ -2,7 +2,7 @@
 
 Generated from [docs/audit/register.json](../audit/register.json) by `tools/audit_checklist.py`; edit the register, not this file. Baseline commit `fdc9618`, audited 2026-12-13. Full report: [docs/audit/README.md](../audit/README.md). Tasks: [IMPLEMENTATION_TASKS.md](IMPLEMENTATION_TASKS.md).
 
-Statuses: PASS 35, FAIL 5, PARTIAL 22, NOT VERIFIED 6, NOT APPLICABLE 5, BLOCKED 3 — 76 checkpoints.
+Statuses: PASS 36, FAIL 5, PARTIAL 22, NOT VERIFIED 5, NOT APPLICABLE 5, BLOCKED 3 — 76 checkpoints.
 
 ## Launch blockers (12 open)
 
@@ -40,7 +40,7 @@ Weighted share of applicable checkpoints that are proven: PASS = 1, PARTIAL = 0.
 | Infrastructure | 0.50 | 1 | — |
 | Deployment & operations | 0.31 | 5 | OPS-01, OPS-02, OPS-05 |
 | Privacy | 0.44 | 6 | PRV-01, PRV-02, PRV-03 (P0) |
-| Content & IP | 0.42 | 7 | IP-01 (P0), IP-02 |
+| Content & IP | 0.58 | 7 | IP-01 (P0), IP-02 |
 | Mobile & stores | 0.50 | 1 | — |
 | SEO | 1.00 | 1 | — |
 | Monetization | n/a | 1 | — |
@@ -70,7 +70,7 @@ Weighted share of applicable checkpoints that are proven: PASS = 1, PARTIAL = 0.
 | [CQ-02](#cq-02) | Testing | Critical flows have automated tests | PARTIAL | Medium | no | tests/unit.test.mjs; tests/e2e.mjs |
 | [DB-02](#db-02) | Database | Automated backups and tested restore | BLOCKED | High | yes | - |
 | [IP-02](#ip-02) | Intellectual property | Use of third-party trademarks (Minna no Nihongo, JLPT, NAT) does not imply affiliation | PARTIAL | Medium | yes | index.html:7,55; README.md |
-| [IP-03](#ip-03) | Intellectual property | Voice-model licences allow publishing the generated audio (and commercial use if planned) | NOT VERIFIED | Medium | no | ATTRIBUTION.md (Listening audio) |
+| [IP-03](#ip-03) | Intellectual property | Voice-model licences allow publishing the generated audio (and commercial use if planned) | PASS | Medium | no | ATTRIBUTION.md (Listening audio) |
 | [OPS-01](#ops-01) | Observability | Uptime, errors and quota usage are monitored with alerts | PARTIAL | Medium | yes | - |
 | [OPS-02](#ops-02) | DevSecOps | Production deploys only after tests pass; rollback is documented | PARTIAL | Medium | yes | .github/workflows/test.yml |
 | [OPS-05](#ops-05) | Operations | Incident response, recovery objectives and runbooks exist | FAIL | Medium | yes | - |
@@ -693,13 +693,13 @@ Weighted share of applicable checkpoints that are proven: PASS = 1, PARTIAL = 0.
 
 ### IP-03
 
-**Voice-model licences allow publishing the generated audio (and commercial use if planned)** — Intellectual property · P1 · NOT VERIFIED · severity Medium · does not block launch · complexity S
+**Voice-model licences allow publishing the generated audio (and commercial use if planned)** — Intellectual property · P1 · PASS · severity Medium · does not block launch · complexity S
 
 - Reference: AivisHub ACML 1.0 per model
 - Where: ATTRIBUTION.md (Listening audio)
-- Evidence: ATTRIBUTION.md states ACML 1.0 for morioki, まお and fumifumi. The AivisHub search API used here did not return licence fields, so each model's current terms were not confirmed.
+- Evidence: docs/legal/voices/ saves each model's AivisHub API record (license_type ACML 1.0, versions 1.0.0/1.2.0/1.0.0), a PDF of each model page and the ACML 1.0 text, dated 13 Dec 2026. ACML 1.0 allows non-commercial and commercial use outside its prohibited list; credit optional; まお's requested credit wording is used.
 - Existing: Credits in footer and ATTRIBUTION.md
-- Missing: Saved copy of each model's licence page
+- Missing: -
 - Remediation: Open each model page on hub.aivis-project.com, save the licence text/version and date into docs, confirm credit wording and commercial terms
 - Depends on: -
 - Accepted when: Licence copies stored
