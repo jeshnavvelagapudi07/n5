@@ -789,7 +789,7 @@ await t("theme: settings switch to dark, style guide renders", async () => {
 });
 
 /** A browser context with accounts switched on, talking to a fake Firebase. */
-function fakeFirebase() {
+function fakeFirebase({ autoVerify = true } = {}) {
   const users = {}, docs = {}, flaky = { gets: 0 }, writes = { n: 0 }, reminds = {}, calls = [], codes = {}, google = { email: "gina@example.com", name: "Gina" };
   const cors = { "access-control-allow-origin": "*", "access-control-allow-headers": "*", "access-control-allow-methods": "*" };
   const json = (route, status, body) => route.fulfill({ status, headers: { ...cors, "content-type": "application/json" }, body: JSON.stringify(body) });
@@ -803,7 +803,7 @@ function fakeFirebase() {
       const op = url.pathname.split(":").pop();
       if (op === "signUp") {
         if (users[body.email]) return fail(route, "EMAIL_EXISTS");
-        const u = users[body.email] = { uid: `u${Object.keys(users).length + 1}`, email: body.email, password: body.password, name: "" };
+        const u = users[body.email] = { uid: `u${Object.keys(users).length + 1}`, email: body.email, password: body.password, name: "", createdAt: Date.now() };
         return json(route, 200, session(u));
       }
       if (op === "signInWithPassword") {
@@ -830,11 +830,12 @@ function fakeFirebase() {
         const code = `code${Object.keys(codes).length + 1}`;
         const email = body.email || byToken(body.idToken)?.email;
         codes[code] = { type: body.requestType, email, newEmail: body.newEmail };
+        if (autoVerify && body.requestType === "VERIFY_EMAIL") users[email].verified = true; // as if they clicked it at once
         return json(route, 200, { email });
       }
       if (op === "lookup") {
         const u = byToken(body.idToken);
-        return json(route, 200, { users: [{ email: u.email, emailVerified: !!u.verified, providerUserInfo: [...(u.password ? [{ providerId: "password" }] : []), ...(u.google ? [{ providerId: "google.com" }] : [])] }] });
+        return json(route, 200, { users: [{ email: u.email, emailVerified: !!u.verified, createdAt: String(u.createdAt || 0), providerUserInfo: [...(u.password ? [{ providerId: "password" }] : []), ...(u.google ? [{ providerId: "google.com" }] : [])] }] });
       }
       if (op === "resetPassword") {
         const c = codes[body.oobCode];
@@ -929,6 +930,7 @@ await t("accounts: login required, sign up keeps guest progress, saves to the cl
   assert.ok(!(await p.locator(".site-nav").isVisible()), "nav hidden when logged out");
   await p.click("text=Create an account");
   await p.locator("main h1:has-text('Create your account')").waitFor();
+  await p.click("button:has-text('Continue with email')");
   await p.fill("#f-name", "Aki");
   await p.fill("#f-email", "aki@example.com");
   await p.fill("#f-password", "short");
@@ -977,6 +979,7 @@ await t("accounts: login required, sign up keeps guest progress, saves to the cl
   await q.locator("main h1:has-text('Log in')").waitFor();
   await q.click("text=Create an account");
   await q.locator("main h1:has-text('Create your account')").waitFor();
+  await q.click("button:has-text('Continue with email')");
   await q.fill("#f-email", "ben@example.com");
   await q.fill("#f-password", "another pass");
   await q.click("button:has-text('Sign up')");
@@ -999,6 +1002,7 @@ await t("accounts: logging out or deleting the account leaves nothing personal f
   const signUp = async (email) => {
     await go(p, "#/signup");
     await p.locator("main h1:has-text('Create your account')").waitFor();
+    await p.click("button:has-text('Continue with email')");
     await p.fill("#f-email", email);
     await p.fill("#f-password", "pass word 42");
     await p.click("button:has-text('Sign up')");
@@ -1045,6 +1049,7 @@ await t("accounts: review answers are batched into at most one cloud save a minu
   p.on("request", (r) => { if (r.url().includes("firestore.googleapis.com") && r.url().endsWith(":commit")) writes++; });
   await p.goto(BASE + "#/signup");
   await p.locator("main h1:has-text('Create your account')").waitFor();
+  await p.click("button:has-text('Continue with email')");
   await p.fill("#f-email", "eve@example.com");
   await p.fill("#f-password", "pass word 42");
   await p.click("button:has-text('Sign up')");
@@ -1089,6 +1094,7 @@ await t("accounts: continue with Google; an existing password account is never t
   // a password account with the same email as a Google account: Google can't sign in to it…
   await p.click("text=Create an account");
   await p.locator("main h1:has-text('Create your account')").waitFor();
+  await p.click("button:has-text('Continue with email')");
   await p.fill("#f-email", "kim@example.com");
   await p.fill("#f-password", "pass word 42");
   await p.click("button:has-text('Sign up')");
@@ -1114,23 +1120,38 @@ await t("accounts: continue with Google; an existing password account is never t
 });
 
 await t("accounts: confirm email, reset password by link, change name, email and password; deleting needs the password", async () => {
-  const fb = fakeFirebase();
+  const fb = fakeFirebase({ autoVerify: false });
   const p = await fb.page();
   await p.goto(BASE + "#/signup");
   await p.locator("main h1:has-text('Create your account')").waitFor();
+  assert.equal(await p.locator("#f-email").isVisible(), false, "the email form opens after choosing email");
+  await p.click("button:has-text('Continue with email')");
   await p.fill("#f-email", "lee@example.com");
   await p.fill("#f-password", "pass word 42");
   await p.click("button:has-text('Sign up')");
-  await p.locator(".levels").waitFor();
-  await until(() => fb.calls.some((c) => c.op === "sendOobCode" && c.requestType === "VERIFY_EMAIL"), 5000, "a confirm-email email");
-  await go(p, "#/account");
-  await p.locator("text=isn't confirmed yet").waitFor();
-  // the link in the email
-  const verify = Object.keys(fb.codes).find((k) => fb.codes[k].type === "VERIFY_EMAIL");
+  // a new email account confirms its address before going on
+  await p.locator("main h1:has-text('Confirm your email')").waitFor();
+  assert.match(await p.locator("main").innerText(), /lee@example\.com/);
+  assert.ok(fb.calls.some((c) => c.op === "sendOobCode" && c.requestType === "VERIFY_EMAIL"), "a confirm-email email");
+  await go(p, "#/n5");
+  await p.locator("main h1:has-text('Confirm your email')").waitFor(); // can't skip it
+  await p.click("button:has-text(\"I've confirmed it\")");
+  await p.locator("text=Not confirmed yet").waitFor();
+  await p.click("button:has-text('Send the link again')");
+  await p.locator("text=Only the newest link works").waitFor();
+  assert.ok(await p.locator("button:has-text('Send the link again')").isDisabled(), "a wait before sending again");
+  // the newest link in the email
+  const verify = Object.keys(fb.codes).filter((k) => fb.codes[k].type === "VERIFY_EMAIL").pop();
   await p.goto(`${BASE}?mode=verifyEmail&oobCode=${verify}`);
   await p.locator("main h1:has-text('Email confirmed')").waitFor();
+  await p.click("button:has-text('Continue')");
+  await p.locator(".levels").waitFor();
+  // the same link opened again (a second click, or a mail scanner got there first): no scary error
+  await p.goto(`${BASE}?mode=verifyEmail&oobCode=${verify}`);
+  await p.locator("main h1:has-text('Email confirmed')").waitFor();
+  assert.match(await p.locator("main").innerText(), /already confirmed/);
   await go(p, "#/account");
-  await p.locator("text=Email address confirmed").waitFor();
+  assert.equal(await p.locator("text=isn't confirmed yet").count(), 0, "no banner on the Account page");
   // name, email, password
   await p.fill("input[aria-label='Name']", "Lee");
   await p.click("button:has-text('Save name')");
@@ -1194,6 +1215,7 @@ await t("accounts: streak reminders by email at a chosen time; studying updates 
   const p = await fb.page();
   await p.goto(BASE + "#/signup");
   await p.locator("main h1:has-text('Create your account')").waitFor();
+  await p.click("button:has-text('Continue with email')");
   await p.fill("#f-email", "rae@example.com");
   await p.fill("#f-password", "pass word 42");
   await p.click("button:has-text('Sign up')");
@@ -1229,6 +1251,7 @@ await t("accounts: two devices open at once keep both devices' progress", async 
   const p = await fb.page();
   await p.goto(BASE + "#/signup");
   await p.locator("main h1:has-text('Create your account')").waitFor();
+  await p.click("button:has-text('Continue with email')");
   await p.fill("#f-email", "gus@example.com");
   await p.fill("#f-password", "pass word 42");
   await p.click("button:has-text('Sign up')");
@@ -1268,6 +1291,7 @@ await t("accounts: a device that couldn't read the cloud never overwrites newer 
   const p = await fb.page();
   await p.goto(BASE + "#/signup");
   await p.locator("main h1:has-text('Create your account')").waitFor();
+  await p.click("button:has-text('Continue with email')");
   await p.fill("#f-email", "fay@example.com");
   await p.fill("#f-password", "pass word 42");
   await p.click("button:has-text('Sign up')");

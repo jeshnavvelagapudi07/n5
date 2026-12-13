@@ -71,6 +71,7 @@ route("/signup", A.signup);
 route("/reset", A.reset);
 route("/account", A.account);
 route("/action", A.action);
+route("/verify", A.verify);
 
 const PUBLIC = new Set(["/login", "/signup", "/reset", "/action"]);
 /** Skeleton shape while a page loads. */
@@ -116,7 +117,8 @@ async function render(handler, params, path) {
       if (!["#/login", "#/", ""].includes(location.hash)) sessionStorage.setItem("n5-after-login", location.hash);
       return go("/login");
     }
-    if (u && PUBLIC.has(path) && path !== "/action") return go("/");
+    if (u && PUBLIC.has(path) && path !== "/action") return go(auth.needsVerify() ? "/verify" : "/");
+    if (u && auth.needsVerify() && path !== "/verify" && path !== "/action") return go("/verify");
   } else if (PUBLIC.has(path) || path === "/account") return go("/");
   document.body.classList.toggle("signed-out", accountsEnabled() && !auth.user());
   updateAccount();

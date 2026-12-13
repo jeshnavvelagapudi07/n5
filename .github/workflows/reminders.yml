@@ -1,0 +1,31 @@
+name: streak reminders
+# Every hour: sends the streak reminders due this hour (web push and email). Free: GitHub Actions minutes on a public repo.
+# Does nothing until the owner adds the secrets (docs/reminders.md).
+on:
+  schedule:
+    - cron: "7 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: reminders
+  cancel-in-progress: false
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: install only what the sender needs
+        run: npm install --no-save --no-package-lock --ignore-scripts firebase-admin@14 web-push@4
+      - name: send
+        run: node tools/reminders.mjs
+        env:
+          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+          VAPID_PUBLIC_KEY: ${{ secrets.VAPID_PUBLIC_KEY }}
+          VAPID_PRIVATE_KEY: ${{ secrets.VAPID_PRIVATE_KEY }}
+          VAPID_SUBJECT: ${{ secrets.VAPID_SUBJECT }}
+          BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
+          REMINDER_FROM: ${{ secrets.REMINDER_FROM }}

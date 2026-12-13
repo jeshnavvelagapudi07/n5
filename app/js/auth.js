@@ -66,14 +66,27 @@ async function call(url, body, form = false) {
   return data;
 }
 
-function start(d, name) {
+function start(d, name, extra = {}) {
+  const keep = session?.uid === d.localId && session.verify ? { verify: true } : {};
   write({ uid: d.localId, email: d.email, name: name || d.displayName || "", idToken: d.idToken, refreshToken: d.refreshToken,
-    expires: Date.now() + Number(d.expiresIn || 3600) * 1000 });
+    expires: Date.now() + Number(d.expiresIn || 3600) * 1000, ...keep, ...extra });
+}
+
+/* ---- New email accounts confirm their address before they can go on (accounts made before this date are left alone) ---- */
+const VERIFY_SINCE = Date.UTC(2026, 11, 13);
+/** True while this email account still has to confirm its address. */
+export const needsVerify = () => !!session?.verify;
+export function markVerified() { if (session?.verify) { const { verify, ...rest } = session; write(rest); } }
+/** After a password log-in: a new account that hasn't confirmed its address yet goes to the confirm page. */
+export async function checkVerified() {
+  const info = await lookup().catch(() => null);
+  if (info && !info.emailVerified && info.createdAt >= VERIFY_SINCE && session) write({ ...session, verify: true });
+  return info;
 }
 
 export async function signUp(email, password, name) {
   const d = await call(`${ID}signUp`, { email, password, returnSecureToken: true });
-  start(d, name);
+  start(d, name, { verify: true });
   if (name) call(`${ID}update`, { idToken: d.idToken, displayName: name, returnSecureToken: false }).catch(() => {});
   return user();
 }
@@ -117,7 +130,7 @@ export async function sendVerify() {
 export async function lookup() {
   const d = await call(`${ID}lookup`, { idToken: await token() });
   const u = d.users?.[0] || {};
-  return { emailVerified: !!u.emailVerified, providers: (u.providerUserInfo || []).map((p) => p.providerId) };
+  return { emailVerified: !!u.emailVerified, createdAt: Number(u.createdAt || 0), providers: (u.providerUserInfo || []).map((p) => p.providerId) };
 }
 
 /** For a reset link: the email it is for (also checks the link is still valid). */

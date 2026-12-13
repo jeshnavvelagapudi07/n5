@@ -75,14 +75,16 @@ export function login() {
     async ({ email, password }) => {
       if (!email || !password) throw new Error("Enter your email and password.");
       const u = await auth.logIn(email, password);
+      await auth.checkVerified();
       await sync.begin(u.uid, { askGuest: true, email: u.email });
-      go(after());
+      go(auth.needsVerify() ? "/verify" : after());
     },
     [h("p", {}, "New here? ", link("#/signup", "Create an account")), h("p", {}, link("#/reset", "Forgot your password?"))], googleBlock());
 }
 
 export function signup() {
-  return form("Create your account", "Free. Your progress is saved to your account, so you can continue on any device.",
+  // First the choice: Google, or email (the email form opens after "Continue with email").
+  const el = form("Create your account", "Free. Your progress is saved to your account, so you can continue on any device.",
     [field("Name", { name: "name", type: "text", autocomplete: "nickname", maxlength: 40, placeholder: "What should we call you?", autofocus: true }),
      field("Email", { name: "email", type: "email", autocomplete: "email", required: true }),
      field("Password (at least 8 characters)", { name: "password", type: "password", autocomplete: "new-password", required: true, minlength: 8 }),
@@ -92,11 +94,52 @@ export function signup() {
       if (!email) throw new Error("Enter your email.");
       if (password.length < 8) throw new Error("Use a password of at least 8 characters.");
       const u = await auth.signUp(email, password, name);
-      auth.sendVerify().catch(() => {}); // "confirm your email": the account works meanwhile
+      await auth.sendVerify().catch(() => {}); // the confirm page can send it again
       await sync.begin(u.uid);
-      go(after());
+      go("/verify");
     },
     h("p", {}, "Already have an account? ", link("#/login", "Log in")), googleBlock());
+  const f = el.querySelector(".auth-form");
+  f.hidden = true;
+  const choose = h("button", { type: "button", class: "btn btn-block email-btn", onclick: () => { choose.remove(); f.hidden = false; f.querySelector("input").focus(); } }, "✉ Continue with email");
+  f.before(choose);
+  return el;
+}
+
+/** A new email account confirms its address here before going on. */
+export function verify() {
+  const u = auth.user();
+  if (!auth.needsVerify()) { setTimeout(() => go(after())); return h("div", {}); }
+  const msg = h("p", { class: "form-msg", role: "status", "aria-live": "polite" });
+  const say = (text, ok) => { msg.textContent = text; msg.className = `form-msg ${ok ? "ok" : "error"}`; };
+  let busy = false;
+  async function check(quiet) {
+    if (busy) return; busy = true;
+    try {
+      const info = await auth.lookup();
+      if (info.emailVerified) { auth.markVerified(); toast("Email confirmed ✓"); go(after()); return; }
+      if (!quiet) say("Not confirmed yet. Open the link in the email, then come back here.", false);
+    } catch (e) { if (!quiet) say(e.message, false); } finally { busy = false; }
+  }
+  const onShow = () => { if (!document.body.contains(msg)) return document.removeEventListener("visibilitychange", onShow); if (document.visibilityState === "visible") check(true); };
+  document.addEventListener("visibilitychange", onShow);
+  setTimeout(() => check(true), 0);
+  const again = h("button", { type: "button", class: "btn btn-block", onclick: async () => {
+    again.disabled = true;
+    try { await auth.sendVerify(); say(`A new link is on its way to ${u.email}. Only the newest link works.`, true); }
+    catch (e) { say(e.message, false); }
+    let left = 60;
+    const tick = setInterval(() => { left--; again.textContent = left > 0 ? `Send the link again (${left} s)` : "Send the link again"; if (left <= 0) { clearInterval(tick); again.disabled = false; } }, 1000);
+  } }, "Send the link again");
+  return h("section", { class: "page auth" },
+    h("div", { class: "auth-card" },
+      h("p", { class: "auth-brand brand" }, h("img", { class: "seal logo", src: "app/icon.svg", alt: "", width: "34", height: "34" }), h("span", { class: "name" }, "Nihongo ", h("span", {}, "Michi"))),
+      h("h1", { tabindex: "-1" }, "Confirm your email"),
+      h("p", { class: "sub" }, "We sent a link to ", h("strong", {}, u.email), ". Open it to finish creating your account. It can take a minute, so check your spam folder too."),
+      msg,
+      h("button", { type: "button", class: "btn btn-primary btn-block primary wide", onclick: () => check(false) }, "I've confirmed it"),
+      again,
+      h("div", { class: "auth-foot" }, h("p", {}, "Wrong address? ", h("button", { type: "button", class: "linklike", onclick: () => logout() }, "Log out"), " and sign up again."))));
 }
 
 export function reset() {
@@ -134,8 +177,17 @@ export async function action() {
       }, h("p", {}, link("#/login", "← Back to log in")));
   }
   if (["verifyEmail", "verifyAndChangeEmail", "recoverEmail"].includes(mode)) {
-    try { await auth.applyCode(code); } catch (e) { return done("Confirm your email", e.message, false); }
+    try { await auth.applyCode(code); } catch (e) {
+      // Already used (a second click, or a mail scanner opened it first) or an older link: check the account itself.
+      const info = mode === "verifyEmail" && auth.user() ? await auth.lookup().catch(() => null) : null;
+      sessionStorage.removeItem("n5-action");
+      if (info?.emailVerified) { auth.markVerified(); return done("Email confirmed", "Your email address is already confirmed. You're all set."); }
+      return done(mode === "verifyEmail" ? "Confirm your email" : "Email link", mode === "verifyEmail"
+        ? "This link has expired or was already used. Only the newest link works: log in and press \"Send the link again\" if you still need one."
+        : e.message, false);
+    }
     sessionStorage.removeItem("n5-action");
+    if (mode === "verifyEmail") auth.markVerified();
     if (mode !== "verifyEmail" && auth.user()) auth.logOut(); // the email changed: log in with the new one
     return done(mode === "verifyEmail" ? "Email confirmed" : "Email address changed",
       mode === "verifyEmail" ? "Thanks! Your email address is confirmed." : "Done. Log in with your email address.");
@@ -182,7 +234,6 @@ export function account() {
   };
   showStatus();
   const off = sync.onStatus(() => (document.body.contains(st) ? showStatus() : off()));
-  const verify = h("div", { class: "verify" });
   const google = h("div", {});
   const delBox = h("div", {});
   let providers = ["password"];
@@ -190,9 +241,6 @@ export function account() {
   sessionStorage.removeItem("n5-google-error");
   auth.lookup().then((info) => {
     providers = info.providers.length ? info.providers : providers;
-    fill(verify, info.emailVerified ? h("p", { class: "sub" }, "✓ Email address confirmed.")
-      : h("p", { class: "notice" }, "Your email address isn't confirmed yet. ",
-        h("button", { type: "button", class: "btn small", onclick: (e) => auth.sendVerify().then(() => { e.target.replaceWith("Email sent: check your inbox (and spam)."); }, (err) => toast(err.message)) }, "Send the link again")));
     if (auth.googleEnabled()) {
       fill(google, h("h2", {}, "Google"), providers.includes("google.com") ? h("p", {}, "✓ You can log in with Google.")
         : h("div", {}, h("p", {}, "Log in with your Google account as well as your password."), gErr ? h("p", { class: "form-msg error" }, gErr) : null, btn("Connect Google", () => auth.googleStart("link"))));
@@ -225,7 +273,6 @@ export function account() {
 
   return page("Your account",
     h("dl", { class: "account" }, h("dt", {}, "Name"), h("dd", {}, u.name || "—"), h("dt", {}, "Email"), h("dd", {}, u.email)),
-    verify,
     st,
     h("div", { class: "row" },
       btn("Save now", () => sync.flush().then(() => toast("Saved ✓"), (e) => toast(`Couldn't save: ${e.message}`))),

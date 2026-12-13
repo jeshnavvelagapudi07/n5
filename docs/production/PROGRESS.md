@@ -2,6 +2,14 @@
 
 Updated incrementally. Newest entry first.
 
+## 2026-12-13 — session 6: Phase 4 (reminders) + sign-up confirms email
+
+- **Streak reminders:** Settings → time, notifications on this device (standard Web Push with VAPID keys, no Firebase Cloud Messaging needed), email. Saved to `remind/{uid}` (rules: field/type checks, ≤10 devices, the sender-only fields can't be written by the app, 10 s throttle). Hourly GitHub Actions workflow `reminders.yml` runs `tools/reminders.mjs`: streak at risk, daily nudge, come-back after 3/7/14 days, exam eve; one a day; email only to confirmed addresses (Brevo free plan). Dead push subscriptions are removed. Not done: milestone messages, weekly summary.
+- **Sign-up:** "Continue with Google" or "Continue with email"; email accounts see "Confirm your email" and can't go on until the link is clicked (resend with a 60 s wait; auto-check when the tab comes back). Accounts made before 2026-12-13 are not asked. The Account page banner is gone. Our link page says "already confirmed" for a spent link instead of an error.
+- The "expired or already used" page the owner saw is Firebase's own page (action URL not set yet): see docs/accounts.md, step 3.
+- Tests: unit 21; rules 5 + sender 1 (emulator, local HTTPS push service); all browser tests incl. the new confirm-email gate.
+- Owner: docs/reminders.md (VAPID keys, service account, GitHub secrets, Brevo) and docs/accounts.md step 3.
+
 ## 2026-12-13 — session 5b: Phase 3 (accounts) + N4 listening pictures
 
 - **Continue with Google** (no SDK): Google's sign-in page → ID token (state + nonce checked) → `accounts:signInWithIdp`. An existing password account is never taken over: the learner logs in with the password, then **Connect Google** on Account. Button appears once the owner sets `GOOGLE_CLIENT_ID` (docs/accounts.md).

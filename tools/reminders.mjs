@@ -3,7 +3,7 @@
 // so each learner costs about one read a day.
 // Secrets (GitHub Actions → Settings → Secrets): FIREBASE_SERVICE_ACCOUNT (JSON), VAPID_PUBLIC_KEY, VAPID_PRIVATE_KEY,
 // VAPID_SUBJECT (mailto:…), BREVO_API_KEY, REMINDER_FROM (verified sender email). SITE_URL is optional.
-// Needs: npm install --no-save firebase-admin web-push
+// Needs: npm install --no-save firebase-admin web-push (the workflow does this)
 import { decide, localDate } from "./reminders-logic.mjs";
 
 const env = process.env;
