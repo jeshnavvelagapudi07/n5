@@ -1,0 +1,18 @@
+{"lesson": 45, "points": [
+ {"id": "n4-l45-g1", "pattern": "～場合は", "title": "in case of / if it happens",
+  "formation": "V-dict／V-ない／V-た + 場合は　い-adj + 場合は　な-adj な + 場合は　N の 場合は",
+  "explanation": "場合は (\"in the case that\") talks about a situation that might happen and what to do then. It's common in rules, instructions and announcements, and sounds more formal than たら.",
+  "notes": ["Emergencies: 火事の 場合は 119番に 電話して ください."],
+  "examples": [
+   {"ja": "雨の 場合は、運動会は 中止です。", "kana": "あめの ばあいは、うんどうかいは ちゅうしです。", "en": "In case of rain, the sports day is cancelled."},
+   {"ja": "遅れる 場合は、必ず 連絡して ください。", "kana": "おくれる ばあいは、かならず れんらくして ください。", "en": "If you're going to be late, be sure to contact us."},
+   {"ja": "カードを なくした 場合は、すぐ 銀行に 電話して ください。", "kana": "カードを なくした ばあいは、すぐ ぎんこうに でんわして ください。", "en": "If you lose your card, call the bank right away."}]},
+ {"id": "n4-l45-g2", "pattern": "～のに", "title": "even though (surprise, complaint)",
+  "formation": "plain form（な-adj / N: ～な）+ のに",
+  "explanation": "のに means \"even though\", and adds a feeling: surprise, disappointment, frustration or a complaint that the result is not what you expected. It's stronger in feeling than が or けど.",
+  "notes": ["The second half can't be a request or your own plan.", "At the end of a sentence, のに shows regret: もっと 勉強すれば よかったのに."],
+  "examples": [
+   {"ja": "約束したのに、彼は 来ませんでした。", "kana": "やくそくしたのに、かれは きませんでした。", "en": "Even though he promised, he didn't come."},
+   {"ja": "この 店は 高いのに、あまり おいしくないです。", "kana": "この みせは たかいのに、あまり おいしくないです。", "en": "This place is expensive, yet it's not very good."},
+   {"ja": "日曜日なのに、会社へ 行かなければ なりません。", "kana": "にちようびなのに、かいしゃへ いかなければ なりません。", "en": "Even though it's Sunday, I have to go to work."}]}
+]}

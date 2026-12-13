@@ -1,0 +1,34 @@
+{"lesson": 44, "points": [
+ {"id": "n4-l44-g1", "pattern": "～すぎます", "title": "too (much)",
+  "formation": "V-ます stem + すぎます（食べすぎます）　い-adj: drop い + すぎます（高すぎます）　な-adj + すぎます（静かすぎます）",
+  "explanation": "すぎます means \"too much\" or \"over-\": eating too much, too expensive, too quiet. It usually suggests a bad result. すぎます is a Group 2 verb: すぎて, すぎました.",
+  "notes": ["いい → よすぎる, ない → なさすぎる.", "As a noun: 飲みすぎ (drinking too much)."],
+  "examples": [
+   {"ja": "昨日 飲みすぎて、頭が 痛いです。", "kana": "きのう のみすぎて、あたまが いたいです。", "en": "I drank too much yesterday and have a headache."},
+   {"ja": "この 靴は 小さすぎます。", "kana": "この くつは ちいさすぎます。", "en": "These shoes are too small."},
+   {"ja": "この 問題は 簡単すぎて、つまらないです。", "kana": "この もんだいは かんたんすぎて、つまらないです。", "en": "This question is too easy; it's boring."}]},
+ {"id": "n4-l44-g2", "pattern": "V-ます stem + やすい／にくい", "title": "easy / hard to do",
+  "formation": "V-ます stem + やすい ／ にくい（書きやすい、わかりにくい）",
+  "explanation": "やすい means \"easy to…\" and にくい means \"hard to…\". The result is an い-adjective: 書きやすい ペン, 読みにくい 字. It can also describe something that tends to happen easily: 壊れやすい (breaks easily).",
+  "notes": ["Change: 使いやすく なりました (has become easier to use)."],
+  "examples": [
+   {"ja": "この ペンは 書きやすいです。", "kana": "この ペンは かきやすいです。", "en": "This pen is easy to write with."},
+   {"ja": "先生の 説明は わかりやすいです。", "kana": "せんせいの せつめいは わかりやすいです。", "en": "The teacher's explanations are easy to understand."},
+   {"ja": "この 薬は 苦くて、飲みにくいです。", "kana": "この くすりは にがくて、のみにくいです。", "en": "This medicine is bitter and hard to swallow."}]},
+ {"id": "n4-l44-g3", "pattern": "～く／～に します", "title": "make it (adjective)",
+  "formation": "い-adj: い → く します（短く します）　な-adj: に します（きれいに します）　N に します",
+  "explanation": "～く します／～に します means making something change into a state on purpose: \"make it shorter\", \"make it clean\". Compare ～く なります／～に なります, where something changes by itself.",
+  "notes": ["At a hairdresser: 短く して ください. Volume: 音を 小さく して ください."],
+  "examples": [
+   {"ja": "髪を 短く して ください。", "kana": "かみを みじかく して ください。", "en": "Please cut my hair short."},
+   {"ja": "テレビの 音を 小さく して くれませんか。", "kana": "テレビの おとを ちいさく して くれませんか。", "en": "Would you turn the TV down?"},
+   {"ja": "お客さんが 来るので、部屋を きれいに しました。", "kana": "おきゃくさんが くるので、へやを きれいに しました。", "en": "Guests are coming, so I tidied the room."}]},
+ {"id": "n4-l44-g4", "pattern": "N に します", "title": "decide on N",
+  "formation": "N に します",
+  "explanation": "N に します means choosing or deciding on something: ordering in a restaurant, picking a date, choosing a present. The past しました is used once the choice is made.",
+  "notes": ["何に しますか (What will you have?) is the usual question."],
+  "examples": [
+   {"ja": "何に しますか。…わたしは カレーに します。", "kana": "なにに しますか。…わたしは カレーに します。", "en": "What will you have? — I'll have the curry."},
+   {"ja": "旅行は 来月の 3日に しましょう。", "kana": "りょこうは らいげつの みっかに しましょう。", "en": "Let's make the trip on the 3rd of next month."},
+   {"ja": "プレゼントは 花に しました。", "kana": "プレゼントは はなに しました。", "en": "I decided on flowers for the present."}]}
+]}

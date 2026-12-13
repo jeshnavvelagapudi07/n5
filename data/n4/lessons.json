@@ -655,31 +655,38 @@
    {
     "id": "n4-l41-g1",
     "pattern": "いただきます／くださいます／やります",
-    "function": "receive / give (polite and plain)"
+    "function": "receive / give (polite and plain)",
+    "file": "grammar/lesson-41.json"
    },
    {
     "id": "n4-l41-g2",
     "pattern": "～て いただきます",
-    "function": "have someone (higher) do for me"
+    "function": "have someone (higher) do for me",
+    "file": "grammar/lesson-41.json"
    },
    {
     "id": "n4-l41-g3",
     "pattern": "～て くださいます",
-    "function": "someone (higher) kindly does for me"
+    "function": "someone (higher) kindly does for me",
+    "file": "grammar/lesson-41.json"
    },
    {
     "id": "n4-l41-g4",
     "pattern": "～て やります",
-    "function": "do for someone (lower, or animals)"
+    "function": "do for someone (lower, or animals)",
+    "file": "grammar/lesson-41.json"
    },
    {
     "id": "n4-l41-g5",
     "pattern": "N に V",
-    "function": "for (a purpose: 結婚のお祝いに)"
+    "function": "for (a purpose: 結婚のお祝いに)",
+    "file": "grammar/lesson-41.json"
    }
   ],
   "kanji": [],
-  "files": [],
+  "files": [
+   "grammar"
+  ],
   "checkpointAfter": false
  },
  {
@@ -696,21 +703,26 @@
    {
     "id": "n4-l42-g1",
     "pattern": "V-dict／N の ために",
-    "function": "in order to / for the sake of"
+    "function": "in order to / for the sake of",
+    "file": "grammar/lesson-42.json"
    },
    {
     "id": "n4-l42-g2",
     "pattern": "V-dict の に (use)",
-    "function": "useful / needed for"
+    "function": "useful / needed for",
+    "file": "grammar/lesson-42.json"
    },
    {
     "id": "n4-l42-g3",
     "pattern": "number + は／も",
-    "function": "at least / as many as"
+    "function": "at least / as many as",
+    "file": "grammar/lesson-42.json"
    }
   ],
   "kanji": [],
-  "files": [],
+  "files": [
+   "grammar"
+  ],
   "checkpointAfter": false
  },
  {
@@ -727,21 +739,26 @@
    {
     "id": "n4-l43-g1",
     "pattern": "～そうです (looks)",
-    "function": "looks like / seems about to"
+    "function": "looks like / seems about to",
+    "file": "grammar/lesson-43.json"
    },
    {
     "id": "n4-l43-g2",
     "pattern": "～て 来ます",
-    "function": "go and come back"
+    "function": "go and come back",
+    "file": "grammar/lesson-43.json"
    },
    {
     "id": "n4-l43-g3",
     "pattern": "～て くれませんか",
-    "function": "would you (casual request)"
+    "function": "would you (casual request)",
+    "file": "grammar/lesson-43.json"
    }
   ],
   "kanji": [],
-  "files": [],
+  "files": [
+   "grammar"
+  ],
   "checkpointAfter": false
  },
  {
@@ -758,26 +775,32 @@
    {
     "id": "n4-l44-g1",
     "pattern": "～すぎます",
-    "function": "too (much)"
+    "function": "too (much)",
+    "file": "grammar/lesson-44.json"
    },
    {
     "id": "n4-l44-g2",
     "pattern": "V-ます stem + やすい／にくい",
-    "function": "easy / hard to do"
+    "function": "easy / hard to do",
+    "file": "grammar/lesson-44.json"
    },
    {
     "id": "n4-l44-g3",
     "pattern": "～く／～に します",
-    "function": "make it (adjective)"
+    "function": "make it (adjective)",
+    "file": "grammar/lesson-44.json"
    },
    {
     "id": "n4-l44-g4",
     "pattern": "N に します",
-    "function": "decide on N"
+    "function": "decide on N",
+    "file": "grammar/lesson-44.json"
    }
   ],
   "kanji": [],
-  "files": [],
+  "files": [
+   "grammar"
+  ],
   "checkpointAfter": false
  },
  {
@@ -794,16 +817,20 @@
    {
     "id": "n4-l45-g1",
     "pattern": "～場合は",
-    "function": "in case of / if it happens"
+    "function": "in case of / if it happens",
+    "file": "grammar/lesson-45.json"
    },
    {
     "id": "n4-l45-g2",
     "pattern": "～のに",
-    "function": "even though (surprise, complaint)"
+    "function": "even though (surprise, complaint)",
+    "file": "grammar/lesson-45.json"
    }
   ],
   "kanji": [],
-  "files": [],
+  "files": [
+   "grammar"
+  ],
   "checkpointAfter": false
  },
  {

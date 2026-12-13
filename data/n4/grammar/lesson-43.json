@@ -1,0 +1,26 @@
+{"lesson": 43, "points": [
+ {"id": "n4-l43-g1", "pattern": "～そうです (looks)", "title": "looks like / seems about to",
+  "formation": "V-ます stem + そうです（降りそう、落ちそう）　い-adj: drop い + そう（おいしそう）　な-adj + そう（元気そう）　いい → よさそう、ない → なさそう",
+  "explanation": "This そう describes what something looks like from what you see: \"looks delicious\", \"looks like it's going to rain\". With verbs it often means something is about to happen. Before a noun it becomes そうな: おいしそうな ケーキ.",
+  "notes": ["Don't use it for things that are obvious by looking (きれいそう ✗ for something you see is pretty).", "Different from the hearsay そうです of lesson 47 (plain form + そうです)."],
+  "examples": [
+   {"ja": "空が 暗いですね。雨が 降りそうです。", "kana": "そらが くらいですね。あめが ふりそうです。", "en": "The sky's dark. It looks like it's going to rain."},
+   {"ja": "わあ、おいしそうな ケーキですね。", "kana": "わあ、おいしそうな ケーキですね。", "en": "Wow, that cake looks delicious."},
+   {"ja": "危ない！棚から 箱が 落ちそうですよ。", "kana": "あぶない！たなから はこが おちそうですよ。", "en": "Careful! That box looks like it's about to fall off the shelf."}]},
+ {"id": "n4-l43-g2", "pattern": "～て 来ます", "title": "go and come back",
+  "formation": "V-て 来ます（ちょっと 買って 来ます）",
+  "explanation": "～て 来ます means going somewhere to do something and then coming back: \"I'll just go and buy…\". It's the natural way to say you're stepping out for a moment.",
+  "notes": ["Place with で: コンビニで 買って 来ます. Leaving the office: ちょっと 出かけて 来ます."],
+  "examples": [
+   {"ja": "ちょっと 飲み物を 買って 来ます。", "kana": "ちょっと のみものを かって きます。", "en": "I'll just go and get some drinks."},
+   {"ja": "郵便局へ 行って 来ます。", "kana": "ゆうびんきょくへ いって きます。", "en": "I'll go to the post office (and come back)."},
+   {"ja": "部屋から 辞書を 取って 来て ください。", "kana": "へやから じしょを とって きて ください。", "en": "Please go and get the dictionary from the room."}]},
+ {"id": "n4-l43-g3", "pattern": "～て くれませんか", "title": "would you (casual request)",
+  "formation": "V-て くれませんか ／ (casual) V-て くれない？",
+  "explanation": "～て くれませんか is a friendly request to equals and close people: \"Would you…?\". It's softer than ～て ください, but less formal than ～て いただけませんか, so use it with friends, family and colleagues of the same level.",
+  "notes": ["Politeness scale: ～て くれない？ < ～て くれませんか < ～て くださいませんか < ～て いただけませんか."],
+  "examples": [
+   {"ja": "ちょっと 窓を 開けて くれませんか。", "kana": "ちょっと まどを あけて くれませんか。", "en": "Would you open the window a bit?"},
+   {"ja": "駅まで 迎えに 来て くれませんか。", "kana": "えきまで むかえに きて くれませんか。", "en": "Would you come and pick me up at the station?"},
+   {"ja": "この 写真、あとで 送って くれない？", "kana": "この しゃしん、あとで おくって くれない？", "en": "Would you send me this photo later?"}]}
+]}

@@ -1,0 +1,42 @@
+{"lesson": 41, "points": [
+ {"id": "n4-l41-g1", "pattern": "いただきます／くださいます／やります", "title": "receive / give (polite and plain)",
+  "formation": "（higher person）に N を いただきます ＝ もらいます (polite)　（higher person）が N を くださいます ＝ くれます (polite)　（lower person, animal, plant）に N を やります ＝ あげます (plain)",
+  "explanation": "Giving and receiving verbs change with who is higher. When you receive from a teacher or boss, いただきます replaces もらいます. When they give to you, くださいます replaces くれます. やります is a plain \"give\" for younger family members, animals and plants.",
+  "notes": ["くださいます: ます form is くださいます (not くださります).", "Nowadays many people use あげます even for pets and plants; やります sounds a bit rough to some."],
+  "examples": [
+   {"ja": "先生に 辞書を いただきました。", "kana": "せんせいに じしょを いただきました。", "en": "I received a dictionary from my teacher."},
+   {"ja": "社長が わたしに お土産を くださいました。", "kana": "しゃちょうが わたしに おみやげを くださいました。", "en": "The company president gave me a souvenir."},
+   {"ja": "毎朝 花に 水を やります。", "kana": "まいあさ はなに みずを やります。", "en": "I water the flowers every morning."}]},
+ {"id": "n4-l41-g2", "pattern": "～て いただきます", "title": "have someone (higher) do for me",
+  "formation": "（higher person）に V-て いただきます",
+  "explanation": "～て いただきます says a higher person did something for you, seen from your side as a favour received: \"I had the teacher check it\", \"The teacher kindly checked it for me\". It shows gratitude.",
+  "notes": ["Plain equivalent: ～て もらいます."],
+  "examples": [
+   {"ja": "先生に 作文を 直して いただきました。", "kana": "せんせいに さくぶんを なおして いただきました。", "en": "My teacher corrected my essay for me."},
+   {"ja": "部長に 駅まで 送って いただきました。", "kana": "ぶちょうに えきまで おくって いただきました。", "en": "My manager kindly drove me to the station."},
+   {"ja": "大家さんに 部屋の 鍵を 貸して いただきました。", "kana": "おおやさんに へやの かぎを かして いただきました。", "en": "The landlord lent me the room key."}]},
+ {"id": "n4-l41-g3", "pattern": "～て くださいます", "title": "someone (higher) kindly does for me",
+  "formation": "（higher person）が V-て くださいます",
+  "explanation": "～て くださいます says the same favour from the giver's side: \"The teacher kindly…\". The higher person is the subject with が. Plain equivalent: ～て くれます.",
+  "notes": ["～て くださいませんか is a very polite request, built from this verb."],
+  "examples": [
+   {"ja": "部長が 仕事の やり方を 教えて くださいました。", "kana": "ぶちょうが しごとの やりかたを おしえて くださいました。", "en": "My manager kindly showed me how to do the job."},
+   {"ja": "先生が 推薦状を 書いて くださいました。", "kana": "せんせいが すいせんじょうを かいて くださいました。", "en": "My teacher kindly wrote me a letter of recommendation."},
+   {"ja": "隣の 方が 荷物を 運んで くださいました。", "kana": "となりの かたが にもつを はこんで くださいました。", "en": "My neighbour kindly carried my bags."}]},
+ {"id": "n4-l41-g4", "pattern": "～て やります", "title": "do for someone (lower, or animals)",
+  "formation": "（lower person, animal）に／を V-て やります",
+  "explanation": "～て やります is doing a favour for a younger family member, a pet or a plant. To a person you don't know well, saying ～て あげます／やります can sound condescending; offer help with ～ましょうか instead.",
+  "notes": ["Offering help: 持ちましょうか (not 持って あげます)."],
+  "examples": [
+   {"ja": "息子に 自転車を 買って やりました。", "kana": "むすこに じてんしゃを かって やりました。", "en": "I bought my son a bicycle."},
+   {"ja": "毎晩 娘に 本を 読んで やります。", "kana": "まいばん むすめに ほんを よんで やります。", "en": "I read to my daughter every night."},
+   {"ja": "犬を 散歩に 連れて 行って やりました。", "kana": "いぬを さんぽに つれて いって やりました。", "en": "I took the dog for a walk."}]},
+ {"id": "n4-l41-g5", "pattern": "N に V", "title": "for (a purpose: 結婚のお祝いに)",
+  "formation": "N（お祝い、記念、お礼、お土産…）に V",
+  "explanation": "に after a noun like お祝い (celebration), 記念 (memento) or お礼 (thanks) gives the occasion or purpose of giving or doing something: \"as a wedding present\", \"as a thank-you\".",
+  "notes": ["結婚の お祝いに, 誕生日の プレゼントに, 旅行の 記念に."],
+  "examples": [
+   {"ja": "結婚の お祝いに 時計を あげました。", "kana": "けっこんの おいわいに とけいを あげました。", "en": "I gave a watch as a wedding present."},
+   {"ja": "旅行の 記念に 写真を 撮りました。", "kana": "りょこうの きねんに しゃしんを とりました。", "en": "We took a photo to remember the trip."},
+   {"ja": "お礼に 手紙を 書きました。", "kana": "おれいに てがみを かきました。", "en": "I wrote a letter as a thank-you."}]}
+]}

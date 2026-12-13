@@ -1,0 +1,26 @@
+{"lesson": 42, "points": [
+ {"id": "n4-l42-g1", "pattern": "V-dict／N の ために", "title": "in order to / for the sake of",
+  "formation": "V-dict + ために ／ N の ために",
+  "explanation": "ために gives a purpose you act on deliberately: \"in order to\". With a noun it also means \"for the benefit of\": 家族の ために (for my family). The verb before ために is one you control (not a potential form) — for states, use ように (lesson 36).",
+  "notes": ["自分の 店を 持つ ために 貯金して います (a goal you work towards) vs. 泳げるように 練習します (an ability)."],
+  "examples": [
+   {"ja": "家を 買う ために、貯金して います。", "kana": "いえを かう ために、ちょきんして います。", "en": "I'm saving money in order to buy a house."},
+   {"ja": "健康の ために、毎日 歩いて います。", "kana": "けんこうの ために、まいにち あるいて います。", "en": "I walk every day for my health."},
+   {"ja": "家族の ために、一生懸命 働きます。", "kana": "かぞくの ために、いっしょうけんめい はたらきます。", "en": "I work hard for my family."}]},
+ {"id": "n4-l42-g2", "pattern": "V-dict の に (use)", "title": "useful / needed for",
+  "formation": "V-dict の に ／ N に + 使います、便利です、役に 立ちます、必要です、かかります",
+  "explanation": "V-dict の に says what something is used or needed for: \"This box is handy for storing things\", \"It takes an hour to get there\". With nouns, just N に.",
+  "notes": ["Time and money: 家を 建てるのに 2年 かかりました."],
+  "examples": [
+   {"ja": "この はさみは 紙を 切るのに 使います。", "kana": "この はさみは かみを きるのに つかいます。", "en": "These scissors are for cutting paper."},
+   {"ja": "この アプリは 漢字を 覚えるのに 便利です。", "kana": "この アプリは かんじを おぼえるのに べんりです。", "en": "This app is handy for memorising kanji."},
+   {"ja": "空港へ 行くのに 1時間 かかります。", "kana": "くうこうへ いくのに いちじかん かかります。", "en": "It takes an hour to get to the airport."}]},
+ {"id": "n4-l42-g3", "pattern": "number + は／も", "title": "at least / as many as",
+  "formation": "number（＋counter）は ～ ／ number（＋counter）も ～",
+  "explanation": "After a number, は means \"at least\" (your minimum estimate) and も means \"as many as\" (surprise at how much). They add the speaker's feeling to a quantity.",
+  "notes": ["Compare: 3時間は かかります (it takes at least 3 hours) / 3時間も かかりました (it took a whole 3 hours!)."],
+  "examples": [
+   {"ja": "家から 駅まで 歩いて 20分は かかります。", "kana": "いえから えきまで あるいて にじゅっぷんは かかります。", "en": "It takes at least 20 minutes to walk from home to the station."},
+   {"ja": "この 本を 読むのに 1か月も かかりました。", "kana": "この ほんを よむのに いっかげつも かかりました。", "en": "It took me a whole month to read this book."},
+   {"ja": "コーヒーを 1日に 5杯も 飲むんですか。", "kana": "コーヒーを いちにちに ごはいも のむんですか。", "en": "You drink as many as five cups of coffee a day?"}]}
+]}
