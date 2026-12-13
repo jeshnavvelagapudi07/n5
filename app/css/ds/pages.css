@@ -40,6 +40,9 @@ h2 + .sub { margin-top: calc(-1 * var(--s-2)); }
 .today .sub { margin: 0; }
 .today-foot { display: flex; align-items: center; gap: var(--s-2); padding-top: var(--s-4); border-top: 1px solid var(--line); color: var(--ink-2); font-size: var(--fs-sm); font-weight: 600; }
 .today-foot .ico { color: var(--faint); }
+.today .progress-btn { justify-content: flex-start; }
+.today .progress-btn .ico { color: var(--ai); }
+.today .progress-btn .arr { margin-left: auto; }
 .today-foot.lit .ico { color: var(--shu); }
 
 /* the route: each level is a metro line */

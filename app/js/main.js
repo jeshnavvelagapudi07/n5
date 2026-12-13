@@ -9,6 +9,7 @@ import { applyTheme } from "./theme.js";
 import * as kana from "./kana.js";
 import * as D from "./data.js";
 import * as tts from "./tts.js";
+import * as audio from "./audio.js";
 import * as fx from "./fx.js";
 import "./install.js"; // catches the browser's install prompt early
 import { home, homeN4, levels } from "./views/home.js";
@@ -103,6 +104,9 @@ setInterval(updateBadge, 60_000);
 /* ---------- routing ---------- */
 
 async function render(handler, params, path) {
+  // Leaving an exam by any link (Home, the logo, the back button): show the sidebar again and stop any sound.
+  // Pages that need exam mode turn it back on themselves.
+  if (document.body.classList.contains("in-exam")) { document.body.classList.remove("in-exam"); tts.stop(); audio.stop(); }
   // Accounts: everything except the login pages needs a logged-in user.
   if (accountsEnabled()) {
     const u = auth.user();

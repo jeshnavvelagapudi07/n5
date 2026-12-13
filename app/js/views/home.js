@@ -80,7 +80,7 @@ export async function levels() {
           h("p", { class: "big" }, due ? String(due) : icon("circle-check", { size: 40, label: "All caught up" })),
           h("p", { class: "sub" }, due ? `${due === 1 ? "item is" : "items are"} due. A few minutes keeps them fresh.` : nd ? `All caught up. Next review in ${fmtDuration(nd - Date.now())}.` : "Finish a lesson step or kana unit to start your reviews."),
           due ? h("div", { class: "row" }, btnLink("#/reviews", "Review now →", "primary small")) : null),
-        h("a", { class: "today-foot", href: "#/progress" }, icon("chart-column", { size: 18 }), "See your progress", h("span", { class: "arr", "aria-hidden": "true" }, " →")))),
+        h("a", { class: "btn btn-block progress-btn", href: "#/progress" }, icon("chart-column", { size: 18 }), h("span", { class: "lbl" }, "See your progress"), h("span", { class: "arr", "aria-hidden": "true" }, "→")))),
     planCard(25 - passedLessons),
     h("div", { class: "section-title" }, h("h2", {}, "Your route"), h("p", { class: "sub" }, "Start with kana, then ride the N5 line lesson by lesson.")),
     h("div", { class: "levels stagger" },

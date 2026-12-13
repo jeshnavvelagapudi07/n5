@@ -320,7 +320,6 @@ export function exam({ n, drill: dr = null }, lv = "n5") {
     } catch (e) { root.replaceChildren(h("p", { class: "notice error" }, `Couldn't prepare the exam: ${e.message}`)); return; }
     document.body.classList.add("in-exam");
     setGuard(() => "Leave the exam? Your answers will be lost.");
-    window.addEventListener("hashchange", function off() { if (!document.body.contains(root)) { document.body.classList.remove("in-exam"); tts.stop(); audio.stop(); window.removeEventListener("hashchange", off); } });
     runSection(0);
   }
 

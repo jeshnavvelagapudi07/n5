@@ -18,7 +18,6 @@ async function newPage(opts = {}) {
   const p = await ctx.newPage();
   p.on("pageerror", (e) => errors.push(`${p.url()}: ${e}`));
   p.on("console", (m) => { if (m.type() === "error") errors.push(`${p.url()}: ${m.text()}`); });
-  p.on("dialog", (d) => d.accept());
   return p;
 }
 const go = async (p, hash) => { await p.goto(BASE + hash); await p.locator("main h1").first().waitFor(); };
@@ -534,6 +533,24 @@ await t("N4 mock exam: real N4 counts, usage questions, N4 pass mark, drills", a
   await p.click("text=Start the drill");
   await p.locator(".eq").first().waitFor();
   assert.equal(await p.locator(".eq").count(), 6);
+  await p.close();
+});
+
+await t("leaving an exam by Home or Back brings the sidebar back", async () => {
+  const p = await newPage();
+  p.on("dialog", (d) => d.accept().catch(() => {})); // "Leave the exam?" → yes
+  for (const how of ["home", "back"]) {
+    await go(p, "#/n5");
+    await go(p, "#/mock/1");
+    await p.click("text=I'm ready");
+    await p.locator(".eq").first().waitFor();
+    assert.ok(await p.evaluate(() => document.body.classList.contains("in-exam")), "exam mode hides the sidebar");
+    if (how === "home") await p.evaluate(() => { location.hash = "#/"; });
+    else await p.goBack();
+    await p.locator("main h1").first().waitFor();
+    await p.waitForFunction(() => !document.body.classList.contains("in-exam"));
+    if ((p.viewportSize()?.width ?? 1280) >= 1024) assert.ok(await p.locator(".rail").isVisible(), `sidebar is back after ${how}`);
+  }
   await p.close();
 });
 
