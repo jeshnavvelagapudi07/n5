@@ -1,0 +1,123 @@
+# id | sentence with （　） | answer | wrong1 | wrong2 | wrong3 | English
+n4-l42-v1|プレゼントを きれいな かみで （　） ください。|つつんで|まぜて|わかして|ならんで|Please wrap the present in pretty paper.
+n4-l42-v2|おちゃを いれる ために、おゆを （　）。|わかします|まぜます|つつみます|けいさんします|I boil water to make tea.
+n4-l42-v3|たまごと さとうを よく （　） ください。|まぜて|わかして|つつんで|ならんで|Please mix the eggs and sugar well.
+n4-l42-v4|ぜんぶで いくらに なるか （　） ください。|けいさんして|まぜて|わかして|ならんで|Please work out how much it comes to altogether.
+n4-l42-v5|にんきの ラーメンやの まえに ひとが （　）います。|ならんで|つつんで|まぜて|けいさんして|People are queuing in front of the popular ramen shop.
+n4-l42-v6|この かばんは （　）で、ながく つかえます。|じょうぶ|へいわ|たのしみ|しぜん|This bag is strong and will last a long time.
+n4-l42-v7|えきの ちかくの （　）に すんで います。|アパート|べんごし|しぜん|せんそう|I live in an apartment near the station.
+n4-l42-v8|ほうりつの しごとが したいので、（　）に なりたいです。|べんごし|おんがくか|アパート|ふた|I want to work in law, so I want to become a lawyer.
+n4-l42-v9|ピアノを ならって、（　）に なりたいです。|おんがくか|べんごし|やかん|ふた|I want to learn the piano and become a musician.
+n4-l42-v10|こうえんで （　）が あそんで います。|こどもたち|しぜん|せんそう|ほうりつ|Children are playing in the park.
+n4-l42-v11|いなかは （　）が おおくて、くうきが きれいです。|しぜん|せんそう|ほうりつ|せいじ|The countryside has lots of nature, and the air is clean.
+n4-l42-v12|こどもの （　）の ために、おかねを ためて います。|きょういく|せんそう|ほうりつ|ふた|I'm saving money for my children's education.
+n4-l42-v13|にほんの （　）を べんきょうする ために、にほんに きました。|ぶんか|せんそう|ふた|やかん|I came to Japan to study Japanese culture.
+n4-l42-v14|だいがくを でて、（　）に でます。|しゃかい|しぜん|せんそう|ふた|I'll leave university and go out into the world of work.
+n4-l42-v15|（　）に きょうみが あるので、ニュースを よく みます。|せいじ|ふた|やかん|せんぬき|I'm interested in politics, so I watch the news a lot.
+n4-l42-v16|くるまを うんてんする ときは、（　）を まもらなければ なりません。|ほうりつ|もくてき|ろんぶん|たのしみ|When you drive, you must obey the law.
+n4-l42-v17|（　）が おわって、へいわに なりました。|せんそう|へいわ|しぜん|きょういく|The war ended and there was peace.
+n4-l42-v18|せかいが （　）に なる ように、みんなで はたらきましょう。|へいわ|せんそう|ろんぶん|もくてき|Let's all work so that the world becomes peaceful.
+n4-l42-v19|にほんへ きた （　）は なんですか。…にほんごを べんきょうする ためです。|もくてき|ろんぶん|たのしみ|ほうりつ|What's your purpose in coming to Japan? – To study Japanese.
+n4-l42-v20|だいがくいんで （　）を かいて います。|ろんぶん|もくてき|ほうりつ|せいじ|I'm writing a thesis at graduate school.
+n4-l42-v21|なつやすみの りょこうが （　）です。|たのしみ|じょうぶ|へいわ|しぜん|I'm looking forward to the summer holiday trip.
+n4-l42-v22|（　）で くだものの ジュースを つくります。|ミキサー|やかん|せんぬき|かんきり|I make fruit juice in the blender.
+n4-l42-v23|（　）で おゆを わかします。|やかん|ミキサー|そろばん|ふろしき|I boil water in the kettle.
+n4-l42-v24|なべに （　）を して ください。|ふた|せんぬき|かんきり|そろばん|Please put a lid on the pan.
+n4-l42-v25|ビールの びんを あけるので、（　）を とって ください。|せんぬき|かんきり|そろばん|たいおんけい|I'm opening a beer bottle, so please pass me the bottle opener.
+n4-l42-v26|かんづめを あける ために、（　）が いります。|かんきり|せんぬき|やかん|ふた|You need a can opener to open tinned food.
+n4-l42-v27|じしんの ときの ために、（　）を かって おきます。|かんづめ|そろばん|ふろしき|ミキサー|I keep some tinned food in case of an earthquake.
+n4-l42-v28|おいわいの おかねは （　）に いれて わたします。|のしぶくろ|やかん|かんきり|せんぬき|Gift money is handed over in a special gift envelope.
+n4-l42-v29|おみやげを （　）で つつんで もって いきました。|ふろしき|やかん|そろばん|かんきり|I wrapped the present in a furoshiki and took it with me.
+n4-l42-v30|むかしは （　）で けいさんしました。|そろばん|ふろしき|やかん|せんぬき|Long ago people did sums on an abacus.
+n4-l42-v31|ねつが あるか どうか、（　）で はかります。|たいおんけい|そろばん|やかん|ふろしき|I check whether I have a fever with a thermometer.
+n4-l42-v32|ケーキを つくる ために、（　）を かって きました。|ざいりょう|ろんぶん|ほうりつ|せいじ|I bought the ingredients to make a cake.
+n4-l42-v33|（　） ひ、こうえんで ふしぎな ねこを みました。|ある|なぜ|どのくらい|はんぶん|One day I saw a strange cat in the park.
+n4-l42-v34|ははは かぞくの ために （　） はたらいて います。|いっしょうけんめい|なぜ|どのくらい|はんぶん|My mother works as hard as she can for the family.
+n4-l42-v35|（　） きのう がっこうを やすんだんですか。|なぜ|どのくらい|ある|はんぶん|Why were you off school yesterday?
+n4-l42-v36|えきまで （　） かかりますか。…じゅっぷんぐらいです。|どのくらい|なぜ|ある|はんぶん|How long does it take to the station? – About ten minutes.
+n4-l42-v37|（　）は せかいの へいわの ために しごとを して います。|こくれん|ベートーベン|チキンラーメン|ローン|The United Nations works for world peace.
+n4-l42-v38|ピアノで「（　）」を ひきました。|エリーゼの ために|チキンラーメン|こくれん|しじょうちょうさ|I played "Für Elise" on the piano.
+n4-l42-v39|「エリーゼの ために」は （　）が つくった きょくです。|ベートーベン|あんどうももふく|こくれん|べんごし|"Für Elise" is a piece by Beethoven.
+n4-l42-v40|なつに ボーナスが （　）ら、りょこうに いきたいです。|でた|わいた|まぜた|ならんだ|When I get my summer bonus, I want to go on a trip.
+n4-l42-v41|ケーキを （　） たべて、のこりは あしたに します。|はんぶん|なぜ|どのくらい|ある|I'll eat half the cake and save the rest for tomorrow.
+n4-l42-v42|ぎんこうの （　）で いえを かいました。|ローン|ミキサー|ふた|やかん|I bought a house with a bank loan.
+n4-l42-v43|（　）は おゆを いれて さんぷんで たべられます。|カップめん|かんづめ|ふろしき|そろばん|You can eat cup noodles three minutes after adding hot water.
+n4-l42-v44|チキンラーメンは （　）の インスタントラーメンです。|せかいはつ|しじょうちょうさ|こくれん|ローン|Chicken Ramen was the world's first instant ramen.
+n4-l42-v45|チキンラーメンは あんどうももふく（　） はつめいされました。|に よって|ずつ|ほど|いじょう|Chicken Ramen was invented by Momofuku Ando.
+n4-l42-v46|ラーメンを （　）に いれて、テーブルに はこびます。|どんぶり|ふた|せんぬき|かんきり|I put the ramen in a bowl and carry it to the table.
+n4-l42-v47|この みせの （　）は てで つくって います。|めん|ふた|やかん|ローン|The noodles at this shop are handmade.
+n4-l42-v48|にほんの ぶんかを せかいに （　）たいです。|ひろめ|まぜ|わかし|つつみ|I want to spread Japanese culture around the world.
+n4-l42-v49|あたらしい ものを つくる まえに、（　）を します。|しじょうちょうさ|せかいはつ|こくれん|ローン|We do market research before making something new.
+n4-l42-v50|たまごを （　）、なべに いれます。|わって|つつんで|ならんで|けいさんして|Crack the eggs and put them in the pan.
+n4-l42-v51|カップに おゆを （　） ください。|そそいで|わって|つつんで|ならんで|Please pour hot water into the cup.
+n4-l42-v52|（　）は せかいはつの インスタントラーメンです。|チキンラーメン|こくれん|ベートーベン|ろんぶん|Chicken Ramen is the world's first instant ramen.
+n4-l42-v53|インスタントラーメンは （　）が はつめいしました。|あんどうももふく|ベートーベン|べんごし|こくれん|Instant ramen was invented by Momofuku Ando.
+n4-l43-v1|ゆしゅつが （　）、かいしゃの せいせきが よく なりました。|ふえて|へって|きれて|とれて|Exports increased and the company's results improved.
+n4-l43-v2|この まちは こどもの かずが （　）、がっこうが すくなく なりました。|へって|ふえて|きれて|おちて|The number of children in this town fell, so there are fewer schools.
+n4-l43-v3|ガソリンの ねだんが （　）、こまって います。|あがって|さがって|きれて|とれて|The price of petrol has gone up and it's a problem.
+n4-l43-v4|やさいの ねだんが （　）、うれしいです。|さがって|あがって|きれて|とれて|Vegetable prices have come down, and I'm glad.
+n4-l43-v5|にもつの ひもが （　）しまいました。|きれて|とれて|おちて|ふえて|The string round the parcel snapped.
+n4-l43-v6|シャツの ボタンが （　）しまいました。|とれて|きれて|ふえて|さがって|A button has come off my shirt.
+n4-l43-v7|たなから にもつが （　）。|おちました|とれました|ふえました|さがりました|A bag fell off the shelf.
+n4-l43-v8|ガソリンが （　）そうです。どこかで いれましょう。|なくなり|ふえ|とれ|あがり|We're about to run out of petrol. Let's fill up somewhere.
+n4-l43-v9|この ぎゅうにゅう、（　）な あじが します。|へん|しあわせ|らく|うまい|This milk tastes strange.
+n4-l43-v10|ふたりは けっこんして、とても （　）そうです。|しあわせ|へん|まずい|つまらない|The two of them got married and look very happy.
+n4-l43-v11|あたらしい しごとは まえより （　）です。|らく|しあわせ|へん|わあ|My new job is easier than the old one.
+n4-l43-v12|この みせの ラーメンは （　）ので、いつも ひとが ならんで います。|うまい|まずい|つまらない|へん|The ramen at this shop is delicious, so there's always a queue.
+n4-l43-v13|この りょうりは （　）て、たべられません。|まずく|うまく|らく|しあわせ|This food tastes so bad I can't eat it.
+n4-l43-v14|この えいがは （　）て、とちゅうで ねて しまいました。|つまらなく|うまく|しあわせで|らくで|This film was so boring I fell asleep halfway through.
+n4-l43-v15|あたらしい せんせいは （　）そうな ひとですね。|やさし|まず|ガソリン|ばら|The new teacher looks like a kind person.
+n4-l43-v16|くるまの （　）が もう すくないです。|ガソリン|パンフレット|ばら|ドライブ|The car is low on petrol.
+n4-l43-v17|ストーブの （　）が きえました。|ひ|ばら|りゆう|パンフレット|The fire in the heater has gone out.
+n4-l43-v18|りょこうしゃで りょこうの （　）を もらいました。|パンフレット|ガソリン|ばら|りゆう|I got a travel brochure at the travel agency.
+n4-l43-v19|そらが くらく なって、（　） あめが ふりそうです。|いまにも|わあ|へん|らく|The sky has gone dark, and it looks as if it'll rain any minute.
+n4-l43-v20|（　）、きれいな はなびですね。|わあ|いまにも|りゆう|ばら|Wow, what beautiful fireworks!
+n4-l43-v21|にわに あかい （　）が さいて います。|ばら|パンフレット|ガソリン|りゆう|Red roses are blooming in the garden.
+n4-l43-v22|にちようびに うみまで （　）に いきました。|ドライブ|パンフレット|ばら|りゆう|On Sunday I went for a drive to the sea.
+n4-l43-v23|かいしゃを やめた （　）を おしえて ください。|りゆう|ドライブ|ばら|ガソリン|Please tell me why you left the company.
+n4-l43-v24|まちがえた ときは、すぐ （　） ください。|あやまって|しりあって|ふえて|へって|When you make a mistake, please apologise straight away.
+n4-l43-v25|かのじょとは りょこうで （　）。|しりあいました|あやまりました|ふえました|おちました|I got to know her on a trip.
+n4-l44-v1|あかちゃんが おなかが すいて （　）います。|ないて|わらって|かわいて|すべって|The baby is hungry and crying.
+n4-l44-v2|この まんがは おもしろくて、（　）すぎました。|わらい|なき|ねむり|すべり|This manga was so funny I laughed too much.
+n4-l44-v3|つかれて いたので、じゅうじかん （　）。|ねむりました|なきました|わらいました|すべりました|I was tired, so I slept for ten hours.
+n4-l44-v4|てんきが いいので、せんたくものが すぐ （　）。|かわきます|ぬれます|すべります|おきます|The weather's good, so the washing will dry quickly.
+n4-l44-v5|あめで シャツが （　）しまいました。|ぬれて|かわいて|ないて|わらって|My shirt got wet in the rain.
+n4-l44-v6|ゆきの みちは （　）やすいです。|すべり|かわき|わらい|ちょうせつし|Snowy roads are slippery.
+n4-l44-v7|この こうさてんでは よく じこが （　）。|おきます|ぬれます|かわきます|わらいます|Accidents often happen at this crossroads.
+n4-l44-v8|へやの おんどを （　） ください。|ちょうせつして|すべって|ないて|ぬれて|Please adjust the room temperature.
+n4-l44-v9|この おもちゃは こどもが つかっても （　）です。|あんぜん|きけん|こい|うすい|This toy is safe even for children to use.
+n4-l44-v10|よる ひとりで やまに のぼるのは （　）です。|きけん|あんぜん|あんしん|ショート|Climbing a mountain alone at night is dangerous.
+n4-l44-v11|この コーヒーは （　）て、ねむれなく なりました。|こく|うすく|ほそく|ふとく|This coffee was so strong I couldn't sleep.
+n4-l44-v12|この スープは あじが （　）です。しおを いれて ください。|うすい|こい|ふとい|ほそい|This soup tastes weak. Please add some salt.
+n4-l44-v13|ふゆは （　） コートを きます。|あつい|うすい|ほそい|ふとい|In winter I wear a thick coat.
+n4-l44-v14|すもうの せんしゅは からだが おおきくて、うでが （　）です。|ふとい|ほそい|うすい|こい|Sumo wrestlers are big, with thick arms.
+n4-l44-v15|かのじょは からだが （　）て、すこししか たべません。|ほそく|ふとく|こく|あつく|She is slim and eats only a little.
+n4-l44-v16|まどを あけて、（　）を いれかえましょう。|くうき|なみだ|りょう|おかず|Let's open the window and let in some fresh air.
+n4-l44-v17|かなしくて、（　）が でました。|なみだ|くうき|おかず|りょう|I was so sad that tears came.
+n4-l44-v18|すしや てんぷらは （　）です。|わしょく|ようしょく|おかず|シャンプー|Sushi and tempura are Japanese food.
+n4-l44-v19|ハンバーグや ステーキは （　）です。|ようしょく|わしょく|おかず|シャンプー|Hamburg steak and steak are Western food.
+n4-l44-v20|きょうの ばんごはんの （　）は さかなです。|おかず|りょう|くうき|なみだ|The main dish with rice tonight is fish.
+n4-l44-v21|（　）が おおすぎて、ぜんぶ たべられませんでした。|りょう|くうき|なみだ|シャンプー|There was too much, so I couldn't eat it all.
+n4-l44-v22|この くすりの ねだんは まえの に（　）に なりました。|ばい|はい|ほん|さつ|The price of this medicine has doubled.
+n4-l44-v23|ひとりですから、（　）の へやを おねがいします。|シングル|ツイン|ショート|カット|I'm on my own, so a single room, please.
+n4-l44-v24|ふたりですから、（　）の へやを おねがいします。|ツイン|シングル|ショート|カット|There are two of us, so a twin room, please.
+n4-l44-v25|あめが ふりそうなので、（　）を いえの なかに いれました。|せんたくもの|おかず|なみだ|くうき|It looked like rain, so I brought the washing indoors.
+n4-l44-v26|この えいがの （　）を かりました。|DVD|シャンプー|カット|ツイン|I rented the DVD of this film.
+n4-l44-v27|びよういんで：いらっしゃいませ。きょうは （　）。…カットを おねがいします。|どう なさいますか|これで よろしいでしょうか|おつかれさまでした|どうぞ おしあわせに|At the hair salon: Welcome. What would you like today? – A cut, please.
+n4-l44-v28|かみが ながく なったので、（　）を して もらいました。|カット|シャンプー|ツイン|シングル|My hair had grown long, so I had it cut.
+n4-l44-v29|（　）で かみを あらいます。|シャンプー|せんたくもの|りょう|くうき|I wash my hair with shampoo.
+n4-l44-v30|カットですね。（　）。…みじかく して ください。|どういうふうに なさいますか|おつかれさまでした|どうぞ おしあわせに|あ、いけない|A cut? How would you like it? – Short, please.
+n4-l44-v31|なつは あついので、かみを （　）に しました。|ショート|ツイン|シングル|DVD|It's hot in summer, so I had my hair cut short.
+n4-l44-v32|この しゃしんの ひと（　）。|みたいに して ください|これで よろしいでしょうか|どう なさいますか|おつかれさまでした|Please make it like the person in this photo.
+n4-l44-v33|かみを きりました。（　）。…はい、ありがとう ございます。|これで よろしいでしょうか|どう なさいますか|どういうふうに なさいますか|みたいに して ください|I've cut your hair. Would this be all right? – Yes, thank you.
+n4-l44-v34|はい、おわりました。（　）。|どうも おつかれさまでした|どう なさいますか|どういうふうに なさいますか|みたいに して ください|There, all done. Thank you for waiting.
+n4-l44-v35|こどもは くすりを のむのを （　）。|いやがります|わらいます|ねむります|すべります|Children don't like taking medicine.
+n4-l44-v36|にほんごの クラスは たのしいです。（　）、ともだちも できました。|また|これら|うまく|じゅんじょ|The Japanese class is fun. Also, I've made friends.
+n4-l44-v37|にほんごで （　） せつめいできませんでした。|うまく|また|これら|たとえば|I couldn't explain it well in Japanese.
+n4-l44-v38|（　）を まちがえないで ください。いちばんから はじめます。|じゅんじょ|ひょうげん|なみだ|くうき|Please don't get the order wrong. Start with number one.
+n4-l44-v39|ドアに かぎを かけたので、（　）です。|あんしん|きけん|へん|ショート|I've locked the door, so I feel safe.
+n4-l44-v40|この （　）は にほんごでは あまり つかいません。|ひょうげん|じゅんじょ|くうき|りょう|This expression isn't used much in Japanese.
+n4-l44-v41|えんぎが わるい ことばが あります。（　）、「し」は「しぬ」と おなじ おとです。|たとえば|また|うまく|これら|Some words are unlucky. For example, "shi" sounds the same as "to die".
+n4-l44-v42|えきで ともだちと （　）、うちへ かえりました。|わかれて|ないて|すべって|ぬれて|I said goodbye to my friend at the station and went home.
+n4-l44-v43|（　）の ことばは けっこんしきでは つかいません。|これら|また|うまく|たとえば|These words aren't used at weddings.
+n4-l44-v44|けっこんしきで「わかれる」と いう ことばは （　）ので、つかいません。|えんぎが わるい|あんぜんな|あんしんな|ショートな|The word "wakareru" is unlucky, so it isn't used at weddings.

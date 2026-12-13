@@ -184,4 +184,6 @@ M = {
  "n4-l35-v24": ("noun", "key (on a keyboard)"),
  "n4-l38-v28": ("phrase", "Oh no! (when you notice a mistake)"),
  "n4-l38-v33": ("noun", "circular (a notice passed from house to house)"),
+ "n4-l42-v22": ("noun", "blender; food mixer"),
+ "n4-l44-v12": ("i-adj", "thin; weak; light (of taste or colour)"),
 }

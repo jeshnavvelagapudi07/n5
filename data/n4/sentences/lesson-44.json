@@ -1,0 +1,578 @@
+{
+ "lesson": 44,
+ "about": "Original fill-in-the-blank sentences, one per word. choices[answer] is right; shuffle when shown.",
+ "questions": [
+  {
+   "id": "s-n4-l44-v1",
+   "word": "n4-l44-v1",
+   "q": "あかちゃんが おなかが すいて （　）います。",
+   "choices": [
+    "ないて",
+    "わらって",
+    "かわいて",
+    "すべって"
+   ],
+   "answer": 0,
+   "en": "The baby is hungry and crying."
+  },
+  {
+   "id": "s-n4-l44-v2",
+   "word": "n4-l44-v2",
+   "q": "この まんがは おもしろくて、（　）すぎました。",
+   "choices": [
+    "わらい",
+    "なき",
+    "ねむり",
+    "すべり"
+   ],
+   "answer": 0,
+   "en": "This manga was so funny I laughed too much."
+  },
+  {
+   "id": "s-n4-l44-v3",
+   "word": "n4-l44-v3",
+   "q": "つかれて いたので、じゅうじかん （　）。",
+   "choices": [
+    "ねむりました",
+    "なきました",
+    "わらいました",
+    "すべりました"
+   ],
+   "answer": 0,
+   "en": "I was tired, so I slept for ten hours."
+  },
+  {
+   "id": "s-n4-l44-v4",
+   "word": "n4-l44-v4",
+   "q": "てんきが いいので、せんたくものが すぐ （　）。",
+   "choices": [
+    "かわきます",
+    "ぬれます",
+    "すべります",
+    "おきます"
+   ],
+   "answer": 0,
+   "en": "The weather's good, so the washing will dry quickly."
+  },
+  {
+   "id": "s-n4-l44-v5",
+   "word": "n4-l44-v5",
+   "q": "あめで シャツが （　）しまいました。",
+   "choices": [
+    "ぬれて",
+    "かわいて",
+    "ないて",
+    "わらって"
+   ],
+   "answer": 0,
+   "en": "My shirt got wet in the rain."
+  },
+  {
+   "id": "s-n4-l44-v6",
+   "word": "n4-l44-v6",
+   "q": "ゆきの みちは （　）やすいです。",
+   "choices": [
+    "すべり",
+    "かわき",
+    "わらい",
+    "ちょうせつし"
+   ],
+   "answer": 0,
+   "en": "Snowy roads are slippery."
+  },
+  {
+   "id": "s-n4-l44-v7",
+   "word": "n4-l44-v7",
+   "q": "この こうさてんでは よく じこが （　）。",
+   "choices": [
+    "おきます",
+    "ぬれます",
+    "かわきます",
+    "わらいます"
+   ],
+   "answer": 0,
+   "en": "Accidents often happen at this crossroads."
+  },
+  {
+   "id": "s-n4-l44-v8",
+   "word": "n4-l44-v8",
+   "q": "へやの おんどを （　） ください。",
+   "choices": [
+    "ちょうせつして",
+    "すべって",
+    "ないて",
+    "ぬれて"
+   ],
+   "answer": 0,
+   "en": "Please adjust the room temperature."
+  },
+  {
+   "id": "s-n4-l44-v9",
+   "word": "n4-l44-v9",
+   "q": "この おもちゃは こどもが つかっても （　）です。",
+   "choices": [
+    "あんぜん",
+    "きけん",
+    "こい",
+    "うすい"
+   ],
+   "answer": 0,
+   "en": "This toy is safe even for children to use."
+  },
+  {
+   "id": "s-n4-l44-v10",
+   "word": "n4-l44-v10",
+   "q": "よる ひとりで やまに のぼるのは （　）です。",
+   "choices": [
+    "きけん",
+    "あんぜん",
+    "あんしん",
+    "ショート"
+   ],
+   "answer": 0,
+   "en": "Climbing a mountain alone at night is dangerous."
+  },
+  {
+   "id": "s-n4-l44-v11",
+   "word": "n4-l44-v11",
+   "q": "この コーヒーは （　）て、ねむれなく なりました。",
+   "choices": [
+    "こく",
+    "うすく",
+    "ほそく",
+    "ふとく"
+   ],
+   "answer": 0,
+   "en": "This coffee was so strong I couldn't sleep."
+  },
+  {
+   "id": "s-n4-l44-v12",
+   "word": "n4-l44-v12",
+   "q": "この スープは あじが （　）です。しおを いれて ください。",
+   "choices": [
+    "うすい",
+    "こい",
+    "ふとい",
+    "ほそい"
+   ],
+   "answer": 0,
+   "en": "This soup tastes weak. Please add some salt."
+  },
+  {
+   "id": "s-n4-l44-v13",
+   "word": "n4-l44-v13",
+   "q": "ふゆは （　） コートを きます。",
+   "choices": [
+    "あつい",
+    "うすい",
+    "ほそい",
+    "ふとい"
+   ],
+   "answer": 0,
+   "en": "In winter I wear a thick coat."
+  },
+  {
+   "id": "s-n4-l44-v14",
+   "word": "n4-l44-v14",
+   "q": "すもうの せんしゅは からだが おおきくて、うでが （　）です。",
+   "choices": [
+    "ふとい",
+    "ほそい",
+    "うすい",
+    "こい"
+   ],
+   "answer": 0,
+   "en": "Sumo wrestlers are big, with thick arms."
+  },
+  {
+   "id": "s-n4-l44-v15",
+   "word": "n4-l44-v15",
+   "q": "かのじょは からだが （　）て、すこししか たべません。",
+   "choices": [
+    "ほそく",
+    "ふとく",
+    "こく",
+    "あつく"
+   ],
+   "answer": 0,
+   "en": "She is slim and eats only a little."
+  },
+  {
+   "id": "s-n4-l44-v16",
+   "word": "n4-l44-v16",
+   "q": "まどを あけて、（　）を いれかえましょう。",
+   "choices": [
+    "くうき",
+    "なみだ",
+    "りょう",
+    "おかず"
+   ],
+   "answer": 0,
+   "en": "Let's open the window and let in some fresh air."
+  },
+  {
+   "id": "s-n4-l44-v17",
+   "word": "n4-l44-v17",
+   "q": "かなしくて、（　）が でました。",
+   "choices": [
+    "なみだ",
+    "くうき",
+    "おかず",
+    "りょう"
+   ],
+   "answer": 0,
+   "en": "I was so sad that tears came."
+  },
+  {
+   "id": "s-n4-l44-v18",
+   "word": "n4-l44-v18",
+   "q": "すしや てんぷらは （　）です。",
+   "choices": [
+    "わしょく",
+    "ようしょく",
+    "おかず",
+    "シャンプー"
+   ],
+   "answer": 0,
+   "en": "Sushi and tempura are Japanese food."
+  },
+  {
+   "id": "s-n4-l44-v19",
+   "word": "n4-l44-v19",
+   "q": "ハンバーグや ステーキは （　）です。",
+   "choices": [
+    "ようしょく",
+    "わしょく",
+    "おかず",
+    "シャンプー"
+   ],
+   "answer": 0,
+   "en": "Hamburg steak and steak are Western food."
+  },
+  {
+   "id": "s-n4-l44-v20",
+   "word": "n4-l44-v20",
+   "q": "きょうの ばんごはんの （　）は さかなです。",
+   "choices": [
+    "おかず",
+    "りょう",
+    "くうき",
+    "なみだ"
+   ],
+   "answer": 0,
+   "en": "The main dish with rice tonight is fish."
+  },
+  {
+   "id": "s-n4-l44-v21",
+   "word": "n4-l44-v21",
+   "q": "（　）が おおすぎて、ぜんぶ たべられませんでした。",
+   "choices": [
+    "りょう",
+    "くうき",
+    "なみだ",
+    "シャンプー"
+   ],
+   "answer": 0,
+   "en": "There was too much, so I couldn't eat it all."
+  },
+  {
+   "id": "s-n4-l44-v22",
+   "word": "n4-l44-v22",
+   "q": "この くすりの ねだんは まえの に（　）に なりました。",
+   "choices": [
+    "ばい",
+    "はい",
+    "ほん",
+    "さつ"
+   ],
+   "answer": 0,
+   "en": "The price of this medicine has doubled."
+  },
+  {
+   "id": "s-n4-l44-v23",
+   "word": "n4-l44-v23",
+   "q": "ひとりですから、（　）の へやを おねがいします。",
+   "choices": [
+    "シングル",
+    "ツイン",
+    "ショート",
+    "カット"
+   ],
+   "answer": 0,
+   "en": "I'm on my own, so a single room, please."
+  },
+  {
+   "id": "s-n4-l44-v24",
+   "word": "n4-l44-v24",
+   "q": "ふたりですから、（　）の へやを おねがいします。",
+   "choices": [
+    "ツイン",
+    "シングル",
+    "ショート",
+    "カット"
+   ],
+   "answer": 0,
+   "en": "There are two of us, so a twin room, please."
+  },
+  {
+   "id": "s-n4-l44-v25",
+   "word": "n4-l44-v25",
+   "q": "あめが ふりそうなので、（　）を いえの なかに いれました。",
+   "choices": [
+    "せんたくもの",
+    "おかず",
+    "なみだ",
+    "くうき"
+   ],
+   "answer": 0,
+   "en": "It looked like rain, so I brought the washing indoors."
+  },
+  {
+   "id": "s-n4-l44-v26",
+   "word": "n4-l44-v26",
+   "q": "この えいがの （　）を かりました。",
+   "choices": [
+    "DVD",
+    "シャンプー",
+    "カット",
+    "ツイン"
+   ],
+   "answer": 0,
+   "en": "I rented the DVD of this film."
+  },
+  {
+   "id": "s-n4-l44-v27",
+   "word": "n4-l44-v27",
+   "q": "びよういんで：いらっしゃいませ。きょうは （　）。…カットを おねがいします。",
+   "choices": [
+    "どう なさいますか",
+    "これで よろしいでしょうか",
+    "おつかれさまでした",
+    "どうぞ おしあわせに"
+   ],
+   "answer": 0,
+   "en": "At the hair salon: Welcome. What would you like today? – A cut, please."
+  },
+  {
+   "id": "s-n4-l44-v28",
+   "word": "n4-l44-v28",
+   "q": "かみが ながく なったので、（　）を して もらいました。",
+   "choices": [
+    "カット",
+    "シャンプー",
+    "ツイン",
+    "シングル"
+   ],
+   "answer": 0,
+   "en": "My hair had grown long, so I had it cut."
+  },
+  {
+   "id": "s-n4-l44-v29",
+   "word": "n4-l44-v29",
+   "q": "（　）で かみを あらいます。",
+   "choices": [
+    "シャンプー",
+    "せんたくもの",
+    "りょう",
+    "くうき"
+   ],
+   "answer": 0,
+   "en": "I wash my hair with shampoo."
+  },
+  {
+   "id": "s-n4-l44-v30",
+   "word": "n4-l44-v30",
+   "q": "カットですね。（　）。…みじかく して ください。",
+   "choices": [
+    "どういうふうに なさいますか",
+    "おつかれさまでした",
+    "どうぞ おしあわせに",
+    "あ、いけない"
+   ],
+   "answer": 0,
+   "en": "A cut? How would you like it? – Short, please."
+  },
+  {
+   "id": "s-n4-l44-v31",
+   "word": "n4-l44-v31",
+   "q": "なつは あついので、かみを （　）に しました。",
+   "choices": [
+    "ショート",
+    "ツイン",
+    "シングル",
+    "DVD"
+   ],
+   "answer": 0,
+   "en": "It's hot in summer, so I had my hair cut short."
+  },
+  {
+   "id": "s-n4-l44-v32",
+   "word": "n4-l44-v32",
+   "q": "この しゃしんの ひと（　）。",
+   "choices": [
+    "みたいに して ください",
+    "これで よろしいでしょうか",
+    "どう なさいますか",
+    "おつかれさまでした"
+   ],
+   "answer": 0,
+   "en": "Please make it like the person in this photo."
+  },
+  {
+   "id": "s-n4-l44-v33",
+   "word": "n4-l44-v33",
+   "q": "かみを きりました。（　）。…はい、ありがとう ございます。",
+   "choices": [
+    "これで よろしいでしょうか",
+    "どう なさいますか",
+    "どういうふうに なさいますか",
+    "みたいに して ください"
+   ],
+   "answer": 0,
+   "en": "I've cut your hair. Would this be all right? – Yes, thank you."
+  },
+  {
+   "id": "s-n4-l44-v34",
+   "word": "n4-l44-v34",
+   "q": "はい、おわりました。（　）。",
+   "choices": [
+    "どうも おつかれさまでした",
+    "どう なさいますか",
+    "どういうふうに なさいますか",
+    "みたいに して ください"
+   ],
+   "answer": 0,
+   "en": "There, all done. Thank you for waiting."
+  },
+  {
+   "id": "s-n4-l44-v35",
+   "word": "n4-l44-v35",
+   "q": "こどもは くすりを のむのを （　）。",
+   "choices": [
+    "いやがります",
+    "わらいます",
+    "ねむります",
+    "すべります"
+   ],
+   "answer": 0,
+   "en": "Children don't like taking medicine."
+  },
+  {
+   "id": "s-n4-l44-v36",
+   "word": "n4-l44-v36",
+   "q": "にほんごの クラスは たのしいです。（　）、ともだちも できました。",
+   "choices": [
+    "また",
+    "これら",
+    "うまく",
+    "じゅんじょ"
+   ],
+   "answer": 0,
+   "en": "The Japanese class is fun. Also, I've made friends."
+  },
+  {
+   "id": "s-n4-l44-v37",
+   "word": "n4-l44-v37",
+   "q": "にほんごで （　） せつめいできませんでした。",
+   "choices": [
+    "うまく",
+    "また",
+    "これら",
+    "たとえば"
+   ],
+   "answer": 0,
+   "en": "I couldn't explain it well in Japanese."
+  },
+  {
+   "id": "s-n4-l44-v38",
+   "word": "n4-l44-v38",
+   "q": "（　）を まちがえないで ください。いちばんから はじめます。",
+   "choices": [
+    "じゅんじょ",
+    "ひょうげん",
+    "なみだ",
+    "くうき"
+   ],
+   "answer": 0,
+   "en": "Please don't get the order wrong. Start with number one."
+  },
+  {
+   "id": "s-n4-l44-v39",
+   "word": "n4-l44-v39",
+   "q": "ドアに かぎを かけたので、（　）です。",
+   "choices": [
+    "あんしん",
+    "きけん",
+    "へん",
+    "ショート"
+   ],
+   "answer": 0,
+   "en": "I've locked the door, so I feel safe."
+  },
+  {
+   "id": "s-n4-l44-v40",
+   "word": "n4-l44-v40",
+   "q": "この （　）は にほんごでは あまり つかいません。",
+   "choices": [
+    "ひょうげん",
+    "じゅんじょ",
+    "くうき",
+    "りょう"
+   ],
+   "answer": 0,
+   "en": "This expression isn't used much in Japanese."
+  },
+  {
+   "id": "s-n4-l44-v41",
+   "word": "n4-l44-v41",
+   "q": "えんぎが わるい ことばが あります。（　）、「し」は「しぬ」と おなじ おとです。",
+   "choices": [
+    "たとえば",
+    "また",
+    "うまく",
+    "これら"
+   ],
+   "answer": 0,
+   "en": "Some words are unlucky. For example, \"shi\" sounds the same as \"to die\"."
+  },
+  {
+   "id": "s-n4-l44-v42",
+   "word": "n4-l44-v42",
+   "q": "えきで ともだちと （　）、うちへ かえりました。",
+   "choices": [
+    "わかれて",
+    "ないて",
+    "すべって",
+    "ぬれて"
+   ],
+   "answer": 0,
+   "en": "I said goodbye to my friend at the station and went home."
+  },
+  {
+   "id": "s-n4-l44-v43",
+   "word": "n4-l44-v43",
+   "q": "（　）の ことばは けっこんしきでは つかいません。",
+   "choices": [
+    "これら",
+    "また",
+    "うまく",
+    "たとえば"
+   ],
+   "answer": 0,
+   "en": "These words aren't used at weddings."
+  },
+  {
+   "id": "s-n4-l44-v44",
+   "word": "n4-l44-v44",
+   "q": "けっこんしきで「わかれる」と いう ことばは （　）ので、つかいません。",
+   "choices": [
+    "えんぎが わるい",
+    "あんぜんな",
+    "あんしんな",
+    "ショートな"
+   ],
+   "answer": 0,
+   "en": "The word \"wakareru\" is unlucky, so it isn't used at weddings."
+  }
+ ]
+}

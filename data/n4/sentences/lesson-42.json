@@ -1,0 +1,695 @@
+{
+ "lesson": 42,
+ "about": "Original fill-in-the-blank sentences, one per word. choices[answer] is right; shuffle when shown.",
+ "questions": [
+  {
+   "id": "s-n4-l42-v1",
+   "word": "n4-l42-v1",
+   "q": "プレゼントを きれいな かみで （　） ください。",
+   "choices": [
+    "つつんで",
+    "まぜて",
+    "わかして",
+    "ならんで"
+   ],
+   "answer": 0,
+   "en": "Please wrap the present in pretty paper."
+  },
+  {
+   "id": "s-n4-l42-v2",
+   "word": "n4-l42-v2",
+   "q": "おちゃを いれる ために、おゆを （　）。",
+   "choices": [
+    "わかします",
+    "まぜます",
+    "つつみます",
+    "けいさんします"
+   ],
+   "answer": 0,
+   "en": "I boil water to make tea."
+  },
+  {
+   "id": "s-n4-l42-v3",
+   "word": "n4-l42-v3",
+   "q": "たまごと さとうを よく （　） ください。",
+   "choices": [
+    "まぜて",
+    "わかして",
+    "つつんで",
+    "ならんで"
+   ],
+   "answer": 0,
+   "en": "Please mix the eggs and sugar well."
+  },
+  {
+   "id": "s-n4-l42-v4",
+   "word": "n4-l42-v4",
+   "q": "ぜんぶで いくらに なるか （　） ください。",
+   "choices": [
+    "けいさんして",
+    "まぜて",
+    "わかして",
+    "ならんで"
+   ],
+   "answer": 0,
+   "en": "Please work out how much it comes to altogether."
+  },
+  {
+   "id": "s-n4-l42-v5",
+   "word": "n4-l42-v5",
+   "q": "にんきの ラーメンやの まえに ひとが （　）います。",
+   "choices": [
+    "ならんで",
+    "つつんで",
+    "まぜて",
+    "けいさんして"
+   ],
+   "answer": 0,
+   "en": "People are queuing in front of the popular ramen shop."
+  },
+  {
+   "id": "s-n4-l42-v6",
+   "word": "n4-l42-v6",
+   "q": "この かばんは （　）で、ながく つかえます。",
+   "choices": [
+    "じょうぶ",
+    "へいわ",
+    "たのしみ",
+    "しぜん"
+   ],
+   "answer": 0,
+   "en": "This bag is strong and will last a long time."
+  },
+  {
+   "id": "s-n4-l42-v7",
+   "word": "n4-l42-v7",
+   "q": "えきの ちかくの （　）に すんで います。",
+   "choices": [
+    "アパート",
+    "べんごし",
+    "しぜん",
+    "せんそう"
+   ],
+   "answer": 0,
+   "en": "I live in an apartment near the station."
+  },
+  {
+   "id": "s-n4-l42-v8",
+   "word": "n4-l42-v8",
+   "q": "ほうりつの しごとが したいので、（　）に なりたいです。",
+   "choices": [
+    "べんごし",
+    "おんがくか",
+    "アパート",
+    "ふた"
+   ],
+   "answer": 0,
+   "en": "I want to work in law, so I want to become a lawyer."
+  },
+  {
+   "id": "s-n4-l42-v9",
+   "word": "n4-l42-v9",
+   "q": "ピアノを ならって、（　）に なりたいです。",
+   "choices": [
+    "おんがくか",
+    "べんごし",
+    "やかん",
+    "ふた"
+   ],
+   "answer": 0,
+   "en": "I want to learn the piano and become a musician."
+  },
+  {
+   "id": "s-n4-l42-v10",
+   "word": "n4-l42-v10",
+   "q": "こうえんで （　）が あそんで います。",
+   "choices": [
+    "こどもたち",
+    "しぜん",
+    "せんそう",
+    "ほうりつ"
+   ],
+   "answer": 0,
+   "en": "Children are playing in the park."
+  },
+  {
+   "id": "s-n4-l42-v11",
+   "word": "n4-l42-v11",
+   "q": "いなかは （　）が おおくて、くうきが きれいです。",
+   "choices": [
+    "しぜん",
+    "せんそう",
+    "ほうりつ",
+    "せいじ"
+   ],
+   "answer": 0,
+   "en": "The countryside has lots of nature, and the air is clean."
+  },
+  {
+   "id": "s-n4-l42-v12",
+   "word": "n4-l42-v12",
+   "q": "こどもの （　）の ために、おかねを ためて います。",
+   "choices": [
+    "きょういく",
+    "せんそう",
+    "ほうりつ",
+    "ふた"
+   ],
+   "answer": 0,
+   "en": "I'm saving money for my children's education."
+  },
+  {
+   "id": "s-n4-l42-v13",
+   "word": "n4-l42-v13",
+   "q": "にほんの （　）を べんきょうする ために、にほんに きました。",
+   "choices": [
+    "ぶんか",
+    "せんそう",
+    "ふた",
+    "やかん"
+   ],
+   "answer": 0,
+   "en": "I came to Japan to study Japanese culture."
+  },
+  {
+   "id": "s-n4-l42-v14",
+   "word": "n4-l42-v14",
+   "q": "だいがくを でて、（　）に でます。",
+   "choices": [
+    "しゃかい",
+    "しぜん",
+    "せんそう",
+    "ふた"
+   ],
+   "answer": 0,
+   "en": "I'll leave university and go out into the world of work."
+  },
+  {
+   "id": "s-n4-l42-v15",
+   "word": "n4-l42-v15",
+   "q": "（　）に きょうみが あるので、ニュースを よく みます。",
+   "choices": [
+    "せいじ",
+    "ふた",
+    "やかん",
+    "せんぬき"
+   ],
+   "answer": 0,
+   "en": "I'm interested in politics, so I watch the news a lot."
+  },
+  {
+   "id": "s-n4-l42-v16",
+   "word": "n4-l42-v16",
+   "q": "くるまを うんてんする ときは、（　）を まもらなければ なりません。",
+   "choices": [
+    "ほうりつ",
+    "もくてき",
+    "ろんぶん",
+    "たのしみ"
+   ],
+   "answer": 0,
+   "en": "When you drive, you must obey the law."
+  },
+  {
+   "id": "s-n4-l42-v17",
+   "word": "n4-l42-v17",
+   "q": "（　）が おわって、へいわに なりました。",
+   "choices": [
+    "せんそう",
+    "へいわ",
+    "しぜん",
+    "きょういく"
+   ],
+   "answer": 0,
+   "en": "The war ended and there was peace."
+  },
+  {
+   "id": "s-n4-l42-v18",
+   "word": "n4-l42-v18",
+   "q": "せかいが （　）に なる ように、みんなで はたらきましょう。",
+   "choices": [
+    "へいわ",
+    "せんそう",
+    "ろんぶん",
+    "もくてき"
+   ],
+   "answer": 0,
+   "en": "Let's all work so that the world becomes peaceful."
+  },
+  {
+   "id": "s-n4-l42-v19",
+   "word": "n4-l42-v19",
+   "q": "にほんへ きた （　）は なんですか。…にほんごを べんきょうする ためです。",
+   "choices": [
+    "もくてき",
+    "ろんぶん",
+    "たのしみ",
+    "ほうりつ"
+   ],
+   "answer": 0,
+   "en": "What's your purpose in coming to Japan? – To study Japanese."
+  },
+  {
+   "id": "s-n4-l42-v20",
+   "word": "n4-l42-v20",
+   "q": "だいがくいんで （　）を かいて います。",
+   "choices": [
+    "ろんぶん",
+    "もくてき",
+    "ほうりつ",
+    "せいじ"
+   ],
+   "answer": 0,
+   "en": "I'm writing a thesis at graduate school."
+  },
+  {
+   "id": "s-n4-l42-v21",
+   "word": "n4-l42-v21",
+   "q": "なつやすみの りょこうが （　）です。",
+   "choices": [
+    "たのしみ",
+    "じょうぶ",
+    "へいわ",
+    "しぜん"
+   ],
+   "answer": 0,
+   "en": "I'm looking forward to the summer holiday trip."
+  },
+  {
+   "id": "s-n4-l42-v22",
+   "word": "n4-l42-v22",
+   "q": "（　）で くだものの ジュースを つくります。",
+   "choices": [
+    "ミキサー",
+    "やかん",
+    "せんぬき",
+    "かんきり"
+   ],
+   "answer": 0,
+   "en": "I make fruit juice in the blender."
+  },
+  {
+   "id": "s-n4-l42-v23",
+   "word": "n4-l42-v23",
+   "q": "（　）で おゆを わかします。",
+   "choices": [
+    "やかん",
+    "ミキサー",
+    "そろばん",
+    "ふろしき"
+   ],
+   "answer": 0,
+   "en": "I boil water in the kettle."
+  },
+  {
+   "id": "s-n4-l42-v24",
+   "word": "n4-l42-v24",
+   "q": "なべに （　）を して ください。",
+   "choices": [
+    "ふた",
+    "せんぬき",
+    "かんきり",
+    "そろばん"
+   ],
+   "answer": 0,
+   "en": "Please put a lid on the pan."
+  },
+  {
+   "id": "s-n4-l42-v25",
+   "word": "n4-l42-v25",
+   "q": "ビールの びんを あけるので、（　）を とって ください。",
+   "choices": [
+    "せんぬき",
+    "かんきり",
+    "そろばん",
+    "たいおんけい"
+   ],
+   "answer": 0,
+   "en": "I'm opening a beer bottle, so please pass me the bottle opener."
+  },
+  {
+   "id": "s-n4-l42-v26",
+   "word": "n4-l42-v26",
+   "q": "かんづめを あける ために、（　）が いります。",
+   "choices": [
+    "かんきり",
+    "せんぬき",
+    "やかん",
+    "ふた"
+   ],
+   "answer": 0,
+   "en": "You need a can opener to open tinned food."
+  },
+  {
+   "id": "s-n4-l42-v27",
+   "word": "n4-l42-v27",
+   "q": "じしんの ときの ために、（　）を かって おきます。",
+   "choices": [
+    "かんづめ",
+    "そろばん",
+    "ふろしき",
+    "ミキサー"
+   ],
+   "answer": 0,
+   "en": "I keep some tinned food in case of an earthquake."
+  },
+  {
+   "id": "s-n4-l42-v28",
+   "word": "n4-l42-v28",
+   "q": "おいわいの おかねは （　）に いれて わたします。",
+   "choices": [
+    "のしぶくろ",
+    "やかん",
+    "かんきり",
+    "せんぬき"
+   ],
+   "answer": 0,
+   "en": "Gift money is handed over in a special gift envelope."
+  },
+  {
+   "id": "s-n4-l42-v29",
+   "word": "n4-l42-v29",
+   "q": "おみやげを （　）で つつんで もって いきました。",
+   "choices": [
+    "ふろしき",
+    "やかん",
+    "そろばん",
+    "かんきり"
+   ],
+   "answer": 0,
+   "en": "I wrapped the present in a furoshiki and took it with me."
+  },
+  {
+   "id": "s-n4-l42-v30",
+   "word": "n4-l42-v30",
+   "q": "むかしは （　）で けいさんしました。",
+   "choices": [
+    "そろばん",
+    "ふろしき",
+    "やかん",
+    "せんぬき"
+   ],
+   "answer": 0,
+   "en": "Long ago people did sums on an abacus."
+  },
+  {
+   "id": "s-n4-l42-v31",
+   "word": "n4-l42-v31",
+   "q": "ねつが あるか どうか、（　）で はかります。",
+   "choices": [
+    "たいおんけい",
+    "そろばん",
+    "やかん",
+    "ふろしき"
+   ],
+   "answer": 0,
+   "en": "I check whether I have a fever with a thermometer."
+  },
+  {
+   "id": "s-n4-l42-v32",
+   "word": "n4-l42-v32",
+   "q": "ケーキを つくる ために、（　）を かって きました。",
+   "choices": [
+    "ざいりょう",
+    "ろんぶん",
+    "ほうりつ",
+    "せいじ"
+   ],
+   "answer": 0,
+   "en": "I bought the ingredients to make a cake."
+  },
+  {
+   "id": "s-n4-l42-v33",
+   "word": "n4-l42-v33",
+   "q": "（　） ひ、こうえんで ふしぎな ねこを みました。",
+   "choices": [
+    "ある",
+    "なぜ",
+    "どのくらい",
+    "はんぶん"
+   ],
+   "answer": 0,
+   "en": "One day I saw a strange cat in the park."
+  },
+  {
+   "id": "s-n4-l42-v34",
+   "word": "n4-l42-v34",
+   "q": "ははは かぞくの ために （　） はたらいて います。",
+   "choices": [
+    "いっしょうけんめい",
+    "なぜ",
+    "どのくらい",
+    "はんぶん"
+   ],
+   "answer": 0,
+   "en": "My mother works as hard as she can for the family."
+  },
+  {
+   "id": "s-n4-l42-v35",
+   "word": "n4-l42-v35",
+   "q": "（　） きのう がっこうを やすんだんですか。",
+   "choices": [
+    "なぜ",
+    "どのくらい",
+    "ある",
+    "はんぶん"
+   ],
+   "answer": 0,
+   "en": "Why were you off school yesterday?"
+  },
+  {
+   "id": "s-n4-l42-v36",
+   "word": "n4-l42-v36",
+   "q": "えきまで （　） かかりますか。…じゅっぷんぐらいです。",
+   "choices": [
+    "どのくらい",
+    "なぜ",
+    "ある",
+    "はんぶん"
+   ],
+   "answer": 0,
+   "en": "How long does it take to the station? – About ten minutes."
+  },
+  {
+   "id": "s-n4-l42-v37",
+   "word": "n4-l42-v37",
+   "q": "（　）は せかいの へいわの ために しごとを して います。",
+   "choices": [
+    "こくれん",
+    "ベートーベン",
+    "チキンラーメン",
+    "ローン"
+   ],
+   "answer": 0,
+   "en": "The United Nations works for world peace."
+  },
+  {
+   "id": "s-n4-l42-v38",
+   "word": "n4-l42-v38",
+   "q": "ピアノで「（　）」を ひきました。",
+   "choices": [
+    "エリーゼの ために",
+    "チキンラーメン",
+    "こくれん",
+    "しじょうちょうさ"
+   ],
+   "answer": 0,
+   "en": "I played \"Für Elise\" on the piano."
+  },
+  {
+   "id": "s-n4-l42-v39",
+   "word": "n4-l42-v39",
+   "q": "「エリーゼの ために」は （　）が つくった きょくです。",
+   "choices": [
+    "ベートーベン",
+    "あんどうももふく",
+    "こくれん",
+    "べんごし"
+   ],
+   "answer": 0,
+   "en": "\"Für Elise\" is a piece by Beethoven."
+  },
+  {
+   "id": "s-n4-l42-v40",
+   "word": "n4-l42-v40",
+   "q": "なつに ボーナスが （　）ら、りょこうに いきたいです。",
+   "choices": [
+    "でた",
+    "わいた",
+    "まぜた",
+    "ならんだ"
+   ],
+   "answer": 0,
+   "en": "When I get my summer bonus, I want to go on a trip."
+  },
+  {
+   "id": "s-n4-l42-v41",
+   "word": "n4-l42-v41",
+   "q": "ケーキを （　） たべて、のこりは あしたに します。",
+   "choices": [
+    "はんぶん",
+    "なぜ",
+    "どのくらい",
+    "ある"
+   ],
+   "answer": 0,
+   "en": "I'll eat half the cake and save the rest for tomorrow."
+  },
+  {
+   "id": "s-n4-l42-v42",
+   "word": "n4-l42-v42",
+   "q": "ぎんこうの （　）で いえを かいました。",
+   "choices": [
+    "ローン",
+    "ミキサー",
+    "ふた",
+    "やかん"
+   ],
+   "answer": 0,
+   "en": "I bought a house with a bank loan."
+  },
+  {
+   "id": "s-n4-l42-v43",
+   "word": "n4-l42-v43",
+   "q": "（　）は おゆを いれて さんぷんで たべられます。",
+   "choices": [
+    "カップめん",
+    "かんづめ",
+    "ふろしき",
+    "そろばん"
+   ],
+   "answer": 0,
+   "en": "You can eat cup noodles three minutes after adding hot water."
+  },
+  {
+   "id": "s-n4-l42-v44",
+   "word": "n4-l42-v44",
+   "q": "チキンラーメンは （　）の インスタントラーメンです。",
+   "choices": [
+    "せかいはつ",
+    "しじょうちょうさ",
+    "こくれん",
+    "ローン"
+   ],
+   "answer": 0,
+   "en": "Chicken Ramen was the world's first instant ramen."
+  },
+  {
+   "id": "s-n4-l42-v45",
+   "word": "n4-l42-v45",
+   "q": "チキンラーメンは あんどうももふく（　） はつめいされました。",
+   "choices": [
+    "に よって",
+    "ずつ",
+    "ほど",
+    "いじょう"
+   ],
+   "answer": 0,
+   "en": "Chicken Ramen was invented by Momofuku Ando."
+  },
+  {
+   "id": "s-n4-l42-v46",
+   "word": "n4-l42-v46",
+   "q": "ラーメンを （　）に いれて、テーブルに はこびます。",
+   "choices": [
+    "どんぶり",
+    "ふた",
+    "せんぬき",
+    "かんきり"
+   ],
+   "answer": 0,
+   "en": "I put the ramen in a bowl and carry it to the table."
+  },
+  {
+   "id": "s-n4-l42-v47",
+   "word": "n4-l42-v47",
+   "q": "この みせの （　）は てで つくって います。",
+   "choices": [
+    "めん",
+    "ふた",
+    "やかん",
+    "ローン"
+   ],
+   "answer": 0,
+   "en": "The noodles at this shop are handmade."
+  },
+  {
+   "id": "s-n4-l42-v48",
+   "word": "n4-l42-v48",
+   "q": "にほんの ぶんかを せかいに （　）たいです。",
+   "choices": [
+    "ひろめ",
+    "まぜ",
+    "わかし",
+    "つつみ"
+   ],
+   "answer": 0,
+   "en": "I want to spread Japanese culture around the world."
+  },
+  {
+   "id": "s-n4-l42-v49",
+   "word": "n4-l42-v49",
+   "q": "あたらしい ものを つくる まえに、（　）を します。",
+   "choices": [
+    "しじょうちょうさ",
+    "せかいはつ",
+    "こくれん",
+    "ローン"
+   ],
+   "answer": 0,
+   "en": "We do market research before making something new."
+  },
+  {
+   "id": "s-n4-l42-v50",
+   "word": "n4-l42-v50",
+   "q": "たまごを （　）、なべに いれます。",
+   "choices": [
+    "わって",
+    "つつんで",
+    "ならんで",
+    "けいさんして"
+   ],
+   "answer": 0,
+   "en": "Crack the eggs and put them in the pan."
+  },
+  {
+   "id": "s-n4-l42-v51",
+   "word": "n4-l42-v51",
+   "q": "カップに おゆを （　） ください。",
+   "choices": [
+    "そそいで",
+    "わって",
+    "つつんで",
+    "ならんで"
+   ],
+   "answer": 0,
+   "en": "Please pour hot water into the cup."
+  },
+  {
+   "id": "s-n4-l42-v52",
+   "word": "n4-l42-v52",
+   "q": "（　）は せかいはつの インスタントラーメンです。",
+   "choices": [
+    "チキンラーメン",
+    "こくれん",
+    "ベートーベン",
+    "ろんぶん"
+   ],
+   "answer": 0,
+   "en": "Chicken Ramen is the world's first instant ramen."
+  },
+  {
+   "id": "s-n4-l42-v53",
+   "word": "n4-l42-v53",
+   "q": "インスタントラーメンは （　）が はつめいしました。",
+   "choices": [
+    "あんどうももふく",
+    "ベートーベン",
+    "べんごし",
+    "こくれん"
+   ],
+   "answer": 0,
+   "en": "Instant ramen was invented by Momofuku Ando."
+  }
+ ]
+}

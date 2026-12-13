@@ -1,0 +1,331 @@
+{
+ "lesson": 43,
+ "about": "Original fill-in-the-blank sentences, one per word. choices[answer] is right; shuffle when shown.",
+ "questions": [
+  {
+   "id": "s-n4-l43-v1",
+   "word": "n4-l43-v1",
+   "q": "ゆしゅつが （　）、かいしゃの せいせきが よく なりました。",
+   "choices": [
+    "ふえて",
+    "へって",
+    "きれて",
+    "とれて"
+   ],
+   "answer": 0,
+   "en": "Exports increased and the company's results improved."
+  },
+  {
+   "id": "s-n4-l43-v2",
+   "word": "n4-l43-v2",
+   "q": "この まちは こどもの かずが （　）、がっこうが すくなく なりました。",
+   "choices": [
+    "へって",
+    "ふえて",
+    "きれて",
+    "おちて"
+   ],
+   "answer": 0,
+   "en": "The number of children in this town fell, so there are fewer schools."
+  },
+  {
+   "id": "s-n4-l43-v3",
+   "word": "n4-l43-v3",
+   "q": "ガソリンの ねだんが （　）、こまって います。",
+   "choices": [
+    "あがって",
+    "さがって",
+    "きれて",
+    "とれて"
+   ],
+   "answer": 0,
+   "en": "The price of petrol has gone up and it's a problem."
+  },
+  {
+   "id": "s-n4-l43-v4",
+   "word": "n4-l43-v4",
+   "q": "やさいの ねだんが （　）、うれしいです。",
+   "choices": [
+    "さがって",
+    "あがって",
+    "きれて",
+    "とれて"
+   ],
+   "answer": 0,
+   "en": "Vegetable prices have come down, and I'm glad."
+  },
+  {
+   "id": "s-n4-l43-v5",
+   "word": "n4-l43-v5",
+   "q": "にもつの ひもが （　）しまいました。",
+   "choices": [
+    "きれて",
+    "とれて",
+    "おちて",
+    "ふえて"
+   ],
+   "answer": 0,
+   "en": "The string round the parcel snapped."
+  },
+  {
+   "id": "s-n4-l43-v6",
+   "word": "n4-l43-v6",
+   "q": "シャツの ボタンが （　）しまいました。",
+   "choices": [
+    "とれて",
+    "きれて",
+    "ふえて",
+    "さがって"
+   ],
+   "answer": 0,
+   "en": "A button has come off my shirt."
+  },
+  {
+   "id": "s-n4-l43-v7",
+   "word": "n4-l43-v7",
+   "q": "たなから にもつが （　）。",
+   "choices": [
+    "おちました",
+    "とれました",
+    "ふえました",
+    "さがりました"
+   ],
+   "answer": 0,
+   "en": "A bag fell off the shelf."
+  },
+  {
+   "id": "s-n4-l43-v8",
+   "word": "n4-l43-v8",
+   "q": "ガソリンが （　）そうです。どこかで いれましょう。",
+   "choices": [
+    "なくなり",
+    "ふえ",
+    "とれ",
+    "あがり"
+   ],
+   "answer": 0,
+   "en": "We're about to run out of petrol. Let's fill up somewhere."
+  },
+  {
+   "id": "s-n4-l43-v9",
+   "word": "n4-l43-v9",
+   "q": "この ぎゅうにゅう、（　）な あじが します。",
+   "choices": [
+    "へん",
+    "しあわせ",
+    "らく",
+    "うまい"
+   ],
+   "answer": 0,
+   "en": "This milk tastes strange."
+  },
+  {
+   "id": "s-n4-l43-v10",
+   "word": "n4-l43-v10",
+   "q": "ふたりは けっこんして、とても （　）そうです。",
+   "choices": [
+    "しあわせ",
+    "へん",
+    "まずい",
+    "つまらない"
+   ],
+   "answer": 0,
+   "en": "The two of them got married and look very happy."
+  },
+  {
+   "id": "s-n4-l43-v11",
+   "word": "n4-l43-v11",
+   "q": "あたらしい しごとは まえより （　）です。",
+   "choices": [
+    "らく",
+    "しあわせ",
+    "へん",
+    "わあ"
+   ],
+   "answer": 0,
+   "en": "My new job is easier than the old one."
+  },
+  {
+   "id": "s-n4-l43-v12",
+   "word": "n4-l43-v12",
+   "q": "この みせの ラーメンは （　）ので、いつも ひとが ならんで います。",
+   "choices": [
+    "うまい",
+    "まずい",
+    "つまらない",
+    "へん"
+   ],
+   "answer": 0,
+   "en": "The ramen at this shop is delicious, so there's always a queue."
+  },
+  {
+   "id": "s-n4-l43-v13",
+   "word": "n4-l43-v13",
+   "q": "この りょうりは （　）て、たべられません。",
+   "choices": [
+    "まずく",
+    "うまく",
+    "らく",
+    "しあわせ"
+   ],
+   "answer": 0,
+   "en": "This food tastes so bad I can't eat it."
+  },
+  {
+   "id": "s-n4-l43-v14",
+   "word": "n4-l43-v14",
+   "q": "この えいがは （　）て、とちゅうで ねて しまいました。",
+   "choices": [
+    "つまらなく",
+    "うまく",
+    "しあわせで",
+    "らくで"
+   ],
+   "answer": 0,
+   "en": "This film was so boring I fell asleep halfway through."
+  },
+  {
+   "id": "s-n4-l43-v15",
+   "word": "n4-l43-v15",
+   "q": "あたらしい せんせいは （　）そうな ひとですね。",
+   "choices": [
+    "やさし",
+    "まず",
+    "ガソリン",
+    "ばら"
+   ],
+   "answer": 0,
+   "en": "The new teacher looks like a kind person."
+  },
+  {
+   "id": "s-n4-l43-v16",
+   "word": "n4-l43-v16",
+   "q": "くるまの （　）が もう すくないです。",
+   "choices": [
+    "ガソリン",
+    "パンフレット",
+    "ばら",
+    "ドライブ"
+   ],
+   "answer": 0,
+   "en": "The car is low on petrol."
+  },
+  {
+   "id": "s-n4-l43-v17",
+   "word": "n4-l43-v17",
+   "q": "ストーブの （　）が きえました。",
+   "choices": [
+    "ひ",
+    "ばら",
+    "りゆう",
+    "パンフレット"
+   ],
+   "answer": 0,
+   "en": "The fire in the heater has gone out."
+  },
+  {
+   "id": "s-n4-l43-v18",
+   "word": "n4-l43-v18",
+   "q": "りょこうしゃで りょこうの （　）を もらいました。",
+   "choices": [
+    "パンフレット",
+    "ガソリン",
+    "ばら",
+    "りゆう"
+   ],
+   "answer": 0,
+   "en": "I got a travel brochure at the travel agency."
+  },
+  {
+   "id": "s-n4-l43-v19",
+   "word": "n4-l43-v19",
+   "q": "そらが くらく なって、（　） あめが ふりそうです。",
+   "choices": [
+    "いまにも",
+    "わあ",
+    "へん",
+    "らく"
+   ],
+   "answer": 0,
+   "en": "The sky has gone dark, and it looks as if it'll rain any minute."
+  },
+  {
+   "id": "s-n4-l43-v20",
+   "word": "n4-l43-v20",
+   "q": "（　）、きれいな はなびですね。",
+   "choices": [
+    "わあ",
+    "いまにも",
+    "りゆう",
+    "ばら"
+   ],
+   "answer": 0,
+   "en": "Wow, what beautiful fireworks!"
+  },
+  {
+   "id": "s-n4-l43-v21",
+   "word": "n4-l43-v21",
+   "q": "にわに あかい （　）が さいて います。",
+   "choices": [
+    "ばら",
+    "パンフレット",
+    "ガソリン",
+    "りゆう"
+   ],
+   "answer": 0,
+   "en": "Red roses are blooming in the garden."
+  },
+  {
+   "id": "s-n4-l43-v22",
+   "word": "n4-l43-v22",
+   "q": "にちようびに うみまで （　）に いきました。",
+   "choices": [
+    "ドライブ",
+    "パンフレット",
+    "ばら",
+    "りゆう"
+   ],
+   "answer": 0,
+   "en": "On Sunday I went for a drive to the sea."
+  },
+  {
+   "id": "s-n4-l43-v23",
+   "word": "n4-l43-v23",
+   "q": "かいしゃを やめた （　）を おしえて ください。",
+   "choices": [
+    "りゆう",
+    "ドライブ",
+    "ばら",
+    "ガソリン"
+   ],
+   "answer": 0,
+   "en": "Please tell me why you left the company."
+  },
+  {
+   "id": "s-n4-l43-v24",
+   "word": "n4-l43-v24",
+   "q": "まちがえた ときは、すぐ （　） ください。",
+   "choices": [
+    "あやまって",
+    "しりあって",
+    "ふえて",
+    "へって"
+   ],
+   "answer": 0,
+   "en": "When you make a mistake, please apologise straight away."
+  },
+  {
+   "id": "s-n4-l43-v25",
+   "word": "n4-l43-v25",
+   "q": "かのじょとは りょこうで （　）。",
+   "choices": [
+    "しりあいました",
+    "あやまりました",
+    "ふえました",
+    "おちました"
+   ],
+   "answer": 0,
+   "en": "I got to know her on a trip."
+  }
+ ]
+}

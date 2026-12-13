@@ -1275,7 +1275,7 @@ Generated from `data/n4/vocab/` by `tools/vocab_finalize.py` — don't edit by h
 | 目的 | もくてき | purpose; goal; aim | noun |
 | 論文 | ろんぶん | thesis; essay; treatise | noun |
 | 楽しみ | たのしみ | enjoyment; pleasure; amusement | na-adj |
-|  | ミキサー | mixer (audio, concrete, etc.) | noun |
+|  | ミキサー | blender; food mixer ✎ | noun |
 
 ### Part 3
 
@@ -1387,7 +1387,7 @@ Generated from `data/n4/vocab/` by `tools/vocab_finalize.py` — don't edit by h
 
 | Kanji | Kana | Meaning | Type |
 |---|---|---|---|
-| 薄い | うすい | weak (taste, etc.); little (affection, etc.); not much (of a presence) | i-adj |
+| 薄い | うすい | thin; weak; light (of taste or colour) ✎ | i-adj |
 | 厚い | あつい | thick; deep; heavy | i-adj |
 | 太い | ふとい | fat; thick | i-adj |
 | 細い | ほそい | thin; slender; fine | i-adj |
