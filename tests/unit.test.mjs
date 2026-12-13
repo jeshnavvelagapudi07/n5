@@ -259,3 +259,13 @@ test("app code never builds HTML from strings (no XSS sinks: register SEC-01)", 
   assert.deepEqual(hits, [], "use h()/textContent instead");
   assert.ok(files.length > 30, "scanned the app modules");
 });
+
+test("failed cloud saves back off exponentially with jitter, capped at 10 minutes (register API-03)", async () => {
+  const { backoff, BATCH_MS } = await import("../app/js/sync.js");
+  assert.equal(backoff(0, 0.5), 30_000);
+  assert.equal(backoff(1, 0.5), 60_000);
+  assert.equal(backoff(10, 0.5), 600_000, "capped");
+  assert.equal(backoff(0, 0), 15_000);
+  assert.ok(backoff(0, 0.999) < 45_000);
+  assert.equal(BATCH_MS, 60_000, "everyday changes are saved at most once a minute (SCL-01)");
+});

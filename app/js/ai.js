@@ -137,7 +137,7 @@ async function viaModels(route, body) {
 async function post(route, model, body) {
   const headers = { "content-type": "application/json", "x-goog-api-key": route === "own" ? ownKey() : FIREBASE.apiKey };
   let res;
-  try { res = await fetch(route === "own" ? OWN_URL(model) : SITE_URL(model), { method: "POST", headers, body: JSON.stringify(body) }); }
+  try { res = await fetch(route === "own" ? OWN_URL(model) : SITE_URL(model), { method: "POST", headers, body: JSON.stringify(body), signal: AbortSignal.timeout?.(60_000) }); }
   catch { throw fail("net"); }
   const data = await res.json().catch(() => ({}));
   if (!res.ok) {

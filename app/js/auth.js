@@ -22,8 +22,9 @@ export const onAuth = (f) => (listeners.add(f), () => listeners.delete(f));
 
 const MESSAGES = {
   EMAIL_EXISTS: "An account with this email already exists. Log in instead.",
-  EMAIL_NOT_FOUND: "No account with this email. Check it, or sign up.",
-  INVALID_PASSWORD: "Wrong password.",
+  // Same words for a wrong email and a wrong password, so the form never reveals who has an account.
+  EMAIL_NOT_FOUND: "Email or password is wrong.",
+  INVALID_PASSWORD: "Email or password is wrong.",
   INVALID_LOGIN_CREDENTIALS: "Email or password is wrong.",
   INVALID_EMAIL: "That email address doesn't look right.",
   MISSING_PASSWORD: "Enter a password.",
@@ -45,6 +46,7 @@ async function call(url, body, form = false) {
       method: "POST",
       headers: { "content-type": form ? "application/x-www-form-urlencoded" : "application/json" },
       body: form ? new URLSearchParams(body) : JSON.stringify(body),
+      signal: AbortSignal.timeout?.(15_000),
     });
   } catch {
     throw new AuthError("Can't reach the login server. Check your internet connection.");

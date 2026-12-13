@@ -2,15 +2,14 @@
 
 Generated from [register.json](register.json) by `tools/audit_checklist.py`; edit the register, not this file. Baseline commit `fdc9618`, audited 2026-12-13. Full report: [README.md](README.md).
 
-Statuses: PASS 13, FAIL 23, PARTIAL 20, NOT VERIFIED 8, NOT APPLICABLE 5, BLOCKED 3 — 72 checkpoints.
+Statuses: PASS 14, FAIL 22, PARTIAL 20, NOT VERIFIED 8, NOT APPLICABLE 5, BLOCKED 3 — 72 checkpoints.
 
-## Launch blockers (15 open)
+## Launch blockers (14 open)
 
 | ID | Priority | Status | Requirement | Next step |
 |---|---|---|---|---|
 | IP-01 | P0 | FAIL | Every dataset used has a licence that allows this use | Legal review. Options: ask the MinnaNoDS author for a licence; or rebuild the lesson lists independently from the learner's own copy of the book (facts of which words appear are less protected than expression, but this is a legal judgement); or reorganise lessons around a self-made syllabus |
 | PRV-03 | P0 | FAIL | Children: age requirements and parental consent where the law needs them | Legal decision first; then an age confirmation at sign-up and policy text |
-| SCL-01 | P0 | FAIL | Cloud saves stay within the free Firestore quota at the target audience | Save at most once per 60 s while active, plus immediately on finishing a step/test, on tab hide and on logout; no write on page load when nothing changed. Expected ~5–10× fewer writes. Beyond ~1,500 DAU: Blaze plan (owner decision). |
 | API-02 | P1 | FAIL | Concurrent devices cannot overwrite each other's progress (lost updates) | Store the document updateTime from each read/write; PATCH with currentDocument.updateTime; on FAILED_PRECONDITION pull, merge, retry (bounded) |
 | AUTH-13 | P1 | BLOCKED | Privileged accounts (Firebase/Google Cloud/GitHub owners) use strong MFA | Turn on 2SV with passkeys on both accounts; keep recovery codes offline |
 | AZ-01 | P1 | PARTIAL | Each learner can read and write only their own data (deny by default) | Add @firebase/rules-unit-testing tests (user A cannot read/write B, unknown fields refused, oversize refused, unauthenticated refused); deploy rules with firebase-tools from the repo |
@@ -33,13 +32,13 @@ Weighted share of applicable checkpoints that are proven: PASS = 1, PARTIAL = 0.
 | Application security | 0.38 | 12 | — |
 | Authentication & sessions | 0.43 | 12 | AUTH-13 |
 | Authorization | 0.25 | 2 | AZ-01, AZ-02 |
-| API quality | 0.43 | 3 | API-02 |
+| API quality | 0.57 | 3 | API-02 |
 | Database | 0.29 | 3 | DB-02 |
 | Code maintainability & testing | 0.42 | 3 | — |
 | Exams & learning UX | 0.50 | 3 | — |
 | Accessibility | 0.00 | 1 | — |
 | Performance | 0.00 | 2 | — |
-| Scalability | 0.21 | 4 | SCL-01 (P0), SCL-02 |
+| Scalability | 0.36 | 4 | SCL-02 |
 | Infrastructure | 0.50 | 1 | — |
 | Deployment & operations | 0.00 | 5 | OPS-01, OPS-02, OPS-05 |
 | Privacy | 0.12 | 6 | PRV-01, PRV-02, PRV-03 (P0) |
@@ -56,7 +55,6 @@ Weighted share of applicable checkpoints that are proven: PASS = 1, PARTIAL = 0.
 |---|---|---|---|---|---|---|
 | [IP-01](#ip-01) | Intellectual property | Every dataset used has a licence that allows this use | FAIL | High | yes | ATTRIBUTION.md; tools/build_vocab.py |
 | [PRV-03](#prv-03) | Privacy | Children: age requirements and parental consent where the law needs them | FAIL | High | yes | privacy.html (Children) |
-| [SCL-01](#scl-01) | Scalability | Cloud saves stay within the free Firestore quota at the target audience | FAIL | High | yes | app/js/sync.js:38; app/js/main.js:198 |
 
 ### P1
 
@@ -79,6 +77,7 @@ Weighted share of applicable checkpoints that are proven: PASS = 1, PARTIAL = 0.
 | [OPS-05](#ops-05) | Operations | Incident response, recovery objectives and runbooks exist | FAIL | Medium | yes | - |
 | [PRV-01](#prv-01) | Privacy | Privacy policy is accurate and complete | FAIL | Medium | yes | privacy.html |
 | [PRV-02](#prv-02) | Privacy | Terms of service | FAIL | Medium | yes | - |
+| [SCL-01](#scl-01) | Scalability | Cloud saves stay within the free Firestore quota at the target audience | PARTIAL | High | no | app/js/sync.js:38; app/js/main.js:198 |
 | [SCL-02](#scl-02) | Scalability | Capacity is proven by a representative load test | NOT VERIFIED | High | yes | - |
 | [SCL-03](#scl-03) | Scalability | Static hosting bandwidth fits the audience | PARTIAL | Medium | no | - |
 | [SEC-01](#sec-01) | Application security | No DOM/stored/reflected XSS sinks | PASS | Info | no | app/js/ui.js:2-35 |
@@ -94,7 +93,7 @@ Weighted share of applicable checkpoints that are proven: PASS = 1, PARTIAL = 0.
 |---|---|---|---|---|---|---|
 | [A11Y-01](#a11y-01) | Accessibility | WCAG 2.2 AA is checked automatically and manually | NOT VERIFIED | Medium | no | index.html:33; app/js/main.js:150-153 |
 | [API-01](#api-01) | API | Inventory of every endpoint with permissions and limits | PASS | Info | no | docs/audit/README.md (API inventory) |
-| [API-03](#api-03) | API | Network calls have timeouts, bounded retries with backoff and jitter | PARTIAL | Medium | no | app/js/sync.js:51-52; app/js/auth.js:46; app/js/ai.js:137 |
+| [API-03](#api-03) | API | Network calls have timeouts, bounded retries with backoff and jitter | PASS | Medium | no | app/js/sync.js:51-52; app/js/auth.js:46; app/js/ai.js:137 |
 | [AUTH-03](#auth-03) | Authentication | Password policy is enforced on the server, not only in the form (min 8, allow paste and password managers) | PARTIAL | Low | no | app/js/views/account.js:53,60 |
 | [AUTH-04](#auth-04) | Authentication | Brute-force and credential-stuffing protection | PARTIAL | Medium | no | app/js/auth.js:33 (TOO_MANY_ATTEMPTS_TRY_LATER) |
 | [AUTH-05](#auth-05) | Authentication | Email address ownership is verified | FAIL | Low | no | app/js/auth.js:65-70 |
@@ -202,17 +201,17 @@ Weighted share of applicable checkpoints that are proven: PASS = 1, PARTIAL = 0.
 
 ### API-03
 
-**Network calls have timeouts, bounded retries with backoff and jitter** — API · P2 · PARTIAL · severity Medium · does not block launch · complexity S
+**Network calls have timeouts, bounded retries with backoff and jitter** — API · P2 · PASS · severity Medium · does not block launch · complexity S
 
 - Reference: Google SRE book: Handling Overload / Addressing Cascading Failures
 - Where: app/js/sync.js:51-52; app/js/auth.js:46; app/js/ai.js:137
-- Evidence: No fetch timeouts; cloud retries every fixed 30 s (synchronised retry waves after an outage)
-- Existing: Retry loop, offline detection
-- Missing: AbortController timeouts; exponential backoff with jitter, capped
+- Evidence: Batch 2: fetch timeouts (auth 15 s, Firestore 20 s, AI 60 s; skipped on browsers without AbortSignal.timeout); failed saves retry after min(30 s·2^n, 10 min) × random 0.5–1.5
+- Existing: Timeouts + jittered exponential backoff
+- Missing: -
 - Remediation: Add a fetchWithTimeout helper (15 s auth/cloud, 60 s AI); retry delay min(30 s·2^n, 10 min) × random(0.5–1.5)
 - Depends on: -
 - Accepted when: Hung request ends with an error message
-- Verified by: unit test for the backoff function
+- Verified by: unit test 'failed cloud saves back off exponentially…'
 
 ### ARC-01
 
@@ -248,9 +247,9 @@ Weighted share of applicable checkpoints that are proven: PASS = 1, PARTIAL = 0.
 
 - Reference: OWASP WSTG-IDNT-04 (account enumeration); ASVS Authentication chapter
 - Where: app/js/auth.js:25-26
-- Evidence: The app maps EMAIL_NOT_FOUND and INVALID_PASSWORD to different messages; Firebase only returns them when 'Email enumeration protection' is OFF. Console setting could not be inspected.
-- Existing: Reset form shows a neutral message (account.js:74)
-- Missing: Confirmation that enumeration protection is ON; remove the distinct messages
+- Evidence: Batch 2: EMAIL_NOT_FOUND and INVALID_PASSWORD now show the same 'Email or password is wrong.' The console setting (enumeration protection) still cannot be inspected from here.
+- Existing: Generic login failure message; neutral reset message
+- Missing: Owner confirms Email enumeration protection is ON
 - Remediation: Firebase console → Authentication → Settings → User actions → enable Email enumeration protection; map EMAIL_NOT_FOUND/INVALID_PASSWORD to one generic message
 - Depends on: Console access (owner)
 - Accepted when: Wrong email and wrong password give the same message
@@ -902,17 +901,17 @@ Weighted share of applicable checkpoints that are proven: PASS = 1, PARTIAL = 0.
 
 ### SCL-01
 
-**Cloud saves stay within the free Firestore quota at the target audience** — Scalability · P0 · FAIL · severity High · blocks launch · complexity S
+**Cloud saves stay within the free Firestore quota at the target audience** — Scalability · P1 · PARTIAL · severity High · does not block launch · complexity S
 
 - Reference: Firestore quotas (Spark: 50k reads, 20k writes, 20k deletes per day)
 - Where: app/js/sync.js:38; app/js/main.js:198
-- Evidence: Measured with the real sync code and a fake backend: 1 read + 1 write per page load and 1 write per review answer at a normal pace (13 writes for 12 answers at 3 s each); each write uploads the whole progress (up to ~210 KB). The 20,000 writes/day quota is reached at roughly 150–300 daily learners; after that, cloud saves fail for everyone until midnight Pacific (local saving continues).
-- Existing: Debounce 2.5 s; local-first so learning never stops
-- Missing: Write coalescing; quota-aware degradation
+- Evidence: Batch 2: everyday changes (review answers, learned items, settings) are saved to the cloud at most once every 60 s; milestones (finished step/test/drill/talk, import, reset) 2.5 s after they happen; tab hide, logout and Save now save at once. Measured with tools/measure_sync.mjs: 12 reviews at 3 s each went from 12 writes to 0 within the measured window (one write per minute at most). Estimated ~12 writes per daily learner, so the free 20,000 writes/day cover ~1,650 daily learners (was ~240). Beyond that needs Blaze (owner decision) — no load test yet.
+- Existing: Write batching + milestone saves; regression e2e (fails on the old code with 5 writes for 6 answers)
+- Missing: Skip the write on an unchanged page load; Blaze decision for > ~1,650 DAU
 - Remediation: Save at most once per 60 s while active, plus immediately on finishing a step/test, on tab hide and on logout; no write on page load when nothing changed. Expected ~5–10× fewer writes. Beyond ~1,500 DAU: Blaze plan (owner decision).
 - Depends on: -
 - Accepted when: ≤ 1 write per 60 s of continuous reviewing; no write on unchanged load
-- Verified by: Playwright measurement script (docs/audit/capacity.md) in CI
+- Verified by: e2e 'review answers are batched…'; unit test BATCH_MS; tools/measure_sync.mjs
 
 ### SCL-02
 

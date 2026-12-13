@@ -7,7 +7,7 @@ const docUrl = (uid) => `https://firestore.googleapis.com/v1/projects/${encodeUR
 async function req(method, uid, body, keepalive = false) {
   const t = await auth.token();
   const url = method === "PATCH" ? `${docUrl(uid)}?updateMask.fieldPaths=progress&updateMask.fieldPaths=updated` : docUrl(uid);
-  const res = await fetch(url, { method, keepalive, headers: { authorization: `Bearer ${t}`, "content-type": "application/json" }, body: body ? JSON.stringify(body) : undefined });
+  const res = await fetch(url, { method, keepalive, headers: { authorization: `Bearer ${t}`, "content-type": "application/json" }, body: body ? JSON.stringify(body) : undefined, signal: AbortSignal.timeout?.(20_000) });
   if (res.status === 404 && method === "GET") return null;
   if (!res.ok) {
     const d = await res.json().catch(() => ({}));

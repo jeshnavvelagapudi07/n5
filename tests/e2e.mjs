@@ -858,6 +858,42 @@ await t("accounts: logging out or deleting the account leaves nothing personal f
   await p.close();
 });
 
+await t("accounts: review answers are batched into at most one cloud save a minute; a finished step saves at once", async () => {
+  const fb = fakeFirebase();
+  const p = await fb.page();
+  let writes = 0;
+  p.on("request", (r) => { if (r.url().includes("firestore.googleapis.com") && r.method() === "PATCH") writes++; });
+  await p.goto(BASE + "#/signup");
+  await p.locator("main h1:has-text('Create your account')").waitFor();
+  await p.fill("#f-email", "eve@example.com");
+  await p.fill("#f-password", "pass word 42");
+  await p.click("button:has-text('Sign up')");
+  await p.locator(".levels").waitFor();
+  await p.waitForFunction(() => document.getElementById("sync-dot").dataset.status === "saved");
+  // a finished step is a milestone: in the cloud within seconds
+  await go(p, "#/lesson/1/vocab/1");
+  await p.click("text=Take the quiz");
+  await answerAll(p, true);
+  await p.waitForFunction(() => document.getElementById("sync-dot").dataset.status === "saved");
+  await p.waitForTimeout(3500);
+  assert.ok(fb.progress("u1").lessons[1], "finished step saved at once");
+  // reviews at a normal pace: no cloud write per answer
+  await p.evaluate(() => { const k = "n5-progress:u1", s = JSON.parse(localStorage.getItem(k)); for (const id of Object.keys(s.srs)) { s.srs[id].due = Date.now() - 1000; s.srs[id].ok += 1; } localStorage.setItem(k, JSON.stringify(s)); });
+  await p.reload();
+  await go(p, "#/reviews");
+  await p.click("text=Start reviews");
+  const before = writes;
+  for (let i = 0; i < 6; i++) {
+    await p.locator(".q-card .choice").first().waitFor();
+    await p.waitForTimeout(3000);
+    await p.locator(".q-card .choice[data-correct]").click();
+    await p.locator(".quiz-nav .next, .quiz-nav button:has-text('Next →')").first().click();
+  }
+  assert.ok(writes - before <= 1, `6 review answers over ~20 s caused ${writes - before} cloud writes`);
+  for (let i = errors.length - 1; i >= 0; i--) if (/Failed to load resource.*status of (400|404)/.test(errors[i])) errors.splice(i, 1);
+  await p.close();
+});
+
 await t("AI: explain a wrong answer, ask about grammar, talk in Japanese, settings (fake model)", async () => {
   const p = await newPage();
   await p.context().addInitScript(() => {

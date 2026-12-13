@@ -46,7 +46,8 @@ export function load(uid = null) {
   return state;
 }
 
-export function save() {
+/** milestone: a finished step, test, drill or talk, or a whole-state change: synced at once. Plain review answers are batched. */
+export function save(milestone = false) {
   state.updated = Date.now();
   try {
     localStorage.setItem(KEY, JSON.stringify(state));
@@ -54,7 +55,7 @@ export function save() {
   } catch {
     saveError = "Progress can't be saved in this browser (private mode or storage full). Export it from Settings to keep it.";
   }
-  listeners.forEach((f) => f(state));
+  listeners.forEach((f) => f(state, milestone));
 }
 
 export const get = () => state;
@@ -62,7 +63,7 @@ export const get = () => state;
 /** Replace the whole state (after merging with the cloud copy) and save it. */
 export function replace(next) {
   state = migrate(next);
-  save();
+  save(true);
 }
 
 /** Progress saved on this device before accounts existed (or before logging in), if any. */
@@ -142,7 +143,7 @@ export function completeStep(n, key, score = null, passed = true) {
   if (score !== null) l.scores[key] = Math.max(l.scores[key] ?? 0, score);
   if (passed) l.done[key] = true;
   activity(1);
-  save();
+  save(true);
 }
 
 /** A lesson is passed when both its lesson test and its kanji test are passed (70%); mastered at 90%. */
@@ -163,7 +164,7 @@ export function recordTest(id, result) {
   t.passed ||= result.passed;
   t.history = [...t.history, { date: Date.now(), ...result }].slice(-10);
   activity(1);
-  save();
+  save(true);
 }
 
 export const testInfo = (id) => state.tests[id] || null;
@@ -172,14 +173,14 @@ export const testInfo = (id) => state.tests[id] || null;
 export function recordDrill(kind, pc) {
   state.drills = { ...(state.drills || {}), [kind]: Math.max(state.drills?.[kind] ?? 0, pc) };
   activity(1);
-  save();
+  save(true);
 }
 
 /** Best stars (1–3) per conversation with Sora (key: "lesson-6", "topic-shop"). */
 export function recordTalk(key, stars) {
   state.talks = { ...(state.talks || {}), [key]: Math.max(state.talks?.[key] ?? 0, stars) };
   activity(1);
-  save();
+  save(true);
 }
 export const talkStars = (key) => state.talks?.[key] ?? 0;
 
@@ -240,12 +241,12 @@ export function importJSON(text) {
   }
   delete d.app; delete d.exported;
   state = migrate(d);
-  save();
+  save(true);
 }
 
 export function reset() {
   const s = state.settings;
   state = fresh();
   state.settings = s;
-  save();
+  save(true);
 }

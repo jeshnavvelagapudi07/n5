@@ -30,28 +30,44 @@ export async function begin(id) {
   } catch (e) {
     paused = false;
     set(navigator.onLine === false ? "offline" : "error", e.message);
-    schedule(30_000);
+    schedule(backoff(failures++));
   }
 }
 
-let paused = false;
-store.onChange(() => { if (uid && !paused) { dirty = true; schedule(2500); } });
+let paused = false, lastPush = 0, failures = 0;
+/** Wait before retrying a failed save: 30 s, 60 s, 2 min … up to 10 min, randomised so clients don't retry in waves. */
+export const backoff = (n, rand = Math.random()) => Math.min(30_000 * 2 ** n, 600_000) * (0.5 + rand);
+/** Everyday changes (each review answer, a learned word) are saved to the cloud at most once a minute;
+ * milestones (finished step or test, import, reset) a few seconds after they happen. Hiding the tab,
+ * logging out and "Save now" save at once. This keeps a learner to ~12 cloud writes a day (docs/audit/capacity.md). */
+export const BATCH_MS = 60_000;
+store.onChange((s, milestone) => {
+  if (!uid || paused) return;
+  dirty = true;
+  schedule(milestone ? 2500 : Math.max(2500, lastPush + BATCH_MS - Date.now()));
+});
 
+let due = Infinity;
+/** Save in `ms`, unless a save is already due sooner (a milestone must not be delayed by the batched change after it). */
 function schedule(ms) {
+  const at = Date.now() + ms;
+  if (timer && at >= due) return;
   clearTimeout(timer);
-  timer = setTimeout(() => flush().catch(() => {}), ms);
+  due = at;
+  timer = setTimeout(() => { timer = null; due = Infinity; flush().catch(() => {}); }, ms);
 }
 
 /** Push now. Resolves when saved; on failure keeps retrying in the background. */
 export async function flush(keepalive = false) {
   if (!uid) return;
-  clearTimeout(timer);
+  clearTimeout(timer); timer = null; due = Infinity;
   if (pushing && !keepalive) return pushing;
   set("saving");
   const sent = store.get().updated;
+  lastPush = Date.now();
   const p = cloud.push(uid, store.get(), keepalive).then(
-    () => { if (store.get().updated === sent) dirty = false; set(dirty ? "saving" : "saved"); clearTimeout(retry); if (dirty) schedule(500); },
-    (e) => { set(navigator.onLine === false ? "offline" : "error", e.message); clearTimeout(retry); retry = setTimeout(() => flush().catch(() => {}), 30_000); throw e; });
+    () => { if (store.get().updated === sent) dirty = false; set(dirty ? "saving" : "saved"); failures = 0; clearTimeout(retry); if (dirty) schedule(Math.max(500, lastPush + BATCH_MS - Date.now())); },
+    (e) => { set(navigator.onLine === false ? "offline" : "error", e.message); clearTimeout(retry); retry = setTimeout(() => flush().catch(() => {}), backoff(failures++)); throw e; });
   pushing = p.finally(() => { pushing = null; });
   return p;
 }
@@ -61,7 +77,7 @@ export async function end({ keepLocal = false } = {}) {
   if (!uid) return true;
   let ok = true;
   try { await flush(); } catch { ok = false; }
-  clearTimeout(timer); clearTimeout(retry);
+  clearTimeout(timer); timer = null; due = Infinity; clearTimeout(retry);
   if (ok && !keepLocal) store.dropLocal(uid);
   uid = null;
   set("idle");
