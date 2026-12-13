@@ -84,6 +84,7 @@ export async function settings() {
       }, "danger")),
 
     h("h2", {}, "About"),
+    h("p", {}, link("privacy.html", "Privacy policy"), " — what is stored about you, and how to delete it."),
     h("p", {}, link("#/styleguide", "Design system"), " — the colours, type and components this site is built from."),
     h("p", {}, "This course follows the lesson order of Minna no Nihongo Shokyu I (lessons 1–25), so you can use it with the book. All explanations, example sentences, tests, reading passages and listening scripts are original, and this site is not affiliated with 3A Corporation or the JLPT."),
     h("p", {}, "Word meanings come from JMdict and kanji data from KANJIDIC (both © EDRDG, CC BY-SA 4.0). ",

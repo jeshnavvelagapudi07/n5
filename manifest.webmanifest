@@ -1,12 +1,27 @@
 {
- "name": "Nihongo Michi",
- "short_name": "Michi",
- "description": "Learn Japanese from zero to JLPT N5.",
+ "id": "/n5/",
+ "name": "Nihongo Michi — Japanese for JLPT N5",
+ "short_name": "Nihongo Michi",
+ "description": "Learn Japanese from zero to the JLPT N5: hiragana and katakana, 25 lessons in Minna no Nihongo order, spaced reviews, five full N5 mock exams with recorded listening, and AI help that explains your mistakes and lets you practise conversations.",
+ "lang": "en",
+ "dir": "ltr",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
+ "display_override": [
+  "standalone",
+  "minimal-ui"
+ ],
+ "orientation": "any",
  "background_color": "#fafaf7",
  "theme_color": "#c0392b",
+ "categories": [
+  "education"
+ ],
+ "prefer_related_applications": false,
+ "launch_handler": {
+  "client_mode": "navigate-existing"
+ },
  "icons": [
   {
    "src": "app/icon.svg",
@@ -31,6 +46,98 @@
    "sizes": "512x512",
    "type": "image/png",
    "purpose": "maskable"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "Lessons",
+   "short_name": "Lessons",
+   "url": "./#/n5",
+   "icons": [
+    {
+     "src": "app/icon-192.png",
+     "sizes": "192x192",
+     "type": "image/png"
+    }
+   ]
+  },
+  {
+   "name": "Reviews",
+   "url": "./#/reviews",
+   "icons": [
+    {
+     "src": "app/icon-192.png",
+     "sizes": "192x192",
+     "type": "image/png"
+    }
+   ]
+  },
+  {
+   "name": "Mock exams",
+   "url": "./#/mock",
+   "icons": [
+    {
+     "src": "app/icon-192.png",
+     "sizes": "192x192",
+     "type": "image/png"
+    }
+   ]
+  },
+  {
+   "name": "Talk in Japanese",
+   "short_name": "Talk",
+   "url": "./#/chat",
+   "icons": [
+    {
+     "src": "app/icon-192.png",
+     "sizes": "192x192",
+     "type": "image/png"
+    }
+   ]
+  }
+ ],
+ "screenshots": [
+  {
+   "src": "store/screens/wide-1-course.png",
+   "sizes": "1366x768",
+   "type": "image/png",
+   "form_factor": "wide",
+   "label": "The N5 course: 25 lessons"
+  },
+  {
+   "src": "store/screens/wide-2-ai-explain.png",
+   "sizes": "1366x768",
+   "type": "image/png",
+   "form_factor": "wide",
+   "label": "AI explains your mistakes"
+  },
+  {
+   "src": "store/screens/wide-5-mock-exam.png",
+   "sizes": "1366x768",
+   "type": "image/png",
+   "form_factor": "wide",
+   "label": "Full JLPT N5 mock exams"
+  },
+  {
+   "src": "store/screens/phone-1-course.png",
+   "sizes": "1082x2202",
+   "type": "image/png",
+   "form_factor": "narrow",
+   "label": "The N5 course"
+  },
+  {
+   "src": "store/screens/phone-3-talk.png",
+   "sizes": "1082x2202",
+   "type": "image/png",
+   "form_factor": "narrow",
+   "label": "Talk in Japanese with AI"
+  },
+  {
+   "src": "store/screens/phone-4-mock.png",
+   "sizes": "1082x2202",
+   "type": "image/png",
+   "form_factor": "narrow",
+   "label": "Mock exams"
   }
  ]
 }
