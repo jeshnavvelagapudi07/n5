@@ -17,7 +17,7 @@ Web Push (browser services, no account), Brevo free plan for email (about 300 em
 
 ## Steps
 1. **Rules:** deploy `firestore.rules` (see accounts.md, step 1). Reminder records are refused until then.
-2. **Push keys:** on your computer run `npx web-push generate-vapid-keys`.
+2. **Push keys:** open https://jeshnavvelagapudi07.github.io/n5/tools/keys/ and press "Make a key pair" (made in your browser, nothing is sent), or on a computer run `npx web-push generate-vapid-keys`.
    - Put the **public** key in `app/js/config.js`: `export const VAPID_PUBLIC_KEY = globalThis.__N5_VAPID__ ?? "…public key…";` and push. It's public.
    - Keep the **private** key for step 4. Never commit it.
 3. **Service account:** Firebase console → Project settings → Service accounts → **Generate new private key**. A JSON file downloads. Never commit it.

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<meta name="robots" content="noindex">
+<title>Make notification keys · Nihongo Michi (owner tool)</title>
+<style>
+  body { font: 16px/1.5 system-ui, sans-serif; max-width: 46rem; margin: 2rem auto; padding: 0 1rem; color-scheme: light dark; }
+  textarea { width: 100%; font: 14px monospace; padding: .5rem; box-sizing: border-box; }
+  button { font: inherit; padding: .5rem 1rem; margin: .25rem .5rem .25rem 0; cursor: pointer; }
+  .warn { border: 1px solid #c2401f; border-radius: 8px; padding: .6rem .9rem; }
+</style>
+</head>
+<body>
+<h1>Make notification keys (VAPID)</h1>
+<p>For the site owner. This page makes a key pair <strong>inside your browser</strong>: nothing is sent anywhere (this page isn't allowed to connect to the internet).
+Press the button once, then copy each key into GitHub as described in docs/reminders.md.</p>
+<p><button id="make" type="button">Make a key pair</button></p>
+<div id="out" hidden>
+  <h2>Public key</h2>
+  <p>Not secret. Goes into the GitHub secret <code>VAPID_PUBLIC_KEY</code> <em>and</em> into <code>app/js/config.js</code>.</p>
+  <textarea id="pub" rows="3" readonly></textarea>
+  <button type="button" data-copy="pub">Copy public key</button>
+  <h2>Private key</h2>
+  <p class="warn"><strong>Secret.</strong> Paste it only into the GitHub secret <code>VAPID_PRIVATE_KEY</code>. Never into a file, a chat or an email. Close this page afterwards: it is not kept anywhere.</p>
+  <textarea id="priv" rows="2" readonly></textarea>
+  <button type="button" data-copy="priv">Copy private key</button>
+</div>
+<script src="keys.js"></script>
+</body>
+</html>

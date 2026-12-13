@@ -157,6 +157,6 @@ function remindRows(row) {
     row("Notifications on this device", !remind.pushSupported()
       ? "This browser can't show notifications. On iPhone or iPad, add the site to your Home Screen first (Share → Add to Home Screen), then open it from there."
       : !remind.pushReady() ? "Coming soon: notifications are being set up for this site." : "For phones and the installed app. Turn on in each device you use.", push),
-    row("Email reminders", `To ${u.email}, once it's confirmed (see Account). Every email has a link to turn them off.`, email),
+    row("Email reminders", `To ${u.email} (a confirmed address only). Every email has a link to turn them off.`, email),
   ];
 }
