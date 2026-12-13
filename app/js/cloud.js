@@ -3,6 +3,7 @@
 // (its updateTime), so two open devices can't overwrite each other's progress. A save that loses the race
 // fails with a conflict; sync.js then pulls, merges and saves again. Each save also stamps the server time
 // (`at`), which the security rules use to refuse more than one write every 10 seconds per learner.
+import * as appcheck from "./appcheck.js";
 import { FIREBASE } from "./config.js";
 import * as auth from "./auth.js";
 
@@ -22,7 +23,8 @@ async function call(url, { method = "GET", body, keepalive = false } = {}) {
   const payload = body ? JSON.stringify(body) : undefined;
   // keepalive requests (sent as the tab closes) are limited to 64 KB; larger saves go as normal requests.
   const ka = keepalive && (payload?.length || 0) < 60_000;
-  const res = await fetch(url, { method, keepalive: ka, headers: { authorization: `Bearer ${t}`, "content-type": "application/json" }, body: payload, signal: AbortSignal.timeout?.(20_000) });
+  const ac = ka ? {} : await appcheck.headers(); // not while the page closes (keepalive): no time to fetch a token
+  const res = await fetch(url, { method, keepalive: ka, headers: { authorization: `Bearer ${t}`, "content-type": "application/json", ...ac }, body: payload, signal: AbortSignal.timeout?.(20_000) });
   if (res.status === 404 && method === "GET") return null;
   if (!res.ok) {
     const d = await res.json().catch(() => ({}));

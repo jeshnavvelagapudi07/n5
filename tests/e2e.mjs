@@ -14,7 +14,7 @@ const errors = [];
 async function newPage(opts = {}) {
   const ctx = await browser.newContext({ serviceWorkers: "block", reducedMotion: "reduce", ...opts });
   // Accounts off for most tests (the accounts test switches them on with a fake Firebase).
-  await ctx.addInitScript(() => { globalThis.__N5_TEST__ = true; globalThis.__N5_FIREBASE__ = { apiKey: "", projectId: "" }; });
+  await ctx.addInitScript(() => { globalThis.__N5_TEST__ = true; globalThis.__N5_FIREBASE__ = { apiKey: "", projectId: "" }; globalThis.__N5_APPCHECK__ = { siteKey: "", appId: "" }; });
   // Content Security Policy: any blocked script, style, font or request fails the test.
   await ctx.addInitScript(() => document.addEventListener("securitypolicyviolation", (e) => console.error(`CSP violation: ${e.violatedDirective} ${e.blockedURI}`)));
   const p = await ctx.newPage();
@@ -861,6 +861,7 @@ await t("theme: settings switch to dark, style guide renders", async () => {
 
 /** A browser context with accounts switched on, talking to a fake Firebase. */
 function fakeFirebase({ autoVerify = true } = {}) {
+  const appcheck = { exchanges: [], firestore: [] };
   const users = {}, docs = {}, flaky = { gets: 0 }, writes = { n: 0 }, reminds = {}, calls = [], codes = {}, google = { email: "gina@example.com", name: "Gina" };
   const cors = { "access-control-allow-origin": "*", "access-control-allow-headers": "*", "access-control-allow-methods": "*" };
   const json = (route, status, body) => route.fulfill({ status, headers: { ...cors, "content-type": "application/json" }, body: JSON.stringify(body) });
@@ -930,6 +931,11 @@ function fakeFirebase({ autoVerify = true } = {}) {
         return json(route, 200, {});
       }
     }
+    if (url.host === "firebaseappcheck.googleapis.com") {
+      appcheck.exchanges.push(body.recaptchaV3Token);
+      return json(route, 200, { token: "ac-token-1", ttl: "3600s" });
+    }
+    if (url.host === "firestore.googleapis.com") appcheck.firestore.push(req.headers()["x-firebase-appcheck"] || null);
     if (url.host === "firestore.googleapis.com" && url.pathname.endsWith(":commit")) {
       // Like Firestore: a write with a precondition fails if the document has changed (or exists) since.
       const w = body.writes[0];
@@ -971,7 +977,7 @@ function fakeFirebase({ autoVerify = true } = {}) {
     return json(route, 404, { error: { message: "unexpected " + req.url() } });
   }
   return {
-    docs, flaky, users, writes, reminds, calls, codes, google,
+    docs, flaky, users, writes, reminds, calls, codes, google, appcheck,
     progress: (uid) => docs[uid] && JSON.parse(docs[uid].fields.progress.stringValue),
     async page() {
       const p = await newPage();
@@ -989,6 +995,29 @@ function fakeFirebase({ autoVerify = true } = {}) {
     },
   };
 }
+
+await t("accounts: App Check: cloud saves carry a token from reCAPTCHA, loaded only once someone logs in", async () => {
+  const fb = fakeFirebase();
+  const p = await fb.page();
+  await p.context().addInitScript(() => { globalThis.__N5_APPCHECK__ = { siteKey: "site-key", appId: "1:2:web:3" }; });
+  let loads = 0;
+  await p.context().route(/www\.google\.com\/recaptcha\/api\.js/, (r) => { loads++; return r.fulfill({ contentType: "text/javascript",
+    body: "window.grecaptcha = { ready: (f) => f(), execute: (k, o) => Promise.resolve('rc-' + k + '-' + o.action) };" }); });
+  await p.goto(BASE + "#/signup");
+  await p.locator("main h1:has-text('Create your account')").waitFor();
+  assert.equal(loads, 0, "not loaded for someone who isn't logged in");
+  await p.click("button:has-text('Continue with email')");
+  await p.fill("#f-email", "ace@example.com");
+  await p.fill("#f-password", "pass word 42");
+  await p.click("button:has-text('Sign up')");
+  await p.locator(".levels").waitFor();
+  await until(() => fb.docs.u1, 20_000, "a cloud save");
+  assert.equal(loads, 1);
+  assert.deepEqual(fb.appcheck.exchanges, ["rc-site-key-appcheck"], "one exchange, then the token is reused");
+  assert.ok(fb.appcheck.firestore.length >= 2 && fb.appcheck.firestore.every((h) => h === "ac-token-1"), `every Firestore request has the token: ${fb.appcheck.firestore}`);
+  for (let i = errors.length - 1; i >= 0; i--) if (/status of 404/.test(errors[i])) errors.splice(i, 1); // a new account has no cloud copy yet
+  await p.close();
+});
 
 await t("accounts: login required, sign up keeps guest progress, saves to the cloud", async () => {
   const fb = fakeFirebase();

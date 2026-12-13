@@ -6,6 +6,7 @@
 //  2. "own": a learner's own free Gemini API key, typed in Settings and kept only in this browser.
 // Both use Google's free tier, so answers stop when the day's free limit is used up. Every caller
 // must cope with that: catch AIError and show err.message (they are written for learners).
+import * as appcheck from "./appcheck.js";
 import { FIREBASE } from "./config.js";
 
 // Flash-Lite first: its free daily limit is much larger than Flash's.
@@ -135,7 +136,7 @@ async function viaModels(route, body) {
 }
 
 async function post(route, model, body) {
-  const headers = { "content-type": "application/json", "x-goog-api-key": route === "own" ? ownKey() : FIREBASE.apiKey };
+  const headers = { "content-type": "application/json", "x-goog-api-key": route === "own" ? ownKey() : FIREBASE.apiKey, ...(route === "own" ? {} : await appcheck.headers()) };
   let res;
   try { res = await fetch(route === "own" ? OWN_URL(model) : SITE_URL(model), { method: "POST", headers, body: JSON.stringify(body), signal: AbortSignal.timeout?.(60_000) }); }
   catch { throw fail("net"); }

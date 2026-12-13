@@ -107,3 +107,5 @@ main#main { width: 100%; max-width: calc(var(--content-w) + 2 * var(--s-8)); mar
 body.in-exam .rail, body.in-exam .site-footer, body.in-exam .top-link { display: none !important; }
 @media (min-width: 1024px) { body.in-exam .app { grid-template-columns: minmax(0, 1fr); } body.in-exam main#main { grid-column: 1; max-width: 1240px; } }
 @media (max-width: 1023.98px) { body.in-exam main#main { padding-bottom: var(--s-16) !important; } }
+/* reCAPTCHA v3 badge: hidden; the required notice is in Settings and the privacy policy. */
+.grecaptcha-badge { visibility: hidden; }

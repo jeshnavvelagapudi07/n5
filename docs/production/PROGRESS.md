@@ -2,6 +2,13 @@
 
 Updated incrementally. Newest entry first.
 
+## 2026-12-13 — session 7b: owner setup, App Check
+
+- Owner: rules deployed, reminder secrets added (both test runs green), Brevo sender set, notification key live.
+- **App Check (T-09):** `app/js/appcheck.js` (reCAPTCHA v3 → `exchangeRecaptchaV3Token` → `X-Firebase-AppCheck` on Firestore and AI Logic requests; token cached until 5 min before expiry; loaded only when a logged-in or AI request needs it; works without a token until enforcement). Site key set; **off until the owner sends the Firebase App ID**. CSP allows reCAPTCHA. e2e: fake reCAPTCHA + exchange, every Firestore request carries the token, not loaded for logged-out visitors.
+- Privacy policy and terms: contact email, reCAPTCHA notice; Settings shows the reCAPTCHA notice (badge hidden). Search Console verification tag added.
+- Tests: unit 22, all browser tests pass.
+
 ## 2026-12-13 — session 7: Phases 7 and 8, owner to-do list
 
 - **Exams (T-11):** a refresh or closed tab resumes the mock (answers, 見直し marks, section, timer; 2 h; this tab only); missing listening clips are announced before the recording with Retry / Start anyway; "Report a problem with this question" (GitHub issue, question only).

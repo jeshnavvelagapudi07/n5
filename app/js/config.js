@@ -15,4 +15,8 @@ export const GOOGLE_CLIENT_ID = globalThis.__N5_GOOGLE__ ?? "549391498236-qbk1dq
 
 /** Web push for streak reminders: the VAPID public key (the private key is a GitHub Actions secret).
  * Make a pair with `npx web-push generate-vapid-keys`. Empty: the notifications option says it's coming soon. */
+/** App Check (reCAPTCHA v3): public values. siteKey from the reCAPTCHA admin page; appId from Firebase →
+ * Project settings → General → Your apps (looks like 1:549391498236:web:…). Either empty: App Check is off. */
+export const APP_CHECK = globalThis.__N5_APPCHECK__ ?? { siteKey: "6LewzkYuAAAAAOv8spoJHxlM_3ramAzhVHzig0V2", appId: "" };
+
 export const VAPID_PUBLIC_KEY = globalThis.__N5_VAPID__ ?? "BLaeD6CNSwljHGDiHk6BW6OKm5IPdQqgW8HGG3z3Ggycd89vTKJ-0kPMLccrTTEW1wSJr5s0MuYSoh7uDDjMOI4";
