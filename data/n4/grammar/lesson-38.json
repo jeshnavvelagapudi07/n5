@@ -1,0 +1,42 @@
+{"lesson": 38, "points": [
+ {"id": "n4-l38-g1", "pattern": "V-dict の は ～です", "title": "doing… is (adjective)",
+  "formation": "V-dict（＋object）の は adjective です",
+  "explanation": "Adding の after a verb turns the action into a noun (\"doing…\"). With は and an adjective, you give your opinion of the activity: \"Cooking is fun\", \"Walking at night is dangerous\".",
+  "notes": ["Common adjectives: 楽しい, 難しい, 大変, 危ない, 体に いい."],
+  "examples": [
+   {"ja": "友達と 料理を 作るのは 楽しいです。", "kana": "ともだちと りょうりを つくるのは たのしいです。", "en": "Cooking with friends is fun."},
+   {"ja": "夜 一人で 歩くのは 危ないですよ。", "kana": "よる ひとりで あるくのは あぶないですよ。", "en": "Walking alone at night is dangerous."},
+   {"ja": "毎朝 早く 起きるのは 大変です。", "kana": "まいあさ はやく おきるのは たいへんです。", "en": "Getting up early every morning is hard."}]},
+ {"id": "n4-l38-g2", "pattern": "V-dict の が 好きです／上手です", "title": "like / good at doing",
+  "formation": "V-dict の が 好きです／嫌いです／上手です／下手です／速いです",
+  "explanation": "With adjectives of liking and skill, the nominalised action takes が: \"I like reading\", \"She's good at drawing\". This lets you talk about activities, not only things.",
+  "notes": ["Talking about yourself, 得意です is more modest than 上手です."],
+  "examples": [
+   {"ja": "わたしは 写真を 撮るのが 好きです。", "kana": "わたしは しゃしんを とるのが すきです。", "en": "I like taking photos."},
+   {"ja": "姉は 絵を かくのが 上手です。", "kana": "あねは えを かくのが じょうずです。", "en": "My older sister is good at drawing."},
+   {"ja": "わたしは 歩くのが 遅いです。", "kana": "わたしは あるくのが おそいです。", "en": "I'm a slow walker."}]},
+ {"id": "n4-l38-g3", "pattern": "V-dict の を 忘れました", "title": "forgot to do",
+  "formation": "V-dict の を 忘れました",
+  "explanation": "To say you forgot to do something, nominalise the action with の and use を 忘れました. Compare: 宿題を 忘れました (I forgot my homework – left it behind) and 宿題を するのを 忘れました (I forgot to do my homework).",
+  "notes": ["Reminding someone: ～のを 忘れないで ください."],
+  "examples": [
+   {"ja": "電気を 消すのを 忘れました。", "kana": "でんきを けすのを わすれました。", "en": "I forgot to turn off the light."},
+   {"ja": "母に 電話するのを 忘れて しまいました。", "kana": "ははに でんわするのを わすれて しまいました。", "en": "I forgot to call my mother."},
+   {"ja": "メールを 送るのを 忘れないで ください。", "kana": "メールを おくるのを わすれないで ください。", "en": "Please don't forget to send the email."}]},
+ {"id": "n4-l38-g4", "pattern": "V(plain) の を 知って いますか", "title": "do you know that…",
+  "formation": "plain form（な-adj / N: ～な）+ の を 知って いますか",
+  "explanation": "A whole sentence + の can be the object of 知って います: \"Do you know that…?\". It's a natural way to share news. The answer \"No, I didn't know\" is いいえ、知りませんでした.",
+  "notes": ["Note the answer: 知って います (I know) / 知りません or 知りませんでした (I didn't know – just learned it)."],
+  "examples": [
+   {"ja": "木村さんが 結婚したのを 知って いますか。", "kana": "きむらさんが けっこんしたのを しって いますか。", "en": "Did you know Kimura-san got married?"},
+   {"ja": "駅前に 新しい 店が できたのを 知って いますか。…いいえ、知りませんでした。", "kana": "えきまえに あたらしい みせが できたのを しって いますか。…いいえ、しりませんでした。", "en": "Do you know a new shop has opened by the station? — No, I didn't."},
+   {"ja": "あした 授業が ないのを 知って いますか。", "kana": "あした じゅぎょうが ないのを しって いますか。", "en": "Do you know there's no class tomorrow?"}]},
+ {"id": "n4-l38-g5", "pattern": "V(plain) の は N です", "title": "the one who / when / where… is N",
+  "formation": "plain form ＋ の は N です",
+  "explanation": "This pattern puts the important information at the end: \"The one who…/The time when…/The place where… is N\". の stands for a person, thing, time or place, and N is what you want to stress.",
+  "notes": ["わたしが 生まれたのは 小さい 町です (Where I was born is a small town)."],
+  "examples": [
+   {"ja": "この 写真を 撮ったのは 父です。", "kana": "この しゃしんを とったのは ちちです。", "en": "The one who took this photo is my father."},
+   {"ja": "初めて 日本へ 来たのは 2020年です。", "kana": "はじめて にほんへ きたのは にせんにじゅうねんです。", "en": "It was in 2020 that I first came to Japan."},
+   {"ja": "いちばん 楽しかったのは 京都の 旅行です。", "kana": "いちばん たのしかったのは きょうとの りょこうです。", "en": "What I enjoyed most was the trip to Kyoto."}]}
+]}

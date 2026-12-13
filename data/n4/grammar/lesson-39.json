@@ -1,0 +1,34 @@
+{"lesson": 39, "points": [
+ {"id": "n4-l39-g1", "pattern": "～て／～くて／～で (cause)", "title": "because (feelings, results)",
+  "formation": "V-て／V-なくて、い-adj -くて、な-adj -で ＋ feeling or result",
+  "explanation": "The て form can give a cause when the second half is a feeling (びっくりしました, 安心しました, 困りました) or a state that follows naturally. The second half can't be a request, an invitation or a decision — use から／ので for those.",
+  "notes": ["ニュースを 聞いて、びっくりしました is natural; 暑くて、窓を 開けて ください is not (use 暑いですから)."],
+  "examples": [
+   {"ja": "手紙を 読んで、安心しました。", "kana": "てがみを よんで、あんしんしました。", "en": "I was relieved to read the letter."},
+   {"ja": "問題が 難しくて、わかりませんでした。", "kana": "もんだいが むずかしくて、わかりませんでした。", "en": "The question was too hard, so I didn't understand it."},
+   {"ja": "家族に 会えなくて、寂しいです。", "kana": "かぞくに あえなくて、さびしいです。", "en": "I'm lonely because I can't see my family."}]},
+ {"id": "n4-l39-g2", "pattern": "N で (cause)", "title": "because of (accidents, illness, weather)",
+  "formation": "N（事故、病気、地震、雪、台風…）で ～",
+  "explanation": "で after a noun of an event — an accident, illness, earthquake, snow — gives the cause of what happened: \"because of\", \"due to\".",
+  "notes": ["Like the て form of cause, the second half describes what happened, not a request."],
+  "examples": [
+   {"ja": "事故で 電車が 止まりました。", "kana": "じこで でんしゃが とまりました。", "en": "The trains stopped because of an accident."},
+   {"ja": "風邪で 学校を 休みました。", "kana": "かぜで がっこうを やすみました。", "en": "I missed school because of a cold."},
+   {"ja": "台風で 飛行機が 飛びませんでした。", "kana": "たいふうで ひこうきが とびませんでした。", "en": "The plane didn't fly because of the typhoon."}]},
+ {"id": "n4-l39-g3", "pattern": "～ので", "title": "because (polite, soft)",
+  "formation": "plain form + ので（な-adj / N: ～なので）　polite: ～ますので、～ですので",
+  "explanation": "ので gives a reason, like から, but sounds softer and more objective, so it's preferred when asking permission or explaining politely. から sounds more like your own personal reason.",
+  "notes": ["Permission: 用事が あるので、早く 帰っても いいですか."],
+  "examples": [
+   {"ja": "気分が 悪いので、早く 帰っても いいですか。", "kana": "きぶんが わるいので、はやく かえっても いいですか。", "en": "I'm not feeling well, so may I go home early?"},
+   {"ja": "道が 混んで いたので、遅れて しまいました。", "kana": "みちが こんで いたので、おくれて しまいました。", "en": "The roads were busy, so I ended up late."},
+   {"ja": "明日は 休みなので、ゆっくり 寝ます。", "kana": "あしたは やすみなので、ゆっくり ねます。", "en": "Tomorrow's a day off, so I'll sleep in."}]},
+ {"id": "n4-l39-g4", "pattern": "途中で", "title": "on the way",
+  "formation": "V-dict／N の ＋ 途中で",
+  "explanation": "途中で means \"on the way\" or \"partway through\": something happens while you're going somewhere or in the middle of doing something.",
+  "notes": ["Leaving early: 会議の 途中で 帰りました (left in the middle of the meeting)."],
+  "examples": [
+   {"ja": "会社へ 行く 途中で、コンビニに 寄ります。", "kana": "かいしゃへ いく とちゅうで、コンビニに よります。", "en": "On the way to work, I drop in at a convenience store."},
+   {"ja": "帰る 途中で、雨が 降って きました。", "kana": "かえる とちゅうで、あめが ふって きました。", "en": "It started raining on my way home."},
+   {"ja": "映画の 途中で 寝て しまいました。", "kana": "えいがの とちゅうで ねて しまいました。", "en": "I fell asleep in the middle of the film."}]}
+]}

@@ -1,0 +1,34 @@
+{"lesson": 37, "points": [
+ {"id": "n4-l37-g1", "pattern": "Passive verbs (言われます, 褒められます)", "title": "be done (by someone)",
+  "formation": "Group 1: -u → -areru（言う → 言われる、呼ぶ → 呼ばれる）　Group 2: る → られる（褒める → 褒められる）　Group 3: する → される、来る → 来られる",
+  "explanation": "The passive describes an action from the point of view of the person it was done to: \"I was praised by the teacher\". The person receiving the action is the topic (は／が), and the doer takes に.",
+  "notes": ["Active: 先生が わたしを 褒めました → Passive: わたしは 先生に 褒められました.", "Passive verbs are Group 2: 褒められます, 褒められません, 褒められて."],
+  "examples": [
+   {"ja": "わたしは 先生に 褒められました。", "kana": "わたしは せんせいに ほめられました。", "en": "I was praised by the teacher."},
+   {"ja": "朝 早く 母に 起こされました。", "kana": "あさ はやく ははに おこされました。", "en": "I was woken up early by my mother."},
+   {"ja": "知らない 人に 道を 聞かれました。", "kana": "しらない ひとに みちを きかれました。", "en": "A stranger asked me the way. (I was asked the way by a stranger.)"}]},
+ {"id": "n4-l37-g2", "pattern": "N1 に N2 を passive", "title": "have something of yours done to you",
+  "formation": "わたしは N1（doer）に N2（my thing）を V-passive",
+  "explanation": "When someone does something to your belongings or body, Japanese often makes you the subject: \"I had my bag stolen\", \"I had my foot stepped on\". The thing affected keeps を. This usually shows you were bothered by it.",
+  "notes": ["Not わたしの かばんが 盗まれました → more natural: わたしは かばんを 盗まれました (when it was yours)."],
+  "examples": [
+   {"ja": "電車の 中で 足を 踏まれました。", "kana": "でんしゃの なかで あしを ふまれました。", "en": "Someone stepped on my foot on the train."},
+   {"ja": "弟に パソコンを 壊されました。", "kana": "おとうとに パソコンを こわされました。", "en": "My little brother broke my computer."},
+   {"ja": "駅で 財布を 盗まれて しまいました。", "kana": "えきで さいふを ぬすまれて しまいました。", "en": "I had my wallet stolen at the station."}]},
+ {"id": "n4-l37-g3", "pattern": "N は passive (facts)", "title": "is held / is made (general facts)",
+  "formation": "N（thing / event）が／は V-passive",
+  "explanation": "When the doer isn't important or is \"people in general\", the passive states facts about things and events: where something is held, made, sold, spoken or built. No feeling of being bothered.",
+  "notes": ["Typical verbs: 開かれる (be held), 作られる, 売られる, 使われる, 輸出される, 建てられる."],
+  "examples": [
+   {"ja": "来年の 会議は 大阪で 開かれます。", "kana": "らいねんの かいぎは おおさかで ひらかれます。", "en": "Next year's conference will be held in Osaka."},
+   {"ja": "この 寺は 600年前に 建てられました。", "kana": "この てらは ろっぴゃくねんまえに たてられました。", "en": "This temple was built 600 years ago."},
+   {"ja": "日本の 車は 世界中に 輸出されて います。", "kana": "にほんの くるまは せかいじゅうに ゆしゅつされて います。", "en": "Japanese cars are exported all over the world."}]},
+ {"id": "n4-l37-g4", "pattern": "N に よって", "title": "by (a creator or inventor)",
+  "formation": "N（work）は person に よって V-passive（書かれました、発明されました、発見されました）",
+  "explanation": "With verbs of creating — writing, inventing, discovering, designing, building — the doer in a passive sentence takes によって, not に.",
+  "notes": ["Used in history and explanations: 電話は ベルに よって 発明されました."],
+  "examples": [
+   {"ja": "この 小説は 有名な 作家に よって 書かれました。", "kana": "この しょうせつは ゆうめいな さっかに よって かかれました。", "en": "This novel was written by a famous author."},
+   {"ja": "インスタントラーメンは 日本人に よって 発明されました。", "kana": "インスタントラーメンは にほんじんに よって はつめいされました。", "en": "Instant ramen was invented by a Japanese person."},
+   {"ja": "この 橋は 外国の 会社に よって 設計されました。", "kana": "この はしは がいこくの かいしゃに よって せっけいされました。", "en": "This bridge was designed by a foreign company."}]}
+]}

@@ -439,26 +439,32 @@
    {
     "id": "n4-l36-g1",
     "pattern": "V-dict／V-ない ように",
-    "function": "so that / in order to (a state)"
+    "function": "so that / in order to (a state)",
+    "file": "grammar/lesson-36.json"
    },
    {
     "id": "n4-l36-g2",
     "pattern": "V-dict ように なります",
-    "function": "come to be able to / start to"
+    "function": "come to be able to / start to",
+    "file": "grammar/lesson-36.json"
    },
    {
     "id": "n4-l36-g3",
     "pattern": "V-dict／V-ない ように して います",
-    "function": "make a point of (not) doing"
+    "function": "make a point of (not) doing",
+    "file": "grammar/lesson-36.json"
    },
    {
     "id": "n4-l36-g4",
     "pattern": "～ように して ください",
-    "function": "please try to"
+    "function": "please try to",
+    "file": "grammar/lesson-36.json"
    }
   ],
   "kanji": [],
-  "files": [],
+  "files": [
+   "grammar"
+  ],
   "checkpointAfter": false
  },
  {
@@ -475,26 +481,32 @@
    {
     "id": "n4-l37-g1",
     "pattern": "Passive verbs (言われます, 褒められます)",
-    "function": "be done (by someone)"
+    "function": "be done (by someone)",
+    "file": "grammar/lesson-37.json"
    },
    {
     "id": "n4-l37-g2",
     "pattern": "N1 に N2 を passive",
-    "function": "have something of yours done to you"
+    "function": "have something of yours done to you",
+    "file": "grammar/lesson-37.json"
    },
    {
     "id": "n4-l37-g3",
     "pattern": "N は passive (facts)",
-    "function": "is held / is made (general facts)"
+    "function": "is held / is made (general facts)",
+    "file": "grammar/lesson-37.json"
    },
    {
     "id": "n4-l37-g4",
     "pattern": "N に よって",
-    "function": "by (a creator or inventor)"
+    "function": "by (a creator or inventor)",
+    "file": "grammar/lesson-37.json"
    }
   ],
   "kanji": [],
-  "files": [],
+  "files": [
+   "grammar"
+  ],
   "checkpointAfter": false
  },
  {
@@ -511,31 +523,38 @@
    {
     "id": "n4-l38-g1",
     "pattern": "V-dict の は ～です",
-    "function": "doing… is (adjective)"
+    "function": "doing… is (adjective)",
+    "file": "grammar/lesson-38.json"
    },
    {
     "id": "n4-l38-g2",
     "pattern": "V-dict の が 好きです／上手です",
-    "function": "like / good at doing"
+    "function": "like / good at doing",
+    "file": "grammar/lesson-38.json"
    },
    {
     "id": "n4-l38-g3",
     "pattern": "V-dict の を 忘れました",
-    "function": "forgot to do"
+    "function": "forgot to do",
+    "file": "grammar/lesson-38.json"
    },
    {
     "id": "n4-l38-g4",
     "pattern": "V(plain) の を 知って いますか",
-    "function": "do you know that…"
+    "function": "do you know that…",
+    "file": "grammar/lesson-38.json"
    },
    {
     "id": "n4-l38-g5",
     "pattern": "V(plain) の は N です",
-    "function": "the one who / when / where… is N"
+    "function": "the one who / when / where… is N",
+    "file": "grammar/lesson-38.json"
    }
   ],
   "kanji": [],
-  "files": [],
+  "files": [
+   "grammar"
+  ],
   "checkpointAfter": false
  },
  {
@@ -552,26 +571,32 @@
    {
     "id": "n4-l39-g1",
     "pattern": "～て／～くて／～で (cause)",
-    "function": "because (feelings, results)"
+    "function": "because (feelings, results)",
+    "file": "grammar/lesson-39.json"
    },
    {
     "id": "n4-l39-g2",
     "pattern": "N で (cause)",
-    "function": "because of (accidents, illness, weather)"
+    "function": "because of (accidents, illness, weather)",
+    "file": "grammar/lesson-39.json"
    },
    {
     "id": "n4-l39-g3",
     "pattern": "～ので",
-    "function": "because (polite, soft)"
+    "function": "because (polite, soft)",
+    "file": "grammar/lesson-39.json"
    },
    {
     "id": "n4-l39-g4",
     "pattern": "途中で",
-    "function": "on the way"
+    "function": "on the way",
+    "file": "grammar/lesson-39.json"
    }
   ],
   "kanji": [],
-  "files": [],
+  "files": [
+   "grammar"
+  ],
   "checkpointAfter": false
  },
  {
@@ -588,26 +613,32 @@
    {
     "id": "n4-l40-g1",
     "pattern": "question word ～か、～",
-    "function": "embedded question: I don't know where…"
+    "function": "embedded question: I don't know where…",
+    "file": "grammar/lesson-40.json"
    },
    {
     "id": "n4-l40-g2",
     "pattern": "～か どうか、～",
-    "function": "whether or not"
+    "function": "whether or not",
+    "file": "grammar/lesson-40.json"
    },
    {
     "id": "n4-l40-g3",
     "pattern": "～て みます",
-    "function": "try doing"
+    "function": "try doing",
+    "file": "grammar/lesson-40.json"
    },
    {
     "id": "n4-l40-g4",
     "pattern": "い-adj → ～さ",
-    "function": "nouns of degree: length, height"
+    "function": "nouns of degree: length, height",
+    "file": "grammar/lesson-40.json"
    }
   ],
   "kanji": [],
-  "files": [],
+  "files": [
+   "grammar"
+  ],
   "checkpointAfter": false
  },
  {

@@ -1,0 +1,34 @@
+{"lesson": 36, "points": [
+ {"id": "n4-l36-g1", "pattern": "V-dict／V-ない ように", "title": "so that / in order to (a state)",
+  "formation": "V-dict（often potential）／V-ない + ように、V",
+  "explanation": "ように gives the aim of an action when that aim is a state or something you can't directly control: \"so that I can…\", \"so as not to…\". The verb before ように is often a potential form, a non-action verb (わかる, 見える) or a negative.",
+  "notes": ["For a goal you control directly, use ために (lesson 42): 留学する ために 貯金します."],
+  "examples": [
+   {"ja": "後ろの 人も 見えるように、字を 大きく 書きます。", "kana": "うしろの ひとも みえるように、じを おおきく かきます。", "en": "I write in big letters so that the people at the back can see too."},
+   {"ja": "風邪を ひかないように、手を よく 洗います。", "kana": "かぜを ひかないように、てを よく あらいます。", "en": "I wash my hands well so as not to catch a cold."},
+   {"ja": "日本語が 早く 話せるように、毎日 練習して います。", "kana": "にほんごが はやく はなせるように、まいにち れんしゅうして います。", "en": "I practise every day so that I can speak Japanese soon."}]},
+ {"id": "n4-l36-g2", "pattern": "V-dict ように なります", "title": "come to be able to / start to",
+  "formation": "V-dict（often potential）+ ように なりました ／ V-ない ように なりました（or V-なく なりました）",
+  "explanation": "ように なります describes a gradual change: something you couldn't do before, you can do now, or a new habit has started. It's often used with potential verbs to talk about progress.",
+  "notes": ["A change to not doing: 甘い 物を 食べなく なりました (I stopped eating sweets)."],
+  "examples": [
+   {"ja": "毎日 練習して、泳げるように なりました。", "kana": "まいにち れんしゅうして、およげるように なりました。", "en": "I practised every day and became able to swim."},
+   {"ja": "日本に 来て、納豆を 食べるように なりました。", "kana": "にほんに きて、なっとうを たべるように なりました。", "en": "Since coming to Japan, I've started eating natto."},
+   {"ja": "やっと 漢字の 新聞が 少し 読めるように なりました。", "kana": "やっと かんじの しんぶんが すこし よめるように なりました。", "en": "At last I can read a little of the newspaper in kanji."}]},
+ {"id": "n4-l36-g3", "pattern": "V-dict／V-ない ように して います", "title": "make a point of (not) doing",
+  "formation": "V-dict／V-ない + ように して います",
+  "explanation": "ように して います says you make a conscious effort to do (or not do) something regularly: a good habit you try to keep.",
+  "notes": ["Past effort: ～ように して いました."],
+  "examples": [
+   {"ja": "健康の ために、毎日 野菜を 食べるように して います。", "kana": "けんこうの ために、まいにち やさいを たべるように して います。", "en": "For my health, I make a point of eating vegetables every day."},
+   {"ja": "夜は コーヒーを 飲まないように して います。", "kana": "よるは コーヒーを のまないように して います。", "en": "I try not to drink coffee at night."},
+   {"ja": "エレベーターを 使わないで、階段を 使うように して います。", "kana": "エレベーターを つかわないで、かいだんを つかうように して います。", "en": "I make a point of taking the stairs instead of the lift."}]},
+ {"id": "n4-l36-g4", "pattern": "～ように して ください", "title": "please try to",
+  "formation": "V-dict／V-ない + ように して ください",
+  "explanation": "～ように して ください is a softer, more general request than ～て ください: \"please make sure to…\", \"please try not to…\". It's used for rules and good habits, not for one action right now.",
+  "notes": ["Right now: 窓を 閉めて ください. As a general rule: 出かける ときは 窓を 閉めるように して ください."],
+  "examples": [
+   {"ja": "授業に 遅れないように して ください。", "kana": "じゅぎょうに おくれないように して ください。", "en": "Please make sure you're not late for class."},
+   {"ja": "毎日 30分 歩くように して ください。", "kana": "まいにち さんじゅっぷん あるくように して ください。", "en": "Please try to walk thirty minutes every day."},
+   {"ja": "使った ものは 元の 所に 戻すように して ください。", "kana": "つかった ものは もとの ところに もどすように して ください。", "en": "Please make sure you put things back where they were."}]}
+]}

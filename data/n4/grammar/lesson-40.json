@@ -1,0 +1,34 @@
+{"lesson": 40, "points": [
+ {"id": "n4-l40-g1", "pattern": "question word ～か、～", "title": "embedded question: I don't know where…",
+  "formation": "question word + plain form（な-adj / N: drop だ）+ か、V（わかりません、教えて ください、調べます…）",
+  "explanation": "A question with a question word (何, どこ, いつ, だれ, どうして…) can sit inside a bigger sentence: \"I don't know where he lives\", \"Please tell me when it starts\". Put the question in plain form and add か.",
+  "notes": ["Don't use だ before か: 何時か (not 何時だか)."],
+  "examples": [
+   {"ja": "会議が 何時に 終わるか、わかりません。", "kana": "かいぎが なんじに おわるか、わかりません。", "en": "I don't know what time the meeting will end."},
+   {"ja": "どこで 降りたら いいか、教えて ください。", "kana": "どこで おりたら いいか、おしえて ください。", "en": "Please tell me where I should get off."},
+   {"ja": "誕生日に 何を あげるか、まだ 決めて いません。", "kana": "たんじょうびに なにを あげるか、まだ きめて いません。", "en": "I haven't decided yet what to give for the birthday."}]},
+ {"id": "n4-l40-g2", "pattern": "～か どうか、～", "title": "whether or not",
+  "formation": "plain form（な-adj / N: drop だ）+ か どうか、V",
+  "explanation": "For a yes/no question inside a sentence, use か どうか: \"whether or not\". It's used with verbs like わかりません, 確かめます, 聞きます, 調べます.",
+  "notes": ["Compare: いつ 来るか (when they'll come) / 来るか どうか (whether they'll come)."],
+  "examples": [
+   {"ja": "あした 晴れるか どうか、わかりません。", "kana": "あした はれるか どうか、わかりません。", "en": "I don't know whether it'll be sunny tomorrow."},
+   {"ja": "ドアに かぎを かけたか どうか、確かめて ください。", "kana": "ドアに かぎを かけたか どうか、たしかめて ください。", "en": "Please check whether you locked the door."},
+   {"ja": "その 話が 本当か どうか、聞いて みます。", "kana": "その はなしが ほんとうか どうか、きいて みます。", "en": "I'll ask whether that story is true."}]},
+ {"id": "n4-l40-g3", "pattern": "～て みます", "title": "try doing",
+  "formation": "V-て みます",
+  "explanation": "～て みます means doing something to see what it's like: \"try…\", \"…and see\". It's for trying out something, not for making an effort to achieve something hard.",
+  "notes": ["Polite invitation: どうぞ 着て みて ください (Please try it on).", "Wanting to try: 行って みたいです."],
+  "examples": [
+   {"ja": "この 靴、はいて みても いいですか。", "kana": "この くつ、はいて みても いいですか。", "en": "May I try these shoes on?"},
+   {"ja": "わからない ときは、辞書で 調べて みて ください。", "kana": "わからない ときは、じしょで しらべて みて ください。", "en": "When you don't understand, try looking it up in a dictionary."},
+   {"ja": "いつか 富士山に 登って みたいです。", "kana": "いつか ふじさんに のぼって みたいです。", "en": "Someday I'd like to try climbing Mt Fuji."}]},
+ {"id": "n4-l40-g4", "pattern": "い-adj → ～さ", "title": "nouns of degree: length, height",
+  "formation": "い-adj: drop い + さ（長い → 長さ、高い → 高さ、重い → 重さ）　いい → よさ",
+  "explanation": "Adding さ to an adjective makes a noun for its degree or measurement: length, height, weight, depth, size. Useful for asking and giving measurements.",
+  "notes": ["Some な-adjectives work too: 静か → 静かさ, 大切 → 大切さ."],
+  "examples": [
+   {"ja": "この 川の 長さは どのくらいですか。", "kana": "この かわの ながさは どのくらいですか。", "en": "How long is this river?"},
+   {"ja": "富士山の 高さは 3776メートルです。", "kana": "ふじさんの たかさは さんぜんななひゃくななじゅうろくメートルです。", "en": "Mt Fuji is 3,776 metres high."},
+   {"ja": "荷物の 重さを 量って ください。", "kana": "にもつの おもさを はかって ください。", "en": "Please weigh the luggage."}]}
+]}
