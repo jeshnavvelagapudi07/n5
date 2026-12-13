@@ -62,7 +62,7 @@ Generated from `data/n4/vocab/` by `tools/vocab_finalize.py` — don't edit by h
 | Kanji | Kana | Meaning | Type |
 |---|---|---|---|
 |  | ガス | gas (as a fuel) | noun |
-| ～会社 | ～がいしゃ | foreign car; imported car | noun |
+| ～会社 | ～がいしゃ | company (ガスがいしゃ = gas company) ✎ | suffix |
 | 宇宙 | うちゅう | universe; cosmos; space | noun |
 | ～様 | ～さま | Mr; Mrs; Miss | suffix |
 | 宇宙船 | うちゅうせん | spaceship | noun |
@@ -83,7 +83,7 @@ Generated from `data/n4/vocab/` by `tools/vocab_finalize.py` — don't edit by h
 | 見えます［山が～］ | みえます［やまが～］ | to be seen; to be visible; to be in sight | verb |
 | 聞こえます［音が～］ | きこえます［おとが～］ | to be heard; to be audible; to reach one's ears | verb |
 | できます［道が～］ | できます［みちが～］ | to come into existence; to form; to appear | verb |
-| 開きます［教室を～］ | ひらきます［きょうしつを～］ | to found (nation, dynasty, sect, etc.); to open (a new business); to set up | verb |
+| 開きます［教室を～］ | ひらきます［きょうしつを～］ | to open; to start (a class or school) ✎ | verb |
 | 心配［な］ | しんぱい［な］ | worry; concern; anxiety | na-adj |
 |  | ペット | pet | noun |
 | 鳥 | とり | bird | noun |
@@ -227,7 +227,7 @@ Generated from `data/n4/vocab/` by `tools/vocab_finalize.py` — don't edit by h
 |---|---|---|---|
 | 開きます［ドアが～］ | あきます［ドアが～］ | to open (e.g. doors) | verb |
 | 閉まります［ドアが～］ | しまります［ドアが～］ | to be shut; to close; to be closed | verb |
-| つきます［電気が～］ | つきます［でんきが～］ | to be used up; to be run out; to be exhausted | verb |
+| つきます［電気が～］ | つきます［でんきが～］ | to come on (of a light) ✎ | verb |
 | 消えます［電気が～］ | きえます［でんきが～］ | to go out (of a fire, light, etc.); to die; to turn off (e.g. of a TV screen) | verb |
 | 壊れます［いすが～］ | こわれます［いすが～］ | to be broken; to break; to fall apart | verb |
 | 割れます［コップが～］ | われます［コップが～］ | to break; to be smashed | verb |
@@ -244,7 +244,7 @@ Generated from `data/n4/vocab/` by `tools/vocab_finalize.py` — don't edit by h
 | 止まります［車が～］ | とまります［くるまが～］ | to stop (moving); to come to a stop | verb |
 |  | まちがえます | to make a mistake (in); to commit an error; to get wrong | verb |
 | 落とします | おとします | to drop; to lose; to let fall | verb |
-| 掛かります［かぎが～］ | かかります［かぎが～］ | to take (a resource, e.g. time or money) | verb |
+| 掛かります［かぎが～］ | かかります［かぎが～］ | to be locked ✎ | verb |
 |  | ふきます | to wipe; to dry | verb |
 | 取り替えます | とりかえます | to exchange; to swap; to barter | verb |
 | 片付けます | かたづけます | to put in order; to tidy up; to clean up | verb |
@@ -537,7 +537,7 @@ Generated from `data/n4/vocab/` by `tools/vocab_finalize.py` — don't edit by h
 | Kanji | Kana | Meaning | Type |
 |---|---|---|---|
 | 戻ります | もどります | to return; to go back | verb |
-| あります［電話が～］ | あります［でんわが～］ | to have | verb |
+| あります［電話が～］ | あります［でんわが～］ | there is (a phone call); to get (a call) ✎ | verb |
 |  | リサイクルします | to recycle ✎ | verb |
 |  | だめ［な］ | no good; not serving its purpose; useless | na-adj |
 | 同じ | おなじ | same; identical; equal | na-adj |
@@ -569,7 +569,7 @@ Generated from `data/n4/vocab/` by `tools/vocab_finalize.py` — don't edit by h
 | 飲み放題 | のみほうだい | all you can drink; bottomless cup | phrase |
 | 使用中 | しようちゅう | in use; occupied (e.g. toilet); engaged | phrase |
 | 募集中 | ぼしゅうちゅう | now recruiting; vacancies open ✎ | noun |
-| ～中 | ～ちゅう | medium (size); average (grade, level, etc.); middle | noun |
+| ～中 | ～ちゅう | in the middle of; during (かいぎちゅう = in a meeting) ✎ | suffix |
 |  | どういう ～ | what kind of; what sort of; what | pre-noun adj |
 |  | いくら［～でも］ | however (much); no matter how | adverb |
 |  | もう | already; yet; by now | adverb |
@@ -602,7 +602,7 @@ Generated from `data/n4/vocab/` by `tools/vocab_finalize.py` — don't edit by h
 | 組み立てます | くみたてます | to assemble; to put together; to set up | verb |
 | 折ります | おります | to break; to fracture; to break off | verb |
 | 気が つきます［忘れ物に～］ | きが つきます［わすれものに～］ | to notice; to realize; to realise | verb |
-|  | つけます［しょうゆを～］ | to attach; to join; to connect | verb |
+|  | つけます［しょうゆを～］ | to put on; to dip in (soy sauce) ✎ | verb |
 | 見つかります［かぎが～］ | みつかります［かぎが～］ | to be found; to be discovered | verb |
 | 質問します | しつもんします | to ask a question ✎ | verb |
 | さします［傘を～］ | さします［かさを～］ | to hold up (an umbrella, etc.); to put up; to raise | verb |
@@ -677,7 +677,7 @@ Generated from `data/n4/vocab/` by `tools/vocab_finalize.py` — don't edit by h
 | 咲きます［花が～］ | さきます［はなが～］ | to bloom; to flower; to blossom | verb |
 | 変わります［色が～］ | かわります［いろが～］ | to change; to be transformed; to be altered | verb |
 | 困ります | こまります | to be troubled; to have difficulty; to be in a fix | verb |
-| 付けます［丸を～］ | つけます［まるを～］ | to attach; to join; to connect | verb |
+| 付けます［丸を～］ | つけます［まるを～］ | to mark (with a circle) ✎ | verb |
 | 治ります［病気が～］ | なおります［びょうきが～］ | to get better; to get well; to recover (from an illness) | verb |
 | 直ります［故障が～］ | なおります［こしょうが～］ | to get mended; to be repaired; to be fixed | verb |
 |  | クリックします | to click (with a mouse) ✎ | verb |
@@ -915,7 +915,7 @@ Generated from `data/n4/vocab/` by `tools/vocab_finalize.py` — don't edit by h
 | 入れます［電源を～］ | いれます［でんげんを～］ | to turn on (a switch, etc.) | verb |
 | 切ります［電源を～］ | きります［でんげんを～］ | to turn off (e.g. the light) | verb |
 | 掛けます［かぎを～］ | かけます［かぎを～］ | to secure (e.g. lock) | verb |
-|  | つきます［うそを～］ | to be used up; to be run out; to be exhausted | verb |
+|  | つきます［うそを～］ | to tell (a lie) ✎ | verb |
 | 気持ちが いい | きもちが いい | pleasant (of a sensation); comfortable; nice | adj-ix |
 | 気持ちが 悪い | きもちが わるい | unpleasant; revolting; repulsive | i-adj |
 | 大きな ～ | おおきな ～ | big; large; great | pre-noun adj |
@@ -1077,7 +1077,7 @@ Generated from `data/n4/vocab/` by `tools/vocab_finalize.py` — don't edit by h
 | 到着します | とうちゃくします | to arrive ✎ | verb |
 | 酔います | よいます | to get drunk; to become intoxicated | verb |
 |  | うまく いきます | to go smoothly; to turn out well; to do the trick | verb |
-| 出ます［問題が～］ | でます［もんだいが～］ | to leave; to exit; to go out | verb |
+| 出ます［問題が～］ | でます［もんだいが～］ | to come up (of a question in a test) ✎ | verb |
 | 相談します | そうだんします | to talk over; to ask for advice ✎ | verb |
 | 必要［な］ | ひつよう［な］ | necessary; needed; essential | na-adj |
 
@@ -1489,7 +1489,7 @@ Generated from `data/n4/vocab/` by `tools/vocab_finalize.py` — don't edit by h
 | 入学します［大学に～］ | にゅうがくします［だいがくに～］ | to enter (a university); to start school ✎ | verb |
 | 卒業します［大学を～］ | そつぎょうします［だいがくを～］ | to graduate (from university) ✎ | verb |
 | 焼きます | やきます | to roast; to broil; to grill | verb |
-| 焼けます［パンが～］ | やけます［パンが～］ | to burn; to burn down; to go down in flames | verb |
+| 焼けます［パンが～］ | やけます［パンが～］ | to be baked; to be toasted (of bread) ✎ | verb |
 | 焼けます［肉が～］ | やけます［にくが～］ | to be roasted; to be thoroughly cooked | verb |
 | 留守 | るす | absence; being away from home | noun |
 | 宅配便 | たくはいびん | express home delivery service | noun |
@@ -1642,7 +1642,7 @@ Generated from `data/n4/vocab/` by `tools/vocab_finalize.py` — don't edit by h
 |  | どなたでも | anyone | adverb |
 |  | ～と いいます | is called ~; my name is ~ ✎ | verb |
 | －年－組 | －ねん－くみ | year ~, class ~ (in a school: ３ねん２くみ) ✎ | phrase |
-| 出します［熱を～］ | だします［ねつを～］ | to take out; to get out | verb |
+| 出します［熱を～］ | だします［ねつを～］ | to run (a fever) ✎ | verb |
 | よろしく お伝え ください。 | よろしく おつたえ ください。 | Please give them my regards. ✎ | phrase |
 | 失礼いたします。 | しつれいいたします。 | Goodbye. / Excuse me. (very polite, e.g. ending a phone call) ✎ | phrase |
 | 経歴 | けいれき | personal history; background; career | noun |

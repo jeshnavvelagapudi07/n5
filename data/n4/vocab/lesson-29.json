@@ -30,10 +30,10 @@
    "kanji": "つきます［電気が～］",
    "kana": "つきます［でんきが～］",
    "romaji": "tsukimasu [denkiga~]",
-   "meaning": "to be used up; to be run out; to be exhausted",
+   "meaning": "to come on (of a light)",
    "type": "verb",
-   "meaningSource": "jmdict",
-   "jmdict": "1370070"
+   "meaningSource": "own",
+   "jmdict": null
   },
   {
    "id": "n4-l29-v4",
@@ -162,10 +162,10 @@
    "kanji": "掛かります［かぎが～］",
    "kana": "かかります［かぎが～］",
    "romaji": "kakarimasu [kagiga~]",
-   "meaning": "to take (a resource, e.g. time or money)",
+   "meaning": "to be locked",
    "type": "verb",
-   "meaningSource": "jmdict",
-   "jmdict": "1207590"
+   "meaningSource": "own",
+   "jmdict": null
   },
   {
    "id": "n4-l29-v16",

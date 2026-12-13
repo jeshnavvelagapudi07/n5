@@ -158,4 +158,18 @@ M = {
  "n4-l50-v21": ("verb", "to get nervous"),
  "n4-l50-v26": ("verb", "to cheer for; to support"),
  "n4-l50-v28": ("verb", "to thank; to be grateful"),
+
+ # --- JMdict matched the wrong sense of these (fixed by hand) ---
+ "n4-l26-v39": ("suffix", "company (ガスがいしゃ = gas company)"),
+ "n4-l27-v6": ("verb", "to open; to start (a class or school)"),
+ "n4-l29-v3": ("verb", "to come on (of a light)"),
+ "n4-l29-v15": ("verb", "to be locked"),
+ "n4-l33-v12": ("verb", "there is (a phone call); to get (a call)"),
+ "n4-l33-v34": ("suffix", "in the middle of; during (かいぎちゅう = in a meeting)"),
+ "n4-l34-v5": ("verb", "to put on; to dip in (soy sauce)"),
+ "n4-l35-v4": ("verb", "to mark (with a circle)"),
+ "n4-l38-v9": ("verb", "to tell (a lie)"),
+ "n4-l40-v9": ("verb", "to come up (of a question in a test)"),
+ "n4-l46-v8": ("verb", "to be baked; to be toasted (of bread)"),
+ "n4-l49-v20": ("verb", "to run (a fever)"),
 }

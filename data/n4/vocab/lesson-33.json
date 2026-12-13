@@ -129,10 +129,10 @@
    "kanji": "あります［電話が～］",
    "kana": "あります［でんわが～］",
    "romaji": "arimasu [denwaga~]",
-   "meaning": "to have",
+   "meaning": "there is (a phone call); to get (a call)",
    "type": "verb",
-   "meaningSource": "jmdict",
-   "jmdict": "1296400"
+   "meaningSource": "own",
+   "jmdict": null
   },
   {
    "id": "n4-l33-v13",
@@ -371,10 +371,10 @@
    "kanji": "～中",
    "kana": "～ちゅう",
    "romaji": "~chū",
-   "meaning": "medium (size); average (grade, level, etc.); middle",
-   "type": "noun",
-   "meaningSource": "jmdict",
-   "jmdict": "1620400"
+   "meaning": "in the middle of; during (かいぎちゅう = in a meeting)",
+   "type": "suffix",
+   "meaningSource": "own",
+   "jmdict": null
   },
   {
    "id": "n4-l33-v35",
