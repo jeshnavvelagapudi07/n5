@@ -1,0 +1,107 @@
+# id | sentence with （　） | answer | wrong1 | wrong2 | wrong3 | English
+n4-l28-v1|この パンやの パンは おいしいので、よく （　）います。|うれて|おどって|かんで|えらんで|The bread at this bakery is good, so it sells well.
+n4-l28-v2|おまつりで みんなと いっしょに （　）ました。|おどり|かみ|うれ|メモし|I danced with everyone at the festival.
+n4-l28-v3|ガムを （　）ながら べんきょうしないで ください。|かみ|おどり|うれ|かよい|Please don't chew gum while you study.
+n4-l28-v4|たくさん ある なかから、いちばん すきな いろを （　） ください。|えらんで|かんで|うれて|おどって|Please choose the colour you like best from all of these.
+n4-l28-v5|あには バスで だいがくに （　）います。|かよって|うれて|えらんで|かんで|My older brother goes to university by bus.
+n4-l28-v6|だいじな ことですから、てちょうに （　） ください。|メモして|かんで|うれて|おどって|It's important, so please write it down in your notebook.
+n4-l28-v7|かれは （　）な がくせいで、まいにち よく べんきょうします。|まじめ|たいてい|しばらく|じつは|He's a serious student and studies hard every day.
+n4-l28-v8|たなかさんは （　）に にほんごを べんきょうして います。|ねっしん|むりょう|しばらく|ちょうど|Mr Tanaka studies Japanese enthusiastically.
+n4-l28-v9|しごとを しながら だいがくに かよって いるんですか。（　）ですね。|えらい|むりょう|しばらく|じつは|You go to university while working? That's admirable.
+n4-l28-v10|この くつは おおきくも ちいさくも なくて、（　）です。|ちょうど いい|むりょう|しばらく|ねっしん|These shoes are neither too big nor too small – just right.
+n4-l28-v11|やまの うえから みた （　）は すばらしかったです。|けしき|あじ|ねだん|ちから|The view from the top of the mountain was wonderful.
+n4-l28-v12|かみを きりに （　）へ いきます。|びよういん|だいどころ|たいいくかん|ばんぐみ|I'm going to the hair salon to get my hair cut.
+n4-l28-v13|はは は （　）で ばんごはんを つくって います。|だいどころ|びよういん|たいいくかん|けしき|My mother is making dinner in the kitchen.
+n4-l28-v14|わたしは にほんで はたらいた （　）が あります。|けいけん|けしき|いろ|あじ|I have experience of working in Japan.
+n4-l28-v15|おもい にもつを はこぶので、（　）が いります。|ちから|けしき|にんき|ねだん|We'll be carrying heavy luggage, so it takes strength.
+n4-l28-v16|この ゲームは こどもたちに （　）が あります。|にんき|けしき|いろ|ねだん|This game is popular with children.
+n4-l28-v17|この くつは （　）も いいし、いろも きれいです。|かたち|あじ|けいけん|きゅうりょう|These shoes have a nice shape and a lovely colour too.
+n4-l28-v18|この シャツは （　）が きれいですね。|いろ|あじ|けいけん|ちから|This shirt is a lovely colour, isn't it?
+n4-l28-v19|この みせの ラーメンは （　）も いいし、やすいです。|あじ|けしき|けいけん|ちから|The ramen at this shop tastes good, and it's cheap too.
+n4-l28-v20|（　）を かみながら はしらないで ください。|ガム|ゲーム|ドラマ|ボーナス|Please don't run while chewing gum.
+n4-l28-v21|この みせは （　）が おおいし、ねだんも やすいです。|しなもの|けしき|ちから|かしゅ|This shop has lots of goods, and the prices are low too.
+n4-l28-v22|この かばんは （　）が たかいですが、とても じょうぶです。|ねだん|けしき|ちから|かいわ|This bag is expensive, but it's very strong.
+n4-l28-v23|この かいしゃは （　）が いいし、やすみも おおいです。|きゅうりょう|けしき|ゲーム|あじ|This company pays well and gives lots of holidays.
+n4-l28-v24|なつの （　）で あたらしい パソコンを かいます。|ボーナス|ゲーム|ドラマ|イベント|I'll buy a new computer with my summer bonus.
+n4-l28-v25|こどもは よる おそくまで （　）を して います。|ゲーム|ガム|ねだん|かしゅ|The children play games until late at night.
+n4-l28-v26|わたしは この テレビ （　）が いちばん すきです。|ばんぐみ|かしゅ|しなもの|けしき|This is my favourite TV programme.
+n4-l28-v27|この （　）は まいしゅう げつようびの よる、テレビで みられます。|ドラマ|かしゅ|ガム|しなもの|You can watch this drama on TV every Monday night.
+n4-l28-v28|いもうとは うたが じょうずで、しょうらい （　）に なりたいと いって います。|かしゅ|しょうせつ|ばんぐみ|ちから|My younger sister is a good singer and says she wants to be a singer.
+n4-l28-v29|この （　）は ながいですが、おもしろくて いっしゅうかんで よみました。|しょうせつ|ゲーム|かしゅ|けしき|This novel is long, but it was so interesting I read it in a week.
+n4-l28-v30|むらかみさんは ゆうめいな （　）で、ほんが よく うれて います。|しょうせつか|しょうせつ|ばんぐみ|ゲーム|Murakami is a famous novelist, and his books sell well.
+n4-l28-v31|ピアニストや まんが（　）に なりたい こどもが おおいです。|か|き|がわ|さま|Many children want to become pianists or manga artists.
+n4-l28-v32|せんたく（　）が こわれて、こまって います。|き|か|さま|べん|The washing machine broke and I'm in trouble.
+n4-l28-v33|わたしの （　）は いま だいがくに かよって います。|むすこ|むすこさん|むすめさん|しょうせつか|My son is going to university now.
+n4-l28-v34|やまださん、（　）は おいくつですか。…じゅうごさいです。|むすこさん|むすこ|むすめ|かしゅ|Ms Yamada, how old is your son? – He's fifteen.
+n4-l28-v35|わたしの （　）は らいねん けっこんします。|むすめ|むすめさん|むすこさん|ばんぐみ|My daughter is getting married next year.
+n4-l28-v36|すずきさんの （　）は ピアノが じょうずですね。|むすめさん|むすめ|むすこ|ちから|Mr Suzuki's daughter plays the piano well, doesn't she?
+n4-l28-v37|この りょうりは （　）で つくったんですか。…ええ、はじめて つくりました。|じぶん|しょうらい|しばらく|むりょう|Did you make this dish yourself? – Yes, it's my first time.
+n4-l28-v38|（　）は じぶんの みせを ひらきたいです。|しょうらい|むりょう|ねだん|けしき|In the future I want to open my own shop.
+n4-l28-v39|つかれたので、（　） やすみましょう。|しばらく|しょうらい|むりょう|じつは|We're tired, so let's rest for a while.
+n4-l28-v40|にちようびは （　） うちで ほんを よんで います。|たいてい|しょうらい|むりょう|ちょうど いい|On Sundays I usually read books at home.
+n4-l28-v41|この アパートは えきから ちかいし、（　） やちんも やすいです。|それに|それで|しばらく|しょうらい|This apartment is close to the station, and on top of that the rent is cheap.
+n4-l28-v42|きのうは ねつが ありました。（　）、がっこうを やすみました。|それで|それに|じつは|しばらく|I had a fever yesterday. So I stayed home from school.
+n4-l28-v43|せんせい、ちょっと （　）。…はい、なんですか。|おねがいが あるんですが|ちょうど いいんですが|えらいんですが|むりょうなんですが|Excuse me, I have a favour to ask. – Yes, what is it?
+n4-l28-v44|（　）、らいげつ くにへ かえるんです。|じつは|それに|しばらく|たいてい|Actually, I'm going back to my country next month.
+n4-l28-v45|にほんごの クラスで にほんじんと （　）の れんしゅうを しました。|かいわ|けしき|ちから|ねだん|In Japanese class I practised conversation with Japanese people.
+n4-l28-v46|いっしょに いきませんか。…（　）、きょうは ちょっと…。|うーん|それに|それで|しょうらい|Shall we go together? – Hmm, today's a bit…
+n4-l28-v47|がっこうの （　）を よんで、イベントの ひにちを しりました。|おしらせ|かいわ|ちから|けしき|I read the school notice and found out the date of the event.
+n4-l28-v48|あしたの ボランティアに （　）つもりです。|さんかする|かむ|うれる|おどる|I plan to take part in tomorrow's volunteer work.
+n4-l28-v49|パーティーの （　）が きまったら、おしえて ください。|ひにち|ちから|いろ|あじ|When the date of the party is decided, please let me know.
+n4-l28-v50|おしらせ：うんどうかいは じゅうがつ いつか（　）です。|ど|がわ|さま|べん|Notice: sports day is on Saturday, 5 October.
+n4-l28-v51|あめの ひは （　）で バスケットボールを します。|たいいくかん|だいどころ|びよういん|けしき|On rainy days we play basketball in the gym.
+n4-l28-v52|この イベントは （　）ですから、おかねは いりません。|むりょう|ねだん|きゅうりょう|ボーナス|This event is free, so you don't need any money.
+n4-l28-v53|ともだちを えいがに （　）ましたが、いそがしいと いわれました。|さそい|かみ|うれ|メモし|I invited a friend to a film, but they said they were busy.
+n4-l28-v54|こんしゅうまつ、こうえんで たのしい （　）が あります。|イベント|ガム|ねだん|きゅうりょう|There's a fun event in the park this weekend.
+n4-l29-v1|まどが （　）いますから、さむいです。|あいて|しまって|ついて|おれて|The window is open, so it's cold.
+n4-l29-v2|よるの くじですから、ぎんこうは もう （　）います。|しまって|あいて|ついて|われて|It's nine at night, so the bank is already closed.
+n4-l29-v3|へやの でんきが （　）いますね。だれか いるんですか。|ついて|きえて|やぶれて|おれて|The light is on in the room. Is somebody there?
+n4-l29-v4|よる、きゅうに でんきが （　）、なにも みえなく なりました。|きえて|ついて|よごれて|やぶれて|Suddenly at night the lights went out and I couldn't see anything.
+n4-l29-v5|この いすは （　）いますから、すわらないで ください。|こわれて|あいて|きえて|はずれて|This chair is broken, so please don't sit on it.
+n4-l29-v6|コップを おとしたら、（　）しまいました。|われて|きえて|ついて|あいて|I dropped the glass and it broke.
+n4-l29-v7|つよい かぜで にわの きの えだが （　）。|おれました|きえました|あきました|しまりました|A branch of the tree in the garden snapped in the strong wind.
+n4-l29-v8|ふくろが （　）、なかの ものが おちました。|やぶれて|きえて|ついて|しまって|The bag tore and the things inside fell out.
+n4-l29-v9|あめの なかで サッカーを したので、ふくが （　）しまいました。|よごれて|きえて|あいて|ついて|I played football in the rain, so my clothes got dirty.
+n4-l29-v10|この かばんには ポケットが みっつ （　）います。|ついて|きえて|われて|おれて|This bag has three pockets.
+n4-l29-v11|シャツの ボタンが （　）いますよ。|はずれて|われて|きえて|おれて|A button on your shirt is undone.
+n4-l29-v12|えきの まえに しろい くるまが （　）います。|とまって|はずれて|おれて|きえて|A white car is stopped in front of the station.
+n4-l29-v13|でんしゃを （　）、ちがう えきへ いって しまいました。|まちがえて|おとして|ふいて|とりかえて|I took the wrong train and ended up at a different station.
+n4-l29-v14|どこかで さいふを （　）しまいました。|おとして|ふいて|とりかえて|かかって|I've dropped my wallet somewhere.
+n4-l29-v15|ドアに かぎが （　）いますから、はいれません。|かかって|はずれて|やぶれて|よごれて|The door is locked, so we can't go in.
+n4-l29-v16|テーブルが よごれて いますから、タオルで （　） ください。|ふいて|まちがえて|おとして|かかって|The table is dirty, so please wipe it with a towel.
+n4-l29-v17|この シャツは ちいさいので、おおきいのと （　） ください。|とりかえて|ふいて|おとして|まちがえて|This shirt is too small, so please exchange it for a bigger one.
+n4-l29-v18|へやを （　）から、でかけましょう。|かたづけて|おとして|かかって|はずれて|Let's tidy the room and then go out.
+n4-l29-v19|りょうりを （　）に のせて ください。|さら|コップ|ガラス|えだ|Please put the food on a plate.
+n4-l29-v20|ごはんを （　）に いれて ください。|ちゃわん|コップ|ガラス|えだ|Please put the rice in a bowl.
+n4-l29-v21|（　）に みずを いれて ください。|コップ|えだ|しょるい|かべ|Please put some water in the glass.
+n4-l29-v22|まどの （　）が われて います。|ガラス|えだ|しょるい|へんじ|The window glass is broken.
+n4-l29-v23|かいものした ものを （　）に いれます。|ふくろ|かべ|えだ|へんじ|I put the things I bought in a bag.
+n4-l29-v24|かいぎの （　）を コピーして ください。|しょるい|えだ|ガラス|かべ|Please copy the documents for the meeting.
+n4-l29-v25|きの （　）に とりが います。|えだ|しょるい|へんじ|コップ|There's a bird on the branch of the tree.
+n4-l29-v26|でんしゃに わすれものを したので、えきで （　）に はなしました。|えきいん|レポーター|しょるい|えだ|I left something on the train, so I told a station attendant at the station.
+n4-l29-v27|みちが わからない ときは、（　）で きいて ください。|こうばん|かべ|えだ|へんじ|If you don't know the way, ask at the police box.
+n4-l29-v28|ともだちの けっこんしきで （　）を します。|スピーチ|ガラス|ふくろ|えだ|I'm giving a speech at my friend's wedding.
+n4-l29-v29|メールを おくりましたが、まだ （　）が ありません。|へんじ|えだ|ガラス|かべ|I sent an email, but there's no reply yet.
+n4-l29-v30|ドアの まえで：（　）。…あ、すみません。|おさきに どうぞ|おぼえて いません|よかった|このくらい|At the door: After you. – Oh, thank you.
+n4-l29-v31|（　）は とても ふるい にほんの しょうせつです。|げんじものがたり|しんじゅく|あみだな|レポーター|The Tale of Genji is a very old Japanese novel.
+n4-l29-v32|ホームで：すみません、（　）に かさを わすれて しまいました。…なにいろの かさですか。|いまの でんしゃ|えだ|かべ|はり|On the platform: Excuse me, I left my umbrella on the train that just left. – What colour is it?
+n4-l29-v33|でんしゃを おりる まえに、（　）が ないか みて ください。|わすれもの|へんじ|スピーチ|じしん|Before you get off the train, please check that you haven't left anything.
+n4-l29-v34|かばんは どのくらいの おおきさですか。…（　）です。|このくらい|えきまえ|にし|はり|How big is the bag? – About this big.
+n4-l29-v35|でんしゃの ドアの みぎ（　）に すわって いました。|がわ|さま|べん|か|I was sitting on the right side of the train door.
+n4-l29-v36|ズボンの （　）に かぎが はいって いました。|ポケット|えだ|かべ|はり|The key was in my trouser pocket.
+n4-l29-v37|この （　）に ゆうびんきょくは ありますか。|へん|はり|えだ|じしん|Is there a post office around here?
+n4-l29-v38|きのう なにを たべましたか。…すみません、（　）。|おぼえて いません|おさきに どうぞ|よかった|このくらい|What did you eat yesterday? – Sorry, I don't remember.
+n4-l29-v39|でんしゃの （　）に かばんを のせて、わすれて しまいました。|あみだな|はり|しょるい|へんじ|I put my bag on the luggage rack on the train and forgot it.
+n4-l29-v40|かさは （　） くるまの なかに あったと おもいます。|たしか|このくらい|えきまえ|にし|I'm fairly sure the umbrella was in the car.
+n4-l29-v41|さいふ、ありましたよ。…（　）。ありがとう ございます。|ああ、よかった|おぼえて いません|おさきに どうぞ|このくらい|We found your wallet. – Oh, thank goodness. Thank you.
+n4-l29-v42|わたしは まいあさ （　）で でんしゃを のりかえます。|しんじゅく|げんじものがたり|あみだな|レポーター|Every morning I change trains at Shinjuku.
+n4-l29-v43|（　）で ビルの まどの ガラスが われました。|じしん|えだ|かべ|はり|The earthquake broke the windows of the building.
+n4-l29-v44|へやの （　）に とけいが あります。|かべ|えだ|はり|へんじ|There's a clock on the wall of the room.
+n4-l29-v45|とけいの （　）が くじを さして います。|はり|えだ|かべ|ポケット|The hands of the clock point to nine.
+n4-l29-v46|とけいの はりが さんじを （　）います。|さして|ふいて|われて|おれて|The clock's hands point to three.
+n4-l29-v47|（　）の きっさてんで あいましょう。|えきまえ|はり|えだ|かべ|Let's meet at the café in front of the station.
+n4-l29-v48|じしんで ほんだなが （　）。|たおれました|ふきました|さしました|まちがえました|The bookshelf fell over in the earthquake.
+n4-l29-v49|おおさかは とうきょうの （　）に あります。|にし|はり|えだ|かべ|Osaka is to the west of Tokyo.
+n4-l29-v50|えきの （　）に あたらしい ビルが できました。|ほう|はり|えだ|かべ|A new building has gone up over by the station.
+n4-l29-v51|かみは よく （　）から、ストーブの ちかくに おかないで ください。|もえます|おれます|はずれます|とまります|Paper burns easily, so please don't put it near the heater.
+n4-l29-v52|テレビの （　）が えきまえで ひとびとに はなしを きいて います。|レポーター|えきいん|しんじゅく|げんじものがたり|A TV reporter is interviewing people in front of the station.

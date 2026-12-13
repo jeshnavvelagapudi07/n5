@@ -1,0 +1,708 @@
+{
+ "lesson": 28,
+ "about": "Original fill-in-the-blank sentences, one per word. choices[answer] is right; shuffle when shown.",
+ "questions": [
+  {
+   "id": "s-n4-l28-v1",
+   "word": "n4-l28-v1",
+   "q": "この パンやの パンは おいしいので、よく （　）います。",
+   "choices": [
+    "うれて",
+    "おどって",
+    "かんで",
+    "えらんで"
+   ],
+   "answer": 0,
+   "en": "The bread at this bakery is good, so it sells well."
+  },
+  {
+   "id": "s-n4-l28-v2",
+   "word": "n4-l28-v2",
+   "q": "おまつりで みんなと いっしょに （　）ました。",
+   "choices": [
+    "おどり",
+    "かみ",
+    "うれ",
+    "メモし"
+   ],
+   "answer": 0,
+   "en": "I danced with everyone at the festival."
+  },
+  {
+   "id": "s-n4-l28-v3",
+   "word": "n4-l28-v3",
+   "q": "ガムを （　）ながら べんきょうしないで ください。",
+   "choices": [
+    "かみ",
+    "おどり",
+    "うれ",
+    "かよい"
+   ],
+   "answer": 0,
+   "en": "Please don't chew gum while you study."
+  },
+  {
+   "id": "s-n4-l28-v4",
+   "word": "n4-l28-v4",
+   "q": "たくさん ある なかから、いちばん すきな いろを （　） ください。",
+   "choices": [
+    "えらんで",
+    "かんで",
+    "うれて",
+    "おどって"
+   ],
+   "answer": 0,
+   "en": "Please choose the colour you like best from all of these."
+  },
+  {
+   "id": "s-n4-l28-v5",
+   "word": "n4-l28-v5",
+   "q": "あには バスで だいがくに （　）います。",
+   "choices": [
+    "かよって",
+    "うれて",
+    "えらんで",
+    "かんで"
+   ],
+   "answer": 0,
+   "en": "My older brother goes to university by bus."
+  },
+  {
+   "id": "s-n4-l28-v6",
+   "word": "n4-l28-v6",
+   "q": "だいじな ことですから、てちょうに （　） ください。",
+   "choices": [
+    "メモして",
+    "かんで",
+    "うれて",
+    "おどって"
+   ],
+   "answer": 0,
+   "en": "It's important, so please write it down in your notebook."
+  },
+  {
+   "id": "s-n4-l28-v7",
+   "word": "n4-l28-v7",
+   "q": "かれは （　）な がくせいで、まいにち よく べんきょうします。",
+   "choices": [
+    "まじめ",
+    "たいてい",
+    "しばらく",
+    "じつは"
+   ],
+   "answer": 0,
+   "en": "He's a serious student and studies hard every day."
+  },
+  {
+   "id": "s-n4-l28-v8",
+   "word": "n4-l28-v8",
+   "q": "たなかさんは （　）に にほんごを べんきょうして います。",
+   "choices": [
+    "ねっしん",
+    "むりょう",
+    "しばらく",
+    "ちょうど"
+   ],
+   "answer": 0,
+   "en": "Mr Tanaka studies Japanese enthusiastically."
+  },
+  {
+   "id": "s-n4-l28-v9",
+   "word": "n4-l28-v9",
+   "q": "しごとを しながら だいがくに かよって いるんですか。（　）ですね。",
+   "choices": [
+    "えらい",
+    "むりょう",
+    "しばらく",
+    "じつは"
+   ],
+   "answer": 0,
+   "en": "You go to university while working? That's admirable."
+  },
+  {
+   "id": "s-n4-l28-v10",
+   "word": "n4-l28-v10",
+   "q": "この くつは おおきくも ちいさくも なくて、（　）です。",
+   "choices": [
+    "ちょうど いい",
+    "むりょう",
+    "しばらく",
+    "ねっしん"
+   ],
+   "answer": 0,
+   "en": "These shoes are neither too big nor too small – just right."
+  },
+  {
+   "id": "s-n4-l28-v11",
+   "word": "n4-l28-v11",
+   "q": "やまの うえから みた （　）は すばらしかったです。",
+   "choices": [
+    "けしき",
+    "あじ",
+    "ねだん",
+    "ちから"
+   ],
+   "answer": 0,
+   "en": "The view from the top of the mountain was wonderful."
+  },
+  {
+   "id": "s-n4-l28-v12",
+   "word": "n4-l28-v12",
+   "q": "かみを きりに （　）へ いきます。",
+   "choices": [
+    "びよういん",
+    "だいどころ",
+    "たいいくかん",
+    "ばんぐみ"
+   ],
+   "answer": 0,
+   "en": "I'm going to the hair salon to get my hair cut."
+  },
+  {
+   "id": "s-n4-l28-v13",
+   "word": "n4-l28-v13",
+   "q": "はは は （　）で ばんごはんを つくって います。",
+   "choices": [
+    "だいどころ",
+    "びよういん",
+    "たいいくかん",
+    "けしき"
+   ],
+   "answer": 0,
+   "en": "My mother is making dinner in the kitchen."
+  },
+  {
+   "id": "s-n4-l28-v14",
+   "word": "n4-l28-v14",
+   "q": "わたしは にほんで はたらいた （　）が あります。",
+   "choices": [
+    "けいけん",
+    "けしき",
+    "いろ",
+    "あじ"
+   ],
+   "answer": 0,
+   "en": "I have experience of working in Japan."
+  },
+  {
+   "id": "s-n4-l28-v15",
+   "word": "n4-l28-v15",
+   "q": "おもい にもつを はこぶので、（　）が いります。",
+   "choices": [
+    "ちから",
+    "けしき",
+    "にんき",
+    "ねだん"
+   ],
+   "answer": 0,
+   "en": "We'll be carrying heavy luggage, so it takes strength."
+  },
+  {
+   "id": "s-n4-l28-v16",
+   "word": "n4-l28-v16",
+   "q": "この ゲームは こどもたちに （　）が あります。",
+   "choices": [
+    "にんき",
+    "けしき",
+    "いろ",
+    "ねだん"
+   ],
+   "answer": 0,
+   "en": "This game is popular with children."
+  },
+  {
+   "id": "s-n4-l28-v17",
+   "word": "n4-l28-v17",
+   "q": "この くつは （　）も いいし、いろも きれいです。",
+   "choices": [
+    "かたち",
+    "あじ",
+    "けいけん",
+    "きゅうりょう"
+   ],
+   "answer": 0,
+   "en": "These shoes have a nice shape and a lovely colour too."
+  },
+  {
+   "id": "s-n4-l28-v18",
+   "word": "n4-l28-v18",
+   "q": "この シャツは （　）が きれいですね。",
+   "choices": [
+    "いろ",
+    "あじ",
+    "けいけん",
+    "ちから"
+   ],
+   "answer": 0,
+   "en": "This shirt is a lovely colour, isn't it?"
+  },
+  {
+   "id": "s-n4-l28-v19",
+   "word": "n4-l28-v19",
+   "q": "この みせの ラーメンは （　）も いいし、やすいです。",
+   "choices": [
+    "あじ",
+    "けしき",
+    "けいけん",
+    "ちから"
+   ],
+   "answer": 0,
+   "en": "The ramen at this shop tastes good, and it's cheap too."
+  },
+  {
+   "id": "s-n4-l28-v20",
+   "word": "n4-l28-v20",
+   "q": "（　）を かみながら はしらないで ください。",
+   "choices": [
+    "ガム",
+    "ゲーム",
+    "ドラマ",
+    "ボーナス"
+   ],
+   "answer": 0,
+   "en": "Please don't run while chewing gum."
+  },
+  {
+   "id": "s-n4-l28-v21",
+   "word": "n4-l28-v21",
+   "q": "この みせは （　）が おおいし、ねだんも やすいです。",
+   "choices": [
+    "しなもの",
+    "けしき",
+    "ちから",
+    "かしゅ"
+   ],
+   "answer": 0,
+   "en": "This shop has lots of goods, and the prices are low too."
+  },
+  {
+   "id": "s-n4-l28-v22",
+   "word": "n4-l28-v22",
+   "q": "この かばんは （　）が たかいですが、とても じょうぶです。",
+   "choices": [
+    "ねだん",
+    "けしき",
+    "ちから",
+    "かいわ"
+   ],
+   "answer": 0,
+   "en": "This bag is expensive, but it's very strong."
+  },
+  {
+   "id": "s-n4-l28-v23",
+   "word": "n4-l28-v23",
+   "q": "この かいしゃは （　）が いいし、やすみも おおいです。",
+   "choices": [
+    "きゅうりょう",
+    "けしき",
+    "ゲーム",
+    "あじ"
+   ],
+   "answer": 0,
+   "en": "This company pays well and gives lots of holidays."
+  },
+  {
+   "id": "s-n4-l28-v24",
+   "word": "n4-l28-v24",
+   "q": "なつの （　）で あたらしい パソコンを かいます。",
+   "choices": [
+    "ボーナス",
+    "ゲーム",
+    "ドラマ",
+    "イベント"
+   ],
+   "answer": 0,
+   "en": "I'll buy a new computer with my summer bonus."
+  },
+  {
+   "id": "s-n4-l28-v25",
+   "word": "n4-l28-v25",
+   "q": "こどもは よる おそくまで （　）を して います。",
+   "choices": [
+    "ゲーム",
+    "ガム",
+    "ねだん",
+    "かしゅ"
+   ],
+   "answer": 0,
+   "en": "The children play games until late at night."
+  },
+  {
+   "id": "s-n4-l28-v26",
+   "word": "n4-l28-v26",
+   "q": "わたしは この テレビ （　）が いちばん すきです。",
+   "choices": [
+    "ばんぐみ",
+    "かしゅ",
+    "しなもの",
+    "けしき"
+   ],
+   "answer": 0,
+   "en": "This is my favourite TV programme."
+  },
+  {
+   "id": "s-n4-l28-v27",
+   "word": "n4-l28-v27",
+   "q": "この （　）は まいしゅう げつようびの よる、テレビで みられます。",
+   "choices": [
+    "ドラマ",
+    "かしゅ",
+    "ガム",
+    "しなもの"
+   ],
+   "answer": 0,
+   "en": "You can watch this drama on TV every Monday night."
+  },
+  {
+   "id": "s-n4-l28-v28",
+   "word": "n4-l28-v28",
+   "q": "いもうとは うたが じょうずで、しょうらい （　）に なりたいと いって います。",
+   "choices": [
+    "かしゅ",
+    "しょうせつ",
+    "ばんぐみ",
+    "ちから"
+   ],
+   "answer": 0,
+   "en": "My younger sister is a good singer and says she wants to be a singer."
+  },
+  {
+   "id": "s-n4-l28-v29",
+   "word": "n4-l28-v29",
+   "q": "この （　）は ながいですが、おもしろくて いっしゅうかんで よみました。",
+   "choices": [
+    "しょうせつ",
+    "ゲーム",
+    "かしゅ",
+    "けしき"
+   ],
+   "answer": 0,
+   "en": "This novel is long, but it was so interesting I read it in a week."
+  },
+  {
+   "id": "s-n4-l28-v30",
+   "word": "n4-l28-v30",
+   "q": "むらかみさんは ゆうめいな （　）で、ほんが よく うれて います。",
+   "choices": [
+    "しょうせつか",
+    "しょうせつ",
+    "ばんぐみ",
+    "ゲーム"
+   ],
+   "answer": 0,
+   "en": "Murakami is a famous novelist, and his books sell well."
+  },
+  {
+   "id": "s-n4-l28-v31",
+   "word": "n4-l28-v31",
+   "q": "ピアニストや まんが（　）に なりたい こどもが おおいです。",
+   "choices": [
+    "か",
+    "き",
+    "がわ",
+    "さま"
+   ],
+   "answer": 0,
+   "en": "Many children want to become pianists or manga artists."
+  },
+  {
+   "id": "s-n4-l28-v32",
+   "word": "n4-l28-v32",
+   "q": "せんたく（　）が こわれて、こまって います。",
+   "choices": [
+    "き",
+    "か",
+    "さま",
+    "べん"
+   ],
+   "answer": 0,
+   "en": "The washing machine broke and I'm in trouble."
+  },
+  {
+   "id": "s-n4-l28-v33",
+   "word": "n4-l28-v33",
+   "q": "わたしの （　）は いま だいがくに かよって います。",
+   "choices": [
+    "むすこ",
+    "むすこさん",
+    "むすめさん",
+    "しょうせつか"
+   ],
+   "answer": 0,
+   "en": "My son is going to university now."
+  },
+  {
+   "id": "s-n4-l28-v34",
+   "word": "n4-l28-v34",
+   "q": "やまださん、（　）は おいくつですか。…じゅうごさいです。",
+   "choices": [
+    "むすこさん",
+    "むすこ",
+    "むすめ",
+    "かしゅ"
+   ],
+   "answer": 0,
+   "en": "Ms Yamada, how old is your son? – He's fifteen."
+  },
+  {
+   "id": "s-n4-l28-v35",
+   "word": "n4-l28-v35",
+   "q": "わたしの （　）は らいねん けっこんします。",
+   "choices": [
+    "むすめ",
+    "むすめさん",
+    "むすこさん",
+    "ばんぐみ"
+   ],
+   "answer": 0,
+   "en": "My daughter is getting married next year."
+  },
+  {
+   "id": "s-n4-l28-v36",
+   "word": "n4-l28-v36",
+   "q": "すずきさんの （　）は ピアノが じょうずですね。",
+   "choices": [
+    "むすめさん",
+    "むすめ",
+    "むすこ",
+    "ちから"
+   ],
+   "answer": 0,
+   "en": "Mr Suzuki's daughter plays the piano well, doesn't she?"
+  },
+  {
+   "id": "s-n4-l28-v37",
+   "word": "n4-l28-v37",
+   "q": "この りょうりは （　）で つくったんですか。…ええ、はじめて つくりました。",
+   "choices": [
+    "じぶん",
+    "しょうらい",
+    "しばらく",
+    "むりょう"
+   ],
+   "answer": 0,
+   "en": "Did you make this dish yourself? – Yes, it's my first time."
+  },
+  {
+   "id": "s-n4-l28-v38",
+   "word": "n4-l28-v38",
+   "q": "（　）は じぶんの みせを ひらきたいです。",
+   "choices": [
+    "しょうらい",
+    "むりょう",
+    "ねだん",
+    "けしき"
+   ],
+   "answer": 0,
+   "en": "In the future I want to open my own shop."
+  },
+  {
+   "id": "s-n4-l28-v39",
+   "word": "n4-l28-v39",
+   "q": "つかれたので、（　） やすみましょう。",
+   "choices": [
+    "しばらく",
+    "しょうらい",
+    "むりょう",
+    "じつは"
+   ],
+   "answer": 0,
+   "en": "We're tired, so let's rest for a while."
+  },
+  {
+   "id": "s-n4-l28-v40",
+   "word": "n4-l28-v40",
+   "q": "にちようびは （　） うちで ほんを よんで います。",
+   "choices": [
+    "たいてい",
+    "しょうらい",
+    "むりょう",
+    "ちょうど いい"
+   ],
+   "answer": 0,
+   "en": "On Sundays I usually read books at home."
+  },
+  {
+   "id": "s-n4-l28-v41",
+   "word": "n4-l28-v41",
+   "q": "この アパートは えきから ちかいし、（　） やちんも やすいです。",
+   "choices": [
+    "それに",
+    "それで",
+    "しばらく",
+    "しょうらい"
+   ],
+   "answer": 0,
+   "en": "This apartment is close to the station, and on top of that the rent is cheap."
+  },
+  {
+   "id": "s-n4-l28-v42",
+   "word": "n4-l28-v42",
+   "q": "きのうは ねつが ありました。（　）、がっこうを やすみました。",
+   "choices": [
+    "それで",
+    "それに",
+    "じつは",
+    "しばらく"
+   ],
+   "answer": 0,
+   "en": "I had a fever yesterday. So I stayed home from school."
+  },
+  {
+   "id": "s-n4-l28-v43",
+   "word": "n4-l28-v43",
+   "q": "せんせい、ちょっと （　）。…はい、なんですか。",
+   "choices": [
+    "おねがいが あるんですが",
+    "ちょうど いいんですが",
+    "えらいんですが",
+    "むりょうなんですが"
+   ],
+   "answer": 0,
+   "en": "Excuse me, I have a favour to ask. – Yes, what is it?"
+  },
+  {
+   "id": "s-n4-l28-v44",
+   "word": "n4-l28-v44",
+   "q": "（　）、らいげつ くにへ かえるんです。",
+   "choices": [
+    "じつは",
+    "それに",
+    "しばらく",
+    "たいてい"
+   ],
+   "answer": 0,
+   "en": "Actually, I'm going back to my country next month."
+  },
+  {
+   "id": "s-n4-l28-v45",
+   "word": "n4-l28-v45",
+   "q": "にほんごの クラスで にほんじんと （　）の れんしゅうを しました。",
+   "choices": [
+    "かいわ",
+    "けしき",
+    "ちから",
+    "ねだん"
+   ],
+   "answer": 0,
+   "en": "In Japanese class I practised conversation with Japanese people."
+  },
+  {
+   "id": "s-n4-l28-v46",
+   "word": "n4-l28-v46",
+   "q": "いっしょに いきませんか。…（　）、きょうは ちょっと…。",
+   "choices": [
+    "うーん",
+    "それに",
+    "それで",
+    "しょうらい"
+   ],
+   "answer": 0,
+   "en": "Shall we go together? – Hmm, today's a bit…"
+  },
+  {
+   "id": "s-n4-l28-v47",
+   "word": "n4-l28-v47",
+   "q": "がっこうの （　）を よんで、イベントの ひにちを しりました。",
+   "choices": [
+    "おしらせ",
+    "かいわ",
+    "ちから",
+    "けしき"
+   ],
+   "answer": 0,
+   "en": "I read the school notice and found out the date of the event."
+  },
+  {
+   "id": "s-n4-l28-v48",
+   "word": "n4-l28-v48",
+   "q": "あしたの ボランティアに （　）つもりです。",
+   "choices": [
+    "さんかする",
+    "かむ",
+    "うれる",
+    "おどる"
+   ],
+   "answer": 0,
+   "en": "I plan to take part in tomorrow's volunteer work."
+  },
+  {
+   "id": "s-n4-l28-v49",
+   "word": "n4-l28-v49",
+   "q": "パーティーの （　）が きまったら、おしえて ください。",
+   "choices": [
+    "ひにち",
+    "ちから",
+    "いろ",
+    "あじ"
+   ],
+   "answer": 0,
+   "en": "When the date of the party is decided, please let me know."
+  },
+  {
+   "id": "s-n4-l28-v50",
+   "word": "n4-l28-v50",
+   "q": "おしらせ：うんどうかいは じゅうがつ いつか（　）です。",
+   "choices": [
+    "ど",
+    "がわ",
+    "さま",
+    "べん"
+   ],
+   "answer": 0,
+   "en": "Notice: sports day is on Saturday, 5 October."
+  },
+  {
+   "id": "s-n4-l28-v51",
+   "word": "n4-l28-v51",
+   "q": "あめの ひは （　）で バスケットボールを します。",
+   "choices": [
+    "たいいくかん",
+    "だいどころ",
+    "びよういん",
+    "けしき"
+   ],
+   "answer": 0,
+   "en": "On rainy days we play basketball in the gym."
+  },
+  {
+   "id": "s-n4-l28-v52",
+   "word": "n4-l28-v52",
+   "q": "この イベントは （　）ですから、おかねは いりません。",
+   "choices": [
+    "むりょう",
+    "ねだん",
+    "きゅうりょう",
+    "ボーナス"
+   ],
+   "answer": 0,
+   "en": "This event is free, so you don't need any money."
+  },
+  {
+   "id": "s-n4-l28-v53",
+   "word": "n4-l28-v53",
+   "q": "ともだちを えいがに （　）ましたが、いそがしいと いわれました。",
+   "choices": [
+    "さそい",
+    "かみ",
+    "うれ",
+    "メモし"
+   ],
+   "answer": 0,
+   "en": "I invited a friend to a film, but they said they were busy."
+  },
+  {
+   "id": "s-n4-l28-v54",
+   "word": "n4-l28-v54",
+   "q": "こんしゅうまつ、こうえんで たのしい （　）が あります。",
+   "choices": [
+    "イベント",
+    "ガム",
+    "ねだん",
+    "きゅうりょう"
+   ],
+   "answer": 0,
+   "en": "There's a fun event in the park this weekend."
+  }
+ ]
+}
