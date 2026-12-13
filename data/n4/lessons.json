@@ -1245,6 +1245,6 @@
    "grammar",
    "tests"
   ],
-  "checkpointAfter": false
+  "checkpointAfter": true
  }
 ]

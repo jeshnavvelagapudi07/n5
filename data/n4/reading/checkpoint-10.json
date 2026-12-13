@@ -1,0 +1,264 @@
+{
+ "set": "checkpoint-10",
+ "uptoLesson": 50,
+ "passages": [
+  {
+   "id": "n4-cp10-r1",
+   "type": "text-grammar",
+   "title": "会社の 見学",
+   "text": [
+    "先週、わたしたちの 会社に 大学生が 10人 見学に［１］。",
+    "わたしが 会社の 中を ご［２］ しました。",
+    "昼は 部長も 学生たちと いっしょに お弁当を［３］。",
+    "午後、部長は 学生たちに 新しい 機械を［４］。",
+    "学生たちは みんな 楽しかった［５］、笑顔で 帰って 行きました。"
+   ],
+   "kana": [
+    "せんしゅう、わたしたちの かいしゃに だいがくせいが じゅうにん けんがくに［１］。",
+    "わたしが かいしゃの なかを ご［２］ しました。",
+    "ひるは ぶちょうも がくせいたちと いっしょに おべんとうを［３］。",
+    "ごご、ぶちょうは がくせいたちに あたらしい きかいを［４］。",
+    "がくせいたちは みんな たのしかった［５］、えがおで かえって いきました。"
+   ],
+   "en": [
+    "Last week ten university students came to visit our company.",
+    "I showed them around the company.",
+    "At lunchtime our manager ate a boxed lunch with the students too.",
+    "In the afternoon, the manager let the students use the new machine.",
+    "The students all seemed to have enjoyed it and left smiling."
+   ],
+   "questions": [
+    {
+     "id": "n4-cp10-r1-q1",
+     "q": "［１］",
+     "choices": [
+      "いたしました",
+      "いらっしゃいました",
+      "参りました",
+      "おりました"
+     ],
+     "answer": 1,
+     "why": "Guests' coming, said with respect: いらっしゃいました.",
+     "shuffled": true
+    },
+    {
+     "id": "n4-cp10-r1-q2",
+     "q": "［２］",
+     "choices": [
+      "案内して",
+      "案内",
+      "案内し",
+      "案内する"
+     ],
+     "answer": 1,
+     "why": "Humble: ご + する-noun + します.",
+     "shuffled": true
+    },
+    {
+     "id": "n4-cp10-r1-q3",
+     "q": "［３］",
+     "choices": [
+      "参りました",
+      "拝見しました",
+      "申しました",
+      "召し上がりました"
+     ],
+     "answer": 3,
+     "why": "Respectful 食べる: 召し上がりました.",
+     "shuffled": true
+    },
+    {
+     "id": "n4-cp10-r1-q4",
+     "q": "［４］",
+     "choices": [
+      "使わせました",
+      "使わられました",
+      "使わさせました",
+      "使いさせました"
+     ],
+     "answer": 0,
+     "why": "Letting someone do: causative 使わせました.",
+     "shuffled": true
+    },
+    {
+     "id": "n4-cp10-r1-q5",
+     "q": "［５］",
+     "choices": [
+      "ばかりで",
+      "ようで",
+      "ためで",
+      "ところで"
+     ],
+     "answer": 1,
+     "why": "A guess from what you see: ～ようで.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n4-cp10-r2",
+   "type": "short",
+   "title": "お店からの お知らせ",
+   "text": [
+    "お客様へ",
+    "この 店は 3月31日で 閉店いたします。長い 間、ありがとうございました。",
+    "4月からは 駅前の 新しい 店で お待ちして おります。"
+   ],
+   "kana": [
+    "おきゃくさまへ",
+    "この みせは さんがつ さんじゅういちにちで へいてんいたします。ながい あいだ、ありがとうございました。",
+    "しがつからは えきまえの あたらしい みせで おまちして おります。"
+   ],
+   "en": [
+    "To our customers",
+    "This shop will close on 31 March. Thank you for all these years.",
+    "From April we look forward to seeing you at our new shop by the station."
+   ],
+   "questions": [
+    {
+     "id": "n4-cp10-r2-q1",
+     "q": "4月から、この 店の 人は どこで 働きますか。",
+     "choices": [
+      "この 店",
+      "駅前の 新しい 店",
+      "どこでも 働かない",
+      "3月31日までは 駅前"
+     ],
+     "answer": 1,
+     "why": "4月からは 駅前の 新しい 店で お待ちして おります.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n4-cp10-r3",
+   "type": "short",
+   "title": "学校からの 連絡",
+   "text": [
+    "学生の 皆さんへ",
+    "天気予報に よると、明日は 台風が 来るそうです。",
+    "学校は 休みに なる はずですが、朝 7時に 学校の ホームページを 確かめて ください。"
+   ],
+   "kana": [
+    "がくせいの みなさんへ",
+    "てんきよほうに よると、あしたは たいふうが くるそうです。",
+    "がっこうは やすみに なる はずですが、あさ しちじに がっこうの ホームページを たしかめて ください。"
+   ],
+   "en": [
+    "To all students",
+    "According to the weather forecast, a typhoon is coming tomorrow.",
+    "School should be closed, but please check the school website at 7 a.m."
+   ],
+   "questions": [
+    {
+     "id": "n4-cp10-r3-q1",
+     "q": "学生は 明日の 朝 何を しますか。",
+     "choices": [
+      "先生に 電話する",
+      "学校に 行く",
+      "学校の ホームページを 見る",
+      "天気予報を 見る"
+     ],
+     "answer": 2,
+     "why": "朝 7時に 学校の ホームページを 確かめて ください.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n4-cp10-r4",
+   "type": "mid",
+   "title": "新しい 仕事",
+   "text": [
+    "わたしは 4月に 日本の 会社に 入った ばかりです。",
+    "最初の 一週間は、毎日 先輩の 仕事を 見て いるだけでした。",
+    "二週間目に、部長が わたしに 小さい 仕事を やらせて くださいました。",
+    "まだ 失敗も 多いですが、先輩が 丁寧に 教えて くれます。",
+    "今、初めての 報告書を 書いて いる ところです。",
+    "来月は 大阪へ 出張に 行かせて いただく 予定です。"
+   ],
+   "kana": [
+    "わたしは しがつに にほんの かいしゃに はいった ばかりです。",
+    "さいしょの いっしゅうかんは、まいにち せんぱいの しごとを みて いるだけでした。",
+    "にしゅうかんめに、ぶちょうが わたしに ちいさい しごとを やらせて くださいました。",
+    "まだ しっぱいも おおいですが、せんぱいが ていねいに おしえて くれます。",
+    "いま、はじめての ほうこくしょを かいて いる ところです。",
+    "らいげつは おおさかへ しゅっちょうに いかせて いただく よていです。"
+   ],
+   "en": [
+    "I only joined a Japanese company in April.",
+    "In the first week I only watched my seniors work.",
+    "In the second week, the manager let me do a small job.",
+    "I still make lots of mistakes, but my seniors teach me carefully.",
+    "Right now I'm in the middle of writing my first report.",
+    "Next month I'm due to be allowed to go on a business trip to Osaka."
+   ],
+   "questions": [
+    {
+     "id": "n4-cp10-r4-q1",
+     "q": "この 人は 今 何を して いますか。",
+     "choices": [
+      "部長に 仕事を 教えて いる",
+      "先輩の 仕事を 見て いる",
+      "報告書を 書いて いる",
+      "大阪に 出張して いる"
+     ],
+     "answer": 2,
+     "why": "初めての 報告書を 書いて いる ところです.",
+     "shuffled": true
+    },
+    {
+     "id": "n4-cp10-r4-q2",
+     "q": "この 人に ついて 正しい ものは どれですか。",
+     "choices": [
+      "4月に 会社に 入った",
+      "部長に 仕事を 頼んだ",
+      "もう 失敗しない",
+      "先月 大阪へ 行った"
+     ],
+     "answer": 0,
+     "why": "4月に 日本の 会社に 入った ばかりです.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n4-cp10-r5",
+   "type": "info",
+   "title": "さくら美術館",
+   "text": [
+    "さくら美術館　ご案内",
+    "開館時間　午前9時半～午後5時（入館は 午後4時半まで）",
+    "休館日　毎週 月曜日",
+    "入館料　大人 800円　学生 500円（学生証を お見せ ください）"
+   ],
+   "kana": [
+    "さくらびじゅつかん　ごあんない",
+    "かいかんじかん　ごぜん くじはん～ごご ごじ（にゅうかんは ごご よじはんまで）",
+    "きゅうかんび　まいしゅう げつようび",
+    "にゅうかんりょう　おとな はっぴゃくえん　がくせい ごひゃくえん（がくせいしょうを おみせ ください）"
+   ],
+   "en": [
+    "Sakura Art Museum: information",
+    "Open 9:30 a.m.–5 p.m. (last entry 4:30 p.m.)",
+    "Closed every Monday",
+    "Entry: adults 800 yen, students 500 yen (please show your student card)"
+   ],
+   "questions": [
+    {
+     "id": "n4-cp10-r5-q1",
+     "q": "学生の リンさんは 火曜日の 午後4時45分に 美術館に 着きました。どう なりますか。",
+     "choices": [
+      "学生証を 見せれば 入れる",
+      "800円で 入れる",
+      "500円で 入れる",
+      "中に 入れない"
+     ],
+     "answer": 3,
+     "why": "The last entry is 4:30, so it is too late.",
+     "shuffled": true
+    }
+   ]
+  }
+ ]
+}

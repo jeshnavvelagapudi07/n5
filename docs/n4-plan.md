@@ -11,7 +11,7 @@ It is built in stages; each stage is tested and pushed on its own.
 | 4 | Grammar explanations and original examples, 5 lessons at a time | ✅ done — all 97 points (checked by `tools/check_grammar.py`) |
 | 5 | N4 kanji (about 170 more) with example words, per lesson | ✅ done — 166 kanji (`tools/n4_kanji.py`, examples by `tools/kanji_examples.py . n4`) |
 | 6 | Lesson tests (JLPT-style questions) for every grammar point | done — 228 questions, lessons 26–50 (`tools/n4tests/`, built by `tools/n4_tests.py`) |
-| 7 | Checkpoints 6–10: reading passages and recorded listening (`tools/sets/n4/`) | in progress — checkpoints 6–9 done |
+| 7 | Checkpoints 6–10: reading passages and recorded listening (`tools/sets/n4/`) | done — checkpoints 6–10, 50 reading questions and 45 recorded listening items |
 | 8 | N4 mock exams in the real N4 format (timing, scoring) | |
 
 Rules as for N5: original sentences, questions, passages and recordings only; the book's word order is followed,

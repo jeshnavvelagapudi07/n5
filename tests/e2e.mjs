@@ -267,6 +267,13 @@ await t("N4 checkpoint 6: lessons 26-30 with its own reading and recorded listen
   assert.match(txt, /lesson 31/i);
   const st = await p.evaluate(() => JSON.parse(localStorage.getItem("n5-progress")).tests);
   assert.equal(st.cp6.passed, true);
+  for (const k of [7, 8, 9, 10]) {
+    await go(p, `#/checkpoint/${k}`);
+    await p.click("text=Start the checkpoint");
+    await p.locator(".timer").waitFor();
+    const total = Number((await p.locator(".count").innerText()).split("/")[1]);
+    assert.equal(total, 39, `checkpoint ${k}: 5 kanji + 15 grammar + 10 reading + 9 listening`);
+  }
   await p.close();
 });
 
