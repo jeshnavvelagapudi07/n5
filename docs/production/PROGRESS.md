@@ -2,6 +2,11 @@
 
 Updated incrementally. Newest entry first.
 
+## 2026-12-14 — N3 lessons and checkpoint listening
+
+- Completed the sentence and grammar revisions through lesson 75. All 1,687 prompts have kana entries.
+- Rewrote the 25 task, point and summary scripts in checkpoints 11–15 and regenerated their MP3s. Answer positions are unchanged.
+
 ## 2026-12-14 — progress lists, Dictionary, no Mock tab
 
 - The Words, Kanji and Grammar tiles on Progress open `#/progress/words|kanji|grammar`. Each list shows what you've learned, grouped by lesson, with its strength and a filter. Tap an item to open it for revision.

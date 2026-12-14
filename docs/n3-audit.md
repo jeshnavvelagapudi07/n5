@@ -30,7 +30,7 @@ and credits. Codex's commits: `51fe1e9` … `d055ae3`.
 4. Footer: N3 voice credits (Open JTalk, HTS voices Mei/Tohoku/NIT) and KanjiVG added; the "Minna no Nihongo
    order" line now says it applies to N5 and N4 only.
 
-## Problems still open (quality — need more writing work) ⚠️
+## Original findings before revisions (items 1–3 now complete)
 1. **Sentence questions are weak** (`tools/sentences/n3-l*.txt`, 1,687 lines):
    - 1,518 of 1,687 "English" fields are only the word's dictionary meaning
      (`いんしょう (inshou) — impression`), not a translation of the sentence;
@@ -45,8 +45,7 @@ and credits. Codex's commits: `51fe1e9` … `d055ae3`.
 
 ## Progress on the open problems
 - Sentences done for lessons 51–75. All 1,687 prompts have kana entries and none use the old word-only gloss format.
-- Listening: all 5 mocks done (`223e09d`, checked: 151–191 characters, a tempting wrong answer first, answer
-  positions varied). Checkpoints 11–15 still to do.
+- Listening done for all five mocks and checkpoints 11–15. The 25 revised checkpoint scripts run from 163 to 196 characters, with a tempting alternative before the answer. Their Open JTalk recordings were regenerated.
 - Grammar done for lessons 51–75. All 150 points have expanded explanations and mistake notes.
 - Review fix: sentence prompts with kanji were not converted in kana mode (the default). `gen.sentenceQ` now uses
   the kana table, and `tools/n3_kana.py` adds every sentence. **After each sentence batch, rebuild the table** (below).
