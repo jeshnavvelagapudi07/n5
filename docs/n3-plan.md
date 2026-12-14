@@ -8,7 +8,7 @@ have complete data. See the [syllabus](n3-syllabus.md) for exam conventions.
 | Stage | Deliverable | Status |
 | --- | --- | --- |
 | 0 | Plan and exam format research | Draft ready. Official site check pending |
-| 1 | 25 lessons with themes, goals and six grammar points each | ⬜ |
+| 1 | 25 lessons with themes, goals and six grammar points each | ✅ |
 | 2 | Four vocabulary parts per lesson with JMdict references | ⬜ |
 | 3 | Course card, course page and shared lesson routes | ⬜ |
 | 4 | Grammar explanations and three original examples per point | ⬜ |

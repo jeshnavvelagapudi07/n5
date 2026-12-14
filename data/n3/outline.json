@@ -1,0 +1,1077 @@
+{
+ "level": "N3",
+ "lessons": [
+  {
+   "id": 51,
+   "level": "N3",
+   "theme": "Everyday routines",
+   "canDo": "Explain a new habit and when it fits into your day.",
+   "vocab": {
+    "approx": 68,
+    "parts": 4
+   },
+   "grammar": [
+    {
+     "id": "n3-l51-g1",
+     "pattern": "～ことにする",
+     "function": "decide for yourself"
+    },
+    {
+     "id": "n3-l51-g2",
+     "pattern": "～ことになる",
+     "function": "a decision made for you"
+    },
+    {
+     "id": "n3-l51-g3",
+     "pattern": "～うちに",
+     "function": "while there is still time"
+    },
+    {
+     "id": "n3-l51-g4",
+     "pattern": "～たびに",
+     "function": "each time"
+    },
+    {
+     "id": "n3-l51-g5",
+     "pattern": "～ついでに",
+     "function": "while you are at it"
+    },
+    {
+     "id": "n3-l51-g6",
+     "pattern": "～がち",
+     "function": "tend to"
+    }
+   ]
+  },
+  {
+   "id": 52,
+   "level": "N3",
+   "theme": "Making a home",
+   "canDo": "Describe the state of a room and what you still need to finish.",
+   "vocab": {
+    "approx": 68,
+    "parts": 4
+   },
+   "grammar": [
+    {
+     "id": "n3-l52-g1",
+     "pattern": "～まま",
+     "function": "leave a state unchanged"
+    },
+    {
+     "id": "n3-l52-g2",
+     "pattern": "～っぱなし",
+     "function": "leave something unattended"
+    },
+    {
+     "id": "n3-l52-g3",
+     "pattern": "～だらけ",
+     "function": "covered in"
+    },
+    {
+     "id": "n3-l52-g4",
+     "pattern": "～かけ",
+     "function": "partly done"
+    },
+    {
+     "id": "n3-l52-g5",
+     "pattern": "～始める",
+     "function": "begin an action"
+    },
+    {
+     "id": "n3-l52-g6",
+     "pattern": "～終わる",
+     "function": "finish an action"
+    }
+   ]
+  },
+  {
+   "id": 53,
+   "level": "N3",
+   "theme": "In the kitchen",
+   "canDo": "Give cooking instructions and suggest a substitute ingredient.",
+   "vocab": {
+    "approx": 68,
+    "parts": 4
+   },
+   "grammar": [
+    {
+     "id": "n3-l53-g1",
+     "pattern": "～切る",
+     "function": "do completely"
+    },
+    {
+     "id": "n3-l53-g2",
+     "pattern": "～たて",
+     "function": "freshly made"
+    },
+    {
+     "id": "n3-l53-g3",
+     "pattern": "～てみると",
+     "function": "discover by trying"
+    },
+    {
+     "id": "n3-l53-g4",
+     "pattern": "～代わりに",
+     "function": "in place of"
+    },
+    {
+     "id": "n3-l53-g5",
+     "pattern": "～くらい",
+     "function": "an approximate degree"
+    },
+    {
+     "id": "n3-l53-g6",
+     "pattern": "～ずに",
+     "function": "without doing"
+    }
+   ]
+  },
+  {
+   "id": 54,
+   "level": "N3",
+   "theme": "Shopping and services",
+   "canDo": "Compare two offers and explain whether a service met your expectations.",
+   "vocab": {
+    "approx": 68,
+    "parts": 4
+   },
+   "grammar": [
+    {
+     "id": "n3-l54-g1",
+     "pattern": "～に比べて",
+     "function": "compared with"
+    },
+    {
+     "id": "n3-l54-g2",
+     "pattern": "～わりに",
+     "function": "considering"
+    },
+    {
+     "id": "n3-l54-g3",
+     "pattern": "～ほど…ない",
+     "function": "less than"
+    },
+    {
+     "id": "n3-l54-g4",
+     "pattern": "～さえ",
+     "function": "even"
+    },
+    {
+     "id": "n3-l54-g5",
+     "pattern": "～に対して",
+     "function": "in contrast to"
+    },
+    {
+     "id": "n3-l54-g6",
+     "pattern": "～だけでなく",
+     "function": "as well as"
+    }
+   ]
+  },
+  {
+   "id": 55,
+   "level": "N3",
+   "theme": "Health and habits",
+   "canDo": "Describe a symptom, explain a risk and offer advice.",
+   "vocab": {
+    "approx": 68,
+    "parts": 4
+   },
+   "grammar": [
+    {
+     "id": "n3-l55-g1",
+     "pattern": "～気味",
+     "function": "show slight signs"
+    },
+    {
+     "id": "n3-l55-g2",
+     "pattern": "～ようとする",
+     "function": "try to act"
+    },
+    {
+     "id": "n3-l55-g3",
+     "pattern": "～おそれがある",
+     "function": "a risk of"
+    },
+    {
+     "id": "n3-l55-g4",
+     "pattern": "～ことだ",
+     "function": "practical advice"
+    },
+    {
+     "id": "n3-l55-g5",
+     "pattern": "～べきだ",
+     "function": "what someone should do"
+    },
+    {
+     "id": "n3-l55-g6",
+     "pattern": "～ずにはいられない",
+     "function": "cannot help doing"
+    }
+   ]
+  },
+  {
+   "id": 56,
+   "level": "N3",
+   "theme": "On the move",
+   "canDo": "Explain a delay and put the events of a journey in order.",
+   "vocab": {
+    "approx": 68,
+    "parts": 4
+   },
+   "grammar": [
+    {
+     "id": "n3-l56-g1",
+     "pattern": "～たとたんに",
+     "function": "the instant after"
+    },
+    {
+     "id": "n3-l56-g2",
+     "pattern": "～と同時に",
+     "function": "at the same time"
+    },
+    {
+     "id": "n3-l56-g3",
+     "pattern": "～ところに",
+     "function": "just as"
+    },
+    {
+     "id": "n3-l56-g4",
+     "pattern": "～最中に",
+     "function": "in the middle of"
+    },
+    {
+     "id": "n3-l56-g5",
+     "pattern": "～おかげで",
+     "function": "thanks to"
+    },
+    {
+     "id": "n3-l56-g6",
+     "pattern": "～せいで",
+     "function": "because of an unwelcome cause"
+    }
+   ]
+  },
+  {
+   "id": 57,
+   "level": "N3",
+   "theme": "Planning a trip",
+   "canDo": "Choose a route and explain which travellers it suits.",
+   "vocab": {
+    "approx": 68,
+    "parts": 4
+   },
+   "grammar": [
+    {
+     "id": "n3-l57-g1",
+     "pattern": "～向け",
+     "function": "designed for"
+    },
+    {
+     "id": "n3-l57-g2",
+     "pattern": "～向き",
+     "function": "suitable for"
+    },
+    {
+     "id": "n3-l57-g3",
+     "pattern": "～によって違う",
+     "function": "varies according to"
+    },
+    {
+     "id": "n3-l57-g4",
+     "pattern": "～にわたって",
+     "function": "over a span"
+    },
+    {
+     "id": "n3-l57-g5",
+     "pattern": "～を通して",
+     "function": "throughout or by means of"
+    },
+    {
+     "id": "n3-l57-g6",
+     "pattern": "～こともある",
+     "function": "sometimes happens"
+    }
+   ]
+  },
+  {
+   "id": 58,
+   "level": "N3",
+   "theme": "Weather and emergencies",
+   "canDo": "Follow a weather warning and explain how conditions are changing.",
+   "vocab": {
+    "approx": 68,
+    "parts": 4
+   },
+   "grammar": [
+    {
+     "id": "n3-l58-g1",
+     "pattern": "～につれて",
+     "function": "as something changes"
+    },
+    {
+     "id": "n3-l58-g2",
+     "pattern": "～にしたがって",
+     "function": "in step with"
+    },
+    {
+     "id": "n3-l58-g3",
+     "pattern": "～一方だ",
+     "function": "keeps changing in one direction"
+    },
+    {
+     "id": "n3-l58-g4",
+     "pattern": "～そうになる",
+     "function": "almost happened"
+    },
+    {
+     "id": "n3-l58-g5",
+     "pattern": "～から…にかけて",
+     "function": "from one area or time to another"
+    },
+    {
+     "id": "n3-l58-g6",
+     "pattern": "～を中心に",
+     "function": "centred on"
+    }
+   ]
+  },
+  {
+   "id": 59,
+   "level": "N3",
+   "theme": "Events and free time",
+   "canDo": "Recommend an activity and negotiate a change of plans.",
+   "vocab": {
+    "approx": 68,
+    "parts": 4
+   },
+   "grammar": [
+    {
+     "id": "n3-l59-g1",
+     "pattern": "～ほど",
+     "function": "to such an extent"
+    },
+    {
+     "id": "n3-l59-g2",
+     "pattern": "～しかない",
+     "function": "no alternative"
+    },
+    {
+     "id": "n3-l59-g3",
+     "pattern": "～こそ",
+     "function": "exactly this"
+    },
+    {
+     "id": "n3-l59-g4",
+     "pattern": "～てばかりいる",
+     "function": "do little else"
+    },
+    {
+     "id": "n3-l59-g5",
+     "pattern": "～なんか",
+     "function": "casual examples"
+    },
+    {
+     "id": "n3-l59-g6",
+     "pattern": "～というより",
+     "function": "rather than"
+    }
+   ]
+  },
+  {
+   "id": 60,
+   "level": "N3",
+   "theme": "In the neighbourhood",
+   "canDo": "Discuss a local project from different residents’ points of view.",
+   "vocab": {
+    "approx": 68,
+    "parts": 4
+   },
+   "grammar": [
+    {
+     "id": "n3-l60-g1",
+     "pattern": "～として",
+     "function": "in the role of"
+    },
+    {
+     "id": "n3-l60-g2",
+     "pattern": "～に関して",
+     "function": "concerning"
+    },
+    {
+     "id": "n3-l60-g3",
+     "pattern": "～について",
+     "function": "about a topic"
+    },
+    {
+     "id": "n3-l60-g4",
+     "pattern": "～にとって",
+     "function": "from someone's perspective"
+    },
+    {
+     "id": "n3-l60-g5",
+     "pattern": "～をはじめ",
+     "function": "starting with"
+    },
+    {
+     "id": "n3-l60-g6",
+     "pattern": "～をきっかけに",
+     "function": "prompted by"
+    }
+   ]
+  },
+  {
+   "id": 61,
+   "level": "N3",
+   "theme": "Learning to learn",
+   "canDo": "Describe a study routine and a breakthrough in your learning.",
+   "vocab": {
+    "approx": 68,
+    "parts": 4
+   },
+   "grammar": [
+    {
+     "id": "n3-l61-g1",
+     "pattern": "～出す",
+     "function": "start suddenly"
+    },
+    {
+     "id": "n3-l61-g2",
+     "pattern": "～続ける",
+     "function": "keep doing"
+    },
+    {
+     "id": "n3-l61-g3",
+     "pattern": "～直す",
+     "function": "do over"
+    },
+    {
+     "id": "n3-l61-g4",
+     "pattern": "～込む",
+     "function": "do deeply"
+    },
+    {
+     "id": "n3-l61-g5",
+     "pattern": "～て初めて",
+     "function": "realise only after"
+    },
+    {
+     "id": "n3-l61-g6",
+     "pattern": "～ことになっている",
+     "function": "an established rule"
+    }
+   ]
+  },
+  {
+   "id": 62,
+   "level": "N3",
+   "theme": "Finding work",
+   "canDo": "Discuss job requirements and ask for a chance to try a task.",
+   "vocab": {
+    "approx": 68,
+    "parts": 4
+   },
+   "grammar": [
+    {
+     "id": "n3-l62-g1",
+     "pattern": "～させられる",
+     "function": "be made to do"
+    },
+    {
+     "id": "n3-l62-g2",
+     "pattern": "～させてほしい",
+     "function": "ask to be allowed"
+    },
+    {
+     "id": "n3-l62-g3",
+     "pattern": "～において",
+     "function": "in a setting"
+    },
+    {
+     "id": "n3-l62-g4",
+     "pattern": "～ため",
+     "function": "because of a circumstance"
+    },
+    {
+     "id": "n3-l62-g5",
+     "pattern": "～ばかりか",
+     "function": "more than just"
+    },
+    {
+     "id": "n3-l62-g6",
+     "pattern": "～以外",
+     "function": "except for"
+    }
+   ]
+  },
+  {
+   "id": 63,
+   "level": "N3",
+   "theme": "Meetings and projects",
+   "canDo": "Agree on what must happen before a team can move ahead.",
+   "vocab": {
+    "approx": 68,
+    "parts": 4
+   },
+   "grammar": [
+    {
+     "id": "n3-l63-g1",
+     "pattern": "～ないことには",
+     "function": "unless a condition is met"
+    },
+    {
+     "id": "n3-l63-g2",
+     "pattern": "～上で",
+     "function": "after a preliminary step"
+    },
+    {
+     "id": "n3-l63-g3",
+     "pattern": "～からには",
+     "function": "now that you have committed"
+    },
+    {
+     "id": "n3-l63-g4",
+     "pattern": "～限り",
+     "function": "as long as"
+    },
+    {
+     "id": "n3-l63-g5",
+     "pattern": "～次第",
+     "function": "as soon as"
+    },
+    {
+     "id": "n3-l63-g6",
+     "pattern": "～ことにしている",
+     "function": "a personal rule"
+    }
+   ]
+  },
+  {
+   "id": 64,
+   "level": "N3",
+   "theme": "Getting your point across",
+   "canDo": "Clarify a misunderstood expression and rephrase an opinion.",
+   "vocab": {
+    "approx": 68,
+    "parts": 4
+   },
+   "grammar": [
+    {
+     "id": "n3-l64-g1",
+     "pattern": "～って",
+     "function": "casual quotation or topic"
+    },
+    {
+     "id": "n3-l64-g2",
+     "pattern": "～というと",
+     "function": "on hearing a name"
+    },
+    {
+     "id": "n3-l64-g3",
+     "pattern": "～といえば",
+     "function": "speaking of"
+    },
+    {
+     "id": "n3-l64-g4",
+     "pattern": "～というのは",
+     "function": "define a term"
+    },
+    {
+     "id": "n3-l64-g5",
+     "pattern": "～といっても",
+     "function": "qualify a statement"
+    },
+    {
+     "id": "n3-l64-g6",
+     "pattern": "～というか",
+     "function": "put it another way"
+    }
+   ]
+  },
+  {
+   "id": 65,
+   "level": "N3",
+   "theme": "Manners and respect",
+   "canDo": "Welcome a guest, make a polite request and explain your role.",
+   "vocab": {
+    "approx": 68,
+    "parts": 4
+   },
+   "grammar": [
+    {
+     "id": "n3-l65-g1",
+     "pattern": "～ていただけないでしょうか",
+     "function": "a considerate request"
+    },
+    {
+     "id": "n3-l65-g2",
+     "pattern": "～させていただく",
+     "function": "act with permission"
+    },
+    {
+     "id": "n3-l65-g3",
+     "pattern": "お～いたす",
+     "function": "offer a service humbly"
+    },
+    {
+     "id": "n3-l65-g4",
+     "pattern": "お～願えますか",
+     "function": "request a favour formally"
+    },
+    {
+     "id": "n3-l65-g5",
+     "pattern": "～でいらっしゃる",
+     "function": "respectful identification"
+    },
+    {
+     "id": "n3-l65-g6",
+     "pattern": "～ております",
+     "function": "humble ongoing action"
+    }
+   ]
+  },
+  {
+   "id": 66,
+   "level": "N3",
+   "theme": "Friendships",
+   "canDo": "Explain a friend’s behaviour and decline an invitation tactfully.",
+   "vocab": {
+    "approx": 68,
+    "parts": 4
+   },
+   "grammar": [
+    {
+     "id": "n3-l66-g1",
+     "pattern": "～わけだ",
+     "function": "that explains it"
+    },
+    {
+     "id": "n3-l66-g2",
+     "pattern": "～わけがない",
+     "function": "impossible"
+    },
+    {
+     "id": "n3-l66-g3",
+     "pattern": "～わけではない",
+     "function": "qualify a conclusion"
+    },
+    {
+     "id": "n3-l66-g4",
+     "pattern": "～わけにはいかない",
+     "function": "cannot in the circumstances"
+    },
+    {
+     "id": "n3-l66-g5",
+     "pattern": "～ことはない",
+     "function": "no need to"
+    },
+    {
+     "id": "n3-l66-g6",
+     "pattern": "～みたいだ",
+     "function": "seems like"
+    }
+   ]
+  },
+  {
+   "id": 67,
+   "level": "N3",
+   "theme": "Family and life changes",
+   "canDo": "Recall a family tradition and describe how someone has changed.",
+   "vocab": {
+    "approx": 68,
+    "parts": 4
+   },
+   "grammar": [
+    {
+     "id": "n3-l67-g1",
+     "pattern": "～にしては",
+     "function": "surprising for"
+    },
+    {
+     "id": "n3-l67-g2",
+     "pattern": "～らしい",
+     "function": "typical of"
+    },
+    {
+     "id": "n3-l67-g3",
+     "pattern": "～っぽい",
+     "function": "having a tendency"
+    },
+    {
+     "id": "n3-l67-g4",
+     "pattern": "～たものだ",
+     "function": "used to"
+    },
+    {
+     "id": "n3-l67-g5",
+     "pattern": "～てきた",
+     "function": "change up to now"
+    },
+    {
+     "id": "n3-l67-g6",
+     "pattern": "～ものだ",
+     "function": "a general truth"
+    }
+   ]
+  },
+  {
+   "id": 68,
+   "level": "N3",
+   "theme": "Feelings and reactions",
+   "canDo": "Share a strong reaction and interpret how another person feels.",
+   "vocab": {
+    "approx": 68,
+    "parts": 4
+   },
+   "grammar": [
+    {
+     "id": "n3-l68-g1",
+     "pattern": "～てたまらない",
+     "function": "overwhelming feeling"
+    },
+    {
+     "id": "n3-l68-g2",
+     "pattern": "～てしょうがない",
+     "function": "cannot help feeling"
+    },
+    {
+     "id": "n3-l68-g3",
+     "pattern": "～がる",
+     "function": "outward signs of a feeling"
+    },
+    {
+     "id": "n3-l68-g4",
+     "pattern": "～ことに",
+     "function": "an emotional introduction"
+    },
+    {
+     "id": "n3-l68-g5",
+     "pattern": "～なんて",
+     "function": "surprise or disbelief"
+    },
+    {
+     "id": "n3-l68-g6",
+     "pattern": "～といい",
+     "function": "a wish"
+    }
+   ]
+  },
+  {
+   "id": 69,
+   "level": "N3",
+   "theme": "Choices and challenges",
+   "canDo": "Compare difficult options and express determination.",
+   "vocab": {
+    "approx": 68,
+    "parts": 4
+   },
+   "grammar": [
+    {
+     "id": "n3-l69-g1",
+     "pattern": "たとえ～ても",
+     "function": "even if"
+    },
+    {
+     "id": "n3-l69-g2",
+     "pattern": "～としても",
+     "function": "even assuming"
+    },
+    {
+     "id": "n3-l69-g3",
+     "pattern": "～くらいなら",
+     "function": "rather than face"
+    },
+    {
+     "id": "n3-l69-g4",
+     "pattern": "～ないことはない",
+     "function": "possible with reservations"
+    },
+    {
+     "id": "n3-l69-g5",
+     "pattern": "～ことなく",
+     "function": "without doing"
+    },
+    {
+     "id": "n3-l69-g6",
+     "pattern": "～てみせる",
+     "function": "resolve to succeed"
+    }
+   ]
+  },
+  {
+   "id": 70,
+   "level": "N3",
+   "theme": "Arts and culture",
+   "canDo": "Describe a performance and explain what inspired it.",
+   "vocab": {
+    "approx": 68,
+    "parts": 4
+   },
+   "grammar": [
+    {
+     "id": "n3-l70-g1",
+     "pattern": "まるで～ようだ",
+     "function": "as if"
+    },
+    {
+     "id": "n3-l70-g2",
+     "pattern": "～ふりをする",
+     "function": "pretend to"
+    },
+    {
+     "id": "n3-l70-g3",
+     "pattern": "～によって（手段）",
+     "function": "by means of"
+    },
+    {
+     "id": "n3-l70-g4",
+     "pattern": "～をもとに",
+     "function": "based on"
+    },
+    {
+     "id": "n3-l70-g5",
+     "pattern": "～という名の",
+     "function": "called by the name"
+    },
+    {
+     "id": "n3-l70-g6",
+     "pattern": "～に違いない",
+     "function": "strong inference"
+    }
+   ]
+  },
+  {
+   "id": 71,
+   "level": "N3",
+   "theme": "Everyday technology",
+   "canDo": "Explain how a device works and a problem it helps you avoid.",
+   "vocab": {
+    "approx": 68,
+    "parts": 4
+   },
+   "grammar": [
+    {
+     "id": "n3-l71-g1",
+     "pattern": "～とは限らない",
+     "function": "not necessarily"
+    },
+    {
+     "id": "n3-l71-g2",
+     "pattern": "～ないで済む",
+     "function": "manage without"
+    },
+    {
+     "id": "n3-l71-g3",
+     "pattern": "～ようになっている",
+     "function": "designed to"
+    },
+    {
+     "id": "n3-l71-g4",
+     "pattern": "～につき",
+     "function": "per unit"
+    },
+    {
+     "id": "n3-l71-g5",
+     "pattern": "～ごとに",
+     "function": "at each interval"
+    },
+    {
+     "id": "n3-l71-g6",
+     "pattern": "～ばいいだけだ",
+     "function": "all you need to do"
+    }
+   ]
+  },
+  {
+   "id": 72,
+   "level": "N3",
+   "theme": "News and media",
+   "canDo": "Summarise a report and distinguish a source from an inference.",
+   "vocab": {
+    "approx": 68,
+    "parts": 4
+   },
+   "grammar": [
+    {
+     "id": "n3-l72-g1",
+     "pattern": "～によると",
+     "function": "according to"
+    },
+    {
+     "id": "n3-l72-g2",
+     "pattern": "～とのことだ",
+     "function": "pass on a message"
+    },
+    {
+     "id": "n3-l72-g3",
+     "pattern": "～ということだ",
+     "function": "report or interpret"
+    },
+    {
+     "id": "n3-l72-g4",
+     "pattern": "～とされている",
+     "function": "generally considered"
+    },
+    {
+     "id": "n3-l72-g5",
+     "pattern": "～とみられる",
+     "function": "believed by observers"
+    },
+    {
+     "id": "n3-l72-g6",
+     "pattern": "～から見ると",
+     "function": "judging from"
+    }
+   ]
+  },
+  {
+   "id": 73,
+   "level": "N3",
+   "theme": "The environment",
+   "canDo": "Discuss an environmental trend and balance benefits against costs.",
+   "vocab": {
+    "approx": 68,
+    "parts": 4
+   },
+   "grammar": [
+    {
+     "id": "n3-l73-g1",
+     "pattern": "～ばいいというものではない",
+     "function": "one measure is not enough"
+    },
+    {
+     "id": "n3-l73-g2",
+     "pattern": "～つつある",
+     "function": "in the process of"
+    },
+    {
+     "id": "n3-l73-g3",
+     "pattern": "～反面",
+     "function": "the other side"
+    },
+    {
+     "id": "n3-l73-g4",
+     "pattern": "～に応じて",
+     "function": "according to needs"
+    },
+    {
+     "id": "n3-l73-g5",
+     "pattern": "～とともに",
+     "function": "together with"
+    },
+    {
+     "id": "n3-l73-g6",
+     "pattern": "～一方で",
+     "function": "on the other hand"
+    }
+   ]
+  },
+  {
+   "id": 74,
+   "level": "N3",
+   "theme": "Society and the economy",
+   "canDo": "Explain a change in prices or jobs using a simple statistic.",
+   "vocab": {
+    "approx": 68,
+    "parts": 4
+   },
+   "grammar": [
+    {
+     "id": "n3-l74-g1",
+     "pattern": "～さえ…ば",
+     "function": "if only"
+    },
+    {
+     "id": "n3-l74-g2",
+     "pattern": "～に限らず",
+     "function": "beyond a single group"
+    },
+    {
+     "id": "n3-l74-g3",
+     "pattern": "～に代わって",
+     "function": "in place of"
+    },
+    {
+     "id": "n3-l74-g4",
+     "pattern": "～だけに",
+     "function": "all the more because"
+    },
+    {
+     "id": "n3-l74-g5",
+     "pattern": "～ことから",
+     "function": "from the fact that"
+    },
+    {
+     "id": "n3-l74-g6",
+     "pattern": "～を占める",
+     "function": "account for a share"
+    }
+   ]
+  },
+  {
+   "id": 75,
+   "level": "N3",
+   "theme": "Looking ahead",
+   "canDo": "Reflect on an earlier plan and describe an alternative future.",
+   "vocab": {
+    "approx": 68,
+    "parts": 4
+   },
+   "grammar": [
+    {
+     "id": "n3-l75-g1",
+     "pattern": "～ていく",
+     "function": "change from now on"
+    },
+    {
+     "id": "n3-l75-g2",
+     "pattern": "～つもりだった",
+     "function": "an earlier intention"
+    },
+    {
+     "id": "n3-l75-g3",
+     "pattern": "～ようかと思う",
+     "function": "consider doing"
+    },
+    {
+     "id": "n3-l75-g4",
+     "pattern": "～ばよかった",
+     "function": "regret a missed opportunity"
+    },
+    {
+     "id": "n3-l75-g5",
+     "pattern": "～ように願う",
+     "function": "hope for an outcome"
+    },
+    {
+     "id": "n3-l75-g6",
+     "pattern": "～としたら",
+     "function": "suppose that"
+    }
+   ]
+  }
+ ],
+ "checkpoints": [
+  [
+   51,
+   55
+  ],
+  [
+   56,
+   60
+  ],
+  [
+   61,
+   65
+  ],
+  [
+   66,
+   70
+  ],
+  [
+   71,
+   75
+  ]
+ ]
+}

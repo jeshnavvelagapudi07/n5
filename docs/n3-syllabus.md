@@ -27,3 +27,35 @@ areas. The site estimates scores for practice. The JLPT uses its own scaled scor
 
 The syllabus is a teaching sequence. The JLPT does not publish a fixed list of
 required words, grammar points or kanji.
+
+## Lesson sequence
+
+Each lesson has four vocabulary parts, six grammar points and a target of about 15 kanji.
+
+| Lesson | Theme | Goal | Grammar |
+| --- | --- | --- | --- |
+| 51 | Everyday routines | Explain a new habit and when it fits into your day. | ～ことにする · ～ことになる · ～うちに · ～たびに · ～ついでに · ～がち |
+| 52 | Making a home | Describe the state of a room and what you still need to finish. | ～まま · ～っぱなし · ～だらけ · ～かけ · ～始める · ～終わる |
+| 53 | In the kitchen | Give cooking instructions and suggest a substitute ingredient. | ～切る · ～たて · ～てみると · ～代わりに · ～くらい · ～ずに |
+| 54 | Shopping and services | Compare two offers and explain whether a service met your expectations. | ～に比べて · ～わりに · ～ほど…ない · ～さえ · ～に対して · ～だけでなく |
+| 55 | Health and habits | Describe a symptom, explain a risk and offer advice. | ～気味 · ～ようとする · ～おそれがある · ～ことだ · ～べきだ · ～ずにはいられない |
+| 56 | On the move | Explain a delay and put the events of a journey in order. | ～たとたんに · ～と同時に · ～ところに · ～最中に · ～おかげで · ～せいで |
+| 57 | Planning a trip | Choose a route and explain which travellers it suits. | ～向け · ～向き · ～によって違う · ～にわたって · ～を通して · ～こともある |
+| 58 | Weather and emergencies | Follow a weather warning and explain how conditions are changing. | ～につれて · ～にしたがって · ～一方だ · ～そうになる · ～から…にかけて · ～を中心に |
+| 59 | Events and free time | Recommend an activity and negotiate a change of plans. | ～ほど · ～しかない · ～こそ · ～てばかりいる · ～なんか · ～というより |
+| 60 | In the neighbourhood | Discuss a local project from different residents’ points of view. | ～として · ～に関して · ～について · ～にとって · ～をはじめ · ～をきっかけに |
+| 61 | Learning to learn | Describe a study routine and a breakthrough in your learning. | ～出す · ～続ける · ～直す · ～込む · ～て初めて · ～ことになっている |
+| 62 | Finding work | Discuss job requirements and ask for a chance to try a task. | ～させられる · ～させてほしい · ～において · ～ため · ～ばかりか · ～以外 |
+| 63 | Meetings and projects | Agree on what must happen before a team can move ahead. | ～ないことには · ～上で · ～からには · ～限り · ～次第 · ～ことにしている |
+| 64 | Getting your point across | Clarify a misunderstood expression and rephrase an opinion. | ～って · ～というと · ～といえば · ～というのは · ～といっても · ～というか |
+| 65 | Manners and respect | Welcome a guest, make a polite request and explain your role. | ～ていただけないでしょうか · ～させていただく · お～いたす · お～願えますか · ～でいらっしゃる · ～ております |
+| 66 | Friendships | Explain a friend’s behaviour and decline an invitation tactfully. | ～わけだ · ～わけがない · ～わけではない · ～わけにはいかない · ～ことはない · ～みたいだ |
+| 67 | Family and life changes | Recall a family tradition and describe how someone has changed. | ～にしては · ～らしい · ～っぽい · ～たものだ · ～てきた · ～ものだ |
+| 68 | Feelings and reactions | Share a strong reaction and interpret how another person feels. | ～てたまらない · ～てしょうがない · ～がる · ～ことに · ～なんて · ～といい |
+| 69 | Choices and challenges | Compare difficult options and express determination. | たとえ～ても · ～としても · ～くらいなら · ～ないことはない · ～ことなく · ～てみせる |
+| 70 | Arts and culture | Describe a performance and explain what inspired it. | まるで～ようだ · ～ふりをする · ～によって（手段） · ～をもとに · ～という名の · ～に違いない |
+| 71 | Everyday technology | Explain how a device works and a problem it helps you avoid. | ～とは限らない · ～ないで済む · ～ようになっている · ～につき · ～ごとに · ～ばいいだけだ |
+| 72 | News and media | Summarise a report and distinguish a source from an inference. | ～によると · ～とのことだ · ～ということだ · ～とされている · ～とみられる · ～から見ると |
+| 73 | The environment | Discuss an environmental trend and balance benefits against costs. | ～ばいいというものではない · ～つつある · ～反面 · ～に応じて · ～とともに · ～一方で |
+| 74 | Society and the economy | Explain a change in prices or jobs using a simple statistic. | ～さえ…ば · ～に限らず · ～に代わって · ～だけに · ～ことから · ～を占める |
+| 75 | Looking ahead | Reflect on an earlier plan and describe an alternative future. | ～ていく · ～つもりだった · ～ようかと思う · ～ばよかった · ～ように願う · ～としたら |
