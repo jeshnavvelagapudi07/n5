@@ -29,7 +29,7 @@ more practice.
 
 ```text
 Repository: jeshnavvelagapudi07/n5 (static Japanese-learning site, vanilla ES modules, data in data/n5, data/n4, data/n3).
-Read AGENTS.md / docs/PROJECT_GUIDE_0_TO_100.md first and follow every house rule: original content only (never copy textbooks, JLPT, NAT or other sites), N4 and N3 tests use no furigana, kana mode must still work (data/<level>/kana.json via tools/*kana*.py), no secrets, no model names in commits. Commit and push to main after each stage below, with `git pull --rebase origin main` if a push is rejected.
+Read docs/PROJECT_GUIDE_0_TO_100.md first and follow every house rule: original content only (never copy textbooks, JLPT, NAT or other sites), N4 and N3 tests use no furigana, kana mode must still work (data/<level>/kana.json via tools/*kana*.py), no secrets, no model names in commits. Commit and push to main after each stage below, with `git pull --rebase origin main` if a push is rejected.
 
 GOAL: a learner should (almost) never see the same question twice anywhere, from N5 to N3: lesson vocab quizzes, kanji tests, lesson tests, checkpoints, Mondai drills and practice/mock exams. Each attempt should bring new questions.
 
