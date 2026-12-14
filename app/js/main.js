@@ -12,6 +12,7 @@ import * as D from "./data.js";
 import * as tts from "./tts.js";
 import * as audio from "./audio.js";
 import * as fx from "./fx.js";
+import * as adminmode from "./adminmode.js";
 import "./install.js"; // catches the browser's install prompt early
 import { home, homeN4, levels } from "./views/home.js";
 import { reviews } from "./views/reviews.js";
@@ -28,6 +29,7 @@ const S = lazy(() => import("./views/search.js"));
 const P = lazy(() => import("./views/progress.js"));
 const G = lazy(() => import("./views/styleguide.js"));
 const AD = lazy(() => import("./views/admin.js"));
+const CE = lazy(() => import("./views/content.js"));
 const PL = lazy(() => import("./views/placement.js"));
 const W = lazy(() => import("./views/write.js"));
 const MN = lazy(() => import("./views/mistakes.js"));
@@ -71,6 +73,9 @@ route("/n4/mock/drill/:kind", (p) => J.drill(p, "n4"));
 route("/n4/mock/:n", (p) => J.exam(p, "n4"));
 route("/progress", progress);
 route("/admin", AD.admin);
+route("/admin/content", CE.contentHome);
+route("/admin/content/:file", CE.editFile);
+route("/admin/preview", () => { adminmode.preview(true); go("/"); return new Promise(() => {}); });
 route("/placement", PL.placement);
 route("/lesson/:n/write", W.lessonWrite);
 route("/kana/:s/:u/write", W.kanaWrite);
@@ -135,6 +140,16 @@ async function render(handler, params, path) {
     if (u && PUBLIC.has(path) && path !== "/action") return go(auth.needsVerify() ? "/verify" : "/");
     if (u && auth.needsVerify() && path !== "/verify" && path !== "/action") return go("/verify");
   } else if (PUBLIC.has(path) || path === "/account") return go("/");
+  // The admin account sees only the admin pages (unless previewing the site in this tab).
+  const u = accountsEnabled() && auth.user();
+  let adm = false;
+  if (u && !auth.needsVerify()) {
+    adm = adminmode.cached(u.uid);
+    if (adm === undefined) adm = await adminmode.check(u.uid);
+    if (adm && !adminmode.previewing() && !adminmode.adminPath(path)) return go("/admin");
+  }
+  document.body.classList.toggle("admin-mode", !!adm);
+  document.body.classList.toggle("admin-preview", !!adm && adminmode.previewing());
   document.body.classList.toggle("signed-out", accountsEnabled() && !auth.user());
   updateAccount();
   const my = ++seq;
@@ -144,7 +159,7 @@ async function render(handler, params, path) {
   // The Mock tab opens the mock exams of the level being studied: N4 once an N4 lesson is started.
   const n4 = Array.from({ length: 25 }, (_, i) => 26 + i).some((n) => store.lessonStatus(n) !== "new");
   document.querySelectorAll('.site-nav a[data-mock]').forEach((a) => a.setAttribute("href", n4 ? "#/n4/mock" : "#/mock"));
-  const navFor = path.startsWith("/n4/mock") ? "/n4/mock" : ["/lesson", "/checkpoint", "/n5", "/n4", "/kana"].includes(section) ? "/" : section;
+  const navFor = path.startsWith("/admin/content") ? "/admin/content" : path.startsWith("/n4/mock") ? "/n4/mock" : ["/lesson", "/checkpoint", "/n5", "/n4", "/kana"].includes(section) ? "/" : section;
   document.querySelectorAll(".site-nav a").forEach((a) => a.toggleAttribute("aria-current", a.getAttribute("href") === `#${navFor}` || (a.hasAttribute("data-mock") && /^\/(n4\/)?mock/.test(path))));
   if (!handler) {
     show(page({ title: "Page not found", eyebrow: "404" }, empty({ title: "This station doesn't exist", text: "The page you were looking for isn't on the line.", action: btnLink("#/", "Go home", "primary") })));
@@ -175,6 +190,10 @@ function show(el) {
     el.querySelector("h1")?.focus({ preventScroll: true });
     const err = store.lastSaveError();
     if (err) main.prepend(h("p", { class: "notice error", role: "alert" }, err));
+    if (document.body.classList.contains("admin-preview")) {
+      main.prepend(h("p", { class: "notice info admin-banner" }, "You're viewing the site as a learner sees it. ",
+        h("a", { href: "#/admin", onclick: () => adminmode.preview(false) }, "Back to admin")));
+    }
     // stagger the page's first blocks in
     [...el.children].slice(0, 8).forEach((c, i) => c.style.setProperty("--i", i));
   };
@@ -230,7 +249,16 @@ if (googleBack) ready.push((async () => {
   history.replaceState(null, "", `${location.pathname}#${to}`);
 })());
 else if (accountsEnabled() && auth.user()) ready.push(sync.begin(auth.user().uid).catch(() => {}));
-Promise.all(ready).finally(() => { updateShell(); start(render); });
+Promise.all(ready).finally(() => {
+  updateShell();
+  start(render);
+  // Check again in the background: the admin mark can be given or taken away on the server.
+  const u = accountsEnabled() && auth.user();
+  if (u && !auth.needsVerify()) {
+    const was = adminmode.cached(u.uid);
+    adminmode.check(u.uid).then((now) => { if (was !== undefined && now !== was) location.reload(); });
+  }
+});
 
 if ("serviceWorker" in navigator && location.protocol !== "file:" && !/[?&]nosw\b/.test(location.search)) {
   navigator.serviceWorker.register("sw.js").catch(() => {});

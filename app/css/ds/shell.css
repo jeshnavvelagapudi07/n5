@@ -99,6 +99,8 @@ main#main { width: 100%; max-width: calc(var(--content-w) + 2 * var(--s-8)); mar
 .site-footer p { margin: 0; padding-top: var(--s-5); border-top: 1px solid var(--line); max-width: 80ch; }
 
 /* signed out: no app navigation, the auth page owns the screen */
+.site-nav.admin-nav, .admin-mode:not(.admin-preview) .site-nav.learn-nav, .admin-mode:not(.admin-preview) .top-link { display: none !important; }
+.admin-mode:not(.admin-preview) .site-nav.admin-nav { display: flex !important; }
 .signed-out .site-nav, .signed-out .rail, .signed-out .topbar { display: none !important; }
 @media (min-width: 1024px) { .signed-out .app { grid-template-columns: minmax(0, 1fr); } .signed-out main#main, .signed-out .site-footer { grid-column: 1; } }
 .signed-out .site-footer p { text-align: center; margin: 0 auto; }

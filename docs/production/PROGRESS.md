@@ -2,6 +2,12 @@
 
 Updated incrementally. Newest entry first.
 
+## 2026-12-14 — session 9: admin mode + content editor
+
+- **Admin mode**: the admin account (admins/{uid}, checked with `documents:batchGet` so learners get no 404) sees only Dashboard, Content and Preview site, also after a reload (cached per account in `n5-admin`, re-checked in the background; logout forgets it). Fixes "reload shows the learner site".
+- **Content editor** (`#/admin/content`, docs/admin.md): search all data, edit any field, add/duplicate/delete items, validation, review of changes, publish as one commit via the GitHub API with the owner's fine-grained key (browser-only). `app/js/jsonfmt.js` patches only the edited lines (unit test: every data file, random edits). Sentence questions also update `tools/sentences/*.txt` (checked identical to `build_sentences.py`). CSP: `api.github.com` added to connect-src.
+- Tests: e2e "admin mode", "admin content editor" (fake GitHub), unit jsonfmt.
+
 ## 2026-12-13 — session 8: admin dashboard + four learner features
 
 - **Admin dashboard** (`#/admin`, docs/admin.md): `tools/admin-stats.mjs` (GitHub Actions every 6 h) writes totals only to `admin/stats`; the `ADMIN_EMAIL` secret marks `admins/{uid}`; rules let only that account read. Charts: active learners and sign-ups per day, lesson funnel, streaks, goals, tests, hardest items, site health. Tests: unit (logic), emulator (job + rules), e2e.

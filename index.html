@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.google.com/recaptcha/ https://www.gstatic.com/recaptcha/; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self' https://firebaseappcheck.googleapis.com https://www.google.com/recaptcha/ https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://firestore.googleapis.com https://firebasevertexai.googleapis.com https://generativelanguage.googleapis.com; frame-src https://www.google.com/recaptcha/ https://recaptcha.google.com/recaptcha/; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.google.com/recaptcha/ https://www.gstatic.com/recaptcha/; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self' https://firebaseappcheck.googleapis.com https://www.google.com/recaptcha/ https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://firestore.googleapis.com https://firebasevertexai.googleapis.com https://generativelanguage.googleapis.com https://api.github.com; frame-src https://www.google.com/recaptcha/ https://recaptcha.google.com/recaptcha/; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="google-site-verification" content="_ZJuUBKWWSwTLgqpS6dJ2aGRwi1ZVPw0pOprg3TSWt0">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Nihongo Michi · Learn Japanese</title>
@@ -38,7 +38,7 @@
   </header>
   <aside class="rail">
     <a class="brand" href="#/" aria-label="Nihongo Michi home"><img class="seal logo" src="app/icon.svg" alt="" width="34" height="34"><span class="name">Nihongo <span>Michi</span></span></a>
-    <nav class="site-nav" aria-label="Main">
+    <nav class="site-nav learn-nav" aria-label="Main">
       <a href="#/" data-icon="house"><span class="t">Home</span></a>
       <a href="#/reviews" data-icon="repeat-2"><span class="t">Reviews</span> <span id="due-badge" class="badge" hidden></span></a>
       <a href="#/mock" data-mock data-icon="graduation-cap"><span class="t"><span class="long">Mock exams</span><span class="short">Mock</span></span></a>
@@ -46,6 +46,11 @@
       <a href="#/progress" data-icon="chart-column"><span class="t">Progress</span></a>
       <a href="#/search" data-icon="search" class="secondary"><span class="t">Search</span> <kbd class="hint-key">/</kbd></a>
       <a href="#/settings" data-icon="settings" class="secondary"><span class="t">Settings</span></a>
+    </nav>
+    <nav class="site-nav admin-nav" aria-label="Admin">
+      <a href="#/admin" data-icon="chart-column"><span class="t">Dashboard</span></a>
+      <a href="#/admin/content" data-icon="pen-line"><span class="t">Content</span></a>
+      <a href="#/admin/preview" data-icon="eye"><span class="t"><span class="long">Preview site</span><span class="short">Preview</span></span></a>
     </nav>
     <a href="#/account" id="account-link" class="account-link" hidden><span class="avatar"></span><span class="name">Account</span> <span id="sync-dot" class="sync-dot" role="img"></span></a>
   </aside>

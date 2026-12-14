@@ -1,5 +1,6 @@
 // Firestore security rules tests (run on the emulator): npm run test:rules
 import { test, before, after, beforeEach } from "node:test";
+import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { initializeTestEnvironment, assertSucceeds, assertFails } from "@firebase/rules-unit-testing";
 import { doc, getDoc, setDoc, updateDoc, deleteDoc, serverTimestamp, Timestamp } from "firebase/firestore";
@@ -85,4 +86,21 @@ test("admin dashboard: only a marked admin with a confirmed email reads admin/st
   await assertFails(setDoc(doc(as("A", true), "admins", "A"), { at: Timestamp.now() }), "nobody can make themselves admin");
   await assertSucceeds(getDoc(doc(as("boss", true), "admins", "boss")), "the admin sees their own mark");
   await assertFails(getDoc(doc(as("A", true), "admins", "boss")), "but not others'");
+});
+
+test("admin mode check (app/js/cloud.js isAdmin): REST batchGet of your own admins/{uid} says found or missing, never another's", async () => {
+  await env.withSecurityRulesDisabled((c) => setDoc(doc(c.firestore(), "admins", "boss"), { at: Timestamp.now() }));
+  const b64 = (o) => Buffer.from(JSON.stringify(o)).toString("base64url");
+  const token = (uid) => `${b64({ alg: "none", typ: "JWT" })}.${b64({ sub: uid, user_id: uid, aud: "demo-n5", iss: "https://securetoken.google.com/demo-n5", iat: Math.floor(Date.now() / 1000), exp: Math.floor(Date.now() / 1000) + 3600, email_verified: true, firebase: { sign_in_provider: "password" } })}.`;
+  const name = (uid) => `projects/demo-n5/databases/(default)/documents/admins/${uid}`;
+  const ask = (as, uid) => fetch("http://127.0.0.1:8080/v1/projects/demo-n5/databases/(default)/documents:batchGet", {
+    method: "POST", headers: { authorization: `Bearer ${token(as)}`, "content-type": "application/json" }, body: JSON.stringify({ documents: [name(uid)] }),
+  });
+  const boss = await ask("boss", "boss");
+  assert.equal(boss.status, 200);
+  assert.ok((await boss.json()).some((x) => x.found));
+  const learner = await ask("A", "A");
+  assert.equal(learner.status, 200, "a learner gets an answer, not an error");
+  assert.ok((await learner.json()).some((x) => x.missing));
+  assert.equal((await ask("A", "boss")).status, 403, "nobody can check someone else");
 });

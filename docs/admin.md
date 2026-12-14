@@ -22,4 +22,32 @@ items answered wrong most often, reminders, and the size of saved progress. Tota
 4. GitHub → Actions → **admin stats** → **Run workflow**. The log should say `admin: set`.
 5. Open `https://jeshnavvelagapudi07.github.io/n5/#/admin` while logged in with that account.
 
-The page has no link in the menu; bookmark it.
+## Admin mode
+The admin account sees only the admin pages: log in on the normal login page and you land on `#/admin`
+(Dashboard, Content, Preview site). Any other link sends you back there, also after a reload: the browser
+remembers that the account is the admin (`n5-admin` in localStorage, per account) and checks
+`admins/{uid}` again in the background on every visit. **Preview site** shows the learner pages in that tab
+only, with a "Back to admin" bar. Logging out forgets it.
+
+## Content editor (`#/admin/content`)
+Fix or add anything learners see: words, grammar, kanji, lesson tests, sentence questions, reading and
+listening, the lesson list. **Find text anywhere** searches every file; open a match, edit the fields, then
+**Review and publish**. Each publish is one commit on `main` (the site updates in 1–2 minutes; the test
+workflow checks the data afterwards and GitHub emails you if something is wrong).
+- Only the edited lines change in the file (`app/js/jsonfmt.js`), so the history stays readable.
+- Ids (and kanji characters) of existing items can't be changed: learners' reviews use them.
+- Broken items can't be published: duplicate choices or ids, a right answer that isn't a choice, a word-order
+  question whose order doesn't match its pieces, a sentence question without exactly one （　）.
+- Sentence questions are built from `tools/sentences/*.txt`; the editor changes the line there too.
+- Listening: the recorded audio isn't remade. If you change what is said, run `tools/make-audio-aivis.py`.
+- Not editable here (made by tools): `data/strokes.json`, `data/n5/kana.json`.
+
+### Connect GitHub (once per browser, free)
+1. Open https://github.com/settings/personal-access-tokens/new (logged in as the repository owner).
+2. Name `n5 content editor`, expiration 90 days.
+3. Repository access: **Only select repositories** → `n5`.
+4. Repository permissions → **Contents: Read and write**. Nothing else.
+5. **Generate token**, copy it and paste it on `#/admin/content` → **Save key**.
+
+The key stays in that browser only (localStorage), is sent only to `api.github.com`, and is removed when you
+log out. If it leaks, delete it on the same GitHub page: nothing else can use it. Make a new one when it expires.

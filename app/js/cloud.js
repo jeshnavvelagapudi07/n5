@@ -42,6 +42,13 @@ export async function adminStats() {
   return s ? JSON.parse(s) : null;
 }
 
+/** Whether this account is the site's admin (admins/{uid} exists; each account can read only its own). */
+export async function isAdmin(uid) {
+  // batchGet answers "missing" instead of a 404, so most accounts don't see a failed request in the console.
+  const r = await call(`${base()}:batchGet`, { method: "POST", body: { documents: [`projects/${FIREBASE.projectId}/databases/(default)/documents/admins/${uid}`] } });
+  return !!r?.some?.((x) => x.found);
+}
+
 export async function pull(uid) {
   const d = await call(docUrl(uid));
   const s = d?.fields?.progress?.stringValue;

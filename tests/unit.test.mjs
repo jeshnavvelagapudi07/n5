@@ -421,3 +421,27 @@ test("shadowing: what was heard is compared with the sentence or its reading, ig
   assert.equal(verdict(70).tone, "good");
   assert.equal(verdict(20).tone, "bad");
 });
+
+test("jsonfmt: patch keeps every data file's layout and changes only what was edited", async () => {
+  const { patch } = await import("../app/js/jsonfmt.js");
+  const { readdirSync } = await import("node:fs");
+  const walk = (d) => readdirSync(d, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(new URL(`${e.name}/`, d)) : [new URL(e.name, d)]));
+  let seed = 7;
+  const rnd = (n) => { seed = (seed * 16807) % 2147483647; return seed % n; };
+  const arrays = (v, out = []) => { if (Array.isArray(v)) { if (v.length) out.push(v); v.forEach((x) => arrays(x, out)); } else if (v && typeof v === "object") Object.values(v).forEach((x) => arrays(x, out)); return out; };
+  const strs = (v, out = []) => { if (v && typeof v === "object") for (const [k, x] of Object.entries(v)) { if (typeof x === "string") out.push([v, k]); else strs(x, out); } return out; };
+  for (const f of walk(new URL("../data/", import.meta.url))) {
+    const t = readFileSync(f, "utf8");
+    assert.equal(patch(t, JSON.parse(t)), t, `${f}: unchanged`);
+    for (let op = 0; op < 4; op++) {
+      const v = JSON.parse(t), a = arrays(v), s = strs(v);
+      if (op === 0 && s.length) { const [o, k] = s[rnd(s.length)]; o[k] += " — fixed \"x\"\n"; }
+      if (op === 1 && a.length) { const x = a[rnd(a.length)]; x.splice(rnd(x.length), 1); }
+      if (op === 2 && a.length) { const x = a[rnd(a.length)], i = rnd(x.length); x.splice(i + 1, 0, structuredClone(x[i])); }
+      if (op === 3) { const objs = s.map(([o]) => o).filter((o) => !Array.isArray(o)); if (objs.length) objs[rnd(objs.length)].added = ["a", 1]; }
+      const out = patch(t, v);
+      assert.deepEqual(JSON.parse(out), v, `${f}: op ${op}`);
+      if (op === 0) assert.ok(Math.abs(out.split("\n").length - t.split("\n").length) <= 1, `${f}: a text edit stays on its line`);
+    }
+  }
+});

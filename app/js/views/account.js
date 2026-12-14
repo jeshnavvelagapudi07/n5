@@ -6,11 +6,15 @@ import * as store from "../store.js";
 import { go } from "../router.js";
 import * as ai from "../ai.js";
 import { forgetTalks } from "../tutor.js";
+import * as adminmode from "../adminmode.js";
+import * as github from "../github.js";
 
 /** Everything personal this browser holds besides progress: the next person here must not see or use it. */
 export function forgetPerson() {
   ai.forget();
   forgetTalks();
+  adminmode.forget();
+  github.forget(); // the admin's content-editor key
   try { sessionStorage.removeItem("n5-after-login"); } catch {}
 }
 

@@ -711,3 +711,41 @@ a.level-card:hover .lc-rail { animation: rail-run 900ms var(--ease-out); }
 .speak-score.bad strong { color: var(--danger); }
 .speak-list { list-style: none; padding: 0; display: grid; gap: 6px; margin: var(--s-3) 0; }
 .speak-list li { display: flex; justify-content: space-between; gap: var(--s-3); border-bottom: 1px solid var(--line); padding: 6px 0; }
+
+/* ---------- admin content editor (views/content.js) ---------- */
+.ce-steps { display: grid; gap: var(--s-2); padding-left: 1.4em; margin: var(--s-3) 0; }
+.ce-key .field { max-width: 32rem; margin: var(--s-3) 0; }
+.ce-find { flex-wrap: nowrap; gap: var(--s-2); margin: var(--s-3) 0; }
+.ce-find input { flex: 1; min-width: 0; }
+.ce-hits { list-style: none; padding: 0; display: grid; gap: var(--s-3); }
+.ce-hit { font-size: var(--fs-sm); color: var(--ink-2); overflow-wrap: anywhere; }
+.ce-hit mark { background: var(--shu-soft); color: inherit; border-radius: 3px; padding: 0 2px; }
+.ce-lessons { width: 100%; font-size: var(--fs-sm); }
+.ce-lessons th, .ce-lessons td { padding: 6px 10px; text-align: left; white-space: nowrap; }
+.ce-files { columns: 2 18rem; padding-left: 1.2em; }
+.ce-files li { margin-bottom: var(--s-2); break-inside: avoid; }
+.ce-list > h2 .sub { font-weight: 400; font-size: var(--fs-sm); }
+.ce-rec { border-top: 1px solid var(--line); padding: var(--s-2) 0; }
+.ce-rec > summary { cursor: pointer; padding: var(--s-1) 0; overflow-wrap: anywhere; }
+.ce-rec[open] > summary { margin-bottom: var(--s-3); }
+.ce-fields { display: grid; gap: var(--s-3); }
+.ce-field { display: grid; gap: 4px; }
+.ce-field label, .ce-group legend { font-weight: 650; font-size: var(--fs-sm); }
+.ce-field input:not([type=checkbox]), .ce-field textarea, .ce-item input, .ce-item textarea, .ce-choice input[type=text] { width: 100%; }
+.ce-field textarea, .ce-item textarea { resize: vertical; font: inherit; }
+.ce-field.locked input { opacity: .7; }
+.ce-check { display: flex; align-items: center; gap: var(--s-2); }
+.ce-group { border: 1px solid var(--line); border-radius: var(--r-sm); padding: var(--s-3); display: grid; gap: var(--s-2); min-width: 0; }
+.ce-group > .btn, .ce-group > button { justify-self: start; }
+.ce-item, .ce-choice { display: flex; align-items: center; gap: var(--s-2); }
+.ce-choice input[type=radio] { flex: none; width: 18px; height: 18px; }
+.ce-sub { border-left: 3px solid var(--line-2); padding-left: var(--s-3); display: grid; gap: var(--s-2); }
+.ce-rec-actions { margin-top: var(--s-3); }
+.ce-filefields > summary { cursor: pointer; }
+.ce-filefields[open] > summary { margin-bottom: var(--s-3); }
+.ce-savebar { position: sticky; bottom: var(--s-3); z-index: 5; display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-3); padding: var(--s-3) var(--s-4); margin-top: var(--s-4); background: var(--surface); border: 1px solid var(--line-2); border-radius: var(--r-md); box-shadow: 0 6px 20px rgb(0 0 0 / .08); }
+.ce-changes { font-size: var(--fs-sm); overflow-wrap: anywhere; display: grid; gap: 4px; max-height: 22rem; overflow: auto; }
+.ce-review .field { margin: var(--s-3) 0; }
+@media (max-width: 1023.98px) {
+  .ce-savebar { bottom: calc(var(--tabbar-h) + env(safe-area-inset-bottom) + var(--s-2)); padding: var(--s-2) var(--s-3); gap: var(--s-2); }
+}

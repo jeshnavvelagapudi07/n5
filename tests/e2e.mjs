@@ -1034,6 +1034,11 @@ function fakeFirebase({ autoVerify = true } = {}) {
       Object.defineProperty(docs[uid], "atMs", { value: Date.now(), enumerable: false });
       return json(route, 200, { writeResults: [{ updateTime }], commitTime: updateTime });
     }
+    if (url.host === "firestore.googleapis.com" && url.pathname.endsWith(":batchGet")) {
+      const name = body.documents[0], uid = name.split("/").pop();
+      if (!name.includes("/admins/") || req.headers().authorization !== `Bearer tok-${uid}`) return json(route, 403, { error: { status: "PERMISSION_DENIED" } });
+      return json(route, 200, [admin.uid === uid ? { found: { name, fields: {} } } : { missing: name }]);
+    }
     if (url.host === "firestore.googleapis.com" && url.pathname.endsWith("/admin/stats")) {
       if (!admin.uid || req.headers().authorization !== `Bearer tok-${admin.uid}`) return json(route, 403, { error: { status: "PERMISSION_DENIED", message: "Missing or insufficient permissions." } });
       return admin.stats ? json(route, 200, { fields: { json: { stringValue: JSON.stringify(admin.stats) } } }) : json(route, 404, { error: { status: "NOT_FOUND" } });
@@ -1175,6 +1180,153 @@ await t("admin: only the admin sees the dashboard; totals, charts with table vie
   await p.close();
 });
 
+/** A fake GitHub API for the content editor: serves the repository's files from disk and records commits. */
+async function fakeGitHub(p, key) {
+  const { createHash } = await import("node:crypto");
+  const files = new Map(), commits = [];
+  const sha = (t) => createHash("sha1").update(t).digest("hex");
+  const text = (path) => files.has(path) ? files.get(path) : readFileSync(new URL(`../${path}`, import.meta.url), "utf8");
+  const walk = (dir) => readdirSync(new URL(`../${dir}`, import.meta.url), { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(`${dir}/${e.name}`) : [`${dir}/${e.name}`]));
+  let head = "c0", pending = null;
+  const cors = { "access-control-allow-origin": "*", "access-control-allow-headers": "*", "access-control-allow-methods": "*" };
+  await p.context().route(/api\.github\.com/, (route) => {
+    const req = route.request(), url = new URL(req.url());
+    const json = (status, body) => route.fulfill({ status, headers: { ...cors, "content-type": "application/json" }, body: JSON.stringify(body) });
+    if (req.method() === "OPTIONS") return route.fulfill({ status: 204, headers: cors });
+    if (req.headers().authorization !== `Bearer ${key}`) return json(401, { message: "Bad credentials" });
+    const path = url.pathname.replace(/^\/repos\/jeshnavvelagapudi07\/n5/, "");
+    const body = req.postData() ? JSON.parse(req.postData()) : {};
+    if (path === "/git/ref/heads/main") return json(200, { object: { sha: head } });
+    if (path === "/git/trees/main") return json(200, { tree: walk("data").map((x) => ({ path: x, type: "blob" })) });
+    if (path.startsWith("/contents/")) {
+      const f = decodeURIComponent(path.slice(10));
+      if (f === "tools/sentences") return json(200, readdirSync(new URL("../tools/sentences", import.meta.url)).map((name) => ({ name, type: "file" })));
+      const t = text(f);
+      return json(200, { content: Buffer.from(t).toString("base64"), sha: sha(t) });
+    }
+    if (path.startsWith("/git/commits/")) return json(200, { tree: { sha: "t0" } });
+    if (path === "/git/trees") { pending = body.tree; return json(201, { sha: "t1" }); }
+    if (path === "/git/commits") { commits.push({ message: body.message, files: pending }); return json(201, { sha: `c${commits.length}` }); }
+    if (path === "/git/refs/heads/main") { for (const f of commits.at(-1).files) files.set(f.path, f.content); head = body.sha; return json(200, {}); }
+    return json(404, { message: "Not Found" });
+  });
+  return { commits, files };
+}
+
+/** Signs up as the site's admin (marked in admins/{uid}) and waits for the admin pages. */
+async function adminLogin(fb) {
+  fb.admin.uid = "u1";
+  const p = await fb.page();
+  await p.goto(BASE + "#/signup");
+  await p.click("button:has-text('Continue with email')");
+  await p.fill("#f-email", "owner@example.com");
+  await p.fill("#f-password", "pass word 42");
+  await p.click("button:has-text('Sign up')");
+  await p.waitForFunction(() => location.hash === "#/admin");
+  return p;
+}
+
+await t("admin mode: the admin account sees only admin pages, also after a reload; preview the site; a learner doesn't", async () => {
+  const fb = fakeFirebase();
+  const p = await adminLogin(fb);
+  await p.locator("main h1:has-text('Admin')").waitFor();
+  assert.ok(await p.locator(".admin-nav a[href='#/admin/content']").first().isVisible());
+  assert.equal(await p.locator(".learn-nav a[href='#/reviews']").first().isVisible(), false, "no learner menu");
+  await p.reload();
+  await p.locator("main h1:has-text('Admin')").waitFor();
+  assert.equal(await p.evaluate(() => location.hash), "#/admin", "still the admin page after a reload");
+  await p.goto(BASE + "#/lesson/1");
+  await p.waitForFunction(() => location.hash === "#/admin");
+  await p.reload();
+  await p.locator("main h1:has-text('Admin')").waitFor();
+  assert.equal(await p.locator(".learn-nav a[href='#/reviews']").first().isVisible(), false);
+  // Preview the site as a learner (this tab only), then back.
+  await p.locator(".admin-nav a[href='#/admin/preview']").first().click();
+  await p.locator(".levels").waitFor();
+  await p.locator("main .admin-banner").waitFor();
+  assert.ok(await p.locator(".learn-nav a[href='#/reviews']").first().isVisible());
+  await p.click("main .admin-banner a:has-text('Back to admin')");
+  await p.locator("main h1:has-text('Admin')").waitFor();
+  await p.goto(BASE + "#/");
+  await p.waitForFunction(() => location.hash === "#/admin");
+  // Logging out forgets it; a learner on the same device gets the learner site.
+  await p.goto(BASE + "#/account");
+  await p.click("main button:has-text('Log out')");
+  await p.locator("#f-email").waitFor();
+  assert.equal(await p.evaluate(() => localStorage.getItem("n5-admin")), null);
+  await p.goto(BASE + "#/signup");
+  await p.click("button:has-text('Continue with email')");
+  await p.fill("#f-email", "learner@example.com");
+  await p.fill("#f-password", "pass word 43");
+  await p.click("button:has-text('Sign up')");
+  await p.locator(".levels").waitFor();
+  assert.equal(await p.locator(".admin-nav").first().isVisible(), false);
+  assert.ok(await p.locator(".learn-nav a[href='#/reviews']").first().isVisible());
+  for (let i = errors.length - 1; i >= 0; i--) if (/status of (403|404)/.test(errors[i])) errors.splice(i, 1);
+  await p.close();
+});
+
+await t("admin content editor: GitHub key, find text, edit a word, publish only the changed line; sentence questions update their source", async () => {
+  const fb = fakeFirebase();
+  const p = await adminLogin(fb);
+  const KEY = "github_pat_TESTTESTTESTTESTTESTTEST123";
+  const gh = await fakeGitHub(p, KEY);
+  await p.locator(".admin-nav a[href='#/admin/content']").first().click();
+  await p.locator("#gh-key").fill("hello");
+  await p.click("button:has-text('Save key')");
+  await p.locator(".ce-key:has-text(\"doesn't look like a GitHub key\")").waitFor();
+  await p.locator("#gh-key").fill(KEY);
+  await p.click("button:has-text('Save key')");
+  await p.locator(".ce-key:has-text('Connected to GitHub')").first().waitFor();
+  await p.locator("table.ce-lessons a[href='#/admin/content/n5~vocab~lesson-01.json']").waitFor();
+  if (process.env.SHOT) await p.screenshot({ path: `${process.env.SHOT}/content-home.png`, fullPage: false });
+  // Find text anywhere, then open the match.
+  await p.fill("#ce-find", "I; me");
+  await p.click("button:has-text('Find')");
+  await p.locator(".ce-hits a[href*='n5~vocab~lesson-01.json']").first().click();
+  await p.locator(".ce-rec[open][data-id='n5-l1-v1']").waitFor();
+  assert.equal(await p.locator(".ce-rec[open] .ce-field.locked input").first().inputValue(), "n5-l1-v1", "ids can't be changed");
+  const meaning = p.locator(".ce-rec[open] .ce-field:has(label:text-is('Meaning')) input");
+  assert.equal(await meaning.inputValue(), "I; me");
+  await meaning.fill("I; me (polite)");
+  await p.locator(".ce-savebar:has-text('1 change')").waitFor();
+  if (process.env.SHOT) { await p.screenshot({ path: `${process.env.SHOT}/content-edit.png`, fullPage: false }); await p.setViewportSize({ width: 390, height: 800 }); await p.screenshot({ path: `${process.env.SHOT}/content-edit-phone.png` }); await p.setViewportSize({ width: 1280, height: 720 }); }
+  await p.click(".ce-savebar button:has-text('Review and publish')");
+  assert.match(await p.locator(".ce-changes").innerText(), /n5-l1-v1 › meaning: “I; me” → “I; me \(polite\)”/);
+  await p.click(".ce-review button:has-text('Publish')");
+  await p.locator(".ce-review:has-text('Published.')").waitFor();
+  assert.equal(gh.commits.length, 1);
+  const [f] = gh.commits[0].files;
+  assert.equal(f.path, "data/n5/vocab/lesson-01.json");
+  const before = readFileSync(new URL("../data/n5/vocab/lesson-01.json", import.meta.url), "utf8").split("\n"), after = f.content.split("\n");
+  assert.equal(after.length, before.length);
+  assert.deepEqual(after.map((l, i) => (l === before[i] ? null : l)).filter(Boolean), ['   "meaning": "I; me (polite)",'], "only the edited line changed");
+  assert.match(gh.commits[0].message, /admin content editor/);
+  // A test question: a broken one can't be published.
+  await p.goto(BASE + "#/admin/content/n5~tests~lesson-01.json");
+  await p.locator(".ce-rec").first().locator("summary").click();
+  const first = p.locator(".ce-rec[open] .ce-choice input[type=text]");
+  await first.nth(1).fill(await first.nth(0).inputValue());
+  await p.click(".ce-savebar button:has-text('Review and publish')");
+  await p.locator(".ce-review .notice:has-text('two choices are the same')").waitFor();
+  assert.ok(await p.locator(".ce-review button:has-text('Publish')").isDisabled());
+  // Sentence questions: the JSON and its source line in tools/sentences change together.
+  await p.click(".ce-savebar button:has-text('Undo all')");
+  await p.goto(BASE + "#/admin/content/n5~sentences~lesson-01.json");
+  await p.locator(".ce-rec").first().locator("summary").click();
+  await p.locator(".ce-rec[open] .ce-field:has(label:text-is('En')) input").fill("Nice to meet you. I am Tanaka.");
+  await p.click(".ce-savebar button:has-text('Review and publish')");
+  await p.click(".ce-review button:has-text('Publish')");
+  await p.locator(".ce-review:has-text('Published.')").waitFor();
+  const paths = gh.commits[1].files.map((x) => x.path).sort();
+  assert.deepEqual(paths, ["data/n5/sentences/lesson-01.json", "tools/sentences/l01-05.txt"]);
+  const txt = gh.commits[1].files.find((x) => x.path.endsWith(".txt")).content;
+  assert.match(txt, /^n5-l1-v1\|はじめまして。（　）は たなかです。どうぞ よろしく。\|わたし\|だれ\|なんさい\|いいえ\|Nice to meet you\. I am Tanaka\.$/m);
+  assert.equal(txt.split("\n").length, readFileSync(new URL("../tools/sentences/l01-05.txt", import.meta.url), "utf8").split("\n").length);
+  for (let i = errors.length - 1; i >= 0; i--) if (/status of (403|404)/.test(errors[i])) errors.splice(i, 1);
+  await p.close();
+});
+
 await t("accounts: App Check: cloud saves carry a token from reCAPTCHA, loaded only once someone logs in", async () => {
   const fb = fakeFirebase();
   const p = await fb.page();
@@ -1259,7 +1411,7 @@ await t("accounts: login required, sign up keeps guest progress, saves to the cl
   await p.evaluate(() => localStorage.setItem("n5-progress", JSON.stringify({ v: 1, settings: {}, lessons: { 1: { done: { goal: 1 }, scores: {} } }, tests: {}, srs: { "v:n5-l1-v1": { s: 1, due: 0, ok: 1, bad: 0 } } })));
   await go(p, "#/lesson/2");
   assert.equal(await p.locator("main h1").innerText(), "Log in");
-  assert.ok(!(await p.locator(".site-nav").isVisible()), "nav hidden when logged out");
+  assert.ok(!(await p.locator(".site-nav.learn-nav").isVisible()), "nav hidden when logged out");
   await p.click("text=Create an account");
   await p.locator("main h1:has-text('Create your account')").waitFor();
   await p.click("button:has-text('Continue with email')");
