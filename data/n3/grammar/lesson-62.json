@@ -6,9 +6,10 @@
    "pattern": "～させられる",
    "title": "be made to do something",
    "formation": "Group I あ-row + せられる / Group II stem + させられる",
-   "explanation": "The subject is made to act, usually against their wishes. Mark the person imposing the action with に.",
+   "explanation": "Use this when someone makes you do something, often against your wishes. The person who has to act is the subject, as when an applicant is kept waiting. A simple passive describes what happens to you without necessarily making you perform another action.",
    "notes": [
-    "する becomes させられる and 来る becomes 来させられる. 書かせられる often shortens to 書かされる."
+    "する becomes させられる and 来る becomes 来させられる. 書かせられる often shortens to 書かされる.",
+    "Mark the person who makes you act with ni. Reversing the roles changes who had to do the work."
    ],
    "examples": [
     {
@@ -33,9 +34,10 @@
    "pattern": "～させてほしい",
    "title": "ask to be allowed to act",
    "formation": "V-causative て-form + ほしい",
-   "explanation": "State that you want someone to let you do something.",
+   "explanation": "Use this to ask someone to let you do something, such as try again or take a day to think. The causative form shows that the listener can give permission. With plain te hoshii, you want the other person to do the action.",
    "notes": [
-    "Use a more indirect request in a formal interview."
+    "Use a more indirect request in a formal interview.",
+    "When you mean “let me try,” check that the verb before hoshii includes the causative ending. Otherwise you may ask the listener to try."
    ],
    "examples": [
     {
@@ -60,9 +62,10 @@
    "pattern": "～において",
    "title": "at a formal setting",
    "formation": "N + において",
-   "explanation": "Identify the setting, time or field of an event in formal language.",
+   "explanation": "Use this formal expression to name the place or setting of an event. It often appears in notices about interviews, meetings or other official activities. In everyday conversation, de is usually enough for the place where something happens.",
    "notes": [
-    "Use における before a noun."
+    "Use における before a noun.",
+    "Do not use this to mark a destination. Use ni or e when saying where you are going."
    ],
    "examples": [
     {
@@ -87,9 +90,10 @@
    "pattern": "～ため",
    "title": "because of a cause",
    "formation": "V-plain / i-adj / na-adj + な / N + の + ため",
-   "explanation": "State a cause in a formal explanation, often for an unexpected problem or change.",
+   "explanation": "Use tame to give a reason in a report or formal explanation. A train delay, for example, can explain why someone missed the start of an interview. Kara sounds more conversational and can express a more personal reason.",
    "notes": [
-    "Use context to distinguish this use from ために expressing a purpose."
+    "Use context to distinguish this use from ために expressing a purpose.",
+    "A noun needs no before tame. After a plain verb, including a past verb, attach tame directly."
    ],
    "examples": [
     {
@@ -114,9 +118,10 @@
    "pattern": "～ばかりか",
    "title": "even more than that",
    "formation": "V-plain / i-adj / na-adj + な / N + ばかりか…も",
-   "explanation": "Add a second fact that goes beyond what the first one suggests.",
+   "explanation": "Use this when you add a second fact that makes the first seem even more striking. Both facts can be good, or both can be bad. It sounds more emphatic than dake de naku, which can simply add another item.",
    "notes": [
-    "The second fact usually strengthens the first in the same direction."
+    "The second fact usually strengthens the first in the same direction.",
+    "Before bakari ka, use a noun directly. Avoid adding no as you would before tame."
    ],
    "examples": [
     {
@@ -141,9 +146,10 @@
    "pattern": "～以外",
    "title": "apart from",
    "formation": "N + 以外",
-   "explanation": "Exclude one item from a larger group, or introduce an extra item beyond it.",
+   "explanation": "Use this to set one person or thing apart from a group. It can mean “except” when you describe the rest, or “besides” when you ask what else is needed. Dake limits attention to the named item instead.",
    "notes": [
-    "以外は marks an exception. 以外にも introduces additions."
+    "以外は marks an exception. 以外にも introduces additions.",
+    "Place the item you are setting aside before igai. If everyone except you attended, your name belongs before igai."
    ],
    "examples": [
     {

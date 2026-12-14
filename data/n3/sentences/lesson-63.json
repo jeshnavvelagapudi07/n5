@@ -5,7 +5,7 @@
   {
    "id": "s-n3-l63-v1",
    "word": "n3-l63-v1",
-   "q": "つきいちどの（　）にでる。",
+   "q": "町の代表が集まる（　）は、毎月ここで開かれる。",
    "choices": [
     "かいごう",
     "しゅくはくひ",
@@ -13,12 +13,12 @@
     "しんじん"
    ],
    "answer": 0,
-   "en": "かいごう (kaigou) — meeting; assembly; gathering"
+   "en": "The monthly meeting of town representatives takes place here."
   },
   {
    "id": "s-n3-l63-v2",
    "word": "n3-l63-v2",
-   "q": "じぜんに（　）をする。",
+   "q": "本番の前に、司会者と進行の（　）をした。",
    "choices": [
     "うちあわせ",
     "じすい",
@@ -26,12 +26,12 @@
     "こうぶつ"
    ],
    "answer": 0,
-   "en": "うちあわせ (uchiawase) — (preparatory) meeting; briefing session; (making) advance arrangements"
+   "en": "I met with the host before the show to discuss how it would run."
   },
   {
    "id": "s-n3-l63-v3",
    "word": "n3-l63-v3",
-   "q": "じょうしに（　）しょをかきなおさせられた。",
+   "q": "出張から戻り、上司に仕事の結果を（　）した。",
    "choices": [
     "ほうこく",
     "じょうしゃ",
@@ -39,12 +39,12 @@
     "にゅうじょう"
    ],
    "answer": 0,
-   "en": "My supervisor made me rewrite the report."
+   "en": "After my business trip, I reported the results of my work to my supervisor."
   },
   {
    "id": "s-n3-l63-v4",
    "word": "n3-l63-v4",
-   "q": "あたらしい（　）をけんとうする。",
+   "q": "会議を短くしようという私の（　）に、全員が賛成した。",
    "choices": [
     "ていあん",
     "きょり",
@@ -52,12 +52,12 @@
     "じゅんびうんどう"
    ],
    "answer": 0,
-   "en": "ていあん (teian) — proposal; proposition; suggestion"
+   "en": "Everyone agreed with my proposal to shorten meetings."
   },
   {
    "id": "s-n3-l63-v5",
    "word": "n3-l63-v5",
-   "q": "（　）というのはへんじのことです。",
+   "q": "昨日送ったメールに、まだ（　）が来ない。",
    "choices": [
     "へんしん",
     "いぜん",
@@ -65,25 +65,25 @@
     "しんぽ"
    ],
    "answer": 0,
-   "en": "A reply means an answer."
+   "en": "I still haven't received a reply to the email I sent yesterday."
   },
   {
    "id": "s-n3-l63-v6",
    "word": "n3-l63-v6",
-   "q": "あたらしいていあんを（　）する。",
+   "q": "この案を実行できるかどうか、十分に（　）してから決めよう。",
    "choices": [
     "けんとう",
     "ぼうけん",
-    "かんさつ",
+    "ねあげ",
     "インタビュー"
    ],
    "answer": 0,
-   "en": "けんとう (kentou) — consideration; examination; investigation"
+   "en": "Let's decide after carefully considering whether we can carry out this plan."
   },
   {
    "id": "s-n3-l63-v7",
    "word": "n3-l63-v7",
-   "q": "いけんをだして（　）する。",
+   "q": "賛成の人と反対の人の間で、激しい（　）が続いた。",
    "choices": [
     "ぎろん",
     "しんぽ",
@@ -91,12 +91,12 @@
     "ちゅうもく"
    ],
    "answer": 0,
-   "en": "ぎろん (giron) — argument; discussion; dispute"
+   "en": "A heated debate continued between supporters and opponents."
   },
   {
    "id": "s-n3-l63-v8",
    "word": "n3-l63-v8",
-   "q": "かいぎで（　）する。",
+   "q": "会議で初めて（　）した時、緊張で声がふるえた。",
    "choices": [
     "はつげん",
     "ひやあせ",
@@ -104,12 +104,12 @@
     "なっとく"
    ],
    "answer": 0,
-   "en": "はつげん (hatsugen) — statement; remark; observation"
+   "en": "My voice shook with nerves the first time I spoke at a meeting."
   },
   {
    "id": "s-n3-l63-v9",
    "word": "n3-l63-v9",
-   "q": "はなしの（　）をかく。",
+   "q": "発表の終わりに、話の要点を短く（　）として述べた。",
    "choices": [
     "まとめ",
     "けっせき",
@@ -117,12 +117,12 @@
     "とうあん"
    ],
    "answer": 0,
-   "en": "まとめ (matome) — summary; recapitulation; aggregation"
+   "en": "I briefly restated the main points as a summary at the end of my presentation."
   },
   {
    "id": "s-n3-l63-v10",
    "word": "n3-l63-v10",
-   "q": "てがみの（　）をよむ。",
+   "q": "題名だけでは、記事の（　）までは分からない。",
    "choices": [
     "ないよう",
     "しぼう",
@@ -130,12 +130,12 @@
     "せいぞう"
    ],
    "answer": 0,
-   "en": "ないよう (naiyou) — contents; content; substance"
+   "en": "The title alone doesn't tell you what's in the article."
   },
   {
    "id": "s-n3-l63-v11",
    "word": "n3-l63-v11",
-   "q": "さいきんの（　）をはなす。",
+   "q": "昼休みには、昨日の試合が（　）になった。",
    "choices": [
     "わだい",
     "おりがみ",
@@ -143,25 +143,25 @@
     "かんじょう"
    ],
    "answer": 0,
-   "en": "わだい (wadai) — topic; subject"
+   "en": "Yesterday's game became a topic of conversation during lunch break."
   },
   {
    "id": "s-n3-l63-v12",
    "word": "n3-l63-v12",
-   "q": "きょうの（　）をきめる。",
+   "q": "会議で話し合う（　）を、事前に三つ決めておいた。",
    "choices": [
     "ぎだい",
-    "さんかしゃ",
+    "てんき",
     "あいず",
     "くさ"
    ],
    "answer": 0,
-   "en": "ぎだい (gidai) — topic of discussion; agenda"
+   "en": "We chose three agenda items in advance for the meeting."
   },
   {
    "id": "s-n3-l63-v13",
    "word": "n3-l63-v13",
-   "q": "（　）をたてる。",
+   "q": "今年は売り上げを二倍にするという（　）を立てた。",
    "choices": [
     "もくひょう",
     "ちゅうしゃ",
@@ -169,12 +169,12 @@
     "パスワード"
    ],
    "answer": 0,
-   "en": "もくひょう (mokuhyou) — goal; target; aim"
+   "en": "We set a goal of doubling sales this year."
   },
   {
    "id": "s-n3-l63-v14",
    "word": "n3-l63-v14",
-   "q": "あたらしい（　）をだす。",
+   "q": "子供向けの番組の（　）を考えるのが私の仕事だ。",
    "choices": [
     "きかく",
     "さくしゃ",
@@ -182,12 +182,12 @@
     "じょうざい"
    ],
    "answer": 0,
-   "en": "きかく (kikaku) — planning; plan; project"
+   "en": "My job is to develop ideas for children's programs."
   },
   {
    "id": "s-n3-l63-v15",
    "word": "n3-l63-v15",
-   "q": "（　）のチームにはいる。",
+   "q": "新しいアプリを作る（　）に、十人の社員が参加した。",
    "choices": [
     "プロジェクト",
     "りょっか",
@@ -195,12 +195,12 @@
     "しゃりょう"
    ],
    "answer": 0,
-   "en": "プロジェクト (purojiekuto) — project"
+   "en": "Ten employees joined a project to build a new app."
   },
   {
    "id": "s-n3-l63-v16",
    "word": "n3-l63-v16",
-   "q": "（　）のこうていをかくにんする。",
+   "q": "箱に商品を詰める（　）が、まだ半分残っている。",
    "choices": [
     "さぎょう",
     "しゅくはくひ",
@@ -208,12 +208,12 @@
     "かいが"
    ],
    "answer": 0,
-   "en": "さぎょう (sagyou) — work; operation; task"
+   "en": "Half the work of packing the products into boxes remains."
   },
   {
    "id": "s-n3-l63-v17",
    "word": "n3-l63-v17",
-   "q": "さぎょうの（　）をかくにんする。",
+   "q": "工場で、紙が本になるまでの全（　）を見学した。",
    "choices": [
     "こうてい",
     "ひょうじ",
@@ -221,12 +221,12 @@
     "よそおい"
    ],
    "answer": 0,
-   "en": "こうてい (koutei) — process; operation; stage of a process"
+   "en": "At the factory we saw every step in the process of turning paper into books."
   },
   {
    "id": "s-n3-l63-v18",
    "word": "n3-l63-v18",
-   "q": "かいの（　）をまかせる。",
+   "q": "今日の会議の（　）は、司会の田中さんに任せよう。",
    "choices": [
     "しんこう",
     "けんぶつ",
@@ -234,38 +234,38 @@
     "こきゅう"
    ],
    "answer": 0,
-   "en": "しんこう (shinkou) — moving forward (e.g. of a vehicle); onward movement"
+   "en": "Let's leave the running of today's meeting to our chair, Tanaka."
   },
   {
    "id": "s-n3-l63-v19",
    "word": "n3-l63-v19",
-   "q": "しのはっぴょうによると、あたらしいはしはらいげつ（　）するそうだ。",
+   "q": "三年かけて作った映画が、ついに（　）した。",
    "choices": [
     "かんせい",
     "うんどうじょう",
     "こうげい",
-    "きろく"
+    "さっか"
    ],
    "answer": 0,
-   "en": "The city says the new bridge will be finished next month."
+   "en": "The film we spent three years making is finally complete."
   },
   {
    "id": "s-n3-l63-v20",
    "word": "n3-l63-v20",
-   "q": "しごとが（　）する。",
+   "q": "受付は午後五時で（　）し、その後は申し込めません。",
    "choices": [
     "しゅうりょう",
     "こよう",
     "のこりもの",
-    "てつづき"
+    "せんざい"
    ],
    "answer": 0,
-   "en": "しゅうりょう (shuuryou) — end; close; conclusion"
+   "en": "Registration ends at five in the afternoon, and you cannot apply after that."
   },
   {
    "id": "s-n3-l63-v21",
    "word": "n3-l63-v21",
-   "q": "かいぎを（　）する。",
+   "q": "試合の（　）を知らせるふえが鳴り、選手が走り出した。",
    "choices": [
     "かいし",
     "いぜん",
@@ -273,12 +273,12 @@
     "そうたい"
    ],
    "answer": 0,
-   "en": "かいし (kaishi) — start; commencement; beginning"
+   "en": "The whistle signaled the start of the match, and the players began to run."
   },
   {
    "id": "s-n3-l63-v22",
    "word": "n3-l63-v22",
-   "q": "はっぴょうはあすに（　）するとのことでした。",
+   "q": "会議の時間を朝から午後に（　）した。",
    "choices": [
     "へんこう",
     "とくちょう",
@@ -286,12 +286,12 @@
     "ひょうげんりょく"
    ],
    "answer": 0,
-   "en": "We were told the announcement would be moved to tomorrow."
+   "en": "We changed the meeting time from morning to afternoon."
   },
   {
    "id": "s-n3-l63-v23",
    "word": "n3-l63-v23",
-   "q": "げんばの（　）をせつめいする。",
+   "q": "現場の（　）を知るため、今何が起きているか聞いた。",
    "choices": [
     "じょうきょう",
     "かたがた",
@@ -299,12 +299,12 @@
     "きんりん"
    ],
    "answer": 0,
-   "en": "じょうきょう (joukyou) — state of affairs; situation; conditions"
+   "en": "I asked what was happening right then to understand the situation on site."
   },
   {
    "id": "s-n3-l63-v24",
    "word": "n3-l63-v24",
-   "q": "きかいの（　）をしらべる。",
+   "q": "古い車だが、エンジンは今も良い（　）を保っている。",
    "choices": [
     "じょうたい",
     "ほどう",
@@ -312,25 +312,25 @@
     "しえん"
    ],
    "answer": 0,
-   "en": "じょうたい (joutai) — state; condition; situation"
+   "en": "It's an old car, but the engine is still in good condition."
   },
   {
    "id": "s-n3-l63-v25",
    "word": "n3-l63-v25",
-   "q": "もんだいを（　）する。",
+   "q": "長い間困っていた問題が、話し合いでようやく（　）した。",
    "choices": [
     "かいけつ",
     "とうばん",
-    "へんきん",
+    "しゅっぱつ",
     "さほう"
    ],
    "answer": 0,
-   "en": "かいけつ (kaiketsu) — settlement; solution; resolution"
+   "en": "We finally resolved a longstanding problem through discussion."
   },
   {
    "id": "s-n3-l63-v26",
    "word": "n3-l63-v26",
-   "q": "れんらくの（　）をえらぶ。",
+   "q": "電話が使えず、ほかに連絡する（　）もなかった。",
    "choices": [
     "しゅだん",
     "ながし",
@@ -338,12 +338,12 @@
     "りようしゃ"
    ],
    "answer": 0,
-   "en": "しゅだん (shudan) — means; way; method"
+   "en": "The phone wasn't working, and we had no other means of communication."
   },
   {
    "id": "s-n3-l63-v27",
    "word": "n3-l63-v27",
-   "q": "いまではまいかい、みほんをみせたあと、ふたりいちくみで（　）をせつめいしあってもらう。わたしもそばでみみをかたむけ、つぎのじゅぎょうのためにメモをとっている。",
+   "q": "作業の（　）を、一番から順に紙に書いた。",
    "choices": [
     "てじゅん",
     "こそだて",
@@ -351,12 +351,12 @@
     "じどう"
    ],
    "answer": 0,
-   "en": "Now pairs explain the steps to each other after my demonstration. I listen and take notes for the next lesson."
+   "en": "I wrote the steps of the task on paper in order, starting with step one."
   },
   {
    "id": "s-n3-l63-v28",
    "word": "n3-l63-v28",
-   "q": "（　）をていしゅつする。",
+   "q": "調査の結果を（　）にまとめて、部長に提出した。",
    "choices": [
     "ほうこくしょ",
     "きゅうじょ",
@@ -364,12 +364,12 @@
     "おまけ"
    ],
    "answer": 0,
-   "en": "ほうこくしょ (houkokusho) — (written) report"
+   "en": "I compiled the survey results into a report and submitted it to the department head."
   },
   {
    "id": "s-n3-l63-v29",
    "word": "n3-l63-v29",
-   "q": "（　）からみると、りようしゃはへっている。",
+   "q": "電話番号は、すべて半角の（　）で入力してください。",
    "choices": [
     "すうじ",
     "しんせき",
@@ -377,12 +377,12 @@
     "ぞうか"
    ],
    "answer": 0,
-   "en": "Judging by the figures, the number of users is falling."
+   "en": "Please enter the entire phone number using half-width digits."
   },
   {
    "id": "s-n3-l63-v30",
    "word": "n3-l63-v30",
-   "q": "ちゅうもんの（　）をしらべる。",
+   "q": "注文する商品の（　）を、十個から二十個に増やした。",
    "choices": [
     "すうりょう",
     "えいようし",
@@ -390,12 +390,12 @@
     "きのこ"
    ],
    "answer": 0,
-   "en": "すうりょう (suuryou) — quantity; volume; amount"
+   "en": "I increased the quantity ordered from ten items to twenty."
   },
   {
    "id": "s-n3-l63-v31",
    "word": "n3-l63-v31",
-   "q": "しごとの（　）をあげる。",
+   "q": "同じ時間で倍の仕事ができるほど、作業の（　）が上がった。",
    "choices": [
     "こうりつ",
     "ちほう",
@@ -403,12 +403,12 @@
     "どっかい"
    ],
    "answer": 0,
-   "en": "こうりつ (kouritsu) — efficiency"
+   "en": "Our work efficiency improved so much that we could do twice as much in the same time."
   },
   {
    "id": "s-n3-l63-v32",
    "word": "n3-l63-v32",
-   "q": "もくひょうを（　）する。",
+   "q": "全員が協力して、予定より早く目標を（　）した。",
    "choices": [
     "たっせい",
     "ちんもく",
@@ -416,12 +416,12 @@
     "しょくひ"
    ],
    "answer": 0,
-   "en": "たっせい (tassei) — achievement; attainment; accomplishment"
+   "en": "Everyone worked together and achieved the goal ahead of schedule."
   },
   {
    "id": "s-n3-l63-v33",
    "word": "n3-l63-v33",
-   "q": "さくぶんを（　）からかきなおした。",
+   "q": "やり方を間違えたので、（　）から全部やり直した。",
    "choices": [
     "さいしょ",
     "しだいに",
@@ -429,12 +429,12 @@
     "かこ"
    ],
    "answer": 0,
-   "en": "I rewrote the essay from scratch."
+   "en": "I used the wrong method, so I redid everything from the beginning."
   },
   {
    "id": "s-n3-l63-v34",
    "word": "n3-l63-v34",
-   "q": "ひきうけたからには（　）までやる。",
+   "q": "会議の（　）に、次に集まる日を決めてから帰った。",
    "choices": [
     "さいご",
     "りし",
@@ -442,12 +442,12 @@
     "えんやす"
    ],
    "answer": 0,
-   "en": "Now that I've taken it on, I'll see it through."
+   "en": "At the end of the meeting, we set the date for our next gathering before leaving."
   },
   {
    "id": "s-n3-l63-v35",
    "word": "n3-l63-v35",
-   "q": "かいぎの（　）でかえる。",
+   "q": "発表の（　）で画面が消えたが、そのまま話を続けた。",
    "choices": [
     "とちゅう",
     "なるべく",
@@ -455,51 +455,51 @@
     "いまのところ"
    ],
    "answer": 0,
-   "en": "とちゅう (tochuu) — on the way; en route"
+   "en": "The screen went blank midway through my presentation, but I kept talking."
   },
   {
    "id": "s-n3-l63-v36",
    "word": "n3-l63-v36",
-   "q": "（　）なれいをだす。",
+   "q": "いくら必要なのか、（　）な金額を教えてください。",
    "choices": [
     "ぐたいてき",
     "めいわく",
-    "めんどう",
+    "しんせん",
     "へいき"
    ],
    "answer": 0,
-   "en": "ぐたいてき (gutaiteki) — concrete; definite; specific"
+   "en": "Please give me a specific figure for how much you need."
   },
   {
    "id": "s-n3-l63-v37",
    "word": "n3-l63-v37",
-   "q": "じょうほうをたしかめることが（　）だとされている。",
+   "q": "命に関わる、とても（　）な知らせなので、よく聞いてください。",
    "choices": [
     "じゅうよう",
-    "ふあん",
+    "さかん",
     "たっぷり",
     "ふまん"
    ],
    "answer": 0,
-   "en": "Checking information is considered important."
+   "en": "This is a very important announcement affecting people's lives, so listen carefully."
   },
   {
    "id": "s-n3-l63-v38",
    "word": "n3-l63-v38",
-   "q": "ふつうしゃ　2じかんまで400えん／1か900えん　よやく（　）",
+   "q": "すでに登録した方は、二度目の手続きは（　）です。",
    "choices": [
     "ふよう",
     "かいてき",
-    "こんなん",
+    "しんせつ",
     "ひろびろ"
    ],
    "answer": 0,
-   "en": "Standard bike. Up to two hours ¥400 or all day ¥900. No booking needed."
+   "en": "Those already registered do not need to complete the procedure again."
   },
   {
    "id": "s-n3-l63-v39",
    "word": "n3-l63-v39",
-   "q": "ふたりの（　）てんをさがす。",
+   "q": "国は違っても、私たちには音楽という（　）の趣味がある。",
    "choices": [
     "きょうつう",
     "にがて",
@@ -507,38 +507,38 @@
     "ほんき"
    ],
    "answer": 0,
-   "en": "きょうつう (kyoutsuu) — common; shared; mutual"
+   "en": "We're from different countries, but we share an interest in music."
   },
   {
    "id": "s-n3-l63-v40",
    "word": "n3-l63-v40",
-   "q": "（　）にさんかする。",
+   "q": "誰よりも先に手を挙げ、（　）に意見を出した。",
    "choices": [
     "せっきょくてき",
-    "ていきてき",
+    "ゆうめい",
     "ゆたか",
     "しんちょう"
    ],
    "answer": 0,
-   "en": "せっきょくてき (sekkyokuteki) — positive; assertive; active"
+   "en": "I raised my hand before anyone else and actively offered my ideas."
   },
   {
    "id": "s-n3-l63-v41",
    "word": "n3-l63-v41",
-   "q": "（　）なほうほうをえらぶ。",
+   "q": "場面に合った（　）な言葉を選ぶのは難しい。",
    "choices": [
     "てきせつ",
-    "かんけつ",
+    "すずしい",
     "かのう",
     "めいわく"
    ],
    "answer": 0,
-   "en": "てきせつ (tekisetsu) — appropriate; suitable; fitting"
+   "en": "Choosing words appropriate to the situation is difficult."
   },
   {
    "id": "s-n3-l63-v42",
    "word": "n3-l63-v42",
-   "q": "じかんが（　）。",
+   "q": "旅行の日程が（　）まで、切符は買わないでください。",
    "choices": [
     "きまる",
     "くずれる",
@@ -546,12 +546,12 @@
     "もりあがる"
    ],
    "answer": 0,
-   "en": "きまる (kimaru) — to be decided; to be settled; to be fixed"
+   "en": "Please wait until the travel dates are settled before buying tickets."
   },
   {
    "id": "s-n3-l63-v43",
    "word": "n3-l63-v43",
-   "q": "ぜんいんで（　）。",
+   "q": "意見が違う時こそ、みんなで（　）ことが大切だ。",
    "choices": [
     "はなしあう",
     "みにつく",
@@ -559,12 +559,12 @@
     "きづく"
    ],
    "answer": 0,
-   "en": "はなしあう (hanashiau) — to discuss; to talk together"
+   "en": "It's especially important to talk things over when opinions differ."
   },
   {
    "id": "s-n3-l63-v44",
    "word": "n3-l63-v44",
-   "q": "しめきりに（　）。",
+   "q": "明日の会議に資料を（　）ため、残業した。",
    "choices": [
     "まにあわせる",
     "めをさます",
@@ -572,12 +572,12 @@
     "おこる"
    ],
    "answer": 0,
-   "en": "まにあわせる (maniawaseru) — to make do with; to manage with; to make shift"
+   "en": "I worked overtime to get the materials ready in time for tomorrow's meeting."
   },
   {
    "id": "s-n3-l63-v45",
    "word": "n3-l63-v45",
-   "q": "（　）のしごとがはいる。",
+   "q": "お（　）の方は、メールではなく電話でご連絡ください。",
    "choices": [
     "いそぎ",
     "じゅうたん",
@@ -585,12 +585,12 @@
     "いっけんや"
    ],
    "answer": 0,
-   "en": "いそぎ (isogi) — haste; hurry; urgency"
+   "en": "If you're in a hurry, please contact us by phone instead of email."
   },
   {
    "id": "s-n3-l63-v46",
    "word": "n3-l63-v46",
-   "q": "チームに（　）。",
+   "q": "来月から仲間が二人、新しくチームに（　）予定だ。",
    "choices": [
     "くわわる",
     "くりかえす",
@@ -598,12 +598,12 @@
     "きく"
    ],
    "answer": 0,
-   "en": "くわわる (kuwawaru) — to be added to; to be appended"
+   "en": "Two new members are due to join the team next month."
   },
   {
    "id": "s-n3-l63-v47",
    "word": "n3-l63-v47",
-   "q": "ぜいきんを（　）。",
+   "q": "朝食を（　）宿泊料金は、一人八千円です。",
    "choices": [
     "ふくむ",
     "よろこぶ",
@@ -611,12 +611,12 @@
     "きく"
    ],
    "answer": 0,
-   "en": "ふくむ (fukumu) — to contain; to comprise; to have"
+   "en": "The room rate including breakfast is 8,000 yen per person."
   },
   {
    "id": "s-n3-l63-v48",
    "word": "n3-l63-v48",
-   "q": "きんがくにそうりょうを（　）。",
+   "q": "交通費も予算に（　）のを忘れないでください。",
    "choices": [
     "ふくめる",
     "ひっこす",
@@ -624,38 +624,38 @@
     "としをとる"
    ],
    "answer": 0,
-   "en": "ふくめる (fukumeru) — to include (in a group or scope)"
+   "en": "Don't forget to include travel expenses in the budget."
   },
   {
    "id": "s-n3-l63-v49",
    "word": "n3-l63-v49",
-   "q": "しんぶんでもんだいを（　）。",
+   "q": "次の会議で、ごみの問題を議題として（　）ことにした。",
    "choices": [
     "とりあげる",
     "ちらかる",
-    "くらべる",
+    "うりきれる",
     "おもいやる"
    ],
    "answer": 0,
-   "en": "とりあげる (toriageru) — to pick up"
+   "en": "We decided to raise the waste problem at the next meeting."
   },
   {
    "id": "s-n3-l63-v50",
    "word": "n3-l63-v50",
-   "q": "しりょうでけっかを（　）。",
+   "q": "地図の赤い丸は、今いる場所を（　）印です。",
    "choices": [
     "しめす",
     "うけつける",
     "のばす",
-    "えがく"
+    "たたむ"
    ],
    "answer": 0,
-   "en": "しめす (shimesu) — to (take out and) show; to demonstrate; to tell"
+   "en": "The red circle on the map is a marker showing where you are now."
   },
   {
    "id": "s-n3-l63-v51",
    "word": "n3-l63-v51",
-   "q": "しごとを（　）する。",
+   "q": "準備の仕事を三人で（　）し、私は受付を受け持った。",
    "choices": [
     "ぶんたん",
     "とりひきさき",
@@ -663,12 +663,12 @@
     "ひやあせ"
    ],
    "answer": 0,
-   "en": "ぶんたん (buntan) — taking on one's share (e.g. of work); dividing (work, expenses, etc.) between; apportionment"
+   "en": "We divided the preparations among three people, and I took charge of reception."
   },
   {
    "id": "s-n3-l63-v52",
    "word": "n3-l63-v52",
-   "q": "ちょうさを（　）する。",
+   "q": "市は来月、住民を対象にアンケートを（　）する。",
    "choices": [
     "じっし",
     "しょうひん",
@@ -676,12 +676,12 @@
     "こうてい"
    ],
    "answer": 0,
-   "en": "じっし (jisshi) — enforcement; implementation; putting into practice"
+   "en": "The city will conduct a survey of residents next month."
   },
   {
    "id": "s-n3-l63-v53",
    "word": "n3-l63-v53",
-   "q": "にっていを（　）する。",
+   "q": "会議の日を決めるため、全員の予定を（　）した。",
    "choices": [
     "ちょうせい",
     "とりひきさき",
@@ -689,12 +689,12 @@
     "しょうが"
    ],
    "answer": 0,
-   "en": "ちょうせい (chousei) — adjustment; regulation; coordination"
+   "en": "We coordinated everyone's schedules to set a meeting date."
   },
   {
    "id": "s-n3-l63-v54",
    "word": "n3-l63-v54",
-   "q": "つぎの（　）にすすむ。",
+   "q": "まだ計画の（　）で、工事は始まっていない。",
    "choices": [
     "だんかい",
     "しゅざい",
@@ -702,12 +702,12 @@
     "こじんじょうほう"
    ],
    "answer": 0,
-   "en": "だんかい (dankai) — stage; step; phase"
+   "en": "We're still at the planning stage, and construction hasn't started."
   },
   {
    "id": "s-n3-l63-v55",
    "word": "n3-l63-v55",
-   "q": "（　）をぶちょうにみせる。",
+   "q": "新しい番組の目的や予算を（　）にまとめた。",
    "choices": [
     "きかくしょ",
     "じこく",
@@ -715,12 +715,12 @@
     "きしょう"
    ],
    "answer": 0,
-   "en": "きかくしょ (kikakusho) — (written) proposal"
+   "en": "I outlined the aims and budget for the new program in a project plan."
   },
   {
    "id": "s-n3-l63-v56",
    "word": "n3-l63-v56",
-   "q": "じゆうに（　）をする。",
+   "q": "他校の先生と、授業の方法について（　）を行った。",
    "choices": [
     "いけんこうかん",
     "にゅうこく",
@@ -728,25 +728,25 @@
     "かんじょう"
    ],
    "answer": 0,
-   "en": "いけんこうかん (ikenkoukan) — exchange of ideas; exchange of opinions; brainstorming"
+   "en": "I exchanged views with teachers from other schools on teaching methods."
   },
   {
    "id": "s-n3-l63-v57",
    "word": "n3-l63-v57",
-   "q": "さいごに（　）をだす。",
+   "q": "長い議論の末、計画を中止するという（　）に達した。",
    "choices": [
     "けつろん",
-    "ひょうか",
+    "うんちん",
     "ためいき",
     "しゅっさん"
    ],
    "answer": 0,
-   "en": "けつろん (ketsuron) — conclusion (of an argument, discussion, study, etc.)"
+   "en": "After lengthy debate, we concluded that we should cancel the plan."
   },
   {
    "id": "s-n3-l63-v58",
    "word": "n3-l63-v58",
-   "q": "（　）にれんらくする。",
+   "q": "この件を受け持っている（　）に電話を代わってください。",
    "choices": [
     "たんとうしゃ",
     "かんどう",
@@ -754,12 +754,12 @@
     "ぎょうしゅ"
    ],
    "answer": 0,
-   "en": "たんとうしゃ (tantousha) — person in charge (e.g. of an area of work); person responsible; contact (person)"
+   "en": "Please put me through to the person handling this matter."
   },
   {
    "id": "s-n3-l63-v59",
    "word": "n3-l63-v59",
-   "q": "へんこうの（　）をせつめいする。",
+   "q": "事故の後、安全教育の（　）を改めて感じた。",
    "choices": [
     "ひつようせい",
     "せいげん",
@@ -767,25 +767,25 @@
     "しんりん"
    ],
    "answer": 0,
-   "en": "ひつようせい (hitsuyousei) — necessity; need"
+   "en": "After the accident I felt the need for safety education more strongly than ever."
   },
   {
    "id": "s-n3-l63-v60",
    "word": "n3-l63-v60",
-   "q": "（　）にすすめる。",
+   "q": "毎月使う額を決め、お金を（　）に使っている。",
    "choices": [
     "けいかくてき",
-    "しんけん",
+    "あざやか",
     "じゅうだい",
     "しょうじき"
    ],
    "answer": 0,
-   "en": "けいかくてき (keikakuteki) — planned; scheduled; systematic"
+   "en": "I set a monthly spending limit and follow a plan for my money."
   },
   {
    "id": "s-n3-l63-v61",
    "word": "n3-l63-v61",
-   "q": "ごぜんのぶはこどもむけでいちじかん。ごごのぶはおとなむけでにじかん。どちらもこうえんにしゅうごうし、えきで（　）します。うてんちゅうし。",
+   "q": "会は駅前で（　）し、全員が別々に帰った。",
    "choices": [
     "かいさん",
     "しょうエネ",
@@ -793,12 +793,12 @@
     "ふたん"
    ],
    "answer": 0,
-   "en": "The morning walk is for children and lasts one hour. Adults walk two hours in the afternoon. Meet at the park and finish at the station. Rain cancels both."
+   "en": "The group dispersed outside the station, and everyone went home separately."
   },
   {
    "id": "s-n3-l63-v62",
    "word": "n3-l63-v62",
-   "q": "げんそくに（　）がある。",
+   "q": "この規則は、社長も（　）ではなく、全員に当てはまる。",
    "choices": [
     "れいがい",
     "ひなんくんれん",
@@ -806,12 +806,12 @@
     "さべつ"
    ],
    "answer": 0,
-   "en": "れいがい (reigai) — exception"
+   "en": "This rule applies to everyone, including the president, who is no exception."
   },
   {
    "id": "s-n3-l63-v63",
    "word": "n3-l63-v63",
-   "q": "にしゃで（　）かいはつする。",
+   "q": "二つの大学が（　）で新しい薬を開発した。",
    "choices": [
     "きょうどう",
     "かんりしょく",
@@ -819,25 +819,25 @@
     "めいさく"
    ],
    "answer": 0,
-   "en": "きょうどう (kyoudou) — cooperation; collaboration; association"
+   "en": "Two universities jointly developed a new medicine."
   },
   {
    "id": "s-n3-l63-v64",
    "word": "n3-l63-v64",
-   "q": "（　）をかいぎにだす。",
+   "q": "新しい制度を提案するため、部長に（　）を提出した。",
    "choices": [
     "ていあんしょ",
     "けんじょうご",
-    "でんわばんごう",
+    "こうねつひ",
     "つきあい"
    ],
    "answer": 0,
-   "en": "ていあんしょ (teiansho) — (written) proposal"
+   "en": "I submitted a written proposal for a new system to the department head."
   },
   {
    "id": "s-n3-l63-v65",
    "word": "n3-l63-v65",
-   "q": "しゃちょうに（　）がある。",
+   "q": "最終的にどの案を選ぶかは、（　）を持つ社長が決める。",
    "choices": [
     "けっていけん",
     "けはい",
@@ -845,7 +845,7 @@
     "しりあい"
    ],
    "answer": 0,
-   "en": "けっていけん (ketteiken) — right to decide; having say (in a decision)"
+   "en": "The president has the authority to make the final choice among the proposals."
   }
  ]
 }

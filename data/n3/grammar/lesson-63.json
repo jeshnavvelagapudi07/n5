@@ -6,9 +6,10 @@
    "pattern": "～ないことには",
    "title": "unless a condition is met",
    "formation": "V-ない + ことには + negative result",
-   "explanation": "Something cannot proceed until a necessary condition is met.",
+   "explanation": "Use this to say that something must happen before you can make progress. You may need to ask a question before you can know the answer. Unlike a simple “if,” this pattern stresses what stands in the way.",
    "notes": [
-    "A negative or difficult result usually follows."
+    "A negative or difficult result usually follows.",
+    "Keep the first verb negative even when the English translation starts with “until.” The second part usually says what you cannot do yet."
    ],
    "examples": [
     {
@@ -33,9 +34,10 @@
    "pattern": "～上で",
    "title": "after taking a necessary step",
    "formation": "V-た / action N + の + 上で",
-   "explanation": "Complete a preparation or check before making a considered decision.",
+   "explanation": "Use this when you deliberately complete one step before taking the next. For instance, you check the schedule before giving an answer. Ato de can describe any later event, while ue de suggests the first step matters to the decision.",
    "notes": [
-    "The form V-dict + 上で instead describes what matters when doing something."
+    "The form V-dict + 上で instead describes what matters when doing something.",
+    "Use the past form for the first step even when both actions are still in the future."
    ],
    "examples": [
     {
@@ -60,9 +62,10 @@
    "pattern": "～からには",
    "title": "now that you have committed",
    "formation": "plain clause + からには",
-   "explanation": "A fact or promise creates a responsibility. Follow it with a firm intention or judgement.",
+   "explanation": "Use this when a decision or promise brings a responsibility with it. Once you accept a job, for example, you feel you should finish it. Kara can give a simple reason without that sense of commitment.",
    "notes": [
-    "It often appears with べきだ or a strong promise."
+    "It often appears with べきだ or a strong promise.",
+    "Avoid using this for an unrelated event that just happened later. The second part should follow from the commitment or situation."
    ],
    "examples": [
     {
@@ -87,9 +90,10 @@
    "pattern": "～限り",
    "title": "as long as",
    "formation": "V-dict / V-ている / V-ない + 限り",
-   "explanation": "The second situation holds for as long as the first condition remains true.",
+   "explanation": "Use this for something that holds as long as a condition remains true. A meeting can continue as long as there is time. Unlike a fixed deadline, the end depends on whether the condition still holds.",
    "notes": [
-    "With a negative verb it can mean unless."
+    "With a negative verb it can mean unless.",
+    "Watch the negative form before kagiri. “As long as we have no permission” means “unless we get permission.”"
    ],
    "examples": [
     {
@@ -114,9 +118,10 @@
    "pattern": "～次第",
    "title": "as soon as preparations are complete",
    "formation": "V-stem + 次第",
-   "explanation": "Promise or request prompt action once a prerequisite is complete.",
+   "explanation": "Use this to promise or request action as soon as a particular step is complete. It suits a work message about calling when documents arrive. Ato de leaves the timing more open.",
    "notes": [
-    "Read 次第 as しだい. It is common in work messages."
+    "Read 次第 as しだい. It is common in work messages.",
+    "Attach shidai to the verb stem, even though the first step must be complete. Do not put the verb in the past form."
    ],
    "examples": [
     {
@@ -141,9 +146,10 @@
    "pattern": "～ことにしている",
    "title": "keep a personal rule",
    "formation": "V-dict / V-ない + ことにしている",
-   "explanation": "Describe a habit that comes from a deliberate personal decision.",
+   "explanation": "Use this for a rule you have chosen to follow regularly. You might make a point of preparing a question before every meeting. Koto ni shita tells someone about the decision itself rather than the continuing habit.",
    "notes": [
-    "The contrasting ことになっている describes an external rule."
+    "The contrasting ことになっている describes an external rule.",
+    "Avoid this for something that happens by accident. It suggests a deliberate choice you keep making."
    ],
    "examples": [
     {

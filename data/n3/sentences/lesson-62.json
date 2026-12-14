@@ -5,7 +5,7 @@
   {
    "id": "s-n3-l62-v1",
    "word": "n3-l62-v1",
-   "q": "しょうらいの（　）をえらぶ。",
+   "q": "書類の（　）のらんに「会社員」と書いた。",
    "choices": [
     "しょくぎょう",
     "じゃぐち",
@@ -13,12 +13,12 @@
     "もじにゅうりょく"
    ],
    "answer": 0,
-   "en": "しょくぎょう (shokugyou) — occupation; profession; job"
+   "en": "I wrote “office worker” in the occupation field on the form."
   },
   {
    "id": "s-n3-l62-v2",
    "word": "n3-l62-v2",
-   "q": "だいがくをでて（　）する。",
+   "q": "大学を卒業して、地元の銀行に（　）した。",
    "choices": [
     "しゅうしょく",
     "ひとつがい",
@@ -26,12 +26,12 @@
     "りゅうこう"
    ],
    "answer": 0,
-   "en": "しゅうしょく (shuushoku) — finding employment; getting a job"
+   "en": "After graduating from university, I got a job at a local bank."
   },
   {
    "id": "s-n3-l62-v3",
    "word": "n3-l62-v3",
-   "q": "（　）こうこくをよむ。",
+   "q": "店員を探している店が、新聞に（　）広告を出した。",
    "choices": [
     "きゅうじん",
     "ファン",
@@ -39,12 +39,12 @@
     "せいせきひょう"
    ],
    "answer": 0,
-   "en": "きゅうじん (kyuujin) — recruiting; job offer; job vacancy"
+   "en": "A shop looking for staff placed a job advertisement in the newspaper."
   },
   {
    "id": "s-n3-l62-v4",
    "word": "n3-l62-v4",
-   "q": "（　）なかでしごとをさがす。",
+   "q": "仕事を探し始めたので、職業紹介所で（　）の申し込みをした。",
    "choices": [
     "きゅうしょく",
     "しょうめいしょ",
@@ -52,12 +52,12 @@
     "しょどう"
    ],
    "answer": 0,
-   "en": "きゅうしょく (kyuushoku) — job hunting; seeking employment"
+   "en": "I started looking for work and registered as a job seeker at the employment office."
   },
   {
    "id": "s-n3-l62-v5",
    "word": "n3-l62-v5",
-   "q": "べつのかいしゃに（　）する。",
+   "q": "今の会社を辞めて、別の会社に（　）しようと思う。",
    "choices": [
     "てんしょく",
     "こうしん",
@@ -65,12 +65,12 @@
     "しゅっこく"
    ],
    "answer": 0,
-   "en": "てんしょく (tenshoku) — change of job; change of occupation; career change"
+   "en": "I'm thinking of leaving my current company for a job at another one."
   },
   {
    "id": "s-n3-l62-v6",
    "word": "n3-l62-v6",
-   "q": "ていねんで（　）する。",
+   "q": "父は長年勤めた会社を先月（　）した。",
    "choices": [
     "たいしょく",
     "さいのう",
@@ -78,12 +78,12 @@
     "しょうどく"
    ],
    "answer": 0,
-   "en": "たいしょく (taishoku) — retirement; resignation"
+   "en": "My father retired last month from the company where he had worked for years."
   },
   {
    "id": "s-n3-l62-v7",
    "word": "n3-l62-v7",
-   "q": "しゃいんを（　）する。",
+   "q": "新しい工場ができて、町に多くの（　）が生まれた。",
    "choices": [
     "こよう",
     "えいぞう",
@@ -91,25 +91,25 @@
     "しげんごみ"
    ],
    "answer": 0,
-   "en": "こよう (koyou) — employment; hire"
+   "en": "The new factory created many jobs in town."
   },
   {
    "id": "s-n3-l62-v8",
    "word": "n3-l62-v8",
-   "q": "さいごまで（　）をうしなうことなくすすんだ。",
+   "q": "面接で、どの部署で働きたいか（　）を聞かれた。",
    "choices": [
     "きぼう",
     "しゅうでん",
-    "かんしん",
+    "つりせん",
     "たいちょう"
    ],
    "answer": 0,
-   "en": "We went forward without losing hope until the end."
+   "en": "At the interview I was asked which department I would prefer to work in."
   },
   {
    "id": "s-n3-l62-v9",
    "word": "n3-l62-v9",
-   "q": "（　）しゃがおおいため、しけんをおこなう。",
+   "q": "新聞で見た店員の募集に、メールで（　）した。",
    "choices": [
     "おうぼ",
     "かんじょう",
@@ -117,51 +117,51 @@
     "ごがく"
    ],
    "answer": 0,
-   "en": "We'll hold a test because there are many applicants."
+   "en": "I applied by email for a shop assistant position I saw in the newspaper."
   },
   {
    "id": "s-n3-l62-v10",
    "word": "n3-l62-v10",
-   "q": "（　）にしょくれきをかく。",
+   "q": "学歴やこれまでの仕事を（　）に書いて、写真をはった。",
    "choices": [
     "りれきしょ",
     "げんしょう",
-    "きかくしょ",
+    "ちゅうもん",
     "れいぎ"
    ],
    "answer": 0,
-   "en": "りれきしょ (rirekisho) — personal history document; curriculum vitae; resume"
+   "en": "I listed my education and work history on my résumé and attached a photo."
   },
   {
    "id": "s-n3-l62-v11",
    "word": "n3-l62-v11",
-   "q": "（　）のしつもんにこたえる。",
+   "q": "面接の部屋に入ると、三人の（　）が私に質問を始めた。",
    "choices": [
     "めんせつかん",
     "いちりゅう",
     "かんきょうもんだい",
-    "こうほ"
+    "かいじょう"
    ],
    "answer": 0,
-   "en": "めんせつかん (mensetsukan) — interviewer (for job, school, etc. interviews)"
+   "en": "When I entered the interview room, three interviewers began asking me questions."
   },
   {
    "id": "s-n3-l62-v12",
    "word": "n3-l62-v12",
-   "q": "りれきしょはすでにうけとりました。とうじつはがくせいしょうをおもちください。せいせきひょうは（　）がきまったほうだけごじつていしゅつしてください。",
+   "q": "二回の面接を経て、正社員として（　）された。",
    "choices": [
     "さいよう",
     "ろうじん",
     "さむさ",
-    "てつづき"
+    "えんき"
    ],
    "answer": 0,
-   "en": "We received your résumé. Bring your student ID. Only successful applicants submit transcripts later."
+   "en": "After two interviews, I was hired as a permanent employee."
   },
   {
    "id": "s-n3-l62-v13",
    "word": "n3-l62-v13",
-   "q": "さいようの（　）をもらう。",
+   "q": "卒業前に、働きたいと思っていた会社から（　）をもらった。",
    "choices": [
     "ないてい",
     "ほうこう",
@@ -169,25 +169,25 @@
     "ろうどうしゃ"
    ],
    "answer": 0,
-   "en": "ないてい (naitei) — tentative decision; unofficial offer (esp. job offer); informal offer"
+   "en": "Before graduation I received a job offer from the company I wanted to work for."
   },
   {
    "id": "s-n3-l62-v14",
    "word": "n3-l62-v14",
-   "q": "きゅうりょうの（　）をかくにんする。",
+   "q": "給料や勤務時間などの（　）を確かめてから、契約した。",
    "choices": [
     "じょうけん",
-    "よさん",
+    "きゅうこう",
     "けんさく",
     "せなか"
    ],
    "answer": 0,
-   "en": "じょうけん (jouken) — condition; term; requirement"
+   "en": "I checked the terms, including pay and working hours, before signing the contract."
   },
   {
    "id": "s-n3-l62-v15",
    "word": "n3-l62-v15",
-   "q": "（　）をのばす。",
+   "q": "この仕事には、短い時間で判断する（　）が必要だ。",
    "choices": [
     "のうりょく",
     "あきち",
@@ -195,25 +195,25 @@
     "フォルダ"
    ],
    "answer": 0,
-   "en": "のうりょく (nouryoku) — ability; faculty"
+   "en": "This job requires the ability to make quick decisions."
   },
   {
    "id": "s-n3-l62-v16",
    "word": "n3-l62-v16",
-   "q": "あたらしい（　）がせかいにひろがりつつあります。",
+   "q": "職人の高い（　）がなければ、こんな細かい細工はできない。",
    "choices": [
     "ぎじゅつ",
     "えいようし",
-    "じぎょう",
+    "きゅうじつ",
     "いきかた"
    ],
    "answer": 0,
-   "en": "The new technology is spreading around the world."
+   "en": "Such delicate work requires a craftsperson's advanced skills."
   },
   {
    "id": "s-n3-l62-v17",
    "word": "n3-l62-v17",
-   "q": "しょうひんの（　）をつたえる。",
+   "q": "この製品の一番の（　）は、水にぬれても使えることだ。",
    "choices": [
     "とくちょう",
     "ものおき",
@@ -221,12 +221,12 @@
     "さんこうしょ"
    ],
    "answer": 0,
-   "en": "とくちょう (tokuchou) — feature; trait; characteristic"
+   "en": "The main feature of this product is that it works even when wet."
   },
   {
    "id": "s-n3-l62-v18",
    "word": "n3-l62-v18",
-   "q": "じぶんの（　）とたんしょをはなす。",
+   "q": "最後まであきらめないところが、私の一番の（　）です。",
    "choices": [
     "ちょうしょ",
     "こむぎ",
@@ -234,12 +234,12 @@
     "ふうけい"
    ],
    "answer": 0,
-   "en": "ちょうしょ (chousho) — strong point; merit; virtue"
+   "en": "My greatest strength is that I never give up halfway."
   },
   {
    "id": "s-n3-l62-v19",
    "word": "n3-l62-v19",
-   "q": "じぶんのちょうしょと（　）をはなす。",
+   "q": "私の（　）は、心配しすぎて決断が遅くなることだ。",
    "choices": [
     "たんしょ",
     "ぶたい",
@@ -247,12 +247,12 @@
     "せいそう"
    ],
    "answer": 0,
-   "en": "たんしょ (tansho) — defect; demerit; weak point"
+   "en": "My weakness is that worrying too much slows my decisions."
   },
   {
    "id": "s-n3-l62-v20",
    "word": "n3-l62-v20",
-   "q": "なまえをいって（　）する。",
+   "q": "初出勤の日に、みんなの前で短い（　）をした。",
    "choices": [
     "じこしょうかい",
     "しんちょう",
@@ -260,12 +260,12 @@
     "ほいくえん"
    ],
    "answer": 0,
-   "en": "じこしょうかい (jikoshoukai) — self-introduction"
+   "en": "On my first day at work, I briefly introduced myself to everyone."
   },
   {
    "id": "s-n3-l62-v21",
    "word": "n3-l62-v21",
-   "q": "がっこうをでて（　）になる。",
+   "q": "学生生活が終わり、四月からいよいよ（　）になる。",
    "choices": [
     "しゃかいじん",
     "おせん",
@@ -273,12 +273,12 @@
     "せいきゅう"
    ],
    "answer": 0,
-   "en": "しゃかいじん (shakaijin) — working adult; full-fledged member of society"
+   "en": "My student days are over, and I'll finally join the workforce in April."
   },
   {
    "id": "s-n3-l62-v22",
    "word": "n3-l62-v22",
-   "q": "（　）としてにゅうしゃする。",
+   "q": "アルバイトから（　）になり、毎月決まった給料をもらうようになった。",
    "choices": [
     "せいしゃいん",
     "ちゅうしゃ",
@@ -286,12 +286,12 @@
     "うかがい"
    ],
    "answer": 0,
-   "en": "せいしゃいん (seishain) — regular employee; permanent employee; full-time employee"
+   "en": "I became a permanent employee after working part-time and started earning a fixed monthly salary."
   },
   {
    "id": "s-n3-l62-v23",
    "word": "n3-l62-v23",
-   "q": "しゅうみっか（　）ではたらく。",
+   "q": "母は午後だけ近くのスーパーで（　）として働いている。",
    "choices": [
     "パート",
     "えいよう",
@@ -299,12 +299,12 @@
     "すいどうすい"
    ],
    "answer": 0,
-   "en": "パート (paato) — part"
+   "en": "My mother works part-time at a nearby supermarket in the afternoons."
   },
   {
    "id": "s-n3-l62-v24",
    "word": "n3-l62-v24",
-   "q": "（　）におけるかいわをれんしゅうした。",
+   "q": "新しい（　）は、社員同士が気軽に話せる明るい会社だ。",
    "choices": [
     "しょくば",
     "きょうどう",
@@ -312,12 +312,12 @@
     "せいせきひょう"
    ],
    "answer": 0,
-   "en": "We practised workplace conversations."
+   "en": "My new workplace is a cheerful company where employees can talk freely."
   },
   {
    "id": "s-n3-l62-v25",
    "word": "n3-l62-v25",
-   "q": "おおきな（　）につとめる。",
+   "q": "この町には、海外にも商品を売る（　）が何社もある。",
    "choices": [
     "きぎょう",
     "しゅふ",
@@ -325,25 +325,25 @@
     "ふだん"
    ],
    "answer": 0,
-   "en": "きぎょう (kigyou) — enterprise; business; company"
+   "en": "Several companies in this town also sell products overseas."
   },
   {
    "id": "s-n3-l62-v26",
    "word": "n3-l62-v26",
-   "q": "しの（　）になる。",
+   "q": "市役所の（　）が窓口で手続きの方法を教えてくれた。",
    "choices": [
     "しょくいん",
     "ざせき",
     "ほうこくしょ",
-    "しゃしんか"
+    "じこく"
    ],
    "answer": 0,
-   "en": "しょくいん (shokuin) — staff member; employee; worker"
+   "en": "A city hall employee explained the procedure to me at the counter."
   },
   {
    "id": "s-n3-l62-v27",
    "word": "n3-l62-v27",
-   "q": "（　）はてんいんにたいしてもしんせつだ。",
+   "q": "この店で一番責任の重い（　）に、直接相談した。",
    "choices": [
     "てんちょう",
     "ふうみ",
@@ -351,12 +351,12 @@
     "ひしょち"
    ],
    "answer": 0,
-   "en": "The manager is kind to the staff too."
+   "en": "I spoke directly to the store manager, who has the most responsibility here."
   },
   {
    "id": "s-n3-l62-v28",
    "word": "n3-l62-v28",
-   "q": "（　）にほうこくしょをかきなおさせられた。",
+   "q": "休みを取りたいので、自分の（　）に相談した。",
    "choices": [
     "じょうし",
     "きしゃかいけん",
@@ -364,12 +364,12 @@
     "じぎょう"
    ],
    "answer": 0,
-   "en": "My supervisor made me rewrite the report."
+   "en": "I spoke to my supervisor about taking time off."
   },
   {
    "id": "s-n3-l62-v29",
    "word": "n3-l62-v29",
-   "q": "じょうしが（　）をしどうする。",
+   "q": "課長は、自分の下で働く（　）の意見をよく聞く。",
    "choices": [
     "ぶか",
     "ぼうはん",
@@ -377,12 +377,12 @@
     "とりひき"
    ],
    "answer": 0,
-   "en": "ぶか (buka) — subordinate person"
+   "en": "The section chief listens carefully to the opinions of the staff who report to her."
   },
   {
    "id": "s-n3-l62-v30",
    "word": "n3-l62-v30",
-   "q": "かいしゃの（　）とちゅうしょくをとる。",
+   "q": "同じ部署で一緒に働く（　）と昼ご飯を食べた。",
    "choices": [
     "どうりょう",
     "きょうぎじょう",
@@ -390,25 +390,25 @@
     "がぞう"
    ],
    "answer": 0,
-   "en": "どうりょう (douryou) — coworker; co-worker; colleague"
+   "en": "I had lunch with a colleague from my department."
   },
   {
    "id": "s-n3-l62-v31",
    "word": "n3-l62-v31",
-   "q": "（　）にかいじょうをかたづけさせられた。",
+   "q": "私より二年早く入社した（　）が仕事を教えてくれた。",
    "choices": [
     "せんぱい",
     "たいけん",
-    "ちょうなん",
+    "ねだん",
     "しゃりょう"
    ],
    "answer": 0,
-   "en": "A senior colleague made me tidy the hall."
+   "en": "A senior colleague who joined two years before me taught me the job."
   },
   {
    "id": "s-n3-l62-v32",
    "word": "n3-l62-v32",
-   "q": "（　）にしごとをおしえる。",
+   "q": "私の一年後に入社した（　）に、電話の取り方を教えた。",
    "choices": [
     "こうはい",
     "しょうがくきん",
@@ -416,12 +416,12 @@
     "ごぞんじ"
    ],
    "answer": 0,
-   "en": "こうはい (kouhai) — junior (at work, school, etc.); younger people; younger student"
+   "en": "I taught a junior colleague who joined a year after me how to answer the phone."
   },
   {
    "id": "s-n3-l62-v33",
    "word": "n3-l62-v33",
-   "q": "（　）はぜんいんさんか。けいけんしゃはきぼうしゃのみ。オンラインさんかのばあいもきんようまでにとうろくがひつようです。しりょうはとうろくごにとどきます。",
+   "q": "まだ入ったばかりの（　）なので、分からないことが多い。",
    "choices": [
     "しんじん",
     "しょくざい",
@@ -429,12 +429,12 @@
     "かたづけ"
    ],
    "answer": 0,
-   "en": "All newcomers attend. Experienced staff may choose. Everyone must register by Friday even online. Materials arrive after registration."
+   "en": "I'm still a newcomer, so there's a lot I don't know."
   },
   {
    "id": "s-n3-l62-v34",
    "word": "n3-l62-v34",
-   "q": "はるに（　）をむかえる。",
+   "q": "今年の春に入社した（　）向けの研修が始まった。",
    "choices": [
     "しんにゅうしゃいん",
     "なま",
@@ -442,12 +442,12 @@
     "はだ"
    ],
    "answer": 0,
-   "en": "しんにゅうしゃいん (shinnyuushain) — new employee; freshman employee; new hire"
+   "en": "Training began for new employees who joined this spring."
   },
   {
    "id": "s-n3-l62-v35",
    "word": "n3-l62-v35",
-   "q": "かいしゃの（　）にそうだんする。",
+   "q": "部長よりさらに上の（　）に、計画の許可を求めた。",
    "choices": [
     "うわやく",
     "ほうこう",
@@ -455,12 +455,12 @@
     "ちょうかん"
    ],
    "answer": 0,
-   "en": "うわやく (uwayaku) — one's superior; higher-up; boss"
+   "en": "I asked a superior above the department head for approval of the plan."
   },
   {
    "id": "s-n3-l62-v36",
    "word": "n3-l62-v36",
-   "q": "（　）ぶでさいようをたんとうする。",
+   "q": "社員の採用や異動を決めるのは（　）部の仕事だ。",
    "choices": [
     "じんじ",
     "しょうきょ",
@@ -468,12 +468,12 @@
     "うんめい"
    ],
    "answer": 0,
-   "en": "じんじ (jinji) — human affairs; mundane matters; things human"
+   "en": "The human resources department handles hiring and staff transfers."
   },
   {
    "id": "s-n3-l62-v37",
    "word": "n3-l62-v37",
-   "q": "そのひのひる、べつの（　）のひとから「さっきためしたら、せんげつのひょうにもまちがいがみつかったよ」といわれた。のこりのよんつは、つぎのきかいにはなそうとおもう。",
+   "q": "営業から経理へ、働く（　）が変わった。",
    "choices": [
     "ぶしょ",
     "はいりょ",
@@ -481,12 +481,12 @@
     "えんぜつ"
    ],
    "answer": 0,
-   "en": "At lunch someone from another department had already tried it and found a mistake in last month's table. I will save the other four for later."
+   "en": "I moved from the sales department to accounting."
   },
   {
    "id": "s-n3-l62-v38",
    "word": "n3-l62-v38",
-   "q": "（　）でおかねをかんりする。",
+   "q": "会社のお金の出入りを記録する（　）の仕事をしている。",
    "choices": [
     "けいり",
     "すな",
@@ -494,12 +494,12 @@
     "ねんど"
    ],
    "answer": 0,
-   "en": "けいり (keiri) — accounting; administration (of money)"
+   "en": "I work in accounting, recording the company's income and expenses."
   },
   {
    "id": "s-n3-l62-v39",
    "word": "n3-l62-v39",
-   "q": "（　）にしょうしんする。",
+   "q": "課長になり、初めて（　）として部下を持った。",
    "choices": [
     "かんりしょく",
     "ぶかつ",
@@ -507,12 +507,12 @@
     "へんしゅう"
    ],
    "answer": 0,
-   "en": "かんりしょく (kanrishoku) — management; managerial position; administrative post"
+   "en": "When I became section chief, I had staff reporting to me as a manager for the first time."
   },
   {
    "id": "s-n3-l62-v40",
    "word": "n3-l62-v40",
-   "q": "（　）のしごとをする。",
+   "q": "書類の整理やデータ入力など、主に（　）の仕事をしている。",
    "choices": [
     "じむ",
     "はんがく",
@@ -520,12 +520,12 @@
     "まちあわせ"
    ],
    "answer": 0,
-   "en": "じむ (jimu) — office work; clerical work; administration"
+   "en": "I mainly do clerical work such as organizing documents and entering data."
   },
   {
    "id": "s-n3-l62-v41",
    "word": "n3-l62-v41",
-   "q": "りょこう（　）ではたらく。",
+   "q": "旅行会社に勤めて十年になり、旅行（　）の事情に詳しくなった。",
    "choices": [
     "ぎょうかい",
     "りか",
@@ -533,12 +533,12 @@
     "おさななじみ"
    ],
    "answer": 0,
-   "en": "ぎょうかい (gyoukai) — business world; business circles; (the) industry"
+   "en": "Ten years at a travel agency have taught me a lot about the travel industry."
   },
   {
    "id": "s-n3-l62-v42",
    "word": "n3-l62-v42",
-   "q": "まいにちの（　）をおえる。",
+   "q": "電話の対応も受付の大切な（　）の一つです。",
    "choices": [
     "ぎょうむ",
     "ひじょうよう",
@@ -546,25 +546,25 @@
     "かんさつ"
    ],
    "answer": 0,
-   "en": "ぎょうむ (gyoumu) — business; work; operations"
+   "en": "Answering calls is one of the important duties of reception staff."
   },
   {
    "id": "s-n3-l62-v43",
    "word": "n3-l62-v43",
-   "q": "わたしが（　）しております。",
+   "q": "来月の研修は私が（　）することになった。",
    "choices": [
     "たんとう",
     "めいわくこうい",
     "かいけつさく",
-    "ひょうか"
+    "りょこう"
    ],
    "answer": 0,
-   "en": "I'm responsible for this."
+   "en": "I've been put in charge of next month's training."
   },
   {
    "id": "s-n3-l62-v44",
    "word": "n3-l62-v44",
-   "q": "かいしゃの（　）をしらべる。",
+   "q": "会社の（　）を選ぶところで、製造業に丸を付けた。",
    "choices": [
     "ぎょうしゅ",
     "かんしん",
@@ -572,12 +572,12 @@
     "こうりゅう"
    ],
    "answer": 0,
-   "en": "ぎょうしゅ (gyoushu) — type of industry"
+   "en": "I circled manufacturing in the section for the company's type of industry."
   },
   {
    "id": "s-n3-l62-v45",
    "word": "n3-l62-v45",
-   "q": "（　）をほうもんする。",
+   "q": "商品を買ってくれる大切な（　）に、新年のあいさつに行った。",
    "choices": [
     "とりひきさき",
     "ひがいしゃ",
@@ -585,12 +585,12 @@
     "えがお"
    ],
    "answer": 0,
-   "en": "とりひきさき (torihikisaki) — customer; client; client company"
+   "en": "I paid a New Year's visit to an important client who buys our products."
   },
   {
    "id": "s-n3-l62-v46",
    "word": "n3-l62-v46",
-   "q": "かいがいで（　）する。",
+   "q": "大阪の支店に三年間（　）した後、東京に戻った。",
    "choices": [
     "きんむ",
     "こうれいしゃ",
@@ -598,12 +598,12 @@
     "しろみ"
    ],
    "answer": 0,
-   "en": "きんむ (kinmu) — service; duty; work"
+   "en": "I returned to Tokyo after working at the Osaka branch for three years."
   },
   {
    "id": "s-n3-l62-v47",
    "word": "n3-l62-v47",
-   "q": "あさきゅうじに（　）する。",
+   "q": "明日は朝の会議があるので、いつもより早く（　）する。",
    "choices": [
     "しゅっきん",
     "しんこう",
@@ -611,12 +611,12 @@
     "えんげき"
    ],
    "answer": 0,
-   "en": "しゅっきん (shukkin) — going to work; leaving for work; attendance (at work)"
+   "en": "I'll go to work earlier than usual tomorrow for a morning meeting."
   },
   {
    "id": "s-n3-l62-v48",
    "word": "n3-l62-v48",
-   "q": "しごとをおえて（　）する。",
+   "q": "仕事を終えて会社を出る時に、（　）の時刻を記録する。",
    "choices": [
     "たいきん",
     "せいぞう",
@@ -624,12 +624,12 @@
     "しなぎれ"
    ],
    "answer": 0,
-   "en": "たいきん (taikin) — leaving work; clocking out"
+   "en": "I record my clock-out time when I leave the office after work."
   },
   {
    "id": "s-n3-l62-v49",
    "word": "n3-l62-v49",
-   "q": "（　）きゅうかをとる。",
+   "q": "給料が出る休みを取りたいので、（　）休暇を申し込んだ。",
    "choices": [
     "ゆうきゅう",
     "やくざいし",
@@ -637,12 +637,12 @@
     "こうじ"
    ],
    "answer": 0,
-   "en": "ゆうきゅう (yuukyuu) — salaried; paid; with pay"
+   "en": "I applied for paid leave so I could take time off without losing pay."
   },
   {
    "id": "s-n3-l62-v50",
    "word": "n3-l62-v50",
-   "q": "まいつき（　）がはいる。",
+   "q": "会社から毎月もらう（　）の明細を、ネットで確認した。",
    "choices": [
     "きゅうよ",
     "こうこく",
@@ -650,12 +650,12 @@
     "おりがみ"
    ],
    "answer": 0,
-   "en": "きゅうよ (kyuuyo) — pay; salary; wages"
+   "en": "I checked my monthly pay statement from the company online."
   },
   {
    "id": "s-n3-l62-v51",
    "word": "n3-l62-v51",
-   "q": "なつの（　）がでる。",
+   "q": "毎月の給料とは別に、夏と冬に（　）が出る。",
    "choices": [
     "しょうよ",
     "けはい",
@@ -663,12 +663,12 @@
     "きんし"
    ],
    "answer": 0,
-   "en": "しょうよ (shouyo) — bonus"
+   "en": "We receive bonuses in summer and winter in addition to our monthly pay."
   },
   {
    "id": "s-n3-l62-v52",
    "word": "n3-l62-v52",
-   "q": "やちんが（　）のさんわりをしめている。",
+   "q": "仕事が増えて、去年より家族全体の（　）が増えた。",
    "choices": [
     "しゅうにゅう",
     "かつやく",
@@ -676,12 +676,12 @@
     "さんかしゃ"
    ],
    "answer": 0,
-   "en": "Rent takes up thirty percent of my income."
+   "en": "With more work available, our family's total income rose from last year."
   },
   {
    "id": "s-n3-l62-v53",
    "word": "n3-l62-v53",
-   "q": "いちがつの（　）をけいさんする。",
+   "q": "この会社の初任給は、（　）で二十万円だ。",
    "choices": [
     "げっきゅう",
     "じゅうみんひょう",
@@ -689,12 +689,12 @@
     "せんこう"
    ],
    "answer": 0,
-   "en": "げっきゅう (gekkyuu) — monthly salary"
+   "en": "This company's starting salary is 200,000 yen per month."
   },
   {
    "id": "s-n3-l62-v54",
    "word": "n3-l62-v54",
-   "q": "いちじかんの（　）をしらべる。",
+   "q": "一時間働くと千円もらえるので、（　）は千円だ。",
    "choices": [
     "じきゅう",
     "けっしょう",
@@ -702,12 +702,12 @@
     "たいき"
    ],
    "answer": 0,
-   "en": "じきゅう (jikyuu) — hourly pay; hourly wage"
+   "en": "I earn 1,000 yen for an hour of work, so my hourly rate is 1,000 yen."
   },
   {
    "id": "s-n3-l62-v55",
    "word": "n3-l62-v55",
-   "q": "しんじんの（　）をみる。",
+   "q": "何度も同じ書類に名前を書くのは（　）だ。",
    "choices": [
     "めんどう",
     "しんせん",
@@ -715,25 +715,25 @@
     "あらた"
    ],
    "answer": 0,
-   "en": "めんどう (mendou) — trouble; bother"
+   "en": "It's a hassle to sign the same document over and over."
   },
   {
    "id": "s-n3-l62-v56",
    "word": "n3-l62-v56",
-   "q": "しゃいんを（　）。",
+   "q": "店が忙しくなったので、店員をもう一人（　）ことにした。",
    "choices": [
     "やとう",
     "よわる",
     "くばる",
-    "くらべる"
+    "さます"
    ],
    "answer": 0,
-   "en": "やとう (yatou) — to employ; to hire; to take on"
+   "en": "The shop got busy, so we decided to hire another assistant."
   },
   {
    "id": "s-n3-l62-v57",
    "word": "n3-l62-v57",
-   "q": "かいしゃを（　）。",
+   "q": "会社を（　）前に、次の仕事を見つけておきたい。",
    "choices": [
     "やめる",
     "きづく",
@@ -741,12 +741,12 @@
     "おどろく"
    ],
    "answer": 0,
-   "en": "やめる (yameru) — to resign; to retire; to quit"
+   "en": "I'd like to find my next job before quitting the company."
   },
   {
    "id": "s-n3-l62-v58",
    "word": "n3-l62-v58",
-   "q": "しごとをぶかに（　）。",
+   "q": "この仕事は経験のある彼に（　）ことにした。",
    "choices": [
     "まかす",
     "おいこす",
@@ -754,12 +754,12 @@
     "きづく"
    ],
    "answer": 0,
-   "en": "まかす (makasu) — to entrust (to someone); to leave (in someone's hands)"
+   "en": "I decided to leave this job to him because he's experienced."
   },
   {
    "id": "s-n3-l62-v59",
    "word": "n3-l62-v59",
-   "q": "さそいを（　）。",
+   "q": "予定が合わず、せっかくの申し出を（　）しかなかった。",
    "choices": [
     "ことわる",
     "あせる",
@@ -767,25 +767,25 @@
     "うしなう"
    ],
    "answer": 0,
-   "en": "ことわる (kotowaru) — to refuse; to reject; to dismiss"
+   "en": "Our schedules clashed, so I had to turn down the kind offer."
   },
   {
    "id": "s-n3-l62-v60",
    "word": "n3-l62-v60",
-   "q": "かぞくを（　）。",
+   "q": "家族の生活を（　）ため、母は店を二つ経営している。",
    "choices": [
     "ささえる",
     "おもいきる",
-    "おとずれる",
+    "かわかす",
     "ほほえむ"
    ],
    "answer": 0,
-   "en": "ささえる (sasaeru) — to support; to prop; to sustain"
+   "en": "My mother runs two shops to support the family."
   },
   {
    "id": "s-n3-l62-v61",
    "word": "n3-l62-v61",
-   "q": "どりょくを（　）。",
+   "q": "上司は私の努力を（　）ようになり、大きな仕事をくれた。",
    "choices": [
     "みとめる",
     "そだつ",
@@ -793,12 +793,12 @@
     "さけぶ"
    ],
    "answer": 0,
-   "en": "みとめる (mitomeru) — to recognize; to recognise; to observe"
+   "en": "My supervisor came to recognize my efforts and gave me a major assignment."
   },
   {
    "id": "s-n3-l62-v62",
    "word": "n3-l62-v62",
-   "q": "ちからが（　）。",
+   "q": "毎日くり返すうちに、自然に技術が（　）ものだ。",
    "choices": [
     "みにつく",
     "きく",
@@ -806,25 +806,25 @@
     "きまる"
    ],
    "answer": 0,
-   "en": "みにつく (minitsuku) — to master (e.g. a skill); to become accustomed to (e.g. a lifestyle); to acquire (e.g. a habit)"
+   "en": "Skills come naturally with daily practice."
   },
   {
    "id": "s-n3-l62-v63",
    "word": "n3-l62-v63",
-   "q": "しごとに（　）がでる。",
+   "q": "ほめられると、もっと頑張ろうという（　）が出る。",
    "choices": [
     "やるき",
-    "そうぞう",
+    "きおん",
     "さいばい",
     "ちいき"
    ],
    "answer": 0,
-   "en": "やるき (yaruki) — will (to do something); drive; motivation"
+   "en": "Praise gives me the motivation to work even harder."
   },
   {
    "id": "s-n3-l62-v64",
    "word": "n3-l62-v64",
-   "q": "（　）にはたらく。",
+   "q": "彼は（　）な人で、どんな小さな仕事も手をぬかない。",
    "choices": [
     "しんめんもく",
     "ざいこ",
@@ -832,12 +832,12 @@
     "うかがい"
    ],
    "answer": 0,
-   "en": "しんめんもく (shinmenmoku) — one's true character; one's true self; one's true worth"
+   "en": "He's a diligent person who gives even the smallest job his full attention."
   },
   {
    "id": "s-n3-l62-v65",
    "word": "n3-l62-v65",
-   "q": "しんじんの（　）をおこなう。",
+   "q": "入社後の（　）で、お客さんへの言葉づかいを学んだ。",
    "choices": [
     "けんしゅう",
     "きょうぎじょう",
@@ -845,12 +845,12 @@
     "さいしん"
    ],
    "answer": 0,
-   "en": "けんしゅう (kenshuu) — training (esp. in-service); induction course"
+   "en": "I learned how to speak to customers during training after joining the company."
   },
   {
    "id": "s-n3-l62-v66",
    "word": "n3-l62-v66",
-   "q": "じぶんにあう（　）をさがす。",
+   "q": "自分の性格や能力に合う（　）を見つけたい。",
    "choices": [
     "てきしょく",
     "ふうけいが",
@@ -858,12 +858,12 @@
     "しゅっこく"
    ],
    "answer": 0,
-   "en": "てきしょく (tekishoku) — suitable occupation"
+   "en": "I'd like to find a job suited to my personality and abilities."
   },
   {
    "id": "s-n3-l62-v67",
    "word": "n3-l62-v67",
-   "q": "（　）をためす。",
+   "q": "試験で緊張して、普段の（　）を十分に出せなかった。",
    "choices": [
     "じつりょく",
     "きごう",
@@ -871,12 +871,12 @@
     "じじょ"
    ],
    "answer": 0,
-   "en": "じつりょく (jitsuryoku) — (real) ability; true strength; merit"
+   "en": "I got nervous during the exam and couldn't show my usual ability."
   },
   {
    "id": "s-n3-l62-v68",
    "word": "n3-l62-v68",
-   "q": "べつのぶしょに（　）する。",
+   "q": "四月の人事（　）で、東京本社から大阪支店に移った。",
    "choices": [
     "いどう",
     "つうがく",
@@ -884,12 +884,12 @@
     "がしつ"
    ],
    "answer": 0,
-   "en": "いどう (idou) — (personnel) change; transfer; relocation"
+   "en": "The April staff transfers took me from Tokyo headquarters to the Osaka branch."
   },
   {
    "id": "s-n3-l62-v69",
    "word": "n3-l62-v69",
-   "q": "がくせいが（　）をはじめる。",
+   "q": "大学三年の冬に、会社を回って（　）を始めた。",
    "choices": [
     "しゅうしょくかつどう",
     "ふだん",
@@ -897,12 +897,12 @@
     "そしき"
    ],
    "answer": 0,
-   "en": "しゅうしょくかつどう (shuushokukatsudou) — job hunting; job searching"
+   "en": "I began job hunting by visiting companies in the winter of my third year at university."
   },
   {
    "id": "s-n3-l62-v70",
    "word": "n3-l62-v70",
-   "q": "かいしゃがなくなり（　）する。",
+   "q": "勤めていた工場が閉まり、社員全員が（　）した。",
    "choices": [
     "しつぎょう",
     "かのうせい",
@@ -910,7 +910,7 @@
     "ぶんかさい"
    ],
    "answer": 0,
-   "en": "しつぎょう (shitsugyou) — unemployment"
+   "en": "The factory where I worked closed, and all the employees lost their jobs."
   }
  ]
 }

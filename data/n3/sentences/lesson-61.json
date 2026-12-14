@@ -5,20 +5,20 @@
   {
    "id": "s-n3-l61-v1",
    "word": "n3-l61-v1",
-   "q": "にほんごを（　）する。",
+   "q": "毎朝、電車の中で日本語の（　）を続けている。",
    "choices": [
     "がくしゅう",
-    "さぎょう",
+    "ねだん",
     "かざむき",
     "こうずい"
    ],
    "answer": 0,
-   "en": "がくしゅう (gakushuu) — learning; study"
+   "en": "I keep up my Japanese studies on the train every morning."
   },
   {
    "id": "s-n3-l61-v2",
    "word": "n3-l61-v2",
-   "q": "だいがくで（　）をふかめる。",
+   "q": "人間の心の働きを研究する（　）を心理学という。",
    "choices": [
     "がくもん",
     "よきん",
@@ -26,12 +26,12 @@
     "ろくが"
    ],
    "answer": 0,
-   "en": "がくもん (gakumon) — study; scholarship; learning"
+   "en": "The discipline that studies how the human mind works is called psychology."
   },
   {
    "id": "s-n3-l61-v3",
    "word": "n3-l61-v3",
-   "q": "がっこうの（　）をえらぶ。",
+   "q": "小学校で一番好きだった（　）は音楽だ。",
    "choices": [
     "きょうか",
     "たすう",
@@ -39,12 +39,12 @@
     "へんきん"
    ],
    "answer": 0,
-   "en": "きょうか (kyouka) — subject; curriculum"
+   "en": "Music was my favorite subject in elementary school."
   },
   {
    "id": "s-n3-l61-v4",
    "word": "n3-l61-v4",
-   "q": "（　）をひらいてよむ。",
+   "q": "先生に言われて、英語の（　）の三十ページを開いた。",
    "choices": [
     "きょうかしょ",
     "じまん",
@@ -52,12 +52,12 @@
     "いはん"
    ],
    "answer": 0,
-   "en": "きょうかしょ (kyoukasho) — textbook; coursebook; schoolbook"
+   "en": "At my teacher's request, I opened my English textbook to page thirty."
   },
   {
    "id": "s-n3-l61-v5",
    "word": "n3-l61-v5",
-   "q": "しけんの（　）をえらぶ。",
+   "q": "大学では好きな（　）を選んで時間割を作れる。",
    "choices": [
     "かもく",
     "かたがた",
@@ -65,12 +65,12 @@
     "はいたつ"
    ],
    "answer": 0,
-   "en": "かもく (kamoku) — (school) subject; curriculum; course"
+   "en": "At university you can build your schedule by choosing subjects you like."
   },
   {
    "id": "s-n3-l61-v6",
    "word": "n3-l61-v6",
-   "q": "あたらしい（　）がはじまる。",
+   "q": "夏休みが終わると、新しい（　）が始まる。",
    "choices": [
     "がっき",
     "みどころ",
@@ -78,12 +78,12 @@
     "ゆだん"
    ],
    "answer": 0,
-   "en": "がっき (gakki) — school term; semester"
+   "en": "A new school term starts when summer vacation ends."
   },
   {
    "id": "s-n3-l61-v7",
    "word": "n3-l61-v7",
-   "q": "おなじ（　）のゆうじんだ。",
+   "q": "弟とは、学校の（　）が二つ違う。",
    "choices": [
     "がくねん",
     "あいず",
@@ -91,12 +91,12 @@
     "こっせつ"
    ],
    "answer": 0,
-   "en": "がくねん (gakunen) — academic year; school year"
+   "en": "My younger brother and I are two grades apart at school."
   },
   {
    "id": "s-n3-l61-v8",
    "word": "n3-l61-v8",
-   "q": "だいがくの（　）にきく。",
+   "q": "大学の（　）に研究の進め方について相談した。",
    "choices": [
     "きょうじゅ",
     "けいじばん",
@@ -104,12 +104,12 @@
     "よゆう"
    ],
    "answer": 0,
-   "en": "きょうじゅ (kyouju) — professor"
+   "en": "I asked a university professor for advice on conducting my research."
   },
   {
    "id": "s-n3-l61-v9",
    "word": "n3-l61-v9",
-   "q": "じゅくの（　）がおしえる。",
+   "q": "英会話教室で週に三回、（　）として英語を教えている。",
    "choices": [
     "こうし",
     "おまけ",
@@ -117,12 +117,12 @@
     "こうかい"
    ],
    "answer": 0,
-   "en": "こうし (koushi) — speaker; lecturer"
+   "en": "I teach English as an instructor at a conversation school three times a week."
   },
   {
    "id": "s-n3-l61-v10",
    "word": "n3-l61-v10",
-   "q": "れきしを（　）する。",
+   "q": "大学での（　）は日本文学で、特に昔の小説を研究している。",
    "choices": [
     "せんこう",
     "じょうきゃく",
@@ -130,12 +130,12 @@
     "はいたつ"
    ],
    "answer": 0,
-   "en": "せんこう (senkou) — major subject; special study"
+   "en": "I major in Japanese literature at university and focus on older novels."
   },
   {
    "id": "s-n3-l61-v11",
    "word": "n3-l61-v11",
-   "q": "だいがくに（　）する。",
+   "q": "高校を卒業したら、東京の大学に（　）するつもりだ。",
    "choices": [
     "しんがく",
     "こうかん",
@@ -143,12 +143,12 @@
     "はつでん"
    ],
    "answer": 0,
-   "en": "しんがく (shingaku) — advancing to the next stage of education; going on to (high school, college, etc.)"
+   "en": "I plan to go on to a university in Tokyo after high school."
   },
   {
    "id": "s-n3-l61-v12",
    "word": "n3-l61-v12",
-   "q": "らいねんの（　）にそなえる。",
+   "q": "志望校の（　）に向けて、去年の試験問題を解いた。",
    "choices": [
     "にゅうし",
     "ほけん",
@@ -156,25 +156,25 @@
     "ながし"
    ],
    "answer": 0,
-   "en": "にゅうし (nyuushi) — entrance examination"
+   "en": "I worked through last year's exam questions to prepare for my chosen school's entrance exam."
   },
   {
    "id": "s-n3-l61-v13",
    "word": "n3-l61-v13",
-   "q": "しけんの（　）はへいきんよりうえだ。",
+   "q": "テストの（　）が前より十点上がってうれしい。",
    "choices": [
     "てんすう",
     "こうつうひ",
     "きたい",
-    "さいのう"
+    "じゅぎょう"
    ],
    "answer": 0,
-   "en": "てんすう (tensuu) — marks; points; score"
+   "en": "I'm happy my test score went up ten points."
   },
   {
    "id": "s-n3-l61-v14",
    "word": "n3-l61-v14",
-   "q": "しけんのてんすうは（　）よりうえだ。",
+   "q": "三人の点数を足して三で割ると、（　）が出る。",
    "choices": [
     "へいきん",
     "しゃっきん",
@@ -182,12 +182,12 @@
     "しゅうりょう"
    ],
    "answer": 0,
-   "en": "へいきん (heikin) — average; mean"
+   "en": "Add the three scores and divide by three to get the average."
   },
   {
    "id": "s-n3-l61-v15",
    "word": "n3-l61-v15",
-   "q": "しけんに（　）だった。",
+   "q": "合格にあと一点足りず、残念ながら（　）になった。",
    "choices": [
     "ふごうかく",
     "クラブ",
@@ -195,12 +195,12 @@
     "ひざし"
    ],
    "answer": 0,
-   "en": "ふごうかく (fugoukaku) — (examination) failure; rejection; disqualification"
+   "en": "Unfortunately, I failed by just one point."
   },
   {
    "id": "s-n3-l61-v16",
    "word": "n3-l61-v16",
-   "q": "だいがくを（　）する。",
+   "q": "今年は日本語の試験を二回（　）する予定だ。",
    "choices": [
     "じゅけん",
     "ねんど",
@@ -208,12 +208,12 @@
     "そだち"
    ],
    "answer": 0,
-   "en": "じゅけん (juken) — taking an examination (esp. for entrance to a school or university)"
+   "en": "I plan to take the Japanese exam twice this year."
   },
   {
    "id": "s-n3-l61-v17",
    "word": "n3-l61-v17",
-   "q": "なつに（　）のしけんをうけようかとおもっている。",
+   "q": "この仕事をするには、看護師の（　）が必要だ。",
    "choices": [
     "しかく",
     "まくら",
@@ -221,12 +221,12 @@
     "いんかん"
    ],
    "answer": 0,
-   "en": "I'm thinking of taking a qualification exam this summer."
+   "en": "You need a nursing qualification to do this job."
   },
   {
    "id": "s-n3-l61-v18",
    "word": "n3-l61-v18",
-   "q": "（　）でながくまたされた。",
+   "q": "筆記試験に合格すると、次は先生との（　）がある。",
    "choices": [
     "めんせつ",
     "ひょうじょう",
@@ -234,12 +234,12 @@
     "しんりん"
    ],
    "answer": 0,
-   "en": "I was kept waiting a long time at the interview."
+   "en": "After passing the written exam, you'll have an interview with a teacher."
   },
   {
    "id": "s-n3-l61-v19",
    "word": "n3-l61-v19",
-   "q": "（　）のきげんをまもる。",
+   "q": "今週の（　）は、本を一冊読んで感想を書くことだ。",
    "choices": [
     "かだい",
     "しゅうしょく",
@@ -247,12 +247,12 @@
     "のこりもの"
    ],
    "answer": 0,
-   "en": "かだい (kadai) — subject; theme; issue"
+   "en": "This week's assignment is to read a book and write a response."
   },
   {
    "id": "s-n3-l61-v20",
    "word": "n3-l61-v20",
-   "q": "りれきしょはすでにうけとりました。とうじつはがくせいしょうをおもちください。せいせきひょうはさいようがきまったほうだけごじつ（　）してください。",
+   "q": "レポートの（　）は、先生に直接手渡す形でお願いします。",
    "choices": [
     "ていしゅつ",
     "かかり",
@@ -260,12 +260,12 @@
     "へんしゅう"
    ],
    "answer": 0,
-   "en": "We received your résumé. Bring your student ID. Only successful applicants submit transcripts later."
+   "en": "Please submit your report by handing it directly to the teacher."
   },
   {
    "id": "s-n3-l61-v21",
    "word": "n3-l61-v21",
-   "q": "かだいの（　）をまもる。",
+   "q": "図書館で借りた本を返す（　）が明日にせまっている。",
    "choices": [
     "きげん",
     "きんし",
@@ -273,12 +273,12 @@
     "ゆうえんち"
    ],
    "answer": 0,
-   "en": "きげん (kigen) — term; period; time frame"
+   "en": "The book I borrowed from the library is due back tomorrow."
   },
   {
    "id": "s-n3-l61-v22",
    "word": "n3-l61-v22",
-   "q": "びょうきでじゅぎょうを（　）する。",
+   "q": "熱があるので、今日の授業は（　）します。",
    "choices": [
     "けっせき",
     "れっとう",
@@ -286,12 +286,12 @@
     "しょくぶつ"
    ],
    "answer": 0,
-   "en": "けっせき (kesseki) — absence; non-attendance"
+   "en": "I'm missing class today because I have a fever."
   },
   {
    "id": "s-n3-l61-v23",
    "word": "n3-l61-v23",
-   "q": "でんしゃがおくれたため、めんせつに（　）した。",
+   "q": "朝起きるのが遅くて、授業に五分ほど（　）した。",
    "choices": [
     "ちこく",
     "へやだい",
@@ -299,12 +299,12 @@
     "きぼうしゃ"
    ],
    "answer": 0,
-   "en": "I was late for the interview because the train was delayed."
+   "en": "I overslept and was about five minutes late for morning class."
   },
   {
    "id": "s-n3-l61-v24",
    "word": "n3-l61-v24",
-   "q": "ねつがでて（　）する。",
+   "q": "午後から気分が悪くなり、学校を（　）した。",
    "choices": [
     "そうたい",
     "しょうひぜい",
@@ -312,12 +312,12 @@
     "きかく"
    ],
    "answer": 0,
-   "en": "そうたい (soutai) — leaving early"
+   "en": "I felt ill in the afternoon and left school early."
   },
   {
    "id": "s-n3-l61-v25",
    "word": "n3-l61-v25",
-   "q": "せんせいはきゅうに（　）にえをえがきだした。",
+   "q": "先生は白いチョークで（　）に大きな円をかいた。",
    "choices": [
     "こくばん",
     "たに",
@@ -325,12 +325,12 @@
     "デジタル"
    ],
    "answer": 0,
-   "en": "The teacher suddenly started drawing on the board."
+   "en": "The teacher drew a large circle on the blackboard with white chalk."
   },
   {
    "id": "s-n3-l61-v26",
    "word": "n3-l61-v26",
-   "q": "きょうのれんしゅうはたいいくかんです。いつもの（　）にはいかないでください。たいいくかんのしょうめんのいりぐちはこうじちゅうなので、プールのよこのちいさなドアからはいってください。",
+   "q": "昼休みには、学校の（　）で友達とボールをけった。",
    "choices": [
     "こうてい",
     "れい",
@@ -338,12 +338,12 @@
     "にづくり"
    ],
    "answer": 0,
-   "en": "Practice is in the gym today. Skip the schoolyard. Enter by the small door next to the pool as the main entrance is under repair."
+   "en": "During lunch break, I kicked a ball around with friends in the schoolyard."
   },
   {
    "id": "s-n3-l61-v27",
    "word": "n3-l61-v27",
-   "q": "がっこうの（　）をきる。",
+   "q": "入学式の日に初めて学校の（　）を着た。",
    "choices": [
     "せいふく",
     "ほご",
@@ -351,12 +351,12 @@
     "アドレス"
    ],
    "answer": 0,
-   "en": "せいふく (seifuku) — uniform"
+   "en": "I wore my school uniform for the first time at the entrance ceremony."
   },
   {
    "id": "s-n3-l61-v28",
    "word": "n3-l61-v28",
-   "q": "ほうかごは（　）だ。",
+   "q": "放課後はテニスの（　）があるから、帰りが遅くなるよ。",
    "choices": [
     "ぶかつ",
     "さいがい",
@@ -364,12 +364,12 @@
     "かふん"
    ],
    "answer": 0,
-   "en": "ぶかつ (bukatsu) — club activities; extracurricular activities"
+   "en": "I'll be home late because I have tennis club practice after school."
   },
   {
    "id": "s-n3-l61-v29",
    "word": "n3-l61-v29",
-   "q": "がっこうの（　）にさんかする。",
+   "q": "この学校では、授業後の（　）に全校生徒の八割が参加している。",
    "choices": [
     "ぶかつどう",
     "もんく",
@@ -377,12 +377,12 @@
     "しみん"
    ],
    "answer": 0,
-   "en": "ぶかつどう (bukatsudou) — club activities; extracurricular activities"
+   "en": "Eighty percent of students at this school participate in after-school clubs."
   },
   {
    "id": "s-n3-l61-v30",
    "word": "n3-l61-v30",
-   "q": "（　）をはらうためしょうがくきんをうける。",
+   "q": "大学の（　）を払うために、毎月お金をためている。",
    "choices": [
     "がくひ",
     "ダウンロード",
@@ -390,12 +390,12 @@
     "ぜいかん"
    ],
    "answer": 0,
-   "en": "がくひ (gakuhi) — tuition; school expenses"
+   "en": "I save money every month to pay my university tuition."
   },
   {
    "id": "s-n3-l61-v31",
    "word": "n3-l61-v31",
-   "q": "がくひをはらうため（　）をうける。",
+   "q": "大学から返す必要のない（　）をもらうことになった。",
    "choices": [
     "しょうがくきん",
     "じっさい",
@@ -403,12 +403,12 @@
     "ちゃくしん"
    ],
    "answer": 0,
-   "en": "しょうがくきん (shougakukin) — scholarship; stipend; bursary"
+   "en": "I'm going to receive a university scholarship that I won't have to repay."
   },
   {
    "id": "s-n3-l61-v32",
    "word": "n3-l61-v32",
-   "q": "（　）でけいさんする。",
+   "q": "今日の（　）の授業で、三角形の面積の求め方を習った。",
    "choices": [
     "すうがく",
     "にゅうじょう",
@@ -416,12 +416,12 @@
     "けんさく"
    ],
    "answer": 0,
-   "en": "すうがく (suugaku) — mathematics"
+   "en": "In math class today we learned how to find the area of a triangle."
   },
   {
    "id": "s-n3-l61-v33",
    "word": "n3-l61-v33",
-   "q": "（　）でかんじをまなぶ。",
+   "q": "日本の小学校では、日本語の読み書きを（　）の時間に習う。",
    "choices": [
     "こくご",
     "しょうぼうしょ",
@@ -429,12 +429,12 @@
     "ろくが"
    ],
    "answer": 0,
-   "en": "こくご (kokugo) — national language"
+   "en": "In Japanese elementary schools, children learn to read and write Japanese in language arts class."
   },
   {
    "id": "s-n3-l61-v34",
    "word": "n3-l61-v34",
-   "q": "（　）でじっけんする。",
+   "q": "小学校の（　）の授業で、植物の育ち方を調べた。",
    "choices": [
     "りか",
     "ひとつがい",
@@ -442,12 +442,12 @@
     "こうはい"
    ],
    "answer": 0,
-   "en": "りか (rika) — science (natural sciences and related fields, incl. mathematics, engineering, medicine, etc.)"
+   "en": "We studied how plants grow in elementary school science class."
   },
   {
    "id": "s-n3-l61-v35",
    "word": "n3-l61-v35",
-   "q": "（　）をならう。",
+   "q": "母語のほかに、英語などの（　）を二つ話せる。",
    "choices": [
     "がいこくご",
     "すえっこ",
@@ -455,12 +455,12 @@
     "しゅくはく"
    ],
    "answer": 0,
-   "en": "がいこくご (gaikokugo) — foreign language"
+   "en": "Besides my native language, I speak two foreign languages, including English."
   },
   {
    "id": "s-n3-l61-v36",
    "word": "n3-l61-v36",
-   "q": "ぶんの（　）をれんしゅうする。",
+   "q": "長い文章を読んで内容を答える（　）問題が苦手だ。",
    "choices": [
     "どっかい",
     "かんびょう",
@@ -468,25 +468,25 @@
     "うみべ"
    ],
    "answer": 0,
-   "en": "どっかい (dokkai) — reading comprehension"
+   "en": "I struggle with reading comprehension questions about long passages."
   },
   {
    "id": "s-n3-l61-v37",
    "word": "n3-l61-v37",
-   "q": "（　）をいちじずつかく。",
+   "q": "この作文は、句読点も入れて四百（　）以内で書いてください。",
    "choices": [
     "もじ",
     "むだづかい",
-    "きゅうじつ",
+    "でんしゃ",
     "しゃしんか"
    ],
    "answer": 0,
-   "en": "もじ (moji) — letter (of an alphabet); character"
+   "en": "Please write this essay in no more than four hundred characters, including punctuation."
   },
   {
    "id": "s-n3-l61-v38",
    "word": "n3-l61-v38",
-   "q": "あたらしい（　）をおぼえる。",
+   "q": "毎朝、英語の新しい（　）を五つずつ覚えている。",
    "choices": [
     "たんご",
     "しょとく",
@@ -494,12 +494,12 @@
     "げきじょう"
    ],
    "answer": 0,
-   "en": "たんご (tango) — word; vocabulary"
+   "en": "I learn five new English words every morning."
   },
   {
    "id": "s-n3-l61-v39",
    "word": "n3-l61-v39",
-   "q": "（　）をこえにだしてよむ。",
+   "q": "いくつかの文をつなげて、一つの（　）にまとめた。",
    "choices": [
     "ぶんしょう",
     "きたい",
@@ -507,12 +507,12 @@
     "せつぞく"
    ],
    "answer": 0,
-   "en": "ぶんしょう (bunshou) — writing; composition; essay"
+   "en": "I linked several sentences into a single passage."
   },
   {
    "id": "s-n3-l61-v40",
    "word": "n3-l61-v40",
-   "q": "（　）をまなぶ。",
+   "q": "外国の言葉を習うのが好きで、（　）の勉強を続けている。",
    "choices": [
     "ごがく",
     "いかり",
@@ -520,12 +520,12 @@
     "ペットボトル"
    ],
    "answer": 0,
-   "en": "ごがく (gogaku) — study of foreign languages"
+   "en": "I enjoy learning foreign languages, so I've kept up my language studies."
   },
   {
    "id": "s-n3-l61-v41",
    "word": "n3-l61-v41",
-   "q": "もんだいの（　）をかくにんする。",
+   "q": "四つの答えのうち、どれが（　）か分かりますか。",
    "choices": [
     "せいかい",
     "てづくり",
@@ -533,12 +533,12 @@
     "ちちおや"
    ],
    "answer": 0,
-   "en": "せいかい (seikai) — correct answer; right solution; correct interpretation"
+   "en": "Can you tell which of the four answers is correct?"
   },
   {
    "id": "s-n3-l61-v42",
    "word": "n3-l61-v42",
-   "q": "こうしきを（　）する。",
+   "q": "教科書を見ずに言えるまで、短い詩を（　）した。",
    "choices": [
     "あんき",
     "だいひょうさく",
@@ -546,25 +546,25 @@
     "ひざし"
    ],
    "answer": 0,
-   "en": "あんき (anki) — memorization; memorisation; learning by heart"
+   "en": "I memorized a short poem until I could recite it without the textbook."
   },
   {
    "id": "s-n3-l61-v43",
    "word": "n3-l61-v43",
-   "q": "わたしはけいさんが（　）だ。",
+   "q": "人前で話すのが（　）で、発表の前はいつも緊張する。",
    "choices": [
     "にがて",
     "せいじょう",
     "ひみつ",
-    "めんどう"
+    "しんせん"
    ],
    "answer": 0,
-   "en": "にがて (nigate) — poor (at); weak (in); not very good (at)"
+   "en": "I'm bad at public speaking and always get nervous before presentations."
   },
   {
    "id": "s-n3-l61-v44",
    "word": "n3-l61-v44",
-   "q": "あにはえいごが（　）だ。",
+   "q": "姉は計算が（　）で、どんな問題もすぐに解ける。",
    "choices": [
     "とくい",
     "おとく",
@@ -572,12 +572,12 @@
     "ふこう"
    ],
    "answer": 0,
-   "en": "とくい (tokui) — satisfaction; pride; triumph"
+   "en": "My sister is good at arithmetic and can solve any problem quickly."
   },
   {
    "id": "s-n3-l61-v45",
    "word": "n3-l61-v45",
-   "q": "せつめいを（　）する。",
+   "q": "先生の説明を聞いて、やっと公式の意味を（　）できた。",
    "choices": [
     "りかい",
     "はってん",
@@ -585,12 +585,12 @@
     "スマホ"
    ],
    "answer": 0,
-   "en": "りかい (rikai) — understanding; comprehension; appreciation"
+   "en": "I finally understood the formula after listening to my teacher's explanation."
   },
   {
    "id": "s-n3-l61-v46",
    "word": "n3-l61-v46",
-   "q": "れきしを（　）。",
+   "q": "失敗から何かを（　）ことが、次の成功につながる。",
    "choices": [
     "まなぶ",
     "たえる",
@@ -598,12 +598,12 @@
     "はれる"
    ],
    "answer": 0,
-   "en": "まなぶ (manabu) — to learn; to study; to take lessons in"
+   "en": "Learning something from failure leads to future success."
   },
   {
    "id": "s-n3-l61-v47",
    "word": "n3-l61-v47",
-   "q": "ぎじゅつを（　）。",
+   "q": "自然な発音を（　）ために、毎日声に出して読む。",
    "choices": [
     "みにつける",
     "うけつける",
@@ -611,25 +611,25 @@
     "つとめる"
    ],
    "answer": 0,
-   "en": "みにつける (minitsukeru) — to learn; to acquire knowledge"
+   "en": "I read aloud every day to develop natural pronunciation."
   },
   {
    "id": "s-n3-l61-v48",
    "word": "n3-l61-v48",
-   "q": "せんせいに（　）。",
+   "q": "祖母から着物の着方を（　）ことになった。",
    "choices": [
     "おそわる",
     "つもる",
     "むす",
-    "かんじる"
+    "しはらう"
    ],
    "answer": 0,
-   "en": "おそわる (osowaru) — to be taught; to learn; to take lessons in"
+   "en": "My grandmother is going to teach me how to put on a kimono."
   },
   {
    "id": "s-n3-l61-v49",
    "word": "n3-l61-v49",
-   "q": "まいしゅうけいかくを（　）ことにしている。",
+   "q": "試験の最後に、自分の答えを（　）時間を残しておいた。",
    "choices": [
     "みなおす",
     "とりくむ",
@@ -637,25 +637,25 @@
     "いためる"
    ],
    "answer": 0,
-   "en": "I review my plans every week as a rule."
+   "en": "I left time at the end of the exam to review my answers."
   },
   {
    "id": "s-n3-l61-v50",
    "word": "n3-l61-v50",
-   "q": "てがみを（　）。",
+   "q": "昔の日記を（　）たびに、学生時代を思い出す。",
    "choices": [
     "よみかえす",
-    "ひろげる",
+    "かわかす",
     "つもる",
     "ふせぐ"
    ],
    "answer": 0,
-   "en": "よみかえす (yomikaesu) — to reread; to read again"
+   "en": "Every time I reread my old diary, I remember my student days."
   },
   {
    "id": "s-n3-l61-v51",
    "word": "n3-l61-v51",
-   "q": "さくぶんを（　）。",
+   "q": "先生の意見を聞いて、作文を最初から（　）ことにした。",
    "choices": [
     "かきなおす",
     "このむ",
@@ -663,12 +663,12 @@
     "たたむ"
    ],
    "answer": 0,
-   "en": "かきなおす (kakinaosu) — to write out; to make a fair copy; to rewrite"
+   "en": "After hearing my teacher's feedback, I decided to rewrite my essay from scratch."
   },
   {
    "id": "s-n3-l61-v52",
    "word": "n3-l61-v52",
-   "q": "もんだいを（　）。",
+   "q": "この問題を（　）には、二つの公式が必要だ。",
    "choices": [
     "とく",
     "あずかる",
@@ -676,12 +676,12 @@
     "ふりだす"
    ],
    "answer": 0,
-   "en": "とく (toku) — to untie; to unfasten; to unwrap"
+   "en": "You need two formulas to solve this problem."
   },
   {
    "id": "s-n3-l61-v53",
    "word": "n3-l61-v53",
-   "q": "せいせきが（　）。",
+   "q": "毎日練習すれば、会話の力がもっと（　）はずだ。",
    "choices": [
     "のびる",
     "うちあける",
@@ -689,25 +689,25 @@
     "さしあげる"
    ],
    "answer": 0,
-   "en": "のびる (nobiru) — to stretch; to extend; to lengthen"
+   "en": "Your conversation skills should improve further with daily practice."
   },
   {
    "id": "s-n3-l61-v54",
    "word": "n3-l61-v54",
-   "q": "せつでんを（　）いっぽうで、あたらしいはつでんしょもつくっている。",
+   "q": "自分のペースで勉強を（　）ことができる教材を選んだ。",
    "choices": [
     "すすめる",
-    "たたむ",
+    "ゆでる",
     "もる",
     "まよう"
    ],
    "answer": 0,
-   "en": "While promoting energy conservation, they're also building a new power plant."
+   "en": "I chose materials that let me study at my own pace."
   },
   {
    "id": "s-n3-l61-v55",
    "word": "n3-l61-v55",
-   "q": "きゃくにたいして（　）にはなす。",
+   "q": "誰にでも読みやすいように、一字ずつ（　）に書いた。",
    "choices": [
     "ていねい",
     "じしんまんまん",
@@ -715,25 +715,25 @@
     "きょうつう"
    ],
    "answer": 0,
-   "en": "I speak politely to customers."
+   "en": "I wrote each character carefully so anyone could read it."
   },
   {
    "id": "s-n3-l61-v56",
    "word": "n3-l61-v56",
-   "q": "べんきょうに（　）する。",
+   "q": "図書館は静かなので、勉強に（　）しやすい。",
    "choices": [
     "しゅうちゅう",
-    "しよう",
+    "かいけい",
     "かかく",
     "いばしょ"
    ],
    "answer": 0,
-   "en": "しゅうちゅう (shuuchuu) — concentration (on a task); focusing one's attention"
+   "en": "The library is quiet, so it's easy to concentrate on studying."
   },
   {
    "id": "s-n3-l61-v57",
    "word": "n3-l61-v57",
-   "q": "しけんにおちたとしても、（　）はむだにならない。",
+   "q": "毎日の（　）が実って、ついに試験に合格した。",
    "choices": [
     "どりょく",
     "むだづかい",
@@ -741,12 +741,12 @@
     "まめ"
    ],
    "answer": 0,
-   "en": "Even if I failed the exam, my efforts wouldn't be wasted."
+   "en": "My daily efforts paid off, and I finally passed the exam."
   },
   {
    "id": "s-n3-l61-v58",
    "word": "n3-l61-v58",
-   "q": "ぶんぽうの（　）をまなぶ。",
+   "q": "初めての人には、道具の持ち方から（　）を教える。",
    "choices": [
     "きほん",
     "ぶんかさい",
@@ -754,12 +754,12 @@
     "ごうう"
    ],
    "answer": 0,
-   "en": "きほん (kihon) — basics; fundamentals; basis"
+   "en": "I teach beginners the basics, starting with how to hold the tools."
   },
   {
    "id": "s-n3-l61-v59",
    "word": "n3-l61-v59",
-   "q": "ちしきを（　）する。",
+   "q": "授業で習った方法を別の問題に（　）してみた。",
    "choices": [
     "おうよう",
     "ばあい",
@@ -767,12 +767,12 @@
     "かんこうきゃく"
    ],
    "answer": 0,
-   "en": "おうよう (ouyou) — (practical) application; putting to practical use"
+   "en": "I tried applying the method we learned in class to another problem."
   },
   {
    "id": "s-n3-l61-v60",
    "word": "n3-l61-v60",
-   "q": "にほんごの（　）をかためる。",
+   "q": "難しい本を読む前に、文法の（　）をかためたい。",
    "choices": [
     "きそ",
     "じつげん",
@@ -780,12 +780,12 @@
     "ねさげ"
    ],
    "answer": 0,
-   "en": "きそ (kiso) — foundation; basis"
+   "en": "I want to build a solid foundation in grammar before reading difficult books."
   },
   {
    "id": "s-n3-l61-v61",
    "word": "n3-l61-v61",
-   "q": "かいわが（　）する。",
+   "q": "留学してから、友達も驚くほど英語が（　）した。",
    "choices": [
     "じょうたつ",
     "まとめ",
@@ -793,12 +793,12 @@
     "たいざい"
    ],
    "answer": 0,
-   "en": "じょうたつ (joutatsu) — improvement (e.g. in skill, ability); advance; progress"
+   "en": "My English improved so much after studying abroad that even my friends were surprised."
   },
   {
    "id": "s-n3-l61-v62",
    "word": "n3-l61-v62",
-   "q": "（　）のじゅぎょうにでる。",
+   "q": "この授業は全員が受ける（　）科目の一つだ。",
    "choices": [
     "ひっしゅう",
     "けいき",
@@ -806,12 +806,12 @@
     "どうか"
    ],
    "answer": 0,
-   "en": "ひっしゅう (hisshuu) — required (subject)"
+   "en": "This class is one of the required subjects everyone takes."
   },
   {
    "id": "s-n3-l61-v63",
    "word": "n3-l61-v63",
-   "q": "じゅぎょうごの（　）にさんかする。",
+   "q": "授業以外にも、演劇などの（　）に参加できる。",
    "choices": [
     "かがいかつどう",
     "ねあがり",
@@ -819,25 +819,25 @@
     "かんせい"
    ],
    "answer": 0,
-   "en": "かがいかつどう (kagaikatsudou) — extracurricular activities"
+   "en": "Outside class, you can participate in extracurricular activities such as drama."
   },
   {
    "id": "s-n3-l61-v64",
    "word": "n3-l61-v64",
-   "q": "（　）をおやにみせる。",
+   "q": "学期末にもらった（　）には、全科目の評価が書いてあった。",
    "choices": [
     "せいせきひょう",
     "もんく",
     "どくしゃ",
-    "ぎだい"
+    "じゅうしょ"
    ],
    "answer": 0,
-   "en": "せいせきひょう (seisekihyou) — report card; result sheet"
+   "en": "My end-of-term report card showed my grades in every subject."
   },
   {
    "id": "s-n3-l61-v65",
    "word": "n3-l61-v65",
-   "q": "しけんの（　）をかう。",
+   "q": "教科書だけでは分からず、図書館で試験用の（　）を借りた。",
    "choices": [
     "さんこうしょ",
     "とうろく",
@@ -845,12 +845,12 @@
     "かんこうち"
    ],
    "answer": 0,
-   "en": "さんこうしょ (sankousho) — reference book; study-aid book; supplemental textbook"
+   "en": "The textbook alone wasn't clear enough, so I borrowed an exam study guide from the library."
   },
   {
    "id": "s-n3-l61-v66",
    "word": "n3-l61-v66",
-   "q": "せんせいの（　）にこたえる。",
+   "q": "次の文章を読んで、下の三つの（　）に答えなさい。",
    "choices": [
     "とい",
     "そしき",
@@ -858,12 +858,12 @@
     "ホームページ"
    ],
    "answer": 0,
-   "en": "とい (toi) — question; query"
+   "en": "Read the following passage and answer the three questions below."
   },
   {
    "id": "s-n3-l61-v67",
    "word": "n3-l61-v67",
-   "q": "（　）をていしゅつする。",
+   "q": "試験が終わると、先生は全員の（　）を集めた。",
    "choices": [
     "とうあん",
     "こくない",
@@ -871,12 +871,12 @@
     "やくざいし"
    ],
    "answer": 0,
-   "en": "とうあん (touan) — examination paper; examination script; answer sheet"
+   "en": "When the exam ended, the teacher collected everyone's answer sheets."
   },
   {
    "id": "s-n3-l61-v68",
    "word": "n3-l61-v68",
-   "q": "にゅうしまえの（　）をおうえんする。",
+   "q": "入試の朝、校門の前は緊張した（　）でいっぱいだった。",
    "choices": [
     "じゅけんせい",
     "とどけさき",
@@ -884,7 +884,7 @@
     "じこしょうかい"
    ],
    "answer": 0,
-   "en": "じゅけんせい (jukensei) — student preparing for or taking examinations (usu. entrance exams); test-taker"
+   "en": "On the morning of the entrance exam, the school gate was crowded with nervous candidates."
   }
  ]
 }

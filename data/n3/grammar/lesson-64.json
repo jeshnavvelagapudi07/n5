@@ -6,9 +6,10 @@
    "pattern": "～って",
    "title": "quote in casual speech",
    "formation": "plain clause + って + reporting verb",
-   "explanation": "Use って to quote what someone said in a relaxed conversation.",
+   "explanation": "In casual conversation, use tte to pass on what someone said or what you heard. It marks the end of the quoted message. In a formal report, use to with a reporting verb instead.",
    "notes": [
-    "At the end of a sentence the reporting verb is often left out."
+    "At the end of a sentence the reporting verb is often left out.",
+    "When quoting a plain present statement ending in a noun or na-adjective, keep da before tte."
    ],
    "examples": [
     {
@@ -33,9 +34,10 @@
    "pattern": "～というと",
    "title": "clarify a reference",
    "formation": "N + というと",
-   "explanation": "Repeat what someone said to check which person or thing they mean.",
+   "explanation": "Use this to pick up a word someone just used and check what they mean. If they mention a shop near the station, you might ask whether they mean the bookstore. To ieba often takes the conversation toward a related memory instead.",
    "notes": [
-    "A confirming question often follows."
+    "A confirming question often follows.",
+    "Repeat the clue before to iu to and put your guess after it. Reversing them can make the listener think you are checking a different word."
    ],
    "examples": [
     {
@@ -60,9 +62,10 @@
    "pattern": "～といえば",
    "title": "speaking of",
    "formation": "N + といえば",
-   "explanation": "Pick up a word from the conversation and introduce a related memory or topic.",
+   "explanation": "Use this when a topic brings an image or a related thought to mind. Spring might remind you of cherry blossoms, or talk of travel might remind you to ask about photos. To iu to is especially useful when you want to check exactly what someone meant.",
    "notes": [
-    "そういえば introduces something you have just remembered."
+    "そういえば introduces something you have just remembered.",
+    "Give the topic first, then the thought it suggests. Do not use this just to quote another person's exact words."
    ],
    "examples": [
     {
@@ -87,9 +90,10 @@
    "pattern": "～というのは",
    "title": "introduce a definition",
    "formation": "word + というのは + definition",
-   "explanation": "Set up a term that you want to explain or ask about.",
+   "explanation": "Use this to introduce a word that you are about to explain. It helps when a listener may be unfamiliar with the term. To wa is a shorter form often seen in written definitions.",
    "notes": [
-    "というのは can shorten to とは."
+    "というのは can shorten to とは.",
+    "Put the term being explained before to iu no wa. A definition normally ends with a statement such as “means this” or “is a kind of this.”"
    ],
    "examples": [
     {
@@ -114,9 +118,10 @@
    "pattern": "～といっても",
    "title": "qualify a description",
    "formation": "plain clause / N + といっても",
-   "explanation": "Correct an impression that your first description might give.",
+   "explanation": "Use this when your first statement might give someone too strong an impression. You might say you speak a language, then explain that you only know greetings. A simple “but” can contrast two facts without adjusting the listener's expectations.",
    "notes": [
-    "Follow with a detail that limits the claim."
+    "Follow with a detail that limits the claim.",
+    "Follow the expression with a real limit or correction. Repeating the first claim leaves the listener waiting for the qualification."
    ],
    "examples": [
     {
@@ -141,9 +146,10 @@
    "pattern": "～というか",
    "title": "search for a better word",
    "formation": "A + というか + B + というか",
-   "explanation": "Offer alternative descriptions while you try to express an impression.",
+   "explanation": "Use this when you are searching for the best way to describe something. You can offer two possible descriptions or revise your first choice as you speak. To iu yori gives a clearer preference for the second description.",
    "notes": [
-    "In conversation a single というか can introduce a rephrasing."
+    "In conversation a single というか can introduce a rephrasing.",
+    "With two descriptions, repeat to iu ka after each one to show hesitation. Do not treat the pair as a question that needs an answer."
    ],
    "examples": [
     {

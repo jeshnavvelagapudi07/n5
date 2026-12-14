@@ -6,9 +6,10 @@
    "pattern": "～出す",
    "title": "start suddenly",
    "formation": "V-stem + 出す",
-   "explanation": "Focus on the sudden onset of an action, especially one you did not expect.",
+   "explanation": "Add dasu to show that an action starts suddenly. It fits a class bursting into laughter or a clock starting to ring in the middle of a test. Hajimeru describes a beginning without drawing as much attention to the sudden change.",
    "notes": [
-    "Compare the more neutral 始める."
+    "Compare the more neutral 始める.",
+    "For a planned start, such as beginning a course next month, hajimeru is usually more natural."
    ],
    "examples": [
     {
@@ -33,9 +34,10 @@
    "pattern": "～続ける",
    "title": "keep doing",
    "formation": "V-stem + 続ける",
-   "explanation": "The same action goes on over a period of time despite distractions or difficulty.",
+   "explanation": "Use this when someone keeps doing something over time or carries on despite a change. A student might keep studying Japanese after graduation. The ordinary ongoing form can simply describe what is happening right now.",
    "notes": [
-    "For a continuing event on its own, use 続く."
+    "For a continuing event on its own, use 続く.",
+    "Remove masu before adding tsuzukeru. Do not attach it to the dictionary form."
    ],
    "examples": [
     {
@@ -60,9 +62,10 @@
    "pattern": "～直す",
    "title": "do again to improve",
    "formation": "V-stem + 直す",
-   "explanation": "Return to an action and do it again to check or correct it.",
+   "explanation": "Use this to do something again because you want to check, correct or improve it. You can read a difficult question again or redo a calculation you suspect is wrong. Mou ichido just says “one more time” and leaves the reason open.",
    "notes": [
-    "The whole verb changes tense at the end."
+    "The whole verb changes tense at the end.",
+    "Keep the action verb in its stem form even when describing a past mistake. Only naosu takes the past ending."
    ],
    "examples": [
     {
@@ -87,9 +90,10 @@
    "pattern": "～込む",
    "title": "be absorbed in something",
    "formation": "V-stem + 込む",
-   "explanation": "In verbs of thought or concentration, 込む suggests getting deeply involved in an action.",
+   "explanation": "With some verbs, komu suggests going deeply into an activity or a state of mind. For example, kangaekomu means to get lost in thought, and omoikomu means to become convinced of something. The exact meaning depends on the verb, so learn each pair in context.",
    "notes": [
-    "With movement verbs, 込む often means moving inside."
+    "With movement verbs, 込む often means moving inside.",
+    "Avoid adding komu to any verb to mean “very much.” Many combinations have a special meaning of their own."
    ],
    "examples": [
     {
@@ -114,9 +118,10 @@
    "pattern": "～て初めて",
    "title": "only after experiencing",
    "formation": "V-て + 初めて",
-   "explanation": "An experience leads to a discovery or makes something possible for the first time.",
+   "explanation": "Use this when something becomes clear only after a particular experience. Teaching someone else might finally show you the gaps in your own knowledge. A simple “after” gives the order of events without saying that the first made the second possible.",
    "notes": [
-    "The result often uses 分かる or 気づく."
+    "The result often uses 分かる or 気づく.",
+    "To say you did an activity for the first time, put hajimete before that activity. Here it comes after the experience that led to a discovery."
    ],
    "examples": [
     {
@@ -141,9 +146,10 @@
    "pattern": "～ことになっている",
    "title": "established arrangements",
    "formation": "V-dict / V-ない + ことになっている",
-   "explanation": "Explain a rule or standing arrangement that already applies.",
+   "explanation": "Use this to explain a rule or arrangement already in place. It can describe a library rule or the date a class must submit its work. Koto ni natta focuses on the moment the arrangement was decided.",
    "notes": [
-    "Use ことにしている for a personal rule."
+    "Use ことにしている for a personal rule.",
+    "For a rule against doing something, use the plain negative verb before koto. Negating the ending instead can mean there is no such rule."
    ],
    "examples": [
     {

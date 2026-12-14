@@ -5,7 +5,7 @@
   {
    "id": "s-n3-l64-v1",
    "word": "n3-l64-v1",
-   "q": "せかいの（　）をまなぶ。",
+   "q": "この国では、地域によって使われる（　）が違う。",
    "choices": [
     "げんご",
     "あしくび",
@@ -13,25 +13,25 @@
     "せんきょ"
    ],
    "answer": 0,
-   "en": "げんご (gengo) — language"
+   "en": "The language spoken in this country varies by region."
   },
   {
    "id": "s-n3-l64-v2",
    "word": "n3-l64-v2",
-   "q": "（　）をのこす。",
+   "q": "田中さんが戻ったら、私からの（　）を伝えてください。",
    "choices": [
     "でんごん",
     "オンライン",
-    "ないよう",
+    "はいたつ",
     "せんこう"
    ],
    "answer": 0,
-   "en": "でんごん (dengon) — (verbal) message; word (from someone)"
+   "en": "Please pass on my message when Tanaka returns."
   },
   {
    "id": "s-n3-l64-v3",
    "word": "n3-l64-v3",
-   "q": "でんわで（　）をつたえる。",
+   "q": "今は忙しいので、電話の（　）だけ先に教えてください。",
    "choices": [
     "ようけん",
     "し",
@@ -39,12 +39,12 @@
     "じっさい"
    ],
    "answer": 0,
-   "en": "ようけん (youken) — business; thing to be done; something that should be performed"
+   "en": "I'm busy right now, so please just tell me what you're calling about first."
   },
   {
    "id": "s-n3-l64-v4",
    "word": "n3-l64-v4",
-   "q": "しつもんに（　）する。",
+   "q": "先週の質問に対する（　）が、今日やっと届いた。",
    "choices": [
     "へんとう",
     "にんげんかんけい",
@@ -52,25 +52,25 @@
     "こうかい"
    ],
    "answer": 0,
-   "en": "へんとう (hentou) — reply; answer"
+   "en": "The reply to last week's question finally arrived today."
   },
   {
    "id": "s-n3-l64-v5",
    "word": "n3-l64-v5",
-   "q": "まちの（　）をきく。",
+   "q": "あの店が閉まるという（　）は、本当ではなかった。",
    "choices": [
     "うわさ",
     "フォルダ",
     "いっけんや",
-    "ふくそう"
+    "しょくざい"
    ],
    "answer": 0,
-   "en": "うわさ (uwasa) — rumour; rumor; report"
+   "en": "The rumor that the shop was closing turned out to be false."
   },
   {
    "id": "s-n3-l64-v6",
    "word": "n3-l64-v6",
-   "q": "（　）をとく。",
+   "q": "説明が足りず、相手に（　）を与えてしまった。",
    "choices": [
     "ごかい",
     "あそび",
@@ -78,12 +78,12 @@
     "きんりん"
    ],
    "answer": 0,
-   "en": "ごかい (gokai) — misunderstanding"
+   "en": "My incomplete explanation caused a misunderstanding."
   },
   {
    "id": "s-n3-l64-v7",
    "word": "n3-l64-v7",
-   "q": "たいせつなもんだいだけに、じかんをかけて（　）たい。",
+   "q": "両親との（　）の末、留学することに決めた。",
    "choices": [
     "はなしあい",
     "とくてん",
@@ -91,12 +91,12 @@
     "じゅうたくがい"
    ],
    "answer": 0,
-   "en": "Because the issue is so important, I want us to take our time discussing it."
+   "en": "After discussing it with my parents, I decided to study abroad."
   },
   {
    "id": "s-n3-l64-v8",
    "word": "n3-l64-v8",
-   "q": "ていねいな（　）をする。",
+   "q": "電話でも、ゆっくり落ち着いた（　）を心がけている。",
    "choices": [
     "はなしかた",
     "たんご",
@@ -104,25 +104,25 @@
     "がっき"
    ],
    "answer": 0,
-   "en": "はなしかた (hanashikata) — way of talking; speaking style"
+   "en": "Even on the phone, I try to speak slowly and calmly."
   },
   {
    "id": "s-n3-l64-v9",
    "word": "n3-l64-v9",
-   "q": "（　）をいってわらわせる。",
+   "q": "笑わせるつもりで言った（　）を、本気にされてしまった。",
    "choices": [
     "じょうだん",
     "りようしゃ",
     "さくげん",
-    "せんでん"
+    "たいおん"
    ],
    "answer": 0,
-   "en": "じょうだん (joudan) — joke; jest; funny story"
+   "en": "Someone took a joke I told to make them laugh seriously."
   },
   {
    "id": "s-n3-l64-v10",
    "word": "n3-l64-v10",
-   "q": "（　）だからはなすわけにはいきません。",
+   "q": "誰にも言わず、二人だけの（　）にしておこう。",
    "choices": [
     "ひみつ",
     "とく",
@@ -130,38 +130,38 @@
     "ふかのう"
    ],
    "answer": 0,
-   "en": "It's a secret, so I can't tell you."
+   "en": "Let's tell no one and keep it a secret between us."
   },
   {
    "id": "s-n3-l64-v11",
    "word": "n3-l64-v11",
-   "q": "（　）にこたえる。",
+   "q": "自分の失敗をかくさず、上司に（　）に話した。",
    "choices": [
     "しょうじき",
     "しんぱいしょう",
-    "めんどう",
+    "しんせん",
     "こんなん"
    ],
    "answer": 0,
-   "en": "しょうじき (shoujiki) — honest; frank; candid"
+   "en": "I spoke honestly to my boss about my mistake without hiding it."
   },
   {
    "id": "s-n3-l64-v12",
    "word": "n3-l64-v12",
-   "q": "（　）にあやまる。",
+   "q": "間違いに気づいたら、（　）に謝ることが大切だ。",
    "choices": [
     "すなお",
     "とくい",
-    "へいき",
+    "ふしぎ",
     "けいかくてき"
    ],
    "answer": 0,
-   "en": "すなお (sunao) — obedient; meek; docile"
+   "en": "When you realize you've made a mistake, it's important to apologize sincerely."
   },
   {
    "id": "s-n3-l64-v13",
    "word": "n3-l64-v13",
-   "q": "（　）をはなす。",
+   "q": "口では平気だと言ったが、（　）を言えばとても不安だった。",
    "choices": [
     "ほんね",
     "しょうじょ",
@@ -169,12 +169,12 @@
     "ほしょう"
    ],
    "answer": 0,
-   "en": "ほんね (honne) — real intention; motive; true opinion"
+   "en": "I said I was fine, but to be honest I was very anxious."
   },
   {
    "id": "s-n3-l64-v14",
    "word": "n3-l64-v14",
-   "q": "ふたりで（　）する。",
+   "q": "意見の違う二人が（　）を重ね、少しずつ理解し合った。",
    "choices": [
     "たいわ",
     "ぶた",
@@ -182,12 +182,12 @@
     "あんないじょ"
    ],
    "answer": 0,
-   "en": "たいわ (taiwa) — dialogue; conversation; talk"
+   "en": "Through repeated dialogue, the two people with differing views gradually came to understand each other."
   },
   {
    "id": "s-n3-l64-v15",
    "word": "n3-l64-v15",
-   "q": "あいてへの（　）をあらためる。",
+   "q": "客によって店員の（　）が変わるのはよくない。",
    "choices": [
     "たいど",
     "めいしょ",
@@ -195,12 +195,12 @@
     "ぶんかさい"
    ],
    "answer": 0,
-   "en": "たいど (taido) — attitude; manner; behaviour"
+   "en": "A clerk shouldn't change their attitude depending on the customer."
   },
   {
    "id": "s-n3-l64-v16",
    "word": "n3-l64-v16",
-   "q": "かおの（　）がかわる。",
+   "q": "合格の知らせを聞いた妹の顔から、不安な（　）が消えた。",
    "choices": [
     "ひょうじょう",
     "かんげい",
@@ -208,12 +208,12 @@
     "ちきゅうおんだんか"
    ],
    "answer": 0,
-   "en": "ひょうじょう (hyoujou) — facial expression; countenance"
+   "en": "The anxious expression left my sister's face when she learned she'd passed."
   },
   {
    "id": "s-n3-l64-v17",
    "word": "n3-l64-v17",
-   "q": "（　）でむかえる。",
+   "q": "受付の人が明るい（　）で私たちを迎えてくれた。",
    "choices": [
     "えがお",
     "しはらい",
@@ -221,12 +221,12 @@
     "しゃない"
    ],
    "answer": 0,
-   "en": "えがお (egao) — smiling face; smile"
+   "en": "The receptionist greeted us with a bright smile."
   },
   {
    "id": "s-n3-l64-v18",
    "word": "n3-l64-v18",
-   "q": "とつぜんせいとが（　）だした。",
+   "q": "先生の面白い話に、教室中から（　）が起きた。",
    "choices": [
     "わらい",
     "かのうせい",
@@ -234,12 +234,12 @@
     "だんたい"
    ],
    "answer": 0,
-   "en": "The pupils suddenly burst out laughing."
+   "en": "The teacher's funny story drew laughter from the whole class."
   },
   {
    "id": "s-n3-l64-v19",
    "word": "n3-l64-v19",
-   "q": "せいふが（　）をはっぴょうした。",
+   "q": "政府は話し合いの結果について、公式の（　）を発表した。",
    "choices": [
     "せいめい",
     "くらし",
@@ -247,12 +247,12 @@
     "こきゃく"
    ],
    "answer": 0,
-   "en": "せいめい (seimei) — declaration; statement; proclamation"
+   "en": "The government issued an official statement on the outcome of the talks."
   },
   {
    "id": "s-n3-l64-v20",
    "word": "n3-l64-v20",
-   "q": "えいぞうに（　）をつける。",
+   "q": "このアプリは、人の（　）を文字に変えて画面に表示する。",
    "choices": [
     "おんせい",
     "さいよう",
@@ -260,12 +260,12 @@
     "てんすう"
    ],
    "answer": 0,
-   "en": "おんせい (onsei) — voice; speech"
+   "en": "This app turns human speech into text and displays it on screen."
   },
   {
    "id": "s-n3-l64-v21",
    "word": "n3-l64-v21",
-   "q": "（　）をおしえる。",
+   "q": "後で電話したいので、携帯の（　）を教えてください。",
    "choices": [
     "でんわばんごう",
     "ツアー",
@@ -273,12 +273,12 @@
     "しつぼう"
    ],
    "answer": 0,
-   "en": "でんわばんごう (denwabangou) — telephone number; phone number"
+   "en": "Please give me your mobile number so I can call later."
   },
   {
    "id": "s-n3-l64-v22",
    "word": "n3-l64-v22",
-   "q": "（　）にメッセージをのこす。",
+   "q": "電話に出なかったので、（　）に短いメッセージを残した。",
    "choices": [
     "るすばんでんわ",
     "ほうどう",
@@ -286,12 +286,12 @@
     "しょうてん"
    ],
    "answer": 0,
-   "en": "るすばんでんわ (rusubandenwa) — answering machine; answerphone"
+   "en": "There was no answer, so I left a short voicemail."
   },
   {
    "id": "s-n3-l64-v23",
    "word": "n3-l64-v23",
-   "q": "あたらしいきのうをつかうにはアプリのこうしんがひつようです。こうしんごもほぞんしたしゃしんはのこりますが、（　）のじかんはせっていしなおしてください。",
+   "q": "試験の結果は、来週メールで（　）される予定だ。",
    "choices": [
     "つうち",
     "つきあい",
@@ -299,12 +299,12 @@
     "にんしん"
    ],
    "answer": 0,
-   "en": "Update the app for new features. Photos remain but you need to set notification times again."
+   "en": "The exam results are due to be announced by email next week."
   },
   {
    "id": "s-n3-l64-v24",
    "word": "n3-l64-v24",
-   "q": "でんわの（　）がある。",
+   "q": "席に戻ると、携帯に母からの（　）が三件残っていた。",
    "choices": [
     "ちゃくしん",
     "しかく",
@@ -312,12 +312,12 @@
     "きぼう"
    ],
    "answer": 0,
-   "en": "ちゃくしん (chakushin) — arrival (of post, news, correspondence, etc.); receiving (a phone call, email, etc.)"
+   "en": "When I returned to my seat, my phone showed three calls from my mother."
   },
   {
    "id": "s-n3-l64-v25",
    "word": "n3-l64-v25",
-   "q": "てがみの（　）をかく。",
+   "q": "メールを送る前に、（　）のアドレスをもう一度確認した。",
    "choices": [
     "あてさき",
     "こし",
@@ -325,12 +325,12 @@
     "いんしょう"
    ],
    "answer": 0,
-   "en": "あてさき (atesaki) — address; destination"
+   "en": "Before sending the email, I checked the recipient's address again."
   },
   {
    "id": "s-n3-l64-v26",
    "word": "n3-l64-v26",
-   "q": "ゆうじんから（　）がとどく。",
+   "q": "海外に住む友人から、久しぶりに手書きの（　）が届いた。",
    "choices": [
     "たより",
     "たいじゅう",
@@ -338,12 +338,12 @@
     "りょひ"
    ],
    "answer": 0,
-   "en": "たより (tayori) — news; tidings; information"
+   "en": "For the first time in ages, I received a handwritten letter from a friend abroad."
   },
   {
    "id": "s-n3-l64-v27",
    "word": "n3-l64-v27",
-   "q": "ともだちの（　）がきになってしょうがない。",
+   "q": "試合が中止になったという（　）が学校から届いた。",
    "choices": [
     "しらせ",
     "かいし",
@@ -351,12 +351,12 @@
     "ぞうか"
    ],
    "answer": 0,
-   "en": "I can't stop wondering about my friend's news."
+   "en": "The school sent word that the match had been canceled."
   },
   {
    "id": "s-n3-l64-v28",
    "word": "n3-l64-v28",
-   "q": "おくれた（　）をせつめいする。",
+   "q": "約束を守れなかった（　）を、友人に詳しく説明した。",
    "choices": [
     "じじょう",
     "まないた",
@@ -364,12 +364,12 @@
     "せいふく"
    ],
    "answer": 0,
-   "en": "じじょう (jijou) — circumstances; conditions; situation"
+   "en": "I explained to my friend in detail why I couldn't keep my promise."
   },
   {
    "id": "s-n3-l64-v29",
    "word": "n3-l64-v29",
-   "q": "（　）というのはあいてをうやまうことばです。",
+   "q": "目上の人と話す時は、正しい（　）を使いたい。",
    "choices": [
     "けいご",
     "げしゃ",
@@ -377,12 +377,12 @@
     "しょくちゅうどく"
    ],
    "answer": 0,
-   "en": "Keigo is language that shows respect for others."
+   "en": "I want to use proper honorific language when talking to my seniors."
   },
   {
    "id": "s-n3-l64-v30",
    "word": "n3-l64-v30",
-   "q": "てで（　）をおくる。",
+   "q": "私が手を上げたら、それを（　）に歌い始めてください。",
    "choices": [
     "あいず",
     "ふごうかく",
@@ -390,12 +390,12 @@
     "つかいかた"
    ],
    "answer": 0,
-   "en": "あいず (aizu) — sign; signal; cue"
+   "en": "When I raise my hand, take that as your signal to start singing."
   },
   {
    "id": "s-n3-l64-v31",
    "word": "n3-l64-v31",
-   "q": "ぐたいてきな（　）をあげる。",
+   "q": "先生は文法の使い方を、身近な（　）を挙げて説明した。",
    "choices": [
     "れい",
     "きかくしょ",
@@ -403,12 +403,12 @@
     "うりあげ"
    ],
    "answer": 0,
-   "en": "れい (rei) — example; instance; illustration"
+   "en": "The teacher explained how to use the grammar by giving a familiar example."
   },
   {
    "id": "s-n3-l64-v32",
    "word": "n3-l64-v32",
-   "q": "ほうそうはちゅうしだ。（　）きょうはしあいがみられないということだ。",
+   "q": "母の妹、（　）私のおばが、明日遊びに来る。",
    "choices": [
     "つまり",
     "あっというまに",
@@ -416,12 +416,12 @@
     "このころ"
    ],
    "answer": 0,
-   "en": "The broadcast has been cancelled. That means we can't watch the game today."
+   "en": "My mother's younger sister, in other words my aunt, is coming over tomorrow."
   },
   {
    "id": "s-n3-l64-v33",
    "word": "n3-l64-v33",
-   "q": "（　）そういういみか。",
+   "q": "説明を聞いて、「（　）、そういうことか」と納得した。",
    "choices": [
     "なるほど",
     "ていねん",
@@ -429,64 +429,64 @@
     "しょうよ"
    ],
    "answer": 0,
-   "en": "なるほど (naruhodo) — I see; that's right!; indeed"
+   "en": "After hearing the explanation, I thought, “I see, so that's what it means.”"
   },
   {
    "id": "s-n3-l64-v34",
    "word": "n3-l64-v34",
-   "q": "とおくから（　）きてくれた。",
+   "q": "遠い所から（　）来てくださって、ありがとうございます。",
    "choices": [
     "わざわざ",
-    "とうとう",
+    "じゅうぶん",
     "よなか",
     "いつまでも"
    ],
    "answer": 0,
-   "en": "わざわざ (wazawaza) — expressly; especially; specially"
+   "en": "Thank you for going out of your way to come all this distance."
   },
   {
    "id": "s-n3-l64-v35",
    "word": "n3-l64-v35",
-   "q": "（　）なまえをわすれた。",
+   "q": "急いでいて、（　）違う人にメールを送ってしまった。",
    "choices": [
     "うっかり",
     "とちゅう",
     "もっとも",
-    "しんや"
+    "にちじょう"
    ],
    "answer": 0,
-   "en": "うっかり (ukkari) — carelessly; thoughtlessly; inadvertently"
+   "en": "I was in a hurry and accidentally emailed the wrong person."
   },
   {
    "id": "s-n3-l64-v36",
    "word": "n3-l64-v36",
-   "q": "せつめいを（　）きく。",
+   "q": "大事な約束だから、日時を（　）覚えておいてね。",
    "choices": [
     "しっかり",
-    "あらためて",
+    "めったに",
     "もっとも",
     "いらいら"
    ],
    "answer": 0,
-   "en": "しっかり (shikkari) — tightly (holding on); firmly; securely"
+   "en": "It's an important appointment, so make sure you remember the date and time."
   },
   {
    "id": "s-n3-l64-v37",
    "word": "n3-l64-v37",
-   "q": "ちいさなこえで（　）つたえる。",
+   "q": "赤ちゃんを起こさないよう、（　）ドアを閉めた。",
    "choices": [
     "そっと",
-    "あらためて",
+    "けっして",
     "さらに",
     "なるべく"
    ],
    "answer": 0,
-   "en": "そっと (sotto) — softly; gently; quietly"
+   "en": "I gently closed the door so I wouldn't wake the baby."
   },
   {
    "id": "s-n3-l64-v38",
    "word": "n3-l64-v38",
-   "q": "きもちが（　）。",
+   "q": "私の気持ちが相手に（　）まで、何度も手紙を書いた。",
    "choices": [
     "つたわる",
     "ためす",
@@ -494,12 +494,12 @@
     "おくる"
    ],
    "answer": 0,
-   "en": "つたわる (tsutawaru) — to spread (of a rumour, news, etc.); to travel; to circulate"
+   "en": "I wrote letter after letter until my feelings got across."
   },
   {
    "id": "s-n3-l64-v39",
    "word": "n3-l64-v39",
-   "q": "となりのひとに（　）。",
+   "q": "知らない人に自分から（　）のは勇気がいる。",
    "choices": [
     "はなしかける",
     "あつかう",
@@ -507,12 +507,12 @@
     "おどろく"
    ],
    "answer": 0,
-   "en": "はなしかける (hanashikakeru) — to address (someone); to accost a person; to talk (to someone)"
+   "en": "It takes courage to start a conversation with a stranger."
   },
   {
    "id": "s-n3-l64-v40",
    "word": "n3-l64-v40",
-   "q": "ともだちをみつけて（　）。",
+   "q": "道に迷った様子の人に、こちらから（　）ようにしている。",
    "choices": [
     "こえをかける",
     "ほうじる",
@@ -520,12 +520,12 @@
     "ひろげる"
    ],
    "answer": 0,
-   "en": "こえをかける (koewokakeru) — to greet; to call out (to); to start talking (to)"
+   "en": "I make a point of calling out to people who seem lost."
   },
   {
    "id": "s-n3-l64-v41",
    "word": "n3-l64-v41",
-   "q": "たのしく（　）。",
+   "q": "友達と楽しく（　）うちに、終電の時間になった。",
    "choices": [
     "しゃべる",
     "あらそう",
@@ -533,12 +533,12 @@
     "もうしでる"
    ],
    "answer": 0,
-   "en": "しゃべる (shaberu) — to talk; to chat; to chatter"
+   "en": "While I was happily chatting with friends, it was already time for the last train."
   },
   {
    "id": "s-n3-l64-v42",
    "word": "n3-l64-v42",
-   "q": "むかしのはなしを（　）。",
+   "q": "祖父は子供時代の思い出を（　）のが好きだ。",
    "choices": [
     "かたる",
     "むく",
@@ -546,25 +546,25 @@
     "きづく"
    ],
    "answer": 0,
-   "en": "かたる (kataru) — to talk about; to speak of; to tell"
+   "en": "My grandfather loves telling stories from his childhood."
   },
   {
    "id": "s-n3-l64-v43",
    "word": "n3-l64-v43",
-   "q": "いけんを（　）。",
+   "q": "会議では、理由を挙げて自分の意見を（　）ようにしている。",
    "choices": [
     "のべる",
     "くらべる",
-    "とりあげる",
+    "こげる",
     "ひっこす"
    ],
    "answer": 0,
-   "en": "のべる (noberu) — to state; to express; to say"
+   "en": "At meetings I make a point of stating my opinion and giving reasons."
   },
   {
    "id": "s-n3-l64-v44",
    "word": "n3-l64-v44",
-   "q": "めんせつに（　）。",
+   "q": "お客様のご要望に（　）ため、営業時間を延ばした。",
    "choices": [
     "おうじる",
     "まかせる",
@@ -572,12 +572,12 @@
     "はなしあう"
    ],
    "answer": 0,
-   "en": "おうじる (oujiru) — to respond; to answer; to reply"
+   "en": "We extended our business hours to meet customers' requests."
   },
   {
    "id": "s-n3-l64-v45",
    "word": "n3-l64-v45",
-   "q": "きこえなくて（　）。",
+   "q": "名前がよく聞こえず、もう一度（　）ことになった。",
    "choices": [
     "ききかえす",
     "のびる",
@@ -585,12 +585,12 @@
     "とける"
    ],
    "answer": 0,
-   "en": "ききかえす (kikikaesu) — to listen repeatedly; to listen again"
+   "en": "I couldn't hear the name clearly and had to ask again."
   },
   {
    "id": "s-n3-l64-v46",
    "word": "n3-l64-v46",
-   "q": "おんせいを（　）。",
+   "q": "駅がにぎやかで、放送を（　）のに苦労した。",
    "choices": [
     "ききとる",
     "かなしむ",
@@ -598,12 +598,12 @@
     "つもる"
    ],
    "answer": 0,
-   "en": "ききとる (kikitoru) — to catch (someone's words); to make out; to follow"
+   "en": "The station was so noisy I struggled to make out the announcement."
   },
   {
    "id": "s-n3-l64-v47",
    "word": "n3-l64-v47",
-   "q": "まちがえて（　）。",
+   "q": "日付を間違えたので、正しい日にちを（　）必要があった。",
    "choices": [
     "いいなおす",
     "うりきれる",
@@ -611,25 +611,25 @@
     "おちつく"
    ],
    "answer": 0,
-   "en": "いいなおす (iinaosu) — to correct oneself; to restate"
+   "en": "I gave the wrong date and needed to say it again correctly."
   },
   {
    "id": "s-n3-l64-v48",
    "word": "n3-l64-v48",
-   "q": "べつのことばで（　）。",
+   "q": "難しい言葉をやさしい日本語に（　）練習をした。",
    "choices": [
     "いいかえる",
-    "もうしあげる",
+    "たたむ",
     "ひろがる",
     "うちあける"
    ],
    "answer": 0,
-   "en": "いいかえる (iikaeru) — to say in other words; to put another way; to express in different words"
+   "en": "We practiced rephrasing difficult words in simple Japanese."
   },
   {
    "id": "s-n3-l64-v49",
    "word": "n3-l64-v49",
-   "q": "じぶんのなまえを（　）。",
+   "q": "電話をかけたら、まず自分の名前を（　）のが礼儀だ。",
    "choices": [
     "なのる",
     "おもいやる",
@@ -637,12 +637,12 @@
     "のばす"
    ],
    "answer": 0,
-   "en": "なのる (nanoru) — to give one's name (as); to introduce oneself (as)"
+   "en": "When you call someone, it's polite to give your name first."
   },
   {
    "id": "s-n3-l64-v50",
    "word": "n3-l64-v50",
-   "q": "おおごえで（　）。",
+   "q": "遠くの友達に聞こえるよう、大声で名前を（　）。",
    "choices": [
     "さけぶ",
     "やめる",
@@ -650,25 +650,25 @@
     "えんじる"
    ],
    "answer": 0,
-   "en": "さけぶ (sakebu) — to shout; to cry (out); to scream"
+   "en": "I shout my friend's name so they can hear me from far away."
   },
   {
    "id": "s-n3-l64-v51",
    "word": "n3-l64-v51",
-   "q": "ちいさく（　）。",
+   "q": "弟には、小さな声で独り言を（　）くせがある。",
    "choices": [
     "つぶやく",
     "なおす",
-    "くわえる",
+    "ゆでる",
     "あたまをさげる"
    ],
    "answer": 0,
-   "en": "つぶやく (tsubuyaku) — to mutter; to murmur; to grumble"
+   "en": "My brother has a habit of muttering quietly to himself."
   },
   {
    "id": "s-n3-l64-v52",
    "word": "n3-l64-v52",
-   "q": "きゅうに（　）。",
+   "q": "先生が教室に入ると、全員が急に（　）。",
    "choices": [
     "だまる",
     "くらべる",
@@ -676,12 +676,12 @@
     "くるしむ"
    ],
    "answer": 0,
-   "en": "だまる (damaru) — to be silent; to say nothing"
+   "en": "Everyone suddenly falls silent when the teacher enters the classroom."
   },
   {
    "id": "s-n3-l64-v53",
    "word": "n3-l64-v53",
-   "q": "はんだんを（　）。",
+   "q": "言葉の選び方を（　）と、相手を傷つけることがある。",
    "choices": [
     "あやまる",
     "なおす",
@@ -689,12 +689,12 @@
     "いためる"
    ],
    "answer": 0,
-   "en": "あやまる (ayamaru) — to make a mistake (in); to commit an error; to do incorrectly"
+   "en": "Choosing the wrong words can hurt someone's feelings."
   },
   {
    "id": "s-n3-l64-v54",
    "word": "n3-l64-v54",
-   "q": "さんせいして（　）。",
+   "q": "話に同意する時、私は軽く首をたてに振って（　）。",
    "choices": [
     "うなずく",
     "まにあわせる",
@@ -702,12 +702,12 @@
     "なやむ"
    ],
    "answer": 0,
-   "en": "うなずく (unazuku) — to nod; to bow one's head in assent; to agree"
+   "en": "When I agree with someone, I nod my head gently up and down."
   },
   {
    "id": "s-n3-l64-v55",
    "word": "n3-l64-v55",
-   "q": "じじつを（　）する。",
+   "q": "本人は、会社を辞めるといううわさをはっきり（　）した。",
    "choices": [
     "ひてい",
     "けいえい",
@@ -715,12 +715,12 @@
     "きし"
    ],
    "answer": 0,
-   "en": "ひてい (hitei) — denial; negation; repudiation"
+   "en": "He firmly denied the rumor that he was leaving the company."
   },
   {
    "id": "s-n3-l64-v56",
    "word": "n3-l64-v56",
-   "q": "あいてを（　）する。",
+   "q": "反対していた両親を（　）し、留学を許してもらった。",
    "choices": [
     "せっとく",
     "しょうしか",
@@ -728,12 +728,12 @@
     "つうしん"
    ],
    "answer": 0,
-   "en": "せっとく (settoku) — persuasion"
+   "en": "I persuaded my parents, who had been opposed, to let me study abroad."
   },
   {
    "id": "s-n3-l64-v57",
    "word": "n3-l64-v57",
-   "q": "たいせつなてんを（　）する。",
+   "q": "先生は、特に大切な点を声を大きくして（　）した。",
    "choices": [
     "きょうちょう",
     "てくび",
@@ -741,12 +741,12 @@
     "こうねつひ"
    ],
    "answer": 0,
-   "en": "きょうちょう (kyouchou) — emphasis; stress; highlighting"
+   "en": "The teacher raised her voice to emphasize a particularly important point."
   },
   {
    "id": "s-n3-l64-v58",
    "word": "n3-l64-v58",
-   "q": "じんせいをたびに（　）。",
+   "q": "人生を旅に（　）人は、世界中にたくさんいる。",
    "choices": [
     "たとえる",
     "おとずれる",
@@ -754,51 +754,51 @@
     "わかちあう"
    ],
    "answer": 0,
-   "en": "たとえる (tatoeru) — to compare (something) to; to liken; to speak figuratively"
+   "en": "Many people around the world compare life to a journey."
   },
   {
    "id": "s-n3-l64-v59",
    "word": "n3-l64-v59",
-   "q": "（　）しらせる。",
+   "q": "急に訪ねるのは失礼なので、（　）電話しておいた。",
    "choices": [
     "まえもって",
-    "よていどおり",
+    "めったに",
     "いままで",
     "いつのまにか"
    ],
    "answer": 0,
-   "en": "まえもって (maemotte) — in advance; beforehand; previously"
+   "en": "I called ahead because it would be rude to visit without warning."
   },
   {
    "id": "s-n3-l64-v60",
    "word": "n3-l64-v60",
-   "q": "（　）もういちどきく。",
+   "q": "かぎをかけたはずだが、（　）もう一度確かめた。",
    "choices": [
     "ねんのため",
-    "そうちょう",
+    "けっして",
     "まことに",
     "なるべく"
    ],
    "answer": 0,
-   "en": "ねんのため (nennotame) — just to make sure; just to be sure; for confirmation"
+   "en": "I was pretty sure I'd locked the door, but I checked again just in case."
   },
   {
    "id": "s-n3-l64-v61",
    "word": "n3-l64-v61",
-   "q": "（　）にまとめる。",
+   "q": "時間がないので、要点だけを（　）に説明してください。",
    "choices": [
     "かんけつ",
     "こうへい",
-    "じょうひん",
+    "じょうぶ",
     "まえむき"
    ],
    "answer": 0,
-   "en": "かんけつ (kanketsu) — concise; brief; succinct"
+   "en": "We have little time, so please explain just the main points briefly."
   },
   {
    "id": "s-n3-l64-v62",
    "word": "n3-l64-v62",
-   "q": "ていねいな（　）にする。",
+   "q": "同じ内容でも、（　）によって相手の気持ちは変わる。",
    "choices": [
     "いいかた",
     "しゅくはく",
@@ -806,12 +806,12 @@
     "ぜいきん"
    ],
    "answer": 0,
-   "en": "いいかた (iikata) — way of saying (something); way of putting it; wording"
+   "en": "Even when the message is the same, how you say it affects how the other person feels."
   },
   {
    "id": "s-n3-l64-v63",
    "word": "n3-l64-v63",
-   "q": "はなしをきくひとが（　）だ。",
+   "q": "人前で話す時は、（　）の反応を見て速さを変える。",
    "choices": [
     "ききて",
     "やくわり",
@@ -819,12 +819,12 @@
     "あつさ"
    ],
    "answer": 0,
-   "en": "ききて (kikite) — hearer; listener; audience"
+   "en": "When speaking in public, I adjust my pace to the listeners' reactions."
   },
   {
    "id": "s-n3-l64-v64",
    "word": "n3-l64-v64",
-   "q": "（　）のこえをきく。",
+   "q": "話を聞く時は、（　）の目を見るようにしている。",
    "choices": [
     "はなして",
     "ごうう",
@@ -832,12 +832,12 @@
     "おやつ"
    ],
    "answer": 0,
-   "en": "はなして (hanashite) — speaker"
+   "en": "When listening, I try to look the speaker in the eye."
   },
   {
    "id": "s-n3-l64-v65",
    "word": "n3-l64-v65",
-   "q": "にちじを（　）する。",
+   "q": "集合は明日なのに、今日だと（　）して駅に来てしまった。",
    "choices": [
     "かんちがい",
     "ゆうびんばんごう",
@@ -845,12 +845,12 @@
     "しゅうにゅう"
    ],
    "answer": 0,
-   "en": "かんちがい (kanchigai) — misunderstanding; mistaken idea; wrong guess"
+   "en": "I mistakenly thought we were meeting today and came to the station a day early."
   },
   {
    "id": "s-n3-l64-v66",
    "word": "n3-l64-v66",
-   "q": "さんかを（　）。",
+   "q": "市が住民に節水を（　）ポスターを作った。",
    "choices": [
     "よびかける",
     "ほうじる",
@@ -858,12 +858,12 @@
     "おとずれる"
    ],
    "answer": 0,
-   "en": "よびかける (yobikakeru) — to call out to; to hail; to address"
+   "en": "The city made posters urging residents to conserve water."
   },
   {
    "id": "s-n3-l64-v67",
    "word": "n3-l64-v67",
-   "q": "でんわで（　）をする。",
+   "q": "商品の使い方について、店に（　）が何件もあった。",
    "choices": [
     "といあわせ",
     "としうえ",
@@ -871,12 +871,12 @@
     "こくみん"
    ],
    "answer": 0,
-   "en": "といあわせ (toiawase) — inquiry; query; enquiry"
+   "en": "The shop received several inquiries about how to use the product."
   },
   {
    "id": "s-n3-l64-v68",
    "word": "n3-l64-v68",
-   "q": "かいがいと（　）する。",
+   "q": "電話で話した時間が長く、今月の（　）料は高かった。",
    "choices": [
     "つうわ",
     "せいふく",
@@ -884,12 +884,12 @@
     "しゃしんき"
    ],
    "answer": 0,
-   "en": "つうわ (tsuuwa) — telephone call; speaking over the telephone; (Internet) voice call"
+   "en": "I spent a long time on the phone, so this month's call charges were high."
   },
   {
    "id": "s-n3-l64-v69",
    "word": "n3-l64-v69",
-   "q": "だれもはなさず（　）がつづく。",
+   "q": "誰も口を開かず、しばらく（　）が続いた。",
    "choices": [
     "ちんもく",
     "でんとう",
@@ -897,25 +897,25 @@
     "こうがい"
    ],
    "answer": 0,
-   "en": "ちんもく (chinmoku) — silence; being silent; quiet"
+   "en": "Nobody spoke, and the silence lasted a while."
   },
   {
    "id": "s-n3-l64-v70",
    "word": "n3-l64-v70",
-   "q": "ちほうの（　）がある。",
+   "q": "故郷を離れても、言葉に地元の（　）が残っている。",
    "choices": [
     "なまり",
     "レシピ",
-    "わだい",
+    "しょうひぜい",
     "けいえい"
    ],
    "answer": 0,
-   "en": "なまり (namari) — lead (Pb)"
+   "en": "Even after leaving my hometown, I still speak with a local accent."
   },
   {
    "id": "s-n3-l64-v71",
    "word": "n3-l64-v71",
-   "q": "さくぶんで（　）をみがく。",
+   "q": "気持ちを豊かに表す（　）を高めるため、小説を読んでいる。",
    "choices": [
     "ひょうげんりょく",
     "こうかい",
@@ -923,12 +923,12 @@
     "てんすう"
    ],
    "answer": 0,
-   "en": "ひょうげんりょく (hyougenryoku) — power of expression; expressiveness; expressive power"
+   "en": "I read novels to improve my ability to express feelings vividly."
   },
   {
    "id": "s-n3-l64-v72",
    "word": "n3-l64-v72",
-   "q": "ながいなまえを（　）。",
+   "q": "会話では「大学院」を「院」と（　）ことがある。",
    "choices": [
     "りゃくす",
     "おとずれる",
@@ -936,7 +936,7 @@
     "あきらめる"
    ],
    "answer": 0,
-   "en": "りゃくす (ryakusu) — to abbreviate; to abridge; to shorten"
+   "en": "In conversation, people sometimes shorten “daigakuin” (graduate school) to “in”."
   }
  ]
 }

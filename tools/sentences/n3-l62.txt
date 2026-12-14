@@ -1,70 +1,70 @@
-n3-l62-v1|しょうらいの（　）をえらぶ。|しょくぎょう|じゃぐち|りょうがえ|もじにゅうりょく|しょくぎょう (shokugyou) — occupation; profession; job
-n3-l62-v2|だいがくをでて（　）する。|しゅうしょく|ひとつがい|おりがみ|りゅうこう|しゅうしょく (shuushoku) — finding employment; getting a job
-n3-l62-v3|（　）こうこくをよむ。|きゅうじん|ファン|ほぞん|せいせきひょう|きゅうじん (kyuujin) — recruiting; job offer; job vacancy
-n3-l62-v4|（　）なかでしごとをさがす。|きゅうしょく|しょうめいしょ|こうほ|しょどう|きゅうしょく (kyuushoku) — job hunting; seeking employment
-n3-l62-v5|べつのかいしゃに（　）する。|てんしょく|こうしん|くんれん|しゅっこく|てんしょく (tenshoku) — change of job; change of occupation; career change
-n3-l62-v6|ていねんで（　）する。|たいしょく|さいのう|ちらし|しょうどく|たいしょく (taishoku) — retirement; resignation
-n3-l62-v7|しゃいんを（　）する。|こよう|えいぞう|とい|しげんごみ|こよう (koyou) — employment; hire
-n3-l62-v8|さいごまで（　）をうしなうことなくすすんだ。|きぼう|しゅうでん|かんしん|たいちょう|We went forward without losing hope until the end.
-n3-l62-v9|（　）しゃがおおいため、しけんをおこなう。|おうぼ|かんじょう|いっけんや|ごがく|We'll hold a test because there are many applicants.
-n3-l62-v10|（　）にしょくれきをかく。|りれきしょ|げんしょう|きかくしょ|れいぎ|りれきしょ (rirekisho) — personal history document; curriculum vitae; resume
-n3-l62-v11|（　）のしつもんにこたえる。|めんせつかん|いちりゅう|かんきょうもんだい|こうほ|めんせつかん (mensetsukan) — interviewer (for job, school, etc. interviews)
-n3-l62-v12|りれきしょはすでにうけとりました。とうじつはがくせいしょうをおもちください。せいせきひょうは（　）がきまったほうだけごじつていしゅつしてください。|さいよう|ろうじん|さむさ|てつづき|We received your résumé. Bring your student ID. Only successful applicants submit transcripts later.
-n3-l62-v13|さいようの（　）をもらう。|ないてい|ほうこう|すうかげつ|ろうどうしゃ|ないてい (naitei) — tentative decision; unofficial offer (esp. job offer); informal offer
-n3-l62-v14|きゅうりょうの（　）をかくにんする。|じょうけん|よさん|けんさく|せなか|じょうけん (jouken) — condition; term; requirement
-n3-l62-v15|（　）をのばす。|のうりょく|あきち|てつだい|フォルダ|のうりょく (nouryoku) — ability; faculty
-n3-l62-v16|あたらしい（　）がせかいにひろがりつつあります。|ぎじゅつ|えいようし|じぎょう|いきかた|The new technology is spreading around the world.
-n3-l62-v17|しょうひんの（　）をつたえる。|とくちょう|ものおき|レシピ|さんこうしょ|とくちょう (tokuchou) — feature; trait; characteristic
-n3-l62-v18|じぶんの（　）とたんしょをはなす。|ちょうしょ|こむぎ|ふたん|ふうけい|ちょうしょ (chousho) — strong point; merit; virtue
-n3-l62-v19|じぶんのちょうしょと（　）をはなす。|たんしょ|ぶたい|さくひん|せいそう|たんしょ (tansho) — defect; demerit; weak point
-n3-l62-v20|なまえをいって（　）する。|じこしょうかい|しんちょう|あさひ|ほいくえん|じこしょうかい (jikoshoukai) — self-introduction
-n3-l62-v21|がっこうをでて（　）になる。|しゃかいじん|おせん|しつ|せいきゅう|しゃかいじん (shakaijin) — working adult; full-fledged member of society
-n3-l62-v22|（　）としてにゅうしゃする。|せいしゃいん|ちゅうしゃ|ていねいご|うかがい|せいしゃいん (seishain) — regular employee; permanent employee; full-time employee
-n3-l62-v23|しゅうみっか（　）ではたらく。|パート|えいよう|がくひ|すいどうすい|パート (paato) — part
-n3-l62-v24|（　）におけるかいわをれんしゅうした。|しょくば|きょうどう|じすい|せいせきひょう|We practised workplace conversations.
-n3-l62-v25|おおきな（　）につとめる。|きぎょう|しゅふ|しょうエネ|ふだん|きぎょう (kigyou) — enterprise; business; company
-n3-l62-v26|しの（　）になる。|しょくいん|ざせき|ほうこくしょ|しゃしんか|しょくいん (shokuin) — staff member; employee; worker
-n3-l62-v27|（　）はてんいんにたいしてもしんせつだ。|てんちょう|ふうみ|かいそく|ひしょち|The manager is kind to the staff too.
-n3-l62-v28|（　）にほうこくしょをかきなおさせられた。|じょうし|きしゃかいけん|きり|じぎょう|My supervisor made me rewrite the report.
-n3-l62-v29|じょうしが（　）をしどうする。|ぶか|ぼうはん|まえうり|とりひき|ぶか (buka) — subordinate person
-n3-l62-v30|かいしゃの（　）とちゅうしょくをとる。|どうりょう|きょうぎじょう|よふかし|がぞう|どうりょう (douryou) — coworker; co-worker; colleague
-n3-l62-v31|（　）にかいじょうをかたづけさせられた。|せんぱい|たいけん|ちょうなん|しゃりょう|A senior colleague made me tidy the hall.
-n3-l62-v32|（　）にしごとをおしえる。|こうはい|しょうがくきん|そうぞう|ごぞんじ|こうはい (kouhai) — junior (at work, school, etc.); younger people; younger student
-n3-l62-v33|（　）はぜんいんさんか。けいけんしゃはきぼうしゃのみ。オンラインさんかのばあいもきんようまでにとうろくがひつようです。しりょうはとうろくごにとどきます。|しんじん|しょくざい|ぎだい|かたづけ|All newcomers attend. Experienced staff may choose. Everyone must register by Friday even online. Materials arrive after registration.
-n3-l62-v34|はるに（　）をむかえる。|しんにゅうしゃいん|なま|さいご|はだ|しんにゅうしゃいん (shinnyuushain) — new employee; freshman employee; new hire
-n3-l62-v35|かいしゃの（　）にそうだんする。|うわやく|ほうこう|とうけい|ちょうかん|うわやく (uwayaku) — one's superior; higher-up; boss
-n3-l62-v36|（　）ぶでさいようをたんとうする。|じんじ|しょうきょ|ねびき|うんめい|じんじ (jinji) — human affairs; mundane matters; things human
-n3-l62-v37|そのひのひる、べつの（　）のひとから「さっきためしたら、せんげつのひょうにもまちがいがみつかったよ」といわれた。のこりのよんつは、つぎのきかいにはなそうとおもう。|ぶしょ|はいりょ|さっきょく|えんぜつ|At lunch someone from another department had already tried it and found a mistake in last month's table. I will save the other four for later.
-n3-l62-v38|（　）でおかねをかんりする。|けいり|すな|かんさつ|ねんど|けいり (keiri) — accounting; administration (of money)
-n3-l62-v39|（　）にしょうしんする。|かんりしょく|ぶかつ|りそう|へんしゅう|かんりしょく (kanrishoku) — management; managerial position; administrative post
-n3-l62-v40|（　）のしごとをする。|じむ|はんがく|しょうじょう|まちあわせ|じむ (jimu) — office work; clerical work; administration
-n3-l62-v41|りょこう（　）ではたらく。|ぎょうかい|りか|はなしあい|おさななじみ|ぎょうかい (gyoukai) — business world; business circles; (the) industry
-n3-l62-v42|まいにちの（　）をおえる。|ぎょうむ|ひじょうよう|スマホ|かんさつ|ぎょうむ (gyoumu) — business; work; operations
-n3-l62-v43|わたしが（　）しております。|たんとう|めいわくこうい|かいけつさく|ひょうか|I'm responsible for this.
-n3-l62-v44|かいしゃの（　）をしらべる。|ぎょうしゅ|かんしん|さんかしゃ|こうりゅう|ぎょうしゅ (gyoushu) — type of industry
-n3-l62-v45|（　）をほうもんする。|とりひきさき|ひがいしゃ|りょっか|えがお|とりひきさき (torihikisaki) — customer; client; client company
-n3-l62-v46|かいがいで（　）する。|きんむ|こうれいしゃ|たとえ|しろみ|きんむ (kinmu) — service; duty; work
-n3-l62-v47|あさきゅうじに（　）する。|しゅっきん|しんこう|しょくぶつ|えんげき|しゅっきん (shukkin) — going to work; leaving for work; attendance (at work)
-n3-l62-v48|しごとをおえて（　）する。|たいきん|せいぞう|はなして|しなぎれ|たいきん (taikin) — leaving work; clocking out
-n3-l62-v49|（　）きゅうかをとる。|ゆうきゅう|やくざいし|はなびたいかい|こうじ|ゆうきゅう (yuukyuu) — salaried; paid; with pay
-n3-l62-v50|まいつき（　）がはいる。|きゅうよ|こうこく|たいおん|おりがみ|きゅうよ (kyuuyo) — pay; salary; wages
-n3-l62-v51|なつの（　）がでる。|しょうよ|けはい|あくしゅ|きんし|しょうよ (shouyo) — bonus
-n3-l62-v52|やちんが（　）のさんわりをしめている。|しゅうにゅう|かつやく|せんこう|さんかしゃ|Rent takes up thirty percent of my income.
-n3-l62-v53|いちがつの（　）をけいさんする。|げっきゅう|じゅうみんひょう|じんせい|せんこう|げっきゅう (gekkyuu) — monthly salary
-n3-l62-v54|いちじかんの（　）をしらべる。|じきゅう|けっしょう|あきち|たいき|じきゅう (jikyuu) — hourly pay; hourly wage
-n3-l62-v55|しんじんの（　）をみる。|めんどう|しんせん|かわいそう|あらた|めんどう (mendou) — trouble; bother
-n3-l62-v56|しゃいんを（　）。|やとう|よわる|くばる|くらべる|やとう (yatou) — to employ; to hire; to take on
-n3-l62-v57|かいしゃを（　）。|やめる|きづく|ちらかす|おどろく|やめる (yameru) — to resign; to retire; to quit
-n3-l62-v58|しごとをぶかに（　）。|まかす|おいこす|ためす|きづく|まかす (makasu) — to entrust (to someone); to leave (in someone's hands)
-n3-l62-v59|さそいを（　）。|ことわる|あせる|よみこむ|うしなう|ことわる (kotowaru) — to refuse; to reject; to dismiss
-n3-l62-v60|かぞくを（　）。|ささえる|おもいきる|おとずれる|ほほえむ|ささえる (sasaeru) — to support; to prop; to sustain
-n3-l62-v61|どりょくを（　）。|みとめる|そだつ|あたたまる|さけぶ|みとめる (mitomeru) — to recognize; to recognise; to observe
-n3-l62-v62|ちからが（　）。|みにつく|きく|きをつかう|きまる|みにつく (minitsuku) — to master (e.g. a skill); to become accustomed to (e.g. a lifestyle); to acquire (e.g. a habit)
-n3-l62-v63|しごとに（　）がでる。|やるき|そうぞう|さいばい|ちいき|やるき (yaruki) — will (to do something); drive; motivation
-n3-l62-v64|（　）にはたらく。|しんめんもく|ざいこ|わりかん|うかがい|しんめんもく (shinmenmoku) — one's true character; one's true self; one's true worth
-n3-l62-v65|しんじんの（　）をおこなう。|けんしゅう|きょうぎじょう|ねんしゅう|さいしん|けんしゅう (kenshuu) — training (esp. in-service); induction course
-n3-l62-v66|じぶんにあう（　）をさがす。|てきしょく|ふうけいが|ちゅうもん|しゅっこく|てきしょく (tekishoku) — suitable occupation
-n3-l62-v67|（　）をためす。|じつりょく|きごう|かんこうきゃく|じじょ|じつりょく (jitsuryoku) — (real) ability; true strength; merit
-n3-l62-v68|べつのぶしょに（　）する。|いどう|つうがく|もうふ|がしつ|いどう (idou) — (personnel) change; transfer; relocation
-n3-l62-v69|がくせいが（　）をはじめる。|しゅうしょくかつどう|ふだん|こし|そしき|しゅうしょくかつどう (shuushokukatsudou) — job hunting; job searching
-n3-l62-v70|かいしゃがなくなり（　）する。|しつぎょう|かのうせい|つうがく|ぶんかさい|しつぎょう (shitsugyou) — unemployment
+n3-l62-v1|書類の（　）のらんに「会社員」と書いた。|しょくぎょう|じゃぐち|りょうがえ|もじにゅうりょく|I wrote “office worker” in the occupation field on the form.
+n3-l62-v2|大学を卒業して、地元の銀行に（　）した。|しゅうしょく|ひとつがい|おりがみ|りゅうこう|After graduating from university, I got a job at a local bank.
+n3-l62-v3|店員を探している店が、新聞に（　）広告を出した。|きゅうじん|ファン|ほぞん|せいせきひょう|A shop looking for staff placed a job advertisement in the newspaper.
+n3-l62-v4|仕事を探し始めたので、職業紹介所で（　）の申し込みをした。|きゅうしょく|しょうめいしょ|こうほ|しょどう|I started looking for work and registered as a job seeker at the employment office.
+n3-l62-v5|今の会社を辞めて、別の会社に（　）しようと思う。|てんしょく|こうしん|くんれん|しゅっこく|I'm thinking of leaving my current company for a job at another one.
+n3-l62-v6|父は長年勤めた会社を先月（　）した。|たいしょく|さいのう|ちらし|しょうどく|My father retired last month from the company where he had worked for years.
+n3-l62-v7|新しい工場ができて、町に多くの（　）が生まれた。|こよう|えいぞう|とい|しげんごみ|The new factory created many jobs in town.
+n3-l62-v8|面接で、どの部署で働きたいか（　）を聞かれた。|きぼう|しゅうでん|つりせん|たいちょう|At the interview I was asked which department I would prefer to work in.
+n3-l62-v9|新聞で見た店員の募集に、メールで（　）した。|おうぼ|かんじょう|いっけんや|ごがく|I applied by email for a shop assistant position I saw in the newspaper.
+n3-l62-v10|学歴やこれまでの仕事を（　）に書いて、写真をはった。|りれきしょ|げんしょう|ちゅうもん|れいぎ|I listed my education and work history on my résumé and attached a photo.
+n3-l62-v11|面接の部屋に入ると、三人の（　）が私に質問を始めた。|めんせつかん|いちりゅう|かんきょうもんだい|かいじょう|When I entered the interview room, three interviewers began asking me questions.
+n3-l62-v12|二回の面接を経て、正社員として（　）された。|さいよう|ろうじん|さむさ|えんき|After two interviews, I was hired as a permanent employee.
+n3-l62-v13|卒業前に、働きたいと思っていた会社から（　）をもらった。|ないてい|ほうこう|すうかげつ|ろうどうしゃ|Before graduation I received a job offer from the company I wanted to work for.
+n3-l62-v14|給料や勤務時間などの（　）を確かめてから、契約した。|じょうけん|きゅうこう|けんさく|せなか|I checked the terms, including pay and working hours, before signing the contract.
+n3-l62-v15|この仕事には、短い時間で判断する（　）が必要だ。|のうりょく|あきち|てつだい|フォルダ|This job requires the ability to make quick decisions.
+n3-l62-v16|職人の高い（　）がなければ、こんな細かい細工はできない。|ぎじゅつ|えいようし|きゅうじつ|いきかた|Such delicate work requires a craftsperson's advanced skills.
+n3-l62-v17|この製品の一番の（　）は、水にぬれても使えることだ。|とくちょう|ものおき|レシピ|さんこうしょ|The main feature of this product is that it works even when wet.
+n3-l62-v18|最後まであきらめないところが、私の一番の（　）です。|ちょうしょ|こむぎ|ふたん|ふうけい|My greatest strength is that I never give up halfway.
+n3-l62-v19|私の（　）は、心配しすぎて決断が遅くなることだ。|たんしょ|ぶたい|さくひん|せいそう|My weakness is that worrying too much slows my decisions.
+n3-l62-v20|初出勤の日に、みんなの前で短い（　）をした。|じこしょうかい|しんちょう|あさひ|ほいくえん|On my first day at work, I briefly introduced myself to everyone.
+n3-l62-v21|学生生活が終わり、四月からいよいよ（　）になる。|しゃかいじん|おせん|しつ|せいきゅう|My student days are over, and I'll finally join the workforce in April.
+n3-l62-v22|アルバイトから（　）になり、毎月決まった給料をもらうようになった。|せいしゃいん|ちゅうしゃ|ていねいご|うかがい|I became a permanent employee after working part-time and started earning a fixed monthly salary.
+n3-l62-v23|母は午後だけ近くのスーパーで（　）として働いている。|パート|えいよう|がくひ|すいどうすい|My mother works part-time at a nearby supermarket in the afternoons.
+n3-l62-v24|新しい（　）は、社員同士が気軽に話せる明るい会社だ。|しょくば|きょうどう|じすい|せいせきひょう|My new workplace is a cheerful company where employees can talk freely.
+n3-l62-v25|この町には、海外にも商品を売る（　）が何社もある。|きぎょう|しゅふ|しょうエネ|ふだん|Several companies in this town also sell products overseas.
+n3-l62-v26|市役所の（　）が窓口で手続きの方法を教えてくれた。|しょくいん|ざせき|ほうこくしょ|じこく|A city hall employee explained the procedure to me at the counter.
+n3-l62-v27|この店で一番責任の重い（　）に、直接相談した。|てんちょう|ふうみ|かいそく|ひしょち|I spoke directly to the store manager, who has the most responsibility here.
+n3-l62-v28|休みを取りたいので、自分の（　）に相談した。|じょうし|きしゃかいけん|きり|じぎょう|I spoke to my supervisor about taking time off.
+n3-l62-v29|課長は、自分の下で働く（　）の意見をよく聞く。|ぶか|ぼうはん|まえうり|とりひき|The section chief listens carefully to the opinions of the staff who report to her.
+n3-l62-v30|同じ部署で一緒に働く（　）と昼ご飯を食べた。|どうりょう|きょうぎじょう|よふかし|がぞう|I had lunch with a colleague from my department.
+n3-l62-v31|私より二年早く入社した（　）が仕事を教えてくれた。|せんぱい|たいけん|ねだん|しゃりょう|A senior colleague who joined two years before me taught me the job.
+n3-l62-v32|私の一年後に入社した（　）に、電話の取り方を教えた。|こうはい|しょうがくきん|そうぞう|ごぞんじ|I taught a junior colleague who joined a year after me how to answer the phone.
+n3-l62-v33|まだ入ったばかりの（　）なので、分からないことが多い。|しんじん|しょくざい|ぎだい|かたづけ|I'm still a newcomer, so there's a lot I don't know.
+n3-l62-v34|今年の春に入社した（　）向けの研修が始まった。|しんにゅうしゃいん|なま|さいご|はだ|Training began for new employees who joined this spring.
+n3-l62-v35|部長よりさらに上の（　）に、計画の許可を求めた。|うわやく|ほうこう|とうけい|ちょうかん|I asked a superior above the department head for approval of the plan.
+n3-l62-v36|社員の採用や異動を決めるのは（　）部の仕事だ。|じんじ|しょうきょ|ねびき|うんめい|The human resources department handles hiring and staff transfers.
+n3-l62-v37|営業から経理へ、働く（　）が変わった。|ぶしょ|はいりょ|さっきょく|えんぜつ|I moved from the sales department to accounting.
+n3-l62-v38|会社のお金の出入りを記録する（　）の仕事をしている。|けいり|すな|かんさつ|ねんど|I work in accounting, recording the company's income and expenses.
+n3-l62-v39|課長になり、初めて（　）として部下を持った。|かんりしょく|ぶかつ|りそう|へんしゅう|When I became section chief, I had staff reporting to me as a manager for the first time.
+n3-l62-v40|書類の整理やデータ入力など、主に（　）の仕事をしている。|じむ|はんがく|しょうじょう|まちあわせ|I mainly do clerical work such as organizing documents and entering data.
+n3-l62-v41|旅行会社に勤めて十年になり、旅行（　）の事情に詳しくなった。|ぎょうかい|りか|はなしあい|おさななじみ|Ten years at a travel agency have taught me a lot about the travel industry.
+n3-l62-v42|電話の対応も受付の大切な（　）の一つです。|ぎょうむ|ひじょうよう|スマホ|かんさつ|Answering calls is one of the important duties of reception staff.
+n3-l62-v43|来月の研修は私が（　）することになった。|たんとう|めいわくこうい|かいけつさく|りょこう|I've been put in charge of next month's training.
+n3-l62-v44|会社の（　）を選ぶところで、製造業に丸を付けた。|ぎょうしゅ|かんしん|さんかしゃ|こうりゅう|I circled manufacturing in the section for the company's type of industry.
+n3-l62-v45|商品を買ってくれる大切な（　）に、新年のあいさつに行った。|とりひきさき|ひがいしゃ|りょっか|えがお|I paid a New Year's visit to an important client who buys our products.
+n3-l62-v46|大阪の支店に三年間（　）した後、東京に戻った。|きんむ|こうれいしゃ|たとえ|しろみ|I returned to Tokyo after working at the Osaka branch for three years.
+n3-l62-v47|明日は朝の会議があるので、いつもより早く（　）する。|しゅっきん|しんこう|しょくぶつ|えんげき|I'll go to work earlier than usual tomorrow for a morning meeting.
+n3-l62-v48|仕事を終えて会社を出る時に、（　）の時刻を記録する。|たいきん|せいぞう|はなして|しなぎれ|I record my clock-out time when I leave the office after work.
+n3-l62-v49|給料が出る休みを取りたいので、（　）休暇を申し込んだ。|ゆうきゅう|やくざいし|はなびたいかい|こうじ|I applied for paid leave so I could take time off without losing pay.
+n3-l62-v50|会社から毎月もらう（　）の明細を、ネットで確認した。|きゅうよ|こうこく|たいおん|おりがみ|I checked my monthly pay statement from the company online.
+n3-l62-v51|毎月の給料とは別に、夏と冬に（　）が出る。|しょうよ|けはい|あくしゅ|きんし|We receive bonuses in summer and winter in addition to our monthly pay.
+n3-l62-v52|仕事が増えて、去年より家族全体の（　）が増えた。|しゅうにゅう|かつやく|せんこう|さんかしゃ|With more work available, our family's total income rose from last year.
+n3-l62-v53|この会社の初任給は、（　）で二十万円だ。|げっきゅう|じゅうみんひょう|じんせい|せんこう|This company's starting salary is 200,000 yen per month.
+n3-l62-v54|一時間働くと千円もらえるので、（　）は千円だ。|じきゅう|けっしょう|あきち|たいき|I earn 1,000 yen for an hour of work, so my hourly rate is 1,000 yen.
+n3-l62-v55|何度も同じ書類に名前を書くのは（　）だ。|めんどう|しんせん|かわいそう|あらた|It's a hassle to sign the same document over and over.
+n3-l62-v56|店が忙しくなったので、店員をもう一人（　）ことにした。|やとう|よわる|くばる|さます|The shop got busy, so we decided to hire another assistant.
+n3-l62-v57|会社を（　）前に、次の仕事を見つけておきたい。|やめる|きづく|ちらかす|おどろく|I'd like to find my next job before quitting the company.
+n3-l62-v58|この仕事は経験のある彼に（　）ことにした。|まかす|おいこす|ためす|きづく|I decided to leave this job to him because he's experienced.
+n3-l62-v59|予定が合わず、せっかくの申し出を（　）しかなかった。|ことわる|あせる|よみこむ|うしなう|Our schedules clashed, so I had to turn down the kind offer.
+n3-l62-v60|家族の生活を（　）ため、母は店を二つ経営している。|ささえる|おもいきる|かわかす|ほほえむ|My mother runs two shops to support the family.
+n3-l62-v61|上司は私の努力を（　）ようになり、大きな仕事をくれた。|みとめる|そだつ|あたたまる|さけぶ|My supervisor came to recognize my efforts and gave me a major assignment.
+n3-l62-v62|毎日くり返すうちに、自然に技術が（　）ものだ。|みにつく|きく|きをつかう|きまる|Skills come naturally with daily practice.
+n3-l62-v63|ほめられると、もっと頑張ろうという（　）が出る。|やるき|きおん|さいばい|ちいき|Praise gives me the motivation to work even harder.
+n3-l62-v64|彼は（　）な人で、どんな小さな仕事も手をぬかない。|しんめんもく|ざいこ|わりかん|うかがい|He's a diligent person who gives even the smallest job his full attention.
+n3-l62-v65|入社後の（　）で、お客さんへの言葉づかいを学んだ。|けんしゅう|きょうぎじょう|ねんしゅう|さいしん|I learned how to speak to customers during training after joining the company.
+n3-l62-v66|自分の性格や能力に合う（　）を見つけたい。|てきしょく|ふうけいが|ちゅうもん|しゅっこく|I'd like to find a job suited to my personality and abilities.
+n3-l62-v67|試験で緊張して、普段の（　）を十分に出せなかった。|じつりょく|きごう|かんこうきゃく|じじょ|I got nervous during the exam and couldn't show my usual ability.
+n3-l62-v68|四月の人事（　）で、東京本社から大阪支店に移った。|いどう|つうがく|もうふ|がしつ|The April staff transfers took me from Tokyo headquarters to the Osaka branch.
+n3-l62-v69|大学三年の冬に、会社を回って（　）を始めた。|しゅうしょくかつどう|ふだん|こし|そしき|I began job hunting by visiting companies in the winter of my third year at university.
+n3-l62-v70|勤めていた工場が閉まり、社員全員が（　）した。|しつぎょう|かのうせい|つうがく|ぶんかさい|The factory where I worked closed, and all the employees lost their jobs.

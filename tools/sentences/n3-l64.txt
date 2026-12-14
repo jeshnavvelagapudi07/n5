@@ -1,72 +1,72 @@
-n3-l64-v1|せかいの（　）をまなぶ。|げんご|あしくび|たんじょう|せんきょ|げんご (gengo) — language
-n3-l64-v2|（　）をのこす。|でんごん|オンライン|ないよう|せんこう|でんごん (dengon) — (verbal) message; word (from someone)
-n3-l64-v3|でんわで（　）をつたえる。|ようけん|し|ぎょうじ|じっさい|ようけん (youken) — business; thing to be done; something that should be performed
-n3-l64-v4|しつもんに（　）する。|へんとう|にんげんかんけい|じすい|こうかい|へんとう (hentou) — reply; answer
-n3-l64-v5|まちの（　）をきく。|うわさ|フォルダ|いっけんや|ふくそう|うわさ (uwasa) — rumour; rumor; report
-n3-l64-v6|（　）をとく。|ごかい|あそび|かいぬし|きんりん|ごかい (gokai) — misunderstanding
-n3-l64-v7|たいせつなもんだいだけに、じかんをかけて（　）たい。|はなしあい|とくてん|ばめん|じゅうたくがい|Because the issue is so important, I want us to take our time discussing it.
-n3-l64-v8|ていねいな（　）をする。|はなしかた|たんご|のう|がっき|はなしかた (hanashikata) — way of talking; speaking style
-n3-l64-v9|（　）をいってわらわせる。|じょうだん|りようしゃ|さくげん|せんでん|じょうだん (joudan) — joke; jest; funny story
-n3-l64-v10|（　）だからはなすわけにはいきません。|ひみつ|とく|まんぞく|ふかのう|It's a secret, so I can't tell you.
-n3-l64-v11|（　）にこたえる。|しょうじき|しんぱいしょう|めんどう|こんなん|しょうじき (shoujiki) — honest; frank; candid
-n3-l64-v12|（　）にあやまる。|すなお|とくい|へいき|けいかくてき|すなお (sunao) — obedient; meek; docile
-n3-l64-v13|（　）をはなす。|ほんね|しょうじょ|ふうしゅう|ほしょう|ほんね (honne) — real intention; motive; true opinion
-n3-l64-v14|ふたりで（　）する。|たいわ|ぶた|めじるし|あんないじょ|たいわ (taiwa) — dialogue; conversation; talk
-n3-l64-v15|あいてへの（　）をあらためる。|たいど|めいしょ|さんこうしょ|ぶんかさい|たいど (taido) — attitude; manner; behaviour
-n3-l64-v16|かおの（　）がかわる。|ひょうじょう|かんげい|ほうそうきょく|ちきゅうおんだんか|ひょうじょう (hyoujou) — facial expression; countenance
-n3-l64-v17|（　）でむかえる。|えがお|しはらい|こくみん|しゃない|えがお (egao) — smiling face; smile
-n3-l64-v18|とつぜんせいとが（　）だした。|わらい|かのうせい|ね|だんたい|The pupils suddenly burst out laughing.
-n3-l64-v19|せいふが（　）をはっぴょうした。|せいめい|くらし|しゅうのう|こきゃく|せいめい (seimei) — declaration; statement; proclamation
-n3-l64-v20|えいぞうに（　）をつける。|おんせい|さいよう|けはい|てんすう|おんせい (onsei) — voice; speech
-n3-l64-v21|（　）をおしえる。|でんわばんごう|ツアー|ぶっし|しつぼう|でんわばんごう (denwabangou) — telephone number; phone number
-n3-l64-v22|（　）にメッセージをのこす。|るすばんでんわ|ほうどう|へんしん|しょうてん|るすばんでんわ (rusubandenwa) — answering machine; answerphone
-n3-l64-v23|あたらしいきのうをつかうにはアプリのこうしんがひつようです。こうしんごもほぞんしたしゃしんはのこりますが、（　）のじかんはせっていしなおしてください。|つうち|つきあい|しせつ|にんしん|Update the app for new features. Photos remain but you need to set notification times again.
-n3-l64-v24|でんわの（　）がある。|ちゃくしん|しかく|ちえん|きぼう|ちゃくしん (chakushin) — arrival (of post, news, correspondence, etc.); receiving (a phone call, email, etc.)
-n3-l64-v25|てがみの（　）をかく。|あてさき|こし|スーツケース|いんしょう|あてさき (atesaki) — address; destination
-n3-l64-v26|ゆうじんから（　）がとどく。|たより|たいじゅう|みちじゅん|りょひ|たより (tayori) — news; tidings; information
-n3-l64-v27|ともだちの（　）がきになってしょうがない。|しらせ|かいし|さいきどう|ぞうか|I can't stop wondering about my friend's news.
-n3-l64-v28|おくれた（　）をせつめいする。|じじょう|まないた|かいさん|せいふく|じじょう (jijou) — circumstances; conditions; situation
-n3-l64-v29|（　）というのはあいてをうやまうことばです。|けいご|げしゃ|やど|しょくちゅうどく|Keigo is language that shows respect for others.
-n3-l64-v30|てで（　）をおくる。|あいず|ふごうかく|きょうそう|つかいかた|あいず (aizu) — sign; signal; cue
-n3-l64-v31|ぐたいてきな（　）をあげる。|れい|きかくしょ|せんもんがっこう|うりあげ|れい (rei) — example; instance; illustration
-n3-l64-v32|ほうそうはちゅうしだ。（　）きょうはしあいがみられないということだ。|つまり|あっというまに|のんびり|このころ|The broadcast has been cancelled. That means we can't watch the game today.
-n3-l64-v33|（　）そういういみか。|なるほど|ていねん|じめん|しょうよ|なるほど (naruhodo) — I see; that's right!; indeed
-n3-l64-v34|とおくから（　）きてくれた。|わざわざ|とうとう|よなか|いつまでも|わざわざ (wazawaza) — expressly; especially; specially
-n3-l64-v35|（　）なまえをわすれた。|うっかり|とちゅう|もっとも|しんや|うっかり (ukkari) — carelessly; thoughtlessly; inadvertently
-n3-l64-v36|せつめいを（　）きく。|しっかり|あらためて|もっとも|いらいら|しっかり (shikkari) — tightly (holding on); firmly; securely
-n3-l64-v37|ちいさなこえで（　）つたえる。|そっと|あらためて|さらに|なるべく|そっと (sotto) — softly; gently; quietly
-n3-l64-v38|きもちが（　）。|つたわる|ためす|のこす|おくる|つたわる (tsutawaru) — to spread (of a rumour, news, etc.); to travel; to circulate
-n3-l64-v39|となりのひとに（　）。|はなしかける|あつかう|えんじる|おどろく|はなしかける (hanashikakeru) — to address (someone); to accost a person; to talk (to someone)
-n3-l64-v40|ともだちをみつけて（　）。|こえをかける|ほうじる|ひえる|ひろげる|こえをかける (koewokakeru) — to greet; to call out (to); to start talking (to)
-n3-l64-v41|たのしく（　）。|しゃべる|あらそう|ながされる|もうしでる|しゃべる (shaberu) — to talk; to chat; to chatter
-n3-l64-v42|むかしのはなしを（　）。|かたる|むく|まにあわせる|きづく|かたる (kataru) — to talk about; to speak of; to tell
-n3-l64-v43|いけんを（　）。|のべる|くらべる|とりあげる|ひっこす|のべる (noberu) — to state; to express; to say
-n3-l64-v44|めんせつに（　）。|おうじる|まかせる|つなぐ|はなしあう|おうじる (oujiru) — to respond; to answer; to reply
-n3-l64-v45|きこえなくて（　）。|ききかえす|のびる|ゆめみる|とける|ききかえす (kikikaesu) — to listen repeatedly; to listen again
-n3-l64-v46|おんせいを（　）。|ききとる|かなしむ|にる|つもる|ききとる (kikitoru) — to catch (someone's words); to make out; to follow
-n3-l64-v47|まちがえて（　）。|いいなおす|うりきれる|つきあう|おちつく|いいなおす (iinaosu) — to correct oneself; to restate
-n3-l64-v48|べつのことばで（　）。|いいかえる|もうしあげる|ひろがる|うちあける|いいかえる (iikaeru) — to say in other words; to put another way; to express in different words
-n3-l64-v49|じぶんのなまえを（　）。|なのる|おもいやる|むく|のばす|なのる (nanoru) — to give one's name (as); to introduce oneself (as)
-n3-l64-v50|おおごえで（　）。|さけぶ|やめる|あたためる|えんじる|さけぶ (sakebu) — to shout; to cry (out); to scream
-n3-l64-v51|ちいさく（　）。|つぶやく|なおす|くわえる|あたまをさげる|つぶやく (tsubuyaku) — to mutter; to murmur; to grumble
-n3-l64-v52|きゅうに（　）。|だまる|くらべる|みなおす|くるしむ|だまる (damaru) — to be silent; to say nothing
-n3-l64-v53|はんだんを（　）。|あやまる|なおす|ことわる|いためる|あやまる (ayamaru) — to make a mistake (in); to commit an error; to do incorrectly
-n3-l64-v54|さんせいして（　）。|うなずく|まにあわせる|さそいあう|なやむ|うなずく (unazuku) — to nod; to bow one's head in assent; to agree
-n3-l64-v55|じじつを（　）する。|ひてい|けいえい|ひろう|きし|ひてい (hitei) — denial; negation; repudiation
-n3-l64-v56|あいてを（　）する。|せっとく|しょうしか|じなん|つうしん|せっとく (settoku) — persuasion
-n3-l64-v57|たいせつなてんを（　）する。|きょうちょう|てくび|めした|こうねつひ|きょうちょう (kyouchou) — emphasis; stress; highlighting
-n3-l64-v58|じんせいをたびに（　）。|たとえる|おとずれる|おもいやる|わかちあう|たとえる (tatoeru) — to compare (something) to; to liken; to speak figuratively
-n3-l64-v59|（　）しらせる。|まえもって|よていどおり|いままで|いつのまにか|まえもって (maemotte) — in advance; beforehand; previously
-n3-l64-v60|（　）もういちどきく。|ねんのため|そうちょう|まことに|なるべく|ねんのため (nennotame) — just to make sure; just to be sure; for confirmation
-n3-l64-v61|（　）にまとめる。|かんけつ|こうへい|じょうひん|まえむき|かんけつ (kanketsu) — concise; brief; succinct
-n3-l64-v62|ていねいな（　）にする。|いいかた|しゅくはく|よぼう|ぜいきん|いいかた (iikata) — way of saying (something); way of putting it; wording
-n3-l64-v63|はなしをきくひとが（　）だ。|ききて|やくわり|ブレーキ|あつさ|ききて (kikite) — hearer; listener; audience
-n3-l64-v64|（　）のこえをきく。|はなして|ごうう|ゆうぐれ|おやつ|はなして (hanashite) — speaker
-n3-l64-v65|にちじを（　）する。|かんちがい|ゆうびんばんごう|こうげい|しゅうにゅう|かんちがい (kanchigai) — misunderstanding; mistaken idea; wrong guess
-n3-l64-v66|さんかを（　）。|よびかける|ほうじる|ゆれる|おとずれる|よびかける (yobikakeru) — to call out to; to hail; to address
-n3-l64-v67|でんわで（　）をする。|といあわせ|としうえ|いんさつ|こくみん|といあわせ (toiawase) — inquiry; query; enquiry
-n3-l64-v68|かいがいと（　）する。|つうわ|せいふく|だんたい|しゃしんき|つうわ (tsuuwa) — telephone call; speaking over the telephone; (Internet) voice call
-n3-l64-v69|だれもはなさず（　）がつづく。|ちんもく|でんとう|しょくぶつ|こうがい|ちんもく (chinmoku) — silence; being silent; quiet
-n3-l64-v70|ちほうの（　）がある。|なまり|レシピ|わだい|けいえい|なまり (namari) — lead (Pb)
-n3-l64-v71|さくぶんで（　）をみがく。|ひょうげんりょく|こうかい|かんでんち|てんすう|ひょうげんりょく (hyougenryoku) — power of expression; expressiveness; expressive power
-n3-l64-v72|ながいなまえを（　）。|りゃくす|おとずれる|しはらう|あきらめる|りゃくす (ryakusu) — to abbreviate; to abridge; to shorten
+n3-l64-v1|この国では、地域によって使われる（　）が違う。|げんご|あしくび|たんじょう|せんきょ|The language spoken in this country varies by region.
+n3-l64-v2|田中さんが戻ったら、私からの（　）を伝えてください。|でんごん|オンライン|はいたつ|せんこう|Please pass on my message when Tanaka returns.
+n3-l64-v3|今は忙しいので、電話の（　）だけ先に教えてください。|ようけん|し|ぎょうじ|じっさい|I'm busy right now, so please just tell me what you're calling about first.
+n3-l64-v4|先週の質問に対する（　）が、今日やっと届いた。|へんとう|にんげんかんけい|じすい|こうかい|The reply to last week's question finally arrived today.
+n3-l64-v5|あの店が閉まるという（　）は、本当ではなかった。|うわさ|フォルダ|いっけんや|しょくざい|The rumor that the shop was closing turned out to be false.
+n3-l64-v6|説明が足りず、相手に（　）を与えてしまった。|ごかい|あそび|かいぬし|きんりん|My incomplete explanation caused a misunderstanding.
+n3-l64-v7|両親との（　）の末、留学することに決めた。|はなしあい|とくてん|ばめん|じゅうたくがい|After discussing it with my parents, I decided to study abroad.
+n3-l64-v8|電話でも、ゆっくり落ち着いた（　）を心がけている。|はなしかた|たんご|のう|がっき|Even on the phone, I try to speak slowly and calmly.
+n3-l64-v9|笑わせるつもりで言った（　）を、本気にされてしまった。|じょうだん|りようしゃ|さくげん|たいおん|Someone took a joke I told to make them laugh seriously.
+n3-l64-v10|誰にも言わず、二人だけの（　）にしておこう。|ひみつ|とく|まんぞく|ふかのう|Let's tell no one and keep it a secret between us.
+n3-l64-v11|自分の失敗をかくさず、上司に（　）に話した。|しょうじき|しんぱいしょう|しんせん|こんなん|I spoke honestly to my boss about my mistake without hiding it.
+n3-l64-v12|間違いに気づいたら、（　）に謝ることが大切だ。|すなお|とくい|ふしぎ|けいかくてき|When you realize you've made a mistake, it's important to apologize sincerely.
+n3-l64-v13|口では平気だと言ったが、（　）を言えばとても不安だった。|ほんね|しょうじょ|ふうしゅう|ほしょう|I said I was fine, but to be honest I was very anxious.
+n3-l64-v14|意見の違う二人が（　）を重ね、少しずつ理解し合った。|たいわ|ぶた|めじるし|あんないじょ|Through repeated dialogue, the two people with differing views gradually came to understand each other.
+n3-l64-v15|客によって店員の（　）が変わるのはよくない。|たいど|めいしょ|さんこうしょ|ぶんかさい|A clerk shouldn't change their attitude depending on the customer.
+n3-l64-v16|合格の知らせを聞いた妹の顔から、不安な（　）が消えた。|ひょうじょう|かんげい|ほうそうきょく|ちきゅうおんだんか|The anxious expression left my sister's face when she learned she'd passed.
+n3-l64-v17|受付の人が明るい（　）で私たちを迎えてくれた。|えがお|しはらい|こくみん|しゃない|The receptionist greeted us with a bright smile.
+n3-l64-v18|先生の面白い話に、教室中から（　）が起きた。|わらい|かのうせい|ね|だんたい|The teacher's funny story drew laughter from the whole class.
+n3-l64-v19|政府は話し合いの結果について、公式の（　）を発表した。|せいめい|くらし|しゅうのう|こきゃく|The government issued an official statement on the outcome of the talks.
+n3-l64-v20|このアプリは、人の（　）を文字に変えて画面に表示する。|おんせい|さいよう|けはい|てんすう|This app turns human speech into text and displays it on screen.
+n3-l64-v21|後で電話したいので、携帯の（　）を教えてください。|でんわばんごう|ツアー|ぶっし|しつぼう|Please give me your mobile number so I can call later.
+n3-l64-v22|電話に出なかったので、（　）に短いメッセージを残した。|るすばんでんわ|ほうどう|へんしん|しょうてん|There was no answer, so I left a short voicemail.
+n3-l64-v23|試験の結果は、来週メールで（　）される予定だ。|つうち|つきあい|しせつ|にんしん|The exam results are due to be announced by email next week.
+n3-l64-v24|席に戻ると、携帯に母からの（　）が三件残っていた。|ちゃくしん|しかく|ちえん|きぼう|When I returned to my seat, my phone showed three calls from my mother.
+n3-l64-v25|メールを送る前に、（　）のアドレスをもう一度確認した。|あてさき|こし|スーツケース|いんしょう|Before sending the email, I checked the recipient's address again.
+n3-l64-v26|海外に住む友人から、久しぶりに手書きの（　）が届いた。|たより|たいじゅう|みちじゅん|りょひ|For the first time in ages, I received a handwritten letter from a friend abroad.
+n3-l64-v27|試合が中止になったという（　）が学校から届いた。|しらせ|かいし|さいきどう|ぞうか|The school sent word that the match had been canceled.
+n3-l64-v28|約束を守れなかった（　）を、友人に詳しく説明した。|じじょう|まないた|かいさん|せいふく|I explained to my friend in detail why I couldn't keep my promise.
+n3-l64-v29|目上の人と話す時は、正しい（　）を使いたい。|けいご|げしゃ|やど|しょくちゅうどく|I want to use proper honorific language when talking to my seniors.
+n3-l64-v30|私が手を上げたら、それを（　）に歌い始めてください。|あいず|ふごうかく|きょうそう|つかいかた|When I raise my hand, take that as your signal to start singing.
+n3-l64-v31|先生は文法の使い方を、身近な（　）を挙げて説明した。|れい|きかくしょ|せんもんがっこう|うりあげ|The teacher explained how to use the grammar by giving a familiar example.
+n3-l64-v32|母の妹、（　）私のおばが、明日遊びに来る。|つまり|あっというまに|のんびり|このころ|My mother's younger sister, in other words my aunt, is coming over tomorrow.
+n3-l64-v33|説明を聞いて、「（　）、そういうことか」と納得した。|なるほど|ていねん|じめん|しょうよ|After hearing the explanation, I thought, “I see, so that's what it means.”
+n3-l64-v34|遠い所から（　）来てくださって、ありがとうございます。|わざわざ|じゅうぶん|よなか|いつまでも|Thank you for going out of your way to come all this distance.
+n3-l64-v35|急いでいて、（　）違う人にメールを送ってしまった。|うっかり|とちゅう|もっとも|にちじょう|I was in a hurry and accidentally emailed the wrong person.
+n3-l64-v36|大事な約束だから、日時を（　）覚えておいてね。|しっかり|めったに|もっとも|いらいら|It's an important appointment, so make sure you remember the date and time.
+n3-l64-v37|赤ちゃんを起こさないよう、（　）ドアを閉めた。|そっと|けっして|さらに|なるべく|I gently closed the door so I wouldn't wake the baby.
+n3-l64-v38|私の気持ちが相手に（　）まで、何度も手紙を書いた。|つたわる|ためす|のこす|おくる|I wrote letter after letter until my feelings got across.
+n3-l64-v39|知らない人に自分から（　）のは勇気がいる。|はなしかける|あつかう|えんじる|おどろく|It takes courage to start a conversation with a stranger.
+n3-l64-v40|道に迷った様子の人に、こちらから（　）ようにしている。|こえをかける|ほうじる|ひえる|ひろげる|I make a point of calling out to people who seem lost.
+n3-l64-v41|友達と楽しく（　）うちに、終電の時間になった。|しゃべる|あらそう|ながされる|もうしでる|While I was happily chatting with friends, it was already time for the last train.
+n3-l64-v42|祖父は子供時代の思い出を（　）のが好きだ。|かたる|むく|まにあわせる|きづく|My grandfather loves telling stories from his childhood.
+n3-l64-v43|会議では、理由を挙げて自分の意見を（　）ようにしている。|のべる|くらべる|こげる|ひっこす|At meetings I make a point of stating my opinion and giving reasons.
+n3-l64-v44|お客様のご要望に（　）ため、営業時間を延ばした。|おうじる|まかせる|つなぐ|はなしあう|We extended our business hours to meet customers' requests.
+n3-l64-v45|名前がよく聞こえず、もう一度（　）ことになった。|ききかえす|のびる|ゆめみる|とける|I couldn't hear the name clearly and had to ask again.
+n3-l64-v46|駅がにぎやかで、放送を（　）のに苦労した。|ききとる|かなしむ|にる|つもる|The station was so noisy I struggled to make out the announcement.
+n3-l64-v47|日付を間違えたので、正しい日にちを（　）必要があった。|いいなおす|うりきれる|つきあう|おちつく|I gave the wrong date and needed to say it again correctly.
+n3-l64-v48|難しい言葉をやさしい日本語に（　）練習をした。|いいかえる|たたむ|ひろがる|うちあける|We practiced rephrasing difficult words in simple Japanese.
+n3-l64-v49|電話をかけたら、まず自分の名前を（　）のが礼儀だ。|なのる|おもいやる|むく|のばす|When you call someone, it's polite to give your name first.
+n3-l64-v50|遠くの友達に聞こえるよう、大声で名前を（　）。|さけぶ|やめる|あたためる|えんじる|I shout my friend's name so they can hear me from far away.
+n3-l64-v51|弟には、小さな声で独り言を（　）くせがある。|つぶやく|なおす|ゆでる|あたまをさげる|My brother has a habit of muttering quietly to himself.
+n3-l64-v52|先生が教室に入ると、全員が急に（　）。|だまる|くらべる|みなおす|くるしむ|Everyone suddenly falls silent when the teacher enters the classroom.
+n3-l64-v53|言葉の選び方を（　）と、相手を傷つけることがある。|あやまる|なおす|ことわる|いためる|Choosing the wrong words can hurt someone's feelings.
+n3-l64-v54|話に同意する時、私は軽く首をたてに振って（　）。|うなずく|まにあわせる|さそいあう|なやむ|When I agree with someone, I nod my head gently up and down.
+n3-l64-v55|本人は、会社を辞めるといううわさをはっきり（　）した。|ひてい|けいえい|ひろう|きし|He firmly denied the rumor that he was leaving the company.
+n3-l64-v56|反対していた両親を（　）し、留学を許してもらった。|せっとく|しょうしか|じなん|つうしん|I persuaded my parents, who had been opposed, to let me study abroad.
+n3-l64-v57|先生は、特に大切な点を声を大きくして（　）した。|きょうちょう|てくび|めした|こうねつひ|The teacher raised her voice to emphasize a particularly important point.
+n3-l64-v58|人生を旅に（　）人は、世界中にたくさんいる。|たとえる|おとずれる|おもいやる|わかちあう|Many people around the world compare life to a journey.
+n3-l64-v59|急に訪ねるのは失礼なので、（　）電話しておいた。|まえもって|めったに|いままで|いつのまにか|I called ahead because it would be rude to visit without warning.
+n3-l64-v60|かぎをかけたはずだが、（　）もう一度確かめた。|ねんのため|けっして|まことに|なるべく|I was pretty sure I'd locked the door, but I checked again just in case.
+n3-l64-v61|時間がないので、要点だけを（　）に説明してください。|かんけつ|こうへい|じょうぶ|まえむき|We have little time, so please explain just the main points briefly.
+n3-l64-v62|同じ内容でも、（　）によって相手の気持ちは変わる。|いいかた|しゅくはく|よぼう|ぜいきん|Even when the message is the same, how you say it affects how the other person feels.
+n3-l64-v63|人前で話す時は、（　）の反応を見て速さを変える。|ききて|やくわり|ブレーキ|あつさ|When speaking in public, I adjust my pace to the listeners' reactions.
+n3-l64-v64|話を聞く時は、（　）の目を見るようにしている。|はなして|ごうう|ゆうぐれ|おやつ|When listening, I try to look the speaker in the eye.
+n3-l64-v65|集合は明日なのに、今日だと（　）して駅に来てしまった。|かんちがい|ゆうびんばんごう|こうげい|しゅうにゅう|I mistakenly thought we were meeting today and came to the station a day early.
+n3-l64-v66|市が住民に節水を（　）ポスターを作った。|よびかける|ほうじる|ゆれる|おとずれる|The city made posters urging residents to conserve water.
+n3-l64-v67|商品の使い方について、店に（　）が何件もあった。|といあわせ|としうえ|いんさつ|こくみん|The shop received several inquiries about how to use the product.
+n3-l64-v68|電話で話した時間が長く、今月の（　）料は高かった。|つうわ|せいふく|だんたい|しゃしんき|I spent a long time on the phone, so this month's call charges were high.
+n3-l64-v69|誰も口を開かず、しばらく（　）が続いた。|ちんもく|でんとう|しょくぶつ|こうがい|Nobody spoke, and the silence lasted a while.
+n3-l64-v70|故郷を離れても、言葉に地元の（　）が残っている。|なまり|レシピ|しょうひぜい|けいえい|Even after leaving my hometown, I still speak with a local accent.
+n3-l64-v71|気持ちを豊かに表す（　）を高めるため、小説を読んでいる。|ひょうげんりょく|こうかい|かんでんち|てんすう|I read novels to improve my ability to express feelings vividly.
+n3-l64-v72|会話では「大学院」を「院」と（　）ことがある。|りゃくす|おとずれる|しはらう|あきらめる|In conversation, people sometimes shorten “daigakuin” (graduate school) to “in”.

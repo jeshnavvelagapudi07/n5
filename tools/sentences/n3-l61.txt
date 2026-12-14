@@ -1,68 +1,68 @@
-n3-l61-v1|にほんごを（　）する。|がくしゅう|さぎょう|かざむき|こうずい|がくしゅう (gakushuu) — learning; study
-n3-l61-v2|だいがくで（　）をふかめる。|がくもん|よきん|やりとり|ろくが|がくもん (gakumon) — study; scholarship; learning
-n3-l61-v3|がっこうの（　）をえらぶ。|きょうか|たすう|ひしょち|へんきん|きょうか (kyouka) — subject; curriculum
-n3-l61-v4|（　）をひらいてよむ。|きょうかしょ|じまん|よごれ|いはん|きょうかしょ (kyoukasho) — textbook; coursebook; schoolbook
-n3-l61-v5|しけんの（　）をえらぶ。|かもく|かたがた|やくざいし|はいたつ|かもく (kamoku) — (school) subject; curriculum; course
-n3-l61-v6|あたらしい（　）がはじまる。|がっき|みどころ|さくひん|ゆだん|がっき (gakki) — school term; semester
-n3-l61-v7|おなじ（　）のゆうじんだ。|がくねん|あいず|はっしゃ|こっせつ|がくねん (gakunen) — academic year; school year
-n3-l61-v8|だいがくの（　）にきく。|きょうじゅ|けいじばん|きしゃかいけん|よゆう|きょうじゅ (kyouju) — professor
-n3-l61-v9|じゅくの（　）がおしえる。|こうし|おまけ|あきち|こうかい|こうし (koushi) — speaker; lecturer
-n3-l61-v10|れきしを（　）する。|せんこう|じょうきゃく|とうじょうけん|はいたつ|せんこう (senkou) — major subject; special study
-n3-l61-v11|だいがくに（　）する。|しんがく|こうかん|もんく|はつでん|しんがく (shingaku) — advancing to the next stage of education; going on to (high school, college, etc.)
-n3-l61-v12|らいねんの（　）にそなえる。|にゅうし|ほけん|きょり|ながし|にゅうし (nyuushi) — entrance examination
-n3-l61-v13|しけんの（　）はへいきんよりうえだ。|てんすう|こうつうひ|きたい|さいのう|てんすう (tensuu) — marks; points; score
-n3-l61-v14|しけんのてんすうは（　）よりうえだ。|へいきん|しゃっきん|かんどう|しゅうりょう|へいきん (heikin) — average; mean
-n3-l61-v15|しけんに（　）だった。|ふごうかく|クラブ|かんきょうもんだい|ひざし|ふごうかく (fugoukaku) — (examination) failure; rejection; disqualification
-n3-l61-v16|だいがくを（　）する。|じゅけん|ねんど|とうふ|そだち|じゅけん (juken) — taking an examination (esp. for entrance to a school or university)
-n3-l61-v17|なつに（　）のしけんをうけようかとおもっている。|しかく|まくら|はっしゃ|いんかん|I'm thinking of taking a qualification exam this summer.
-n3-l61-v18|（　）でながくまたされた。|めんせつ|ひょうじょう|ためいき|しんりん|I was kept waiting a long time at the interview.
-n3-l61-v19|（　）のきげんをまもる。|かだい|しゅうしょく|うんめい|のこりもの|かだい (kadai) — subject; theme; issue
-n3-l61-v20|りれきしょはすでにうけとりました。とうじつはがくせいしょうをおもちください。せいせきひょうはさいようがきまったほうだけごじつ（　）してください。|ていしゅつ|かかり|こくない|へんしゅう|We received your résumé. Bring your student ID. Only successful applicants submit transcripts later.
-n3-l61-v21|かだいの（　）をまもる。|きげん|きんし|いはん|ゆうえんち|きげん (kigen) — term; period; time frame
-n3-l61-v22|びょうきでじゅぎょうを（　）する。|けっせき|れっとう|かてい|しょくぶつ|けっせき (kesseki) — absence; non-attendance
-n3-l61-v23|でんしゃがおくれたため、めんせつに（　）した。|ちこく|へやだい|しんちょう|きぼうしゃ|I was late for the interview because the train was delayed.
-n3-l61-v24|ねつがでて（　）する。|そうたい|しょうひぜい|しょうどく|きかく|そうたい (soutai) — leaving early
-n3-l61-v25|せんせいはきゅうに（　）にえをえがきだした。|こくばん|たに|すうねん|デジタル|The teacher suddenly started drawing on the board.
-n3-l61-v26|きょうのれんしゅうはたいいくかんです。いつもの（　）にはいかないでください。たいいくかんのしょうめんのいりぐちはこうじちゅうなので、プールのよこのちいさなドアからはいってください。|こうてい|れい|プロジェクト|にづくり|Practice is in the gym today. Skip the schoolyard. Enter by the small door next to the pool as the main entrance is under repair.
-n3-l61-v27|がっこうの（　）をきる。|せいふく|ほご|せいふ|アドレス|せいふく (seifuku) — uniform
-n3-l61-v28|ほうかごは（　）だ。|ぶかつ|さいがい|けいじばん|かふん|ぶかつ (bukatsu) — club activities; extracurricular activities
-n3-l61-v29|がっこうの（　）にさんかする。|ぶかつどう|もんく|こむぎ|しみん|ぶかつどう (bukatsudou) — club activities; extracurricular activities
-n3-l61-v30|（　）をはらうためしょうがくきんをうける。|がくひ|ダウンロード|みじたく|ぜいかん|がくひ (gakuhi) — tuition; school expenses
-n3-l61-v31|がくひをはらうため（　）をうける。|しょうがくきん|じっさい|たいほ|ちゃくしん|しょうがくきん (shougakukin) — scholarship; stipend; bursary
-n3-l61-v32|（　）でけいさんする。|すうがく|にゅうじょう|ち|けんさく|すうがく (suugaku) — mathematics
-n3-l61-v33|（　）でかんじをまなぶ。|こくご|しょうぼうしょ|ごかい|ろくが|こくご (kokugo) — national language
-n3-l61-v34|（　）でじっけんする。|りか|ひとつがい|じゆうせき|こうはい|りか (rika) — science (natural sciences and related fields, incl. mathematics, engineering, medicine, etc.)
-n3-l61-v35|（　）をならう。|がいこくご|すえっこ|やくわり|しゅくはく|がいこくご (gaikokugo) — foreign language
-n3-l61-v36|ぶんの（　）をれんしゅうする。|どっかい|かんびょう|じょうけん|うみべ|どっかい (dokkai) — reading comprehension
-n3-l61-v37|（　）をいちじずつかく。|もじ|むだづかい|きゅうじつ|しゃしんか|もじ (moji) — letter (of an alphabet); character
-n3-l61-v38|あたらしい（　）をおぼえる。|たんご|しょとく|せいか|げきじょう|たんご (tango) — word; vocabulary
-n3-l61-v39|（　）をこえにだしてよむ。|ぶんしょう|きたい|こむぎこ|せつぞく|ぶんしょう (bunshou) — writing; composition; essay
-n3-l61-v40|（　）をまなぶ。|ごがく|いかり|あんないじょ|ペットボトル|ごがく (gogaku) — study of foreign languages
-n3-l61-v41|もんだいの（　）をかくにんする。|せいかい|てづくり|りょっか|ちちおや|せいかい (seikai) — correct answer; right solution; correct interpretation
-n3-l61-v42|こうしきを（　）する。|あんき|だいひょうさく|しょくぎょう|ひざし|あんき (anki) — memorization; memorisation; learning by heart
-n3-l61-v43|わたしはけいさんが（　）だ。|にがて|せいじょう|ひみつ|めんどう|にがて (nigate) — poor (at); weak (in); not very good (at)
-n3-l61-v44|あにはえいごが（　）だ。|とくい|おとく|しんせん|ふこう|とくい (tokui) — satisfaction; pride; triumph
-n3-l61-v45|せつめいを（　）する。|りかい|はってん|もくてきち|スマホ|りかい (rikai) — understanding; comprehension; appreciation
-n3-l61-v46|れきしを（　）。|まなぶ|たえる|やとう|はれる|まなぶ (manabu) — to learn; to study; to take lessons in
-n3-l61-v47|ぎじゅつを（　）。|みにつける|うけつける|おいこす|つとめる|みにつける (minitsukeru) — to learn; to acquire knowledge
-n3-l61-v48|せんせいに（　）。|おそわる|つもる|むす|かんじる|おそわる (osowaru) — to be taught; to learn; to take lessons in
-n3-l61-v49|まいしゅうけいかくを（　）ことにしている。|みなおす|とりくむ|はく|いためる|I review my plans every week as a rule.
-n3-l61-v50|てがみを（　）。|よみかえす|ひろげる|つもる|ふせぐ|よみかえす (yomikaesu) — to reread; to read again
-n3-l61-v51|さくぶんを（　）。|かきなおす|このむ|しはらう|たたむ|かきなおす (kakinaosu) — to write out; to make a fair copy; to rewrite
-n3-l61-v52|もんだいを（　）。|とく|あずかる|あやまる|ふりだす|とく (toku) — to untie; to unfasten; to unwrap
-n3-l61-v53|せいせきが（　）。|のびる|うちあける|いたむ|さしあげる|のびる (nobiru) — to stretch; to extend; to lengthen
-n3-l61-v54|せつでんを（　）いっぽうで、あたらしいはつでんしょもつくっている。|すすめる|たたむ|もる|まよう|While promoting energy conservation, they're also building a new power plant.
-n3-l61-v55|きゃくにたいして（　）にはなす。|ていねい|じしんまんまん|むちゅう|きょうつう|I speak politely to customers.
-n3-l61-v56|べんきょうに（　）する。|しゅうちゅう|しよう|かかく|いばしょ|しゅうちゅう (shuuchuu) — concentration (on a task); focusing one's attention
-n3-l61-v57|しけんにおちたとしても、（　）はむだにならない。|どりょく|むだづかい|じすい|まめ|Even if I failed the exam, my efforts wouldn't be wasted.
-n3-l61-v58|ぶんぽうの（　）をまなぶ。|きほん|ぶんかさい|もじにゅうりょく|ごうう|きほん (kihon) — basics; fundamentals; basis
-n3-l61-v59|ちしきを（　）する。|おうよう|ばあい|いちりゅう|かんこうきゃく|おうよう (ouyou) — (practical) application; putting to practical use
-n3-l61-v60|にほんごの（　）をかためる。|きそ|じつげん|しげん|ねさげ|きそ (kiso) — foundation; basis
-n3-l61-v61|かいわが（　）する。|じょうたつ|まとめ|てんそう|たいざい|じょうたつ (joutatsu) — improvement (e.g. in skill, ability); advance; progress
-n3-l61-v62|（　）のじゅぎょうにでる。|ひっしゅう|けいき|しょうこ|どうか|ひっしゅう (hisshuu) — required (subject)
-n3-l61-v63|じゅぎょうごの（　）にさんかする。|かがいかつどう|ねあがり|すうじつ|かんせい|かがいかつどう (kagaikatsudou) — extracurricular activities
-n3-l61-v64|（　）をおやにみせる。|せいせきひょう|もんく|どくしゃ|ぎだい|せいせきひょう (seisekihyou) — report card; result sheet
-n3-l61-v65|しけんの（　）をかう。|さんこうしょ|とうろく|いきさき|かんこうち|さんこうしょ (sankousho) — reference book; study-aid book; supplemental textbook
-n3-l61-v66|せんせいの（　）にこたえる。|とい|そしき|めやす|ホームページ|とい (toi) — question; query
-n3-l61-v67|（　）をていしゅつする。|とうあん|こくない|ささえ|やくざいし|とうあん (touan) — examination paper; examination script; answer sheet
-n3-l61-v68|にゅうしまえの（　）をおうえんする。|じゅけんせい|とどけさき|あてさき|じこしょうかい|じゅけんせい (jukensei) — student preparing for or taking examinations (usu. entrance exams); test-taker
+n3-l61-v1|毎朝、電車の中で日本語の（　）を続けている。|がくしゅう|ねだん|かざむき|こうずい|I keep up my Japanese studies on the train every morning.
+n3-l61-v2|人間の心の働きを研究する（　）を心理学という。|がくもん|よきん|やりとり|ろくが|The discipline that studies how the human mind works is called psychology.
+n3-l61-v3|小学校で一番好きだった（　）は音楽だ。|きょうか|たすう|ひしょち|へんきん|Music was my favorite subject in elementary school.
+n3-l61-v4|先生に言われて、英語の（　）の三十ページを開いた。|きょうかしょ|じまん|よごれ|いはん|At my teacher's request, I opened my English textbook to page thirty.
+n3-l61-v5|大学では好きな（　）を選んで時間割を作れる。|かもく|かたがた|やくざいし|はいたつ|At university you can build your schedule by choosing subjects you like.
+n3-l61-v6|夏休みが終わると、新しい（　）が始まる。|がっき|みどころ|さくひん|ゆだん|A new school term starts when summer vacation ends.
+n3-l61-v7|弟とは、学校の（　）が二つ違う。|がくねん|あいず|はっしゃ|こっせつ|My younger brother and I are two grades apart at school.
+n3-l61-v8|大学の（　）に研究の進め方について相談した。|きょうじゅ|けいじばん|きしゃかいけん|よゆう|I asked a university professor for advice on conducting my research.
+n3-l61-v9|英会話教室で週に三回、（　）として英語を教えている。|こうし|おまけ|あきち|こうかい|I teach English as an instructor at a conversation school three times a week.
+n3-l61-v10|大学での（　）は日本文学で、特に昔の小説を研究している。|せんこう|じょうきゃく|とうじょうけん|はいたつ|I major in Japanese literature at university and focus on older novels.
+n3-l61-v11|高校を卒業したら、東京の大学に（　）するつもりだ。|しんがく|こうかん|もんく|はつでん|I plan to go on to a university in Tokyo after high school.
+n3-l61-v12|志望校の（　）に向けて、去年の試験問題を解いた。|にゅうし|ほけん|きょり|ながし|I worked through last year's exam questions to prepare for my chosen school's entrance exam.
+n3-l61-v13|テストの（　）が前より十点上がってうれしい。|てんすう|こうつうひ|きたい|じゅぎょう|I'm happy my test score went up ten points.
+n3-l61-v14|三人の点数を足して三で割ると、（　）が出る。|へいきん|しゃっきん|かんどう|しゅうりょう|Add the three scores and divide by three to get the average.
+n3-l61-v15|合格にあと一点足りず、残念ながら（　）になった。|ふごうかく|クラブ|かんきょうもんだい|ひざし|Unfortunately, I failed by just one point.
+n3-l61-v16|今年は日本語の試験を二回（　）する予定だ。|じゅけん|ねんど|とうふ|そだち|I plan to take the Japanese exam twice this year.
+n3-l61-v17|この仕事をするには、看護師の（　）が必要だ。|しかく|まくら|はっしゃ|いんかん|You need a nursing qualification to do this job.
+n3-l61-v18|筆記試験に合格すると、次は先生との（　）がある。|めんせつ|ひょうじょう|ためいき|しんりん|After passing the written exam, you'll have an interview with a teacher.
+n3-l61-v19|今週の（　）は、本を一冊読んで感想を書くことだ。|かだい|しゅうしょく|うんめい|のこりもの|This week's assignment is to read a book and write a response.
+n3-l61-v20|レポートの（　）は、先生に直接手渡す形でお願いします。|ていしゅつ|かかり|こくない|へんしゅう|Please submit your report by handing it directly to the teacher.
+n3-l61-v21|図書館で借りた本を返す（　）が明日にせまっている。|きげん|きんし|いはん|ゆうえんち|The book I borrowed from the library is due back tomorrow.
+n3-l61-v22|熱があるので、今日の授業は（　）します。|けっせき|れっとう|かてい|しょくぶつ|I'm missing class today because I have a fever.
+n3-l61-v23|朝起きるのが遅くて、授業に五分ほど（　）した。|ちこく|へやだい|しんちょう|きぼうしゃ|I overslept and was about five minutes late for morning class.
+n3-l61-v24|午後から気分が悪くなり、学校を（　）した。|そうたい|しょうひぜい|しょうどく|きかく|I felt ill in the afternoon and left school early.
+n3-l61-v25|先生は白いチョークで（　）に大きな円をかいた。|こくばん|たに|すうねん|デジタル|The teacher drew a large circle on the blackboard with white chalk.
+n3-l61-v26|昼休みには、学校の（　）で友達とボールをけった。|こうてい|れい|プロジェクト|にづくり|During lunch break, I kicked a ball around with friends in the schoolyard.
+n3-l61-v27|入学式の日に初めて学校の（　）を着た。|せいふく|ほご|せいふ|アドレス|I wore my school uniform for the first time at the entrance ceremony.
+n3-l61-v28|放課後はテニスの（　）があるから、帰りが遅くなるよ。|ぶかつ|さいがい|けいじばん|かふん|I'll be home late because I have tennis club practice after school.
+n3-l61-v29|この学校では、授業後の（　）に全校生徒の八割が参加している。|ぶかつどう|もんく|こむぎ|しみん|Eighty percent of students at this school participate in after-school clubs.
+n3-l61-v30|大学の（　）を払うために、毎月お金をためている。|がくひ|ダウンロード|みじたく|ぜいかん|I save money every month to pay my university tuition.
+n3-l61-v31|大学から返す必要のない（　）をもらうことになった。|しょうがくきん|じっさい|たいほ|ちゃくしん|I'm going to receive a university scholarship that I won't have to repay.
+n3-l61-v32|今日の（　）の授業で、三角形の面積の求め方を習った。|すうがく|にゅうじょう|ち|けんさく|In math class today we learned how to find the area of a triangle.
+n3-l61-v33|日本の小学校では、日本語の読み書きを（　）の時間に習う。|こくご|しょうぼうしょ|ごかい|ろくが|In Japanese elementary schools, children learn to read and write Japanese in language arts class.
+n3-l61-v34|小学校の（　）の授業で、植物の育ち方を調べた。|りか|ひとつがい|じゆうせき|こうはい|We studied how plants grow in elementary school science class.
+n3-l61-v35|母語のほかに、英語などの（　）を二つ話せる。|がいこくご|すえっこ|やくわり|しゅくはく|Besides my native language, I speak two foreign languages, including English.
+n3-l61-v36|長い文章を読んで内容を答える（　）問題が苦手だ。|どっかい|かんびょう|じょうけん|うみべ|I struggle with reading comprehension questions about long passages.
+n3-l61-v37|この作文は、句読点も入れて四百（　）以内で書いてください。|もじ|むだづかい|でんしゃ|しゃしんか|Please write this essay in no more than four hundred characters, including punctuation.
+n3-l61-v38|毎朝、英語の新しい（　）を五つずつ覚えている。|たんご|しょとく|せいか|げきじょう|I learn five new English words every morning.
+n3-l61-v39|いくつかの文をつなげて、一つの（　）にまとめた。|ぶんしょう|きたい|こむぎこ|せつぞく|I linked several sentences into a single passage.
+n3-l61-v40|外国の言葉を習うのが好きで、（　）の勉強を続けている。|ごがく|いかり|あんないじょ|ペットボトル|I enjoy learning foreign languages, so I've kept up my language studies.
+n3-l61-v41|四つの答えのうち、どれが（　）か分かりますか。|せいかい|てづくり|りょっか|ちちおや|Can you tell which of the four answers is correct?
+n3-l61-v42|教科書を見ずに言えるまで、短い詩を（　）した。|あんき|だいひょうさく|しょくぎょう|ひざし|I memorized a short poem until I could recite it without the textbook.
+n3-l61-v43|人前で話すのが（　）で、発表の前はいつも緊張する。|にがて|せいじょう|ひみつ|しんせん|I'm bad at public speaking and always get nervous before presentations.
+n3-l61-v44|姉は計算が（　）で、どんな問題もすぐに解ける。|とくい|おとく|しんせん|ふこう|My sister is good at arithmetic and can solve any problem quickly.
+n3-l61-v45|先生の説明を聞いて、やっと公式の意味を（　）できた。|りかい|はってん|もくてきち|スマホ|I finally understood the formula after listening to my teacher's explanation.
+n3-l61-v46|失敗から何かを（　）ことが、次の成功につながる。|まなぶ|たえる|やとう|はれる|Learning something from failure leads to future success.
+n3-l61-v47|自然な発音を（　）ために、毎日声に出して読む。|みにつける|うけつける|おいこす|つとめる|I read aloud every day to develop natural pronunciation.
+n3-l61-v48|祖母から着物の着方を（　）ことになった。|おそわる|つもる|むす|しはらう|My grandmother is going to teach me how to put on a kimono.
+n3-l61-v49|試験の最後に、自分の答えを（　）時間を残しておいた。|みなおす|とりくむ|はく|いためる|I left time at the end of the exam to review my answers.
+n3-l61-v50|昔の日記を（　）たびに、学生時代を思い出す。|よみかえす|かわかす|つもる|ふせぐ|Every time I reread my old diary, I remember my student days.
+n3-l61-v51|先生の意見を聞いて、作文を最初から（　）ことにした。|かきなおす|このむ|しはらう|たたむ|After hearing my teacher's feedback, I decided to rewrite my essay from scratch.
+n3-l61-v52|この問題を（　）には、二つの公式が必要だ。|とく|あずかる|あやまる|ふりだす|You need two formulas to solve this problem.
+n3-l61-v53|毎日練習すれば、会話の力がもっと（　）はずだ。|のびる|うちあける|いたむ|さしあげる|Your conversation skills should improve further with daily practice.
+n3-l61-v54|自分のペースで勉強を（　）ことができる教材を選んだ。|すすめる|ゆでる|もる|まよう|I chose materials that let me study at my own pace.
+n3-l61-v55|誰にでも読みやすいように、一字ずつ（　）に書いた。|ていねい|じしんまんまん|むちゅう|きょうつう|I wrote each character carefully so anyone could read it.
+n3-l61-v56|図書館は静かなので、勉強に（　）しやすい。|しゅうちゅう|かいけい|かかく|いばしょ|The library is quiet, so it's easy to concentrate on studying.
+n3-l61-v57|毎日の（　）が実って、ついに試験に合格した。|どりょく|むだづかい|じすい|まめ|My daily efforts paid off, and I finally passed the exam.
+n3-l61-v58|初めての人には、道具の持ち方から（　）を教える。|きほん|ぶんかさい|もじにゅうりょく|ごうう|I teach beginners the basics, starting with how to hold the tools.
+n3-l61-v59|授業で習った方法を別の問題に（　）してみた。|おうよう|ばあい|いちりゅう|かんこうきゃく|I tried applying the method we learned in class to another problem.
+n3-l61-v60|難しい本を読む前に、文法の（　）をかためたい。|きそ|じつげん|しげん|ねさげ|I want to build a solid foundation in grammar before reading difficult books.
+n3-l61-v61|留学してから、友達も驚くほど英語が（　）した。|じょうたつ|まとめ|てんそう|たいざい|My English improved so much after studying abroad that even my friends were surprised.
+n3-l61-v62|この授業は全員が受ける（　）科目の一つだ。|ひっしゅう|けいき|しょうこ|どうか|This class is one of the required subjects everyone takes.
+n3-l61-v63|授業以外にも、演劇などの（　）に参加できる。|かがいかつどう|ねあがり|すうじつ|かんせい|Outside class, you can participate in extracurricular activities such as drama.
+n3-l61-v64|学期末にもらった（　）には、全科目の評価が書いてあった。|せいせきひょう|もんく|どくしゃ|じゅうしょ|My end-of-term report card showed my grades in every subject.
+n3-l61-v65|教科書だけでは分からず、図書館で試験用の（　）を借りた。|さんこうしょ|とうろく|いきさき|かんこうち|The textbook alone wasn't clear enough, so I borrowed an exam study guide from the library.
+n3-l61-v66|次の文章を読んで、下の三つの（　）に答えなさい。|とい|そしき|めやす|ホームページ|Read the following passage and answer the three questions below.
+n3-l61-v67|試験が終わると、先生は全員の（　）を集めた。|とうあん|こくない|ささえ|やくざいし|When the exam ended, the teacher collected everyone's answer sheets.
+n3-l61-v68|入試の朝、校門の前は緊張した（　）でいっぱいだった。|じゅけんせい|とどけさき|あてさき|じこしょうかい|On the morning of the entrance exam, the school gate was crowded with nervous candidates.

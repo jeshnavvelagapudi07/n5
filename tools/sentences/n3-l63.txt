@@ -1,65 +1,65 @@
-n3-l63-v1|つきいちどの（　）にでる。|かいごう|しゅくはくひ|あしくび|しんじん|かいごう (kaigou) — meeting; assembly; gathering
-n3-l63-v2|じぜんに（　）をする。|うちあわせ|じすい|じかんたい|こうぶつ|うちあわせ (uchiawase) — (preparatory) meeting; briefing session; (making) advance arrangements
-n3-l63-v3|じょうしに（　）しょをかきなおさせられた。|ほうこく|じょうしゃ|しゅっぱんしゃ|にゅうじょう|My supervisor made me rewrite the report.
-n3-l63-v4|あたらしい（　）をけんとうする。|ていあん|きょり|しょうぼうしょ|じゅんびうんどう|ていあん (teian) — proposal; proposition; suggestion
-n3-l63-v5|（　）というのはへんじのことです。|へんしん|いぜん|りえき|しんぽ|A reply means an answer.
-n3-l63-v6|あたらしいていあんを（　）する。|けんとう|ぼうけん|かんさつ|インタビュー|けんとう (kentou) — consideration; examination; investigation
-n3-l63-v7|いけんをだして（　）する。|ぎろん|しんぽ|かでん|ちゅうもく|ぎろん (giron) — argument; discussion; dispute
-n3-l63-v8|かいぎで（　）する。|はつげん|ひやあせ|せつでん|なっとく|はつげん (hatsugen) — statement; remark; observation
-n3-l63-v9|はなしの（　）をかく。|まとめ|けっせき|じんこうちのう|とうあん|まとめ (matome) — summary; recapitulation; aggregation
-n3-l63-v10|てがみの（　）をよむ。|ないよう|しぼう|そうぞう|せいぞう|ないよう (naiyou) — contents; content; substance
-n3-l63-v11|さいきんの（　）をはなす。|わだい|おりがみ|セール|かんじょう|わだい (wadai) — topic; subject
-n3-l63-v12|きょうの（　）をきめる。|ぎだい|さんかしゃ|あいず|くさ|ぎだい (gidai) — topic of discussion; agenda
-n3-l63-v13|（　）をたてる。|もくひょう|ちゅうしゃ|しんこん|パスワード|もくひょう (mokuhyou) — goal; target; aim
-n3-l63-v14|あたらしい（　）をだす。|きかく|さくしゃ|さいしんがた|じょうざい|きかく (kikaku) — planning; plan; project
-n3-l63-v15|（　）のチームにはいる。|プロジェクト|りょっか|そんちょう|しゃりょう|プロジェクト (purojiekuto) — project
-n3-l63-v16|（　）のこうていをかくにんする。|さぎょう|しゅくはくひ|せっすい|かいが|さぎょう (sagyou) — work; operation; task
-n3-l63-v17|さぎょうの（　）をかくにんする。|こうてい|ひょうじ|ふだん|よそおい|こうてい (koutei) — process; operation; stage of a process
-n3-l63-v18|かいの（　）をまかせる。|しんこう|けんぶつ|けんじょうご|こきゅう|しんこう (shinkou) — moving forward (e.g. of a vehicle); onward movement
-n3-l63-v19|しのはっぴょうによると、あたらしいはしはらいげつ（　）するそうだ。|かんせい|うんどうじょう|こうげい|きろく|The city says the new bridge will be finished next month.
-n3-l63-v20|しごとが（　）する。|しゅうりょう|こよう|のこりもの|てつづき|しゅうりょう (shuuryou) — end; close; conclusion
-n3-l63-v21|かいぎを（　）する。|かいし|いぜん|てくび|そうたい|かいし (kaishi) — start; commencement; beginning
-n3-l63-v22|はっぴょうはあすに（　）するとのことでした。|へんこう|とくちょう|ゆうきゅう|ひょうげんりょく|We were told the announcement would be moved to tomorrow.
-n3-l63-v23|げんばの（　）をせつめいする。|じょうきょう|かたがた|りょうしょう|きんりん|じょうきょう (joukyou) — state of affairs; situation; conditions
-n3-l63-v24|きかいの（　）をしらべる。|じょうたい|ほどう|ちょうき|しえん|じょうたい (joutai) — state; condition; situation
-n3-l63-v25|もんだいを（　）する。|かいけつ|とうばん|へんきん|さほう|かいけつ (kaiketsu) — settlement; solution; resolution
-n3-l63-v26|れんらくの（　）をえらぶ。|しゅだん|ながし|ししゅつ|りようしゃ|しゅだん (shudan) — means; way; method
-n3-l63-v27|いまではまいかい、みほんをみせたあと、ふたりいちくみで（　）をせつめいしあってもらう。わたしもそばでみみをかたむけ、つぎのじゅぎょうのためにメモをとっている。|てじゅん|こそだて|ねんしゅう|じどう|Now pairs explain the steps to each other after my demonstration. I listen and take notes for the next lesson.
-n3-l63-v28|（　）をていしゅつする。|ほうこくしょ|きゅうじょ|こうじちゅう|おまけ|ほうこくしょ (houkokusho) — (written) report
-n3-l63-v29|（　）からみると、りようしゃはへっている。|すうじ|しんせき|せんろ|ぞうか|Judging by the figures, the number of users is falling.
-n3-l63-v30|ちゅうもんの（　）をしらべる。|すうりょう|えいようし|たいしょく|きのこ|すうりょう (suuryou) — quantity; volume; amount
-n3-l63-v31|しごとの（　）をあげる。|こうりつ|ちほう|あいじょう|どっかい|こうりつ (kouritsu) — efficiency
-n3-l63-v32|もくひょうを（　）する。|たっせい|ちんもく|ぎょうかい|しょくひ|たっせい (tassei) — achievement; attainment; accomplishment
-n3-l63-v33|さくぶんを（　）からかきなおした。|さいしょ|しだいに|さきほど|かこ|I rewrote the essay from scratch.
-n3-l63-v34|ひきうけたからには（　）までやる。|さいご|りし|ねんし|えんやす|Now that I've taken it on, I'll see it through.
-n3-l63-v35|かいぎの（　）でかえる。|とちゅう|なるべく|ぼんやり|いまのところ|とちゅう (tochuu) — on the way; en route
-n3-l63-v36|（　）なれいをだす。|ぐたいてき|めいわく|めんどう|へいき|ぐたいてき (gutaiteki) — concrete; definite; specific
-n3-l63-v37|じょうほうをたしかめることが（　）だとされている。|じゅうよう|ふあん|たっぷり|ふまん|Checking information is considered important.
-n3-l63-v38|ふつうしゃ　2じかんまで400えん／1か900えん　よやく（　）|ふよう|かいてき|こんなん|ひろびろ|Standard bike. Up to two hours ¥400 or all day ¥900. No booking needed.
-n3-l63-v39|ふたりの（　）てんをさがす。|きょうつう|にがて|すなお|ほんき|きょうつう (kyoutsuu) — common; shared; mutual
-n3-l63-v40|（　）にさんかする。|せっきょくてき|ていきてき|ゆたか|しんちょう|せっきょくてき (sekkyokuteki) — positive; assertive; active
-n3-l63-v41|（　）なほうほうをえらぶ。|てきせつ|かんけつ|かのう|めいわく|てきせつ (tekisetsu) — appropriate; suitable; fitting
-n3-l63-v42|じかんが（　）。|きまる|くずれる|うつる|もりあがる|きまる (kimaru) — to be decided; to be settled; to be fixed
-n3-l63-v43|ぜんいんで（　）。|はなしあう|みにつく|だまる|きづく|はなしあう (hanashiau) — to discuss; to talk together
-n3-l63-v44|しめきりに（　）。|まにあわせる|めをさます|ゆめみる|おこる|まにあわせる (maniawaseru) — to make do with; to manage with; to make shift
-n3-l63-v45|（　）のしごとがはいる。|いそぎ|じゅうたん|にんにく|いっけんや|いそぎ (isogi) — haste; hurry; urgency
-n3-l63-v46|チームに（　）。|くわわる|くりかえす|ゆめみる|きく|くわわる (kuwawaru) — to be added to; to be appended
-n3-l63-v47|ぜいきんを（　）。|ふくむ|よろこぶ|かれる|きく|ふくむ (fukumu) — to contain; to comprise; to have
-n3-l63-v48|きんがくにそうりょうを（　）。|ふくめる|ひっこす|のぞむ|としをとる|ふくめる (fukumeru) — to include (in a group or scope)
-n3-l63-v49|しんぶんでもんだいを（　）。|とりあげる|ちらかる|くらべる|おもいやる|とりあげる (toriageru) — to pick up
-n3-l63-v50|しりょうでけっかを（　）。|しめす|うけつける|のばす|えがく|しめす (shimesu) — to (take out and) show; to demonstrate; to tell
-n3-l63-v51|しごとを（　）する。|ぶんたん|とりひきさき|えび|ひやあせ|ぶんたん (buntan) — taking on one's share (e.g. of work); dividing (work, expenses, etc.) between; apportionment
-n3-l63-v52|ちょうさを（　）する。|じっし|しょうひん|シーツ|こうてい|じっし (jisshi) — enforcement; implementation; putting into practice
-n3-l63-v53|にっていを（　）する。|ちょうせい|とりひきさき|つうがく|しょうが|ちょうせい (chousei) — adjustment; regulation; coordination
-n3-l63-v54|つぎの（　）にすすむ。|だんかい|しゅざい|ていか|こじんじょうほう|だんかい (dankai) — stage; step; phase
-n3-l63-v55|（　）をぶちょうにみせる。|きかくしょ|じこく|じゅうでんき|きしょう|きかくしょ (kikakusho) — (written) proposal
-n3-l63-v56|じゆうに（　）をする。|いけんこうかん|にゅうこく|こうげい|かんじょう|いけんこうかん (ikenkoukan) — exchange of ideas; exchange of opinions; brainstorming
-n3-l63-v57|さいごに（　）をだす。|けつろん|ひょうか|ためいき|しゅっさん|けつろん (ketsuron) — conclusion (of an argument, discussion, study, etc.)
-n3-l63-v58|（　）にれんらくする。|たんとうしゃ|かんどう|せいかつひ|ぎょうしゅ|たんとうしゃ (tantousha) — person in charge (e.g. of an area of work); person responsible; contact (person)
-n3-l63-v59|へんこうの（　）をせつめいする。|ひつようせい|せいげん|さべつ|しんりん|ひつようせい (hitsuyousei) — necessity; need
-n3-l63-v60|（　）にすすめる。|けいかくてき|しんけん|じゅうだい|しょうじき|けいかくてき (keikakuteki) — planned; scheduled; systematic
-n3-l63-v61|ごぜんのぶはこどもむけでいちじかん。ごごのぶはおとなむけでにじかん。どちらもこうえんにしゅうごうし、えきで（　）します。うてんちゅうし。|かいさん|しょうエネ|きおん|ふたん|The morning walk is for children and lasts one hour. Adults walk two hours in the afternoon. Meet at the park and finish at the station. Rain cancels both.
-n3-l63-v62|げんそくに（　）がある。|れいがい|ひなんくんれん|たいせん|さべつ|れいがい (reigai) — exception
-n3-l63-v63|にしゃで（　）かいはつする。|きょうどう|かんりしょく|かいそう|めいさく|きょうどう (kyoudou) — cooperation; collaboration; association
-n3-l63-v64|（　）をかいぎにだす。|ていあんしょ|けんじょうご|でんわばんごう|つきあい|ていあんしょ (teiansho) — (written) proposal
-n3-l63-v65|しゃちょうに（　）がある。|けっていけん|けはい|ほんね|しりあい|けっていけん (ketteiken) — right to decide; having say (in a decision)
+n3-l63-v1|町の代表が集まる（　）は、毎月ここで開かれる。|かいごう|しゅくはくひ|あしくび|しんじん|The monthly meeting of town representatives takes place here.
+n3-l63-v2|本番の前に、司会者と進行の（　）をした。|うちあわせ|じすい|じかんたい|こうぶつ|I met with the host before the show to discuss how it would run.
+n3-l63-v3|出張から戻り、上司に仕事の結果を（　）した。|ほうこく|じょうしゃ|しゅっぱんしゃ|にゅうじょう|After my business trip, I reported the results of my work to my supervisor.
+n3-l63-v4|会議を短くしようという私の（　）に、全員が賛成した。|ていあん|きょり|しょうぼうしょ|じゅんびうんどう|Everyone agreed with my proposal to shorten meetings.
+n3-l63-v5|昨日送ったメールに、まだ（　）が来ない。|へんしん|いぜん|りえき|しんぽ|I still haven't received a reply to the email I sent yesterday.
+n3-l63-v6|この案を実行できるかどうか、十分に（　）してから決めよう。|けんとう|ぼうけん|ねあげ|インタビュー|Let's decide after carefully considering whether we can carry out this plan.
+n3-l63-v7|賛成の人と反対の人の間で、激しい（　）が続いた。|ぎろん|しんぽ|かでん|ちゅうもく|A heated debate continued between supporters and opponents.
+n3-l63-v8|会議で初めて（　）した時、緊張で声がふるえた。|はつげん|ひやあせ|せつでん|なっとく|My voice shook with nerves the first time I spoke at a meeting.
+n3-l63-v9|発表の終わりに、話の要点を短く（　）として述べた。|まとめ|けっせき|じんこうちのう|とうあん|I briefly restated the main points as a summary at the end of my presentation.
+n3-l63-v10|題名だけでは、記事の（　）までは分からない。|ないよう|しぼう|そうぞう|せいぞう|The title alone doesn't tell you what's in the article.
+n3-l63-v11|昼休みには、昨日の試合が（　）になった。|わだい|おりがみ|セール|かんじょう|Yesterday's game became a topic of conversation during lunch break.
+n3-l63-v12|会議で話し合う（　）を、事前に三つ決めておいた。|ぎだい|てんき|あいず|くさ|We chose three agenda items in advance for the meeting.
+n3-l63-v13|今年は売り上げを二倍にするという（　）を立てた。|もくひょう|ちゅうしゃ|しんこん|パスワード|We set a goal of doubling sales this year.
+n3-l63-v14|子供向けの番組の（　）を考えるのが私の仕事だ。|きかく|さくしゃ|さいしんがた|じょうざい|My job is to develop ideas for children's programs.
+n3-l63-v15|新しいアプリを作る（　）に、十人の社員が参加した。|プロジェクト|りょっか|そんちょう|しゃりょう|Ten employees joined a project to build a new app.
+n3-l63-v16|箱に商品を詰める（　）が、まだ半分残っている。|さぎょう|しゅくはくひ|せっすい|かいが|Half the work of packing the products into boxes remains.
+n3-l63-v17|工場で、紙が本になるまでの全（　）を見学した。|こうてい|ひょうじ|ふだん|よそおい|At the factory we saw every step in the process of turning paper into books.
+n3-l63-v18|今日の会議の（　）は、司会の田中さんに任せよう。|しんこう|けんぶつ|けんじょうご|こきゅう|Let's leave the running of today's meeting to our chair, Tanaka.
+n3-l63-v19|三年かけて作った映画が、ついに（　）した。|かんせい|うんどうじょう|こうげい|さっか|The film we spent three years making is finally complete.
+n3-l63-v20|受付は午後五時で（　）し、その後は申し込めません。|しゅうりょう|こよう|のこりもの|せんざい|Registration ends at five in the afternoon, and you cannot apply after that.
+n3-l63-v21|試合の（　）を知らせるふえが鳴り、選手が走り出した。|かいし|いぜん|てくび|そうたい|The whistle signaled the start of the match, and the players began to run.
+n3-l63-v22|会議の時間を朝から午後に（　）した。|へんこう|とくちょう|ゆうきゅう|ひょうげんりょく|We changed the meeting time from morning to afternoon.
+n3-l63-v23|現場の（　）を知るため、今何が起きているか聞いた。|じょうきょう|かたがた|りょうしょう|きんりん|I asked what was happening right then to understand the situation on site.
+n3-l63-v24|古い車だが、エンジンは今も良い（　）を保っている。|じょうたい|ほどう|ちょうき|しえん|It's an old car, but the engine is still in good condition.
+n3-l63-v25|長い間困っていた問題が、話し合いでようやく（　）した。|かいけつ|とうばん|しゅっぱつ|さほう|We finally resolved a longstanding problem through discussion.
+n3-l63-v26|電話が使えず、ほかに連絡する（　）もなかった。|しゅだん|ながし|ししゅつ|りようしゃ|The phone wasn't working, and we had no other means of communication.
+n3-l63-v27|作業の（　）を、一番から順に紙に書いた。|てじゅん|こそだて|ねんしゅう|じどう|I wrote the steps of the task on paper in order, starting with step one.
+n3-l63-v28|調査の結果を（　）にまとめて、部長に提出した。|ほうこくしょ|きゅうじょ|こうじちゅう|おまけ|I compiled the survey results into a report and submitted it to the department head.
+n3-l63-v29|電話番号は、すべて半角の（　）で入力してください。|すうじ|しんせき|せんろ|ぞうか|Please enter the entire phone number using half-width digits.
+n3-l63-v30|注文する商品の（　）を、十個から二十個に増やした。|すうりょう|えいようし|たいしょく|きのこ|I increased the quantity ordered from ten items to twenty.
+n3-l63-v31|同じ時間で倍の仕事ができるほど、作業の（　）が上がった。|こうりつ|ちほう|あいじょう|どっかい|Our work efficiency improved so much that we could do twice as much in the same time.
+n3-l63-v32|全員が協力して、予定より早く目標を（　）した。|たっせい|ちんもく|ぎょうかい|しょくひ|Everyone worked together and achieved the goal ahead of schedule.
+n3-l63-v33|やり方を間違えたので、（　）から全部やり直した。|さいしょ|しだいに|さきほど|かこ|I used the wrong method, so I redid everything from the beginning.
+n3-l63-v34|会議の（　）に、次に集まる日を決めてから帰った。|さいご|りし|ねんし|えんやす|At the end of the meeting, we set the date for our next gathering before leaving.
+n3-l63-v35|発表の（　）で画面が消えたが、そのまま話を続けた。|とちゅう|なるべく|ぼんやり|いまのところ|The screen went blank midway through my presentation, but I kept talking.
+n3-l63-v36|いくら必要なのか、（　）な金額を教えてください。|ぐたいてき|めいわく|しんせん|へいき|Please give me a specific figure for how much you need.
+n3-l63-v37|命に関わる、とても（　）な知らせなので、よく聞いてください。|じゅうよう|さかん|たっぷり|ふまん|This is a very important announcement affecting people's lives, so listen carefully.
+n3-l63-v38|すでに登録した方は、二度目の手続きは（　）です。|ふよう|かいてき|しんせつ|ひろびろ|Those already registered do not need to complete the procedure again.
+n3-l63-v39|国は違っても、私たちには音楽という（　）の趣味がある。|きょうつう|にがて|すなお|ほんき|We're from different countries, but we share an interest in music.
+n3-l63-v40|誰よりも先に手を挙げ、（　）に意見を出した。|せっきょくてき|ゆうめい|ゆたか|しんちょう|I raised my hand before anyone else and actively offered my ideas.
+n3-l63-v41|場面に合った（　）な言葉を選ぶのは難しい。|てきせつ|すずしい|かのう|めいわく|Choosing words appropriate to the situation is difficult.
+n3-l63-v42|旅行の日程が（　）まで、切符は買わないでください。|きまる|くずれる|うつる|もりあがる|Please wait until the travel dates are settled before buying tickets.
+n3-l63-v43|意見が違う時こそ、みんなで（　）ことが大切だ。|はなしあう|みにつく|だまる|きづく|It's especially important to talk things over when opinions differ.
+n3-l63-v44|明日の会議に資料を（　）ため、残業した。|まにあわせる|めをさます|ゆめみる|おこる|I worked overtime to get the materials ready in time for tomorrow's meeting.
+n3-l63-v45|お（　）の方は、メールではなく電話でご連絡ください。|いそぎ|じゅうたん|にんにく|いっけんや|If you're in a hurry, please contact us by phone instead of email.
+n3-l63-v46|来月から仲間が二人、新しくチームに（　）予定だ。|くわわる|くりかえす|ゆめみる|きく|Two new members are due to join the team next month.
+n3-l63-v47|朝食を（　）宿泊料金は、一人八千円です。|ふくむ|よろこぶ|かれる|きく|The room rate including breakfast is 8,000 yen per person.
+n3-l63-v48|交通費も予算に（　）のを忘れないでください。|ふくめる|ひっこす|のぞむ|としをとる|Don't forget to include travel expenses in the budget.
+n3-l63-v49|次の会議で、ごみの問題を議題として（　）ことにした。|とりあげる|ちらかる|うりきれる|おもいやる|We decided to raise the waste problem at the next meeting.
+n3-l63-v50|地図の赤い丸は、今いる場所を（　）印です。|しめす|うけつける|のばす|たたむ|The red circle on the map is a marker showing where you are now.
+n3-l63-v51|準備の仕事を三人で（　）し、私は受付を受け持った。|ぶんたん|とりひきさき|えび|ひやあせ|We divided the preparations among three people, and I took charge of reception.
+n3-l63-v52|市は来月、住民を対象にアンケートを（　）する。|じっし|しょうひん|シーツ|こうてい|The city will conduct a survey of residents next month.
+n3-l63-v53|会議の日を決めるため、全員の予定を（　）した。|ちょうせい|とりひきさき|つうがく|しょうが|We coordinated everyone's schedules to set a meeting date.
+n3-l63-v54|まだ計画の（　）で、工事は始まっていない。|だんかい|しゅざい|ていか|こじんじょうほう|We're still at the planning stage, and construction hasn't started.
+n3-l63-v55|新しい番組の目的や予算を（　）にまとめた。|きかくしょ|じこく|じゅうでんき|きしょう|I outlined the aims and budget for the new program in a project plan.
+n3-l63-v56|他校の先生と、授業の方法について（　）を行った。|いけんこうかん|にゅうこく|こうげい|かんじょう|I exchanged views with teachers from other schools on teaching methods.
+n3-l63-v57|長い議論の末、計画を中止するという（　）に達した。|けつろん|うんちん|ためいき|しゅっさん|After lengthy debate, we concluded that we should cancel the plan.
+n3-l63-v58|この件を受け持っている（　）に電話を代わってください。|たんとうしゃ|かんどう|せいかつひ|ぎょうしゅ|Please put me through to the person handling this matter.
+n3-l63-v59|事故の後、安全教育の（　）を改めて感じた。|ひつようせい|せいげん|さべつ|しんりん|After the accident I felt the need for safety education more strongly than ever.
+n3-l63-v60|毎月使う額を決め、お金を（　）に使っている。|けいかくてき|あざやか|じゅうだい|しょうじき|I set a monthly spending limit and follow a plan for my money.
+n3-l63-v61|会は駅前で（　）し、全員が別々に帰った。|かいさん|しょうエネ|きおん|ふたん|The group dispersed outside the station, and everyone went home separately.
+n3-l63-v62|この規則は、社長も（　）ではなく、全員に当てはまる。|れいがい|ひなんくんれん|たいせん|さべつ|This rule applies to everyone, including the president, who is no exception.
+n3-l63-v63|二つの大学が（　）で新しい薬を開発した。|きょうどう|かんりしょく|かいそう|めいさく|Two universities jointly developed a new medicine.
+n3-l63-v64|新しい制度を提案するため、部長に（　）を提出した。|ていあんしょ|けんじょうご|こうねつひ|つきあい|I submitted a written proposal for a new system to the department head.
+n3-l63-v65|最終的にどの案を選ぶかは、（　）を持つ社長が決める。|けっていけん|けはい|ほんね|しりあい|The president has the authority to make the final choice among the proposals.
