@@ -36,6 +36,7 @@ for f in sorted(src.glob("l*.py")):
     if old.exists():  # keep the shuffled order of questions that didn't change
         prev = {(p["q"], p["why"]): p for p in json.load(open(old, encoding="utf-8"))["questions"]}
         done = [prev.get((q["q"], q["why"]), q) if prev.get((q["q"], q["why"]), {}).get("id") == q["id"] else q for q in done]
+        done.extend(q for q in prev.values() if q.get("practice"))
     json.dump({"lesson": n, "questions": done}, open(old, "w", encoding="utf-8"), ensure_ascii=False)
     total += len(done)
 print(total, "questions")

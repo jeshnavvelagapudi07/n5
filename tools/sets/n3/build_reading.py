@@ -57,7 +57,10 @@ def reading(name, prefix, upto, spec):
             gaps = [q["q"] for q in p["questions"]]
             for key in ("text", "kana"):
                 assert re.findall(r"［.］", "".join(p[key])) == gaps, p["id"]
-    write(OUT / "reading" / f"{name}.json", dict(set=name, uptoLesson=upto, passages=passages))
+    target = OUT / "reading" / f"{name}.json"
+    if target.exists():
+        passages.extend(p for p in json.loads(target.read_text())["passages"] if p.get("practice"))
+    write(target, dict(set=name, uptoLesson=upto, passages=passages))
 
 
 def vocabulary():

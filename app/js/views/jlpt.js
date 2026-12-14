@@ -146,11 +146,12 @@ export async function buildExam(n, counts = {}, lv = "n5", seed = null) {
     const mocks = Array.from({ length: L.own }, (_, i) => `mock-${i + 1}`);
     const sets = fixedN3 ? [`mock-${n}`] : [...mocks, ...L.checkpoints.map((k) => `checkpoint-${k}`)];
     const [words, tests, ks, grammar, vq, reads, listens] = await Promise.all([
-      D.vocabRange(a, b), D.testsRange(a, b), D.kanjiSet(a), D.grammarRange(a, b), lv === "n5" ? D.json("paraphrase.json") : D.json("vocab-questions.json", lv),
+      D.vocabRange(a, b), D.testsRange(a, b).then((qs) => fresh ? qs : qs.filter((q) => !q.practice)), D.kanjiSet(a), D.grammarRange(a, b), lv === "n5" ? D.json("paraphrase.json") : D.json("vocab-questions.json", lv),
       Promise.all(sets.map((s) => D.reading(s, lv))), Promise.all(sets.map((s) => D.listening(s, lv)))]);
     const para = lv === "n5" ? vq : { questions: vq.paraphrase };
     // Words-in-context questions: N5 has them in the lesson tests, N4 and N3 in vocab-questions.json.
     const contextPool = lv === "n5" ? tests.filter((t) => t.type === "vocab") : vq.context.map((t) => ({ ...t, type: "vocab", grammar: [] }));
+    if (fresh && lv !== "n5") contextPool.push(...tests.filter((q) => q.type === "vocab"));
     const learned = G.learnedKanji(ks.list, b);
     // Kanji questions use this level's words: N4 exams test N4 words (their kanji may be from N5 or N4).
     const eligible = G.wordsWithLearnedKanji(words, learned).filter((w) => !/[～〜…－]/.test(w.kanji));
@@ -170,13 +171,14 @@ export async function buildExam(n, counts = {}, lv = "n5", seed = null) {
 
     // Reading and listening: a mock with its own set uses it; otherwise mock n takes checkpoint n's set, plus a mix.
     const k = n === "random" ? Math.floor(r() * sets.length) : sets.indexOf(Number(n) <= L.own ? `mock-${n}` : `checkpoint-${L.checkpoints[Number(n) - 1]}`);
-    const passagesOf = (type, i) => reads[i].passages.filter((p) => p.type === type).map((p) => ({ set: reads[i], p }));
+    const passagesOf = (type, i) => reads[i].passages.filter((p) => p.type === type && (fresh || !p.practice)).map((p) => ({ set: reads[i], p }));
     const pickP = (type, count) => {
       if (fresh) {
         // A checkpoint has shorter mid and information sets. Draw whole passages
         // with the right number of questions so random papers have the same length.
         const perPassage = L.sections[1].mondai.find((m) => m.kind === type).count / L.counts[type];
         const pool = reads.flatMap((_, i) => passagesOf(type, i));
+        if (Object.keys(counts).length) return G.pickFresh(pool, count, r, ({ p }) => p.questions[0].id);
         const matching = pool.filter(({ p }) => p.questions.length === perPassage);
         return G.pickFresh(matching.length >= count ? matching : pool, count, r, ({ p }) => p.questions[0].id);
       }
@@ -289,6 +291,7 @@ export function bestMock(lv = "n5") {
 
 export function examList(_params, lv = "n5") {
   const L = cfg(lv), { LV, pass: PASS } = L;
+  const completed = Array.from({ length: L.exams }, (_, i) => store.testInfo(`jlpt-${lv}-${i + 1}`)).every(Boolean);
   const row = (n, title, sub) => {
     const t = store.testInfo(`jlpt-${lv}-${n}`);
     return h("li", { class: `node test ${t?.passed ? "passed" : ""}` }, h("a", { href: `${L.base}/${n}` },
@@ -308,9 +311,9 @@ export function examList(_params, lv = "n5") {
     h("ol", { class: "path" },
       Array.from({ length: L.exams }, (_, i) => row(i + 1, `Mock exam ${i + 1}`, i < L.own ? "Its own questions and recordings: retake it to see your progress"
         : `Its own language questions; reading and listening from checkpoint ${L.checkpoints[i]} plus a mix. Retake it to see your progress`)),
-      row("random", "Random exam", "New questions every time, drawn from all the material")),
+      row("random", completed ? "Fresh practice exam" : "Random exam", "Practice paper drawn from all sections. Unseen questions first, then the oldest repeats. This is not a fixed mock.")),
     h("h2", {}, "Drills · 練習"),
-    h("p", {}, "Practise one もんだい type at a time, in exam format with a timer. New questions every time; answers and explanations straight after."),
+    h("p", {}, "Practise one もんだい type at a time, in exam format with a timer. Unseen questions come first. Review answers and explanations afterwards."),
     L.sections.map((s) => h("div", { class: "drill-group" },
       h("h3", { lang: "ja" }, s.jp, h("span", { class: "sub" }, ` ${s.en}`)),
       h("div", { class: "drills" }, drillKinds(lv).filter((d) => d.section.key === s.key).map((d) => {
@@ -335,7 +338,7 @@ export function exam({ n, drill: dr = null }, lv = "n5") {
   if (!(n === "random" || (Number.isInteger(+n) && +n >= 1 && +n <= L.exams && String(+n) === String(n)))) throw notFound(L.exams === 1 ? "There is one fixed mock exam, and a random one." : `There are mock exams 1 to ${L.exams}.`);
   const root = h("div", { class: "exam-root" });
   const key = `jlpt-${lv}-${n}`;
-  const title = dr ? `Drill: ${dr.section.key === "s3" ? "聴解" : dr.section.key === "s1" ? "文字・語彙" : "文法・読解"} もんだい${dr.no}` : n === "random" ? "Random mock exam" : `Mock exam ${n}`;
+  const title = dr ? `Drill: ${dr.section.key === "s3" ? "聴解" : dr.section.key === "s1" ? "文字・語彙" : "文法・読解"} もんだい${dr.no}` : n === "random" ? "Fresh practice exam (variable paper)" : `Mock exam ${n}`;
   const candidate = { name: (accountsEnabled() && auth.user()?.name) || "", no: `${LV}-${String(Math.abs(hash(`${Date.now()}`)) % 1e8).padStart(8, "0")}` };
 
   // 受験票 + rules
@@ -349,7 +352,7 @@ export function exam({ n, drill: dr = null }, lv = "n5") {
       h("p", { class: "big-title", lang: "ja" }, `もんだい${dr.no}`),
       h("p", {}, dr.en),
       h("p", { class: "m-inst", lang: "ja" }, dr.jp),
-      h("p", { class: "sub" }, `${dr.drill.n ? `${dr.drill.n} questions` : `${dr.drill.p} passages`} · ${dr.drill.min} minutes · new questions every time${dr.section.key === "s3" ? " · the recording plays once" : ""}`),
+      h("p", { class: "sub" }, `${dr.drill.n ? `${dr.drill.n} questions` : `${dr.drill.p} passages`} · ${dr.drill.min} minutes · unseen questions first${dr.section.key === "s3" ? " · the recording plays once" : ""}`),
       h("div", { class: "row" }, btn("Start the drill →", () => begin(), "primary"), btnLink(L.base, "Back", "ghost"))));
   else root.replaceChildren(
     h("div", { class: "card ticket" },

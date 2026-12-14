@@ -17,8 +17,8 @@ export const PASS = 4; // of 5
 export async function stageQuestions(a, b, r) {
   const [words, tests] = await Promise.all([D.vocabRange(a, b), D.testsRange(a, b)]);
   const pool = words.filter((w) => w.meaning);
-  const vocab = shuffle(pool, r).slice(0, 2).map((w) => G.meaningQ(w, pool, r));
-  const grammar = shuffle(tests.filter((t) => t.type !== "vocab"), r).slice(0, 3).map((t) => G.fromTest(t, r));
+  const vocab = G.freshWords(pool, 2, r).map((w) => G.meaningQ(w, pool, r));
+  const grammar = G.pickFresh(tests.filter((t) => t.type !== "vocab"), 3, r).map((t) => G.fromTest(t, r));
   return shuffle([...vocab, ...grammar], r).map((q) => ({ ...q, ref: null })); // no "study this" links mid-test
 }
 

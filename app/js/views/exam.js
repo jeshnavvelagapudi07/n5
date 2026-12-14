@@ -43,9 +43,19 @@ function grammarQs(tests, r, { form, order }) {
 
 async function setQs(set, r, level = "n5") {
   const [rd, ls] = await Promise.all([D.reading(set, level), D.listening(set, level)]);
+  // Preserve passage boundaries, question counts and section order.
+  const selected = (pool, key) => {
+    const groups = new Map();
+    for (const q of pool) {
+      const k = key(q);
+      if (!groups.has(k)) groups.set(k, []);
+      groups.get(k).push(q);
+    }
+    return [...groups.values()].flatMap((group) => G.pickFresh(group, group.filter((q) => !q.practice).length, r, (q) => q.questions?.[0].id ?? q.id));
+  };
   return {
-    reading: rd.passages.flatMap((p) => p.questions.map((q) => G.fromReading(rd, p, q, r))),
-    listening: ls.items.map((it) => G.fromListening(ls, it)),
+    reading: selected(rd.passages, (p) => p.type + p.questions.length).flatMap((p) => p.questions.map((q) => G.fromReading(rd, p, q, r))),
+    listening: selected(ls.items, (it) => it.type).map((it) => G.fromListening(ls, it)),
   };
 }
 
@@ -79,8 +89,7 @@ export async function checkpoint({ k }) {
     const r = rng();
     const [words, tests, ks, sets, sents] = await Promise.all([D.vocabRange(a, b), D.testsRange(a, b), D.kanjiSet(a), setQs(`checkpoint-${k}`, r, level), D.sentencesRange(a, b)]);
     const vocab = vocabQs(words, tests, ks, r, { reading: 3, ortho: 2, context: 5 }, b);
-    // N4 and N3 lessons have no word-in-context test questions: use the words' fill-in sentences,
-    // and where those aren't written yet, more grammar questions take their place.
+    // Fill any gaps in the context pool with sentences, then grammar.
     const byId = Object.fromEntries(words.map((w) => [w.id, w]));
     const extra = 5 - vocab.filter((q) => q.section !== "kanji").length;
     vocab.push(...G.pickFresh(Object.values(sents).filter((s) => byId[s.word]), Math.max(0, extra), r).map((s) => G.sentenceQ(s, byId[s.word], r)));

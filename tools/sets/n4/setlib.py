@@ -29,10 +29,12 @@ class Set:
 
     def save(self):
         old = {}
+        practice = []
         for kind in ("reading", "listening"):
             f = ROOT / f"data/n4/{kind}/{self.name}.json"
             if f.exists():  # keep the shuffled order of questions that did not change
                 d = json.loads(f.read_text(encoding="utf-8"))
+                practice.extend(p for p in d.get("passages", []) if p.get("practice"))
                 for q in [q for p in d.get("passages", []) for q in p["questions"]] + d.get("items", []):
                     old[q["id"]] = q
         def keep(q):
@@ -45,6 +47,7 @@ class Set:
             pid = f"{self.prefix}-r{i}"
             p["questions"] = [keep({"id": f"{pid}-q{j}", **q}) for j, q in enumerate(p["questions"], 1)]
             passages.append({"id": pid, **p})
+        passages.extend(practice)
         items = [keep({"id": f"{self.prefix}-l{i}", **it}) for i, it in enumerate(self.items, 1)]
         for kind, body in (("reading", {"passages": passages}), ("listening", {"items": items})):
             f = ROOT / f"data/n4/{kind}/{self.name}.json"

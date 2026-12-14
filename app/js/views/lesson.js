@@ -204,7 +204,7 @@ export async function grammar({ n, id }) {
     askBox(`Grammar point from lesson ${l.id}: ${g.pattern} — ${g.title}\nHow to make it: ${g.formation}\nExplanation: ${g.explanation}\nExamples:\n${g.examples.map((e) => `${e.ja} (${e.en})`).join("\n")}`,
       { label: "Ask the AI about this grammar", placeholder: "For example: can I use this with past tense?" }),
     h("div", { class: "row sticky-actions" },
-      tests.length ? btn(`Check yourself (${tests.length} question${tests.length > 1 ? "s" : ""}) →`, () => quiz(), "primary")
+      tests.length ? btn(`Check yourself (${Math.min(4, tests.length)} question${tests.length > 1 ? "s" : ""}) →`, () => quiz(), "primary")
         : btn("Mark as understood ✓", () => { store.completeStep(l.id, key); store.learnItems([`g:${g.id}`]); go(after(l, key).href.slice(1)); }, "primary"),
       store.stepDone(l.id, key) ? nextButton(l, key) : null),
     h("nav", { class: "row pager" },

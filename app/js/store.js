@@ -35,7 +35,10 @@ export function markSeen(questions) {
   for (const q of questions) {
     if (!q.id) continue;
     state.seen[q.id] = now;
-    if (q.ref?.vocabId) state.seen["word:" + q.ref.vocabId] = now;
+    if (q.ref?.vocabId) {
+      state.seen["word:" + q.ref.vocabId] = now;
+      state.seen[q.type + ":" + q.ref.vocabId] = now;
+    }
   }
   state.seen = trimSeen(state.seen);
   save();

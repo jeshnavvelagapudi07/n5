@@ -44,10 +44,13 @@ def build(source, out):
         q[field] = shuffled
         q["shuffled"] = True
         questions.append(json.dumps(q, ensure_ascii=False))
+    bank = out / f"lesson-{lesson}.json"
+    if bank.exists():
+        questions.extend(json.dumps(q, ensure_ascii=False) for q in json.loads(bank.read_text())["questions"] if q.get("practice"))
     body = ",\n  ".join(questions)
     output = f'{{\n "lesson": {lesson},\n "questions": [\n  {body}\n ]\n}}\n'
     (out / f"lesson-{lesson}.json").write_text(output, encoding="utf-8")
-    return len(qs)
+    return len(questions)
 
 
 if __name__ == "__main__":

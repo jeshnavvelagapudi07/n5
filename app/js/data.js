@@ -36,8 +36,8 @@ export const kanjiAll = () => kanjiFor(LAST_LESSON);
 export const kanaTable = async () => {
   const base = await json("kana.json");
   // Keep the beginner readings intact even if the optional intermediate table is offline.
-  const extra = await json("kana.json", "n3").catch(() => ({}));
-  return { strings: { ...extra.strings, ...base.strings }, tests: { ...extra.tests, ...base.tests } };
+  const [elementary, extra] = await Promise.all(["n4", "n3"].map((level) => json("kana.json", level).catch(() => ({}))));
+  return { strings: { ...extra.strings, ...base.strings }, tests: { ...extra.tests, ...elementary.tests, ...base.tests } };
 };
 export const vocab = (n) => json(`vocab/lesson-${pad(n)}.json`, levelOf(n)).then((d) => d.words.map((w) => ({ ...w, lesson: n })));
 // N4 and N3 lessons get their grammar explanations, tests and sentence questions stage by stage;
