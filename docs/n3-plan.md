@@ -12,7 +12,7 @@ have complete data. See the [syllabus](n3-syllabus.md) for exam conventions.
 | 2 | Four vocabulary parts per lesson with JMdict references | ✅ 1,687 words |
 | 3 | Course card, course page and shared lesson routes | ⬜ |
 | 4 | Grammar explanations and three original examples per point | ✅ |
-| 5 | Kanji, vocabulary examples and stroke paths | ⬜ |
+| 5 | Kanji, vocabulary examples and stroke paths | ✅ 370 characters |
 | 6 | Lesson questions and sentence ordering | ✅ |
 | 7 | Vocabulary fill-in exercises | ⬜ |
 | 8 | Checkpoints 11–15 with reading and listening | ⬜ |

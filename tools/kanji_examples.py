@@ -1,14 +1,16 @@
 """Add example words to data/<level>/kanji.json from the lesson vocabulary.
 
 Prefers words from the kanji's own lesson or earlier, then later lessons.
-usage: python3 -I tools/kanji_examples.py [repo dir] [n5|n4]
-(N4 kanji draw on the words of lessons 1–50.)
+usage: python3 -I tools/kanji_examples.py [repo dir] [n5|n4|n3]
+N4 and N3 kanji can also use vocabulary from earlier course levels.
 """
 import json, re, sys, pathlib
 repo = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else ".")
 LEVEL = sys.argv[2] if len(sys.argv) > 2 else "n5"
 words = []
-for f in sorted((repo / "data/n5/vocab").glob("lesson-*.json")) + (sorted((repo / "data/n4/vocab").glob("lesson-*.json")) if LEVEL == "n4" else []):
+levels = ("n5", "n4", "n3")
+sources = levels[:levels.index(LEVEL) + 1]
+for f in (p for lv in sources for p in sorted((repo / "data" / lv / "vocab").glob("lesson-*.json"))):
     d = json.load(open(f, encoding="utf-8"))
     for w in d["words"]:
         k = w["kanji"] or ""
@@ -23,6 +25,17 @@ def clean(s):
 
 # Hand-picked common words for kanji the book mostly writes in kana or digits.
 MANUAL = {
+ "精": [("精神","せいしん","mind"),("精一杯","せいいっぱい","with all one's strength")],
+ "側": [("両側","りょうがわ","both sides"),("内側","うちがわ","inside")],
+ "亡": [("死亡","しぼう","death"),("亡くなる","なくなる","to pass away")],
+ "偶": [("偶然","ぐうぜん","by chance"),("偶数","ぐうすう","even number")],
+ "殺": [("殺虫剤","さっちゅうざい","insecticide"),("殺菌","さっきん","sterilization")],
+ "浮": [("浮かぶ","うかぶ","to float"),("浮き輪","うきわ","swim ring")],
+ "盗": [("盗む","ぬすむ","to steal"),("盗難","とうなん","theft")],
+ "抱": [("抱く","だく","to hold in one's arms"),("抱える","かかえる","to carry in one's arms")],
+ "王": [("王様","おうさま","king"),("女王","じょおう","queen")],
+ "他": [("他人","たにん","another person"),("他の","ほかの","other")],
+ "幾": [("幾つ","いくつ","how many"),("幾ら","いくら","how much")],
  "一": [("一つ","ひとつ","one (thing)"),("一月","いちがつ","January"),("一人","ひとり","one person")],
  "二": [("二つ","ふたつ","two (things)"),("二月","にがつ","February"),("二人","ふたり","two people")],
  "三": [("三つ","みっつ","three (things)"),("三月","さんがつ","March")],
@@ -127,6 +140,8 @@ for k in kanji:
     c = k["char"]
     cands = [(l, w) for l, w in words if c in clean(w["kanji"]) and len(clean(w["kanji"])) <= 5]
     cands.sort(key=lambda t: (len(clean(t[1]["kanji"])) > 4, t[0] > k["lesson"], len(clean(t[1]["kanji"])) > 3, t[0]))
+    if LEVEL == "n3":
+        cands.sort(key=lambda t: (t[0] != k["lesson"], t[0] > k["lesson"], t[0] < 51))
     seen, ex = set(), []
     for l, w in cands:
         word = clean(w["kanji"])
