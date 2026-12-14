@@ -1,0 +1,15 @@
+{
+ "lesson": 59,
+ "questions": [
+  {"id": "n3-l59-q1", "grammar": ["n3-l59-g1"], "type": "grammar", "q": "会場は立つ場所もない（　）混んでいた。", "choices": ["ほど", "うちで", "代わりを", "たびに"], "why": "ほど → 会場は立つ場所もないほど混んでいた。 Give a vivid comparison to express the intensity of a feeling or event.", "answer": 0, "shuffled": true},
+  {"id": "n3-l59-q2", "grammar": ["n3-l59-g2"], "type": "grammar", "q": "終電がないから、歩いて（　）しかない。", "choices": ["帰った", "帰って", "帰りたいで", "帰る"], "why": "帰る → 終電がないから、歩いて帰るしかない。 Present the only remaining course of action after considering alternatives.", "answer": 3, "shuffled": true},
+  {"id": "n3-l59-q3", "grammar": ["n3-l59-g3"], "type": "grammar", "q": "二回負けた。今度（　）は絶対に勝つぞ。", "choices": ["のせいに", "だらけ", "こそ", "くらいに"], "why": "こそ → 二回負けた。今度こそは絶対に勝つぞ。 Single out one time, person or thing with special emphasis.", "answer": 2, "shuffled": true},
+  {"id": "n3-l59-q4", "grammar": ["n3-l59-g4"], "type": "grammar", "q": "会場で（　）ばかりいないで、踊ろう。", "choices": ["座った", "座り", "座って", "座る"], "why": "座って → 会場で座ってばかりいないで、踊ろう。 Point out that someone spends too much time doing one thing.", "answer": 2, "shuffled": true},
+  {"id": "n3-l59-q5", "grammar": ["n3-l59-g5"], "type": "grammar", "q": "暇なら、将棋（　）どう？", "choices": ["向き", "なんか", "の最中", "がち"], "why": "なんか → 暇なら、将棋なんかどう？ Present something casually as an example or play down its importance.", "answer": 1, "shuffled": true},
+  {"id": "n3-l59-q6", "grammar": ["n3-l59-g6"], "type": "grammar", "q": "この集まりは会議（　）むしろお祭りだ。", "choices": ["のせいに", "というより", "するために", "になっても"], "why": "というより → この集まりは会議というよりむしろお祭りだ。 Replace a first description with one you think is more accurate.", "answer": 1, "shuffled": true},
+  {"id": "n3-l59-q7", "grammar": ["n3-l59-g1"], "type": "order", "q": "祭りには ＿＿ ★ ＿＿ ＿＿。", "pieces": ["切れない", "人が来た", "数え", "ほどの"], "star": 1, "why": "祭りには数え切れないほどの人が来た。 V-plain / N + ほど.", "order": [2, 0, 3, 1], "shuffled": true},
+  {"id": "n3-l59-q8", "grammar": ["n3-l59-g2"], "type": "order", "q": "相手が ＿＿ ★ ＿＿ ＿＿。", "pieces": ["ここで", "来るまで", "しかない", "待つ"], "star": 1, "why": "相手が来るまでここで待つしかない。 V-dict + しかない.", "order": [1, 0, 3, 2], "shuffled": true},
+  {"id": "n3-l59-q9", "grammar": ["n3-l59-g4"], "type": "order", "q": "兄は ＿＿ ＿＿ ★ ＿＿。", "pieces": ["ばかり", "映画を", "いる", "見て"], "star": 2, "why": "兄は映画を見てばかりいる。 V-て + ばかりいる.", "order": [1, 3, 0, 2], "shuffled": true},
+  {"id": "n3-l59-q10", "grammar": ["n3-l59-g6"], "type": "order", "q": "これは ＿＿ ★ ＿＿ ＿＿。", "pieces": ["趣味と", "より", "仕事だ", "いう"], "star": 1, "why": "これは趣味というより仕事だ。 plain clause / N + というより.", "order": [0, 3, 1, 2], "shuffled": true}
+ ]
+}

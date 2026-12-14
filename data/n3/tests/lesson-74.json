@@ -1,0 +1,15 @@
+{
+ "lesson": 74,
+ "questions": [
+  {"id": "n3-l74-q1", "grammar": ["n3-l74-g1"], "type": "grammar", "q": "水と食料さえ（　）、ほかには何もいらない。", "choices": ["あっても", "あったから", "あるのに", "あれば"], "why": "あれば → 水と食料さえあれば、ほかには何もいらない。 Emphasize a single condition as sufficient for a result. Other conditions are treated as less important.", "answer": 3, "shuffled": true},
+  {"id": "n3-l74-q2", "grammar": ["n3-l74-g2"], "type": "grammar", "q": "この制度は若者（　）、高齢者も利用できる。", "choices": ["を通じて", "に限らず", "だけに限り", "に対する"], "why": "に限らず → この制度は若者に限らず、高齢者も利用できる。 Introduce one familiar example, then broaden the statement to cover more cases.", "answer": 1, "shuffled": true},
+  {"id": "n3-l74-q3", "grammar": ["n3-l74-g3"], "type": "grammar", "q": "病気で欠席した市長（　）、副市長が挨拶した。", "choices": ["に代わって", "と一緒に", "のついでに", "を中心に"], "why": "に代わって → 病気で欠席した市長に代わって、副市長が挨拶した。 Say who acts for another person or what takes over a previous role.", "answer": 0, "shuffled": true},
+  {"id": "n3-l74-q4", "grammar": ["n3-l74-g4"], "type": "grammar", "q": "多くの人が利用する駅（　）、安全には特に気を配っている。", "choices": ["だけに", "だけを", "だけまで", "だけへ"], "why": "だけに → 多くの人が利用する駅だけに、安全には特に気を配っている。 Highlight a circumstance that makes the following feeling or result especially understandable.", "answer": 0, "shuffled": true},
+  {"id": "n3-l74-q5", "grammar": ["n3-l74-g5"], "type": "grammar", "q": "道が（　）ことから、通学路が変更された。", "choices": ["危険に", "危険の", "危険を", "危険な"], "why": "危険な → 道が危険なことから、通学路が変更された。 Give the evidence behind a conclusion, the reason for a decision or the origin of a name.", "answer": 3, "shuffled": true},
+  {"id": "n3-l74-q6", "grammar": ["n3-l74-g6"], "type": "grammar", "q": "今年は女性が新入社員の六割（　）。", "choices": ["と占めた", "を占めた", "で占めた", "に占めた"], "why": "を占めた → 今年は女性が新入社員の六割を占めた。 State how much of a total belongs to one category. This expression is common in reports on statistics.", "answer": 1, "shuffled": true},
+  {"id": "n3-l74-q7", "grammar": ["n3-l74-g1"], "type": "order", "q": "時間さえ ＿＿ ＿＿ ★ ＿＿。", "pieces": ["あれば", "もう少し", "説明できる", "詳しく"], "star": 2, "why": "時間さえあればもう少し詳しく説明できる。 N + さえ + V-ば, V-ます stem + さえすれば.", "order": [0, 1, 3, 2], "shuffled": true},
+  {"id": "n3-l74-q8", "grammar": ["n3-l74-g2"], "type": "order", "q": "この問題は ＿＿ ＿＿ ★ ＿＿。", "pieces": ["大都市に", "地方にも", "限らず", "ある"], "star": 2, "why": "この問題は大都市に限らず地方にもある。 N + に限らず.", "order": [0, 2, 1, 3], "shuffled": true},
+  {"id": "n3-l74-q9", "grammar": ["n3-l74-g3"], "type": "order", "q": "古い ＿＿ ＿＿ ★ ＿＿始まる。", "pieces": ["代わって", "新しい", "制度が", "制度に"], "star": 2, "why": "古い制度に代わって新しい制度が始まる。 N + に代わって.", "order": [3, 0, 1, 2], "shuffled": true},
+  {"id": "n3-l74-q10", "grammar": ["n3-l74-g6"], "type": "order", "q": "若者が ＿＿ ＿＿ ★ ＿＿。", "pieces": ["参加者", "全体の", "占めている", "半分を"], "star": 2, "why": "若者が参加者全体の半分を占めている。 Part + が + whole + の + proportion + を占める.", "order": [0, 1, 3, 2], "shuffled": true}
+ ]
+}

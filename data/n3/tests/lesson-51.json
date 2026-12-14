@@ -1,0 +1,15 @@
+{
+ "lesson": 51,
+ "questions": [
+  {"id": "n3-l51-q1", "grammar": ["n3-l51-g1"], "type": "grammar", "q": "自分で考えて、毎朝走る（　）。", "choices": ["ことでした", "ことをした", "ことがした", "ことにした"], "why": "ことにした → 自分で考えて、毎朝走ることにした。 Use this for a choice you make yourself. The past form announces what you have decided.", "answer": 3, "shuffled": true},
+  {"id": "n3-l51-q2", "grammar": ["n3-l51-g2"], "type": "grammar", "q": "会社の決定で、出勤時間が変わる（　）。", "choices": ["ことになった", "ことになれた", "ことをなった", "ことのなった"], "why": "ことになった → 会社の決定で、出勤時間が変わることになった。 Announce an arrangement without naming the person who made the decision.", "answer": 0, "shuffled": true},
+  {"id": "n3-l51-q3", "grammar": ["n3-l51-g3"], "type": "grammar", "q": "冷めない（　）お茶をどうぞ。", "choices": ["たびに", "うちに", "後で", "ところを"], "why": "うちに → 冷めないうちにお茶をどうぞ。 Act while a situation lasts because the opportunity might disappear.", "answer": 1, "shuffled": true},
+  {"id": "n3-l51-q4", "grammar": ["n3-l51-g4"], "type": "grammar", "q": "朝の体操（　）この曲をかける。", "choices": ["のたびに", "なたびに", "をたびに", "とたびに"], "why": "のたびに → 朝の体操のたびにこの曲をかける。 One event repeatedly triggers the same action or feeling.", "answer": 0, "shuffled": true},
+  {"id": "n3-l51-q5", "grammar": ["n3-l51-g5"], "type": "grammar", "q": "買い物の（　）薬も受け取った。", "choices": ["ばかりを", "ついでに", "つもりが", "うえを"], "why": "ついでに → 買い物のついでに薬も受け取った。 Do a small additional task while taking care of the main one.", "answer": 1, "shuffled": true},
+  {"id": "n3-l51-q6", "grammar": ["n3-l51-g6"], "type": "grammar", "q": "忙しいと朝食を（　）がちだ。", "choices": ["抜く", "抜き", "抜いて", "抜いた"], "why": "抜き → 忙しいと朝食を抜きがちだ。 Describe a recurring tendency you usually consider a problem.", "answer": 1, "shuffled": true},
+  {"id": "n3-l51-q7", "grammar": ["n3-l51-g1"], "type": "order", "q": "今日から ＿＿ ★ ＿＿ ＿＿。", "pieces": ["しました", "ことに", "抜かない", "朝ご飯を"], "star": 1, "why": "今日から朝ご飯を抜かないことにしました。 V-dict / V-ない + ことにする.", "order": [3, 2, 1, 0], "shuffled": true},
+  {"id": "n3-l51-q8", "grammar": ["n3-l51-g2"], "type": "order", "q": "来週から ＿＿ ★ ＿＿ ＿＿。", "pieces": ["店を開ける", "なった", "毎朝", "ことに"], "star": 1, "why": "来週から毎朝店を開けることになった。 V-dict / V-ない + ことになる.", "order": [2, 0, 3, 1], "shuffled": true},
+  {"id": "n3-l51-q9", "grammar": ["n3-l51-g3"], "type": "order", "q": "朝の ＿＿ ★ ＿＿ ＿＿。", "pieces": ["道が", "散歩する", "静かな", "うちに"], "star": 1, "why": "朝の道が静かなうちに散歩する。 V-ない / V-ている / i-adj / na-adj + な / N + の + うちに.", "order": [0, 2, 3, 1], "shuffled": true},
+  {"id": "n3-l51-q10", "grammar": ["n3-l51-g5"], "type": "order", "q": "父を ＿＿ ＿＿ ★ ＿＿。", "pieces": ["ついでに", "買う", "牛乳を", "迎えに行く"], "star": 2, "why": "父を迎えに行くついでに牛乳を買う。 V-dict / V-た / N + の + ついでに.", "order": [3, 0, 2, 1], "shuffled": true}
+ ]
+}

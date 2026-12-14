@@ -1,0 +1,15 @@
+{
+ "lesson": 58,
+ "questions": [
+  {"id": "n3-l58-q1", "grammar": ["n3-l58-g1"], "type": "grammar", "q": "台風が（　）につれて波が高くなった。", "choices": ["近づいた", "近づき", "近づく", "近づいて"], "why": "近づく → 台風が近づくにつれて波が高くなった。 Two gradual changes develop together. The second tends to happen naturally.", "answer": 2, "shuffled": true},
+  {"id": "n3-l58-q2", "grammar": ["n3-l58-g2"], "type": "grammar", "q": "避難所の案内（　）並んでください。", "choices": ["をきっかけで", "から見ての", "にしたがって", "のせいに"], "why": "にしたがって → 避難所の案内にしたがって並んでください。 Use a rule, instruction or signal as a guide for what you do.", "answer": 2, "shuffled": true},
+  {"id": "n3-l58-q3", "grammar": ["n3-l58-g3"], "type": "grammar", "q": "空は暗く（　）一方だ。", "choices": ["なり", "なる", "なった", "なって"], "why": "なる → 空は暗くなる一方だ。 Describe a continuing trend with no sign of reversal. Speakers often express concern.", "answer": 1, "shuffled": true},
+  {"id": "n3-l58-q4", "grammar": ["n3-l58-g4"], "type": "grammar", "q": "大雨で家に水が（　）そうになったが、何とか防いだ。", "choices": ["入った", "入り", "入って", "入る"], "why": "入り → 大雨で家に水が入りそうになったが、何とか防いだ。 An event comes close to happening but is avoided.", "answer": 1, "shuffled": true},
+  {"id": "n3-l58-q5", "grammar": ["n3-l58-g5"], "type": "grammar", "q": "今夜から明日の朝（　）大雪の予報だ。", "choices": ["にかけて", "がちに", "のわりに", "をもとに"], "why": "にかけて → 今夜から明日の朝にかけて大雪の予報だ。 Give an approximate range in time or space, especially in forecasts.", "answer": 0, "shuffled": true},
+  {"id": "n3-l58-q6", "grammar": ["n3-l58-g6"], "type": "grammar", "q": "山沿い（　）大雨が降るでしょう。", "choices": ["と中心を", "で中心に", "が中心に", "を中心に"], "why": "を中心に → 山沿いを中心に大雨が降るでしょう。 Identify the main area or focus of an event that also reaches elsewhere.", "answer": 3, "shuffled": true},
+  {"id": "n3-l58-q7", "grammar": ["n3-l58-g1"], "type": "order", "q": "日が ＿＿ ＿＿ ★ ＿＿。", "pieces": ["気温が", "下がった", "つれて", "暮れるに"], "star": 2, "why": "日が暮れるにつれて気温が下がった。 V-dict / N + につれて.", "order": [3, 2, 0, 1], "shuffled": true},
+  {"id": "n3-l58-q8", "grammar": ["n3-l58-g3"], "type": "order", "q": "山火事の ＿＿ ★ ＿＿ ＿＿。", "pieces": ["一方", "被害は", "広がる", "だった"], "star": 1, "why": "山火事の被害は広がる一方だった。 V-dict + 一方だ.", "order": [1, 2, 0, 3], "shuffled": true},
+  {"id": "n3-l58-q9", "grammar": ["n3-l58-g4"], "type": "order", "q": "風で ＿＿ ★ ＿＿ ＿＿。", "pieces": ["そうに", "なった", "飛び", "帽子が"], "star": 1, "why": "風で帽子が飛びそうになった。 V-stem + そうになる.", "order": [3, 2, 0, 1], "shuffled": true},
+  {"id": "n3-l58-q10", "grammar": ["n3-l58-g5"], "type": "order", "q": "夕方から ＿＿ ★ ＿＿ ＿＿。", "pieces": ["風が", "夜に", "強まる", "かけて"], "star": 1, "why": "夕方から夜にかけて風が強まる。 N + から + N + にかけて.", "order": [1, 3, 0, 2], "shuffled": true}
+ ]
+}

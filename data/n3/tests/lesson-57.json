@@ -1,0 +1,15 @@
+{
+ "lesson": 57,
+ "questions": [
+  {"id": "n3-l57-q1", "grammar": ["n3-l57-g1"], "type": "grammar", "q": "この本は初めて日本に来る人（　）書かれた。", "choices": ["向けに", "ばかりに", "についての", "ごとで"], "why": "向けに → この本は初めて日本に来る人向けに書かれた。 Identify the group a service or product was deliberately designed for.", "answer": 0, "shuffled": true},
+  {"id": "n3-l57-q2", "grammar": ["n3-l57-g2"], "type": "grammar", "q": "この坂は急で、小さな子ども（　）ではない。", "choices": ["向き", "だらけ", "っぽく", "がち"], "why": "向き → この坂は急で、小さな子ども向きではない。 Give your judgement about who or what something suits.", "answer": 0, "shuffled": true},
+  {"id": "n3-l57-q3", "grammar": ["n3-l57-g3"], "type": "grammar", "q": "船の出る時間は曜日（　）違います。", "choices": ["を中心に", "を通して", "のおかげに", "によって"], "why": "によって → 船の出る時間は曜日によって違います。 Name the factor that explains variation between cases.", "answer": 3, "shuffled": true},
+  {"id": "n3-l57-q4", "grammar": ["n3-l57-g4"], "type": "grammar", "q": "一か月（　）旅の写真を見せた。", "choices": ["がわたって", "をわたる", "にわたる", "にわたって"], "why": "にわたる → 一か月にわたる旅の写真を見せた。 Emphasise the whole extent of a long period or broad area.", "answer": 2, "shuffled": true},
+  {"id": "n3-l57-q5", "grammar": ["n3-l57-g5"], "type": "grammar", "q": "この公園は一年（　）花が楽しめる。", "choices": ["のたびに", "を通して", "に比べて", "に向けて"], "why": "を通して → この公園は一年を通して花が楽しめる。 A condition continues or recurs across the whole period.", "answer": 1, "shuffled": true},
+  {"id": "n3-l57-q6", "grammar": ["n3-l57-g6"], "type": "grammar", "q": "普段は友達と行くが、一人で（　）こともある。", "choices": ["旅する", "旅して", "旅すれば", "旅し"], "why": "旅する → 普段は友達と行くが、一人で旅することもある。 Describe an exception or an occasional possibility alongside the usual case.", "answer": 0, "shuffled": true},
+  {"id": "n3-l57-q7", "grammar": ["n3-l57-g1"], "type": "order", "q": "ここには ＿＿ ★ ＿＿ ＿＿。", "pieces": ["広い部屋が", "向けの", "家族", "ある"], "star": 1, "why": "ここには家族向けの広い部屋がある。 N + 向け.", "order": [2, 1, 0, 3], "shuffled": true},
+  {"id": "n3-l57-q8", "grammar": ["n3-l57-g3"], "type": "order", "q": "旅の費用は ＿＿ ＿＿ ★ ＿＿。", "pieces": ["泊まる", "よって", "変わる", "場所に"], "star": 2, "why": "旅の費用は泊まる場所によって変わる。 N + によって + 違う / 変わる.", "order": [0, 3, 1, 2], "shuffled": true},
+  {"id": "n3-l57-q9", "grammar": ["n3-l57-g4"], "type": "order", "q": "海岸には ＿＿ ＿＿ ★ ＿＿。", "pieces": ["砂浜が", "わたって", "続く", "数キロに"], "star": 2, "why": "海岸には数キロにわたって砂浜が続く。 period / area + にわたって.", "order": [3, 1, 0, 2], "shuffled": true},
+  {"id": "n3-l57-q10", "grammar": ["n3-l57-g6"], "type": "order", "q": "この町では ＿＿ ★ ＿＿ ＿＿。", "pieces": ["こともある", "春でも", "降る", "雪が"], "star": 1, "why": "この町では春でも雪が降ることもある。 V-dict / V-ない + こともある.", "order": [1, 3, 2, 0], "shuffled": true}
+ ]
+}

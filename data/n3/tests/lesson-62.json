@@ -1,0 +1,15 @@
+{
+ "lesson": 62,
+ "questions": [
+  {"id": "n3-l62-q1", "grammar": ["n3-l62-g1"], "type": "grammar", "q": "急いでいたのに、私は店長に一時間も（　）。", "choices": ["残業してあげた", "残業させられた", "残業させた", "残業したがった"], "why": "残業させられた → 急いでいたのに、私は店長に一時間も残業させられた。 The subject is made to act, usually against their wishes. Mark the person imposing the action with に.", "answer": 1, "shuffled": true},
+  {"id": "n3-l62-q2", "grammar": ["n3-l62-g2"], "type": "grammar", "q": "私も参加したい。会議に（　）ほしい。", "choices": ["出したら", "出させて", "出て", "出られて"], "why": "出させて → 私も参加したい。会議に出させてほしい。 State that you want someone to let you do something.", "answer": 1, "shuffled": true},
+  {"id": "n3-l62-q3", "grammar": ["n3-l62-g3"], "type": "grammar", "q": "来月、市役所（　）説明会を開きます。", "choices": ["における", "に向かう", "の間を", "において"], "why": "において → 来月、市役所において説明会を開きます。 Identify the setting, time or field of an event in formal language.", "answer": 3, "shuffled": true},
+  {"id": "n3-l62-q4", "grammar": ["n3-l62-g4"], "type": "grammar", "q": "担当者が出張中（　）、連絡は月曜日になります。", "choices": ["のため", "にため", "をため", "でため"], "why": "のため → 担当者が出張中のため、連絡は月曜日になります。 State a cause in a formal explanation, often for an unexpected problem or change.", "answer": 0, "shuffled": true},
+  {"id": "n3-l62-q5", "grammar": ["n3-l62-g5"], "type": "grammar", "q": "この会社は給料が高い（　）、休みも多い。", "choices": ["くせで", "ことからの", "に代わる", "ばかりか"], "why": "ばかりか → この会社は給料が高いばかりか、休みも多い。 Add a second fact that goes beyond what the first one suggests.", "answer": 3, "shuffled": true},
+  {"id": "n3-l62-q6", "grammar": ["n3-l62-g6"], "type": "grammar", "q": "制服（　）用意する物はありますか。", "choices": ["以内の", "以下で", "以外に", "以上の"], "why": "以外に → 制服以外に用意する物はありますか。 Exclude one item from a larger group, or introduce an extra item beyond it.", "answer": 2, "shuffled": true},
+  {"id": "n3-l62-q7", "grammar": ["n3-l62-g1"], "type": "order", "q": "私は ＿＿ ＿＿ ★ ＿＿。", "pieces": ["課長に", "説明", "何度も", "させられた"], "star": 2, "why": "私は課長に何度も説明させられた。 Group I あ-row + せられる / Group II stem + させられる.", "order": [0, 2, 1, 3], "shuffled": true},
+  {"id": "n3-l62-q8", "grammar": ["n3-l62-g2"], "type": "order", "q": "一度でいいから ＿＿ ＿＿ ★ ＿＿。", "pieces": ["やらせて", "ほしい", "私にも", "その仕事を"], "star": 2, "why": "一度でいいから私にもその仕事をやらせてほしい。 V-causative て-form + ほしい.", "order": [2, 3, 0, 1], "shuffled": true},
+  {"id": "n3-l62-q9", "grammar": ["n3-l62-g4"], "type": "order", "q": "悪天候の ＿＿ ★ ＿＿ ＿＿。", "pieces": ["本日の", "延期になった", "面接は", "ため"], "star": 1, "why": "悪天候のため本日の面接は延期になった。 V-plain / i-adj / na-adj + な / N + の + ため.", "order": [3, 0, 2, 1], "shuffled": true},
+  {"id": "n3-l62-q10", "grammar": ["n3-l62-g6"], "type": "order", "q": "うちの会社は ＿＿ ＿＿ ★ ＿＿。", "pieces": ["営業している", "土日", "以外は", "毎日"], "star": 2, "why": "うちの会社は土日以外は毎日営業している。 N + 以外.", "order": [1, 2, 3, 0], "shuffled": true}
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "lesson": 56,
+ "questions": [
+  {"id": "n3-l56-q1", "grammar": ["n3-l56-g1"], "type": "grammar", "q": "ホームに（　）とたん、電車のドアが閉まった。", "choices": ["着いた", "着く", "着いて", "着き"], "why": "着いた → ホームに着いたとたん、電車のドアが閉まった。 A sudden, unexpected event follows immediately after the first action.", "answer": 0, "shuffled": true},
+  {"id": "n3-l56-q2", "grammar": ["n3-l56-g2"], "type": "grammar", "q": "ベルが（　）と同時に列車が出発した。", "choices": ["鳴って", "鳴る", "鳴ったら", "鳴り"], "why": "鳴る → ベルが鳴ると同時に列車が出発した。 Two events coincide. Neither has to cause the other.", "answer": 1, "shuffled": true},
+  {"id": "n3-l56-q3", "grammar": ["n3-l56-g3"], "type": "grammar", "q": "駅で困っている（　）、先生が通りかかった。", "choices": ["あとの", "かわりに", "つもりで", "ところに"], "why": "ところに → 駅で困っているところに、先生が通りかかった。 Describe an action in progress or at a boundary when someone arrives or something intervenes.", "answer": 3, "shuffled": true},
+  {"id": "n3-l56-q4", "grammar": ["n3-l56-g4"], "type": "grammar", "q": "荷物を（　）最中に大きな音がした。", "choices": ["積んで", "積んでいる", "積んだら", "積み"], "why": "積んでいる → 荷物を積んでいる最中に大きな音がした。 An interruption happens while the first activity is in full swing.", "answer": 1, "shuffled": true},
+  {"id": "n3-l56-q5", "grammar": ["n3-l56-g5"], "type": "grammar", "q": "君が送ってくれた（　）、無事に電車に乗れたよ。ありがとう！", "choices": ["おかげで", "かわりの", "ところを", "つもりで"], "why": "おかげで → 君が送ってくれたおかげで、無事に電車に乗れたよ。ありがとう！ Credit a person or circumstance for a good outcome.", "answer": 0, "shuffled": true},
+  {"id": "n3-l56-q6", "grammar": ["n3-l56-g6"], "type": "grammar", "q": "今朝は事故（　）バスが一時間も遅れた。", "choices": ["のついでに", "に向かって", "にとって", "のせいで"], "why": "のせいで → 今朝は事故のせいでバスが一時間も遅れた。 Blame a person or situation for an unwanted result.", "answer": 3, "shuffled": true},
+  {"id": "n3-l56-q7", "grammar": ["n3-l56-g1"], "type": "order", "q": "バスが ＿＿ ＿＿ ★ ＿＿。", "pieces": ["出した", "動き", "とたんに", "転んだ"], "star": 2, "why": "バスが動き出したとたんに転んだ。 V-た + とたんに.", "order": [1, 0, 2, 3], "shuffled": true},
+  {"id": "n3-l56-q8", "grammar": ["n3-l56-g3"], "type": "order", "q": "地図を ＿＿ ★ ＿＿ ＿＿。", "pieces": ["来た", "ところに", "友達が", "広げた"], "star": 1, "why": "地図を広げたところに友達が来た。 V-dict / V-ている / V-た + ところに.", "order": [3, 1, 2, 0], "shuffled": true},
+  {"id": "n3-l56-q9", "grammar": ["n3-l56-g4"], "type": "order", "q": "橋を ＿＿ ★ ＿＿ ＿＿。", "pieces": ["風が", "強くなった", "渡っている", "最中に"], "star": 1, "why": "橋を渡っている最中に風が強くなった。 V-ている / N + の + 最中に.", "order": [2, 3, 0, 1], "shuffled": true},
+  {"id": "n3-l56-q10", "grammar": ["n3-l56-g6"], "type": "order", "q": "私は ＿＿ ＿＿ ★ ＿＿。", "pieces": ["遅刻した", "間違えた", "乗り場を", "せいで"], "star": 2, "why": "私は乗り場を間違えたせいで遅刻した。 V-plain / i-adj / na-adj + な / N + の + せいで.", "order": [2, 1, 3, 0], "shuffled": true}
+ ]
+}

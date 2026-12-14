@@ -1,0 +1,15 @@
+{
+ "lesson": 69,
+ "questions": [
+  {"id": "n3-l69-q1", "grammar": ["n3-l69-g1"], "type": "grammar", "q": "たとえ周りの人が（　）、夢を諦めない。", "choices": ["反対したので", "反対するうちに", "反対しても", "反対したところに"], "why": "反対しても → たとえ周りの人が反対しても、夢を諦めない。 Imagine a difficult situation and say that your decision or the result would stay the same.", "answer": 2, "shuffled": true},
+  {"id": "n3-l69-q2", "grammar": ["n3-l69-g2"], "type": "grammar", "q": "その話が事実（　）、まだ希望はある。", "choices": ["をとしても", "でとしても", "なとしても", "だとしても"], "why": "だとしても → その話が事実だとしても、まだ希望はある。 Temporarily accept a possibility, then explain what would still hold true under that assumption.", "answer": 3, "shuffled": true},
+  {"id": "n3-l69-q3", "grammar": ["n3-l69-g3"], "type": "grammar", "q": "友達を裏切る（　）、自分が損をするほうがましだ。", "choices": ["と同時に", "ついでに", "くらいなら", "うちに"], "why": "くらいなら → 友達を裏切るくらいなら、自分が損をするほうがましだ。 Describe an option you dislike so much that you would prefer the alternative, even if it is difficult.", "answer": 2, "shuffled": true},
+  {"id": "n3-l69-q4", "grammar": ["n3-l69-g4"], "type": "grammar", "q": "時間をくれれば、できない（　）けれど、今日中は無理だ。", "choices": ["ことはない", "ものだけ", "ことにして", "ためでは"], "why": "ことはない → 時間をくれれば、できないことはないけれど、今日中は無理だ。 Soften a positive answer by denying that something is impossible. This often suggests hesitation or a condition.", "answer": 0, "shuffled": true},
+  {"id": "n3-l69-q5", "grammar": ["n3-l69-g5"], "type": "grammar", "q": "何度失敗しても、（　）ことなく研究を続けた。", "choices": ["諦めて", "諦めた", "諦める", "諦めよう"], "why": "諦める → 何度失敗しても、諦めることなく研究を続けた。 Say that an action continued or finished without another action happening. This is common in writing and speeches.", "answer": 2, "shuffled": true},
+  {"id": "n3-l69-q6", "grammar": ["n3-l69-g6"], "type": "grammar", "q": "今度こそ、必ず試験に（　）みせる。", "choices": ["合格した", "合格し", "合格して", "合格する"], "why": "合格して → 今度こそ、必ず試験に合格してみせる。 Promise to achieve something and show the result through your actions.", "answer": 2, "shuffled": true},
+  {"id": "n3-l69-q7", "grammar": ["n3-l69-g1"], "type": "order", "q": "私はたとえ ＿＿ ★ ＿＿ ＿＿。", "pieces": ["挑戦を", "負けても", "続ける", "何度"], "star": 1, "why": "私はたとえ何度負けても挑戦を続ける。 たとえ + V-ても / i-adj + くても / N or na-adj + でも.", "order": [3, 1, 0, 2], "shuffled": true},
+  {"id": "n3-l69-q8", "grammar": ["n3-l69-g2"], "type": "order", "q": "今から ＿＿ ★ ＿＿ ＿＿。", "pieces": ["としても", "走った", "間に合わない", "終電には"], "star": 1, "why": "今から走ったとしても終電には間に合わない。 Plain clause + としても.", "order": [1, 0, 3, 2], "shuffled": true},
+  {"id": "n3-l69-q9", "grammar": ["n3-l69-g3"], "type": "order", "q": "高い ＿＿ ★ ＿＿ ＿＿。", "pieces": ["家賃を", "引っ越そう", "くらいなら", "払う"], "star": 1, "why": "高い家賃を払うくらいなら引っ越そう。 V-dict + くらいなら.", "order": [0, 3, 2, 1], "shuffled": true},
+  {"id": "n3-l69-q10", "grammar": ["n3-l69-g6"], "type": "order", "q": "この問題は絶対に ＿＿ ★ ＿＿ ＿＿よ。", "pieces": ["力で", "みせる", "自分の", "解いて"], "star": 1, "why": "この問題は絶対に自分の力で解いてみせるよ。 V-て + みせる.", "order": [2, 0, 3, 1], "shuffled": true}
+ ]
+}

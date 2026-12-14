@@ -1,0 +1,15 @@
+{
+ "lesson": 55,
+ "questions": [
+  {"id": "n3-l55-q1", "grammar": ["n3-l55-g1"], "type": "grammar", "q": "仕事が続いて、少し（　）気味です。", "choices": ["疲れて", "疲れた", "疲れ", "疲れる"], "why": "疲れ → 仕事が続いて、少し疲れ気味です。 Express a mild, usually unwelcome condition or tendency.", "answer": 2, "shuffled": true},
+  {"id": "n3-l55-q2", "grammar": ["n3-l55-g2"], "type": "grammar", "q": "ベッドから（　）としたら、頭が痛くなった。", "choices": ["起きる", "起きよう", "起きて", "起きた"], "why": "起きよう → ベッドから起きようとしたら、頭が痛くなった。 Show an attempt or the moment just before an action begins.", "answer": 1, "shuffled": true},
+  {"id": "n3-l55-q3", "grammar": ["n3-l55-g3"], "type": "grammar", "q": "この薬を飲むと眠くなる（　）あります。", "choices": ["おそれが", "おそれと", "おそれに", "おそれを"], "why": "おそれが → この薬を飲むと眠くなるおそれがあります。 Warn that an undesirable event could happen. This is common in formal notices.", "answer": 0, "shuffled": true},
+  {"id": "n3-l55-q4", "grammar": ["n3-l55-g4"], "type": "grammar", "q": "体力をつけたいなら、毎日少しずつ（　）ことだ。", "choices": ["歩きます", "歩く", "歩き", "歩いて"], "why": "歩く → 体力をつけたいなら、毎日少しずつ歩くことだ。 Recommend a specific step to someone who wants a result.", "answer": 1, "shuffled": true},
+  {"id": "n3-l55-q5", "grammar": ["n3-l55-g5"], "type": "grammar", "q": "気になる症状は医者に（　）べきだ。", "choices": ["相談する", "相談し", "相談した", "相談して"], "why": "相談する → 気になる症状は医者に相談するべきだ。 Express a duty or a strong judgement about the right action.", "answer": 0, "shuffled": true},
+  {"id": "n3-l55-q6", "grammar": ["n3-l55-g6"], "type": "grammar", "q": "子どもの熱が高くて、心配（　）いられない。", "choices": ["するずには", "せないずには", "せずには", "しずには"], "why": "せずには → 子どもの熱が高くて、心配せずにはいられない。 An urge or emotion is so strong that you cannot suppress the action.", "answer": 2, "shuffled": true},
+  {"id": "n3-l55-q7", "grammar": ["n3-l55-g1"], "type": "order", "q": "今日は ＿＿ ★ ＿＿ ＿＿。", "pieces": ["寝不足", "です", "気味", "少し"], "star": 1, "why": "今日は少し寝不足気味です。 V-stem / N + 気味.", "order": [3, 0, 2, 1], "shuffled": true},
+  {"id": "n3-l55-q8", "grammar": ["n3-l55-g2"], "type": "order", "q": "母が ＿＿ ★ ＿＿ ＿＿。", "pieces": ["電話を", "病院に", "かけようと", "している"], "star": 1, "why": "母が病院に電話をかけようとしている。 V-volitional + とする.", "order": [1, 0, 2, 3], "shuffled": true},
+  {"id": "n3-l55-q9", "grammar": ["n3-l55-g4"], "type": "order", "q": "よく眠りたいなら ＿＿ ＿＿ ★ ＿＿。", "pieces": ["ことだ", "コーヒーを", "夜は", "飲まない"], "star": 2, "why": "よく眠りたいなら夜はコーヒーを飲まないことだ。 V-dict / V-ない + ことだ.", "order": [2, 1, 3, 0], "shuffled": true},
+  {"id": "n3-l55-q10", "grammar": ["n3-l55-g6"], "type": "order", "q": "かゆくて ＿＿ ★ ＿＿ ＿＿。", "pieces": ["かかず", "には", "腕を", "いられない"], "star": 1, "why": "かゆくて腕をかかずにはいられない。 V-ない without ない + ずにはいられない.", "order": [2, 0, 1, 3], "shuffled": true}
+ ]
+}

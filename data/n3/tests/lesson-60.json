@@ -1,0 +1,15 @@
+{
+ "lesson": 60,
+ "questions": [
+  {"id": "n3-l60-q1", "grammar": ["n3-l60-g1"], "type": "grammar", "q": "私はボランティア（　）祭りを手伝った。", "choices": ["として", "を中心に", "につれて", "を通じた"], "why": "として → 私はボランティアとして祭りを手伝った。 Name the role or capacity in which someone acts or something is used.", "answer": 0, "shuffled": true},
+  {"id": "n3-l60-q2", "grammar": ["n3-l60-g2"], "type": "grammar", "q": "交通安全（　）資料を配った。", "choices": ["に関する", "に関したら", "に関しながら", "に関して"], "why": "に関する → 交通安全に関する資料を配った。 Introduce a subject in a formal discussion, announcement or inquiry.", "answer": 0, "shuffled": true},
+  {"id": "n3-l60-q3", "grammar": ["n3-l60-g3"], "type": "grammar", "q": "近所の問題（　）意見を聞いた。", "choices": ["にとって", "にわたって", "について", "をはじめにの"], "why": "について → 近所の問題について意見を聞いた。 Name the subject of speaking, writing, learning or thinking.", "answer": 2, "shuffled": true},
+  {"id": "n3-l60-q4", "grammar": ["n3-l60-g4"], "type": "grammar", "q": "一人暮らしの私（　）、近所の人は家族のようだ。", "choices": ["によって", "のたびに", "にとって", "に沿う"], "why": "にとって → 一人暮らしの私にとって、近所の人は家族のようだ。 Identify the person or group whose needs or judgement matter.", "answer": 2, "shuffled": true},
+  {"id": "n3-l60-q5", "grammar": ["n3-l60-g5"], "type": "grammar", "q": "先生（　）学校の皆さんにお礼を言いたい。", "choices": ["にかけて", "にわたる", "をこそ", "をはじめ"], "why": "をはじめ → 先生をはじめ学校の皆さんにお礼を言いたい。 Give a prominent example to introduce a larger group.", "answer": 3, "shuffled": true},
+  {"id": "n3-l60-q6", "grammar": ["n3-l60-g6"], "type": "grammar", "q": "ある出会い（　）町づくりに興味を持った。", "choices": ["をきっかけに", "の最中を", "のうちから", "にわたって"], "why": "をきっかけに → ある出会いをきっかけに町づくりに興味を持った。 An event gives someone the opportunity or motivation to make a lasting change.", "answer": 0, "shuffled": true},
+  {"id": "n3-l60-q7", "grammar": ["n3-l60-g1"], "type": "order", "q": "父は ＿＿ ＿＿ ★ ＿＿。", "pieces": ["して", "代表と", "町の", "話した"], "star": 2, "why": "父は町の代表として話した。 N + として.", "order": [2, 1, 0, 3], "shuffled": true},
+  {"id": "n3-l60-q8", "grammar": ["n3-l60-g3"], "type": "order", "q": "会議で ＿＿ ★ ＿＿ ＿＿。", "pieces": ["図書館に", "話し合った", "ついて", "新しい"], "star": 1, "why": "会議で新しい図書館について話し合った。 N + について.", "order": [3, 0, 2, 1], "shuffled": true},
+  {"id": "n3-l60-q9", "grammar": ["n3-l60-g4"], "type": "order", "q": "この橋は ＿＿ ★ ＿＿ ＿＿。", "pieces": ["村の", "必要だ", "とって", "人々に"], "star": 1, "why": "この橋は村の人々にとって必要だ。 N + にとって.", "order": [0, 3, 2, 1], "shuffled": true},
+  {"id": "n3-l60-q10", "grammar": ["n3-l60-g6"], "type": "order", "q": "あの ＿＿ ＿＿ ★ ＿＿。", "pieces": ["きっかけに", "規則が", "変わった", "事故を"], "star": 2, "why": "あの事故をきっかけに規則が変わった。 N + をきっかけに.", "order": [3, 0, 1, 2], "shuffled": true}
+ ]
+}

@@ -13,7 +13,7 @@ have complete data. See the [syllabus](n3-syllabus.md) for exam conventions.
 | 3 | Course card, course page and shared lesson routes | ⬜ |
 | 4 | Grammar explanations and three original examples per point | ✅ |
 | 5 | Kanji, vocabulary examples and stroke paths | ⬜ |
-| 6 | Lesson questions and sentence ordering | ⬜ |
+| 6 | Lesson questions and sentence ordering | ✅ |
 | 7 | Vocabulary fill-in exercises | ⬜ |
 | 8 | Checkpoints 11–15 with reading and listening | ⬜ |
 | 9 | Five mock exams, drills and three scoring sections | ⬜ |

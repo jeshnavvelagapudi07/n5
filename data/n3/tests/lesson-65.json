@@ -1,0 +1,15 @@
+{
+ "lesson": 65,
+ "questions": [
+  {"id": "n3-l65-q1", "grammar": ["n3-l65-g1"], "type": "grammar", "q": "もう一度（　）いただけないでしょうか。", "choices": ["説明しよう", "説明する", "説明した", "説明して"], "why": "説明して → もう一度説明していただけないでしょうか。 Give the listener room to decline by asking indirectly whether a favour is possible.", "answer": 3, "shuffled": true},
+  {"id": "n3-l65-q2", "grammar": ["n3-l65-g2"], "type": "grammar", "q": "許可をいただいたので、私が発表（　）いただきます。", "choices": ["させる", "くださって", "させて", "なさって"], "why": "させて → 許可をいただいたので、私が発表させていただきます。 Acknowledge that someone is allowing you to do something that benefits you.", "answer": 2, "shuffled": true},
+  {"id": "n3-l65-q3", "grammar": ["n3-l65-g3"], "type": "grammar", "q": "受付係「私がお部屋までご案内（　）」", "choices": ["いたします", "くださいます", "いらっしゃいます", "なさいます"], "why": "いたします → 受付係「私がお部屋までご案内いたします」 Lower the speaker's own action when doing something for a guest or customer.", "answer": 0, "shuffled": true},
+  {"id": "n3-l65-q4", "grammar": ["n3-l65-g4"], "type": "grammar", "q": "もう少しゆっくりお（　）願えますか。", "choices": ["話し", "話して", "話した", "話す"], "why": "話し → もう少しゆっくりお話し願えますか。 Ask politely for help or cooperation, especially in a formal setting.", "answer": 0, "shuffled": true},
+  {"id": "n3-l65-q5", "grammar": ["n3-l65-g5"], "type": "grammar", "q": "受付で客に「ご予約の木村様で（　）か」", "choices": ["いらっしゃいます", "いたします", "おります", "参ります"], "why": "いらっしゃいます → 受付で客に「ご予約の木村様でいらっしゃいますか」 Show respect for the person being described by using the honorific equivalent of です.", "answer": 0, "shuffled": true},
+  {"id": "n3-l65-q6", "grammar": ["n3-l65-g6"], "type": "grammar", "q": "会社の者がそちらに向かって（　）。", "choices": ["くださいます", "おります", "いらっしゃいます", "なさいます"], "why": "おります → 会社の者がそちらに向かっております。 Use the humble equivalent of ています for the continuing actions or states of your own side.", "answer": 1, "shuffled": true},
+  {"id": "n3-l65-q7", "grammar": ["n3-l65-g1"], "type": "order", "q": "資料を ＿＿ ★ ＿＿ ＿＿。", "pieces": ["でしょうか", "ない", "見せて", "いただけ"], "star": 1, "why": "資料を見せていただけないでしょうか。 V-て + いただけないでしょうか.", "order": [2, 3, 1, 0], "shuffled": true},
+  {"id": "n3-l65-q8", "grammar": ["n3-l65-g2"], "type": "order", "q": "お借りした ＿＿ ★ ＿＿ ＿＿。", "pieces": ["いただき", "ます", "使わせて", "写真を"], "star": 1, "why": "お借りした写真を使わせていただきます。 V-causative て-form + いただく.", "order": [3, 2, 0, 1], "shuffled": true},
+  {"id": "n3-l65-q9", "grammar": ["n3-l65-g4"], "type": "order", "q": "こちらの ＿＿ ＿＿ ★ ＿＿。", "pieces": ["内容を", "ご確認", "ますか", "願え"], "star": 2, "why": "こちらの内容をご確認願えますか。 お + V-stem / ご + action N + 願えますか.", "order": [0, 1, 3, 2], "shuffled": true},
+  {"id": "n3-l65-q10", "grammar": ["n3-l65-g6"], "type": "order", "q": "私どもは ＿＿ ★ ＿＿ ＿＿。", "pieces": ["営業して", "水曜日に", "毎週", "おります"], "star": 1, "why": "私どもは毎週水曜日に営業しております。 V-て + おります.", "order": [2, 1, 0, 3], "shuffled": true}
+ ]
+}

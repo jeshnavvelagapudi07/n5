@@ -1,0 +1,15 @@
+{
+ "lesson": 72,
+ "questions": [
+  {"id": "n3-l72-q1", "grammar": ["n3-l72-g1"], "type": "grammar", "q": "今朝のニュース（　）、電車はもう動いているそうだ。", "choices": ["によると", "を通ると", "に代わって", "に向かって"], "why": "によると → 今朝のニュースによると、電車はもう動いているそうだ。 Name the source of a report before telling someone what it said.", "answer": 0, "shuffled": true},
+  {"id": "n3-l72-q2", "grammar": ["n3-l72-g2"], "type": "grammar", "q": "担当者から電話があり、放送は九時に始まる（　）。", "choices": ["とのことです", "とのためです", "とのものです", "とのわけに"], "why": "とのことです → 担当者から電話があり、放送は九時に始まるとのことです。 Pass on a message or announcement. It often sounds polite or formal, especially in a workplace.", "answer": 0, "shuffled": true},
+  {"id": "n3-l72-q3", "grammar": ["n3-l72-g3"], "type": "grammar", "q": "記者は一人も来なかった。つまり、取材する人がいなかった（　）。", "choices": ["ということだ", "といったのだろうか", "としてのことだ", "についてことだ"], "why": "ということだ → 記者は一人も来なかった。つまり、取材する人がいなかったということだ。 Restate the consequence or meaning of a fact in your own words. つまり often introduces this explanation.", "answer": 0, "shuffled": true},
+  {"id": "n3-l72-q4", "grammar": ["n3-l72-g4"], "type": "grammar", "q": "この資料は当時の生活を知る上で重要だ（　）。", "choices": ["のされている", "とされている", "をされている", "としたがっている"], "why": "とされている → この資料は当時の生活を知る上で重要だとされている。 Report an accepted view, classification or convention without naming a particular speaker.", "answer": 1, "shuffled": true},
+  {"id": "n3-l72-q5", "grammar": ["n3-l72-g5"], "type": "grammar", "q": "最新の予測では、台風は明日の朝、海岸に近づく（　）。", "choices": ["のみられる", "でみられる", "をみられる", "とみられる"], "why": "とみられる → 最新の予測では、台風は明日の朝、海岸に近づくとみられる。 Present an informed estimate or inference in a neutral reporting style. News reports often use it for a likely cause or prediction.", "answer": 3, "shuffled": true},
+  {"id": "n3-l72-q6", "grammar": ["n3-l72-g6"], "type": "grammar", "q": "この表（　）、売り上げは順調に伸びているようだ。", "choices": ["とは見れば", "まで見れば", "から見ると", "に見ると"], "why": "から見ると → この表から見ると、売り上げは順調に伸びているようだ。 Identify whose point of view you are taking or which evidence supports your judgement.", "answer": 2, "shuffled": true},
+  {"id": "n3-l72-q7", "grammar": ["n3-l72-g1"], "type": "order", "q": "市の ＿＿ ＿＿ ★ ＿＿そうだ。", "pieces": ["増えた", "調査に", "よると", "人口が"], "star": 2, "why": "市の調査によると人口が増えたそうだ。 N + によると / によれば + reported information.", "order": [1, 2, 3, 0], "shuffled": true},
+  {"id": "n3-l72-q8", "grammar": ["n3-l72-g2"], "type": "order", "q": "取材の ＿＿ ＿＿ ★ ＿＿。", "pieces": ["ことです", "時間が", "変わった", "との"], "star": 2, "why": "取材の時間が変わったとのことです。 Plain clause + とのことだ.", "order": [1, 2, 3, 0], "shuffled": true},
+  {"id": "n3-l72-q9", "grammar": ["n3-l72-g4"], "type": "order", "q": "この新聞は ＿＿ ★ ＿＿ ＿＿。", "pieces": ["されている", "国内で", "最も", "古いと"], "star": 1, "why": "この新聞は国内で最も古いとされている。 Plain clause + とされている.", "order": [1, 2, 3, 0], "shuffled": true},
+  {"id": "n3-l72-q10", "grammar": ["n3-l72-g6"], "type": "order", "q": "読者の ＿＿ ＿＿ ★ ＿＿。", "pieces": ["立場から", "説明が", "足りない", "見ると"], "star": 2, "why": "読者の立場から見ると説明が足りない。 N + から見ると / から見れば.", "order": [0, 3, 1, 2], "shuffled": true}
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "lesson": 53,
+ "questions": [
+  {"id": "n3-l53-q1", "grammar": ["n3-l53-g1"], "type": "grammar", "q": "一人ではこの大きなパンを（　）。", "choices": ["食べて切らない", "食べ切りたいだ", "食べる切れない", "食べ切れない"], "why": "食べ切れない → 一人ではこの大きなパンを食べ切れない。 Emphasise reaching the very end or using up the entire amount.", "answer": 3, "shuffled": true},
+  {"id": "n3-l53-q2", "grammar": ["n3-l53-g2"], "type": "grammar", "q": "（　）たての天ぷらをどうぞ。", "choices": ["揚げる", "揚げ", "揚げた", "揚げて"], "why": "揚げ → 揚げたての天ぷらをどうぞ。 Describe something immediately after it was made, while it still feels fresh.", "answer": 1, "shuffled": true},
+  {"id": "n3-l53-q3", "grammar": ["n3-l53-g3"], "type": "grammar", "q": "（　）みると、予想より甘かった。", "choices": ["飲む", "飲み", "飲んで", "飲んだ"], "why": "飲んで → 飲んでみると、予想より甘かった。 Trying something leads to a discovery, often a surprise.", "answer": 2, "shuffled": true},
+  {"id": "n3-l53-q4", "grammar": ["n3-l53-g4"], "type": "grammar", "q": "牛乳（　）代わりに水を入れる。", "choices": ["が", "に", "を", "の"], "why": "の → 牛乳の代わりに水を入れる。 Replace one ingredient, person or action with another.", "answer": 3, "shuffled": true},
+  {"id": "n3-l53-q5", "grammar": ["n3-l53-g5"], "type": "grammar", "q": "歯でかめない（　）硬い。", "choices": ["ところで", "くらい", "ついでに", "たびに"], "why": "くらい → 歯でかめないくらい硬い。 Use a concrete situation to show the degree of something.", "answer": 1, "shuffled": true},
+  {"id": "n3-l53-q6", "grammar": ["n3-l53-g6"], "type": "grammar", "q": "朝ご飯を（　）出かけた。", "choices": ["食べずに", "食べるずに", "食べたずに", "食べないずに"], "why": "食べずに → 朝ご飯を食べずに出かけた。 Connect a skipped action to what happens instead. This is a little more formal than ないで.", "answer": 0, "shuffled": true},
+  {"id": "n3-l53-q7", "grammar": ["n3-l53-g1"], "type": "order", "q": "今日中に ＿＿ ★ ＿＿ ＿＿。", "pieces": ["切ろう", "冷蔵庫の", "使い", "肉を"], "star": 1, "why": "今日中に冷蔵庫の肉を使い切ろう。 V-stem + 切る.", "order": [1, 3, 2, 0], "shuffled": true},
+  {"id": "n3-l53-q8", "grammar": ["n3-l53-g2"], "type": "order", "q": "この店では ＿＿ ★ ＿＿ ＿＿。", "pieces": ["豆腐が", "買える", "たての", "作り"], "star": 1, "why": "この店では作りたての豆腐が買える。 V-stem + たて.", "order": [3, 2, 0, 1], "shuffled": true},
+  {"id": "n3-l53-q9", "grammar": ["n3-l53-g4"], "type": "order", "q": "今日は ＿＿ ＿＿ ★ ＿＿。", "pieces": ["魚を", "焼く", "肉の", "代わりに"], "star": 2, "why": "今日は肉の代わりに魚を焼く。 N + の / V-dict + 代わりに.", "order": [2, 3, 0, 1], "shuffled": true},
+  {"id": "n3-l53-q10", "grammar": ["n3-l53-g6"], "type": "order", "q": "弟は ＿＿ ★ ＿＿ ＿＿。", "pieces": ["手を", "食べ始めた", "洗わ", "ずに"], "star": 1, "why": "弟は手を洗わずに食べ始めた。 V-ない without ない + ずに.", "order": [0, 2, 3, 1], "shuffled": true}
+ ]
+}

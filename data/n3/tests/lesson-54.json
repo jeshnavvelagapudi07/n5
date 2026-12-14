@@ -1,0 +1,15 @@
+{
+ "lesson": 54,
+ "questions": [
+  {"id": "n3-l54-q1", "grammar": ["n3-l54-g1"], "type": "grammar", "q": "他の店（　）品数が少ない。", "choices": ["を比べて", "が比べて", "で比べて", "に比べて"], "why": "に比べて → 他の店に比べて品数が少ない。 Introduce a reference point before describing a difference.", "answer": 3, "shuffled": true},
+  {"id": "n3-l54-q2", "grammar": ["n3-l54-g2"], "type": "grammar", "q": "この靴は安い（　）長持ちする。", "choices": ["わりの", "わりが", "わりを", "わりに"], "why": "わりに → この靴は安いわりに長持ちする。 The result differs from what you would expect given the price, effort or other standard.", "answer": 3, "shuffled": true},
+  {"id": "n3-l54-q3", "grammar": ["n3-l54-g3"], "type": "grammar", "q": "この袋は前の袋（　）丈夫ではない。", "choices": ["では", "よりもは", "ほど", "さえもが"], "why": "ほど → この袋は前の袋ほど丈夫ではない。 Use B as the higher standard and say A falls short of it.", "answer": 2, "shuffled": true},
+  {"id": "n3-l54-q4", "grammar": ["n3-l54-g4"], "type": "grammar", "q": "名前（　）書ければ、すぐ会員になれます。", "choices": ["さえ", "限り", "ごと", "向き"], "why": "さえ → 名前さえ書ければ、すぐ会員になれます。 Give an extreme example that makes the point especially clear.", "answer": 0, "shuffled": true},
+  {"id": "n3-l54-q5", "grammar": ["n3-l54-g5"], "type": "grammar", "q": "お客様（　）失礼なことを言った。", "choices": ["の対して", "を対して", "に対して", "で対して"], "why": "に対して → お客様に対して失礼なことを言った。 Mark the person or group who receives an attitude or action.", "answer": 2, "shuffled": true},
+  {"id": "n3-l54-q6", "grammar": ["n3-l54-g6"], "type": "grammar", "q": "店頭（　）ネットでも買える。", "choices": ["だけからの", "だけにしては", "だけしか", "だけでなく"], "why": "だけでなく → 店頭だけでなくネットでも買える。 Include a second item in addition to the first one.", "answer": 3, "shuffled": true},
+  {"id": "n3-l54-q7", "grammar": ["n3-l54-g1"], "type": "order", "q": "ここは ＿＿ ＿＿ ★ ＿＿。", "pieces": ["空いている", "中心に", "比べて", "町の"], "star": 2, "why": "ここは町の中心に比べて空いている。 N + に比べて.", "order": [3, 1, 2, 0], "shuffled": true},
+  {"id": "n3-l54-q8", "grammar": ["n3-l54-g2"], "type": "order", "q": "この店は ＿＿ ＿＿ ★ ＿＿。", "pieces": ["人気の", "わりに", "少ない", "客が"], "star": 2, "why": "この店は人気のわりに客が少ない。 V-plain / i-adj / na-adj + な / N + の + わりに.", "order": [0, 1, 3, 2], "shuffled": true},
+  {"id": "n3-l54-q9", "grammar": ["n3-l54-g4"], "type": "order", "q": "新しい店は ＿＿ ★ ＿＿ ＿＿。", "pieces": ["来ない", "客が", "さえ", "日曜日で"], "star": 1, "why": "新しい店は日曜日でさえ客が来ない。 N (+ particle) + さえ.", "order": [3, 2, 1, 0], "shuffled": true},
+  {"id": "n3-l54-q10", "grammar": ["n3-l54-g6"], "type": "order", "q": "ここでは ＿＿ ＿＿ ★ ＿＿。", "pieces": ["でなく", "切手だけ", "封筒も", "売っている"], "star": 2, "why": "ここでは切手だけでなく封筒も売っている。 N / plain clause + だけでなく…も.", "order": [1, 0, 2, 3], "shuffled": true}
+ ]
+}

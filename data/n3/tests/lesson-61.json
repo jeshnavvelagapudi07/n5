@@ -1,0 +1,15 @@
+{
+ "lesson": 61,
+ "questions": [
+  {"id": "n3-l61-q1", "grammar": ["n3-l61-g1"], "type": "grammar", "q": "発表の途中で子どもが急に（　）出した。", "choices": ["泣く", "泣いて", "泣いた", "泣き"], "why": "泣き → 発表の途中で子どもが急に泣き出した。 Focus on the sudden onset of an action, especially one you did not expect.", "answer": 3, "shuffled": true},
+  {"id": "n3-l61-q2", "grammar": ["n3-l61-g2"], "type": "grammar", "q": "何度失敗しても挑戦（　）続ける。", "choices": ["して", "した", "する", "し"], "why": "し → 何度失敗しても挑戦し続ける。 The same action goes on over a period of time despite distractions or difficulty.", "answer": 3, "shuffled": true},
+  {"id": "n3-l61-q3", "grammar": ["n3-l61-g3"], "type": "grammar", "q": "一度答えた後で、もう一度（　）直した。", "choices": ["考えて", "考えた", "考える", "考え"], "why": "考え → 一度答えた後で、もう一度考え直した。 Return to an action and do it again to check or correct it.", "answer": 3, "shuffled": true},
+  {"id": "n3-l61-q4", "grammar": ["n3-l61-g4"], "type": "grammar", "q": "一人で机に向かい、深く（　）込んだ。", "choices": ["考えて", "考えた", "考える", "考え"], "why": "考え → 一人で机に向かい、深く考え込んだ。 In verbs of thought or concentration, 込む suggests getting deeply involved in an action.", "answer": 3, "shuffled": true},
+  {"id": "n3-l61-q5", "grammar": ["n3-l61-g5"], "type": "grammar", "q": "実際に（　）初めてこの表現の難しさが分かった。", "choices": ["使って", "使う", "使い", "使ったらの"], "why": "使って → 実際に使って初めてこの表現の難しさが分かった。 An experience leads to a discovery or makes something possible for the first time.", "answer": 0, "shuffled": true},
+  {"id": "n3-l61-q6", "grammar": ["n3-l61-g6"], "type": "grammar", "q": "学校の決まりで、教室では帽子を（　）ことになっている。", "choices": ["取って", "取ります", "取る", "取り"], "why": "取る → 学校の決まりで、教室では帽子を取ることになっている。 Explain a rule or standing arrangement that already applies.", "answer": 2, "shuffled": true},
+  {"id": "n3-l61-q7", "grammar": ["n3-l61-g1"], "type": "order", "q": "クラスの ＿＿ ★ ＿＿ ＿＿。", "pieces": ["出した", "笑い", "急に", "全員が"], "star": 1, "why": "クラスの全員が急に笑い出した。 V-stem + 出す.", "order": [3, 2, 1, 0], "shuffled": true},
+  {"id": "n3-l61-q8", "grammar": ["n3-l61-g3"], "type": "order", "q": "提出する前に ＿＿ ＿＿ ★ ＿＿。", "pieces": ["間違えた", "問題を", "直した", "解き"], "star": 2, "why": "提出する前に間違えた問題を解き直した。 V-stem + 直す.", "order": [0, 1, 3, 2], "shuffled": true},
+  {"id": "n3-l61-q9", "grammar": ["n3-l61-g5"], "type": "order", "q": "授業を ＿＿ ★ ＿＿ ＿＿。", "pieces": ["数学が", "好きになった", "初めて", "受けて"], "star": 1, "why": "授業を受けて初めて数学が好きになった。 V-て + 初めて.", "order": [3, 2, 0, 1], "shuffled": true},
+  {"id": "n3-l61-q10", "grammar": ["n3-l61-g6"], "type": "order", "q": "この学校では ＿＿ ★ ＿＿ ＿＿。", "pieces": ["毎朝", "なっている", "ことに", "本を読む"], "star": 1, "why": "この学校では毎朝本を読むことになっている。 V-dict / V-ない + ことになっている.", "order": [0, 3, 2, 1], "shuffled": true}
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "lesson": 73,
+ "questions": [
+  {"id": "n3-l73-q1", "grammar": ["n3-l73-g1"], "type": "grammar", "q": "環境を守るには、ごみを拾え（　）。ごみを減らすことも必要だ。", "choices": ["ばいいとのものではない", "ばいいをいうものではない", "ばいいというものではない", "ばいいでいうものではない"], "why": "ばいいというものではない → 環境を守るには、ごみを拾えばいいというものではない。ごみを減らすことも必要だ。 Reject the idea that one simple action or condition is enough. Explain what else matters.", "answer": 2, "shuffled": true},
+  {"id": "n3-l73-q2", "grammar": ["n3-l73-g2"], "type": "grammar", "q": "この島では珍しい鳥の数が（　）つつある。", "choices": ["減って", "減り", "減る", "減った"], "why": "減り → この島では珍しい鳥の数が減りつつある。 Report an ongoing change that is already under way. This form is common in writing about trends.", "answer": 1, "shuffled": true},
+  {"id": "n3-l73-q3", "grammar": ["n3-l73-g3"], "type": "grammar", "q": "この発電方法は（　）反面、費用がかかる。", "choices": ["安全で", "安全に", "安全な", "安全を"], "why": "安全な → この発電方法は安全な反面、費用がかかる。 Describe two contrasting aspects of the same situation, often one benefit and one drawback.", "answer": 2, "shuffled": true},
+  {"id": "n3-l73-q4", "grammar": ["n3-l73-g4"], "type": "grammar", "q": "土の乾き具合（　）、水の量を調節する。", "choices": ["に限らず", "に向かって", "に応じて", "にとって"], "why": "に応じて → 土の乾き具合に応じて、水の量を調節する。 Adjust one thing to suit changing conditions, needs or amounts.", "answer": 2, "shuffled": true},
+  {"id": "n3-l73-q5", "grammar": ["n3-l73-g5"], "type": "grammar", "q": "町が発展する（　）、車の数も増えた。", "choices": ["にとって", "の反面で", "とともに", "のきっかけに"], "why": "とともに → 町が発展するとともに、車の数も増えた。 Describe two changes that develop together, or name someone you work with.", "answer": 2, "shuffled": true},
+  {"id": "n3-l73-q6", "grammar": ["n3-l73-g6"], "type": "grammar", "q": "北の森が減っている（　）、南では木が増えている。", "choices": ["一方にとって", "一方で", "一方だ", "一方を"], "why": "一方で → 北の森が減っている一方で、南では木が増えている。 Set one fact beside a contrasting fact. The two facts may concern different people, places or trends.", "answer": 1, "shuffled": true},
+  {"id": "n3-l73-q7", "grammar": ["n3-l73-g1"], "type": "order", "q": "水は ＿＿ ★ ＿＿ ＿＿。", "pieces": ["量が", "ものではない", "多ければ", "いいという"], "star": 1, "why": "水は量が多ければいいというものではない。 V-ば + いいというものではない.", "order": [0, 2, 3, 1], "shuffled": true},
+  {"id": "n3-l73-q8", "grammar": ["n3-l73-g2"], "type": "order", "q": "失われた ＿＿ ★ ＿＿ ＿＿。", "pieces": ["つつある", "戻り", "森が", "少しずつ"], "star": 1, "why": "失われた森が少しずつ戻りつつある。 V-ます stem + つつある.", "order": [2, 3, 1, 0], "shuffled": true},
+  {"id": "n3-l73-q9", "grammar": ["n3-l73-g3"], "type": "order", "q": "この ＿＿ ★ ＿＿ ＿＿。", "pieces": ["重い", "丈夫な", "反面", "容器は"], "star": 1, "why": "この容器は丈夫な反面重い。 Plain V / i-adj + 反面, na-adj + な + 反面.", "order": [3, 1, 2, 0], "shuffled": true},
+  {"id": "n3-l73-q10", "grammar": ["n3-l73-g5"], "type": "order", "q": "町の ＿＿ ＿＿ ★ ＿＿。", "pieces": ["減った", "森が", "ともに", "成長と"], "star": 2, "why": "町の成長とともに森が減った。 N / V-dict + とともに.", "order": [3, 2, 1, 0], "shuffled": true}
+ ]
+}

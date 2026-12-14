@@ -1,0 +1,15 @@
+{
+ "lesson": 64,
+ "questions": [
+  {"id": "n3-l64-q1", "grammar": ["n3-l64-g1"], "type": "grammar", "q": "弟は今日は行かない（　）言っていた。", "choices": ["って", "には", "を", "だけに"], "why": "って → 弟は今日は行かないって言っていた。 Use って to quote what someone said in a relaxed conversation.", "answer": 0, "shuffled": true},
+  {"id": "n3-l64-q2", "grammar": ["n3-l64-g2"], "type": "grammar", "q": "「昔の先生に会ったよ」「昔の先生（　）、佐藤先生？」", "choices": ["に対しての", "をもとに", "にわたって", "というと"], "why": "というと → 「昔の先生に会ったよ」「昔の先生というと、佐藤先生？」 Repeat what someone said to check which person or thing they mean.", "answer": 3, "shuffled": true},
+  {"id": "n3-l64-q3", "grammar": ["n3-l64-g3"], "type": "grammar", "q": "「来月は京都に行くよ」「京都（　）、兄が今そこに住んでいるよ」", "choices": ["を中心と", "のおかげの", "といえば", "につれて"], "why": "といえば → 「来月は京都に行くよ」「京都といえば、兄が今そこに住んでいるよ」 Pick up a word from the conversation and introduce a related memory or topic.", "answer": 2, "shuffled": true},
+  {"id": "n3-l64-q4", "grammar": ["n3-l64-g4"], "type": "grammar", "q": "「至急」（　）どういう意味ですか。", "choices": ["というのへ", "というのを", "というのは", "というのに"], "why": "というのは → 「至急」というのはどういう意味ですか。 Set up a term that you want to explain or ask about.", "answer": 2, "shuffled": true},
+  {"id": "n3-l64-q5", "grammar": ["n3-l64-g5"], "type": "grammar", "q": "外国語ができる（　）、名前が書ける程度です。", "choices": ["に対して", "にわたって", "において", "といっても"], "why": "といっても → 外国語ができるといっても、名前が書ける程度です。 Correct an impression that your first description might give.", "answer": 3, "shuffled": true},
+  {"id": "n3-l64-q6", "grammar": ["n3-l64-g6"], "type": "grammar", "q": "彼の返事は短いというか、冷たい（　）、少し気になった。", "choices": ["というか", "において", "をはじめ", "というのを"], "why": "というか → 彼の返事は短いというか、冷たいというか、少し気になった。 Offer alternative descriptions while you try to express an impression.", "answer": 0, "shuffled": true},
+  {"id": "n3-l64-q7", "grammar": ["n3-l64-g1"], "type": "order", "q": "先生は ＿＿ ＿＿ ★ ＿＿。", "pieces": ["試験がある", "言ってたよ", "って", "明日"], "star": 2, "why": "先生は明日試験があるって言ってたよ。 plain clause + って + reporting verb.", "order": [3, 0, 2, 1], "shuffled": true},
+  {"id": "n3-l64-q8", "grammar": ["n3-l64-g3"], "type": "order", "q": "夏と ＿＿ ★ ＿＿ ＿＿。", "pieces": ["いえば", "思い出す", "やっぱり", "海を"], "star": 1, "why": "夏といえばやっぱり海を思い出す。 N + といえば.", "order": [0, 2, 3, 1], "shuffled": true},
+  {"id": "n3-l64-q9", "grammar": ["n3-l64-g4"], "type": "order", "q": "方言と ＿＿ ★ ＿＿ ＿＿。", "pieces": ["いうのは", "言葉の", "ことだ", "その地方の"], "star": 1, "why": "方言というのはその地方の言葉のことだ。 word + というのは + definition.", "order": [0, 3, 1, 2], "shuffled": true},
+  {"id": "n3-l64-q10", "grammar": ["n3-l64-g6"], "type": "order", "q": "その声は ＿＿ ＿＿ ★ ＿＿。", "pieces": ["というか", "温かい", "というか、安心する", "優しい"], "star": 2, "why": "その声は優しいというか温かいというか、安心する。 A + というか + B + というか.", "order": [3, 0, 1, 2], "shuffled": true}
+ ]
+}
