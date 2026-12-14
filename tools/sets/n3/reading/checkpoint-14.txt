@@ -9,7 +9,7 @@
 母には帰る日を知らせないで。誕生日の朝、突然帰って驚かせたいんだ。駅から歩くから迎えもいらないよ。|ははにはかえるひをしらせないで。たんじょうひのあさ、とつぜんかえっておどろかせたいんだ。えきからあるくからむかえもいらないよ。|Keep my return secret. I want to surprise Mum on her birthday. I'll walk from the station.
 ?兄が頼んだことは何か。|帰る日を秘密にする|駅に来る|母を駅に連れてくる|誕生日を教える|He wants a surprise.
 # short 美術部
-作品の題名はまだ決めなくていいです。今週は作品の大きさだけ教えてください。壁のどこに何をかけるか決めたいのです。|さくひんのだいめいはまだきめなくていいです。こんしゅうはさくひんのおおきさだけおしえてください。かべのどこになんをかけるかきめたいのです。|Titles can wait. Tell us the sizes this week so we can plan wall space.
+作品の題名はまだ決めなくていいです。今週は作品の大きさだけ教えてください。壁のどこに何をかけるか決めたいのです。|さくひんのだいめいはまだきめなくていいです。こんしゅうはさくひんのおおきさだけおしえてください。かべのどこになにをかけるかきめたいのです。|Titles can wait. Tell us the sizes this week so we can plan wall space.
 ?今週必要な情報は何か。|作品の大きさ|題名|作者の年齢|値段|Size determines where to hang each work.
 # mid 古い写真
 祖父は写真を撮るのが好きだった。家族の写真は何百枚もあるのに、祖父が写っているものはほとんどない。最近、昔の家を写した写真を大きくしてみた。すると、窓にカメラを持った祖父が小さく写っていた。子供のころは失敗した写真だと思っていたが、今ではこれが一番大切な一枚だ。|そふはしゃしんをとるのがすきだった。かぞくのしゃしんはなんびゃくまいもあるのに、そふがうつっているものはほとんどない。さいきん、むかしのいえをうつしたしゃしんをおおきくしてみた。すると、まどにカメラをもったそふがちいさくうつっていた。こどものころはしっぱいしたしゃしんだとおもっていたが、いまではこれがいちばんたいせつないちまいだ。|Grandpa took hundreds of family photos but rarely appeared. Enlarging a photo of our old house revealed him holding his camera in the window reflection. I once thought the photo a failure. Now I treasure it most.

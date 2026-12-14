@@ -1,7 +1,7 @@
 n3-l74-v1|くにの（　）がとうひょうする。|こくみん|よそう|かんらん|すききらい|こくみん (kokumin) — people (of a country); nation; citizen
 n3-l74-v2|ちいきの（　）とともにかいがんをそうじした。|ひとびと|やくそくごと|ぶた|えがお|We cleaned the beach together with local residents.
 n3-l74-v3|（　）なかいぎをひらく。|こくさいてき|じゆう|こうふく|げひん|こくさいてき (kokusaiteki) — international; worldwide; cross-border
-n3-l74-v4|にっぽんでおおくの（　）とはなす。|にほんじん|うんどうじょう|おまけ|ねんし|にほんじん (nihonjin) — Japanese person
+n3-l74-v4|にほんでおおくの（　）とはなす。|にほんじん|うんどうじょう|おまけ|ねんし|にほんじん (nihonjin) — Japanese person
 n3-l74-v5|せかいの（　）をまなぶ。|しゅうきょう|く|じきゅう|きにゅう|しゅうきょう (shuukyou) — religion; religious affiliation; belief
 n3-l74-v6|あたらしい（　）をつくる。|せいど|しゅざい|よそく|れい|せいど (seido) — system; institution; organization
 n3-l74-v7|きょういくをうける（　）がある。|けんり|まんせき|もうしで|せいしゃいん|けんり (kenri) — right; privilege

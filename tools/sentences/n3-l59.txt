@@ -14,7 +14,7 @@ n3-l59-v13|まいつき（　）をはらう。|かいひ|かんそう|じゅう
 n3-l59-v14|ごぜんのぶはこどもむけでいちじかん。ごごのぶはおとなむけでにじかん。どちらもこうえんに（　）し、えきでかいさんします。うてんちゅうし。|しゅうごう|ふうけい|けっしん|にゅうじょうけん|The morning walk is for children and lasts one hour. Adults walk two hours in the afternoon. Meet at the park and finish at the station. Rain cancels both.
 n3-l59-v15|ゆうじんの（　）にでる。|あつまり|こうし|しゅうにゅう|すうがく|あつまり (atsumari) — gathering; meeting; assembly
 n3-l59-v16|けっこんの（　）をおくる。|いわい|こうねつひ|ホーム|トンネル|いわい (iwai) — congratulation; congratulations; celebration
-n3-l59-v17|えいがはわたくしの（　）だ。|ごらく|はやおき|こうきょうしせつ|どりょく|ごらく (goraku) — amusement; entertainment; recreation
+n3-l59-v17|えいがはわたしの（　）だ。|ごらく|はやおき|こうきょうしせつ|どりょく|ごらく (goraku) — amusement; entertainment; recreation
 n3-l59-v18|（　）にしゅみをたのしむ。|よか|ほけん|どうろ|いどう|よか (yoka) — leisure; leisure time; spare time
 n3-l59-v19|きゅうじつに（　）する。|がいしゅつ|はっそう|しょどう|まさか|がいしゅつ (gaishutsu) — going out; outing; leaving (one's home, office, etc.)
 n3-l59-v20|こどもにとって（　）はたいせつだ。|あそび|せいぶつ|いっしゅう|ほうこく|Play matters to children.
@@ -32,7 +32,7 @@ n3-l59-v31|きょうぎじょうで（　）をおこなう。|きょうぎ|か�
 n3-l59-v32|（　）はいちどもやすむことなくはしりつづけた。|せんしゅ|そだちざかり|わりかん|うる|The athlete kept running without taking a single break.
 n3-l59-v33|（　）がしんぱいでたまらない。|けっか|てつだい|こめつぶ|じょうきゃく|I'm terribly worried about the result.
 n3-l59-v34|チームの（　）をよろこぶ。|しょうり|ひざし|いかり|おじぎ|しょうり (shouri) — victory; triumph; win
-n3-l59-v35|いちてんさでわたくしの（　）だ。|かち|しょうがい|せいふ|しつど|かち (kachi) — win; victory
+n3-l59-v35|いちてんさでわたしの（　）だ。|かち|しょうがい|せいふ|しつど|かち (kachi) — win; victory
 n3-l59-v36|いちどの（　）であきらめない。|まけ|くやくしょ|ツアー|パスワード|まけ (make) — defeat; loss; losing (a game)
 n3-l59-v37|どうてんで（　）になる。|ひきわけ|せいねんがっぴ|おまけ|じゅよう|ひきわけ (hikiwake) — draw (in competition); tie game
 n3-l59-v38|つよいあいてと（　）する。|たいせん|かち|さんこうしょ|ちゅういほう|たいせん (taisen) — fighting (against); taking on (an opponent); facing

@@ -1,4 +1,4 @@
-n3-l61-v1|にっぽんごを（　）する。|がくしゅう|さぎょう|かざむき|こうずい|がくしゅう (gakushuu) — learning; study
+n3-l61-v1|にほんごを（　）する。|がくしゅう|さぎょう|かざむき|こうずい|がくしゅう (gakushuu) — learning; study
 n3-l61-v2|だいがくで（　）をふかめる。|がくもん|よきん|やりとり|ろくが|がくもん (gakumon) — study; scholarship; learning
 n3-l61-v3|がっこうの（　）をえらぶ。|きょうか|たすう|ひしょち|へんきん|きょうか (kyouka) — subject; curriculum
 n3-l61-v4|（　）をひらいてよむ。|きょうかしょ|じまん|よごれ|いはん|きょうかしょ (kyoukasho) — textbook; coursebook; schoolbook
@@ -40,7 +40,7 @@ n3-l61-v39|（　）をこえにだしてよむ。|ぶんしょう|きたい|こ
 n3-l61-v40|（　）をまなぶ。|ごがく|いかり|あんないじょ|ペットボトル|ごがく (gogaku) — study of foreign languages
 n3-l61-v41|もんだいの（　）をかくにんする。|せいかい|てづくり|りょっか|ちちおや|せいかい (seikai) — correct answer; right solution; correct interpretation
 n3-l61-v42|こうしきを（　）する。|あんき|だいひょうさく|しょくぎょう|ひざし|あんき (anki) — memorization; memorisation; learning by heart
-n3-l61-v43|わたくしはけいさんが（　）だ。|にがて|せいじょう|ひみつ|めんどう|にがて (nigate) — poor (at); weak (in); not very good (at)
+n3-l61-v43|わたしはけいさんが（　）だ。|にがて|せいじょう|ひみつ|めんどう|にがて (nigate) — poor (at); weak (in); not very good (at)
 n3-l61-v44|あにはえいごが（　）だ。|とくい|おとく|しんせん|ふこう|とくい (tokui) — satisfaction; pride; triumph
 n3-l61-v45|せつめいを（　）する。|りかい|はってん|もくてきち|スマホ|りかい (rikai) — understanding; comprehension; appreciation
 n3-l61-v46|れきしを（　）。|まなぶ|たえる|やとう|はれる|まなぶ (manabu) — to learn; to study; to take lessons in
@@ -57,7 +57,7 @@ n3-l61-v56|べんきょうに（　）する。|しゅうちゅう|しよう|か
 n3-l61-v57|しけんにおちたとしても、（　）はむだにならない。|どりょく|むだづかい|じすい|まめ|Even if I failed the exam, my efforts wouldn't be wasted.
 n3-l61-v58|ぶんぽうの（　）をまなぶ。|きほん|ぶんかさい|もじにゅうりょく|ごうう|きほん (kihon) — basics; fundamentals; basis
 n3-l61-v59|ちしきを（　）する。|おうよう|ばあい|いちりゅう|かんこうきゃく|おうよう (ouyou) — (practical) application; putting to practical use
-n3-l61-v60|にっぽんごの（　）をかためる。|きそ|じつげん|しげん|ねさげ|きそ (kiso) — foundation; basis
+n3-l61-v60|にほんごの（　）をかためる。|きそ|じつげん|しげん|ねさげ|きそ (kiso) — foundation; basis
 n3-l61-v61|かいわが（　）する。|じょうたつ|まとめ|てんそう|たいざい|じょうたつ (joutatsu) — improvement (e.g. in skill, ability); advance; progress
 n3-l61-v62|（　）のじゅぎょうにでる。|ひっしゅう|けいき|しょうこ|どうか|ひっしゅう (hisshuu) — required (subject)
 n3-l61-v63|じゅぎょうごの（　）にさんかする。|かがいかつどう|ねあがり|すうじつ|かんせい|かがいかつどう (kagaikatsudou) — extracurricular activities

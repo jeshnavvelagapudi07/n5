@@ -1,5 +1,5 @@
 n3-l70-v1|（　）にふれる。|げいじゅつ|きねんひん|アクセス|そんちょう|げいじゅつ (geijutsu) — art; the arts
-n3-l70-v2|にっぽんの（　）をまもる。|でんとう|かみぶくろ|うちあわせ|いそぎ|でんとう (dentou) — tradition; convention
+n3-l70-v2|にほんの（　）をまもる。|でんとう|かみぶくろ|うちあわせ|いそぎ|でんとう (dentou) — tradition; convention
 n3-l70-v3|えど（　）をまなぶ。|じだい|プログラム|せっきゃく|えらびかた|じだい (jidai) — period; epoch; era
 n3-l70-v4|（　）のしゃかいをかんがえる。|げんだい|いそぎ|かんじゃ|そんけい|げんだい (gendai) — present age; present day; contemporary
 n3-l70-v5|（　）のゆめをかたる。|みらい|こうじひ|せいさん|きょうぎじょう|みらい (mirai) — (distant) future
@@ -22,9 +22,9 @@ n3-l70-v21|むかしの（　）をかたる。|ものがたり|けっしょう�
 n3-l70-v22|みじかい（　）をかく。|し|かいものぶくろ|ほうめん|しゅうちゅう|し (shi) — poem; poetry; verse
 n3-l70-v23|こどもに（　）をよむ。|どうわ|こうすいかくりつ|しつぼう|やっきょく|どうわ (douwa) — children's story; fairy tale
 n3-l70-v24|ふるい（　）をまなぶ。|けんちく|えがお|ちょくつう|じっか|けんちく (kenchiku) — construction; architecture (of buildings)
-n3-l70-v25|にっぽんの（　）をさんぽする。|ていえん|わらい|ちんぎん|ひろう|ていえん (teien) — garden; park
+n3-l70-v25|にほんの（　）をさんぽする。|ていえん|わらい|ちんぎん|ひろう|ていえん (teien) — garden; park
 n3-l70-v26|はなびたいかいで（　）をきる。|ゆかた|じじつ|こうかん|まどぐち|ゆかた (yukata) — yukata; light cotton kimono worn in the summer or used as a bathrobe
-n3-l70-v27|にっぽんの（　）をきる。|わふく|かいし|みとおし|しゃない|わふく (wafuku) — Japanese clothes
+n3-l70-v27|にほんの（　）をきる。|わふく|かいし|みとおし|しゃない|わふく (wafuku) — Japanese clothes
 n3-l70-v28|おちゃと（　）をたのしむ。|わがし|かんしょう|じっさい|はきけ|わがし (wagashi) — wagashi; traditional Japanese confectionery
 n3-l70-v29|はなをいける（　）をまなぶ。|かどう|そくほう|じすい|どうりょう|かどう (kadou) — flower arrangement; floral art; ikebana
 n3-l70-v30|ふででかく（　）をならう。|しょどう|せんたくし|ざせき|うかがい|しょどう (shodou) — calligraphy (esp. Asian calligraphy based on Chinese characters)
@@ -50,7 +50,7 @@ n3-l70-v49|ぶんがくの（　）をよむ。|めいさく|りかい|すきき
 n3-l70-v50|かんこうの（　）をきく。|みどころ|きゅうじょ|じょうだん|レジ|みどころ (midokoro) — point worthy of note; good point; part worth seeing
 n3-l70-v51|がかの（　）をみる。|だいひょうさく|いどう|めやす|しょうひぜい|だいひょうさく (daihyousaku) — most important work (of a writer, artist, etc.); representative work; masterpiece
 n3-l70-v52|むらの（　）をきく。|でんせつ|しょとく|シーツ|ひろう|でんせつ (densetsu) — legend; folklore; tradition
-n3-l70-v53|にっぽん（　）をたびする。|れっとう|でんわばんごう|たっせい|たいおん|れっとう (rettou) — archipelago; chain of islands
+n3-l70-v53|にほん（　）をたびする。|れっとう|でんわばんごう|たっせい|たいおん|れっとう (rettou) — archipelago; chain of islands
 n3-l70-v54|（　）からみれば、みだしがすこしながい。|どくしゃ|さいせい|たび|えいよう|From a reader's point of view, the headline is a little long.
 n3-l70-v55|ほんの（　）にあう。|ちょしゃ|こっせつ|てんぼう|しゅくはくひ|ちょしゃ (chosha) — author (usu. of a particular book); writer
 n3-l70-v56|（　）をかってはいる。|にゅうじょうけん|きょういくひ|ぎょぎょう|こうてい|にゅうじょうけん (nyuujouken) — admission ticket; entrance ticket

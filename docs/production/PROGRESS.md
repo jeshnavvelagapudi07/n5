@@ -2,6 +2,10 @@
 
 Updated incrementally. Newest entry first.
 
+## 2026-12-14 — N3 audit (review of Codex's work)
+
+See docs/n3-audit.md. Fixed: 369 N3 kanji missing from the subset fonts (rebuilt + unit test), 351 wrong kana readings (私→わたくし, 何を→なんを, 日本→にっぽん…) in data and sources + converter fix, n3-exam-browser Playwright import, footer credits. Open: weak N3 sentence questions, short listening scripts, short grammar explanations (prompts in the audit file).
+
 ## 2026-12-14 — N3 lessons 51–75
 
 N3 follows the existing course flow. The 25 lessons include 1,687 words with

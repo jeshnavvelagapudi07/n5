@@ -24,7 +24,7 @@ n3-l63-v23|げんばの（　）をせつめいする。|じょうきょう|か�
 n3-l63-v24|きかいの（　）をしらべる。|じょうたい|ほどう|ちょうき|しえん|じょうたい (joutai) — state; condition; situation
 n3-l63-v25|もんだいを（　）する。|かいけつ|とうばん|へんきん|さほう|かいけつ (kaiketsu) — settlement; solution; resolution
 n3-l63-v26|れんらくの（　）をえらぶ。|しゅだん|ながし|ししゅつ|りようしゃ|しゅだん (shudan) — means; way; method
-n3-l63-v27|いまではまいかい、みほんをみせたあと、ふたりいちくみで（　）をせつめいしあってもらう。わたくしもそばでみみをかたむけ、つぎのじゅぎょうのためにメモをとっている。|てじゅん|こそだて|ねんしゅう|じどう|Now pairs explain the steps to each other after my demonstration. I listen and take notes for the next lesson.
+n3-l63-v27|いまではまいかい、みほんをみせたあと、ふたりいちくみで（　）をせつめいしあってもらう。わたしもそばでみみをかたむけ、つぎのじゅぎょうのためにメモをとっている。|てじゅん|こそだて|ねんしゅう|じどう|Now pairs explain the steps to each other after my demonstration. I listen and take notes for the next lesson.
 n3-l63-v28|（　）をていしゅつする。|ほうこくしょ|きゅうじょ|こうじちゅう|おまけ|ほうこくしょ (houkokusho) — (written) report
 n3-l63-v29|（　）からみると、りようしゃはへっている。|すうじ|しんせき|せんろ|ぞうか|Judging by the figures, the number of users is falling.
 n3-l63-v30|ちゅうもんの（　）をしらべる。|すうりょう|えいようし|たいしょく|きのこ|すうりょう (suuryou) — quantity; volume; amount

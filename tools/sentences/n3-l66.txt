@@ -54,7 +54,7 @@ n3-l66-v53|ふまんがあって（　）をゆう。|もんく|こうつうひ|
 n3-l66-v54|けっかに（　）がある。|ふまん|ひっし|こうへい|ていねい|ふまん (fuman) — dissatisfaction; discontent; displeasure
 n3-l66-v55|グループに（　）する。|なかまいり|ふうけいが|ていでん|せいそう|なかまいり (nakamairi) — joining (a group); becoming a member (of); joining the ranks (of)
 n3-l66-v56|なんでもはなせる（　）だ。|あいだがら|りれきしょ|しゃしんか|こうじ|あいだがら (aidagara) — relationship; relation; terms (good, friendly, etc.)
-n3-l66-v57|わたくしとかれは（　）だ。|おないどし|りょひ|かんせい|しょくよく|おないどし (onaidoshi) — the same age
+n3-l66-v57|わたしとかれは（　）だ。|おないどし|りょひ|かんせい|しょくよく|おないどし (onaidoshi) — the same age
 n3-l66-v58|ともだちとの（　）をまもる。|やくそくごと|うんちん|けいじばん|いんさつ|やくそくごと (yakusokugoto) — promise; vow; engagement
 n3-l66-v59|メールの（　）をする。|やりとり|こんちゅう|こてん|ぼうさい|やりとり (yaritori) — giving and taking; exchange (of letters); arguing back and forth
 n3-l66-v60|ながい（　）がある。|つきあい|ししゅつ|きのこ|しょうみきげん|つきあい (tsukiai) — association; socializing; socialising

@@ -31,7 +31,7 @@ n3-l69-v30|（　）にとどける。|かくじつ|はで|てきせつ|ふこ�
 n3-l69-v31|（　）なもんだいだ。|じゅうだい|せいけつ|かんけつ|ひろびろ|じゅうだい (juudai) — serious; important; significant
 n3-l69-v32|（　）にえらぶ。|しんちょう|しょうじき|きろくてき|かび|しんちょう (shinchou) — careful; cautious; prudent
 n3-l69-v33|しんきろくに（　）。|いどむ|あたためる|あたたまる|さそいあう|いどむ (idomu) — to challenge to (a fight, game, etc.); to throw down the gauntlet; to contend for
-n3-l69-v34|こんなんを（　）。|のりこえる|にる|ゆめみる|たちよる|のりこえる (norikoeru) — to climb over; to get over; to cross (a mountain)
+n3-l69-v34|こんなにを（　）。|のりこえる|にる|ゆめみる|たちよる|のりこえる (norikoeru) — to climb over; to get over; to cross (a mountain)
 n3-l69-v35|ぜんりょくを（　）。|つくす|たたむ|すむ|ささえる|つくす (tsukusu) — to use up; to exhaust; to run out of
 n3-l69-v36|さいごまできぼうを（　）ことなくすすんだ。|うしなう|ながれる|あらたまる|くるしむ|We went forward without losing hope until the end.
 n3-l69-v37|けいけんを（　）。|うる|ダウンロード|じたい|こきゅう|うる (uru) — to be able to ...; can ...

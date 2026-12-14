@@ -34,8 +34,8 @@ n3-l57-v33|ぶかい（　）をわたる。|たに|かだい|ひなん|ひと�
 n3-l57-v34|（　）からしたをみる。|さんちょう|にほんじん|せいきゅう|きゅうじん|さんちょう (sanchou) — summit (of a mountain)
 n3-l57-v35|（　）でしまへわたる。|そらのびん|おかまいなく|しょうらいのゆめ|おさきにしつれいします|そらのびん (soranobin) — flight (plane)
 n3-l57-v36|かいがいへは（　）にのる。|こくさいせん|けんちく|ちちおや|ちじょう|こくさいせん (kokusaisen) — international air route
-n3-l57-v37|にっぽんのなかを（　）でいどうする。|こくないせん|しゃざい|ひび|しげん|こくないせん (kokunaisen) — domestic air route; domestic airline (company)
-n3-l57-v38|にっぽんを（　）する。|しゅっこく|きょうちょう|あんき|てんいん|しゅっこく (shukkoku) — departure from a country; leaving a country
+n3-l57-v37|にほんのなかを（　）でいどうする。|こくないせん|しゃざい|ひび|しげん|こくないせん (kokunaisen) — domestic air route; domestic airline (company)
+n3-l57-v38|にほんを（　）する。|しゅっこく|きょうちょう|あんき|てんいん|しゅっこく (shukkoku) — departure from a country; leaving a country
 n3-l57-v39|がいこくに（　）する。|にゅうこく|ねあげ|さんぎょう|はっそう|にゅうこく (nyuukoku) — entry into a country
 n3-l57-v40|（　）でにもつをみせる。|ぜいかん|ちょくつう|しょくば|せいとう|ぜいかん (zeikan) — customs; customs house
 n3-l57-v41|ひこうきに（　）する。|とうじょう|ふうふ|かいせつ|こうじ|とうじょう (toujou) — embarkation; boarding (a ship or aircraft)

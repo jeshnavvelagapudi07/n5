@@ -459,14 +459,14 @@
    "why": "たべずに → あさごはんをたべずにでかけた。 Connect a skipped action to what happens instead. This is a little more formal than ないで."
   },
   "n3-l53-q7": {
-   "q": "こんにちちゅうに ＿＿ ★ ＿＿ ＿＿。",
+   "q": "きょうじゅうに ＿＿ ★ ＿＿ ＿＿。",
    "pieces": [
     "きろう",
     "れいぞうこの",
     "つかい",
     "にくを"
    ],
-   "why": "こんにちちゅうにれいぞうこのにくをつかいきろう。 V-stem + きる."
+   "why": "きょうじゅうにれいぞうこのにくをつかいきろう。 V-stem + きる."
   },
   "n3-l53-q8": {
    "q": "このみせでは ＿＿ ★ ＿＿ ＿＿。",
@@ -789,24 +789,24 @@
    "why": "はしをわたっているさいちゅうにかぜがつよくなった。 V-ている / N + の + さいちゅうに."
   },
   "n3-l56-q10": {
-   "q": "わたくしは ＿＿ ＿＿ ★ ＿＿。",
+   "q": "わたしは ＿＿ ＿＿ ★ ＿＿。",
    "pieces": [
     "ちこくした",
     "まちがえた",
     "のりばを",
     "せいで"
    ],
-   "why": "わたくしはのりばをまちがえたせいでちこくした。 V-plain / i-adj / na-adj + な / N + の + せいで."
+   "why": "わたしはのりばをまちがえたせいでちこくした。 V-plain / i-adj / na-adj + な / N + の + せいで."
   },
   "n3-l57-q1": {
-   "q": "このほんははじめてにっぽんにくるひと（　）かかれた。",
+   "q": "このほんははじめてにほんにくるひと（　）かかれた。",
    "choices": [
     "むけに",
     "ばかりに",
     "についての",
     "ごとで"
    ],
-   "why": "むけに → このほんははじめてにっぽんにくるひとむけにかかれた。 Identify the group a service or product was deliberately designed for."
+   "why": "むけに → このほんははじめてにほんにくるひとむけにかかれた。 Identify the group a service or product was deliberately designed for."
   },
   "n3-l57-q2": {
    "q": "このさかはきゅうで、ちいさなこども（　）ではない。",
@@ -1099,14 +1099,14 @@
    "why": "これはしゅみというよりしごとだ。 plain clause / N + というより."
   },
   "n3-l60-q1": {
-   "q": "わたくしはボランティア（　）まつりをてつだった。",
+   "q": "わたしはボランティア（　）まつりをてつだった。",
    "choices": [
     "として",
     "をちゅうしんに",
     "につれて",
     "をつうじた"
    ],
-   "why": "として → わたくしはボランティアとしてまつりをてつだった。 Name the role or capacity in which someone acts or something is used."
+   "why": "として → わたしはボランティアとしてまつりをてつだった。 Name the role or capacity in which someone acts or something is used."
   },
   "n3-l60-q2": {
    "q": "こうつうあんぜん（　）しりょうをくばった。",
@@ -1129,14 +1129,14 @@
    "why": "について → きんじょのもんだいについていけんをきいた。 Name the subject of speaking, writing, learning or thinking."
   },
   "n3-l60-q4": {
-   "q": "ひとりぐらしのわたくし（　）、きんじょのひとはかぞくのようだ。",
+   "q": "ひとりぐらしのわたし（　）、きんじょのひとはかぞくのようだ。",
    "choices": [
     "によって",
     "のたびに",
     "にとって",
     "にそう"
    ],
-   "why": "にとって → ひとりぐらしのわたくしにとって、きんじょのひとはかぞくのようだ。 Identify the person or group whose needs or judgement matter."
+   "why": "にとって → ひとりぐらしのわたしにとって、きんじょのひとはかぞくのようだ。 Identify the person or group whose needs or judgement matter."
   },
   "n3-l60-q5": {
    "q": "せんせい（　）がっこうのみなさんにおれいをいいたい。",
@@ -1299,24 +1299,24 @@
    "why": "このがっこうではまいあさほんをよむことになっている。 V-dict / V-ない + ことになっている."
   },
   "n3-l62-q1": {
-   "q": "いそいでいたのに、わたくしはてんちょうにいちじかんも（　）。",
+   "q": "いそいでいたのに、わたしはてんちょうにいちじかんも（　）。",
    "choices": [
     "ざんぎょうしてあげた",
     "ざんぎょうさせられた",
     "ざんぎょうさせた",
     "ざんぎょうしたがった"
    ],
-   "why": "ざんぎょうさせられた → いそいでいたのに、わたくしはてんちょうにいちじかんもざんぎょうさせられた。 The subject is made to act, usually against their wishes. Mark the person imposing the action with に."
+   "why": "ざんぎょうさせられた → いそいでいたのに、わたしはてんちょうにいちじかんもざんぎょうさせられた。 The subject is made to act, usually against their wishes. Mark the person imposing the action with に."
   },
   "n3-l62-q2": {
-   "q": "わたくしもさんかしたい。かいぎに（　）ほしい。",
+   "q": "わたしもさんかしたい。かいぎに（　）ほしい。",
    "choices": [
     "だしたら",
     "ださせて",
     "でて",
     "でられて"
    ],
-   "why": "ださせて → わたくしもさんかしたい。かいぎにださせてほしい。 State that you want someone to let you do something."
+   "why": "ださせて → わたしもさんかしたい。かいぎにださせてほしい。 State that you want someone to let you do something."
   },
   "n3-l62-q3": {
    "q": "らいげつ、しやくしょ（　）せつめいかいをひらきます。",
@@ -1359,24 +1359,24 @@
    "why": "いがいに → せいふくいがいによういするものはありますか。 Exclude one item from a larger group, or introduce an extra item beyond it."
   },
   "n3-l62-q7": {
-   "q": "わたくしは ＿＿ ＿＿ ★ ＿＿。",
+   "q": "わたしは ＿＿ ＿＿ ★ ＿＿。",
    "pieces": [
     "かちょうに",
     "せつめい",
     "なんども",
     "させられた"
    ],
-   "why": "わたくしはかちょうになんどもせつめいさせられた。 Group I あ-row + せられる / Group II stem + させられる."
+   "why": "わたしはかちょうになんどもせつめいさせられた。 Group I あ-row + せられる / Group II stem + させられる."
   },
   "n3-l62-q8": {
    "q": "いちどでいいから ＿＿ ＿＿ ★ ＿＿。",
    "pieces": [
     "やらせて",
     "ほしい",
-    "わたくしにも",
+    "わたしにも",
     "そのしごとを"
    ],
-   "why": "いちどでいいからわたくしにもそのしごとをやらせてほしい。 V-causative て-form + ほしい."
+   "why": "いちどでいいからわたしにもそのしごとをやらせてほしい。 V-causative て-form + ほしい."
   },
   "n3-l62-q9": {
    "q": "あくてんこうの ＿＿ ★ ＿＿ ＿＿。",
@@ -1609,24 +1609,24 @@
    "why": "せつめいして → もういちどせつめいしていただけないでしょうか。 Give the listener room to decline by asking indirectly whether a favour is possible."
   },
   "n3-l65-q2": {
-   "q": "きょかをいただいたので、わたくしがはっぴょう（　）いただきます。",
+   "q": "きょかをいただいたので、わたしがはっぴょう（　）いただきます。",
    "choices": [
     "させる",
     "くださって",
     "させて",
     "なさって"
    ],
-   "why": "させて → きょかをいただいたので、わたくしがはっぴょうさせていただきます。 Acknowledge that someone is allowing you to do something that benefits you."
+   "why": "させて → きょかをいただいたので、わたしがはっぴょうさせていただきます。 Acknowledge that someone is allowing you to do something that benefits you."
   },
   "n3-l65-q3": {
-   "q": "うけつけかかり「わたくしがおへやまでごあんない（　）」",
+   "q": "うけつけかかり「わたしがおへやまでごあんない（　）」",
    "choices": [
     "いたします",
     "くださいます",
     "いらっしゃいます",
     "なさいます"
    ],
-   "why": "いたします → うけつけかかり「わたくしがおへやまでごあんないいたします」 Lower the speaker's own action when doing something for a guest or customer."
+   "why": "いたします → うけつけかかり「わたしがおへやまでごあんないいたします」 Lower the speaker's own action when doing something for a guest or customer."
   },
   "n3-l65-q4": {
    "q": "もうすこしゆっくりお（　）ねがえますか。",
@@ -1689,14 +1689,14 @@
    "why": "こちらのないようをごかくにんねがえますか。 お + V-stem / ご + action N + ねがえますか."
   },
   "n3-l65-q10": {
-   "q": "わたくしどもは ＿＿ ★ ＿＿ ＿＿。",
+   "q": "わたしどもは ＿＿ ★ ＿＿ ＿＿。",
    "pieces": [
     "えいぎょうして",
     "すいようひに",
     "まいしゅう",
     "おります"
    ],
-   "why": "わたくしどもはまいしゅうすいようひにえいぎょうしております。 V-て + おります."
+   "why": "わたしどもはまいしゅうすいようひにえいぎょうしております。 V-て + おります."
   },
   "n3-l66-q1": {
    "q": "きょうだいだったんですね。なるほど、かおがにている（　）。",
@@ -1729,14 +1729,14 @@
    "why": "わけではない → てがみをかかないからといって、きみをわすれたわけではない。 Correct an inference without rejecting every part of what someone said."
   },
   "n3-l66-q4": {
-   "q": "まだともだちがまっている。わたくしだけさきにかえる（　）。",
+   "q": "まだともだちがまっている。わたしだけさきにかえる（　）。",
    "choices": [
     "ことにいかない",
     "ことのない",
     "わけにはいかない",
     "わけもなく"
    ],
-   "why": "わけにはいかない → まだともだちがまっている。わたくしだけさきにかえるわけにはいかない。 Explain why a promise, duty or social rule prevents you from doing something that would otherwise be possible."
+   "why": "わけにはいかない → まだともだちがまっている。わたしだけさきにかえるわけにはいかない。 Explain why a promise, duty or social rule prevents you from doing something that would otherwise be possible."
   },
   "n3-l66-q5": {
    "q": "もうあやまってくれたから、なんども（　）ことはないよ。",
@@ -2029,14 +2029,14 @@
    "why": "くらいなら → ともだちをうらぎるくらいなら、じぶんがそんをするほうがましだ。 Describe an option you dislike so much that you would prefer the alternative, even if it is difficult."
   },
   "n3-l69-q4": {
-   "q": "じかんをくれれば、できない（　）けれど、こんにちちゅうはむりだ。",
+   "q": "じかんをくれれば、できない（　）けれど、きょうじゅうはむりだ。",
    "choices": [
     "ことはない",
     "ものだけ",
     "ことにして",
     "ためでは"
    ],
-   "why": "ことはない → じかんをくれれば、できないことはないけれど、こんにちちゅうはむりだ。 Soften a positive answer by denying that something is impossible. This often suggests hesitation or a condition."
+   "why": "ことはない → じかんをくれれば、できないことはないけれど、きょうじゅうはむりだ。 Soften a positive answer by denying that something is impossible. This often suggests hesitation or a condition."
   },
   "n3-l69-q5": {
    "q": "なんどしっぱいしても、（　）ことなくけんきゅうをつづけた。",
@@ -2059,14 +2059,14 @@
    "why": "ごうかくして → こんどこそ、かならずしけんにごうかくしてみせる。 Promise to achieve something and show the result through your actions."
   },
   "n3-l69-q7": {
-   "q": "わたくしはたとえ ＿＿ ★ ＿＿ ＿＿。",
+   "q": "わたしはたとえ ＿＿ ★ ＿＿ ＿＿。",
    "pieces": [
     "ちょうせんを",
     "まけても",
     "つづける",
     "なんど"
    ],
-   "why": "わたくしはたとえなんどまけてもちょうせんをつづける。 たとえ + V-ても / i-adj + くても / N or na-adj + でも."
+   "why": "わたしはたとえなんどまけてもちょうせんをつづける。 たとえ + V-ても / i-adj + くても / N or na-adj + でも."
   },
   "n3-l69-q8": {
    "q": "いまから ＿＿ ★ ＿＿ ＿＿。",
@@ -2109,14 +2109,14 @@
    "why": "のように → ぶたいのゆきはまるでほんもののようにみえた。 Make a vivid comparison by saying that the scene is almost like something else."
   },
   "n3-l70-q2": {
-   "q": "ほんとうはなんもわからなかったが、（　）ふりをした。",
+   "q": "ほんとうはなにもわからなかったが、（　）ふりをした。",
    "choices": [
     "わかろう",
     "わかって",
     "わかった",
     "わかり"
    ],
-   "why": "わかった → ほんとうはなんもわからなかったが、わかったふりをした。 Behave as if something were true even though you know it is not."
+   "why": "わかった → ほんとうはなにもわからなかったが、わかったふりをした。 Behave as if something were true even though you know it is not."
   },
   "n3-l70-q3": {
    "q": "このさくひんでは、ひかりとかげ（　）じかんのながれをあらわしている。",
@@ -2499,14 +2499,14 @@
    "why": "まちのせいちょうとともにもりがへった。 N / V-dict + とともに."
   },
   "n3-l74-q1": {
-   "q": "みずとしょくりょうさえ（　）、ほかにはなんもいらない。",
+   "q": "みずとしょくりょうさえ（　）、ほかにはなにもいらない。",
    "choices": [
     "あっても",
     "あったから",
     "あるのに",
     "あれば"
    ],
-   "why": "あれば → みずとしょくりょうさえあれば、ほかにはなんもいらない。 Emphasize a single condition as sufficient for a result. Other conditions are treated as less important."
+   "why": "あれば → みずとしょくりょうさえあれば、ほかにはなにもいらない。 Emphasize a single condition as sufficient for a result. Other conditions are treated as less important."
   },
   "n3-l74-q2": {
    "q": "このせいどはわかもの（　）、こうれいしゃもりようできる。",
@@ -2693,10 +2693,10 @@
    "pieces": [
     "したら",
     "じかんを",
-    "なんを",
+    "なにを",
     "もどせると"
    ],
-   "why": "もしじかんをもどせるとしたらなんをかえたいですか？ Plain clause + としたら."
+   "why": "もしじかんをもどせるとしたらなにをかえたいですか？ Plain clause + としたら."
   },
   "n3-cp11-r1-q1": {
    "q": "［１］",
@@ -2869,7 +2869,7 @@
    "why": "The indoor show continues."
   },
   "n3-cp12-r4-q1": {
-   "q": "しゃしんだけではなんがむずかしかったか。",
+   "q": "しゃしんだけではなにがむずかしかったか。",
    "choices": [
     "たてものをさがすこと",
     "えきへもどること",
@@ -2879,7 +2879,7 @@
    "why": "Photos failed to recover daily events."
   },
   "n3-cp12-r4-q2": {
-   "q": "いまはなんをきろくするか。",
+   "q": "いまはなにをきろくするか。",
    "choices": [
     "であったひとのことば",
     "たてもののたかさ",
@@ -2979,7 +2979,7 @@
    "why": "The initial assumption was lack of interest."
   },
   "n3-cp13-r4-q2": {
-   "q": "いまのかいぎではなんをするか。",
+   "q": "いまのかいぎではなにをするか。",
    "choices": [
     "さんにんだけがきめる",
     "そのばでぎだいをえらぶ",
@@ -3189,12 +3189,12 @@
    "why": "The newspaper combines multiple interests."
   },
   "n3-cp15-r5-q1": {
-   "q": "あめのだいいちきんようひ、なんをだせるか。",
+   "q": "あめのだいいちきんようひ、なにをだせるか。",
    "choices": [
     "かみだけ",
     "かみとびん",
     "びんだけ",
-    "なんもだせない"
+    "なにもだせない"
    ],
    "why": "Only paper collection changes in rain."
   },
@@ -3304,7 +3304,7 @@
     "つくるまえにてをあらうりゆうをおしえた。",
     "まぜるどうぐのなまえをただしくおしえた。",
     "みずをなんかいにわけていれるかつたえた。",
-    "なんをみてまぜおわりをはんだんするかつたえた。"
+    "なにをみてまぜおわりをはんだんするかつたえた。"
    ],
    "why": "The child gave a visible stopping point, when no white flour remains."
   },
@@ -3334,7 +3334,7 @@
     "おやはすなばからはなれてやすみたがる。",
     "じかんやすごしかたによってすわりたいばしょがかわる。",
     "かわのほうをむいてすわるひとはひとりもいない。",
-    "きのもとではあさからいちにちちゅうしんぶんをよむひとがおおい。"
+    "きのもとではあさからいちにちじゅうしんぶんをよむひとがおおい。"
    ],
    "why": "Reading, sharing lunch and supervising children called for different positions."
   },
@@ -3402,9 +3402,9 @@
    "q": "あす、でんどうじてんしゃを2じかんかりたいひとは、どうしなければならないか。",
    "choices": [
     "あすちょくせつこうにいき、みなとにかえす。",
-    "こんにちちゅうによやくし、えきまえにかえす。",
+    "きょうじゅうによやくし、えきまえにかえす。",
     "あすえきまえでよやくし、みなとにかえす。",
-    "こんにちちゅうによやくし、あすはみなとにかえす。"
+    "きょうじゅうによやくし、あすはみなとにかえす。"
    ],
    "why": "Electric bikes require advance booking and must return to the harbour."
   },
@@ -3464,7 +3464,7 @@
     "じゅうじじゅうふんになってからへやにはいる。",
     "じゅうじじゅうふんまでにがめんをそうさする。",
     "あさきゅうじまでにうけつけにれんらくする。",
-    "ひとがいればなんもするひつようはない。"
+    "ひとがいればなにもするひつようはない。"
    ],
    "why": "Ten o'clock bookings have the usual ten-minute window. Only nine o'clock bookings are exempt."
   },
@@ -3549,7 +3549,7 @@
    "why": "The question shifted the focus to what listeners could use right away."
   },
   "n3-mock2-r7-q3": {
-   "q": "さいごのだんらくから、なんがわかるか。",
+   "q": "さいごのだんらくから、なにがわかるか。",
    "choices": [
     "ひるやすみにもういちどはっぴょうすることになった。",
     "ほかのぶしょではそのソフトをつかえなかった。",
@@ -3571,7 +3571,7 @@
   "n3-mock2-r8-q2": {
    "q": "となりのひとがいすのしゅうりをたのまなかったのはなぜか。",
    "choices": [
-    "なんもかえさずになんどもたのむのはわるいとおもったから",
+    "なにもかえさずになんどもたのむのはわるいとおもったから",
     "ちちはもうどうぐをもっていないとおもったから",
     "かぐをなおすおかねがたりなかったから",
     "じぶんでなおすじかんができたから"
@@ -3669,7 +3669,7 @@
    "why": "よりも sets shopping as the standard for comparison."
   },
   "n3-mock3-r2-q1": {
-   "q": "ははがさいごになんもいわないのは、どうしてか。",
+   "q": "ははがさいごになにもいわないのは、どうしてか。",
    "choices": [
     "ゆうじんがはなしはじめるのをまっているから",
     "ろくおんがおわったかたしかめたいから",
@@ -3703,13 +3703,13 @@
    "choices": [
     "ぜんじつのごごさんじまでにでんわし、みせでうけとるじかんをつたえる。",
     "とうじつにでんわして、はいたつをさんじゅうふんおそくしてもらう。",
-    "なんもしないで、いつものじこくにはいたつをまつ。",
+    "なにもしないで、いつものじこくにはいたつをまつ。",
     "すいようひのあさ、みせでちゅうもんしなおす。"
    ],
    "why": "The offered alternative is shop pickup arranged by Tuesday afternoon."
   },
   "n3-mock3-r6-q1": {
-   "q": "せんせいはなんを「おしい」とおもったか。",
+   "q": "せんせいはなにを「おしい」とおもったか。",
    "choices": [
     "しのしゅうしゅうしゃをまいあさまたせること",
     "あさのそうじにじかんをかけないこと",
@@ -3729,7 +3729,7 @@
    "why": "The leaves still had their original shape when the pupils looked in."
   },
   "n3-mock3-r6-q3": {
-   "q": "おんどをはかったけっかからなんがわかったか。",
+   "q": "おんどをはかったけっかからなにがわかったか。",
    "choices": [
     "はのなかにはいきものがいなかった。",
     "そとからみえなくてもはのなかでへんかがすすんでいた。",
@@ -3789,7 +3789,7 @@
    "why": "The writer worried that mistakes would affect the audience's view of the finished picture."
   },
   "n3-mock3-r8-q3": {
-   "q": "「ここだね」といったこどもはなんをみつけたか。",
+   "q": "「ここだね」といったこどもはなにをみつけたか。",
    "choices": [
     "えのしたにかいてあったさくしゃのなまえ",
     "えのなかでかおをかきなおしたぶぶん",
@@ -3909,7 +3909,7 @@
    "why": "The front entrance is closed."
   },
   "n3-mock4-r5-q1": {
-   "q": "おしえたいひとはもうしこみのときになんをするか。",
+   "q": "おしえたいひとはもうしこみのときになにをするか。",
    "choices": [
     "ざいりょうをかう",
     "ひつようなざいりょうをかく",
@@ -3929,7 +3929,7 @@
    "why": "The writer wanted to save time."
   },
   "n3-mock4-r6-q2": {
-   "q": "じょうれんきゃくはなんがすきか。",
+   "q": "じょうれんきゃくはなにがすきか。",
    "choices": [
     "いんさつのしごと",
     "ひとりでよむこと",
@@ -3949,7 +3949,7 @@
    "why": "The decision depends on the customers."
   },
   "n3-mock4-r7-q1": {
-   "q": "きょねんからなんがかわったか。",
+   "q": "きょねんからなにがかわったか。",
    "choices": [
     "ふゆにうえる",
     "せんせいだけがそだてる",
@@ -3989,7 +3989,7 @@
    "why": "A newcomer repeatedly lost the way."
   },
   "n3-mock4-r8-q2": {
-   "q": "とけいのなんがもんだいだったか。",
+   "q": "とけいのなにがもんだいだったか。",
    "choices": [
     "こわれていた",
     "じこくがちがった",
@@ -4099,7 +4099,7 @@
    "why": "Fish orders go by email today."
   },
   "n3-mock5-r3-q1": {
-   "q": "なんをつたえるひつようがあるか。",
+   "q": "なにをつたえるひつようがあるか。",
    "choices": [
     "もちてのいろ",
     "かいかんのじゅうしょ",
@@ -4209,7 +4209,7 @@
    "why": "There was a queue."
   },
   "n3-mock5-r8-q3": {
-   "q": "わたくしもですとはどういういみか。",
+   "q": "わたしもですとはどういういみか。",
    "choices": [
     "おなじしごとをしている",
     "いすがたりない",
@@ -4295,7 +4295,7 @@
   },
   "n3-cp11-l6": {
    "choices": [
-    "こんにちちゅうにかえしてくれる？",
+    "きょうじゅうにかえしてくれる？",
     "あとふたかだけかりててもいい？",
     "ふたかごにかしてあげるね。"
    ],
@@ -4844,7 +4844,7 @@
    "choices": [
     "もうきいたことがあるよ。",
     "いいよ。しりょうをおくって。",
-    "わたくしのかわりにいってね。"
+    "わたしのかわりにいってね。"
    ],
    "why": "The reply that addresses 「らいしゅうのはっぴょう、かわってもらえる？」 is 「いいよ。しりょうをおくって。」."
   },
@@ -4862,7 +4862,7 @@
     "では、おことばにあまえて。",
     "おかねをかしてください。"
    ],
-   "why": "The reply that addresses 「きょうはわたくしにはらわせてください。」 is 「では、おことばにあまえて。」."
+   "why": "The reply that addresses 「きょうはわたしにはらわせてください。」 is 「では、おことばにあまえて。」."
   },
   "n3-mock1-l28": {
    "choices": [
@@ -5061,7 +5061,7 @@
     "きのうおくりたいね。",
     "ばこにいれてくれる？"
    ],
-   "why": "The reply that addresses 「このにもつ、こんにちちゅうにとどきそう？」 is 「さっきはいたつにでたそうだよ。」."
+   "why": "The reply that addresses 「このにもつ、きょうじゅうにとどきそう？」 is 「さっきはいたつにでたそうだよ。」."
   },
   "n3-mock2-l23": {
    "choices": [
@@ -5544,10 +5544,10 @@
   "n3-mock4-l23": {
    "choices": [
     "おひさしぶりでした。",
-    "わたくしもいまきたところです。",
+    "わたしもいまきたところです。",
     "おさきにおまちください。"
    ],
-   "why": "The reply that addresses 「おまたせしてすみません。」 is 「わたくしもいまきたところです。」."
+   "why": "The reply that addresses 「おまたせしてすみません。」 is 「わたしもいまきたところです。」."
   },
   "n3-mock4-l24": {
    "choices": [
@@ -5758,11 +5758,11 @@
   },
   "n3-mock5-l20": {
    "choices": [
-    "わたくしもそうおもっていましたよね。",
-    "にっぽんにいってください。",
+    "わたしもそうおもっていましたよね。",
+    "にほんにいってください。",
     "いえ、まだまだです。"
    ],
-   "why": "The reply that addresses 「ずいぶんにっぽんごがじょうずになりましたね。」 is 「いえ、まだまだです。」."
+   "why": "The reply that addresses 「ずいぶんにほんごがじょうずになりましたね。」 is 「いえ、まだまだです。」."
   },
   "n3-mock5-l21": {
    "choices": [

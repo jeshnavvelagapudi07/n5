@@ -54,7 +54,7 @@ n3-l51-v53|おなじしっぱいを（　）。|くりかえす|かきなおす|
 n3-l51-v54|あさのようじを（　）。|すませる|はなしあう|くわえる|おそわる|すませる (sumaseru) — to finish; to make an end of; to get through with
 n3-l51-v55|じどうでほぞんされるから、まいかいボタンをおさないで（　）。|すむ|ことわる|あじわう|くやむ|It saves automatically, so you don't need to press a button each time.
 n3-l51-v56|ふくそうを（　）。|ととのえる|ちらかる|つく|おうじる|ととのえる (totonoeru) — to put in order; to arrange; to tidy up
-n3-l51-v57|もしいちねん（　）としたら、なんをしますか？|やすめる|くやむ|もる|たえる|If you could take a year off, what would you do?
+n3-l51-v57|もしいちねん（　）としたら、なにをしますか？|やすめる|くやむ|もる|たえる|If you could take a year off, what would you do?
 n3-l51-v58|ねぼうして（　）。|あわてる|つくす|なのる|はれる|あわてる (awateru) — to become confused (disconcerted, disorganized, disorganised); to be flustered; to panic
 n3-l51-v59|とりのこえで（　）。|めざめる|よみかえす|かわかす|すすめる|めざめる (mezameru) — to wake up; to awake
 n3-l51-v60|あさろくじに（　）。|めをさます|きく|たちよる|ぶつける|めをさます (mewosamasu) — to wake up

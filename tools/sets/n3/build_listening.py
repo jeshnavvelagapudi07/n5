@@ -16,6 +16,10 @@ KANJI = re.compile("[一-鿿々]")
 TYPES = ("task", "point", "summary", "expression", "response")
 
 
+FIXES = {"わたくし": "わたし", "なんを": "なにを", "なんが": "なにが", "なんも": "なにも", "にっぽん": "にほん",
+         "こんにちちゅう": "きょうじゅう", "いちにちちゅう": "いちにちじゅう", "せかいちゅう": "せかいじゅう"}
+
+
 def kana(ja):
     pieces = []
     for word in TAGGER(ja):
@@ -23,6 +27,9 @@ def kana(ja):
         pieces.append("".join(chr(ord(c) - 96) if "ァ" <= c <= "ヶ" else c for c in reading)
                       if reading else word.surface)
     result = "".join(pieces)
+    # unidic-lite's readings that are wrong in everyday Japanese (私→わたくし, 何を→なんを, 日本→にっぽん …)
+    for bad, good in FIXES.items():
+        result = result.replace(bad, good)
     assert not KANJI.search(result), (ja, result)
     return result
 

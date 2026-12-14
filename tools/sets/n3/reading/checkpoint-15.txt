@@ -12,7 +12,7 @@
 新聞によると、駅前の店は建物の工事のため来月から半年間休むそうだ。店を閉めるという話は正確ではなかった。|しんぶんによると、えきまえのみせはたてもののこうじのためらいげつからはんとしかんやすむそうだ。みせをしめるというはなしはせいかくではなかった。|The paper reports a six-month pause for construction from next month. The rumour of permanent closure was inaccurate.
 ?新聞が伝えたのは何か。|一時的に休む|来月移転する|半年後に閉店する|駅を建て直す|The break has a defined length.
 # mid 未来の仕事
-子供のころ、将来何になりたいか聞かれるたびに、答えに困った。好きなことが多すぎて、一つの職業を選べなかったからだ。今、私は地域の新聞を作っている。写真も撮るし、絵も描く。時には外国語で取材することもある。一つの仕事を選ぶことは、ほかの好きなことを全部やめることではなかった。|こどものころ、しょうらいなんになりたいかきかれるたびに、こたえにこまった。すきなことがおおすぎて、ひとつのしょくぎょうをえらべなかったからだ。いま、わたくしはちいきのしんぶんをつくっている。しゃしんもとるし、えもえがく。じにはがいこくごでしゅざいすることもある。ひとつのしごとをえらぶことは、ほかのすきなことをぜんぶやめることではなかった。|As a child I had too many interests to choose a career. Working for a community newspaper lets me take photos, draw and sometimes interview in a foreign language. One career need not exclude other interests.
+子供のころ、将来何になりたいか聞かれるたびに、答えに困った。好きなことが多すぎて、一つの職業を選べなかったからだ。今、私は地域の新聞を作っている。写真も撮るし、絵も描く。時には外国語で取材することもある。一つの仕事を選ぶことは、ほかの好きなことを全部やめることではなかった。|こどものころ、しょうらいなんになりたいかきかれるたびに、こたえにこまった。すきなことがおおすぎて、ひとつのしょくぎょうをえらべなかったからだ。いま、わたしはちいきのしんぶんをつくっている。しゃしんもとるし、えもえがく。じにはがいこくごでしゅざいすることもある。ひとつのしごとをえらぶことは、ほかのすきなことをぜんぶやめることではなかった。|As a child I had too many interests to choose a career. Working for a community newspaper lets me take photos, draw and sometimes interview in a foreign language. One career need not exclude other interests.
 ?子供のころ困った理由は何か。|やりたいことが多かった|好きなことがなかった|質問が聞こえなかった|外国語が嫌いだった|There were too many appealing options.
 ?仕事をして何に気づいたか。|一つの職業でいろいろな興味を生かせる|仕事を何度も変える必要がある|写真の仕事しかできない|新聞には絵がいらない|The newspaper combines multiple interests.
 # info 資源回収

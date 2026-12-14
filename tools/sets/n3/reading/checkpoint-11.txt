@@ -12,7 +12,7 @@
 窓を閉めても風が入ります。昼は留守ですが、木曜日だけは午後から家にいます。来る前に電話をいただけませんか。|まどをしめてもかぜがはいります。ひるはるすですが、もくようひだけはごごからいえにいます。くるまえにでんわをいただけませんか。|The window lets in wind even when closed. I am home on Thursday afternoons. Please phone before coming.
 ?いつ修理に行けばいいか。|木曜の午後|木曜の朝|水曜の昼|金曜の昼|Only Thursday afternoon is specified.
 # mid 小さな店
-駅前に安いスーパーができた。ところが、私は今も近所の小さな店で野菜を買う。そこでなら、大きな野菜を半分に切って売ってくれるからだ。一人暮らしを始めたころは、安いと思って丸ごと買い、食べ切れずに捨てることが多かった。少し高くても、必要な分だけ買う方が結局お金が残る。|えきまえにやすいスーパーができた。ところが、わたくしはいまもきんじょのちいさなみせでやさいをかう。そこでなら、おおきなやさいをはんぶんにきってうってくれるからだ。ひとりぐらしをはじめたころは、やすいとおもってまるごとかい、たべきれずにすてることがおおかった。すこしたかくても、ひつようなぶんだけかうかたがけっきょくおかねがのこる。|A cheap supermarket opened near the station. I still buy vegetables at the little shop nearby because they sell halves. When I first lived alone I wasted whole vegetables. Even at a higher unit price, smaller portions save money.
+駅前に安いスーパーができた。ところが、私は今も近所の小さな店で野菜を買う。そこでなら、大きな野菜を半分に切って売ってくれるからだ。一人暮らしを始めたころは、安いと思って丸ごと買い、食べ切れずに捨てることが多かった。少し高くても、必要な分だけ買う方が結局お金が残る。|えきまえにやすいスーパーができた。ところが、わたしはいまもきんじょのちいさなみせでやさいをかう。そこでなら、おおきなやさいをはんぶんにきってうってくれるからだ。ひとりぐらしをはじめたころは、やすいとおもってまるごとかい、たべきれずにすてることがおおかった。すこしたかくても、ひつようなぶんだけかうかたがけっきょくおかねがのこる。|A cheap supermarket opened near the station. I still buy vegetables at the little shop nearby because they sell halves. When I first lived alone I wasted whole vegetables. Even at a higher unit price, smaller portions save money.
 ?小さな店の利点は何か。|量を選べる|駅に近い|配達が無料だ|いつも一番安い|The shop cuts vegetables in half.
 ?以前の問題は何か。|買った物を食べ切れなかった|店が遠かった|料理ができなかった|野菜がなかった|The writer used to discard leftovers.
 # info 健康相談

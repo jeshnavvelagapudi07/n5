@@ -445,3 +445,14 @@ test("jsonfmt: patch keeps every data file's layout and changes only what was ed
     }
   }
 });
+
+test("fonts: every Japanese character in the data and app code is in the subset web fonts (tools/subset-fonts.sh)", async () => {
+  const { readdirSync } = await import("node:fs");
+  const walk = (d) => readdirSync(d, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(new URL(`${e.name}/`, d)) : [new URL(e.name, d)]));
+  const have = new Set(readFileSync(new URL("../tools/font-chars.txt", import.meta.url), "utf8"));
+  const missing = new Set();
+  for (const f of [...walk(new URL("../data/", import.meta.url)), ...walk(new URL("../app/js/", import.meta.url))].filter((u) => /\.(json|js)$/.test(u.pathname))) {
+    for (const c of readFileSync(f, "utf8").match(/[　-ヿ一-鿿＀-￯]/gu) || []) if (!have.has(c)) missing.add(c);
+  }
+  assert.deepEqual([...missing], [], "run: bash tools/subset-fonts.sh");
+});

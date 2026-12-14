@@ -40,7 +40,7 @@ n3-l62-v39|（　）にしょうしんする。|かんりしょく|ぶかつ|り
 n3-l62-v40|（　）のしごとをする。|じむ|はんがく|しょうじょう|まちあわせ|じむ (jimu) — office work; clerical work; administration
 n3-l62-v41|りょこう（　）ではたらく。|ぎょうかい|りか|はなしあい|おさななじみ|ぎょうかい (gyoukai) — business world; business circles; (the) industry
 n3-l62-v42|まいにちの（　）をおえる。|ぎょうむ|ひじょうよう|スマホ|かんさつ|ぎょうむ (gyoumu) — business; work; operations
-n3-l62-v43|わたくしが（　）しております。|たんとう|めいわくこうい|かいけつさく|ひょうか|I'm responsible for this.
+n3-l62-v43|わたしが（　）しております。|たんとう|めいわくこうい|かいけつさく|ひょうか|I'm responsible for this.
 n3-l62-v44|かいしゃの（　）をしらべる。|ぎょうしゅ|かんしん|さんかしゃ|こうりゅう|ぎょうしゅ (gyoushu) — type of industry
 n3-l62-v45|（　）をほうもんする。|とりひきさき|ひがいしゃ|りょっか|えがお|とりひきさき (torihikisaki) — customer; client; client company
 n3-l62-v46|かいがいで（　）する。|きんむ|こうれいしゃ|たとえ|しろみ|きんむ (kinmu) — service; duty; work

@@ -1,8 +1,9 @@
 // Run with node tests/n3-exam-browser.mjs from the repository root.
-import { chromium } from "playwright";
+import { createRequire } from "node:module";
 import assert from "node:assert/strict";
 import { serve } from "./serve.mjs";
 
+const { chromium } = createRequire(import.meta.url)("playwright"); // same as tests/e2e.mjs
 const browser = await chromium.launch();
 const server = await serve();
 const base = `http://127.0.0.1:${server.address().port}/`;

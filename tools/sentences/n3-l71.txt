@@ -58,5 +58,5 @@ n3-l71-v57|えいぞうの（　）がよい。|がしつ|たより|げしゃ|�
 n3-l71-v58|メールを（　）する。|てんそう|ゆだん|ばんごうふだ|ずつう|てんそう (tensou) — transfer (of a call, patient, etc.); forwarding (a letter, email, etc.); redirection
 n3-l71-v59|どうぐの（　）をしる。|べんりさ|はっしゃ|しょうてんがい|みだし|べんりさ (benrisa) — convenience; handiness; usefulness
 n3-l71-v60|おとがおおきすぎたら、（　）をさげればいいだけだ。|おんりょう|かおり|しりょく|ちいき|If it's too loud, just turn down the volume.
-n3-l71-v61|にっぽんごの（　）をする。|もじにゅうりょく|ちょうへん|しょうひ|らんおう|もじにゅうりょく (mojinyuuryoku) — text entry; character entry
+n3-l71-v61|にほんごの（　）をする。|もじにゅうりょく|ちょうへん|しょうひ|らんおう|もじにゅうりょく (mojinyuuryoku) — text entry; character entry
 n3-l71-v62|パソコンを（　）する。|さいきどう|とうふ|せたい|ひざ|さいきどう (saikidou) — restart; reboot

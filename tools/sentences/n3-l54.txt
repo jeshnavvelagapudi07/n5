@@ -49,7 +49,7 @@ n3-l54-v48|ぎょうれつにならんで（　）をまつ。|じゅんばん|�
 n3-l54-v49|ふくを（　）する。|しちゃく|さつえい|しゅうしょく|とどけで|しちゃく (shichaku) — trying on clothes
 n3-l54-v50|せいひんの（　）をしらべる。|ひんしつ|みりょく|とくちょう|かどう|ひんしつ (hinshitsu) — quality (of a product or a service)
 n3-l54-v51|これはほんものではなく（　）だ。|にせもの|ちょうかん|かいけん|きねん|にせもの (nisemono) — spurious article; forgery; counterfeit
-n3-l54-v52|いまではまいかい、（　）をみせたあと、ふたりいちくみでてじゅんをせつめいしあってもらう。わたくしもそばでみみをかたむけ、つぎのじゅぎょうのためにメモをとっている。|みほん|ぎろん|ためいき|かんどう|Now pairs explain the steps to each other after my demonstration. I listen and take notes for the next lesson.
+n3-l54-v52|いまではまいかい、（　）をみせたあと、ふたりいちくみでてじゅんをせつめいしあってもらう。わたしもそばでみみをかたむけ、つぎのじゅぎょうのためにメモをとっている。|みほん|ぎろん|ためいき|かんどう|Now pairs explain the steps to each other after my demonstration. I listen and take notes for the next lesson.
 n3-l54-v53|てんいんの（　）をきく。|おすすめ|しゅじゅつ|しんちょう|もじにゅうりょく|おすすめ (osusume) — recommendation; advice; suggestion
 n3-l54-v54|いまの（　）をおう。|りゅうこう|あんき|ちかどう|ぶた|りゅうこう (ryuukou) — fashion; trend; vogue
 n3-l54-v55|ぶっかがあがり（　）する。|ねあげ|そなえ|あくしゅ|みちじゅん|ねあげ (neage) — price increase; rise in price; wage increase
