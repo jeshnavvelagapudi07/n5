@@ -2,6 +2,13 @@
 
 Updated incrementally. Newest entry first.
 
+## 2026-12-14 — progress lists, Dictionary, no Mock tab
+
+- The Words, Kanji and Grammar tiles on Progress open `#/progress/words|kanji|grammar`. Each list shows what you've learned, grouped by lesson, with its strength and a filter. Tap an item to open it for revision.
+- The sidebar has no "Mock exams" link: mocks open from the N5, N4 and N3 course pages. "Search" is now "Dictionary". sw n5-v60.
+- Planned: no repeated questions N5–N3 (bigger banks + per-learner seen tracking). The idea and the Codex prompt are in docs/no-repeat-questions.md.
+- Checks: lint, full `npm test` (unit + all browser tests + N3 exam browser) passed. The new e2e test covers tiles, lists, filter, Dictionary and the missing Mock tab.
+
 ## 2026-12-14 — N3 audit (review of Codex's work)
 
 See docs/n3-audit.md. Fixed: 369 N3 kanji missing from the subset fonts (rebuilt + unit test), 351 wrong kana readings (私→わたくし, 何を→なんを, 日本→にっぽん…) in data and sources + converter fix, n3-exam-browser Playwright import, footer credits. Open: weak N3 sentence questions, short listening scripts, short grammar explanations (prompts in the audit file).

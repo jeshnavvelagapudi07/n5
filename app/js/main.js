@@ -75,6 +75,7 @@ for (const lv of ["n4", "n3"]) {
   route(`/${lv}/mock/:n`, (p) => J.exam(p, lv));
 }
 route("/progress", progress);
+route("/progress/:kind", P.learned);
 route("/admin", AD.admin);
 route("/admin/content", CE.contentHome);
 route("/admin/content/:file", CE.editFile);
@@ -159,16 +160,9 @@ async function render(handler, params, path) {
   tts.stop();
   const section = path === "/" ? "/" : `/${path.split("/")[1]}`;
   // Courses are opened from Home, so their pages light up Home in the nav.
-  // Follow the highest line started, including lessons credited at placement.
-  const started = ({ first, last }) => {
-    for (let n = first; n <= last; n++) if (store.lessonStatus(n) !== "new") return true;
-    return false;
-  };
-  const mock = started(D.LEVELS.n3) ? "#/n3/mock" : started(D.LEVELS.n4) ? "#/n4/mock" : "#/mock";
-  document.querySelectorAll('.site-nav a[data-mock]').forEach((a) => a.setAttribute("href", mock));
-  const isMock = /^\/(n[34]\/)?mock(?:\/|$)/.test(path);
-  const navFor = path.startsWith("/admin/content") ? "/admin/content" : ["/lesson", "/checkpoint", "/n5", "/n4", "/n3", "/kana"].includes(section) ? "/" : section;
-  document.querySelectorAll(".site-nav a").forEach((a) => a.toggleAttribute("aria-current", isMock ? a.hasAttribute("data-mock") : a.getAttribute("href") === `#${navFor}`));
+  // Mock exams are opened from each course page (N5, N4, N3), so their pages light up Home.
+  const navFor = path.startsWith("/admin/content") ? "/admin/content" : ["/lesson", "/checkpoint", "/n5", "/n4", "/n3", "/kana", "/mock"].includes(section) ? "/" : section;
+  document.querySelectorAll(".site-nav a").forEach((a) => a.toggleAttribute("aria-current", a.getAttribute("href") === `#${navFor}`));
   if (!handler) {
     show(page({ title: "Page not found", eyebrow: "404" }, empty({ title: "This station doesn't exist", text: "The page you were looking for isn't on the line.", action: btnLink("#/", "Go home", "primary") })));
     return;

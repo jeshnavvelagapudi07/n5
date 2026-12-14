@@ -1,7 +1,8 @@
 // Progress dashboard: what you've learned, how well you remember it, and when you studied.
 // Charts follow docs/design-system.md: one hue per chart (validated ramps), tooltips on
 // hover and focus, a legend, and a table view for every chart.
-import { h, page, stat, empty, btnLink, vizTip, STATUS_LABEL } from "../ui.js";
+import { h, page, stat, empty, btnLink, vizTip, STATUS_LABEL, crumbs, jp, notFound } from "../ui.js";
+import { STAGE_NAMES } from "../srs.js";
 import * as D from "../data.js";
 import * as store from "../store.js";
 import { today } from "../util.js";
@@ -38,9 +39,9 @@ export async function progress() {
   }
   return page(head,
     h("div", { class: "kpis" },
-      stat({ label: "Words", value: c.vocab, sub: `of ${totalWords.toLocaleString("en")} ${levels.length === 1 ? "N5 " : ""}words`, ico: "book-open", tone: "shu" }),
-      stat({ label: "Kanji", value: c.kanji, sub: `of ${totalKanji}`, ico: "pen-line", tone: "ai" }),
-      stat({ label: "Grammar", value: c.grammar, sub: `of ${totalGrammar} points`, ico: "list-checks", tone: "matcha" }),
+      tileLink("words", stat({ label: "Words", value: c.vocab, sub: `of ${totalWords.toLocaleString("en")} ${levels.length === 1 ? "N5 " : ""}words`, ico: "book-open", tone: "shu" })),
+      tileLink("kanji", stat({ label: "Kanji", value: c.kanji, sub: `of ${totalKanji}`, ico: "pen-line", tone: "ai" })),
+      tileLink("grammar", stat({ label: "Grammar", value: c.grammar, sub: `of ${totalGrammar} points`, ico: "list-checks", tone: "matcha" })),
       stat({ label: s.settings.known ? "Lessons done" : "Lessons passed", value: passed, sub: `of ${lessons.length}`, ico: "train-front" }),
       stat({ label: "Kana units", value: hp.done + kp.done, sub: `of ${hp.total + kp.total}`, ico: "languages" }),
       stat({ label: "Study days", value: active.length, sub: `${recent} in the last 30 days`, ico: "calendar-days" })),
@@ -159,4 +160,66 @@ function tableView(cols, rows, none = "Nothing yet.") {
     rows.length ? h("div", { class: "scroll" }, h("table", {},
       h("thead", {}, h("tr", {}, cols.map((c) => h("th", { scope: "col" }, c)))),
       h("tbody", {}, rows.map((r) => h("tr", {}, r.map((v) => h("td", {}, String(v)))))))) : h("p", { class: "sub" }, none));
+}
+
+/* ---------- what you've learned: #/progress/words | kanji | grammar ---------- */
+
+const KINDS = {
+  words: { t: "v", title: "Words you've learned", one: "word" },
+  kanji: { t: "k", title: "Kanji you've learned", one: "kanji" },
+  grammar: { t: "g", title: "Grammar you've learned", one: "grammar point" },
+};
+
+/** A progress tile that opens the list of what it counts. */
+function tileLink(kind, tile) {
+  return h("a", { href: `#/progress/${kind}`, class: "stat-link", "aria-label": `${tile.querySelector(".stat-label").textContent}: see the list` }, tile);
+}
+
+const lessonOf = (key) => Number(/-l(\d+)-/.exec(key)?.[1]);
+
+/** Every word, kanji or grammar point in your reviews, by lesson, with how well you know it, for revising. */
+export async function learned({ kind }) {
+  const k = KINDS[kind];
+  if (!k) throw notFound("There's no such list.");
+  const srs = store.get().srs;
+  const keys = Object.keys(srs).filter((x) => x[0] === k.t);
+  const head = { title: k.title, eyebrow: "Progress", lead: `${plural(keys.length, k.one)} in your reviews. Tap one to open its lesson page and revise.` };
+  if (!keys.length) return page(head, crumbs(["#/progress", "Progress"], k.title), empty({ title: "Nothing here yet", text: "Finish a lesson step and what you learned shows up here.", action: btnLink("#/", "Start learning →", "primary") }));
+  const strength = (key) => STAGE_NAMES[srs[key].s] || "New";
+  let rows;
+  if (k.t === "k") {
+    const all = new Map((await D.kanjiAll()).map((x) => [x.char, x]));
+    rows = keys.map((key) => ({ key, item: all.get(key.slice(2)) })).filter((r) => r.item).map((r) => ({ ...r, n: r.item.lesson }));
+  } else {
+    const ns = [...new Set(keys.map(lessonOf))].filter(Boolean);
+    const lists = await Promise.all(ns.map((n) => (k.t === "v" ? D.vocab(n) : D.grammar(n))));
+    const byId = new Map(lists.flat().map((x) => [x.id, x]));
+    rows = keys.map((key) => ({ key, item: byId.get(key.slice(2)), n: lessonOf(key) })).filter((r) => r.item);
+  }
+  rows.sort((a, b) => a.n - b.n);
+  const filter = h("input", { type: "search", id: "learned-filter", placeholder: "Filter: a word, reading or meaning…", "aria-label": `Filter the ${k.one} list`, autocomplete: "off" });
+  const line = (r) => {
+    const x = r.item;
+    if (k.t === "k") return h("a", { href: `#/lesson/${r.n}/kanji`, class: "learned-row" }, h("span", { class: "learned-ja big", lang: "ja" }, x.char),
+      h("span", { class: "learned-en" }, x.meanings.slice(0, 3).join(", "), h("span", { class: "sub", lang: "ja" }, ` ${[...x.on, ...x.kun].slice(0, 4).join("・")}`)), h("span", { class: "learned-st" }, strength(r.key)));
+    if (k.t === "g") return h("a", { href: `#/lesson/${r.n}/grammar/${x.id}`, class: "learned-row" }, h("span", { class: "learned-ja", lang: "ja" }, x.pattern),
+      h("span", { class: "learned-en" }, x.title), h("span", { class: "learned-st" }, strength(r.key)));
+    return h("a", { href: `#/lesson/${r.n}/vocab/${x.part || 1}`, class: "learned-row" }, h("span", { class: "learned-ja" }, jp(x.kanji || x.kana, x.kana, { tag: "span" })),
+      h("span", { class: "learned-en" }, x.meaning), h("span", { class: "learned-st" }, strength(r.key)));
+  };
+  const text = (r) => JSON.stringify(r.item).toLowerCase();
+  const list = h("div", {});
+  const draw = () => {
+    const q = filter.value.trim().toLowerCase();
+    const shown = rows.filter((r) => !q || text(r).includes(q));
+    const groups = new Map();
+    for (const r of shown) groups.set(r.n, [...(groups.get(r.n) || []), r]);
+    list.replaceChildren(...[...groups].map(([n, rs]) => h("section", { class: "card learned-group" },
+      h("h2", {}, `Lesson ${n}`, h("span", { class: "sub" }, ` · ${D.levelOf(n).toUpperCase()} · ${rs.length}`)),
+      h("div", { class: "learned-list" }, rs.map(line)))),
+    shown.length ? "" : h("p", { class: "sub" }, "Nothing matches."));
+  };
+  filter.addEventListener("input", draw);
+  draw();
+  return page(head, crumbs(["#/progress", "Progress"], k.title), h("div", { class: "row learned-tools" }, filter), list);
 }

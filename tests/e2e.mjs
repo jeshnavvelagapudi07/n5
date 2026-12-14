@@ -1076,6 +1076,28 @@ function fakeFirebase({ autoVerify = true } = {}) {
   };
 }
 
+await t("progress: the Words, Kanji and Grammar tiles open lists of what you've learned; sidebar has a Dictionary and no Mock tab", async () => {
+  const p = await newPage();
+  await go(p, "#/");
+  assert.equal(await p.locator(".site-nav a[data-mock]").count(), 0);
+  assert.equal((await p.locator(".learn-nav a[href='#/search'] .t").first().innerText()).trim(), "Dictionary");
+  await p.evaluate(async () => { const s = await import("./app/js/store.js"); s.learnItems(["v:n5-l1-v1", "v:n5-l2-v1", "k:人", "g:n5-l1-g1"]); });
+  await go(p, "#/progress");
+  await p.click("a.stat-link[href='#/progress/words']");
+  await p.locator("main h1:has-text(\"Words you've learned\")").waitFor();
+  assert.equal(await p.locator(".learned-group").count(), 2, "grouped by lesson");
+  assert.match(await p.locator(".learned-group").first().innerText(), /Lesson 1[\s\S]*I; me[\s\S]*New/);
+  await p.fill("#learned-filter", "zzzz");
+  await p.locator("main :text('Nothing matches.')").waitFor();
+  await go(p, "#/progress/kanji");
+  await p.locator(".learned-row .learned-ja:has-text('人')").waitFor();
+  await go(p, "#/progress/grammar");
+  await p.locator(".learned-row[href='#/lesson/1/grammar/n5-l1-g1']").waitFor();
+  await go(p, "#/search");
+  await p.locator("main h1:text-is('Dictionary')").waitFor();
+  await p.close();
+});
+
 await t("placement test: stages of 5 lessons, stops at the first stage not passed, sets the starting lesson", async () => {
   const p = await newPage();
   await go(p, "#/");
@@ -1942,7 +1964,7 @@ await t("N4: the line, a lesson, its words and grammar", async () => {
   await p.locator(".q-card").waitFor();
   await go(p, "#/search?q=graduate");
   await p.locator("main :text('lesson 31')").first().waitFor();
-  assert.equal(await p.locator(".site-nav a[data-mock]").first().getAttribute("href"), "#/n4/mock", "the Mock tab follows the level being studied");
+  assert.equal(await p.locator(".site-nav a[data-mock]").count(), 0, "no Mock tab: mock exams open from each course");
   await p.context().close();
 });
 
@@ -1964,7 +1986,6 @@ await t("N3: all 25 lessons, grammar, writing, review and mock navigation", asyn
   await p.locator(".examples li").nth(2).waitFor();
   await p.click("text=Check yourself");
   await answerAll(p);
-  assert.equal(await p.locator(".site-nav a[data-mock]").first().getAttribute("href"), "#/n3/mock");
   const st = await p.evaluate(() => JSON.parse(localStorage.getItem("n5-progress")));
   assert.ok(st.lessons[51].done["g:n3-l51-g1"]);
   assert.ok(Object.keys(st.srs).some((k) => k.startsWith("v:n3-l51-")));

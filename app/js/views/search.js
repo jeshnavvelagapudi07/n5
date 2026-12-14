@@ -14,7 +14,7 @@ export async function search() {
     kanji: kanji.map((k) => ({ k, t: norm([k.char, k.meanings.join(" "), k.on.join(" "), k.kun.join(" ")].join(" | ")) })),
   };
   const out = h("div", { "aria-live": "polite" });
-  const input = h("input", { type: "search", placeholder: "Search: たべます, tabemasu, eat, 食, は…", "aria-label": "Search words, grammar and kanji", autofocus: true });
+  const input = h("input", { type: "search", placeholder: "Look up: たべます, tabemasu, eat, 食, は…", "aria-label": "Look up words, grammar and kanji", autofocus: true });
   let timer;
   const q0 = new URLSearchParams(location.hash.split("?")[1] || "").get("q") || "";
   input.value = q0;
@@ -23,7 +23,7 @@ export async function search() {
   function run() {
     const q = norm(input.value);
     if (!q) {
-      out.replaceChildren(h("p", { class: "sub" }, `Search ${words.length.toLocaleString("en")} words, ${grammar.length} grammar points and ${kanji.length} kanji. Try:`),
+      out.replaceChildren(h("p", { class: "sub" }, `Look up any of ${words.length.toLocaleString("en")} words, ${grammar.length} grammar points and ${kanji.length} kanji. Try:`),
         h("div", { class: "row" }, ["たべます", "eat", "日", "て-form", "Friday"].map((t) => h("button", { type: "button", class: "btn btn-soft soft btn-sm small", lang: /[ぁ-ん一-鿿]/.test(t) ? "ja" : null, onclick: () => { input.value = t; run(); input.focus(); } }, t))));
       return;
     }
@@ -45,5 +45,5 @@ export async function search() {
         shortMeaning(w.meaning), h("span", { class: "sub" }, ` · lesson ${w.lesson}`))))] : null);
   }
   run();
-  return page("Search", crumbs(["#/", "Home"], "Search"), h("div", { class: "search-box" }, icon("search", { size: 22 }), input), out);
+  return page("Dictionary", crumbs(["#/", "Home"], "Dictionary"), h("div", { class: "search-box" }, icon("search", { size: 22 }), input), out);
 }

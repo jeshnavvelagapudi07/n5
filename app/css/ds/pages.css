@@ -750,3 +750,20 @@ a.level-card:hover .lc-rail { animation: rail-run 900ms var(--ease-out); }
 @media (max-width: 1023.98px) {
   .ce-savebar { bottom: calc(var(--tabbar-h) + env(safe-area-inset-bottom) + var(--s-2)); padding: var(--s-2) var(--s-3); gap: var(--s-2); }
 }
+
+/* ---------- progress: tiles that open lists, and the learned lists ---------- */
+a.stat-link { display: block; color: inherit; text-decoration: none; border-radius: var(--r-md); }
+a.stat-link .stat { height: 100%; transition: transform var(--dur-2, .15s) ease, border-color var(--dur-2, .15s) ease; }
+a.stat-link:hover .stat, a.stat-link:focus-visible .stat { transform: translateY(-2px); border-color: var(--line-2); }
+.learned-tools input { flex: 1; min-width: 0; }
+.learned-tools { margin: var(--s-3) 0 var(--s-4); }
+.learned-group h2 .sub { font-weight: 400; font-size: var(--fs-sm); }
+.learned-list { display: grid; }
+.learned-row { display: grid; grid-template-columns: minmax(7rem, 2fr) 3fr auto; gap: var(--s-3); align-items: center; padding: var(--s-2) 0; border-top: 1px solid var(--line); color: inherit; text-decoration: none; }
+.learned-row:hover .learned-en { color: var(--ink); }
+.learned-ja { font-family: var(--font-jp); font-size: 1.05rem; }
+.learned-ja.big { font-size: 1.6rem; }
+.learned-ja .jp p, .learned-ja .jp { margin: 0; }
+.learned-en { color: var(--ink-2); overflow-wrap: anywhere; }
+.learned-st { font-size: var(--fs-sm); color: var(--ink-3, var(--ink-2)); white-space: nowrap; }
+@media (max-width: 540px) { .learned-row { grid-template-columns: 1fr auto; } .learned-en { grid-column: 1 / -1; grid-row: 2; } }

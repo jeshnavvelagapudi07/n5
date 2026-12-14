@@ -469,3 +469,7 @@ checks, commit and push. Mark the stage ✅ in a new `docs/n3-plan.md` (copy the
 | Licences, credits | `ATTRIBUTION.md`, `docs/legal/` |
 | App stores | `docs/stores.md`, `store/` |
 | Progress log | `docs/production/PROGRESS.md` |
+
+## Planned next: no repeated questions
+
+See [no-repeat-questions.md](no-repeat-questions.md) for the idea, the current state and the one-shot Codex prompt.
