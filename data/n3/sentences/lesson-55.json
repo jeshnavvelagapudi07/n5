@@ -5,964 +5,964 @@
   {
    "id": "s-n3-l55-v1",
    "word": "n3-l55-v1",
-   "q": "（　）がわるいのでたいおんをはかる。",
+   "q": "朝から（　）が悪かったので、今日は会社を早退した。",
    "choices": [
     "たいちょう",
-    "たんしょ",
-    "ぼしゅう",
-    "りょっか"
+    "しんちょう",
+    "たいじゅう",
+    "ほね"
    ],
    "answer": 0,
-   "en": "たいちょう (taichou) — physical condition; state of health; shape"
+   "en": "I hadn't been feeling well since morning, so I left work early today."
   },
   {
    "id": "s-n3-l55-v2",
    "word": "n3-l55-v2",
-   "q": "たいちょうがわるいので（　）をはかる。",
+   "q": "熱がある気がして、（　）を測ったら三十八度だった。",
    "choices": [
     "たいおん",
-    "ちゅうもく",
-    "まないた",
-    "じじつ"
+    "けつあつ",
+    "たいじゅう",
+    "しりょく"
    ],
    "answer": 0,
-   "en": "たいおん (taion) — body temperature"
+   "en": "I felt feverish, and when I took my temperature it was 38 degrees."
   },
   {
    "id": "s-n3-l55-v3",
    "word": "n3-l55-v3",
-   "q": "たいじゅうけいで（　）をはかる。",
+   "q": "毎朝、朝食の前に（　）をキロ単位で記録している。",
    "choices": [
     "たいじゅう",
-    "ねがい",
-    "じかんたい",
-    "みじたく"
+    "しんちょう",
+    "たいおん",
+    "けつあつ"
    ],
    "answer": 0,
-   "en": "たいじゅう (taijuu) — (body) weight"
+   "en": "Every morning before breakfast, I record my weight in kilograms."
   },
   {
    "id": "s-n3-l55-v4",
    "word": "n3-l55-v4",
-   "q": "（　）がじゅうセンチのびる。",
+   "q": "弟は一年で（　）が十センチものびた。",
    "choices": [
     "しんちょう",
-    "どうきゅうせい",
-    "さくじょ",
-    "かんじょう"
+    "たいじゅう",
+    "たいおん",
+    "しりょく"
    ],
    "answer": 0,
-   "en": "しんちょう (shinchou) — height (of a person); stature"
+   "en": "My little brother grew a full ten centimeters taller in a year."
   },
   {
    "id": "s-n3-l55-v5",
    "word": "n3-l55-v5",
-   "q": "（　）をけんさする。",
+   "q": "検査のため、うでから少量の（　）を取って小さな管に入れた。",
    "choices": [
     "けつえき",
-    "こうねつひ",
-    "おどろき",
-    "ぎょうむ"
+    "こきゅう",
+    "はなみず",
+    "ためいき"
    ],
    "answer": 0,
-   "en": "けつえき (ketsueki) — blood"
+   "en": "For the test, they took a little blood from my arm and put it in a small tube."
   },
   {
    "id": "s-n3-l55-v6",
    "word": "n3-l55-v6",
-   "q": "（　）がたかい。",
+   "q": "医者に（　）が高いと言われ、塩分を減らすことにした。",
    "choices": [
     "けつあつ",
-    "ぼしゅう",
-    "げっきゅう",
-    "おしょうがつ"
+    "しりょく",
+    "しんちょう",
+    "こきゅう"
    ],
    "answer": 0,
-   "en": "けつあつ (ketsuatsu) — blood pressure"
+   "en": "My doctor said my blood pressure was high, so I decided to cut down on salt."
   },
   {
    "id": "s-n3-l55-v7",
    "word": "n3-l55-v7",
-   "q": "ゆびから（　）がでる。",
+   "q": "紙で指を切ったら、赤い（　）が少し出た。",
    "choices": [
     "ち",
-    "もり",
-    "せいぞう",
-    "ていあんしょ"
+    "あせ",
+    "なみだ",
+    "はなみず"
    ],
    "answer": 0,
-   "en": "ち (chi) — blood"
+   "en": "When I cut my finger on some paper, a little red blood came out."
   },
   {
    "id": "s-n3-l55-v8",
    "word": "n3-l55-v8",
-   "q": "（　）がかんそうする。",
+   "q": "冬は顔の（　）が乾きやすいので、毎朝クリームをぬる。",
    "choices": [
     "はだ",
-    "きしょう",
-    "こきゃく",
-    "えいきょう"
+    "ほね",
+    "しりょく",
+    "けつあつ"
    ],
    "answer": 0,
-   "en": "はだ (hada) — skin"
+   "en": "The skin on my face dries out easily in winter, so I apply cream every morning."
   },
   {
    "id": "s-n3-l55-v9",
    "word": "n3-l55-v9",
-   "q": "（　）のびょうきだ。",
+   "q": "体の表面をおおっている（　）は、体を守る役目を持つ。",
    "choices": [
     "ひふ",
-    "ちゅうりんじょう",
-    "しゃかいじん",
-    "みずぶそく"
+    "きんにく",
+    "しんぞう",
+    "ほね"
    ],
    "answer": 0,
-   "en": "ひふ (hifu) — skin"
+   "en": "The skin covering the surface of the body protects it."
   },
   {
    "id": "s-n3-l55-v10",
    "word": "n3-l55-v10",
-   "q": "（　）にてをあてる。",
+   "q": "初めて試合に勝った時、うれしさで（　）がいっぱいになった。",
    "choices": [
     "むね",
-    "セール",
-    "きゅうか",
-    "パート"
+    "あしくび",
+    "ひざ",
+    "ひふ"
    ],
    "answer": 0,
-   "en": "むね (mune) — chest; breast"
+   "en": "When I won for the first time, my heart was full of joy."
   },
   {
    "id": "s-n3-l55-v11",
    "word": "n3-l55-v11",
-   "q": "（　）ににもつをせおう。",
+   "q": "手が届かないので、母に（　）に日焼け止めをぬってもらった。",
    "choices": [
     "せなか",
-    "おさななじみ",
-    "けんぶつにん",
-    "すうがく"
+    "てのひら",
+    "ひざ",
+    "てくび"
    ],
    "answer": 0,
-   "en": "せなか (senaka) — back (of the body)"
+   "en": "I couldn't reach my back, so I had my mother put sunscreen on it."
   },
   {
    "id": "s-n3-l55-v12",
    "word": "n3-l55-v12",
-   "q": "（　）をおろす。",
+   "q": "重い箱を持ち上げた時、ベルトをしめる辺りの（　）を痛めた。",
    "choices": [
     "こし",
-    "こよう",
-    "こうぎょう",
-    "しはつ"
+    "てくび",
+    "ひざ",
+    "むね"
    ],
    "answer": 0,
-   "en": "こし (koshi) — lower back; waist; hips"
+   "en": "I hurt my lower back around my belt line when I lifted a heavy box."
   },
   {
    "id": "s-n3-l55-v13",
    "word": "n3-l55-v13",
-   "q": "ころんで（　）をすりむく。",
+   "q": "転んでズボンの（　）の部分にあなが開いた。",
    "choices": [
     "ひざ",
-    "すうりょう",
-    "ごかい",
-    "せいねんがっぴ"
+    "むね",
+    "てくび",
+    "せなか"
    ],
    "answer": 0,
-   "en": "ひざ (hiza) — knee"
+   "en": "I fell and tore a hole in the knee of my trousers."
   },
   {
    "id": "s-n3-l55-v14",
    "word": "n3-l55-v14",
-   "q": "（　）にとけいをまく。",
+   "q": "うで時計を外すと、（　）に時計のあとが残っていた。",
    "choices": [
     "てくび",
-    "じんせい",
-    "ひなん",
-    "もうしで"
+    "あしくび",
+    "ひざ",
+    "こし"
    ],
    "answer": 0,
-   "en": "てくび (tekubi) — wrist"
+   "en": "When I took off my watch, it had left a mark on my wrist."
   },
   {
    "id": "s-n3-l55-v15",
    "word": "n3-l55-v15",
-   "q": "はしって（　）をひねる。",
+   "q": "足をひねったので、くつ下を脱いで（　）に包帯をまいた。",
    "choices": [
     "あしくび",
-    "しえん",
-    "じすい",
-    "ちょうせん"
+    "てくび",
+    "ひじ",
+    "こし"
    ],
    "answer": 0,
-   "en": "あしくび (ashikubi) — ankle"
+   "en": "I twisted my foot, so I took my sock off and wrapped a bandage around my ankle."
   },
   {
    "id": "s-n3-l55-v16",
    "word": "n3-l55-v16",
-   "q": "あしの（　）がおれる。",
+   "q": "魚を食べている時に、小さな（　）がのどに引っかかった。",
    "choices": [
     "ほね",
-    "えんだか",
-    "おしょうがつ",
-    "よそく"
+    "けつあつ",
+    "しりょく",
+    "こきゅう"
    ],
    "answer": 0,
-   "en": "ほね (hone) — bone"
+   "en": "A small bone got stuck in my throat while I was eating fish."
   },
   {
    "id": "s-n3-l55-v17",
    "word": "n3-l55-v17",
-   "q": "（　）がどきどきする。",
+   "q": "急な坂を走って登ると、（　）がどきどきした。",
    "choices": [
     "しんぞう",
-    "ハンドル",
-    "けんり",
-    "さくひん"
+    "ひふ",
+    "ほね",
+    "かみのけ"
    ],
    "answer": 0,
-   "en": "しんぞう (shinzou) — heart"
+   "en": "My heart pounded when I ran up a steep hill."
   },
   {
    "id": "s-n3-l55-v18",
    "word": "n3-l55-v18",
-   "q": "うんどうで（　）をきたえる。",
+   "q": "毎日重い物を持つ仕事をして、うでに（　）がついた。",
    "choices": [
     "きんにく",
-    "そんしつ",
-    "シーツ",
-    "ぶっし"
+    "しりょく",
+    "たいおん",
+    "こきゅう"
    ],
    "answer": 0,
-   "en": "きんにく (kinniku) — muscle"
+   "en": "Lifting heavy things at work every day built up my arm muscles."
   },
   {
    "id": "s-n3-l55-v19",
    "word": "n3-l55-v19",
-   "q": "はしって（　）をつける。",
+   "q": "病気で落ちた（　）を取り戻すため、少しずつ歩いている。",
    "choices": [
     "たいりょく",
-    "そんちょう",
-    "みずぶそく",
-    "むだづかい"
+    "しりょく",
+    "しんちょう",
+    "たいおん"
    ],
    "answer": 0,
-   "en": "たいりょく (tairyoku) — physical strength; power; stamina"
+   "en": "I'm walking a little at a time to regain the stamina I lost while sick."
   },
   {
    "id": "s-n3-l55-v20",
    "word": "n3-l55-v20",
-   "q": "ゆっくり（　）する。",
+   "q": "走った後、息をゆっくり吸ってはいて、（　）を整えた。",
    "choices": [
     "こきゅう",
-    "にゅうじょう",
-    "はんせい",
-    "こじんじょうほう"
+    "はだ",
+    "しりょく",
+    "しんちょう"
    ],
    "answer": 0,
-   "en": "こきゅう (kokyuu) — breathing; respiration"
+   "en": "After running, I breathed in and out slowly to steady my breathing."
   },
   {
    "id": "s-n3-l55-v21",
    "word": "n3-l55-v21",
-   "q": "おもわず（　）をつく。",
+   "q": "試験の結果を見た兄は、がっかりして深い（　）をついた。",
    "choices": [
     "ためいき",
-    "しゅっぱんしゃ",
-    "きしゃかいけん",
-    "だんたい"
+    "くしゃみ",
+    "こきゅう",
+    "せき"
    ],
    "answer": 0,
-   "en": "ためいき (tameiki) — sigh"
+   "en": "My brother let out a deep sigh of disappointment when he saw his exam results."
   },
   {
    "id": "s-n3-l55-v22",
    "word": "n3-l55-v22",
-   "q": "ひっこしのあとはたいちゅうが（　）だらけだった。",
+   "q": "暑い中を歩いたので、シャツが（　）でぬれていた。",
    "choices": [
     "あせ",
-    "けっこんせいかつ",
-    "せいじん",
-    "かいけつ"
+    "しりょく",
+    "こきゅう",
+    "かたこり"
    ],
    "answer": 0,
-   "en": "I was covered in sweat after the move."
+   "en": "My shirt was wet with sweat after I walked in the heat."
   },
   {
    "id": "s-n3-l55-v23",
    "word": "n3-l55-v23",
-   "q": "（　）がおちてめがねをかう。",
+   "q": "遠くの字が読みにくくなり、眼科で（　）を測った。",
    "choices": [
     "しりょく",
-    "けいひん",
-    "スーツケース",
-    "くうせき"
+    "しょくよく",
+    "しんちょう",
+    "たいじゅう"
    ],
    "answer": 0,
-   "en": "しりょく (shiryoku) — eyesight; vision; visual acuity"
+   "en": "I was having trouble reading distant letters, so I had my eyesight tested at an eye clinic."
   },
   {
    "id": "s-n3-l55-v24",
    "word": "n3-l55-v24",
-   "q": "（　）をがまんすべきではない。",
+   "q": "けがをした足の（　）がひどくて、一歩も歩けなかった。",
    "choices": [
     "いたみ",
-    "ごかい",
-    "こうれいしゃ",
-    "みとおし"
+    "しりょく",
+    "たいおん",
+    "くしゃみ"
    ],
    "answer": 0,
-   "en": "You shouldn't put up with pain."
+   "en": "My injured foot hurt so badly I couldn't take a single step."
   },
   {
    "id": "s-n3-l55-v25",
    "word": "n3-l55-v25",
-   "q": "あたまがいたいので（　）のくすりをのむ。",
+   "q": "頭がずきずきするので、薬局で（　）に効く薬を買った。",
    "choices": [
     "ずつう",
-    "しょうひん",
-    "けんさく",
-    "じつりょく"
+    "ふくつう",
+    "ようつう",
+    "しつう"
    ],
    "answer": 0,
-   "en": "ずつう (zutsuu) — headache"
+   "en": "My head was throbbing, so I bought headache medicine at the pharmacy."
   },
   {
    "id": "s-n3-l55-v26",
    "word": "n3-l55-v26",
-   "q": "（　）でおなかをおさえる。",
+   "q": "おなかが急に痛くなり、激しい（　）で授業を休んだ。",
    "choices": [
     "ふくつう",
-    "じっこう",
-    "いはん",
-    "けっしん"
+    "ずつう",
+    "しつう",
+    "ようつう"
    ],
    "answer": 0,
-   "en": "ふくつう (fukutsuu) — stomach ache; abdominal pain"
+   "en": "I suddenly developed a stomachache and missed class because of the severe abdominal pain."
   },
   {
    "id": "s-n3-l55-v27",
    "word": "n3-l55-v27",
-   "q": "（　）でこしがいたい。",
+   "q": "長年腰が痛かった父は、（　）の専門医に相談した。",
    "choices": [
     "ようつう",
-    "しょうり",
-    "けいゆ",
-    "りゅうがくさき"
+    "しつう",
+    "ずつう",
+    "ふくつう"
    ],
    "answer": 0,
-   "en": "ようつう (youtsuu) — lower back pain; lumbago"
+   "en": "My father had suffered from lower back pain for years, so he consulted a specialist in it."
   },
   {
    "id": "s-n3-l55-v28",
    "word": "n3-l55-v28",
-   "q": "かたをもんで（　）をなおす。",
+   "q": "パソコンを長時間使うと、肩が重くなり、（　）に悩まされる。",
    "choices": [
     "かたこり",
-    "しっぱいだん",
-    "みとおし",
-    "よゆう"
+    "しつう",
+    "ふくつう",
+    "こっせつ"
    ],
    "answer": 0,
-   "en": "かたこり (katakori) — stiff neck; stiff shoulders"
+   "en": "When I use a computer for hours, my shoulders feel heavy and stiff."
   },
   {
    "id": "s-n3-l55-v29",
    "word": "n3-l55-v29",
-   "q": "（　）ではいしゃにいく。",
+   "q": "夜中から奥歯がずきずきして、（　）で少しも眠れなかった。",
    "choices": [
     "しつう",
-    "ひきわけ",
-    "よごれ",
-    "ね"
+    "ようつう",
+    "ふくつう",
+    "かたこり"
    ],
    "answer": 0,
-   "en": "しつう (shitsuu) — toothache"
+   "en": "My back tooth began throbbing in the middle of the night, and the toothache kept me from getting any sleep."
   },
   {
    "id": "s-n3-l55-v30",
    "word": "n3-l55-v30",
-   "q": "ねつがでて（　）がする。",
+   "q": "暖かい部屋にいるのに、急に（　）がして体がふるえた。",
    "choices": [
     "さむけ",
-    "かいそう",
-    "うすあじ",
-    "ペットボトル"
+    "しょくよく",
+    "けつあつ",
+    "たいりょく"
    ],
    "answer": 0,
-   "en": "さむけ (samuke) — chill; the shivers; shivering fit"
+   "en": "Despite being in a warm room, I suddenly felt a chill and began to shiver."
   },
   {
    "id": "s-n3-l55-v31",
    "word": "n3-l55-v31",
-   "q": "ふねによって（　）がする。",
+   "q": "船がゆれて、今にもはきそうなほど強い（　）を感じた。",
    "choices": [
     "はきけ",
-    "おくがい",
-    "ごぶさた",
-    "ねびき"
+    "ねむけ",
+    "さむけ",
+    "かたこり"
    ],
    "answer": 0,
-   "en": "はきけ (hakike) — nausea; feeling like throwing up; feeling sick"
+   "en": "The boat rocked, and I felt so nauseous I thought I was about to throw up."
   },
   {
    "id": "s-n3-l55-v32",
    "word": "n3-l55-v32",
-   "q": "（　）がたまる。",
+   "q": "連日の残業で（　）がたまり、週末は一日中寝ていた。",
    "choices": [
     "ひろう",
-    "フォルダ",
-    "かいご",
-    "ちく"
+    "しりょく",
+    "こきゅう",
+    "けつあつ"
    ],
    "answer": 0,
-   "en": "ひろう (hirou) — fatigue; weariness; exhaustion"
+   "en": "Fatigue built up after days of overtime, and I spent a whole day sleeping over the weekend."
   },
   {
    "id": "s-n3-l55-v33",
    "word": "n3-l55-v33",
-   "q": "びょうきの（　）をつたえる。",
+   "q": "医師に、熱やせきなどの（　）がいつからあるか聞かれた。",
    "choices": [
     "しょうじょう",
-    "ていあんしょ",
-    "いどう",
-    "こうかい"
+    "ちりょう",
+    "けんさ",
+    "しゅじゅつ"
    ],
    "answer": 0,
-   "en": "しょうじょう (shoujou) — symptoms; condition (of a patient)"
+   "en": "The doctor asked when my symptoms, including fever and a cough, began."
   },
   {
    "id": "s-n3-l55-v34",
    "word": "n3-l55-v34",
-   "q": "（　）がでてはなみずがとまらない。",
+   "q": "鼻がむずむずしたと思ったら、ハクションと大きな（　）が出た。",
    "choices": [
     "くしゃみ",
-    "けっしょうせん",
-    "かてい",
-    "きねんび"
+    "あくび",
+    "ためいき",
+    "なみだ"
    ],
    "answer": 0,
-   "en": "くしゃみ (kushami) — sneeze; sneezing"
+   "en": "My nose started to tickle, and then I let out a huge sneeze."
   },
   {
    "id": "s-n3-l55-v35",
    "word": "n3-l55-v35",
-   "q": "くしゃみがでて（　）がとまらない。",
+   "q": "風邪で（　）が止まらず、何度も鼻をかんだ。",
    "choices": [
     "はなみず",
-    "ちょうない",
-    "アクセス",
-    "さむさ"
+    "あせ",
+    "なみだ",
+    "ためいき"
    ],
    "answer": 0,
-   "en": "はなみず (hanamizu) — nasal mucus; dripping nose; snot"
+   "en": "My nose wouldn't stop running because of a cold, so I blew it over and over."
   },
   {
    "id": "s-n3-l55-v36",
    "word": "n3-l55-v36",
-   "q": "ころんでうでを（　）した。",
+   "q": "転んで足の骨が折れ、医師に（　）が治るまで一か月かかると言われた。",
    "choices": [
     "こっせつ",
-    "めいさく",
-    "きり",
-    "きゃく"
+    "かたこり",
+    "しつう",
+    "くしゃみ"
    ],
    "answer": 0,
-   "en": "こっせつ (kossetsu) — bone fracture"
+   "en": "I fell and broke a bone in my foot, and the doctor said the fracture would take a month to heal."
   },
   {
    "id": "s-n3-l55-v37",
    "word": "n3-l55-v37",
-   "q": "ふるいさかなで（　）になった。",
+   "q": "同じ弁当を食べた全員がおなかをこわし、（　）が疑われた。",
    "choices": [
     "しょくちゅうどく",
-    "こんざつ",
-    "おくりもの",
-    "ぜいかん"
+    "こっせつ",
+    "かたこり",
+    "しつう"
    ],
    "answer": 0,
-   "en": "しょくちゅうどく (shokuchuudoku) — food poisoning"
+   "en": "Everyone who ate the same boxed lunch got an upset stomach, so food poisoning was suspected."
   },
   {
    "id": "s-n3-l55-v38",
    "word": "n3-l55-v38",
-   "q": "かふんの（　）がある。",
+   "q": "卵を少し食べただけで体がかゆくなるのは、卵の（　）があるからだ。",
    "choices": [
     "アレルギー",
-    "たとえ",
-    "いっしょ",
-    "ざせき"
+    "けつあつ",
+    "こっせつ",
+    "たいおん"
    ],
    "answer": 0,
-   "en": "アレルギー (arerugii) — allergy"
+   "en": "Even a little egg makes me itch because I'm allergic to eggs."
   },
   {
    "id": "s-n3-l55-v39",
    "word": "n3-l55-v39",
-   "q": "びょうきを（　）する。",
+   "q": "風邪をひかないよう、（　）のためにこまめに手を洗う。",
    "choices": [
     "よぼう",
-    "きゅうじん",
-    "えいようし",
-    "ひとりっこ"
+    "はっそう",
+    "たいおん",
+    "こっせつ"
    ],
    "answer": 0,
-   "en": "よぼう (yobou) — prevention; protection (against); precaution"
+   "en": "I wash my hands frequently to help prevent colds."
   },
   {
    "id": "s-n3-l55-v40",
    "word": "n3-l55-v40",
-   "q": "（　）のおそれがあります。",
+   "q": "ウイルスに（　）しても、すぐに熱が出るとは限らない。",
    "choices": [
     "かんせん",
-    "かいけん",
-    "せいきゅう",
-    "もり"
+    "しんさつ",
+    "たいそう",
+    "かいふく"
    ],
    "answer": 0,
-   "en": "There is a risk of infection."
+   "en": "Even if you get infected with the virus, you won't necessarily develop a fever right away."
   },
   {
    "id": "s-n3-l55-v41",
    "word": "n3-l55-v41",
-   "q": "けつえきの（　）をうける。",
+   "q": "病気の原因を調べるため、病院で血液（　）を受けた。",
    "choices": [
     "けんさ",
-    "みずぶそく",
-    "しゅうちゅう",
-    "りか"
+    "たいそう",
+    "しょくじ",
+    "ほけん"
    ],
    "answer": 0,
-   "en": "けんさ (kensa) — inspection (e.g. customs, factory); examination; test"
+   "en": "I had a blood test at the hospital to find out what was causing my illness."
   },
   {
    "id": "s-n3-l55-v42",
    "word": "n3-l55-v42",
-   "q": "いしの（　）をうける。",
+   "q": "医師の（　）が終わると、受付で次に来る日を決めた。",
    "choices": [
     "しんさつ",
-    "きげん",
-    "じかんたい",
-    "えんそう"
+    "ほうたい",
+    "たいおん",
+    "しょほうせん"
    ],
    "answer": 0,
-   "en": "しんさつ (shinsatsu) — medical examination; checkup; consultation"
+   "en": "When the doctor finished examining me, I scheduled my next visit at reception."
   },
   {
    "id": "s-n3-l55-v43",
    "word": "n3-l55-v43",
-   "q": "びょういんで（　）をつづける。",
+   "q": "虫歯を治すため、週に一度歯医者で（　）を受けている。",
    "choices": [
     "ちりょう",
-    "ネット",
-    "がいこくご",
-    "じゅうでん"
+    "しんこきゅう",
+    "たいそう",
+    "ほけん"
    ],
    "answer": 0,
-   "en": "ちりょう (chiryou) — (medical) treatment; care; therapy"
+   "en": "I go to the dentist once a week for treatment for a cavity."
   },
   {
    "id": "s-n3-l55-v44",
    "word": "n3-l55-v44",
-   "q": "うでに（　）をうつ。",
+   "q": "子供のころは、うでに針をさす（　）がこわかった。",
    "choices": [
     "ちゅうしゃ",
-    "じぶんじしん",
-    "おどろき",
-    "りょっか"
+    "たいそう",
+    "けんこうほけん",
+    "しんこきゅう"
    ],
    "answer": 0,
-   "en": "ちゅうしゃ (chuusha) — injection; jab; shot"
+   "en": "As a child, I was afraid of injections because of the needle going into my arm."
   },
   {
    "id": "s-n3-l55-v45",
    "word": "n3-l55-v45",
-   "q": "びょういんで（　）をうける。",
+   "q": "父が昨日受けた心臓の（　）は、三時間もかかった。",
    "choices": [
     "しゅじゅつ",
-    "す",
-    "ひょうばん",
-    "ひょうげんりょく"
+    "けつあつ",
+    "たいそう",
+    "ほうたい"
    ],
    "answer": 0,
-   "en": "しゅじゅつ (shujutsu) — surgery; operation; procedure"
+   "en": "The heart operation my father had yesterday took three whole hours."
   },
   {
    "id": "s-n3-l55-v46",
    "word": "n3-l55-v46",
-   "q": "たいりょくが（　）する。",
+   "q": "けがからの（　）が早く、もう走れるようになった。",
    "choices": [
     "かいふく",
-    "えんやす",
-    "しんらい",
-    "きたい"
+    "かんせん",
+    "よぼう",
+    "しんさつ"
    ],
    "answer": 0,
-   "en": "かいふく (kaifuku) — restoration; recovery; rehabilitation"
+   "en": "I recovered quickly from my injury and can already run again."
   },
   {
    "id": "s-n3-l55-v47",
    "word": "n3-l55-v47",
-   "q": "（　）くるまをよぶ。",
+   "q": "夜中に急病の人を受け入れる（　）外来で働いている。",
    "choices": [
     "きゅうきゅう",
-    "ちじょう",
-    "まふゆ",
-    "てんじかい"
+    "しょくよく",
+    "たいそう",
+    "てくび"
    ],
    "answer": 0,
-   "en": "きゅうきゅう (kyuukyuu) — first-aid; emergency (aid)"
+   "en": "I work in an emergency department that admits people who fall ill in the middle of the night."
   },
   {
    "id": "s-n3-l55-v48",
    "word": "n3-l55-v48",
-   "q": "まちの（　）にかよう。",
+   "q": "この島には医師が一人で診察する小さな（　）がある。",
    "choices": [
     "しんりょうじょ",
-    "しんりん",
-    "インタビュー",
-    "しんゆう"
+    "やっきょく",
+    "しょほうせん",
+    "ほけん"
    ],
    "answer": 0,
-   "en": "しんりょうじょ (shinryoujo) — clinic; medical office; infirmary"
+   "en": "There's a small clinic on this island where just one doctor sees patients."
   },
   {
    "id": "s-n3-l55-v49",
    "word": "n3-l55-v49",
-   "q": "びょういんに（　）がくる。",
+   "q": "待合室には、診察の順番を待つ（　）が十人いた。",
    "choices": [
     "かんじゃ",
-    "さいご",
-    "えんき",
-    "ぼしゅう"
+    "ほうたい",
+    "ちゅうしゃ",
+    "しょうじょう"
    ],
    "answer": 0,
-   "en": "かんじゃ (kanja) — patient"
+   "en": "Ten patients were waiting their turn to see the doctor in the waiting room."
   },
   {
    "id": "s-n3-l55-v50",
    "word": "n3-l55-v50",
-   "q": "（　）がかんじゃをたすける。",
+   "q": "入院中、夜も病室を回って世話をしてくれたのは（　）だった。",
    "choices": [
     "かんごし",
-    "がくひ",
-    "しゅちょう",
-    "しゅうしゅう"
+    "かんじゃ",
+    "やくざいし",
+    "えいようし"
    ],
    "answer": 0,
-   "en": "かんごし (kangoshi) — (hospital) nurse; registered nurse; RN"
+   "en": "During my hospital stay, it was the nurses who made rounds and cared for me even at night."
   },
   {
    "id": "s-n3-l55-v51",
    "word": "n3-l55-v51",
-   "q": "（　）でやくざいしにそうだんする。",
+   "q": "病院の帰りに、処方せんを持って駅前の（　）に寄った。",
    "choices": [
     "やっきょく",
-    "しんど",
-    "としうえ",
-    "ブレーキ"
+    "ほんや",
+    "やおや",
+    "はなや"
    ],
    "answer": 0,
-   "en": "やっきょく (yakkyoku) — pharmacy; drugstore; chemist's (shop)"
+   "en": "On my way home from the hospital, I took my prescription to the pharmacy by the station."
   },
   {
    "id": "s-n3-l55-v52",
    "word": "n3-l55-v52",
-   "q": "やっきょくで（　）にそうだんする。",
+   "q": "薬局で医師の指示どおりに薬を用意するのは（　）だ。",
    "choices": [
     "やくざいし",
-    "あきち",
-    "にゅうじょうりょう",
-    "しげんごみ"
+    "かんじゃ",
+    "えいようし",
+    "はいしゃ"
    ],
    "answer": 0,
-   "en": "やくざいし (yakuzaishi) — pharmacist; chemist"
+   "en": "At a pharmacy, the pharmacist prepares medicine according to the doctor's instructions."
   },
   {
    "id": "s-n3-l55-v53",
    "word": "n3-l55-v53",
-   "q": "りょこうの（　）にはいる。",
+   "q": "海外旅行中の事故に備えて、出発前に旅行（　）に入った。",
    "choices": [
     "ほけん",
-    "けんじょうご",
-    "どうろ",
-    "しゃしょう"
+    "たいそう",
+    "ひろう",
+    "けんさ"
    ],
    "answer": 0,
-   "en": "ほけん (hoken) — insurance"
+   "en": "I took out travel insurance before leaving in case of an accident abroad."
   },
   {
    "id": "s-n3-l55-v54",
    "word": "n3-l55-v54",
-   "q": "かいしゃで（　）にかにゅうする。",
+   "q": "日本の公的な（　）に入ると、病院で払う治療費の負担が軽くなる。",
    "choices": [
     "けんこうほけん",
-    "みなり",
-    "ぶっし",
-    "こうみんかん"
+    "けんこうしんだん",
+    "しんこきゅう",
+    "しんりょうじょ"
    ],
    "answer": 0,
-   "en": "けんこうほけん (kenkouhoken) — health insurance"
+   "en": "Joining Japan’s public health insurance system reduces what you pay for treatment at the hospital."
   },
   {
    "id": "s-n3-l55-v55",
    "word": "n3-l55-v55",
-   "q": "いしが（　）をかく。",
+   "q": "薬の名前や量が書かれた（　）を医師から受け取り、薬局に持っていった。",
    "choices": [
     "しょほうせん",
-    "ルール",
-    "とうふ",
-    "こくばん"
+    "ほうたい",
+    "じょうざい",
+    "マスク"
    ],
    "answer": 0,
-   "en": "しょほうせん (shohousen) — prescription"
+   "en": "I took the prescription listing the medicine and dosage from my doctor to the pharmacy."
   },
   {
    "id": "s-n3-l55-v56",
    "word": "n3-l55-v56",
-   "q": "きずに（　）をまく。",
+   "q": "けがをしたうでに白い（　）をぐるぐるとまいてもらった。",
    "choices": [
     "ほうたい",
-    "ひじょうよう",
-    "けいい",
-    "しゅっきん"
+    "じょうざい",
+    "しょほうせん",
+    "ちゅうしゃ"
    ],
    "answer": 0,
-   "en": "ほうたい (houtai) — bandage; dressing"
+   "en": "I had a white bandage wrapped around my injured arm several times."
   },
   {
    "id": "s-n3-l55-v57",
    "word": "n3-l55-v57",
-   "q": "（　）をみずでのむ。",
+   "q": "粉薬が苦手なので、同じ薬を小さな（　）に変えてもらった。",
    "choices": [
     "じょうざい",
-    "いち",
-    "へやだい",
-    "こうそくどうろ"
+    "ほうたい",
+    "しょほうせん",
+    "たいおんけい"
    ],
    "answer": 0,
-   "en": "じょうざい (jouzai) — pill; lozenge; tablet"
+   "en": "I have trouble with powdered medicine, so I had it switched to small tablets of the same medicine."
   },
   {
    "id": "s-n3-l55-v58",
    "word": "n3-l55-v58",
-   "q": "くちに（　）をする。",
+   "q": "せきが出るので、鼻と口をおおうように（　）を着けた。",
    "choices": [
     "マスク",
-    "たいきん",
-    "しんらい",
-    "ねあがり"
+    "てぶくろ",
+    "めがね",
+    "ぼうし"
    ],
    "answer": 0,
-   "en": "マスク (masuku) — (face) mask"
+   "en": "I was coughing, so I put on a mask to cover my nose and mouth."
   },
   {
    "id": "s-n3-l55-v59",
    "word": "n3-l55-v59",
-   "q": "てを（　）する。",
+   "q": "病室に入る前に、入り口のアルコールで手を（　）した。",
    "choices": [
     "しょうどく",
-    "でんとう",
-    "そうぞう",
-    "めうえ"
+    "しんさつ",
+    "こっせつ",
+    "かいふく"
    ],
    "answer": 0,
-   "en": "しょうどく (shoudoku) — disinfection; sterilization; sterilisation"
+   "en": "I disinfected my hands with the alcohol at the entrance before going into the hospital room."
   },
   {
    "id": "s-n3-l55-v60",
    "word": "n3-l55-v60",
-   "q": "あさの（　）でからだをうごかす。",
+   "q": "夏休みは毎朝、公園でラジオ（　）をして体を動かした。",
    "choices": [
     "たいそう",
-    "さか",
-    "かんしょう",
-    "さっきょく"
+    "ちりょう",
+    "けんさ",
+    "しんさつ"
    ],
    "answer": 0,
-   "en": "たいそう (taisou) — gymnastics; physical exercises"
+   "en": "Every morning during summer vacation, I exercised in the park to the radio calisthenics program."
   },
   {
    "id": "s-n3-l55-v61",
    "word": "n3-l55-v61",
-   "q": "はしるまえに（　）をする。",
+   "q": "けがをしないように、泳ぐ前には必ず（　）をする。",
    "choices": [
     "じゅんびうんどう",
-    "そふぼ",
-    "ながめ",
-    "しせつ"
+    "しゅじゅつ",
+    "しんさつ",
+    "ちゅうしゃ"
    ],
    "answer": 0,
-   "en": "じゅんびうんどう (junbiundou) — warming (limbering) up; warming-up exercises"
+   "en": "I always warm up before swimming to avoid getting hurt."
   },
   {
    "id": "s-n3-l55-v62",
    "word": "n3-l55-v62",
-   "q": "おちつくために（　）する。",
+   "q": "発表の前に気持ちを落ち着けようと、ゆっくり（　）を三回した。",
    "choices": [
     "しんこきゅう",
-    "しゅうごう",
-    "ブレーキ",
-    "こうほ"
+    "こっせつ",
+    "しんさつ",
+    "けつあつ"
    ],
    "answer": 0,
-   "en": "しんこきゅう (shinkokyuu) — deep breath"
+   "en": "I took three slow, deep breaths to calm myself before my presentation."
   },
   {
    "id": "s-n3-l55-v63",
    "word": "n3-l55-v63",
-   "q": "まいとし（　）をうける。",
+   "q": "会社の（　）では毎年、身長や体重を測り、血液検査も受ける。",
    "choices": [
     "けんこうしんだん",
-    "さんぎょう",
-    "いわい",
-    "きゅうしょく"
+    "しょくどう",
+    "としょしつ",
+    "きゅうけい"
    ],
    "answer": 0,
-   "en": "けんこうしんだん (kenkoushindan) — health checkup; (general) medical examination; physical examination"
+   "en": "I have my height and weight measured and get a blood test at my company's annual health check."
   },
   {
    "id": "s-n3-l55-v64",
    "word": "n3-l55-v64",
-   "q": "かぜを（　）。",
+   "q": "早く風邪を（　）ために、今日は仕事を休んで寝ている。",
    "choices": [
     "なおす",
-    "きづく",
-    "うけとる",
-    "くわえる"
+    "まげる",
+    "のばす",
+    "はれる"
    ],
    "answer": 0,
-   "en": "なおす (naosu) — to cure; to heal"
+   "en": "I'm taking the day off work and staying in bed to get over my cold quickly."
   },
   {
    "id": "s-n3-l55-v65",
    "word": "n3-l55-v65",
-   "q": "はが（　）。",
+   "q": "冷たい水を飲むと、右の奥歯がずきずきと（　）。",
    "choices": [
     "いたむ",
-    "つぶやく",
-    "ひろがる",
-    "ゆめみる"
+    "まげる",
+    "ふせぐ",
+    "なおす"
    ],
    "answer": 0,
-   "en": "いたむ (itamu) — to hurt; to ache; to feel a pain"
+   "en": "My back tooth on the right throbs when I drink cold water."
   },
   {
    "id": "s-n3-l55-v66",
    "word": "n3-l55-v66",
-   "q": "びょうきで（　）。",
+   "q": "毎年春になると、花粉のせいで鼻水に（　）人が多い。",
    "choices": [
     "くるしむ",
-    "いきる",
-    "のこす",
-    "そだつ"
+    "まげる",
+    "ふせぐ",
+    "のばす"
    ],
    "answer": 0,
-   "en": "くるしむ (kurushimu) — to suffer; to groan; to be worried"
+   "en": "Every spring, many people suffer from runny noses because of pollen."
   },
   {
    "id": "s-n3-l55-v67",
    "word": "n3-l55-v67",
-   "q": "むしにさされて（　）。",
+   "q": "虫にさされた所が、かきたくなるほど（　）。",
    "choices": [
     "かゆい",
-    "くやしい",
-    "なつかしい",
-    "ありがたい"
+    "ねむい",
+    "まぶしい",
+    "すっぱい"
    ],
    "answer": 0,
-   "en": "かゆい (kayui) — itchy"
+   "en": "The spot where a bug bit me is so itchy I want to scratch it."
   },
   {
    "id": "s-n3-l55-v68",
    "word": "n3-l55-v68",
-   "q": "あしをひねると（　）。",
+   "q": "足をひねった後、靴が入らないほど足が（　）ことがある。",
    "choices": [
     "はれる",
-    "みとめる",
-    "うけとる",
-    "まかせる"
+    "つく",
+    "まげる",
+    "なおす"
    ],
    "answer": 0,
-   "en": "はれる (hareru) — to swell (from inflammation); to become swollen"
+   "en": "After you twist your foot, it can swell so much that your shoe won't fit."
   },
   {
    "id": "s-n3-l55-v69",
    "word": "n3-l55-v69",
-   "q": "このくすりはかぜに（　）。",
+   "q": "この薬が（　）まで、痛みが少し続くかもしれません。",
    "choices": [
     "きく",
-    "もうしあげる",
-    "はなれる",
-    "うけつける"
+    "まげる",
+    "くるしむ",
+    "はれる"
    ],
    "answer": 0,
-   "en": "きく (kiku) — to be effective; to take effect; to be good (for)"
+   "en": "The pain may last a little longer until this medicine takes effect."
   },
   {
    "id": "s-n3-l55-v70",
    "word": "n3-l55-v70",
-   "q": "てあらいでびょうきを（　）。",
+   "q": "転んだ時に頭のけがを（　）ため、ヘルメットをかぶる。",
    "choices": [
     "ふせぐ",
-    "もりあがる",
-    "えがく",
-    "かなしむ"
+    "のばす",
+    "まげる",
+    "あたためる"
    ],
    "answer": 0,
-   "en": "ふせぐ (fusegu) — to defend against; to protect against"
+   "en": "I wear a helmet to prevent head injuries if I fall."
   },
   {
    "id": "s-n3-l55-v71",
    "word": "n3-l55-v71",
-   "q": "うでをまっすぐ（　）。",
+   "q": "高い棚に手が届かず、うでをまっすぐ上に（　）。",
    "choices": [
     "のばす",
-    "へらす",
-    "みにつく",
-    "いわう"
+    "まげる",
+    "たたむ",
+    "きざむ"
    ],
    "answer": 0,
-   "en": "のばす (nobasu) — to grow long (e.g. hair, nails)"
+   "en": "I can't reach the high shelf, so I stretch my arm straight up."
   },
   {
    "id": "s-n3-l55-v72",
    "word": "n3-l55-v72",
-   "q": "ひざを（　）。",
+   "q": "いすに座り、ひざを直角に（　）と、足の裏が床に付く。",
    "choices": [
     "まげる",
-    "おもいきる",
-    "つきあう",
-    "おどろく"
+    "のばす",
+    "たたむ",
+    "ふせぐ"
    ],
    "answer": 0,
-   "en": "まげる (mageru) — to bend; to crook; to bow"
+   "en": "When I sit on a chair and bend my knees at right angles, the soles of my feet touch the floor."
   },
   {
    "id": "s-n3-l55-v73",
    "word": "n3-l55-v73",
-   "q": "いきをゆっくり（　）。",
+   "q": "山の頂上に着いて、ようやく一息（　）ことができた。",
    "choices": [
     "つく",
-    "ことわる",
-    "おくる",
-    "むく"
+    "まげる",
+    "なおす",
+    "あずける"
    ],
    "answer": 0,
-   "en": "つく (tsuku) — to breathe out; to breathe"
+   "en": "When we reached the mountaintop, we could finally catch our breath."
   },
   {
    "id": "s-n3-l55-v74",
    "word": "n3-l55-v74",
-   "q": "たべないとからだが（　）。",
+   "q": "食事も水も十分に取れない日が続くと、体が（　）。",
    "choices": [
     "よわる",
-    "くばる",
-    "にる",
-    "あたためる"
+    "こげる",
+    "まげる",
+    "ふせぐ"
    ],
    "answer": 0,
-   "en": "よわる (yowaru) — to weaken; to grow weak; to wane"
+   "en": "Your body grows weak if you go days without enough food or water."
   }
  ]
 }

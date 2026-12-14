@@ -5,951 +5,951 @@
   {
    "id": "s-n3-l54-v1",
    "word": "n3-l54-v1",
-   "q": "（　）のかかくをねふだにかく。",
+   "q": "この店では、棚に並んでいる（　）をすべて試せる。",
    "choices": [
     "しょうひん",
-    "せいふ",
-    "うんてんし",
-    "にんしん"
+    "かかく",
+    "そうりょう",
+    "てすうりょう"
    ],
    "answer": 0,
-   "en": "しょうひん (shouhin) — commodity; article of commerce; goods"
+   "en": "At this shop you can try every product on the shelves."
   },
   {
    "id": "s-n3-l54-v2",
    "word": "n3-l54-v2",
-   "q": "しょうひんの（　）をねふだにかく。",
+   "q": "同じカメラでも、店によって販売（　）が違う。",
    "choices": [
     "かかく",
-    "げいじゅつ",
-    "しろみ",
-    "せんしゅ"
+    "しょくよく",
+    "まくら",
+    "てんじょう"
    ],
    "answer": 0,
-   "en": "かかく (kakaku) — price; value; cost"
+   "en": "Even for the same camera, the selling price varies by store."
   },
   {
    "id": "s-n3-l54-v3",
    "word": "n3-l54-v3",
-   "q": "でんきのしようりょうにおうじて（　）がかわります。",
+   "q": "この駐車場の利用（　）は一時間三百円です。",
    "choices": [
     "りょうきん",
-    "まどぐち",
-    "まめ",
-    "しかく"
+    "ねふだ",
+    "こぜに",
+    "ざいこ"
    ],
    "answer": 0,
-   "en": "The price varies according to how much electricity you use."
+   "en": "The fee for using this parking lot is 300 yen per hour."
   },
   {
    "id": "s-n3-l54-v4",
    "word": "n3-l54-v4",
-   "q": "しょうひんのかかくを（　）にかく。",
+   "q": "いくらか知りたくて、服に付いた（　）を見た。",
    "choices": [
     "ねふだ",
-    "てんじょう",
-    "しつ",
-    "なかなおり"
+    "よごれ",
+    "しみ",
+    "あな"
    ],
    "answer": 0,
-   "en": "ねふだ (nefuda) — price tag; price label"
+   "en": "I checked the price tag attached to the garment to see how much it cost."
   },
   {
    "id": "s-n3-l54-v5",
    "word": "n3-l54-v5",
-   "q": "この（　）ならかえる。",
+   "q": "この店で一番売れるのは、三千円から五千円の（　）のかばんだ。",
    "choices": [
     "かかくたい",
-    "がくもん",
-    "うりあげ",
-    "うんちん"
+    "じかんたい",
+    "しょうてんがい",
+    "きせつ"
    ],
    "answer": 0,
-   "en": "かかくたい (kakakutai) — price range"
+   "en": "The best-selling bags here are in the 3,000 to 5,000 yen price range."
   },
   {
    "id": "s-n3-l54-v6",
    "word": "n3-l54-v6",
-   "q": "（　）のはんがくでかう。",
+   "q": "セールを待たず、値引き前の（　）でくつを買った。",
    "choices": [
     "ていか",
-    "がか",
-    "あんき",
-    "てんきょ"
+    "はんがく",
+    "へんきん",
+    "そうりょう"
    ],
    "answer": 0,
-   "en": "ていか (teika) — list price; regular price; established price"
+   "en": "I didn't wait for the sale and bought the shoes at the full list price."
   },
   {
    "id": "s-n3-l54-v7",
    "word": "n3-l54-v7",
-   "q": "ていかの（　）でかう。",
+   "q": "千円の弁当が閉店前には（　）の五百円になった。",
    "choices": [
     "はんがく",
-    "おどろき",
-    "こうすいかくりつ",
-    "てきしょく"
+    "てすうりょう",
+    "ばい",
+    "ぜんがく"
    ],
    "answer": 0,
-   "en": "はんがく (hangaku) — half the amount (of money); half price; half fare"
+   "en": "Just before closing, the 1,000-yen boxed lunch was reduced to half price, 500 yen."
   },
   {
    "id": "s-n3-l54-v8",
    "word": "n3-l54-v8",
-   "q": "（　）をたのむ。",
+   "q": "箱に傷があるので、百円の（　）をしてもらった。",
    "choices": [
     "ねびき",
-    "きりょく",
-    "ふごうかく",
-    "ほうこくしょ"
+    "ねあげ",
+    "そうりょう",
+    "せいきゅう"
    ],
    "answer": 0,
-   "en": "ねびき (nebiki) — price reduction; discount"
+   "en": "I got a 100-yen discount because the box was damaged."
   },
   {
    "id": "s-n3-l54-v9",
    "word": "n3-l54-v9",
-   "q": "（　）のあんないがとどく。",
+   "q": "夏物の服が安くなる秋の（　）を楽しみにしている。",
    "choices": [
     "セール",
-    "ばめん",
-    "ふんべつ",
-    "まちあわせ"
+    "うりきれ",
+    "ねあげ",
+    "へんぴん"
    ],
    "answer": 0,
-   "en": "セール (seeru) — sale"
+   "en": "I'm looking forward to the fall sale when summer clothes get cheaper."
   },
   {
    "id": "s-n3-l54-v10",
    "word": "n3-l54-v10",
-   "q": "（　）のこうこくをだす。",
+   "q": "今日は卵の（　）日で、一パックが普段より五十円安い。",
    "choices": [
     "とくばい",
-    "なっとく",
-    "ちんぎん",
-    "しらせ"
+    "ていきゅう",
+    "しなぎれ",
+    "てんきょ"
    ],
    "answer": 0,
-   "en": "とくばい (tokubai) — special sale; bargain sale"
+   "en": "Eggs are on special today, with each pack costing 50 yen less than usual."
   },
   {
    "id": "s-n3-l54-v11",
    "word": "n3-l54-v11",
-   "q": "とくばいの（　）をだす。",
+   "q": "新しい店を知ってもらうため、新聞に（　）を出した。",
    "choices": [
     "こうこく",
-    "しよう",
-    "うんめい",
-    "ひとつがい"
+    "レシート",
+    "しょっき",
+    "ねふだ"
    ],
    "answer": 0,
-   "en": "こうこく (koukoku) — advertisement; advertising"
+   "en": "We placed an ad in the newspaper to get the word out about our new shop."
   },
   {
    "id": "s-n3-l54-v12",
    "word": "n3-l54-v12",
-   "q": "みせの（　）をくばる。",
+   "q": "駅前で店の地図を印刷した（　）を一枚もらった。",
    "choices": [
     "ちらし",
-    "ひろう",
-    "さいしん",
-    "あい"
+    "てんぽ",
+    "かいけい",
+    "ちゅうもん"
    ],
    "answer": 0,
-   "en": "ちらし (chirashi) — leaflet; flyer; handbill"
+   "en": "I got a flyer with a map to the shop printed on it in front of the station."
   },
   {
    "id": "s-n3-l54-v13",
    "word": "n3-l54-v13",
-   "q": "（　）がなくなりうりきれだ。",
+   "q": "店にない色の服でも、そうこに（　）があれば取り寄せられる。",
    "choices": [
     "ざいこ",
-    "じぶんじしん",
-    "すまい",
-    "もくてきち"
+    "せっきゃく",
+    "じゅんばん",
+    "しちゃく"
    ],
    "answer": 0,
-   "en": "ざいこ (zaiko) — stock; inventory"
+   "en": "Even if a color isn't in the store, we can order it if the warehouse has it in stock."
   },
   {
    "id": "s-n3-l54-v14",
    "word": "n3-l54-v14",
-   "q": "ざいこがなくなり（　）だ。",
+   "q": "最後の一個が売れたので、（　）の札を出した。",
    "choices": [
     "うりきれ",
-    "うみべ",
-    "ちょうしょ",
-    "ちゅうしゃ"
+    "ねあげ",
+    "しちゃく",
+    "しんせん"
    ],
    "answer": 0,
-   "en": "うりきれ (urikire) — sold-out"
+   "en": "The last one sold, so I put up a sold-out sign."
   },
   {
    "id": "s-n3-l54-v15",
    "word": "n3-l54-v15",
-   "q": "（　）でにゅうかをまつ。",
+   "q": "この本は今（　）で、次に入るのは来週だそうだ。",
    "choices": [
     "しなぎれ",
-    "ていきけん",
-    "よか",
-    "せんたくし"
+    "まんぷく",
+    "しちゃく",
+    "しゅうのう"
    ],
    "answer": 0,
-   "en": "しなぎれ (shinagire) — out of stock; sold out"
+   "en": "Apparently this book is out of stock, and the next shipment is due next week."
   },
   {
    "id": "s-n3-l54-v16",
    "word": "n3-l54-v16",
-   "q": "（　）せずにみせをでた。",
+   "q": "料理が決まったので、店員を呼んで（　）した。",
    "choices": [
     "ちゅうもん",
-    "ようき",
-    "かみぶくろ",
-    "しょうねん"
+    "へんぴん",
+    "しちゃく",
+    "ねあげ"
    ],
    "answer": 0,
-   "en": "We left the restaurant without ordering."
+   "en": "Once we'd decided what to eat, we called the server over and placed our order."
   },
   {
    "id": "s-n3-l54-v17",
    "word": "n3-l54-v17",
-   "q": "（　）してへんきんをうける。",
+   "q": "サイズの合わない服を店に送り返して（　）した。",
    "choices": [
     "へんぴん",
-    "かんせい",
-    "うみべ",
-    "ひとつがい"
+    "へんきん",
+    "はいたつ",
+    "しちゃく"
    ],
    "answer": 0,
-   "en": "へんぴん (henpin) — returned goods; returning purchased goods"
+   "en": "I sent the clothes that didn't fit back to the store to return them."
   },
   {
    "id": "s-n3-l54-v18",
    "word": "n3-l54-v18",
-   "q": "へんぴんして（　）をうける。",
+   "q": "店に商品を返したら、代金を全額（　）してくれた。",
    "choices": [
     "へんきん",
-    "いよく",
-    "ひがい",
-    "かんこうち"
+    "へんぴん",
+    "せいきゅう",
+    "ねあげ"
    ],
    "answer": 0,
-   "en": "へんきん (henkin) — refund; repayment; reimbursement"
+   "en": "When I returned the product, the shop refunded the full amount."
   },
   {
    "id": "s-n3-l54-v19",
    "word": "n3-l54-v19",
-   "q": "（　）こみではいたつする。",
+   "q": "五千円以上買えば、家まで送ってもらっても（　）は無料だ。",
    "choices": [
     "そうりょう",
-    "しりあい",
-    "せっとく",
-    "きしょう"
+    "ざいこ",
+    "ていか",
+    "しなぎれ"
    ],
    "answer": 0,
-   "en": "そうりょう (souryou) — postage; carriage; shipping charge"
+   "en": "If you spend at least 5,000 yen, shipping to your home is free."
   },
   {
    "id": "s-n3-l54-v20",
    "word": "n3-l54-v20",
-   "q": "そうりょうこみで（　）する。",
+   "q": "この店では、重い荷物を家まで運ぶ（　）サービスがある。",
    "choices": [
     "はいたつ",
-    "じつりょく",
-    "ほうめん",
-    "けんしゅう"
+    "しちゃく",
+    "ねびき",
+    "かいけい"
    ],
    "answer": 0,
-   "en": "はいたつ (haitatsu) — delivery"
+   "en": "This store offers a delivery service that brings heavy items to your home."
   },
   {
    "id": "s-n3-l54-v21",
    "word": "n3-l54-v21",
-   "q": "（　）まえにとどけさきをかくにんする。",
+   "q": "店から商品を送り出すと、（　）のお知らせがメールで届く。",
    "choices": [
     "はっそう",
-    "かんせい",
-    "やりかた",
-    "りょこうがいしゃ"
+    "うりきれ",
+    "へんきん",
+    "しちゃく"
    ],
    "answer": 0,
-   "en": "はっそう (hassou) — sending; forwarding; shipping"
+   "en": "Once the shop sends out the product, you'll get a shipping notice by email."
   },
   {
    "id": "s-n3-l54-v22",
    "word": "n3-l54-v22",
-   "q": "りれきしょはすでに（　）ました。とうじつはがくせいしょうをおもちください。せいせきひょうはさいようがきまったほうだけごじつていしゅつしてください。",
+   "q": "荷物が駅に届いたので、帰りに（　）に行きます。",
    "choices": [
     "うけとり",
-    "ざっししゃ",
-    "えらびかた",
-    "さつえい"
+    "はっそう",
+    "しちゃく",
+    "ねあげ"
    ],
    "answer": 0,
-   "en": "We received your résumé. Bring your student ID. Only successful applicants submit transcripts later."
+   "en": "My package has arrived at the station, so I'll pick it up on my way home."
   },
   {
    "id": "s-n3-l54-v23",
    "word": "n3-l54-v23",
-   "q": "はっそうまえに（　）をかくにんする。",
+   "q": "引っ越したので、荷物の（　）を新しい住所に変えた。",
    "choices": [
     "とどけさき",
-    "めんせつかん",
-    "けっせき",
-    "きぼうしゃ"
+    "うけとりにん",
+    "そうりょう",
+    "てすうりょう"
    ],
    "answer": 0,
-   "en": "とどけさき (todokesaki) — destination (of a letter, parcel, etc.); receiver's address; consignee"
+   "en": "I moved, so I changed the delivery destination for my package to my new address."
   },
   {
    "id": "s-n3-l54-v24",
    "word": "n3-l54-v24",
-   "q": "（　）のなまえをかく。",
+   "q": "荷物を受け取る人の名前を「（　）」のらんに書いてください。",
    "choices": [
     "うけとりにん",
-    "しゃっきん",
-    "きせい",
-    "かんしん"
+    "おくりぬし",
+    "そうりょう",
+    "しはらい"
    ],
    "answer": 0,
-   "en": "うけとりにん (uketorinin) — recipient (e.g. of mail); addressee; payee"
+   "en": "Write the name of the person receiving the package in the recipient field."
   },
   {
    "id": "s-n3-l54-v25",
    "word": "n3-l54-v25",
-   "q": "りょこうのさんかひにはちゅうしょくだいがふくまれています。バスにはむりょうでのれますが、しゅうごうばしょまでのこうつうひはかくじでお（　）ください。はくぶつかんのにゅうじょうりょうはかいがふたんします。",
+   "q": "この店では代金の（　）にカードが使える。",
    "choices": [
     "しはらい",
-    "ほうどうきかん",
-    "アレルギー",
-    "わがし"
+    "ねあげ",
+    "はいたつ",
+    "しちゃく"
    ],
    "answer": 0,
-   "en": "Lunch, bus and museum entry are covered. Pay for your journey to the meeting point yourself."
+   "en": "You can use a card to pay for your purchases at this store."
   },
   {
    "id": "s-n3-l54-v26",
    "word": "n3-l54-v26",
-   "q": "（　）でこぜにをだす。",
+   "q": "食事を終えて、レジで「お（　）をお願いします」と言った。",
    "choices": [
     "かいけい",
-    "てんぼう",
-    "はつでんしょ",
-    "おうぼ"
+    "しちゃく",
+    "とどけさき",
+    "こうこく"
    ],
    "answer": 0,
-   "en": "かいけい (kaikei) — accounting; finance; account"
+   "en": "After eating, I went to the register and said, “The check, please.”"
   },
   {
    "id": "s-n3-l54-v27",
    "word": "n3-l54-v27",
-   "q": "かいけいで（　）をだす。",
+   "q": "百円玉などの（　）がなくて、自動販売機でお茶を買えなかった。",
    "choices": [
     "こぜに",
-    "しゅうりだい",
-    "しんらい",
-    "しゅだん"
+    "ねふだ",
+    "レシート",
+    "つうち"
    ],
    "answer": 0,
-   "en": "こぜに (kozeni) — small change; pocket change; coins"
+   "en": "I didn’t have any coins like 100-yen pieces, so I couldn’t buy tea from the vending machine."
   },
   {
    "id": "s-n3-l54-v28",
    "word": "n3-l54-v28",
-   "q": "つめたいままでおくるばあいはいちこにつき300えんついか。（　）80センチいかのにもつにかぎります。",
+   "q": "三人分の代金を全部足すと、（　）で九千円になった。",
    "choices": [
     "ごうけい",
-    "けんじょうご",
-    "しょうねん",
-    "こどもじだい"
+    "しなぎれ",
+    "てんぽ",
+    "じゅんばん"
    ],
    "answer": 0,
-   "en": "Chilled delivery costs ¥300 extra per parcel and is only available for totals up to 80 cm."
+   "en": "When I added up the charges for all three of us, the total came to 9,000 yen."
   },
   {
    "id": "s-n3-l54-v29",
    "word": "n3-l54-v29",
-   "q": "（　）をもらう。",
+   "q": "買った日と金額を確かめるため、レジでもらった（　）を見た。",
    "choices": [
     "レシート",
-    "うまれ",
-    "サイト",
-    "じっし"
+    "おつり",
+    "こぜに",
+    "かいものぶくろ"
    ],
    "answer": 0,
-   "en": "レシート (reshiito) — receipt; cash-register slip"
+   "en": "I checked the receipt from the register to confirm the purchase date and amount."
   },
   {
    "id": "s-n3-l54-v30",
    "word": "n3-l54-v30",
-   "q": "りょうきんを（　）する。",
+   "q": "注文していない商品の代金を店から（　）された。",
    "choices": [
     "せいきゅう",
-    "まけ",
-    "パート",
-    "ふんべつ"
+    "しちゃく",
+    "てんじ",
+    "ねびき"
    ],
    "answer": 0,
-   "en": "せいきゅう (seikyuu) — claim; demand; charge"
+   "en": "The shop billed me for an item I hadn't ordered."
   },
   {
    "id": "s-n3-l54-v31",
    "word": "n3-l54-v31",
-   "q": "くにに（　）をはらう。",
+   "q": "国や市に納める（　）は、道路の整備などに使われる。",
    "choices": [
     "ぜいきん",
-    "おおゆき",
-    "あいず",
-    "レジぶくろ"
+    "おこづかい",
+    "ねふだ",
+    "ざいこ"
    ],
    "answer": 0,
-   "en": "ぜいきん (zeikin) — tax; duty"
+   "en": "Taxes paid to the national and city governments help maintain roads and fund other services."
   },
   {
    "id": "s-n3-l54-v32",
    "word": "n3-l54-v32",
-   "q": "（　）こみのねだんだ。",
+   "q": "この値段には、買い物の時にかかる（　）が含まれている。",
    "choices": [
     "しょうひぜい",
-    "れいぎ",
-    "きおん",
-    "やせい"
+    "しょとくぜい",
+    "ざいこ",
+    "ひんしつ"
    ],
    "answer": 0,
-   "en": "しょうひぜい (shouhizei) — consumption tax (incl. sales tax, VAT, excise duty, etc.)"
+   "en": "This price includes the consumption tax charged on purchases."
   },
   {
    "id": "s-n3-l54-v33",
    "word": "n3-l54-v33",
-   "q": "ちゅうしゃじょうは（　）だ。",
+   "q": "今まで無料だった駅の駐輪場が、四月から（　）になる。",
    "choices": [
     "ゆうりょう",
-    "さいよう",
-    "かもく",
-    "はなびたいかい"
+    "むりょう",
+    "はんがく",
+    "しなぎれ"
    ],
    "answer": 0,
-   "en": "ゆうりょう (yuuryou) — fee-charging; paid; not free"
+   "en": "Starting in April, the station bicycle parking area, which used to be free, will charge a fee."
   },
   {
    "id": "s-n3-l54-v34",
    "word": "n3-l54-v34",
-   "q": "（　）がきまらないことにははじめられない。",
+   "q": "今回の旅行には、全部で十万円の（　）を組んだ。",
    "choices": [
     "よさん",
-    "こそだて",
-    "ばあい",
-    "ねあがり"
+    "ねふだ",
+    "こうこく",
+    "つりせん"
    ],
    "answer": 0,
-   "en": "We can't start until the budget is set."
+   "en": "I set a total budget of 100,000 yen for this trip."
   },
   {
    "id": "s-n3-l54-v35",
    "word": "n3-l54-v35",
-   "q": "にこかうと（　）だ。",
+   "q": "二個分の値段で三個買えるので、このセットは（　）だ。",
    "choices": [
     "おとく",
-    "ていねい",
-    "かんけつ",
-    "ふよう"
+    "むりょう",
+    "しなぎれ",
+    "べつばい"
    ],
    "answer": 0,
-   "en": "おとく (otoku) — good-value; economical; advantageous (price, deal, etc.)"
+   "en": "This set is a bargain because you get three for the price of two."
   },
   {
    "id": "s-n3-l54-v36",
    "word": "n3-l54-v36",
-   "q": "（　）をやめてせつやくする。",
+   "q": "使いもしない物を買うのは、お金の（　）だと思う。",
    "choices": [
     "むだづかい",
-    "けいじばん",
-    "とりひき",
-    "おおどおり"
+    "せつやく",
+    "へんきん",
+    "かいけい"
    ],
    "answer": 0,
-   "en": "むだづかい (mudazukai) — waste (of money, time, etc.); squandering; frittering away"
+   "en": "I think buying things you won't even use is a waste of money."
   },
   {
    "id": "s-n3-l54-v37",
    "word": "n3-l54-v37",
-   "q": "むだづかいをやめて（　）する。",
+   "q": "水道代を減らすため、家族で水の（　）を心がけている。",
    "choices": [
     "せつやく",
-    "ちゅうしゃ",
-    "ひふ",
-    "しよう"
+    "むだづかい",
+    "しはらい",
+    "ねあげ"
    ],
    "answer": 0,
-   "en": "せつやく (setsuyaku) — saving (e.g. time, money, resources); economising; economizing"
+   "en": "Our family tries to conserve water to lower the water bill."
   },
   {
    "id": "s-n3-l54-v38",
    "word": "n3-l54-v38",
-   "q": "まいつき（　）をもらう。",
+   "q": "子供のころは毎月親からもらう（　）でまんがを買った。",
    "choices": [
     "こづかい",
-    "しょくぎょう",
-    "こし",
-    "きげん"
+    "ねふだ",
+    "ちゅうもん",
+    "りょうきん"
    ],
    "answer": 0,
-   "en": "こづかい (kozukai) — pocket money; spending money; pin money"
+   "en": "As a child, I bought comics with the allowance I got from my parents each month."
   },
   {
    "id": "s-n3-l54-v39",
    "word": "n3-l54-v39",
-   "q": "（　）をじさんする。",
+   "q": "レジで袋を買わずに済むよう、いつも（　）を持ち歩く。",
    "choices": [
     "かいものぶくろ",
-    "へんか",
-    "せんざい",
-    "じちかい"
+    "レシート",
+    "ねふだ",
+    "こぜに"
    ],
    "answer": 0,
-   "en": "かいものぶくろ (kaimonobukuro) — shopping bag"
+   "en": "I always carry a shopping bag so I don't have to buy one at checkout."
   },
   {
    "id": "s-n3-l54-v40",
    "word": "n3-l54-v40",
-   "q": "あたらしい（　）をひらく。",
+   "q": "この会社は全国に百以上の（　）を持つスーパーを経営している。",
    "choices": [
     "てんぽ",
-    "じょうし",
-    "おみやげ",
-    "とち"
+    "しちゃく",
+    "うりきれ",
+    "ねびき"
    ],
    "answer": 0,
-   "en": "てんぽ (tenpo) — shop; store; establishment"
+   "en": "This company runs a supermarket chain with over a hundred stores nationwide."
   },
   {
    "id": "s-n3-l54-v41",
    "word": "n3-l54-v41",
-   "q": "（　）のみせにはいる。",
+   "q": "駅から続く（　）には、昔ながらの小さな店が並んでいる。",
    "choices": [
     "しょうてんがい",
-    "かおり",
-    "けいき",
-    "ぎじゅつ"
+    "レシート",
+    "ねふだ",
+    "そうりょう"
    ],
    "answer": 0,
-   "en": "しょうてんがい (shoutengai) — shopping district; shopping street; downtown"
+   "en": "Traditional little shops line the shopping street leading from the station."
   },
   {
    "id": "s-n3-l54-v42",
    "word": "n3-l54-v42",
-   "q": "（　）にたいしてていねいにはなす。",
+   "q": "開店前から、店の前には買い物に来た（　）が並んでいた。",
    "choices": [
     "きゃく",
-    "さか",
-    "ようき",
-    "じょうしき"
+    "しなもの",
+    "しょうひん",
+    "こうこく"
    ],
    "answer": 0,
-   "en": "I speak politely to customers."
+   "en": "Customers who came to shop were lining up outside even before the store opened."
   },
   {
    "id": "s-n3-l54-v43",
    "word": "n3-l54-v43",
-   "q": "（　）のきぼうをきく。",
+   "q": "会社は長年取引のある（　）に、新商品の案内を送った。",
    "choices": [
     "こきゃく",
-    "つきあい",
-    "よふかし",
-    "しょくりょう"
+    "てすうりょう",
+    "しなぎれ",
+    "こうこく"
    ],
    "answer": 0,
-   "en": "こきゃく (kokyaku) — customer; client; patron"
+   "en": "The company sent information about its new product to longstanding clients."
   },
   {
    "id": "s-n3-l54-v44",
    "word": "n3-l54-v44",
-   "q": "（　）さえつかいかたをしらない。",
+   "q": "売り場で制服を着た（　）に、くつのサイズを聞いた。",
    "choices": [
     "てんいん",
-    "あつさ",
-    "ホーム",
-    "ちんもく"
+    "レジ",
+    "ねふだ",
+    "みほん"
    ],
    "answer": 0,
-   "en": "Even the shop assistant doesn't know how to use it."
+   "en": "I asked a uniformed sales clerk on the shop floor about the shoe size."
   },
   {
    "id": "s-n3-l54-v45",
    "word": "n3-l54-v45",
-   "q": "（　）でしはらう。",
+   "q": "買いたい物をかごに入れ、代金を払うために（　）に並んだ。",
    "choices": [
     "レジ",
-    "つもり",
-    "ひっしゅう",
-    "アドレス"
+    "そうこ",
+    "てんじょう",
+    "しちゃくしつ"
    ],
    "answer": 0,
-   "en": "レジ (reji) — (cash) register"
+   "en": "I put what I wanted in my basket and lined up at the register to pay."
   },
   {
    "id": "s-n3-l54-v46",
    "word": "n3-l54-v46",
-   "q": "えがおで（　）する。",
+   "q": "新人は、客への言葉づかいなど（　）の基本を学ぶ。",
    "choices": [
     "せっきゃく",
-    "どくしゃ",
-    "えいぞう",
-    "ブレーキ"
+    "にづくり",
+    "はっそう",
+    "しゅうのう"
    ],
    "answer": 0,
-   "en": "せっきゃく (sekkyaku) — serving customers; looking after visitors; reception"
+   "en": "New employees learn the basics of customer service, such as how to speak to customers."
   },
   {
    "id": "s-n3-l54-v47",
    "word": "n3-l54-v47",
-   "q": "（　）にならんでじゅんばんをまつ。",
+   "q": "人気のパン屋の前に、百人もの客の（　）ができた。",
    "choices": [
     "ぎょうれつ",
-    "ダウンロード",
-    "ひろう",
-    "じょうしゃ"
+    "じゅんばん",
+    "ねふだ",
+    "うりきれ"
    ],
    "answer": 0,
-   "en": "ぎょうれつ (gyouretsu) — line; queue; procession"
+   "en": "A line of a hundred customers formed outside the popular bakery."
   },
   {
    "id": "s-n3-l54-v48",
    "word": "n3-l54-v48",
-   "q": "ぎょうれつにならんで（　）をまつ。",
+   "q": "番号札を持って、自分の（　）が来るまで待ってください。",
    "choices": [
     "じゅんばん",
-    "えんき",
-    "しゃしょう",
-    "ふうしゅう"
+    "こぜに",
+    "ていか",
+    "てすうりょう"
    ],
    "answer": 0,
-   "en": "じゅんばん (junban) — order; turn"
+   "en": "Please hold on to your numbered ticket and wait until your turn comes."
   },
   {
    "id": "s-n3-l54-v49",
    "word": "n3-l54-v49",
-   "q": "ふくを（　）する。",
+   "q": "このコートを買う前に、あちらの鏡の前で（　）してもいいですか。",
    "choices": [
     "しちゃく",
-    "さつえい",
-    "しゅうしょく",
-    "とどけで"
+    "へんきん",
+    "はっそう",
+    "ねあげ"
    ],
    "answer": 0,
-   "en": "しちゃく (shichaku) — trying on clothes"
+   "en": "May I try on this coat in front of that mirror before I buy it?"
   },
   {
    "id": "s-n3-l54-v50",
    "word": "n3-l54-v50",
-   "q": "せいひんの（　）をしらべる。",
+   "q": "何度洗っても形が変わらないのは、布の（　）がいいからだ。",
    "choices": [
     "ひんしつ",
-    "みりょく",
-    "とくちょう",
-    "かどう"
+    "そうりょう",
+    "ざいこ",
+    "ちゅうもん"
    ],
    "answer": 0,
-   "en": "ひんしつ (hinshitsu) — quality (of a product or a service)"
+   "en": "The fabric holds its shape through repeated washing because it's of good quality."
   },
   {
    "id": "s-n3-l54-v51",
    "word": "n3-l54-v51",
-   "q": "これはほんものではなく（　）だ。",
+   "q": "本物だと思って買った時計は、実は（　）だった。",
    "choices": [
     "にせもの",
-    "ちょうかん",
-    "かいけん",
-    "きねん"
+    "ほんもの",
+    "しなぎれ",
+    "ねびき"
    ],
    "answer": 0,
-   "en": "にせもの (nisemono) — spurious article; forgery; counterfeit"
+   "en": "The watch I bought thinking it was genuine turned out to be a fake."
   },
   {
    "id": "s-n3-l54-v52",
    "word": "n3-l54-v52",
-   "q": "いまではまいかい、（　）をみせたあと、ふたりいちくみでてじゅんをせつめいしあってもらう。わたしもそばでみみをかたむけ、つぎのじゅぎょうのためにメモをとっている。",
+   "q": "布の色を選ぶため、小さく切った布の（　）を送ってもらった。",
    "choices": [
     "みほん",
-    "ぎろん",
-    "ためいき",
-    "かんどう"
+    "こうこく",
+    "てすうりょう",
+    "じゅんばん"
    ],
    "answer": 0,
-   "en": "Now pairs explain the steps to each other after my demonstration. I listen and take notes for the next lesson."
+   "en": "I had small fabric samples sent to me so I could choose a color."
   },
   {
    "id": "s-n3-l54-v53",
    "word": "n3-l54-v53",
-   "q": "てんいんの（　）をきく。",
+   "q": "何を注文するか迷ったので、店の人に今日の（　）を聞いた。",
    "choices": [
     "おすすめ",
-    "しゅじゅつ",
-    "しんちょう",
-    "もじにゅうりょく"
+    "そうりょう",
+    "へんきん",
+    "おつり"
    ],
    "answer": 0,
-   "en": "おすすめ (osusume) — recommendation; advice; suggestion"
+   "en": "I couldn't decide what to order, so I asked the server what they recommended today."
   },
   {
    "id": "s-n3-l54-v54",
    "word": "n3-l54-v54",
-   "q": "いまの（　）をおう。",
+   "q": "母が若いころに（　）した服が、また人気を集めている。",
    "choices": [
     "りゅうこう",
-    "あんき",
-    "ちかどう",
-    "ぶた"
+    "しはらい",
+    "はいたつ",
+    "へんきん"
    ],
    "answer": 0,
-   "en": "りゅうこう (ryuukou) — fashion; trend; vogue"
+   "en": "Clothes that were fashionable when my mother was young are popular again."
   },
   {
    "id": "s-n3-l54-v55",
    "word": "n3-l54-v55",
-   "q": "ぶっかがあがり（　）する。",
+   "q": "材料費が上がった分だけ、店はパン一個につき十円（　）した。",
    "choices": [
     "ねあげ",
-    "そなえ",
-    "あくしゅ",
-    "みちじゅん"
+    "ねさげ",
+    "へんきん",
+    "しちゃく"
    ],
    "answer": 0,
-   "en": "ねあげ (neage) — price increase; rise in price; wage increase"
+   "en": "To cover the increase in ingredient costs, the bakery raised the price of each roll by ten yen."
   },
   {
    "id": "s-n3-l54-v56",
    "word": "n3-l54-v56",
-   "q": "やすくうるため（　）する。",
+   "q": "千円から八百円に（　）したら、よく売れるようになった。",
    "choices": [
     "ねさげ",
-    "きんりん",
-    "かず",
-    "ものおき"
+    "ねあげ",
+    "しちゃく",
+    "せっきゃく"
    ],
    "answer": 0,
-   "en": "ねさげ (nesage) — price reduction; price cut; reduction in price"
+   "en": "Sales picked up when we lowered the price from 1,000 yen to 800 yen."
   },
   {
    "id": "s-n3-l54-v57",
    "word": "n3-l54-v57",
-   "q": "ふたつのねだんを（　）。",
+   "q": "二つの店の値段を（　）と、駅前の店のほうが安かった。",
    "choices": [
     "くらべる",
-    "ためす",
-    "うしなう",
-    "もうしあげる"
+    "たたむ",
+    "はこぶ",
+    "うりきれる"
    ],
    "answer": 0,
-   "en": "くらべる (kuraberu) — to compare; to make a comparison (between)"
+   "en": "When I compared prices at the two stores, the one near the station was cheaper."
   },
   {
    "id": "s-n3-l54-v58",
    "word": "n3-l54-v58",
-   "q": "あたらしいくつを（　）。",
+   "q": "妹の好みをよく知っているから、きっとこの色を（　）と思う。",
    "choices": [
     "きにいる",
-    "おっしゃる",
-    "はなしあう",
-    "よみかえす"
+    "にあう",
+    "うりきれる",
+    "ひっこす"
    ],
    "answer": 0,
-   "en": "きにいる (kiniiru) — to like; to be pleased with; to be delighted with"
+   "en": "I know my sister's taste well, so I'm sure she'll like this color."
   },
   {
    "id": "s-n3-l54-v59",
    "word": "n3-l54-v59",
-   "q": "そのいろはきみに（　）。",
+   "q": "その青いシャツは、色白のあなたによく（　）。",
    "choices": [
     "にあう",
-    "まよう",
-    "はなしかける",
-    "えらばれる"
+    "きにいる",
+    "しはらう",
+    "あずける"
    ],
    "answer": 0,
-   "en": "にあう (niau) — to suit; to match; to become"
+   "en": "That blue shirt really suits your fair complexion."
   },
   {
    "id": "s-n3-l54-v60",
    "word": "n3-l54-v60",
-   "q": "にんきでぜんぶ（　）。",
+   "q": "人気のケーキが（　）前に、朝一番で店に行った。",
    "choices": [
     "うりきれる",
-    "ながれる",
-    "うつす",
-    "うなずく"
+    "しはらう",
+    "あずける",
+    "とりけす"
    ],
    "answer": 0,
-   "en": "うりきれる (urikireru) — to be sold out"
+   "en": "I went to the shop first thing in the morning before the popular cake sold out."
   },
   {
    "id": "s-n3-l54-v61",
    "word": "n3-l54-v61",
-   "q": "だいきんを（　）。",
+   "q": "家賃は毎月末までに銀行で（　）ことになっている。",
    "choices": [
     "しはらう",
-    "おもいきる",
-    "あきらめる",
-    "のぞむ"
+    "たたむ",
+    "しちゃくする",
+    "うりきれる"
    ],
    "answer": 0,
-   "en": "しはらう (shiharau) — to pay"
+   "en": "I'm required to pay the rent at the bank by the end of each month."
   },
   {
    "id": "s-n3-l54-v62",
    "word": "n3-l54-v62",
-   "q": "にもつを（　）。",
+   "q": "配達の人から荷物を（　）時に、ここに名前を書いてください。",
    "choices": [
     "うけとる",
-    "ゆるす",
-    "たたむ",
-    "きずつく"
+    "あずける",
+    "しはらう",
+    "とりけす"
    ],
    "answer": 0,
-   "en": "うけとる (uketoru) — to receive; to get; to accept"
+   "en": "Please sign here when you receive the package from the delivery person."
   },
   {
    "id": "s-n3-l54-v63",
    "word": "n3-l54-v63",
-   "q": "りょこうしゃむけにえきのちかくでにもつを（　）。",
+   "q": "友人が旅行から戻るまで、私が友人の犬を（　）ことになった。",
    "choices": [
     "あずかる",
-    "うしなう",
-    "はなしかける",
-    "ちらかす"
+    "とりけす",
+    "しはらう",
+    "ひっこす"
    ],
    "answer": 0,
-   "en": "We store luggage near the station for travellers."
+   "en": "I agreed to look after my friend's dog until they return from their trip."
   },
   {
    "id": "s-n3-l54-v64",
    "word": "n3-l54-v64",
-   "q": "えきでにもつを（　）。",
+   "q": "美術館に入る前に、大きな荷物を受付に（　）必要がある。",
    "choices": [
     "あずける",
-    "いわう",
-    "ながれる",
-    "あせる"
+    "あずかる",
+    "うりきれる",
+    "しはらう"
    ],
    "answer": 0,
-   "en": "あずける (azukeru) — to leave (in someone's keeping); to put (in someone's care); to place (in someone's custody)"
+   "en": "You need to leave large bags at reception before entering the art museum."
   },
   {
    "id": "s-n3-l54-v65",
    "word": "n3-l54-v65",
-   "q": "ちゅうもんを（　）。",
+   "q": "予定が変わり、ホテルの予約を（　）ために電話した。",
    "choices": [
     "とりけす",
-    "ゆれる",
-    "ゆるす",
-    "きざむ"
+    "あずかる",
+    "たたむ",
+    "うりきれる"
    ],
    "answer": 0,
-   "en": "とりけす (torikesu) — to cancel; to withdraw; to retract"
+   "en": "My plans changed, so I called to cancel my hotel reservation."
   },
   {
    "id": "s-n3-l54-v66",
    "word": "n3-l54-v66",
-   "q": "やすくかえて（　）をした。",
+   "q": "半額で買えたので、ずいぶん（　）をした気分だ。",
    "choices": [
     "とく",
-    "さいわい",
-    "こうへい",
-    "まんぞく"
+    "そん",
+    "しちゃく",
+    "へんぴん"
    ],
    "answer": 0,
-   "en": "とく (toku) — profit; advantage; benefit"
+   "en": "I got it for half price, so I feel like I got a great deal."
   },
   {
    "id": "s-n3-l54-v67",
    "word": "n3-l54-v67",
-   "q": "うって（　）をした。",
+   "q": "買った値段より千円安く売ったので、千円の（　）をした。",
    "choices": [
     "そん",
-    "はで",
-    "びょうどう",
-    "てきせつ"
+    "とく",
+    "ねあげ",
+    "へんきん"
    ],
    "answer": 0,
-   "en": "そん (son) — loss; damage; harm"
+   "en": "I sold it for 1,000 yen less than I paid, so I lost 1,000 yen."
   },
   {
    "id": "s-n3-l54-v68",
    "word": "n3-l54-v68",
-   "q": "（　）のシールがつく。",
+   "q": "お菓子を買ったら、（　）に小さな人形が付いてきた。",
    "choices": [
     "おまけ",
-    "かんどう",
-    "まえうり",
-    "けいやく"
+    "そうりょう",
+    "しはらい",
+    "せいきゅう"
    ],
    "answer": 0,
-   "en": "おまけ (omake) — something thrown in (with a purchase); something extra; free gift"
+   "en": "When I bought some sweets, they came with a little doll as a free extra."
   },
   {
    "id": "s-n3-l54-v69",
    "word": "n3-l54-v69",
-   "q": "ふりこみの（　）をはらう。",
+   "q": "この銀行では、夜にお金を下ろすと（　）がかかる。",
    "choices": [
     "てすうりょう",
-    "スマホ",
-    "おおよろこび",
-    "うんどうじょう"
+    "そうりょう",
+    "しききん",
+    "れいきん"
    ],
    "answer": 0,
-   "en": "てすうりょう (tesuuryou) — (handling) fee; charge (e.g. for a cancellation); commission"
+   "en": "This bank charges a fee for withdrawing money at night."
   },
   {
    "id": "s-n3-l54-v70",
    "word": "n3-l54-v70",
-   "q": "いちねんの（　）がつく。",
+   "q": "この時計には、一年以内なら無料で修理するという（　）が付く。",
    "choices": [
     "ほしょう",
-    "ひじょうよう",
-    "たんき",
-    "どうろ"
+    "ねふだ",
+    "しちゃく",
+    "はいたつ"
    ],
    "answer": 0,
-   "en": "ほしょう (hoshou) — guarantee; security; assurance"
+   "en": "This watch comes with a warranty that covers free repairs for one year."
   },
   {
    "id": "s-n3-l54-v71",
    "word": "n3-l54-v71",
-   "q": "（　）は9じから。17じまでにみなとへかえしてください。",
+   "q": "図書館では、本だけでなく雑誌の（　）も行っている。",
    "choices": [
     "かしだし",
-    "あてさき",
-    "ことわり",
-    "きにゅう"
+    "しちゃく",
+    "せっきゃく",
+    "へんきん"
    ],
    "answer": 0,
-   "en": "Hire starts at 9 a.m. Return to the harbour by 5 p.m."
+   "en": "The library lends out magazines as well as books."
   },
   {
    "id": "s-n3-l54-v72",
    "word": "n3-l54-v72",
-   "q": "ことしはさくひんをうるひとだけでなく、つくりかたをおしえるひともぼしゅうしています。おしえるひとには、ざいりょうをこちらでよういしますので、ひつようなものを（　）のときにかいてください。",
+   "q": "料理教室への参加の（　）は、金曜日までにお願いします。",
    "choices": [
     "もうしこみ",
-    "めやす",
-    "ひょうじょう",
-    "しゅっぱん"
+    "うりきれ",
+    "しなぎれ",
+    "こぜに"
    ],
    "answer": 0,
-   "en": "We welcome instructors as well as sellers. We provide instructors with materials. List what you need on the form."
+   "en": "Please register for the cooking class by Friday."
   },
   {
    "id": "s-n3-l54-v73",
    "word": "n3-l54-v73",
-   "q": "さんぽの（　）にてがみをだした。",
+   "q": "駅まで行く（　）に、郵便局で切手を買ってきてくれる？",
    "choices": [
     "ついで",
-    "わざわざ",
-    "ようやく",
-    "いつまでも"
+    "みほん",
+    "せいきゅう",
+    "ねびき"
    ],
    "answer": 0,
-   "en": "I posted a letter while out for a walk."
+   "en": "Could you pick up some stamps at the post office while you're on your way to the station?"
   }
  ]
 }

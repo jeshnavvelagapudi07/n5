@@ -1,74 +1,74 @@
-n3-l55-v1|（　）がわるいのでたいおんをはかる。|たいちょう|たんしょ|ぼしゅう|りょっか|たいちょう (taichou) — physical condition; state of health; shape
-n3-l55-v2|たいちょうがわるいので（　）をはかる。|たいおん|ちゅうもく|まないた|じじつ|たいおん (taion) — body temperature
-n3-l55-v3|たいじゅうけいで（　）をはかる。|たいじゅう|ねがい|じかんたい|みじたく|たいじゅう (taijuu) — (body) weight
-n3-l55-v4|（　）がじゅうセンチのびる。|しんちょう|どうきゅうせい|さくじょ|かんじょう|しんちょう (shinchou) — height (of a person); stature
-n3-l55-v5|（　）をけんさする。|けつえき|こうねつひ|おどろき|ぎょうむ|けつえき (ketsueki) — blood
-n3-l55-v6|（　）がたかい。|けつあつ|ぼしゅう|げっきゅう|おしょうがつ|けつあつ (ketsuatsu) — blood pressure
-n3-l55-v7|ゆびから（　）がでる。|ち|もり|せいぞう|ていあんしょ|ち (chi) — blood
-n3-l55-v8|（　）がかんそうする。|はだ|きしょう|こきゃく|えいきょう|はだ (hada) — skin
-n3-l55-v9|（　）のびょうきだ。|ひふ|ちゅうりんじょう|しゃかいじん|みずぶそく|ひふ (hifu) — skin
-n3-l55-v10|（　）にてをあてる。|むね|セール|きゅうか|パート|むね (mune) — chest; breast
-n3-l55-v11|（　）ににもつをせおう。|せなか|おさななじみ|けんぶつにん|すうがく|せなか (senaka) — back (of the body)
-n3-l55-v12|（　）をおろす。|こし|こよう|こうぎょう|しはつ|こし (koshi) — lower back; waist; hips
-n3-l55-v13|ころんで（　）をすりむく。|ひざ|すうりょう|ごかい|せいねんがっぴ|ひざ (hiza) — knee
-n3-l55-v14|（　）にとけいをまく。|てくび|じんせい|ひなん|もうしで|てくび (tekubi) — wrist
-n3-l55-v15|はしって（　）をひねる。|あしくび|しえん|じすい|ちょうせん|あしくび (ashikubi) — ankle
-n3-l55-v16|あしの（　）がおれる。|ほね|えんだか|おしょうがつ|よそく|ほね (hone) — bone
-n3-l55-v17|（　）がどきどきする。|しんぞう|ハンドル|けんり|さくひん|しんぞう (shinzou) — heart
-n3-l55-v18|うんどうで（　）をきたえる。|きんにく|そんしつ|シーツ|ぶっし|きんにく (kinniku) — muscle
-n3-l55-v19|はしって（　）をつける。|たいりょく|そんちょう|みずぶそく|むだづかい|たいりょく (tairyoku) — physical strength; power; stamina
-n3-l55-v20|ゆっくり（　）する。|こきゅう|にゅうじょう|はんせい|こじんじょうほう|こきゅう (kokyuu) — breathing; respiration
-n3-l55-v21|おもわず（　）をつく。|ためいき|しゅっぱんしゃ|きしゃかいけん|だんたい|ためいき (tameiki) — sigh
-n3-l55-v22|ひっこしのあとはたいちゅうが（　）だらけだった。|あせ|けっこんせいかつ|せいじん|かいけつ|I was covered in sweat after the move.
-n3-l55-v23|（　）がおちてめがねをかう。|しりょく|けいひん|スーツケース|くうせき|しりょく (shiryoku) — eyesight; vision; visual acuity
-n3-l55-v24|（　）をがまんすべきではない。|いたみ|ごかい|こうれいしゃ|みとおし|You shouldn't put up with pain.
-n3-l55-v25|あたまがいたいので（　）のくすりをのむ。|ずつう|しょうひん|けんさく|じつりょく|ずつう (zutsuu) — headache
-n3-l55-v26|（　）でおなかをおさえる。|ふくつう|じっこう|いはん|けっしん|ふくつう (fukutsuu) — stomach ache; abdominal pain
-n3-l55-v27|（　）でこしがいたい。|ようつう|しょうり|けいゆ|りゅうがくさき|ようつう (youtsuu) — lower back pain; lumbago
-n3-l55-v28|かたをもんで（　）をなおす。|かたこり|しっぱいだん|みとおし|よゆう|かたこり (katakori) — stiff neck; stiff shoulders
-n3-l55-v29|（　）ではいしゃにいく。|しつう|ひきわけ|よごれ|ね|しつう (shitsuu) — toothache
-n3-l55-v30|ねつがでて（　）がする。|さむけ|かいそう|うすあじ|ペットボトル|さむけ (samuke) — chill; the shivers; shivering fit
-n3-l55-v31|ふねによって（　）がする。|はきけ|おくがい|ごぶさた|ねびき|はきけ (hakike) — nausea; feeling like throwing up; feeling sick
-n3-l55-v32|（　）がたまる。|ひろう|フォルダ|かいご|ちく|ひろう (hirou) — fatigue; weariness; exhaustion
-n3-l55-v33|びょうきの（　）をつたえる。|しょうじょう|ていあんしょ|いどう|こうかい|しょうじょう (shoujou) — symptoms; condition (of a patient)
-n3-l55-v34|（　）がでてはなみずがとまらない。|くしゃみ|けっしょうせん|かてい|きねんび|くしゃみ (kushami) — sneeze; sneezing
-n3-l55-v35|くしゃみがでて（　）がとまらない。|はなみず|ちょうない|アクセス|さむさ|はなみず (hanamizu) — nasal mucus; dripping nose; snot
-n3-l55-v36|ころんでうでを（　）した。|こっせつ|めいさく|きり|きゃく|こっせつ (kossetsu) — bone fracture
-n3-l55-v37|ふるいさかなで（　）になった。|しょくちゅうどく|こんざつ|おくりもの|ぜいかん|しょくちゅうどく (shokuchuudoku) — food poisoning
-n3-l55-v38|かふんの（　）がある。|アレルギー|たとえ|いっしょ|ざせき|アレルギー (arerugii) — allergy
-n3-l55-v39|びょうきを（　）する。|よぼう|きゅうじん|えいようし|ひとりっこ|よぼう (yobou) — prevention; protection (against); precaution
-n3-l55-v40|（　）のおそれがあります。|かんせん|かいけん|せいきゅう|もり|There is a risk of infection.
-n3-l55-v41|けつえきの（　）をうける。|けんさ|みずぶそく|しゅうちゅう|りか|けんさ (kensa) — inspection (e.g. customs, factory); examination; test
-n3-l55-v42|いしの（　）をうける。|しんさつ|きげん|じかんたい|えんそう|しんさつ (shinsatsu) — medical examination; checkup; consultation
-n3-l55-v43|びょういんで（　）をつづける。|ちりょう|ネット|がいこくご|じゅうでん|ちりょう (chiryou) — (medical) treatment; care; therapy
-n3-l55-v44|うでに（　）をうつ。|ちゅうしゃ|じぶんじしん|おどろき|りょっか|ちゅうしゃ (chuusha) — injection; jab; shot
-n3-l55-v45|びょういんで（　）をうける。|しゅじゅつ|す|ひょうばん|ひょうげんりょく|しゅじゅつ (shujutsu) — surgery; operation; procedure
-n3-l55-v46|たいりょくが（　）する。|かいふく|えんやす|しんらい|きたい|かいふく (kaifuku) — restoration; recovery; rehabilitation
-n3-l55-v47|（　）くるまをよぶ。|きゅうきゅう|ちじょう|まふゆ|てんじかい|きゅうきゅう (kyuukyuu) — first-aid; emergency (aid)
-n3-l55-v48|まちの（　）にかよう。|しんりょうじょ|しんりん|インタビュー|しんゆう|しんりょうじょ (shinryoujo) — clinic; medical office; infirmary
-n3-l55-v49|びょういんに（　）がくる。|かんじゃ|さいご|えんき|ぼしゅう|かんじゃ (kanja) — patient
-n3-l55-v50|（　）がかんじゃをたすける。|かんごし|がくひ|しゅちょう|しゅうしゅう|かんごし (kangoshi) — (hospital) nurse; registered nurse; RN
-n3-l55-v51|（　）でやくざいしにそうだんする。|やっきょく|しんど|としうえ|ブレーキ|やっきょく (yakkyoku) — pharmacy; drugstore; chemist's (shop)
-n3-l55-v52|やっきょくで（　）にそうだんする。|やくざいし|あきち|にゅうじょうりょう|しげんごみ|やくざいし (yakuzaishi) — pharmacist; chemist
-n3-l55-v53|りょこうの（　）にはいる。|ほけん|けんじょうご|どうろ|しゃしょう|ほけん (hoken) — insurance
-n3-l55-v54|かいしゃで（　）にかにゅうする。|けんこうほけん|みなり|ぶっし|こうみんかん|けんこうほけん (kenkouhoken) — health insurance
-n3-l55-v55|いしが（　）をかく。|しょほうせん|ルール|とうふ|こくばん|しょほうせん (shohousen) — prescription
-n3-l55-v56|きずに（　）をまく。|ほうたい|ひじょうよう|けいい|しゅっきん|ほうたい (houtai) — bandage; dressing
-n3-l55-v57|（　）をみずでのむ。|じょうざい|いち|へやだい|こうそくどうろ|じょうざい (jouzai) — pill; lozenge; tablet
-n3-l55-v58|くちに（　）をする。|マスク|たいきん|しんらい|ねあがり|マスク (masuku) — (face) mask
-n3-l55-v59|てを（　）する。|しょうどく|でんとう|そうぞう|めうえ|しょうどく (shoudoku) — disinfection; sterilization; sterilisation
-n3-l55-v60|あさの（　）でからだをうごかす。|たいそう|さか|かんしょう|さっきょく|たいそう (taisou) — gymnastics; physical exercises
-n3-l55-v61|はしるまえに（　）をする。|じゅんびうんどう|そふぼ|ながめ|しせつ|じゅんびうんどう (junbiundou) — warming (limbering) up; warming-up exercises
-n3-l55-v62|おちつくために（　）する。|しんこきゅう|しゅうごう|ブレーキ|こうほ|しんこきゅう (shinkokyuu) — deep breath
-n3-l55-v63|まいとし（　）をうける。|けんこうしんだん|さんぎょう|いわい|きゅうしょく|けんこうしんだん (kenkoushindan) — health checkup; (general) medical examination; physical examination
-n3-l55-v64|かぜを（　）。|なおす|きづく|うけとる|くわえる|なおす (naosu) — to cure; to heal
-n3-l55-v65|はが（　）。|いたむ|つぶやく|ひろがる|ゆめみる|いたむ (itamu) — to hurt; to ache; to feel a pain
-n3-l55-v66|びょうきで（　）。|くるしむ|いきる|のこす|そだつ|くるしむ (kurushimu) — to suffer; to groan; to be worried
-n3-l55-v67|むしにさされて（　）。|かゆい|くやしい|なつかしい|ありがたい|かゆい (kayui) — itchy
-n3-l55-v68|あしをひねると（　）。|はれる|みとめる|うけとる|まかせる|はれる (hareru) — to swell (from inflammation); to become swollen
-n3-l55-v69|このくすりはかぜに（　）。|きく|もうしあげる|はなれる|うけつける|きく (kiku) — to be effective; to take effect; to be good (for)
-n3-l55-v70|てあらいでびょうきを（　）。|ふせぐ|もりあがる|えがく|かなしむ|ふせぐ (fusegu) — to defend against; to protect against
-n3-l55-v71|うでをまっすぐ（　）。|のばす|へらす|みにつく|いわう|のばす (nobasu) — to grow long (e.g. hair, nails)
-n3-l55-v72|ひざを（　）。|まげる|おもいきる|つきあう|おどろく|まげる (mageru) — to bend; to crook; to bow
-n3-l55-v73|いきをゆっくり（　）。|つく|ことわる|おくる|むく|つく (tsuku) — to breathe out; to breathe
-n3-l55-v74|たべないとからだが（　）。|よわる|くばる|にる|あたためる|よわる (yowaru) — to weaken; to grow weak; to wane
+n3-l55-v1|朝から（　）が悪かったので、今日は会社を早退した。|たいちょう|しんちょう|たいじゅう|ほね|I hadn't been feeling well since morning, so I left work early today.
+n3-l55-v2|熱がある気がして、（　）を測ったら三十八度だった。|たいおん|けつあつ|たいじゅう|しりょく|I felt feverish, and when I took my temperature it was 38 degrees.
+n3-l55-v3|毎朝、朝食の前に（　）をキロ単位で記録している。|たいじゅう|しんちょう|たいおん|けつあつ|Every morning before breakfast, I record my weight in kilograms.
+n3-l55-v4|弟は一年で（　）が十センチものびた。|しんちょう|たいじゅう|たいおん|しりょく|My little brother grew a full ten centimeters taller in a year.
+n3-l55-v5|検査のため、うでから少量の（　）を取って小さな管に入れた。|けつえき|こきゅう|はなみず|ためいき|For the test, they took a little blood from my arm and put it in a small tube.
+n3-l55-v6|医者に（　）が高いと言われ、塩分を減らすことにした。|けつあつ|しりょく|しんちょう|こきゅう|My doctor said my blood pressure was high, so I decided to cut down on salt.
+n3-l55-v7|紙で指を切ったら、赤い（　）が少し出た。|ち|あせ|なみだ|はなみず|When I cut my finger on some paper, a little red blood came out.
+n3-l55-v8|冬は顔の（　）が乾きやすいので、毎朝クリームをぬる。|はだ|ほね|しりょく|けつあつ|The skin on my face dries out easily in winter, so I apply cream every morning.
+n3-l55-v9|体の表面をおおっている（　）は、体を守る役目を持つ。|ひふ|きんにく|しんぞう|ほね|The skin covering the surface of the body protects it.
+n3-l55-v10|初めて試合に勝った時、うれしさで（　）がいっぱいになった。|むね|あしくび|ひざ|ひふ|When I won for the first time, my heart was full of joy.
+n3-l55-v11|手が届かないので、母に（　）に日焼け止めをぬってもらった。|せなか|てのひら|ひざ|てくび|I couldn't reach my back, so I had my mother put sunscreen on it.
+n3-l55-v12|重い箱を持ち上げた時、ベルトをしめる辺りの（　）を痛めた。|こし|てくび|ひざ|むね|I hurt my lower back around my belt line when I lifted a heavy box.
+n3-l55-v13|転んでズボンの（　）の部分にあなが開いた。|ひざ|むね|てくび|せなか|I fell and tore a hole in the knee of my trousers.
+n3-l55-v14|うで時計を外すと、（　）に時計のあとが残っていた。|てくび|あしくび|ひざ|こし|When I took off my watch, it had left a mark on my wrist.
+n3-l55-v15|足をひねったので、くつ下を脱いで（　）に包帯をまいた。|あしくび|てくび|ひじ|こし|I twisted my foot, so I took my sock off and wrapped a bandage around my ankle.
+n3-l55-v16|魚を食べている時に、小さな（　）がのどに引っかかった。|ほね|けつあつ|しりょく|こきゅう|A small bone got stuck in my throat while I was eating fish.
+n3-l55-v17|急な坂を走って登ると、（　）がどきどきした。|しんぞう|ひふ|ほね|かみのけ|My heart pounded when I ran up a steep hill.
+n3-l55-v18|毎日重い物を持つ仕事をして、うでに（　）がついた。|きんにく|しりょく|たいおん|こきゅう|Lifting heavy things at work every day built up my arm muscles.
+n3-l55-v19|病気で落ちた（　）を取り戻すため、少しずつ歩いている。|たいりょく|しりょく|しんちょう|たいおん|I'm walking a little at a time to regain the stamina I lost while sick.
+n3-l55-v20|走った後、息をゆっくり吸ってはいて、（　）を整えた。|こきゅう|はだ|しりょく|しんちょう|After running, I breathed in and out slowly to steady my breathing.
+n3-l55-v21|試験の結果を見た兄は、がっかりして深い（　）をついた。|ためいき|くしゃみ|こきゅう|せき|My brother let out a deep sigh of disappointment when he saw his exam results.
+n3-l55-v22|暑い中を歩いたので、シャツが（　）でぬれていた。|あせ|しりょく|こきゅう|かたこり|My shirt was wet with sweat after I walked in the heat.
+n3-l55-v23|遠くの字が読みにくくなり、眼科で（　）を測った。|しりょく|しょくよく|しんちょう|たいじゅう|I was having trouble reading distant letters, so I had my eyesight tested at an eye clinic.
+n3-l55-v24|けがをした足の（　）がひどくて、一歩も歩けなかった。|いたみ|しりょく|たいおん|くしゃみ|My injured foot hurt so badly I couldn't take a single step.
+n3-l55-v25|頭がずきずきするので、薬局で（　）に効く薬を買った。|ずつう|ふくつう|ようつう|しつう|My head was throbbing, so I bought headache medicine at the pharmacy.
+n3-l55-v26|おなかが急に痛くなり、激しい（　）で授業を休んだ。|ふくつう|ずつう|しつう|ようつう|I suddenly developed a stomachache and missed class because of the severe abdominal pain.
+n3-l55-v27|長年腰が痛かった父は、（　）の専門医に相談した。|ようつう|しつう|ずつう|ふくつう|My father had suffered from lower back pain for years, so he consulted a specialist in it.
+n3-l55-v28|パソコンを長時間使うと、肩が重くなり、（　）に悩まされる。|かたこり|しつう|ふくつう|こっせつ|When I use a computer for hours, my shoulders feel heavy and stiff.
+n3-l55-v29|夜中から奥歯がずきずきして、（　）で少しも眠れなかった。|しつう|ようつう|ふくつう|かたこり|My back tooth began throbbing in the middle of the night, and the toothache kept me from getting any sleep.
+n3-l55-v30|暖かい部屋にいるのに、急に（　）がして体がふるえた。|さむけ|しょくよく|けつあつ|たいりょく|Despite being in a warm room, I suddenly felt a chill and began to shiver.
+n3-l55-v31|船がゆれて、今にもはきそうなほど強い（　）を感じた。|はきけ|ねむけ|さむけ|かたこり|The boat rocked, and I felt so nauseous I thought I was about to throw up.
+n3-l55-v32|連日の残業で（　）がたまり、週末は一日中寝ていた。|ひろう|しりょく|こきゅう|けつあつ|Fatigue built up after days of overtime, and I spent a whole day sleeping over the weekend.
+n3-l55-v33|医師に、熱やせきなどの（　）がいつからあるか聞かれた。|しょうじょう|ちりょう|けんさ|しゅじゅつ|The doctor asked when my symptoms, including fever and a cough, began.
+n3-l55-v34|鼻がむずむずしたと思ったら、ハクションと大きな（　）が出た。|くしゃみ|あくび|ためいき|なみだ|My nose started to tickle, and then I let out a huge sneeze.
+n3-l55-v35|風邪で（　）が止まらず、何度も鼻をかんだ。|はなみず|あせ|なみだ|ためいき|My nose wouldn't stop running because of a cold, so I blew it over and over.
+n3-l55-v36|転んで足の骨が折れ、医師に（　）が治るまで一か月かかると言われた。|こっせつ|かたこり|しつう|くしゃみ|I fell and broke a bone in my foot, and the doctor said the fracture would take a month to heal.
+n3-l55-v37|同じ弁当を食べた全員がおなかをこわし、（　）が疑われた。|しょくちゅうどく|こっせつ|かたこり|しつう|Everyone who ate the same boxed lunch got an upset stomach, so food poisoning was suspected.
+n3-l55-v38|卵を少し食べただけで体がかゆくなるのは、卵の（　）があるからだ。|アレルギー|けつあつ|こっせつ|たいおん|Even a little egg makes me itch because I'm allergic to eggs.
+n3-l55-v39|風邪をひかないよう、（　）のためにこまめに手を洗う。|よぼう|はっそう|たいおん|こっせつ|I wash my hands frequently to help prevent colds.
+n3-l55-v40|ウイルスに（　）しても、すぐに熱が出るとは限らない。|かんせん|しんさつ|たいそう|かいふく|Even if you get infected with the virus, you won't necessarily develop a fever right away.
+n3-l55-v41|病気の原因を調べるため、病院で血液（　）を受けた。|けんさ|たいそう|しょくじ|ほけん|I had a blood test at the hospital to find out what was causing my illness.
+n3-l55-v42|医師の（　）が終わると、受付で次に来る日を決めた。|しんさつ|ほうたい|たいおん|しょほうせん|When the doctor finished examining me, I scheduled my next visit at reception.
+n3-l55-v43|虫歯を治すため、週に一度歯医者で（　）を受けている。|ちりょう|しんこきゅう|たいそう|ほけん|I go to the dentist once a week for treatment for a cavity.
+n3-l55-v44|子供のころは、うでに針をさす（　）がこわかった。|ちゅうしゃ|たいそう|けんこうほけん|しんこきゅう|As a child, I was afraid of injections because of the needle going into my arm.
+n3-l55-v45|父が昨日受けた心臓の（　）は、三時間もかかった。|しゅじゅつ|けつあつ|たいそう|ほうたい|The heart operation my father had yesterday took three whole hours.
+n3-l55-v46|けがからの（　）が早く、もう走れるようになった。|かいふく|かんせん|よぼう|しんさつ|I recovered quickly from my injury and can already run again.
+n3-l55-v47|夜中に急病の人を受け入れる（　）外来で働いている。|きゅうきゅう|しょくよく|たいそう|てくび|I work in an emergency department that admits people who fall ill in the middle of the night.
+n3-l55-v48|この島には医師が一人で診察する小さな（　）がある。|しんりょうじょ|やっきょく|しょほうせん|ほけん|There's a small clinic on this island where just one doctor sees patients.
+n3-l55-v49|待合室には、診察の順番を待つ（　）が十人いた。|かんじゃ|ほうたい|ちゅうしゃ|しょうじょう|Ten patients were waiting their turn to see the doctor in the waiting room.
+n3-l55-v50|入院中、夜も病室を回って世話をしてくれたのは（　）だった。|かんごし|かんじゃ|やくざいし|えいようし|During my hospital stay, it was the nurses who made rounds and cared for me even at night.
+n3-l55-v51|病院の帰りに、処方せんを持って駅前の（　）に寄った。|やっきょく|ほんや|やおや|はなや|On my way home from the hospital, I took my prescription to the pharmacy by the station.
+n3-l55-v52|薬局で医師の指示どおりに薬を用意するのは（　）だ。|やくざいし|かんじゃ|えいようし|はいしゃ|At a pharmacy, the pharmacist prepares medicine according to the doctor's instructions.
+n3-l55-v53|海外旅行中の事故に備えて、出発前に旅行（　）に入った。|ほけん|たいそう|ひろう|けんさ|I took out travel insurance before leaving in case of an accident abroad.
+n3-l55-v54|日本の公的な（　）に入ると、病院で払う治療費の負担が軽くなる。|けんこうほけん|けんこうしんだん|しんこきゅう|しんりょうじょ|Joining Japan’s public health insurance system reduces what you pay for treatment at the hospital.
+n3-l55-v55|薬の名前や量が書かれた（　）を医師から受け取り、薬局に持っていった。|しょほうせん|ほうたい|じょうざい|マスク|I took the prescription listing the medicine and dosage from my doctor to the pharmacy.
+n3-l55-v56|けがをしたうでに白い（　）をぐるぐるとまいてもらった。|ほうたい|じょうざい|しょほうせん|ちゅうしゃ|I had a white bandage wrapped around my injured arm several times.
+n3-l55-v57|粉薬が苦手なので、同じ薬を小さな（　）に変えてもらった。|じょうざい|ほうたい|しょほうせん|たいおんけい|I have trouble with powdered medicine, so I had it switched to small tablets of the same medicine.
+n3-l55-v58|せきが出るので、鼻と口をおおうように（　）を着けた。|マスク|てぶくろ|めがね|ぼうし|I was coughing, so I put on a mask to cover my nose and mouth.
+n3-l55-v59|病室に入る前に、入り口のアルコールで手を（　）した。|しょうどく|しんさつ|こっせつ|かいふく|I disinfected my hands with the alcohol at the entrance before going into the hospital room.
+n3-l55-v60|夏休みは毎朝、公園でラジオ（　）をして体を動かした。|たいそう|ちりょう|けんさ|しんさつ|Every morning during summer vacation, I exercised in the park to the radio calisthenics program.
+n3-l55-v61|けがをしないように、泳ぐ前には必ず（　）をする。|じゅんびうんどう|しゅじゅつ|しんさつ|ちゅうしゃ|I always warm up before swimming to avoid getting hurt.
+n3-l55-v62|発表の前に気持ちを落ち着けようと、ゆっくり（　）を三回した。|しんこきゅう|こっせつ|しんさつ|けつあつ|I took three slow, deep breaths to calm myself before my presentation.
+n3-l55-v63|会社の（　）では毎年、身長や体重を測り、血液検査も受ける。|けんこうしんだん|しょくどう|としょしつ|きゅうけい|I have my height and weight measured and get a blood test at my company's annual health check.
+n3-l55-v64|早く風邪を（　）ために、今日は仕事を休んで寝ている。|なおす|まげる|のばす|はれる|I'm taking the day off work and staying in bed to get over my cold quickly.
+n3-l55-v65|冷たい水を飲むと、右の奥歯がずきずきと（　）。|いたむ|まげる|ふせぐ|なおす|My back tooth on the right throbs when I drink cold water.
+n3-l55-v66|毎年春になると、花粉のせいで鼻水に（　）人が多い。|くるしむ|まげる|ふせぐ|のばす|Every spring, many people suffer from runny noses because of pollen.
+n3-l55-v67|虫にさされた所が、かきたくなるほど（　）。|かゆい|ねむい|まぶしい|すっぱい|The spot where a bug bit me is so itchy I want to scratch it.
+n3-l55-v68|足をひねった後、靴が入らないほど足が（　）ことがある。|はれる|つく|まげる|なおす|After you twist your foot, it can swell so much that your shoe won't fit.
+n3-l55-v69|この薬が（　）まで、痛みが少し続くかもしれません。|きく|まげる|くるしむ|はれる|The pain may last a little longer until this medicine takes effect.
+n3-l55-v70|転んだ時に頭のけがを（　）ため、ヘルメットをかぶる。|ふせぐ|のばす|まげる|あたためる|I wear a helmet to prevent head injuries if I fall.
+n3-l55-v71|高い棚に手が届かず、うでをまっすぐ上に（　）。|のばす|まげる|たたむ|きざむ|I can't reach the high shelf, so I stretch my arm straight up.
+n3-l55-v72|いすに座り、ひざを直角に（　）と、足の裏が床に付く。|まげる|のばす|たたむ|ふせぐ|When I sit on a chair and bend my knees at right angles, the soles of my feet touch the floor.
+n3-l55-v73|山の頂上に着いて、ようやく一息（　）ことができた。|つく|まげる|なおす|あずける|When we reached the mountaintop, we could finally catch our breath.
+n3-l55-v74|食事も水も十分に取れない日が続くと、体が（　）。|よわる|こげる|まげる|ふせぐ|Your body grows weak if you go days without enough food or water.

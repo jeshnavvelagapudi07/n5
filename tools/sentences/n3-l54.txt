@@ -1,73 +1,73 @@
-n3-l54-v1|（　）のかかくをねふだにかく。|しょうひん|せいふ|うんてんし|にんしん|しょうひん (shouhin) — commodity; article of commerce; goods
-n3-l54-v2|しょうひんの（　）をねふだにかく。|かかく|げいじゅつ|しろみ|せんしゅ|かかく (kakaku) — price; value; cost
-n3-l54-v3|でんきのしようりょうにおうじて（　）がかわります。|りょうきん|まどぐち|まめ|しかく|The price varies according to how much electricity you use.
-n3-l54-v4|しょうひんのかかくを（　）にかく。|ねふだ|てんじょう|しつ|なかなおり|ねふだ (nefuda) — price tag; price label
-n3-l54-v5|この（　）ならかえる。|かかくたい|がくもん|うりあげ|うんちん|かかくたい (kakakutai) — price range
-n3-l54-v6|（　）のはんがくでかう。|ていか|がか|あんき|てんきょ|ていか (teika) — list price; regular price; established price
-n3-l54-v7|ていかの（　）でかう。|はんがく|おどろき|こうすいかくりつ|てきしょく|はんがく (hangaku) — half the amount (of money); half price; half fare
-n3-l54-v8|（　）をたのむ。|ねびき|きりょく|ふごうかく|ほうこくしょ|ねびき (nebiki) — price reduction; discount
-n3-l54-v9|（　）のあんないがとどく。|セール|ばめん|ふんべつ|まちあわせ|セール (seeru) — sale
-n3-l54-v10|（　）のこうこくをだす。|とくばい|なっとく|ちんぎん|しらせ|とくばい (tokubai) — special sale; bargain sale
-n3-l54-v11|とくばいの（　）をだす。|こうこく|しよう|うんめい|ひとつがい|こうこく (koukoku) — advertisement; advertising
-n3-l54-v12|みせの（　）をくばる。|ちらし|ひろう|さいしん|あい|ちらし (chirashi) — leaflet; flyer; handbill
-n3-l54-v13|（　）がなくなりうりきれだ。|ざいこ|じぶんじしん|すまい|もくてきち|ざいこ (zaiko) — stock; inventory
-n3-l54-v14|ざいこがなくなり（　）だ。|うりきれ|うみべ|ちょうしょ|ちゅうしゃ|うりきれ (urikire) — sold-out
-n3-l54-v15|（　）でにゅうかをまつ。|しなぎれ|ていきけん|よか|せんたくし|しなぎれ (shinagire) — out of stock; sold out
-n3-l54-v16|（　）せずにみせをでた。|ちゅうもん|ようき|かみぶくろ|しょうねん|We left the restaurant without ordering.
-n3-l54-v17|（　）してへんきんをうける。|へんぴん|かんせい|うみべ|ひとつがい|へんぴん (henpin) — returned goods; returning purchased goods
-n3-l54-v18|へんぴんして（　）をうける。|へんきん|いよく|ひがい|かんこうち|へんきん (henkin) — refund; repayment; reimbursement
-n3-l54-v19|（　）こみではいたつする。|そうりょう|しりあい|せっとく|きしょう|そうりょう (souryou) — postage; carriage; shipping charge
-n3-l54-v20|そうりょうこみで（　）する。|はいたつ|じつりょく|ほうめん|けんしゅう|はいたつ (haitatsu) — delivery
-n3-l54-v21|（　）まえにとどけさきをかくにんする。|はっそう|かんせい|やりかた|りょこうがいしゃ|はっそう (hassou) — sending; forwarding; shipping
-n3-l54-v22|りれきしょはすでに（　）ました。とうじつはがくせいしょうをおもちください。せいせきひょうはさいようがきまったほうだけごじつていしゅつしてください。|うけとり|ざっししゃ|えらびかた|さつえい|We received your résumé. Bring your student ID. Only successful applicants submit transcripts later.
-n3-l54-v23|はっそうまえに（　）をかくにんする。|とどけさき|めんせつかん|けっせき|きぼうしゃ|とどけさき (todokesaki) — destination (of a letter, parcel, etc.); receiver's address; consignee
-n3-l54-v24|（　）のなまえをかく。|うけとりにん|しゃっきん|きせい|かんしん|うけとりにん (uketorinin) — recipient (e.g. of mail); addressee; payee
-n3-l54-v25|りょこうのさんかひにはちゅうしょくだいがふくまれています。バスにはむりょうでのれますが、しゅうごうばしょまでのこうつうひはかくじでお（　）ください。はくぶつかんのにゅうじょうりょうはかいがふたんします。|しはらい|ほうどうきかん|アレルギー|わがし|Lunch, bus and museum entry are covered. Pay for your journey to the meeting point yourself.
-n3-l54-v26|（　）でこぜにをだす。|かいけい|てんぼう|はつでんしょ|おうぼ|かいけい (kaikei) — accounting; finance; account
-n3-l54-v27|かいけいで（　）をだす。|こぜに|しゅうりだい|しんらい|しゅだん|こぜに (kozeni) — small change; pocket change; coins
-n3-l54-v28|つめたいままでおくるばあいはいちこにつき300えんついか。（　）80センチいかのにもつにかぎります。|ごうけい|けんじょうご|しょうねん|こどもじだい|Chilled delivery costs ¥300 extra per parcel and is only available for totals up to 80 cm.
-n3-l54-v29|（　）をもらう。|レシート|うまれ|サイト|じっし|レシート (reshiito) — receipt; cash-register slip
-n3-l54-v30|りょうきんを（　）する。|せいきゅう|まけ|パート|ふんべつ|せいきゅう (seikyuu) — claim; demand; charge
-n3-l54-v31|くにに（　）をはらう。|ぜいきん|おおゆき|あいず|レジぶくろ|ぜいきん (zeikin) — tax; duty
-n3-l54-v32|（　）こみのねだんだ。|しょうひぜい|れいぎ|きおん|やせい|しょうひぜい (shouhizei) — consumption tax (incl. sales tax, VAT, excise duty, etc.)
-n3-l54-v33|ちゅうしゃじょうは（　）だ。|ゆうりょう|さいよう|かもく|はなびたいかい|ゆうりょう (yuuryou) — fee-charging; paid; not free
-n3-l54-v34|（　）がきまらないことにははじめられない。|よさん|こそだて|ばあい|ねあがり|We can't start until the budget is set.
-n3-l54-v35|にこかうと（　）だ。|おとく|ていねい|かんけつ|ふよう|おとく (otoku) — good-value; economical; advantageous (price, deal, etc.)
-n3-l54-v36|（　）をやめてせつやくする。|むだづかい|けいじばん|とりひき|おおどおり|むだづかい (mudazukai) — waste (of money, time, etc.); squandering; frittering away
-n3-l54-v37|むだづかいをやめて（　）する。|せつやく|ちゅうしゃ|ひふ|しよう|せつやく (setsuyaku) — saving (e.g. time, money, resources); economising; economizing
-n3-l54-v38|まいつき（　）をもらう。|こづかい|しょくぎょう|こし|きげん|こづかい (kozukai) — pocket money; spending money; pin money
-n3-l54-v39|（　）をじさんする。|かいものぶくろ|へんか|せんざい|じちかい|かいものぶくろ (kaimonobukuro) — shopping bag
-n3-l54-v40|あたらしい（　）をひらく。|てんぽ|じょうし|おみやげ|とち|てんぽ (tenpo) — shop; store; establishment
-n3-l54-v41|（　）のみせにはいる。|しょうてんがい|かおり|けいき|ぎじゅつ|しょうてんがい (shoutengai) — shopping district; shopping street; downtown
-n3-l54-v42|（　）にたいしてていねいにはなす。|きゃく|さか|ようき|じょうしき|I speak politely to customers.
-n3-l54-v43|（　）のきぼうをきく。|こきゃく|つきあい|よふかし|しょくりょう|こきゃく (kokyaku) — customer; client; patron
-n3-l54-v44|（　）さえつかいかたをしらない。|てんいん|あつさ|ホーム|ちんもく|Even the shop assistant doesn't know how to use it.
-n3-l54-v45|（　）でしはらう。|レジ|つもり|ひっしゅう|アドレス|レジ (reji) — (cash) register
-n3-l54-v46|えがおで（　）する。|せっきゃく|どくしゃ|えいぞう|ブレーキ|せっきゃく (sekkyaku) — serving customers; looking after visitors; reception
-n3-l54-v47|（　）にならんでじゅんばんをまつ。|ぎょうれつ|ダウンロード|ひろう|じょうしゃ|ぎょうれつ (gyouretsu) — line; queue; procession
-n3-l54-v48|ぎょうれつにならんで（　）をまつ。|じゅんばん|えんき|しゃしょう|ふうしゅう|じゅんばん (junban) — order; turn
-n3-l54-v49|ふくを（　）する。|しちゃく|さつえい|しゅうしょく|とどけで|しちゃく (shichaku) — trying on clothes
-n3-l54-v50|せいひんの（　）をしらべる。|ひんしつ|みりょく|とくちょう|かどう|ひんしつ (hinshitsu) — quality (of a product or a service)
-n3-l54-v51|これはほんものではなく（　）だ。|にせもの|ちょうかん|かいけん|きねん|にせもの (nisemono) — spurious article; forgery; counterfeit
-n3-l54-v52|いまではまいかい、（　）をみせたあと、ふたりいちくみでてじゅんをせつめいしあってもらう。わたしもそばでみみをかたむけ、つぎのじゅぎょうのためにメモをとっている。|みほん|ぎろん|ためいき|かんどう|Now pairs explain the steps to each other after my demonstration. I listen and take notes for the next lesson.
-n3-l54-v53|てんいんの（　）をきく。|おすすめ|しゅじゅつ|しんちょう|もじにゅうりょく|おすすめ (osusume) — recommendation; advice; suggestion
-n3-l54-v54|いまの（　）をおう。|りゅうこう|あんき|ちかどう|ぶた|りゅうこう (ryuukou) — fashion; trend; vogue
-n3-l54-v55|ぶっかがあがり（　）する。|ねあげ|そなえ|あくしゅ|みちじゅん|ねあげ (neage) — price increase; rise in price; wage increase
-n3-l54-v56|やすくうるため（　）する。|ねさげ|きんりん|かず|ものおき|ねさげ (nesage) — price reduction; price cut; reduction in price
-n3-l54-v57|ふたつのねだんを（　）。|くらべる|ためす|うしなう|もうしあげる|くらべる (kuraberu) — to compare; to make a comparison (between)
-n3-l54-v58|あたらしいくつを（　）。|きにいる|おっしゃる|はなしあう|よみかえす|きにいる (kiniiru) — to like; to be pleased with; to be delighted with
-n3-l54-v59|そのいろはきみに（　）。|にあう|まよう|はなしかける|えらばれる|にあう (niau) — to suit; to match; to become
-n3-l54-v60|にんきでぜんぶ（　）。|うりきれる|ながれる|うつす|うなずく|うりきれる (urikireru) — to be sold out
-n3-l54-v61|だいきんを（　）。|しはらう|おもいきる|あきらめる|のぞむ|しはらう (shiharau) — to pay
-n3-l54-v62|にもつを（　）。|うけとる|ゆるす|たたむ|きずつく|うけとる (uketoru) — to receive; to get; to accept
-n3-l54-v63|りょこうしゃむけにえきのちかくでにもつを（　）。|あずかる|うしなう|はなしかける|ちらかす|We store luggage near the station for travellers.
-n3-l54-v64|えきでにもつを（　）。|あずける|いわう|ながれる|あせる|あずける (azukeru) — to leave (in someone's keeping); to put (in someone's care); to place (in someone's custody)
-n3-l54-v65|ちゅうもんを（　）。|とりけす|ゆれる|ゆるす|きざむ|とりけす (torikesu) — to cancel; to withdraw; to retract
-n3-l54-v66|やすくかえて（　）をした。|とく|さいわい|こうへい|まんぞく|とく (toku) — profit; advantage; benefit
-n3-l54-v67|うって（　）をした。|そん|はで|びょうどう|てきせつ|そん (son) — loss; damage; harm
-n3-l54-v68|（　）のシールがつく。|おまけ|かんどう|まえうり|けいやく|おまけ (omake) — something thrown in (with a purchase); something extra; free gift
-n3-l54-v69|ふりこみの（　）をはらう。|てすうりょう|スマホ|おおよろこび|うんどうじょう|てすうりょう (tesuuryou) — (handling) fee; charge (e.g. for a cancellation); commission
-n3-l54-v70|いちねんの（　）がつく。|ほしょう|ひじょうよう|たんき|どうろ|ほしょう (hoshou) — guarantee; security; assurance
-n3-l54-v71|（　）は9じから。17じまでにみなとへかえしてください。|かしだし|あてさき|ことわり|きにゅう|Hire starts at 9 a.m. Return to the harbour by 5 p.m.
-n3-l54-v72|ことしはさくひんをうるひとだけでなく、つくりかたをおしえるひともぼしゅうしています。おしえるひとには、ざいりょうをこちらでよういしますので、ひつようなものを（　）のときにかいてください。|もうしこみ|めやす|ひょうじょう|しゅっぱん|We welcome instructors as well as sellers. We provide instructors with materials. List what you need on the form.
-n3-l54-v73|さんぽの（　）にてがみをだした。|ついで|わざわざ|ようやく|いつまでも|I posted a letter while out for a walk.
+n3-l54-v1|この店では、棚に並んでいる（　）をすべて試せる。|しょうひん|かかく|そうりょう|てすうりょう|At this shop you can try every product on the shelves.
+n3-l54-v2|同じカメラでも、店によって販売（　）が違う。|かかく|しょくよく|まくら|てんじょう|Even for the same camera, the selling price varies by store.
+n3-l54-v3|この駐車場の利用（　）は一時間三百円です。|りょうきん|ねふだ|こぜに|ざいこ|The fee for using this parking lot is 300 yen per hour.
+n3-l54-v4|いくらか知りたくて、服に付いた（　）を見た。|ねふだ|よごれ|しみ|あな|I checked the price tag attached to the garment to see how much it cost.
+n3-l54-v5|この店で一番売れるのは、三千円から五千円の（　）のかばんだ。|かかくたい|じかんたい|しょうてんがい|きせつ|The best-selling bags here are in the 3,000 to 5,000 yen price range.
+n3-l54-v6|セールを待たず、値引き前の（　）でくつを買った。|ていか|はんがく|へんきん|そうりょう|I didn't wait for the sale and bought the shoes at the full list price.
+n3-l54-v7|千円の弁当が閉店前には（　）の五百円になった。|はんがく|てすうりょう|ばい|ぜんがく|Just before closing, the 1,000-yen boxed lunch was reduced to half price, 500 yen.
+n3-l54-v8|箱に傷があるので、百円の（　）をしてもらった。|ねびき|ねあげ|そうりょう|せいきゅう|I got a 100-yen discount because the box was damaged.
+n3-l54-v9|夏物の服が安くなる秋の（　）を楽しみにしている。|セール|うりきれ|ねあげ|へんぴん|I'm looking forward to the fall sale when summer clothes get cheaper.
+n3-l54-v10|今日は卵の（　）日で、一パックが普段より五十円安い。|とくばい|ていきゅう|しなぎれ|てんきょ|Eggs are on special today, with each pack costing 50 yen less than usual.
+n3-l54-v11|新しい店を知ってもらうため、新聞に（　）を出した。|こうこく|レシート|しょっき|ねふだ|We placed an ad in the newspaper to get the word out about our new shop.
+n3-l54-v12|駅前で店の地図を印刷した（　）を一枚もらった。|ちらし|てんぽ|かいけい|ちゅうもん|I got a flyer with a map to the shop printed on it in front of the station.
+n3-l54-v13|店にない色の服でも、そうこに（　）があれば取り寄せられる。|ざいこ|せっきゃく|じゅんばん|しちゃく|Even if a color isn't in the store, we can order it if the warehouse has it in stock.
+n3-l54-v14|最後の一個が売れたので、（　）の札を出した。|うりきれ|ねあげ|しちゃく|しんせん|The last one sold, so I put up a sold-out sign.
+n3-l54-v15|この本は今（　）で、次に入るのは来週だそうだ。|しなぎれ|まんぷく|しちゃく|しゅうのう|Apparently this book is out of stock, and the next shipment is due next week.
+n3-l54-v16|料理が決まったので、店員を呼んで（　）した。|ちゅうもん|へんぴん|しちゃく|ねあげ|Once we'd decided what to eat, we called the server over and placed our order.
+n3-l54-v17|サイズの合わない服を店に送り返して（　）した。|へんぴん|へんきん|はいたつ|しちゃく|I sent the clothes that didn't fit back to the store to return them.
+n3-l54-v18|店に商品を返したら、代金を全額（　）してくれた。|へんきん|へんぴん|せいきゅう|ねあげ|When I returned the product, the shop refunded the full amount.
+n3-l54-v19|五千円以上買えば、家まで送ってもらっても（　）は無料だ。|そうりょう|ざいこ|ていか|しなぎれ|If you spend at least 5,000 yen, shipping to your home is free.
+n3-l54-v20|この店では、重い荷物を家まで運ぶ（　）サービスがある。|はいたつ|しちゃく|ねびき|かいけい|This store offers a delivery service that brings heavy items to your home.
+n3-l54-v21|店から商品を送り出すと、（　）のお知らせがメールで届く。|はっそう|うりきれ|へんきん|しちゃく|Once the shop sends out the product, you'll get a shipping notice by email.
+n3-l54-v22|荷物が駅に届いたので、帰りに（　）に行きます。|うけとり|はっそう|しちゃく|ねあげ|My package has arrived at the station, so I'll pick it up on my way home.
+n3-l54-v23|引っ越したので、荷物の（　）を新しい住所に変えた。|とどけさき|うけとりにん|そうりょう|てすうりょう|I moved, so I changed the delivery destination for my package to my new address.
+n3-l54-v24|荷物を受け取る人の名前を「（　）」のらんに書いてください。|うけとりにん|おくりぬし|そうりょう|しはらい|Write the name of the person receiving the package in the recipient field.
+n3-l54-v25|この店では代金の（　）にカードが使える。|しはらい|ねあげ|はいたつ|しちゃく|You can use a card to pay for your purchases at this store.
+n3-l54-v26|食事を終えて、レジで「お（　）をお願いします」と言った。|かいけい|しちゃく|とどけさき|こうこく|After eating, I went to the register and said, “The check, please.”
+n3-l54-v27|百円玉などの（　）がなくて、自動販売機でお茶を買えなかった。|こぜに|ねふだ|レシート|つうち|I didn’t have any coins like 100-yen pieces, so I couldn’t buy tea from the vending machine.
+n3-l54-v28|三人分の代金を全部足すと、（　）で九千円になった。|ごうけい|しなぎれ|てんぽ|じゅんばん|When I added up the charges for all three of us, the total came to 9,000 yen.
+n3-l54-v29|買った日と金額を確かめるため、レジでもらった（　）を見た。|レシート|おつり|こぜに|かいものぶくろ|I checked the receipt from the register to confirm the purchase date and amount.
+n3-l54-v30|注文していない商品の代金を店から（　）された。|せいきゅう|しちゃく|てんじ|ねびき|The shop billed me for an item I hadn't ordered.
+n3-l54-v31|国や市に納める（　）は、道路の整備などに使われる。|ぜいきん|おこづかい|ねふだ|ざいこ|Taxes paid to the national and city governments help maintain roads and fund other services.
+n3-l54-v32|この値段には、買い物の時にかかる（　）が含まれている。|しょうひぜい|しょとくぜい|ざいこ|ひんしつ|This price includes the consumption tax charged on purchases.
+n3-l54-v33|今まで無料だった駅の駐輪場が、四月から（　）になる。|ゆうりょう|むりょう|はんがく|しなぎれ|Starting in April, the station bicycle parking area, which used to be free, will charge a fee.
+n3-l54-v34|今回の旅行には、全部で十万円の（　）を組んだ。|よさん|ねふだ|こうこく|つりせん|I set a total budget of 100,000 yen for this trip.
+n3-l54-v35|二個分の値段で三個買えるので、このセットは（　）だ。|おとく|むりょう|しなぎれ|べつばい|This set is a bargain because you get three for the price of two.
+n3-l54-v36|使いもしない物を買うのは、お金の（　）だと思う。|むだづかい|せつやく|へんきん|かいけい|I think buying things you won't even use is a waste of money.
+n3-l54-v37|水道代を減らすため、家族で水の（　）を心がけている。|せつやく|むだづかい|しはらい|ねあげ|Our family tries to conserve water to lower the water bill.
+n3-l54-v38|子供のころは毎月親からもらう（　）でまんがを買った。|こづかい|ねふだ|ちゅうもん|りょうきん|As a child, I bought comics with the allowance I got from my parents each month.
+n3-l54-v39|レジで袋を買わずに済むよう、いつも（　）を持ち歩く。|かいものぶくろ|レシート|ねふだ|こぜに|I always carry a shopping bag so I don't have to buy one at checkout.
+n3-l54-v40|この会社は全国に百以上の（　）を持つスーパーを経営している。|てんぽ|しちゃく|うりきれ|ねびき|This company runs a supermarket chain with over a hundred stores nationwide.
+n3-l54-v41|駅から続く（　）には、昔ながらの小さな店が並んでいる。|しょうてんがい|レシート|ねふだ|そうりょう|Traditional little shops line the shopping street leading from the station.
+n3-l54-v42|開店前から、店の前には買い物に来た（　）が並んでいた。|きゃく|しなもの|しょうひん|こうこく|Customers who came to shop were lining up outside even before the store opened.
+n3-l54-v43|会社は長年取引のある（　）に、新商品の案内を送った。|こきゃく|てすうりょう|しなぎれ|こうこく|The company sent information about its new product to longstanding clients.
+n3-l54-v44|売り場で制服を着た（　）に、くつのサイズを聞いた。|てんいん|レジ|ねふだ|みほん|I asked a uniformed sales clerk on the shop floor about the shoe size.
+n3-l54-v45|買いたい物をかごに入れ、代金を払うために（　）に並んだ。|レジ|そうこ|てんじょう|しちゃくしつ|I put what I wanted in my basket and lined up at the register to pay.
+n3-l54-v46|新人は、客への言葉づかいなど（　）の基本を学ぶ。|せっきゃく|にづくり|はっそう|しゅうのう|New employees learn the basics of customer service, such as how to speak to customers.
+n3-l54-v47|人気のパン屋の前に、百人もの客の（　）ができた。|ぎょうれつ|じゅんばん|ねふだ|うりきれ|A line of a hundred customers formed outside the popular bakery.
+n3-l54-v48|番号札を持って、自分の（　）が来るまで待ってください。|じゅんばん|こぜに|ていか|てすうりょう|Please hold on to your numbered ticket and wait until your turn comes.
+n3-l54-v49|このコートを買う前に、あちらの鏡の前で（　）してもいいですか。|しちゃく|へんきん|はっそう|ねあげ|May I try on this coat in front of that mirror before I buy it?
+n3-l54-v50|何度洗っても形が変わらないのは、布の（　）がいいからだ。|ひんしつ|そうりょう|ざいこ|ちゅうもん|The fabric holds its shape through repeated washing because it's of good quality.
+n3-l54-v51|本物だと思って買った時計は、実は（　）だった。|にせもの|ほんもの|しなぎれ|ねびき|The watch I bought thinking it was genuine turned out to be a fake.
+n3-l54-v52|布の色を選ぶため、小さく切った布の（　）を送ってもらった。|みほん|こうこく|てすうりょう|じゅんばん|I had small fabric samples sent to me so I could choose a color.
+n3-l54-v53|何を注文するか迷ったので、店の人に今日の（　）を聞いた。|おすすめ|そうりょう|へんきん|おつり|I couldn't decide what to order, so I asked the server what they recommended today.
+n3-l54-v54|母が若いころに（　）した服が、また人気を集めている。|りゅうこう|しはらい|はいたつ|へんきん|Clothes that were fashionable when my mother was young are popular again.
+n3-l54-v55|材料費が上がった分だけ、店はパン一個につき十円（　）した。|ねあげ|ねさげ|へんきん|しちゃく|To cover the increase in ingredient costs, the bakery raised the price of each roll by ten yen.
+n3-l54-v56|千円から八百円に（　）したら、よく売れるようになった。|ねさげ|ねあげ|しちゃく|せっきゃく|Sales picked up when we lowered the price from 1,000 yen to 800 yen.
+n3-l54-v57|二つの店の値段を（　）と、駅前の店のほうが安かった。|くらべる|たたむ|はこぶ|うりきれる|When I compared prices at the two stores, the one near the station was cheaper.
+n3-l54-v58|妹の好みをよく知っているから、きっとこの色を（　）と思う。|きにいる|にあう|うりきれる|ひっこす|I know my sister's taste well, so I'm sure she'll like this color.
+n3-l54-v59|その青いシャツは、色白のあなたによく（　）。|にあう|きにいる|しはらう|あずける|That blue shirt really suits your fair complexion.
+n3-l54-v60|人気のケーキが（　）前に、朝一番で店に行った。|うりきれる|しはらう|あずける|とりけす|I went to the shop first thing in the morning before the popular cake sold out.
+n3-l54-v61|家賃は毎月末までに銀行で（　）ことになっている。|しはらう|たたむ|しちゃくする|うりきれる|I'm required to pay the rent at the bank by the end of each month.
+n3-l54-v62|配達の人から荷物を（　）時に、ここに名前を書いてください。|うけとる|あずける|しはらう|とりけす|Please sign here when you receive the package from the delivery person.
+n3-l54-v63|友人が旅行から戻るまで、私が友人の犬を（　）ことになった。|あずかる|とりけす|しはらう|ひっこす|I agreed to look after my friend's dog until they return from their trip.
+n3-l54-v64|美術館に入る前に、大きな荷物を受付に（　）必要がある。|あずける|あずかる|うりきれる|しはらう|You need to leave large bags at reception before entering the art museum.
+n3-l54-v65|予定が変わり、ホテルの予約を（　）ために電話した。|とりけす|あずかる|たたむ|うりきれる|My plans changed, so I called to cancel my hotel reservation.
+n3-l54-v66|半額で買えたので、ずいぶん（　）をした気分だ。|とく|そん|しちゃく|へんぴん|I got it for half price, so I feel like I got a great deal.
+n3-l54-v67|買った値段より千円安く売ったので、千円の（　）をした。|そん|とく|ねあげ|へんきん|I sold it for 1,000 yen less than I paid, so I lost 1,000 yen.
+n3-l54-v68|お菓子を買ったら、（　）に小さな人形が付いてきた。|おまけ|そうりょう|しはらい|せいきゅう|When I bought some sweets, they came with a little doll as a free extra.
+n3-l54-v69|この銀行では、夜にお金を下ろすと（　）がかかる。|てすうりょう|そうりょう|しききん|れいきん|This bank charges a fee for withdrawing money at night.
+n3-l54-v70|この時計には、一年以内なら無料で修理するという（　）が付く。|ほしょう|ねふだ|しちゃく|はいたつ|This watch comes with a warranty that covers free repairs for one year.
+n3-l54-v71|図書館では、本だけでなく雑誌の（　）も行っている。|かしだし|しちゃく|せっきゃく|へんきん|The library lends out magazines as well as books.
+n3-l54-v72|料理教室への参加の（　）は、金曜日までにお願いします。|もうしこみ|うりきれ|しなぎれ|こぜに|Please register for the cooking class by Friday.
+n3-l54-v73|駅まで行く（　）に、郵便局で切手を買ってきてくれる？|ついで|みほん|せいきゅう|ねびき|Could you pick up some stamps at the post office while you're on your way to the station?

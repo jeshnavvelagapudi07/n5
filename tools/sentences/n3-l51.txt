@@ -1,77 +1,77 @@
-n3-l51-v1|（　）せいかつをみなおす。|にちじょう|おもいきって|わざわざ|とうじつ|にちじょう (nichijou) — everyday; daily; ordinary
-n3-l51-v2|いそがしい（　）をおくる。|ひび|ひとびと|ぜつめつ|てつづき|ひび (hibi) — daily; everyday
-n3-l51-v3|さんぽが（　）だ。|にっか|けはい|けつえき|こさめ|にっか (nikka) — daily routine; daily work; daily lesson
-n3-l51-v4|（　）してあさひをみる。|はやおき|しんせき|ちりょう|いっぱく|はやおき (hayaoki) — getting up early; early rising
-n3-l51-v5|（　）をととのえてでかける。|みじたく|さむけ|ひんしつ|めいわくこうい|みじたく (mijitaku) — dress; outfit; getup
-n3-l51-v6|ろくじに（　）する。|きしょう|かくご|すうじつ|ほけん|きしょう (kishou) — rising (from one's bed); getting up; getting out of bed
-n3-l51-v7|じゅうぶんな（　）をとる。|すいみん|おどろき|こっきょう|しょくひん|すいみん (suimin) — sleep
-n3-l51-v8|うみから（　）がのぼる。|あさひ|なかまいり|すうがく|にってい|あさひ (asahi) — morning sun
-n3-l51-v9|（　）してえいがをみる。|よふかし|おどろき|ざせき|しょくば|よふかし (yofukashi) — staying up late; sitting up late at night; keeping late hours
-n3-l51-v10|（　）であたまがいたい。|ねぶそく|しんぱいしょう|じゆう|じしんまんまん|ねぶそく (nebusoku) — lack of sleep; insufficient sleep
-n3-l51-v11|でんしゃでかいしゃに（　）する。|つうきん|けいゆ|かがいかつどう|けいひん|つうきん (tsuukin) — commuting to work
-n3-l51-v12|じてんしゃでがっこうに（　）する。|つうがく|よか|しゅっぱんしゃ|ふくそう|つうがく (tsuugaku) — commuting to school; school commute
-n3-l51-v13|えきの（　）をさける。|こんざつ|てんいん|じゃぐち|せいしゃいん|こんざつ (konzatsu) — congestion; crush; crowding
-n3-l51-v14|じかんに（　）がある。|よゆう|げしゃ|とうふ|あいじょう|よゆう (yoyuu) — surplus; margin; leeway
-n3-l51-v15|（　）のじかんはホテルによってちがう。|ちょうしょく|えがお|せんたくし|しゃしんか|Breakfast times vary from hotel to hotel.
-n3-l51-v16|りょこうのさんかひには（　）だいがふくまれています。バスにはむりょうでのれますが、しゅうごうばしょまでのこうつうひはかくじでおしはらいください。はくぶつかんのにゅうじょうりょうはかいがふたんします。|ちゅうしょく|まんせき|むだづかい|もくてきち|Lunch, bus and museum entry are covered. Pay for your journey to the meeting point yourself.
-n3-l51-v17|かぞくで（　）をとる。|ゆうしょく|ぶたい|もよおし|こうほ|ゆうしょく (yuushoku) — evening meal; dinner
-n3-l51-v18|（　）にくすりをのむ。|しょくご|ねんまつ|よていどおり|やく|しょくご (shokugo) — after a meal
-n3-l51-v19|きょうは（　）をしないことにします。|ひるね|じだい|もんく|ちょしゃ|I've decided to skip my nap today.
-n3-l51-v20|（　）にめがさめた。|よなか|ほっと|とちゅう|ちかぢか|よなか (yonaka) — middle of the night; dead of night
-n3-l51-v21|（　）はみせではたらく。|にっちゅう|そろそろ|ほっと|ぴったり|にっちゅう (nitchuu) — daytime; during the day
-n3-l51-v22|（　）はいえでやすむ。|きゅうじつ|れいとう|まんいんでんしゃ|ひてい|きゅうじつ (kyuujitsu) — holiday; day off
-n3-l51-v23|げつようはこくみんの（　）だ。|しゅくじつ|いけんこうかん|うかがい|あんないじょ|しゅくじつ (shukujitsu) — national holiday; public holiday
-n3-l51-v24|ごごさんじまでにみせでうけつけたにもつはそのひのうちにはっそうします。しゅうかぶんはすべて（　）はっそうです。|よくじつ|わざわざ|とちゅう|よていどおり|Parcels accepted in store by 3 p.m. leave the same day. All home collections leave the following day.
-n3-l51-v25|でんどうじてんしゃ　2じかんまで700えん／1か1,400えん　（　）までによやく|ぜんじつ|しっかり|そろそろ|ほっと|Electric bike. Up to two hours ¥700 or all day ¥1,400. Book by the previous day.
-n3-l51-v26|（　）のおんがくかいでくろいかさのわすれものがにぽんありました。もちてのいろがちがいます。こころあたりのあるかたはいろをおしらせください。かいかんでらいしゅうまつまでおあずかりします。|せんじつ|わくわく|ドキドキ|まことに|Two black umbrellas with different handles were left at the concert. Tell us the handle colour. We keep them until next weekend.
-n3-l51-v27|（　）ははやくかえらせていただきます。|ほんじつ|そろそろ|どうしても|よていどおり|With your permission I'll leave early today.
-n3-l51-v28|（　）はよくねむれなかった。|さくや|どうしても|おもわず|なるべく|さくや (sakuya) — last night; yesterday evening
-n3-l51-v29|（　）のゆうはんはさかなだった。|さくばん|まことに|よくねん|そつぎょうご|さくばん (sakuban) — last night
-n3-l51-v30|（　）にそらがあかるくなる。|あけがた|ねんまつ|なんとなく|いよいよ|あけがた (akegata) — dawn; daybreak
-n3-l51-v31|（　）ににしのそらがあかくなる。|ゆうぐれ|ね|しょうめい|やくわり|ゆうぐれ (yuugure) — evening; dusk; twilight
-n3-l51-v32|（　）にとけいがじゅうにじをうつ。|まよなか|よくねん|ねんまつ|しだいに|まよなか (mayonaka) — dead of night; midnight
-n3-l51-v33|（　）までざんぎょうする。|しんや|おたがい|おそらく|よくねん|しんや (shinya) — late at night
-n3-l51-v34|（　）のしはつにのる。|そうちょう|まえもって|いよいよ|うっかり|そうちょう (souchou) — early morning
-n3-l51-v35|（　）のたいようはたかい。|まひる|ついに|しだいに|よくねん|まひる (mahiru) — midday; broad daylight
-n3-l51-v36|（　）はあるいてかよう。|ふだん|しんぱいごと|すうかげつ|しんせい|ふだん (fudan) — usual; normal; everyday
-n3-l51-v37|（　）はここにかわがあった。|いぜん|しゃかいじん|しゅうしょくかつどう|せきにん|いぜん (izen) — before; prior to; ago
-n3-l51-v38|がくせいだった（　）をおもいだす。|とうじ|もっとも|わざわざ|いまのところ|とうじ (touji) — at that time; in those days
-n3-l51-v39|（　）きゅうにさむくなった。|ちかごろ|えんりょなく|いままで|いよいよ|ちかごろ (chikagoro) — lately; recently; nowadays
-n3-l51-v40|（　）よくねむれない。|このころ|うっかり|いよいよ|ふたたび|このころ (konokoro) — at the time; in those days; then
-n3-l51-v41|（　）でんわしたものです。|さきほど|つまり|およそ|よくねん|さきほど (sakihodo) — a short while ago; a moment ago; just now
-n3-l51-v42|（　）こうじちゅうです。|げんざい|うっかり|ふたたび|そつぎょうご|げんざい (genzai) — the present; present time; now
-n3-l51-v43|じどうでほぞんされるから、（　）ボタンをおさないですむ。|まいかい|ついで|なんとなく|うっかり|It saves automatically, so you don't need to press a button each time.
-n3-l51-v44|まてば（　）なれる。|そのうち|やく|よていどおり|どうやら|そのうち (sonouchi) — before very long; soon; someday
-n3-l51-v45|（　）、しはうごかせるいすをかい、ひろばのはしにいすのえをじゅうこえがいた。「かえるときはえのうえにもどして」とかいたちいさなかんばんもたてた。|けっきょく|おもいきって|なるべく|どうしても|The city bought movable chairs, painted ten chair outlines at the edge of the square and asked people to return them there.
-n3-l51-v46|（　）ねむっていた。|いつのまにか|いまのところ|しだいに|おもわず|いつのまにか (itsunomanika) — before one knows; before one becomes aware of; unnoticed
-n3-l51-v47|（　）りょこうしない。|めったに|ぴったり|とちゅう|よくねん|めったに (mettani) — rarely; seldom
-n3-l51-v48|かれは（　）ちこくする。|しょっちゅう|いまのところ|とうとう|いつまでも|しょっちゅう (shotchuu) — always; all the time; constantly
-n3-l51-v49|あめが（　）ふっている。|たえず|うっかり|しょうすう|とにかく|たえず (taezu) — constantly; always; continually
-n3-l51-v50|きょうも（　）おきる。|いつもどおり|いよいよ|どうしても|やく|いつもどおり (itsumodoori) — as always; as usual
-n3-l51-v51|（　）にけんさをうける。|ていきてき|まんぞく|だいじ|ふあん|ていきてき (teikiteki) — periodic; regular; routine
-n3-l51-v52|むかしと（　）げんきだ。|あいかわらず|やく|いままで|かこ|あいかわらず (aikawarazu) — as usual; as always; as before
-n3-l51-v53|おなじしっぱいを（　）。|くりかえす|かきなおす|えがく|つなぐ|くりかえす (kurikaesu) — to repeat; to do over again
-n3-l51-v54|あさのようじを（　）。|すませる|はなしあう|くわえる|おそわる|すませる (sumaseru) — to finish; to make an end of; to get through with
-n3-l51-v55|じどうでほぞんされるから、まいかいボタンをおさないで（　）。|すむ|ことわる|あじわう|くやむ|It saves automatically, so you don't need to press a button each time.
-n3-l51-v56|ふくそうを（　）。|ととのえる|ちらかる|つく|おうじる|ととのえる (totonoeru) — to put in order; to arrange; to tidy up
-n3-l51-v57|もしいちねん（　）としたら、なにをしますか？|やすめる|くやむ|もる|たえる|If you could take a year off, what would you do?
-n3-l51-v58|ねぼうして（　）。|あわてる|つくす|なのる|はれる|あわてる (awateru) — to become confused (disconcerted, disorganized, disorganised); to be flustered; to panic
-n3-l51-v59|とりのこえで（　）。|めざめる|よみかえす|かわかす|すすめる|めざめる (mezameru) — to wake up; to awake
-n3-l51-v60|あさろくじに（　）。|めをさます|きく|たちよる|ぶつける|めをさます (mewosamasu) — to wake up
-n3-l51-v61|ゲームに（　）だ。|むちゅう|とつぜん|にがて|くうふく|むちゅう (muchuu) — absorbed in; immersed in; crazy about
-n3-l51-v62|さいきんすこし（　）きみです。|つかれ|しょどう|しょくひん|ちんたい|I've been feeling a little tired lately.
-n3-l51-v63|（　）をがまんする。|ねむけ|やりとり|こうぎょう|しゅうでん|ねむけ (nemuke) — sleepiness; drowsiness
-n3-l51-v64|すこし（　）をとる。|きゅうそく|かんさつ|がいこくご|かいせつ|きゅうそく (kyuusoku) — rest; relief; relaxation
-n3-l51-v65|こむ（　）をさける。|じかんたい|しんせい|しゅうでん|こうはい|じかんたい (jikantai) — period of time; time slot
-n3-l51-v66|みずを（　）のむ。|たっぷり|けいかくてき|しんちょう|まけずぎらい|たっぷり (tappuri) — plentifully; amply; abundantly
-n3-l51-v67|（　）ひとりできた。|たった|まえもって|とちゅう|ついで|たった (tatta) — only; merely; but
-n3-l51-v68|おおくても（　）じゅうにんだ。|せいぜい|すっかり|とうとう|まえもって|せいぜい (seizei) — at the most; at best
-n3-l51-v69|（　）そらをながめる。|ぼんやり|ついで|いまのところ|ふたたび|ぼんやり (bonyari) — dimly; faintly; indistinctly
-n3-l51-v70|たのしいじかんは（　）すぎる。|あっというまに|かこ|さらに|いつまでも|あっというまに (attoiumani) — in an instant; in a flash; in the blink of an eye
-n3-l51-v71|（　）しごとをかたづける。|さっさと|まえもって|とうじつ|さらに|さっさと (sassato) — quickly; promptly; immediately
-n3-l51-v72|きゅうじつは（　）すごす。|のんびり|おもわず|なんとなく|とうとう|のんびり (nonbiri) — at leisure; in a relaxed manner; in a carefree manner
-n3-l51-v73|さくやは（　）ねむれた。|ぐっすり|さいしょ|とうじつ|おたがい|ぐっすり (gussuri) — soundly (sleeping); fast (asleep)
-n3-l51-v74|あさはじゅんびで（　）する。|バタバタ|いままで|およそ|とにかく|バタバタ (batabata) — flapping; rattling; fluttering
-n3-l51-v75|れっしゃが（　）とうちゃくする。|まもなく|さいしょ|ますます|わざわざ|まもなく (mamonaku) — soon; shortly; before long
-n3-l51-v76|ふゆがおわり（　）はるになる。|やがて|どうしても|ようやく|つまり|やがて (yagate) — before long; soon; shortly
-n3-l51-v77|かれは（　）かえった。|とっくに|なるべく|ねんのため|もしも|とっくに (tokkuni) — long ago; a long time ago; already
+n3-l51-v1|この教科書には、（　）生活でよく使う表現が多い。|にちじょう|きしょう|しょうひ|しょくご|This textbook has many expressions often used in daily life.
+n3-l51-v2|卒業しても、仲間と過ごした（　）を忘れない。|ひび|そうりょう|しょくよく|たいおん|Even after I graduate, I'll never forget the days I spent with my friends.
+n3-l51-v3|寝る前に日記を三行書くのが私の（　）だ。|にっか|ちんたい|しょくひん|きんにく|My daily routine is to write three lines in my diary before bed.
+n3-l51-v4|朝一番の電車に乗るために、明日は（　）をする。|はやおき|よふかし|ひるね|ばんごはん|I'll get up early tomorrow to catch the first train.
+n3-l51-v5|朝は顔を洗って着替えるだけなので、（　）に五分もかからない。|みじたく|つうがく|こうしん|はいたつ|In the morning I just wash my face and change, so it takes me less than five minutes to get ready.
+n3-l51-v6|合宿中は、朝六時に（　）、夜十時に消灯と決まっている。|きしょう|ねぼう|ひるね|ゆうぐれ|At training camp, the rules are to get up at six in the morning and turn out the lights at ten at night.
+n3-l51-v7|毎晩七時間の（　）を取るようにしている。|すいみん|しょくざい|ねふだ|けつあつ|I make a point of getting seven hours of sleep every night.
+n3-l51-v8|夜が明けて、海の向こうから（　）がのぼってきた。|あさひ|ゆうひ|まよなか|ひかげ|Dawn broke and the morning sun rose over the sea.
+n3-l51-v9|試験の前の晩は、（　）をせずに早く寝たほうがいい。|よふかし|はやおき|ちょうしょく|つうきん|The night before an exam, it's better to go to bed early without staying up late.
+n3-l51-v10|赤ちゃんが夜に何度も泣くので、最近ずっと（　）だ。|ねぶそく|まんぷく|うりきれ|しんせん|The baby cries several times a night, so I've been short of sleep lately.
+n3-l51-v11|会社の近くに引っ越して、（　）時間が一時間短くなった。|つうきん|ちゅうしゃ|しょくご|ひあたり|Moving closer to the office cut an hour off my commute to work.
+n3-l51-v12|うちの中学校では、自転車での（　）が認められている。|つうがく|きしょう|じすい|ねぶそく|Our junior high school allows students to ride bicycles to school.
+n3-l51-v13|朝の電車の（　）をさけるため、七時前に家を出る。|こんざつ|かおり|たいおん|てづくり|I leave home before seven to avoid the morning crowds on the train.
+n3-l51-v14|予定より早く着いたので、時間に（　）ができた。|よゆう|ねむけ|たちば|ねびき|I arrived ahead of schedule, so I had some time to spare.
+n3-l51-v15|朝は食欲がなくても、（　）に果物だけは食べる。|ちょうしょく|ゆうしょく|ばんごはん|よなか|Even if I'm not hungry in the morning, I have at least some fruit for breakfast.
+n3-l51-v16|正午に仕事を休んで、同僚と（　）を取った。|ちゅうしょく|ちょうしょく|ゆうしょく|よなか|I took a break from work at noon and had lunch with a colleague.
+n3-l51-v17|今夜は家族がそろうので、（　）はなべにしよう。|ゆうしょく|ちょうしょく|ちゅうしょく|ひるやすみ|The whole family will be here tonight, so let's have hot pot for dinner.
+n3-l51-v18|この薬は、ご飯を食べ終えたら（　）三十分以内に飲んでください。|しょくご|しょくぜん|きしょう|ねむけ|Take this medicine within thirty minutes after you finish eating.
+n3-l51-v19|昼休みに少し（　）をすると、午後の仕事に集中できる。|ひるね|よふかし|あさねぼう|ねぶそく|A short nap during lunch break helps me focus on work in the afternoon.
+n3-l51-v20|昨夜は（　）に何度も目が覚めて、よく眠れなかった。|よなか|まひる|にっちゅう|ひるすぎ|Last night I kept waking up in the middle of the night and couldn't sleep well.
+n3-l51-v21|夜は冷えるが、（　）は半そでで過ごせるほど暖かい。|にっちゅう|しんや|まよなか|よなか|It gets cold at night, but during the day it's warm enough for short sleeves.
+n3-l51-v22|土日も働く代わりに、月曜日を（　）にしている。|きゅうじつ|しょくご|しんや|まよなか|I work weekends and take Monday off in return.
+n3-l51-v23|五月五日は「こどもの日」という日本の（　）だ。|しゅくじつ|にっか|こうねつひ|しょくじ|May fifth is a Japanese national holiday called Children's Day.
+n3-l51-v24|金曜の夜に出した手紙が、（　）の土曜に届いた。|よくじつ|ぜんじつ|らいねん|さくねん|The letter I mailed on Friday night arrived the next day, Saturday.
+n3-l51-v25|日曜の試合に備えて、（　）の土曜は練習を休んだ。|ぜんじつ|よくじつ|らいげつ|らいねん|To prepare for Sunday's match, we took the previous day, Saturday, off from practice.
+n3-l51-v26|（　）は、引っ越しを手伝ってくださってありがとうございました。|せんじつ|あした|らいしゅう|あさって|Thank you for helping me move the other day.
+n3-l51-v27|ただいまをもちまして、（　）の営業は終了いたします。|ほんじつ|らいねん|あさって|らいしゅう|We are now closing for the day.
+n3-l51-v28|（　）降り始めた雪が、今朝もまだ降り続いている。|さくや|こんや|あす|らいげつ|The snow that began falling last night is still coming down this morning.
+n3-l51-v29|昨日の朝は元気だったのに、（　）から急に熱が出た。|さくばん|こんや|あす|らいしゅう|I was fine yesterday morning, but I suddenly developed a fever last night.
+n3-l51-v30|一晩中起きていて、空が白み始める（　）にようやく眠った。|あけがた|ゆうぐれ|まひる|ひるすぎ|I stayed up all night and finally fell asleep at dawn as the sky began to lighten.
+n3-l51-v31|日が沈む（　）になると、川の水が赤く見える。|ゆうぐれ|あけがた|そうちょう|まひる|At dusk, when the sun sets, the water in the river looks red.
+n3-l51-v32|時計が午前０時を指すと、（　）の町にかねが鳴った。|まよなか|まひる|あさがた|ゆうぐれ|When the clock struck twelve, a bell rang out across the town at midnight.
+n3-l51-v33|この店は夜十一時を過ぎると（　）料金がかかる。|しんや|そうちょう|ちゅうしょく|あさひ|This place charges a late-night fee after eleven at night.
+n3-l51-v34|日の出を見るため、（　）五時にホテルを出た。|そうちょう|ゆうがた|まひる|にっちゅう|We left the hotel at five in the early morning to see the sunrise.
+n3-l51-v35|正午を過ぎたばかりなのに、（　）とは思えない暗さだ。|まひる|しんや|あけがた|ゆうぐれ|It's just past noon, but it's so dark you'd never think it was broad daylight.
+n3-l51-v36|今日は特別な日なので、（　）は着ない着物を着た。|ふだん|まもなく|ぐっすり|さっさと|Today's a special day, so I put on a kimono, something I don't usually wear.
+n3-l51-v37|駅ができる（　）は、この辺りは一面の畑だった。|いぜん|いご|よくじつ|しんや|Before the station was built, this whole area was farmland.
+n3-l51-v38|祖父が子供だった（　）は、この川で泳げたそうだ。|とうじ|みらい|らいねん|こんや|Apparently people could swim in this river back when my grandfather was a child.
+n3-l51-v39|ほんの数年前まで静かだった町に、（　）は観光客が多い。|ちかごろ|あした|あさって|らいしゅう|These days many tourists visit a town that was quiet just a few years ago.
+n3-l51-v40|朝晩の空気に秋を感じる今日（　）です。|このころ|まいかい|さくや|とうじ|These days I can feel autumn in the morning and evening air.
+n3-l51-v41|つい（　）までここにいた人は、どこへ行きましたか。|さきほど|あした|らいげつ|よくじつ|Where did the person who was here just a moment ago go?
+n3-l51-v42|この橋は（　）工事中のため、今は通れません。|げんざい|ぜんじつ|さくや|せんじつ|This bridge is currently under construction, so you can't cross it now.
+n3-l51-v43|この映画は見るたびに、（　）同じ場面で泣いてしまう。|まいかい|めったに|けっして|すこしも|Every time I watch this movie, I end up crying at the same scene.
+n3-l51-v44|今は難しくても、練習を続ければ（　）できるようになるよ。|そのうち|とっくに|さくばん|せんじつ|Even if it's hard now, you'll get the hang of it eventually if you keep practicing.
+n3-l51-v45|一時間も迷ったが、（　）何も買わずに帰った。|けっきょく|めったに|たった|ぐっすり|I spent a whole hour deciding, but in the end I went home empty-handed.
+n3-l51-v46|本に夢中で、気がつくと（　）外が暗くなっていた。|いつのまにか|めったに|けっして|せいぜい|I was so absorbed in my book that it had gotten dark outside without my noticing.
+n3-l51-v47|この町は暖かいので、冬でも雪は（　）降らない。|めったに|ぜひ|ぐっすり|たっぷり|This town is warm, so it rarely snows even in winter.
+n3-l51-v48|弟は週に五回も来るほど、（　）この店に通っている。|しょっちゅう|めったに|けっして|たった|My brother frequents this shop so often that he comes five times a week.
+n3-l51-v49|この店には朝から晩まで、客が（　）出入りしている。|たえず|めったに|せいぜい|けっして|Customers are constantly coming and going at this shop from morning to night.
+n3-l51-v50|大雪でも電車は遅れず、（　）の時刻に着いた。|いつもどおり|めったに|さっさと|とっくに|Despite the heavy snow, the train arrived on time at its usual hour.
+n3-l51-v51|この車は半年ごとに（　）な点検が必要だ。|ていきてき|ふしぎ|しずか|にぎやか|This car needs regular inspections every six months.
+n3-l51-v52|十年ぶりに会った先生は、（　）お元気だった。|あいかわらず|めったに|せいぜい|たった|I saw my teacher for the first time in ten years, and she was as well as ever.
+n3-l51-v53|同じ失敗を何度も（　）うちに、原因が分かってきた。|くりかえす|かわかす|とりつける|あたためる|After making the same mistake over and over, I began to understand the cause.
+n3-l51-v54|買い物は子供が学校から帰る前に（　）ことにした。|すませる|はれる|めざめる|ちらかる|I decided to get the shopping done before the children get home from school.
+n3-l51-v55|ここで予約すれば、店に並ばずに（　）そうだ。|すむ|こげる|たたむ|きざむ|Apparently, if we book here, we won't have to wait in line at the restaurant.
+n3-l51-v56|面接の前に鏡を見て、髪を（　）ようにしている。|ととのえる|たたむ|ゆでる|うりきれる|I make a point of looking in the mirror and tidying my hair before interviews.
+n3-l51-v57|画面を一時間見たら、少し目を（　）ようにしている。|やすめる|たたむ|きざむ|ひっこす|After an hour of looking at the screen, I make a point of resting my eyes for a bit.
+n3-l51-v58|出発まで一時間もあるから、そんなに（　）必要はない。|あわてる|はれる|うりきれる|こげる|We have a whole hour until departure, so there's no need to rush like that.
+n3-l51-v59|山の宿では毎朝、小鳥の歌で（　）のが楽しみだ。|めざめる|うりきれる|にあう|しはらう|At the mountain inn, I look forward to waking up to birdsong every morning.
+n3-l51-v60|私が朝（　）のは、いつも目覚まし時計が鳴る直前だ。|めをさます|みせをしめる|ねむりにつく|ゆめをかなえる|I always wake up just before my alarm goes off in the morning.
+n3-l51-v61|息子は電車の模型作りに（　）で、食事も忘れるほどだ。|むちゅう|じゅうしょ|ていか|そうりょう|My son is so absorbed in building model trains that he even forgets to eat.
+n3-l51-v62|温かいおふろに入ると、一日の（　）が取れる。|つかれ|しんちょう|かかく|しょくざい|A warm bath takes away the day's fatigue.
+n3-l51-v63|授業中に（　）におそわれ、何度もあくびが出た。|ねむけ|ひあたり|たいじゅう|しょうめい|A wave of sleepiness hit me during class, and I kept yawning.
+n3-l51-v64|長い旅の後は、十分な（　）を取って体を休めたい。|きゅうそく|ほこり|ねふだ|そうおん|After a long trip, I want to get plenty of rest and give my body a break.
+n3-l51-v65|朝七時から九時までの（　）は、バスの本数が多い。|じかんたい|かかくたい|しょうみきげん|しんちょう|Buses run frequently in the time slot from seven to nine in the morning.
+n3-l51-v66|野菜を（　）使って、具の多いスープを作った。|たっぷり|めったに|ぐっすり|まもなく|I used plenty of vegetables to make a hearty soup.
+n3-l51-v67|百人に声をかけたが、来たのは（　）二人だけだった。|たった|たえず|たっぷり|ぐっすり|I invited a hundred people, but only two showed up.
+n3-l51-v68|この小さな車に乗れるのは、（　）四人だ。|せいぜい|たえず|とっくに|めったに|This little car can fit four people at most.
+n3-l51-v69|めがねを外すと、遠くの山が（　）としか見えない。|ぼんやり|ぐったり|さっさと|ぐっすり|When I take off my glasses, I can only see a blurry outline of the distant mountains.
+n3-l51-v70|友達との話が楽しくて、三時間が（　）過ぎた。|あっというまに|ぐっすり|めったに|たっぷり|I was having so much fun chatting with my friends that three hours flew by.
+n3-l51-v71|もう電車が来るから、（　）荷物をまとめてよ。|さっさと|ぐっすり|とっくに|めったに|The train's almost here, so hurry up and pack your things.
+n3-l51-v72|休みの日くらい、時計を気にせず（　）過ごしたい。|のんびり|ぐっすり|めったに|たった|At least on my days off, I want to relax without watching the clock.
+n3-l51-v73|昨夜は朝まで一度も起きずに（　）眠れた。|ぐっすり|たった|めったに|せいぜい|Last night I slept soundly until morning without waking up once.
+n3-l51-v74|寝すぎた朝は、出かける直前まで（　）してしまう。|バタバタ|ぐっすり|たっぷり|めったに|On mornings when I oversleep, I end up rushing around until the moment I leave.
+n3-l51-v75|電車は（　）終点に着きますので、お忘れ物のないように。|まもなく|とっくに|めったに|ぐっすり|The train will soon reach the last stop, so please remember your belongings.
+n3-l51-v76|小さな木は何年もかけて育ち、（　）大きな木になった。|やがて|めったに|けっして|たった|The little sapling grew over many years and eventually became a large tree.
+n3-l51-v77|急いで駅に来たのに、終電は（　）出た後だった。|とっくに|これから|まもなく|めったに|I rushed to the station, but the last train was long gone.

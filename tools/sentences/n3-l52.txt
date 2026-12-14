@@ -1,67 +1,67 @@
-n3-l52-v1|あたらしい（　）をさがす。|すまい|いきもの|けっしん|らいねんど|すまい (sumai) — dwelling; house; residence
-n3-l52-v2|えきまえに（　）をたてる。|じゅうたく|ひょうじょう|かいひ|きんむさき|じゅうたく (juutaku) — residence; housing; residential building
-n3-l52-v3|じょうけんにあう（　）をさがす。|ぶっけん|しょうひしゃ|やっきょく|ゆれ|ぶっけん (bukken) — article; thing; object
-n3-l52-v4|（　）にやちんをはらう。|やぬし|トンネル|せいかつひ|がか|やぬし (yanushi) — landlord; landlady
-n3-l52-v5|（　）にとってべんりなえきだ。|じゅうみん|クラブ|どうきゅうせい|こうぎょう|It's a convenient station for residents.
-n3-l52-v6|にわつきの（　）をかう。|いっけんや|けつい|みほん|たんき|いっけんや (ikkenya) — detached house; single house; single building
-n3-l52-v7|マンションより（　）がすきだ。|いっこだて|かつやく|しんしゅつ|としうえ|いっこだて (ikkodate) — detached house; stand-alone house; single-family home
-n3-l52-v8|あたたかい（　）をきずく。|かてい|かいさん|さぎょう|じんけん|かてい (katei) — home; household; family
-n3-l52-v9|しずかな（　）にすむ。|じゅうたくがい|きせい|ひがいしゃ|しなぎれ|じゅうたくがい (juutakugai) — residential area
-n3-l52-v10|（　）のへやをかりる。|ちんたい|えいよう|こっせつ|ほどう|ちんたい (chintai) — leasing (out); renting out; hiring out
-n3-l52-v11|たいきょじに（　）がもどる。|しききん|どりょく|さいきどう|せんろ|しききん (shikikin) — (security) deposit; caution money
-n3-l52-v12|おおやに（　）をはらう。|れいきん|ねんし|じゅうでん|きんむさき|れいきん (reikin) — money (given as thanks); reward money; fee
-n3-l52-v13|へやの（　）をむすぶ。|けいやく|いのち|しょうエネ|こくご|けいやく (keiyaku) — contract; compact; agreement
-n3-l52-v14|けいやくを（　）する。|こうしん|しゅっぱんしゃ|へんしん|くやくしょ|こうしん (koushin) — renewal; update; replacement
-n3-l52-v15|とちやたてものは（　）だ。|ふどうさん|ちょくつう|ゆうひ|いんかん|ふどうさん (fudousan) — real estate
-n3-l52-v16|（　）でへやをさがす。|ふどうさんや|がくひ|ひてい|せいねん|ふどうさんや (fudousanya) — real estate agent; realtor
-n3-l52-v17|ひっこしの（　）をする。|にづくり|きんりん|たんじょう|なるほど|にづくり (nizukuri) — packing; baling; crating
-n3-l52-v18|おおさかに（　）する。|てんきょ|てじゅん|ちょうせい|じょうたい|てんきょ (tenkyo) — moving; changing residence; change of address
-n3-l52-v19|（　）のばこにほんをつめる。|だんボール|かくさ|こうし|ごぶさた|だんボール (danbooru) — (corrugated) cardboard
-n3-l52-v20|れいぞうこなどの（　）をかう。|かでん|どくしゃ|みずうみ|ひなんくんれん|かでん (kaden) — household (electrical) appliances; home appliances; consumer electronics
-n3-l52-v21|へやの（　）がたかい。|てんじょう|せんもんがっこう|アドレス|ほうどうきかん|てんじょう (tenjou) — ceiling
-n3-l52-v22|いえの（　）にゆきがつもる。|やね|じつりょく|きょうりょくしゃ|いたみ|やね (yane) — roof
-n3-l52-v23|ふとい（　）がいえをささえる。|はしら|うわさ|ぎょうしゅ|さくげん|はしら (hashira) — pillar; post
-n3-l52-v24|（　）でせんたくぶつをほす。|ベランダ|じんせい|けんぶつにん|れいとう|ベランダ (beranda) — balcony
-n3-l52-v25|（　）でかおをあらう。|せんめんじょ|マナー|パート|かんらん|せんめんじょ (senmenjo) — washroom; bathroom
-n3-l52-v26|だいどころの（　）でさらをあらう。|ながし|こうない|たいさく|ていか|ながし (nagashi) — sink (e.g. in a kitchen)
-n3-l52-v27|（　）をひねるとみずがでる。|じゃぐち|きょじゅうしゃ|しゅうりだい|せいちょうき|じゃぐち (jaguchi) — faucet; tap
-n3-l52-v28|でんきやガスの（　）をはらう。|こうねつひ|しゅうかく|おりがみ|さいご|こうねつひ (kounetsuhi) — cost of fuel and lighting; cost of heat and electricity; energy bill
-n3-l52-v29|いえのまわりに（　）をつくる。|へい|とりひき|えんりょ|すききらい|へい (hei) — wall
-n3-l52-v30|にわの（　）にどうぐをしまう。|ものおき|きゅうか|まんいん|じつげん|ものおき (monooki) — storage room; storeroom; lumber room
-n3-l52-v31|いるいの（　）をふやす。|しゅうのう|けんり|みそしる|おわび|しゅうのう (shuunou) — storage; putting away
-n3-l52-v32|（　）にほんをならべる。|しょだな|しゅっぱん|はんざい|ごうう|しょだな (shodana) — bookshelf
-n3-l52-v33|しょくごに（　）をあらう。|しょっき|きかく|にゅうじょうりょう|くらし|しょっき (shokki) — tableware
-n3-l52-v34|へやの（　）をあかるくする。|しょうめい|れっとう|しんよう|きりょく|しょうめい (shoumei) — illumination; lighting
-n3-l52-v35|さむいよるは（　）をかける。|もうふ|しゅくはく|こむぎ|さんちょう|もうふ (moufu) — blanket
-n3-l52-v36|あたまを（　）にのせる。|まくら|ひよう|うんめい|せいかつひ|まくら (makura) — pillow; bolster
-n3-l52-v37|ベッドの（　）をかえる。|シーツ|どうろ|しんしゅつ|つうわ|シーツ (shiitsu) — sheet; bed sheet
-n3-l52-v38|ゆかに（　）をしく。|じゅうたん|おやこ|かくえきていしゃ|さそい|じゅうたん (juutan) — carpet; rug; runner
-n3-l52-v39|せんたくに（　）をつかう。|せんざい|はいゆう|かんこうきゃく|じこく|せんざい (senzai) — detergent; cleanser; cleaning agent
-n3-l52-v40|（　）でゆかをふく。|ぞうきん|けんさ|ふうふ|かいせつ|ぞうきん (zoukin) — house-cloth; dust cloth
-n3-l52-v41|（　）でにわをはく。|ほうき|しょうねん|ひっしゃ|かんりしょく|ほうき (houki) — abandonment; renouncement; renunciation
-n3-l52-v42|たなのうえは（　）だらけだ。|ほこり|こくないせん|はいたつ|ぶっし|The top of the shelf is covered in dust.
-n3-l52-v43|シャツの（　）をおとす。|よごれ|いどう|やくしゃ|しる|よごれ (yogore) — dirt; filth; stain
-n3-l52-v44|しっけで（　）がはえる。|かび|ふあん|そん|おとく|かび (kabi) — splendor; splendour; gorgeousness
-n3-l52-v45|くるまの（　）でねむれない。|そうおん|さいりよう|しょうがい|しんちょう|そうおん (souon) — noise; din
-n3-l52-v46|（　）のためかぎをかける。|ぼうはん|なまほうそう|かんしん|しゃかいじん|ぼうはん (bouhan) — prevention of crime
-n3-l52-v47|せんぱいにかいじょうを（　）させられた。|かたづけ|ひふ|マスク|ふくそう|A senior colleague made me tidy the hall.
-n3-l52-v48|こどもがへやを（　）。|ちらかす|めだつ|とく|あずける|ちらかす (chirakasu) — to scatter around; to leave untidy; to make a mess
-n3-l52-v49|おもちゃがゆかに（　）。|ちらかる|つもる|よびかける|えらばれる|ちらかる (chirakaru) — to be in disorder; to lie scattered around
-n3-l52-v50|にわをほうきで（　）。|はく|あわてる|きにいる|ひろげる|はく (haku) — to sweep; to brush; to clean
-n3-l52-v51|せんたくぶつをそとに（　）。|ほす|であう|こむ|うけつける|ほす (hosu) — to air; to dry; to desiccate
-n3-l52-v52|かわいたふくを（　）。|たたむ|ゆずる|つもる|りゃくす|たたむ (tatamu) — to fold (clothes, umbrella)
-n3-l52-v53|ふるいでんちを（　）する。|こうかん|はなしあい|あつさ|どうきゅうせい|こうかん (koukan) — exchange; interchange; switching
-n3-l52-v54|かべにたなを（　）。|とりつける|あらたまる|わかちあう|ほうじる|とりつける (toritsukeru) — to install; to fit; to fix
-n3-l52-v55|つくえをとなりのへやに（　）。|うつす|ゆめみる|いわう|こえをかける|うつす (utsusu) — to transfer (to a different place, group, etc.); to change; to move (something)
-n3-l52-v56|あたらしいいえに（　）。|うつる|のぞむ|つながる|とく|うつる (utsuru) — to move (to another place or state); to change (e.g. of state, affiliation, scenery, etc.); to be transferred
-n3-l52-v57|らいげつとうきょうへ（　）。|ひっこす|ひえる|おもいきる|かなしむ|ひっこす (hikkosu) — to move (house); to change residence
-n3-l52-v58|えきの（　）をあるく。|しゅうへん|ごうう|たいりょく|こうぶつ|しゅうへん (shuuhen) — circumference; outskirts; environs
-n3-l52-v59|みなみむきで（　）がいい。|ひあたり|そだち|りょうがえ|きょうりょく|ひあたり (hiatari) — exposure to the sun; sunny place
-n3-l52-v60|まどからの（　）がうつくしい。|ながめ|しょざいち|サイト|せいぶつ|ながめ (nagame) — scene; view; prospect
-n3-l52-v61|れいぼうでへやが（　）だ。|かいてき|むちゅう|しょうきょくてき|じしんまんまん|かいてき (kaiteki) — pleasant; agreeable; comfortable
-n3-l52-v62|だいどころを（　）にたもつ。|せいけつ|れいせい|ほんき|せいじょう|せいけつ (seiketsu) — clean; hygienic; sanitary
-n3-l52-v63|にわが（　）としている。|ひろびろ|こうふく|とく|だいじ|ひろびろ (hirobiro) — extensive; spacious
-n3-l52-v64|しっけがおおくて（　）。|むしあつい|はげしい|したしい|ありがたい|むしあつい (mushiatsui) — humid; sultry
-n3-l52-v65|たながかべに（　）あう。|ぴったり|えんりょなく|おもわず|かこ|ぴったり (pittari) — tightly; closely
-n3-l52-v66|ざいりょうの（　）がよい。|しつ|つうこう|ちかどう|しんるい|しつ (shitsu) — quality; value
-n3-l52-v67|ぬれたくつを（　）。|かわかす|ためす|はげます|おそれいる|かわかす (kawakasu) — to dry (clothes, etc.); to desiccate
+n3-l52-v1|失礼ですが、今のお（　）は駅の近くですか。|すまい|ねむけ|しょくよく|かたづけ|Excuse me, is your current home near the station?
+n3-l52-v2|市は子育て中の家族向けに（　）を百戸建てた。|じゅうたく|しょっき|じゅうたん|こうねつひ|The city built a hundred housing units for families raising children.
+n3-l52-v3|駅から五分で家賃が六万円の（　）を見つけた。|ぶっけん|しききん|やちん|てんじょう|I found a property five minutes from the station with a rent of 60,000 yen.
+n3-l52-v4|借りている家の屋根を直してほしいと（　）に頼んだ。|やぬし|じゅうたく|せんめんじょ|けいやく|I asked the landlord to fix the roof of the house I'm renting.
+n3-l52-v5|新しい公園の名前は、町の（　）の投票で決まった。|じゅうみん|ぶっけん|かでん|しょだな|The town's residents voted to decide the name of the new park.
+n3-l52-v6|森の中に、ほかの家から遠く離れた（　）がある。|いっけんや|じゅうたくがい|やぬし|こうねつひ|There's a lone house in the woods far from any other homes.
+n3-l52-v7|マンションを売って、庭のある（　）を買った。|いっこだて|れいきん|こうしん|せんざい|I sold my apartment and bought a detached house with a garden.
+n3-l52-v8|学校で習ったことを、各（　）でも話し合ってほしい。|かてい|てんじょう|じゃぐち|もうふ|I'd like each family to discuss at home what the children learned at school.
+n3-l52-v9|大通りを曲がると、静かな（　）が広がっている。|じゅうたくがい|しょっき|はしら|しききん|Turn off the main road and you'll find a quiet residential neighborhood stretching out before you.
+n3-l52-v10|家を買わずに、しばらくは（　）の部屋に住むつもりだ。|ちんたい|にづくり|てんじょう|こうねつひ|I plan to live in a rented room for a while instead of buying a home.
+n3-l52-v11|部屋を出る時、預けていた（　）が全額戻ってきた。|しききん|れいきん|そうおん|よごれ|When I moved out, I got my entire security deposit back.
+n3-l52-v12|大家さんにお礼として払う（　）は、普通は戻ってこない。|れいきん|しききん|じゃぐち|てんきょ|The key money you pay the landlord as a thank-you usually isn't returned.
+n3-l52-v13|部屋を借りる（　）を結ぶ前に、条件をよく読んだ。|けいやく|しゅうのう|はしら|しょっき|I read the terms carefully before signing the rental agreement.
+n3-l52-v14|来月で契約が切れるので、（　）の手続きをした。|こうしん|じゅうたん|べんとう|まくら|My contract expires next month, so I filled out the renewal paperwork.
+n3-l52-v15|土地や建物などの（　）を売る仕事をしている。|ふどうさん|こうねつひ|しききん|かでん|I sell real estate such as land and buildings.
+n3-l52-v16|部屋を探しに、駅前の（　）を三軒回った。|ふどうさんや|てんじょう|しょっき|しんごう|I visited three real estate agencies near the station to look for a room.
+n3-l52-v17|引っ越しの前夜になっても、まだ（　）が終わらない。|にづくり|じゅうたくがい|しょだな|ひあたり|It's already the night before the move, and I still haven't finished packing.
+n3-l52-v18|住所が変わったので、友人に（　）を知らせるはがきを出した。|てんきょ|しょうめい|せんざい|はしら|Since my address changed, I sent my friends postcards announcing my move.
+n3-l52-v19|引っ越し用に、厚い（　）でできた箱を集めた。|だんボール|そうおん|せんざい|かび|I collected boxes made of thick cardboard for the move.
+n3-l52-v20|冷蔵庫や洗濯機などの（　）をまとめて買った。|かでん|しょっき|しょくざい|もうふ|I bought several household appliances at once, including a refrigerator and a washing machine.
+n3-l52-v21|この部屋は（　）が低く、手を上げると指が届く。|てんじょう|ゆか|じゅうたん|こうねつひ|The ceiling in this room is so low that I can touch it with my fingertips when I raise my hand.
+n3-l52-v22|大雪の後、家の（　）に積もった雪を下ろした。|やね|てんじょう|ねむけ|しょだな|After the heavy snowfall, we cleared the snow that had piled up on the roof of our house.
+n3-l52-v23|古い家を支える太い木の（　）に、子供の背の高さを記した。|はしら|ほこり|しょっき|まくら|We marked the children's heights on a thick wooden pillar supporting the old house.
+n3-l52-v24|二階の部屋から（　）に出て、外の空気を吸った。|ベランダ|てんじょう|しょだな|まくら|I stepped out of my second-floor room onto the balcony for some fresh air.
+n3-l52-v25|毎朝、顔を洗うために家族が（　）の前に並ぶ。|せんめんじょ|ものおき|しょだな|へい|Every morning my family lines up outside the washroom to wash their faces.
+n3-l52-v26|使ったなべは台所の（　）に置いて、水を入れておいて。|ながし|てんじょう|しょだな|まくら|Leave the used pot in the kitchen sink and fill it with water.
+n3-l52-v27|手を洗った後は、水が止まるまで（　）をしっかり閉めてね。|じゃぐち|はしら|ぞうきん|しょうめい|After washing your hands, turn the faucet off tightly until the water stops.
+n3-l52-v28|電気やガスの値上げで、毎月の（　）が増えた。|こうねつひ|しききん|ひあたり|まどぐち|My monthly utility bills rose as electricity and gas prices went up.
+n3-l52-v29|庭をかこむ高い（　）の向こうから、犬の声が聞こえる。|へい|じゃぐち|せんざい|けいやく|I can hear a dog barking on the other side of the high wall around the garden.
+n3-l52-v30|庭のすみにある（　）に、使わない自転車をしまった。|ものおき|まくら|しょだな|てんじょう|I put the bicycle I don't use in the shed in the corner of the garden.
+n3-l52-v31|このベッドは下に引き出しがあり、服の（　）に便利だ。|しゅうのう|せんたく|こうしん|てんきょ|This bed has drawers underneath that are handy for storing clothes.
+n3-l52-v32|本が増えて、部屋の（　）にもう一冊も入らない。|しょだな|じゃぐち|へい|せんざい|I've accumulated so many books that there's no room for even one more on my bookshelf.
+n3-l52-v33|引っ越しの時に皿や茶わんなどの（　）を一つずつ紙で包んだ。|しょっき|かでん|もうふ|せんざい|When I moved, I wrapped each piece of tableware, including plates and bowls, in paper.
+n3-l52-v34|部屋が暗いので、もっと明るい（　）に取り替えた。|しょうめい|そうおん|せんざい|まくら|The room was dark, so I switched to brighter lighting.
+n3-l52-v35|夜中に寒くなって、布団の上に（　）をもう一枚かけた。|もうふ|ほうき|じゃぐち|まないた|I got cold in the night and put another blanket over my futon.
+n3-l52-v36|この（　）は高すぎて、朝起きると首が痛い。|まくら|ぞうきん|ほうき|しょっき|This pillow is too high, so my neck hurts when I wake up.
+n3-l52-v37|お客さんが来る前に、ベッドに白い（　）をしいた。|シーツ|そうじき|せんざい|じゃぐち|I spread a white sheet on the bed before the guests arrived.
+n3-l52-v38|冬は足元が冷えるので、床に厚い（　）をしいている。|じゅうたん|しょうめい|しょっき|てんじょう|My feet get cold in winter, so I keep a thick carpet on the floor.
+n3-l52-v39|服を洗う時、（　）を入れすぎるとあわが残る。|せんざい|ほうき|にづくり|しききん|If you use too much detergent when washing clothes, suds remain.
+n3-l52-v40|バケツの水で（　）をぬらし、かたくしぼって床をふいた。|ぞうきん|ほうき|はしら|てんじょう|I wet a cleaning cloth in the bucket, wrung it out well and wiped the floor.
+n3-l52-v41|庭に落ちた葉を（　）で一か所にはき集めた。|ほうき|せんざい|もうふ|じゃぐち|I swept the fallen leaves in the garden into one pile with a broom.
+n3-l52-v42|長い間使わなかった机に、うっすらと（　）が積もっていた。|ほこり|そうおん|かおり|ひあたり|A thin layer of dust had settled on the desk I hadn't used in a long time.
+n3-l52-v43|白いシャツについたしょうゆの（　）が洗っても落ちない。|よごれ|ねふだ|ねむけ|しゅうのう|The soy sauce stain on my white shirt won't come out even after washing.
+n3-l52-v44|雨の日が続いて、おふろのかべに黒い（　）が生えた。|かび|ほこり|せんざい|しょうめい|After days of rain, black mold grew on the bathroom wall.
+n3-l52-v45|夜中まで続く道路工事の（　）で、よく眠れない。|そうおん|ひあたり|しょくひん|しょっき|I can't sleep well because of the noise from roadwork that goes on until midnight.
+n3-l52-v46|どろぼうが入らないよう、（　）のためにカメラを付けた。|ぼうはん|しゅうのう|そうじ|せんたく|We installed a security camera to keep burglars out.
+n3-l52-v47|料理は私が作り、食事の後の（　）は夫がする。|かたづけ|ひあたり|ねぶそく|かでん|I do the cooking, and my husband cleans up after meals.
+n3-l52-v48|弟はおもちゃを部屋中に（　）だけで、自分では片付けない。|ちらかす|ねむる|こげる|うりきれる|My brother just scatters his toys all over the room and never puts them away himself.
+n3-l52-v49|家族が物を出したままにするので、すぐ部屋が（　）。|ちらかる|たたむ|はく|あたためる|My family leaves things out, so the room quickly gets messy.
+n3-l52-v50|毎朝、玄関の前をほうきで（　）のが私の仕事だ。|はく|たたむ|ゆでる|とりつける|My job is to sweep outside the front door with a broom every morning.
+n3-l52-v51|今日は晴れているから、洗濯物を外に（　）ことにした。|ほす|きざむ|ゆでる|いためる|It's sunny today, so I decided to hang the laundry outside to dry.
+n3-l52-v52|乾いたタオルを半分に（　）と、引き出しにちょうど入った。|たたむ|あらう|はく|かわかす|When I folded the dry towel in half, it fit perfectly in the drawer.
+n3-l52-v53|時計が止まったので、古い電池を新しい物と（　）した。|こうかん|しゅうのう|てんきょ|せんたく|The clock stopped, so I replaced the old battery with a new one.
+n3-l52-v54|玄関のかべに新しいライトを（　）ために、きゃたつを借りた。|とりつける|ゆでる|たたむ|はく|I borrowed a stepladder to install a new light on the entryway wall.
+n3-l52-v55|重い机を隣の部屋に（　）のを兄に手伝ってもらった。|うつす|ちらかる|うつる|めざめる|I got my brother to help me move the heavy desk to the next room.
+n3-l52-v56|工事の音が大きいので、別の部屋に（　）ことにした。|うつる|うつす|はく|たたむ|The construction noise was so loud that I decided to move to another room.
+n3-l52-v57|来月大阪へ（　）ので、新しい住所が決まったら知らせます。|ひっこす|ちらかす|ほす|とりつける|I'm moving to Osaka next month, so I'll let you know when I have my new address.
+n3-l52-v58|駅の（　）には、歩いて行ける店が何十軒もある。|しゅうへん|てんじょう|まくら|ねふだ|There are dozens of shops within walking distance around the station.
+n3-l52-v59|南向きで（　）がいいので、冬でも昼は暖かい。|ひあたり|そうおん|ほこり|しききん|It faces south and gets plenty of sun, so it's warm during the day even in winter.
+n3-l52-v60|窓から海が一面に見えるこの部屋は、（　）がいい。|ながめ|そうおん|てんきょ|ねぶそく|This room has a great view, with the sea stretching out beyond the window.
+n3-l52-v61|冷房のおかげで、暑い夏も（　）に過ごせる。|かいてき|せいけつ|たった|ぐっすり|Thanks to the air conditioning, I can stay comfortable even in the heat of summer.
+n3-l52-v62|食中毒を防ぐため、台所はいつも（　）に保っている。|せいけつ|めったに|ぐっすり|しんや|I always keep the kitchen clean to prevent food poisoning.
+n3-l52-v63|大きな家具を外に出すと、部屋が（　）と感じられた。|ひろびろ|ぐっすり|めったに|とっくに|When we moved the large furniture out, the room felt spacious.
+n3-l52-v64|気温も湿度も高く、今夜は特に（　）。|むしあつい|すっぱい|うすい|まぶしい|Both the temperature and the humidity are high, so it's especially muggy tonight.
+n3-l52-v65|この机は窓と本棚の間に（　）収まった。|ぴったり|ぐっすり|めったに|たえず|This desk fit perfectly between the window and the bookcase.
+n3-l52-v66|長く使う家具は、値段よりも木の（　）で選びたい。|しつ|ねむけ|たいおん|けいやく|For furniture I'll use for years, I'd like to choose based on wood quality rather than price.
+n3-l52-v67|寝る前に、ぬれた髪をドライヤーで（　）習慣がある。|かわかす|はく|たたむ|ゆでる|I have a habit of drying my wet hair with a hair dryer before bed.

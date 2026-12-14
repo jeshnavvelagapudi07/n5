@@ -1,67 +1,67 @@
-n3-l53-v1|けんこうのため（　）をかえる。|しょくせいかつ|ねふだ|ひてい|てんこう|しょくせいかつ (shokuseikatsu) — eating habits; diet; dietary pattern
-n3-l53-v2|やさいは（　）がほうふだ。|えいよう|じめん|えんそう|もうしょ|えいよう (eiyou) — nutrition; nourishment
-n3-l53-v3|こんだてを（　）にそうだんする。|えいようし|せんきょ|がくねん|ちゅうせん|えいようし (eiyoushi) — dietitian; (licensed) nutritionist
-n3-l53-v4|れいとう（　）をかう。|しょくひん|きしょう|つうこう|そんちょう|しょくひん (shokuhin) — food; food products; foodstuffs
-n3-l53-v5|りょうりにひつような（　）をそろえる。|しょくざい|そうしん|せいしゃいん|くうせき|しょくざい (shokuzai) — foodstuff; ingredient
-n3-l53-v6|はたけで（　）をそだてる。|こむぎ|のうりょく|おくがい|くやくしょ|こむぎ (komugi) — wheat
-n3-l53-v7|（　）をつかってパンをやく。|こむぎこ|ほうこう|じょうしょう|ほうめん|こむぎこ (komugiko) — wheat flour
-n3-l53-v8|（　）をみそしるにいれる。|とうふ|めやす|しょうきょ|うちあわせ|とうふ (toufu) — tofu; bean curd; beancurd
-n3-l53-v9|（　）をいちばんみずにつける。|まめ|かんしん|ぜいきん|じゅうでん|まめ (mame) — legume (esp. edible legumes or their seeds, e.g. beans, peas, pulses); bean; pea
-n3-l53-v10|（　）からとうふをつくる。|だいず|けっしょう|ぎょうしゅ|しばい|だいず (daizu) — soya bean (Glycine max); soybean; soy
-n3-l53-v11|（　）をあらってたく。|なまごめ|さつえい|つうがく|げんば|なまごめ (namagome) — uncooked rice
-n3-l53-v12|ちゃわんに（　）がのこる。|こめつぶ|たび|しつぎょう|かんしん|こめつぶ (kometsubu) — grain of rice
-n3-l53-v13|たまごをわって（　）をとりだす。|らんおう|もよう|ぎょうじ|むし|らんおう (ran'ou) — egg yolk
-n3-l53-v14|たまごの（　）をあわだてる。|しろみ|しょうがい|ししゅつ|いのち|しろみ (shiromi) — egg white
-n3-l53-v15|さかなやかいなどの（　）をかう。|ぎょかいるい|めじるし|かんしょう|じゅうでん|ぎょかいるい (gyokairui) — marine products; seafood; fish and shellfish
-n3-l53-v16|わかめは（　）のいっしゅだ。|かいそう|しつぎょう|じょうし|かたこり|かいそう (kaisou) — seaweed
-n3-l53-v17|（　）のからをむく。|えび|さくひん|しゃざい|とざん|えび (ebi) — prawn; shrimp; lobster
-n3-l53-v18|ぎゅうにくなどの（　）をひかえる。|にくるい|ひあたり|ひとりっこ|たんとうしゃ|にくるい (nikurui) — (kinds of) meat
-n3-l53-v19|もりで（　）をとる。|きのこ|ゆうせんせき|こくないせん|きほん|きのこ (kinoko) — mushroom
-n3-l53-v20|きの（　）がちちゅうにのびる。|ね|しょうこ|さいせい|ちょうじょ|ね (ne) — root (of a plant)
-n3-l53-v21|はたけに（　）をまく。|たね|いけんこうかん|きずな|きんむさき|たね (tane) — seed (e.g. of a plant); pip; kernel
-n3-l53-v22|のうじょうで（　）をかう。|ぶた|ていあん|こくさいこうりゅう|しつど|ぶた (buta) — pig (Sus scrofa domesticus)
-n3-l53-v23|（　）をすりおろす。|しょうが|しききん|つうきんじかん|ほうこく|しょうが (shouga) — ginger (Zingiber officinale)
-n3-l53-v24|すっぱい（　）をくわえる。|す|カーブ|こてん|めいさん|す (su) — vinegar
-n3-l53-v25|フライパンに（　）をひく。|あぶら|かいらんばん|かていよう|おまつり|あぶら (abura) — oil
-n3-l53-v26|（　）をきざむ。|にんにく|りょうきん|きょうどう|さか|にんにく (ninniku) — garlic (Allium sativum)
-n3-l53-v27|しおで（　）をする。|あじつけ|かさい|ほうめん|にゅうじょう|あじつけ (ajitsuke) — seasoning; flavour; flavor
-n3-l53-v28|はなの（　）をたのしむ。|かおり|げんしょう|キーボード|へんどう|かおり (kaori) — aroma; fragrance; scent
-n3-l53-v29|おちゃの（　）をいかす。|ふうみ|やくしょ|うんどうじょう|おすすめ|ふうみ (fuumi) — taste; flavor; flavour
-n3-l53-v30|レモンは（　）。|すっぱい|こころぼそい|うらやましい|おそろしい|すっぱい (suppai) — sour; acid
-n3-l53-v31|しおがおおくて（　）。|しおからい|なつかしい|うらやましい|かゆい|しおからい (shiokarai) — salty (taste); briny
-n3-l53-v32|けんこうのため（　）にする。|うすあじ|たいけん|きたい|けっか|うすあじ (usuaji) — light seasoning; mild flavour; bland taste
-n3-l53-v33|（　）なさかなをえらぶ。|しんせん|ゆたか|じゅうだい|ひっし|しんせん (shinsen) — fresh; new
-n3-l53-v34|Ｂ　どよう14じはつ　きの（　）えをしらべる　60ふん　ちゅうがくせいいじょう|なま|たんとうしゃ|じょうきょう|こうきょうしせつ|B. Saturday 2 p.m. Tree identification, 60 minutes, junior high and above.
-n3-l53-v35|にくを（　）してほぞんする。|れいとう|いずれ|じょうきゃく|あつまり|れいとう (reitou) — freezing; cold storage; refrigeration
-n3-l53-v36|じゅうふんごとにデータを（　）してください。|ほぞん|たいど|ふうけいが|ダウンロード|Please save your data every ten minutes.
-n3-l53-v37|ふくろの（　）をかくにんする。|しょうみきげん|しょうひしゃ|ちく|ながし|しょうみきげん (shoumikigen) — best-before date (on food); use-by date; expiry date
-n3-l53-v38|くだものの（　）をしぼる。|しる|かくさ|スーツケース|きんちょうかん|しる (shiru) — juice; sap
-n3-l53-v39|あさはごはんと（　）をたべる。|みそしる|げんしょう|いっしゅう|しゅうかく|みそしる (misoshiru) — miso soup
-n3-l53-v40|さんじに（　）をたべる。|おやつ|けっこんせいかつ|しんるい|まけ|おやつ (oyatsu) — between-meal snack
-n3-l53-v41|ごはんを（　）する。|おかわり|しょうらいせい|ちょうせい|ぞうきん|おかわり (okawari) — another helping; second helping; seconds
-n3-l53-v42|おとうとの（　）はカレーだ。|こうぶつ|せいさん|けんり|ないよう|こうぶつ (koubutsu) — favourite dish; favorite dish; favourite food
-n3-l53-v43|なつは（　）がおちる。|しょくよく|しゅっこく|たいじゅう|ぎょうかい|しょくよく (shokuyoku) — appetite (for food)
-n3-l53-v44|たべすぎて（　）だ。|まんぷく|しんちょう|ひろびろ|きろくてき|まんぷく (manpuku) — full stomach; filling one's stomach; eating one's fill
-n3-l53-v45|（　）でおなかがなる。|くうふく|こうてき|せいじょう|ふあん|くうふく (kuufuku) — empty stomach; hunger
-n3-l53-v46|いえでつくらず（　）する。|がいしょく|のらねこ|こうこく|ほこり|がいしょく (gaishoku) — eating out; dining out
-n3-l53-v47|しょくひをおさえるため（　）する。|じすい|かず|ひさいち|にんげんかんけい|じすい (jisui) — cooking for oneself; cooking one's own food; doing one's own cooking
-n3-l53-v48|（　）をみてりょうりする。|レシピ|さんちょう|にほんじん|えんげき|レシピ (reshipi) — recipe
-n3-l53-v49|ははの（　）のケーキだ。|てづくり|さくひん|ばあい|しょうきょ|てづくり (tezukuri) — handmade; handcrafted; homemade
-n3-l53-v50|（　）のうえでやさいをきる。|まないた|きょうふ|じゅんい|さんかしゃ|まないた (manaita) — chopping board; cutting board
-n3-l53-v51|（　）をつかわずにつくれる。|ほうちょう|せんたくし|たんしょ|しょうひりょう|You can make it without using a knife.
-n3-l53-v52|よわびにして（　）をみる。|ひかげん|えいきょう|ブレーキ|せんぱい|ひかげん (hikagen) — condition of fire; heat level; fire strength
-n3-l53-v53|すこしみずを（　）。|くわえる|おそれいる|まかせる|やりとげる|くわえる (kuwaeru) — to add; to add up; to sum up
-n3-l53-v54|やさいをこまかく（　）。|きざむ|ひっこす|ひろがる|やりなおす|きざむ (kizamu) — to mince; to cut fine; to chop up
-n3-l53-v55|りんごのかわを（　）。|むく|えんじる|いどむ|はげます|むく (muku) — to turn toward; to look (up, down, etc.)
-n3-l53-v56|じょうきでやさいを（　）。|むす|あたまをさげる|つなぐ|ききとる|むす (musu) — to steam (food, towel, etc.)
-n3-l53-v57|あぶらでてんぷらを（　）。|あげる|やりなおす|くださる|うりきれる|あげる (ageru) — to deep-fry; to make deep-fried food
-n3-l53-v58|やさいをあぶらでさっと（　）。|いためる|つとめる|あらわす|いたむ|いためる (itameru) — to fry; to saute; to stir-fry
-n3-l53-v59|おゆでたまごを（　）。|ゆでる|おとずれる|うたがう|あつかう|ゆでる (yuderu) — to boil (something in hot water)
-n3-l53-v60|あついおちゃを（　）。|さます|ぶつける|のばす|くずれる|さます (samasu) — to cool (e.g. from a high temperature to room temperature); to let cool
-n3-l53-v61|つめたいスープを（　）。|あたためる|しゃべる|のばす|くらべる|あたためる (atatameru) — to warm (up); to heat (up)
-n3-l53-v62|さらにりょうりを（　）。|もる|きずく|ふせぐ|めざめる|もる (moru) — to serve (in a bowl, on a plate, etc.); to dish out; to dish up
-n3-l53-v63|ゆっくりりょうりを（　）。|あじわう|くりかえす|うけつける|やりなおす|あじわう (ajiwau) — to taste; to savor; to savour
-n3-l53-v64|ひがつよいとパンが（　）。|こげる|はく|ちかづく|ふせぐ|こげる (kogeru) — to burn; to scorch; to char
-n3-l53-v65|（　）でおもさをはかる。|はかり|おわび|りょひ|しゅうしょくさき|はかり (hakari) — scales; weighing machine
-n3-l53-v66|（　）だけあじみする。|ひとくち|ひょうじ|まえうり|しつう|ひとくち (hitokuchi) — mouthful; morsel; bite
-n3-l53-v67|きのうの（　）をたべる。|のこりもの|たいおう|しょうぼうしょ|にゅうこく|のこりもの (nokorimono) — leftovers (esp. food); remnants
+n3-l53-v1|健康のため、野菜の少ない今の（　）を見直したい。|しょくせいかつ|しょっき|ほうちょう|しょだな|For my health, I'd like to rethink my current diet, which is low in vegetables.
+n3-l53-v2|一日に必要な（　）を食事からバランスよく取りたい。|えいよう|かおり|しょくひ|ねむけ|I want to get a balanced daily supply of nutrients from my meals.
+n3-l53-v3|学校の給食のメニューは、（　）が考えている。|えいようし|しょうみきげん|しょくざい|しょくよく|A nutritionist plans the school lunch menu.
+n3-l53-v4|このスーパーの一階では、肉や魚などの（　）を売っている。|しょくひん|しょっき|かでん|せんざい|This supermarket sells food such as meat and fish on the first floor.
+n3-l53-v5|料理教室では地元でとれた（　）を使ってカレーを作った。|しょくざい|しょくよく|ねふだ|しょくひ|At cooking class we made curry using locally grown ingredients.
+n3-l53-v6|この畑で育てた（　）を粉にしてパンを焼いた。|こむぎ|こむぎこ|とうふ|らんおう|We ground the wheat grown in this field into flour and baked bread.
+n3-l53-v7|パンを作るため、（　）に水と塩とイーストを混ぜた。|こむぎこ|こめつぶ|しょっき|ほうちょう|To make bread, I mixed water, salt and yeast into wheat flour.
+n3-l53-v8|大豆から作る白くてやわらかい（　）を冷やして食べた。|とうふ|しろみ|こむぎ|ぎょかいるい|I chilled and ate some soft white tofu made from soybeans.
+n3-l53-v9|節分の夜には、家族で「おには外」と言って（　）をまく。|まめ|こむぎこ|あぶら|ぎょかいるい|On the night of Setsubun, our family scatters beans while calling out, “Demons out!”
+n3-l53-v10|しょうゆやみそ、豆腐の主な材料は（　）だ。|だいず|こめつぶ|えび|らんおう|Soybeans are the main ingredient in soy sauce, miso and tofu.
+n3-l53-v11|この料理では、炊く前の（　）をフライパンでいためる。|なまごめ|しょっき|しる|ほうちょう|In this dish, you sauté the uncooked rice in a frying pan before cooking it in water.
+n3-l53-v12|おにぎりを食べた弟の口の横に、白い（　）が一つ付いていた。|こめつぶ|しょうみきげん|こむぎこ|あぶら|A single white grain of rice stuck to the corner of my brother's mouth after he ate a rice ball.
+n3-l53-v13|卵を割って、黄色い部分の（　）だけをボウルに入れた。|らんおう|しろみ|かわ|たね|I cracked the egg and put only the yellow part, the yolk, into the bowl.
+n3-l53-v14|卵の黄身を取り出して、残った（　）を白くなるまで混ぜた。|しろみ|らんおう|たね|こめつぶ|I removed the yolk and beat the remaining egg white until it turned white.
+n3-l53-v15|海に近いこの市場には、魚やえびなどの（　）が並ぶ。|ぎょかいるい|にくるい|かいそう|だいず|Seafood such as fish and shrimp is on display at this market near the sea.
+n3-l53-v16|わかめやのりは、海の中で育つ（　）の仲間だ。|かいそう|きのこ|まめ|にくるい|Wakame and nori are types of seaweed that grow in the sea.
+n3-l53-v17|この（　）は長いひげが二本あり、ゆでると赤くなる。|えび|かいそう|だいず|こむぎ|This shrimp has two long feelers and turns red when boiled.
+n3-l53-v18|牛肉やとり肉などの（　）は、魚とは別の売り場にある。|にくるい|ぎょかいるい|かいそう|しょっき|Meats such as beef and chicken are in a different section from the fish.
+n3-l53-v19|秋になると、森の木の下にかさの丸い（　）が生える。|きのこ|えび|とうふ|にくるい|In autumn, mushrooms with round caps grow under the trees in the forest.
+n3-l53-v20|庭の木の（　）が、土の中で横に長くのびている。|ね|はな|はっぱ|み|The roots of the tree in the garden stretch a long way sideways underground.
+n3-l53-v21|春にまいた花の（　）から、小さな緑のめが出た。|たね|はなびら|かおり|えだ|Little green shoots came up from the flower seeds I sowed in spring.
+n3-l53-v22|牧場で見た（　）は、平たい鼻を鳴らしてブーブーと鳴いた。|ぶた|えび|ひつじ|うま|The pig I saw at the farm made an oinking sound through its flat snout.
+n3-l53-v23|体を温めたくて、すりおろした（　）を紅茶に入れた。|しょうが|こむぎこ|ぎゅうにゅう|しろみ|I added grated ginger to my tea to warm myself up.
+n3-l53-v24|すし飯を作る時は、ご飯に（　）と砂糖と塩を混ぜる。|す|あぶら|みそしる|ぎゅうにゅう|To make sushi rice, mix vinegar, sugar and salt into the rice.
+n3-l53-v25|天ぷらを作るため、深いなべにたっぷりの（　）を熱した。|あぶら|す|ぎゅうにゅう|しる|I heated plenty of oil in a deep pot to make tempura.
+n3-l53-v26|ぎょうざに入れる（　）を一かけむくと、手に強いにおいが付いた。|にんにく|だいず|こむぎこ|す|Peeling a clove of garlic for the dumplings left a strong smell on my hands.
+n3-l53-v27|この料理の（　）には、塩もしょうゆも使わない。|あじつけ|はいたつ|しゅうのう|ねだん|I use neither salt nor soy sauce to season this dish.
+n3-l53-v28|台所からコーヒーのいい（　）がしてきた。|かおり|あじつけ|ひかげん|しょくよく|A lovely aroma of coffee drifted in from the kitchen.
+n3-l53-v29|最後にゆずの皮を少し入れると、さわやかな（　）が加わる。|ふうみ|まんぷく|しょうみきげん|ひかげ|A little yuzu peel at the end adds a refreshing flavor.
+n3-l53-v30|このみかんはまだ青くて、レモンのように（　）。|すっぱい|しおからい|むしあつい|ねむい|This mandarin is still green and as sour as a lemon.
+n3-l53-v31|塩を入れすぎたせいで、このスープはひどく（　）。|しおからい|あまい|うすい|すずしい|I added too much salt, so this soup is terribly salty.
+n3-l53-v32|母の料理は塩を少ししか使わないので、全体に（　）だ。|うすあじ|まんぷく|しょくよく|なまごめ|My mother uses very little salt, so her cooking is generally lightly seasoned.
+n3-l53-v33|今朝畑でとれたばかりの（　）な野菜を買った。|しんせん|ていきてき|しずか|しんせつ|I bought fresh vegetables picked in the field just this morning.
+n3-l53-v34|この魚は火を通さずに、（　）のままでも食べられる。|なま|やきざかな|からあげ|てんぷら|You can eat this fish raw without cooking it.
+n3-l53-v35|余ったご飯は一食分ずつ包んで（　）しておく。|れいとう|がいしょく|へんぴん|ちゅうもん|I wrap the leftover rice in individual portions and freeze it for later.
+n3-l53-v36|開けた後はふたを閉めて冷蔵庫で（　）してください。|ほぞん|じすい|がいしょく|しょくじ|After opening, close the lid and store it in the refrigerator.
+n3-l53-v37|おいしく食べられる目安の日付を（　）という。|しょうみきげん|ねふだ|ひかげん|しょくよく|The date indicating how long food should taste its best is called the best-before date.
+n3-l53-v38|レモンを半分に切り、しぼった（　）を魚にかけた。|しる|たね|かわ|えだ|I cut a lemon in half and poured the juice I squeezed out over the fish.
+n3-l53-v39|だしにみそをとかし、豆腐とわかめの（　）を作った。|みそしる|まないた|おやつ|こむぎこ|I dissolved miso in broth and made miso soup with tofu and wakame.
+n3-l53-v40|学校から帰ると、三時の（　）にクッキーを二枚食べた。|おやつ|ちょうしょく|ゆうしょく|よなか|When I got home from school, I had two cookies for my three o'clock snack.
+n3-l53-v41|ご飯がおいしくて、空の茶わんを出して（　）を頼んだ。|おかわり|へんきん|ひかげん|しょくよく|The rice was so good that I held out my empty bowl and asked for seconds.
+n3-l53-v42|子供のころから一番の（　）は、母の作るカレーだ。|こうぶつ|くうふく|しょくよく|ほぞん|My favorite food since childhood has been my mother's curry.
+n3-l53-v43|朝から熱があって、何も食べたくないほど（　）がない。|しょくよく|しょっき|ねだん|しょくひ|I've had a fever since morning and so little appetite that I don't feel like eating anything.
+n3-l53-v44|もう一口も食べられないほど（　）になった。|まんぷく|くうふく|しんせん|うすあじ|I was so full I couldn't eat another bite.
+n3-l53-v45|朝から何も食べていないので、（　）でおなかが鳴った。|くうふく|まんぷく|ふうみ|ひかげん|I hadn't eaten since morning, so my stomach growled with hunger.
+n3-l53-v46|今夜は家で料理をせず、家族で（　）することにした。|がいしょく|じすい|ほぞん|れいとう|Tonight we decided to eat out as a family instead of cooking at home.
+n3-l53-v47|外で食べるのをやめ、毎日家の台所で（　）している。|じすい|がいしょく|はいたつ|しちゃく|I stopped eating out and now cook for myself in my kitchen every day.
+n3-l53-v48|このケーキの（　）には、材料の量と作り方が書いてある。|レシピ|ねふだ|しょくよく|こうねつひ|The recipe for this cake lists the quantities of the ingredients and the steps to make it.
+n3-l53-v49|店で買ったように見えるが、このパンは父の（　）だ。|てづくり|しょくよく|まないた|くうふく|This bread looks store-bought, but my father made it by hand.
+n3-l53-v50|野菜を切る前に、包丁と（　）をよく洗った。|まないた|ひかげん|ふうみ|しょくよく|Before cutting the vegetables, I thoroughly washed the knife and cutting board.
+n3-l53-v51|この（　）はよく切れるので、トマトも薄く切れる。|ほうちょう|まないた|なべ|しゃもじ|This kitchen knife is so sharp that I can even slice tomatoes thinly.
+n3-l53-v52|魚をこがさずに焼くには、（　）の調整が大切だ。|ひかげん|しょくよく|しょうみきげん|しょっき|Adjusting the heat is important for grilling fish without burning it.
+n3-l53-v53|スープに牛乳を少し（　）と、味がやわらかくなる。|くわえる|きざむ|むく|たたむ|Adding a little milk to the soup gives it a milder flavor.
+n3-l53-v54|ねぎを細かく（　）時は、よく切れる包丁を使う。|きざむ|むす|さます|たたむ|I use a sharp knife when chopping green onions finely.
+n3-l53-v55|りんごの皮を（　）のに、いつもこの小さなナイフを使う。|むく|さます|むす|あたためる|I always use this little knife to peel apples.
+n3-l53-v56|なべの湯気で野菜を（　）と、甘みがよく出る。|むす|あげる|いためる|きざむ|Steaming vegetables over a pot brings out their sweetness.
+n3-l53-v57|天ぷらを（　）時は、油の温度に注意してください。|あげる|ゆでる|むす|きざむ|When deep-frying tempura, pay attention to the temperature of the oil.
+n3-l53-v58|フライパンに少量の油を引き、強火で野菜を（　）。|いためる|ゆでる|むす|ひやす|Coat the frying pan with a little oil and stir-fry the vegetables over high heat.
+n3-l53-v59|パスタをたっぷりのお湯で（　）間にソースを作る。|ゆでる|あげる|いためる|きざむ|Make the sauce while the pasta boils in plenty of water.
+n3-l53-v60|熱いお茶を少し（　）ために、息をふきかけた。|さます|あたためる|たたむ|きざむ|I blew on the hot tea to cool it down a little.
+n3-l53-v61|冷めたスープをもう一度（　）ために、なべを火にかけた。|あたためる|さます|ひやす|こおらせる|I put the pot on the stove to reheat the soup that had gone cold.
+n3-l53-v62|ご飯を茶わんに（　）前に、しゃもじを水でぬらした。|もる|むく|きざむ|ゆでる|I wet the rice paddle before serving the rice into a bowl.
+n3-l53-v63|旅行先では、その土地ならではの料理をゆっくり（　）。|あじわう|たたむ|はく|かわかす|When I travel, I take my time savoring dishes unique to the area.
+n3-l53-v64|火が強すぎると、肉の中まで火が通る前に表面が（　）。|こげる|きざむ|むく|ゆでる|If the heat is too high, the surface of the meat burns before the inside cooks through.
+n3-l53-v65|小麦粉の重さを調べるため、台所の（　）にのせた。|はかり|ほうちょう|じゃぐち|ざる|I put the flour on the kitchen scale to check its weight.
+n3-l53-v66|初めての料理なので、まず（　）だけ食べてみた。|ひとくち|いっけん|いっさつ|いっちゃく|Since I'd never had this dish before, I tried just one bite first.
+n3-l53-v67|昨日の夕食の（　）を使って、今日の昼ご飯を作った。|のこりもの|しょくよく|まんぷく|ひかげん|I made today's lunch using leftovers from last night's dinner.

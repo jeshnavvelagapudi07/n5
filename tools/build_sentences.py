@@ -29,7 +29,9 @@ for f in sorted((ROOT / "tools/sentences").glob("*.txt")):
         if q.count("（　）") != 1: errors.append(f"{where}: sentence needs exactly one （　）")
         choices = [ans, *wrong]
         if len(set(choices)) != 4 or any(not c for c in choices): errors.append(f"{where}: 4 different choices needed: {choices}")
-        for t in [q, *choices]:
+        # N3 prompts use textbook kanji. Answers and distractors stay in kana.
+        kana_fields = choices if wid.startswith("n3-") else [q, *choices]
+        for t in kana_fields:
             if KANJI.search(t): errors.append(f"{where}: kanji in {t!r} (kana only)")
         w = words[wid]
         a, k = norm(ans), norm(w["kana"])
