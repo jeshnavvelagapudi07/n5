@@ -42,7 +42,7 @@ STAGE 1 — "seen questions" tracking (do this first, small and tested)
 
 STAGE 2 — bigger question banks (original writing, per lesson)
 - Lesson tests: raise every lesson from about 10 to at least 40 questions in data/<level>/tests/lesson-NN.json (N5 lessons 1–25, N4 26–50, N3 51–75). Keep the existing format and the existing question types (kanji reading, orthography, context vocab, paraphrase, usage, grammar form, sentence order, text grammar). Use only words, kanji and grammar taught up to that lesson. Do it in batches of 5 lessons per commit.
-- Checkpoints: add 2 more original reading passages and 2 more listening items per checkpoint for every level (reading/listening checkpoint-N.json). Listening needs audio: use the existing VOICEVOX pipeline (tools/sets/<level>/build_listening.py), and keep the scripts hidden during tests.
+- Checkpoints: add 2 more original reading passages and 2 more listening items per checkpoint for every level (reading/listening checkpoint-N.json). Listening needs audio: make it with AivisSpeech exactly as described in docs/audio-howto-codex.md (tools/make-audio-aivis.py; never the Open JTalk fallback), and keep the scripts hidden during tests.
 - Drills: each Mondai drill should draw from all lesson-test, checkpoint and mock questions of that type for its level, through pickFresh.
 - Mock exams: keep mock-1..5 exactly as they are. After a learner has finished all five, offer a "fresh practice exam" built by pickFresh from unseen questions of each section, using the same section sizes and timing. Label it clearly as not an official-style fixed mock.
 
