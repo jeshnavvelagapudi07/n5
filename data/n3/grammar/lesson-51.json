@@ -1,0 +1,167 @@
+{
+ "lesson": 51,
+ "points": [
+  {
+   "id": "n3-l51-g1",
+   "pattern": "～ことにする",
+   "title": "make a decision",
+   "formation": "V-dict / V-ない + ことにする",
+   "explanation": "Use this for a choice you make yourself. The past form announces what you have decided.",
+   "notes": [
+    "The negative goes before こと when you decide against an action."
+   ],
+   "examples": [
+    {
+     "ja": "明日から歩くことにした。",
+     "kana": "あすからあるくことにした。",
+     "en": "I've decided to walk from tomorrow."
+    },
+    {
+     "ja": "今日は昼寝をしないことにします。",
+     "kana": "きょうはひるねをしないことにします。",
+     "en": "I've decided to skip my nap today."
+    },
+    {
+     "ja": "目覚ましを二つ使うことにした。",
+     "kana": "めざましをふたつつかうことにした。",
+     "en": "I've decided to use two alarms."
+    }
+   ]
+  },
+  {
+   "id": "n3-l51-g2",
+   "pattern": "～ことになる",
+   "title": "a decision is made",
+   "formation": "V-dict / V-ない + ことになる",
+   "explanation": "Announce an arrangement without naming the person who made the decision.",
+   "notes": [
+    "Often used when explaining a new schedule."
+   ],
+   "examples": [
+    {
+     "ja": "来月から夜も働くことになった。",
+     "kana": "らいげつからよるもはたらくことになった。",
+     "en": "I'm going to work evenings too from next month."
+    },
+    {
+     "ja": "朝の会は開かないことになった。",
+     "kana": "あさのかいはひらかないことになった。",
+     "en": "The morning meeting has been called off."
+    },
+    {
+     "ja": "私が犬の世話をすることになった。",
+     "kana": "わたくしがいぬのせわをすることになった。",
+     "en": "It's been agreed that I'll look after the dog."
+    }
+   ]
+  },
+  {
+   "id": "n3-l51-g3",
+   "pattern": "～うちに",
+   "title": "while the chance lasts",
+   "formation": "V-ない / V-ている / i-adj / na-adj + な / N + の + うちに",
+   "explanation": "Act while a situation lasts because the opportunity might disappear.",
+   "notes": [
+    "With ない the action takes place before a change."
+   ],
+   "examples": [
+    {
+     "ja": "暗くならないうちに帰ろう。",
+     "kana": "くらくならないうちにかえろう。",
+     "en": "Let's get home before it gets dark."
+    },
+    {
+     "ja": "家族が寝ているうちに走った。",
+     "kana": "かぞくがねているうちにはしった。",
+     "en": "I went running while my family slept."
+    },
+    {
+     "ja": "頭が元気なうちに本を読む。",
+     "kana": "あたまがげんきなうちにほんをよむ。",
+     "en": "I read while my mind is fresh."
+    }
+   ]
+  },
+  {
+   "id": "n3-l51-g4",
+   "pattern": "～たびに",
+   "title": "every time",
+   "formation": "V-dict / N + の + たびに",
+   "explanation": "One event repeatedly triggers the same action or feeling.",
+   "notes": [
+    "Use the dictionary form even when recalling the past."
+   ],
+   "examples": [
+    {
+     "ja": "走るたびに記録をつける。",
+     "kana": "はしるたびにきろくをつける。",
+     "en": "I keep a record each time I run."
+    },
+    {
+     "ja": "鏡を見るたびに笑う。",
+     "kana": "かがみをみるたびにわらう。",
+     "en": "I smile every time I look in the mirror."
+    },
+    {
+     "ja": "食事のたびに水を飲む。",
+     "kana": "しょくじのたびにみずをのむ。",
+     "en": "I drink water with every meal."
+    }
+   ]
+  },
+  {
+   "id": "n3-l51-g5",
+   "pattern": "～ついでに",
+   "title": "combine errands",
+   "formation": "V-dict / V-た / N + の + ついでに",
+   "explanation": "Do a small additional task while taking care of the main one.",
+   "notes": [
+    "The main reason for going comes first."
+   ],
+   "examples": [
+    {
+     "ja": "散歩のついでに手紙を出した。",
+     "kana": "さんぽのついでにてがみをだした。",
+     "en": "I posted a letter while out for a walk."
+    },
+    {
+     "ja": "顔を洗うついでに鏡をふいた。",
+     "kana": "かおをあらうついでにかがみをふいた。",
+     "en": "I wiped the mirror while washing my face."
+    },
+    {
+     "ja": "駅まで行ったついでにパンを買った。",
+     "kana": "えきまでいったついでにパンをかった。",
+     "en": "I bought bread while I was at the station."
+    }
+   ]
+  },
+  {
+   "id": "n3-l51-g6",
+   "pattern": "～がち",
+   "title": "tend to",
+   "formation": "V-stem / N + がち",
+   "explanation": "Describe a recurring tendency you usually consider a problem.",
+   "notes": [
+    "Use がちな before a noun."
+   ],
+   "examples": [
+    {
+     "ja": "朝は急ぎがちだ。",
+     "kana": "あさはいそぎがちだ。",
+     "en": "I tend to rush in the morning."
+    },
+    {
+     "ja": "冬は運動不足になりがちだ。",
+     "kana": "ふゆはうんどうふそくになりがちだ。",
+     "en": "I tend to get too little exercise in winter."
+    },
+    {
+     "ja": "最近は家を留守にしがちだ。",
+     "kana": "さいきんはいえをるすにしがちだ。",
+     "en": "I've often been away from home lately."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,167 @@
+{
+ "lesson": 73,
+ "points": [
+  {
+   "id": "n3-l73-g1",
+   "pattern": "～ばいいというものではない",
+   "title": "it takes more than that",
+   "formation": "V-ば + いいというものではない",
+   "explanation": "Reject the idea that one simple action or condition is enough. Explain what else matters.",
+   "notes": [
+    "The shorter ばいいってものじゃない is common in casual conversation."
+   ],
+   "examples": [
+    {
+     "ja": "木を植えればいいというものではない。育てることも大事だ。",
+     "kana": "きをうえればいいというものではない。そだてることもだいじだ。",
+     "en": "Planting trees alone isn't enough. Looking after them matters too."
+    },
+    {
+     "ja": "ごみは燃やせばいいというものではない。",
+     "kana": "ごみはもやせばいいというものではない。",
+     "en": "Simply burning rubbish isn't the answer."
+    },
+    {
+     "ja": "安ければいいというものではない。長く使える物を選びたい。",
+     "kana": "やすければいいというものではない。ながくつかえるものをえらびたい。",
+     "en": "Low prices aren't everything. I want to choose things that will last."
+    }
+   ]
+  },
+  {
+   "id": "n3-l73-g2",
+   "pattern": "～つつある",
+   "title": "is gradually changing",
+   "formation": "V-ます stem + つつある",
+   "explanation": "Report an ongoing change that is already under way. This form is common in writing about trends.",
+   "notes": [
+    "Choose verbs of change, such as 減る and 広がる. An ordinary action happening right now usually takes ている."
+   ],
+   "examples": [
+    {
+     "ja": "森の面積が減りつつある。",
+     "kana": "もりのめんせきがへりつつある。",
+     "en": "The area of forest is shrinking."
+    },
+    {
+     "ja": "川の水がきれいになりつつある。",
+     "kana": "かわのみずがきれいになりつつある。",
+     "en": "The river water is becoming cleaner."
+    },
+    {
+     "ja": "新しい技術が世界に広がりつつあります。",
+     "kana": "あたらしいぎじゅつがせかいにひろがりつつあります。",
+     "en": "The new technology is spreading around the world."
+    }
+   ]
+  },
+  {
+   "id": "n3-l73-g3",
+   "pattern": "～反面",
+   "title": "on the other hand",
+   "formation": "Plain V / i-adj + 反面, na-adj + な + 反面",
+   "explanation": "Describe two contrasting aspects of the same situation, often one benefit and one drawback.",
+   "notes": [
+    "Both sides should refer to the same thing. Use 一方で when comparing different groups."
+   ],
+   "examples": [
+    {
+     "ja": "車は便利な反面、空気を汚す。",
+     "kana": "くるまはべんりなはんめん、くうきをよごす。",
+     "en": "Cars are convenient, but they pollute the air."
+    },
+    {
+     "ja": "この町は緑が多い反面、店が少ない。",
+     "kana": "このまちはみどりがおおいはんめん、みせがすくない。",
+     "en": "This town has lots of greenery but few shops."
+    },
+    {
+     "ja": "紙の袋は軽い反面、水に弱い。",
+     "kana": "かみのふくろはかるいはんめん、みずによわい。",
+     "en": "Paper bags are light but easily damaged by water."
+    }
+   ]
+  },
+  {
+   "id": "n3-l73-g4",
+   "pattern": "～に応じて",
+   "title": "in response to",
+   "formation": "N + に応じて",
+   "explanation": "Adjust one thing to suit changing conditions, needs or amounts.",
+   "notes": [
+    "Use に応じた before a noun, as in 季節に応じた服."
+   ],
+   "examples": [
+    {
+     "ja": "気温に応じて冷房の強さを変える。",
+     "kana": "きおんにおうじてれいぼうのつよさをかえる。",
+     "en": "We adjust the air conditioning to suit the temperature."
+    },
+    {
+     "ja": "電気の使用量に応じて料金が変わります。",
+     "kana": "でんきのしようりょうにおうじてりょうきんがかわります。",
+     "en": "The price varies according to how much electricity you use."
+    },
+    {
+     "ja": "地域の気候に応じた対策が必要だ。",
+     "kana": "ちいきのきこうにおうじたたいさくがひつようだ。",
+     "en": "We need measures suited to the local climate."
+    }
+   ]
+  },
+  {
+   "id": "n3-l73-g5",
+   "pattern": "～とともに",
+   "title": "along with",
+   "formation": "N / V-dict + とともに",
+   "explanation": "Describe two changes that develop together, or name someone you work with.",
+   "notes": [
+    "With two changes the first sets the background for the second. With a person the meaning is close to と一緒に."
+   ],
+   "examples": [
+    {
+     "ja": "人口の増加とともに、ごみの量も増えた。",
+     "kana": "じんこうのぞうかとともに、ごみのりょうもふえた。",
+     "en": "As the population grew, the amount of rubbish also increased."
+    },
+    {
+     "ja": "春が近づくとともに、雪が解けてきた。",
+     "kana": "はるがちかづくとともに、ゆきがとけてきた。",
+     "en": "As spring drew nearer, the snow began to melt."
+    },
+    {
+     "ja": "地域の人々とともに海岸を掃除した。",
+     "kana": "ちいきのひとびととともにかいがんをそうじした。",
+     "en": "We cleaned the beach together with local residents."
+    }
+   ]
+  },
+  {
+   "id": "n3-l73-g6",
+   "pattern": "～一方で",
+   "title": "contrast two trends",
+   "formation": "Plain V / i-adj + 一方で, na-adj + な + 一方で",
+   "explanation": "Set one fact beside a contrasting fact. The two facts may concern different people, places or trends.",
+   "notes": [
+    "Compare 一方だ for a change that continues in just one direction."
+   ],
+   "examples": [
+    {
+     "ja": "都会では人口が増える一方で、村では減っている。",
+     "kana": "とかいではじんこうがふえるいっぽうで、むらではへっている。",
+     "en": "The population is growing in the city but shrinking in the village."
+    },
+    {
+     "ja": "節電を進める一方で、新しい発電所も作っている。",
+     "kana": "せつでんをすすめるいっぽうで、あたらしいはつでんしょもつくっている。",
+     "en": "While promoting energy conservation, they're also building a new power plant."
+    },
+    {
+     "ja": "夏は水が足りない一方で、冬は雪が多い。",
+     "kana": "なつはみずがたりないいっぽうで、ふゆはゆきがおおい。",
+     "en": "There is too little water in summer, while winter brings heavy snow."
+    }
+   ]
+  }
+ ]
+}

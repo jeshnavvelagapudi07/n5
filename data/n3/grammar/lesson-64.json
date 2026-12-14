@@ -1,0 +1,167 @@
+{
+ "lesson": 64,
+ "points": [
+  {
+   "id": "n3-l64-g1",
+   "pattern": "～って",
+   "title": "quote in casual speech",
+   "formation": "plain clause + って + reporting verb",
+   "explanation": "Use って to quote what someone said in a relaxed conversation.",
+   "notes": [
+    "At the end of a sentence the reporting verb is often left out."
+   ],
+   "examples": [
+    {
+     "ja": "明日は休みだって聞いたよ。",
+     "kana": "あすはやすみだってきいたよ。",
+     "en": "I heard tomorrow is a day off."
+    },
+    {
+     "ja": "後で電話するって言ってたよ。",
+     "kana": "あとででんわするっていってたよ。",
+     "en": "They said they'd call later."
+    },
+    {
+     "ja": "田中さんも来るんだって。",
+     "kana": "たなかさんもくるんだって。",
+     "en": "I hear Tanaka is coming too."
+    }
+   ]
+  },
+  {
+   "id": "n3-l64-g2",
+   "pattern": "～というと",
+   "title": "clarify a reference",
+   "formation": "N + というと",
+   "explanation": "Repeat what someone said to check which person or thing they mean.",
+   "notes": [
+    "A confirming question often follows."
+   ],
+   "examples": [
+    {
+     "ja": "駅前の店というと、あの本屋ですか。",
+     "kana": "えきまえのみせというと、あのほんやですか。",
+     "en": "By the shop near the station, do you mean that bookshop?"
+    },
+    {
+     "ja": "来週というと、月曜日ですか。",
+     "kana": "らいしゅうというと、げつようひですか。",
+     "en": "When you say next week, do you mean Monday?"
+    },
+    {
+     "ja": "山田さんというと、隣の部屋の方ですか。",
+     "kana": "やまださんというと、となりのへやのほうですか。",
+     "en": "By Yamada, do you mean the person next door?"
+    }
+   ]
+  },
+  {
+   "id": "n3-l64-g3",
+   "pattern": "～といえば",
+   "title": "speaking of",
+   "formation": "N + といえば",
+   "explanation": "Pick up a word from the conversation and introduce a related memory or topic.",
+   "notes": [
+    "そういえば introduces something you have just remembered."
+   ],
+   "examples": [
+    {
+     "ja": "春といえば桜ですね。",
+     "kana": "はるといえばさくらですね。",
+     "en": "Speaking of spring, I think of cherry blossoms."
+    },
+    {
+     "ja": "電話といえば、母から連絡があった。",
+     "kana": "でんわといえば、ははかられんらくがあった。",
+     "en": "Speaking of phone calls, Mum got in touch."
+    },
+    {
+     "ja": "旅行といえば、写真を見せてよ。",
+     "kana": "りょこうといえば、しゃしんをみせてよ。",
+     "en": "Speaking of your trip, show me the photos."
+    }
+   ]
+  },
+  {
+   "id": "n3-l64-g4",
+   "pattern": "～というのは",
+   "title": "introduce a definition",
+   "formation": "word + というのは + definition",
+   "explanation": "Set up a term that you want to explain or ask about.",
+   "notes": [
+    "というのは can shorten to とは."
+   ],
+   "examples": [
+    {
+     "ja": "下書きというのは書く前の準備の文です。",
+     "kana": "したがきというのはかくまえのじゅんびのぶんです。",
+     "en": "A draft is a preliminary version of a text."
+    },
+    {
+     "ja": "敬語というのは相手を敬う言葉です。",
+     "kana": "けいごというのはあいてをうやまうことばです。",
+     "en": "Keigo is language that shows respect for others."
+    },
+    {
+     "ja": "返信というのは返事のことです。",
+     "kana": "へんしんというのはへんじのことです。",
+     "en": "A reply means an answer."
+    }
+   ]
+  },
+  {
+   "id": "n3-l64-g5",
+   "pattern": "～といっても",
+   "title": "qualify a description",
+   "formation": "plain clause / N + といっても",
+   "explanation": "Correct an impression that your first description might give.",
+   "notes": [
+    "Follow with a detail that limits the claim."
+   ],
+   "examples": [
+    {
+     "ja": "話せるといっても挨拶だけだ。",
+     "kana": "はなせるといってもあいさつだけだ。",
+     "en": "I say I can speak it, but only greetings."
+    },
+    {
+     "ja": "手紙といっても二行だけだ。",
+     "kana": "てがみといってもにぎょうだけだ。",
+     "en": "I call it a letter, but it's only two lines."
+    },
+    {
+     "ja": "近いといっても歩いて三十分かかる。",
+     "kana": "ちかいといってもあるいてさんじゅうふんかかる。",
+     "en": "It's close, though still a thirty-minute walk."
+    }
+   ]
+  },
+  {
+   "id": "n3-l64-g6",
+   "pattern": "～というか",
+   "title": "search for a better word",
+   "formation": "A + というか + B + というか",
+   "explanation": "Offer alternative descriptions while you try to express an impression.",
+   "notes": [
+    "In conversation a single というか can introduce a rephrasing."
+   ],
+   "examples": [
+    {
+     "ja": "驚いたというか、困ったというか、返事ができなかった。",
+     "kana": "おどろいたというか、こまったというか、へんじができなかった。",
+     "en": "Surprised or perhaps troubled, I couldn't answer."
+    },
+    {
+     "ja": "静かというか、寂しいというか、不思議な場所だ。",
+     "kana": "しずかというか、さびしいというか、ふしぎなばしょだ。",
+     "en": "Quiet, perhaps lonely, it's a strange place."
+    },
+    {
+     "ja": "親切というか、少し心配しすぎだね。",
+     "kana": "しんせつというか、すこししんぱいしすぎだね。",
+     "en": "Kind, or perhaps a little too worried."
+    }
+   ]
+  }
+ ]
+}

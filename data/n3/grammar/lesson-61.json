@@ -1,0 +1,167 @@
+{
+ "lesson": 61,
+ "points": [
+  {
+   "id": "n3-l61-g1",
+   "pattern": "～出す",
+   "title": "start suddenly",
+   "formation": "V-stem + 出す",
+   "explanation": "Focus on the sudden onset of an action, especially one you did not expect.",
+   "notes": [
+    "Compare the more neutral 始める."
+   ],
+   "examples": [
+    {
+     "ja": "突然生徒が笑い出した。",
+     "kana": "とつぜんせいとがわらいだした。",
+     "en": "The pupils suddenly burst out laughing."
+    },
+    {
+     "ja": "試験中に時計が鳴り出した。",
+     "kana": "しけんちゅうにとけいがなりだした。",
+     "en": "A clock started ringing during the exam."
+    },
+    {
+     "ja": "先生は急に黒板に絵を描き出した。",
+     "kana": "せんせいはきゅうにこくばんにえをえがきだした。",
+     "en": "The teacher suddenly started drawing on the board."
+    }
+   ]
+  },
+  {
+   "id": "n3-l61-g2",
+   "pattern": "～続ける",
+   "title": "keep doing",
+   "formation": "V-stem + 続ける",
+   "explanation": "The same action goes on over a period of time despite distractions or difficulty.",
+   "notes": [
+    "For a continuing event on its own, use 続く."
+   ],
+   "examples": [
+    {
+     "ja": "卒業しても日本語を学び続ける。",
+     "kana": "そつぎょうしてもにっぽんごをまなびつづける。",
+     "en": "I'll keep studying Japanese after graduation."
+    },
+    {
+     "ja": "二時間練習し続けた。",
+     "kana": "にじかんれんしゅうしつづけた。",
+     "en": "I kept practising for two hours."
+    },
+    {
+     "ja": "答えが出るまで考え続けた。",
+     "kana": "こたえがでるまでかんがえつづけた。",
+     "en": "I kept thinking until I had an answer."
+    }
+   ]
+  },
+  {
+   "id": "n3-l61-g3",
+   "pattern": "～直す",
+   "title": "do again to improve",
+   "formation": "V-stem + 直す",
+   "explanation": "Return to an action and do it again to check or correct it.",
+   "notes": [
+    "The whole verb changes tense at the end."
+   ],
+   "examples": [
+    {
+     "ja": "作文を最初から書き直した。",
+     "kana": "さくぶんをさいしょからかきなおした。",
+     "en": "I rewrote the essay from scratch."
+    },
+    {
+     "ja": "問題を読み直してください。",
+     "kana": "もんだいをよみなおしてください。",
+     "en": "Please reread the question."
+    },
+    {
+     "ja": "計算し直して間違いに気づいた。",
+     "kana": "けいさんしなおしてまちがいにきづいた。",
+     "en": "I spotted the mistake when I recalculated."
+    }
+   ]
+  },
+  {
+   "id": "n3-l61-g4",
+   "pattern": "～込む",
+   "title": "be absorbed in something",
+   "formation": "V-stem + 込む",
+   "explanation": "In verbs of thought or concentration, 込む suggests getting deeply involved in an action.",
+   "notes": [
+    "With movement verbs, 込む often means moving inside."
+   ],
+   "examples": [
+    {
+     "ja": "難しい質問にみんな考え込んだ。",
+     "kana": "むずかしいしつもんにみんなかんがえこんだ。",
+     "en": "The hard question left everyone deep in thought."
+    },
+    {
+     "ja": "彼は本を読み込んでいる。",
+     "kana": "かれはほんをよみこんでいる。",
+     "en": "He's studying the book closely."
+    },
+    {
+     "ja": "絶対に正しいと思い込んでいた。",
+     "kana": "ぜったいにただしいとおもいこんでいた。",
+     "en": "I had convinced myself I was definitely right."
+    }
+   ]
+  },
+  {
+   "id": "n3-l61-g5",
+   "pattern": "～て初めて",
+   "title": "only after experiencing",
+   "formation": "V-て + 初めて",
+   "explanation": "An experience leads to a discovery or makes something possible for the first time.",
+   "notes": [
+    "The result often uses 分かる or 気づく."
+   ],
+   "examples": [
+    {
+     "ja": "教えて初めて自分の弱点が分かった。",
+     "kana": "おしえてはじめてじぶんのじゃくてんがわかった。",
+     "en": "Only after teaching did I understand my weaknesses."
+    },
+    {
+     "ja": "留学して初めて家族の大切さに気づいた。",
+     "kana": "りゅうがくしてはじめてかぞくのたいせつさにきづいた。",
+     "en": "Studying abroad made me appreciate my family."
+    },
+    {
+     "ja": "辞書で調べて初めて意味が分かった。",
+     "kana": "じしょでしらべてはじめていみがわかった。",
+     "en": "I understood the meaning only after looking it up."
+    }
+   ]
+  },
+  {
+   "id": "n3-l61-g6",
+   "pattern": "～ことになっている",
+   "title": "established arrangements",
+   "formation": "V-dict / V-ない + ことになっている",
+   "explanation": "Explain a rule or standing arrangement that already applies.",
+   "notes": [
+    "Use ことにしている for a personal rule."
+   ],
+   "examples": [
+    {
+     "ja": "図書室では話さないことになっている。",
+     "kana": "としょしつでははなさないことになっている。",
+     "en": "There's a rule against talking in the school library."
+    },
+    {
+     "ja": "作文は金曜日に出すことになっている。",
+     "kana": "さくぶんはきんようひにだすことになっている。",
+     "en": "Essays are due on Fridays."
+    },
+    {
+     "ja": "試験には学生証を持って行くことになっている。",
+     "kana": "しけんにはがくせいしょうをもっていくことになっている。",
+     "en": "We're required to bring student ID to exams."
+    }
+   ]
+  }
+ ]
+}

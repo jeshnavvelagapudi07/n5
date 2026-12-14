@@ -1,0 +1,167 @@
+{
+ "lesson": 66,
+ "points": [
+  {
+   "id": "n3-l66-g1",
+   "pattern": "～わけだ",
+   "title": "now it makes sense",
+   "formation": "V / i-adj plain form + わけだ, na-adj + な + わけだ",
+   "explanation": "Use this when a new fact explains something you have noticed. In English you might say “no wonder” or “that explains it.”",
+   "notes": [
+    "なるほど often comes before the conclusion."
+   ],
+   "examples": [
+    {
+     "ja": "二人は幼なじみなのか。仲がいいわけだ。",
+     "kana": "ふたりはおさななじみなのか。なかがいいわけだ。",
+     "en": "So they've known each other since childhood. No wonder they're close."
+    },
+    {
+     "ja": "電車が止まったの？みんな遅れるわけだ。",
+     "kana": "でんしゃがとまったの？みんなおくれるわけだ。",
+     "en": "The trains have stopped? That explains why everyone is late."
+    },
+    {
+     "ja": "留学していたんですね。英語が上手なわけです。",
+     "kana": "りゅうがくしていたんですね。えいごがじょうずなわけです。",
+     "en": "So you studied abroad. That explains why your English is so good."
+    }
+   ]
+  },
+  {
+   "id": "n3-l66-g2",
+   "pattern": "～わけがない",
+   "title": "there is no way",
+   "formation": "V / i-adj plain form + わけがない, N / na-adj + な + わけがない",
+   "explanation": "Reject an idea strongly because it conflicts with what you know.",
+   "notes": [
+    "This expresses your conviction. In speech が can disappear."
+   ],
+   "examples": [
+    {
+     "ja": "親友の誕生日を忘れるわけがない。",
+     "kana": "しんゆうのたんじょうひをわすれるわけがない。",
+     "en": "There's no way I'd forget my best friend's birthday."
+    },
+    {
+     "ja": "こんなに本を入れたかばんが軽いわけがない。",
+     "kana": "こんなにほんをいれたかばんがかるいわけがない。",
+     "en": "A bag with this many books in it can't be light."
+    },
+    {
+     "ja": "昨日会ったばかりの人が親友なわけがない。",
+     "kana": "きのうあったばかりのひとがしんゆうなわけがない。",
+     "en": "Someone I only met yesterday can't be my best friend."
+    }
+   ]
+  },
+  {
+   "id": "n3-l66-g3",
+   "pattern": "～わけではない",
+   "title": "that does not necessarily mean",
+   "formation": "V / i-adj plain form + わけではない, na-adj + な + わけではない",
+   "explanation": "Correct an inference without rejecting every part of what someone said.",
+   "notes": [
+    "With いつも or 全部 the denial is often partial. The casual form is わけじゃない."
+   ],
+   "examples": [
+    {
+     "ja": "毎日会うわけではない。",
+     "kana": "まいにちあうわけではない。",
+     "en": "We don't see each other every day."
+    },
+    {
+     "ja": "断ったけれど、彼が嫌いなわけではない。",
+     "kana": "ことわったけれど、かれがきらいなわけではない。",
+     "en": "I said no, but that doesn't mean I dislike him."
+    },
+    {
+     "ja": "友達が多ければいつも楽しいわけではない。",
+     "kana": "ともだちがおおければいつもたのしいわけではない。",
+     "en": "Having lots of friends doesn't mean you always have fun."
+    }
+   ]
+  },
+  {
+   "id": "n3-l66-g4",
+   "pattern": "～わけにはいかない",
+   "title": "cannot do it in good conscience",
+   "formation": "V-dict + わけにはいかない",
+   "explanation": "Explain why a promise, duty or social rule prevents you from doing something that would otherwise be possible.",
+   "notes": [
+    "V-ない + わけにはいかない means you feel obliged to do it."
+   ],
+   "examples": [
+    {
+     "ja": "友達との約束を破るわけにはいかない。",
+     "kana": "ともだちとのやくそくをやぶるわけにはいかない。",
+     "en": "I can't break a promise to a friend."
+    },
+    {
+     "ja": "秘密だから話すわけにはいきません。",
+     "kana": "ひみつだからはなすわけにはいきません。",
+     "en": "It's a secret, so I can't tell you."
+    },
+    {
+     "ja": "招待されたから、返事をしないわけにはいかない。",
+     "kana": "しょうたいされたから、へんじをしないわけにはいかない。",
+     "en": "I've been invited, so I have to reply."
+    }
+   ]
+  },
+  {
+   "id": "n3-l66-g5",
+   "pattern": "～ことはない",
+   "title": "there's no need",
+   "formation": "V-dict + ことはない",
+   "explanation": "Reassure someone that an action is unnecessary or that they need not worry.",
+   "notes": [
+    "In this use, the speaker is usually giving advice. V-たことはない instead describes lack of experience."
+   ],
+   "examples": [
+    {
+     "ja": "小さな失敗をいつまでも気にすることはない。",
+     "kana": "ちいさなしっぱいをいつまでもきにすることはない。",
+     "en": "There's no need to keep worrying about a small mistake."
+    },
+    {
+     "ja": "そんなに急ぐことはありませんよ。",
+     "kana": "そんなにいそぐことはありませんよ。",
+     "en": "You don't have to hurry so much."
+    },
+    {
+     "ja": "全部一人でやることはない。一緒にやろう。",
+     "kana": "ぜんぶひとりでやることはない。いっしょにやろう。",
+     "en": "You don't need to do it all alone. Let's do it together."
+    }
+   ]
+  },
+  {
+   "id": "n3-l66-g6",
+   "pattern": "～みたいだ",
+   "title": "a casual impression or comparison",
+   "formation": "N / na-adj stem / plain V / i-adj + みたいだ",
+   "explanation": "Give an informal impression based on a clue, or compare someone or something to something else.",
+   "notes": [
+    "Use みたいな before a noun and みたいに before a verb. Attach it directly to a noun."
+   ],
+   "examples": [
+    {
+     "ja": "彼はまだ怒っているみたいだ。",
+     "kana": "かれはまだおこっているみたいだ。",
+     "en": "It looks like he's still angry."
+    },
+    {
+     "ja": "彼女は私にとって姉みたいな人だ。",
+     "kana": "かのじょはわたくしにとってあねみたいなひとだ。",
+     "en": "She's like a big sister to me."
+    },
+    {
+     "ja": "昔みたいにまた一緒に遊ぼう。",
+     "kana": "むかしみたいにまたいっしょにあそぼう。",
+     "en": "Let's hang out again like we used to."
+    }
+   ]
+  }
+ ]
+}

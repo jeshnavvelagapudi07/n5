@@ -1,0 +1,167 @@
+{
+ "lesson": 74,
+ "points": [
+  {
+   "id": "n3-l74-g1",
+   "pattern": "～さえ…ば",
+   "title": "if only this condition is met",
+   "formation": "N + さえ + V-ば, V-ます stem + さえすれば",
+   "explanation": "Emphasize a single condition as sufficient for a result. Other conditions are treated as less important.",
+   "notes": [
+    "さえ often replaces が or を. Keep particles such as に and で before it."
+   ],
+   "examples": [
+    {
+     "ja": "仕事さえあれば、この町で暮らせる。",
+     "kana": "しごとさえあれば、このまちでくらせる。",
+     "en": "As long as I have a job, I can live in this town."
+    },
+    {
+     "ja": "住所さえ分かれば、書類を送れます。",
+     "kana": "じゅうしょさえわかれば、しょるいをおくれます。",
+     "en": "We can send the documents as long as we know the address."
+    },
+    {
+     "ja": "練習さえすれば、誰でも参加できる。",
+     "kana": "れんしゅうさえすれば、だれでもさんかできる。",
+     "en": "Anyone can take part as long as they practise."
+    }
+   ]
+  },
+  {
+   "id": "n3-l74-g2",
+   "pattern": "～に限らず",
+   "title": "also beyond this group",
+   "formation": "N + に限らず",
+   "explanation": "Introduce one familiar example, then broaden the statement to cover more cases.",
+   "notes": [
+    "The second part often contains も or a word for a wider group, such as 誰でも."
+   ],
+   "examples": [
+    {
+     "ja": "学生に限らず、社会人も参加できます。",
+     "kana": "がくせいにかぎらず、しゃかいにんもさんかできます。",
+     "en": "Working adults can take part as well as students."
+    },
+    {
+     "ja": "この問題は日本に限らず、世界中で起きている。",
+     "kana": "このもんだいはにっぽんにかぎらず、せかいちゅうでおきている。",
+     "en": "This problem occurs all around the world, including Japan."
+    },
+    {
+     "ja": "平日に限らず、週末も利用できる。",
+     "kana": "へいじつにかぎらず、しゅうまつもりようできる。",
+     "en": "You can use it on weekends as well as weekdays."
+    }
+   ]
+  },
+  {
+   "id": "n3-l74-g3",
+   "pattern": "～に代わって",
+   "title": "in place of",
+   "formation": "N + に代わって",
+   "explanation": "Say who acts for another person or what takes over a previous role.",
+   "notes": [
+    "Use に代わる directly before the noun that names the replacement."
+   ],
+   "examples": [
+    {
+     "ja": "社長に代わって私が説明します。",
+     "kana": "しゃちょうにかわってわたくしがせつめいします。",
+     "en": "I'll explain on behalf of the company president."
+    },
+    {
+     "ja": "現金に代わってカードが使われるようになった。",
+     "kana": "げんきんにかわってカードがつかわれるようになった。",
+     "en": "Cards have come to be used in place of cash."
+    },
+    {
+     "ja": "石油に代わるエネルギーを探している。",
+     "kana": "せきゆにかわるエネルギーをさがしている。",
+     "en": "We're looking for an alternative to oil."
+    }
+   ]
+  },
+  {
+   "id": "n3-l74-g4",
+   "pattern": "～だけに",
+   "title": "precisely because",
+   "formation": "V / i-adj plain form + だけに, N / na-adj + な + だけに",
+   "explanation": "Highlight a circumstance that makes the following feeling or result especially understandable.",
+   "notes": [
+    "Attach だけに directly to nouns. The outcome can be especially welcome or especially disappointing."
+   ],
+   "examples": [
+    {
+     "ja": "期待が大きかっただけに、失望も大きかった。",
+     "kana": "きたいがおおきかっただけに、しつぼうもおおきかった。",
+     "en": "Precisely because expectations were high, the disappointment was great."
+    },
+    {
+     "ja": "大切な問題だけに、時間をかけて話し合いたい。",
+     "kana": "たいせつなもんだいだけに、じかんをかけてはなしあいたい。",
+     "en": "Because the issue is so important, I want us to take our time discussing it."
+    },
+    {
+     "ja": "専門家だけに、説明が分かりやすい。",
+     "kana": "せんもんかだけに、せつめいがわかりやすい。",
+     "en": "As you'd expect of an expert, their explanation is easy to follow."
+    }
+   ]
+  },
+  {
+   "id": "n3-l74-g5",
+   "pattern": "～ことから",
+   "title": "because of a fact or clue",
+   "formation": "Plain V / i-adj + ことから, na-adj + な + ことから",
+   "explanation": "Give the evidence behind a conclusion, the reason for a decision or the origin of a name.",
+   "notes": [
+    "For nouns use であることから. The information after ことから is often a result or judgement."
+   ],
+   "examples": [
+    {
+     "ja": "星の形をしていることから、星の広場と呼ばれている。",
+     "kana": "ほしのかたちをしていることから、ほしのひろばとよばれている。",
+     "en": "The square is called Star Square because of its shape."
+    },
+    {
+     "ja": "利用者が減ったことから、バスの本数が減らされた。",
+     "kana": "りようしゃがへったことから、バスのほんすうがへらされた。",
+     "en": "Fewer buses were scheduled because the number of passengers fell."
+    },
+    {
+     "ja": "足跡が残っていたことから、動物が入ったと分かった。",
+     "kana": "あしあとがのこっていたことから、どうぶつがはいったとわかった。",
+     "en": "The footprints showed that an animal had come in."
+    }
+   ]
+  },
+  {
+   "id": "n3-l74-g6",
+   "pattern": "～を占める",
+   "title": "make up a proportion",
+   "formation": "Part + が + whole + の + proportion + を占める",
+   "explanation": "State how much of a total belongs to one category. This expression is common in reports on statistics.",
+   "notes": [
+    "The part doing the occupying takes が. The share it represents takes を."
+   ],
+   "examples": [
+    {
+     "ja": "家賃が収入の三割を占めている。",
+     "kana": "やちんがしゅうにゅうのさんわりをしめている。",
+     "en": "Rent takes up thirty percent of my income."
+    },
+    {
+     "ja": "外国からの客が全体の半分を占める。",
+     "kana": "がいこくからのきゃくがぜんたいのはんぶんをしめる。",
+     "en": "Visitors from abroad account for half the total."
+    },
+    {
+     "ja": "食費が支出の中で大きな割合を占めている。",
+     "kana": "しょくひがししゅつのなかでおおきなわりあいをしめている。",
+     "en": "Food accounts for a large share of expenses."
+    }
+   ]
+  }
+ ]
+}

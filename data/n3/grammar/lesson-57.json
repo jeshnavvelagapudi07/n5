@@ -1,0 +1,167 @@
+{
+ "lesson": 57,
+ "points": [
+  {
+   "id": "n3-l57-g1",
+   "pattern": "～向け",
+   "title": "designed for",
+   "formation": "N + 向け",
+   "explanation": "Identify the group a service or product was deliberately designed for.",
+   "notes": [
+    "Use 向けの before a noun and 向けに before an action."
+   ],
+   "examples": [
+    {
+     "ja": "外国人向けの地図をもらった。",
+     "kana": "がいこくにんむけのちずをもらった。",
+     "en": "I got a map designed for foreign visitors."
+    },
+    {
+     "ja": "この案内は子ども向けだ。",
+     "kana": "このあんないはこどもむけだ。",
+     "en": "This guide is intended for children."
+    },
+    {
+     "ja": "旅行者向けに駅の近くで荷物を預かる。",
+     "kana": "りょこうしゃむけにえきのちかくでにもつをあずかる。",
+     "en": "We store luggage near the station for travellers."
+    }
+   ]
+  },
+  {
+   "id": "n3-l57-g2",
+   "pattern": "～向き",
+   "title": "suitable for",
+   "formation": "N + 向き",
+   "explanation": "Give your judgement about who or what something suits.",
+   "notes": [
+    "向き describes a good fit. 向け focuses on the intended audience."
+   ],
+   "examples": [
+    {
+     "ja": "この道は散歩向きだ。",
+     "kana": "このみちはさんぽむきだ。",
+     "en": "This road is good for a walk."
+    },
+    {
+     "ja": "あの山は初心者向きではない。",
+     "kana": "あのやまはしょしんしゃむきではない。",
+     "en": "That mountain isn't suitable for beginners."
+    },
+    {
+     "ja": "夏向きの服を持って行こう。",
+     "kana": "なつむきのふくをもっていこう。",
+     "en": "Let's bring clothes suited to summer."
+    }
+   ]
+  },
+  {
+   "id": "n3-l57-g3",
+   "pattern": "～によって違う",
+   "title": "vary depending on",
+   "formation": "N + によって + 違う / 変わる",
+   "explanation": "Name the factor that explains variation between cases.",
+   "notes": [
+    "によっては singles out some cases."
+   ],
+   "examples": [
+    {
+     "ja": "宿の値段は季節によって違う。",
+     "kana": "やどのねだんはきせつによってちがう。",
+     "en": "Room rates differ by season."
+    },
+    {
+     "ja": "朝食の時間はホテルによって違う。",
+     "kana": "ちょうしょくのじかんはホテルによってちがう。",
+     "en": "Breakfast times vary from hotel to hotel."
+    },
+    {
+     "ja": "行きたい場所は人によって変わる。",
+     "kana": "いきたいばしょはひとによってかわる。",
+     "en": "Where people want to go varies by person."
+    }
+   ]
+  },
+  {
+   "id": "n3-l57-g4",
+   "pattern": "～にわたって",
+   "title": "over a span",
+   "formation": "period / area + にわたって",
+   "explanation": "Emphasise the whole extent of a long period or broad area.",
+   "notes": [
+    "Use にわたる before a noun describing what spans it."
+   ],
+   "examples": [
+    {
+     "ja": "三日間にわたって島を歩いた。",
+     "kana": "みっかかんにわたってしまをあるいた。",
+     "en": "We explored the island on foot over three days."
+    },
+    {
+     "ja": "広い範囲にわたって雪が積もった。",
+     "kana": "ひろいはんいにわたってゆきがつもった。",
+     "en": "Snow covered a wide area."
+    },
+    {
+     "ja": "二週間にわたる旅が終わった。",
+     "kana": "にしゅうかんにわたるたびがおわった。",
+     "en": "Our two-week journey came to an end."
+    }
+   ]
+  },
+  {
+   "id": "n3-l57-g5",
+   "pattern": "～を通して",
+   "title": "throughout a period",
+   "formation": "time span + を通して",
+   "explanation": "A condition continues or recurs across the whole period.",
+   "notes": [
+    "一年を通して means all year round."
+   ],
+   "examples": [
+    {
+     "ja": "この島は一年を通して暖かい。",
+     "kana": "このしまはいちねんをとおしてあたたかい。",
+     "en": "This island is warm all year round."
+    },
+    {
+     "ja": "旅を通して天気がよかった。",
+     "kana": "たびをとおしててんきがよかった。",
+     "en": "The weather was good throughout the trip."
+    },
+    {
+     "ja": "夏を通して観光客が多い。",
+     "kana": "なつをとおしてかんこうきゃくがおおい。",
+     "en": "There are many visitors all summer long."
+    }
+   ]
+  },
+  {
+   "id": "n3-l57-g6",
+   "pattern": "～こともある",
+   "title": "happen occasionally",
+   "formation": "V-dict / V-ない + こともある",
+   "explanation": "Describe an exception or an occasional possibility alongside the usual case.",
+   "notes": [
+    "With V-た, ことがある usually means past experience."
+   ],
+   "examples": [
+    {
+     "ja": "旅先で自分で料理することもある。",
+     "kana": "たびさきでじぶんでりょうりすることもある。",
+     "en": "Sometimes I cook for myself when travelling."
+    },
+    {
+     "ja": "冬は船が出ないこともある。",
+     "kana": "ふゆはふねがでないこともある。",
+     "en": "In winter the ferry sometimes doesn't run."
+    },
+    {
+     "ja": "予定を変えることもあります。",
+     "kana": "よていをかえることもあります。",
+     "en": "Sometimes we change the itinerary."
+    }
+   ]
+  }
+ ]
+}

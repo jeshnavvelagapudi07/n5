@@ -1,0 +1,167 @@
+{
+ "lesson": 52,
+ "points": [
+  {
+   "id": "n3-l52-g1",
+   "pattern": "～まま",
+   "title": "leave a state unchanged",
+   "formation": "V-た / V-ない / N + の + まま",
+   "explanation": "The first state continues while something else happens.",
+   "notes": [
+    "Use 開けたまま when someone has opened something and left it open."
+   ],
+   "examples": [
+    {
+     "ja": "窓を開けたまま寝た。",
+     "kana": "まどをあけたままねた。",
+     "en": "I slept with the window open."
+    },
+    {
+     "ja": "箱を開けないまま置いた。",
+     "kana": "ばこをあけないままおいた。",
+     "en": "I left the box unopened."
+    },
+    {
+     "ja": "靴のまま部屋に入った。",
+     "kana": "くつのままへやにはいった。",
+     "en": "I entered the room with my shoes on."
+    }
+   ]
+  },
+  {
+   "id": "n3-l52-g2",
+   "pattern": "～っぱなし",
+   "title": "leave something running",
+   "formation": "V-stem + っぱなし",
+   "explanation": "An action keeps going or someone fails to put things back. The speaker often disapproves.",
+   "notes": [
+    "This is conversational. Use まま for a neutral description."
+   ],
+   "examples": [
+    {
+     "ja": "電気がつきっぱなしだ。",
+     "kana": "でんきがつきっぱなしだ。",
+     "en": "The light has been on the whole time."
+    },
+    {
+     "ja": "水を出しっぱなしにしないで。",
+     "kana": "みずをだしっぱなしにしないで。",
+     "en": "Don't leave the water running."
+    },
+    {
+     "ja": "荷物を運んで一日中立ちっぱなしだった。",
+     "kana": "にもつをはこんでいちにちちゅうたちっぱなしだった。",
+     "en": "I was on my feet all day moving things."
+    }
+   ]
+  },
+  {
+   "id": "n3-l52-g3",
+   "pattern": "～だらけ",
+   "title": "covered with",
+   "formation": "N + だらけ",
+   "explanation": "Describe many unwanted things spread over a surface or throughout something.",
+   "notes": [
+    "Use だらけの to describe a noun."
+   ],
+   "examples": [
+    {
+     "ja": "棚の上はほこりだらけだ。",
+     "kana": "たなのうえはほこりだらけだ。",
+     "en": "The top of the shelf is covered in dust."
+    },
+    {
+     "ja": "傷だらけの机を直した。",
+     "kana": "きずだらけのつくえをなおした。",
+     "en": "I repaired a badly scratched desk."
+    },
+    {
+     "ja": "引っ越しの後は体中が汗だらけだった。",
+     "kana": "ひっこしのあとはたいちゅうがあせだらけだった。",
+     "en": "I was covered in sweat after the move."
+    }
+   ]
+  },
+  {
+   "id": "n3-l52-g4",
+   "pattern": "～かけ",
+   "title": "partly done",
+   "formation": "V-stem + かけ",
+   "explanation": "Point to something started but left unfinished.",
+   "notes": [
+    "Use かけの before the item."
+   ],
+   "examples": [
+    {
+     "ja": "読みかけの本を箱に入れた。",
+     "kana": "よみかけのほんをばこにいれた。",
+     "en": "I packed the book I was halfway through."
+    },
+    {
+     "ja": "壁はまだ塗りかけだ。",
+     "kana": "かべはまだぬりかけだ。",
+     "en": "The wall is only partly painted."
+    },
+    {
+     "ja": "作りかけの棚を運んだ。",
+     "kana": "つくりかけのたなをはこんだ。",
+     "en": "We moved the unfinished shelf."
+    }
+   ]
+  },
+  {
+   "id": "n3-l52-g5",
+   "pattern": "～始める",
+   "title": "start doing",
+   "formation": "V-stem + 始める",
+   "explanation": "Mark the beginning of a process that continues for a while.",
+   "notes": [
+    "Change 始める to show tense."
+   ],
+   "examples": [
+    {
+     "ja": "父が荷物を運び始めた。",
+     "kana": "ちちがにもつをはこびはじめた。",
+     "en": "Dad started carrying the luggage."
+    },
+    {
+     "ja": "新しい町に慣れ始めた。",
+     "kana": "あたらしいまちになれはじめた。",
+     "en": "I'm starting to get used to the new town."
+    },
+    {
+     "ja": "隣で工事が始まり、家が揺れ始めた。",
+     "kana": "となりでこうじがはじまり、いえがゆれはじめた。",
+     "en": "Work started next door and the house began shaking."
+    }
+   ]
+  },
+  {
+   "id": "n3-l52-g6",
+   "pattern": "～終わる",
+   "title": "finish doing",
+   "formation": "V-stem + 終わる",
+   "explanation": "Say that a particular task has reached its end.",
+   "notes": [
+    "Use it with tasks that have a clear stopping point."
+   ],
+   "examples": [
+    {
+     "ja": "箱に本を詰め終わった。",
+     "kana": "ばこにほんをつめおわった。",
+     "en": "I've finished packing the books."
+    },
+    {
+     "ja": "床をふき終わったら休もう。",
+     "kana": "ゆかをふきおわったらやすもう。",
+     "en": "Let's rest when we finish wiping the floor."
+    },
+    {
+     "ja": "住所を書き終わった。",
+     "kana": "じゅうしょをかきおわった。",
+     "en": "I've finished writing the address."
+    }
+   ]
+  }
+ ]
+}

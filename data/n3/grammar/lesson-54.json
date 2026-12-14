@@ -1,0 +1,167 @@
+{
+ "lesson": 54,
+ "points": [
+  {
+   "id": "n3-l54-g1",
+   "pattern": "～に比べて",
+   "title": "compared with",
+   "formation": "N + に比べて",
+   "explanation": "Introduce a reference point before describing a difference.",
+   "notes": [
+    "Use と比べて for the same comparison."
+   ],
+   "examples": [
+    {
+     "ja": "駅前に比べてここは安い。",
+     "kana": "えきまえにくらべてここはやすい。",
+     "en": "It's cheap here compared with the station area."
+    },
+    {
+     "ja": "去年に比べて客が増えた。",
+     "kana": "きょねんにくらべてきゃくがふえた。",
+     "en": "There are more customers than last year."
+    },
+    {
+     "ja": "前の店に比べて明るい。",
+     "kana": "まえのみせにくらべてあかるい。",
+     "en": "It's brighter than the old shop."
+    }
+   ]
+  },
+  {
+   "id": "n3-l54-g2",
+   "pattern": "～わりに",
+   "title": "considering",
+   "formation": "V-plain / i-adj / na-adj + な / N + の + わりに",
+   "explanation": "The result differs from what you would expect given the price, effort or other standard.",
+   "notes": [
+    "The result can be better or worse than expected."
+   ],
+   "examples": [
+    {
+     "ja": "値段のわりに丈夫だ。",
+     "kana": "ねだんのわりにじょうぶだ。",
+     "en": "It's sturdy for the price."
+    },
+    {
+     "ja": "高いわりに使いにくい。",
+     "kana": "たかいわりにつかいにくい。",
+     "en": "It's hard to use considering the price."
+    },
+    {
+     "ja": "小さな店のわりに何でもある。",
+     "kana": "ちいさなみせのわりになんでもある。",
+     "en": "It has everything for such a small shop."
+    }
+   ]
+  },
+  {
+   "id": "n3-l54-g3",
+   "pattern": "～ほど…ない",
+   "title": "less than",
+   "formation": "A は B ほど + negative predicate",
+   "explanation": "Use B as the higher standard and say A falls short of it.",
+   "notes": [
+    "Finish with a negative expression such as 高くない."
+   ],
+   "examples": [
+    {
+     "ja": "今日は昨日ほど混んでいない。",
+     "kana": "きょうはきのうほどこんでいない。",
+     "en": "It's less crowded today than yesterday."
+    },
+    {
+     "ja": "これはあれほど高くない。",
+     "kana": "これはあれほどたかくない。",
+     "en": "This costs less than that."
+    },
+    {
+     "ja": "駅前の店ほど便利ではない。",
+     "kana": "えきまえのみせほどべんりではない。",
+     "en": "It's less convenient than the shop by the station."
+    }
+   ]
+  },
+  {
+   "id": "n3-l54-g4",
+   "pattern": "～さえ",
+   "title": "even",
+   "formation": "N (+ particle) + さえ",
+   "explanation": "Give an extreme example that makes the point especially clear.",
+   "notes": [
+    "に and で stay before さえ."
+   ],
+   "examples": [
+    {
+     "ja": "財布には一円さえない。",
+     "kana": "さいふにはいちえんさえない。",
+     "en": "I don't have even one yen in my wallet."
+    },
+    {
+     "ja": "店員さえ使い方を知らない。",
+     "kana": "てんいんさえつかいかたをしらない。",
+     "en": "Even the shop assistant doesn't know how to use it."
+    },
+    {
+     "ja": "都会でさえ売っていない。",
+     "kana": "とかいでさえうっていない。",
+     "en": "They don't sell it even in big cities."
+    }
+   ]
+  },
+  {
+   "id": "n3-l54-g5",
+   "pattern": "～に対して",
+   "title": "towards someone",
+   "formation": "N + に対して",
+   "explanation": "Mark the person or group who receives an attitude or action.",
+   "notes": [
+    "Use に対する before a noun."
+   ],
+   "examples": [
+    {
+     "ja": "客に対して丁寧に話す。",
+     "kana": "きゃくにたいしてていねいにはなす。",
+     "en": "I speak politely to customers."
+    },
+    {
+     "ja": "店長は店員に対しても親切だ。",
+     "kana": "てんちょうはてんいんにたいしてもしんせつだ。",
+     "en": "The manager is kind to the staff too."
+    },
+    {
+     "ja": "質問に対してすぐ答えが来た。",
+     "kana": "しつもんにたいしてすぐこたえがきた。",
+     "en": "A reply to my question came right away."
+    }
+   ]
+  },
+  {
+   "id": "n3-l54-g6",
+   "pattern": "～だけでなく",
+   "title": "as well as",
+   "formation": "N / plain clause + だけでなく…も",
+   "explanation": "Include a second item in addition to the first one.",
+   "notes": [
+    "も highlights the additional item."
+   ],
+   "examples": [
+    {
+     "ja": "服だけでなく靴もある。",
+     "kana": "ふくだけでなくくつもある。",
+     "en": "They have shoes as well as clothes."
+    },
+    {
+     "ja": "この店は安いだけでなく近い。",
+     "kana": "このみせはやすいだけでなくちかい。",
+     "en": "This shop is cheap and close by."
+    },
+    {
+     "ja": "日曜日だけでなく月曜日も休む。",
+     "kana": "にちようひだけでなくげつようひもやすむ。",
+     "en": "We close on Mondays as well as Sundays."
+    }
+   ]
+  }
+ ]
+}

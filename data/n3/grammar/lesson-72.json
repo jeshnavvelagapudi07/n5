@@ -1,0 +1,167 @@
+{
+ "lesson": 72,
+ "points": [
+  {
+   "id": "n3-l72-g1",
+   "pattern": "～によると",
+   "title": "according to a source",
+   "formation": "N + によると / によれば + reported information",
+   "explanation": "Name the source of a report before telling someone what it said.",
+   "notes": [
+    "End the report with そうだ, ということだ or a similar reporting expression. The noun identifies where the information came from."
+   ],
+   "examples": [
+    {
+     "ja": "天気予報によると、午後から雪が降るそうだ。",
+     "kana": "てんきよほうによると、ごごからゆきがふるそうだ。",
+     "en": "According to the weather forecast, it'll snow from the afternoon."
+    },
+    {
+     "ja": "市の発表によると、新しい橋は来月完成するそうだ。",
+     "kana": "しのはっぴょうによると、あたらしいはしはらいげつかんせいするそうだ。",
+     "en": "The city says the new bridge will be finished next month."
+    },
+    {
+     "ja": "新聞によれば、駅前に公園ができるということだ。",
+     "kana": "しんぶんによれば、えきまえにこうえんができるということだ。",
+     "en": "The newspaper reports that a park will be built by the station."
+    }
+   ]
+  },
+  {
+   "id": "n3-l72-g2",
+   "pattern": "～とのことだ",
+   "title": "report a message",
+   "formation": "Plain clause + とのことだ",
+   "explanation": "Pass on a message or announcement. It often sounds polite or formal, especially in a workplace.",
+   "notes": [
+    "With a noun, だ may be omitted in expressions such as 休みとのことです."
+   ],
+   "examples": [
+    {
+     "ja": "編集長は少し遅れるとのことです。",
+     "kana": "へんしゅうちょうはすこしおくれるとのことです。",
+     "en": "The editor says they'll be a little late."
+    },
+    {
+     "ja": "会場からの連絡では、撮影は禁止とのことだ。",
+     "kana": "かいじょうからのれんらくでは、さつえいはきんしとのことだ。",
+     "en": "The venue has informed us that photography is prohibited."
+    },
+    {
+     "ja": "発表は明日に変更するとのことでした。",
+     "kana": "はっぴょうはあすにへんこうするとのことでした。",
+     "en": "We were told the announcement would be moved to tomorrow."
+    }
+   ]
+  },
+  {
+   "id": "n3-l72-g3",
+   "pattern": "～ということだ",
+   "title": "what that means is",
+   "formation": "Plain clause + ということだ",
+   "explanation": "Restate the consequence or meaning of a fact in your own words. つまり often introduces this explanation.",
+   "notes": [
+    "The same ending can report second-hand information. Look for a source or for a word like つまり to tell the uses apart."
+   ],
+   "examples": [
+    {
+     "ja": "放送は中止だ。つまり今日は試合が見られないということだ。",
+     "kana": "ほうそうはちゅうしだ。つまりきょうはしあいがみられないということだ。",
+     "en": "The broadcast has been cancelled. That means we can't watch the game today."
+    },
+    {
+     "ja": "毎日二本書けば、五日で十本書けるということだ。",
+     "kana": "まいにちにぽんかけば、いつかでじゅうぽんかけるということだ。",
+     "en": "If we write two a day, that means we can write ten articles in five days."
+    },
+    {
+     "ja": "無料ということは、お金を払わなくてもいいということです。",
+     "kana": "むりょうということは、おかねをはらわなくてもいいということです。",
+     "en": "Free means you don't have to pay."
+    }
+   ]
+  },
+  {
+   "id": "n3-l72-g4",
+   "pattern": "～とされている",
+   "title": "generally considered to be",
+   "formation": "Plain clause + とされている",
+   "explanation": "Report an accepted view, classification or convention without naming a particular speaker.",
+   "notes": [
+    "With nouns use だとされている or the more formal であるとされている. A bare noun can also appear before と."
+   ],
+   "examples": [
+    {
+     "ja": "この町は雪が多いとされている。",
+     "kana": "このまちはゆきがおおいとされている。",
+     "en": "This town is known for getting a lot of snow."
+    },
+    {
+     "ja": "この建物は百年前に建てられたとされている。",
+     "kana": "このたてものはひゃくねんまえにたてられたとされている。",
+     "en": "This building is thought to have been built a century ago."
+    },
+    {
+     "ja": "情報を確かめることが重要だとされている。",
+     "kana": "じょうほうをたしかめることがじゅうようだとされている。",
+     "en": "Checking information is considered important."
+    }
+   ]
+  },
+  {
+   "id": "n3-l72-g5",
+   "pattern": "～とみられる",
+   "title": "is thought likely",
+   "formation": "Plain clause + とみられる",
+   "explanation": "Present an informed estimate or inference in a neutral reporting style. News reports often use it for a likely cause or prediction.",
+   "notes": [
+    "Compare とされている for a generally accepted view with とみられる for an assessment based on current evidence."
+   ],
+   "examples": [
+    {
+     "ja": "雨は夜まで続くとみられる。",
+     "kana": "あめはよるまでつづくとみられる。",
+     "en": "The rain is expected to continue until evening."
+    },
+    {
+     "ja": "事故の原因は霧だったとみられる。",
+     "kana": "じこのげんいんはきりだったとみられる。",
+     "en": "Fog is believed to have caused the accident."
+    },
+    {
+     "ja": "工事には半年かかるとみられます。",
+     "kana": "こうじにははんとしかかるとみられます。",
+     "en": "The work is expected to take half a year."
+    }
+   ]
+  },
+  {
+   "id": "n3-l72-g6",
+   "pattern": "～から見ると",
+   "title": "judging from a perspective or clue",
+   "formation": "N + から見ると / から見れば",
+   "explanation": "Identify whose point of view you are taking or which evidence supports your judgement.",
+   "notes": [
+    "Use a person or group for the viewpoint, or something observable such as a graph for evidence."
+   ],
+   "examples": [
+    {
+     "ja": "この写真から見ると、現場はかなり暗かったようだ。",
+     "kana": "このしゃしんからみると、げんばはかなりくらかったようだ。",
+     "en": "Judging from this picture, the scene seems to have been quite dark."
+    },
+    {
+     "ja": "読者から見れば、見出しが少し長い。",
+     "kana": "どくしゃからみれば、みだしがすこしながい。",
+     "en": "From a reader's point of view, the headline is a little long."
+    },
+    {
+     "ja": "数字から見ると、利用者は減っている。",
+     "kana": "すうじからみると、りようしゃはへっている。",
+     "en": "Judging by the figures, the number of users is falling."
+    }
+   ]
+  }
+ ]
+}

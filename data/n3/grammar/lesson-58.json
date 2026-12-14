@@ -1,0 +1,167 @@
+{
+ "lesson": 58,
+ "points": [
+  {
+   "id": "n3-l58-g1",
+   "pattern": "～につれて",
+   "title": "as a change progresses",
+   "formation": "V-dict / N + につれて",
+   "explanation": "Two gradual changes develop together. The second tends to happen naturally.",
+   "notes": [
+    "Choose a changing quantity or condition for the first part."
+   ],
+   "examples": [
+    {
+     "ja": "夜になるにつれて風が強まった。",
+     "kana": "よるになるにつれてかぜがつよまった。",
+     "en": "The wind grew stronger as night fell."
+    },
+    {
+     "ja": "山を登るにつれて寒くなった。",
+     "kana": "やまをのぼるにつれてさむくなった。",
+     "en": "It grew colder as we climbed the mountain."
+    },
+    {
+     "ja": "時間がたつにつれて雨が弱くなった。",
+     "kana": "じかんがたつにつれてあめがよわくなった。",
+     "en": "The rain eased as time passed."
+    }
+   ]
+  },
+  {
+   "id": "n3-l58-g2",
+   "pattern": "～にしたがって",
+   "title": "follow a rule or instruction",
+   "formation": "N / V-dict + にしたがって",
+   "explanation": "Use a rule, instruction or signal as a guide for what you do.",
+   "notes": [
+    "A gradual change can also be followed by にしたがって."
+   ],
+   "examples": [
+    {
+     "ja": "係員の指示にしたがって外に出た。",
+     "kana": "かかりいんのしじにしたがってそとにでた。",
+     "en": "We went outside following the staff's instructions."
+    },
+    {
+     "ja": "地図にしたがって高い所へ逃げる。",
+     "kana": "ちずにしたがってたかいところへにげる。",
+     "en": "We follow the map to evacuate to higher ground."
+    },
+    {
+     "ja": "決まりにしたがって水を分けた。",
+     "kana": "きまりにしたがってみずをわけた。",
+     "en": "We shared the water according to the rules."
+    }
+   ]
+  },
+  {
+   "id": "n3-l58-g3",
+   "pattern": "～一方だ",
+   "title": "keep moving in one direction",
+   "formation": "V-dict + 一方だ",
+   "explanation": "Describe a continuing trend with no sign of reversal. Speakers often express concern.",
+   "notes": [
+    "Use a verb of change such as 増える."
+   ],
+   "examples": [
+    {
+     "ja": "川の水は増える一方だ。",
+     "kana": "かわのみずはふえるいっぽうだ。",
+     "en": "The river keeps rising."
+    },
+    {
+     "ja": "雨は強くなる一方だった。",
+     "kana": "あめはつよくなるいっぽうだった。",
+     "en": "The rain just kept getting heavier."
+    },
+    {
+     "ja": "雪は積もる一方だ。",
+     "kana": "ゆきはつもるいっぽうだ。",
+     "en": "The snow keeps piling up."
+    }
+   ]
+  },
+  {
+   "id": "n3-l58-g4",
+   "pattern": "～そうになる",
+   "title": "almost do something",
+   "formation": "V-stem + そうになる",
+   "explanation": "An event comes close to happening but is avoided.",
+   "notes": [
+    "The speaker often looks back with relief using そうになった."
+   ],
+   "examples": [
+    {
+     "ja": "氷の上で転びそうになった。",
+     "kana": "こおりのうえでころびそうになった。",
+     "en": "I nearly fell on the ice."
+    },
+    {
+     "ja": "強い風で傘が飛びそうになった。",
+     "kana": "つよいかぜでかさがとびそうになった。",
+     "en": "The strong wind almost blew my umbrella away."
+    },
+    {
+     "ja": "暑くて倒れそうになった。",
+     "kana": "あつくてたおれそうになった。",
+     "en": "I nearly collapsed in the heat."
+    }
+   ]
+  },
+  {
+   "id": "n3-l58-g5",
+   "pattern": "～から…にかけて",
+   "title": "from around one point to another",
+   "formation": "N + から + N + にかけて",
+   "explanation": "Give an approximate range in time or space, especially in forecasts.",
+   "notes": [
+    "The boundaries can be less exact than から…まで."
+   ],
+   "examples": [
+    {
+     "ja": "朝から昼にかけて雨が降る。",
+     "kana": "あさからひるにかけてあめがふる。",
+     "en": "It will rain from morning through midday."
+    },
+    {
+     "ja": "北から東にかけて雲が広がった。",
+     "kana": "きたからひがしにかけてくもがひろがった。",
+     "en": "Clouds spread from the north to the east."
+    },
+    {
+     "ja": "春から夏にかけて霧が多い。",
+     "kana": "はるからなつにかけてきりがおおい。",
+     "en": "Fog is common from spring into summer."
+    }
+   ]
+  },
+  {
+   "id": "n3-l58-g6",
+   "pattern": "～を中心に",
+   "title": "mainly in or around",
+   "formation": "N + を中心に",
+   "explanation": "Identify the main area or focus of an event that also reaches elsewhere.",
+   "notes": [
+    "Use を中心とした to modify a noun."
+   ],
+   "examples": [
+    {
+     "ja": "海岸を中心に風が強い。",
+     "kana": "かいがんをちゅうしんにかぜがつよい。",
+     "en": "The wind is strongest along the coast."
+    },
+    {
+     "ja": "北部を中心に雪が降った。",
+     "kana": "ほくぶをちゅうしんにゆきがふった。",
+     "en": "Snow fell mainly in the north."
+    },
+    {
+     "ja": "学校を中心に避難の練習をした。",
+     "kana": "がっこうをちゅうしんにひなんのれんしゅうをした。",
+     "en": "The evacuation drill centred on the school."
+    }
+   ]
+  }
+ ]
+}

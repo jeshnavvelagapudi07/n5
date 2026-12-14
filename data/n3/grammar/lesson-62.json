@@ -1,0 +1,167 @@
+{
+ "lesson": 62,
+ "points": [
+  {
+   "id": "n3-l62-g1",
+   "pattern": "～させられる",
+   "title": "be made to do something",
+   "formation": "Group I あ-row + せられる / Group II stem + させられる",
+   "explanation": "The subject is made to act, usually against their wishes. Mark the person imposing the action with に.",
+   "notes": [
+    "する becomes させられる and 来る becomes 来させられる. 書かせられる often shortens to 書かされる."
+   ],
+   "examples": [
+    {
+     "ja": "上司に報告書を書き直させられた。",
+     "kana": "じょうしにほうこくしょをかきなおさせられた。",
+     "en": "My supervisor made me rewrite the report."
+    },
+    {
+     "ja": "面接で長く待たされた。",
+     "kana": "めんせつでながくまたされた。",
+     "en": "I was kept waiting a long time at the interview."
+    },
+    {
+     "ja": "先輩に会場を片付けさせられた。",
+     "kana": "せんぱいにかいじょうをかたづけさせられた。",
+     "en": "A senior colleague made me tidy the hall."
+    }
+   ]
+  },
+  {
+   "id": "n3-l62-g2",
+   "pattern": "～させてほしい",
+   "title": "ask to be allowed to act",
+   "formation": "V-causative て-form + ほしい",
+   "explanation": "State that you want someone to let you do something.",
+   "notes": [
+    "Use a more indirect request in a formal interview."
+   ],
+   "examples": [
+    {
+     "ja": "この仕事を私に任せてほしい。",
+     "kana": "このしごとをわたくしにまかせてほしい。",
+     "en": "I want you to leave this job to me."
+    },
+    {
+     "ja": "もう一度挑戦させてほしい。",
+     "kana": "もういちどちょうせんさせてほしい。",
+     "en": "I want another chance to try."
+    },
+    {
+     "ja": "一日考えさせてほしいです。",
+     "kana": "ついたちかんがえさせてほしいです。",
+     "en": "Please give me a day to think."
+    }
+   ]
+  },
+  {
+   "id": "n3-l62-g3",
+   "pattern": "～において",
+   "title": "at a formal setting",
+   "formation": "N + において",
+   "explanation": "Identify the setting, time or field of an event in formal language.",
+   "notes": [
+    "Use における before a noun."
+   ],
+   "examples": [
+    {
+     "ja": "本社において面接を行います。",
+     "kana": "ほんしゃにおいてめんせつをおこないます。",
+     "en": "Interviews will be held at head office."
+    },
+    {
+     "ja": "海外においても人気がある。",
+     "kana": "かいがいにおいてもにんきがある。",
+     "en": "It's also popular overseas."
+    },
+    {
+     "ja": "職場における会話を練習した。",
+     "kana": "しょくばにおけるかいわをれんしゅうした。",
+     "en": "We practised workplace conversations."
+    }
+   ]
+  },
+  {
+   "id": "n3-l62-g4",
+   "pattern": "～ため",
+   "title": "because of a cause",
+   "formation": "V-plain / i-adj / na-adj + な / N + の + ため",
+   "explanation": "State a cause in a formal explanation, often for an unexpected problem or change.",
+   "notes": [
+    "Use context to distinguish this use from ために expressing a purpose."
+   ],
+   "examples": [
+    {
+     "ja": "担当者が休みのため、返事が遅れた。",
+     "kana": "たんとうしゃがやすみのため、へんじがおくれた。",
+     "en": "Our reply was delayed because the person in charge was off."
+    },
+    {
+     "ja": "応募者が多いため、試験を行う。",
+     "kana": "おうぼしゃがおおいため、しけんをおこなう。",
+     "en": "We'll hold a test because there are many applicants."
+    },
+    {
+     "ja": "電車が遅れたため、面接に遅刻した。",
+     "kana": "でんしゃがおくれたため、めんせつにちこくした。",
+     "en": "I was late for the interview because the train was delayed."
+    }
+   ]
+  },
+  {
+   "id": "n3-l62-g5",
+   "pattern": "～ばかりか",
+   "title": "even more than that",
+   "formation": "V-plain / i-adj / na-adj + な / N + ばかりか…も",
+   "explanation": "Add a second fact that goes beyond what the first one suggests.",
+   "notes": [
+    "The second fact usually strengthens the first in the same direction."
+   ],
+   "examples": [
+    {
+     "ja": "給料が上がったばかりか休みも増えた。",
+     "kana": "きゅうりょうがあがったばかりかやすみもふえた。",
+     "en": "I got a raise and even more time off."
+    },
+    {
+     "ja": "仕事を失ったばかりか家も失った。",
+     "kana": "しごとをうしなったばかりかいえもうしなった。",
+     "en": "I lost my job and even my home."
+    },
+    {
+     "ja": "彼は英語ばかりか中国語も話せる。",
+     "kana": "かれはえいごばかりかちゅうごくごもはなせる。",
+     "en": "He speaks Chinese as well as English."
+    }
+   ]
+  },
+  {
+   "id": "n3-l62-g6",
+   "pattern": "～以外",
+   "title": "apart from",
+   "formation": "N + 以外",
+   "explanation": "Exclude one item from a larger group, or introduce an extra item beyond it.",
+   "notes": [
+    "以外は marks an exception. 以外にも introduces additions."
+   ],
+   "examples": [
+    {
+     "ja": "日曜日以外は働いています。",
+     "kana": "にちようひいがいははたらいています。",
+     "en": "I work every day except Sunday."
+    },
+    {
+     "ja": "履歴書以外に何が必要ですか。",
+     "kana": "りれきしょいがいになんがひつようですか。",
+     "en": "What do I need besides a CV?"
+    },
+    {
+     "ja": "私以外は全員経験者だった。",
+     "kana": "わたくしいがいはぜんいんけいけんしゃだった。",
+     "en": "Everyone except me had experience."
+    }
+   ]
+  }
+ ]
+}

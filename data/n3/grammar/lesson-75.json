@@ -1,0 +1,167 @@
+{
+ "lesson": 75,
+ "points": [
+  {
+   "id": "n3-l75-g1",
+   "pattern": "～ていく",
+   "title": "continue from now on",
+   "formation": "V-て + いく",
+   "explanation": "Describe a change or continuing effort seen from now into the future.",
+   "notes": [
+    "Compare てきた for development up to now. A time word like これから often makes the direction clear."
+   ],
+   "examples": [
+    {
+     "ja": "これからも日本語を勉強していく。",
+     "kana": "これからもにっぽんごをべんきょうしていく。",
+     "en": "I'll keep studying Japanese from now on."
+    },
+    {
+     "ja": "この町はこれから変わっていくだろう。",
+     "kana": "このまちはこれからかわっていくだろう。",
+     "en": "This town will probably keep changing."
+    },
+    {
+     "ja": "少しずつ経験を積んでいきたい。",
+     "kana": "すこしずつけいけんをつんでいきたい。",
+     "en": "I want to build up experience little by little."
+    }
+   ]
+  },
+  {
+   "id": "n3-l75-g2",
+   "pattern": "～つもりだった",
+   "title": "an earlier intention",
+   "formation": "V-dict / V-ない + つもりだった",
+   "explanation": "Report what you intended to do at an earlier time. A following clause often explains why the plan changed.",
+   "notes": [
+    "Use つもりではなかった to deny having had a particular intention."
+   ],
+   "examples": [
+    {
+     "ja": "卒業後は地元で働くつもりだったが、東京に残った。",
+     "kana": "そつぎょうごはじもとではたらくつもりだったが、とうきょうにのこった。",
+     "en": "I had planned to work in my home town after graduation, but I stayed in Tokyo."
+    },
+    {
+     "ja": "今日は出かけないつもりだった。",
+     "kana": "きょうはでかけないつもりだった。",
+     "en": "I had planned to stay in today."
+    },
+    {
+     "ja": "迷惑をかけるつもりではなかった。",
+     "kana": "めいわくをかけるつもりではなかった。",
+     "en": "I didn't mean to cause trouble."
+    }
+   ]
+  },
+  {
+   "id": "n3-l75-g3",
+   "pattern": "～ようかと思う",
+   "title": "considering a possibility",
+   "formation": "V-volitional + かと思う",
+   "explanation": "Tell someone about a plan you are still considering. The question marker か makes the decision sound tentative.",
+   "notes": [
+    "For a plan you've been considering for some time, use かと思っている."
+   ],
+   "examples": [
+    {
+     "ja": "来年は海外で働こうかと思っています。",
+     "kana": "らいねんはかいがいではたらこうかとおもっています。",
+     "en": "I'm thinking of working abroad next year."
+    },
+    {
+     "ja": "大学院に進もうかと思う。",
+     "kana": "だいがくいんにすすもうかとおもう。",
+     "en": "I'm considering going to graduate school."
+    },
+    {
+     "ja": "夏に資格の試験を受けようかと思っている。",
+     "kana": "なつにしかくのしけんをうけようかとおもっている。",
+     "en": "I'm thinking of taking a qualification exam this summer."
+    }
+   ]
+  },
+  {
+   "id": "n3-l75-g4",
+   "pattern": "～ばよかった",
+   "title": "if only I had",
+   "formation": "V-ば / V-なければ + よかった",
+   "explanation": "Look back and express regret about what you did or failed to do.",
+   "notes": [
+    "Use the negative form なければよかった when you wish you had avoided doing something."
+   ],
+   "examples": [
+    {
+     "ja": "もっと早く相談すればよかった。",
+     "kana": "もっとはやくそうだんすればよかった。",
+     "en": "I should have asked for advice sooner."
+    },
+    {
+     "ja": "あんなことを言わなければよかった。",
+     "kana": "あんなことをいわなければよかった。",
+     "en": "I wish I hadn't said that."
+    },
+    {
+     "ja": "学生のうちに旅行しておけばよかった。",
+     "kana": "がくせいのうちにりょこうしておけばよかった。",
+     "en": "I wish I'd travelled while I was a student."
+    }
+   ]
+  },
+  {
+   "id": "n3-l75-g5",
+   "pattern": "～ように願う",
+   "title": "hope for an outcome",
+   "formation": "V-dict / V-ない + ように願う",
+   "explanation": "Express a sincere wish for something to happen. You can also express a wish for someone else.",
+   "notes": [
+    "ようにと願う adds a quotative と before 願う. A potential verb is useful when wishing someone success."
+   ],
+   "examples": [
+    {
+     "ja": "皆さんの夢がかなうように願っています。",
+     "kana": "みなさんのゆめがかなうようにねがっています。",
+     "en": "I hope everyone's dreams come true."
+    },
+    {
+     "ja": "もう同じ失敗をしないように願った。",
+     "kana": "もうおなじしっぱいをしないようにねがった。",
+     "en": "I hoped I would never make the same mistake again."
+    },
+    {
+     "ja": "いつかまた会えるように願っている。",
+     "kana": "いつかまたあえるようにねがっている。",
+     "en": "I'm hoping we can meet again someday."
+    }
+   ]
+  },
+  {
+   "id": "n3-l75-g6",
+   "pattern": "～としたら",
+   "title": "supposing that",
+   "formation": "Plain clause + としたら",
+   "explanation": "Imagine a situation and explore what you would do, think or choose if it were true.",
+   "notes": [
+    "Nouns and na-adjectives take だ before としたら. もし is often used to introduce the imagined situation."
+   ],
+   "examples": [
+    {
+     "ja": "もし一年休めるとしたら、何をしますか？",
+     "kana": "もしいちねんやすめるとしたら、なんをしますか？",
+     "en": "If you could take a year off, what would you do?"
+    },
+    {
+     "ja": "どこでも働けるとしたら、どの町を選びますか？",
+     "kana": "どこでもはたらけるとしたら、どのまちをえらびますか？",
+     "en": "If you could work anywhere, which town would you choose?"
+    },
+    {
+     "ja": "もしそれが本当だとしたら、準備を急ごう。",
+     "kana": "もしそれがほんとうだとしたら、じゅんびをいそごう。",
+     "en": "If that's true, let's hurry with the preparations."
+    }
+   ]
+  }
+ ]
+}

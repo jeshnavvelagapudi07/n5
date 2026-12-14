@@ -1,0 +1,167 @@
+{
+ "lesson": 59,
+ "points": [
+  {
+   "id": "n3-l59-g1",
+   "pattern": "～ほど",
+   "title": "to the point of",
+   "formation": "V-plain / N + ほど",
+   "explanation": "Give a vivid comparison to express the intensity of a feeling or event.",
+   "notes": [
+    "A negative expression before ほど can show that something is beyond a limit."
+   ],
+   "examples": [
+    {
+     "ja": "声が出ないほど笑った。",
+     "kana": "こえがでないほどわらった。",
+     "en": "I laughed so hard I lost my voice."
+    },
+    {
+     "ja": "驚くほど人が集まった。",
+     "kana": "おどろくほどひとがあつまった。",
+     "en": "A surprising number of people gathered."
+    },
+    {
+     "ja": "忘れられないほど楽しい夜だった。",
+     "kana": "わすれられないほどたのしいよるだった。",
+     "en": "It was an unforgettably enjoyable evening."
+    }
+   ]
+  },
+  {
+   "id": "n3-l59-g2",
+   "pattern": "～しかない",
+   "title": "have no other choice",
+   "formation": "V-dict + しかない",
+   "explanation": "Present the only remaining course of action after considering alternatives.",
+   "notes": [
+    "With a noun, しか followed by a negative instead limits the quantity."
+   ],
+   "examples": [
+    {
+     "ja": "満席だから次の回を待つしかない。",
+     "kana": "まんせきだからつぎのかいをまつしかない。",
+     "en": "It's full, so we'll have to wait for the next showing."
+    },
+    {
+     "ja": "雨なら中止するしかない。",
+     "kana": "あめならちゅうしするしかない。",
+     "en": "If it rains, we'll have to cancel."
+    },
+    {
+     "ja": "切符をなくしたので買い直すしかなかった。",
+     "kana": "きっぷをなくしたのでかいなおすしかなかった。",
+     "en": "I lost my ticket and had to buy another."
+    }
+   ]
+  },
+  {
+   "id": "n3-l59-g3",
+   "pattern": "～こそ",
+   "title": "this very one",
+   "formation": "N (+ particle) + こそ",
+   "explanation": "Single out one time, person or thing with special emphasis.",
+   "notes": [
+    "今度こそ expresses determination after a previous disappointment."
+   ],
+   "examples": [
+    {
+     "ja": "今年こそ祭りに行こう。",
+     "kana": "ことしこそまつりにいこう。",
+     "en": "This year let's finally go to the festival."
+    },
+    {
+     "ja": "こちらこそありがとう。",
+     "kana": "こちらこそありがとう。",
+     "en": "I'm the one who should thank you."
+    },
+    {
+     "ja": "今日こそ勝ちたい。",
+     "kana": "きょうこそかちたい。",
+     "en": "Today of all days I want to win."
+    }
+   ]
+  },
+  {
+   "id": "n3-l59-g4",
+   "pattern": "～てばかりいる",
+   "title": "do little else",
+   "formation": "V-て + ばかりいる",
+   "explanation": "Point out that someone spends too much time doing one thing.",
+   "notes": [
+    "This often conveys criticism or regret."
+   ],
+   "examples": [
+    {
+     "ja": "弟はゲームをしてばかりいる。",
+     "kana": "おとうとはゲームをしてばかりいる。",
+     "en": "My brother does little but play games."
+    },
+    {
+     "ja": "休みの日は寝てばかりいた。",
+     "kana": "やすみのひはねてばかりいた。",
+     "en": "I spent my days off sleeping."
+    },
+    {
+     "ja": "写真を撮ってばかりいて、踊らなかった。",
+     "kana": "しゃしんをとってばかりいて、おどらなかった。",
+     "en": "I was so busy taking photos that I didn't dance."
+    }
+   ]
+  },
+  {
+   "id": "n3-l59-g5",
+   "pattern": "～なんか",
+   "title": "downplay an example",
+   "formation": "N + なんか",
+   "explanation": "Present something casually as an example or play down its importance.",
+   "notes": [
+    "About another person, なんか can sound dismissive."
+   ],
+   "examples": [
+    {
+     "ja": "週末は映画なんかどうですか。",
+     "kana": "しゅうまつはえいがなんかどうですか。",
+     "en": "How about a film this weekend."
+    },
+    {
+     "ja": "私なんかまだ初心者です。",
+     "kana": "わたくしなんかまだしょしんしゃです。",
+     "en": "Someone like me is still a beginner."
+    },
+    {
+     "ja": "賞品なんかいらないよ。",
+     "kana": "しょうひんなんかいらないよ。",
+     "en": "I don't need a prize or anything."
+    }
+   ]
+  },
+  {
+   "id": "n3-l59-g6",
+   "pattern": "～というより",
+   "title": "more like",
+   "formation": "plain clause / N + というより",
+   "explanation": "Replace a first description with one you think is more accurate.",
+   "notes": [
+    "むしろ can introduce the better description."
+   ],
+   "examples": [
+    {
+     "ja": "これは試合というより練習だ。",
+     "kana": "これはしあいというよりれんしゅうだ。",
+     "en": "This feels more like practice than a match."
+    },
+    {
+     "ja": "歌うというより叫んでいた。",
+     "kana": "うたうというよりさけんでいた。",
+     "en": "It sounded more like shouting than singing."
+    },
+    {
+     "ja": "会場は広いというより長い。",
+     "kana": "かいじょうはひろいというよりながい。",
+     "en": "The venue is long more than it is wide."
+    }
+   ]
+  }
+ ]
+}

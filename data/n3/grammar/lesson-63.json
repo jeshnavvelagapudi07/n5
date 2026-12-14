@@ -1,0 +1,167 @@
+{
+ "lesson": 63,
+ "points": [
+  {
+   "id": "n3-l63-g1",
+   "pattern": "～ないことには",
+   "title": "unless a condition is met",
+   "formation": "V-ない + ことには + negative result",
+   "explanation": "Something cannot proceed until a necessary condition is met.",
+   "notes": [
+    "A negative or difficult result usually follows."
+   ],
+   "examples": [
+    {
+     "ja": "予算が決まらないことには始められない。",
+     "kana": "よさんがきまらないことにははじめられない。",
+     "en": "We can't start until the budget is set."
+    },
+    {
+     "ja": "聞いてみないことには分からない。",
+     "kana": "きいてみないことにはわからない。",
+     "en": "We won't know unless we ask."
+    },
+    {
+     "ja": "会わないことには話が進まない。",
+     "kana": "あわないことにははなしがすすまない。",
+     "en": "The discussion can't move forward unless we meet."
+    }
+   ]
+  },
+  {
+   "id": "n3-l63-g2",
+   "pattern": "～上で",
+   "title": "after taking a necessary step",
+   "formation": "V-た / action N + の + 上で",
+   "explanation": "Complete a preparation or check before making a considered decision.",
+   "notes": [
+    "The form V-dict + 上で instead describes what matters when doing something."
+   ],
+   "examples": [
+    {
+     "ja": "日程を確認した上で返事をします。",
+     "kana": "にっていをかくにんしたうえでへんじをします。",
+     "en": "I'll reply after checking the schedule."
+    },
+    {
+     "ja": "相談の上で決めましょう。",
+     "kana": "そうだんのうえできめましょう。",
+     "en": "Let's decide after discussion."
+    },
+    {
+     "ja": "両方の意見を聞いた上で選んだ。",
+     "kana": "りょうほうのいけんをきいたうえでえらんだ。",
+     "en": "I chose after hearing both views."
+    }
+   ]
+  },
+  {
+   "id": "n3-l63-g3",
+   "pattern": "～からには",
+   "title": "now that you have committed",
+   "formation": "plain clause + からには",
+   "explanation": "A fact or promise creates a responsibility. Follow it with a firm intention or judgement.",
+   "notes": [
+    "It often appears with べきだ or a strong promise."
+   ],
+   "examples": [
+    {
+     "ja": "引き受けたからには最後までやる。",
+     "kana": "ひきうけたからにはさいごまでやる。",
+     "en": "Now that I've taken it on, I'll see it through."
+    },
+    {
+     "ja": "参加するからには意見を出したい。",
+     "kana": "さんかするからにはいけんをだしたい。",
+     "en": "Since I'm taking part, I want to contribute ideas."
+    },
+    {
+     "ja": "約束したからには守るべきだ。",
+     "kana": "やくそくしたからにはまもるべきだ。",
+     "en": "Once you've made a promise, you should keep it."
+    }
+   ]
+  },
+  {
+   "id": "n3-l63-g4",
+   "pattern": "～限り",
+   "title": "as long as",
+   "formation": "V-dict / V-ている / V-ない + 限り",
+   "explanation": "The second situation holds for as long as the first condition remains true.",
+   "notes": [
+    "With a negative verb it can mean unless."
+   ],
+   "examples": [
+    {
+     "ja": "時間がある限り話し合おう。",
+     "kana": "じかんがあるかぎりはなしあおう。",
+     "en": "Let's discuss it as long as we have time."
+    },
+    {
+     "ja": "許可が出ない限り進められない。",
+     "kana": "きょかがでないかぎりすすめられない。",
+     "en": "We can't proceed unless permission is granted."
+    },
+    {
+     "ja": "ここにいる限り協力します。",
+     "kana": "ここにいるかぎりきょうりょくします。",
+     "en": "I'll help as long as I'm here."
+    }
+   ]
+  },
+  {
+   "id": "n3-l63-g5",
+   "pattern": "～次第",
+   "title": "as soon as preparations are complete",
+   "formation": "V-stem + 次第",
+   "explanation": "Promise or request prompt action once a prerequisite is complete.",
+   "notes": [
+    "Read 次第 as しだい. It is common in work messages."
+   ],
+   "examples": [
+    {
+     "ja": "資料が届き次第、連絡します。",
+     "kana": "しりょうがとどきしだい、れんらくします。",
+     "en": "I'll contact you as soon as the documents arrive."
+    },
+    {
+     "ja": "決まり次第、お知らせください。",
+     "kana": "きまりしだい、おしらせください。",
+     "en": "Please let us know as soon as it's decided."
+    },
+    {
+     "ja": "準備ができ次第、始めます。",
+     "kana": "じゅんびができしだい、はじめます。",
+     "en": "We'll start as soon as we're ready."
+    }
+   ]
+  },
+  {
+   "id": "n3-l63-g6",
+   "pattern": "～ことにしている",
+   "title": "keep a personal rule",
+   "formation": "V-dict / V-ない + ことにしている",
+   "explanation": "Describe a habit that comes from a deliberate personal decision.",
+   "notes": [
+    "The contrasting ことになっている describes an external rule."
+   ],
+   "examples": [
+    {
+     "ja": "会議の前に質問を一つ用意することにしている。",
+     "kana": "かいぎのまえにしつもんをひとつよういすることにしている。",
+     "en": "I make a point of preparing one question before meetings."
+    },
+    {
+     "ja": "休みの日は仕事をしないことにしている。",
+     "kana": "やすみのひはしごとをしないことにしている。",
+     "en": "I make it a rule to avoid work on days off."
+    },
+    {
+     "ja": "毎週計画を見直すことにしている。",
+     "kana": "まいしゅうけいかくをみなおすことにしている。",
+     "en": "I review my plans every week as a rule."
+    }
+   ]
+  }
+ ]
+}

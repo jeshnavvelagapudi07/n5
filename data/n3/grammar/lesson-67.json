@@ -1,0 +1,167 @@
+{
+ "lesson": 67,
+ "points": [
+  {
+   "id": "n3-l67-g1",
+   "pattern": "～にしては",
+   "title": "surprising for someone in that category",
+   "formation": "N / plain V + にしては",
+   "explanation": "Point out a result that goes against your expectations for that person's age, experience or situation.",
+   "notes": [
+    "Give the basis for your expectation first, then the surprising detail."
+   ],
+   "examples": [
+    {
+     "ja": "弟は小学生にしては背が高い。",
+     "kana": "おとうとはしょうがくせいにしてはせがたかい。",
+     "en": "My brother is tall for an elementary school student."
+    },
+    {
+     "ja": "初めて作ったにしては上手にできた。",
+     "kana": "はじめてつくったにしてはじょうずにできた。",
+     "en": "It turned out well for my first try."
+    },
+    {
+     "ja": "祖父は八十歳にしては歩くのが速い。",
+     "kana": "そふははちじゅうさいにしてはあるくのがはやい。",
+     "en": "My grandfather walks fast for someone of eighty."
+    }
+   ]
+  },
+  {
+   "id": "n3-l67-g2",
+   "pattern": "～らしい",
+   "title": "typical of someone",
+   "formation": "N + らしい",
+   "explanation": "Say that someone shows qualities you associate with them, or that something feels just right for a season or occasion.",
+   "notes": [
+    "This use follows a noun and works like an i-adjective. らしく modifies an action."
+   ],
+   "examples": [
+    {
+     "ja": "姉らしい優しい手紙だ。",
+     "kana": "あねらしいやさしいてがみだ。",
+     "en": "It's a kind letter, just like my sister."
+    },
+    {
+     "ja": "やっと春らしい日になった。",
+     "kana": "やっとはるらしいひになった。",
+     "en": "At last it's a day that feels like spring."
+    },
+    {
+     "ja": "自分らしく生きたい。",
+     "kana": "じぶんらしくいきたい。",
+     "en": "I want to live in a way that's true to myself."
+    }
+   ]
+  },
+  {
+   "id": "n3-l67-g3",
+   "pattern": "～っぽい",
+   "title": "has a tendency or a hint of something",
+   "formation": "N / V-ます stem + っぽい",
+   "explanation": "Describe a strong tendency or a quality that stands out. This ending is common in conversation and sometimes sounds critical.",
+   "notes": [
+    "It changes like an i-adjective, as in っぽくなった. Only certain words commonly take this ending."
+   ],
+   "examples": [
+    {
+     "ja": "兄は最近忘れっぽくなった。",
+     "kana": "あにはさいきんわすれっぽくなった。",
+     "en": "My older brother has become forgetful lately."
+    },
+    {
+     "ja": "このかばんは少し子供っぽい。",
+     "kana": "このかばんはすこしこどもっぽい。",
+     "en": "This bag looks a little childish."
+    },
+    {
+     "ja": "祖母は白っぽい上着を着ていた。",
+     "kana": "そぼはしろっぽいうわぎをきていた。",
+     "en": "Grandmother was wearing a whitish jacket."
+    }
+   ]
+  },
+  {
+   "id": "n3-l67-g4",
+   "pattern": "～たものだ",
+   "title": "used to, with a feeling of nostalgia",
+   "formation": "V-た + ものだ",
+   "explanation": "Look back on a repeated action from an earlier time. The speaker is remembering how life used to be.",
+   "notes": [
+    "よく often signals a past habit. Use a simple past form for a single event."
+   ],
+   "examples": [
+    {
+     "ja": "子供のころ、兄とよくけんかしたものだ。",
+     "kana": "こどものころ、あにとよくけんかしたものだ。",
+     "en": "When we were kids, my brother and I used to argue a lot."
+    },
+    {
+     "ja": "夏休みには祖父の家で泳いだものだ。",
+     "kana": "なつやすみにはそふのいえでおよいだものだ。",
+     "en": "I used to swim at my grandfather's house during summer vacation."
+    },
+    {
+     "ja": "昔は家族みんなで食卓を囲んだものです。",
+     "kana": "むかしはかぞくみんなでしょくたくをかこんだものです。",
+     "en": "The whole family used to sit around the table together."
+    }
+   ]
+  },
+  {
+   "id": "n3-l67-g5",
+   "pattern": "～てきた",
+   "title": "a change up to now",
+   "formation": "V-て + きた",
+   "explanation": "Trace a change or continuing effort from some point in the past to the present.",
+   "notes": [
+    "A time phrase like この数年 or a word like だんだん makes the direction of change clear."
+   ],
+   "examples": [
+    {
+     "ja": "この数年で家族が増えてきた。",
+     "kana": "このすうねんでかぞくがふえてきた。",
+     "en": "Our family has grown over the last few years."
+    },
+    {
+     "ja": "子供が少しずつ自分で着替えられるようになってきた。",
+     "kana": "こどもがすこしずつじぶんできがえられるようになってきた。",
+     "en": "My child is gradually learning to get dressed independently."
+    },
+    {
+     "ja": "父はずっと家族を支えてきた。",
+     "kana": "ちちはずっとかぞくをささえてきた。",
+     "en": "My father has supported our family all these years."
+    }
+   ]
+  },
+  {
+   "id": "n3-l67-g6",
+   "pattern": "～ものだ",
+   "title": "a general truth or social expectation",
+   "formation": "V-dict / V-ない / i-adj / na-adj + な + ものだ",
+   "explanation": "Present something as the usual way people behave, or the way they are expected to behave.",
+   "notes": [
+    "This can sound like a lecture when directed at another person's behaviour."
+   ],
+   "examples": [
+    {
+     "ja": "親は子供のことを心配するものだ。",
+     "kana": "おやはこどものことをしんぱいするものだ。",
+     "en": "Parents naturally worry about their children."
+    },
+    {
+     "ja": "人の気持ちは変わるものです。",
+     "kana": "ひとのきもちはかわるものです。",
+     "en": "People's feelings change over time."
+    },
+    {
+     "ja": "家族でも礼儀は大切なものだ。",
+     "kana": "かぞくでもれいぎはたいせつなものだ。",
+     "en": "Good manners matter even among family members."
+    }
+   ]
+  }
+ ]
+}

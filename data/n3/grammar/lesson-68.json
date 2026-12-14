@@ -1,0 +1,167 @@
+{
+ "lesson": 68,
+ "points": [
+  {
+   "id": "n3-l68-g1",
+   "pattern": "～てたまらない",
+   "title": "an overwhelming feeling",
+   "formation": "V-て / i-adj + くて / na-adj + で + たまらない",
+   "explanation": "Describe a strong feeling, desire or physical sensation that you can hardly bear.",
+   "notes": [
+    "Use たくてたまらない to express a strong desire to do something."
+   ],
+   "examples": [
+    {
+     "ja": "結果が心配でたまらない。",
+     "kana": "けっかがしんぱいでたまらない。",
+     "en": "I'm terribly worried about the result."
+    },
+    {
+     "ja": "久しぶりに故郷に帰りたくてたまらない。",
+     "kana": "ひさしぶりにこきょうにかえりたくてたまらない。",
+     "en": "I'm longing to go back to my home town after so long."
+    },
+    {
+     "ja": "悔しくてたまらなかった。",
+     "kana": "くやしくてたまらなかった。",
+     "en": "I was unbearably frustrated."
+    }
+   ]
+  },
+  {
+   "id": "n3-l68-g2",
+   "pattern": "～てしょうがない",
+   "title": "can't help feeling",
+   "formation": "V-て / i-adj + くて / na-adj + で + しょうがない",
+   "explanation": "Say that a feeling or sensation is so strong that you cannot help it. This is common in conversation.",
+   "notes": [
+    "てしかたがない means the same thing and sounds a little more formal."
+   ],
+   "examples": [
+    {
+     "ja": "友達の知らせが気になってしょうがない。",
+     "kana": "ともだちのしらせがきになってしょうがない。",
+     "en": "I can't stop wondering about my friend's news."
+    },
+    {
+     "ja": "発表の前は不安でしょうがなかった。",
+     "kana": "はっぴょうのまえはふあんでしょうがなかった。",
+     "en": "I was incredibly nervous before my presentation."
+    },
+    {
+     "ja": "明日の遠足が楽しみでしょうがない。",
+     "kana": "あすのえんそくがたのしみでしょうがない。",
+     "en": "I can hardly wait for tomorrow's outing."
+    }
+   ]
+  },
+  {
+   "id": "n3-l68-g3",
+   "pattern": "～がる",
+   "title": "show signs of feeling",
+   "formation": "i-adj without い / na-adj stem + がる, V-ます stem + たがる",
+   "explanation": "Describe the signs you observe of another person's feelings or wishes.",
+   "notes": [
+    "Use がっている for a feeling you can see now. A thing someone wants usually takes を with 欲しがる."
+   ],
+   "examples": [
+    {
+     "ja": "弟は暗い所を怖がる。",
+     "kana": "おとうとはくらいところをこわがる。",
+     "en": "My brother is afraid of dark places."
+    },
+    {
+     "ja": "娘は新しい自転車を欲しがっている。",
+     "kana": "むすめはあたらしいじてんしゃをほしがっている。",
+     "en": "My daughter has been asking for a new bicycle."
+    },
+    {
+     "ja": "友達はまだ帰りたがっていない。",
+     "kana": "ともだちはまだかえりたがっていない。",
+     "en": "My friend doesn't seem to want to leave yet."
+    }
+   ]
+  },
+  {
+   "id": "n3-l68-g4",
+   "pattern": "～ことに",
+   "title": "to my surprise, joy or regret",
+   "formation": "V-た / i-adj / na-adj + な + ことに",
+   "explanation": "Put your reaction first, then explain what happened. The opening usually contains a word for a feeling.",
+   "notes": [
+    "Common openings include 驚いたことに, うれしいことに and 残念なことに."
+   ],
+   "examples": [
+    {
+     "ja": "驚いたことに、全員が合格した。",
+     "kana": "おどろいたことに、ぜんいんがごうかくした。",
+     "en": "To my surprise, everyone passed."
+    },
+    {
+     "ja": "うれしいことに、友達が迎えに来てくれた。",
+     "kana": "うれしいことに、ともだちがむかえにきてくれた。",
+     "en": "To my delight, a friend came to meet me."
+    },
+    {
+     "ja": "残念なことに、試合は中止になった。",
+     "kana": "ざんねんなことに、しあいはちゅうしになった。",
+     "en": "Unfortunately, the game was cancelled."
+    }
+   ]
+  },
+  {
+   "id": "n3-l68-g5",
+   "pattern": "～なんて",
+   "title": "express surprise or disbelief",
+   "formation": "N / plain clause + なんて",
+   "explanation": "React to an unexpected event. The phrase before なんて is the thing you find surprising.",
+   "notes": [
+    "You can finish the sentence with なんて when the rest of the reaction is obvious."
+   ],
+   "examples": [
+    {
+     "ja": "こんな所で会うなんて、びっくりした。",
+     "kana": "こんなところであうなんて、びっくりした。",
+     "en": "I was surprised to see you here of all places."
+    },
+    {
+     "ja": "あの人が優勝するなんて信じられない。",
+     "kana": "あのひとがゆうしょうするなんてしんじられない。",
+     "en": "I can't believe that person won."
+    },
+    {
+     "ja": "もうお別れなんて、寂しいね。",
+     "kana": "もうおわかれなんて、さびしいね。",
+     "en": "It's sad that we're already saying goodbye."
+    }
+   ]
+  },
+  {
+   "id": "n3-l68-g6",
+   "pattern": "～といい",
+   "title": "express a hope",
+   "formation": "Plain V / i-adj + といい",
+   "explanation": "Say what you hope will happen, especially when you cannot make it happen yourself.",
+   "notes": [
+    "といいね often expresses a wish for someone else. といいな is common for a personal hope."
+   ],
+   "examples": [
+    {
+     "ja": "明日は晴れるといいな。",
+     "kana": "あすははれるといいな。",
+     "en": "I hope it'll be sunny tomorrow."
+    },
+    {
+     "ja": "試験がうまくいくといいですね。",
+     "kana": "しけんがうまくいくといいですね。",
+     "en": "I hope your exam goes well."
+    },
+    {
+     "ja": "早く元気になるといいね。",
+     "kana": "はやくげんきになるといいね。",
+     "en": "I hope you feel better soon."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,167 @@
+{
+ "lesson": 55,
+ "points": [
+  {
+   "id": "n3-l55-g1",
+   "pattern": "～気味",
+   "title": "slightly unwell or off balance",
+   "formation": "V-stem / N + 気味",
+   "explanation": "Express a mild, usually unwelcome condition or tendency.",
+   "notes": [
+    "Read the suffix as ぎみ."
+   ],
+   "examples": [
+    {
+     "ja": "今日は風邪気味だ。",
+     "kana": "きょうはかぜきみだ。",
+     "en": "I feel a cold coming on today."
+    },
+    {
+     "ja": "最近少し疲れ気味です。",
+     "kana": "さいきんすこしつかれきみです。",
+     "en": "I've been feeling a little tired lately."
+    },
+    {
+     "ja": "運動不足で太り気味だ。",
+     "kana": "うんどうふそくでふとりきみだ。",
+     "en": "I'm gaining a bit of weight from lack of exercise."
+    }
+   ]
+  },
+  {
+   "id": "n3-l55-g2",
+   "pattern": "～ようとする",
+   "title": "try to act",
+   "formation": "V-volitional + とする",
+   "explanation": "Show an attempt or the moment just before an action begins.",
+   "notes": [
+    "ようとした時 often introduces an interruption."
+   ],
+   "examples": [
+    {
+     "ja": "立とうとしたら足が痛んだ。",
+     "kana": "たとうとしたらあしがいたんだ。",
+     "en": "My leg hurt when I tried to stand."
+    },
+    {
+     "ja": "薬を飲もうとした時、電話が鳴った。",
+     "kana": "くすりをのもうとしたとき、でんわがなった。",
+     "en": "The phone rang just as I was about to take my medicine."
+    },
+    {
+     "ja": "目を開けようとした。",
+     "kana": "めをあけようとした。",
+     "en": "I tried to open my eyes."
+    }
+   ]
+  },
+  {
+   "id": "n3-l55-g3",
+   "pattern": "～おそれがある",
+   "title": "risk of harm",
+   "formation": "V-dict / N + の + おそれがある",
+   "explanation": "Warn that an undesirable event could happen. This is common in formal notices.",
+   "notes": [
+    "For a welcome possibility use かもしれない."
+   ],
+   "examples": [
+    {
+     "ja": "熱が上がるおそれがある。",
+     "kana": "ねつがあがるおそれがある。",
+     "en": "There is a risk that the fever will rise."
+    },
+    {
+     "ja": "感染のおそれがあります。",
+     "kana": "かんせんのおそれがあります。",
+     "en": "There is a risk of infection."
+    },
+    {
+     "ja": "無理をすると悪くなるおそれがある。",
+     "kana": "むりをするとわるくなるおそれがある。",
+     "en": "Pushing yourself could make things worse."
+    }
+   ]
+  },
+  {
+   "id": "n3-l55-g4",
+   "pattern": "～ことだ",
+   "title": "give practical advice",
+   "formation": "V-dict / V-ない + ことだ",
+   "explanation": "Recommend a specific step to someone who wants a result.",
+   "notes": [
+    "This sounds direct, especially when speaking to a senior."
+   ],
+   "examples": [
+    {
+     "ja": "疲れたら早く寝ることだ。",
+     "kana": "つかれたらはやくねることだ。",
+     "en": "If you're tired, get to bed early."
+    },
+    {
+     "ja": "治したいなら無理をしないことだ。",
+     "kana": "なおしたいならむりをしないことだ。",
+     "en": "If you want to recover, take it easy."
+    },
+    {
+     "ja": "元気でいたいならよく笑うことだ。",
+     "kana": "げんきでいたいならよくわらうことだ。",
+     "en": "If you want to stay well, laugh often."
+    }
+   ]
+  },
+  {
+   "id": "n3-l55-g5",
+   "pattern": "～べきだ",
+   "title": "what one ought to do",
+   "formation": "V-dict + べきだ",
+   "explanation": "Express a duty or a strong judgement about the right action.",
+   "notes": [
+    "する can become すべき. Use べきではない for a warning."
+   ],
+   "examples": [
+    {
+     "ja": "薬の説明はよく読むべきだ。",
+     "kana": "くすりのせつめいはよくよむべきだ。",
+     "en": "You should read the medicine instructions carefully."
+    },
+    {
+     "ja": "熱があれば休むべきだ。",
+     "kana": "ねつがあればやすむべきだ。",
+     "en": "You ought to rest if you have a fever."
+    },
+    {
+     "ja": "痛みを我慢すべきではない。",
+     "kana": "いたみをがまんすべきではない。",
+     "en": "You shouldn't put up with pain."
+    }
+   ]
+  },
+  {
+   "id": "n3-l55-g6",
+   "pattern": "～ずにはいられない",
+   "title": "cannot help doing",
+   "formation": "V-ない without ない + ずにはいられない",
+   "explanation": "An urge or emotion is so strong that you cannot suppress the action.",
+   "notes": [
+    "する changes to せず."
+   ],
+   "examples": [
+    {
+     "ja": "傷を見ると顔をしかめずにはいられない。",
+     "kana": "きずをみるとかおをしかめずにはいられない。",
+     "en": "I can't help wincing when I see the wound."
+    },
+    {
+     "ja": "その話を聞いて心配せずにはいられなかった。",
+     "kana": "そのはなしをきいてしんぱいせずにはいられなかった。",
+     "en": "I couldn't help worrying when I heard that."
+    },
+    {
+     "ja": "薬の苦さに水を飲まずにはいられなかった。",
+     "kana": "くすりのにがさにみずをのまずにはいられなかった。",
+     "en": "The medicine was so bitter I had to drink water."
+    }
+   ]
+  }
+ ]
+}

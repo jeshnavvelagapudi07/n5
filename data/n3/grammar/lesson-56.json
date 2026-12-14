@@ -1,0 +1,167 @@
+{
+ "lesson": 56,
+ "points": [
+  {
+   "id": "n3-l56-g1",
+   "pattern": "～たとたんに",
+   "title": "the instant something happens",
+   "formation": "V-た + とたんに",
+   "explanation": "A sudden, unexpected event follows immediately after the first action.",
+   "notes": [
+    "に can be dropped. A planned instruction rarely follows."
+   ],
+   "examples": [
+    {
+     "ja": "電車を降りたとたんに雨が降り出した。",
+     "kana": "でんしゃをおりたとたんにあめがふりだした。",
+     "en": "It started raining the instant I got off the train."
+    },
+    {
+     "ja": "席に座ったとたんに眠くなった。",
+     "kana": "せきにすわったとたんにねむくなった。",
+     "en": "I felt sleepy the moment I sat down."
+    },
+    {
+     "ja": "駅を出たとたんに友達に会った。",
+     "kana": "えきをでたとたんにともだちにあった。",
+     "en": "Just as I left the station I ran into a friend."
+    }
+   ]
+  },
+  {
+   "id": "n3-l56-g2",
+   "pattern": "～と同時に",
+   "title": "at exactly the same time",
+   "formation": "V-dict / N + と同時に",
+   "explanation": "Two events coincide. Neither has to cause the other.",
+   "notes": [
+    "Keep the first verb in dictionary form even in a past story."
+   ],
+   "examples": [
+    {
+     "ja": "信号が変わると同時に車が動いた。",
+     "kana": "しんごうがかわるとどうじにくるまがうごいた。",
+     "en": "The cars moved the moment the light changed."
+    },
+    {
+     "ja": "到着と同時に雨がやんだ。",
+     "kana": "とうちゃくとどうじにあめがやんだ。",
+     "en": "The rain stopped just as we arrived."
+    },
+    {
+     "ja": "ドアが開くと同時に客が降りた。",
+     "kana": "ドアがひらくとどうじにきゃくがおりた。",
+     "en": "The passengers got off the moment the doors opened."
+    }
+   ]
+  },
+  {
+   "id": "n3-l56-g3",
+   "pattern": "～ところに",
+   "title": "just at that moment",
+   "formation": "V-dict / V-ている / V-た + ところに",
+   "explanation": "Describe an action in progress or at a boundary when someone arrives or something intervenes.",
+   "notes": [
+    "The form before ところ tells you whether the action has started or ended."
+   ],
+   "examples": [
+    {
+     "ja": "タクシーを呼ぶところにバスが来た。",
+     "kana": "タクシーをよぶところにバスがきた。",
+     "en": "A bus came just as I was about to call a taxi."
+    },
+    {
+     "ja": "道に迷っているところに警官が来た。",
+     "kana": "みちにまよっているところにけいかんがきた。",
+     "en": "A police officer came along while I was lost."
+    },
+    {
+     "ja": "家に着いたところに電話が来た。",
+     "kana": "いえについたところにでんわがきた。",
+     "en": "A call came just after I got home."
+    }
+   ]
+  },
+  {
+   "id": "n3-l56-g4",
+   "pattern": "～最中に",
+   "title": "right in the middle of",
+   "formation": "V-ている / N + の + 最中に",
+   "explanation": "An interruption happens while the first activity is in full swing.",
+   "notes": [
+    "Read 最中 here as さいちゅう."
+   ],
+   "examples": [
+    {
+     "ja": "運転の最中に電話が鳴った。",
+     "kana": "うんてんのさいちゅうにでんわがなった。",
+     "en": "The phone rang while I was driving."
+    },
+    {
+     "ja": "切符を買っている最中に機械が止まった。",
+     "kana": "きっぷをかっているさいちゅうにきかいがとまった。",
+     "en": "The machine stopped while I was buying a ticket."
+    },
+    {
+     "ja": "自転車を直している最中に雨が降った。",
+     "kana": "じてんしゃをなおしているさいちゅうにあめがふった。",
+     "en": "It rained while I was fixing my bike."
+    }
+   ]
+  },
+  {
+   "id": "n3-l56-g5",
+   "pattern": "～おかげで",
+   "title": "thanks to",
+   "formation": "V-plain / i-adj / na-adj + な / N + の + おかげで",
+   "explanation": "Credit a person or circumstance for a good outcome.",
+   "notes": [
+    "おかげさまで acknowledges someone's help politely."
+   ],
+   "examples": [
+    {
+     "ja": "駅員さんのおかげで間に合った。",
+     "kana": "えきいんさんのおかげでまにあった。",
+     "en": "Thanks to the station attendant I made it in time."
+    },
+    {
+     "ja": "道が広いおかげで走りやすい。",
+     "kana": "みちがひろいおかげではしりやすい。",
+     "en": "The wide road makes driving easy."
+    },
+    {
+     "ja": "早く出たおかげで座れた。",
+     "kana": "はやくでたおかげですわれた。",
+     "en": "Leaving early got me a seat."
+    }
+   ]
+  },
+  {
+   "id": "n3-l56-g6",
+   "pattern": "～せいで",
+   "title": "because of a problem",
+   "formation": "V-plain / i-adj / na-adj + な / N + の + せいで",
+   "explanation": "Blame a person or situation for an unwanted result.",
+   "notes": [
+    "せいか suggests a possible cause when you are unsure."
+   ],
+   "examples": [
+    {
+     "ja": "渋滞のせいで遅れた。",
+     "kana": "じゅうたいのせいでおくれた。",
+     "en": "I was late because of traffic."
+    },
+    {
+     "ja": "地図が古いせいで迷った。",
+     "kana": "ちずがふるいせいでまよった。",
+     "en": "I got lost because the map was old."
+    },
+    {
+     "ja": "寝坊したせいでバスを逃した。",
+     "kana": "ねぼうしたせいでバスをのがした。",
+     "en": "I missed the bus because I overslept."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,167 @@
+{
+ "lesson": 53,
+ "points": [
+  {
+   "id": "n3-l53-g1",
+   "pattern": "～切る",
+   "title": "do all of something",
+   "formation": "V-stem + 切る",
+   "explanation": "Emphasise reaching the very end or using up the entire amount.",
+   "notes": [
+    "The negative potential 切れない means there is too much to finish."
+   ],
+   "examples": [
+    {
+     "ja": "残った野菜を使い切った。",
+     "kana": "のこったやさいをつかいきった。",
+     "en": "I used up the leftover vegetables."
+    },
+    {
+     "ja": "こんなに食べ切れない。",
+     "kana": "こんなにたべきれない。",
+     "en": "I can't finish all this food."
+    },
+    {
+     "ja": "水を全部飲み切った。",
+     "kana": "みずをぜんぶのみきった。",
+     "en": "I drank every drop of water."
+    }
+   ]
+  },
+  {
+   "id": "n3-l53-g2",
+   "pattern": "～たて",
+   "title": "freshly made",
+   "formation": "V-stem + たて",
+   "explanation": "Describe something immediately after it was made, while it still feels fresh.",
+   "notes": [
+    "Connect it to a noun with の."
+   ],
+   "examples": [
+    {
+     "ja": "焼きたてのパンが香る。",
+     "kana": "やきたてのパンがかおる。",
+     "en": "The freshly baked bread smells good."
+    },
+    {
+     "ja": "炊きたてのご飯を食べた。",
+     "kana": "たきたてのごはんをたべた。",
+     "en": "I ate freshly cooked rice."
+    },
+    {
+     "ja": "この魚はとれたてだ。",
+     "kana": "このさかなはとれたてだ。",
+     "en": "This fish was just caught."
+    }
+   ]
+  },
+  {
+   "id": "n3-l53-g3",
+   "pattern": "～てみると",
+   "title": "discover by trying",
+   "formation": "V-て + みると",
+   "explanation": "Trying something leads to a discovery, often a surprise.",
+   "notes": [
+    "The second part reports what you discovered."
+   ],
+   "examples": [
+    {
+     "ja": "食べてみると少し辛かった。",
+     "kana": "たべてみるとすこしつらかった。",
+     "en": "When I tried it, it was a bit spicy."
+    },
+    {
+     "ja": "作ってみると簡単だった。",
+     "kana": "つくってみるとかんたんだった。",
+     "en": "It turned out to be easy to make."
+    },
+    {
+     "ja": "鍋を開けてみると水がなかった。",
+     "kana": "なべをあけてみるとみずがなかった。",
+     "en": "When I checked the pot there was no water left."
+    }
+   ]
+  },
+  {
+   "id": "n3-l53-g4",
+   "pattern": "～代わりに",
+   "title": "use a substitute",
+   "formation": "N + の / V-dict + 代わりに",
+   "explanation": "Replace one ingredient, person or action with another.",
+   "notes": [
+    "Put the thing you are replacing first."
+   ],
+   "examples": [
+    {
+     "ja": "砂糖の代わりに蜂蜜を入れた。",
+     "kana": "さとうのかわりにはちみつをいれた。",
+     "en": "I used honey in place of sugar."
+    },
+    {
+     "ja": "外で食べる代わりに家で作った。",
+     "kana": "そとでたべるかわりにいえでつくった。",
+     "en": "I cooked at home instead of eating out."
+    },
+    {
+     "ja": "母の代わりに私が料理する。",
+     "kana": "ははのかわりにわたくしがりょうりする。",
+     "en": "I'll cook in place of Mum."
+    }
+   ]
+  },
+  {
+   "id": "n3-l53-g5",
+   "pattern": "～くらい",
+   "title": "enough to",
+   "formation": "V-plain / adj + くらい",
+   "explanation": "Use a concrete situation to show the degree of something.",
+   "notes": [
+    "ぐらい has the same meaning here."
+   ],
+   "examples": [
+    {
+     "ja": "手で持てないくらい熱い。",
+     "kana": "てでもてないくらいあつい。",
+     "en": "It's too hot to hold."
+    },
+    {
+     "ja": "涙が出るくらい辛かった。",
+     "kana": "なみだがでるくらいつらかった。",
+     "en": "It was spicy enough to bring tears to my eyes."
+    },
+    {
+     "ja": "子どもでも作れるくらい簡単だ。",
+     "kana": "こどもでもつくれるくらいかんたんだ。",
+     "en": "It's easy enough for a child to make."
+    }
+   ]
+  },
+  {
+   "id": "n3-l53-g6",
+   "pattern": "～ずに",
+   "title": "without doing",
+   "formation": "V-ない without ない + ずに",
+   "explanation": "Connect a skipped action to what happens instead. This is a little more formal than ないで.",
+   "notes": [
+    "する becomes せずに."
+   ],
+   "examples": [
+    {
+     "ja": "味を見ずに塩を入れた。",
+     "kana": "あじをみずにしおをいれた。",
+     "en": "I added salt without tasting it."
+    },
+    {
+     "ja": "包丁を使わずに作れる。",
+     "kana": "ほうちょうをつかわずにつくれる。",
+     "en": "You can make it without using a knife."
+    },
+    {
+     "ja": "注文せずに店を出た。",
+     "kana": "ちゅうもんせずにみせをでた。",
+     "en": "We left the restaurant without ordering."
+    }
+   ]
+  }
+ ]
+}

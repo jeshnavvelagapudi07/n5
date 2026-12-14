@@ -1,0 +1,167 @@
+{
+ "lesson": 65,
+ "points": [
+  {
+   "id": "n3-l65-g1",
+   "pattern": "～ていただけないでしょうか",
+   "title": "ask very politely",
+   "formation": "V-て + いただけないでしょうか",
+   "explanation": "Give the listener room to decline by asking indirectly whether a favour is possible.",
+   "notes": [
+    "Use this when the other person will perform the action."
+   ],
+   "examples": [
+    {
+     "ja": "少し待っていただけないでしょうか。",
+     "kana": "すこしまっていただけないでしょうか。",
+     "en": "Could I possibly ask you to wait a moment?"
+    },
+    {
+     "ja": "名前を教えていただけないでしょうか。",
+     "kana": "なまえをおしえていただけないでしょうか。",
+     "en": "May I ask your name?"
+    },
+    {
+     "ja": "こちらに書いていただけないでしょうか。",
+     "kana": "こちらにかいていただけないでしょうか。",
+     "en": "Would you mind writing it here?"
+    }
+   ]
+  },
+  {
+   "id": "n3-l65-g2",
+   "pattern": "～させていただく",
+   "title": "humbly act with permission",
+   "formation": "V-causative て-form + いただく",
+   "explanation": "Acknowledge that someone is allowing you to do something that benefits you.",
+   "notes": [
+    "Use it when permission or consideration is relevant."
+   ],
+   "examples": [
+    {
+     "ja": "お言葉に甘えて休ませていただきます。",
+     "kana": "おことばにあまえてやすませていただきます。",
+     "en": "Thank you for allowing me to take a break."
+    },
+    {
+     "ja": "資料を使わせていただきました。",
+     "kana": "しりょうをつかわせていただきました。",
+     "en": "I used the materials with your permission."
+    },
+    {
+     "ja": "本日は早く帰らせていただきます。",
+     "kana": "ほんじつははやくかえらせていただきます。",
+     "en": "With your permission I'll leave early today."
+    }
+   ]
+  },
+  {
+   "id": "n3-l65-g3",
+   "pattern": "お～いたす",
+   "title": "offer a service humbly",
+   "formation": "お + V-stem / ご + action N + いたす",
+   "explanation": "Lower the speaker's own action when doing something for a guest or customer.",
+   "notes": [
+    "Choose お or ご according to the expression, as in お届け and ご案内."
+   ],
+   "examples": [
+    {
+     "ja": "荷物をお持ちいたします。",
+     "kana": "にもつをおもちいたします。",
+     "en": "I'll carry your luggage."
+    },
+    {
+     "ja": "席までご案内いたします。",
+     "kana": "せきまでごあんないいたします。",
+     "en": "I'll show you to your seat."
+    },
+    {
+     "ja": "明日お届けいたします。",
+     "kana": "あすおとどけいたします。",
+     "en": "We'll deliver it tomorrow."
+    }
+   ]
+  },
+  {
+   "id": "n3-l65-g4",
+   "pattern": "お～願えますか",
+   "title": "request cooperation",
+   "formation": "お + V-stem / ご + action N + 願えますか",
+   "explanation": "Ask politely for help or cooperation, especially in a formal setting.",
+   "notes": [
+    "願えますでしょうか is quite formal. 願えますか is usually sufficient."
+   ],
+   "examples": [
+    {
+     "ja": "少しお待ち願えますか。",
+     "kana": "すこしおまちねがえますか。",
+     "en": "Could you wait a moment?"
+    },
+    {
+     "ja": "こちらにご記入願えますか。",
+     "kana": "こちらにごきにゅうねがえますか。",
+     "en": "Could you fill this in here?"
+    },
+    {
+     "ja": "お名前をお聞かせ願えますか。",
+     "kana": "おなまえをおきかせねがえますか。",
+     "en": "May I have your name?"
+    }
+   ]
+  },
+  {
+   "id": "n3-l65-g5",
+   "pattern": "～でいらっしゃる",
+   "title": "describe someone respectfully",
+   "formation": "N / na-adj + でいらっしゃる",
+   "explanation": "Show respect for the person being described by using the honorific equivalent of です.",
+   "notes": [
+    "Use this for the guest or listener. Use でございます for yourself."
+   ],
+   "examples": [
+    {
+     "ja": "お客様は会員でいらっしゃいますか。",
+     "kana": "おきゃくさまはかいいんでいらっしゃいますか。",
+     "en": "Are you a member?"
+    },
+    {
+     "ja": "先生はお元気でいらっしゃいます。",
+     "kana": "せんせいはおげんきでいらっしゃいます。",
+     "en": "The teacher is well."
+    },
+    {
+     "ja": "失礼ですが、山本様でいらっしゃいますか。",
+     "kana": "しつれいですが、やまもとさまでいらっしゃいますか。",
+     "en": "Excuse me, are you Mr or Ms Yamamoto?"
+    }
+   ]
+  },
+  {
+   "id": "n3-l65-g6",
+   "pattern": "～ております",
+   "title": "describe your actions humbly",
+   "formation": "V-て + おります",
+   "explanation": "Use the humble equivalent of ています for the continuing actions or states of your own side.",
+   "notes": [
+    "For the customer's actions, use ていらっしゃいます."
+   ],
+   "examples": [
+    {
+     "ja": "入り口でお待ちしております。",
+     "kana": "いりぐちでおまちしております。",
+     "en": "I'll be waiting at the entrance."
+    },
+    {
+     "ja": "私が担当しております。",
+     "kana": "わたくしがたんとうしております。",
+     "en": "I'm responsible for this."
+    },
+    {
+     "ja": "いつもお世話になっております。",
+     "kana": "いつもおせわになっております。",
+     "en": "Thank you for your continued support."
+    }
+   ]
+  }
+ ]
+}

@@ -11,7 +11,7 @@ have complete data. See the [syllabus](n3-syllabus.md) for exam conventions.
 | 1 | 25 lessons with themes, goals and six grammar points each | ✅ |
 | 2 | Four vocabulary parts per lesson with JMdict references | ⬜ |
 | 3 | Course card, course page and shared lesson routes | ⬜ |
-| 4 | Grammar explanations and three original examples per point | ⬜ |
+| 4 | Grammar explanations and three original examples per point | ✅ |
 | 5 | Kanji, vocabulary examples and stroke paths | ⬜ |
 | 6 | Lesson questions and sentence ordering | ⬜ |
 | 7 | Vocabulary fill-in exercises | ⬜ |

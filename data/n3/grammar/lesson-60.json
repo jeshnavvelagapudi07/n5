@@ -1,0 +1,167 @@
+{
+ "lesson": 60,
+ "points": [
+  {
+   "id": "n3-l60-g1",
+   "pattern": "～として",
+   "title": "in the role of",
+   "formation": "N + として",
+   "explanation": "Name the role or capacity in which someone acts or something is used.",
+   "notes": [
+    "Use としての before another noun."
+   ],
+   "examples": [
+    {
+     "ja": "代表として会議に出た。",
+     "kana": "だいひょうとしてかいぎにでた。",
+     "en": "I attended the meeting as a representative."
+    },
+    {
+     "ja": "公園を遊び場として使う。",
+     "kana": "こうえんをあそびばとしてつかう。",
+     "en": "We use the park as a play area."
+    },
+    {
+     "ja": "町の一員として協力したい。",
+     "kana": "まちのいちいんとしてきょうりょくしたい。",
+     "en": "I want to help as a member of this town."
+    }
+   ]
+  },
+  {
+   "id": "n3-l60-g2",
+   "pattern": "～に関して",
+   "title": "concerning a matter",
+   "formation": "N + に関して",
+   "explanation": "Introduce a subject in a formal discussion, announcement or inquiry.",
+   "notes": [
+    "Use に関する to describe a document or question."
+   ],
+   "examples": [
+    {
+     "ja": "ごみに関して質問があります。",
+     "kana": "ごみにかんしてしつもんがあります。",
+     "en": "I have a question about rubbish."
+    },
+    {
+     "ja": "工事に関して説明があった。",
+     "kana": "こうじにかんしてせつめいがあった。",
+     "en": "There was an explanation concerning the construction."
+    },
+    {
+     "ja": "防災に関する本を借りた。",
+     "kana": "ぼうさいにかんするほんをかりた。",
+     "en": "I borrowed a book on disaster prevention."
+    }
+   ]
+  },
+  {
+   "id": "n3-l60-g3",
+   "pattern": "～について",
+   "title": "on the subject of",
+   "formation": "N + について",
+   "explanation": "Name the subject of speaking, writing, learning or thinking.",
+   "notes": [
+    "Use についての to connect the topic to another noun."
+   ],
+   "examples": [
+    {
+     "ja": "公園の使い方について話し合った。",
+     "kana": "こうえんのつかいかたについてはなしあった。",
+     "en": "We discussed how to use the park."
+    },
+    {
+     "ja": "町の歴史について調べた。",
+     "kana": "まちのれきしについてしらべた。",
+     "en": "I researched the town's history."
+    },
+    {
+     "ja": "祭りについての質問を受けた。",
+     "kana": "まつりについてのしつもんをうけた。",
+     "en": "I received a question about the festival."
+    }
+   ]
+  },
+  {
+   "id": "n3-l60-g4",
+   "pattern": "～にとって",
+   "title": "from someone's perspective",
+   "formation": "N + にとって",
+   "explanation": "Identify the person or group whose needs or judgement matter.",
+   "notes": [
+    "Common with judgements such as 大切だ and 必要だ."
+   ],
+   "examples": [
+    {
+     "ja": "私にとってここは第二の家だ。",
+     "kana": "わたくしにとってここはだいにのいえだ。",
+     "en": "For me this place is a second home."
+    },
+    {
+     "ja": "子どもにとって遊びは大切だ。",
+     "kana": "こどもにとってあそびはたいせつだ。",
+     "en": "Play matters to children."
+    },
+    {
+     "ja": "住民にとって便利な駅だ。",
+     "kana": "じゅうみんにとってべんりなえきだ。",
+     "en": "It's a convenient station for residents."
+    }
+   ]
+  },
+  {
+   "id": "n3-l60-g5",
+   "pattern": "～をはじめ",
+   "title": "starting with a leading example",
+   "formation": "N + をはじめ + group",
+   "explanation": "Give a prominent example to introduce a larger group.",
+   "notes": [
+    "The example should belong to the group that follows."
+   ],
+   "examples": [
+    {
+     "ja": "市長をはじめ大勢の人が集まった。",
+     "kana": "しちょうをはじめたいせいのひとがあつまった。",
+     "en": "Many people gathered, including the mayor."
+    },
+    {
+     "ja": "米をはじめ色々な物を届けた。",
+     "kana": "べいをはじめいろいろなものをとどけた。",
+     "en": "We delivered rice and other supplies."
+    },
+    {
+     "ja": "駅をはじめ町の各地に花を植えた。",
+     "kana": "えきをはじめまちのかくちにはなをうえた。",
+     "en": "We planted flowers around town, starting at the station."
+    }
+   ]
+  },
+  {
+   "id": "n3-l60-g6",
+   "pattern": "～をきっかけに",
+   "title": "prompted by",
+   "formation": "N + をきっかけに",
+   "explanation": "An event gives someone the opportunity or motivation to make a lasting change.",
+   "notes": [
+    "Use V-たことをきっかけに to describe an action as the trigger."
+   ],
+   "examples": [
+    {
+     "ja": "引っ越しをきっかけに町の会に入った。",
+     "kana": "ひっこしをきっかけにまちのかいにはいった。",
+     "en": "Moving prompted me to join the neighbourhood association."
+    },
+    {
+     "ja": "祭りをきっかけに友達ができた。",
+     "kana": "まつりをきっかけにともだちができた。",
+     "en": "I made friends thanks to the festival."
+    },
+    {
+     "ja": "掃除を手伝ったことをきっかけに交流が始まった。",
+     "kana": "そうじをてつだったことをきっかけにこうりゅうがはじまった。",
+     "en": "We got to know each other after I helped clean up."
+    }
+   ]
+  }
+ ]
+}

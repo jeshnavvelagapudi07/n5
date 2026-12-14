@@ -1,0 +1,167 @@
+{
+ "lesson": 69,
+ "points": [
+  {
+   "id": "n3-l69-g1",
+   "pattern": "たとえ～ても",
+   "title": "even if",
+   "formation": "たとえ + V-ても / i-adj + くても / N or na-adj + でも",
+   "explanation": "Imagine a difficult situation and say that your decision or the result would stay the same.",
+   "notes": [
+    "The emphasis comes from たとえ at the start and ても or でも at the end of the condition."
+   ],
+   "examples": [
+    {
+     "ja": "たとえ失敗しても、また挑戦する。",
+     "kana": "たとえしっぱいしても、またちょうせんする。",
+     "en": "Even if I fail, I'll try again."
+    },
+    {
+     "ja": "たとえ一人でも、旅に出たい。",
+     "kana": "たとえひとりでも、たびにでたい。",
+     "en": "Even if I have to go alone, I want to take the trip."
+    },
+    {
+     "ja": "たとえ遠くても、歩いて行く。",
+     "kana": "たとえとおくても、あるいていく。",
+     "en": "Even if it's far, I'll walk there."
+    }
+   ]
+  },
+  {
+   "id": "n3-l69-g2",
+   "pattern": "～としても",
+   "title": "even assuming that",
+   "formation": "Plain clause + としても",
+   "explanation": "Temporarily accept a possibility, then explain what would still hold true under that assumption.",
+   "notes": [
+    "A noun or na-adjective usually takes だ before としても."
+   ],
+   "examples": [
+    {
+     "ja": "今すぐ出発するとしても間に合わない。",
+     "kana": "いますぐしゅっぱつするとしてもまにあわない。",
+     "en": "Even if we left right away, we wouldn't be in time."
+    },
+    {
+     "ja": "試験に落ちたとしても、努力は無駄にならない。",
+     "kana": "しけんにおちたとしても、どりょくはむだにならない。",
+     "en": "Even if I failed the exam, my efforts wouldn't be wasted."
+    },
+    {
+     "ja": "それが本当だとしても、私の考えは変わらない。",
+     "kana": "それがほんとうだとしても、わたくしのかんがえはかわらない。",
+     "en": "Even assuming that's true, I won't change my mind."
+    }
+   ]
+  },
+  {
+   "id": "n3-l69-g3",
+   "pattern": "～くらいなら",
+   "title": "rather than do that",
+   "formation": "V-dict + くらいなら",
+   "explanation": "Describe an option you dislike so much that you would prefer the alternative, even if it is difficult.",
+   "notes": [
+    "The alternative often ends with ほうがいい or ほうがましだ."
+   ],
+   "examples": [
+    {
+     "ja": "うそをつくくらいなら、何も言わないほうがいい。",
+     "kana": "うそをつくくらいなら、なんもいわないほうがいい。",
+     "en": "I'd rather say nothing than tell a lie."
+    },
+    {
+     "ja": "諦めるくらいなら、もう一度試したい。",
+     "kana": "あきらめるくらいなら、もういちどためしたい。",
+     "en": "I'd rather give it another try than give up."
+    },
+    {
+     "ja": "一時間も並ぶくらいなら、別の店に行こう。",
+     "kana": "いちじかんもならぶくらいなら、べつのみせにいこう。",
+     "en": "Rather than wait in line for an hour, let's go somewhere else."
+    }
+   ]
+  },
+  {
+   "id": "n3-l69-g4",
+   "pattern": "～ないことはない",
+   "title": "it is possible, with reservations",
+   "formation": "V-ない + ことはない",
+   "explanation": "Soften a positive answer by denying that something is impossible. This often suggests hesitation or a condition.",
+   "notes": [
+    "The double negative gives only limited agreement, often followed by が or けど."
+   ],
+   "examples": [
+    {
+     "ja": "作れないことはないが、時間がかかる。",
+     "kana": "つくれないことはないが、じかんがかかる。",
+     "en": "I could make it, but it would take time."
+    },
+    {
+     "ja": "行けないことはないけど、少し遠いね。",
+     "kana": "いけないことはないけど、すこしとおいね。",
+     "en": "I could go, though it's a little far."
+    },
+    {
+     "ja": "読めないことはないが、辞書が必要だ。",
+     "kana": "よめないことはないが、じしょがひつようだ。",
+     "en": "I can manage to read it, but I need a dictionary."
+    }
+   ]
+  },
+  {
+   "id": "n3-l69-g5",
+   "pattern": "～ことなく",
+   "title": "without ever doing",
+   "formation": "V-dict + ことなく",
+   "explanation": "Say that an action continued or finished without another action happening. This is common in writing and speeches.",
+   "notes": [
+    "It is a formal alternative to ないで and ずに."
+   ],
+   "examples": [
+    {
+     "ja": "選手は一度も休むことなく走り続けた。",
+     "kana": "せんしゅはいちどもやすむことなくはしりつづけた。",
+     "en": "The athlete kept running without taking a single break."
+    },
+    {
+     "ja": "彼女は迷うことなく答えた。",
+     "kana": "かのじょはまようことなくこたえた。",
+     "en": "She answered without hesitation."
+    },
+    {
+     "ja": "最後まで希望を失うことなく進んだ。",
+     "kana": "さいごまできぼうをうしなうことなくすすんだ。",
+     "en": "We went forward without losing hope until the end."
+    }
+   ]
+  },
+  {
+   "id": "n3-l69-g6",
+   "pattern": "～てみせる",
+   "title": "show determination",
+   "formation": "V-て + みせる",
+   "explanation": "Promise to achieve something and show the result through your actions.",
+   "notes": [
+    "This use often comes with 必ず or きっと. In another context the same form can mean to demonstrate a skill."
+   ],
+   "examples": [
+    {
+     "ja": "次は必ず勝ってみせる。",
+     "kana": "つぎはかならずかってみせる。",
+     "en": "I'll win next time, just watch."
+    },
+    {
+     "ja": "自分の力で夢を実現してみせます。",
+     "kana": "じぶんのちからでゆめをじつげんしてみせます。",
+     "en": "I'll make my dream come true through my own efforts."
+    },
+    {
+     "ja": "難しくても、最後までやってみせる。",
+     "kana": "むずかしくても、さいごまでやってみせる。",
+     "en": "Even if it's hard, I'm determined to see it through."
+    }
+   ]
+  }
+ ]
+}
