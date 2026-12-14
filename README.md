@@ -1,13 +1,13 @@
 # Nihongo Michi (日本語の道) — a structured path to learn Japanese
 
-A website that takes learners from zero to **JLPT N5**, then on to N4 and beyond.
-It follows the lesson order of *Minna no Nihongo*. In each lesson you learn the
+A website that takes learners from zero to **JLPT N5**, then on to **N4 and N3**.
+The first 50 lessons follow *Minna no Nihongo*. N3 adds 25 original themed lessons. In each lesson you learn the
 **vocabulary**, then the **grammar**, then the **kanji**, and finish with a
 **JLPT-style self-assessment**.
 
 ## Status
 
-**N5 and N4 are complete and the website works.** It runs from these files with no build step.
+**The site includes all 75 lessons across N5, N4 and N3.** It runs from these files with no build step.
 
 ### Use it
 
@@ -18,7 +18,7 @@ It follows the lesson order of *Minna no Nihongo*. In each lesson you learn the
 - **AI help:** explanations of wrong answers, questions about grammar, and Sora, an AI conversation tutor you can speak to (Talk topics and a mission for every lesson), using Google's free Gemini through Firebase AI Logic or a learner's own free key. Setup: [docs/ai.md](docs/ai.md).
 - **On your computer:** run `npm start` (or `python3 -m http.server 8000`) in this folder and open http://localhost:8000/.
 
-What learners get: 25 lessons in Minna no Nihongo order (vocabulary → grammar → practice → lesson test → kanji → kanji test → self-check). Words, grammar and the lesson tests are in hiragana and katakana only; kanji are taught and tested separately in each lesson's kanji step (a setting can show kanji everywhere). Also: spaced-repetition reviews, 5 timed checkpoints with reading and listening, a full N5 mock exam with real scoring, search across all words, grammar and kanji, Japanese audio, dark mode, offline use, and progress export/import. How it's built: [docs/site.md](docs/site.md).
+N5 starts with 25 lessons in Minna no Nihongo order (vocabulary → grammar → practice → lesson test → kanji → kanji test → self-check). Words, grammar and the lesson tests are in hiragana and katakana only; kanji are taught and tested separately in each lesson's kanji step (a setting can show kanji everywhere). Also: spaced-repetition reviews, 5 timed checkpoints with reading and listening, a full N5 mock exam with real scoring, search across all words, grammar and kanji, Japanese audio, dark mode, offline use, and progress export/import. How it's built: [docs/site.md](docs/site.md).
 
 N4 continues the same way with lessons 26–50: 1,129 words, 97 grammar points, 166 new kanji, 228 lesson-test questions, checkpoints 6–10 with their own reading and recorded listening, and a JLPT N4 mock exam in the real N4 format (with もんだい5 usage questions, pass mark 90/180).
 
@@ -36,6 +36,7 @@ N4 continues the same way with lessons 26–50: 1,129 words, 97 grammar points, 
 | [data/n5/reading/](data/n5/reading/) | Original reading passages for checkpoints 1–5 and the N5 mock exam (text grammar, short, mid and information passages, 61 questions) |
 | [data/n5/listening/](data/n5/listening/) | Original listening scripts for checkpoints 1–5 and the mock exam (task, point, expression and quick-response; 69 items) |
 | [audio/listening/](audio/listening/) | Recorded audio for every listening item, plus the mock exam's spoken instructions (made with AivisSpeech by [tools/make-audio-aivis.py](tools/make-audio-aivis.py); voices AivisSpeech: morioki, まお, fumifumi) |
+| [data/n3/](data/n3/) | Lessons 51–75, 1,687 words with fill-in exercises, 150 grammar points, 370 kanji, checkpoints 11–15 and five timed mock exams. See the [N3 plan](docs/n3-plan.md) and [practice format](docs/n3-syllabus.md). |
 | [data/n4/](data/n4/) | The N4 course (lessons 26–50): `lessons.json`, `vocab/`, `grammar/`, `kanji.json`, `tests/`, `sentences/` (a fill-in sentence for every word), `reading/` and `listening/` (checkpoints 6–10 and mock 1), and `vocab-questions.json` for the mock exam. Sources for the hand-written parts are in [tools/n4tests/](tools/n4tests/), [tools/sentences/](tools/sentences/) and [tools/sets/n4/](tools/sets/n4/) |
 | [docs/tests.md](docs/tests.md) | Test formats: lesson tests, generated questions, checkpoints, and how the N5 mock exam is put together and scored |
 | [index.html](index.html), [app/](app/) | The website (see [docs/site.md](docs/site.md)) |

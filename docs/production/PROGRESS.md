@@ -2,6 +2,21 @@
 
 Updated incrementally. Newest entry first.
 
+## 2026-12-14 — N3 lessons 51–75
+
+N3 follows the existing course flow. The 25 lessons include 1,687 words with
+fill-in practice, 150 grammar points, 250 lesson questions and 370 kanji.
+Checkpoints 11–15 lead to five timed practice exams and 17 drills. Shared
+placement, study plans, search, progress, reminders and admin views support the
+new level. The N5 and N4 course data stayed unchanged.
+
+- Passed 33 unit tests, 57 browser tests and the separate N3 exam browser suite.
+- Lint, course data checks, audit checklist and CSS comparison passed. All 190
+  N3 audio files decoded successfully with ffmpeg.
+- The Firestore emulator download failed, so the rules suite could not start.
+  Official JLPT format verification and language review remain open. See the
+  [N3 plan](../n3-plan.md) and [syllabus](../n3-syllabus.md).
+
 ## 2026-12-14 — session 9: admin mode + content editor
 
 - **Admin mode**: the admin account (admins/{uid}, checked with `documents:batchGet` so learners get no 404) sees only Dashboard, Content and Preview site, also after a reload (cached per account in `n5-admin`, re-checked in the background; logout forgets it). Fixes "reload shows the learner site".

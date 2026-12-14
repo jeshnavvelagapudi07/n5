@@ -1,5 +1,7 @@
 # Nihongo Michi (日本語の道) — the complete guide, from 0 to 100
 
+> **December 2026 update** — Lessons 51–75 are now available. Sections 13 and 14 below record the original N3 brief. See the [N3 plan](n3-plan.md) for implementation status and remaining verification.
+
 This one file explains the whole project: what it is, what was built and how, where every file and
 setting lives, which keys exist and where they are kept, how to run and test it, and **exactly what to do
 next (JLPT N3)**, step by step, for another AI coding agent (OpenAI Codex, Google Antigravity) or a person.
