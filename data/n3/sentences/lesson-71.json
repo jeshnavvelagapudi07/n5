@@ -5,7 +5,7 @@
   {
    "id": "s-n3-l71-v1",
    "word": "n3-l71-v1",
-   "q": "でんちを（　）する。",
+   "q": "電池が切れそうなので、スマホを（　）しておこう。",
    "choices": [
     "じゅうでん",
     "ぶた",
@@ -13,12 +13,12 @@
     "きかく"
    ],
    "answer": 0,
-   "en": "じゅうでん (juuden) — charging (electrically)"
+   "en": "My phone battery is low, so I'll charge it."
   },
   {
    "id": "s-n3-l71-v2",
    "word": "n3-l71-v2",
-   "q": "きかいの（　）をくらべる。",
+   "q": "値段は同じでも、二台のパソコンは（　）が違う。",
    "choices": [
     "せいのう",
     "ちょうさ",
@@ -26,12 +26,12 @@
     "りそう"
    ],
    "answer": 0,
-   "en": "せいのう (seinou) — ability; performance; efficiency"
+   "en": "These computers cost the same but differ in performance."
   },
   {
    "id": "s-n3-l71-v3",
    "word": "n3-l71-v3",
-   "q": "ネットに（　）する。",
+   "q": "プリンターをパソコンに（　）してから使う。",
    "choices": [
     "せつぞく",
     "わだい",
@@ -39,12 +39,12 @@
     "わかもの"
    ],
    "answer": 0,
-   "en": "せつぞく (setsuzoku) — connection; attachment; union"
+   "en": "I connect the printer to the computer before use."
   },
   {
    "id": "s-n3-l71-v4",
    "word": "n3-l71-v4",
-   "q": "けいたいで（　）する。",
+   "q": "山の中では、電波が弱くて（　）が途切れる。",
    "choices": [
     "つうしん",
     "はかい",
@@ -52,12 +52,12 @@
     "かしだし"
    ],
    "answer": 0,
-   "en": "つうしん (tsuushin) — correspondence; communication; transmission"
+   "en": "Weak signals interrupt communications in the mountains."
   },
   {
    "id": "s-n3-l71-v5",
    "word": "n3-l71-v5",
-   "q": "でんきの（　）りょうにおうじてりょうきんがかわります。",
+   "q": "この教室では授業中の携帯電話の（　）は禁止だ。",
    "choices": [
     "しよう",
     "しょざいち",
@@ -65,12 +65,12 @@
     "がくしゅう"
    ],
    "answer": 0,
-   "en": "The price varies according to how much electricity you use."
+   "en": "Mobile phone use is banned during class in this room."
   },
   {
    "id": "s-n3-l71-v6",
    "word": "n3-l71-v6",
-   "q": "あたらしいきのうをつかうにはアプリのこうしんがひつようです。こうしんごもほぞんしたしゃしんはのこりますが、つうちのじかんは（　）しなおしてください。",
+   "q": "画面が暗いので、明るさの（　）を変えた。",
    "choices": [
     "せってい",
     "はいたつ",
@@ -78,12 +78,12 @@
     "こうげい"
    ],
    "answer": 0,
-   "en": "Update the app for new features. Photos remain but you need to set notification times again."
+   "en": "The screen was dark, so I changed the brightness setting."
   },
   {
    "id": "s-n3-l71-v7",
    "word": "n3-l71-v7",
-   "q": "なまえを（　）する。",
+   "q": "会員として（　）すると、次回から割引が受けられる。",
    "choices": [
     "とうろく",
     "かち",
@@ -91,12 +91,12 @@
     "だいじん"
    ],
    "answer": 0,
-   "en": "とうろく (touroku) — registration; accession; register"
+   "en": "Register as a member for discounts from your next visit."
   },
   {
    "id": "s-n3-l71-v8",
    "word": "n3-l71-v8",
-   "q": "ぶんしょを（　）する。",
+   "q": "会議用の資料をパソコンで（　）した。",
    "choices": [
     "さくせい",
     "にゅうし",
@@ -104,12 +104,12 @@
     "えがお"
    ],
    "answer": 0,
-   "en": "さくせい (sakusei) — making (a report, plan, contract, etc.); drawing up; writing out"
+   "en": "I created the meeting materials on my computer."
   },
   {
    "id": "s-n3-l71-v9",
    "word": "n3-l71-v9",
-   "q": "けっかをかみに（　）する。",
+   "q": "表のデータを別のファイルに（　）した。",
    "choices": [
     "しゅつりょく",
     "けんとう",
@@ -117,12 +117,12 @@
     "しゅうごう"
    ],
    "answer": 0,
-   "en": "しゅつりょく (shutsuryoku) — output (electrical, signal, etc.)"
+   "en": "I exported the table data to a separate file."
   },
   {
    "id": "s-n3-l71-v10",
    "word": "n3-l71-v10",
-   "q": "がめんに（　）する。",
+   "q": "番号を入力すると、画面に名前が（　）される。",
    "choices": [
     "ひょうじ",
     "ぎろん",
@@ -130,12 +130,12 @@
     "やくしゃ"
    ],
    "answer": 0,
-   "en": "ひょうじ (hyouji) — indication; expression; showing"
+   "en": "Enter a number and the name appears on screen."
   },
   {
    "id": "s-n3-l71-v11",
    "word": "n3-l71-v11",
-   "q": "ふようなしゃしんを（　）する。",
+   "q": "もう使わないファイルをすべて（　）した。",
    "choices": [
     "さくじょ",
     "いんかん",
@@ -143,12 +143,12 @@
     "ひなんじょ"
    ],
    "answer": 0,
-   "en": "さくじょ (sakujo) — deletion; elimination; erasure"
+   "en": "I deleted all the files I no longer use."
   },
   {
    "id": "s-n3-l71-v12",
    "word": "n3-l71-v12",
-   "q": "（　）はいちまいにつきじゅうえんです。",
+   "q": "この写真を紙にカラーで（　）してください。",
    "choices": [
     "いんさつ",
     "ほけん",
@@ -156,12 +156,12 @@
     "ていあん"
    ],
    "answer": 0,
-   "en": "Printing costs ten yen per sheet."
+   "en": "Please print this photo on paper in color."
   },
   {
    "id": "s-n3-l71-v13",
    "word": "n3-l71-v13",
-   "q": "ことばを（　）する。",
+   "q": "店の名前を入力して、場所を（　）した。",
    "choices": [
     "けんさく",
     "とどけさき",
@@ -169,12 +169,12 @@
     "げんご"
    ],
    "answer": 0,
-   "en": "けんさく (kensaku) — looking up (e.g. a word in a dictionary); search (e.g. on the Internet); retrieval (of information)"
+   "en": "I entered the store name to search for its location."
   },
   {
    "id": "s-n3-l71-v14",
    "word": "n3-l71-v14",
-   "q": "メールを（　）する。",
+   "q": "メールを（　）する前に、宛先を確認しよう。",
    "choices": [
     "そうしん",
     "にゅうじょう",
@@ -182,12 +182,12 @@
     "ちんぎん"
    ],
    "answer": 0,
-   "en": "そうしん (soushin) — transmission; sending"
+   "en": "Check the recipient before sending an email."
   },
   {
    "id": "s-n3-l71-v15",
    "word": "n3-l71-v15",
-   "q": "メールを（　）する。",
+   "q": "メールを（　）すると、携帯の音が鳴る。",
    "choices": [
     "じゅしん",
     "じょうだん",
@@ -195,12 +195,12 @@
     "ちかみち"
    ],
    "answer": 0,
-   "en": "じゅしん (jushin) — receiving (a message, letter, email, etc.); reception (radio, TV, etc.)"
+   "en": "My phone makes a sound when it receives an email."
   },
   {
    "id": "s-n3-l71-v16",
    "word": "n3-l71-v16",
-   "q": "みじかい（　）をみる。",
+   "q": "子供が初めて歩く様子を（　）に撮った。",
    "choices": [
     "どうが",
     "しはつ",
@@ -208,12 +208,12 @@
     "ろうじん"
    ],
    "answer": 0,
-   "en": "どうが (douga) — video (esp. digital); video clip; clip"
+   "en": "I recorded a video of my child's first steps."
   },
   {
    "id": "s-n3-l71-v17",
    "word": "n3-l71-v17",
-   "q": "（　）をほぞんする。",
+   "q": "写真の（　）を大きくすると、遠くの山も見える。",
    "choices": [
     "がぞう",
     "しんさつ",
@@ -221,12 +221,12 @@
     "ちょうない"
    ],
    "answer": 0,
-   "en": "がぞう (gazou) — image; picture; portrait"
+   "en": "Enlarge the photo and you can see distant mountains too."
   },
   {
    "id": "s-n3-l71-v18",
    "word": "n3-l71-v18",
-   "q": "ふるい（　）でとる。",
+   "q": "祖父は今でもカメラのことを（　）と呼ぶ。",
    "choices": [
     "しゃしんき",
     "まちあわせ",
@@ -234,12 +234,12 @@
     "いっぽう"
    ],
    "answer": 0,
-   "en": "しゃしんき (shashinki) — (photographic) camera"
+   "en": "My grandfather still calls a camera a shashinki."
   },
   {
    "id": "s-n3-l71-v19",
    "word": "n3-l71-v19",
-   "q": "（　）をまもるためパスワードをかえる。",
+   "q": "住所や電話番号などの（　）は公開しないでください。",
    "choices": [
     "こじんじょうほう",
     "せいねんがっぴ",
@@ -247,12 +247,12 @@
     "そだちざかり"
    ],
    "answer": 0,
-   "en": "こじんじょうほう (kojinjouhou) — personal information"
+   "en": "Please keep personal information like addresses and phone numbers private."
   },
   {
    "id": "s-n3-l71-v20",
    "word": "n3-l71-v20",
-   "q": "こじんじょうほうをまもるため（　）をかえる。",
+   "q": "ログインには名前と秘密の（　）が必要だ。",
    "choices": [
     "パスワード",
     "けつあつ",
@@ -260,12 +260,12 @@
     "せんぽう"
    ],
    "answer": 0,
-   "en": "パスワード (pasuwaado) — password"
+   "en": "You need your name and a secret password to log in."
   },
   {
    "id": "s-n3-l71-v21",
    "word": "n3-l71-v21",
-   "q": "とくべつな（　）をにゅうりょくする。",
+   "q": "星の形の（　）を使って大切な所を示した。",
    "choices": [
     "きごう",
     "ふうけいが",
@@ -273,12 +273,12 @@
     "とうばん"
    ],
    "answer": 0,
-   "en": "きごう (kigou) — sign; symbol; mark"
+   "en": "I marked important sections with a star symbol."
   },
   {
    "id": "s-n3-l71-v22",
    "word": "n3-l71-v22",
-   "q": "このきしゅにも（　）する。",
+   "q": "このアプリは日本語と英語の両方に（　）している。",
    "choices": [
     "たいおう",
     "てにもつ",
@@ -286,12 +286,12 @@
     "さくしゃ"
    ],
    "answer": 0,
-   "en": "たいおう (taiou) — correspondence (to); equivalence"
+   "en": "This app supports both Japanese and English."
   },
   {
    "id": "s-n3-l71-v23",
    "word": "n3-l71-v23",
-   "q": "きかいは（　）にうごく。",
+   "q": "修理した後、パソコンが（　）に動くか確かめた。",
    "choices": [
     "せいじょう",
     "にがて",
@@ -299,12 +299,12 @@
     "ひんこん"
    ],
    "answer": 0,
-   "en": "せいじょう (seijou) — normal; regular"
+   "en": "After repairs I checked that the computer worked normally."
   },
   {
    "id": "s-n3-l71-v24",
    "word": "n3-l71-v24",
-   "q": "（　）でほぞんされるから、まいかいボタンをおさないですむ。",
+   "q": "人が近づくと、ドアが（　）で開く。",
    "choices": [
     "じどう",
     "てんじょう",
@@ -312,12 +312,12 @@
     "こうろん"
    ],
    "answer": 0,
-   "en": "It saves automatically, so you don't need to press a button each time."
+   "en": "The door opens automatically when someone approaches."
   },
   {
    "id": "s-n3-l71-v25",
    "word": "n3-l71-v25",
-   "q": "（　）にほぞんされる。",
+   "q": "時間になると電源が（　）に切れる。",
    "choices": [
     "じどうてき",
     "こうてき",
@@ -325,25 +325,25 @@
     "おとく"
    ],
    "answer": 0,
-   "en": "じどうてき (jidouteki) — automatic"
+   "en": "The power switches off automatically at the set time."
   },
   {
    "id": "s-n3-l71-v26",
    "word": "n3-l71-v26",
-   "q": "ポケットから（　）をだす。",
+   "q": "スマートフォンを短く言うと「（　）」になる。",
    "choices": [
     "スマホ",
-    "たね",
-    "ひなんじょ",
-    "しる"
+    "ふりがな",
+    "ひらがな",
+    "カタカナ"
    ],
    "answer": 0,
-   "en": "スマホ (sumaho) — smartphone; smart phone"
+   "en": "The short form of sumaatofon is sumaho."
   },
   {
    "id": "s-n3-l71-v27",
    "word": "n3-l71-v27",
-   "q": "（　）でちずをみる。",
+   "q": "電話もネットも使える（　）をポケットに入れた。",
    "choices": [
     "スマートフォン",
     "おどろき",
@@ -351,12 +351,12 @@
     "えんしゅつ"
    ],
    "answer": 0,
-   "en": "スマートフォン (sumaatofon) — smartphone; smart phone"
+   "en": "I put my smartphone, which I can use for calls and internet access, in my pocket."
   },
   {
    "id": "s-n3-l71-v28",
    "word": "n3-l71-v28",
-   "q": "（　）ででんわする。",
+   "q": "外出先から自分の（　）で家に電話した。",
    "choices": [
     "けいたいでんわ",
     "かんごし",
@@ -364,12 +364,12 @@
     "しゃしんか"
    ],
    "answer": 0,
-   "en": "けいたいでんわ (keitaidenwa) — mobile phone; cell phone"
+   "en": "I called home on my mobile phone while out."
   },
   {
    "id": "s-n3-l71-v29",
    "word": "n3-l71-v29",
-   "q": "（　）のじょうほうがぜんぶただしいとはかぎらない。",
+   "q": "今では（　）で映画の切符も買える。",
    "choices": [
     "ネット",
     "はいたつ",
@@ -377,12 +377,12 @@
     "ひとりっこ"
    ],
    "answer": 0,
-   "en": "Not everything online is necessarily true."
+   "en": "You can now even buy movie tickets online."
   },
   {
    "id": "s-n3-l71-v30",
    "word": "n3-l71-v30",
-   "q": "こうしき（　）をひらく。",
+   "q": "旅行の予約ができるウェブ（　）を探した。",
    "choices": [
     "サイト",
     "すうじつ",
@@ -390,12 +390,12 @@
     "おやつ"
    ],
    "answer": 0,
-   "en": "サイト (saito) — site"
+   "en": "I looked for a website where I could book trips."
   },
   {
    "id": "s-n3-l71-v31",
    "word": "n3-l71-v31",
-   "q": "かいしゃの（　）をみる。",
+   "q": "学校の公式（　）に入試の日程が出た。",
    "choices": [
     "ホームページ",
     "しょくいん",
@@ -403,12 +403,12 @@
     "しゃっきん"
    ],
    "answer": 0,
-   "en": "ホームページ (hoomupeeji) — home page (of a website or browser); homepage"
+   "en": "The exam schedule appeared on the school's official website."
   },
   {
    "id": "s-n3-l71-v32",
    "word": "n3-l71-v32",
-   "q": "メールの（　）をかく。",
+   "q": "連絡用のメール（　）を教えてください。",
    "choices": [
     "アドレス",
     "そうぞう",
@@ -416,12 +416,12 @@
     "しょどう"
    ],
    "answer": 0,
-   "en": "アドレス (adoresu) — address"
+   "en": "Please give me an email address to reach you."
   },
   {
    "id": "s-n3-l71-v33",
    "word": "n3-l71-v33",
-   "q": "（　）にファイルをいれる。",
+   "q": "写真を月ごとに別の（　）に入れて保存した。",
    "choices": [
     "フォルダ",
     "めいさく",
@@ -429,12 +429,12 @@
     "きょうそう"
    ],
    "answer": 0,
-   "en": "フォルダ (foruda) — folder"
+   "en": "I saved each month's photos in a separate folder."
   },
   {
    "id": "s-n3-l71-v34",
    "word": "n3-l71-v34",
-   "q": "この（　）はひらくごとにしゃしんがかわる。",
+   "q": "単語を覚えるための（　）をスマホに入れた。",
    "choices": [
     "アプリ",
     "ちょうない",
@@ -442,12 +442,12 @@
     "せいちょうき"
    ],
    "answer": 0,
-   "en": "This app shows a different photo each time you open it."
+   "en": "I installed a vocabulary app on my phone."
   },
   {
    "id": "s-n3-l71-v35",
    "word": "n3-l71-v35",
-   "q": "あたらしい（　）をどうにゅうする。",
+   "q": "病院の予約（　）が故障し、ネット予約が止まった。",
    "choices": [
     "システム",
     "せいふ",
@@ -455,12 +455,12 @@
     "くらし"
    ],
    "answer": 0,
-   "en": "システム (shisutemu) — system"
+   "en": "The hospital booking system broke down, stopping online reservations."
   },
   {
    "id": "s-n3-l71-v36",
    "word": "n3-l71-v36",
-   "q": "（　）をかいてうごかす。",
+   "q": "計算を自動で行う（　）を自分で書いた。",
    "choices": [
     "プログラム",
     "しちょうしゃ",
@@ -468,12 +468,12 @@
     "かんせん"
    ],
    "answer": 0,
-   "en": "プログラム (puroguramu) — program (of events, music, etc.); programme"
+   "en": "I wrote a program to perform calculations automatically."
   },
   {
    "id": "s-n3-l71-v37",
    "word": "n3-l71-v37",
-   "q": "（　）をこうしんする。",
+   "q": "このパソコンには編集用の（　）が入っている。",
    "choices": [
     "ソフトウェア",
     "ごがく",
@@ -481,12 +481,12 @@
     "せんでん"
    ],
    "answer": 0,
-   "en": "ソフトウェア (sofutouea) — software"
+   "en": "This computer has editing software installed."
   },
   {
    "id": "s-n3-l71-v38",
    "word": "n3-l71-v38",
-   "q": "（　）でもじをうつ。",
+   "q": "両手で（　）のキーをすばやく打った。",
    "choices": [
     "キーボード",
     "しょくひ",
@@ -494,12 +494,12 @@
     "しゃざい"
    ],
    "answer": 0,
-   "en": "キーボード (kiiboodo) — keyboard (of a computer, typewriter, etc.)"
+   "en": "I typed quickly on the keyboard with both hands."
   },
   {
    "id": "s-n3-l71-v39",
    "word": "n3-l71-v39",
-   "q": "（　）とけいをつかう。",
+   "q": "昔の写真を（　）化してパソコンに保存した。",
    "choices": [
     "デジタル",
     "たいそう",
@@ -507,12 +507,12 @@
     "たいわ"
    ],
    "answer": 0,
-   "en": "デジタル (dejitaru) — digital"
+   "en": "I digitized old photos and saved them on my computer."
   },
   {
    "id": "s-n3-l71-v40",
    "word": "n3-l71-v40",
-   "q": "しりょうを（　）する。",
+   "q": "動画を（　）しておけば、電波がなくても見られる。",
    "choices": [
     "ダウンロード",
     "ちょうき",
@@ -520,12 +520,12 @@
     "がいしょく"
    ],
    "answer": 0,
-   "en": "ダウンロード (daunroodo) — download"
+   "en": "Download the video and you can watch it without a signal."
   },
   {
    "id": "s-n3-l71-v41",
    "word": "n3-l71-v41",
-   "q": "（　）でじゅぎょうをうける。",
+   "q": "自宅から（　）で授業に参加した。",
    "choices": [
     "オンライン",
     "じまん",
@@ -533,12 +533,12 @@
     "せいか"
    ],
    "answer": 0,
-   "en": "オンライン (onrain) — online"
+   "en": "I attended class online from home."
   },
   {
    "id": "s-n3-l71-v42",
    "word": "n3-l71-v42",
-   "q": "サイトに（　）する。",
+   "q": "学校のサイトに（　）しようとしたが、開けなかった。",
    "choices": [
     "アクセス",
     "ものがたり",
@@ -546,12 +546,12 @@
     "こうしん"
    ],
    "answer": 0,
-   "en": "アクセス (akusesu) — access (to a place, esp. using public transport)"
+   "en": "I tried accessing the school website but couldn't open it."
   },
   {
    "id": "s-n3-l71-v43",
    "word": "n3-l71-v43",
-   "q": "きかいの（　）をまなぶ。",
+   "q": "新しいカメラの（　）を説明書で調べた。",
    "choices": [
     "つかいかた",
     "しゅうしょくかつどう",
@@ -559,12 +559,12 @@
     "さんかしゃ"
    ],
    "answer": 0,
-   "en": "つかいかた (tsukaikata) — way of using (something); way to use; how to use"
+   "en": "I checked the manual to learn how to use my new camera."
   },
   {
    "id": "s-n3-l71-v44",
    "word": "n3-l71-v44",
-   "q": "どうぐをていねいに（　）。",
+   "q": "大切なデータを（　）時は注意が必要だ。",
    "choices": [
     "あつかう",
     "あせる",
@@ -572,12 +572,12 @@
     "ちらかる"
    ],
    "answer": 0,
-   "en": "あつかう (atsukau) — to deal with (a person); to treat; to handle"
+   "en": "You need to be careful when handling important data."
   },
   {
    "id": "s-n3-l71-v45",
    "word": "n3-l71-v45",
-   "q": "でんせんを（　）。",
+   "q": "この線でパソコンとテレビを（　）ことができる。",
    "choices": [
     "つなぐ",
     "はなれる",
@@ -585,12 +585,12 @@
     "おうじる"
    ],
    "answer": 0,
-   "en": "つなぐ (tsunagu) — to connect; to link together"
+   "en": "This cable connects a computer to a TV."
   },
   {
    "id": "s-n3-l71-v46",
    "word": "n3-l71-v46",
-   "q": "でんちのために（　）をつかう。",
+   "q": "スマホの電池が切れたので、（　）を借りた。",
    "choices": [
     "じゅうでんき",
     "にってい",
@@ -598,12 +598,12 @@
     "じじつ"
    ],
    "answer": 0,
-   "en": "じゅうでんき (juudenki) — (battery) charger; AC adapter"
+   "en": "My phone battery died, so I borrowed a charger."
   },
   {
    "id": "s-n3-l71-v47",
    "word": "n3-l71-v47",
-   "q": "（　）でぶんしょうをつくる。",
+   "q": "人の言葉を理解する（　）の研究が進んでいる。",
    "choices": [
     "じんこうちのう",
     "ほね",
@@ -611,12 +611,12 @@
     "あそび"
    ],
    "answer": 0,
-   "en": "じんこうちのう (jinkouchinou) — artificial intelligence; AI"
+   "en": "Research on artificial intelligence that understands human language is advancing."
   },
   {
    "id": "s-n3-l71-v48",
    "word": "n3-l71-v48",
-   "q": "アプリの（　）がふえる。",
+   "q": "このサービスの（　）は百万人をこえた。",
    "choices": [
     "りようしゃ",
     "かたがた",
@@ -624,12 +624,12 @@
     "きょうふ"
    ],
    "answer": 0,
-   "en": "りようしゃ (riyousha) — user; end-user; consumer"
+   "en": "This service now has over a million users."
   },
   {
    "id": "s-n3-l71-v49",
    "word": "n3-l71-v49",
-   "q": "ばんぐみを（　）する。",
+   "q": "留守中のテレビ番組を（　）して後で見た。",
    "choices": [
     "ろくが",
     "とうけい",
@@ -637,12 +637,12 @@
     "げっきゅう"
    ],
    "answer": 0,
-   "en": "ろくが (rokuga) — (video) recording"
+   "en": "I recorded a TV show while away and watched it later."
   },
   {
    "id": "s-n3-l71-v50",
    "word": "n3-l71-v50",
-   "q": "とけいの（　）をこうかんする。",
+   "q": "時計が止まったので、新しい単三の（　）を入れた。",
    "choices": [
     "かんでんち",
     "はきけ",
@@ -650,12 +650,12 @@
     "かだい"
    ],
    "answer": 0,
-   "en": "かんでんち (kandenchi) — dry cell battery"
+   "en": "The clock stopped, so I put in a new AA battery."
   },
   {
    "id": "s-n3-l71-v51",
    "word": "n3-l71-v51",
-   "q": "きろくを（　）する。",
+   "q": "古いパソコンを売る前にデータを完全に（　）した。",
    "choices": [
     "しょうきょ",
     "げいじゅつ",
@@ -663,12 +663,12 @@
     "かがいかつどう"
    ],
    "answer": 0,
-   "en": "しょうきょ (shoukyo) — erasure; deletion; elimination"
+   "en": "I erased all data before selling my old computer."
   },
   {
    "id": "s-n3-l71-v52",
    "word": "n3-l71-v52",
-   "q": "おんがくを（　）する。",
+   "q": "録音した声をもう一度（　）して聞いた。",
    "choices": [
     "さいせい",
     "じょうけん",
@@ -676,12 +676,12 @@
     "おさななじみ"
    ],
    "answer": 0,
-   "en": "さいせい (saisei) — restoration to life; coming to life again; resuscitation"
+   "en": "I played back the recorded voice to hear it again."
   },
   {
    "id": "s-n3-l71-v53",
    "word": "n3-l71-v53",
-   "q": "データを（　）。",
+   "q": "このアプリは大きな画像を（　）のに時間がかかる。",
    "choices": [
     "よみこむ",
     "しめす",
@@ -689,12 +689,12 @@
     "なおす"
    ],
    "answer": 0,
-   "en": "よみこむ (yomikomu) — to read thoroughly; to read repeatedly"
+   "en": "This app takes time to load large images."
   },
   {
    "id": "s-n3-l71-v54",
    "word": "n3-l71-v54",
-   "q": "でんわの（　）がこむ。",
+   "q": "インターネットの（　）が混んでいて、通信が遅い。",
    "choices": [
     "かいせん",
     "かんさつ",
@@ -702,12 +702,12 @@
     "ひつようせい"
    ],
    "answer": 0,
-   "en": "かいせん (kaisen) — circuit; line"
+   "en": "Internet traffic is heavy and the connection is slow."
   },
   {
    "id": "s-n3-l71-v55",
    "word": "n3-l71-v55",
-   "q": "こしょうして（　）をはらう。",
+   "q": "壊れた画面の（　）は、新品を買うより安かった。",
    "choices": [
     "しゅうりだい",
     "ばめん",
@@ -715,12 +715,12 @@
     "こうぶつ"
    ],
    "answer": 0,
-   "en": "しゅうりだい (shuuridai) — cost of repairs"
+   "en": "Repairing the broken screen cost less than buying a new one."
   },
   {
    "id": "s-n3-l71-v56",
    "word": "n3-l71-v56",
-   "q": "（　）のけいたいをかう。",
+   "q": "先週発売されたばかりの（　）のカメラを買った。",
    "choices": [
     "さいしんがた",
     "じゅんい",
@@ -728,12 +728,12 @@
     "いのち"
    ],
    "answer": 0,
-   "en": "さいしんがた (saishingata) — latest model; newest model; latest type"
+   "en": "I bought the latest camera model released just last week."
   },
   {
    "id": "s-n3-l71-v57",
    "word": "n3-l71-v57",
-   "q": "えいぞうの（　）がよい。",
+   "q": "映像の（　）が良く、細かい文字まで読める。",
    "choices": [
     "がしつ",
     "たより",
@@ -741,12 +741,12 @@
     "はっそう"
    ],
    "answer": 0,
-   "en": "がしつ (gashitsu) — image quality (film, video, etc.)"
+   "en": "The image quality is so good I can read tiny letters."
   },
   {
    "id": "s-n3-l71-v58",
    "word": "n3-l71-v58",
-   "q": "メールを（　）する。",
+   "q": "届いたメールを、そのまま部長に（　）した。",
    "choices": [
     "てんそう",
     "ゆだん",
@@ -754,12 +754,12 @@
     "ずつう"
    ],
    "answer": 0,
-   "en": "てんそう (tensou) — transfer (of a call, patient, etc.); forwarding (a letter, email, etc.); redirection"
+   "en": "I forwarded the email to my department head unchanged."
   },
   {
    "id": "s-n3-l71-v59",
    "word": "n3-l71-v59",
-   "q": "どうぐの（　）をしる。",
+   "q": "使ってみて初めて、この道具の（　）が分かった。",
    "choices": [
     "べんりさ",
     "はっしゃ",
@@ -767,12 +767,12 @@
     "みだし"
    ],
    "answer": 0,
-   "en": "べんりさ (benrisa) — convenience; handiness; usefulness"
+   "en": "Only after trying this tool did I appreciate its convenience."
   },
   {
    "id": "s-n3-l71-v60",
    "word": "n3-l71-v60",
-   "q": "おとがおおきすぎたら、（　）をさげればいいだけだ。",
+   "q": "テレビの音が大きすぎたので、（　）を下げた。",
    "choices": [
     "おんりょう",
     "かおり",
@@ -780,12 +780,12 @@
     "ちいき"
    ],
    "answer": 0,
-   "en": "If it's too loud, just turn down the volume."
+   "en": "The TV was too loud, so I lowered the volume."
   },
   {
    "id": "s-n3-l71-v61",
    "word": "n3-l71-v61",
-   "q": "にほんごの（　）をする。",
+   "q": "手で打つより、声での（　）のほうが速い。",
    "choices": [
     "もじにゅうりょく",
     "ちょうへん",
@@ -793,12 +793,12 @@
     "らんおう"
    ],
    "answer": 0,
-   "en": "もじにゅうりょく (mojinyuuryoku) — text entry; character entry"
+   "en": "Entering text by voice is faster than typing by hand."
   },
   {
    "id": "s-n3-l71-v62",
    "word": "n3-l71-v62",
-   "q": "パソコンを（　）する。",
+   "q": "画面が動かなくなり、パソコンを（　）した。",
    "choices": [
     "さいきどう",
     "とうふ",
@@ -806,7 +806,7 @@
     "ひざ"
    ],
    "answer": 0,
-   "en": "さいきどう (saikidou) — restart; reboot"
+   "en": "The screen froze, so I restarted the computer."
   }
  ]
 }

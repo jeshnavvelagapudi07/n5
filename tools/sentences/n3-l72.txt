@@ -1,62 +1,62 @@
-n3-l72-v1|しんぶんの（　）をよむ。|きじ|しょうじょ|げいじゅつ|みずうみ|きじ (kiji) — article; news story; report
-n3-l72-v2|テレビでじけんを（　）する。|ほうどう|とりひきさき|たんとう|ひさいち|ほうどう (houdou) — report (of news); reporting; news
-n3-l72-v3|げんばで（　）する。|しゅざい|さいかい|えいようし|へんか|しゅざい (shuzai) — gathering material (for an article, novel, etc.); collecting information; covering (an event, incident, etc.)
-n3-l72-v4|（　）ちょうはすこしおくれるとのことです。|へんしゅう|しょうがい|ちょうせい|きょういくひ|The editor says they'll be a little late.
-n3-l72-v5|どくしゃからみれば、（　）がすこしながい。|みだし|けんせつ|そだち|けんさく|From a reader's point of view, the headline is a little long.
-n3-l72-v6|（　）のニュースをきく。|さいしん|こうしん|つきあい|ひょうげんりょく|さいしん (saishin) — latest; newest; late-breaking (news)
-n3-l72-v7|じょうほうを（　）する。|こうかい|しゅうごう|しげんごみ|こうつうきかん|こうかい (koukai) — opening to the public; making available to the public; exhibiting
-n3-l72-v8|だいじんが（　）をひらく。|かいけん|かたこり|えいようし|じどう|かいけん (kaiken) — interview; audience; meeting
-n3-l72-v9|きしゃが（　）にでる。|きしゃかいけん|おうぼ|ほうこく|ごぞんじ|きしゃかいけん (kishakaiken) — press conference; news conference
-n3-l72-v10|ひとまえで（　）する。|えんぜつ|きずな|せいねん|すな|えんぜつ (enzetsu) — speech; address
-n3-l72-v11|けっかを（　）する。|よそう|とざん|ぶっし|ねさげ|よそう (yosou) — expectation; anticipation; prediction
-n3-l72-v12|じけんの（　）をさがす。|しょうこ|たいせん|ちく|かふん|しょうこ (shouko) — evidence; proof
-n3-l72-v13|よろんを（　）する。|ちょうさ|がいこくじん|けっか|てんいん|ちょうさ (chousa) — investigation; examination; inquiry
-n3-l72-v14|（　）でじんこうのかずをみる。|とうけい|じんこうちのう|こうがい|とうあん|とうけい (toukei) — statistics
-n3-l72-v15|とうけいでじんこうの（　）をみる。|かず|きょうりょく|よごれ|ちかどう|かず (kazu) — number; amount
-n3-l72-v16|テレビの（　）からてがみがきた。|しちょうしゃ|みちじゅん|もうふ|さっか|しちょうしゃ (shichousha) — viewer (esp. of television, streaming video content); audience; viewership
-n3-l72-v17|ぶんしょうの（　）がかたる。|ひっしゃ|もんく|ひなんじょ|てんこう|ひっしゃ (hissha) — writer; author
-n3-l72-v18|このしゃしんからみると、（　）はかなりくらかったようだ。|げんば|しゃどう|うんてんめんきょ|ぶっし|Judging from this picture, the scene seems to have been quite dark.
-n3-l72-v19|じこの（　）をたすける。|ひがいしゃ|しょくぎょう|かんきょうもんだい|なかよし|ひがいしゃ (higaisha) — victim; injured party; sufferer
-n3-l72-v20|しんこくな（　）になる。|じたい|かだい|まんいん|うんきゅう|じたい (jitai) — situation; (present) state of affairs; circumstances
-n3-l72-v21|じこを（　）する。|もくげき|きゅうじん|うんきゅう|しゅうにゅう|もくげき (mokugeki) — witnessing; observing; sighting
-n3-l72-v22|（　）をふせぐ。|はんざい|ほうめん|ほぞん|ちく|はんざい (hanzai) — crime; offence; offense
-n3-l72-v23|はんにんを（　）する。|たいほ|げき|がっき|ぎょうむ|たいほ (taiho) — arrest; apprehension; capture
-n3-l72-v24|（　）にきをつける。|さぎ|みうち|めじるし|かくご|さぎ (sagi) — fraud; swindle; graft
-n3-l72-v25|きじの（　）をたしかめる。|じょうほうげん|さいかい|アレルギー|しょくいん|じょうほうげん (jouhougen) — source of information; intelligence source
-n3-l72-v26|せんしゅに（　）する。|インタビュー|さつえい|りょうきん|さいちょうせん|インタビュー (intabyuu) — interview (on television, in a newspaper, etc.)
-n3-l72-v27|まいしゅう（　）をかう。|しゅうかんし|ほどう|かおり|しゃっきん|しゅうかんし (shuukanshi) — weekly (publication); weekly magazine; weekly journal
-n3-l72-v28|しょうひんを（　）する。|せんでん|ちんぎん|ぜいかん|ぼうさい|せんでん (senden) — publicity; advertisement; advertising
-n3-l72-v29|（　）でとうひょうする。|せんきょ|たっせい|こきゃく|クラブ|せんきょ (senkyo) — election
-n3-l72-v30|くにの（　）になる。|だいじん|さいしんがた|あせ|ほうもん|だいじん (daijin) — cabinet minister
-n3-l72-v31|せんきょの（　）をえらぶ。|こうほ|さくげん|さんぎょう|さいばい|こうほ (kouho) — candidate; contender; prospect
-n3-l72-v32|（　）がせいさくをはっぴょうする。|せいふ|けんぶつにん|しつ|ひとりぐらし|せいふ (seifu) — government; administration; ministry
-n3-l72-v33|さくひんを（　）する。|ひょうか|しばい|ちょうない|もうふ|ひょうか (hyouka) — valuation; appraisal; evaluation
-n3-l72-v34|ほんを（　）する。|しゅっぱん|おやこ|やくそくごと|ふうふ|しゅっぱん (shuppan) — publication
-n3-l72-v35|（　）でざっしをつくる。|ざっししゃ|しゃしょう|やるき|おおよろこび|ざっししゃ (zasshisha) — magazine (company)
-n3-l72-v36|（　）でしんぶんをつくる。|しんぶんしゃ|かいそく|しはつ|しゅうごう|しんぶんしゃ (shinbunsha) — newspaper company
-n3-l72-v37|しんせいひんを（　）する。|はつばい|アレルギー|ふで|でんりょく|はつばい (hatsubai) — sale; offering for sale; putting on sale
-n3-l72-v38|しんぶんがじけんを（　）。|ほうじる|あわてる|みにつく|あつかう|ほうじる (houjiru) — to report; to inform
-n3-l72-v39|ニュースが（　）。|ながれる|おこる|おいこす|かかわる|ながれる (nagareru) — to stream; to flow (liquid, time, etc.); to run (ink)
-n3-l72-v40|ラジオできょくを（　）。|ながす|かきなおす|よわる|まかせる|ながす (nagasu) — to drain; to pour; to run
-n3-l72-v41|（　）あめらしい。|どうやら|おもいきって|えんりょなく|しだいに|どうやら (douyara) — possibly; apparently; (seem) likely
-n3-l72-v42|（　）ひゃくにんがあつまった。|およそ|こんご|ついに|さきほど|およそ (oyoso) — about; roughly; approximately
-n3-l72-v43|（　）さんねんかかる。|やく|わくわく|ますます|いつのまにか|やく (yaku) — approximately; about
-n3-l72-v44|（　）あすははれるだろう。|おそらく|いままで|いつのまにか|ふたたび|おそらく (osoraku) — probably; (most) likely; in all likelihood
-n3-l72-v45|かわのみずはふえる（　）だ。|いっぽう|すいみん|しゃない|めいわくこうい|The river keeps rising.
-n3-l72-v46|しんぶんしゃは（　）のひとつだ。|ほうどうきかん|いかり|うりきれ|うんちん|ほうどうきかん (houdoukikan) — information media; press; news organs
-n3-l72-v47|テレビの（　）をたずねる。|ほうそうきょく|みじたく|ちじょう|しゃざい|ほうそうきょく (housoukyoku) — broadcasting station; broadcaster
-n3-l72-v48|じもとの（　）をよむ。|ちほうし|ホームページ|さむさ|いきもの|ちほうし (chihoushi) — local newspaper; regional newspaper
-n3-l72-v49|ゆうがたに（　）がとどく。|ゆうかん|こうし|そんちょう|かんとく|ゆうかん (yuukan) — evening edition (of a daily newspaper); evening paper
-n3-l72-v50|あさの（　）をよむ。|ちょうかん|ぶた|どくしゃ|おつかれさま|ちょうかん (choukan) — morning edition (of a daily newspaper); morning paper
-n3-l72-v51|（　）ちょうさをおこなう。|よろん|げいじゅつ|くんれん|ホームページ|よろん (yoron) — public opinion; popular voice; public sentiment
-n3-l72-v52|せかいの（　）をあつめる。|ちゅうもく|へんきん|みずぶそく|めんせつ|ちゅうもく (chuumoku) — notice; attention; observation
-n3-l72-v53|じしんの（　）がはいる。|そくほう|たいけん|はかり|しんりん|そくほう (sokuhou) — news flash; prompt report; bulletin
-n3-l72-v54|（　）にげんこうをおくる。|しゅっぱんしゃ|どうか|とおり|そんけいご|しゅっぱんしゃ (shuppansha) — publisher; publishing house; publishing company
-n3-l72-v55|テレビで（　）する。|なまほうそう|こっせつ|うんてんし|しょくちゅうどく|なまほうそう (namahousou) — live broadcast
-n3-l72-v56|じけんの（　）にきじがでた。|よくあさ|とうとう|いらいら|まひる|よくあさ (yokuasa) — next morning
-n3-l72-v57|いけんを（　）する。|しゅちょう|つうきん|ソフトウェア|へんか|しゅちょう (shuchou) — claim; insistence; assertion
-n3-l72-v58|（　）なこうこくがめだつ。|はで|じゅうだい|かくじつ|かのう|はで (hade) — showy; loud; flashy
-n3-l72-v59|（　）なかんがえをしる。|いっぱんてき|ふあん|しんせん|まんぞく|いっぱんてき (ippanteki) — general; popular; common
-n3-l72-v60|せんもんかが（　）する。|かいせつ|さくげん|やくしゃ|えんしゅつ|かいせつ (kaisetsu) — explanation; commentary; exposition
-n3-l72-v61|うわさが（　）。|ひろがる|うつす|うけつける|からかう|ひろがる (hirogaru) — to spread (out); to extend; to stretch
-n3-l72-v62|（　）なおおあめがふる。|きろくてき|じどうてき|しんけん|ゆたか|きろくてき (kirokuteki) — record; record-setting; record-breaking
+n3-l72-v1|新聞で町の歴史を紹介する（　）を読んだ。|きじ|しょうじょ|げいじゅつ|みずうみ|I read a newspaper article about the town's history.
+n3-l72-v2|テレビの（　）によると、台風は明日上陸するそうだ。|ほうどう|とりひきさき|たんとう|ひさいち|TV reports say the typhoon will make landfall tomorrow.
+n3-l72-v3|記者が現地で住民に会い、（　）を続けた。|しゅざい|さいかい|えいようし|へんか|The reporter continued gathering information by meeting local residents.
+n3-l72-v4|長い映像を五分にまとめる（　）作業をした。|へんしゅう|しょうがい|ちょうせい|きょういくひ|I edited the long footage down to five minutes.
+n3-l72-v5|新聞を開くと、大きな（　）が目に入った。|みだし|けんせつ|そだち|けんさく|A large headline caught my eye as I opened the paper.
+n3-l72-v6|出発前に天気の（　）情報を確認しよう。|さいしん|こうしん|つきあい|ひょうげんりょく|Let's check the latest weather information before leaving.
+n3-l72-v7|市は調査の結果を広く一般に（　）した。|こうかい|しゅうごう|しげんごみ|こうつうきかん|The city made the survey results public.
+n3-l72-v8|首相は記者との（　）で質問に答えた。|かいけん|かたこり|えいようし|じどう|The prime minister answered questions at a meeting with reporters.
+n3-l72-v9|選手は記者を集めて引退の（　）を開いた。|きしゃかいけん|おうぼ|ほうこく|ごぞんじ|The athlete called a press conference to announce retirement.
+n3-l72-v10|候補者は駅前で大勢の人に向けて（　）した。|えんぜつ|きずな|せいねん|すな|The candidate gave a speech to a crowd outside the station.
+n3-l72-v11|試合前の（　）に反して、新人が勝った。|よそう|とざん|ぶっし|ねさげ|Contrary to predictions before the match, the newcomer won.
+n3-l72-v12|その話が事実だと示す（　）はまだない。|しょうこ|たいせん|ちく|かふん|There's still no evidence that the story is true.
+n3-l72-v13|住民の意見を知るため、アンケート（　）を実施した。|ちょうさ|がいこくじん|けっか|てんいん|We conducted a questionnaire survey to learn residents' views.
+n3-l72-v14|国の人口（　）を見ると、子供の割合が分かる。|とうけい|じんこうちのう|こうがい|とうあん|National population statistics show what proportion are children.
+n3-l72-v15|去年より新聞を読む人の（　）が減った。|かず|きょうりょく|よごれ|ちかどう|The number of newspaper readers fell from last year.
+n3-l72-v16|テレビ番組を見た（　）から感想が届いた。|しちょうしゃ|みちじゅん|もうふ|さっか|Viewers sent feedback after watching the TV program.
+n3-l72-v17|この文章を書いた（　）の考えを答えなさい。|ひっしゃ|もんく|ひなんじょ|てんこう|State the opinion of the writer of this passage.
+n3-l72-v18|事故が起きた（　）に、記者が集まった。|げんば|しゃどう|うんてんめんきょ|ぶっし|Reporters gathered at the scene of the accident.
+n3-l72-v19|事故の（　）に対して、会社が謝罪した。|ひがいしゃ|しょくぎょう|かんきょうもんだい|なかよし|The company apologized to the victims of the accident.
+n3-l72-v20|問題を放っておくと、（　）はさらに悪くなる。|じたい|かだい|まんいん|うんきゅう|Ignoring the problem will make the situation worse.
+n3-l72-v21|窓から事故の様子を（　）した人がいた。|もくげき|きゅうじん|うんきゅう|しゅうにゅう|Someone witnessed the accident from a window.
+n3-l72-v22|人の物を盗むのは法律で禁じられた（　）だ。|はんざい|ほうめん|ほぞん|ちく|Stealing someone's belongings is a crime prohibited by law.
+n3-l72-v23|警察は店からお金を盗んだ男を（　）した。|たいほ|げき|がっき|ぎょうむ|Police arrested the man who stole money from the shop.
+n3-l72-v24|うそをついてお金を取る電話（　）に注意しよう。|さぎ|みうち|めじるし|かくご|Beware of phone scams that trick people out of money.
+n3-l72-v25|その情報をどこで得たのか、（　）を確かめたい。|じょうほうげん|さいかい|アレルギー|しょくいん|I'd like to check the source of that information.
+n3-l72-v26|記者は優勝者に試合後の（　）を申し込んだ。|インタビュー|さつえい|りょうきん|さいちょうせん|A reporter requested a post-match interview with the winner.
+n3-l72-v27|毎週月曜に出る（　）を駅の売店で買った。|しゅうかんし|ほどう|かおり|しゃっきん|I bought the weekly magazine published every Monday at the station kiosk.
+n3-l72-v28|新商品を多くの人に知ってもらうため、テレビで（　）した。|せんでん|ちんぎん|ぜいかん|ぼうさい|We advertised our new product on TV to reach more people.
+n3-l72-v29|次の市長を選ぶ（　）で初めて投票した。|せんきょ|たっせい|こきゃく|クラブ|I voted for the first time in the election for our next mayor.
+n3-l72-v30|首相は教育を担当する新しい（　）を選んだ。|だいじん|さいしんがた|あせ|ほうもん|The prime minister chose a new minister for education.
+n3-l72-v31|次の会長の（　）として、三人の名前が挙がった。|こうほ|さくげん|さんぎょう|さいばい|Three names came up as candidates for the next chair.
+n3-l72-v32|国の（　）は、新しい経済政策を発表した。|せいふ|けんぶつにん|しつ|ひとりぐらし|The national government announced a new economic policy.
+n3-l72-v33|この映画は海外でも高い（　）を受けた。|ひょうか|しばい|ちょうない|もうふ|This film received high praise abroad too.
+n3-l72-v34|旅の記録を一冊の本にして（　）した。|しゅっぱん|おやこ|やくそくごと|ふうふ|I published my travel journal as a book.
+n3-l72-v35|姉は旅行雑誌を作る（　）で働いている。|ざっししゃ|しゃしょう|やるき|おおよろこび|My sister works at a magazine company producing travel magazines.
+n3-l72-v36|毎朝の新聞を発行する（　）を見学した。|しんぶんしゃ|かいそく|しはつ|しゅうごう|We toured the newspaper company that publishes the morning paper.
+n3-l72-v37|新しいゲームは来月全国で同時に（　）される。|はつばい|アレルギー|ふで|でんりょく|The new game goes on sale nationwide next month.
+n3-l72-v38|各紙が一面で選挙結果を（　）だろう。|ほうじる|あわてる|みにつく|あつかう|Newspapers will likely report the election results on their front pages.
+n3-l72-v39|ラジオからニュースが（　）と、父は話をやめた。|ながれる|おこる|おいこす|かかわる|Dad stopped talking when the news came on the radio.
+n3-l72-v40|店内で音楽を（　）時間を決めた。|ながす|かきなおす|よわる|まかせる|We decided when to play music in the shop.
+n3-l72-v41|空が明るくなったので、（　）雨はやんだようだ。|どうやら|おもいきって|えんりょなく|しだいに|The sky has brightened, so apparently the rain has stopped.
+n3-l72-v42|正確な人数は不明だが、会場には（　）千人いた。|およそ|こんご|ついに|さきほど|The exact number is unknown, but about a thousand people were there.
+n3-l72-v43|駅から会場までは歩いて（　）十五分です。|やく|わくわく|ますます|いつのまにか|It's about a fifteen-minute walk from the station to the venue.
+n3-l72-v44|空の様子から見て、明日は（　）雪だろう。|おそらく|いままで|いつのまにか|ふたたび|Judging by the sky, it'll probably snow tomorrow.
+n3-l72-v45|都会では人口が増える（　）で、村では減っている。|いっぽう|すいみん|しゃない|めいわくこうい|While city populations are growing, village populations are falling.
+n3-l72-v46|新聞社やテレビ局などの（　）が会場に集まった。|ほうどうきかん|いかり|うりきれ|うんちん|News organizations including newspapers and TV stations gathered at the venue.
+n3-l72-v47|ラジオの番組を作る（　）で働いている。|ほうそうきょく|みじたく|ちじょう|しゃざい|I work at a broadcasting station producing radio programs.
+n3-l72-v48|この県でだけ発行される（　）を毎朝読む。|ちほうし|ホームページ|さむさ|いきもの|Every morning I read a regional newspaper published only in this prefecture.
+n3-l72-v49|夕方に届く（　）で、昼の試合の結果を知った。|ゆうかん|こうし|そんちょう|かんとく|I learned the afternoon match result from the evening paper.
+n3-l72-v50|朝食を取りながら、今朝届いた（　）を読んだ。|ちょうかん|ぶた|どくしゃ|おつかれさま|I read today's morning paper over breakfast.
+n3-l72-v51|国民がどう考えているか、（　）調査で調べた。|よろん|げいじゅつ|くんれん|ホームページ|A public opinion poll revealed what people thought.
+n3-l72-v52|若い選手の活躍が世界の（　）を集めた。|ちゅうもく|へんきん|みずぶそく|めんせつ|The young athlete's performance attracted worldwide attention.
+n3-l72-v53|番組の途中に地震のニュース（　）が入った。|そくほう|たいけん|はかり|しんりん|A breaking news alert about an earthquake interrupted the program.
+n3-l72-v54|この本を出した（　）に、次の本の予定を聞いた。|しゅっぱんしゃ|どうか|とおり|そんけいご|I asked the publisher of this book about plans for the next one.
+n3-l72-v55|録画ではなく、試合を現地から（　）で伝えた。|なまほうそう|こっせつ|うんてんし|しょくちゅうどく|We broadcast the match live from the venue without prerecording it.
+n3-l72-v56|その夜は遅くまで働き、（　）は昼近くまで寝ていた。|よくあさ|とうとう|いらいら|まひる|I worked late that night and slept until nearly noon the next morning.
+n3-l72-v57|筆者の（　）を支える理由を二つ挙げなさい。|しゅちょう|つうきん|ソフトウェア|へんか|Give two reasons supporting the author's argument.
+n3-l72-v58|明るい色を多く使った（　）な広告が目立つ。|はで|じゅうだい|かくじつ|かのう|Flashy ads with lots of bright colors stand out.
+n3-l72-v59|今ではネットで新聞を読むのが（　）になった。|いっぱんてき|ふあん|しんせん|まんぞく|Reading newspapers online has become common.
+n3-l72-v60|専門家が難しいニュースをやさしく（　）した。|かいせつ|さくげん|やくしゃ|えんしゅつ|An expert explained complicated news in simple terms.
+n3-l72-v61|うわさが町中に（　）のに時間はかからなかった。|ひろがる|うつす|うけつける|からかう|The rumor quickly spread throughout town.
+n3-l72-v62|観測を始めて以来の（　）な大雨が降った。|きろくてき|じどうてき|しんけん|ゆたか|The rainfall broke records dating back to the start of observations.

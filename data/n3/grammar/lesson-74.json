@@ -6,9 +6,10 @@
    "pattern": "～さえ…ば",
    "title": "if only this condition is met",
    "formation": "N + さえ + V-ば, V-ます stem + さえすれば",
-   "explanation": "Emphasize a single condition as sufficient for a result. Other conditions are treated as less important.",
+   "explanation": "This means as long as one condition is met. Use it to single out what really matters. An ordinary if clause leaves other requirements open.",
    "notes": [
-    "さえ often replaces が or を. Keep particles such as に and で before it."
+    "さえ often replaces が or を. Keep particles such as に and で before it.",
+    "Keep the conditional ending on the verb even when the focus is on a noun."
    ],
    "examples": [
     {
@@ -33,9 +34,10 @@
    "pattern": "～に限らず",
    "title": "also beyond this group",
    "formation": "N + に限らず",
-   "explanation": "Introduce one familiar example, then broaden the statement to cover more cases.",
+   "explanation": "This extends a statement beyond one group. Use it to include people or things others might overlook. It sounds more formal than simply saying also.",
    "notes": [
-    "The second part often contains も or a word for a wider group, such as 誰でも."
+    "The second part often contains も or a word for a wider group, such as 誰でも.",
+    "Do not exclude the first group from the statement."
    ],
    "examples": [
     {
@@ -60,9 +62,10 @@
    "pattern": "～に代わって",
    "title": "in place of",
    "formation": "N + に代わって",
-   "explanation": "Say who acts for another person or what takes over a previous role.",
+   "explanation": "This means acting in someone else's place. Use it when taking over a duty. Doing a favor for someone does not always involve replacing them.",
    "notes": [
-    "Use に代わる directly before the noun that names the replacement."
+    "Use に代わる directly before the noun that names the replacement.",
+    "Put the person being replaced before the pattern."
    ],
    "examples": [
     {
@@ -87,9 +90,10 @@
    "pattern": "～だけに",
    "title": "precisely because",
    "formation": "V / i-adj plain form + だけに, N / na-adj + な + だけに",
-   "explanation": "Highlight a circumstance that makes the following feeling or result especially understandable.",
+   "explanation": "This means precisely because. Use it when a reason makes a result especially strong or understandable. An ordinary reason sounds more neutral.",
    "notes": [
-    "Attach だけに directly to nouns. The outcome can be especially welcome or especially disappointing."
+    "Attach だけに directly to nouns. The outcome can be especially welcome or especially disappointing.",
+    "Avoid reading the first part as a limit on quantity."
    ],
    "examples": [
     {
@@ -114,9 +118,10 @@
    "pattern": "～ことから",
    "title": "because of a fact or clue",
    "formation": "Plain V / i-adj + ことから, na-adj + な + ことから",
-   "explanation": "Give the evidence behind a conclusion, the reason for a decision or the origin of a name.",
+   "explanation": "This gives the fact behind a name or judgment. Use it when explaining how people reached a conclusion. It sounds more objective than giving a personal reason.",
    "notes": [
-    "For nouns use であることから. The information after ことから is often a result or judgement."
+    "For nouns use であることから. The information after ことから is often a result or judgement.",
+    "Use a noun modifying form before the word for fact."
    ],
    "examples": [
     {
@@ -141,9 +146,10 @@
    "pattern": "～を占める",
    "title": "make up a proportion",
    "formation": "Part + が + whole + の + proportion + を占める",
-   "explanation": "State how much of a total belongs to one category. This expression is common in reports on statistics.",
+   "explanation": "This means to account for part of a total. Use it to describe shares in a budget or a survey. A simple count gives no sense of proportion.",
    "notes": [
-    "The part doing the occupying takes が. The share it represents takes を."
+    "The part doing the occupying takes が. The share it represents takes を.",
+    "Attach the object particle to the share taken up."
    ],
    "examples": [
     {

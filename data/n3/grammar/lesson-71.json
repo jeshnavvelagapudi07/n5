@@ -6,9 +6,10 @@
    "pattern": "～とは限らない",
    "title": "not necessarily",
    "formation": "Plain clause + とは限らない",
-   "explanation": "Challenge a general rule by pointing out that there may be exceptions.",
+   "explanation": "This means something is not always true. Use it to point out exceptions to a general rule. A simple negative would reject the claim more strongly.",
    "notes": [
-    "With 必ずしも the meaning is especially clear. A noun or na-adjective can take だ before とは."
+    "With 必ずしも the meaning is especially clear. A noun or na-adjective can take だ before とは.",
+    "Keep the claim before the pattern positive if you mean it is not always true."
    ],
    "examples": [
     {
@@ -33,9 +34,10 @@
    "pattern": "～ないで済む",
    "title": "manage without having to",
    "formation": "V-ない + で済む",
-   "explanation": "Say you avoided an expense, action or difficulty you had expected to face.",
+   "explanation": "This means you manage without doing something. Use it when circumstances save you trouble. Saying you do not have to do it only describes an absence of duty.",
    "notes": [
-    "The slightly more formal equivalent is ずに済む. For する that becomes せずに済む."
+    "The slightly more formal equivalent is ずに済む. For する that becomes せずに済む.",
+    "Keep the negative ending before de even when the whole sentence is in the past."
    ],
    "examples": [
     {
@@ -60,9 +62,10 @@
    "pattern": "～ようになっている",
    "title": "designed or set up to",
    "formation": "V-dict / V-ない + ようになっている",
-   "explanation": "Explain how a device or system is designed to work, especially what happens automatically.",
+   "explanation": "This describes how a system is designed to work. Use it for automatic actions or arrangements. A change in personal ability calls for the form meaning to become able to do something.",
    "notes": [
-    "The focus is on the current design. ようになった by itself often describes a change in ability or habit."
+    "The focus is on the current design. ようになった by itself often describes a change in ability or habit.",
+    "Avoid using this for a habit you make a conscious effort to maintain."
    ],
    "examples": [
     {
@@ -87,9 +90,10 @@
    "pattern": "～につき",
    "title": "per unit",
    "formation": "Quantity + につき + amount",
-   "explanation": "Explain how much is allowed or charged for each unit, person or use.",
+   "explanation": "This means per unit. Use it to state a rate or a limit on a sign. It sounds more official than ordinary wording for each.",
    "notes": [
-    "This wording appears in notices and price lists. The quantity comes before につき."
+    "This wording appears in notices and price lists. The quantity comes before につき.",
+    "Put the unit being counted first and the allowance second."
    ],
    "examples": [
     {
@@ -114,9 +118,10 @@
    "pattern": "～ごとに",
    "title": "at every interval",
    "formation": "N or quantity / V-dict + ごとに",
-   "explanation": "Describe a regular interval or an action that happens each time an event occurs.",
+   "explanation": "This means every time an interval passes. Use it for events that repeat at regular intervals. A single time limit only tells you when something ends.",
    "notes": [
-    "五分ごとに means every five minutes. You count the time between events."
+    "五分ごとに means every five minutes. You count the time between events.",
+    "Count the full time between events without adding an extra interval."
    ],
    "examples": [
     {
@@ -141,9 +146,10 @@
    "pattern": "～ばいいだけだ",
    "title": "all you have to do is",
    "formation": "V-ば + いいだけだ",
-   "explanation": "Present one simple action as enough to solve a problem or get a result.",
+   "explanation": "This means one step is all that is needed. Use it to explain a simple solution. The last part makes the advice sound more definite than a suggestion.",
    "notes": [
-    "Use this to simplify instructions. Depending on your tone, it can also sound dismissive."
+    "Use this to simplify instructions. Depending on your tone, it can also sound dismissive.",
+    "Avoid using it to dismiss a problem someone finds difficult."
    ],
    "examples": [
     {

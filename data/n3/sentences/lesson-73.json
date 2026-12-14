@@ -5,7 +5,7 @@
   {
    "id": "s-n3-l73-v1",
    "word": "n3-l73-v1",
-   "q": "ちきゅうの（　）をまもる。",
+   "q": "子供が安心して遊べる（　）を整えたい。",
    "choices": [
     "かんきょう",
     "えんぜつ",
@@ -13,12 +13,12 @@
     "まえうり"
    ],
    "answer": 0,
-   "en": "かんきょう (kankyou) — environment; surroundings; circumstances"
+   "en": "I want to create a safe environment for children to play in."
   },
   {
    "id": "s-n3-l73-v2",
    "word": "n3-l73-v2",
-   "q": "（　）のめんせきがへりつつある。",
+   "q": "家の裏の深い（　）から鳥の声が聞こえる。",
    "choices": [
     "もり",
     "おみやげ",
@@ -26,12 +26,12 @@
     "けいかく"
    ],
    "answer": 0,
-   "en": "The area of forest is shrinking."
+   "en": "Birds call from the deep woods behind our house."
   },
   {
    "id": "s-n3-l73-v3",
    "word": "n3-l73-v3",
-   "q": "やまの（　）をまもる。",
+   "q": "この国は国土の半分以上が（　）におおわれている。",
    "choices": [
     "しんりん",
     "じつげん",
@@ -39,12 +39,12 @@
     "せんろ"
    ],
    "answer": 0,
-   "en": "しんりん (shinrin) — forest; woods"
+   "en": "Forests cover over half of this country."
   },
   {
    "id": "s-n3-l73-v4",
    "word": "n3-l73-v4",
-   "q": "にわの（　）をとる。",
+   "q": "庭に生えた（　）を根から引きぬいた。",
    "choices": [
     "くさ",
     "こうぎょう",
@@ -52,12 +52,12 @@
     "ほうどう"
    ],
    "answer": 0,
-   "en": "くさ (kusa) — grass; weed; herb"
+   "en": "I pulled the weeds in the garden out by their roots."
   },
   {
    "id": "s-n3-l73-v5",
    "word": "n3-l73-v5",
-   "q": "しゅから（　）をそだてる。",
+   "q": "部屋で育てる（　）に毎朝水をやる。",
    "choices": [
     "しょくぶつ",
     "めいしょ",
@@ -65,12 +65,12 @@
     "ぶっけん"
    ],
    "answer": 0,
-   "en": "しょくぶつ (shokubutsu) — plant; vegetation; flora"
+   "en": "I water my indoor plants every morning."
   },
   {
    "id": "s-n3-l73-v6",
    "word": "n3-l73-v6",
-   "q": "うみの（　）をしらべる。",
+   "q": "海にすむ小さな（　）を研究している。",
    "choices": [
     "せいぶつ",
     "いどう",
@@ -78,12 +78,12 @@
     "かんせい"
    ],
    "answer": 0,
-   "en": "せいぶつ (seibutsu) — living thing; organism; creature"
+   "en": "I study tiny organisms living in the sea."
   },
   {
    "id": "s-n3-l73-v7",
    "word": "n3-l73-v7",
-   "q": "Ｃ　にちよう9じはつ　いけの（　）をさがす　60ふん　しょうがくせいいじょう",
+   "q": "子供たちは池にどんな（　）がいるか調べた。",
    "choices": [
     "いきもの",
     "へんしゅう",
@@ -91,12 +91,12 @@
     "むね"
    ],
    "answer": 0,
-   "en": "C. Sunday 9 a.m. Pond animals, 60 minutes, primary school and above."
+   "en": "The children investigated what creatures live in the pond."
   },
   {
    "id": "s-n3-l73-v8",
    "word": "n3-l73-v8",
-   "q": "ちいさな（　）がとぶ。",
+   "q": "夜になると、庭から秋の（　）の声がする。",
    "choices": [
     "むし",
     "しゅうのう",
@@ -104,12 +104,12 @@
     "きげん"
    ],
    "answer": 0,
-   "en": "むし (mushi) — insect; bug; cricket"
+   "en": "At night I hear autumn insects chirping in the garden."
   },
   {
    "id": "s-n3-l73-v9",
    "word": "n3-l73-v9",
-   "q": "（　）はしおからい。",
+   "q": "海で泳いだ後、体についた（　）を洗い流した。",
    "choices": [
     "かいすい",
     "じゅうでん",
@@ -117,12 +117,12 @@
     "よほう"
    ],
    "answer": 0,
-   "en": "かいすい (kaisui) — seawater; saltwater"
+   "en": "After swimming in the sea, I rinsed off the salt water."
   },
   {
    "id": "s-n3-l73-v10",
    "word": "n3-l73-v10",
-   "q": "こうじょうのけむりで（　）がよごれる。",
+   "q": "地球を包んでいる空気全体を（　）という。",
    "choices": [
     "たいき",
     "さくしゃ",
@@ -130,12 +130,12 @@
     "なつまつり"
    ],
    "answer": 0,
-   "en": "たいき (taiki) — atmosphere; air"
+   "en": "All the air surrounding Earth is called the atmosphere."
   },
   {
    "id": "s-n3-l73-v11",
    "word": "n3-l73-v11",
-   "q": "いえをたてる（　）をかう。",
+   "q": "家を建てるため、駅の近くに（　）を買った。",
    "choices": [
     "とち",
     "でんせつ",
@@ -143,12 +143,12 @@
     "じぶんじしん"
    ],
    "answer": 0,
-   "en": "とち (tochi) — plot of land; lot; soil"
+   "en": "I bought land near the station to build a house."
   },
   {
    "id": "s-n3-l73-v12",
    "word": "n3-l73-v12",
-   "q": "かいがんの（　）をあつめる。",
+   "q": "海岸で遊んだら、くつの中に（　）が入った。",
    "choices": [
     "すな",
     "こうぶつ",
@@ -156,12 +156,12 @@
     "はくしゅ"
    ],
    "answer": 0,
-   "en": "すな (suna) — sand; grit; fine gravel"
+   "en": "Sand got into my shoes while I played on the beach."
   },
   {
    "id": "s-n3-l73-v13",
    "word": "n3-l73-v13",
-   "q": "かぎりある（　）をまもる。",
+   "q": "石油などの限りある（　）を大切に使おう。",
    "choices": [
     "しげん",
     "やくそくごと",
@@ -169,12 +169,12 @@
     "ひつようせい"
    ],
    "answer": 0,
-   "en": "しげん (shigen) — resources"
+   "en": "Let's use limited resources like oil carefully."
   },
   {
    "id": "s-n3-l73-v14",
    "word": "n3-l73-v14",
-   "q": "いえで（　）をのむ。",
+   "q": "この町では、じゃぐちから出る（　）がそのまま飲める。",
    "choices": [
     "すいどうすい",
     "いいかた",
@@ -182,12 +182,12 @@
     "てつだい"
    ],
    "answer": 0,
-   "en": "すいどうすい (suidousui) — tap water"
+   "en": "In this town you can drink tap water straight from the faucet."
   },
   {
    "id": "s-n3-l73-v15",
    "word": "n3-l73-v15",
-   "q": "（　）をはつでんしょでつくる。",
+   "q": "夏は冷房のために多くの（　）が必要だ。",
    "choices": [
     "でんりょく",
     "じゅうでんき",
@@ -195,12 +195,12 @@
     "す"
    ],
    "answer": 0,
-   "en": "でんりょく (denryoku) — electric power"
+   "en": "Air conditioning requires a lot of electricity in summer."
   },
   {
    "id": "s-n3-l73-v16",
    "word": "n3-l73-v16",
-   "q": "せつでんをすすめるいっぽうで、あたらしい（　）しょもつくっている。",
+   "q": "風の力を利用して（　）する方法を学んだ。",
    "choices": [
     "はつでん",
     "はくぶつかん",
@@ -208,12 +208,12 @@
     "のこりもの"
    ],
    "answer": 0,
-   "en": "While promoting energy conservation, they're also building a new power plant."
+   "en": "We learned how to generate electricity using wind."
   },
   {
    "id": "s-n3-l73-v17",
    "word": "n3-l73-v17",
-   "q": "でんりょくを（　）でつくる。",
+   "q": "町に電気を送る（　）を見学した。",
    "choices": [
     "はつでんしょ",
     "しつど",
@@ -221,12 +221,12 @@
     "おおどおり"
    ],
    "answer": 0,
-   "en": "はつでんしょ (hatsudensho) — power plant; power station"
+   "en": "We toured the power plant supplying electricity to the town."
   },
   {
    "id": "s-n3-l73-v18",
    "word": "n3-l73-v18",
-   "q": "せきゆにかわる（　）をさがしている。",
+   "q": "太陽や風から得られる（　）を利用したい。",
    "choices": [
     "エネルギー",
     "かのうせい",
@@ -234,12 +234,12 @@
     "こうかい"
    ],
    "answer": 0,
-   "en": "We're looking for an alternative to oil."
+   "en": "I want to use energy from the sun and wind."
   },
   {
    "id": "s-n3-l73-v19",
    "word": "n3-l73-v19",
-   "q": "かみを（　）する。",
+   "q": "古いシャツを切って、雑巾として（　）した。",
    "choices": [
     "さいりよう",
     "なまり",
@@ -247,12 +247,12 @@
     "ししゅつ"
    ],
    "answer": 0,
-   "en": "さいりよう (sairiyou) — reuse; recycling"
+   "en": "I cut up an old shirt and reused it as a cleaning rag."
   },
   {
    "id": "s-n3-l73-v20",
    "word": "n3-l73-v20",
-   "q": "（　）のふくろをへらす。",
+   "q": "このボトルはガラスではなく軽い（　）でできている。",
    "choices": [
     "プラスチック",
     "かいさつぐち",
@@ -260,12 +260,12 @@
     "うわやく"
    ],
    "answer": 0,
-   "en": "プラスチック (purasuchikku) — plastic"
+   "en": "This bottle is made of lightweight plastic instead of glass."
   },
   {
    "id": "s-n3-l73-v21",
    "word": "n3-l73-v21",
-   "q": "みせで（　）をことわる。",
+   "q": "買い物袋を持参して、店の（　）を断った。",
    "choices": [
     "レジぶくろ",
     "よゆう",
@@ -273,12 +273,12 @@
     "おさななじみ"
    ],
    "answer": 0,
-   "en": "レジぶくろ (rejibukuro) — (disposable) shopping bag; carrier bag"
+   "en": "I brought my own shopping bag and declined a checkout bag."
   },
   {
    "id": "s-n3-l73-v22",
    "word": "n3-l73-v22",
-   "q": "しょくひんを（　）にいれる。",
+   "q": "残った料理をふたのある（　）に入れた。",
    "choices": [
     "ようき",
     "うちあわせ",
@@ -286,12 +286,12 @@
     "わかれ"
    ],
    "answer": 0,
-   "en": "ようき (youki) — container; receptacle; vessel"
+   "en": "I put the leftover food in a container with a lid."
   },
   {
    "id": "s-n3-l73-v23",
    "word": "n3-l73-v23",
-   "q": "（　）ののみものをかう。",
+   "q": "飲み終わった（　）のキャップを外して回収箱に入れた。",
    "choices": [
     "ペットボトル",
     "しょうひしゃ",
@@ -299,12 +299,12 @@
     "おやつ"
    ],
    "answer": 0,
-   "en": "ペットボトル (pettobotoru) — plastic bottle (made of polyethylene terephthalate); PET bottle"
+   "en": "I removed the cap from my empty plastic drink bottle and put the bottle in the recycling bin."
   },
   {
    "id": "s-n3-l73-v24",
    "word": "n3-l73-v24",
-   "q": "かわの（　）をふせぐ。",
+   "q": "工場から出る水による川の（　）が問題になった。",
    "choices": [
     "おせん",
     "えび",
@@ -312,12 +312,12 @@
     "こうほ"
    ],
    "answer": 0,
-   "en": "おせん (osen) — pollution; contamination"
+   "en": "River pollution from factory wastewater became a problem."
   },
   {
    "id": "s-n3-l73-v25",
    "word": "n3-l73-v25",
-   "q": "こうじょうのけむりで（　）がおきた。",
+   "q": "工場の音や煙による（　）に住民が悩んでいる。",
    "choices": [
     "こうがい",
     "けってん",
@@ -325,12 +325,12 @@
     "もくてきち"
    ],
    "answer": 0,
-   "en": "こうがい (kougai) — pollution; public nuisance; contamination"
+   "en": "Residents suffer from pollution caused by factory noise and smoke."
   },
   {
    "id": "s-n3-l73-v26",
    "word": "n3-l73-v26",
-   "q": "ちきゅうの（　）がすすむ。",
+   "q": "地球の（　）が進むと、海の水の温度も上がる。",
    "choices": [
     "おんだんか",
     "ちほうし",
@@ -338,12 +338,12 @@
     "ふごうかく"
    ],
    "answer": 0,
-   "en": "おんだんか (ondanka) — (global) warming"
+   "en": "As the planet warms, ocean temperatures rise too."
   },
   {
    "id": "s-n3-l73-v27",
    "word": "n3-l73-v27",
-   "q": "（　）でこおりがとける。",
+   "q": "地球全体の平均気温が上がる現象を（　）という。",
    "choices": [
     "ちきゅうおんだんか",
     "たいおん",
@@ -351,12 +351,12 @@
     "けっていけん"
    ],
    "answer": 0,
-   "en": "ちきゅうおんだんか (chikyuuondanka) — global warming"
+   "en": "The rise in Earth's average temperature is called global warming."
   },
   {
    "id": "s-n3-l73-v28",
    "word": "n3-l73-v28",
-   "q": "じんこうの（　）とともに、ごみのりょうもふえた。",
+   "q": "車の台数が年々（　）し、道が混むようになった。",
    "choices": [
     "ぞうか",
     "しょくひん",
@@ -364,12 +364,12 @@
     "そうたい"
    ],
    "answer": 0,
-   "en": "As the population grew, the amount of rubbish also increased."
+   "en": "Vehicle numbers have increased yearly, making roads busier."
   },
   {
    "id": "s-n3-l73-v29",
    "word": "n3-l73-v29",
-   "q": "じんこうが（　）する。",
+   "q": "人口が（　）して、村の学校が一つ閉まった。",
    "choices": [
     "げんしょう",
     "だんかい",
@@ -377,12 +377,12 @@
     "ホームページ"
    ],
    "answer": 0,
-   "en": "げんしょう (genshou) — decrease; reduction; decline"
+   "en": "The population declined and one village school closed."
   },
   {
    "id": "s-n3-l73-v30",
    "word": "n3-l73-v30",
-   "q": "こどもよう　1か500えん　（　）しゃといっしょにりようしてください。",
+   "q": "数が少なくなった鳥の（　）に取り組んでいる。",
    "choices": [
     "ほご",
     "がくねん",
@@ -390,12 +390,12 @@
     "ゆうしょく"
    ],
    "answer": 0,
-   "en": "Children's bike. ¥500 for the day. A guardian must accompany the child."
+   "en": "We're working to protect birds whose numbers have fallen."
   },
   {
    "id": "s-n3-l73-v31",
    "word": "n3-l73-v31",
-   "q": "（　）をすすめるいっぽうで、あたらしいはつでんしょもつくっている。",
+   "q": "使わない部屋の電気を消して（　）している。",
    "choices": [
     "せつでん",
     "ちいき",
@@ -403,12 +403,12 @@
     "かいそう"
    ],
    "answer": 0,
-   "en": "While promoting energy conservation, they're also building a new power plant."
+   "en": "I save electricity by turning off lights in unused rooms."
   },
   {
    "id": "s-n3-l73-v32",
    "word": "n3-l73-v32",
-   "q": "みずをたいせつにして（　）する。",
+   "q": "水道の水を出したままにせず、（　）を心がけている。",
    "choices": [
     "せっすい",
     "じょうほうげん",
@@ -416,12 +416,12 @@
     "せいちょう"
    ],
    "answer": 0,
-   "en": "せっすい (sessui) — saving water; water conservation; economizing on water"
+   "en": "I try to save water by avoiding leaving the tap running."
   },
   {
    "id": "s-n3-l73-v33",
    "word": "n3-l73-v33",
-   "q": "（　）のはしをへらす。",
+   "q": "一度使ったら捨てる（　）のコップは買わない。",
    "choices": [
     "つかいすて",
     "しゅつりょく",
@@ -429,12 +429,12 @@
     "ひっしゅう"
    ],
    "answer": 0,
-   "en": "つかいすて (tsukaisute) — throwaway; disposable; single-use"
+   "en": "I don't buy disposable cups that get thrown away after one use."
   },
   {
    "id": "s-n3-l73-v34",
    "word": "n3-l73-v34",
-   "q": "ごみを（　）。",
+   "q": "ごみの量を（　）ため、包装の少ない商品を選ぶ。",
    "choices": [
     "へらす",
     "くださる",
@@ -442,12 +442,12 @@
     "たよる"
    ],
    "answer": 0,
-   "en": "へらす (herasu) — to abate; to decrease; to diminish"
+   "en": "I choose products with less packaging to reduce waste."
   },
   {
    "id": "s-n3-l73-v35",
    "word": "n3-l73-v35",
-   "q": "きを（　）。",
+   "q": "公園の木を（　）ため、新しく百本植えた。",
    "choices": [
     "ふやす",
     "のぞむ",
@@ -455,12 +455,12 @@
     "いどむ"
    ],
    "answer": 0,
-   "en": "ふやす (fuyasu) — to increase; to add to; to augment"
+   "en": "We planted a hundred trees to increase the number in the park."
   },
   {
    "id": "s-n3-l73-v36",
    "word": "n3-l73-v36",
-   "q": "かみを（　）。",
+   "q": "落ち葉を（　）と煙が出るので、庭では火を使わない。",
    "choices": [
     "もやす",
     "きまる",
@@ -468,12 +468,12 @@
     "もうしあわせる"
    ],
    "answer": 0,
-   "en": "もやす (moyasu) — to burn"
+   "en": "Burning fallen leaves produces smoke, so I avoid fires in the garden."
   },
   {
    "id": "s-n3-l73-v37",
    "word": "n3-l73-v37",
-   "q": "みずがないとはなが（　）。",
+   "q": "雨が降らないと、畑の野菜が（　）おそれがある。",
    "choices": [
     "かれる",
     "きをつかう",
@@ -481,12 +481,12 @@
     "つなぐ"
    ],
    "answer": 0,
-   "en": "かれる (kareru) — to wither (of a plant); to dry up; to die"
+   "en": "Without rain, the vegetables in the field may wither."
   },
   {
    "id": "s-n3-l73-v38",
    "word": "n3-l73-v38",
-   "q": "かつどうのわを（　）。",
+   "q": "森を守る活動を全国に（　）のが目標だ。",
    "choices": [
     "ひろげる",
     "きまる",
@@ -494,12 +494,12 @@
     "すむ"
    ],
    "answer": 0,
-   "en": "ひろげる (hirogeru) — to spread; to extend; to expand"
+   "en": "Our goal is to expand forest conservation nationwide."
   },
   {
    "id": "s-n3-l73-v39",
    "word": "n3-l73-v39",
-   "q": "でんきをせつやくして（　）する。",
+   "q": "少ない電気で動く（　）型の冷蔵庫を選んだ。",
    "choices": [
     "しょうエネ",
     "ものがたり",
@@ -507,12 +507,12 @@
     "げんち"
    ],
    "answer": 0,
-   "en": "しょうエネ (shouene) — energy conservation; economical use of energy"
+   "en": "I chose an energy-efficient refrigerator that uses little electricity."
   },
   {
    "id": "s-n3-l73-v40",
    "word": "n3-l73-v40",
-   "q": "やさいを（　）する。",
+   "q": "この地方では米を大量に（　）している。",
    "choices": [
     "せいさん",
     "けんじょうご",
@@ -520,12 +520,12 @@
     "じすい"
    ],
    "answer": 0,
-   "en": "せいさん (seisan) — production; manufacture"
+   "en": "This region produces large quantities of rice."
   },
   {
    "id": "s-n3-l73-v41",
    "word": "n3-l73-v41",
-   "q": "はたけで（　）をいとなむ。",
+   "q": "祖父は米や野菜を育てる（　）を仕事にしている。",
    "choices": [
     "のうぎょう",
     "けつあつ",
@@ -533,12 +533,12 @@
     "えんげき"
    ],
    "answer": 0,
-   "en": "のうぎょう (nougyou) — agriculture; farming"
+   "en": "My grandfather farms rice and vegetables for a living."
   },
   {
    "id": "s-n3-l73-v42",
    "word": "n3-l73-v42",
-   "q": "うみで（　）をいとなむ。",
+   "q": "海で魚をとって生活する人が多く、（　）が盛んだ。",
    "choices": [
     "ぎょぎょう",
     "すうがく",
@@ -546,12 +546,12 @@
     "こうずい"
    ],
    "answer": 0,
-   "en": "ぎょぎょう (gyogyou) — fishing industry; fishery"
+   "en": "Fishing thrives here, with many people catching fish for a living."
   },
   {
    "id": "s-n3-l73-v43",
    "word": "n3-l73-v43",
-   "q": "べいを（　）する。",
+   "q": "学校でトマトを種から（　）している。",
    "choices": [
     "さいばい",
     "かんせん",
@@ -559,12 +559,12 @@
     "かんさつ"
    ],
    "answer": 0,
-   "en": "さいばい (saibai) — cultivation"
+   "en": "We grow tomatoes from seed at school."
   },
   {
    "id": "s-n3-l73-v44",
    "word": "n3-l73-v44",
-   "q": "まちの（　）をすすめる。",
+   "q": "町の（　）のため、道路の両側に木を植えた。",
    "choices": [
     "りょっか",
     "だいじん",
@@ -572,12 +572,12 @@
     "たんとうしゃ"
    ],
    "answer": 0,
-   "en": "りょっか (ryokka) — greening (i.e. planting to increase greenery); tree planting; afforestation"
+   "en": "We planted roadside trees to make the town greener."
   },
   {
    "id": "s-n3-l73-v45",
    "word": "n3-l73-v45",
-   "q": "（　）ではつでんする。",
+   "q": "屋根に当たる（　）を電気に変えて利用している。",
    "choices": [
     "たいようこう",
     "こくさいせん",
@@ -585,12 +585,12 @@
     "じょうしゃ"
    ],
    "answer": 0,
-   "en": "たいようこう (taiyoukou) — sunlight"
+   "en": "We turn sunlight hitting the roof into electricity for use at home."
   },
   {
    "id": "s-n3-l73-v46",
    "word": "n3-l73-v46",
-   "q": "しぜんを（　）する。",
+   "q": "道路の建設が森の（　）につながることがある。",
    "choices": [
     "はかい",
     "しんど",
@@ -598,12 +598,12 @@
     "かんとく"
    ],
    "answer": 0,
-   "en": "はかい (hakai) — destruction; disruption"
+   "en": "Road construction can lead to forest destruction."
   },
   {
    "id": "s-n3-l73-v47",
    "word": "n3-l73-v47",
-   "q": "（　）のどうぶつをみる。",
+   "q": "動物園とは違い、ここでは（　）の動物に会える。",
    "choices": [
     "やせい",
     "かふん",
@@ -611,12 +611,12 @@
     "ねんしゅう"
    ],
    "answer": 0,
-   "en": "やせい (yasei) — wild"
+   "en": "Unlike at a zoo, you can encounter wild animals here."
   },
   {
    "id": "s-n3-l73-v48",
    "word": "n3-l73-v48",
-   "q": "めずらしいとりが（　）する。",
+   "q": "地球上からその動物がいなくなると、（　）したことになる。",
    "choices": [
     "ぜつめつ",
     "もよう",
@@ -624,12 +624,12 @@
     "しんめんもく"
    ],
    "answer": 0,
-   "en": "ぜつめつ (zetsumetsu) — extinction; extermination"
+   "en": "Once that animal disappears from Earth, it is extinct."
   },
   {
    "id": "s-n3-l73-v49",
    "word": "n3-l73-v49",
-   "q": "（　）からそらをみあげる。",
+   "q": "地下の駅から階段を上り、（　）に出た。",
    "choices": [
     "ちじょう",
     "ちゃくしん",
@@ -637,12 +637,12 @@
     "ほうこく"
    ],
    "answer": 0,
-   "en": "ちじょう (chijou) — above ground; on the ground; earth's surface"
+   "en": "I climbed the stairs from the subway station to street level."
   },
   {
    "id": "s-n3-l73-v50",
    "word": "n3-l73-v50",
-   "q": "むらの（　）をたがやす。",
+   "q": "川の水を引いて、米や野菜を作る（　）をうるおした。",
    "choices": [
     "たはた",
     "れいきん",
@@ -650,12 +650,12 @@
     "ダウンロード"
    ],
    "answer": 0,
-   "en": "たはた (tahata) — fields (of rice and other crops)"
+   "en": "We channeled river water to irrigate rice and vegetable fields."
   },
   {
    "id": "s-n3-l73-v51",
    "word": "n3-l73-v51",
-   "q": "ごみなどの（　）をかんがえる。",
+   "q": "大気汚染などの（　）について授業で話し合った。",
    "choices": [
     "かんきょうもんだい",
     "こくせき",
@@ -663,12 +663,12 @@
     "くろう"
    ],
    "answer": 0,
-   "en": "かんきょうもんだい (kankyoumondai) — environmental problem; environmental issue"
+   "en": "We discussed environmental issues such as air pollution in class."
   },
   {
    "id": "s-n3-l73-v52",
    "word": "n3-l73-v52",
-   "q": "きおんが（　）する。",
+   "q": "気温の（　）とともに、冷房を使う家庭が増えた。",
    "choices": [
     "じょうしょう",
     "おおどおり",
@@ -676,12 +676,12 @@
     "けはい"
    ],
    "answer": 0,
-   "en": "じょうしょう (joushou) — rising; ascending; climbing"
+   "en": "As temperatures rose, more households used air conditioning."
   },
   {
    "id": "s-n3-l73-v53",
    "word": "n3-l73-v53",
-   "q": "きこうが（　）する。",
+   "q": "気温の（　）が大きく、暑い日と寒い日が続く。",
    "choices": [
     "へんどう",
     "たび",
@@ -689,12 +689,12 @@
     "そうしん"
    ],
    "answer": 0,
-   "en": "へんどう (hendou) — change; fluctuation"
+   "en": "Temperatures fluctuate widely, with alternating hot and cold days."
   },
   {
    "id": "s-n3-l73-v54",
    "word": "n3-l73-v54",
-   "q": "あめがすくなく（　）になる。",
+   "q": "雨が何か月も降らず、町は（　）に苦しんだ。",
    "choices": [
     "みずぶそく",
     "もじにゅうりょく",
@@ -702,12 +702,12 @@
     "しょうてん"
    ],
    "answer": 0,
-   "en": "みずぶそく (mizubusoku) — water shortage; shortage of water supply"
+   "en": "Months without rain left the town struggling with a water shortage."
   },
   {
    "id": "s-n3-l73-v55",
    "word": "n3-l73-v55",
-   "q": "なつに（　）をあつめる。",
+   "q": "足が六本あるアリやチョウは（　）の仲間だ。",
    "choices": [
     "こんちゅう",
     "とざん",
@@ -715,12 +715,12 @@
     "きぎょう"
    ],
    "answer": 0,
-   "en": "こんちゅう (konchuu) — insect; bug"
+   "en": "Ants and butterflies have six legs and belong to the insect group."
   },
   {
    "id": "s-n3-l73-v56",
    "word": "n3-l73-v56",
-   "q": "もりの（　）をかんさつする。",
+   "q": "この島にすむ動物や植物を集めた（　）図鑑を買った。",
    "choices": [
     "どうしょくぶつ",
     "りれきしょ",
@@ -728,12 +728,12 @@
     "おうぼ"
    ],
    "answer": 0,
-   "en": "どうしょくぶつ (doushokubutsu) — plants and animals; flora and fauna"
+   "en": "I bought an illustrated guide to the island's animals and plants."
   },
   {
    "id": "s-n3-l73-v57",
    "word": "n3-l73-v57",
-   "q": "（　）のためもりをまもる。",
+   "q": "森や川を守る（　）の活動に参加した。",
    "choices": [
     "しぜんほご",
     "さほう",
@@ -741,12 +741,12 @@
     "こうじちゅう"
    ],
    "answer": 0,
-   "en": "しぜんほご (shizenhogo) — nature conservation"
+   "en": "I joined a nature conservation effort to protect forests and rivers."
   },
   {
    "id": "s-n3-l73-v58",
    "word": "n3-l73-v58",
-   "q": "でんきの（　）をしらべる。",
+   "q": "家庭で使った電気の（　）を先月と比べた。",
    "choices": [
     "しょうひりょう",
     "はんせい",
@@ -754,12 +754,12 @@
     "とりひき"
    ],
    "answer": 0,
-   "en": "しょうひりょう (shouhiryou) — amount of consumption"
+   "en": "I compared our household electricity consumption with last month's."
   },
   {
    "id": "s-n3-l73-v59",
    "word": "n3-l73-v59",
-   "q": "ひようを（　）する。",
+   "q": "会社は紙の使用量を半分に（　）する目標を立てた。",
    "choices": [
     "さくげん",
     "ちかどう",
@@ -767,12 +767,12 @@
     "かくえきていしゃ"
    ],
    "answer": 0,
-   "en": "さくげん (sakugen) — cut; reduction; curtailment"
+   "en": "The company set a goal to halve paper use."
   },
   {
    "id": "s-n3-l73-v60",
    "word": "n3-l73-v60",
-   "q": "（　）のきかいをかう。",
+   "q": "この小さな冷蔵庫は店向けではなく（　）です。",
    "choices": [
     "かていよう",
     "がっき",
@@ -780,12 +780,12 @@
     "ちょうしょく"
    ],
    "answer": 0,
-   "en": "かていよう (kateiyou) — (for) household use; home use; domestic use"
+   "en": "This small refrigerator is for home use rather than shops."
   },
   {
    "id": "s-n3-l73-v61",
    "word": "n3-l73-v61",
-   "q": "のみおえた（　）をあつめる。",
+   "q": "飲み終えたジュースの（　）を拾って集めた。",
    "choices": [
     "あきかん",
     "あぶら",
@@ -793,12 +793,12 @@
     "まえうり"
    ],
    "answer": 0,
-   "en": "あきかん (akikan) — empty can"
+   "en": "We picked up and collected empty juice cans."
   },
   {
    "id": "s-n3-l73-v62",
    "word": "n3-l73-v62",
-   "q": "かみでつくった（　）をつかう。",
+   "q": "本を買うと、店員が茶色い（　）に入れてくれた。",
    "choices": [
     "かみぶくろ",
     "ゆうびんばんごう",
@@ -806,7 +806,7 @@
     "せいざ"
    ],
    "answer": 0,
-   "en": "かみぶくろ (kamibukuro) — paper bag"
+   "en": "When I bought a book, the clerk put it in a brown paper bag."
   }
  ]
 }

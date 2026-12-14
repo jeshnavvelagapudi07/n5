@@ -1,62 +1,62 @@
-n3-l73-v1|ちきゅうの（　）をまもる。|かんきょう|えんぜつ|ゆうかん|まえうり|かんきょう (kankyou) — environment; surroundings; circumstances
-n3-l73-v2|（　）のめんせきがへりつつある。|もり|おみやげ|たいおん|けいかく|The area of forest is shrinking.
-n3-l73-v3|やまの（　）をまもる。|しんりん|じつげん|かんしん|せんろ|しんりん (shinrin) — forest; woods
-n3-l73-v4|にわの（　）をとる。|くさ|こうぎょう|じんこうちのう|ほうどう|くさ (kusa) — grass; weed; herb
-n3-l73-v5|しゅから（　）をそだてる。|しょくぶつ|めいしょ|もじ|ぶっけん|しょくぶつ (shokubutsu) — plant; vegetation; flora
-n3-l73-v6|うみの（　）をしらべる。|せいぶつ|いどう|けっせき|かんせい|せいぶつ (seibutsu) — living thing; organism; creature
-n3-l73-v7|Ｃ　にちよう9じはつ　いけの（　）をさがす　60ふん　しょうがくせいいじょう|いきもの|へんしゅう|きんむさき|むね|C. Sunday 9 a.m. Pond animals, 60 minutes, primary school and above.
-n3-l73-v8|ちいさな（　）がとぶ。|むし|しゅうのう|そなえ|きげん|むし (mushi) — insect; bug; cricket
-n3-l73-v9|（　）はしおからい。|かいすい|じゅうでん|おつかれさま|よほう|かいすい (kaisui) — seawater; saltwater
-n3-l73-v10|こうじょうのけむりで（　）がよごれる。|たいき|さくしゃ|ひとりぐらし|なつまつり|たいき (taiki) — atmosphere; air
-n3-l73-v11|いえをたてる（　）をかう。|とち|でんせつ|てんちょう|じぶんじしん|とち (tochi) — plot of land; lot; soil
-n3-l73-v12|かいがんの（　）をあつめる。|すな|こうぶつ|じんこうちのう|はくしゅ|すな (suna) — sand; grit; fine gravel
-n3-l73-v13|かぎりある（　）をまもる。|しげん|やくそくごと|れっとう|ひつようせい|しげん (shigen) — resources
-n3-l73-v14|いえで（　）をのむ。|すいどうすい|いいかた|たに|てつだい|すいどうすい (suidousui) — tap water
-n3-l73-v15|（　）をはつでんしょでつくる。|でんりょく|じゅうでんき|つうきん|す|でんりょく (denryoku) — electric power
-n3-l73-v16|せつでんをすすめるいっぽうで、あたらしい（　）しょもつくっている。|はつでん|はくぶつかん|すうじつ|のこりもの|While promoting energy conservation, they're also building a new power plant.
-n3-l73-v17|でんりょくを（　）でつくる。|はつでんしょ|しつど|こうれいか|おおどおり|はつでんしょ (hatsudensho) — power plant; power station
-n3-l73-v18|せきゆにかわる（　）をさがしている。|エネルギー|かのうせい|めした|こうかい|We're looking for an alternative to oil.
-n3-l73-v19|かみを（　）する。|さいりよう|なまり|ききて|ししゅつ|さいりよう (sairiyou) — reuse; recycling
-n3-l73-v20|（　）のふくろをへらす。|プラスチック|かいさつぐち|じょうほうげん|うわやく|プラスチック (purasuchikku) — plastic
-n3-l73-v21|みせで（　）をことわる。|レジぶくろ|よゆう|ひがいしゃ|おさななじみ|レジぶくろ (rejibukuro) — (disposable) shopping bag; carrier bag
-n3-l73-v22|しょくひんを（　）にいれる。|ようき|うちあわせ|みらい|わかれ|ようき (youki) — container; receptacle; vessel
-n3-l73-v23|（　）ののみものをかう。|ペットボトル|しょうひしゃ|たんじょう|おやつ|ペットボトル (pettobotoru) — plastic bottle (made of polyethylene terephthalate); PET bottle
-n3-l73-v24|かわの（　）をふせぐ。|おせん|えび|ろうどうしゃ|こうほ|おせん (osen) — pollution; contamination
-n3-l73-v25|こうじょうのけむりで（　）がおきた。|こうがい|けってん|しぜんさいがい|もくてきち|こうがい (kougai) — pollution; public nuisance; contamination
-n3-l73-v26|ちきゅうの（　）がすすむ。|おんだんか|ちほうし|たいきん|ふごうかく|おんだんか (ondanka) — (global) warming
-n3-l73-v27|（　）でこおりがとける。|ちきゅうおんだんか|たいおん|ちょうさ|けっていけん|ちきゅうおんだんか (chikyuuondanka) — global warming
-n3-l73-v28|じんこうの（　）とともに、ごみのりょうもふえた。|ぞうか|しょくひん|かんらん|そうたい|As the population grew, the amount of rubbish also increased.
-n3-l73-v29|じんこうが（　）する。|げんしょう|だんかい|ぼうけん|ホームページ|げんしょう (genshou) — decrease; reduction; decline
-n3-l73-v30|こどもよう　1か500えん　（　）しゃといっしょにりようしてください。|ほご|がくねん|あんき|ゆうしょく|Children's bike. ¥500 for the day. A guardian must accompany the child.
-n3-l73-v31|（　）をすすめるいっぽうで、あたらしいはつでんしょもつくっている。|せつでん|ちいき|てんぼう|かいそう|While promoting energy conservation, they're also building a new power plant.
-n3-l73-v32|みずをたいせつにして（　）する。|せっすい|じょうほうげん|しょうめいしょ|せいちょう|せっすい (sessui) — saving water; water conservation; economizing on water
-n3-l73-v33|（　）のはしをへらす。|つかいすて|しゅつりょく|だんすい|ひっしゅう|つかいすて (tsukaisute) — throwaway; disposable; single-use
-n3-l73-v34|ごみを（　）。|へらす|くださる|あずける|たよる|へらす (herasu) — to abate; to decrease; to diminish
-n3-l73-v35|きを（　）。|ふやす|のぞむ|おいこす|いどむ|ふやす (fuyasu) — to increase; to add to; to augment
-n3-l73-v36|かみを（　）。|もやす|きまる|ぶつける|もうしあわせる|もやす (moyasu) — to burn
-n3-l73-v37|みずがないとはなが（　）。|かれる|きをつかう|かわかす|つなぐ|かれる (kareru) — to wither (of a plant); to dry up; to die
-n3-l73-v38|かつどうのわを（　）。|ひろげる|きまる|みにつける|すむ|ひろげる (hirogeru) — to spread; to extend; to expand
-n3-l73-v39|でんきをせつやくして（　）する。|しょうエネ|ものがたり|しゃどう|げんち|しょうエネ (shouene) — energy conservation; economical use of energy
-n3-l73-v40|やさいを（　）する。|せいさん|けんじょうご|じゅんびうんどう|じすい|せいさん (seisan) — production; manufacture
-n3-l73-v41|はたけで（　）をいとなむ。|のうぎょう|けつあつ|にんしん|えんげき|のうぎょう (nougyou) — agriculture; farming
-n3-l73-v42|うみで（　）をいとなむ。|ぎょぎょう|すうがく|しょうひん|こうずい|ぎょぎょう (gyogyou) — fishing industry; fishery
-n3-l73-v43|べいを（　）する。|さいばい|かんせん|つうち|かんさつ|さいばい (saibai) — cultivation
-n3-l73-v44|まちの（　）をすすめる。|りょっか|だいじん|みちじゅん|たんとうしゃ|りょっか (ryokka) — greening (i.e. planting to increase greenery); tree planting; afforestation
-n3-l73-v45|（　）ではつでんする。|たいようこう|こくさいせん|かいふく|じょうしゃ|たいようこう (taiyoukou) — sunlight
-n3-l73-v46|しぜんを（　）する。|はかい|しんど|のりかえ|かんとく|はかい (hakai) — destruction; disruption
-n3-l73-v47|（　）のどうぶつをみる。|やせい|かふん|ちょうじょ|ねんしゅう|やせい (yasei) — wild
-n3-l73-v48|めずらしいとりが（　）する。|ぜつめつ|もよう|はつげん|しんめんもく|ぜつめつ (zetsumetsu) — extinction; extermination
-n3-l73-v49|（　）からそらをみあげる。|ちじょう|ちゃくしん|けんさく|ほうこく|ちじょう (chijou) — above ground; on the ground; earth's surface
-n3-l73-v50|むらの（　）をたがやす。|たはた|れいきん|スマホ|ダウンロード|たはた (tahata) — fields (of rice and other crops)
-n3-l73-v51|ごみなどの（　）をかんがえる。|かんきょうもんだい|こくせき|げんだい|くろう|かんきょうもんだい (kankyoumondai) — environmental problem; environmental issue
-n3-l73-v52|きおんが（　）する。|じょうしょう|おおどおり|わだい|けはい|じょうしょう (joushou) — rising; ascending; climbing
-n3-l73-v53|きこうが（　）する。|へんどう|たび|ちょうせんしゃ|そうしん|へんどう (hendou) — change; fluctuation
-n3-l73-v54|あめがすくなく（　）になる。|みずぶそく|もじにゅうりょく|ちょうじょ|しょうてん|みずぶそく (mizubusoku) — water shortage; shortage of water supply
-n3-l73-v55|なつに（　）をあつめる。|こんちゅう|とざん|そんちょう|きぎょう|こんちゅう (konchuu) — insect; bug
-n3-l73-v56|もりの（　）をかんさつする。|どうしょくぶつ|りれきしょ|せんめんじょ|おうぼ|どうしょくぶつ (doushokubutsu) — plants and animals; flora and fauna
-n3-l73-v57|（　）のためもりをまもる。|しぜんほご|さほう|かんり|こうじちゅう|しぜんほご (shizenhogo) — nature conservation
-n3-l73-v58|でんきの（　）をしらべる。|しょうひりょう|はんせい|しょくば|とりひき|しょうひりょう (shouhiryou) — amount of consumption
-n3-l73-v59|ひようを（　）する。|さくげん|ちかどう|いたみ|かくえきていしゃ|さくげん (sakugen) — cut; reduction; curtailment
-n3-l73-v60|（　）のきかいをかう。|かていよう|がっき|きんむ|ちょうしょく|かていよう (kateiyou) — (for) household use; home use; domestic use
-n3-l73-v61|のみおえた（　）をあつめる。|あきかん|あぶら|とどけさき|まえうり|あきかん (akikan) — empty can
-n3-l73-v62|かみでつくった（　）をつかう。|かみぶくろ|ゆうびんばんごう|ほけん|せいざ|かみぶくろ (kamibukuro) — paper bag
+n3-l73-v1|子供が安心して遊べる（　）を整えたい。|かんきょう|えんぜつ|ゆうかん|まえうり|I want to create a safe environment for children to play in.
+n3-l73-v2|家の裏の深い（　）から鳥の声が聞こえる。|もり|おみやげ|たいおん|けいかく|Birds call from the deep woods behind our house.
+n3-l73-v3|この国は国土の半分以上が（　）におおわれている。|しんりん|じつげん|かんしん|せんろ|Forests cover over half of this country.
+n3-l73-v4|庭に生えた（　）を根から引きぬいた。|くさ|こうぎょう|じんこうちのう|ほうどう|I pulled the weeds in the garden out by their roots.
+n3-l73-v5|部屋で育てる（　）に毎朝水をやる。|しょくぶつ|めいしょ|もじ|ぶっけん|I water my indoor plants every morning.
+n3-l73-v6|海にすむ小さな（　）を研究している。|せいぶつ|いどう|けっせき|かんせい|I study tiny organisms living in the sea.
+n3-l73-v7|子供たちは池にどんな（　）がいるか調べた。|いきもの|へんしゅう|きんむさき|むね|The children investigated what creatures live in the pond.
+n3-l73-v8|夜になると、庭から秋の（　）の声がする。|むし|しゅうのう|そなえ|きげん|At night I hear autumn insects chirping in the garden.
+n3-l73-v9|海で泳いだ後、体についた（　）を洗い流した。|かいすい|じゅうでん|おつかれさま|よほう|After swimming in the sea, I rinsed off the salt water.
+n3-l73-v10|地球を包んでいる空気全体を（　）という。|たいき|さくしゃ|ひとりぐらし|なつまつり|All the air surrounding Earth is called the atmosphere.
+n3-l73-v11|家を建てるため、駅の近くに（　）を買った。|とち|でんせつ|てんちょう|じぶんじしん|I bought land near the station to build a house.
+n3-l73-v12|海岸で遊んだら、くつの中に（　）が入った。|すな|こうぶつ|じんこうちのう|はくしゅ|Sand got into my shoes while I played on the beach.
+n3-l73-v13|石油などの限りある（　）を大切に使おう。|しげん|やくそくごと|れっとう|ひつようせい|Let's use limited resources like oil carefully.
+n3-l73-v14|この町では、じゃぐちから出る（　）がそのまま飲める。|すいどうすい|いいかた|たに|てつだい|In this town you can drink tap water straight from the faucet.
+n3-l73-v15|夏は冷房のために多くの（　）が必要だ。|でんりょく|じゅうでんき|つうきん|す|Air conditioning requires a lot of electricity in summer.
+n3-l73-v16|風の力を利用して（　）する方法を学んだ。|はつでん|はくぶつかん|すうじつ|のこりもの|We learned how to generate electricity using wind.
+n3-l73-v17|町に電気を送る（　）を見学した。|はつでんしょ|しつど|こうれいか|おおどおり|We toured the power plant supplying electricity to the town.
+n3-l73-v18|太陽や風から得られる（　）を利用したい。|エネルギー|かのうせい|めした|こうかい|I want to use energy from the sun and wind.
+n3-l73-v19|古いシャツを切って、雑巾として（　）した。|さいりよう|なまり|ききて|ししゅつ|I cut up an old shirt and reused it as a cleaning rag.
+n3-l73-v20|このボトルはガラスではなく軽い（　）でできている。|プラスチック|かいさつぐち|じょうほうげん|うわやく|This bottle is made of lightweight plastic instead of glass.
+n3-l73-v21|買い物袋を持参して、店の（　）を断った。|レジぶくろ|よゆう|ひがいしゃ|おさななじみ|I brought my own shopping bag and declined a checkout bag.
+n3-l73-v22|残った料理をふたのある（　）に入れた。|ようき|うちあわせ|みらい|わかれ|I put the leftover food in a container with a lid.
+n3-l73-v23|飲み終わった（　）のキャップを外して回収箱に入れた。|ペットボトル|しょうひしゃ|たんじょう|おやつ|I removed the cap from my empty plastic drink bottle and put the bottle in the recycling bin.
+n3-l73-v24|工場から出る水による川の（　）が問題になった。|おせん|えび|ろうどうしゃ|こうほ|River pollution from factory wastewater became a problem.
+n3-l73-v25|工場の音や煙による（　）に住民が悩んでいる。|こうがい|けってん|しぜんさいがい|もくてきち|Residents suffer from pollution caused by factory noise and smoke.
+n3-l73-v26|地球の（　）が進むと、海の水の温度も上がる。|おんだんか|ちほうし|たいきん|ふごうかく|As the planet warms, ocean temperatures rise too.
+n3-l73-v27|地球全体の平均気温が上がる現象を（　）という。|ちきゅうおんだんか|たいおん|ちょうさ|けっていけん|The rise in Earth's average temperature is called global warming.
+n3-l73-v28|車の台数が年々（　）し、道が混むようになった。|ぞうか|しょくひん|かんらん|そうたい|Vehicle numbers have increased yearly, making roads busier.
+n3-l73-v29|人口が（　）して、村の学校が一つ閉まった。|げんしょう|だんかい|ぼうけん|ホームページ|The population declined and one village school closed.
+n3-l73-v30|数が少なくなった鳥の（　）に取り組んでいる。|ほご|がくねん|あんき|ゆうしょく|We're working to protect birds whose numbers have fallen.
+n3-l73-v31|使わない部屋の電気を消して（　）している。|せつでん|ちいき|てんぼう|かいそう|I save electricity by turning off lights in unused rooms.
+n3-l73-v32|水道の水を出したままにせず、（　）を心がけている。|せっすい|じょうほうげん|しょうめいしょ|せいちょう|I try to save water by avoiding leaving the tap running.
+n3-l73-v33|一度使ったら捨てる（　）のコップは買わない。|つかいすて|しゅつりょく|だんすい|ひっしゅう|I don't buy disposable cups that get thrown away after one use.
+n3-l73-v34|ごみの量を（　）ため、包装の少ない商品を選ぶ。|へらす|くださる|あずける|たよる|I choose products with less packaging to reduce waste.
+n3-l73-v35|公園の木を（　）ため、新しく百本植えた。|ふやす|のぞむ|おいこす|いどむ|We planted a hundred trees to increase the number in the park.
+n3-l73-v36|落ち葉を（　）と煙が出るので、庭では火を使わない。|もやす|きまる|ぶつける|もうしあわせる|Burning fallen leaves produces smoke, so I avoid fires in the garden.
+n3-l73-v37|雨が降らないと、畑の野菜が（　）おそれがある。|かれる|きをつかう|かわかす|つなぐ|Without rain, the vegetables in the field may wither.
+n3-l73-v38|森を守る活動を全国に（　）のが目標だ。|ひろげる|きまる|みにつける|すむ|Our goal is to expand forest conservation nationwide.
+n3-l73-v39|少ない電気で動く（　）型の冷蔵庫を選んだ。|しょうエネ|ものがたり|しゃどう|げんち|I chose an energy-efficient refrigerator that uses little electricity.
+n3-l73-v40|この地方では米を大量に（　）している。|せいさん|けんじょうご|じゅんびうんどう|じすい|This region produces large quantities of rice.
+n3-l73-v41|祖父は米や野菜を育てる（　）を仕事にしている。|のうぎょう|けつあつ|にんしん|えんげき|My grandfather farms rice and vegetables for a living.
+n3-l73-v42|海で魚をとって生活する人が多く、（　）が盛んだ。|ぎょぎょう|すうがく|しょうひん|こうずい|Fishing thrives here, with many people catching fish for a living.
+n3-l73-v43|学校でトマトを種から（　）している。|さいばい|かんせん|つうち|かんさつ|We grow tomatoes from seed at school.
+n3-l73-v44|町の（　）のため、道路の両側に木を植えた。|りょっか|だいじん|みちじゅん|たんとうしゃ|We planted roadside trees to make the town greener.
+n3-l73-v45|屋根に当たる（　）を電気に変えて利用している。|たいようこう|こくさいせん|かいふく|じょうしゃ|We turn sunlight hitting the roof into electricity for use at home.
+n3-l73-v46|道路の建設が森の（　）につながることがある。|はかい|しんど|のりかえ|かんとく|Road construction can lead to forest destruction.
+n3-l73-v47|動物園とは違い、ここでは（　）の動物に会える。|やせい|かふん|ちょうじょ|ねんしゅう|Unlike at a zoo, you can encounter wild animals here.
+n3-l73-v48|地球上からその動物がいなくなると、（　）したことになる。|ぜつめつ|もよう|はつげん|しんめんもく|Once that animal disappears from Earth, it is extinct.
+n3-l73-v49|地下の駅から階段を上り、（　）に出た。|ちじょう|ちゃくしん|けんさく|ほうこく|I climbed the stairs from the subway station to street level.
+n3-l73-v50|川の水を引いて、米や野菜を作る（　）をうるおした。|たはた|れいきん|スマホ|ダウンロード|We channeled river water to irrigate rice and vegetable fields.
+n3-l73-v51|大気汚染などの（　）について授業で話し合った。|かんきょうもんだい|こくせき|げんだい|くろう|We discussed environmental issues such as air pollution in class.
+n3-l73-v52|気温の（　）とともに、冷房を使う家庭が増えた。|じょうしょう|おおどおり|わだい|けはい|As temperatures rose, more households used air conditioning.
+n3-l73-v53|気温の（　）が大きく、暑い日と寒い日が続く。|へんどう|たび|ちょうせんしゃ|そうしん|Temperatures fluctuate widely, with alternating hot and cold days.
+n3-l73-v54|雨が何か月も降らず、町は（　）に苦しんだ。|みずぶそく|もじにゅうりょく|ちょうじょ|しょうてん|Months without rain left the town struggling with a water shortage.
+n3-l73-v55|足が六本あるアリやチョウは（　）の仲間だ。|こんちゅう|とざん|そんちょう|きぎょう|Ants and butterflies have six legs and belong to the insect group.
+n3-l73-v56|この島にすむ動物や植物を集めた（　）図鑑を買った。|どうしょくぶつ|りれきしょ|せんめんじょ|おうぼ|I bought an illustrated guide to the island's animals and plants.
+n3-l73-v57|森や川を守る（　）の活動に参加した。|しぜんほご|さほう|かんり|こうじちゅう|I joined a nature conservation effort to protect forests and rivers.
+n3-l73-v58|家庭で使った電気の（　）を先月と比べた。|しょうひりょう|はんせい|しょくば|とりひき|I compared our household electricity consumption with last month's.
+n3-l73-v59|会社は紙の使用量を半分に（　）する目標を立てた。|さくげん|ちかどう|いたみ|かくえきていしゃ|The company set a goal to halve paper use.
+n3-l73-v60|この小さな冷蔵庫は店向けではなく（　）です。|かていよう|がっき|きんむ|ちょうしょく|This small refrigerator is for home use rather than shops.
+n3-l73-v61|飲み終えたジュースの（　）を拾って集めた。|あきかん|あぶら|とどけさき|まえうり|We picked up and collected empty juice cans.
+n3-l73-v62|本を買うと、店員が茶色い（　）に入れてくれた。|かみぶくろ|ゆうびんばんごう|ほけん|せいざ|When I bought a book, the clerk put it in a brown paper bag.

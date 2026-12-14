@@ -5,7 +5,7 @@
   {
    "id": "s-n3-l75-v1",
    "word": "n3-l75-v1",
-   "q": "（　）のあるしごとをさがす。",
+   "q": "今後の成長が期待できる、（　）のある会社だ。",
    "choices": [
     "しょうらいせい",
     "みそしる",
@@ -13,12 +13,12 @@
     "ほうどう"
    ],
    "answer": 0,
-   "en": "しょうらいせい (shouraisei) — future prospects; promise"
+   "en": "This promising company is expected to grow."
   },
   {
    "id": "s-n3-l75-v2",
    "word": "n3-l75-v2",
-   "q": "そつぎょうごの（　）をえらぶ。",
+   "q": "卒業後の（　）について先生に相談した。",
    "choices": [
     "しんろ",
     "にんげんかんけい",
@@ -26,12 +26,12 @@
     "ていあん"
    ],
    "answer": 0,
-   "en": "しんろ (shinro) — route; course; path"
+   "en": "I asked my teacher about my path after graduation."
   },
   {
    "id": "s-n3-l75-v3",
    "word": "n3-l75-v3",
-   "q": "（　）でぎじゅつをまなぶ。",
+   "q": "料理人を目指して、調理の（　）に進んだ。",
    "choices": [
     "せんもんがっこう",
     "とりひき",
@@ -39,12 +39,12 @@
     "しんせき"
    ],
    "answer": 0,
-   "en": "せんもんがっこう (senmongakkou) — vocational school; technical school"
+   "en": "I entered a vocational cooking school to become a chef."
   },
   {
    "id": "s-n3-l75-v4",
    "word": "n3-l75-v4",
-   "q": "（　）のけいかくをたてる。",
+   "q": "一年以上の（　）にわたる調査が始まった。",
    "choices": [
     "ちょうき",
     "やくざいし",
@@ -52,12 +52,12 @@
     "りょこうがいしゃ"
    ],
    "answer": 0,
-   "en": "ちょうき (chouki) — long-term"
+   "en": "A long-term study lasting over a year began."
   },
   {
    "id": "s-n3-l75-v5",
    "word": "n3-l75-v5",
-   "q": "（　）のりょこうにいく。",
+   "q": "夏休みの二週間だけ、（　）の留学をした。",
    "choices": [
     "たんき",
     "しんぞう",
@@ -65,12 +65,12 @@
     "たっせい"
    ],
    "answer": 0,
-   "en": "たんき (tanki) — short-term"
+   "en": "I studied abroad for a short two-week period during summer vacation."
   },
   {
    "id": "s-n3-l75-v6",
    "word": "n3-l75-v6",
-   "q": "じぶんの（　）をえがく。",
+   "q": "十年後の自分を考え、具体的な（　）を描いた。",
    "choices": [
     "しょうらいぞう",
     "あい",
@@ -78,12 +78,12 @@
     "さくじょ"
    ],
    "answer": 0,
-   "en": "しょうらいぞう (shouraizou) — vision of the future"
+   "en": "I pictured myself ten years from now and formed a clear vision of my future."
   },
   {
    "id": "s-n3-l75-v7",
    "word": "n3-l75-v7",
-   "q": "（　）のよていをはなす。",
+   "q": "これまでの失敗を、（　）の仕事に生かしたい。",
    "choices": [
     "こんご",
     "のんびり",
@@ -91,12 +91,12 @@
     "しんや"
    ],
    "answer": 0,
-   "en": "こんご (kongo) — from now on; hereafter"
+   "en": "I want to apply lessons from past mistakes to future work."
   },
   {
    "id": "s-n3-l75-v8",
    "word": "n3-l75-v8",
-   "q": "（　）にじつげんしたい。",
+   "q": "遠い先ではなく、（　）に自分の店を持ちたい。",
    "choices": [
     "ちかいしょうらい",
     "こうきょうのば",
@@ -104,12 +104,12 @@
     "おさきにしつれいします"
    ],
    "answer": 0,
-   "en": "ちかいしょうらい (chikaishourai) — near future"
+   "en": "I'd like my own shop in the near future, without waiting too long."
   },
   {
    "id": "s-n3-l75-v9",
    "word": "n3-l75-v9",
-   "q": "そつぎょうした（　）にはたらきはじめた。",
+   "q": "大学を卒業した（　）に、弟も同じ大学を卒業した。",
    "choices": [
     "よくねん",
     "たえず",
@@ -117,12 +117,12 @@
     "ますます"
    ],
    "answer": 0,
-   "en": "よくねん (yokunen) — following year"
+   "en": "My brother graduated from the same university the year after I did."
   },
   {
    "id": "s-n3-l75-v10",
    "word": "n3-l75-v10",
-   "q": "（　）のよさんをきめる。",
+   "q": "次の四月から始まる（　）の予算を決めた。",
    "choices": [
     "らいねんど",
     "うんてんし",
@@ -130,12 +130,12 @@
     "ぎょうかい"
    ],
    "answer": 0,
-   "en": "らいねんど (rainendo) — next year; next fiscal year"
+   "en": "We set the budget for the next fiscal year starting in April."
   },
   {
    "id": "s-n3-l75-v11",
    "word": "n3-l75-v11",
-   "q": "（　）にだいそうじをする。",
+   "q": "十二月の最後の週は、（　）の大そうじで忙しい。",
    "choices": [
     "ねんまつ",
     "つまり",
@@ -143,12 +143,12 @@
     "およそ"
    ],
    "answer": 0,
-   "en": "ねんまつ (nenmatsu) — end-of-year; year-end"
+   "en": "The last week of December is busy with year-end cleaning."
   },
   {
    "id": "s-n3-l75-v12",
    "word": "n3-l75-v12",
-   "q": "（　）にあいさつする。",
+   "q": "一月に入り、取引先へ（　）のあいさつに出かけた。",
    "choices": [
     "ねんし",
     "じっし",
@@ -156,12 +156,12 @@
     "げんち"
    ],
    "answer": 0,
-   "en": "ねんし (nenshi) — beginning of the year; new year"
+   "en": "In January I visited clients to offer New Year's greetings."
   },
   {
    "id": "s-n3-l75-v13",
    "word": "n3-l75-v13",
-   "q": "あたらしい（　）がはじまる。",
+   "q": "日本の学校の（　）は四月に始まり三月に終わる。",
    "choices": [
     "ねんど",
     "はなしあい",
@@ -169,12 +169,12 @@
     "おうぼ"
    ],
    "answer": 0,
-   "en": "ねんど (nendo) — fiscal year (usu. April 1 to March 31 in Japan); financial year"
+   "en": "Japan's school year starts in April and ends in March."
   },
   {
    "id": "s-n3-l75-v14",
    "word": "n3-l75-v14",
-   "q": "（　）かけてまなぶ。",
+   "q": "ここ（　）の間に、町に高い建物が増えた。",
    "choices": [
     "すうねん",
     "ちゅうりんじょう",
@@ -182,12 +182,12 @@
     "きょうりょく"
    ],
    "answer": 0,
-   "en": "すうねん (suunen) — several years; a few years"
+   "en": "More tall buildings have appeared in town over the past few years."
   },
   {
    "id": "s-n3-l75-v15",
    "word": "n3-l75-v15",
-   "q": "（　）でてがみがとどく。",
+   "q": "返事が届くまで、あと（　）かかりそうだ。",
    "choices": [
     "すうじつ",
     "ろくが",
@@ -195,12 +195,12 @@
     "いんたい"
    ],
    "answer": 0,
-   "en": "すうじつ (suujitsu) — few days"
+   "en": "The reply will probably take a few more days to arrive."
   },
   {
    "id": "s-n3-l75-v16",
    "word": "n3-l75-v16",
-   "q": "（　）かけてじゅんびする。",
+   "q": "入社して（　）たち、ようやく仕事に慣れた。",
    "choices": [
     "すうかげつ",
     "あいじょう",
@@ -208,12 +208,12 @@
     "しゃざい"
    ],
    "answer": 0,
-   "en": "すうかげつ (suukagetsu) — several months"
+   "en": "A few months after joining the company I finally got used to the job."
   },
   {
    "id": "s-n3-l75-v17",
    "word": "n3-l75-v17",
-   "q": "（　）かえるじかんだ。",
+   "q": "もう遅いから、（　）帰る時間だね。",
    "choices": [
     "そろそろ",
     "とちゅう",
@@ -221,25 +221,25 @@
     "にっちゅう"
    ],
    "answer": 0,
-   "en": "そろそろ (sorosoro) — soon; before long; any time now"
+   "en": "It's getting late, so it's about time to leave."
   },
   {
    "id": "s-n3-l75-v18",
    "word": "n3-l75-v18",
-   "q": "（　）やってみよう。",
+   "q": "理由は後で聞くから、（　）今は休んで。",
    "choices": [
     "とにかく",
-    "おそらく",
-    "けっきょく",
-    "かこ"
+    "けっして",
+    "めったに",
+    "ぐっすり"
    ],
    "answer": 0,
-   "en": "とにかく (tonikaku) — anyway; anyhow; at any rate"
+   "en": "I'll ask why later, so for now just rest."
   },
   {
    "id": "s-n3-l75-v19",
    "word": "n3-l75-v19",
-   "q": "これが（　）たいせつだ。",
+   "q": "五人の中で、彼が（　）経験が豊かだ。",
    "choices": [
     "もっとも",
     "まえもって",
@@ -247,12 +247,12 @@
     "よくあさ"
    ],
    "answer": 0,
-   "en": "もっとも (mottomo) — most; extremely"
+   "en": "He has the most experience of the five."
   },
   {
    "id": "s-n3-l75-v20",
    "word": "n3-l75-v20",
-   "q": "かれが（　）はやい。",
+   "q": "今までに読んだ本の中で、これが（　）面白い。",
    "choices": [
     "ひとつがい",
     "だいひょうさく",
@@ -260,12 +260,12 @@
     "まんいん"
    ],
    "answer": 0,
-   "en": "ひとつがい (hitotsugai) — pair; couple; brace"
+   "en": "This is the most interesting book I've ever read."
   },
   {
    "id": "s-n3-l75-v21",
    "word": "n3-l75-v21",
-   "q": "（　）あたたかくなる。",
+   "q": "春が近づくと、雪は（　）少なくなった。",
    "choices": [
     "しだいに",
     "バタバタ",
@@ -273,12 +273,12 @@
     "しっかり"
    ],
    "answer": 0,
-   "en": "しだいに (shidaini) — gradually; by degrees; little by little"
+   "en": "As spring approached, the snow gradually diminished."
   },
   {
    "id": "s-n3-l75-v22",
    "word": "n3-l75-v22",
-   "q": "（　）どりょくをつづける。",
+   "q": "今の計画に（　）二つの案を加えた。",
    "choices": [
     "さらに",
     "さきほど",
@@ -286,12 +286,12 @@
     "ちかごろ"
    ],
    "answer": 0,
-   "en": "さらに (sarani) — furthermore; again; after all"
+   "en": "We added two more ideas to the current plan."
   },
   {
    "id": "s-n3-l75-v23",
    "word": "n3-l75-v23",
-   "q": "（　）げんきでいてください。",
+   "q": "卒業しても、（　）友達でいようね。",
    "choices": [
     "いつまでも",
     "このころ",
@@ -299,12 +299,12 @@
     "わざわざ"
    ],
    "answer": 0,
-   "en": "いつまでも (itsumademo) — forever; eternally; for good"
+   "en": "Let's stay friends forever after graduation."
   },
   {
    "id": "s-n3-l75-v24",
    "word": "n3-l75-v24",
-   "q": "（　）わかるひがくる。",
+   "q": "今は無理でも、（　）夢をかなえたい。",
    "choices": [
     "いずれ",
     "たいほ",
@@ -312,12 +312,12 @@
     "ざっししゃ"
    ],
    "answer": 0,
-   "en": "いずれ (izure) — which; where; who"
+   "en": "Even if it's impossible now, I'd like to achieve my dream someday."
   },
   {
    "id": "s-n3-l75-v25",
    "word": "n3-l75-v25",
-   "q": "きょうはでかけない（　）だった。",
+   "q": "来年から地元で働く（　）で、仕事を探している。",
    "choices": [
     "つもり",
     "ねふだ",
@@ -325,12 +325,12 @@
     "しぜんほご"
    ],
    "answer": 0,
-   "en": "I had planned to stay in today."
+   "en": "I'm job hunting with the intention of working locally next year."
   },
   {
    "id": "s-n3-l75-v26",
    "word": "n3-l75-v26",
-   "q": "みらいを（　）する。",
+   "q": "百年後の町の様子を（　）して絵にした。",
    "choices": [
     "そうぞう",
     "こうきょうしせつ",
@@ -338,12 +338,12 @@
     "けっこう"
    ],
    "answer": 0,
-   "en": "そうぞう (souzou) — imagination; supposition; guess"
+   "en": "I imagined the town a century from now and painted it."
   },
   {
    "id": "s-n3-l75-v27",
    "word": "n3-l75-v27",
-   "q": "せいこうを（　）。",
+   "q": "私が家族に（　）のは、健康でいることだけだ。",
    "choices": [
     "のぞむ",
     "まちあわせる",
@@ -351,12 +351,12 @@
     "つくす"
    ],
    "answer": 0,
-   "en": "のぞむ (nozomu) — to desire; to want; to wish for"
+   "en": "All I want for my family is good health."
   },
   {
    "id": "s-n3-l75-v28",
    "word": "n3-l75-v28",
-   "q": "しあわせを（　）。",
+   "q": "みんなの幸せを（　）気持ちで手紙を書いた。",
    "choices": [
     "ねがう",
     "にる",
@@ -364,12 +364,12 @@
     "にあう"
    ],
    "answer": 0,
-   "en": "ねがう (negau) — to desire; to wish; to hope"
+   "en": "I wrote the letter wishing everyone happiness."
   },
   {
    "id": "s-n3-l75-v29",
    "word": "n3-l75-v29",
-   "q": "かいがいで（　）する。",
+   "q": "世界の舞台で（　）する選手になりたい。",
    "choices": [
     "かつやく",
     "ひび",
@@ -377,12 +377,12 @@
     "いじ"
    ],
    "answer": 0,
-   "en": "かつやく (katsuyaku) — activity (esp. energetic or successful); great efforts; active participation"
+   "en": "I want to become an athlete who excels internationally."
   },
   {
    "id": "s-n3-l75-v30",
    "word": "n3-l75-v30",
-   "q": "しんらいを（　）。",
+   "q": "時間をかけて、お客様との信頼関係を（　）。",
    "choices": [
     "きずく",
     "さけぶ",
@@ -390,12 +390,12 @@
     "すすめる"
    ],
    "answer": 0,
-   "en": "きずく (kizuku) — to build; to construct; to erect"
+   "en": "We build trust with customers over time."
   },
   {
    "id": "s-n3-l75-v31",
    "word": "n3-l75-v31",
-   "q": "こんごの（　）をたてる。",
+   "q": "工事がいつ終わるか、まだ（　）が立たない。",
    "choices": [
     "みとおし",
     "ほぞん",
@@ -403,12 +403,12 @@
     "さっきょく"
    ],
    "answer": 0,
-   "en": "みとおし (mitooshi) — unobstructed view; perspective; visibility"
+   "en": "There's still no clear indication when construction will end."
   },
   {
    "id": "s-n3-l75-v32",
    "word": "n3-l75-v32",
-   "q": "せいこうの（　）がある。",
+   "q": "来月には病院を出られる（　）だと医師が言った。",
    "choices": [
     "みこみ",
     "ひんしつ",
@@ -416,12 +416,12 @@
     "こうきょう"
    ],
    "answer": 0,
-   "en": "みこみ (mikomi) — hope; promise; possibility"
+   "en": "The doctor said I could likely leave the hospital next month."
   },
   {
    "id": "s-n3-l75-v33",
    "word": "n3-l75-v33",
-   "q": "あすのてんきを（　）する。",
+   "q": "過去のデータから、来年の人口を（　）した。",
    "choices": [
     "よそく",
     "せんしゅ",
@@ -429,12 +429,12 @@
     "やくしょ"
    ],
    "answer": 0,
-   "en": "よそく (yosoku) — prediction; estimation"
+   "en": "We predicted next year's population from past data."
   },
   {
    "id": "s-n3-l75-v34",
    "word": "n3-l75-v34",
-   "q": "さんかの（　）をつのる。",
+   "q": "参加（　）が多ければ、抽選で決めます。",
    "choices": [
     "きぼうしゃ",
     "じゅうたく",
@@ -442,12 +442,12 @@
     "やくざいし"
    ],
    "answer": 0,
-   "en": "きぼうしゃ (kibousha) — applicant; candidate; person interested in doing something"
+   "en": "If many people apply to participate, we'll draw lots."
   },
   {
    "id": "s-n3-l75-v35",
    "word": "n3-l75-v35",
-   "q": "じかんの（　）をしめす。",
+   "q": "費用は一人千円を（　）に考えてください。",
    "choices": [
     "めやす",
     "いんさつ",
@@ -455,12 +455,12 @@
     "がっき"
    ],
    "answer": 0,
-   "en": "めやす (meyasu) — criterion; standard; yardstick"
+   "en": "Use a thousand yen per person as a rough guide to the cost."
   },
   {
    "id": "s-n3-l75-v36",
    "word": "n3-l75-v36",
-   "q": "りゅうがくを（　）。",
+   "q": "いつか世界を一周する日を（　）ことがある。",
    "choices": [
     "ゆめみる",
     "うつす",
@@ -468,12 +468,12 @@
     "あらたまる"
    ],
    "answer": 0,
-   "en": "ゆめみる (yumemiru) — to dream (of)"
+   "en": "I sometimes dream of traveling around the world someday."
   },
   {
    "id": "s-n3-l75-v37",
    "word": "n3-l75-v37",
-   "q": "しょうらいの（　）をかたる。",
+   "q": "社長は会社の今後の（　）について語った。",
    "choices": [
     "てんぼう",
     "しつぼう",
@@ -481,12 +481,12 @@
     "ゆだん"
    ],
    "answer": 0,
-   "en": "てんぼう (tenbou) — view; outlook; prospect"
+   "en": "The president discussed the company's future prospects."
   },
   {
    "id": "s-n3-l75-v38",
    "word": "n3-l75-v38",
-   "q": "けいかくを（　）する。",
+   "q": "計画を立てるだけでなく、（　）に移そう。",
    "choices": [
     "じっこう",
     "しんがく",
@@ -494,25 +494,25 @@
     "ひょうげんりょく"
    ],
    "answer": 0,
-   "en": "じっこう (jikkou) — execution (e.g. of a plan); carrying out; (putting into) practice"
+   "en": "Let's put the plan into action instead of just making it."
   },
   {
    "id": "s-n3-l75-v39",
    "word": "n3-l75-v39",
-   "q": "（　）ありがとう。",
+   "q": "生まれてから（　）、一度も海外に出たことがない。",
    "choices": [
     "いままで",
-    "わざわざ",
-    "いつもどおり",
-    "さくばん"
+    "せめて",
+    "ぐっすり",
+    "わざわざ"
    ],
    "answer": 0,
-   "en": "いままで (imamade) — until now; till now; up to now"
+   "en": "I've never been abroad in my life so far."
   },
   {
    "id": "s-n3-l75-v40",
    "word": "n3-l75-v40",
-   "q": "（　）をけんきゅうにささげる。",
+   "q": "祖父は九十年の（　）をこの村で過ごした。",
    "choices": [
     "しょうがい",
     "うすあじ",
@@ -520,25 +520,25 @@
     "みなり"
    ],
    "answer": 0,
-   "en": "しょうがい (shougai) — life; lifetime; career"
+   "en": "My grandfather spent his entire ninety-year life in this village."
   },
   {
    "id": "s-n3-l75-v41",
    "word": "n3-l75-v41",
-   "q": "（　）よていはない。",
+   "q": "予定は変わるかもしれないが、（　）問題はない。",
    "choices": [
     "いまのところ",
-    "いつのまにか",
-    "さきほど",
-    "そっと"
+    "ぐっすり",
+    "めったに",
+    "せめて"
    ],
    "answer": 0,
-   "en": "いまのところ (imanotokoro) — at present; currently; so far"
+   "en": "Plans might change, but there are no problems for now."
   },
   {
    "id": "s-n3-l75-v42",
    "word": "n3-l75-v42",
-   "q": "（　）にはたらく。",
+   "q": "大学の（　）も、研究室の仲間と連絡を取っている。",
    "choices": [
     "そつぎょうご",
     "さくばん",
@@ -546,12 +546,12 @@
     "あっというまに"
    ],
    "answer": 0,
-   "en": "そつぎょうご (sotsugyougo) — after graduation"
+   "en": "Even after university graduation, I keep in touch with my lab mates."
   },
   {
    "id": "s-n3-l75-v43",
    "word": "n3-l75-v43",
-   "q": "（　）をさがしてめんせつをうける。",
+   "q": "春から働く会社が決まり、両親に（　）を知らせた。",
    "choices": [
     "しゅうしょくさき",
     "しょだな",
@@ -559,12 +559,12 @@
     "とどけさき"
    ],
    "answer": 0,
-   "en": "しゅうしょくさき (shuushokusaki) — place of employment"
+   "en": "Once I knew where I'd work in spring, I told my parents my future employer's name."
   },
   {
    "id": "s-n3-l75-v44",
    "word": "n3-l75-v44",
-   "q": "かいがいの（　）をえらぶ。",
+   "q": "海外のどの大学に行くか迷った末、（　）を決めた。",
    "choices": [
     "りゅうがくさき",
     "れんらくもう",
@@ -572,12 +572,12 @@
     "パート"
    ],
    "answer": 0,
-   "en": "りゅうがくさき (ryuugakusaki) — study abroad destination"
+   "en": "After debating which overseas university to attend, I chose my study destination."
   },
   {
    "id": "s-n3-l75-v45",
    "word": "n3-l75-v45",
-   "q": "いがくぶを（　）する。",
+   "q": "医師になりたい弟は、医学部を（　）している。",
    "choices": [
     "しぼう",
     "きゅうしょく",
@@ -585,12 +585,12 @@
     "かてい"
    ],
    "answer": 0,
-   "en": "しぼう (shibou) — wish; desire; ambition"
+   "en": "My brother wants to be a doctor and aims to enter medical school."
   },
   {
    "id": "s-n3-l75-v46",
    "word": "n3-l75-v46",
-   "q": "（　）にしゅっぱつする。",
+   "q": "電車は遅れず、（　）に駅に着いた。",
    "choices": [
     "よていどおり",
     "めったに",
@@ -598,12 +598,12 @@
     "さいしょ"
    ],
    "answer": 0,
-   "en": "よていどおり (yoteidoori) — as planned; according to plan"
+   "en": "The train arrived at the station on schedule without delay."
   },
   {
    "id": "s-n3-l75-v47",
    "word": "n3-l75-v47",
-   "q": "（　）なしゅっぱつだ。",
+   "q": "春から別の町で（　）な生活が始まる。",
    "choices": [
     "あらた",
     "しょうきょくてき",
@@ -611,12 +611,12 @@
     "とく"
    ],
    "answer": 0,
-   "en": "あらた (arata) — new; fresh; novel"
+   "en": "A new life in another town begins this spring."
   },
   {
    "id": "s-n3-l75-v48",
    "word": "n3-l75-v48",
-   "q": "（　）あう。",
+   "q": "十年ぶりに、（　）この町で暮らすことになった。",
    "choices": [
     "ふたたび",
     "ちかごろ",
@@ -624,12 +624,12 @@
     "えんりょなく"
    ],
    "answer": 0,
-   "en": "ふたたび (futatabi) — again; once more; a second time"
+   "en": "After ten years I'll be living in this town again."
   },
   {
    "id": "s-n3-l75-v49",
    "word": "n3-l75-v49",
-   "q": "やくそくした（　）にさいかいする。",
+   "q": "今植えた木は、（　）には花を咲かせるだろう。",
    "choices": [
     "すうねんご",
     "わくわく",
@@ -637,38 +637,38 @@
     "たった"
    ],
    "answer": 0,
-   "en": "すうねんご (suunengo) — a few years later"
+   "en": "The tree we just planted will probably bloom in a few years."
   },
   {
    "id": "s-n3-l75-v50",
    "word": "n3-l75-v50",
-   "q": "（　）ひっこす。",
+   "q": "日付は未定だが、（　）引っ越す予定だ。",
    "choices": [
     "ちかぢか",
-    "とうとう",
-    "しょうすう",
-    "おもいきって"
+    "ぐっすり",
+    "めったに",
+    "けっして"
    ],
    "answer": 0,
-   "en": "ちかぢか (chikajika) — soon; before long; shortly"
+   "en": "I plan to move soon, though the exact date isn't set."
   },
   {
    "id": "s-n3-l75-v51",
    "word": "n3-l75-v51",
-   "q": "ごじつ（　）れんらくする。",
+   "q": "今日は時間がないので、後日（　）ご連絡します。",
    "choices": [
     "あらためて",
-    "どうやら",
-    "あっというまに",
-    "しんや"
+    "ぐっすり",
+    "めったに",
+    "けっして"
    ],
    "answer": 0,
-   "en": "あらためて (aratamete) — another time; again; over again"
+   "en": "I'm short on time today, so I'll contact you again later."
   },
   {
    "id": "s-n3-l75-v52",
    "word": "n3-l75-v52",
-   "q": "まちの（　）をえがく。",
+   "q": "子供たちが百年後の町の（　）を絵にした。",
    "choices": [
     "みらいぞう",
     "じょうしゃけん",
@@ -676,12 +676,12 @@
     "かんどう"
    ],
    "answer": 0,
-   "en": "みらいぞう (miraizou) — vision of the future"
+   "en": "The children drew their vision of the town a century from now."
   },
   {
    "id": "s-n3-l75-v53",
    "word": "n3-l75-v53",
-   "q": "（　）はいしゃになることだ。",
+   "q": "私の（　）は、外国で日本語を教えることだ。",
    "choices": [
     "しょうらいのゆめ",
     "きにする",
@@ -689,7 +689,7 @@
     "そらのびん"
    ],
    "answer": 0,
-   "en": "しょうらいのゆめ (shourainoyume) — dream for the future; hopes for the future"
+   "en": "My dream for the future is to teach Japanese abroad."
   }
  ]
 }

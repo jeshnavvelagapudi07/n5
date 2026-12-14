@@ -1,62 +1,62 @@
-n3-l71-v1|でんちを（　）する。|じゅうでん|ぶた|セール|きかく|じゅうでん (juuden) — charging (electrically)
-n3-l71-v2|きかいの（　）をくらべる。|せいのう|ちょうさ|かがいかつどう|りそう|せいのう (seinou) — ability; performance; efficiency
-n3-l71-v3|ネットに（　）する。|せつぞく|わだい|りかい|わかもの|せつぞく (setsuzoku) — connection; attachment; union
-n3-l71-v4|けいたいで（　）する。|つうしん|はかい|たとえ|かしだし|つうしん (tsuushin) — correspondence; communication; transmission
-n3-l71-v5|でんきの（　）りょうにおうじてりょうきんがかわります。|しよう|しょざいち|はんがく|がくしゅう|The price varies according to how much electricity you use.
-n3-l71-v6|あたらしいきのうをつかうにはアプリのこうしんがひつようです。こうしんごもほぞんしたしゃしんはのこりますが、つうちのじかんは（　）しなおしてください。|せってい|はいたつ|とい|こうげい|Update the app for new features. Photos remain but you need to set notification times again.
-n3-l71-v7|なまえを（　）する。|とうろく|かち|よか|だいじん|とうろく (touroku) — registration; accession; register
-n3-l71-v8|ぶんしょを（　）する。|さくせい|にゅうし|よさん|えがお|さくせい (sakusei) — making (a report, plan, contract, etc.); drawing up; writing out
-n3-l71-v9|けっかをかみに（　）する。|しゅつりょく|けんとう|しゅうのう|しゅうごう|しゅつりょく (shutsuryoku) — output (electrical, signal, etc.)
-n3-l71-v10|がめんに（　）する。|ひょうじ|ぎろん|しゃかいじん|やくしゃ|ひょうじ (hyouji) — indication; expression; showing
-n3-l71-v11|ふようなしゃしんを（　）する。|さくじょ|いんかん|ていえん|ひなんじょ|さくじょ (sakujo) — deletion; elimination; erasure
-n3-l71-v12|（　）はいちまいにつきじゅうえんです。|いんさつ|ほけん|せきにん|ていあん|Printing costs ten yen per sheet.
-n3-l71-v13|ことばを（　）する。|けんさく|とどけさき|しゅうしょくさき|げんご|けんさく (kensaku) — looking up (e.g. a word in a dictionary); search (e.g. on the Internet); retrieval (of information)
-n3-l71-v14|メールを（　）する。|そうしん|にゅうじょう|ひがい|ちんぎん|そうしん (soushin) — transmission; sending
-n3-l71-v15|メールを（　）する。|じゅしん|じょうだん|こくさいこうりゅう|ちかみち|じゅしん (jushin) — receiving (a message, letter, email, etc.); reception (radio, TV, etc.)
-n3-l71-v16|みじかい（　）をみる。|どうが|しはつ|ぶんかさい|ろうじん|どうが (douga) — video (esp. digital); video clip; clip
-n3-l71-v17|（　）をほぞんする。|がぞう|しんさつ|げいじゅつ|ちょうない|がぞう (gazou) — image; picture; portrait
-n3-l71-v18|ふるい（　）でとる。|しゃしんき|まちあわせ|しょうしか|いっぽう|しゃしんき (shashinki) — (photographic) camera
-n3-l71-v19|（　）をまもるためパスワードをかえる。|こじんじょうほう|せいねんがっぴ|けっか|そだちざかり|こじんじょうほう (kojinjouhou) — personal information
-n3-l71-v20|こじんじょうほうをまもるため（　）をかえる。|パスワード|けつあつ|ぎろん|せんぽう|パスワード (pasuwaado) — password
-n3-l71-v21|とくべつな（　）をにゅうりょくする。|きごう|ふうけいが|きょうか|とうばん|きごう (kigou) — sign; symbol; mark
-n3-l71-v22|このきしゅにも（　）する。|たいおう|てにもつ|きゅうじん|さくしゃ|たいおう (taiou) — correspondence (to); equivalence
-n3-l71-v23|きかいは（　）にうごく。|せいじょう|にがて|しんぱいしょう|ひんこん|せいじょう (seijou) — normal; regular
-n3-l71-v24|（　）でほぞんされるから、まいかいボタンをおさないですむ。|じどう|てんじょう|かいさん|こうろん|It saves automatically, so you don't need to press a button each time.
-n3-l71-v25|（　）にほぞんされる。|じどうてき|こうてき|ほんき|おとく|じどうてき (jidouteki) — automatic
-n3-l71-v26|ポケットから（　）をだす。|スマホ|たね|ひなんじょ|しる|スマホ (sumaho) — smartphone; smart phone
-n3-l71-v27|（　）でちずをみる。|スマートフォン|おどろき|ひふ|えんしゅつ|スマートフォン (sumaatofon) — smartphone; smart phone
-n3-l71-v28|（　）ででんわする。|けいたいでんわ|かんごし|せんろ|しゃしんか|けいたいでんわ (keitaidenwa) — mobile phone; cell phone
-n3-l71-v29|（　）のじょうほうがぜんぶただしいとはかぎらない。|ネット|はいたつ|はんせい|ひとりっこ|Not everything online is necessarily true.
-n3-l71-v30|こうしき（　）をひらく。|サイト|すうじつ|インタビュー|おやつ|サイト (saito) — site
-n3-l71-v31|かいしゃの（　）をみる。|ホームページ|しょくいん|しょうてんがい|しゃっきん|ホームページ (hoomupeeji) — home page (of a website or browser); homepage
-n3-l71-v32|メールの（　）をかく。|アドレス|そうぞう|こころ|しょどう|アドレス (adoresu) — address
-n3-l71-v33|（　）にファイルをいれる。|フォルダ|めいさく|しげんごみ|きょうそう|フォルダ (foruda) — folder
-n3-l71-v34|この（　）はひらくごとにしゃしんがかわる。|アプリ|ちょうない|ぞうきん|せいちょうき|This app shows a different photo each time you open it.
-n3-l71-v35|あたらしい（　）をどうにゅうする。|システム|せいふ|かいが|くらし|システム (shisutemu) — system
-n3-l71-v36|（　）をかいてうごかす。|プログラム|しちょうしゃ|こくさいこうりゅう|かんせん|プログラム (puroguramu) — program (of events, music, etc.); programme
-n3-l71-v37|（　）をこうしんする。|ソフトウェア|ごがく|いちりゅう|せんでん|ソフトウェア (sofutouea) — software
-n3-l71-v38|（　）でもじをうつ。|キーボード|しょくひ|うる|しゃざい|キーボード (kiiboodo) — keyboard (of a computer, typewriter, etc.)
-n3-l71-v39|（　）とけいをつかう。|デジタル|たいそう|そうおん|たいわ|デジタル (dejitaru) — digital
-n3-l71-v40|しりょうを（　）する。|ダウンロード|ちょうき|きり|がいしょく|ダウンロード (daunroodo) — download
-n3-l71-v41|（　）でじゅぎょうをうける。|オンライン|じまん|かんじょう|せいか|オンライン (onrain) — online
-n3-l71-v42|サイトに（　）する。|アクセス|ものがたり|ほご|こうしん|アクセス (akusesu) — access (to a place, esp. using public transport)
-n3-l71-v43|きかいの（　）をまなぶ。|つかいかた|しゅうしょくかつどう|しょくちゅうどく|さんかしゃ|つかいかた (tsukaikata) — way of using (something); way to use; how to use
-n3-l71-v44|どうぐをていねいに（　）。|あつかう|あせる|こむ|ちらかる|あつかう (atsukau) — to deal with (a person); to treat; to handle
-n3-l71-v45|でんせんを（　）。|つなぐ|はなれる|いいかえる|おうじる|つなぐ (tsunagu) — to connect; to link together
-n3-l71-v46|でんちのために（　）をつかう。|じゅうでんき|にってい|たね|じじつ|じゅうでんき (juudenki) — (battery) charger; AC adapter
-n3-l71-v47|（　）でぶんしょうをつくる。|じんこうちのう|ほね|おせん|あそび|じんこうちのう (jinkouchinou) — artificial intelligence; AI
-n3-l71-v48|アプリの（　）がふえる。|りようしゃ|かたがた|いそぎ|きょうふ|りようしゃ (riyousha) — user; end-user; consumer
-n3-l71-v49|ばんぐみを（　）する。|ろくが|とうけい|あらし|げっきゅう|ろくが (rokuga) — (video) recording
-n3-l71-v50|とけいの（　）をこうかんする。|かんでんち|はきけ|かつどう|かだい|かんでんち (kandenchi) — dry cell battery
-n3-l71-v51|きろくを（　）する。|しょうきょ|げいじゅつ|とざん|かがいかつどう|しょうきょ (shoukyo) — erasure; deletion; elimination
-n3-l71-v52|おんがくを（　）する。|さいせい|じょうけん|しんこん|おさななじみ|さいせい (saisei) — restoration to life; coming to life again; resuscitation
-n3-l71-v53|データを（　）。|よみこむ|しめす|のりこえる|なおす|よみこむ (yomikomu) — to read thoroughly; to read repeatedly
-n3-l71-v54|でんわの（　）がこむ。|かいせん|かんさつ|さぎ|ひつようせい|かいせん (kaisen) — circuit; line
-n3-l71-v55|こしょうして（　）をはらう。|しゅうりだい|ばめん|しなぎれ|こうぶつ|しゅうりだい (shuuridai) — cost of repairs
-n3-l71-v56|（　）のけいたいをかう。|さいしんがた|じゅんい|しょうどく|いのち|さいしんがた (saishingata) — latest model; newest model; latest type
-n3-l71-v57|えいぞうの（　）がよい。|がしつ|たより|げしゃ|はっそう|がしつ (gashitsu) — image quality (film, video, etc.)
-n3-l71-v58|メールを（　）する。|てんそう|ゆだん|ばんごうふだ|ずつう|てんそう (tensou) — transfer (of a call, patient, etc.); forwarding (a letter, email, etc.); redirection
-n3-l71-v59|どうぐの（　）をしる。|べんりさ|はっしゃ|しょうてんがい|みだし|べんりさ (benrisa) — convenience; handiness; usefulness
-n3-l71-v60|おとがおおきすぎたら、（　）をさげればいいだけだ。|おんりょう|かおり|しりょく|ちいき|If it's too loud, just turn down the volume.
-n3-l71-v61|にほんごの（　）をする。|もじにゅうりょく|ちょうへん|しょうひ|らんおう|もじにゅうりょく (mojinyuuryoku) — text entry; character entry
-n3-l71-v62|パソコンを（　）する。|さいきどう|とうふ|せたい|ひざ|さいきどう (saikidou) — restart; reboot
+n3-l71-v1|電池が切れそうなので、スマホを（　）しておこう。|じゅうでん|ぶた|セール|きかく|My phone battery is low, so I'll charge it.
+n3-l71-v2|値段は同じでも、二台のパソコンは（　）が違う。|せいのう|ちょうさ|かがいかつどう|りそう|These computers cost the same but differ in performance.
+n3-l71-v3|プリンターをパソコンに（　）してから使う。|せつぞく|わだい|りかい|わかもの|I connect the printer to the computer before use.
+n3-l71-v4|山の中では、電波が弱くて（　）が途切れる。|つうしん|はかい|たとえ|かしだし|Weak signals interrupt communications in the mountains.
+n3-l71-v5|この教室では授業中の携帯電話の（　）は禁止だ。|しよう|しょざいち|はんがく|がくしゅう|Mobile phone use is banned during class in this room.
+n3-l71-v6|画面が暗いので、明るさの（　）を変えた。|せってい|はいたつ|とい|こうげい|The screen was dark, so I changed the brightness setting.
+n3-l71-v7|会員として（　）すると、次回から割引が受けられる。|とうろく|かち|よか|だいじん|Register as a member for discounts from your next visit.
+n3-l71-v8|会議用の資料をパソコンで（　）した。|さくせい|にゅうし|よさん|えがお|I created the meeting materials on my computer.
+n3-l71-v9|表のデータを別のファイルに（　）した。|しゅつりょく|けんとう|しゅうのう|しゅうごう|I exported the table data to a separate file.
+n3-l71-v10|番号を入力すると、画面に名前が（　）される。|ひょうじ|ぎろん|しゃかいじん|やくしゃ|Enter a number and the name appears on screen.
+n3-l71-v11|もう使わないファイルをすべて（　）した。|さくじょ|いんかん|ていえん|ひなんじょ|I deleted all the files I no longer use.
+n3-l71-v12|この写真を紙にカラーで（　）してください。|いんさつ|ほけん|せきにん|ていあん|Please print this photo on paper in color.
+n3-l71-v13|店の名前を入力して、場所を（　）した。|けんさく|とどけさき|しゅうしょくさき|げんご|I entered the store name to search for its location.
+n3-l71-v14|メールを（　）する前に、宛先を確認しよう。|そうしん|にゅうじょう|ひがい|ちんぎん|Check the recipient before sending an email.
+n3-l71-v15|メールを（　）すると、携帯の音が鳴る。|じゅしん|じょうだん|こくさいこうりゅう|ちかみち|My phone makes a sound when it receives an email.
+n3-l71-v16|子供が初めて歩く様子を（　）に撮った。|どうが|しはつ|ぶんかさい|ろうじん|I recorded a video of my child's first steps.
+n3-l71-v17|写真の（　）を大きくすると、遠くの山も見える。|がぞう|しんさつ|げいじゅつ|ちょうない|Enlarge the photo and you can see distant mountains too.
+n3-l71-v18|祖父は今でもカメラのことを（　）と呼ぶ。|しゃしんき|まちあわせ|しょうしか|いっぽう|My grandfather still calls a camera a shashinki.
+n3-l71-v19|住所や電話番号などの（　）は公開しないでください。|こじんじょうほう|せいねんがっぴ|けっか|そだちざかり|Please keep personal information like addresses and phone numbers private.
+n3-l71-v20|ログインには名前と秘密の（　）が必要だ。|パスワード|けつあつ|ぎろん|せんぽう|You need your name and a secret password to log in.
+n3-l71-v21|星の形の（　）を使って大切な所を示した。|きごう|ふうけいが|きょうか|とうばん|I marked important sections with a star symbol.
+n3-l71-v22|このアプリは日本語と英語の両方に（　）している。|たいおう|てにもつ|きゅうじん|さくしゃ|This app supports both Japanese and English.
+n3-l71-v23|修理した後、パソコンが（　）に動くか確かめた。|せいじょう|にがて|しんぱいしょう|ひんこん|After repairs I checked that the computer worked normally.
+n3-l71-v24|人が近づくと、ドアが（　）で開く。|じどう|てんじょう|かいさん|こうろん|The door opens automatically when someone approaches.
+n3-l71-v25|時間になると電源が（　）に切れる。|じどうてき|こうてき|ほんき|おとく|The power switches off automatically at the set time.
+n3-l71-v26|スマートフォンを短く言うと「（　）」になる。|スマホ|ふりがな|ひらがな|カタカナ|The short form of sumaatofon is sumaho.
+n3-l71-v27|電話もネットも使える（　）をポケットに入れた。|スマートフォン|おどろき|ひふ|えんしゅつ|I put my smartphone, which I can use for calls and internet access, in my pocket.
+n3-l71-v28|外出先から自分の（　）で家に電話した。|けいたいでんわ|かんごし|せんろ|しゃしんか|I called home on my mobile phone while out.
+n3-l71-v29|今では（　）で映画の切符も買える。|ネット|はいたつ|はんせい|ひとりっこ|You can now even buy movie tickets online.
+n3-l71-v30|旅行の予約ができるウェブ（　）を探した。|サイト|すうじつ|インタビュー|おやつ|I looked for a website where I could book trips.
+n3-l71-v31|学校の公式（　）に入試の日程が出た。|ホームページ|しょくいん|しょうてんがい|しゃっきん|The exam schedule appeared on the school's official website.
+n3-l71-v32|連絡用のメール（　）を教えてください。|アドレス|そうぞう|こころ|しょどう|Please give me an email address to reach you.
+n3-l71-v33|写真を月ごとに別の（　）に入れて保存した。|フォルダ|めいさく|しげんごみ|きょうそう|I saved each month's photos in a separate folder.
+n3-l71-v34|単語を覚えるための（　）をスマホに入れた。|アプリ|ちょうない|ぞうきん|せいちょうき|I installed a vocabulary app on my phone.
+n3-l71-v35|病院の予約（　）が故障し、ネット予約が止まった。|システム|せいふ|かいが|くらし|The hospital booking system broke down, stopping online reservations.
+n3-l71-v36|計算を自動で行う（　）を自分で書いた。|プログラム|しちょうしゃ|こくさいこうりゅう|かんせん|I wrote a program to perform calculations automatically.
+n3-l71-v37|このパソコンには編集用の（　）が入っている。|ソフトウェア|ごがく|いちりゅう|せんでん|This computer has editing software installed.
+n3-l71-v38|両手で（　）のキーをすばやく打った。|キーボード|しょくひ|うる|しゃざい|I typed quickly on the keyboard with both hands.
+n3-l71-v39|昔の写真を（　）化してパソコンに保存した。|デジタル|たいそう|そうおん|たいわ|I digitized old photos and saved them on my computer.
+n3-l71-v40|動画を（　）しておけば、電波がなくても見られる。|ダウンロード|ちょうき|きり|がいしょく|Download the video and you can watch it without a signal.
+n3-l71-v41|自宅から（　）で授業に参加した。|オンライン|じまん|かんじょう|せいか|I attended class online from home.
+n3-l71-v42|学校のサイトに（　）しようとしたが、開けなかった。|アクセス|ものがたり|ほご|こうしん|I tried accessing the school website but couldn't open it.
+n3-l71-v43|新しいカメラの（　）を説明書で調べた。|つかいかた|しゅうしょくかつどう|しょくちゅうどく|さんかしゃ|I checked the manual to learn how to use my new camera.
+n3-l71-v44|大切なデータを（　）時は注意が必要だ。|あつかう|あせる|こむ|ちらかる|You need to be careful when handling important data.
+n3-l71-v45|この線でパソコンとテレビを（　）ことができる。|つなぐ|はなれる|いいかえる|おうじる|This cable connects a computer to a TV.
+n3-l71-v46|スマホの電池が切れたので、（　）を借りた。|じゅうでんき|にってい|たね|じじつ|My phone battery died, so I borrowed a charger.
+n3-l71-v47|人の言葉を理解する（　）の研究が進んでいる。|じんこうちのう|ほね|おせん|あそび|Research on artificial intelligence that understands human language is advancing.
+n3-l71-v48|このサービスの（　）は百万人をこえた。|りようしゃ|かたがた|いそぎ|きょうふ|This service now has over a million users.
+n3-l71-v49|留守中のテレビ番組を（　）して後で見た。|ろくが|とうけい|あらし|げっきゅう|I recorded a TV show while away and watched it later.
+n3-l71-v50|時計が止まったので、新しい単三の（　）を入れた。|かんでんち|はきけ|かつどう|かだい|The clock stopped, so I put in a new AA battery.
+n3-l71-v51|古いパソコンを売る前にデータを完全に（　）した。|しょうきょ|げいじゅつ|とざん|かがいかつどう|I erased all data before selling my old computer.
+n3-l71-v52|録音した声をもう一度（　）して聞いた。|さいせい|じょうけん|しんこん|おさななじみ|I played back the recorded voice to hear it again.
+n3-l71-v53|このアプリは大きな画像を（　）のに時間がかかる。|よみこむ|しめす|のりこえる|なおす|This app takes time to load large images.
+n3-l71-v54|インターネットの（　）が混んでいて、通信が遅い。|かいせん|かんさつ|さぎ|ひつようせい|Internet traffic is heavy and the connection is slow.
+n3-l71-v55|壊れた画面の（　）は、新品を買うより安かった。|しゅうりだい|ばめん|しなぎれ|こうぶつ|Repairing the broken screen cost less than buying a new one.
+n3-l71-v56|先週発売されたばかりの（　）のカメラを買った。|さいしんがた|じゅんい|しょうどく|いのち|I bought the latest camera model released just last week.
+n3-l71-v57|映像の（　）が良く、細かい文字まで読める。|がしつ|たより|げしゃ|はっそう|The image quality is so good I can read tiny letters.
+n3-l71-v58|届いたメールを、そのまま部長に（　）した。|てんそう|ゆだん|ばんごうふだ|ずつう|I forwarded the email to my department head unchanged.
+n3-l71-v59|使ってみて初めて、この道具の（　）が分かった。|べんりさ|はっしゃ|しょうてんがい|みだし|Only after trying this tool did I appreciate its convenience.
+n3-l71-v60|テレビの音が大きすぎたので、（　）を下げた。|おんりょう|かおり|しりょく|ちいき|The TV was too loud, so I lowered the volume.
+n3-l71-v61|手で打つより、声での（　）のほうが速い。|もじにゅうりょく|ちょうへん|しょうひ|らんおう|Entering text by voice is faster than typing by hand.
+n3-l71-v62|画面が動かなくなり、パソコンを（　）した。|さいきどう|とうふ|せたい|ひざ|The screen froze, so I restarted the computer.

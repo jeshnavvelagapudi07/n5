@@ -6,9 +6,10 @@
    "pattern": "～によると",
    "title": "according to a source",
    "formation": "N + によると / によれば + reported information",
-   "explanation": "Name the source of a report before telling someone what it said.",
+   "explanation": "This introduces the source of a report. Use it before passing on what you heard or read. A phrase meaning because of would name a cause instead.",
    "notes": [
-    "End the report with そうだ, ということだ or a similar reporting expression. The noun identifies where the information came from."
+    "End the report with そうだ, ということだ or a similar reporting expression. The noun identifies where the information came from.",
+    "Name the source first and save the news itself for the main clause."
    ],
    "examples": [
     {
@@ -33,9 +34,10 @@
    "pattern": "～とのことだ",
    "title": "report a message",
    "formation": "Plain clause + とのことだ",
-   "explanation": "Pass on a message or announcement. It often sounds polite or formal, especially in a workplace.",
+   "explanation": "This politely passes on a message. Use it to relay what someone told you at work. It sounds more formal than casual hearsay.",
    "notes": [
-    "With a noun, だ may be omitted in expressions such as 休みとのことです."
+    "With a noun, だ may be omitted in expressions such as 休みとのことです.",
+    "Keep the quoted message in plain form even in a polite report."
    ],
    "examples": [
     {
@@ -60,9 +62,10 @@
    "pattern": "～ということだ",
    "title": "what that means is",
    "formation": "Plain clause + ということだ",
-   "explanation": "Restate the consequence or meaning of a fact in your own words. つまり often introduces this explanation.",
+   "explanation": "This means that a certain conclusion follows. Use it to explain the practical meaning of some news. In this use you interpret information instead of simply reporting it.",
    "notes": [
-    "The same ending can report second-hand information. Look for a source or for a word like つまり to tell the uses apart."
+    "The same ending can report second-hand information. Look for a source or for a word like つまり to tell the uses apart.",
+    "Make sure the conclusion follows from what was just said."
    ],
    "examples": [
     {
@@ -87,9 +90,10 @@
    "pattern": "～とされている",
    "title": "generally considered to be",
    "formation": "Plain clause + とされている",
-   "explanation": "Report an accepted view, classification or convention without naming a particular speaker.",
+   "explanation": "This presents a generally accepted view. Use it when the identity of the people who hold that view is unimportant. It suggests wider agreement than a personal opinion.",
    "notes": [
-    "With nouns use だとされている or the more formal であるとされている. A bare noun can also appear before と."
+    "With nouns use だとされている or the more formal であるとされている. A bare noun can also appear before と.",
+    "Avoid presenting your own guess as an accepted view."
    ],
    "examples": [
     {
@@ -114,9 +118,10 @@
    "pattern": "～とみられる",
    "title": "is thought likely",
    "formation": "Plain clause + とみられる",
-   "explanation": "Present an informed estimate or inference in a neutral reporting style. News reports often use it for a likely cause or prediction.",
+   "explanation": "This gives an estimate based on available evidence. Use it for likely causes or forecasts in news reports. It leaves more room for doubt than a statement of fact.",
    "notes": [
-    "Compare とされている for a generally accepted view with とみられる for an assessment based on current evidence."
+    "Compare とされている for a generally accepted view with とみられる for an assessment based on current evidence.",
+    "Avoid using it for something you can directly see happening."
    ],
    "examples": [
     {
@@ -141,9 +146,10 @@
    "pattern": "～から見ると",
    "title": "judging from a perspective or clue",
    "formation": "N + から見ると / から見れば",
-   "explanation": "Identify whose point of view you are taking or which evidence supports your judgement.",
+   "explanation": "This introduces a viewpoint or a clue. Use it to explain what leads you to a judgment. Naming a source of hearsay would suggest someone actually reported the claim.",
    "notes": [
-    "Use a person or group for the viewpoint, or something observable such as a graph for evidence."
+    "Use a person or group for the viewpoint, or something observable such as a graph for evidence.",
+    "Put the evidence before the pattern and your judgment after it."
    ],
    "examples": [
     {

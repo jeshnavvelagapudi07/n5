@@ -44,15 +44,14 @@ and credits. Codex's commits: `51fe1e9` … `d055ae3`.
    Codex's environment (the counts used match the published N3 format as far as this review can tell).
 
 ## Progress on the open problems
-- Sentences: lessons 51–55 done (`83b1de0`, checked: real kanji sentences 18–34 characters, full translations).
-  Lessons 56–75 still to do.
+- Sentences done for lessons 51–75. All 1,687 prompts have kana entries and none use the old word-only gloss format.
 - Listening: all 5 mocks done (`223e09d`, checked: 151–191 characters, a tempting wrong answer first, answer
   positions varied). Checkpoints 11–15 still to do.
-- Grammar: lessons 51–55 done (`6728051`, checked). Lessons 56–75 still to do.
+- Grammar done for lessons 51–75. All 150 points have expanded explanations and mistake notes.
 - Review fix: sentence prompts with kanji were not converted in kana mode (the default). `gen.sentenceQ` now uses
   the kana table, and `tools/n3_kana.py` adds every sentence. **After each sentence batch, rebuild the table** (below).
 
-## Prompts for Codex to fix the open problems (one at a time)
+## Original repair instructions for reference
 
 **Fix 1 — sentence questions (do 5 lessons per prompt: 51–55, 56–60, 61–65, 66–70, 71–75)**
 > Read docs/n3-audit.md. Rewrite tools/sentences/n3-l51.txt … n3-l55.txt. Keep every line's word id and answer

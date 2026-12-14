@@ -6,9 +6,10 @@
    "pattern": "～ていく",
    "title": "continue from now on",
    "formation": "V-て + いく",
-   "explanation": "Describe a change or continuing effort seen from now into the future.",
+   "explanation": "This describes an action continuing into the future. Use it for plans that extend beyond today. The opposite direction looks back at progress up to now.",
    "notes": [
-    "Compare てきた for development up to now. A time word like これから often makes the direction clear."
+    "Compare てきた for development up to now. A time word like これから often makes the direction clear.",
+    "Use the linking form of the main verb before the verb for going."
    ],
    "examples": [
     {
@@ -33,9 +34,10 @@
    "pattern": "～つもりだった",
    "title": "an earlier intention",
    "formation": "V-dict / V-ない + つもりだった",
-   "explanation": "Report what you intended to do at an earlier time. A following clause often explains why the plan changed.",
+   "explanation": "This describes a past intention. Use it to explain an earlier plan when circumstances change. It tells us what you meant to do without confirming the outcome.",
    "notes": [
-    "Use つもりではなかった to deny having had a particular intention."
+    "Use つもりではなかった to deny having had a particular intention.",
+    "Mark the intention as past and leave the planned action in dictionary form."
    ],
    "examples": [
     {
@@ -60,9 +62,10 @@
    "pattern": "～ようかと思う",
    "title": "considering a possibility",
    "formation": "V-volitional + かと思う",
-   "explanation": "Tell someone about a plan you are still considering. The question marker か makes the decision sound tentative.",
+   "explanation": "This means you are thinking of doing something. Use it to share an idea you are still considering. A firm statement of intent sounds more decided.",
    "notes": [
-    "For a plan you've been considering for some time, use かと思っている."
+    "For a plan you've been considering for some time, use かと思っている.",
+    "Use the volitional form before the question particle."
    ],
    "examples": [
     {
@@ -87,9 +90,10 @@
    "pattern": "～ばよかった",
    "title": "if only I had",
    "formation": "V-ば / V-なければ + よかった",
-   "explanation": "Look back and express regret about what you did or failed to do.",
+   "explanation": "This expresses regret about a past choice. Use it when you wish you had acted differently. Ordinary conditional advice looks ahead to a choice still available.",
    "notes": [
-    "Use the negative form なければよかった when you wish you had avoided doing something."
+    "Use the negative form なければよかった when you wish you had avoided doing something.",
+    "Put the past ending on the adjective meaning good."
    ],
    "examples": [
     {
@@ -114,9 +118,10 @@
    "pattern": "～ように願う",
    "title": "hope for an outcome",
    "formation": "V-dict / V-ない + ように願う",
-   "explanation": "Express a sincere wish for something to happen. You can also express a wish for someone else.",
+   "explanation": "This expresses a sincere hope for an outcome. Use it for wishes beyond your direct control. A statement of desire often focuses on something you want to do yourself.",
    "notes": [
-    "ようにと願う adds a quotative と before 願う. A potential verb is useful when wishing someone success."
+    "ようにと願う adds a quotative と before 願う. A potential verb is useful when wishing someone success.",
+    "Make the subject of the hoped-for event clear when wishing someone well."
    ],
    "examples": [
     {
@@ -141,9 +146,10 @@
    "pattern": "～としたら",
    "title": "supposing that",
    "formation": "Plain clause + としたら",
-   "explanation": "Imagine a situation and explore what you would do, think or choose if it were true.",
+   "explanation": "This asks someone to suppose a situation is true. Use it to explore what would follow in an imagined case. A routine condition suggests a more predictable result.",
    "notes": [
-    "Nouns and na-adjectives take だ before としたら. もし is often used to introduce the imagined situation."
+    "Nouns and na-adjectives take だ before としたら. もし is often used to introduce the imagined situation.",
+    "Keep the plain linking verb after a present affirmative noun."
    ],
    "examples": [
     {

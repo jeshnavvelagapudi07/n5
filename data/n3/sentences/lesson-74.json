@@ -5,7 +5,7 @@
   {
    "id": "s-n3-l74-v1",
    "word": "n3-l74-v1",
-   "q": "くにの（　）がとうひょうする。",
+   "q": "国の将来を決めるのは、その国の（　）だ。",
    "choices": [
     "こくみん",
     "よそう",
@@ -13,12 +13,12 @@
     "すききらい"
    ],
    "answer": 0,
-   "en": "こくみん (kokumin) — people (of a country); nation; citizen"
+   "en": "A country's citizens decide its future."
   },
   {
    "id": "s-n3-l74-v2",
    "word": "n3-l74-v2",
-   "q": "ちいきの（　）とともにかいがんをそうじした。",
+   "q": "世界中の（　）が平和を願っている。",
    "choices": [
     "ひとびと",
     "やくそくごと",
@@ -26,12 +26,12 @@
     "えがお"
    ],
    "answer": 0,
-   "en": "We cleaned the beach together with local residents."
+   "en": "People worldwide hope for peace."
   },
   {
    "id": "s-n3-l74-v3",
    "word": "n3-l74-v3",
-   "q": "（　）なかいぎをひらく。",
+   "q": "海外からも選手が集まる（　）な大会だ。",
    "choices": [
     "こくさいてき",
     "じゆう",
@@ -39,12 +39,12 @@
     "げひん"
    ],
    "answer": 0,
-   "en": "こくさいてき (kokusaiteki) — international; worldwide; cross-border"
+   "en": "It's an international tournament attracting athletes from abroad."
   },
   {
    "id": "s-n3-l74-v4",
    "word": "n3-l74-v4",
-   "q": "にほんでおおくの（　）とはなす。",
+   "q": "日本の国籍を持つ人は法律上（　）だ。",
    "choices": [
     "にほんじん",
     "うんどうじょう",
@@ -52,12 +52,12 @@
     "ねんし"
    ],
    "answer": 0,
-   "en": "にほんじん (nihonjin) — Japanese person"
+   "en": "A person with Japanese citizenship is legally Japanese."
   },
   {
    "id": "s-n3-l74-v5",
    "word": "n3-l74-v5",
-   "q": "せかいの（　）をまなぶ。",
+   "q": "国によって信じる（　）が違うことがある。",
    "choices": [
     "しゅうきょう",
     "く",
@@ -65,12 +65,12 @@
     "きにゅう"
    ],
    "answer": 0,
-   "en": "しゅうきょう (shuukyou) — religion; religious affiliation; belief"
+   "en": "Religious beliefs sometimes vary between countries."
   },
   {
    "id": "s-n3-l74-v6",
    "word": "n3-l74-v6",
-   "q": "あたらしい（　）をつくる。",
+   "q": "働く時間を自分で選べる新しい（　）が始まった。",
    "choices": [
     "せいど",
     "しゅざい",
@@ -78,12 +78,12 @@
     "れい"
    ],
    "answer": 0,
-   "en": "せいど (seido) — system; institution; organization"
+   "en": "A new system lets people choose their working hours."
   },
   {
    "id": "s-n3-l74-v7",
    "word": "n3-l74-v7",
-   "q": "きょういくをうける（　）がある。",
+   "q": "私たちには自由に意見を言う（　）がある。",
    "choices": [
     "けんり",
     "まんせき",
@@ -91,12 +91,12 @@
     "せいしゃいん"
    ],
    "answer": 0,
-   "en": "けんり (kenri) — right; privilege"
+   "en": "We have the right to express opinions freely."
   },
   {
    "id": "s-n3-l74-v8",
    "word": "n3-l74-v8",
-   "q": "ぜいきんをはらう（　）がある。",
+   "q": "国民には税金を納める（　）がある。",
    "choices": [
     "ぎむ",
     "しゅうりだい",
@@ -104,12 +104,12 @@
     "せなか"
    ],
    "answer": 0,
-   "en": "ぎむ (gimu) — duty; obligation; responsibility"
+   "en": "Citizens have a duty to pay taxes."
   },
   {
    "id": "s-n3-l74-v9",
    "word": "n3-l74-v9",
-   "q": "しゃかい（　）のしごとをする。",
+   "q": "高齢者の暮らしを支える社会（　）を学んでいる。",
    "choices": [
     "ふくし",
     "へんとう",
@@ -117,12 +117,12 @@
     "ハンドル"
    ],
    "answer": 0,
-   "en": "ふくし (fukushi) — welfare; well-being; social welfare"
+   "en": "I study social welfare supporting older people."
   },
   {
    "id": "s-n3-l74-v10",
    "word": "n3-l74-v10",
-   "q": "おとしよりがふえて（　）がすすむ。",
+   "q": "人口に占めるお年寄りの割合が増え、（　）が進んだ。",
    "choices": [
     "こうれいか",
     "きゅうよ",
@@ -130,12 +130,12 @@
     "かでん"
    ],
    "answer": 0,
-   "en": "こうれいか (koureika) — aging (of a population); ageing"
+   "en": "The population aged as the share of older people rose."
   },
   {
    "id": "s-n3-l74-v11",
    "word": "n3-l74-v11",
-   "q": "こどもがへって（　）がすすむ。",
+   "q": "生まれる子供の数が減り、（　）が進んでいる。",
    "choices": [
     "しょうしか",
     "たび",
@@ -143,12 +143,12 @@
     "よそおい"
    ],
    "answer": 0,
-   "en": "しょうしか (shoushika) — declining birth rate; decline in the number of children; sub-replacement fertility"
+   "en": "Fewer children are being born as the birth rate declines."
   },
   {
    "id": "s-n3-l74-v12",
    "word": "n3-l74-v12",
-   "q": "しょうばいで（　）をうる。",
+   "q": "売り上げから費用を引くと、店の（　）が分かる。",
    "choices": [
     "りえき",
     "けっしん",
@@ -156,12 +156,12 @@
     "こさめ"
    ],
    "answer": 0,
-   "en": "りえき (rieki) — profit; gains"
+   "en": "Subtract costs from sales to find the shop's profit."
   },
   {
    "id": "s-n3-l74-v13",
    "word": "n3-l74-v13",
-   "q": "おおきな（　）をだす。",
+   "q": "工場の火事で会社は大きな（　）を受けた。",
    "choices": [
     "そんしつ",
     "ていきけん",
@@ -169,12 +169,12 @@
     "せたい"
    ],
    "answer": 0,
-   "en": "そんしつ (sonshitsu) — loss (of assets, profit, etc.)"
+   "en": "A factory fire caused the company heavy losses."
   },
   {
    "id": "s-n3-l74-v14",
    "word": "n3-l74-v14",
-   "q": "みせの（　）がのびる。",
+   "q": "店で今日売れた商品の（　）は合計十万円だった。",
    "choices": [
     "うりあげ",
     "ひなんくんれん",
@@ -182,12 +182,12 @@
     "たいおん"
    ],
    "answer": 0,
-   "en": "うりあげ (uriage) — amount sold; sales; proceeds"
+   "en": "Today's sales at the shop totaled 100,000 yen."
   },
   {
    "id": "s-n3-l74-v15",
    "word": "n3-l74-v15",
-   "q": "（　）がよくなる。",
+   "q": "町の（　）が良くなり、新しい店が増えた。",
    "choices": [
     "けいき",
     "きふ",
@@ -195,12 +195,12 @@
     "いち"
    ],
    "answer": 0,
-   "en": "けいき (keiki) — business conditions; the market; economic activity"
+   "en": "The local economy improved and more shops opened."
   },
   {
    "id": "s-n3-l74-v16",
    "word": "n3-l74-v16",
-   "q": "（　）でみせがへる。",
+   "q": "長い（　）で仕事が減り、工場が閉まった。",
    "choices": [
     "ふけいき",
     "ふよう",
@@ -208,12 +208,12 @@
     "まけずぎらい"
    ],
    "answer": 0,
-   "en": "ふけいき (fukeiki) — economic slump; hard times; depression"
+   "en": "A long recession reduced work and the factory closed."
   },
   {
    "id": "s-n3-l74-v17",
    "word": "n3-l74-v17",
-   "q": "かいがいの（　）をしらべる。",
+   "q": "朝早く港の（　）へ新鮮な魚を買いに出かけた。",
    "choices": [
     "いちば",
     "けっせき",
@@ -221,12 +221,12 @@
     "まとめ"
    ],
    "answer": 0,
-   "en": "いちば (ichiba) — (town) market; (street) market; marketplace"
+   "en": "I went to the harbor market early to buy fresh fish."
   },
   {
    "id": "s-n3-l74-v18",
    "word": "n3-l74-v18",
-   "q": "でんきを（　）する。",
+   "q": "夏は冷房で電気を大量に（　）する。",
    "choices": [
     "しょうひ",
     "かいご",
@@ -234,12 +234,12 @@
     "てくび"
    ],
    "answer": 0,
-   "en": "しょうひ (shouhi) — consumption; expenditure; spending"
+   "en": "We consume a lot of electricity cooling our home in summer."
   },
   {
    "id": "s-n3-l74-v19",
    "word": "n3-l74-v19",
-   "q": "（　）のいけんをきく。",
+   "q": "商品を買う（　）の立場で、値段を考えた。",
    "choices": [
     "しょうひしゃ",
     "さっか",
@@ -247,12 +247,12 @@
     "きんし"
    ],
    "answer": 0,
-   "en": "しょうひしゃ (shouhisha) — consumer (of a product, service, etc.); customer; (end) user"
+   "en": "I considered the price from the consumer's perspective."
   },
   {
    "id": "s-n3-l74-v20",
    "word": "n3-l74-v20",
-   "q": "がいこくと（　）する。",
+   "q": "外国と商品を売り買いする（　）の仕事に就いた。",
    "choices": [
     "ぼうえき",
     "ゆうぐれ",
@@ -260,12 +260,12 @@
     "こうしん"
    ],
    "answer": 0,
-   "en": "ぼうえき (boueki) — (foreign) trade; (international) commerce; importing and exporting"
+   "en": "I got a job in international trade buying and selling goods abroad."
   },
   {
    "id": "s-n3-l74-v21",
    "word": "n3-l74-v21",
-   "q": "くるまを（　）する。",
+   "q": "この工場では自動車の部品を（　）している。",
    "choices": [
     "せいぞう",
     "きほん",
@@ -273,12 +273,12 @@
     "しょうがくきん"
    ],
    "answer": 0,
-   "en": "せいぞう (seizou) — manufacture; production"
+   "en": "This factory manufactures car parts."
   },
   {
    "id": "s-n3-l74-v22",
    "word": "n3-l74-v22",
-   "q": "こうじょうがおおい（　）ちたいだ。",
+   "q": "大きな工場が集まり、（　）の盛んな町になった。",
    "choices": [
     "こうぎょう",
     "りょけん",
@@ -286,12 +286,12 @@
     "ゆうじょう"
    ],
    "answer": 0,
-   "en": "こうぎょう (kougyou) — (manufacturing) industry"
+   "en": "Large factories clustered here and the town became an industrial center."
   },
   {
    "id": "s-n3-l74-v23",
    "word": "n3-l74-v23",
-   "q": "くにの（　）がはったつする。",
+   "q": "この島の主な（　）は農業と観光業だ。",
    "choices": [
     "さんぎょう",
     "こうかい",
@@ -299,12 +299,12 @@
     "じょうしき"
    ],
    "answer": 0,
-   "en": "さんぎょう (sangyou) — industry"
+   "en": "The island's main industries are agriculture and tourism."
   },
   {
    "id": "s-n3-l74-v24",
    "word": "n3-l74-v24",
-   "q": "ばいばいなどの（　）がさかんだ。",
+   "q": "売り買いが盛んで、昔から（　）の中心地だった。",
    "choices": [
     "しょうぎょう",
     "いいかた",
@@ -312,12 +312,12 @@
     "せつぞく"
    ],
    "answer": 0,
-   "en": "しょうぎょう (shougyou) — commerce; trade; business"
+   "en": "Trade has flourished here for years, making it a center of commerce."
   },
   {
    "id": "s-n3-l74-v25",
    "word": "n3-l74-v25",
-   "q": "かいしゃを（　）する。",
+   "q": "両親は駅前で小さな店を（　）している。",
    "choices": [
     "けいえい",
     "ゆれ",
@@ -325,12 +325,12 @@
     "さいご"
    ],
    "answer": 0,
-   "en": "けいえい (keiei) — management; administration; operation"
+   "en": "My parents run a small shop near the station."
   },
   {
    "id": "s-n3-l74-v26",
    "word": "n3-l74-v26",
-   "q": "ぎんこうの（　）をおろす。",
+   "q": "銀行に預けてある（　）を全部引き出した。",
    "choices": [
     "よきん",
     "しゅうでん",
@@ -338,12 +338,12 @@
     "かんげい"
    ],
    "answer": 0,
-   "en": "よきん (yokin) — deposit; bank account"
+   "en": "I withdrew all my savings from the bank."
   },
   {
    "id": "s-n3-l74-v27",
    "word": "n3-l74-v27",
-   "q": "（　）をかえす。",
+   "q": "銀行から借りたお金を返し、（　）がなくなった。",
    "choices": [
     "しゃっきん",
     "ひざ",
@@ -351,12 +351,12 @@
     "じんじ"
    ],
    "answer": 0,
-   "en": "しゃっきん (shakkin) — debt; loan; liabilities"
+   "en": "I repaid the bank and became debt-free."
   },
   {
    "id": "s-n3-l74-v28",
    "word": "n3-l74-v28",
-   "q": "おかねがなくて（　）。",
+   "q": "家が（　）ため、学費を自分で払っていた。",
    "choices": [
     "まずしい",
     "はげしい",
@@ -364,12 +364,12 @@
     "おそろしい"
    ],
    "answer": 0,
-   "en": "まずしい (mazushii) — poor; needy"
+   "en": "My family was poor, so I paid my own tuition."
   },
   {
    "id": "s-n3-l74-v29",
    "word": "n3-l74-v29",
-   "q": "しぜんが（　）だ。",
+   "q": "この国は石油などの資源が（　）だ。",
    "choices": [
     "ゆたか",
     "じゅうだい",
@@ -377,12 +377,12 @@
     "ねぶそく"
    ],
    "answer": 0,
-   "en": "ゆたか (yutaka) — abundant; plentiful; rich"
+   "en": "This country is rich in resources such as oil."
   },
   {
    "id": "s-n3-l74-v30",
    "word": "n3-l74-v30",
-   "q": "（　）にわける。",
+   "q": "どの選手も同じ基準で（　）に評価してほしい。",
    "choices": [
     "こうへい",
     "たっぷり",
@@ -390,12 +390,12 @@
     "てきせつ"
    ],
    "answer": 0,
-   "en": "こうへい (kouhei) — fair; impartial; just"
+   "en": "I want every athlete judged fairly by the same standards."
   },
   {
    "id": "s-n3-l74-v31",
    "word": "n3-l74-v31",
-   "q": "ぜんいんを（　）にあつかう。",
+   "q": "法律の下では、すべての人が（　）だ。",
    "choices": [
     "びょうどう",
     "きょうつう",
@@ -403,12 +403,12 @@
     "はで"
    ],
    "answer": 0,
-   "en": "びょうどう (byoudou) — equality; impartiality; evenness"
+   "en": "All people are equal under the law."
   },
   {
    "id": "s-n3-l74-v32",
    "word": "n3-l74-v32",
-   "q": "ひとを（　）しない。",
+   "q": "出身地を理由に人を（　）してはいけない。",
    "choices": [
     "さべつ",
     "しょくざい",
@@ -416,12 +416,12 @@
     "ゆうかん"
    ],
    "answer": 0,
-   "en": "さべつ (sabetsu) — distinction; differentiation; discrimination"
+   "en": "You mustn't discriminate against people because of their birthplace."
   },
   {
    "id": "s-n3-l74-v33",
    "word": "n3-l74-v33",
-   "q": "しゅうにゅうの（　）がひろがる。",
+   "q": "都市と地方の収入の（　）が広がっている。",
    "choices": [
     "かくさ",
     "とざん",
@@ -429,12 +429,12 @@
     "りょうきん"
    ],
    "answer": 0,
-   "en": "かくさ (kakusa) — qualitative difference; disparity; gap"
+   "en": "The income gap between cities and rural areas is widening."
   },
   {
    "id": "s-n3-l74-v34",
    "word": "n3-l74-v34",
-   "q": "（　）でほうりつをきめる。",
+   "q": "新しい法律を作るため、（　）で議員が話し合った。",
    "choices": [
     "こっかい",
     "けんぶつにん",
@@ -442,12 +442,12 @@
     "やぬし"
    ],
    "answer": 0,
-   "en": "こっかい (kokkai) — National Diet; legislative assembly of Japan (1947-)"
+   "en": "Lawmakers debated in parliament to create a new law."
   },
   {
    "id": "s-n3-l74-v35",
    "word": "n3-l74-v35",
-   "q": "せんきょで（　）をえらぶ。",
+   "q": "同じ政治目標を持つ人たちが（　）を作った。",
    "choices": [
     "せいとう",
     "けいたいでんわ",
@@ -455,12 +455,12 @@
     "にゅうし"
    ],
    "answer": 0,
-   "en": "せいとう (seitou) — political party"
+   "en": "People sharing political goals formed a party."
   },
   {
    "id": "s-n3-l74-v36",
    "word": "n3-l74-v36",
-   "q": "ふたつのくにの（　）をこえる。",
+   "q": "列車で二つの国の間の（　）をこえた。",
    "choices": [
     "こっきょう",
     "てにもつ",
@@ -468,12 +468,12 @@
     "そうぞう"
    ],
    "answer": 0,
-   "en": "こっきょう (kokkyou) — border (between countries); national border"
+   "en": "I crossed the border between two countries by train."
   },
   {
    "id": "s-n3-l74-v37",
    "word": "n3-l74-v37",
-   "q": "（　）をまもる。",
+   "q": "すべての人が生まれながらに持つ（　）を守りたい。",
    "choices": [
     "じんけん",
     "きねんひん",
@@ -481,12 +481,12 @@
     "かいけい"
    ],
    "answer": 0,
-   "en": "じんけん (jinken) — human rights; civil liberties"
+   "en": "I want to protect the human rights everyone has from birth."
   },
   {
    "id": "s-n3-l74-v38",
    "word": "n3-l74-v38",
-   "q": "さんせいは（　）だった。",
+   "q": "反対したのは百人のうち二人だけで、ごく（　）だった。",
    "choices": [
     "しょうすう",
     "いつまでも",
@@ -494,12 +494,12 @@
     "いつもどおり"
    ],
    "answer": 0,
-   "en": "しょうすう (shousuu) — small number; few; minority"
+   "en": "Only two of a hundred opposed it, a tiny minority."
   },
   {
    "id": "s-n3-l74-v39",
    "word": "n3-l74-v39",
-   "q": "（　）のひとがあつまる。",
+   "q": "参加者の大（　）が計画に賛成した。",
    "choices": [
     "たすう",
     "ほね",
@@ -507,12 +507,12 @@
     "うんめい"
    ],
    "answer": 0,
-   "en": "たすう (tasuu) — large number (of); many"
+   "en": "A large majority of participants supported the plan."
   },
   {
    "id": "s-n3-l74-v40",
    "word": "n3-l74-v40",
-   "q": "しょくひがししゅつのなかでおおきな（　）をしめている。",
+   "q": "全体のうち女性が占める（　）は六割だ。",
    "choices": [
     "わりあい",
     "じゅしん",
@@ -520,12 +520,12 @@
     "しゅうごう"
    ],
    "answer": 0,
-   "en": "Food accounts for a large share of expenses."
+   "en": "Women make up sixty percent of the total."
   },
   {
    "id": "s-n3-l74-v41",
    "word": "n3-l74-v41",
-   "q": "じんこうの（　）をしらべる。",
+   "q": "人口の（　）を調べるため、毎年の人数を比べた。",
    "choices": [
     "ぞうげん",
     "ひあたり",
@@ -533,12 +533,12 @@
     "ちゅうしゃ"
    ],
    "answer": 0,
-   "en": "ぞうげん (zougen) — increase and decrease; fluctuation"
+   "en": "We compared annual population figures to track rises and falls."
   },
   {
    "id": "s-n3-l74-v42",
    "word": "n3-l74-v42",
-   "q": "（　）にあわせてきょうきゅうをふやす。",
+   "q": "冬になると、暖房用の灯油の（　）が高まる。",
    "choices": [
     "じゅよう",
     "きぼう",
@@ -546,12 +546,12 @@
     "こさめ"
    ],
    "answer": 0,
-   "en": "じゅよう (juyou) — demand; need"
+   "en": "Demand for heating oil rises in winter."
   },
   {
    "id": "s-n3-l74-v43",
    "word": "n3-l74-v43",
-   "q": "じゅようにあわせて（　）をふやす。",
+   "q": "工場から店への商品の（　）が追いつかない。",
    "choices": [
     "きょうきゅう",
     "こうずい",
@@ -559,12 +559,12 @@
     "ひょうばん"
    ],
    "answer": 0,
-   "en": "きょうきゅう (kyoukyuu) — supply; provision; service"
+   "en": "The factory can't keep up with supplying goods to stores."
   },
   {
    "id": "s-n3-l74-v44",
    "word": "n3-l74-v44",
-   "q": "あきにべいを（　）する。",
+   "q": "秋になると、家族で畑の野菜を（　）する。",
    "choices": [
     "しゅうかく",
     "ふんべつ",
@@ -572,12 +572,12 @@
     "まさか"
    ],
    "answer": 0,
-   "en": "しゅうかく (shuukaku) — harvest; crop; ingathering"
+   "en": "Our family harvests field vegetables in autumn."
   },
   {
    "id": "s-n3-l74-v45",
    "word": "n3-l74-v45",
-   "q": "まちが（　）する。",
+   "q": "鉄道ができて、町は急速に（　）した。",
    "choices": [
     "はってん",
     "せいせきひょう",
@@ -585,12 +585,12 @@
     "いいかた"
    ],
    "answer": 0,
-   "en": "はってん (hatten) — development; growth; expansion"
+   "en": "The town developed rapidly after the railway opened."
   },
   {
    "id": "s-n3-l74-v46",
    "word": "n3-l74-v46",
-   "q": "（　）にくるしむ。",
+   "q": "生活に必要なお金もない（　）に苦しむ家族を助けたい。",
    "choices": [
     "ひんこん",
     "かのう",
@@ -598,12 +598,12 @@
     "たいくつ"
    ],
    "answer": 0,
-   "en": "ひんこん (hinkon) — poverty; penury; need"
+   "en": "I want to help families too poor to afford basic needs."
   },
   {
    "id": "s-n3-l74-v47",
    "word": "n3-l74-v47",
-   "q": "りょこうのさんかひにはちゅうしょくだいがふくまれています。バスにはむりょうでのれますが、しゅうごうばしょまでのこうつうひはかくじでおしはらいください。はくぶつかんのにゅうじょうりょうはかいが（　）します。",
+   "q": "学費が上がり、親の経済的な（　）が増えた。",
    "choices": [
     "ふたん",
     "こうろん",
@@ -611,12 +611,12 @@
     "はくしゅ"
    ],
    "answer": 0,
-   "en": "Lunch, bus and museum entry are covered. Pay for your journey to the meeting point yourself."
+   "en": "Higher tuition increased the financial burden on parents."
   },
   {
    "id": "s-n3-l74-v48",
    "word": "n3-l74-v48",
-   "q": "はたらいて（　）をうけとる。",
+   "q": "働いた時間に応じて、会社から（　）が支払われる。",
    "choices": [
     "ちんぎん",
     "いそぎ",
@@ -624,12 +624,12 @@
     "としした"
    ],
    "answer": 0,
-   "en": "ちんぎん (chingin) — wages; pay"
+   "en": "The company pays wages based on hours worked."
   },
   {
    "id": "s-n3-l74-v49",
    "word": "n3-l74-v49",
-   "q": "ひさいちに（　）をおくる。",
+   "q": "被災地に食料や毛布などの救援（　）が届いた。",
    "choices": [
     "ぶっし",
     "おやこ",
@@ -637,12 +637,12 @@
     "きゅうじん"
    ],
    "answer": 0,
-   "en": "ぶっし (busshi) — goods; materials; commodities"
+   "en": "Relief supplies including food and blankets reached the disaster area."
   },
   {
    "id": "s-n3-l74-v50",
    "word": "n3-l74-v50",
-   "q": "あたらしい（　）をはじめる。",
+   "q": "市が高齢者を支える新しい（　）を始めた。",
    "choices": [
     "じぎょう",
     "はくしゅ",
@@ -650,12 +650,12 @@
     "しょうじょ"
    ],
    "answer": 0,
-   "en": "じぎょう (jigyou) — business; enterprise; venture"
+   "en": "The city launched a new project supporting older residents."
   },
   {
    "id": "s-n3-l74-v51",
    "word": "n3-l74-v51",
-   "q": "おおきな（　）にはいる。",
+   "q": "同じ目的を持つ人たちが集まり、（　）を作った。",
    "choices": [
     "そしき",
     "ほんね",
@@ -663,12 +663,12 @@
     "えらびかた"
    ],
    "answer": 0,
-   "en": "そしき (soshiki) — organization; organisation; formation"
+   "en": "People with a common aim formed an organization."
   },
   {
    "id": "s-n3-l74-v52",
    "word": "n3-l74-v52",
-   "q": "しゃかいてきな（　）があがる。",
+   "q": "長年の努力で、会社で高い（　）を得た。",
    "choices": [
     "ちい",
     "くも",
@@ -676,12 +676,12 @@
     "げんご"
    ],
    "answer": 0,
-   "en": "ちい (chii) — (social) position; status; standing"
+   "en": "Years of effort earned her a high position in the company."
   },
   {
    "id": "s-n3-l74-v53",
    "word": "n3-l74-v53",
-   "q": "（　）なきかんにそうだんする。",
+   "q": "国や市などの（　）な機関が相談を受け付ける。",
    "choices": [
     "こうてき",
     "とくい",
@@ -689,12 +689,12 @@
     "ねぶそく"
    ],
    "answer": 0,
-   "en": "こうてき (kouteki) — public; official"
+   "en": "Public bodies such as national and city offices offer consultations."
   },
   {
    "id": "s-n3-l74-v54",
    "word": "n3-l74-v54",
-   "q": "かいがいに（　）する。",
+   "q": "国内の店が成功し、海外にも（　）した。",
    "choices": [
     "しんしゅつ",
     "かみぶくろ",
@@ -702,12 +702,12 @@
     "ひざ"
    ],
    "answer": 0,
-   "en": "しんしゅつ (shinshutsu) — advance (into a new market, industry, etc.); expansion (into); launch (into)"
+   "en": "After succeeding at home, the store expanded abroad."
   },
   {
    "id": "s-n3-l74-v55",
    "word": "n3-l74-v55",
-   "q": "かいしゃと（　）する。",
+   "q": "この会社とは十年以上も（　）を続けている。",
    "choices": [
     "とりひき",
     "いくじ",
@@ -715,12 +715,12 @@
     "ちんもく"
    ],
    "answer": 0,
-   "en": "とりひき (torihiki) — transactions; dealings; business"
+   "en": "We've done business with this company for over ten years."
   },
   {
    "id": "s-n3-l74-v56",
    "word": "n3-l74-v56",
-   "q": "えんのかちがあがり（　）になる。",
+   "q": "円の価値が上がる（　）で、輸入品が安くなった。",
    "choices": [
     "えんだか",
     "うけとりにん",
@@ -728,12 +728,12 @@
     "ちゅうもく"
    ],
    "answer": 0,
-   "en": "えんだか (endaka) — appreciation of the yen; strong yen"
+   "en": "A stronger yen made imported goods cheaper."
   },
   {
    "id": "s-n3-l74-v57",
    "word": "n3-l74-v57",
-   "q": "えんのかちがさがり（　）になる。",
+   "q": "円の価値が下がる（　）で、海外旅行の費用が増えた。",
    "choices": [
     "えんやす",
     "ちゅうしゃ",
@@ -741,12 +741,12 @@
     "にせもの"
    ],
    "answer": 0,
-   "en": "えんやす (enyasu) — depreciation of the yen; weak yen"
+   "en": "A weaker yen made overseas travel more expensive."
   },
   {
    "id": "s-n3-l74-v58",
    "word": "n3-l74-v58",
-   "q": "えんを（　）にかえる。",
+   "q": "旅行で残ったドルなどの（　）を円に替えた。",
    "choices": [
     "がいか",
     "だんすい",
@@ -754,12 +754,12 @@
     "しょうねん"
    ],
    "answer": 0,
-   "en": "がいか (gaika) — foreign currency; foreign money; foreign exchange"
+   "en": "I exchanged leftover foreign currency including dollars for yen."
   },
   {
    "id": "s-n3-l74-v59",
    "word": "n3-l74-v59",
-   "q": "いちねんの（　）をしんこくする。",
+   "q": "税金の額は、個人の（　）によって変わる。",
    "choices": [
     "しょとく",
     "かんちがい",
@@ -767,12 +767,12 @@
     "ほうこく"
    ],
    "answer": 0,
-   "en": "しょとく (shotoku) — income; earnings"
+   "en": "Tax amounts vary with individual income."
   },
   {
    "id": "s-n3-l74-v60",
    "word": "n3-l74-v60",
-   "q": "こどもの（　）をはらう。",
+   "q": "子供の入学に備え、授業料などの（　）をためている。",
    "choices": [
     "きょういくひ",
     "げきじょう",
@@ -780,12 +780,12 @@
     "ひきわけ"
    ],
    "answer": 0,
-   "en": "きょういくひ (kyouikuhi) — education or school expenses"
+   "en": "We're saving for educational expenses like tuition before our child starts school."
   },
   {
    "id": "s-n3-l74-v61",
    "word": "n3-l74-v61",
-   "q": "しょくひんが（　）する。",
+   "q": "食品の（　）で、同じ予算では買える量が減った。",
    "choices": [
     "ねあがり",
     "かいらんばん",
@@ -793,12 +793,12 @@
     "ほうこう"
    ],
    "answer": 0,
-   "en": "ねあがり (neagari) — price increase; rise in price"
+   "en": "Rising food prices mean we can buy less on the same budget."
   },
   {
    "id": "s-n3-l74-v62",
    "word": "n3-l74-v62",
-   "q": "いちねんのしゅうにゅうを（　）とよぶ。",
+   "q": "一年間に得た給料と賞与を合わせると（　）が分かる。",
    "choices": [
     "ねんしゅう",
     "みじたく",
@@ -806,12 +806,12 @@
     "こうこく"
    ],
    "answer": 0,
-   "en": "ねんしゅう (nenshuu) — annual income"
+   "en": "Adding a year's salary and bonuses gives your annual income."
   },
   {
    "id": "s-n3-l74-v63",
    "word": "n3-l74-v63",
-   "q": "かいしゃいんが（　）をかく。",
+   "q": "今働いている会社の名前を（　）のらんに書いた。",
    "choices": [
     "きんむさき",
     "よそう",
@@ -819,12 +819,12 @@
     "にってい"
    ],
    "answer": 0,
-   "en": "きんむさき (kinmusaki) — place of employment"
+   "en": "I entered my current company's name in the employer field."
   },
   {
    "id": "s-n3-l74-v64",
    "word": "n3-l74-v64",
-   "q": "こうじょうの（　）があつまる。",
+   "q": "工場で働く（　）の安全を守る法律ができた。",
    "choices": [
     "ろうどうしゃ",
     "いぜん",
@@ -832,12 +832,12 @@
     "さんこうしょ"
    ],
    "answer": 0,
-   "en": "ろうどうしゃ (roudousha) — worker"
+   "en": "A law was passed to protect factory workers."
   },
   {
    "id": "s-n3-l74-v65",
    "word": "n3-l74-v65",
-   "q": "よきんに（　）がつく。",
+   "q": "銀行から借りたお金には毎月（　）がつく。",
    "choices": [
     "りし",
     "にゅうし",
@@ -845,7 +845,7 @@
     "みらい"
    ],
    "answer": 0,
-   "en": "りし (rishi) — interest (on a deposit, loan, etc.)"
+   "en": "Money borrowed from the bank accrues interest monthly."
   }
  ]
 }

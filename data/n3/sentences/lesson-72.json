@@ -5,7 +5,7 @@
   {
    "id": "s-n3-l72-v1",
    "word": "n3-l72-v1",
-   "q": "しんぶんの（　）をよむ。",
+   "q": "新聞で町の歴史を紹介する（　）を読んだ。",
    "choices": [
     "きじ",
     "しょうじょ",
@@ -13,12 +13,12 @@
     "みずうみ"
    ],
    "answer": 0,
-   "en": "きじ (kiji) — article; news story; report"
+   "en": "I read a newspaper article about the town's history."
   },
   {
    "id": "s-n3-l72-v2",
    "word": "n3-l72-v2",
-   "q": "テレビでじけんを（　）する。",
+   "q": "テレビの（　）によると、台風は明日上陸するそうだ。",
    "choices": [
     "ほうどう",
     "とりひきさき",
@@ -26,12 +26,12 @@
     "ひさいち"
    ],
    "answer": 0,
-   "en": "ほうどう (houdou) — report (of news); reporting; news"
+   "en": "TV reports say the typhoon will make landfall tomorrow."
   },
   {
    "id": "s-n3-l72-v3",
    "word": "n3-l72-v3",
-   "q": "げんばで（　）する。",
+   "q": "記者が現地で住民に会い、（　）を続けた。",
    "choices": [
     "しゅざい",
     "さいかい",
@@ -39,12 +39,12 @@
     "へんか"
    ],
    "answer": 0,
-   "en": "しゅざい (shuzai) — gathering material (for an article, novel, etc.); collecting information; covering (an event, incident, etc.)"
+   "en": "The reporter continued gathering information by meeting local residents."
   },
   {
    "id": "s-n3-l72-v4",
    "word": "n3-l72-v4",
-   "q": "（　）ちょうはすこしおくれるとのことです。",
+   "q": "長い映像を五分にまとめる（　）作業をした。",
    "choices": [
     "へんしゅう",
     "しょうがい",
@@ -52,12 +52,12 @@
     "きょういくひ"
    ],
    "answer": 0,
-   "en": "The editor says they'll be a little late."
+   "en": "I edited the long footage down to five minutes."
   },
   {
    "id": "s-n3-l72-v5",
    "word": "n3-l72-v5",
-   "q": "どくしゃからみれば、（　）がすこしながい。",
+   "q": "新聞を開くと、大きな（　）が目に入った。",
    "choices": [
     "みだし",
     "けんせつ",
@@ -65,12 +65,12 @@
     "けんさく"
    ],
    "answer": 0,
-   "en": "From a reader's point of view, the headline is a little long."
+   "en": "A large headline caught my eye as I opened the paper."
   },
   {
    "id": "s-n3-l72-v6",
    "word": "n3-l72-v6",
-   "q": "（　）のニュースをきく。",
+   "q": "出発前に天気の（　）情報を確認しよう。",
    "choices": [
     "さいしん",
     "こうしん",
@@ -78,12 +78,12 @@
     "ひょうげんりょく"
    ],
    "answer": 0,
-   "en": "さいしん (saishin) — latest; newest; late-breaking (news)"
+   "en": "Let's check the latest weather information before leaving."
   },
   {
    "id": "s-n3-l72-v7",
    "word": "n3-l72-v7",
-   "q": "じょうほうを（　）する。",
+   "q": "市は調査の結果を広く一般に（　）した。",
    "choices": [
     "こうかい",
     "しゅうごう",
@@ -91,12 +91,12 @@
     "こうつうきかん"
    ],
    "answer": 0,
-   "en": "こうかい (koukai) — opening to the public; making available to the public; exhibiting"
+   "en": "The city made the survey results public."
   },
   {
    "id": "s-n3-l72-v8",
    "word": "n3-l72-v8",
-   "q": "だいじんが（　）をひらく。",
+   "q": "首相は記者との（　）で質問に答えた。",
    "choices": [
     "かいけん",
     "かたこり",
@@ -104,12 +104,12 @@
     "じどう"
    ],
    "answer": 0,
-   "en": "かいけん (kaiken) — interview; audience; meeting"
+   "en": "The prime minister answered questions at a meeting with reporters."
   },
   {
    "id": "s-n3-l72-v9",
    "word": "n3-l72-v9",
-   "q": "きしゃが（　）にでる。",
+   "q": "選手は記者を集めて引退の（　）を開いた。",
    "choices": [
     "きしゃかいけん",
     "おうぼ",
@@ -117,12 +117,12 @@
     "ごぞんじ"
    ],
    "answer": 0,
-   "en": "きしゃかいけん (kishakaiken) — press conference; news conference"
+   "en": "The athlete called a press conference to announce retirement."
   },
   {
    "id": "s-n3-l72-v10",
    "word": "n3-l72-v10",
-   "q": "ひとまえで（　）する。",
+   "q": "候補者は駅前で大勢の人に向けて（　）した。",
    "choices": [
     "えんぜつ",
     "きずな",
@@ -130,12 +130,12 @@
     "すな"
    ],
    "answer": 0,
-   "en": "えんぜつ (enzetsu) — speech; address"
+   "en": "The candidate gave a speech to a crowd outside the station."
   },
   {
    "id": "s-n3-l72-v11",
    "word": "n3-l72-v11",
-   "q": "けっかを（　）する。",
+   "q": "試合前の（　）に反して、新人が勝った。",
    "choices": [
     "よそう",
     "とざん",
@@ -143,12 +143,12 @@
     "ねさげ"
    ],
    "answer": 0,
-   "en": "よそう (yosou) — expectation; anticipation; prediction"
+   "en": "Contrary to predictions before the match, the newcomer won."
   },
   {
    "id": "s-n3-l72-v12",
    "word": "n3-l72-v12",
-   "q": "じけんの（　）をさがす。",
+   "q": "その話が事実だと示す（　）はまだない。",
    "choices": [
     "しょうこ",
     "たいせん",
@@ -156,12 +156,12 @@
     "かふん"
    ],
    "answer": 0,
-   "en": "しょうこ (shouko) — evidence; proof"
+   "en": "There's still no evidence that the story is true."
   },
   {
    "id": "s-n3-l72-v13",
    "word": "n3-l72-v13",
-   "q": "よろんを（　）する。",
+   "q": "住民の意見を知るため、アンケート（　）を実施した。",
    "choices": [
     "ちょうさ",
     "がいこくじん",
@@ -169,12 +169,12 @@
     "てんいん"
    ],
    "answer": 0,
-   "en": "ちょうさ (chousa) — investigation; examination; inquiry"
+   "en": "We conducted a questionnaire survey to learn residents' views."
   },
   {
    "id": "s-n3-l72-v14",
    "word": "n3-l72-v14",
-   "q": "（　）でじんこうのかずをみる。",
+   "q": "国の人口（　）を見ると、子供の割合が分かる。",
    "choices": [
     "とうけい",
     "じんこうちのう",
@@ -182,12 +182,12 @@
     "とうあん"
    ],
    "answer": 0,
-   "en": "とうけい (toukei) — statistics"
+   "en": "National population statistics show what proportion are children."
   },
   {
    "id": "s-n3-l72-v15",
    "word": "n3-l72-v15",
-   "q": "とうけいでじんこうの（　）をみる。",
+   "q": "去年より新聞を読む人の（　）が減った。",
    "choices": [
     "かず",
     "きょうりょく",
@@ -195,12 +195,12 @@
     "ちかどう"
    ],
    "answer": 0,
-   "en": "かず (kazu) — number; amount"
+   "en": "The number of newspaper readers fell from last year."
   },
   {
    "id": "s-n3-l72-v16",
    "word": "n3-l72-v16",
-   "q": "テレビの（　）からてがみがきた。",
+   "q": "テレビ番組を見た（　）から感想が届いた。",
    "choices": [
     "しちょうしゃ",
     "みちじゅん",
@@ -208,12 +208,12 @@
     "さっか"
    ],
    "answer": 0,
-   "en": "しちょうしゃ (shichousha) — viewer (esp. of television, streaming video content); audience; viewership"
+   "en": "Viewers sent feedback after watching the TV program."
   },
   {
    "id": "s-n3-l72-v17",
    "word": "n3-l72-v17",
-   "q": "ぶんしょうの（　）がかたる。",
+   "q": "この文章を書いた（　）の考えを答えなさい。",
    "choices": [
     "ひっしゃ",
     "もんく",
@@ -221,12 +221,12 @@
     "てんこう"
    ],
    "answer": 0,
-   "en": "ひっしゃ (hissha) — writer; author"
+   "en": "State the opinion of the writer of this passage."
   },
   {
    "id": "s-n3-l72-v18",
    "word": "n3-l72-v18",
-   "q": "このしゃしんからみると、（　）はかなりくらかったようだ。",
+   "q": "事故が起きた（　）に、記者が集まった。",
    "choices": [
     "げんば",
     "しゃどう",
@@ -234,12 +234,12 @@
     "ぶっし"
    ],
    "answer": 0,
-   "en": "Judging from this picture, the scene seems to have been quite dark."
+   "en": "Reporters gathered at the scene of the accident."
   },
   {
    "id": "s-n3-l72-v19",
    "word": "n3-l72-v19",
-   "q": "じこの（　）をたすける。",
+   "q": "事故の（　）に対して、会社が謝罪した。",
    "choices": [
     "ひがいしゃ",
     "しょくぎょう",
@@ -247,12 +247,12 @@
     "なかよし"
    ],
    "answer": 0,
-   "en": "ひがいしゃ (higaisha) — victim; injured party; sufferer"
+   "en": "The company apologized to the victims of the accident."
   },
   {
    "id": "s-n3-l72-v20",
    "word": "n3-l72-v20",
-   "q": "しんこくな（　）になる。",
+   "q": "問題を放っておくと、（　）はさらに悪くなる。",
    "choices": [
     "じたい",
     "かだい",
@@ -260,12 +260,12 @@
     "うんきゅう"
    ],
    "answer": 0,
-   "en": "じたい (jitai) — situation; (present) state of affairs; circumstances"
+   "en": "Ignoring the problem will make the situation worse."
   },
   {
    "id": "s-n3-l72-v21",
    "word": "n3-l72-v21",
-   "q": "じこを（　）する。",
+   "q": "窓から事故の様子を（　）した人がいた。",
    "choices": [
     "もくげき",
     "きゅうじん",
@@ -273,12 +273,12 @@
     "しゅうにゅう"
    ],
    "answer": 0,
-   "en": "もくげき (mokugeki) — witnessing; observing; sighting"
+   "en": "Someone witnessed the accident from a window."
   },
   {
    "id": "s-n3-l72-v22",
    "word": "n3-l72-v22",
-   "q": "（　）をふせぐ。",
+   "q": "人の物を盗むのは法律で禁じられた（　）だ。",
    "choices": [
     "はんざい",
     "ほうめん",
@@ -286,12 +286,12 @@
     "ちく"
    ],
    "answer": 0,
-   "en": "はんざい (hanzai) — crime; offence; offense"
+   "en": "Stealing someone's belongings is a crime prohibited by law."
   },
   {
    "id": "s-n3-l72-v23",
    "word": "n3-l72-v23",
-   "q": "はんにんを（　）する。",
+   "q": "警察は店からお金を盗んだ男を（　）した。",
    "choices": [
     "たいほ",
     "げき",
@@ -299,12 +299,12 @@
     "ぎょうむ"
    ],
    "answer": 0,
-   "en": "たいほ (taiho) — arrest; apprehension; capture"
+   "en": "Police arrested the man who stole money from the shop."
   },
   {
    "id": "s-n3-l72-v24",
    "word": "n3-l72-v24",
-   "q": "（　）にきをつける。",
+   "q": "うそをついてお金を取る電話（　）に注意しよう。",
    "choices": [
     "さぎ",
     "みうち",
@@ -312,12 +312,12 @@
     "かくご"
    ],
    "answer": 0,
-   "en": "さぎ (sagi) — fraud; swindle; graft"
+   "en": "Beware of phone scams that trick people out of money."
   },
   {
    "id": "s-n3-l72-v25",
    "word": "n3-l72-v25",
-   "q": "きじの（　）をたしかめる。",
+   "q": "その情報をどこで得たのか、（　）を確かめたい。",
    "choices": [
     "じょうほうげん",
     "さいかい",
@@ -325,12 +325,12 @@
     "しょくいん"
    ],
    "answer": 0,
-   "en": "じょうほうげん (jouhougen) — source of information; intelligence source"
+   "en": "I'd like to check the source of that information."
   },
   {
    "id": "s-n3-l72-v26",
    "word": "n3-l72-v26",
-   "q": "せんしゅに（　）する。",
+   "q": "記者は優勝者に試合後の（　）を申し込んだ。",
    "choices": [
     "インタビュー",
     "さつえい",
@@ -338,12 +338,12 @@
     "さいちょうせん"
    ],
    "answer": 0,
-   "en": "インタビュー (intabyuu) — interview (on television, in a newspaper, etc.)"
+   "en": "A reporter requested a post-match interview with the winner."
   },
   {
    "id": "s-n3-l72-v27",
    "word": "n3-l72-v27",
-   "q": "まいしゅう（　）をかう。",
+   "q": "毎週月曜に出る（　）を駅の売店で買った。",
    "choices": [
     "しゅうかんし",
     "ほどう",
@@ -351,12 +351,12 @@
     "しゃっきん"
    ],
    "answer": 0,
-   "en": "しゅうかんし (shuukanshi) — weekly (publication); weekly magazine; weekly journal"
+   "en": "I bought the weekly magazine published every Monday at the station kiosk."
   },
   {
    "id": "s-n3-l72-v28",
    "word": "n3-l72-v28",
-   "q": "しょうひんを（　）する。",
+   "q": "新商品を多くの人に知ってもらうため、テレビで（　）した。",
    "choices": [
     "せんでん",
     "ちんぎん",
@@ -364,12 +364,12 @@
     "ぼうさい"
    ],
    "answer": 0,
-   "en": "せんでん (senden) — publicity; advertisement; advertising"
+   "en": "We advertised our new product on TV to reach more people."
   },
   {
    "id": "s-n3-l72-v29",
    "word": "n3-l72-v29",
-   "q": "（　）でとうひょうする。",
+   "q": "次の市長を選ぶ（　）で初めて投票した。",
    "choices": [
     "せんきょ",
     "たっせい",
@@ -377,12 +377,12 @@
     "クラブ"
    ],
    "answer": 0,
-   "en": "せんきょ (senkyo) — election"
+   "en": "I voted for the first time in the election for our next mayor."
   },
   {
    "id": "s-n3-l72-v30",
    "word": "n3-l72-v30",
-   "q": "くにの（　）になる。",
+   "q": "首相は教育を担当する新しい（　）を選んだ。",
    "choices": [
     "だいじん",
     "さいしんがた",
@@ -390,12 +390,12 @@
     "ほうもん"
    ],
    "answer": 0,
-   "en": "だいじん (daijin) — cabinet minister"
+   "en": "The prime minister chose a new minister for education."
   },
   {
    "id": "s-n3-l72-v31",
    "word": "n3-l72-v31",
-   "q": "せんきょの（　）をえらぶ。",
+   "q": "次の会長の（　）として、三人の名前が挙がった。",
    "choices": [
     "こうほ",
     "さくげん",
@@ -403,12 +403,12 @@
     "さいばい"
    ],
    "answer": 0,
-   "en": "こうほ (kouho) — candidate; contender; prospect"
+   "en": "Three names came up as candidates for the next chair."
   },
   {
    "id": "s-n3-l72-v32",
    "word": "n3-l72-v32",
-   "q": "（　）がせいさくをはっぴょうする。",
+   "q": "国の（　）は、新しい経済政策を発表した。",
    "choices": [
     "せいふ",
     "けんぶつにん",
@@ -416,12 +416,12 @@
     "ひとりぐらし"
    ],
    "answer": 0,
-   "en": "せいふ (seifu) — government; administration; ministry"
+   "en": "The national government announced a new economic policy."
   },
   {
    "id": "s-n3-l72-v33",
    "word": "n3-l72-v33",
-   "q": "さくひんを（　）する。",
+   "q": "この映画は海外でも高い（　）を受けた。",
    "choices": [
     "ひょうか",
     "しばい",
@@ -429,12 +429,12 @@
     "もうふ"
    ],
    "answer": 0,
-   "en": "ひょうか (hyouka) — valuation; appraisal; evaluation"
+   "en": "This film received high praise abroad too."
   },
   {
    "id": "s-n3-l72-v34",
    "word": "n3-l72-v34",
-   "q": "ほんを（　）する。",
+   "q": "旅の記録を一冊の本にして（　）した。",
    "choices": [
     "しゅっぱん",
     "おやこ",
@@ -442,12 +442,12 @@
     "ふうふ"
    ],
    "answer": 0,
-   "en": "しゅっぱん (shuppan) — publication"
+   "en": "I published my travel journal as a book."
   },
   {
    "id": "s-n3-l72-v35",
    "word": "n3-l72-v35",
-   "q": "（　）でざっしをつくる。",
+   "q": "姉は旅行雑誌を作る（　）で働いている。",
    "choices": [
     "ざっししゃ",
     "しゃしょう",
@@ -455,12 +455,12 @@
     "おおよろこび"
    ],
    "answer": 0,
-   "en": "ざっししゃ (zasshisha) — magazine (company)"
+   "en": "My sister works at a magazine company producing travel magazines."
   },
   {
    "id": "s-n3-l72-v36",
    "word": "n3-l72-v36",
-   "q": "（　）でしんぶんをつくる。",
+   "q": "毎朝の新聞を発行する（　）を見学した。",
    "choices": [
     "しんぶんしゃ",
     "かいそく",
@@ -468,12 +468,12 @@
     "しゅうごう"
    ],
    "answer": 0,
-   "en": "しんぶんしゃ (shinbunsha) — newspaper company"
+   "en": "We toured the newspaper company that publishes the morning paper."
   },
   {
    "id": "s-n3-l72-v37",
    "word": "n3-l72-v37",
-   "q": "しんせいひんを（　）する。",
+   "q": "新しいゲームは来月全国で同時に（　）される。",
    "choices": [
     "はつばい",
     "アレルギー",
@@ -481,12 +481,12 @@
     "でんりょく"
    ],
    "answer": 0,
-   "en": "はつばい (hatsubai) — sale; offering for sale; putting on sale"
+   "en": "The new game goes on sale nationwide next month."
   },
   {
    "id": "s-n3-l72-v38",
    "word": "n3-l72-v38",
-   "q": "しんぶんがじけんを（　）。",
+   "q": "各紙が一面で選挙結果を（　）だろう。",
    "choices": [
     "ほうじる",
     "あわてる",
@@ -494,12 +494,12 @@
     "あつかう"
    ],
    "answer": 0,
-   "en": "ほうじる (houjiru) — to report; to inform"
+   "en": "Newspapers will likely report the election results on their front pages."
   },
   {
    "id": "s-n3-l72-v39",
    "word": "n3-l72-v39",
-   "q": "ニュースが（　）。",
+   "q": "ラジオからニュースが（　）と、父は話をやめた。",
    "choices": [
     "ながれる",
     "おこる",
@@ -507,12 +507,12 @@
     "かかわる"
    ],
    "answer": 0,
-   "en": "ながれる (nagareru) — to stream; to flow (liquid, time, etc.); to run (ink)"
+   "en": "Dad stopped talking when the news came on the radio."
   },
   {
    "id": "s-n3-l72-v40",
    "word": "n3-l72-v40",
-   "q": "ラジオできょくを（　）。",
+   "q": "店内で音楽を（　）時間を決めた。",
    "choices": [
     "ながす",
     "かきなおす",
@@ -520,12 +520,12 @@
     "まかせる"
    ],
    "answer": 0,
-   "en": "ながす (nagasu) — to drain; to pour; to run"
+   "en": "We decided when to play music in the shop."
   },
   {
    "id": "s-n3-l72-v41",
    "word": "n3-l72-v41",
-   "q": "（　）あめらしい。",
+   "q": "空が明るくなったので、（　）雨はやんだようだ。",
    "choices": [
     "どうやら",
     "おもいきって",
@@ -533,12 +533,12 @@
     "しだいに"
    ],
    "answer": 0,
-   "en": "どうやら (douyara) — possibly; apparently; (seem) likely"
+   "en": "The sky has brightened, so apparently the rain has stopped."
   },
   {
    "id": "s-n3-l72-v42",
    "word": "n3-l72-v42",
-   "q": "（　）ひゃくにんがあつまった。",
+   "q": "正確な人数は不明だが、会場には（　）千人いた。",
    "choices": [
     "およそ",
     "こんご",
@@ -546,12 +546,12 @@
     "さきほど"
    ],
    "answer": 0,
-   "en": "およそ (oyoso) — about; roughly; approximately"
+   "en": "The exact number is unknown, but about a thousand people were there."
   },
   {
    "id": "s-n3-l72-v43",
    "word": "n3-l72-v43",
-   "q": "（　）さんねんかかる。",
+   "q": "駅から会場までは歩いて（　）十五分です。",
    "choices": [
     "やく",
     "わくわく",
@@ -559,12 +559,12 @@
     "いつのまにか"
    ],
    "answer": 0,
-   "en": "やく (yaku) — approximately; about"
+   "en": "It's about a fifteen-minute walk from the station to the venue."
   },
   {
    "id": "s-n3-l72-v44",
    "word": "n3-l72-v44",
-   "q": "（　）あすははれるだろう。",
+   "q": "空の様子から見て、明日は（　）雪だろう。",
    "choices": [
     "おそらく",
     "いままで",
@@ -572,12 +572,12 @@
     "ふたたび"
    ],
    "answer": 0,
-   "en": "おそらく (osoraku) — probably; (most) likely; in all likelihood"
+   "en": "Judging by the sky, it'll probably snow tomorrow."
   },
   {
    "id": "s-n3-l72-v45",
    "word": "n3-l72-v45",
-   "q": "かわのみずはふえる（　）だ。",
+   "q": "都会では人口が増える（　）で、村では減っている。",
    "choices": [
     "いっぽう",
     "すいみん",
@@ -585,12 +585,12 @@
     "めいわくこうい"
    ],
    "answer": 0,
-   "en": "The river keeps rising."
+   "en": "While city populations are growing, village populations are falling."
   },
   {
    "id": "s-n3-l72-v46",
    "word": "n3-l72-v46",
-   "q": "しんぶんしゃは（　）のひとつだ。",
+   "q": "新聞社やテレビ局などの（　）が会場に集まった。",
    "choices": [
     "ほうどうきかん",
     "いかり",
@@ -598,12 +598,12 @@
     "うんちん"
    ],
    "answer": 0,
-   "en": "ほうどうきかん (houdoukikan) — information media; press; news organs"
+   "en": "News organizations including newspapers and TV stations gathered at the venue."
   },
   {
    "id": "s-n3-l72-v47",
    "word": "n3-l72-v47",
-   "q": "テレビの（　）をたずねる。",
+   "q": "ラジオの番組を作る（　）で働いている。",
    "choices": [
     "ほうそうきょく",
     "みじたく",
@@ -611,12 +611,12 @@
     "しゃざい"
    ],
    "answer": 0,
-   "en": "ほうそうきょく (housoukyoku) — broadcasting station; broadcaster"
+   "en": "I work at a broadcasting station producing radio programs."
   },
   {
    "id": "s-n3-l72-v48",
    "word": "n3-l72-v48",
-   "q": "じもとの（　）をよむ。",
+   "q": "この県でだけ発行される（　）を毎朝読む。",
    "choices": [
     "ちほうし",
     "ホームページ",
@@ -624,12 +624,12 @@
     "いきもの"
    ],
    "answer": 0,
-   "en": "ちほうし (chihoushi) — local newspaper; regional newspaper"
+   "en": "Every morning I read a regional newspaper published only in this prefecture."
   },
   {
    "id": "s-n3-l72-v49",
    "word": "n3-l72-v49",
-   "q": "ゆうがたに（　）がとどく。",
+   "q": "夕方に届く（　）で、昼の試合の結果を知った。",
    "choices": [
     "ゆうかん",
     "こうし",
@@ -637,12 +637,12 @@
     "かんとく"
    ],
    "answer": 0,
-   "en": "ゆうかん (yuukan) — evening edition (of a daily newspaper); evening paper"
+   "en": "I learned the afternoon match result from the evening paper."
   },
   {
    "id": "s-n3-l72-v50",
    "word": "n3-l72-v50",
-   "q": "あさの（　）をよむ。",
+   "q": "朝食を取りながら、今朝届いた（　）を読んだ。",
    "choices": [
     "ちょうかん",
     "ぶた",
@@ -650,12 +650,12 @@
     "おつかれさま"
    ],
    "answer": 0,
-   "en": "ちょうかん (choukan) — morning edition (of a daily newspaper); morning paper"
+   "en": "I read today's morning paper over breakfast."
   },
   {
    "id": "s-n3-l72-v51",
    "word": "n3-l72-v51",
-   "q": "（　）ちょうさをおこなう。",
+   "q": "国民がどう考えているか、（　）調査で調べた。",
    "choices": [
     "よろん",
     "げいじゅつ",
@@ -663,12 +663,12 @@
     "ホームページ"
    ],
    "answer": 0,
-   "en": "よろん (yoron) — public opinion; popular voice; public sentiment"
+   "en": "A public opinion poll revealed what people thought."
   },
   {
    "id": "s-n3-l72-v52",
    "word": "n3-l72-v52",
-   "q": "せかいの（　）をあつめる。",
+   "q": "若い選手の活躍が世界の（　）を集めた。",
    "choices": [
     "ちゅうもく",
     "へんきん",
@@ -676,12 +676,12 @@
     "めんせつ"
    ],
    "answer": 0,
-   "en": "ちゅうもく (chuumoku) — notice; attention; observation"
+   "en": "The young athlete's performance attracted worldwide attention."
   },
   {
    "id": "s-n3-l72-v53",
    "word": "n3-l72-v53",
-   "q": "じしんの（　）がはいる。",
+   "q": "番組の途中に地震のニュース（　）が入った。",
    "choices": [
     "そくほう",
     "たいけん",
@@ -689,12 +689,12 @@
     "しんりん"
    ],
    "answer": 0,
-   "en": "そくほう (sokuhou) — news flash; prompt report; bulletin"
+   "en": "A breaking news alert about an earthquake interrupted the program."
   },
   {
    "id": "s-n3-l72-v54",
    "word": "n3-l72-v54",
-   "q": "（　）にげんこうをおくる。",
+   "q": "この本を出した（　）に、次の本の予定を聞いた。",
    "choices": [
     "しゅっぱんしゃ",
     "どうか",
@@ -702,12 +702,12 @@
     "そんけいご"
    ],
    "answer": 0,
-   "en": "しゅっぱんしゃ (shuppansha) — publisher; publishing house; publishing company"
+   "en": "I asked the publisher of this book about plans for the next one."
   },
   {
    "id": "s-n3-l72-v55",
    "word": "n3-l72-v55",
-   "q": "テレビで（　）する。",
+   "q": "録画ではなく、試合を現地から（　）で伝えた。",
    "choices": [
     "なまほうそう",
     "こっせつ",
@@ -715,12 +715,12 @@
     "しょくちゅうどく"
    ],
    "answer": 0,
-   "en": "なまほうそう (namahousou) — live broadcast"
+   "en": "We broadcast the match live from the venue without prerecording it."
   },
   {
    "id": "s-n3-l72-v56",
    "word": "n3-l72-v56",
-   "q": "じけんの（　）にきじがでた。",
+   "q": "その夜は遅くまで働き、（　）は昼近くまで寝ていた。",
    "choices": [
     "よくあさ",
     "とうとう",
@@ -728,12 +728,12 @@
     "まひる"
    ],
    "answer": 0,
-   "en": "よくあさ (yokuasa) — next morning"
+   "en": "I worked late that night and slept until nearly noon the next morning."
   },
   {
    "id": "s-n3-l72-v57",
    "word": "n3-l72-v57",
-   "q": "いけんを（　）する。",
+   "q": "筆者の（　）を支える理由を二つ挙げなさい。",
    "choices": [
     "しゅちょう",
     "つうきん",
@@ -741,12 +741,12 @@
     "へんか"
    ],
    "answer": 0,
-   "en": "しゅちょう (shuchou) — claim; insistence; assertion"
+   "en": "Give two reasons supporting the author's argument."
   },
   {
    "id": "s-n3-l72-v58",
    "word": "n3-l72-v58",
-   "q": "（　）なこうこくがめだつ。",
+   "q": "明るい色を多く使った（　）な広告が目立つ。",
    "choices": [
     "はで",
     "じゅうだい",
@@ -754,12 +754,12 @@
     "かのう"
    ],
    "answer": 0,
-   "en": "はで (hade) — showy; loud; flashy"
+   "en": "Flashy ads with lots of bright colors stand out."
   },
   {
    "id": "s-n3-l72-v59",
    "word": "n3-l72-v59",
-   "q": "（　）なかんがえをしる。",
+   "q": "今ではネットで新聞を読むのが（　）になった。",
    "choices": [
     "いっぱんてき",
     "ふあん",
@@ -767,12 +767,12 @@
     "まんぞく"
    ],
    "answer": 0,
-   "en": "いっぱんてき (ippanteki) — general; popular; common"
+   "en": "Reading newspapers online has become common."
   },
   {
    "id": "s-n3-l72-v60",
    "word": "n3-l72-v60",
-   "q": "せんもんかが（　）する。",
+   "q": "専門家が難しいニュースをやさしく（　）した。",
    "choices": [
     "かいせつ",
     "さくげん",
@@ -780,12 +780,12 @@
     "えんしゅつ"
    ],
    "answer": 0,
-   "en": "かいせつ (kaisetsu) — explanation; commentary; exposition"
+   "en": "An expert explained complicated news in simple terms."
   },
   {
    "id": "s-n3-l72-v61",
    "word": "n3-l72-v61",
-   "q": "うわさが（　）。",
+   "q": "うわさが町中に（　）のに時間はかからなかった。",
    "choices": [
     "ひろがる",
     "うつす",
@@ -793,12 +793,12 @@
     "からかう"
    ],
    "answer": 0,
-   "en": "ひろがる (hirogaru) — to spread (out); to extend; to stretch"
+   "en": "The rumor quickly spread throughout town."
   },
   {
    "id": "s-n3-l72-v62",
    "word": "n3-l72-v62",
-   "q": "（　）なおおあめがふる。",
+   "q": "観測を始めて以来の（　）な大雨が降った。",
    "choices": [
     "きろくてき",
     "じどうてき",
@@ -806,7 +806,7 @@
     "ゆたか"
    ],
    "answer": 0,
-   "en": "きろくてき (kirokuteki) — record; record-setting; record-breaking"
+   "en": "The rainfall broke records dating back to the start of observations."
   }
  ]
 }

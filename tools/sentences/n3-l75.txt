@@ -1,53 +1,53 @@
-n3-l75-v1|（　）のあるしごとをさがす。|しょうらいせい|みそしる|きこく|ほうどう|しょうらいせい (shouraisei) — future prospects; promise
-n3-l75-v2|そつぎょうごの（　）をえらぶ。|しんろ|にんげんかんけい|かんどう|ていあん|しんろ (shinro) — route; course; path
-n3-l75-v3|（　）でぎじゅつをまなぶ。|せんもんがっこう|とりひき|しょくいん|しんせき|せんもんがっこう (senmongakkou) — vocational school; technical school
-n3-l75-v4|（　）のけいかくをたてる。|ちょうき|やくざいし|しょうどく|りょこうがいしゃ|ちょうき (chouki) — long-term
-n3-l75-v5|（　）のりょこうにいく。|たんき|しんぞう|かどう|たっせい|たんき (tanki) — short-term
-n3-l75-v6|じぶんの（　）をえがく。|しょうらいぞう|あい|ざっししゃ|さくじょ|しょうらいぞう (shouraizou) — vision of the future
-n3-l75-v7|（　）のよていをはなす。|こんご|のんびり|もしも|しんや|こんご (kongo) — from now on; hereafter
-n3-l75-v8|（　）にじつげんしたい。|ちかいしょうらい|こうきょうのば|きにする|おさきにしつれいします|ちかいしょうらい (chikaishourai) — near future
-n3-l75-v9|そつぎょうした（　）にはたらきはじめた。|よくねん|たえず|ついで|ますます|よくねん (yokunen) — following year
-n3-l75-v10|（　）のよさんをきめる。|らいねんど|うんてんし|かんせい|ぎょうかい|らいねんど (rainendo) — next year; next fiscal year
-n3-l75-v11|（　）にだいそうじをする。|ねんまつ|つまり|げんざい|およそ|ねんまつ (nenmatsu) — end-of-year; year-end
-n3-l75-v12|（　）にあいさつする。|ねんし|じっし|しちゃく|げんち|ねんし (nenshi) — beginning of the year; new year
-n3-l75-v13|あたらしい（　）がはじまる。|ねんど|はなしあい|まふゆ|おうぼ|ねんど (nendo) — fiscal year (usu. April 1 to March 31 in Japan); financial year
-n3-l75-v14|（　）かけてまなぶ。|すうねん|ちゅうりんじょう|やまみち|きょうりょく|すうねん (suunen) — several years; a few years
-n3-l75-v15|（　）でてがみがとどく。|すうじつ|ろくが|レシート|いんたい|すうじつ (suujitsu) — few days
-n3-l75-v16|（　）かけてじゅんびする。|すうかげつ|あいじょう|ちんもく|しゃざい|すうかげつ (suukagetsu) — several months
-n3-l75-v17|（　）かえるじかんだ。|そろそろ|とちゅう|もしも|にっちゅう|そろそろ (sorosoro) — soon; before long; any time now
-n3-l75-v18|（　）やってみよう。|とにかく|おそらく|けっきょく|かこ|とにかく (tonikaku) — anyway; anyhow; at any rate
-n3-l75-v19|これが（　）たいせつだ。|もっとも|まえもって|やがて|よくあさ|もっとも (mottomo) — most; extremely
-n3-l75-v20|かれが（　）はやい。|ひとつがい|だいひょうさく|とい|まんいん|ひとつがい (hitotsugai) — pair; couple; brace
-n3-l75-v21|（　）あたたかくなる。|しだいに|バタバタ|ついで|しっかり|しだいに (shidaini) — gradually; by degrees; little by little
-n3-l75-v22|（　）どりょくをつづける。|さらに|さきほど|よなか|ちかごろ|さらに (sarani) — furthermore; again; after all
-n3-l75-v23|（　）げんきでいてください。|いつまでも|このころ|ついで|わざわざ|いつまでも (itsumademo) — forever; eternally; for good
-n3-l75-v24|（　）わかるひがくる。|いずれ|たいほ|けっこんせいかつ|ざっししゃ|いずれ (izure) — which; where; who
-n3-l75-v25|きょうはでかけない（　）だった。|つもり|ねふだ|つゆ|しぜんほご|I had planned to stay in today.
-n3-l75-v26|みらいを（　）する。|そうぞう|こうきょうしせつ|めいしょ|けっこう|そうぞう (souzou) — imagination; supposition; guess
-n3-l75-v27|せいこうを（　）。|のぞむ|まちあわせる|ふやす|つくす|のぞむ (nozomu) — to desire; to want; to wish for
-n3-l75-v28|しあわせを（　）。|ねがう|にる|くわえる|にあう|ねがう (negau) — to desire; to wish; to hope
-n3-l75-v29|かいがいで（　）する。|かつやく|ひび|がめん|いじ|かつやく (katsuyaku) — activity (esp. energetic or successful); great efforts; active participation
-n3-l75-v30|しんらいを（　）。|きずく|さけぶ|おせわになる|すすめる|きずく (kizuku) — to build; to construct; to erect
-n3-l75-v31|こんごの（　）をたてる。|みとおし|ほぞん|やくしゃ|さっきょく|みとおし (mitooshi) — unobstructed view; perspective; visibility
-n3-l75-v32|せいこうの（　）がある。|みこみ|ひんしつ|アプリ|こうきょう|みこみ (mikomi) — hope; promise; possibility
-n3-l75-v33|あすのてんきを（　）する。|よそく|せんしゅ|けはい|やくしょ|よそく (yosoku) — prediction; estimation
-n3-l75-v34|さんかの（　）をつのる。|きぼうしゃ|じゅうたく|へんこう|やくざいし|きぼうしゃ (kibousha) — applicant; candidate; person interested in doing something
-n3-l75-v35|じかんの（　）をしめす。|めやす|いんさつ|こっせつ|がっき|めやす (meyasu) — criterion; standard; yardstick
-n3-l75-v36|りゅうがくを（　）。|ゆめみる|うつす|ちらかる|あらたまる|ゆめみる (yumemiru) — to dream (of)
-n3-l75-v37|しょうらいの（　）をかたる。|てんぼう|しつぼう|ダウンロード|ゆだん|てんぼう (tenbou) — view; outlook; prospect
-n3-l75-v38|けいかくを（　）する。|じっこう|しんがく|たいけん|ひょうげんりょく|じっこう (jikkou) — execution (e.g. of a plan); carrying out; (putting into) practice
-n3-l75-v39|（　）ありがとう。|いままで|わざわざ|いつもどおり|さくばん|いままで (imamade) — until now; till now; up to now
-n3-l75-v40|（　）をけんきゅうにささげる。|しょうがい|うすあじ|きょうかしょ|みなり|しょうがい (shougai) — life; lifetime; career
-n3-l75-v41|（　）よていはない。|いまのところ|いつのまにか|さきほど|そっと|いまのところ (imanotokoro) — at present; currently; so far
-n3-l75-v42|（　）にはたらく。|そつぎょうご|さくばん|かこ|あっというまに|そつぎょうご (sotsugyougo) — after graduation
-n3-l75-v43|（　）をさがしてめんせつをうける。|しゅうしょくさき|しょだな|きょういくひ|とどけさき|しゅうしょくさき (shuushokusaki) — place of employment
-n3-l75-v44|かいがいの（　）をえらぶ。|りゅうがくさき|れんらくもう|せんたくし|パート|りゅうがくさき (ryuugakusaki) — study abroad destination
-n3-l75-v45|いがくぶを（　）する。|しぼう|きゅうしょく|すな|かてい|しぼう (shibou) — wish; desire; ambition
-n3-l75-v46|（　）にしゅっぱつする。|よていどおり|めったに|まよなか|さいしょ|よていどおり (yoteidoori) — as planned; according to plan
-n3-l75-v47|（　）なしゅっぱつだ。|あらた|しょうきょくてき|こくさいてき|とく|あらた (arata) — new; fresh; novel
-n3-l75-v48|（　）あう。|ふたたび|ちかごろ|ぜんじつ|えんりょなく|ふたたび (futatabi) — again; once more; a second time
-n3-l75-v49|やくそくした（　）にさいかいする。|すうねんご|わくわく|かこ|たった|すうねんご (suunengo) — a few years later
-n3-l75-v50|（　）ひっこす。|ちかぢか|とうとう|しょうすう|おもいきって|ちかぢか (chikajika) — soon; before long; shortly
-n3-l75-v51|ごじつ（　）れんらくする。|あらためて|どうやら|あっというまに|しんや|あらためて (aratamete) — another time; again; over again
-n3-l75-v52|まちの（　）をえがく。|みらいぞう|じょうしゃけん|ぶたい|かんどう|みらいぞう (miraizou) — vision of the future
-n3-l75-v53|（　）はいしゃになることだ。|しょうらいのゆめ|きにする|おかまいなく|そらのびん|しょうらいのゆめ (shourainoyume) — dream for the future; hopes for the future
+n3-l75-v1|今後の成長が期待できる、（　）のある会社だ。|しょうらいせい|みそしる|きこく|ほうどう|This promising company is expected to grow.
+n3-l75-v2|卒業後の（　）について先生に相談した。|しんろ|にんげんかんけい|かんどう|ていあん|I asked my teacher about my path after graduation.
+n3-l75-v3|料理人を目指して、調理の（　）に進んだ。|せんもんがっこう|とりひき|しょくいん|しんせき|I entered a vocational cooking school to become a chef.
+n3-l75-v4|一年以上の（　）にわたる調査が始まった。|ちょうき|やくざいし|しょうどく|りょこうがいしゃ|A long-term study lasting over a year began.
+n3-l75-v5|夏休みの二週間だけ、（　）の留学をした。|たんき|しんぞう|かどう|たっせい|I studied abroad for a short two-week period during summer vacation.
+n3-l75-v6|十年後の自分を考え、具体的な（　）を描いた。|しょうらいぞう|あい|ざっししゃ|さくじょ|I pictured myself ten years from now and formed a clear vision of my future.
+n3-l75-v7|これまでの失敗を、（　）の仕事に生かしたい。|こんご|のんびり|もしも|しんや|I want to apply lessons from past mistakes to future work.
+n3-l75-v8|遠い先ではなく、（　）に自分の店を持ちたい。|ちかいしょうらい|こうきょうのば|きにする|おさきにしつれいします|I'd like my own shop in the near future, without waiting too long.
+n3-l75-v9|大学を卒業した（　）に、弟も同じ大学を卒業した。|よくねん|たえず|ついで|ますます|My brother graduated from the same university the year after I did.
+n3-l75-v10|次の四月から始まる（　）の予算を決めた。|らいねんど|うんてんし|かんせい|ぎょうかい|We set the budget for the next fiscal year starting in April.
+n3-l75-v11|十二月の最後の週は、（　）の大そうじで忙しい。|ねんまつ|つまり|げんざい|およそ|The last week of December is busy with year-end cleaning.
+n3-l75-v12|一月に入り、取引先へ（　）のあいさつに出かけた。|ねんし|じっし|しちゃく|げんち|In January I visited clients to offer New Year's greetings.
+n3-l75-v13|日本の学校の（　）は四月に始まり三月に終わる。|ねんど|はなしあい|まふゆ|おうぼ|Japan's school year starts in April and ends in March.
+n3-l75-v14|ここ（　）の間に、町に高い建物が増えた。|すうねん|ちゅうりんじょう|やまみち|きょうりょく|More tall buildings have appeared in town over the past few years.
+n3-l75-v15|返事が届くまで、あと（　）かかりそうだ。|すうじつ|ろくが|レシート|いんたい|The reply will probably take a few more days to arrive.
+n3-l75-v16|入社して（　）たち、ようやく仕事に慣れた。|すうかげつ|あいじょう|ちんもく|しゃざい|A few months after joining the company I finally got used to the job.
+n3-l75-v17|もう遅いから、（　）帰る時間だね。|そろそろ|とちゅう|もしも|にっちゅう|It's getting late, so it's about time to leave.
+n3-l75-v18|理由は後で聞くから、（　）今は休んで。|とにかく|けっして|めったに|ぐっすり|I'll ask why later, so for now just rest.
+n3-l75-v19|五人の中で、彼が（　）経験が豊かだ。|もっとも|まえもって|やがて|よくあさ|He has the most experience of the five.
+n3-l75-v20|今までに読んだ本の中で、これが（　）面白い。|ひとつがい|だいひょうさく|とい|まんいん|This is the most interesting book I've ever read.
+n3-l75-v21|春が近づくと、雪は（　）少なくなった。|しだいに|バタバタ|ついで|しっかり|As spring approached, the snow gradually diminished.
+n3-l75-v22|今の計画に（　）二つの案を加えた。|さらに|さきほど|よなか|ちかごろ|We added two more ideas to the current plan.
+n3-l75-v23|卒業しても、（　）友達でいようね。|いつまでも|このころ|ついで|わざわざ|Let's stay friends forever after graduation.
+n3-l75-v24|今は無理でも、（　）夢をかなえたい。|いずれ|たいほ|けっこんせいかつ|ざっししゃ|Even if it's impossible now, I'd like to achieve my dream someday.
+n3-l75-v25|来年から地元で働く（　）で、仕事を探している。|つもり|ねふだ|つゆ|しぜんほご|I'm job hunting with the intention of working locally next year.
+n3-l75-v26|百年後の町の様子を（　）して絵にした。|そうぞう|こうきょうしせつ|めいしょ|けっこう|I imagined the town a century from now and painted it.
+n3-l75-v27|私が家族に（　）のは、健康でいることだけだ。|のぞむ|まちあわせる|ふやす|つくす|All I want for my family is good health.
+n3-l75-v28|みんなの幸せを（　）気持ちで手紙を書いた。|ねがう|にる|くわえる|にあう|I wrote the letter wishing everyone happiness.
+n3-l75-v29|世界の舞台で（　）する選手になりたい。|かつやく|ひび|がめん|いじ|I want to become an athlete who excels internationally.
+n3-l75-v30|時間をかけて、お客様との信頼関係を（　）。|きずく|さけぶ|おせわになる|すすめる|We build trust with customers over time.
+n3-l75-v31|工事がいつ終わるか、まだ（　）が立たない。|みとおし|ほぞん|やくしゃ|さっきょく|There's still no clear indication when construction will end.
+n3-l75-v32|来月には病院を出られる（　）だと医師が言った。|みこみ|ひんしつ|アプリ|こうきょう|The doctor said I could likely leave the hospital next month.
+n3-l75-v33|過去のデータから、来年の人口を（　）した。|よそく|せんしゅ|けはい|やくしょ|We predicted next year's population from past data.
+n3-l75-v34|参加（　）が多ければ、抽選で決めます。|きぼうしゃ|じゅうたく|へんこう|やくざいし|If many people apply to participate, we'll draw lots.
+n3-l75-v35|費用は一人千円を（　）に考えてください。|めやす|いんさつ|こっせつ|がっき|Use a thousand yen per person as a rough guide to the cost.
+n3-l75-v36|いつか世界を一周する日を（　）ことがある。|ゆめみる|うつす|ちらかる|あらたまる|I sometimes dream of traveling around the world someday.
+n3-l75-v37|社長は会社の今後の（　）について語った。|てんぼう|しつぼう|ダウンロード|ゆだん|The president discussed the company's future prospects.
+n3-l75-v38|計画を立てるだけでなく、（　）に移そう。|じっこう|しんがく|たいけん|ひょうげんりょく|Let's put the plan into action instead of just making it.
+n3-l75-v39|生まれてから（　）、一度も海外に出たことがない。|いままで|せめて|ぐっすり|わざわざ|I've never been abroad in my life so far.
+n3-l75-v40|祖父は九十年の（　）をこの村で過ごした。|しょうがい|うすあじ|きょうかしょ|みなり|My grandfather spent his entire ninety-year life in this village.
+n3-l75-v41|予定は変わるかもしれないが、（　）問題はない。|いまのところ|ぐっすり|めったに|せめて|Plans might change, but there are no problems for now.
+n3-l75-v42|大学の（　）も、研究室の仲間と連絡を取っている。|そつぎょうご|さくばん|かこ|あっというまに|Even after university graduation, I keep in touch with my lab mates.
+n3-l75-v43|春から働く会社が決まり、両親に（　）を知らせた。|しゅうしょくさき|しょだな|きょういくひ|とどけさき|Once I knew where I'd work in spring, I told my parents my future employer's name.
+n3-l75-v44|海外のどの大学に行くか迷った末、（　）を決めた。|りゅうがくさき|れんらくもう|せんたくし|パート|After debating which overseas university to attend, I chose my study destination.
+n3-l75-v45|医師になりたい弟は、医学部を（　）している。|しぼう|きゅうしょく|すな|かてい|My brother wants to be a doctor and aims to enter medical school.
+n3-l75-v46|電車は遅れず、（　）に駅に着いた。|よていどおり|めったに|まよなか|さいしょ|The train arrived at the station on schedule without delay.
+n3-l75-v47|春から別の町で（　）な生活が始まる。|あらた|しょうきょくてき|こくさいてき|とく|A new life in another town begins this spring.
+n3-l75-v48|十年ぶりに、（　）この町で暮らすことになった。|ふたたび|ちかごろ|ぜんじつ|えんりょなく|After ten years I'll be living in this town again.
+n3-l75-v49|今植えた木は、（　）には花を咲かせるだろう。|すうねんご|わくわく|かこ|たった|The tree we just planted will probably bloom in a few years.
+n3-l75-v50|日付は未定だが、（　）引っ越す予定だ。|ちかぢか|ぐっすり|めったに|けっして|I plan to move soon, though the exact date isn't set.
+n3-l75-v51|今日は時間がないので、後日（　）ご連絡します。|あらためて|ぐっすり|めったに|けっして|I'm short on time today, so I'll contact you again later.
+n3-l75-v52|子供たちが百年後の町の（　）を絵にした。|みらいぞう|じょうしゃけん|ぶたい|かんどう|The children drew their vision of the town a century from now.
+n3-l75-v53|私の（　）は、外国で日本語を教えることだ。|しょうらいのゆめ|きにする|おかまいなく|そらのびん|My dream for the future is to teach Japanese abroad.

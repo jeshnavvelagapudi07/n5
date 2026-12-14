@@ -6,9 +6,10 @@
    "pattern": "～ばいいというものではない",
    "title": "it takes more than that",
    "formation": "V-ば + いいというものではない",
-   "explanation": "Reject the idea that one simple action or condition is enough. Explain what else matters.",
+   "explanation": "This challenges the idea that one action is enough. Use it when other conditions matter too. It leaves open the possibility that the action helps.",
    "notes": [
-    "The shorter ばいいってものじゃない is common in casual conversation."
+    "The shorter ばいいってものじゃない is common in casual conversation.",
+    "Do not translate this as a ban on the action."
    ],
    "examples": [
     {
@@ -33,9 +34,10 @@
    "pattern": "～つつある",
    "title": "is gradually changing",
    "formation": "V-ます stem + つつある",
-   "explanation": "Report an ongoing change that is already under way. This form is common in writing about trends.",
+   "explanation": "This describes a change in progress. Use it in reports to highlight a developing trend. The ordinary ongoing form also covers activities with no change of state.",
    "notes": [
-    "Choose verbs of change, such as 減る and 広がる. An ordinary action happening right now usually takes ている."
+    "Choose verbs of change, such as 減る and 広がる. An ordinary action happening right now usually takes ている.",
+    "Attach it to the verb stem after removing the polite ending."
    ],
    "examples": [
     {
@@ -60,9 +62,10 @@
    "pattern": "～反面",
    "title": "on the other hand",
    "formation": "Plain V / i-adj + 反面, na-adj + な + 反面",
-   "explanation": "Describe two contrasting aspects of the same situation, often one benefit and one drawback.",
+   "explanation": "This brings out another side of the same thing. Use it to weigh a benefit against a drawback. A general contrast can also compare separate subjects.",
    "notes": [
-    "Both sides should refer to the same thing. Use 一方で when comparing different groups."
+    "Both sides should refer to the same thing. Use 一方で when comparing different groups.",
+    "Keep the noun modifier ending on a descriptive adjective that takes na."
    ],
    "examples": [
     {
@@ -87,9 +90,10 @@
    "pattern": "～に応じて",
    "title": "in response to",
    "formation": "N + に応じて",
-   "explanation": "Adjust one thing to suit changing conditions, needs or amounts.",
+   "explanation": "This means something varies to suit a condition. Use it when choosing a response to a need or level. A simple cause only explains why something happened.",
    "notes": [
-    "Use に応じた before a noun, as in 季節に応じた服."
+    "Use に応じた before a noun, as in 季節に応じた服.",
+    "Name the condition first and then describe what you adjust."
    ],
    "examples": [
     {
@@ -114,9 +118,10 @@
    "pattern": "～とともに",
    "title": "along with",
    "formation": "N / V-dict + とともに",
-   "explanation": "Describe two changes that develop together, or name someone you work with.",
+   "explanation": "This links two developments that happen together. Use it when one value changes as another changes. A phrase meaning after would put the events in sequence.",
    "notes": [
-    "With two changes the first sets the background for the second. With a person the meaning is close to と一緒に."
+    "With two changes the first sets the background for the second. With a person the meaning is close to と一緒に.",
+    "Use the dictionary form when a verb directly introduces the change."
    ],
    "examples": [
     {
@@ -141,9 +146,10 @@
    "pattern": "～一方で",
    "title": "contrast two trends",
    "formation": "Plain V / i-adj + 一方で, na-adj + な + 一方で",
-   "explanation": "Set one fact beside a contrasting fact. The two facts may concern different people, places or trends.",
+   "explanation": "This means on the other hand. Use it to compare two situations or trends. It allows different subjects where a phrase about two sides of one thing would be too narrow.",
    "notes": [
-    "Compare 一方だ for a change that continues in just one direction."
+    "Compare 一方だ for a change that continues in just one direction.",
+    "Keep the final particle when introducing a contrasting clause."
    ],
    "examples": [
     {

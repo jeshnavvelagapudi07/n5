@@ -1,65 +1,65 @@
-n3-l74-v1|くにの（　）がとうひょうする。|こくみん|よそう|かんらん|すききらい|こくみん (kokumin) — people (of a country); nation; citizen
-n3-l74-v2|ちいきの（　）とともにかいがんをそうじした。|ひとびと|やくそくごと|ぶた|えがお|We cleaned the beach together with local residents.
-n3-l74-v3|（　）なかいぎをひらく。|こくさいてき|じゆう|こうふく|げひん|こくさいてき (kokusaiteki) — international; worldwide; cross-border
-n3-l74-v4|にほんでおおくの（　）とはなす。|にほんじん|うんどうじょう|おまけ|ねんし|にほんじん (nihonjin) — Japanese person
-n3-l74-v5|せかいの（　）をまなぶ。|しゅうきょう|く|じきゅう|きにゅう|しゅうきょう (shuukyou) — religion; religious affiliation; belief
-n3-l74-v6|あたらしい（　）をつくる。|せいど|しゅざい|よそく|れい|せいど (seido) — system; institution; organization
-n3-l74-v7|きょういくをうける（　）がある。|けんり|まんせき|もうしで|せいしゃいん|けんり (kenri) — right; privilege
-n3-l74-v8|ぜいきんをはらう（　）がある。|ぎむ|しゅうりだい|しょうがい|せなか|ぎむ (gimu) — duty; obligation; responsibility
-n3-l74-v9|しゃかい（　）のしごとをする。|ふくし|へんとう|ことわり|ハンドル|ふくし (fukushi) — welfare; well-being; social welfare
-n3-l74-v10|おとしよりがふえて（　）がすすむ。|こうれいか|きゅうよ|きゅうじつ|かでん|こうれいか (koureika) — aging (of a population); ageing
-n3-l74-v11|こどもがへって（　）がすすむ。|しょうしか|たび|せっきゃく|よそおい|しょうしか (shoushika) — declining birth rate; decline in the number of children; sub-replacement fertility
-n3-l74-v12|しょうばいで（　）をうる。|りえき|けっしん|ししゅつ|こさめ|りえき (rieki) — profit; gains
-n3-l74-v13|おおきな（　）をだす。|そんしつ|ていきけん|にゅうじょうけん|せたい|そんしつ (sonshitsu) — loss (of assets, profit, etc.)
-n3-l74-v14|みせの（　）がのびる。|うりあげ|ひなんくんれん|せっすい|たいおん|うりあげ (uriage) — amount sold; sales; proceeds
-n3-l74-v15|（　）がよくなる。|けいき|きふ|ゆうびんばんごう|いち|けいき (keiki) — business conditions; the market; economic activity
-n3-l74-v16|（　）でみせがへる。|ふけいき|ふよう|むちゅう|まけずぎらい|ふけいき (fukeiki) — economic slump; hard times; depression
-n3-l74-v17|かいがいの（　）をしらべる。|いちば|けっせき|ごうけい|まとめ|いちば (ichiba) — (town) market; (street) market; marketplace
-n3-l74-v18|でんきを（　）する。|しょうひ|かいご|さくげん|てくび|しょうひ (shouhi) — consumption; expenditure; spending
-n3-l74-v19|（　）のいけんをきく。|しょうひしゃ|さっか|あじつけ|きんし|しょうひしゃ (shouhisha) — consumer (of a product, service, etc.); customer; (end) user
-n3-l74-v20|がいこくと（　）する。|ぼうえき|ゆうぐれ|えんそうかい|こうしん|ぼうえき (boueki) — (foreign) trade; (international) commerce; importing and exporting
-n3-l74-v21|くるまを（　）する。|せいぞう|きほん|こくせき|しょうがくきん|せいぞう (seizou) — manufacture; production
-n3-l74-v22|こうじょうがおおい（　）ちたいだ。|こうぎょう|りょけん|ぼしゅう|ゆうじょう|こうぎょう (kougyou) — (manufacturing) industry
-n3-l74-v23|くにの（　）がはったつする。|さんぎょう|こうかい|ちょくつう|じょうしき|さんぎょう (sangyou) — industry
-n3-l74-v24|ばいばいなどの（　）がさかんだ。|しょうぎょう|いいかた|しょだな|せつぞく|しょうぎょう (shougyou) — commerce; trade; business
-n3-l74-v25|かいしゃを（　）する。|けいえい|ゆれ|せだい|さいご|けいえい (keiei) — management; administration; operation
-n3-l74-v26|ぎんこうの（　）をおろす。|よきん|しゅうでん|かどう|かんげい|よきん (yokin) — deposit; bank account
-n3-l74-v27|（　）をかえす。|しゃっきん|ひざ|きぶん|じんじ|しゃっきん (shakkin) — debt; loan; liabilities
-n3-l74-v28|おかねがなくて（　）。|まずしい|はげしい|ありがたい|おそろしい|まずしい (mazushii) — poor; needy
-n3-l74-v29|しぜんが（　）だ。|ゆたか|じゅうだい|きょうつう|ねぶそく|ゆたか (yutaka) — abundant; plentiful; rich
-n3-l74-v30|（　）にわける。|こうへい|たっぷり|じどうてき|てきせつ|こうへい (kouhei) — fair; impartial; just
-n3-l74-v31|ぜんいんを（　）にあつかう。|びょうどう|きょうつう|せいけつ|はで|びょうどう (byoudou) — equality; impartiality; evenness
-n3-l74-v32|ひとを（　）しない。|さべつ|しょくざい|きゅうじん|ゆうかん|さべつ (sabetsu) — distinction; differentiation; discrimination
-n3-l74-v33|しゅうにゅうの（　）がひろがる。|かくさ|とざん|こうしん|りょうきん|かくさ (kakusa) — qualitative difference; disparity; gap
-n3-l74-v34|（　）でほうりつをきめる。|こっかい|けんぶつにん|きょうりょくしゃ|やぬし|こっかい (kokkai) — National Diet; legislative assembly of Japan (1947-)
-n3-l74-v35|せんきょで（　）をえらぶ。|せいとう|けいたいでんわ|ひび|にゅうし|せいとう (seitou) — political party
-n3-l74-v36|ふたつのくにの（　）をこえる。|こっきょう|てにもつ|きそ|そうぞう|こっきょう (kokkyou) — border (between countries); national border
-n3-l74-v37|（　）をまもる。|じんけん|きねんひん|かしだし|かいけい|じんけん (jinken) — human rights; civil liberties
-n3-l74-v38|さんせいは（　）だった。|しょうすう|いつまでも|ますます|いつもどおり|しょうすう (shousuu) — small number; few; minority
-n3-l74-v39|（　）のひとがあつまる。|たすう|ほね|もくひょう|うんめい|たすう (tasuu) — large number (of); many
-n3-l74-v40|しょくひがししゅつのなかでおおきな（　）をしめている。|わりあい|じゅしん|かのうせい|しゅうごう|Food accounts for a large share of expenses.
-n3-l74-v41|じんこうの（　）をしらべる。|ぞうげん|ひあたり|かんせん|ちゅうしゃ|ぞうげん (zougen) — increase and decrease; fluctuation
-n3-l74-v42|（　）にあわせてきょうきゅうをふやす。|じゅよう|きぼう|とどけで|こさめ|じゅよう (juyou) — demand; need
-n3-l74-v43|じゅようにあわせて（　）をふやす。|きょうきゅう|こうずい|じかんたい|ひょうばん|きょうきゅう (kyoukyuu) — supply; provision; service
-n3-l74-v44|あきにべいを（　）する。|しゅうかく|ふんべつ|しんよう|まさか|しゅうかく (shuukaku) — harvest; crop; ingathering
-n3-l74-v45|まちが（　）する。|はってん|せいせきひょう|れんぱく|いいかた|はってん (hatten) — development; growth; expansion
-n3-l74-v46|（　）にくるしむ。|ひんこん|かのう|ぐたいてき|たいくつ|ひんこん (hinkon) — poverty; penury; need
-n3-l74-v47|りょこうのさんかひにはちゅうしょくだいがふくまれています。バスにはむりょうでのれますが、しゅうごうばしょまでのこうつうひはかくじでおしはらいください。はくぶつかんのにゅうじょうりょうはかいが（　）します。|ふたん|こうろん|しんこん|はくしゅ|Lunch, bus and museum entry are covered. Pay for your journey to the meeting point yourself.
-n3-l74-v48|はたらいて（　）をうけとる。|ちんぎん|いそぎ|じたい|としした|ちんぎん (chingin) — wages; pay
-n3-l74-v49|ひさいちに（　）をおくる。|ぶっし|おやこ|おかわり|きゅうじん|ぶっし (busshi) — goods; materials; commodities
-n3-l74-v50|あたらしい（　）をはじめる。|じぎょう|はくしゅ|さいりよう|しょうじょ|じぎょう (jigyou) — business; enterprise; venture
-n3-l74-v51|おおきな（　）にはいる。|そしき|ほんね|きし|えらびかた|そしき (soshiki) — organization; organisation; formation
-n3-l74-v52|しゃかいてきな（　）があがる。|ちい|くも|たんじょう|げんご|ちい (chii) — (social) position; status; standing
-n3-l74-v53|（　）なきかんにそうだんする。|こうてき|とくい|きらく|ねぶそく|こうてき (kouteki) — public; official
-n3-l74-v54|かいがいに（　）する。|しんしゅつ|かみぶくろ|いじ|ひざ|しんしゅつ (shinshutsu) — advance (into a new market, industry, etc.); expansion (into); launch (into)
-n3-l74-v55|かいしゃと（　）する。|とりひき|いくじ|さいよう|ちんもく|とりひき (torihiki) — transactions; dealings; business
-n3-l74-v56|えんのかちがあがり（　）になる。|えんだか|うけとりにん|いかり|ちゅうもく|えんだか (endaka) — appreciation of the yen; strong yen
-n3-l74-v57|えんのかちがさがり（　）になる。|えんやす|ちゅうしゃ|ひあたり|にせもの|えんやす (enyasu) — depreciation of the yen; weak yen
-n3-l74-v58|えんを（　）にかえる。|がいか|だんすい|けってい|しょうねん|がいか (gaika) — foreign currency; foreign money; foreign exchange
-n3-l74-v59|いちねんの（　）をしんこくする。|しょとく|かんちがい|こづかい|ほうこく|しょとく (shotoku) — income; earnings
-n3-l74-v60|こどもの（　）をはらう。|きょういくひ|げきじょう|おおゆき|ひきわけ|きょういくひ (kyouikuhi) — education or school expenses
-n3-l74-v61|しょくひんが（　）する。|ねあがり|かいらんばん|アドレス|ほうこう|ねあがり (neagari) — price increase; rise in price
-n3-l74-v62|いちねんのしゅうにゅうを（　）とよぶ。|ねんしゅう|みじたく|じだい|こうこく|ねんしゅう (nenshuu) — annual income
-n3-l74-v63|かいしゃいんが（　）をかく。|きんむさき|よそう|たんぺん|にってい|きんむさき (kinmusaki) — place of employment
-n3-l74-v64|こうじょうの（　）があつまる。|ろうどうしゃ|いぜん|ながし|さんこうしょ|ろうどうしゃ (roudousha) — worker
-n3-l74-v65|よきんに（　）がつく。|りし|にゅうし|きんじょづきあい|みらい|りし (rishi) — interest (on a deposit, loan, etc.)
+n3-l74-v1|国の将来を決めるのは、その国の（　）だ。|こくみん|よそう|かんらん|すききらい|A country's citizens decide its future.
+n3-l74-v2|世界中の（　）が平和を願っている。|ひとびと|やくそくごと|ぶた|えがお|People worldwide hope for peace.
+n3-l74-v3|海外からも選手が集まる（　）な大会だ。|こくさいてき|じゆう|こうふく|げひん|It's an international tournament attracting athletes from abroad.
+n3-l74-v4|日本の国籍を持つ人は法律上（　）だ。|にほんじん|うんどうじょう|おまけ|ねんし|A person with Japanese citizenship is legally Japanese.
+n3-l74-v5|国によって信じる（　）が違うことがある。|しゅうきょう|く|じきゅう|きにゅう|Religious beliefs sometimes vary between countries.
+n3-l74-v6|働く時間を自分で選べる新しい（　）が始まった。|せいど|しゅざい|よそく|れい|A new system lets people choose their working hours.
+n3-l74-v7|私たちには自由に意見を言う（　）がある。|けんり|まんせき|もうしで|せいしゃいん|We have the right to express opinions freely.
+n3-l74-v8|国民には税金を納める（　）がある。|ぎむ|しゅうりだい|しょうがい|せなか|Citizens have a duty to pay taxes.
+n3-l74-v9|高齢者の暮らしを支える社会（　）を学んでいる。|ふくし|へんとう|ことわり|ハンドル|I study social welfare supporting older people.
+n3-l74-v10|人口に占めるお年寄りの割合が増え、（　）が進んだ。|こうれいか|きゅうよ|きゅうじつ|かでん|The population aged as the share of older people rose.
+n3-l74-v11|生まれる子供の数が減り、（　）が進んでいる。|しょうしか|たび|せっきゃく|よそおい|Fewer children are being born as the birth rate declines.
+n3-l74-v12|売り上げから費用を引くと、店の（　）が分かる。|りえき|けっしん|ししゅつ|こさめ|Subtract costs from sales to find the shop's profit.
+n3-l74-v13|工場の火事で会社は大きな（　）を受けた。|そんしつ|ていきけん|にゅうじょうけん|せたい|A factory fire caused the company heavy losses.
+n3-l74-v14|店で今日売れた商品の（　）は合計十万円だった。|うりあげ|ひなんくんれん|せっすい|たいおん|Today's sales at the shop totaled 100,000 yen.
+n3-l74-v15|町の（　）が良くなり、新しい店が増えた。|けいき|きふ|ゆうびんばんごう|いち|The local economy improved and more shops opened.
+n3-l74-v16|長い（　）で仕事が減り、工場が閉まった。|ふけいき|ふよう|むちゅう|まけずぎらい|A long recession reduced work and the factory closed.
+n3-l74-v17|朝早く港の（　）へ新鮮な魚を買いに出かけた。|いちば|けっせき|ごうけい|まとめ|I went to the harbor market early to buy fresh fish.
+n3-l74-v18|夏は冷房で電気を大量に（　）する。|しょうひ|かいご|さくげん|てくび|We consume a lot of electricity cooling our home in summer.
+n3-l74-v19|商品を買う（　）の立場で、値段を考えた。|しょうひしゃ|さっか|あじつけ|きんし|I considered the price from the consumer's perspective.
+n3-l74-v20|外国と商品を売り買いする（　）の仕事に就いた。|ぼうえき|ゆうぐれ|えんそうかい|こうしん|I got a job in international trade buying and selling goods abroad.
+n3-l74-v21|この工場では自動車の部品を（　）している。|せいぞう|きほん|こくせき|しょうがくきん|This factory manufactures car parts.
+n3-l74-v22|大きな工場が集まり、（　）の盛んな町になった。|こうぎょう|りょけん|ぼしゅう|ゆうじょう|Large factories clustered here and the town became an industrial center.
+n3-l74-v23|この島の主な（　）は農業と観光業だ。|さんぎょう|こうかい|ちょくつう|じょうしき|The island's main industries are agriculture and tourism.
+n3-l74-v24|売り買いが盛んで、昔から（　）の中心地だった。|しょうぎょう|いいかた|しょだな|せつぞく|Trade has flourished here for years, making it a center of commerce.
+n3-l74-v25|両親は駅前で小さな店を（　）している。|けいえい|ゆれ|せだい|さいご|My parents run a small shop near the station.
+n3-l74-v26|銀行に預けてある（　）を全部引き出した。|よきん|しゅうでん|かどう|かんげい|I withdrew all my savings from the bank.
+n3-l74-v27|銀行から借りたお金を返し、（　）がなくなった。|しゃっきん|ひざ|きぶん|じんじ|I repaid the bank and became debt-free.
+n3-l74-v28|家が（　）ため、学費を自分で払っていた。|まずしい|はげしい|ありがたい|おそろしい|My family was poor, so I paid my own tuition.
+n3-l74-v29|この国は石油などの資源が（　）だ。|ゆたか|じゅうだい|きょうつう|ねぶそく|This country is rich in resources such as oil.
+n3-l74-v30|どの選手も同じ基準で（　）に評価してほしい。|こうへい|たっぷり|じどうてき|てきせつ|I want every athlete judged fairly by the same standards.
+n3-l74-v31|法律の下では、すべての人が（　）だ。|びょうどう|きょうつう|せいけつ|はで|All people are equal under the law.
+n3-l74-v32|出身地を理由に人を（　）してはいけない。|さべつ|しょくざい|きゅうじん|ゆうかん|You mustn't discriminate against people because of their birthplace.
+n3-l74-v33|都市と地方の収入の（　）が広がっている。|かくさ|とざん|こうしん|りょうきん|The income gap between cities and rural areas is widening.
+n3-l74-v34|新しい法律を作るため、（　）で議員が話し合った。|こっかい|けんぶつにん|きょうりょくしゃ|やぬし|Lawmakers debated in parliament to create a new law.
+n3-l74-v35|同じ政治目標を持つ人たちが（　）を作った。|せいとう|けいたいでんわ|ひび|にゅうし|People sharing political goals formed a party.
+n3-l74-v36|列車で二つの国の間の（　）をこえた。|こっきょう|てにもつ|きそ|そうぞう|I crossed the border between two countries by train.
+n3-l74-v37|すべての人が生まれながらに持つ（　）を守りたい。|じんけん|きねんひん|かしだし|かいけい|I want to protect the human rights everyone has from birth.
+n3-l74-v38|反対したのは百人のうち二人だけで、ごく（　）だった。|しょうすう|いつまでも|ますます|いつもどおり|Only two of a hundred opposed it, a tiny minority.
+n3-l74-v39|参加者の大（　）が計画に賛成した。|たすう|ほね|もくひょう|うんめい|A large majority of participants supported the plan.
+n3-l74-v40|全体のうち女性が占める（　）は六割だ。|わりあい|じゅしん|かのうせい|しゅうごう|Women make up sixty percent of the total.
+n3-l74-v41|人口の（　）を調べるため、毎年の人数を比べた。|ぞうげん|ひあたり|かんせん|ちゅうしゃ|We compared annual population figures to track rises and falls.
+n3-l74-v42|冬になると、暖房用の灯油の（　）が高まる。|じゅよう|きぼう|とどけで|こさめ|Demand for heating oil rises in winter.
+n3-l74-v43|工場から店への商品の（　）が追いつかない。|きょうきゅう|こうずい|じかんたい|ひょうばん|The factory can't keep up with supplying goods to stores.
+n3-l74-v44|秋になると、家族で畑の野菜を（　）する。|しゅうかく|ふんべつ|しんよう|まさか|Our family harvests field vegetables in autumn.
+n3-l74-v45|鉄道ができて、町は急速に（　）した。|はってん|せいせきひょう|れんぱく|いいかた|The town developed rapidly after the railway opened.
+n3-l74-v46|生活に必要なお金もない（　）に苦しむ家族を助けたい。|ひんこん|かのう|ぐたいてき|たいくつ|I want to help families too poor to afford basic needs.
+n3-l74-v47|学費が上がり、親の経済的な（　）が増えた。|ふたん|こうろん|しんこん|はくしゅ|Higher tuition increased the financial burden on parents.
+n3-l74-v48|働いた時間に応じて、会社から（　）が支払われる。|ちんぎん|いそぎ|じたい|としした|The company pays wages based on hours worked.
+n3-l74-v49|被災地に食料や毛布などの救援（　）が届いた。|ぶっし|おやこ|おかわり|きゅうじん|Relief supplies including food and blankets reached the disaster area.
+n3-l74-v50|市が高齢者を支える新しい（　）を始めた。|じぎょう|はくしゅ|さいりよう|しょうじょ|The city launched a new project supporting older residents.
+n3-l74-v51|同じ目的を持つ人たちが集まり、（　）を作った。|そしき|ほんね|きし|えらびかた|People with a common aim formed an organization.
+n3-l74-v52|長年の努力で、会社で高い（　）を得た。|ちい|くも|たんじょう|げんご|Years of effort earned her a high position in the company.
+n3-l74-v53|国や市などの（　）な機関が相談を受け付ける。|こうてき|とくい|きらく|ねぶそく|Public bodies such as national and city offices offer consultations.
+n3-l74-v54|国内の店が成功し、海外にも（　）した。|しんしゅつ|かみぶくろ|いじ|ひざ|After succeeding at home, the store expanded abroad.
+n3-l74-v55|この会社とは十年以上も（　）を続けている。|とりひき|いくじ|さいよう|ちんもく|We've done business with this company for over ten years.
+n3-l74-v56|円の価値が上がる（　）で、輸入品が安くなった。|えんだか|うけとりにん|いかり|ちゅうもく|A stronger yen made imported goods cheaper.
+n3-l74-v57|円の価値が下がる（　）で、海外旅行の費用が増えた。|えんやす|ちゅうしゃ|ひあたり|にせもの|A weaker yen made overseas travel more expensive.
+n3-l74-v58|旅行で残ったドルなどの（　）を円に替えた。|がいか|だんすい|けってい|しょうねん|I exchanged leftover foreign currency including dollars for yen.
+n3-l74-v59|税金の額は、個人の（　）によって変わる。|しょとく|かんちがい|こづかい|ほうこく|Tax amounts vary with individual income.
+n3-l74-v60|子供の入学に備え、授業料などの（　）をためている。|きょういくひ|げきじょう|おおゆき|ひきわけ|We're saving for educational expenses like tuition before our child starts school.
+n3-l74-v61|食品の（　）で、同じ予算では買える量が減った。|ねあがり|かいらんばん|アドレス|ほうこう|Rising food prices mean we can buy less on the same budget.
+n3-l74-v62|一年間に得た給料と賞与を合わせると（　）が分かる。|ねんしゅう|みじたく|じだい|こうこく|Adding a year's salary and bonuses gives your annual income.
+n3-l74-v63|今働いている会社の名前を（　）のらんに書いた。|きんむさき|よそう|たんぺん|にってい|I entered my current company's name in the employer field.
+n3-l74-v64|工場で働く（　）の安全を守る法律ができた。|ろうどうしゃ|いぜん|ながし|さんこうしょ|A law was passed to protect factory workers.
+n3-l74-v65|銀行から借りたお金には毎月（　）がつく。|りし|にゅうし|きんじょづきあい|みらい|Money borrowed from the bank accrues interest monthly.
