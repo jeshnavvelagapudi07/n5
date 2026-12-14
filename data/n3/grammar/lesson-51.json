@@ -6,9 +6,10 @@
    "pattern": "～ことにする",
    "title": "make a decision",
    "formation": "V-dict / V-ない + ことにする",
-   "explanation": "Use this for a choice you make yourself. The past form announces what you have decided.",
+   "explanation": "Use this when you make a choice yourself after thinking about your options. The past ending tells the listener that you have made up your mind, even if the action starts tomorrow. To present a plan as an arrangement made by others, use koto ni naru.",
    "notes": [
-    "The negative goes before こと when you decide against an action."
+    "The negative goes before こと when you decide against an action.",
+    "For a decision you made yesterday, put the past tense on the decision verb. Keep the planned action in its dictionary or plain negative form."
    ],
    "examples": [
     {
@@ -33,9 +34,10 @@
    "pattern": "～ことになる",
    "title": "a decision is made",
    "formation": "V-dict / V-ない + ことになる",
-   "explanation": "Announce an arrangement without naming the person who made the decision.",
+   "explanation": "Use this to report what has been arranged, such as a new work schedule or a duty assigned to you. It leaves open who made the decision, so you can use it even if you helped decide. Koto ni suru puts the focus on your own choice.",
    "notes": [
-    "Often used when explaining a new schedule."
+    "Often used when explaining a new schedule.",
+    "A past ending here means the plan was settled. It does not mean the planned action has already happened."
    ],
    "examples": [
     {
@@ -60,9 +62,10 @@
    "pattern": "～うちに",
    "title": "while the chance lasts",
    "formation": "V-ない / V-ている / i-adj / na-adj + な / N + の + うちに",
-   "explanation": "Act while a situation lasts because the opportunity might disappear.",
+   "explanation": "Use this to do something while a condition still holds. For example, you might leave while it is still light because you want to get home before dark. Aida ni simply places an event within a period, while uchi ni often suggests that the chance may soon be gone.",
    "notes": [
-    "With ない the action takes place before a change."
+    "With ない the action takes place before a change.",
+    "With a negative verb, translate the whole expression as “before it happens.” Do not wait for the change to begin."
    ],
    "examples": [
     {
@@ -87,9 +90,10 @@
    "pattern": "～たびに",
    "title": "every time",
    "formation": "V-dict / N + の + たびに",
-   "explanation": "One event repeatedly triggers the same action or feeling.",
+   "explanation": "Use this when the same thing happens every time a particular event occurs. The first part gives the trigger and the second gives the repeated result. A simple “when” can refer to one occasion, but tabi ni describes a pattern.",
    "notes": [
-    "Use the dictionary form even when recalling the past."
+    "Use the dictionary form even when recalling the past.",
+    "Avoid this for a single event. After a noun, include no between the event and tabi ni."
    ],
    "examples": [
     {
@@ -114,9 +118,10 @@
    "pattern": "～ついでに",
    "title": "combine errands",
    "formation": "V-dict / V-た / N + の + ついでに",
-   "explanation": "Do a small additional task while taking care of the main one.",
+   "explanation": "Use this when a main errand gives you a convenient chance to do something extra. If you mail a letter while out for a walk, the walk is the main activity. Unlike nagara, this does not require both actions to happen at exactly the same time.",
    "notes": [
-    "The main reason for going comes first."
+    "The main reason for going comes first.",
+    "Do not use it for two unrelated events just because one happened after the other."
    ],
    "examples": [
     {
@@ -141,9 +146,10 @@
    "pattern": "～がち",
    "title": "tend to",
    "formation": "V-stem / N + がち",
-   "explanation": "Describe a recurring tendency you usually consider a problem.",
+   "explanation": "Use this for something that tends to happen repeatedly, often a habit you wish you could change. You might use it if you often rush in the morning. Gimi usually describes a slight condition you notice now or lately.",
    "notes": [
-    "Use がちな before a noun."
+    "Use がちな before a noun.",
+    "Remove masu from the polite verb before adding gachi. Attaching it to the dictionary form is a common mistake."
    ],
    "examples": [
     {

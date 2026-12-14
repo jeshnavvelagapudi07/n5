@@ -6,9 +6,10 @@
    "pattern": "～に比べて",
    "title": "compared with",
    "formation": "N + に比べて",
-   "explanation": "Introduce a reference point before describing a difference.",
+   "explanation": "Use this to set a reference point for a comparison, such as last year or another shop. The rest of the sentence tells how things differ. Unlike wari ni, a comparison here can be completely expected.",
    "notes": [
-    "Use と比べて for the same comparison."
+    "Use と比べて for the same comparison.",
+    "Keep the reference point next to ni kurabete. Reversing the two items can turn a price increase into a decrease."
    ],
    "examples": [
     {
@@ -33,9 +34,10 @@
    "pattern": "～わりに",
    "title": "considering",
    "formation": "V-plain / i-adj / na-adj + な / N + の + わりに",
-   "explanation": "The result differs from what you would expect given the price, effort or other standard.",
+   "explanation": "Use this when a result surprises you given what you know about the price, size or effort involved. A cheap bag that lasts for years is a good example. An ordinary comparison simply points out a difference between two things.",
    "notes": [
-    "The result can be better or worse than expected."
+    "The result can be better or worse than expected.",
+    "Use no after a noun and na after a na-adjective. A plain verb needs neither connector."
    ],
    "examples": [
     {
@@ -60,9 +62,10 @@
    "pattern": "～ほど…ない",
    "title": "less than",
    "formation": "A は B ほど + negative predicate",
-   "explanation": "Use B as the higher standard and say A falls short of it.",
+   "explanation": "Use this to say that one thing does not reach the same level as another. The item before hodo sets the higher standard. For example, today's shop can still be busy even if it is less busy than yesterday.",
    "notes": [
-    "Finish with a negative expression such as 高くない."
+    "Finish with a negative expression such as 高くない.",
+    "Keep track of the direction. If A is less expensive than B, B goes immediately before hodo."
    ],
    "examples": [
     {
@@ -87,9 +90,10 @@
    "pattern": "～さえ",
    "title": "even",
    "formation": "N (+ particle) + さえ",
-   "explanation": "Give an extreme example that makes the point especially clear.",
+   "explanation": "Use this to single out an extreme case that makes your point stronger. If even the clerk cannot use a product, other people will probably struggle too. Sae draws more attention to the surprise than the usual marker for “also.”",
    "notes": [
-    "に and で stay before さえ."
+    "に and で stay before さえ.",
+    "Do not automatically keep the subject marker ga before sae. With a simple subject, sae usually takes its place."
    ],
    "examples": [
     {
@@ -114,9 +118,10 @@
    "pattern": "～に対して",
    "title": "towards someone",
    "formation": "N + に対して",
-   "explanation": "Mark the person or group who receives an attitude or action.",
+   "explanation": "Use this to show who an action or attitude is directed toward, or what someone is responding to. It often appears in descriptions of how people treat customers or staff. Ni tsuite introduces a topic of discussion instead.",
    "notes": [
-    "Use に対する before a noun."
+    "Use に対する before a noun.",
+    "If you are talking about a customer rather than speaking to the customer, use the topic expression."
    ],
    "examples": [
     {
@@ -141,9 +146,10 @@
    "pattern": "～だけでなく",
    "title": "as well as",
    "formation": "N / plain clause + だけでなく…も",
-   "explanation": "Include a second item in addition to the first one.",
+   "explanation": "Use this to say that something is true of one item and also of another. It can link two qualities too, such as being cheap and close by. Compared with a simple list, it gives extra weight to the second point.",
    "notes": [
-    "も highlights the additional item."
+    "も highlights the additional item.",
+    "Make sure both parts fit the same ending when they share a verb. Do not use the expression to introduce an exception."
    ],
    "examples": [
     {

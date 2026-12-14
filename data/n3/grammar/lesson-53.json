@@ -6,9 +6,10 @@
    "pattern": "～切る",
    "title": "do all of something",
    "formation": "V-stem + 切る",
-   "explanation": "Emphasise reaching the very end or using up the entire amount.",
+   "explanation": "Use this to stress that you did something all the way or used up every last bit. For example, you might use it when you finish all the vegetables in the fridge. Owaru simply marks the end of the activity.",
    "notes": [
-    "The negative potential 切れない means there is too much to finish."
+    "The negative potential 切れない means there is too much to finish.",
+    "Do not use this just because you stopped eating. If food is still on the plate, you have not eaten it all."
    ],
    "examples": [
     {
@@ -33,9 +34,10 @@
    "pattern": "～たて",
    "title": "freshly made",
    "formation": "V-stem + たて",
-   "explanation": "Describe something immediately after it was made, while it still feels fresh.",
+   "explanation": "Use this when something has just been made or done and the fresh result matters. Bread straight from the oven is a typical example. The past form plus bakari is more flexible when you simply want to say an event happened recently.",
    "notes": [
-    "Connect it to a noun with の."
+    "Connect it to a noun with の.",
+    "Attach the whole suffix to the verb stem, without adding the past ending first."
    ],
    "examples": [
     {
@@ -60,9 +62,10 @@
    "pattern": "～てみると",
    "title": "discover by trying",
    "formation": "V-て + みると",
-   "explanation": "Trying something leads to a discovery, often a surprise.",
+   "explanation": "Use this to tell someone what you found out by trying an action. The result may surprise you, as when a difficult-looking recipe turns out to be easy. Te miru on its own just describes giving something a try.",
    "notes": [
-    "The second part reports what you discovered."
+    "The second part reports what you discovered.",
+    "Do not end the result clause with a request or an order. Say what you noticed after trying the action."
    ],
    "examples": [
     {
@@ -87,9 +90,10 @@
    "pattern": "～代わりに",
    "title": "use a substitute",
    "formation": "N + の / V-dict + 代わりに",
-   "explanation": "Replace one ingredient, person or action with another.",
+   "explanation": "Use this when one person, thing or action takes the place of another. It can describe using honey instead of sugar or cooking for someone who usually does it. In other contexts it can introduce what you give in return for a favor.",
    "notes": [
-    "Put the thing you are replacing first."
+    "Put the thing you are replacing first.",
+    "Use no after a noun, but attach the expression directly to a dictionary-form verb."
    ],
    "examples": [
     {
@@ -114,9 +118,10 @@
    "pattern": "～くらい",
    "title": "enough to",
    "formation": "V-plain / adj + くらい",
-   "explanation": "Use a concrete situation to show the degree of something.",
+   "explanation": "Use this to show how strong a quality is by giving a concrete example or result. A bowl can be so hot that you cannot hold it. Here kurai is close to hodo, while after a number it often means “about.”",
    "notes": [
-    "ぐらい has the same meaning here."
+    "ぐらい has the same meaning here.",
+    "Put the example that shows the degree before kurai. Keep the quality you are describing in the main clause."
    ],
    "examples": [
     {
@@ -141,9 +146,10 @@
    "pattern": "～ずに",
    "title": "without doing",
    "formation": "V-ない without ない + ずに",
-   "explanation": "Connect a skipped action to what happens instead. This is a little more formal than ないで.",
+   "explanation": "Use this when someone does one thing without doing another. The first action is skipped and the second tells what actually happens. It sounds a little more formal than naide and often appears in writing.",
    "notes": [
-    "する becomes せずに."
+    "する becomes せずに.",
+    "Build it from the negative verb by removing nai. Do not leave nai in place or attach zu directly to the dictionary form."
    ],
    "examples": [
     {

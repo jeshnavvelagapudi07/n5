@@ -6,9 +6,10 @@
    "pattern": "～気味",
    "title": "slightly unwell or off balance",
    "formation": "V-stem / N + 気味",
-   "explanation": "Express a mild, usually unwelcome condition or tendency.",
+   "explanation": "Use this for a mild condition or a small change you have noticed lately. You might feel a little tired or think you are coming down with a cold. Gachi focuses more on a habit or something that keeps happening.",
    "notes": [
-    "Read the suffix as ぎみ."
+    "Read the suffix as ぎみ.",
+    "Use the verb stem or a noun directly. Do not add no between the noun and gimi."
    ],
    "examples": [
     {
@@ -33,9 +34,10 @@
    "pattern": "～ようとする",
    "title": "try to act",
    "formation": "V-volitional + とする",
-   "explanation": "Show an attempt or the moment just before an action begins.",
+   "explanation": "Use this when someone makes an attempt or is just about to act. The action may be interrupted before it even starts. Te miru focuses on trying something to find out what happens.",
    "notes": [
-    "ようとした時 often introduces an interruption."
+    "ようとした時 often introduces an interruption.",
+    "Use the volitional form before to. With a verb like “stand,” the dictionary form alone will not express an attempt."
    ],
    "examples": [
     {
@@ -60,9 +62,10 @@
    "pattern": "～おそれがある",
    "title": "risk of harm",
    "formation": "V-dict / N + の + おそれがある",
-   "explanation": "Warn that an undesirable event could happen. This is common in formal notices.",
+   "explanation": "Use this to warn that something harmful may happen, such as an illness getting worse. It is common in formal notices and news reports. Kamoshirenai is more natural for an ordinary guess in conversation.",
    "notes": [
-    "For a welcome possibility use かもしれない."
+    "For a welcome possibility use かもしれない.",
+    "For a risk named by a noun, add no. Leave it out after a dictionary-form verb."
    ],
    "examples": [
     {
@@ -87,9 +90,10 @@
    "pattern": "～ことだ",
    "title": "give practical advice",
    "formation": "V-dict / V-ない + ことだ",
-   "explanation": "Recommend a specific step to someone who wants a result.",
+   "explanation": "Use this to give practical advice about reaching a goal or dealing with a problem. You might tell a tired friend that the thing to do is go to bed early. Beki da makes a stronger judgment about what someone ought to do.",
    "notes": [
-    "This sounds direct, especially when speaking to a senior."
+    "This sounds direct, especially when speaking to a senior.",
+    "To advise against an action, make the action verb negative. Negating the final da changes the meaning."
    ],
    "examples": [
     {
@@ -114,9 +118,10 @@
    "pattern": "～べきだ",
    "title": "what one ought to do",
    "formation": "V-dict + べきだ",
-   "explanation": "Express a duty or a strong judgement about the right action.",
+   "explanation": "Use this when you believe an action is right or necessary as a matter of duty or principle. It can sound critical when directed at another person. For a gentle personal suggestion, hou ga ii is usually a better choice.",
    "notes": [
-    "する can become すべき. Use べきではない for a warning."
+    "する can become すべき. Use べきではない for a warning.",
+    "Keep the main verb in its dictionary form for a general duty. Use beki datta to express what someone should have done earlier."
    ],
    "examples": [
     {
@@ -141,9 +146,10 @@
    "pattern": "～ずにはいられない",
    "title": "cannot help doing",
    "formation": "V-ない without ない + ずにはいられない",
-   "explanation": "An urge or emotion is so strong that you cannot suppress the action.",
+   "explanation": "Use this when a feeling or physical reaction is so strong that you cannot help doing something. You might find yourself worrying as soon as you hear bad news. A duty comes from a rule or expectation, while this urge comes from within.",
    "notes": [
-    "する changes to せず."
+    "する changes to せず.",
+    "The two negatives work together. The person actually does the action, even though the first verb looks negative."
    ],
    "examples": [
     {

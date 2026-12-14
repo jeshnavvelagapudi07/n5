@@ -6,9 +6,10 @@
    "pattern": "～まま",
    "title": "leave a state unchanged",
    "formation": "V-た / V-ない / N + の + まま",
-   "explanation": "The first state continues while something else happens.",
+   "explanation": "Use this when a state stays unchanged while something else happens. If you sleep with the window open, opening it happened earlier and the window stayed open. You can use it for a deliberate choice without suggesting that someone was careless.",
    "notes": [
-    "Use 開けたまま when someone has opened something and left it open."
+    "Use 開けたまま when someone has opened something and left it open.",
+    "For an action left undone, use the plain negative form. A past affirmative form would say the action already happened."
    ],
    "examples": [
     {
@@ -33,9 +34,10 @@
    "pattern": "～っぱなし",
    "title": "leave something running",
    "formation": "V-stem + っぱなし",
-   "explanation": "An action keeps going or someone fails to put things back. The speaker often disapproves.",
+   "explanation": "Use this when someone leaves something as it is after using it, often when they should have put it back or turned it off. It can also describe doing something continuously, like standing all day. In that use it often suggests effort or discomfort.",
    "notes": [
-    "This is conversational. Use まま for a neutral description."
+    "This is conversational. Use まま for a neutral description.",
+    "Attach it to the verb stem. For a light left on, choose the verb for turning it on when blaming someone and the verb for being on when describing its state."
    ],
    "examples": [
     {
@@ -60,9 +62,10 @@
    "pattern": "～だらけ",
    "title": "covered with",
    "formation": "N + だらけ",
-   "explanation": "Describe many unwanted things spread over a surface or throughout something.",
+   "explanation": "Use this to say something is covered in or full of things you usually dislike. It works for dust on a shelf and for mistakes in a report. A neutral word like takusan is safer when you simply want to say there are many.",
    "notes": [
-    "Use だらけの to describe a noun."
+    "Use だらけの to describe a noun.",
+    "Attach darake straight to the noun naming what is everywhere. Do not insert no before it."
    ],
    "examples": [
     {
@@ -87,9 +90,10 @@
    "pattern": "～かけ",
    "title": "partly done",
    "formation": "V-stem + かけ",
-   "explanation": "Point to something started but left unfinished.",
+   "explanation": "Use this for something you started but have yet to finish. A book you put down halfway through is a good example. A verb in the ongoing form can mean you are reading right now, while kake can describe the unfinished book even after you stop.",
    "notes": [
-    "Use かけの before the item."
+    "Use かけの before the item.",
+    "Use the stem of the action verb. The past form would suggest a completed action and cannot attach directly to kake."
    ],
    "examples": [
     {
@@ -114,9 +118,10 @@
    "pattern": "～始める",
    "title": "start doing",
    "formation": "V-stem + 始める",
-   "explanation": "Mark the beginning of a process that continues for a while.",
+   "explanation": "Use this to mark the start of an action or change. It works for deliberate actions like packing and gradual changes like getting used to a town. Compared with dasu, it puts less emphasis on a sudden start.",
    "notes": [
-    "Change 始める to show tense."
+    "Change 始める to show tense.",
+    "Do not attach hajimeru to a full dictionary form. Start with the part that comes before masu."
    ],
    "examples": [
     {
@@ -141,9 +146,10 @@
    "pattern": "～終わる",
    "title": "finish doing",
    "formation": "V-stem + 終わる",
-   "explanation": "Say that a particular task has reached its end.",
+   "explanation": "Use this when someone reaches the end of a task, such as writing an address. It answers the question “Is the task finished?” Kiru adds a stronger sense of doing something completely or using up the last of something.",
    "notes": [
-    "Use it with tasks that have a clear stopping point."
+    "Use it with tasks that have a clear stopping point.",
+    "Use the verb stem before owaru. If you only stopped halfway through, use a verb meaning “stop” instead."
    ],
    "examples": [
     {
