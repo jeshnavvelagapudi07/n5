@@ -2,6 +2,13 @@
 
 Updated incrementally. Newest entry first.
 
+## 2026-12-14 — review of Codex's N3 lessons 56–75, checkpoint listening and question history
+
+- Checked: 1,687 N3 sentence questions (lessons 51–75) all use kanji, are 16–34 characters long, have one blank, 4 different choices, an answer that matches the word and an English translation, with no duplicates. 150 grammar points, explanations 121–268 characters (lessons 66–75 went from about 85 to about 170). Checkpoint 11–15 listening: 45 items, conversations 100–196 characters. A sampled answer was right.
+- Fixed in Codex's question history (44aaaea): a sentence question that had been seen was never asked again, so after one pass the lesson test and vocab practice lost their sentence questions. Now unseen sentences come first and seen ones still return. New unit test (fails before the fix, passes after). sw n5-v62.
+- Still open: N3 audio is Open JTalk; the AivisSpeech prompt is in docs/audio-howto-codex.md. Stage 2 of docs/no-repeat-questions.md (bigger banks) is not started.
+- Checks: lint, check:data, audit checklist, full `npm test` passed on Codex's push. After the fix: unit 37/37, the lesson e2e tests and the "two lesson tests" e2e passed.
+
 ## 2026-12-14 — question history
 
 - Lesson tests, checkpoints, drills and random exams now prefer unseen material. Progress merges the latest timestamps across devices and retains up to 20,000 entries. Fixed papers keep their seeded selections.

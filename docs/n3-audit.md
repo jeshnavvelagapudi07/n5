@@ -76,3 +76,8 @@ and credits. Codex's commits: `51fe1e9` … `d055ae3`.
 > For data/n3/grammar/lesson-51…55.json, expand each point's explanation to 2–4 sentences in simple English
 > (meaning, when to use it, nuance vs similar patterns), and add 1–2 notes about common mistakes. Keep ids,
 > pattern, formation and examples. Run `python3 tools/check_grammar.py` and tests; push.
+
+## Review 2026-12-14 (lessons 56–75, checkpoint listening)
+
+Content prompts 1–5 are done and verified (see docs/production/PROGRESS.md). The only open N3 item is the
+audio: all N3 clips are Open JTalk. Use the prompt in docs/audio-howto-codex.md.

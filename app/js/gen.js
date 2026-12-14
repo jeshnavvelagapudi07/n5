@@ -291,7 +291,8 @@ export function sentenceQ(s, w, r) {
 export function vocabPartQuiz(words, pool, r, sentences = {}) {
   let k = 0;
   return shuffle(words, r).map((w, i) => {
-    if (sentences[w.id] && !get().seen[sentences[w.id].id] && i % 3 !== 2) return sentenceQ(sentences[w.id], w, r);
+    // New sentences in two of three slots; ones already seen still come back in one of three.
+    if (sentences[w.id] && (get().seen[sentences[w.id].id] ? i % 3 === 0 : i % 3 !== 2)) return sentenceQ(sentences[w.id], w, r);
     return k++ % 2 ? reverseQ(w, pool, r) : meaningQ(w, pool, r);
   });
 }
@@ -299,7 +300,8 @@ export function vocabPartQuiz(words, pool, r, sentences = {}) {
 /** Vocabulary questions for a lesson test: mostly sentences, some meaning ↔ word. No kanji. */
 export function lessonVocabQs(words, pool, r, n = 10, sentences = {}) {
   const ws = freshWords(words.filter((w) => w.type !== "name"), n, r);
-  const withS = ws.filter((w) => sentences[w.id] && !get().seen[sentences[w.id].id]);
+  // Unseen sentences first, but seen ones still count, so a retaken test keeps its sentence questions.
+  const withS = pickFresh(ws.filter((w) => sentences[w.id]), n, r, (w) => sentences[w.id].id);
   const nS = Math.min(withS.length, Math.round(n * 0.6));
   const sIds = new Set(withS.slice(0, nS).map((w) => w.id));
   let k = 0;

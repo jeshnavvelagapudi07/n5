@@ -483,3 +483,16 @@ test("generated question ids survive reload and choice shuffling", async () => {
   assert.equal(id, reloaded.variantId("meaning", "m:a", "a", ["d", "a", "b", "c"]));
   assert.notEqual(id, G.variantId("meaning", "m:a", "a", ["a", "b", "c", "e"]));
 });
+
+test("a retaken lesson test keeps its sentence questions after they have been seen", async () => {
+  const store = await import("../app/js/store.js");
+  const state = store.get(), previous = state.seen;
+  try {
+    const words = Array.from({ length: 10 }, (_, i) => ({ id: `w${i}`, kana: `かな${i}`, meaning: [`meaning ${i}`], type: "noun", lesson: 1 }));
+    const sentences = Object.fromEntries(words.map((w) => [w.id, { id: `s-${w.id}`, word: w.id, q: "これは（　）です。", choices: [w.kana, "あ", "い", "う"], answer: 0, en: "x" }]));
+    state.seen = Object.fromEntries(words.map((w) => [`s-${w.id}`, 1]));
+    const qs = G.lessonVocabQs(words, words, rng(3), 10, sentences);
+    assert.equal(qs.filter((q) => q.type === "sentence").length, 6);
+    assert.ok(G.vocabPartQuiz(words, words, rng(3), sentences).some((q) => q.type === "sentence"));
+  } finally { state.seen = previous; }
+});
