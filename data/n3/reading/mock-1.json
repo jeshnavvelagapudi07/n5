@@ -1,0 +1,477 @@
+{
+ "set": "mock-1",
+ "uptoLesson": 75,
+ "passages": [
+  {
+   "id": "n3-mock1-r1",
+   "type": "text-grammar",
+   "title": "朝の駅で",
+   "text": [
+    "私はこの春から、駅の前で町の地図を配る［１］。観光案内所で働く友人に頼まれたのだ。",
+    "地図さえあれば、観光客は自分で歩けるだろうと思っていた。［２］、地図を渡すと、かえって質問が増えた。",
+    "「この道は坂ですか」「途中で休める所はありますか」。同じお寺へ行く人でも、年齢や荷物の重さ［３］、楽な道は違う。",
+    "そこで今は、地図に線を引く［４］、まず相手の希望を聞く［５］。"
+   ],
+   "kana": [
+    "わたくしはこのはるから、えきのまえでまちのちずをくばる［１］。かんこうあんないしょではたらくゆうじんにたのまれたのだ。",
+    "ちずさえあれば、かんこうきゃくはじぶんであるけるだろうとおもっていた。［２］、ちずをわたすと、かえってしつもんがふえた。",
+    "「このみちはさかですか」「とちゅうでやすめるところはありますか」。おなじおてらへいくひとでも、ねんれいやにもつのおもさ［３］、らくなみちはちがう。",
+    "そこでいまは、ちずにせんをひく［４］、まずあいてのきぼうをきく［５］。"
+   ],
+   "en": [
+    "This spring I was asked to hand out maps outside the station by a friend at the tourist centre.",
+    "I thought a map alone would let visitors find their way. Instead, giving one out led to more questions.",
+    "Is this road steep? Is there somewhere to rest? Even for the same temple, the easiest route varies with age and luggage.",
+    "So now, before I draw a route, I make a point of asking what the visitor would like."
+   ],
+   "questions": [
+    {
+     "id": "n3-mock1-r1-q1",
+     "q": "［１］",
+     "choices": [
+      "ところだった",
+      "ことになった",
+      "ことがある",
+      "わけがない"
+     ],
+     "answer": 1,
+     "why": "The arrangement was made at a friend's request. ことになった introduces an externally decided role.",
+     "shuffled": true
+    },
+    {
+     "id": "n3-mock1-r1-q2",
+     "q": "［２］",
+     "choices": [
+      "ところが",
+      "そのため",
+      "つまり",
+      "たとえば"
+     ],
+     "answer": 0,
+     "why": "More questions contradicted the expectation of independent travel.",
+     "shuffled": true
+    },
+    {
+     "id": "n3-mock1-r1-q3",
+     "q": "［３］",
+     "choices": [
+      "のための",
+      "の代わりに",
+      "にとって",
+      "によって"
+     ],
+     "answer": 3,
+     "why": "A route varies depending on these factors. にとって would introduce someone's standpoint.",
+     "shuffled": true
+    },
+    {
+     "id": "n3-mock1-r1-q4",
+     "q": "［４］",
+     "choices": [
+      "うちに",
+      "間で",
+      "たびで",
+      "前に"
+     ],
+     "answer": 3,
+     "why": "まず signals asking first, before drawing the route.",
+     "shuffled": true
+    },
+    {
+     "id": "n3-mock1-r1-q5",
+     "q": "［５］",
+     "choices": [
+      "ところではない",
+      "ことはない",
+      "わけにはいかない",
+      "ようにしている"
+     ],
+     "answer": 3,
+     "why": "ようにしている describes a deliberate ongoing habit.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n3-mock1-r2",
+   "type": "short",
+   "title": "白い箱",
+   "text": [
+    "管理室からのお知らせです。毎年、春になると、引っ越していく方から、まだ使える食器を捨てるのはもったいないという声が届きます。そこで、今月最後の日曜日に、中庭で食器の交換会を開きます。出したい方は、洗ってから前日までに管理室の白い箱に入れてください。当日は持ち込みができません。食器をもらうだけの方も歓迎します。"
+   ],
+   "kana": [
+    "かんりしつからのおしらせです。まいとし、はるになると、ひっこしていくかたから、まだつかえるしょっきをすてるのはもったいないというこえがとどきます。そこで、こんげつさいごのにちようひに、なかにわでしょっきのこうかんかいをひらきます。だしたいかたは、あらってからぜんじつまでにかんりしつのしろいばこにいれてください。とうじつはもちこみができません。しょっきをもらうだけのほうもかんげいします。"
+   ],
+   "en": [
+    "Residents often regret throwing away good dishes when moving in spring. A swap will be held in the courtyard on the last Sunday of this month. Leave washed items in the white box in the office by the day before. No contributions on the day. You may also just take dishes."
+   ],
+   "questions": [
+    {
+     "id": "n3-mock1-r2-q1",
+     "q": "このお知らせの内容に合うものはどれか。",
+     "choices": [
+      "当日の朝、食器を白い箱に入れてもよい。",
+      "前日までに中庭で食器を選ぶ。",
+      "食器を出さなくても当日もらうことができる。",
+      "引っ越す人しか会に参加できない。"
+     ],
+     "answer": 2,
+     "why": "もらうだけ permits taking without contributing. The earlier deadline only applies to donations.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n3-mock1-r3",
+   "type": "short",
+   "title": "映画の後で",
+   "text": [
+    "友人と映画を見た後、いつも駅まで一緒に歩く。先日、映画館のすぐ前に新しい駅ができたので、もう遠くまで歩かずに済むと思った。ところが、改札の前に着いても、私たちはなかなか中に入ろうとしなかった。あの場面はどういう意味だろう。主人公はこの後どうするだろう。私たちは結局、前の駅まで歩いてしまった。"
+   ],
+   "kana": [
+    "ゆうじんとえいがをみたあと、いつもえきまでいっしょにあるく。せんじつ、えいがかんのすぐまえにあたらしいえきができたので、もうとおくまであるかずにすむとおもった。ところが、かいさつのまえについても、わたくしたちはなかなかなかにはいろうとしなかった。あのばめんはどういういみだろう。しゅじんこうはこのあとどうするだろう。わたくしたちはけっきょく、まえのえきまであるいてしまった。"
+   ],
+   "en": [
+    "A new station next to the cinema seemed likely to save us our usual walk. But we lingered at the gate discussing a scene and the character's future. In the end we walked to our old station."
+   ],
+   "questions": [
+    {
+     "id": "n3-mock1-r3-q1",
+     "q": "二人はなぜ前の駅まで歩いたと考えられるか。",
+     "choices": [
+      "新しい駅ではまだ電車に乗れなかったから",
+      "映画について話す時間がもっと欲しかったから",
+      "次に見る映画を早く決めたかったから",
+      "新しい駅の場所が分からなかったから"
+     ],
+     "answer": 1,
+     "why": "They had already reached the new gate. Their unanswered questions about the film kept the conversation going.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n3-mock1-r4",
+   "type": "short",
+   "title": "試作品の写真",
+   "text": [
+    "営業部の皆さんへ。昨日お送りした新しいかばんの写真ですが、お客様に見せるのは少しお待ちください。写真では、内側に小さなポケットが二つありますが、実際に販売する商品では一つになります。外側に変更はありません。明日の朝、正しい写真を送ります。今日の商談でどうしても必要な場合は、外側だけを写した一枚目をお使いください。"
+   ],
+   "kana": [
+    "えいぎょうぶのみなさんへ。きのうおおくりしたあたらしいかばんのしゃしんですが、おきゃくさまにみせるのはすこしおまちください。しゃしんでは、うちがわにちいさなポケットがふたつありますが、じっさいにはんばいするしょうひんではひとつになります。そとがわにへんこうはありません。あすのあさ、ただしいしゃしんをおくります。きょうのしょうだんでどうしてもひつようなばあいは、そとがわだけをうつしたいちまいめをおつかいください。"
+   ],
+   "en": [
+    "Sales team, please hold off on showing yesterday's photos. The bags will have one inner pocket instead of the two pictured. Only the exterior is unchanged. Correct photos arrive tomorrow. If essential for today's talks, use the first photo, which only shows the outside."
+   ],
+   "questions": [
+    {
+     "id": "n3-mock1-r4-q1",
+     "q": "今日、客に写真を見せる必要がある社員はどうすればよいか。",
+     "choices": [
+      "内側の写真だけを見せて説明を加える。",
+      "新しい写真が今日届くまで待つ。",
+      "昨日の写真を全部見せてから注文を受ける。",
+      "昨日届いた写真のうち最初の一枚だけ使う。"
+     ],
+     "answer": 3,
+     "why": "Today's exception allows only 一枚目, which shows the unchanged exterior.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n3-mock1-r5",
+   "type": "short",
+   "title": "花屋の時計",
+   "text": [
+    "駅前の花屋の時計は、その朝、八時を指したままだった。初めて店に入ったとき、それを見て遅刻したかと思い、慌てて店を出ようとした。すると店員が「これは今朝、花が畑から届いた時刻なんですよ」と教えてくれた。次の朝、窓の外から見ると、時計の針は七時半のところで止まっていた。その横には、朝の光を受けたバラが並んでいた。"
+   ],
+   "kana": [
+    "えきまえのはなやのとけいは、そのあさ、はちじをさしたままだった。はじめてみせにはいったとき、それをみてちこくしたかとおもい、あわててみせをでようとした。するとてんいんが「これはけさ、はながはたけからとどいたじこくなんですよ」とおしえてくれた。つぎのあさ、まどのそとからみると、とけいのはりはななじはんのところでとまっていた。そのよこには、あさのひかりをうけたバラがならんでいた。"
+   ],
+   "en": [
+    "The flower shop's clock stood still at eight. I nearly rushed out, thinking I was late, until I learnt it showed when the flowers had arrived. The next morning it read 7:30 beside roses in the morning light."
+   ],
+   "questions": [
+    {
+     "id": "n3-mock1-r5-q1",
+     "q": "次の朝の時計から分かることは何か。",
+     "choices": [
+      "店員が時計を直し忘れたこと",
+      "前の日より早く花が店に着いたこと",
+      "店が前の日より遅く開いたこと",
+      "花を買う客が七時半に来たこと"
+     ],
+     "answer": 1,
+     "why": "The clock records arrival, and 7:30 is half an hour earlier than eight.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n3-mock1-r6",
+   "type": "mid",
+   "title": "二度目の説明",
+   "text": [
+    "料理教室で子どもにパン作りを教えている。初めのころは、私が前で一度作ってみせ、それから子どもたちに同じことをしてもらっていた。どの子も静かに見ているので、説明は十分だと思っていた。私の手の動きまで、じっと目で追っていたからだ。",
+    "ところが、いざ始めると、「水は全部入れるの」「いつまで混ぜるの」と、あちこちから声が上がる。もう一度私が説明しても、次の週にはまた同じ質問が出た。",
+    "ある日、少し遅れて来た子がいた。私が手を洗っている間に、隣の子が「粉の白いところがなくなるまでだよ」と教えていた。私がいつも「よく混ぜて」としか言っていなかったことに、その時初めて気が付いた。",
+    "今では毎回、見本を見せた後、二人一組で手順を説明し合ってもらう。私もそばで耳を傾け、次の授業のためにメモを取っている。"
+   ],
+   "kana": [
+    "りょうりきょうしつでこどもにパンつくりをおしえている。はじめのころは、わたくしがまえでいちどつくってみせ、それからこどもたちにおなじことをしてもらっていた。どのこもしずかにみているので、せつめいはじゅうぶんだとおもっていた。わたくしのてのうごきまで、じっとめでおっていたからだ。",
+    "ところが、いざはじめると、「みずはぜんぶいれるの」「いつまでまぜるの」と、あちこちからこえがあがる。もういちどわたくしがせつめいしても、つぎのしゅうにはまたおなじしつもんがでた。",
+    "あるひ、すこしおくれてきたこがいた。わたくしがてをあらっているあいだに、となりのこが「こなのしろいところがなくなるまでだよ」とおしえていた。わたくしがいつも「よくまぜて」としかいっていなかったことに、そのときはじめてきがついた。",
+    "いまではまいかい、みほんをみせたあと、ふたりいちくみでてじゅんをせつめいしあってもらう。わたくしもそばでみみをかたむけ、つぎのじゅぎょうのためにメモをとっている。"
+   ],
+   "en": [
+    "I teach children to make bread. At first I demonstrated once, then asked them to copy me. They watched quietly, so I assumed my instructions were clear. Their eyes followed my every movement.",
+    "Once they started, they asked how much water to add or how long to mix. Even after another explanation, the same questions came up the next week.",
+    "One day a child told a latecomer to mix until the white flour disappeared. I realised I had always just said to mix well.",
+    "Now pairs explain the steps to each other after my demonstration. I listen and take notes for the next lesson."
+   ],
+   "questions": [
+    {
+     "id": "n3-mock1-r6-q1",
+     "q": "初め、筆者が説明は十分だと思ったのはなぜか。",
+     "choices": [
+      "全員が家でもパンを作っていたから",
+      "子どもが手順を紙に書いていたから",
+      "子どもが黙って見本を見ていたから",
+      "質問が毎週少なくなったから"
+     ],
+     "answer": 2,
+     "why": "どの子も静かに見ている describes the misleading sign of understanding.",
+     "shuffled": true
+    },
+    {
+     "id": "n3-mock1-r6-q2",
+     "q": "遅れて来た子の隣にいた子の説明は、筆者とどう違ったか。",
+     "choices": [
+      "作る前に手を洗う理由を教えた。",
+      "混ぜる道具の名前を正しく教えた。",
+      "水を何回に分けて入れるか伝えた。",
+      "何を見て混ぜ終わりを判断するか伝えた。"
+     ],
+     "answer": 3,
+     "why": "The child gave a visible stopping point, when no white flour remains.",
+     "shuffled": true
+    },
+    {
+     "id": "n3-mock1-r6-q3",
+     "q": "今、筆者は何のためにメモを取っているか。",
+     "choices": [
+      "遅れて来る子の名前を記録するため",
+      "子どもの言葉を今後の教え方に生かすため",
+      "二人のうち上手な方に点を付けるため",
+      "質問の数を先週と比べるため"
+     ],
+     "answer": 1,
+     "why": "The teacher now listens for useful explanations to use in future classes.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n3-mock1-r7",
+   "type": "mid",
+   "title": "椅子の向き",
+   "text": [
+    "町の広場に十脚の椅子を置くことになった。市の担当者が最初に考えたのは、川の景色を楽しめるように、全部同じ向きに並べて地面に固定することだった。",
+    "しかし、近くに住む人から「工事の前に、普通の椅子を置いて様子を見てはどうか」という意見が出た。そこで、一か月間だけ、自由に動かせる椅子を借りることにした。担当者は毎日、朝と昼と夕方に広場へ通い、人々の使い方を記録した。",
+    "朝は川を向いて新聞を読む人が多い。昼になると、木の下で向かい合ってお弁当を食べる人が増える。夕方には、子どもが遊ぶ砂場の方へ椅子を運ぶ親もいた。ところが、夜に誰もいなくなると、通り道に椅子が残ってしまう。",
+    "結局、市は動かせる椅子を買い、広場の端に椅子の絵を十個描いた。「帰る時は絵の上に戻して」と書いた小さな看板も立てた。"
+   ],
+   "kana": [
+    "まちのひろばにじゅうきゃくのいすをおくことになった。しのたんとうしゃがさいしょにかんがえたのは、かわのけしきをたのしめるように、ぜんぶおなじむきにならべてじめんにこていすることだった。",
+    "しかし、ちかくにすむひとから「こうじのまえに、ふつうのいすをおいてようすをみてはどうか」といういけんがでた。そこで、いちかげつかんだけ、じゆうにうごかせるいすをかりることにした。たんとうしゃはまいにち、あさとひるとゆうがたにひろばへかよい、ひとびとのつかいかたをきろくした。",
+    "あさはかわをむいてしんぶんをよむひとがおおい。ひるになると、きのもとでむかいあっておべんとうをたべるひとがふえる。ゆうがたには、こどもがあそぶすなばのほうへいすをはこぶおやもいた。ところが、よるにだれもいなくなると、とおりみちにいすがのこってしまう。",
+    "けっきょく、しはうごかせるいすをかい、ひろばのはしにいすのえをじゅうこえがいた。「かえるときはえのうえにもどして」とかいたちいさなかんばんもたてた。"
+   ],
+   "en": [
+    "The city planned ten chairs in the square, all fixed facing the river for the view.",
+    "A neighbour suggested a trial before construction, so the city borrowed movable chairs for a month. An official logged their use three times a day.",
+    "Morning readers faced the river. Lunch groups sat opposite each other in the shade. Parents watched children at the sandpit. At night some chairs blocked the path.",
+    "The city bought movable chairs, painted ten chair outlines at the edge of the square and asked people to return them there."
+   ],
+   "questions": [
+    {
+     "id": "n3-mock1-r7-q1",
+     "q": "一か月間、椅子を借りた目的は何か。",
+     "choices": [
+      "近所の人に椅子を売るため",
+      "工事の間だけ休む場所を用意するため",
+      "川の景色が見える場所を探すため",
+      "実際に人がどのように使うか調べるため"
+     ],
+     "answer": 3,
+     "why": "The resident wanted to see how people used chairs before fixing them permanently.",
+     "shuffled": true
+    },
+    {
+     "id": "n3-mock1-r7-q2",
+     "q": "調べて分かったことはどれか。",
+     "choices": [
+      "親は砂場から離れて休みたがる。",
+      "時間や過ごし方によって座りたい場所が変わる。",
+      "川の方を向いて座る人は一人もいない。",
+      "木の下では朝から一日中新聞を読む人が多い。"
+     ],
+     "answer": 1,
+     "why": "Reading, sharing lunch and supervising children called for different positions.",
+     "shuffled": true
+    },
+    {
+     "id": "n3-mock1-r7-q3",
+     "q": "地面に絵を描いたのはなぜか。",
+     "choices": [
+      "使い終わった椅子が通行の邪魔にならないようにするため",
+      "夜でも川の場所が分かるようにするため",
+      "絵のある所から椅子を動かせないようにするため",
+      "子どもが広場で遊べるようにするため"
+     ],
+     "answer": 0,
+     "why": "The outlines mark parking spots so abandoned chairs do not obstruct the route.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n3-mock1-r8",
+   "type": "long",
+   "title": "名前のない写真",
+   "text": [
+    "祖父母が住んでいた家を片付けていると、古い箱から、私が生まれるずっと前に撮った町の写真が百枚ほど出てきた。大きな建物も有名な人も写っていない。店の前で荷物を下ろす人、橋の上を自転車で走る学生、雨がやむのを待つ子どもたち。裏を見ても、いつ、どこで撮ったか書いてなかった。",
+    "町の資料館に勤める友人に見せたら、「来月の展示に何枚か貸して」と言われた。説明のつけようがない写真を、どうやって展示するのだろう。私は何か手がかりがないかと思い、古い新聞を何日も調べた。けれども、分かったのは橋の名前ぐらいだった。",
+    "展示の初日、壁には写真と同じ大きさの白い紙が一枚ずつ、写真の横に貼ってあった。机には鉛筆が置かれていた。しばらくすると、買い物帰りの女性が一枚の前で足を止めた。「この店の横には細い道があったのよ。学校へ行く時、よく近道をしたわ」。友人が頼むと、女性はその道の絵を紙に描いてくれた。",
+    "一週間後には、紙は小さな地図や思い出でいっぱいになった。中には、同じ場所について違うことを書いた人もいた。友人はどちらも消さずに、二人にまた来てもらい、いつごろの話かを聞いた。店が一度、道の反対側に移ったことが分かったそうだ。",
+    "私が一人で答えを探し続けていたら、あの道は今も写真の外に隠れたままだっただろう。"
+   ],
+   "kana": [
+    "そふぼがすんでいたいえをかたづけていると、ふるいばこから、わたくしがうまれるずっとまえにとったまちのしゃしんがひゃくまいほどでてきた。おおきなたてものもゆうめいなひともうつっていない。みせのまえでにもつをおろすひと、はしのうえをじてんしゃではしるがくせい、あめがやむのをまつこどもたち。うらをみても、いつ、どこでとったかかいてなかった。",
+    "まちのしりょうかんにつとめるゆうじんにみせたら、「らいげつのてんじになんまいかかして」といわれた。せつめいのつけようがないしゃしんを、どうやっててんじするのだろう。わたくしはなんかてがかりがないかとおもい、ふるいしんぶんをなんにちもしらべた。けれども、わかったのははしのなまえぐらいだった。",
+    "てんじのしょにち、かべにはしゃしんとおなじおおきさのしろいかみがいちまいずつ、しゃしんのよこにはってあった。つくえにはえんぴつがおかれていた。しばらくすると、かいものかえりのじょせいがいちまいのまえであしをとめた。「このみせのよこにはほそいみちがあったのよ。がっこうへいくとき、よくちかみちをしたわ」。ゆうじんがたのむと、じょせいはそのみちのえをかみにえがいてくれた。",
+    "いちしゅうかんごには、かみはちいさなちずやおもいででいっぱいになった。なかには、おなじばしょについてちがうことをかいたひともいた。ゆうじんはどちらもけさずに、ふたりにまたきてもらい、いつごろのはなしかをきいた。みせがいちど、みちのはんたいがわにうつったことがわかったそうだ。",
+    "わたくしがひとりでこたえをさがしつづけていたら、あのみちはいまもしゃしんのそとにかくれたままだっただろう。"
+   ],
+   "en": [
+    "Clearing my grandparents' house, I found about a hundred photos of ordinary scenes from before my birth like deliveries, cycling students and children waiting for rain to stop. No dates or locations were written on the back.",
+    "A friend at the local museum wanted to borrow a few for an exhibition. Unsure how to display them without captions, I spent days searching old newspapers. All I found was the name of the bridge.",
+    "On opening day each photo was paired with a blank sheet. Pencils lay on a table. A shopper recalled a narrow lane beside a shop, a shortcut to school. My friend invited the visitor to draw it.",
+    "A week later maps and memories filled the sheets. When accounts differed, my friend kept both and asked the two visitors when they remembered the place. The shop had moved across the road.",
+    "Had I carried on searching alone, that lane would still be hidden outside the frame."
+   ],
+   "questions": [
+    {
+     "id": "n3-mock1-r8-q1",
+     "q": "筆者が古い新聞を調べたのはなぜか。",
+     "choices": [
+      "写真を撮った人の名前を新聞に載せたかったから",
+      "展示の時に写真を説明できる情報が欲しかったから",
+      "有名な建物が写った写真を集めたかったから",
+      "祖父母が新聞を取っていたか確かめたかったから"
+     ],
+     "answer": 1,
+     "why": "The writer worried about exhibiting photos with no captions and looked for clues.",
+     "shuffled": true
+    },
+    {
+     "id": "n3-mock1-r8-q2",
+     "q": "写真の横に白い紙があったのは何のためか。",
+     "choices": [
+      "写真を買いたい人に連絡先を書いてもらうため",
+      "傷んだ写真を新しく描き直すため",
+      "友人が調べた橋の名前を印刷するため",
+      "見に来た人に知っていることを残してもらうため"
+     ],
+     "answer": 3,
+     "why": "Visitors filled the blank space with memories and maps.",
+     "shuffled": true
+    },
+    {
+     "id": "n3-mock1-r8-q3",
+     "q": "同じ場所について違う話があった時、友人はどうしたか。",
+     "choices": [
+      "二人に相談して話を一つに直してもらった。",
+      "両方の話がいつのことか確かめた。",
+      "詳しく書いた方だけを残した。",
+      "店の人に新しい写真を撮ってもらった。"
+     ],
+     "answer": 1,
+     "why": "Both accounts were kept. The dates explained why they differed.",
+     "shuffled": true
+    },
+    {
+     "id": "n3-mock1-r8-q4",
+     "q": "最後の文で筆者が伝えたいことは何か。",
+     "choices": [
+      "一人で十分に調べればどんな場所の名前も分かる。",
+      "古い地図の方が人の記憶より正確だ。",
+      "人の記憶を合わせると写真だけでは分からない町の様子が見えてくる。",
+      "町の記録には有名な建物を選ぶべきだ。"
+     ],
+     "answer": 2,
+     "why": "The unseen shortcut illustrates how collective memories add what a photograph omits.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n3-mock1-r9",
+   "type": "info",
+   "title": "自転車の貸し出し",
+   "text": [
+    "港の自転車センター　利用案内（料金は一台分）",
+    "普通車　2時間まで400円／1日900円　予約不要",
+    "電動自転車　2時間まで700円／1日1,400円　前日までに予約",
+    "子ども用　1日500円　保護者と一緒に利用してください。",
+    "貸し出しは9時から。17時までに港へ返してください。",
+    "普通車の1日コースに限り、追加料金200円で駅前にも返せます。出発前にお申し出ください。"
+   ],
+   "kana": [
+    "みなとのじてんしゃセンター　りようあんない（りょうきんはいちだいぶん）",
+    "ふつうしゃ　2じかんまで400えん／1か900えん　よやくふよう",
+    "でんどうじてんしゃ　2じかんまで700えん／1か1,400えん　ぜんじつまでによやく",
+    "こどもよう　1か500えん　ほごしゃといっしょにりようしてください。",
+    "かしだしは9じから。17じまでにみなとへかえしてください。",
+    "ふつうしゃの1かコースにかぎり、ついかりょうきん200えんでえきまえにもかえせます。しゅっぱつまえにおもうしでください。"
+   ],
+   "en": [
+    "Harbour bike centre. Rates per bicycle.",
+    "Standard bike. Up to two hours ¥400 or all day ¥900. No booking needed.",
+    "Electric bike. Up to two hours ¥700 or all day ¥1,400. Book by the previous day.",
+    "Children's bike. ¥500 for the day. A guardian must accompany the child.",
+    "Hire starts at 9 a.m. Return to the harbour by 5 p.m.",
+    "Only the full-day standard hire allows station returns, for ¥200 extra. Request before leaving."
+   ],
+   "questions": [
+    {
+     "id": "n3-mock1-r9-q1",
+     "q": "今日初めて来た大人が、朝から夕方まで借りて駅前で返したい。いくら必要か。",
+     "choices": [
+      "1,100円",
+      "1,600円",
+      "600円",
+      "900円"
+     ],
+     "answer": 0,
+     "why": "Only standard full-day hire qualifies, at ¥900 plus ¥200.",
+     "shuffled": true
+    },
+    {
+     "id": "n3-mock1-r9-q2",
+     "q": "明日、電動自転車を2時間借りたい人は、どうしなければならないか。",
+     "choices": [
+      "明日直接港に行き、港に返す。",
+      "今日中に予約し、駅前に返す。",
+      "明日駅前で予約し、港に返す。",
+      "今日中に予約し、明日は港に返す。"
+     ],
+     "answer": 3,
+     "why": "Electric bikes require advance booking and must return to the harbour.",
+     "shuffled": true
+    }
+   ]
+  }
+ ]
+}

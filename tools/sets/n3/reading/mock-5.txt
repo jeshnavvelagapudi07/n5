@@ -1,0 +1,48 @@
+# text-grammar 古い服
+引っ越しを［１］、着なくなった服を整理した。初めは全部捨てるつもりだったが、友達が交換会を開こうと［２］。|ひっこしを［１］、きなくなったふくをせいりした。はじめはぜんぶすてるつもりだったが、ともだちがこうかんかいをひらこうと［２］。|Moving gave me a reason to sort clothes. I planned to throw them out, but a friend suggested a swap.
+着ない服が誰かの役に立つ［３］、持っていくことにした。会場では服を選ぶ［４］、前の持ち主から思い出を聞くこともできた。古い物には物語がある［５］。|きないふくがだれかのやくにたつ［３］、もっていくことにした。かいじょうではふくをえらぶ［４］、まえのもちぬしからおもいでをきくこともできた。ふるいものにはものがたりがある［５］。|I brought clothes in case someone could use them. I could choose clothes and hear stories from owners. Old objects have stories.
+?［１］|きっかけに|たびに|ままに|ことからの|Moving triggered the action.
+?［２］|言ってくれた|言うための|言ったのを|言いながらの|The suggestion is reported with と.
+?［３］|なら|ための|からの|による|The possible benefit is a condition.
+?［４］|だけでなく|とはいえの|ばかりの|ほどの|The writer could do two things.
+?［５］|ものだ|次第で|一方の|ようにの|The author draws a general conclusion.
+# short お弁当の注文
+明日の会議のお弁当は本日三時までにご注文ください。魚を希望する方だけ、私に直接メールをください。それ以外の方は机の上の紙にお名前を書いてください。|あすのかいぎのおべんとうはほんじつさんじまでにごちゅうもんください。さかなをきぼうするほうだけ、わたくしにちょくせつメールをください。それいがいのほうはつくえのうえのかみにおなまえをかいてください。|Order tomorrow's lunch by three today. Only those choosing fish should email me directly. Others should sign the sheet.
+?魚を食べたい人はどうするか。|今日三時までにメールする|明日紙に書く|今日紙に書く|明日メールする|Fish orders go by email today.
+# short 忘れ物
+先日の音楽会で黒い傘の忘れ物が二本ありました。持ち手の色が違います。心当たりのある方は色をお知らせください。会館で来週末までお預かりします。|せんじつのおんがくかいでくろいかさのわすれものがにぽんありました。もちてのいろがちがいます。こころあたりのあるかたはいろをおしらせください。かいかんでらいしゅうまつまでおあずかりします。|Two black umbrellas with different handles were left at the concert. Tell us the handle colour. We keep them until next weekend.
+?何を伝える必要があるか。|持ち手の色|傘の値段|購入した店|会館の住所|Only the handles distinguish the umbrellas.
+# short 工場見学
+当日は歩きやすい靴でお越しください。工場の中で使う帽子と上着はこちらで貸します。写真は外だけでお願いします。|とうじつはあるきやすいくつでおこしください。こうじょうのなかでつかうぼうしとうわぎはこちらでかします。しゃしんはそとだけでおねがいします。|Wear comfortable shoes. We lend hats and jackets inside. Photography is permitted outside only.
+?見学者が自分で用意するのは何か。|歩きやすい靴|作業用の帽子|工場用の上着|撮影の許可書|Footwear is the visitor's responsibility.
+# short 読書会
+来月は同じ本を全員で読む代わりに、それぞれ好きな本を紹介します。本を持ってくる必要はありませんが、一番好きな一文を紙に書いてきてください。|らいげつはおなじほんをぜんいんでよむかわりに、それぞれすきなほんをしょうかいします。ほんをもってくるひつようはありませんが、いちばんすきないちぶんをかみにかいてきてください。|Next month introduce your own favourite book. Bring a favourite sentence on paper. The book itself is optional.
+?次回必ず持ってくるのは何か。|好きな文を書いた紙|全員が読む本|自分の写真|新しい本|Bring a written sentence.
+# mid 配達の時間
+私はパンを作って近くの会社に届けている。以前は昼休みが始まる十二時に着くようにしていた。しかし、ちょうどその時間に食事に出る人が多く、エレベーターになかなか乗れなかった。|わたくしはパンをつくってちかくのかいしゃにとどけている。いぜんはひるやすみがはじまるじゅうにじにつくようにしていた。しかし、ちょうどそのじかんにしょくじにでるひとがおおく、エレベーターになかなかのれなかった。|I deliver bread to an office at noon. People leaving for lunch made catching a lift difficult.
+早く届けるとパンが冷めてしまうので、十分遅らせてみた。すると今度は、もう別の物を買ったという人が何人もいた。困って受付の人に聞いてみると、一階の空いた場所を使うよう勧められた。|はやくとどけるとパンがさめてしまうので、じゅうぶんおくらせてみた。するとこんどは、もうべつのものをかったというひとがなんにんもいた。こまってうけつけのひとにきいてみると、いちかいのあいたばしょをつかうようすすめられた。|I tried arriving ten minutes later so bread would stay warm. Customers had already bought lunch. Reception suggested a space downstairs.
+今は十二時にそこでパンを渡す。ほかの階の人にも店を知ってもらえるようになり、注文まで増えた。|いまはじゅうにじにそこでパンをわたす。ほかのきざはしのひとにもみせをしってもらえるようになり、ちゅうもんまでふえた。|Now I hand out bread downstairs at noon. People on other floors discovered my shop and orders grew.
+?十二時の問題は何だったか。|上の階に行きにくかった|パンが売り切れた|受付が閉まっていた|道に迷った|The lift was crowded.
+?遅くした結果はどうだったか。|別の昼食を買った人がいた|パンが熱すぎた|全員が待っていた|会社が休みだった|Customers had already bought something.
+?現在の方法の利点は何か。|新しい客も増えた|配達が不要になった|毎日休める|パンを早く焼ける|Other floors brought new customers.
+# mid 雨の音
+娘が学校の宿題で、家の中の音を記録することになった。冷蔵庫の音や家族の声はすぐに集まったが、一番好きな音がまだ録音できないと言う。何の音か聞いても、雨が降れば分かるとしか答えなかった。|むすめががっこうのしゅくだいで、いえのなかのおとをきろくすることになった。れいぞうこのおとやかぞくのこえはすぐにあつまったが、いちばんすきなおとがまだろくおんできないとゆう。なんのおとかきいても、あめがふればわかるとしかこたえなかった。|My daughter recorded household sounds for school. She captured the fridge and voices but needed rain for her favourite sound.
+三日後、雨が降り出すと娘は台所へ走った。窓を開けるのかと思ったら、私が夕食を作り始めるのを待っている。雨の日には私がよく作るスープがある。娘が好きなのは、そのスープが鍋の中で静かに煮える音だった。|みっかご、あめがふりだすとむすめはだいどころへはしった。まどをあけるのかとおもったら、わたくしがゆうしょくをつくりはじめるのをまっている。あめのひにはわたくしがよくつくるスープがある。むすめがすきなのは、そのスープがなべのなかでしずかににえるおとだった。|Three days later she ran to the kitchen when it rained. She waited for my rainy-day soup to simmer. That was her favourite sound.
+私は自分が天気によって料理を選んでいることに、その時初めて気づいた。|わたくしはじぶんがてんきによってりょうりをえらんでいることに、そのときはじめてきづいた。|Only then did I notice how weather influenced my cooking.
+?娘は何のために音を集めたか。|学校の課題|料理の研究|天気予報|家の修理|The first line identifies homework.
+?娘が待っていた音は何か。|スープが煮える音|雨が窓に当たる音|家族の話し声|冷蔵庫の音|The soup was her favourite.
+?筆者は何に気づいたか。|天気と献立の関係|娘が料理を嫌うこと|家の外の静かさ|宿題の難しさ|The parent noticed a habit.
+# long 一人分の席
+私の町の映画館は、古くて小さい。新しい映画をすぐに見ることはできないし、駅からも少し遠い。それでも、私は月に一度は必ずここに足を運ぶ。映画を見た後の時間が好きだからだ。|わたくしのまちのえいがかんは、ふるくてちいさい。あたらしいえいがをすぐにみることはできないし、えきからもすこしとおい。それでも、わたくしはつきにいちどはかならずここにあしをはこぶ。えいがをみたあとのじかんがすきだからだ。|My small old cinema is far from the station and gets new films late. I still visit monthly because I love the time after each film.
+入り口の横に、小さな机と椅子が一つだけ置いてある。机には厚いノートがあり、誰でも自由に感想を書ける。初めて見た時は、何人も待っていたので、椅子を増やせばいいのにと思った。|いりぐちのよこに、ちいさなつくえといすがひとつだけおいてある。つくえにはあついノートがあり、だれでもじゆうにかんそうをかける。はじめてみたときは、なんにんもまっていたので、いすをふやせばいいのにとおもった。|A single chair and a desk hold a thick notebook for reviews. Seeing the queue, I wished for more chairs.
+ある日、仕事で失敗して、誰にも会いたくない気持ちで映画を見に行った。笑える映画のはずだったが、主人公が一人で夕食を食べる場面で、なぜか涙が出た。帰りにノートを開くと、同じ場面で泣いたと書いている人がいた。|あるひ、しごとでしっぱいして、だれにもあいたくないきもちでえいがをみにいった。わらえるえいがのはずだったが、しゅじんこうがひとりでゆうしょくをたべるばめんで、なぜかなみだがでた。かえりにノートをひらくと、おなじばめんでないたとかいているひとがいた。|After a setback at work I went alone. A comedy made me cry when the hero ate dinner alone. Someone in the notebook had cried at the same moment.
+私はその言葉の下に、私もです、とだけ書いた。もし隣に誰かが座っていたら、人の目が気になって書けなかっただろう。後で館長に聞くと、一人になれるように、わざと椅子を一つにしているそうだ。|わたくしはそのことばのしたに、わたくしもです、とだけかいた。もしとなりにだれかがすわっていたら、ひとのめがきになってかけなかっただろう。あとでかんちょうにきくと、ひとりになれるように、わざといすをひとつにしているそうだ。|I added just two words in agreement. With someone watching I could not have written them. The manager said the single chair deliberately offers privacy.
+知らない人と同じ気持ちを分け合うために、一人でいられる場所が必要なこともある。今では先に座っている人がどんなに長く書いていても、少し離れた所で静かに待っている。|しらないひととおなじきもちをわけあうために、ひとりでいられるばしょがひつようなこともある。いまではさきにすわっているひとがどんなにながくかいていても、すこしはなれたところでしずかにまっている。|Sometimes sharing a feeling with a stranger requires privacy. Now I wait quietly at a distance.
+?毎月この映画館に行く一番の理由は何か。|映画の後の時間を楽しめる|新作が早い|駅に近い|仕事で必要だ|The opening gives the motivation.
+?初めに椅子を増やしたいと思ったのはなぜか。|待っている人がいた|机が大きかった|友達と食事をしたかった|映画が長かった|There was a queue.
+?私もですとはどういう意味か。|同じところで涙が出た|同じ仕事をしている|同じ店で食べた|椅子が足りない|The writer responded to the previous comment.
+?今はなぜ離れて待つのか。|書く人が人目を気にしないように|映画が見えないように|早く席を取るため|館長に会うため|The writer respects the privacy of the person writing.
+# info 自転車貸し出し
+普通車は一日六百円、電動車は千円。学生は普通車のみ百円引き。どちらも午後五時までに返却してください。駅前で借りた場合のみ、追加料金二百円で公園に返すことができます。|ふつうしゃはいちにちろっぴゃくえん、でんどうしゃはせんえん。がくせいはふつうしゃのみひゃくえんひき。どちらもごごごじまでにへんきゃくしてください。えきまえでかりたばあいのみ、ついかりょうきんにひゃくえんでこうえんにかえすことができます。|Standard bikes cost 600 yen a day and electric bikes 1,000. Students save 100 on standard bikes only. Return by five. Station rentals can be returned to the park for 200 extra.
+?学生が駅前で普通車を借り、公園に返すといくらか。|七百円|五百円|八百円|六百円|600 minus 100 plus 200.
+?正しい利用方法はどれか。|駅前で電動車を借り四時に公園に返す|公園で借りて駅前に返す|六時に返す|学生が電動車を九百円で借りる|The station rental can be returned at the park before five.

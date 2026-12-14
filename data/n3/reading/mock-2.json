@@ -1,0 +1,477 @@
+{
+ "set": "mock-2",
+ "uptoLesson": 75,
+ "passages": [
+  {
+   "id": "n3-mock2-r1",
+   "type": "text-grammar",
+   "title": "辞書を閉じる時間",
+   "text": [
+    "外国語の小説を読み始めたころ、知らない単語が出てくる［１］、辞書を引いていた。",
+    "一つ一つの意味は分かった［２］、ページの終わりには話の初めを忘れてしまう。",
+    "［３］、友人の勧めで、まず一章を読み終えて［４］、気になった言葉だけ調べることにした。",
+    "この方法なら、辞書の使い方を変える［５］、本を読む楽しさを取り戻せる。"
+   ],
+   "kana": [
+    "がいこくごのしょうせつをよみはじめたころ、しらないたんごがでてくる［１］、じしょをひいていた。",
+    "ひとつひとつのいみはわかった［２］、ページのおわりにははなしのはじめをわすれてしまう。",
+    "［３］、ゆうじんのすすめで、まずいちしょうをよみおえて［４］、きになったことばだけしらべることにした。",
+    "このほうほうなら、じしょのつかいかたをかえる［５］、ほんをよむたのしさをとりもどせる。"
+   ],
+   "en": [
+    "When I began reading novels in another language, I used a dictionary every time an unfamiliar word appeared.",
+    "Although I understood each word, by the end of the page I had forgotten how the story began.",
+    "So, following a friend's advice, I decided to finish a chapter first and then look up just the words that bothered me.",
+    "With this method I can rediscover the joy of reading just by changing how I use a dictionary."
+   ],
+   "questions": [
+    {
+     "id": "n3-mock2-r1-q1",
+     "q": "［１］",
+     "choices": [
+      "最中の",
+      "以来",
+      "たびに",
+      "からには"
+     ],
+     "answer": 2,
+     "why": "たびに links every occurrence of an unfamiliar word with a dictionary search.",
+     "shuffled": true
+    },
+    {
+     "id": "n3-mock2-r1-q2",
+     "q": "［２］",
+     "choices": [
+      "ものの",
+      "おかげで",
+      "はずの",
+      "とたんに"
+     ],
+     "answer": 0,
+     "why": "ものの contrasts understanding the parts with losing the thread of the story.",
+     "shuffled": true
+    },
+    {
+     "id": "n3-mock2-r1-q3",
+     "q": "［３］",
+     "choices": [
+      "たとえば",
+      "それなのに",
+      "ところで",
+      "そこで"
+     ],
+     "answer": 3,
+     "why": "そこで introduces the response to a problem, here a new approach to reading.",
+     "shuffled": true
+    },
+    {
+     "id": "n3-mock2-r1-q4",
+     "q": "［４］",
+     "choices": [
+      "から",
+      "まで",
+      "ため",
+      "ほど"
+     ],
+     "answer": 0,
+     "why": "The sequence is 読み終えてから, finishing the chapter before checking vocabulary.",
+     "shuffled": true
+    },
+    {
+     "id": "n3-mock2-r1-q5",
+     "q": "［５］",
+     "choices": [
+      "以外は",
+      "代わりの",
+      "ものなら",
+      "だけで"
+     ],
+     "answer": 3,
+     "why": "だけで means this single change is enough to restore enjoyment.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n3-mock2-r2",
+   "type": "short",
+   "title": "会議室の予約",
+   "text": [
+    "来月から、会議室を予約した方は、開始時刻から十分以内に入り口の画面で「使用中」を押してください。押さない場合、部屋に人がいても予約が取り消され、他のグループが予約できるようになります。なお、朝九時からの予約に限り、画面の準備に時間がかかるため、こちらの操作は不要です。これまでと同じように直接お入りください。"
+   ],
+   "kana": [
+    "らいげつから、かいぎしつをよやくしたほうは、かいしじこくからじゅうぶんいないにいりぐちのがめんで「しようちゅう」をおしてください。おさないばあい、へやにひとがいてもよやくがとりけされ、たのグループがよやくできるようになります。なお、あさきゅうじからのよやくにかぎり、がめんのじゅんびにじかんがかかるため、こちらのそうさはふようです。これまでとおなじようにちょくせつおはいりください。"
+   ],
+   "en": [
+    "Starting next month, press the occupied button at the entrance within ten minutes of the start, or the room becomes bookable even if occupied. Only 9 a.m. bookings are exempt because the display is starting up."
+   ],
+   "questions": [
+    {
+     "id": "n3-mock2-r2-q1",
+     "q": "来月、十時から予約した部屋に入った人はどうするか。",
+     "choices": [
+      "十時十分になってから部屋に入る。",
+      "十時十分までに画面を操作する。",
+      "朝九時までに受付に連絡する。",
+      "人がいれば何もする必要はない。"
+     ],
+     "answer": 1,
+     "why": "Ten o'clock bookings have the usual ten-minute window. Only nine o'clock bookings are exempt.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n3-mock2-r3",
+   "type": "short",
+   "title": "折り畳み傘",
+   "text": [
+    "雨の日に駅の出口で、傘を持っていない人に声をかけられた。「この辺で傘が買える店はありませんか」。私はちょうど家から迎えの車が来たところだったので、自分の傘を差し出した。相手が困った顔をしたので、傘の持ち手を見せた。そこには「町のみんなの傘。次に使う人のために、駅の箱にお戻しください」と書いてあった。"
+   ],
+   "kana": [
+    "あめのひにえきのでぐちで、かさをもっていないひとにこえをかけられた。「このへんでかさがかえるみせはありませんか」。わたくしはちょうどいえからむかえのくるまがきたところだったので、じぶんのかさをさしだした。あいてがこまったかおをしたので、かさのもちてをみせた。そこには「まちのみんなのかさ。つぎにつかうひとのために、えきのばこにおもどしください」とかいてあった。"
+   ],
+   "en": [
+    "Someone asked where to buy an umbrella. My ride had just arrived, so I offered mine. Seeing their troubled face, I showed them the handle, which said the umbrella belonged to the community and should be returned to a station box."
+   ],
+   "questions": [
+    {
+     "id": "n3-mock2-r3-q1",
+     "q": "筆者が持ち手を見せたのはなぜだと考えられるか。",
+     "choices": [
+      "自分の名前を覚えてほしかったため",
+      "自分に直接返さなくてもいいと伝えるため",
+      "傘が壊れていることを説明するため",
+      "買える店の名前を知らせるため"
+     ],
+     "answer": 1,
+     "why": "The return instructions remove the worry of borrowing a stranger's personal umbrella.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n3-mock2-r4",
+   "type": "short",
+   "title": "旅館からの返事",
+   "text": [
+    "この度はご予約ありがとうございます。お尋ねの駅からの送迎についてですが、ご到着予定の午後四時には駅前で祭りが行われており、車が駅まで入れません。一つ手前の南町駅でお降りいただければ、同じ料金でお迎えに上がります。こちらをご希望の場合は、本日中にお返事をお願いします。なお、お帰りの際には、予定通り中央駅までお送りします。"
+   ],
+   "kana": [
+    "このたびはごよやくありがとうございます。おたずねのえきからのそうげいについてですが、ごとうちゃくよていのごごしじにはえきまえでまつりがおこなわれており、くるまがえきまでいれません。ひとつてまえのみなみまちえきでおふりいただければ、おなじりょうきんでおむかえにあがります。こちらをごきぼうのばあいは、ほんじつちゅうにおへんじをおねがいします。なお、おかえりのさいには、よていとおりちゅうおうえきまでおおくりします。"
+   ],
+   "en": [
+    "The festival prevents a 4 p.m. pickup at the central station. For the same price we can meet you one stop earlier at Minamimachi. Reply today to request this. On your return we can take you to Central as planned."
+   ],
+   "questions": [
+    {
+     "id": "n3-mock2-r4-q1",
+     "q": "旅館の車を行きも帰りも利用したい客は、どうすればよいか。",
+     "choices": [
+      "追加料金を払って行きも中央駅で降りる。",
+      "今日連絡し、行きは南町駅で降りる。",
+      "今日連絡し、帰りも南町駅を利用する。",
+      "中央駅まで行き、着いてから電話する。"
+     ],
+     "answer": 1,
+     "why": "The alternative pickup requires a reply today. The return journey is unchanged.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n3-mock2-r5",
+   "type": "short",
+   "title": "一行の日記",
+   "text": [
+    "日記は毎日書くものだと思っていた私は、一日でも書き忘れると、それが気になって次のページを開けなくなった。そこで今年は、日付が印刷されていない小さな手帳を買った。書きたいことがある日だけ、日付を書いてから、一行でも好きなだけ書く。半年たった今、毎年一月で終わっていた私の日記は、もう二冊目に入っている。"
+   ],
+   "kana": [
+    "にっきはまいにちかくものだとおもっていたわたくしは、ついたちでもかきわすれると、それがきになってつぎのページをあけなくなった。そこでことしは、ひづけがいんさつされていないちいさなてちょうをかった。かきたいことがあるひだけ、ひづけをかいてから、いっこうでもすきなだけかく。はんとしたったいま、まいとしいちがつでおわっていたわたくしのにっきは、もうにさつめにはいっている。"
+   ],
+   "en": [
+    "A single missed entry used to stop me opening my diary. This year I bought an undated notebook and only write when I want to, even if just a line. Half a year on, I am on my second notebook instead of stopping in January."
+   ],
+   "questions": [
+    {
+     "id": "n3-mock2-r5-q1",
+     "q": "今年、日記が続いている理由は何か。",
+     "choices": [
+      "書き忘れた日を後から全部埋めるから",
+      "必ず一日一行と決めたから",
+      "日付を書く手間がなくなったから",
+      "書かない日があっても気にせずに済むから"
+     ],
+     "answer": 3,
+     "why": "An undated notebook removes the pressure of leaving a dated page empty.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n3-mock2-r6",
+   "type": "mid",
+   "title": "工場の窓",
+   "text": [
+    "駅へ向かう途中に小さな工場がある。以前は高い塀に囲まれ、中で何を作っているのか全く分からなかった。ところが、去年の秋、塀の一部がガラスに変わり、大きな機械で細い金属の板を曲げる様子が通りから見えるようになった。",
+    "窓の横には、出来上がった小さな部品が一つ飾ってあった。説明を読むと、毎日私が乗る電車のドアに使われるものだという。窓の前に立ち止まる人が増え、その中には熱心に絵を描いている子どももいた。",
+    "先日、工場の人に窓を作った理由を聞いた。近所の人に機械の音について説明しに行った時、「引っ越して十年になるのに、何の音か初めて分かった」と言われたそうだ。",
+    "音の大きさは前と変わらない。それでも、朝あの音を聞くと、今日も電車が無事に走るのを支えている人たちがいるのだと思う。"
+   ],
+   "kana": [
+    "えきへむかうとちゅうにちいさなこうじょうがある。いぜんはたかいへいにかこまれ、なかでなんをつくっているのかまったくわからなかった。ところが、きょねんのあき、へいのいちぶがガラスにかわり、おおきなきかいでほそいきんぞくのいたをまげるようすがとおりからみえるようになった。",
+    "まどのよこには、できあがったちいさなぶひんがひとつかざってあった。せつめいをよむと、まいにちわたくしがのるでんしゃのドアにつかわれるものだという。まどのまえにたちどまるひとがふえ、そのなかにはねっしんにえをえがいているこどももいた。",
+    "せんじつ、こうじょうのひとにまどをつくったりゆうをきいた。きんじょのひとにきかいのおとについてせつめいしにいったとき、「ひっこしてじゅうねんになるのに、なんのおとかはじめてわかった」といわれたそうだ。",
+    "おとのおおきさはまえとかわらない。それでも、あさあのおとをきくと、きょうもでんしゃがぶじにはしるのをささえているひとたちがいるのだとおもう。"
+   ],
+   "en": [
+    "A high wall once hid the factory on my way to the station. Last autumn part of it became glass, revealing a machine bending thin sheets of metal.",
+    "A tiny part beside the window was for a door on my daily train. More people stopped to watch, including a child who drew the process.",
+    "A worker told me that when they went to explain the noise to a neighbour, the neighbour said they had finally learnt what made it after living there ten years.",
+    "The volume is the same. Yet each morning the sound reminds me of the people who help the trains run safely."
+   ],
+   "questions": [
+    {
+     "id": "n3-mock2-r6-q1",
+     "q": "筆者はどこで部品の使い道を知ったか。",
+     "choices": [
+      "電車のドアの前で",
+      "近所の人の家で",
+      "駅の案内所で",
+      "工場の窓の横で"
+     ],
+     "answer": 3,
+     "why": "The displayed component came with an explanation beside the window.",
+     "shuffled": true
+    },
+    {
+     "id": "n3-mock2-r6-q2",
+     "q": "工場が窓を作るきっかけになったのは何か。",
+     "choices": [
+      "長く住む人にも仕事の内容が伝わっていないと知ったこと",
+      "機械の音をもっと小さくする必要があったこと",
+      "電車の部品を直接売ることにしたこと",
+      "子どもから絵を飾ってほしいと言われたこと"
+     ],
+     "answer": 0,
+     "why": "The remark about ten years without knowing the source of the noise prompted the change.",
+     "shuffled": true
+    },
+    {
+     "id": "n3-mock2-r6-q3",
+     "q": "筆者にとって、機械の音は今どんなものか。",
+     "choices": [
+      "小さくなって気にならなくなったもの",
+      "近所に引っ越してきた日を思い出すもの",
+      "自分の生活を支える仕事を思い出させるもの",
+      "駅へ急ぐ時間を知らせるもの"
+     ],
+     "answer": 2,
+     "why": "The noise itself stayed the same. Its connection to the daily train now matters to the writer.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n3-mock2-r7",
+   "type": "mid",
+   "title": "三分間の発表",
+   "text": [
+    "私の会社では、毎週月曜日の朝に一人ずつ、仕事に役立ったことを三分間で紹介している。社員が増え、離れた席で働く人の仕事を知る機会が減ったために始まった習慣だ。",
+    "先週は私の番だった。新しく使い始めた計算のソフトについて、便利な機能を五つ選んで練習した。何度やっても四分以上かかる。早口で話してみると、今度は自分でも何を言っているか分からなくなった。",
+    "困って先輩に相談すると、「聞いた人に、昼休みまでに何をしてほしい？」と聞かれた。私は自分が一番よく使う、表の間違いを見つける方法だけを、実際の画面を見せながら説明することにした。",
+    "その日の昼、別の部署の人から「さっき試したら、先月の表にも間違いが見つかったよ」と言われた。残りの四つは、次の機会に話そうと思う。"
+   ],
+   "kana": [
+    "わたくしのかいしゃでは、まいしゅうげつようひのあさにひとりずつ、しごとにやくだったことをさんふんかんでしょうかいしている。しゃいんがふえ、はなれたせきではたらくひとのしごとをしるきかいがへったためにはじまったしゅうかんだ。",
+    "せんしゅうはわたくしのばんだった。あたらしくつかいはじめたけいさんのソフトについて、べんりなきのうをいつつえらんでれんしゅうした。なんどやってもよんふんいじょうかかる。はやくちではなしてみると、こんどはじぶんでもなんをいっているかわからなくなった。",
+    "こまってせんぱいにそうだんすると、「きいたひとに、ひるやすみまでになんをしてほしい？」ときかれた。わたくしはじぶんがいちばんよくつかう、ひょうのまちがいをみつけるほうほうだけを、じっさいのがめんをみせながらせつめいすることにした。",
+    "そのひのひる、べつのぶしょのひとから「さっきためしたら、せんげつのひょうにもまちがいがみつかったよ」といわれた。のこりのよんつは、つぎのきかいにはなそうとおもう。"
+   ],
+   "en": [
+    "Every Monday one employee gives a three-minute talk about something useful. A growing staff had fewer chances to learn what distant colleagues did.",
+    "My turn came last week. Five features of a new calculation program took over four minutes. Speaking faster made even my own words hard to follow.",
+    "A colleague asked what I wanted people to do by lunch. I decided to demonstrate only the feature I used most, finding errors in a table.",
+    "At lunch someone from another department had already tried it and found a mistake in last month's table. I will save the other four for later."
+   ],
+   "questions": [
+    {
+     "id": "n3-mock2-r7-q1",
+     "q": "会社が発表を始めたのは何のためか。",
+     "choices": [
+      "席を変える回数を減らすため",
+      "社員同士がお互いの仕事を知るため",
+      "毎週新しいソフトを選ぶため",
+      "全員が三分で計算できるようにするため"
+     ],
+     "answer": 1,
+     "why": "The talks address the reduced contact between employees as the company grows.",
+     "shuffled": true
+    },
+    {
+     "id": "n3-mock2-r7-q2",
+     "q": "先輩の質問の後、筆者は発表をどう変えたか。",
+     "choices": [
+      "表の間違いを聞く人に探してもらった。",
+      "五つの機能を三分で話せるまで練習した。",
+      "先輩に半分説明してもらった。",
+      "すぐ試せる機能を一つ選んで見せた。"
+     ],
+     "answer": 3,
+     "why": "The question shifted the focus to what listeners could use right away.",
+     "shuffled": true
+    },
+    {
+     "id": "n3-mock2-r7-q3",
+     "q": "最後の段落から、何が分かるか。",
+     "choices": [
+      "昼休みにもう一度発表することになった。",
+      "ほかの部署ではそのソフトを使えなかった。",
+      "説明したことがその日のうちに役に立った。",
+      "筆者の表に五つの間違いがあった。"
+     ],
+     "answer": 2,
+     "why": "A colleague had already found an error using the method by lunchtime.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n3-mock2-r8",
+   "type": "long",
+   "title": "受け取る練習",
+   "text": [
+    "六十歳で仕事を辞めた父は、近所の人の頼みで、壊れた家具を直し始めた。ある家では食卓の脚を取り替え、別の家では、開けにくくなった引き出しを削った。頼んだ人がお礼にお金を出そうとすると、「こっちも暇な時間が楽しくなるんだから」と言って、父は決して受け取らなかった。",
+    "初めの半年は毎日のように電話が鳴った。ところが、しだいに頼む人が減って、父は道具の手入ればかりするようになった。「もう、この町には直す物が残っていないんだな」と、少し寂しそうに笑った。",
+    "そんなある日、隣の人と話していて、椅子が壊れたままになっていると聞いた。私が父に頼むように勧めると、「何度もただでやってもらうと、こちらからはお願いしにくくてね」と言う。父にそう伝えても、好きでやっているのにと、なかなか分かってもらえなかった。",
+    "その年の夏、父は畑を借りた。何を植えてもうまく育たない。そこで、毎年立派なトマトを作っている隣の人に、土の作り方を教わることにした。二人で畑から帰る途中、隣の人が初めて椅子の話をしたそうだ。",
+    "今も父はお金を受け取らない。その代わり、困ったことがあったら自分から近所の人に助けを求める。昨日は、机を直してあげた学生に、携帯電話で写真を送る方法を教わっていた。久しぶりに、夕食の間にも電話が二度鳴った。"
+   ],
+   "kana": [
+    "ろくじゅうさいでしごとをやめたちちは、きんじょのひとのたのみで、こわれたかぐをなおしはじめた。あるいえではしょくたくのあしをとりかえ、べつのいえでは、あけにくくなったひきだしをけずった。たのんだひとがおれいにおかねをだそうとすると、「こっちもひまなじかんがたのしくなるんだから」といって、ちちはけっしてうけとらなかった。",
+    "はじめのはんとしはまいにちのようにでんわがなった。ところが、しだいにたのむひとがへって、ちちはどうぐのていればかりするようになった。「もう、このまちにはなおすものがのこっていないんだな」と、すこしさびしそうにわらった。",
+    "そんなあるひ、となりのひととはなしていて、いすがこわれたままになっているときいた。わたくしがちちにたのむようにすすめると、「なんどもただでやってもらうと、こちらからはおねがいしにくくてね」とゆう。ちちにそうつたえても、すきでやっているのにと、なかなかわかってもらえなかった。",
+    "そのとしのなつ、ちちははたけをかりた。なんをうえてもうまくそだたない。そこで、まいとしりっぱなトマトをつくっているとなりのひとに、つちのつくりかたをおそわることにした。ふたりではたけからかえるとちゅう、となりのひとがはじめていすのはなしをしたそうだ。",
+    "いまもちちはおかねをうけとらない。そのかわり、こまったことがあったらじぶんからきんじょのひとにたすけをもとめる。きのうは、つくえをなおしてあげたがくせいに、けいたいでんわでしゃしんをおくるほうほうをおそわっていた。ひさしぶりに、ゆうしょくのあいだにもでんわがにどなった。"
+   ],
+   "en": [
+    "After retiring at sixty my father began repairing neighbours' furniture, replacing table legs or shaving down sticky drawers. He refused payment, saying the work made his free time enjoyable.",
+    "At first the phone rang nearly daily, then calls faded. Father mostly tended his tools and joked sadly that nothing was left in town to fix.",
+    "A neighbour had a broken chair but found it awkward to keep asking for free repairs. Father did not understand at first because he enjoyed the work.",
+    "That summer Father rented a vegetable plot but could grow nothing. He asked the neighbour, who grew fine tomatoes, for advice on soil. On the way home the neighbour finally brought up the chair.",
+    "Father still takes no money, but now asks the neighbours for help himself. Yesterday a student whose desk he had fixed showed him how to send photos by phone. For the first time in ages the phone rang twice during dinner."
+   ],
+   "questions": [
+    {
+     "id": "n3-mock2-r8-q1",
+     "q": "初め、父はなぜお金を受け取らなかったか。",
+     "choices": [
+      "修理に自信がなかったから",
+      "後でまとめて払ってほしかったから",
+      "仕事を辞めた人はお金をもらえないから",
+      "自分も直す時間を楽しんでいたから"
+     ],
+     "answer": 3,
+     "why": "Father described the pleasure of using his free time as a benefit in itself.",
+     "shuffled": true
+    },
+    {
+     "id": "n3-mock2-r8-q2",
+     "q": "隣の人が椅子の修理を頼まなかったのはなぜか。",
+     "choices": [
+      "何も返さずに何度も頼むのは悪いと思ったから",
+      "父はもう道具を持っていないと思ったから",
+      "家具を直すお金が足りなかったから",
+      "自分で直す時間ができたから"
+     ],
+     "answer": 0,
+     "why": "The neighbour felt uncomfortable repeatedly receiving unpaid help.",
+     "shuffled": true
+    },
+    {
+     "id": "n3-mock2-r8-q3",
+     "q": "隣の人が椅子の話をしたのはいつか。",
+     "choices": [
+      "筆者が椅子を持って行った時",
+      "父が食卓の脚を取り替えた直後",
+      "学生が写真の送り方を教えた時",
+      "父に畑のことで力を貸した後"
+     ],
+     "answer": 3,
+     "why": "They spoke on the way home from the plot, after the neighbour had shared a skill.",
+     "shuffled": true
+    },
+    {
+     "id": "n3-mock2-r8-q4",
+     "q": "「受け取る練習」という題に最も合う考えはどれか。",
+     "choices": [
+      "技術を人に教える時は必ずお金を受け取るべきだ。",
+      "近所の人には同じ物を返すのが一番よい。",
+      "退職後は新しい仕事を一人で始めるといい。",
+      "人の助けを受けることが、相手を助けやすくすることもある。"
+     ],
+     "answer": 3,
+     "why": "Father practises accepting help. Reciprocity makes neighbours comfortable asking him for repairs again.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n3-mock2-r9",
+   "type": "info",
+   "title": "森の観察会",
+   "text": [
+    "春の森を歩こう　各回20人まで。小学生は大人と一緒に参加してください。",
+    "Ａ　土曜9時発　鳥の声を聞く　90分　小学生以上",
+    "Ｂ　土曜14時発　木の名前を調べる　60分　中学生以上",
+    "Ｃ　日曜9時発　池の生き物を探す　60分　小学生以上",
+    "Ｄ　日曜13時発　森の写真を撮る　90分　小学生以上",
+    "ＡとＣは前日正午までに電話で予約。ＢとＤは当日、出発の30分前から森の入り口で受け付けます。"
+   ],
+   "kana": [
+    "はるのもりをあるこう　かくかい20にんまで。しょうがくせいはおとなといっしょにさんかしてください。",
+    "Ａ　どよう9じはつ　とりのこえをきく　90ふん　しょうがくせいいじょう",
+    "Ｂ　どよう14じはつ　きのなまえをしらべる　60ふん　ちゅうがくせいいじょう",
+    "Ｃ　にちよう9じはつ　いけのいきものをさがす　60ふん　しょうがくせいいじょう",
+    "Ｄ　にちよう13じはつ　もりのしゃしんをとる　90ふん　しょうがくせいいじょう",
+    "ＡとＣはぜんじつしょうごまでにでんわでよやく。ＢとＤはとうじつ、しゅっぱつの30ふんまえからもりのいりぐちでうけつけます。"
+   ],
+   "en": [
+    "Spring forest walks. Twenty places per walk. Primary pupils must come with an adult.",
+    "A. Saturday 9 a.m. Birdsong, 90 minutes, primary school and above.",
+    "B. Saturday 2 p.m. Tree identification, 60 minutes, junior high and above.",
+    "C. Sunday 9 a.m. Pond animals, 60 minutes, primary school and above.",
+    "D. Sunday 1 p.m. Forest photos, 90 minutes, primary school and above.",
+    "Book A and C by phone by noon on the previous day. Sign up for B and D at the forest entrance starting 30 minutes before departure."
+   ],
+   "questions": [
+    {
+     "id": "n3-mock2-r9-q1",
+     "q": "小学生の子どもと、予約せずに参加できるのはどれか。",
+     "choices": [
+      "Ｃ",
+      "Ｄ",
+      "Ｂ",
+      "Ａ"
+     ],
+     "answer": 1,
+     "why": "B and D take walk-ins. Only D also accepts primary school pupils.",
+     "shuffled": true
+    },
+    {
+     "id": "n3-mock2-r9-q2",
+     "q": "池の生き物を探す会に申し込むにはどうするか。",
+     "choices": [
+      "日曜の朝8時半に入り口で申し込む。",
+      "土曜の午後に入り口で申し込む。",
+      "土曜の昼12時までに電話する。",
+      "日曜の昼12時までに電話する。"
+     ],
+     "answer": 2,
+     "why": "C takes place on Sunday, so the deadline is noon on Saturday.",
+     "shuffled": true
+    }
+   ]
+  }
+ ]
+}

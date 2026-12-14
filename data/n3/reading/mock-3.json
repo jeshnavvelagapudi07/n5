@@ -1,0 +1,474 @@
+{
+ "set": "mock-3",
+ "uptoLesson": 75,
+ "passages": [
+  {
+   "id": "n3-mock3-r1",
+   "type": "text-grammar",
+   "title": "冷蔵庫の一段",
+   "text": [
+    "以前は、安くなっている野菜を見つけると、家にまだある［１］買ってしまい、よく無駄にしていた。",
+    "ある日、友達の家で、冷蔵庫の一段が空っぽなのに気付いた。聞いてみると、買い物に行く前には必ず一段空ける［２］そうだ。",
+    "［３］、残っている物をほかの段に移せばいい［４］。その段の材料を使って食事を作るのだ。",
+    "私もまねしてみた。すると、残り物で何ができるか考えるのが、買い物に行く［５］楽しみになった。"
+   ],
+   "kana": [
+    "いぜんは、やすくなっているやさいをみつけると、いえにまだある［１］かってしまい、よくむだにしていた。",
+    "あるひ、ともだちのいえで、れいぞうこのいちだんがからっぽなのにきづいた。きいてみると、かいものにいくまえにはかならずいちだんあける［２］そうだ。",
+    "［３］、のこっているものをほかのだんにうつせばいい［４］。そのだんのざいりょうをつかってしょくじをつくるのだ。",
+    "わたくしもまねしてみた。すると、のこりものでなんができるかかんがえるのが、かいものにいく［５］たのしみになった。"
+   ],
+   "en": [
+    "I used to buy discounted vegetables even though I had some at home, often wasting them.",
+    "One day, I noticed an empty shelf in a friend's fridge. Apparently, it was a rule to clear a shelf before shopping.",
+    "However, simply moving what is left to another shelf will not do. The ingredients on that shelf have to go into a meal.",
+    "I tried it too. Working out what to make from leftovers became even more fun than shopping."
+   ],
+   "questions": [
+    {
+     "id": "n3-mock3-r1-q1",
+     "q": "［１］",
+     "choices": [
+      "のに",
+      "ために",
+      "とたん",
+      "ので"
+     ],
+     "answer": 0,
+     "why": "のに marks the contradiction between having supplies and buying more.",
+     "shuffled": true
+    },
+    {
+     "id": "n3-mock3-r1-q2",
+     "q": "［２］",
+     "choices": [
+      "ことができたばかりだ",
+      "ことにしている",
+      "つもりだっただけだ",
+      "ためにする"
+     ],
+     "answer": 1,
+     "why": "ことにしている describes a consciously maintained personal rule.",
+     "shuffled": true
+    },
+    {
+     "id": "n3-mock3-r1-q3",
+     "q": "［３］",
+     "choices": [
+      "ただし",
+      "ところで",
+      "すると",
+      "たとえば"
+     ],
+     "answer": 0,
+     "why": "ただし adds a restriction to the rule just introduced.",
+     "shuffled": true
+    },
+    {
+     "id": "n3-mock3-r1-q4",
+     "q": "［４］",
+     "choices": [
+      "に決まっている",
+      "にちがいない",
+      "わけではない",
+      "はずだ"
+     ],
+     "answer": 2,
+     "why": "わけではない rejects the easy interpretation of the rule.",
+     "shuffled": true
+    },
+    {
+     "id": "n3-mock3-r1-q5",
+     "q": "［５］",
+     "choices": [
+      "よりも",
+      "だけあって",
+      "ようなら",
+      "からこそ"
+     ],
+     "answer": 0,
+     "why": "よりも sets shopping as the standard for comparison.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n3-mock3-r2",
+   "type": "short",
+   "title": "声の手紙",
+   "text": [
+    "私の母は、遠くに住む友人に月に一度、声の手紙を送る。携帯電話に話を録音し、最後に必ず、一分ほど何も言わない時間を入れる。初めは機械の使い方を間違えているのかと思った。ところが、母の友人から届いた返事を聞いて理由が分かった。「今年もそちらでは虫が鳴き始めましたね。こちらの秋も、もうすぐです」。"
+   ],
+   "kana": [
+    "わたくしのははは、とおくにすむゆうじんにつきにいちど、こえのてがみをおくる。けいたいでんわにはなしをろくおんし、さいごにかならず、いちふんほどなんもいわないじかんをいれる。はじめはきかいのつかいかたをまちがえているのかとおもった。ところが、ははのゆうじんからとどいたへんじをきいてりゆうがわかった。「ことしもそちらではむしがなきはじめましたね。こちらのあきも、もうすぐです」。"
+   ],
+   "en": [
+    "Mother sends a friend a monthly voice letter and always stops talking for a minute at the end. I thought she had made a recording mistake until her friend replied that the insects were singing again and autumn must be near."
+   ],
+   "questions": [
+    {
+     "id": "n3-mock3-r2-q1",
+     "q": "母が最後に何も言わないのは、どうしてか。",
+     "choices": [
+      "友人が話し始めるのを待っているから",
+      "録音が終わったか確かめたいから",
+      "言いたいことを思い出せないから",
+      "身の回りの音を友人に届けたいから"
+     ],
+     "answer": 3,
+     "why": "The friend can hear the insects precisely because the recording continues while the speaker is silent.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n3-mock3-r3",
+   "type": "short",
+   "title": "部活の連絡",
+   "text": [
+    "合唱部の皆さん、土曜日の練習について連絡します。体育館で行う予定でしたが、午前中は別の部が使うことになりました。そこで、午前は校舎の三階で、声の高さごとに分かれて練習します。どの教室を使うかは、当日の朝、音楽室のドアに貼ります。昼食は各自で済ませてください。午後一時には、予定していた場所に全員で集まりましょう。"
+   ],
+   "kana": [
+    "がっしょうぶのみなさん、どようひのれんしゅうについてれんらくします。たいいくかんでおこなうよていでしたが、ごぜんちゅうはべつのぶがつかうことになりました。そこで、ごぜんはこうしゃのさんかいで、こえのたかさごとにわかれてれんしゅうします。どのきょうしつをつかうかは、とうじつのあさ、おんがくしつのドアにはります。ちゅうしょくはかくじですませてください。ごごいちじには、よていしていたばしょにぜんいんであつまりましょう。"
+   ],
+   "en": [
+    "Choir, the gym is taken in the morning. Practise in groups by vocal range on the third floor. Check the music room door that morning for your room. Arrange lunch yourselves and meet at the originally planned place at 1 p.m."
+   ],
+   "questions": [
+    {
+     "id": "n3-mock3-r3-q1",
+     "q": "「予定していた場所」とはどこか。",
+     "choices": [
+      "昼食を食べる場所",
+      "音楽室のドアの前",
+      "体育館",
+      "声の高さ別に使う教室"
+     ],
+     "answer": 2,
+     "why": "The first sentence about the original venue names the gym. Only the morning arrangement changed.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n3-mock3-r4",
+   "type": "short",
+   "title": "古い切符",
+   "text": [
+    "使い終わった電車の切符を、以前は旅行の記念に取っておいた。最近はカードで電車に乗るので、代わりに旅先で買った物のレシートを残している。家に帰って見直すと、買った時刻まで細かく書いてある。たった一本の水のレシートから、あの日の暑さや、店の前の木の下で飲んだ時の気持ちまで思い出すことができる。"
+   ],
+   "kana": [
+    "つかいおわったでんしゃのきっぷを、いぜんはりょこうのきねんにとっておいた。さいきんはカードででんしゃにのるので、かわりにたびさきでかったもののレシートをのこしている。いえにかえってみなおすと、かったじこくまでこまかくかいてある。たったいちぽんのみずのレシートから、あのひのあつさや、みせのまえのきのもとでのんだときのきもちまでおもいだすことができる。"
+   ],
+   "en": [
+    "I used to keep train tickets as souvenirs. Since I use a travel card now, I keep receipts instead. Their exact times help me recall even the heat and the feeling of drinking water under a tree outside a shop."
+   ],
+   "questions": [
+    {
+     "id": "n3-mock3-r4-q1",
+     "q": "筆者はレシートのどんな点を気に入っているか。",
+     "choices": [
+      "旅先の気温まで印刷されている点",
+      "次の旅行の費用が正確に分かる点",
+      "小さな記録から旅の場面がよみがえる点",
+      "切符の代わりに電車に乗れる点"
+     ],
+     "answer": 2,
+     "why": "A small purchase brings back the experience. The temperature is remembered, not printed.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n3-mock3-r5",
+   "type": "short",
+   "title": "配達のお知らせ",
+   "text": [
+    "いつも当店のお弁当をご利用いただき、ありがとうございます。来週水曜日に限り、近くの道路工事のため、配達を通常より三十分早く始めます。受け取りが難しい場合は、火曜日の午後三時までにお電話ください。ご希望の時間に店で受け取れるように準備いたします。ご連絡がなければ、そのまま配達いたしますので、改めて注文する必要はありません。"
+   ],
+   "kana": [
+    "いつもとうてんのおべんとうをごりよういただき、ありがとうございます。らいしゅうすいようひにかぎり、ちかくのどうろこうじのため、はいたつをつうじょうよりさんじゅうふんはやくはじめます。うけとりがむずかしいばあいは、かようひのごごさんじまでにおでんわください。ごきぼうのじかんにみせでうけとれるようにじゅんびいたします。ごれんらくがなければ、そのままはいたついたしますので、あらためてちゅうもんするひつようはありません。"
+   ],
+   "en": [
+    "Only next Wednesday deliveries will begin 30 minutes early due to roadwork. If this is inconvenient, call by 3 p.m. on Tuesday to arrange pickup at the shop. Otherwise delivery continues without a fresh order."
+   ],
+   "questions": [
+    {
+     "id": "n3-mock3-r5-q1",
+     "q": "水曜日の早い配達では困る客は、どうすればよいか。",
+     "choices": [
+      "前日の午後三時までに電話し、店で受け取る時間を伝える。",
+      "当日に電話して、配達を三十分遅くしてもらう。",
+      "何もしないで、いつもの時刻に配達を待つ。",
+      "水曜日の朝、店で注文し直す。"
+     ],
+     "answer": 0,
+     "why": "The offered alternative is shop pickup arranged by Tuesday afternoon.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n3-mock3-r6",
+   "type": "mid",
+   "title": "落ち葉の行き先",
+   "text": [
+    "学校の門から校舎まで、百メートルほどの道の両側に大きな木が並んでいる。秋になると、生徒たちは毎朝、道に落ちた葉を集めて袋に入れ、市のごみの収集車が来るのを待っていた。",
+    "去年、理科の先生が「全部持っていってもらうのは惜しい」と言い出した。葉を土に混ぜておけば、来年の春には花を育てるのに役立つという。生徒は運動場の隅に木の箱を作り、集めた葉をそこに入れた。",
+    "寒くなったある日、箱を開けると、葉がそのままの形で残っていた。失敗したと思った生徒に、先生は長い温度計を渡した。外の気温は五度だったのに、葉の中は三十度もあった。目では分からないところで、小さな生き物の働きによって変化が始まっていたのだ。",
+    "今では、掃除の当番とは別に、箱の中の温度を記録する当番もある。"
+   ],
+   "kana": [
+    "がっこうのもんからこうしゃまで、ひゃくメートルほどのみちのりょうがわにおおきなきがならんでいる。あきになると、せいとたちはまいあさ、みちにおちたはをあつめてふくろにいれ、しのごみのしゅうしゅうしゃがくるのをまっていた。",
+    "きょねん、りかのせんせいが「ぜんぶもっていってもらうのはおしい」といいだした。はをつちにまぜておけば、らいねんのはるにははなをそだてるのにやくだつという。せいとはうんどうじょうのすみにきのばこをつくり、あつめたはをそこにいれた。",
+    "さむくなったあるひ、ばこをあけると、はがそのままのかたちでのこっていた。しっぱいしたとおもったせいとに、せんせいはながいおんどけいをわたした。そとのきおんはごどだったのに、はのなかはさんじゅうどもあった。めではわからないところで、ちいさないきもののはたらきによってへんかがはじまっていたのだ。",
+    "いまでは、そうじのとうばんとはべつに、ばこのなかのおんどをきろくするとうばんもある。"
+   ],
+   "en": [
+    "Trees line the hundred metres between the gate and the school building. Each autumn morning pupils used to bag fallen leaves for city collection.",
+    "A science teacher suggested using the leaves to improve soil for flowers. Pupils made a wooden box at the edge of the sports ground and put the collected leaves inside.",
+    "One cold day the leaves still looked intact. Pupils thought the experiment had failed until the teacher handed them a long thermometer. It measured thirty degrees inside against five outside. Tiny organisms were already at work.",
+    "Now there is a rota to record the temperature as well as one for sweeping."
+   ],
+   "questions": [
+    {
+     "id": "n3-mock3-r6-q1",
+     "q": "先生は何を「惜しい」と思ったか。",
+     "choices": [
+      "市の収集車を毎朝待たせること",
+      "朝の掃除に時間をかけないこと",
+      "学校の木を冬の前に切ってしまうこと",
+      "花を育てるのに使える物を全て捨てること"
+     ],
+     "answer": 3,
+     "why": "Leaves that could enrich the flower beds were all leaving as rubbish.",
+     "shuffled": true
+    },
+    {
+     "id": "n3-mock3-r6-q2",
+     "q": "生徒が失敗したと思ったのはなぜか。",
+     "choices": [
+      "葉を運ぶ袋が破れていたから",
+      "葉の形に変化が見えなかったから",
+      "花が予定より早く咲いたから",
+      "箱の外の気温が五度も上がったから"
+     ],
+     "answer": 1,
+     "why": "The leaves still had their original shape when the pupils looked in.",
+     "shuffled": true
+    },
+    {
+     "id": "n3-mock3-r6-q3",
+     "q": "温度を測った結果から何が分かったか。",
+     "choices": [
+      "葉の中には生き物がいなかった。",
+      "外から見えなくても葉の中で変化が進んでいた。",
+      "箱の中は外と同じように冷えていた。",
+      "冬には葉を取り出す必要があった。"
+     ],
+     "answer": 1,
+     "why": "The much higher internal temperature revealed activity that was invisible from the surface.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n3-mock3-r7",
+   "type": "mid",
+   "title": "もう一つの出口",
+   "text": [
+    "私の家の近くに新しい図書館ができた。入り口の近くには、返す本を置く台と、予約した本を受け取る機械がある。仕事の帰りに寄っても、五分もあれば用事が済む。とても便利なので、初めの三か月はその先に進んだことがなかった。",
+    "雨の強い日、傘を持っていなかった私は、少し待とうと思って奥の窓際に座った。そこにはもう一つ出口があり、向こう側は小さな庭になっていた。すぐそばの棚には、庭にある草花について書かれた本が並んでいる。",
+    "名前を知らない白い花が気になって、一冊開いてみた。調べてみると、花に見えていた部分は葉だった。予約する時には決して選ばなかっただろう本を、私はその晩、家に持ち帰った。",
+    "それ以来、晴れた日にも、ときどき奥の出口から帰るようにしている。"
+   ],
+   "kana": [
+    "わたくしのいえのちかくにあたらしいとしょかんができた。いりぐちのちかくには、かえすほんをおくだいと、よやくしたほんをうけとるきかいがある。しごとのかえりによっても、ごふんもあればようじがすむ。とてもべんりなので、はじめのさんかげつはそのさきにすすんだことがなかった。",
+    "あめのつよいひ、かさをもっていなかったわたくしは、すこしまとうとおもっておくのまどぎわにすわった。そこにはもうひとつでぐちがあり、むこうがわはちいさなにわになっていた。すぐそばのたなには、にわにあるくさばなについてかかれたほんがならんでいる。",
+    "なまえをしらないしろいはながきになって、いちさつひらいてみた。しらべてみると、はなにみえていたぶぶんははだった。よやくするときにはけっしてえらばなかっただろうほんを、わたくしはそのばん、いえにもちかえった。",
+    "それいらい、はれたひにも、ときどきおくのでぐちからかえるようにしている。"
+   ],
+   "en": [
+    "The new local library has a returns counter and reservation machine by the entrance. Five minutes is plenty on the way home. For three months I never ventured farther.",
+    "Caught without an umbrella in heavy rain, I sat by a back window. Another exit opened onto a small garden. Books about the plants growing there stood on a nearby shelf.",
+    "A white flower made me open a book. What I thought was the flower was actually a leaf. I took home a book I would never have reserved.",
+    "Since then I sometimes leave by the back exit even in fine weather."
+   ],
+   "questions": [
+    {
+     "id": "n3-mock3-r7-q1",
+     "q": "初めの三か月、筆者が入り口の近くしか利用しなかったのはなぜか。",
+     "choices": [
+      "奥の出口は工事中だったから",
+      "そこで必要なことが全部できたから",
+      "奥の部屋は予約しないと入れなかったから",
+      "五分以上中にいてはいけなかったから"
+     ],
+     "answer": 1,
+     "why": "The entrance had everything needed to return and collect books.",
+     "shuffled": true
+    },
+    {
+     "id": "n3-mock3-r7-q2",
+     "q": "筆者がその晩持ち帰った本はどんな本か。",
+     "choices": [
+      "庭の作り方を説明した本",
+      "前から読みたくて予約しておいた本",
+      "庭で見た植物への疑問に答えてくれた本",
+      "出口の場所を紹介した本"
+     ],
+     "answer": 2,
+     "why": "A plant prompted a question, and the book explained that the apparent flower was a leaf.",
+     "shuffled": true
+    },
+    {
+     "id": "n3-mock3-r7-q3",
+     "q": "晴れた日にも奥を通るようになったのはなぜだと考えられるか。",
+     "choices": [
+      "白い花を持ち帰りたいから",
+      "予定していなかった発見をまた楽しみたいから",
+      "本を返す機械が奥へ移ったから",
+      "雨が降る前に早く家に帰りたいから"
+     ],
+     "answer": 1,
+     "why": "Taking home a book outside the usual choices shows the pleasure of accidental discovery.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n3-mock3-r8",
+   "type": "long",
+   "title": "できるまでの記録",
+   "text": [
+    "高校の美術部で、毎年秋に作品展を開いている。去年まで、私たちは完成した作品だけを体育館に並べていた。お客さんの多くは、絵の前で「上手ですね」と言い、すぐ次の作品へ移っていく。そう言ってもらえるのはうれしかったが、一枚に何週間もかけた私には、少し物足りない気もしていた。",
+    "今年、部長が「描いている途中の物も一緒に見せよう」と提案した。私は反対だった。色を間違えた紙や、何度も描き直した顔など、人に見せたくない。完成した絵の印象まで悪くなるかもしれないと思ったからだ。",
+    "結局、何を出すかは自分で決めてよいことになった。私は迷った末、海の絵の横に、空の青を決めるためにいろいろな色を混ぜてみた紙を置いた。小さな紙なら、誰も気にしないだろうと思った。",
+    "ところが、小学生がその紙を指して「この灰色も空なの」と聞いてきた。夕方、海の上にだけ雲が残っている時の空だと答えると、その子は絵の前に戻り、じっと見た後で「ここだね」と水平線の上を指した。私が一番時間をかけた所だった。",
+    "次の作品展には、何度も描き直した紙を持っていこうと思う。迷った跡が残っているほど、そこから見てくれる人との話が始まりそうな気がするのだ。"
+   ],
+   "kana": [
+    "こうこうのびじゅつぶで、まいとしあきにさくひんてんをひらいている。きょねんまで、わたくしたちはかんせいしたさくひんだけをたいいくかんにならべていた。おきゃくさんのおおくは、えのまえで「じょうずですね」といい、すぐつぎのさくひんへうつっていく。そういってもらえるのはうれしかったが、いちまいになんしゅうかんもかけたわたくしには、すこしものたりないきもしていた。",
+    "ことし、ぶちょうが「えがいているとちゅうのものもいっしょにみせよう」とていあんした。わたくしははんたいだった。いろをまちがえたかみや、なんどもかきなおしたかおなど、ひとにみせたくない。かんせいしたえのいんしょうまでわるくなるかもしれないとおもったからだ。",
+    "けっきょく、なんをだすかはじぶんできめてよいことになった。わたくしはまよったすえ、うみのえのよこに、そらのあおをきめるためにいろいろないろをまぜてみたかみをおいた。ちいさなかみなら、だれもきにしないだろうとおもった。",
+    "ところが、しょうがくせいがそのかみをさして「このはいいろもうつろなの」ときいてきた。ゆうがた、うみのうえにだけくもがのこっているときのそらだとこたえると、そのこはえのまえにもどり、じっとみたあとで「ここだね」とすいへいせんのうえをさした。わたくしがいちばんじかんをかけたところだった。",
+    "つぎのさくひんてんには、なんどもかきなおしたかみをもっていこうとおもう。まよったあとがのこっているほど、そこからみてくれるひととのはなしがはじまりそうなきがするのだ。"
+   ],
+   "en": [
+    "Our high school art club used to show only finished works at its autumn exhibition. Visitors praised a painting and moved straight on. After spending weeks on mine, I enjoyed the praise but wanted something more.",
+    "When the club leader suggested displaying work in progress as well, I objected. I feared that colour mistakes and redrawn faces would spoil the impression of the finished work.",
+    "We could each choose what to include. After some hesitation, I put a small sheet of colour tests beside my seascape. I thought nobody would notice it.",
+    "A child pointed to the sheet and asked if the grey was sky too. I explained the evening clouds over the sea. The child studied my painting again and found the area just above the horizon where I had spent the most time.",
+    "Next year I want to take my many revisions. The more traces of uncertainty remain, the more opportunities there seem to be for conversation."
+   ],
+   "questions": [
+    {
+     "id": "n3-mock3-r8-q1",
+     "q": "去年までの作品展で、筆者が少し物足りなかったのはなぜか。",
+     "choices": [
+      "来る人の数が毎年減っていたから",
+      "客はほめてくれるが、すぐ別の絵に移ってしまったから",
+      "自分の作品を完成させる時間が短かったから",
+      "体育館に絵を並べる場所が足りなかったから"
+     ],
+     "answer": 1,
+     "why": "Visitors gave a quick compliment after weeks of work and moved on.",
+     "shuffled": true
+    },
+    {
+     "id": "n3-mock3-r8-q2",
+     "q": "初めに筆者が部長の提案に反対した理由は何か。",
+     "choices": [
+      "完成した絵を展示できなくなると思ったから",
+      "色を作った紙がもう残っていなかったから",
+      "途中の失敗を見せると完成した絵まで悪く見えそうだったから",
+      "部員全員が同じ絵を描くことになったから"
+     ],
+     "answer": 2,
+     "why": "The writer worried that mistakes would affect the audience's view of the finished picture.",
+     "shuffled": true
+    },
+    {
+     "id": "n3-mock3-r8-q3",
+     "q": "「ここだね」と言った子どもは何を見つけたか。",
+     "choices": [
+      "絵の下に書いてあった作者の名前",
+      "絵の中で顔を描き直した部分",
+      "紙を置くために空けてあった場所",
+      "紙の灰色が使われている、海の上の空"
+     ],
+     "answer": 3,
+     "why": "The child connected a grey paint trial to the cloudy sky just above the horizon.",
+     "shuffled": true
+    },
+    {
+     "id": "n3-mock3-r8-q4",
+     "q": "筆者は今、途中の紙についてどう考えているか。",
+     "choices": [
+      "完成した絵よりも高く評価してもらえる。",
+      "作品について見る人と話すきっかけになる。",
+      "きれいに整理して失敗を消してから出すべきだ。",
+      "できるだけ小さい物を選ぶのが大切だ。"
+     ],
+     "answer": 1,
+     "why": "The conversation with the child changed the writer's view of visible revisions.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n3-mock3-r9",
+   "type": "info",
+   "title": "荷物を送る方へ",
+   "text": [
+    "青空便　荷物の縦・横・高さを足した長さで料金が決まります。重さは全て10キロまでです。",
+    "合計60センチまで　600円／80センチまで　850円／100センチまで　1,100円",
+    "店に持ち込むと一個につき100円引き。自宅への集荷は割引なし。",
+    "冷たいままで送る場合は一個につき300円追加。合計80センチ以下の荷物に限ります。",
+    "午後三時までに店で受け付けた荷物はその日のうちに発送します。集荷分は全て翌日発送です。"
+   ],
+   "kana": [
+    "あおぞらびん　にもつのたて・よこ・たかさをたしたながさでりょうきんがきまります。おもさはすべて10キロまでです。",
+    "ごうけい60センチまで　600えん／80センチまで　850えん／100センチまで　1,100えん",
+    "みせにもちこむといちこにつき100えんひき。じたくへのしゅうかはわりびきなし。",
+    "つめたいままでおくるばあいはいちこにつき300えんついか。ごうけい80センチいかのにもつにかぎります。",
+    "ごごさんじまでにみせでうけつけたにもつはそのひのうちにはっそうします。しゅうかぶんはすべてよくじつはっそうです。"
+   ],
+   "en": [
+    "Aozora delivery. Add length, width and height to set the price. All parcels must weigh at most 10 kg.",
+    "Up to 60 cm ¥600, up to 80 cm ¥850, up to 100 cm ¥1,100.",
+    "Drop-off earns ¥100 off per parcel. Home collection receives no discount.",
+    "Chilled delivery costs ¥300 extra per parcel and is only available for totals up to 80 cm.",
+    "Parcels accepted in store by 3 p.m. leave the same day. All home collections leave the following day."
+   ],
+   "questions": [
+    {
+     "id": "n3-mock3-r9-q1",
+     "q": "縦30、横25、高さ20センチ、重さ5キロの箱を、冷たいままで送りたい。店に持ち込むといくらか。",
+     "choices": [
+      "850円",
+      "1,150円",
+      "800円",
+      "1,050円"
+     ],
+     "answer": 3,
+     "why": "The 75 cm total costs ¥850, plus ¥300 for chilling, minus ¥100 for drop-off.",
+     "shuffled": true
+    },
+    {
+     "id": "n3-mock3-r9-q2",
+     "q": "今日発送してもらえるのはどれか。全て普通の荷物である。",
+     "choices": [
+      "合計70センチ、12キロの箱を正午に店に持っていく。",
+      "合計60センチ、5キロの箱を午前中に集荷してもらう。",
+      "合計80センチ、6キロの箱を午後四時に店に持っていく。",
+      "合計90センチ、8キロの箱を午後二時に店に持っていく。"
+     ],
+     "answer": 3,
+     "why": "Only the 2 p.m. drop-off meets both the weight limit and the same-day cutoff.",
+     "shuffled": true
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+# text-grammar 修理の日
+近所の公園では、毎月一度、壊れたおもちゃを直す会が開かれている。私が参加する［１］のは、娘の人形の目が取れたからだ。|きんじょのこうえんでは、まいつきいちど、こわれたおもちゃをなおすかいがひらかれている。わたくしがさんかする［１］のは、むすめのにんぎょうのめがとれたからだ。|Our park hosts a monthly toy repair event. I began attending after an eye fell off my daughter's doll.
+最初は修理を頼んで帰る［２］。ところが係の人に、隣に座って見ていてほしいと言われた。|さいしょはしゅうりをたのんでかえる［２］。ところがかかりのひとに、となりにすわってみていてほしいといわれた。|I originally planned to drop it off, but the volunteer asked me to sit beside him and watch.
+針の使い方［３］教えてくれたので、今は私にも直せる。直してもらう［４］、自分で直す楽しさを知った。今度は娘［５］一緒にやってみたい。|はりのつかいかた［３］おしえてくれたので、いまはわたくしにもなおせる。なおしてもらう［４］、じぶんでなおすたのしさをしった。こんどはむすめ［５］いっしょにやってみたい。|He even taught me to use a needle. I discovered the joy of doing repairs myself and want to try with my daughter.
+?［１］|ようになった|ことのある|わけにはいかない|ほどではない|A new regular activity began.
+?［２］|つもりだった|つもりでの|たところの|たてだった|This was an intention before the request.
+?［３］|まで|しか|ばかりの|にはの|Even needle skills were included.
+?［４］|だけでなく|に対しての|に限るの|ままの|A second benefit is added.
+?［５］|と|の|を|が|と marks the companion.
+# short 受け取り
+ご注文の本が届きました。今週中にご来店ください。ご本人以外の方でも、注文番号が分かれば受け取れます。なお、駅前店では受け取れません。注文した店に直接お越しください。|ごちゅうもんのほんがとどきました。こんしゅうちゅうにごらいてんください。ごほんにんいがいのほうでも、ちゅうもんばんごうがわかればうけとれます。なお、えきまえてんではうけとれません。ちゅうもんしたみせにちょくせつおこしください。|Your book is here. Come this week. Anyone with the order number may collect it at the shop where you ordered, not the station branch.
+?家族に頼む場合、どうするか。|注文番号を教える|駅前店を指定する|来週行かせる|本人も同行する|A representative needs the number.
+# short 会費
+旅行の参加費には昼食代が含まれています。バスには無料で乗れますが、集合場所までの交通費は各自でお支払いください。博物館の入場料は会が負担します。|りょこうのさんかひにはちゅうしょくだいがふくまれています。バスにはむりょうでのれますが、しゅうごうばしょまでのこうつうひはかくじでおしはらいください。はくぶつかんのにゅうじょうりょうはかいがふたんします。|Lunch, bus and museum entry are covered. Pay for your journey to the meeting point yourself.
+?別に払うのは何か。|集合場所までの運賃|昼食代|博物館の入場料|旅行のバス代|Only travel to the meeting place is extra.
+# short 朝の連絡
+今日の練習は体育館です。いつもの校庭には行かないでください。体育館の正面の入り口は工事中なので、プールの横の小さなドアから入ってください。|きょうのれんしゅうはたいいくかんです。いつものこうていにはいかないでください。たいいくかんのしょうめんのいりぐちはこうじちゅうなので、プールのよこのちいさなドアからはいってください。|Practice is in the gym today. Skip the schoolyard. Enter by the small door next to the pool as the main entrance is under repair.
+?どこから入るか。|プールの横のドア|校庭の門|体育館の正面|プールの正面|The front entrance is closed.
+# short 手作り市
+今年は作品を売る人だけでなく、作り方を教える人も募集しています。教える人には、材料をこちらで用意しますので、必要な物を申し込みの時に書いてください。|ことしはさくひんをうるひとだけでなく、つくりかたをおしえるひともぼしゅうしています。おしえるひとには、ざいりょうをこちらでよういしますので、ひつようなものをもうしこみのときにかいてください。|We welcome instructors as well as sellers. We provide instructors with materials. List what you need on the form.
+?教えたい人は申し込みの時に何をするか。|必要な材料を書く|材料を買う|作品を売る|参加者を集める|Organisers need a materials list.
+# mid 小さな注文
+父の喫茶店にはメニューが一枚しかなかった。お客さんはそれを順番に読んで、飲み物を決めていた。私が店を手伝い始めた時、待たせてはいけないと思い、すぐに人数分のメニューを印刷した。|ちちのきっさてんにはメニューがいちまいしかなかった。おきゃくさんはそれをじゅんばんによんで、のみものをきめていた。わたくしがみせをてつだいはじめたとき、またせてはいけないとおもい、すぐににんずうぶんのメニューをいんさつした。|Dad's café had one menu. People took turns. When I began helping I printed one for everyone to save time.
+ところが、ある常連客は一枚しか取らなかった。友達と同じ紙を見ながら、今日は何にしようかと相談する時間も楽しみだと言うのだ。|ところが、あるじょうれんきゃくはいちまいしかとらなかった。ともだちとおなじかみをみながら、きょうはなんにしようかとそうだんするじかんもたのしみだというのだ。|A regular took only one. Discussing choices with friends over the same page was part of the fun.
+それから私は、お客さんが一人で決めたいのか、相談したいのかを見て、残りのメニューを出すようになった。便利にするつもりで、楽しい時間を短くしてしまうこともある。|それからわたくしは、おきゃくさんがひとりできめたいのか、そうだんしたいのかをみて、のこりのメニューをだすようになった。べんりにするつもりで、たのしいじかんをみじかくしてしまうこともある。|Now I watch before offering extra copies. Convenience can shorten an enjoyable moment.
+?筆者はなぜ印刷したか。|待ち時間を減らすため|値段が変わったため|紙が汚れたため|父に頼まれたため|The writer wanted to save time.
+?常連客は何が好きか。|一緒に選ぶ時間|先に注文すること|一人で読むこと|印刷の仕事|The conversation matters.
+?今の筆者はどうするか。|様子を見て追加する|全員に必ず配る|一枚しか使わない|父に決めてもらう|The decision depends on the customers.
+# mid 庭の教室
+駅の裏にある小学校では、毎年春に地域の人を招き、子供と野菜を育てている。以前は先生が育てやすい野菜を決めていたが、去年から子供が食べたい物を選ぶことになった。|えきのうらにあるしょうがっこうでは、まいとしはるにちいきのひとをまねき、こどもとやさいをそだてている。いぜんはせんせいがそだてやすいやさいをきめていたが、きょねんからこどもがたべたいものをえらぶことになった。|A school invites neighbours to garden with children. Teachers once selected easy crops. Since last year children choose what they want to eat.
+最も人気があったのは夏に実がなる野菜だった。夏休みには水をやる人がいない。先生は別の物を勧めたが、子供たちは近所の人に相談し、朝の散歩のついでに庭を見てもらうことにした。|もっともにんきがあったのはなつにじつがなるやさいだった。なつやすみにはみずをやるひとがいない。せんせいはべつのものをすすめたが、こどもたちはきんじょのひとにそうだんし、あさのさんぽのついでににわをみてもらうことにした。|Summer vegetables were popular but nobody would water them over break. Teachers suggested alternatives. Children asked neighbours to check the garden on morning walks.
+秋には写真とお礼の手紙を渡した。今では道で会うと、子供の方から声をかけるそうだ。|あきにはしゃしんとおれいのてがみをわたした。いまではみちであうと、こどものほうからこえをかけるそうだ。|In autumn they gave photos and thank-you letters. Now the children greet neighbours first.
+?去年から何が変わったか。|子供が野菜を選ぶ|学校の場所が変わる|先生だけが育てる|冬に植える|Selection shifted to children.
+?先生が心配したのは何か。|休み中の水やり|野菜の値段|写真の枚数|朝の散歩の時間|Summer watering was uncertain.
+?活動の後、子供はどうなったか。|自分から近所の人に挨拶する|散歩をやめた|野菜を買い始めた|引っ越した|The final sentence describes their initiative.
+# long 地図にない道
+私は町を歩く人のための地図を作る仕事をしている。新しい道ができたり、店がなくなったりするたびに地図を直す。以前は、正しい情報さえ載せれば十分だと考えていた。|わたくしはまちをあるくひとのためのちずをつくるしごとをしている。あたらしいみちができたり、みせがなくなったりするたびにちずをなおす。いぜんは、ただしいじょうほうさえのせればじゅうぶんだとかんがえていた。|I update walking maps whenever roads open or shops close. I used to think accuracy was enough.
+ある日、町に来たばかりの人に、駅から図書館まで一緒に歩いてほしいと頼まれた。地図では一本道なのに、何度歩いても迷うと言う。不思議に思いながら出かけた。|あるひ、まちにきたばかりのひとに、えきからとしょかんまでいっしょにあるいてほしいとたのまれた。ちずではいちほんどうなのに、なんどあるいてもまようとゆう。ふしぎにおもいながらでかけた。|A newcomer asked me to walk from the station to the library. The route looked straight but they kept getting lost.
+駅の出口には大きな時計がある。私たちはいつも時計を背にして歩き始める。ところが出口は二つあり、反対側にも同じ時計が付いていた。町の人には当たり前のことだったので、誰も話題にしなかったのだ。|えきのでぐちにはおおきなとけいがある。わたくしたちはいつもとけいをせにしてあるきはじめる。ところがでぐちはふたつあり、はんたいがわにもおなじとけいがついていた。まちのひとにはあたりまえのことだったので、だれもわだいにしなかったのだ。|We always started with the big clock behind us. Both exits had identical clocks. Locals took this for granted.
+まず時計の下にある店の名前を地図に書こうと思った。しかし、店が変わればまた分からなくなる。そこで、片方の出口からしか見えない川を青い線で大きく描いた。さらに、駅を出たら川が右に見えることを確かめてくださいと書き加えた。|まずとけいのしたにあるみせのなまえをちずにかこうとおもった。しかし、みせがかわればまたわからなくなる。そこで、かたほうのでぐちからしかみえないかわをあおいせんでおおきくえがいた。さらに、えきをでたらかわがみぎにみえることをたしかめてくださいとかきくわえた。|I considered labelling shops but they change. I drew the river visible from just one exit and advised checking that it was on the right.
+その人に新しい地図だけで歩いてもらうと、今度は迷わず着いた。それ以来、地図を完成させる前に、初めて町に来た人に使ってもらう。毎日見ていると気づかないことを、教えてもらえるからだ。|そのひとにあたらしいちずだけであるいてもらうと、こんどはまよわずついた。それいらい、ちずをかんせいさせるまえに、はじめてまちにきたひとにつかってもらう。まいにちみているときづかないことを、おしえてもらえるからだ。|The newcomer succeeded alone. Now I invite first-time visitors to test each map because they spot what familiarity hides.
+?一緒に歩いたのはなぜか。|何度も迷うと相談されたから|川を測るため|店を探すため|駅が移転したから|A newcomer repeatedly lost the way.
+?時計の何が問題だったか。|二つの出口に同じ時計があった|時刻が違った|小さすぎた|壊れていた|The clocks could not distinguish exits.
+?店名を使わなかった理由は何か。|店が変わる可能性がある|店が遠い|名前が長い|店がない|Shops can change.
+?筆者が今大切にしていることは何か。|初めて使う人の視点|地図の値段|時計の新しさ|情報を増やすことだけ|A newcomer can reveal hidden assumptions.
+# info 貸し会議室
+小室は六人まで一時間五百円。大室は二十人まで一時間千円。平日午後はどちらも二割引。土日は二時間以上の利用に限る。予約は利用日の前日まで。|こむろはろくにんまでいちじかんごひゃくえん。おおむろはにじゅうにんまでいちじかんせんえん。へいじつごごはどちらもにわりびき。どにちはにじかんいじょうのりようにかぎる。よやくはりようひのぜんじつまで。|Small room for six costs 500 per hour. Large room for twenty costs 1,000. Weekday afternoons get 20 percent off. Weekends require two hours. Book by the previous day.
+?月曜午後に八人で二時間使うといくらか。|千六百円|八百円|二千円|千円|Eight need the large room at 80 percent of 2,000.
+?利用できるのはどれか。すべて前日に予約する。|土曜に五人で小室を二時間|日曜に二人で小室を一時間|土曜に八人で小室を二時間|日曜に二十一人で大室を三時間|Only the first meets both duration and capacity.
