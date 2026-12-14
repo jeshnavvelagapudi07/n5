@@ -4,6 +4,8 @@ This one file explains the whole project: what it is, what was built and how, wh
 setting lives, which keys exist and where they are kept, how to run and test it, and **exactly what to do
 next (JLPT N3)**, step by step, for another AI coding agent (OpenAI Codex, Google Antigravity) or a person.
 
+> Full prompt-by-prompt history: `docs/PROJECT_HISTORY.md`.
+>
 > **Agent: read this file first, then `docs/production/AGENT_HANDOVER.md`, then the file for your task.**
 > Follow section 12 ("Rules") always. Section 14 is the N3 plan with ready-to-paste prompts.
 

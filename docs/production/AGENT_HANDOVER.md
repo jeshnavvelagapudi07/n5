@@ -5,6 +5,7 @@ Start here. Do **not** re-audit the repository: the findings below are evidence-
 ## Documents
 
 **Start with [docs/PROJECT_GUIDE_0_TO_100.md](../PROJECT_GUIDE_0_TO_100.md)**: the whole project from 0 to 100, keys, and the step-by-step N3 plan with prompts.
+Then [docs/PROJECT_HISTORY.md](../PROJECT_HISTORY.md): every owner prompt, the reply, and the commits made for it.
 
 
 | File | Use |
