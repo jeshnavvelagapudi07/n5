@@ -6,9 +6,10 @@
    "pattern": "～につれて",
    "title": "as a change progresses",
    "formation": "V-dict / N + につれて",
-   "explanation": "Two gradual changes develop together. The second tends to happen naturally.",
+   "explanation": "Use this when one change develops along with another. The wind might grow stronger as night falls. Unlike a simple “when,” this pattern invites the listener to follow both changes over time.",
    "notes": [
-    "Choose a changing quantity or condition for the first part."
+    "Choose a changing quantity or condition for the first part.",
+    "Avoid using it for two unrelated events that simply happen on the same day. The second change should follow the first."
    ],
    "examples": [
     {
@@ -33,9 +34,10 @@
    "pattern": "～にしたがって",
    "title": "follow a rule or instruction",
    "formation": "N / V-dict + にしたがって",
-   "explanation": "Use a rule, instruction or signal as a guide for what you do.",
+   "explanation": "Use this when you act according to instructions or a rule. It can also describe one change following another as conditions develop. Ni tsurete works for linked changes but does not express obeying a rule.",
    "notes": [
-    "A gradual change can also be followed by にしたがって."
+    "A gradual change can also be followed by にしたがって.",
+    "With instructions, attach ni directly to the noun. Do not add an object marker before it."
    ],
    "examples": [
     {
@@ -60,9 +62,10 @@
    "pattern": "～一方だ",
    "title": "keep moving in one direction",
    "formation": "V-dict + 一方だ",
-   "explanation": "Describe a continuing trend with no sign of reversal. Speakers often express concern.",
+   "explanation": "Use this for a trend that keeps moving in one direction. Rising water, for instance, continues to rise with no sign of stopping. An ordinary ongoing form can describe what is happening now without suggesting that the trend will continue.",
    "notes": [
-    "Use a verb of change such as 増える."
+    "Use a verb of change such as 増える.",
+    "Keep the changing verb in dictionary form. To describe a past trend, change the ending after ippou."
    ],
    "examples": [
     {
@@ -87,9 +90,10 @@
    "pattern": "～そうになる",
    "title": "almost do something",
    "formation": "V-stem + そうになる",
-   "explanation": "An event comes close to happening but is avoided.",
+   "explanation": "Use this when an event comes close to happening, often just before you avoid it. If you nearly fall on ice, this tells the listener how close you came. Sou da alone can simply describe how things look from where you stand.",
    "notes": [
-    "The speaker often looks back with relief using そうになった."
+    "The speaker often looks back with relief using そうになった.",
+    "Use the verb stem before sou. The past form of the whole expression usually describes a near miss, so check whether the event actually happened."
    ],
    "examples": [
     {
@@ -114,9 +118,10 @@
    "pattern": "～から…にかけて",
    "title": "from around one point to another",
    "formation": "N + から + N + にかけて",
-   "explanation": "Give an approximate range in time or space, especially in forecasts.",
+   "explanation": "Use this for a period or area stretching roughly from one point to another. It is common in weather reports when the exact start and end are uncertain. Use kara and made for a precise timetable.",
    "notes": [
-    "The boundaries can be less exact than から…まで."
+    "The boundaries can be less exact than から…まで.",
+    "Give both ends of the range in the same terms. Pair a time with another time or a place with another place."
    ],
    "examples": [
     {
@@ -141,9 +146,10 @@
    "pattern": "～を中心に",
    "title": "mainly in or around",
    "formation": "N + を中心に",
-   "explanation": "Identify the main area or focus of an event that also reaches elsewhere.",
+   "explanation": "Use this to identify the main area, group or topic involved. For example, wind can be strongest along the coast and still affect places inland. Dake would limit the statement to that area alone.",
    "notes": [
-    "Use を中心とした to modify a noun."
+    "Use を中心とした to modify a noun.",
+    "The focus goes before o. Do not treat the final ni as the marker for the place where the action happens."
    ],
    "examples": [
     {

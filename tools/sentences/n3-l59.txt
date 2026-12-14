@@ -1,77 +1,77 @@
-n3-l59-v1|がっこうの（　）にさんかする。|ぎょうじ|ぶんかさい|りえき|たね|ぎょうじ (gyouji) — event; function
-n3-l59-v2|まちの（　）をみにいく。|もよおし|れんぱく|みずぶそく|つうきんじかん|もよおし (moyooshi) — event; festivities; function
-n3-l59-v3|ゆかたで（　）にいく。|なつまつり|かざむき|はっそう|じょゆう|なつまつり (natsumatsuri) — summer festival; summer matsuri
-n3-l59-v4|かわで（　）をかいさいする。|はなびたいかい|てつだい|しぼう|のりかえ|はなびたいかい (hanabitaikai) — fireworks display; display of fireworks
-n3-l59-v5|かわではなびたいかいを（　）する。|かいさい|しょうらいせい|いっぽう|しょうぎょう|かいさい (kaisai) — holding (a conference, exhibition, etc.); opening; hosting (e.g. the Olympics)
-n3-l59-v6|（　）をちゅうせんできめる。|さんかしゃ|かいさつぐち|せいざ|もくてきち|さんかしゃ (sankasha) — participant; entrant; player
-n3-l59-v7|ことしはさくひんをうるひとだけでなく、つくりかたをおしえるひとも（　）しています。おしえるひとには、ざいりょうをこちらでよういしますので、ひつようなものをもうしこみのときにかいてください。|ぼしゅう|ふだん|たんとう|ふんべつ|We welcome instructors as well as sellers. We provide instructors with materials. List what you need on the form.
-n3-l59-v8|さんかしゃを（　）できめる。|ちゅうせん|りれきしょ|すいどうすい|こてん|ちゅうせん (chuusen) — lottery; raffle; drawing (of lots)
-n3-l59-v9|りょこうのさんかひにはちゅうしょくだいがふくまれています。バスにはむりょうでのれますが、しゅうごうばしょまでのこうつうひはかくじでおしはらいください。はくぶつかんの（　）りょうはかいがふたんします。|にゅうじょう|けいやく|ほうめん|きんにく|Lunch, bus and museum entry are covered. Pay for your journey to the meeting point yourself.
-n3-l59-v10|（　）をはらう。|にゅうじょうりょう|たとえ|けんせつ|すいみん|にゅうじょうりょう (nyuujouryou) — entrance fee; admission fee; admission
-n3-l59-v11|（　）けんをかう。|まえうり|プラスチック|こうし|りょひ|まえうり (maeuri) — advance sale; booking
-n3-l59-v12|ＡとＣはぜんじつしょうごまでにでんわでよやく。ＢとＤは（　）、しゅっぱつの30ふんまえからもりのいりぐちでうけつけます。|とうじつ|ちかごろ|おもいきって|にちじょう|Book A and C by phone by noon on the previous day. Sign up for B and D at the forest entrance starting 30 minutes before departure.
-n3-l59-v13|まいつき（　）をはらう。|かいひ|かんそう|じゅうみんひょう|けつろん|かいひ (kaihi) — membership fee
-n3-l59-v14|ごぜんのぶはこどもむけでいちじかん。ごごのぶはおとなむけでにじかん。どちらもこうえんに（　）し、えきでかいさんします。うてんちゅうし。|しゅうごう|ふうけい|けっしん|にゅうじょうけん|The morning walk is for children and lasts one hour. Adults walk two hours in the afternoon. Meet at the park and finish at the station. Rain cancels both.
-n3-l59-v15|ゆうじんの（　）にでる。|あつまり|こうし|しゅうにゅう|すうがく|あつまり (atsumari) — gathering; meeting; assembly
-n3-l59-v16|けっこんの（　）をおくる。|いわい|こうねつひ|ホーム|トンネル|いわい (iwai) — congratulation; congratulations; celebration
-n3-l59-v17|えいがはわたしの（　）だ。|ごらく|はやおき|こうきょうしせつ|どりょく|ごらく (goraku) — amusement; entertainment; recreation
-n3-l59-v18|（　）にしゅみをたのしむ。|よか|ほけん|どうろ|いどう|よか (yoka) — leisure; leisure time; spare time
-n3-l59-v19|きゅうじつに（　）する。|がいしゅつ|はっそう|しょどう|まさか|がいしゅつ (gaishutsu) — going out; outing; leaving (one's home, office, etc.)
-n3-l59-v20|こどもにとって（　）はたいせつだ。|あそび|せいぶつ|いっしゅう|ほうこく|Play matters to children.
-n3-l59-v21|（　）でのりものにのる。|ゆうえんち|しちょうしゃ|にんげんかんけい|じんじ|ゆうえんち (yuuenchi) — amusement park
-n3-l59-v22|（　）でさかなをみる。|すいぞくかん|けつろん|どうか|わりかん|すいぞくかん (suizokukan) — aquarium (building); oceanarium
-n3-l59-v23|（　）でしばいをみる。|げきじょう|しょだな|さっきょく|すうじ|げきじょう (gekijou) — theatre; theater; playhouse
-n3-l59-v24|おとうとは（　）のうえでねこのふりをした。|ぶたい|なま|しょくせいかつ|とどけさき|My brother pretended to be a cat on stage.
-n3-l59-v25|ピアノを（　）する。|えんそう|おやつ|いじ|しゅうかんし|えんそう (ensou) — musical performance
-n3-l59-v26|（　）のあとではくしゅする。|えんそうかい|ひがえり|あじつけ|けんさく|えんそうかい (ensoukai) — concert; recital
-n3-l59-v27|えんそうかいのあとで（　）する。|はくしゅ|ながめ|でんりょく|うる|はくしゅ (hakushu) — clapping hands; applause
-n3-l59-v28|（　）がせきにすわる。|かんきゃく|てんぽ|くらし|こうみんかん|かんきゃく (kankyaku) — spectator; audience
-n3-l59-v29|かしゅの（　）があつまる。|ファン|れいきん|せいぞう|じゅうみんひょう|ファン (fan) — fan; enthusiast; lover (of)
-n3-l59-v30|（　）できょうぎをおこなう。|きょうぎじょう|きぶん|やるき|やぬし|きょうぎじょう (kyougijou) — stadium; (sports) ground; (playing) field
-n3-l59-v31|きょうぎじょうで（　）をおこなう。|きょうぎ|かんりしょく|たんご|ペットボトル|きょうぎ (kyougi) — game; match; contest
-n3-l59-v32|（　）はいちどもやすむことなくはしりつづけた。|せんしゅ|そだちざかり|わりかん|うる|The athlete kept running without taking a single break.
-n3-l59-v33|（　）がしんぱいでたまらない。|けっか|てつだい|こめつぶ|じょうきゃく|I'm terribly worried about the result.
-n3-l59-v34|チームの（　）をよろこぶ。|しょうり|ひざし|いかり|おじぎ|しょうり (shouri) — victory; triumph; win
-n3-l59-v35|いちてんさでわたしの（　）だ。|かち|しょうがい|せいふ|しつど|かち (kachi) — win; victory
-n3-l59-v36|いちどの（　）であきらめない。|まけ|くやくしょ|ツアー|パスワード|まけ (make) — defeat; loss; losing (a game)
-n3-l59-v37|どうてんで（　）になる。|ひきわけ|せいねんがっぴ|おまけ|じゅよう|ひきわけ (hikiwake) — draw (in competition); tie game
-n3-l59-v38|つよいあいてと（　）する。|たいせん|かち|さんこうしょ|ちゅういほう|たいせん (taisen) — fighting (against); taking on (an opponent); facing
-n3-l59-v39|がっこうの（　）でかつどうする。|クラブ|ひてい|きょうりょくしゃ|ぎむ|クラブ (kurabu) — nightclub
-n3-l59-v40|がっこうのクラブで（　）する。|かつどう|えいようし|れんらくもう|じゅうでん|かつどう (katsudou) — activity (of a person, organization, animal, volcano, etc.); action; operation
-n3-l59-v41|やきゅうを（　）する。|かんせん|うんてんめんきょ|みらいぞう|きかくしょ|かんせん (kansen) — watching a (sports) game; spectating; observing (military operations)
-n3-l59-v42|たんじょうひを（　）。|いわう|はなしかける|ゆるす|たよる|いわう (iwau) — to celebrate; to congratulate; to observe (a festival)
-n3-l59-v43|しあいでかいじょうが（　）。|もりあがる|こおる|きざむ|くずれる|もりあがる (moriagaru) — to swell; to rise; to bulge
-n3-l59-v44|あかいふくで（　）。|めだつ|あじわう|だまる|ふるまう|めだつ (medatsu) — to be conspicuous; to stand out
-n3-l59-v45|（　）がなくてすわれない。|くうせき|しせつ|じゅうたく|じどう|くうせき (kuuseki) — empty seat; unoccupied seat
-n3-l59-v46|（　）だからつぎのかいをまつしかない。|まんせき|しちゃく|ちほう|きじ|It's full, so we'll have to wait for the next showing.
-n3-l59-v47|しあいごに（　）する。|たいじょう|やくしょ|ちいき|こうつうひ|たいじょう (taijou) — leaving (a hall, meeting, stadium, etc.); exit; walkout
-n3-l59-v48|あめでたいかいを（　）する。|えんき|ぎょうむ|うりあげ|つうこう|えんき (enki) — postponement; deferment; adjournment
-n3-l59-v49|かいの（　）をつとめる。|しかい|しえん|そうりょう|けんせつ|しかい (shikai) — leading a meeting; presiding over a meeting; officiating at a ceremony
-n3-l59-v50|うけつけの（　）にきく。|かかり|かいけん|かたがた|おどろき|かかり (kakari) — charge; duty; person in charge
-n3-l59-v51|（　）をひいてけいひんをもらう。|くじ|しゅざい|じょうほうげん|おりがみ|くじ (kuji) — lottery; lot; raffle
-n3-l59-v52|くじをひいて（　）をもらう。|けいひん|しはつ|こし|みずうみ|けいひん (keihin) — gift; premium; freebie
-n3-l59-v53|そうじをてつだったことをきっかけに（　）がはじまった。|こうりゅう|おんだんか|めいわくこうい|きずな|We got to know each other after I helped clean up.
-n3-l59-v54|（　）でしょくじする。|おくがい|セール|しゅざい|じょうし|おくがい (okugai) — outdoors; outside
-n3-l59-v55|がっこうの（　）ではしる。|うんどうじょう|きずな|じゅうでんき|いっけんや|うんどうじょう (undoujou) — sports ground; playing field; playground
-n3-l59-v56|はやさを（　）する。|きょうそう|じっし|かんそう|せいど|きょうそう (kyousou) — competition; contest; rivalry
-n3-l59-v57|パレードを（　）する。|かんらん|ぜいきん|しゅうかんし|ひび|かんらん (kanran) — viewing
-n3-l59-v58|しんじんを（　）する。|かんげい|ちく|さいしんがた|みほん|かんげい (kangei) — welcome; (warm) reception
-n3-l59-v59|うたを（　）する。|ひろう|じつげん|がくひ|れんらくもう|ひろう (hirou) — announcement; presentation; demonstration
-n3-l59-v60|おおきな（　）があがる。|かんせい|いきかた|かんきょう|さいよう|かんせい (kansei) — cheer; shout of joy
-n3-l59-v61|（　）がみちにあつまる。|けんぶつにん|わふく|プラスチック|あいじょう|けんぶつにん (kenbutsunin) — spectator; sightseer; onlooker
-n3-l59-v62|しゅうごうじかんを（　）。|もうしあわせる|おちつく|ちらかる|すすめる|もうしあわせる (moushiawaseru) — to arrange; to agree (on); to prearrange
-n3-l59-v63|ふつうしゃの1かコースにかぎり、ついかりょうきん200えんでえきまえにもかえせます。しゅっぱつまえにお（　）ください。|もうしで|かいけつ|としうえ|いんりょうすい|Only the full-day standard hire allows station returns, for ¥200 extra. Request before leaving.
-n3-l59-v64|いちいを（　）。|あらそう|たとえる|もる|へらす|あらそう (arasou) — to compete; to contest; to contend
-n3-l59-v65|だいひょうに（　）。|えらばれる|おそわる|きずつく|まにあわせる|えらばれる (erabareru) — to be elected
-n3-l59-v66|しあいの（　）をきろくする。|とくてん|うんめい|ていしゅつ|もうしょ|とくてん (tokuten) — scoring; score; points made
-n3-l59-v67|よせんから（　）にすすむ。|けっしょう|しゅうのう|おしょうがつ|えいぞう|けっしょう (kesshou) — decision of a contest
-n3-l59-v68|さいごの（　）にかつ。|けっしょうせん|じょうほうげん|プロジェクト|けんさ|けっしょうせん (kesshousen) — championship game; finals (of a tournament); deciding round
-n3-l59-v69|（　）にきんメダルをわたす。|ゆうしょうしゃ|れんぱく|れんらくもう|システム|ゆうしょうしゃ (yuushousha) — champion; (first-prize) winner; victor
-n3-l59-v70|たいかいの（　）をはっぴょうする。|じゅんい|しんさつ|れっとう|しゅじゅつ|じゅんい (jun'i) — order; rank; position (e.g. in a race)
-n3-l59-v71|はじめての（　）だ。|たいけん|たはた|しつぎょう|そなえ|たいけん (taiken) — (practical) experience; personal experience; hands-on experience
-n3-l59-v72|もりのなかで（　）する。|ぼうけん|とどけで|バイク|ひんしつ|ぼうけん (bouken) — adventure; venture
-n3-l59-v73|はしるたびに（　）をつける。|きろく|きぼう|しんちょう|こくない|I keep a record each time I run.
-n3-l59-v74|ふたりは（　）だ。|なかよし|ほしょう|おないどし|すうかげつ|なかよし (nakayoshi) — close friendship; close friend; good friend
-n3-l59-v75|えいがを（　）する。|かんしょう|じゅしん|しせつ|しゅうしゅう|かんしょう (kanshou) — appreciation (of art, music, poetry, etc.)
-n3-l59-v76|はなを（　）する。|かんしょう|みおくり|れんぱく|ひんしつ|かんしょう (kanshou) — admiration; appreciation; enjoyment
-n3-l59-v77|こんちゅうを（　）する。|かんさつ|じゅけん|こじんじょうほう|せっきゃく|かんさつ (kansatsu) — observation; survey; watching
+n3-l59-v1|運動会は、学校の年間（　）の中で一番楽しみだ。|ぎょうじ|きゅうか|かいひ|せいせき|Sports day is the annual school event I look forward to most.
+n3-l59-v2|市民会館では子供向けの（　）が毎週開かれる。|もよおし|れんぱく|みずぶそく|つうきんじかん|The community center holds events for children every week.
+n3-l59-v3|八月の（　）では、町の人がゆかたを着ておどる。|なつまつり|かざむき|はっそう|じょゆう|At the summer festival in August, townspeople dance in yukata.
+n3-l59-v4|川で開かれる（　）では、一万発もの花火が夜空に上がる。|はなびたいかい|てつだい|しぼう|のりかえ|At the fireworks festival by the river, ten thousand fireworks light up the night sky.
+n3-l59-v5|次の大会はどの国で（　）されるか知っていますか。|かいさい|しょうらいせい|いっぽう|しょうぎょう|Do you know which country will host the next tournament?
+n3-l59-v6|会場に着いた（　）は、全員受付で名札をもらった。|さんかしゃ|かいさつぐち|せいざ|もくてきち|All the participants received name tags at reception when they arrived at the venue.
+n3-l59-v7|町のサッカーチームは、新しいメンバーの（　）を始めた。|ぼしゅう|ふだん|たんとう|ふんべつ|The town soccer team has started recruiting new members.
+n3-l59-v8|希望者が多い場合は、（　）で参加者を決めます。|ちゅうせん|しょうひぜい|きおん|かいじょう|If too many people apply, we'll select participants by lottery.
+n3-l59-v9|会場への（　）は、午後一時からとなっております。|にゅうじょう|けいやく|ほうめん|きんにく|Admission to the venue begins at one in the afternoon.
+n3-l59-v10|この美術館の（　）は大人千円で、子供は無料だ。|にゅうじょうりょう|たとえ|けんせつ|すいみん|Admission to this art museum costs 1,000 yen for adults and is free for children.
+n3-l59-v11|当日券より安いので、（　）の券を買っておいた。|まえうり|プラスチック|こうし|りょひ|I bought an advance ticket because it was cheaper than buying one on the day.
+n3-l59-v12|試合の（　）は、開始一時間前に会場に来てください。|とうじつ|ちかごろ|おもいきって|にちじょう|On the day of the match, please arrive at the venue an hour before it starts.
+n3-l59-v13|この会の（　）は、会員一人あたり毎月千円です。|かいひ|かんそう|じゅうみんひょう|けつろん|Membership dues for this group are 1,000 yen per member per month.
+n3-l59-v14|遠足の日は、午前八時に校門前に（　）してください。|しゅうごう|ふうけい|けっしん|にゅうじょうけん|On the day of the excursion, please gather at the school gate at eight in the morning.
+n3-l59-v15|今夜は高校時代の友人の（　）に顔を出すつもりだ。|あつまり|こうし|しゅうにゅう|すうがく|I plan to drop by a gathering of my high school friends tonight.
+n3-l59-v16|姉の結婚の（　）に、家族で旅行をプレゼントした。|いわい|こうねつひ|ホーム|トンネル|Our family gave my sister a trip to celebrate her marriage.
+n3-l59-v17|テレビのない時代には、ラジオが大切な（　）の一つだった。|ごらく|はやおき|こうきょうしせつ|どりょく|Before television, radio was an important form of entertainment.
+n3-l59-v18|仕事を離れた（　）の過ごし方について話し合った。|よか|ほけん|どうろ|いどう|We discussed how to spend our leisure time away from work.
+n3-l59-v19|母は今（　）中で、夕方まで家に戻りません。|がいしゅつ|はっそう|しょどう|まさか|My mother is out right now and won't be home until evening.
+n3-l59-v20|子供のころ一番好きだった（　）は、かくれんぼだ。|あそび|せいぶつ|いっしゅう|ほうこく|My favorite childhood game was hide-and-seek.
+n3-l59-v21|日曜は（　）でジェットコースターに三回も乗った。|ゆうえんち|しちょうしゃ|にんげんかんけい|じんじ|On Sunday I rode the roller coaster three times at the amusement park.
+n3-l59-v22|海の生き物を見に、家族で（　）へ出かけた。|すいぞくかん|けつろん|どうか|わりかん|My family went to the aquarium to see marine life.
+n3-l59-v23|この（　）では毎晩、同じお芝居を上演している。|げきじょう|しょだな|さっきょく|すうじ|This theater puts on the same play every evening.
+n3-l59-v24|まくが上がると、（　）の上に一人の役者が立っていた。|ぶたい|なま|しょくせいかつ|とどけさき|When the curtain rose, a single actor was standing on stage.
+n3-l59-v25|楽器の（　）中は、静かにお聞きください。|えんそう|おやつ|いじ|しゅうかんし|Please listen quietly during the instrumental performance.
+n3-l59-v26|娘がピアノを弾く（　）の切符を二枚買った。|えんそうかい|ひがえり|あじつけ|けんさく|I bought two tickets to the concert where my daughter will play piano.
+n3-l59-v27|最後の曲が終わると、会場中から大きな（　）が起こった。|はくしゅ|ながめ|でんりょく|うる|Loud applause broke out throughout the hall when the last piece ended.
+n3-l59-v28|試合を見に来た三万人の（　）が、選手に声をかけた。|かんきゃく|てんぽ|くらし|こうみんかん|Thirty thousand spectators who came to watch the match called out to the players.
+n3-l59-v29|この歌手の（　）になってから、毎年ライブに通っている。|ファン|れいきん|せいぞう|じゅうみんひょう|Since becoming a fan of this singer, I've gone to a live show every year.
+n3-l59-v30|陸上の大会が開かれる（　）には、走るためのコースが八本ある。|きょうぎじょう|きぶん|やるき|やぬし|The stadium hosting the athletics meet has eight running lanes.
+n3-l59-v31|運動会で最初に行う（　）は、百メートル走です。|きょうぎ|かんりしょく|たんご|ペットボトル|The first event on sports day is the hundred-meter race.
+n3-l59-v32|日本代表の（　）として、世界大会で泳ぐのが夢だ。|せんしゅ|そだちざかり|わりかん|うる|My dream is to swim at the world championships as an athlete representing Japan.
+n3-l59-v33|試合の（　）が気になり、どちらが勝ったか友人に聞いた。|けっか|てつだい|こめつぶ|じょうきゃく|Curious about the result of the match, I asked a friend who won.
+n3-l59-v34|最後の一点で、チームに（　）をもたらした。|しょうり|ひざし|いかり|おじぎ|I led the team to victory with the final point.
+n3-l59-v35|このゲームでは、先に五点取った人の（　）です。|かち|しょうがい|せいふ|しつど|In this game, the first person to score five points wins.
+n3-l59-v36|あと一点取れず、残念ながら私たちの（　）に終わった。|まけ|くやくしょ|ツアー|パスワード|We couldn't score one more point and unfortunately ended up losing.
+n3-l59-v37|試合は二対二の（　）で、どちらも勝てなかった。|ひきわけ|せいねんがっぴ|おまけ|じゅよう|The game ended in a two-all draw, with neither side winning.
+n3-l59-v38|次の試合では、去年優勝したチームと（　）する。|たいせん|けんぶつ|しゅっせき|ひっこし|In our next match we'll play against last year's champions.
+n3-l59-v39|大学でテニスの（　）に入り、毎週練習している。|クラブ|ひてい|きょうりょくしゃ|ぎむ|I joined a tennis club at university and practice every week.
+n3-l59-v40|私たちの会は、海岸をきれいにする（　）を続けている。|かつどう|えいようし|れんらくもう|じゅうでん|Our group continues its work cleaning up the coast.
+n3-l59-v41|テレビでサッカーの試合を（　）しながら、家族で応援した。|かんせん|うんてんめんきょ|みらいぞう|きかくしょ|My family cheered together as we watched a soccer match on TV.
+n3-l59-v42|祖父の八十歳の誕生日を（　）ため、親せきが集まった。|いわう|はなしかける|ゆるす|たよる|Relatives gathered to celebrate my grandfather's eightieth birthday.
+n3-l59-v43|地元の選手が点を取るたびに、会場が（　）。|もりあがる|たたむ|なくす|しはらう|The crowd gets excited every time a local player scores.
+n3-l59-v44|みんな黒い服なので、赤い服を着た彼女はよく（　）。|めだつ|あじわう|だまる|ふるまう|She really stands out in red because everyone else is wearing black.
+n3-l59-v45|予約せずに店に入ったが、運よく一つだけ（　）があった。|くうせき|しせつ|じゅうたく|じどう|I entered the restaurant without a reservation but luckily found one vacant seat.
+n3-l59-v46|朝の便はすでに（　）で、席が一つも残っていない。|まんせき|しちゃく|ちほう|きじ|The morning flight is already full, with no seats left.
+n3-l59-v47|試合中に反則をくり返した選手は（　）を命じられた。|たいじょう|やくしょ|ちいき|こうつうひ|A player who repeatedly broke the rules during the match was ordered off the field.
+n3-l59-v48|雨のため、今日の試合は来週に（　）された。|えんき|ぎょうむ|うりあげ|つうこう|Today's game was postponed until next week because of rain.
+n3-l59-v49|結婚式の（　）を頼まれ、進行の練習をした。|しかい|しえん|そうりょう|けんせつ|I was asked to host the wedding, so I practiced guiding the proceedings.
+n3-l59-v50|会場で道に迷ったら、案内の（　）に聞いてください。|かかり|かいけん|かたがた|おどろき|If you get lost at the venue, ask the person in charge of directions.
+n3-l59-v51|発表の順番を決めるため、一人ずつ（　）を引いた。|くじ|パンフレット|けいかく|かいひ|We drew lots one by one to decide the order of presentations.
+n3-l59-v52|クイズに正解すると、（　）として映画の券がもらえる。|けいひん|しはつ|こし|みずうみ|A correct quiz answer earns you a movie ticket as a prize.
+n3-l59-v53|学生同士の国際（　）を深めるため、外国の大学を訪ねた。|こうりゅう|おんだんか|めいわくこうい|きずな|We visited a university abroad to strengthen international ties among students.
+n3-l59-v54|雨がやんだので、室内から（　）へ出て体を動かした。|おくがい|セール|しゅざい|じょうし|The rain stopped, so we went outside to exercise.
+n3-l59-v55|休み時間になると、子供たちは学校の（　）で走り回る。|うんどうじょう|きずな|じゅうでんき|いっけんや|At recess, the children run around the school playground.
+n3-l59-v56|どちらが先に駅に着くか、友達と（　）した。|きょうそう|じっし|かんそう|せいど|I raced a friend to see who could reach the station first.
+n3-l59-v57|テレビ番組の収録を会場で見るには、（　）の申し込みが必要だ。|かんらん|ぜいきん|しゅうかんし|ひび|You need to apply to be in the audience to watch the TV show being recorded.
+n3-l59-v58|新しく来た留学生のために、（　）の会を開いた。|かんげい|ちく|さいしんがた|みほん|We held a welcome party for the new international students.
+n3-l59-v59|練習してきた歌をみんなの前で初めて（　）した。|ひろう|じつげん|がくひ|れんらくもう|I performed the song I'd been practicing in front of everyone for the first time.
+n3-l59-v60|ゴールが決まったとたん、客席から大きな（　）が上がった。|かんせい|いきかた|かんきょう|さいよう|A loud cheer rose from the stands the moment the goal was scored.
+n3-l59-v61|通りで始まった手品に、大勢の（　）が集まった。|けんぶつにん|わふく|プラスチック|あいじょう|A large crowd of onlookers gathered when a magic show began on the street.
+n3-l59-v62|試合の前に、選手全員で服の色を（　）ことにした。|もうしあわせる|おちつく|ちらかる|すすめる|Before the match, all the players decided to agree on a color to wear.
+n3-l59-v63|案内を手伝いたいという学生からの（　）をありがたく受けた。|もうしで|かいけつ|としうえ|いんりょうすい|I gratefully accepted a student's offer to help guide visitors.
+n3-l59-v64|二つのチームが大会の優勝を（　）ことになった。|あらそう|たとえる|もる|へらす|The two teams will compete for the championship.
+n3-l59-v65|私が学校の代表に（　）とは思ってもみなかった。|えらばれる|おそわる|きずつく|まにあわせる|I never imagined I would be chosen to represent my school.
+n3-l59-v66|この試合で一番多くの（　）をあげたのは新人だった。|とくてん|うんめい|ていしゅつ|もうしょ|A newcomer scored the most points in this match.
+n3-l59-v67|あと一度勝てば、初めて（　）に進むことができる。|けっしょう|しゅうのう|おしょうがつ|えいぞう|One more win will take us to the final for the first time.
+n3-l59-v68|優勝を決める最後の（　）は、日曜に行われる。|けっしょうせん|じょうほうげん|プロジェクト|けんさ|The final match to decide the championship will take place on Sunday.
+n3-l59-v69|大会で一位になった（　）に金メダルが渡された。|ゆうしょうしゃ|れんぱく|れんらくもう|システム|The winner who took first place in the competition received a gold medal.
+n3-l59-v70|走る速さを比べて、一位から十位までの（　）を決めた。|じゅんい|しんさつ|れっとう|しゅじゅつ|We compared running speeds to determine the rankings from first to tenth.
+n3-l59-v71|子供たちに田植えを実際に（　）してもらった。|たいけん|たはた|しつぎょう|そなえ|We had the children experience planting rice firsthand.
+n3-l59-v72|地図を片手に知らない島を回るのは、大きな（　）だった。|ぼうけん|とどけで|バイク|ひんしつ|Exploring an unfamiliar island with just a map in hand was a great adventure.
+n3-l59-v73|百メートル走で、十年ぶりに学校の（　）が破られた。|きろく|きぼう|しんちょう|こくない|The school record for the hundred-meter race was broken for the first time in ten years.
+n3-l59-v74|妹と私は子供のころから何でも話せる（　）だ。|なかよし|しあい|ひさしぶり|りょうきん|My younger sister and I have been close enough to tell each other anything since childhood.
+n3-l59-v75|休日は美術館でゆっくり絵画を（　）するのが好きだ。|かんしょう|ほうそう|しゅっぱつ|かいじょう|On days off I like to take my time appreciating paintings at the art museum.
+n3-l59-v76|この花は食べるためではなく、（　）用に育てている。|かんしょう|みおくり|れんぱく|ひんしつ|We grow these flowers for people to admire rather than to eat.
+n3-l59-v77|毎朝、庭の虫がどんな動きをするか（　）している。|かんさつ|じゅけん|こじんじょうほう|せっきゃく|Every morning I observe how the insects in my garden move.

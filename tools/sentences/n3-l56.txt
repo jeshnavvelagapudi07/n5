@@ -1,71 +1,71 @@
-n3-l56-v1|でんしゃなどの（　）をつかう。|こうつうきかん|きぎょう|しゅうしょくかつどう|しんゆう|こうつうきかん (koutsuukikan) — (means of) transportation; transport; transportation facilities
-n3-l56-v2|（　）のバスにのる。|こうきょう|ちゅうしゃ|じたい|こよう|こうきょう (koukyou) — public (facilities, service, etc.); communal
-n3-l56-v3|かいしゃが（　）をはらう。|こうつうひ|しつぼう|ながめ|やまみち|こうつうひ (koutsuuhi) — traveling expenses; travelling expenses; carfare
-n3-l56-v4|バスの（　）をはらう。|うんちん|しゅくじつ|きほん|しんにゅうしゃいん|うんちん (unchin) — (passenger) fare
-n3-l56-v5|（　）のせいでおくれた。|じゅうたい|はくぶつかん|しつぎょう|せんざい|I was late because of traffic.
-n3-l56-v6|（　）をわたる。|おうだんほどう|でんわばんごう|やりとり|きょうちょう|おうだんほどう (oudanhodou) — pedestrian crossing; crosswalk
-n3-l56-v7|ひとは（　）をあるく。|ほどう|ツアー|たんじょう|かしだし|ほどう (hodou) — footpath; walkway; sidewalk
-n3-l56-v8|くるまは（　）をはしる。|しゃどう|かくご|しょくいん|ねんど|しゃどう (shadou) — roadway; road; carriageway
-n3-l56-v9|（　）をとおってえきにでる。|ちかどう|なるほど|しんじん|のこりもの|ちかどう (chikadou) — subterranean tunnel
-n3-l56-v10|（　）でとおくにいく。|こうそくどうろ|かいぬし|のうぎょう|かいせん|こうそくどうろ (kousokudouro) — highway; freeway; expressway
-n3-l56-v11|きゅうな（　）でげんそくする。|カーブ|こうずい|ちんぎん|ゆうじょう|カーブ (kaabu) — curve; turn; bend
-n3-l56-v12|きゅうな（　）をのぼる。|さか|たいじょう|おかわり|あくしゅ|さか (saka) — slope; incline; hill
-n3-l56-v13|やまの（　）をぬける。|トンネル|しゃかいじん|しょうてんがい|しんこきゅう|トンネル (tonneru) — tunnel
-n3-l56-v14|とうきょう（　）のでんしゃにのる。|ほうめん|きこく|まふゆ|かんどう|ほうめん (houmen) — direction; district; area
-n3-l56-v15|すすむ（　）をかえる。|ほうこう|にんにく|しょうめいしょ|れいきん|ほうこう (houkou) — direction; orientation; bearing
-n3-l56-v16|あかいかんばんが（　）だ。|めじるし|しんよう|せなか|ふうふ|めじるし (mejirushi) — mark (for quick identification or recognition); sign
-n3-l56-v17|えきまでの（　）をきく。|みちじゅん|ふうみ|しょうみきげん|こづかい|みちじゅん (michijun) — route; way; course
-n3-l56-v18|はしった（　）をはかる。|きょり|ささえ|りゅうがくさき|あい|きょり (kyori) — distance; range; interval
-n3-l56-v19|くるまの（　）をおとす。|そくど|きそ|いっぽう|こうがい|そくど (sokudo) — speed; velocity; pace
-n3-l56-v20|じかんを（　）する。|せいげん|しんよう|ちょうへん|じんせい|せいげん (seigen) — restriction; restraint; limitation
-n3-l56-v21|まえのくるまを（　）。|おいこす|しゃべる|さけぶ|ながされる|おいこす (oikosu) — to pass (e.g. car); to overtake
-n3-l56-v22|えきを（　）。|とおりすぎる|はれる|しゃべる|うらぎる|とおりすぎる (toorisugiru) — to go past; to pass; to pass by
-n3-l56-v23|くるまの（　）をきんしする。|つうこう|けんせつ|やくわり|こうずい|つうこう (tsuukou) — passage (of people or vehicles); passing (through); traffic
-n3-l56-v24|（　）はかたみちいちじかんだ。|つうきんじかん|どうか|えいようし|しゅじゅつ|つうきんじかん (tsuukinjikan) — commuting time
-n3-l56-v25|こうじで（　）する。|とおまわり|もじにゅうりょく|かたがた|さいちょうせん|とおまわり (toomawari) — detour; roundabout way
-n3-l56-v26|（　）をとおっていそぐ。|ちかみち|ちょうさ|ゆうぐれ|たいほ|ちかみち (chikamichi) — shorter way; shortcut
-n3-l56-v27|でんしゃに（　）する。|じょうしゃ|うかがい|ろうどうしゃ|こうねつひ|じょうしゃ (jousha) — boarding (a train, bus, etc.); getting into (e.g. a taxi)
-n3-l56-v28|つぎのえきで（　）する。|げしゃ|そうしん|さんちょう|うちあわせ|げしゃ (gesha) — alighting (from a train, bus, etc.); getting off; getting out (of a car)
-n3-l56-v29|バスに（　）がひつようだ。|のりかえ|こくせき|つうがく|きしゃかいけん|のりかえ (norikae) — transfer (trains, buses, etc.); change; connection
-n3-l56-v30|あさの（　）にのる。|しはつ|だんかい|いっぽう|ちょうせん|しはつ (shihatsu) — first departure (of the day); first train; first bus
-n3-l56-v31|よるの（　）にまにあう。|しゅうでん|けんぶつ|さいばい|レジ|しゅうでん (shuuden) — last train (of the day)
-n3-l56-v32|（　）はちいさなえきをつうかする。|かいそく|しんこん|きねんび|ふうけいが|かいそく (kaisoku) — high speed; rapidity
-n3-l56-v33|（　）はすべてのえきにとまる。|かくえきていしゃ|さんこうしょ|はつばい|やど|かくえきていしゃ (kakuekiteisha) — train that stops at every station; local train
-n3-l56-v34|せんとうの（　）にのる。|しゃりょう|めいぶつ|ひしょち|えんそう|しゃりょう (sharyou) — (wheeled) vehicle; car; (railroad) car
-n3-l56-v35|（　）でのつうわをひかえる。|しゃない|ひよう|たいおう|はきけ|しゃない (shanai) — inside a car (train, bus, etc.)
-n3-l56-v36|バスは（　）だ。|まんいん|せいじん|ひっしゅう|セール|まんいん (man'in) — full house; no vacancy; sold out
-n3-l56-v37|あさの（　）にのる。|まんいんでんしゃ|じっか|すうじ|しょだな|まんいんでんしゃ (man'indensha) — crowded train
-n3-l56-v38|（　）をおとしよりにゆずる。|ゆうせんせき|ねあがり|きゅうよ|しみん|ゆうせんせき (yuusenseki) — priority seat; courtesy seat; seat provided in trains, buses, etc. for the use of the disabled, young children, the elderly, pregnant women, etc.
-n3-l56-v39|まどがわの（　）にすわる。|ざせき|てくび|みずうみ|けいかく|ざせき (zaseki) — seat (esp. in public places or places with assigned seating); seating
-n3-l56-v40|（　）をよやくする。|していせき|ようけん|じょゆう|しあん|していせき (shiteiseki) — reserved seat
-n3-l56-v41|よやくなしで（　）にすわる。|じゆうせき|せなか|げいじゅつ|ははおや|じゆうせき (jiyuuseki) — unreserved seat; non-reserved seat
-n3-l56-v42|えきの（　）をあるく。|こうない|ひじょうよう|あしくび|しあん|こうない (kounai) — premises; grounds; campus
-n3-l56-v43|きっぷをいれて（　）をとおる。|かいさつ|たんとう|けんぶつ|じゅんい|かいさつ (kaisatsu) — examination of tickets
-n3-l56-v44|えきの（　）でまつ。|かいさつぐち|ちじょう|あきち|えがお|かいさつぐち (kaisatsuguchi) — ticket barrier; ticket gate; wicket
-n3-l56-v45|（　）をけんばいきでかう。|じょうしゃけん|きのこ|しょほうせん|つかれ|じょうしゃけん (joushaken) — ticket (for bus, train, etc.); passenger ticket
-n3-l56-v46|つうきんようの（　）をこうしんする。|ていきけん|ネット|がいこくご|ちょうなん|ていきけん (teikiken) — commuter pass; season ticket
-n3-l56-v47|でんしゃが（　）をはしる。|せんろ|ぶっし|じんじ|ソフトウェア|せんろ (senro) — railway track; railway line; railroad
-n3-l56-v48|えきの（　）ででんしゃをまつ。|ホーム|しょざいち|てんちょう|せいせきひょう|ホーム (hoomu) — platform
-n3-l56-v49|（　）がでんしゃをおりる。|じょうきゃく|しあん|せたい|サイト|じょうきゃく (joukyaku) — passenger
-n3-l56-v50|（　）がでんしゃをうんてんする。|うんてんし|アドレス|しんぞう|きこう|うんてんし (untenshi) — (professional) driver (of a taxi, train, etc.); motorman
-n3-l56-v51|（　）がきっぷをしらべる。|しゃしょう|ふで|こてん|しょうひぜい|しゃしょう (shashou) — (train) conductor
-n3-l56-v52|れっしゃが（　）する。|はっしゃ|おまけ|みずうみ|れっとう|はっしゃ (hassha) — departure (of a train, car, etc.); starting; leaving
-n3-l56-v53|ゆきででんしゃが（　）する。|ちえん|とうばん|きこう|ひざ|ちえん (chien) — delay; latency
-n3-l56-v54|たいふうでれっしゃが（　）になる。|うんきゅう|うけとり|おないどし|がいこくじん|うんきゅう (unkyuu) — suspension (of a transportation service); cancellation; stoppage
-n3-l56-v55|ひこうきが（　）になる。|けっこう|けんさく|だんかい|しぜんほご|けっこう (kekkou) — cancellation (of a flight or sea voyage)
-n3-l56-v56|とうちゃくの（　）をしらべる。|じこく|ぶたい|しゅっさん|ぶんかさい|じこく (jikoku) — time; (the) hour
-n3-l56-v57|ヘルメットをかぶって（　）にのる。|バイク|きんりん|ささえ|ひなんじょ|バイク (baiku) — motorcycle; motorbike; bike
-n3-l56-v58|くるまを（　）する。|ちゅうしゃ|きゅうよ|せいちょう|たんとうしゃ|ちゅうしゃ (chuusha) — parking (a vehicle)
-n3-l56-v59|（　）にじてんしゃをおく。|ちゅうりんじょう|ひがえり|きょうそう|しょうらいぞう|ちゅうりんじょう (chuurinjou) — parking area for bicycles; bicycle parking
-n3-l56-v60|くるまの（　）をとる。|めんきょ|さむけ|えいようし|きょうぎ|めんきょ (menkyo) — license; licence; permission
-n3-l56-v61|（　）のしけんをうける。|うんてんめんきょ|すいぞくかん|かたがた|りょうしょう|うんてんめんきょ (untenmenkyo) — driver's license; driver's licence; driving licence
-n3-l56-v62|（　）をまわす。|ハンドル|スマートフォン|ぶしょ|ぎょうれつ|ハンドル (handoru) — handle
-n3-l56-v63|（　）をふむ。|ブレーキ|どうきょ|しゅくはくひ|せいぞう|ブレーキ (bureeki) — brake
-n3-l56-v64|くるまの（　）をこうかんする。|タイヤ|みんしゅく|ふごうかく|いどう|タイヤ (taiya) — tire; tyre
-n3-l56-v65|こうつうきそくに（　）する。|いはん|ひさいち|せんたくし|がいこくご|いはん (ihan) — violation; offense; offence
-n3-l56-v66|あさはみちが（　）。|こむ|みなおす|ためす|えがく|こむ (komu) — to be crowded; to be packed; to be congested
-n3-l56-v67|くるまをかべに（　）。|ぶつける|かわかす|えらばれる|つとめる|ぶつける (butsukeru) — to hit (e.g. one's head); to strike; to knock
-n3-l56-v68|ねぼうしてバスに（　）。|のりおくれる|えがく|あたためる|おそわる|のりおくれる (noriokureru) — to miss (a train, bus, etc.)
-n3-l56-v69|うれしいことに、ともだちが（　）にきてくれた。|むかえ|ひとつがい|ひなん|ほうたい|To my delight, a friend came to meet me.
-n3-l56-v70|えきまで（　）にいく。|みおくり|ふうけい|なつまつり|ぶかつ|みおくり (miokuri) — seeing (someone) off; send-off
-n3-l56-v71|くうこうまで（　）のでんしゃだ。|ちょくつう|しんせい|としうえ|きょうちょう|ちょくつう (chokutsuu) — direct line; direct communication; connecting directly
+n3-l56-v1|この島にはバス以外に公共の（　）がない。|こうつうきかん|きぎょう|しゅうしょくかつどう|しんゆう|Buses are the only public transportation on this island.
+n3-l56-v2|公園や図書館など、（　）の場所ではマナーを守ろう。|こうきょう|ちゅうしゃ|じたい|こよう|Let's be considerate in public places like parks and libraries.
+n3-l56-v3|出張にかかった電車代は、会社に（　）として請求した。|こうつうひ|しつぼう|ながめ|やまみち|I claimed my train fare for the business trip as a travel expense from my company.
+n3-l56-v4|このバスは乗った時に（　）を先に払う仕組みだ。|うんちん|しゅくじつ|きほん|しんにゅうしゃいん|On this bus you pay the fare when you board.
+n3-l56-v5|事故による（　）で、車が一時間も動かなかった。|じゅうたい|はくぶつかん|しつぎょう|せんざい|Our car didn't move for an hour because of a traffic jam caused by an accident.
+n3-l56-v6|道を渡る時は、白い線のある（　）を使いましょう。|おうだんほどう|でんわばんごう|やりとり|きょうちょう|Use the crosswalk marked with white lines when crossing the road.
+n3-l56-v7|この道は車が多いから、必ず（　）を歩いてね。|ほどう|ツアー|たんじょう|かしだし|There's a lot of traffic on this road, so be sure to walk on the sidewalk.
+n3-l56-v8|ボールを追いかけて、子供が急に（　）に飛び出した。|しゃどう|かくご|しょくいん|ねんど|A child suddenly ran into the roadway after a ball.
+n3-l56-v9|駅の東口と西口は、線路の下を通る（　）でつながっている。|ちかどう|なるほど|しんじん|のこりもの|An underground passage beneath the tracks connects the station's east and west exits.
+n3-l56-v10|時間を短くするため、料金を払って（　）を走った。|こうそくどうろ|かいぬし|のうぎょう|かいせん|We paid to take the expressway to save time.
+n3-l56-v11|山道の急な（　）では、車のスピードを落としてください。|カーブ|こうずい|ちんぎん|ゆうじょう|Please slow down on sharp bends along the mountain road.
+n3-l56-v12|駅までずっと上りの（　）が続くので、歩くと疲れる。|さか|たいじょう|おかわり|あくしゅ|It's uphill all the way to the station, so walking there is tiring.
+n3-l56-v13|電車が山の中の長い（　）に入ると、窓の外が真っ暗になった。|トンネル|かいさつ|うんちん|きっぷ|It went pitch black outside the window when the train entered a long tunnel through the mountain.
+n3-l56-v14|大阪（　）へおいでの方は、三番線にお回りください。|ほうめん|きこく|まふゆ|かんどう|Passengers heading toward Osaka should proceed to platform three.
+n3-l56-v15|駅とは反対の（　）に歩いていたことに気づいた。|ほうこう|にんにく|しょうめいしょ|れいきん|I realized I was walking in the opposite direction from the station.
+n3-l56-v16|うちに来る時は、角の赤い郵便ポストを（　）にしてね。|めじるし|しんよう|せなか|ふうふ|When you come to my house, use the red mailbox on the corner as a landmark.
+n3-l56-v17|駅から会場までの（　）を、地図に矢印で書きこんだ。|みちじゅん|ふうみ|しょうみきげん|こづかい|I marked the route from the station to the venue with arrows on a map.
+n3-l56-v18|地図で二つの町の間の（　）を測ると、約十キロだった。|きょり|ささえ|りゅうがくさき|あい|I measured the distance between the two towns on a map and found it was about ten kilometers.
+n3-l56-v19|この道では時速三十キロ以下の（　）で走ってください。|そくど|きそ|いっぽう|こうがい|Please drive at a speed of thirty kilometers per hour or less on this road.
+n3-l56-v20|この橋を渡れる車の重さには（　）がある。|せいげん|しんよう|ちょうへん|じんせい|There's a limit on the weight of vehicles that can cross this bridge.
+n3-l56-v21|前の車を（　）時は、後ろから来る車にも注意しよう。|おいこす|しゃべる|さけぶ|ながされる|When passing the car ahead, watch out for vehicles coming from behind too.
+n3-l56-v22|店の前を（　）ところで、友達に名前を呼ばれた。|とおりすぎる|はれる|しゃべる|うらぎる|Just as I was passing the shop, a friend called my name.
+n3-l56-v23|工事中は、歩行者もこの道の（　）を禁止されている。|つうこう|けんせつ|やくわり|こうずい|Even pedestrians are prohibited from using this road during construction.
+n3-l56-v24|会社の近くに住み始めて、毎日の（　）が半分になった。|つうきんじかん|どうか|えいようし|しゅじゅつ|Moving near my office cut my daily commute in half.
+n3-l56-v25|橋が使えず、ずいぶん（　）をして川を渡った。|とおまわり|もじにゅうりょく|かたがた|さいちょうせん|The bridge was closed, so we made a long detour to cross the river.
+n3-l56-v26|この公園を通ると五分早く着くので、よくこの（　）を使う。|ちかみち|ちょうさ|ゆうぐれ|たいほ|I often take this shortcut through the park because it saves five minutes.
+n3-l56-v27|バスに（　）する際は、前のドアからお入りください。|じょうしゃ|うかがい|ろうどうしゃ|こうねつひ|Please use the front door when boarding the bus.
+n3-l56-v28|市役所へ行く方は、次の停留所で（　）してください。|げしゃ|そうしん|さんちょう|うちあわせ|Passengers going to city hall should get off at the next stop.
+n3-l56-v29|この電車なら、空港まで（　）なしで行ける。|のりかえ|こくせき|つうがく|きしゃかいけん|This train takes you to the airport without any transfers.
+n3-l56-v30|朝一番に駅を出る（　）に乗るため、五時に起きた。|しはつ|だんかい|いっぽう|ちょうせん|I got up at five to catch the first train of the morning.
+n3-l56-v31|夜遅くまで働いて（　）を逃し、タクシーで帰った。|しゅうでん|けんぶつ|さいばい|レジ|I worked so late that I missed the last train and took a taxi home.
+n3-l56-v32|各駅に止まる電車より、（　）の方が十五分早く着く。|かいそく|しんこん|きねんび|ふうけいが|The rapid train arrives fifteen minutes earlier than the train that stops at every station.
+n3-l56-v33|小さな駅にも全部止まるのは、（　）だけです。|かくえきていしゃ|さんこうしょ|はつばい|やど|Only local trains stop at every station, even the small ones.
+n3-l56-v34|この列車は五つの（　）がつながっていて、先頭は一号車だ。|しゃりょう|めいぶつ|ひしょち|えんそう|This train has five cars linked together, with car one at the front.
+n3-l56-v35|電車の（　）では、電話での会話をおひかえください。|しゃない|ひよう|たいおう|はきけ|Please refrain from talking on the phone inside the train.
+n3-l56-v36|バスはすでに（　）で、次の停留所では誰も乗れなかった。|まんいん|せいじん|ひっしゅう|セール|The bus was already full, so no one could board at the next stop.
+n3-l56-v37|朝の（　）では、身動きが取れないほど人が多い。|まんいんでんしゃ|じっか|すうじ|しょだな|The packed morning train is so crowded that I can barely move.
+n3-l56-v38|電車の（　）は、お年寄りや体の不自由な方にゆずろう。|ゆうせんせき|ねあがり|きゅうよ|しみん|Let's give up the priority seats on trains to older passengers and people with disabilities.
+n3-l56-v39|映画が始まる前に、自分の（　）の番号を確かめた。|ざせき|てくび|みずうみ|けいかく|I checked my seat number before the movie began.
+n3-l56-v40|必ず座りたいので、前もって新幹線の（　）を予約した。|していせき|ようけん|じょゆう|しあん|I booked a reserved seat on the bullet train in advance to make sure I could sit down.
+n3-l56-v41|席が決まっていない（　）なら、空いている所に座れる。|じゆうせき|せなか|げいじゅつ|ははおや|In the unreserved section, you can sit in any available seat.
+n3-l56-v42|駅の（　）にある店なら、外に出ずに買い物ができる。|こうない|ひじょうよう|あしくび|しあん|You can shop at stores inside the station without going outside.
+n3-l56-v43|カードを読み取り機に当てて、駅の（　）を通った。|かいさつ|たんとう|けんぶつ|じゅんい|I tapped my card on the reader and went through the station ticket gate.
+n3-l56-v44|切符を見せて入る（　）の前で、友達を待っている。|かいさつぐち|ちじょう|あきち|えがお|I'm waiting for a friend in front of the ticket gate where you show your ticket to enter.
+n3-l56-v45|特急に乗るには、普通の（　）のほかに特急券も必要だ。|じょうしゃけん|きのこ|しょほうせん|つかれ|To ride the limited express, you need a limited express ticket as well as a regular train ticket.
+n3-l56-v46|毎日同じ区間を通うので、三か月分の（　）を買った。|ていきけん|ネット|がいこくご|ちょうなん|I bought a three-month commuter pass because I travel the same route every day.
+n3-l56-v47|電車が通る（　）の上に、大きな木がたおれていた。|せんろ|ぶっし|じんじ|ソフトウェア|A large tree had fallen across the railway tracks.
+n3-l56-v48|電車を待つ間は、（　）の黄色い線の内側にいてください。|ホーム|しょざいち|てんちょう|せいせきひょう|Please stay behind the yellow line on the platform while waiting for the train.
+n3-l56-v49|バスの運転手は、最後の（　）が降りたのを確かめた。|じょうきゃく|しあん|せたい|サイト|The bus driver made sure the last passenger had gotten off.
+n3-l56-v50|子供のころから、電車を動かす（　）になるのが夢だった。|うんてんし|アドレス|しんぞう|きこう|Ever since childhood, I've dreamed of becoming a train driver.
+n3-l56-v51|列車を運転するのは運転士で、切符を調べるのは（　）だ。|しゃしょう|ふで|こてん|しょうひぜい|The driver operates the train, and the conductor checks tickets.
+n3-l56-v52|電車の（　）ベルが鳴ったので、急いで乗りこんだ。|はっしゃ|おまけ|みずうみ|れっとう|The train's departure bell rang, so I hurried aboard.
+n3-l56-v53|電車が十五分遅れたので、駅で（　）証明書をもらった。|ちえん|とうばん|きこう|ひざ|My train was fifteen minutes late, so I got a delay certificate at the station.
+n3-l56-v54|大雪のため、今日はすべての列車が（　）になった。|うんきゅう|うけとり|おないどし|がいこくじん|All trains were canceled today because of heavy snow.
+n3-l56-v55|強い風で飛行機が（　）になり、空港で朝まで過ごした。|けっこう|けんさく|だんかい|しぜんほご|My flight was canceled due to strong winds, so I spent the night at the airport.
+n3-l56-v56|駅の時計を見て、今の正確な（　）を確かめた。|じこく|ぶたい|しゅっさん|ぶんかさい|I checked the station clock for the exact time.
+n3-l56-v57|兄はヘルメットをかぶり、エンジンをかけて（　）にまたがった。|バイク|きんりん|ささえ|ひなんじょ|My brother put on his helmet, started the engine and straddled his motorcycle.
+n3-l56-v58|ここは（　）禁止なので、車を止めたまま買い物には行けない。|ちゅうしゃ|きゅうよ|せいちょう|たんとうしゃ|Parking is prohibited here, so you can't leave your car here while shopping.
+n3-l56-v59|駅前の（　）に自転車を預けて、電車に乗った。|ちゅうりんじょう|ひがえり|きょうそう|しょうらいぞう|I left my bicycle in the bike parking area by the station and boarded the train.
+n3-l56-v60|日本で医師として働くには、医師の（　）が必要だ。|めんきょ|さむけ|えいようし|きょうぎ|You need a medical license to work as a doctor in Japan.
+n3-l56-v61|車の（　）を取ったばかりなので、まだ一人で運転するのは不安だ。|うんてんめんきょ|すいぞくかん|かたがた|りょうしょう|I just got my driver's license, so I'm still nervous about driving alone.
+n3-l56-v62|車を右に曲げるため、両手で（　）を右に回した。|ハンドル|ざせき|きっぷ|ブレーキ|I turned the steering wheel to the right with both hands to turn the car right.
+n3-l56-v63|目の前に犬が飛び出してきたので、急いで（　）をふんだ。|ブレーキ|どうきょ|しゅくはくひ|せいぞう|A dog darted out in front of me, so I quickly stepped on the brake.
+n3-l56-v64|自転車の後ろの（　）から空気がぬけてしまった。|タイヤ|みんしゅく|ふごうかく|いどう|The air leaked out of the rear tire of my bicycle.
+n3-l56-v65|赤信号で進むのは交通規則に（　）する行為だ。|いはん|ひさいち|せんたくし|がいこくご|Going through a red light breaks traffic rules.
+n3-l56-v66|道路が（　）前に町を出ようと、朝早く出発した。|こむ|みなおす|ためす|えがく|We set off early in the morning to leave town before the roads got crowded.
+n3-l56-v67|車を車庫のかべに（　）ところだったが、ぎりぎりで止まれた。|ぶつける|かわかす|えらばれる|つとめる|I almost hit the garage wall with my car but managed to stop just in time.
+n3-l56-v68|急がないと、八時の電車に（　）かもしれない。|のりおくれる|えがく|あたためる|おそわる|If we don't hurry, we might miss the eight o'clock train.
+n3-l56-v69|空港まで父が車で（　）に来てくれることになった。|むかえ|ひとつがい|ひなん|ほうたい|My father has arranged to pick me up at the airport by car.
+n3-l56-v70|留学に出発する姉の（　）に、家族全員で空港へ行った。|みおくり|ふうけい|なつまつり|ぶかつ|Our whole family went to the airport to see my sister off when she left to study abroad.
+n3-l56-v71|空港まで乗り換えずに行ける（　）バスが便利だ。|ちょくつう|しんせい|としうえ|きょうちょう|The direct bus is convenient because it goes to the airport without a transfer.

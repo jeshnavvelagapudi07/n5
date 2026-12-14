@@ -6,9 +6,10 @@
    "pattern": "～ほど",
    "title": "to the point of",
    "formation": "V-plain / N + ほど",
-   "explanation": "Give a vivid comparison to express the intensity of a feeling or event.",
+   "explanation": "Use this to show how intense something is by describing a result or limit. Laughing until you lose your voice gives a vivid sense of how hard you laughed. Kurai often works too, especially in everyday conversation.",
    "notes": [
-    "A negative expression before ほど can show that something is beyond a limit."
+    "A negative expression before ほど can show that something is beyond a limit.",
+    "When the example before hodo is negative, the main clause can still be positive. This differs from comparing two things with a negative ending."
    ],
    "examples": [
     {
@@ -33,9 +34,10 @@
    "pattern": "～しかない",
    "title": "have no other choice",
    "formation": "V-dict + しかない",
-   "explanation": "Present the only remaining course of action after considering alternatives.",
+   "explanation": "Use this when you see only one possible course of action. A full theater may leave you no choice but to wait for the next show. Beki da expresses what you think is right, even if other options exist.",
    "notes": [
-    "With a noun, しか followed by a negative instead limits the quantity."
+    "With a noun, しか followed by a negative instead limits the quantity.",
+    "Use the dictionary form before shika nai. The final negative rules out other choices, so the action itself stays positive."
    ],
    "examples": [
     {
@@ -60,9 +62,10 @@
    "pattern": "～こそ",
    "title": "this very one",
    "formation": "N (+ particle) + こそ",
-   "explanation": "Single out one time, person or thing with special emphasis.",
+   "explanation": "Use this to emphasize exactly who, what or when you mean. After missing a festival several times, you might stress that this year is finally the year. Wa introduces a topic more neutrally.",
    "notes": [
-    "今度こそ expresses determination after a previous disappointment."
+    "今度こそ expresses determination after a previous disappointment.",
+    "Avoid adding koso to every topic for emphasis. The listener should be able to tell what contrast or special importance you have in mind."
    ],
    "examples": [
     {
@@ -87,9 +90,10 @@
    "pattern": "～てばかりいる",
    "title": "do little else",
    "formation": "V-て + ばかりいる",
-   "explanation": "Point out that someone spends too much time doing one thing.",
+   "explanation": "Use this when someone spends too much time doing the same thing. It can sound as though other important activities are being neglected. An ordinary ongoing form simply describes what someone is doing.",
    "notes": [
-    "This often conveys criticism or regret."
+    "This often conveys criticism or regret.",
+    "Keep the verb in its te form. A past verb followed by bakari usually means something has just happened."
    ],
    "examples": [
     {
@@ -114,9 +118,10 @@
    "pattern": "～なんか",
    "title": "downplay an example",
    "formation": "N + なんか",
-   "explanation": "Present something casually as an example or play down its importance.",
+   "explanation": "Use this in casual speech to suggest one example among several possibilities. Suggesting a movie this way leaves room for other ideas. Nado gives a similar example in more formal language.",
    "notes": [
-    "About another person, なんか can sound dismissive."
+    "About another person, なんか can sound dismissive.",
+    "When making a friendly suggestion, keep the rest of the sentence inviting. A negative comment after nanka can make the example sound worthless."
    ],
    "examples": [
     {
@@ -141,9 +146,10 @@
    "pattern": "～というより",
    "title": "more like",
    "formation": "plain clause / N + というより",
-   "explanation": "Replace a first description with one you think is more accurate.",
+   "explanation": "Use this when you want to replace a first description with one that fits better. You might call a friendly match more of a practice session than a real game. Unlike a simple comparison, you are choosing the most accurate label.",
    "notes": [
-    "むしろ can introduce the better description."
+    "むしろ can introduce the better description.",
+    "Put the less accurate description first. Reversing the order changes which description you favor."
    ],
    "examples": [
     {

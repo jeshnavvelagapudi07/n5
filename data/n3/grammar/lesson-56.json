@@ -6,9 +6,10 @@
    "pattern": "～たとたんに",
    "title": "the instant something happens",
    "formation": "V-た + とたんに",
-   "explanation": "A sudden, unexpected event follows immediately after the first action.",
+   "explanation": "Use this when something happens the instant another action ends. Often the second event catches you by surprise, like rain starting just as you step off a train. A simple “after” leaves room for a longer delay.",
    "notes": [
-    "に can be dropped. A planned instruction rarely follows."
+    "に can be dropped. A planned instruction rarely follows.",
+    "Put the first verb in the past form even if you are focusing on how quickly the second event happened."
    ],
    "examples": [
     {
@@ -33,9 +34,10 @@
    "pattern": "～と同時に",
    "title": "at exactly the same time",
    "formation": "V-dict / N + と同時に",
-   "explanation": "Two events coincide. Neither has to cause the other.",
+   "explanation": "Use this for two events that happen at the same time. For example, a car can start moving at the exact moment the light changes. Unlike ta totan ni, this expression works even when both events are planned.",
    "notes": [
-    "Keep the first verb in dictionary form even in a past story."
+    "Keep the first verb in dictionary form even in a past story.",
+    "After a noun, attach to douji ni directly. Do not insert no between the noun and to."
    ],
    "examples": [
     {
@@ -60,9 +62,10 @@
    "pattern": "～ところに",
    "title": "just at that moment",
    "formation": "V-dict / V-ている / V-た + ところに",
-   "explanation": "Describe an action in progress or at a boundary when someone arrives or something intervenes.",
+   "explanation": "Use this to set the scene when someone arrives or something happens at just the right or wrong moment. You may be about to start, in the middle of something or just finished. The focus is on the timing of the new event, while saichuu ni specifically means in the middle.",
    "notes": [
-    "The form before ところ tells you whether the action has started or ended."
+    "The form before ところ tells you whether the action has started or ended.",
+    "A dictionary form here usually means you are just about to act. Use the ongoing form if the action has already begun."
    ],
    "examples": [
     {
@@ -87,9 +90,10 @@
    "pattern": "～最中に",
    "title": "right in the middle of",
    "formation": "V-ている / N + の + 最中に",
-   "explanation": "An interruption happens while the first activity is in full swing.",
+   "explanation": "Use this when something happens right in the middle of an activity. It often draws attention to an interruption, such as a call during a drive. Aida ni covers any point within a period and places less emphasis on being busy at that moment.",
    "notes": [
-    "Read 最中 here as さいちゅう."
+    "Read 最中 here as さいちゅう.",
+    "Use the ongoing form of a verb before saichuu. A completed action cannot provide the ongoing scene you need here."
    ],
    "examples": [
     {
@@ -114,9 +118,10 @@
    "pattern": "～おかげで",
    "title": "thanks to",
    "formation": "V-plain / i-adj / na-adj + な / N + の + おかげで",
-   "explanation": "Credit a person or circumstance for a good outcome.",
+   "explanation": "Use this to give credit for a good result. You can thank a person or mention a helpful condition, like clear weather. For a neutral explanation of cause, kara or node is often enough.",
    "notes": [
-    "おかげさまで acknowledges someone's help politely."
+    "おかげさまで acknowledges someone's help politely.",
+    "Using this for a bad outcome can sound sarcastic. Choose sei de if you mean to blame the cause directly."
    ],
    "examples": [
     {
@@ -141,9 +146,10 @@
    "pattern": "～せいで",
    "title": "because of a problem",
    "formation": "V-plain / i-adj / na-adj + な / N + の + せいで",
-   "explanation": "Blame a person or situation for an unwanted result.",
+   "explanation": "Use this to blame someone or something for a bad result. It can express frustration even when the cause is something like traffic. Node sounds more neutral when you just want to explain a delay.",
    "notes": [
-    "せいか suggests a possible cause when you are unsure."
+    "せいか suggests a possible cause when you are unsure.",
+    "Be careful when naming a person. This wording may sound like an accusation even if you only meant to explain what happened."
    ],
    "examples": [
     {

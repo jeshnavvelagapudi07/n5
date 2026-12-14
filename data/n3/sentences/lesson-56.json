@@ -5,7 +5,7 @@
   {
    "id": "s-n3-l56-v1",
    "word": "n3-l56-v1",
-   "q": "でんしゃなどの（　）をつかう。",
+   "q": "この島にはバス以外に公共の（　）がない。",
    "choices": [
     "こうつうきかん",
     "きぎょう",
@@ -13,12 +13,12 @@
     "しんゆう"
    ],
    "answer": 0,
-   "en": "こうつうきかん (koutsuukikan) — (means of) transportation; transport; transportation facilities"
+   "en": "Buses are the only public transportation on this island."
   },
   {
    "id": "s-n3-l56-v2",
    "word": "n3-l56-v2",
-   "q": "（　）のバスにのる。",
+   "q": "公園や図書館など、（　）の場所ではマナーを守ろう。",
    "choices": [
     "こうきょう",
     "ちゅうしゃ",
@@ -26,12 +26,12 @@
     "こよう"
    ],
    "answer": 0,
-   "en": "こうきょう (koukyou) — public (facilities, service, etc.); communal"
+   "en": "Let's be considerate in public places like parks and libraries."
   },
   {
    "id": "s-n3-l56-v3",
    "word": "n3-l56-v3",
-   "q": "かいしゃが（　）をはらう。",
+   "q": "出張にかかった電車代は、会社に（　）として請求した。",
    "choices": [
     "こうつうひ",
     "しつぼう",
@@ -39,12 +39,12 @@
     "やまみち"
    ],
    "answer": 0,
-   "en": "こうつうひ (koutsuuhi) — traveling expenses; travelling expenses; carfare"
+   "en": "I claimed my train fare for the business trip as a travel expense from my company."
   },
   {
    "id": "s-n3-l56-v4",
    "word": "n3-l56-v4",
-   "q": "バスの（　）をはらう。",
+   "q": "このバスは乗った時に（　）を先に払う仕組みだ。",
    "choices": [
     "うんちん",
     "しゅくじつ",
@@ -52,12 +52,12 @@
     "しんにゅうしゃいん"
    ],
    "answer": 0,
-   "en": "うんちん (unchin) — (passenger) fare"
+   "en": "On this bus you pay the fare when you board."
   },
   {
    "id": "s-n3-l56-v5",
    "word": "n3-l56-v5",
-   "q": "（　）のせいでおくれた。",
+   "q": "事故による（　）で、車が一時間も動かなかった。",
    "choices": [
     "じゅうたい",
     "はくぶつかん",
@@ -65,12 +65,12 @@
     "せんざい"
    ],
    "answer": 0,
-   "en": "I was late because of traffic."
+   "en": "Our car didn't move for an hour because of a traffic jam caused by an accident."
   },
   {
    "id": "s-n3-l56-v6",
    "word": "n3-l56-v6",
-   "q": "（　）をわたる。",
+   "q": "道を渡る時は、白い線のある（　）を使いましょう。",
    "choices": [
     "おうだんほどう",
     "でんわばんごう",
@@ -78,12 +78,12 @@
     "きょうちょう"
    ],
    "answer": 0,
-   "en": "おうだんほどう (oudanhodou) — pedestrian crossing; crosswalk"
+   "en": "Use the crosswalk marked with white lines when crossing the road."
   },
   {
    "id": "s-n3-l56-v7",
    "word": "n3-l56-v7",
-   "q": "ひとは（　）をあるく。",
+   "q": "この道は車が多いから、必ず（　）を歩いてね。",
    "choices": [
     "ほどう",
     "ツアー",
@@ -91,12 +91,12 @@
     "かしだし"
    ],
    "answer": 0,
-   "en": "ほどう (hodou) — footpath; walkway; sidewalk"
+   "en": "There's a lot of traffic on this road, so be sure to walk on the sidewalk."
   },
   {
    "id": "s-n3-l56-v8",
    "word": "n3-l56-v8",
-   "q": "くるまは（　）をはしる。",
+   "q": "ボールを追いかけて、子供が急に（　）に飛び出した。",
    "choices": [
     "しゃどう",
     "かくご",
@@ -104,12 +104,12 @@
     "ねんど"
    ],
    "answer": 0,
-   "en": "しゃどう (shadou) — roadway; road; carriageway"
+   "en": "A child suddenly ran into the roadway after a ball."
   },
   {
    "id": "s-n3-l56-v9",
    "word": "n3-l56-v9",
-   "q": "（　）をとおってえきにでる。",
+   "q": "駅の東口と西口は、線路の下を通る（　）でつながっている。",
    "choices": [
     "ちかどう",
     "なるほど",
@@ -117,12 +117,12 @@
     "のこりもの"
    ],
    "answer": 0,
-   "en": "ちかどう (chikadou) — subterranean tunnel"
+   "en": "An underground passage beneath the tracks connects the station's east and west exits."
   },
   {
    "id": "s-n3-l56-v10",
    "word": "n3-l56-v10",
-   "q": "（　）でとおくにいく。",
+   "q": "時間を短くするため、料金を払って（　）を走った。",
    "choices": [
     "こうそくどうろ",
     "かいぬし",
@@ -130,12 +130,12 @@
     "かいせん"
    ],
    "answer": 0,
-   "en": "こうそくどうろ (kousokudouro) — highway; freeway; expressway"
+   "en": "We paid to take the expressway to save time."
   },
   {
    "id": "s-n3-l56-v11",
    "word": "n3-l56-v11",
-   "q": "きゅうな（　）でげんそくする。",
+   "q": "山道の急な（　）では、車のスピードを落としてください。",
    "choices": [
     "カーブ",
     "こうずい",
@@ -143,12 +143,12 @@
     "ゆうじょう"
    ],
    "answer": 0,
-   "en": "カーブ (kaabu) — curve; turn; bend"
+   "en": "Please slow down on sharp bends along the mountain road."
   },
   {
    "id": "s-n3-l56-v12",
    "word": "n3-l56-v12",
-   "q": "きゅうな（　）をのぼる。",
+   "q": "駅までずっと上りの（　）が続くので、歩くと疲れる。",
    "choices": [
     "さか",
     "たいじょう",
@@ -156,25 +156,25 @@
     "あくしゅ"
    ],
    "answer": 0,
-   "en": "さか (saka) — slope; incline; hill"
+   "en": "It's uphill all the way to the station, so walking there is tiring."
   },
   {
    "id": "s-n3-l56-v13",
    "word": "n3-l56-v13",
-   "q": "やまの（　）をぬける。",
+   "q": "電車が山の中の長い（　）に入ると、窓の外が真っ暗になった。",
    "choices": [
     "トンネル",
-    "しゃかいじん",
-    "しょうてんがい",
-    "しんこきゅう"
+    "かいさつ",
+    "うんちん",
+    "きっぷ"
    ],
    "answer": 0,
-   "en": "トンネル (tonneru) — tunnel"
+   "en": "It went pitch black outside the window when the train entered a long tunnel through the mountain."
   },
   {
    "id": "s-n3-l56-v14",
    "word": "n3-l56-v14",
-   "q": "とうきょう（　）のでんしゃにのる。",
+   "q": "大阪（　）へおいでの方は、三番線にお回りください。",
    "choices": [
     "ほうめん",
     "きこく",
@@ -182,12 +182,12 @@
     "かんどう"
    ],
    "answer": 0,
-   "en": "ほうめん (houmen) — direction; district; area"
+   "en": "Passengers heading toward Osaka should proceed to platform three."
   },
   {
    "id": "s-n3-l56-v15",
    "word": "n3-l56-v15",
-   "q": "すすむ（　）をかえる。",
+   "q": "駅とは反対の（　）に歩いていたことに気づいた。",
    "choices": [
     "ほうこう",
     "にんにく",
@@ -195,12 +195,12 @@
     "れいきん"
    ],
    "answer": 0,
-   "en": "ほうこう (houkou) — direction; orientation; bearing"
+   "en": "I realized I was walking in the opposite direction from the station."
   },
   {
    "id": "s-n3-l56-v16",
    "word": "n3-l56-v16",
-   "q": "あかいかんばんが（　）だ。",
+   "q": "うちに来る時は、角の赤い郵便ポストを（　）にしてね。",
    "choices": [
     "めじるし",
     "しんよう",
@@ -208,12 +208,12 @@
     "ふうふ"
    ],
    "answer": 0,
-   "en": "めじるし (mejirushi) — mark (for quick identification or recognition); sign"
+   "en": "When you come to my house, use the red mailbox on the corner as a landmark."
   },
   {
    "id": "s-n3-l56-v17",
    "word": "n3-l56-v17",
-   "q": "えきまでの（　）をきく。",
+   "q": "駅から会場までの（　）を、地図に矢印で書きこんだ。",
    "choices": [
     "みちじゅん",
     "ふうみ",
@@ -221,12 +221,12 @@
     "こづかい"
    ],
    "answer": 0,
-   "en": "みちじゅん (michijun) — route; way; course"
+   "en": "I marked the route from the station to the venue with arrows on a map."
   },
   {
    "id": "s-n3-l56-v18",
    "word": "n3-l56-v18",
-   "q": "はしった（　）をはかる。",
+   "q": "地図で二つの町の間の（　）を測ると、約十キロだった。",
    "choices": [
     "きょり",
     "ささえ",
@@ -234,12 +234,12 @@
     "あい"
    ],
    "answer": 0,
-   "en": "きょり (kyori) — distance; range; interval"
+   "en": "I measured the distance between the two towns on a map and found it was about ten kilometers."
   },
   {
    "id": "s-n3-l56-v19",
    "word": "n3-l56-v19",
-   "q": "くるまの（　）をおとす。",
+   "q": "この道では時速三十キロ以下の（　）で走ってください。",
    "choices": [
     "そくど",
     "きそ",
@@ -247,12 +247,12 @@
     "こうがい"
    ],
    "answer": 0,
-   "en": "そくど (sokudo) — speed; velocity; pace"
+   "en": "Please drive at a speed of thirty kilometers per hour or less on this road."
   },
   {
    "id": "s-n3-l56-v20",
    "word": "n3-l56-v20",
-   "q": "じかんを（　）する。",
+   "q": "この橋を渡れる車の重さには（　）がある。",
    "choices": [
     "せいげん",
     "しんよう",
@@ -260,12 +260,12 @@
     "じんせい"
    ],
    "answer": 0,
-   "en": "せいげん (seigen) — restriction; restraint; limitation"
+   "en": "There's a limit on the weight of vehicles that can cross this bridge."
   },
   {
    "id": "s-n3-l56-v21",
    "word": "n3-l56-v21",
-   "q": "まえのくるまを（　）。",
+   "q": "前の車を（　）時は、後ろから来る車にも注意しよう。",
    "choices": [
     "おいこす",
     "しゃべる",
@@ -273,12 +273,12 @@
     "ながされる"
    ],
    "answer": 0,
-   "en": "おいこす (oikosu) — to pass (e.g. car); to overtake"
+   "en": "When passing the car ahead, watch out for vehicles coming from behind too."
   },
   {
    "id": "s-n3-l56-v22",
    "word": "n3-l56-v22",
-   "q": "えきを（　）。",
+   "q": "店の前を（　）ところで、友達に名前を呼ばれた。",
    "choices": [
     "とおりすぎる",
     "はれる",
@@ -286,12 +286,12 @@
     "うらぎる"
    ],
    "answer": 0,
-   "en": "とおりすぎる (toorisugiru) — to go past; to pass; to pass by"
+   "en": "Just as I was passing the shop, a friend called my name."
   },
   {
    "id": "s-n3-l56-v23",
    "word": "n3-l56-v23",
-   "q": "くるまの（　）をきんしする。",
+   "q": "工事中は、歩行者もこの道の（　）を禁止されている。",
    "choices": [
     "つうこう",
     "けんせつ",
@@ -299,12 +299,12 @@
     "こうずい"
    ],
    "answer": 0,
-   "en": "つうこう (tsuukou) — passage (of people or vehicles); passing (through); traffic"
+   "en": "Even pedestrians are prohibited from using this road during construction."
   },
   {
    "id": "s-n3-l56-v24",
    "word": "n3-l56-v24",
-   "q": "（　）はかたみちいちじかんだ。",
+   "q": "会社の近くに住み始めて、毎日の（　）が半分になった。",
    "choices": [
     "つうきんじかん",
     "どうか",
@@ -312,12 +312,12 @@
     "しゅじゅつ"
    ],
    "answer": 0,
-   "en": "つうきんじかん (tsuukinjikan) — commuting time"
+   "en": "Moving near my office cut my daily commute in half."
   },
   {
    "id": "s-n3-l56-v25",
    "word": "n3-l56-v25",
-   "q": "こうじで（　）する。",
+   "q": "橋が使えず、ずいぶん（　）をして川を渡った。",
    "choices": [
     "とおまわり",
     "もじにゅうりょく",
@@ -325,12 +325,12 @@
     "さいちょうせん"
    ],
    "answer": 0,
-   "en": "とおまわり (toomawari) — detour; roundabout way"
+   "en": "The bridge was closed, so we made a long detour to cross the river."
   },
   {
    "id": "s-n3-l56-v26",
    "word": "n3-l56-v26",
-   "q": "（　）をとおっていそぐ。",
+   "q": "この公園を通ると五分早く着くので、よくこの（　）を使う。",
    "choices": [
     "ちかみち",
     "ちょうさ",
@@ -338,12 +338,12 @@
     "たいほ"
    ],
    "answer": 0,
-   "en": "ちかみち (chikamichi) — shorter way; shortcut"
+   "en": "I often take this shortcut through the park because it saves five minutes."
   },
   {
    "id": "s-n3-l56-v27",
    "word": "n3-l56-v27",
-   "q": "でんしゃに（　）する。",
+   "q": "バスに（　）する際は、前のドアからお入りください。",
    "choices": [
     "じょうしゃ",
     "うかがい",
@@ -351,12 +351,12 @@
     "こうねつひ"
    ],
    "answer": 0,
-   "en": "じょうしゃ (jousha) — boarding (a train, bus, etc.); getting into (e.g. a taxi)"
+   "en": "Please use the front door when boarding the bus."
   },
   {
    "id": "s-n3-l56-v28",
    "word": "n3-l56-v28",
-   "q": "つぎのえきで（　）する。",
+   "q": "市役所へ行く方は、次の停留所で（　）してください。",
    "choices": [
     "げしゃ",
     "そうしん",
@@ -364,12 +364,12 @@
     "うちあわせ"
    ],
    "answer": 0,
-   "en": "げしゃ (gesha) — alighting (from a train, bus, etc.); getting off; getting out (of a car)"
+   "en": "Passengers going to city hall should get off at the next stop."
   },
   {
    "id": "s-n3-l56-v29",
    "word": "n3-l56-v29",
-   "q": "バスに（　）がひつようだ。",
+   "q": "この電車なら、空港まで（　）なしで行ける。",
    "choices": [
     "のりかえ",
     "こくせき",
@@ -377,12 +377,12 @@
     "きしゃかいけん"
    ],
    "answer": 0,
-   "en": "のりかえ (norikae) — transfer (trains, buses, etc.); change; connection"
+   "en": "This train takes you to the airport without any transfers."
   },
   {
    "id": "s-n3-l56-v30",
    "word": "n3-l56-v30",
-   "q": "あさの（　）にのる。",
+   "q": "朝一番に駅を出る（　）に乗るため、五時に起きた。",
    "choices": [
     "しはつ",
     "だんかい",
@@ -390,12 +390,12 @@
     "ちょうせん"
    ],
    "answer": 0,
-   "en": "しはつ (shihatsu) — first departure (of the day); first train; first bus"
+   "en": "I got up at five to catch the first train of the morning."
   },
   {
    "id": "s-n3-l56-v31",
    "word": "n3-l56-v31",
-   "q": "よるの（　）にまにあう。",
+   "q": "夜遅くまで働いて（　）を逃し、タクシーで帰った。",
    "choices": [
     "しゅうでん",
     "けんぶつ",
@@ -403,12 +403,12 @@
     "レジ"
    ],
    "answer": 0,
-   "en": "しゅうでん (shuuden) — last train (of the day)"
+   "en": "I worked so late that I missed the last train and took a taxi home."
   },
   {
    "id": "s-n3-l56-v32",
    "word": "n3-l56-v32",
-   "q": "（　）はちいさなえきをつうかする。",
+   "q": "各駅に止まる電車より、（　）の方が十五分早く着く。",
    "choices": [
     "かいそく",
     "しんこん",
@@ -416,12 +416,12 @@
     "ふうけいが"
    ],
    "answer": 0,
-   "en": "かいそく (kaisoku) — high speed; rapidity"
+   "en": "The rapid train arrives fifteen minutes earlier than the train that stops at every station."
   },
   {
    "id": "s-n3-l56-v33",
    "word": "n3-l56-v33",
-   "q": "（　）はすべてのえきにとまる。",
+   "q": "小さな駅にも全部止まるのは、（　）だけです。",
    "choices": [
     "かくえきていしゃ",
     "さんこうしょ",
@@ -429,12 +429,12 @@
     "やど"
    ],
    "answer": 0,
-   "en": "かくえきていしゃ (kakuekiteisha) — train that stops at every station; local train"
+   "en": "Only local trains stop at every station, even the small ones."
   },
   {
    "id": "s-n3-l56-v34",
    "word": "n3-l56-v34",
-   "q": "せんとうの（　）にのる。",
+   "q": "この列車は五つの（　）がつながっていて、先頭は一号車だ。",
    "choices": [
     "しゃりょう",
     "めいぶつ",
@@ -442,12 +442,12 @@
     "えんそう"
    ],
    "answer": 0,
-   "en": "しゃりょう (sharyou) — (wheeled) vehicle; car; (railroad) car"
+   "en": "This train has five cars linked together, with car one at the front."
   },
   {
    "id": "s-n3-l56-v35",
    "word": "n3-l56-v35",
-   "q": "（　）でのつうわをひかえる。",
+   "q": "電車の（　）では、電話での会話をおひかえください。",
    "choices": [
     "しゃない",
     "ひよう",
@@ -455,12 +455,12 @@
     "はきけ"
    ],
    "answer": 0,
-   "en": "しゃない (shanai) — inside a car (train, bus, etc.)"
+   "en": "Please refrain from talking on the phone inside the train."
   },
   {
    "id": "s-n3-l56-v36",
    "word": "n3-l56-v36",
-   "q": "バスは（　）だ。",
+   "q": "バスはすでに（　）で、次の停留所では誰も乗れなかった。",
    "choices": [
     "まんいん",
     "せいじん",
@@ -468,12 +468,12 @@
     "セール"
    ],
    "answer": 0,
-   "en": "まんいん (man'in) — full house; no vacancy; sold out"
+   "en": "The bus was already full, so no one could board at the next stop."
   },
   {
    "id": "s-n3-l56-v37",
    "word": "n3-l56-v37",
-   "q": "あさの（　）にのる。",
+   "q": "朝の（　）では、身動きが取れないほど人が多い。",
    "choices": [
     "まんいんでんしゃ",
     "じっか",
@@ -481,12 +481,12 @@
     "しょだな"
    ],
    "answer": 0,
-   "en": "まんいんでんしゃ (man'indensha) — crowded train"
+   "en": "The packed morning train is so crowded that I can barely move."
   },
   {
    "id": "s-n3-l56-v38",
    "word": "n3-l56-v38",
-   "q": "（　）をおとしよりにゆずる。",
+   "q": "電車の（　）は、お年寄りや体の不自由な方にゆずろう。",
    "choices": [
     "ゆうせんせき",
     "ねあがり",
@@ -494,12 +494,12 @@
     "しみん"
    ],
    "answer": 0,
-   "en": "ゆうせんせき (yuusenseki) — priority seat; courtesy seat; seat provided in trains, buses, etc. for the use of the disabled, young children, the elderly, pregnant women, etc."
+   "en": "Let's give up the priority seats on trains to older passengers and people with disabilities."
   },
   {
    "id": "s-n3-l56-v39",
    "word": "n3-l56-v39",
-   "q": "まどがわの（　）にすわる。",
+   "q": "映画が始まる前に、自分の（　）の番号を確かめた。",
    "choices": [
     "ざせき",
     "てくび",
@@ -507,12 +507,12 @@
     "けいかく"
    ],
    "answer": 0,
-   "en": "ざせき (zaseki) — seat (esp. in public places or places with assigned seating); seating"
+   "en": "I checked my seat number before the movie began."
   },
   {
    "id": "s-n3-l56-v40",
    "word": "n3-l56-v40",
-   "q": "（　）をよやくする。",
+   "q": "必ず座りたいので、前もって新幹線の（　）を予約した。",
    "choices": [
     "していせき",
     "ようけん",
@@ -520,12 +520,12 @@
     "しあん"
    ],
    "answer": 0,
-   "en": "していせき (shiteiseki) — reserved seat"
+   "en": "I booked a reserved seat on the bullet train in advance to make sure I could sit down."
   },
   {
    "id": "s-n3-l56-v41",
    "word": "n3-l56-v41",
-   "q": "よやくなしで（　）にすわる。",
+   "q": "席が決まっていない（　）なら、空いている所に座れる。",
    "choices": [
     "じゆうせき",
     "せなか",
@@ -533,12 +533,12 @@
     "ははおや"
    ],
    "answer": 0,
-   "en": "じゆうせき (jiyuuseki) — unreserved seat; non-reserved seat"
+   "en": "In the unreserved section, you can sit in any available seat."
   },
   {
    "id": "s-n3-l56-v42",
    "word": "n3-l56-v42",
-   "q": "えきの（　）をあるく。",
+   "q": "駅の（　）にある店なら、外に出ずに買い物ができる。",
    "choices": [
     "こうない",
     "ひじょうよう",
@@ -546,12 +546,12 @@
     "しあん"
    ],
    "answer": 0,
-   "en": "こうない (kounai) — premises; grounds; campus"
+   "en": "You can shop at stores inside the station without going outside."
   },
   {
    "id": "s-n3-l56-v43",
    "word": "n3-l56-v43",
-   "q": "きっぷをいれて（　）をとおる。",
+   "q": "カードを読み取り機に当てて、駅の（　）を通った。",
    "choices": [
     "かいさつ",
     "たんとう",
@@ -559,12 +559,12 @@
     "じゅんい"
    ],
    "answer": 0,
-   "en": "かいさつ (kaisatsu) — examination of tickets"
+   "en": "I tapped my card on the reader and went through the station ticket gate."
   },
   {
    "id": "s-n3-l56-v44",
    "word": "n3-l56-v44",
-   "q": "えきの（　）でまつ。",
+   "q": "切符を見せて入る（　）の前で、友達を待っている。",
    "choices": [
     "かいさつぐち",
     "ちじょう",
@@ -572,12 +572,12 @@
     "えがお"
    ],
    "answer": 0,
-   "en": "かいさつぐち (kaisatsuguchi) — ticket barrier; ticket gate; wicket"
+   "en": "I'm waiting for a friend in front of the ticket gate where you show your ticket to enter."
   },
   {
    "id": "s-n3-l56-v45",
    "word": "n3-l56-v45",
-   "q": "（　）をけんばいきでかう。",
+   "q": "特急に乗るには、普通の（　）のほかに特急券も必要だ。",
    "choices": [
     "じょうしゃけん",
     "きのこ",
@@ -585,12 +585,12 @@
     "つかれ"
    ],
    "answer": 0,
-   "en": "じょうしゃけん (joushaken) — ticket (for bus, train, etc.); passenger ticket"
+   "en": "To ride the limited express, you need a limited express ticket as well as a regular train ticket."
   },
   {
    "id": "s-n3-l56-v46",
    "word": "n3-l56-v46",
-   "q": "つうきんようの（　）をこうしんする。",
+   "q": "毎日同じ区間を通うので、三か月分の（　）を買った。",
    "choices": [
     "ていきけん",
     "ネット",
@@ -598,12 +598,12 @@
     "ちょうなん"
    ],
    "answer": 0,
-   "en": "ていきけん (teikiken) — commuter pass; season ticket"
+   "en": "I bought a three-month commuter pass because I travel the same route every day."
   },
   {
    "id": "s-n3-l56-v47",
    "word": "n3-l56-v47",
-   "q": "でんしゃが（　）をはしる。",
+   "q": "電車が通る（　）の上に、大きな木がたおれていた。",
    "choices": [
     "せんろ",
     "ぶっし",
@@ -611,12 +611,12 @@
     "ソフトウェア"
    ],
    "answer": 0,
-   "en": "せんろ (senro) — railway track; railway line; railroad"
+   "en": "A large tree had fallen across the railway tracks."
   },
   {
    "id": "s-n3-l56-v48",
    "word": "n3-l56-v48",
-   "q": "えきの（　）ででんしゃをまつ。",
+   "q": "電車を待つ間は、（　）の黄色い線の内側にいてください。",
    "choices": [
     "ホーム",
     "しょざいち",
@@ -624,12 +624,12 @@
     "せいせきひょう"
    ],
    "answer": 0,
-   "en": "ホーム (hoomu) — platform"
+   "en": "Please stay behind the yellow line on the platform while waiting for the train."
   },
   {
    "id": "s-n3-l56-v49",
    "word": "n3-l56-v49",
-   "q": "（　）がでんしゃをおりる。",
+   "q": "バスの運転手は、最後の（　）が降りたのを確かめた。",
    "choices": [
     "じょうきゃく",
     "しあん",
@@ -637,12 +637,12 @@
     "サイト"
    ],
    "answer": 0,
-   "en": "じょうきゃく (joukyaku) — passenger"
+   "en": "The bus driver made sure the last passenger had gotten off."
   },
   {
    "id": "s-n3-l56-v50",
    "word": "n3-l56-v50",
-   "q": "（　）がでんしゃをうんてんする。",
+   "q": "子供のころから、電車を動かす（　）になるのが夢だった。",
    "choices": [
     "うんてんし",
     "アドレス",
@@ -650,12 +650,12 @@
     "きこう"
    ],
    "answer": 0,
-   "en": "うんてんし (untenshi) — (professional) driver (of a taxi, train, etc.); motorman"
+   "en": "Ever since childhood, I've dreamed of becoming a train driver."
   },
   {
    "id": "s-n3-l56-v51",
    "word": "n3-l56-v51",
-   "q": "（　）がきっぷをしらべる。",
+   "q": "列車を運転するのは運転士で、切符を調べるのは（　）だ。",
    "choices": [
     "しゃしょう",
     "ふで",
@@ -663,12 +663,12 @@
     "しょうひぜい"
    ],
    "answer": 0,
-   "en": "しゃしょう (shashou) — (train) conductor"
+   "en": "The driver operates the train, and the conductor checks tickets."
   },
   {
    "id": "s-n3-l56-v52",
    "word": "n3-l56-v52",
-   "q": "れっしゃが（　）する。",
+   "q": "電車の（　）ベルが鳴ったので、急いで乗りこんだ。",
    "choices": [
     "はっしゃ",
     "おまけ",
@@ -676,12 +676,12 @@
     "れっとう"
    ],
    "answer": 0,
-   "en": "はっしゃ (hassha) — departure (of a train, car, etc.); starting; leaving"
+   "en": "The train's departure bell rang, so I hurried aboard."
   },
   {
    "id": "s-n3-l56-v53",
    "word": "n3-l56-v53",
-   "q": "ゆきででんしゃが（　）する。",
+   "q": "電車が十五分遅れたので、駅で（　）証明書をもらった。",
    "choices": [
     "ちえん",
     "とうばん",
@@ -689,12 +689,12 @@
     "ひざ"
    ],
    "answer": 0,
-   "en": "ちえん (chien) — delay; latency"
+   "en": "My train was fifteen minutes late, so I got a delay certificate at the station."
   },
   {
    "id": "s-n3-l56-v54",
    "word": "n3-l56-v54",
-   "q": "たいふうでれっしゃが（　）になる。",
+   "q": "大雪のため、今日はすべての列車が（　）になった。",
    "choices": [
     "うんきゅう",
     "うけとり",
@@ -702,12 +702,12 @@
     "がいこくじん"
    ],
    "answer": 0,
-   "en": "うんきゅう (unkyuu) — suspension (of a transportation service); cancellation; stoppage"
+   "en": "All trains were canceled today because of heavy snow."
   },
   {
    "id": "s-n3-l56-v55",
    "word": "n3-l56-v55",
-   "q": "ひこうきが（　）になる。",
+   "q": "強い風で飛行機が（　）になり、空港で朝まで過ごした。",
    "choices": [
     "けっこう",
     "けんさく",
@@ -715,12 +715,12 @@
     "しぜんほご"
    ],
    "answer": 0,
-   "en": "けっこう (kekkou) — cancellation (of a flight or sea voyage)"
+   "en": "My flight was canceled due to strong winds, so I spent the night at the airport."
   },
   {
    "id": "s-n3-l56-v56",
    "word": "n3-l56-v56",
-   "q": "とうちゃくの（　）をしらべる。",
+   "q": "駅の時計を見て、今の正確な（　）を確かめた。",
    "choices": [
     "じこく",
     "ぶたい",
@@ -728,12 +728,12 @@
     "ぶんかさい"
    ],
    "answer": 0,
-   "en": "じこく (jikoku) — time; (the) hour"
+   "en": "I checked the station clock for the exact time."
   },
   {
    "id": "s-n3-l56-v57",
    "word": "n3-l56-v57",
-   "q": "ヘルメットをかぶって（　）にのる。",
+   "q": "兄はヘルメットをかぶり、エンジンをかけて（　）にまたがった。",
    "choices": [
     "バイク",
     "きんりん",
@@ -741,12 +741,12 @@
     "ひなんじょ"
    ],
    "answer": 0,
-   "en": "バイク (baiku) — motorcycle; motorbike; bike"
+   "en": "My brother put on his helmet, started the engine and straddled his motorcycle."
   },
   {
    "id": "s-n3-l56-v58",
    "word": "n3-l56-v58",
-   "q": "くるまを（　）する。",
+   "q": "ここは（　）禁止なので、車を止めたまま買い物には行けない。",
    "choices": [
     "ちゅうしゃ",
     "きゅうよ",
@@ -754,12 +754,12 @@
     "たんとうしゃ"
    ],
    "answer": 0,
-   "en": "ちゅうしゃ (chuusha) — parking (a vehicle)"
+   "en": "Parking is prohibited here, so you can't leave your car here while shopping."
   },
   {
    "id": "s-n3-l56-v59",
    "word": "n3-l56-v59",
-   "q": "（　）にじてんしゃをおく。",
+   "q": "駅前の（　）に自転車を預けて、電車に乗った。",
    "choices": [
     "ちゅうりんじょう",
     "ひがえり",
@@ -767,12 +767,12 @@
     "しょうらいぞう"
    ],
    "answer": 0,
-   "en": "ちゅうりんじょう (chuurinjou) — parking area for bicycles; bicycle parking"
+   "en": "I left my bicycle in the bike parking area by the station and boarded the train."
   },
   {
    "id": "s-n3-l56-v60",
    "word": "n3-l56-v60",
-   "q": "くるまの（　）をとる。",
+   "q": "日本で医師として働くには、医師の（　）が必要だ。",
    "choices": [
     "めんきょ",
     "さむけ",
@@ -780,12 +780,12 @@
     "きょうぎ"
    ],
    "answer": 0,
-   "en": "めんきょ (menkyo) — license; licence; permission"
+   "en": "You need a medical license to work as a doctor in Japan."
   },
   {
    "id": "s-n3-l56-v61",
    "word": "n3-l56-v61",
-   "q": "（　）のしけんをうける。",
+   "q": "車の（　）を取ったばかりなので、まだ一人で運転するのは不安だ。",
    "choices": [
     "うんてんめんきょ",
     "すいぞくかん",
@@ -793,25 +793,25 @@
     "りょうしょう"
    ],
    "answer": 0,
-   "en": "うんてんめんきょ (untenmenkyo) — driver's license; driver's licence; driving licence"
+   "en": "I just got my driver's license, so I'm still nervous about driving alone."
   },
   {
    "id": "s-n3-l56-v62",
    "word": "n3-l56-v62",
-   "q": "（　）をまわす。",
+   "q": "車を右に曲げるため、両手で（　）を右に回した。",
    "choices": [
     "ハンドル",
-    "スマートフォン",
-    "ぶしょ",
-    "ぎょうれつ"
+    "ざせき",
+    "きっぷ",
+    "ブレーキ"
    ],
    "answer": 0,
-   "en": "ハンドル (handoru) — handle"
+   "en": "I turned the steering wheel to the right with both hands to turn the car right."
   },
   {
    "id": "s-n3-l56-v63",
    "word": "n3-l56-v63",
-   "q": "（　）をふむ。",
+   "q": "目の前に犬が飛び出してきたので、急いで（　）をふんだ。",
    "choices": [
     "ブレーキ",
     "どうきょ",
@@ -819,12 +819,12 @@
     "せいぞう"
    ],
    "answer": 0,
-   "en": "ブレーキ (bureeki) — brake"
+   "en": "A dog darted out in front of me, so I quickly stepped on the brake."
   },
   {
    "id": "s-n3-l56-v64",
    "word": "n3-l56-v64",
-   "q": "くるまの（　）をこうかんする。",
+   "q": "自転車の後ろの（　）から空気がぬけてしまった。",
    "choices": [
     "タイヤ",
     "みんしゅく",
@@ -832,12 +832,12 @@
     "いどう"
    ],
    "answer": 0,
-   "en": "タイヤ (taiya) — tire; tyre"
+   "en": "The air leaked out of the rear tire of my bicycle."
   },
   {
    "id": "s-n3-l56-v65",
    "word": "n3-l56-v65",
-   "q": "こうつうきそくに（　）する。",
+   "q": "赤信号で進むのは交通規則に（　）する行為だ。",
    "choices": [
     "いはん",
     "ひさいち",
@@ -845,12 +845,12 @@
     "がいこくご"
    ],
    "answer": 0,
-   "en": "いはん (ihan) — violation; offense; offence"
+   "en": "Going through a red light breaks traffic rules."
   },
   {
    "id": "s-n3-l56-v66",
    "word": "n3-l56-v66",
-   "q": "あさはみちが（　）。",
+   "q": "道路が（　）前に町を出ようと、朝早く出発した。",
    "choices": [
     "こむ",
     "みなおす",
@@ -858,12 +858,12 @@
     "えがく"
    ],
    "answer": 0,
-   "en": "こむ (komu) — to be crowded; to be packed; to be congested"
+   "en": "We set off early in the morning to leave town before the roads got crowded."
   },
   {
    "id": "s-n3-l56-v67",
    "word": "n3-l56-v67",
-   "q": "くるまをかべに（　）。",
+   "q": "車を車庫のかべに（　）ところだったが、ぎりぎりで止まれた。",
    "choices": [
     "ぶつける",
     "かわかす",
@@ -871,12 +871,12 @@
     "つとめる"
    ],
    "answer": 0,
-   "en": "ぶつける (butsukeru) — to hit (e.g. one's head); to strike; to knock"
+   "en": "I almost hit the garage wall with my car but managed to stop just in time."
   },
   {
    "id": "s-n3-l56-v68",
    "word": "n3-l56-v68",
-   "q": "ねぼうしてバスに（　）。",
+   "q": "急がないと、八時の電車に（　）かもしれない。",
    "choices": [
     "のりおくれる",
     "えがく",
@@ -884,12 +884,12 @@
     "おそわる"
    ],
    "answer": 0,
-   "en": "のりおくれる (noriokureru) — to miss (a train, bus, etc.)"
+   "en": "If we don't hurry, we might miss the eight o'clock train."
   },
   {
    "id": "s-n3-l56-v69",
    "word": "n3-l56-v69",
-   "q": "うれしいことに、ともだちが（　）にきてくれた。",
+   "q": "空港まで父が車で（　）に来てくれることになった。",
    "choices": [
     "むかえ",
     "ひとつがい",
@@ -897,12 +897,12 @@
     "ほうたい"
    ],
    "answer": 0,
-   "en": "To my delight, a friend came to meet me."
+   "en": "My father has arranged to pick me up at the airport by car."
   },
   {
    "id": "s-n3-l56-v70",
    "word": "n3-l56-v70",
-   "q": "えきまで（　）にいく。",
+   "q": "留学に出発する姉の（　）に、家族全員で空港へ行った。",
    "choices": [
     "みおくり",
     "ふうけい",
@@ -910,12 +910,12 @@
     "ぶかつ"
    ],
    "answer": 0,
-   "en": "みおくり (miokuri) — seeing (someone) off; send-off"
+   "en": "Our whole family went to the airport to see my sister off when she left to study abroad."
   },
   {
    "id": "s-n3-l56-v71",
    "word": "n3-l56-v71",
-   "q": "くうこうまで（　）のでんしゃだ。",
+   "q": "空港まで乗り換えずに行ける（　）バスが便利だ。",
    "choices": [
     "ちょくつう",
     "しんせい",
@@ -923,7 +923,7 @@
     "きょうちょう"
    ],
    "answer": 0,
-   "en": "ちょくつう (chokutsuu) — direct line; direct communication; connecting directly"
+   "en": "The direct bus is convenient because it goes to the airport without a transfer."
   }
  ]
 }

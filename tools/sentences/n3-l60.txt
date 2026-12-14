@@ -1,79 +1,79 @@
-n3-l60-v1|（　）のじゅうみんとはなす。|きんりん|つかれ|まないた|かんとく|きんりん (kinrin) — neighbourhood; neighborhood; vicinity
-n3-l60-v2|（　）をたいせつにする。|きんじょづきあい|けっこう|ちんぎん|きぶん|きんじょづきあい (kinjozukiai) — interaction with one's neighbors; relationship with one's neighbors
-n3-l60-v3|（　）をまわる。|ちょうない|げんご|すな|じじょう|ちょうない (chounai) — neighborhood; neighbourhood; street
-n3-l60-v4|（　）にさんかする。|ちょうないかい|ちゅうしゃ|しゃしょう|けっていけん|ちょうないかい (chounaikai) — neighborhood association; neighbourhood association
-n3-l60-v5|ちいきの（　）にはいる。|じちかい|ほぞん|めした|きしゃかいけん|じちかい (jichikai) — neighborhood council; neighbourhood council; residents' association
-n3-l60-v6|（　）のこえをきく。|しみん|スーツケース|しなぎれ|しんぶんしゃ|しみん (shimin) — citizen (of a country); citizenry
-n3-l60-v7|（　）のうつしをもらう。|じゅうみんひょう|あじつけ|にせもの|しんぞう|じゅうみんひょう (juuminhyou) — certificate of residence
-n3-l60-v8|ななけたの（　）をかく。|ゆうびんばんごう|れいがい|ひさいち|よごれ|ゆうびんばんごう (yuubinbangou) — postal code
-n3-l60-v9|くの（　）へいく。|くやくしょ|じっさい|ほうめん|こうろん|くやくしょ (kuyakusho) — ward office; council (regional)
-n3-l60-v10|（　）でてつづきする。|やくしょ|せつやく|ゆうしょうしゃ|かいけつさく|やくしょ (yakusho) — government office; public office
-n3-l60-v11|（　）でしんせいする。|まどぐち|つうがく|いどう|インタビュー|まどぐち (madoguchi) — counter; window; teller window
-n3-l60-v12|まどぐちで（　）する。|しんせい|よぼう|いたみ|ぎじゅつ|しんせい (shinsei) — application; request; petition
-n3-l60-v13|ひっこしの（　）をする。|とどけで|らんおう|こうげい|こくさいこうりゅう|とどけで (todokede) — report; notification
-n3-l60-v14|（　）にいんかんをおす。|しょうめいしょ|じょうけん|ちきゅうおんだんか|てんそう|しょうめいしょ (shoumeisho) — certificate; credentials; testimonial
-n3-l60-v15|こちらにご（　）ねがえますか。|きにゅう|よごれ|にんにく|としうえ|Could you fill this in here?
-n3-l60-v16|しょうめいしょに（　）をおす。|いんかん|れいがい|うけとり|そんけい|いんかん (inkan) — stamp; seal
-n3-l60-v17|かいしゃの（　）をしらべる。|しょざいち|じゃぐち|しゃしんき|ひょうじ|しょざいち (shozaichi) — location; address
-n3-l60-v18|おおきな（　）にすむ。|とし|タイヤ|さか|すいぞくかん|とし (toshi) — town; city; municipal
-n3-l60-v19|よこはま（　）にすむ。|いち|けんさ|ちえん|ひょうじ|いち (ichi) — market; fair
-n3-l60-v20|とうきょうの（　）をしらべる。|く|ひとくち|しょほうせん|りょひ|く (ku) — ward; borough; city (in Tokyo)
-n3-l60-v21|おなじ（　）にすむ。|ちく|げんご|けんり|ゆれ|ちく (chiku) — district; area; zone
-n3-l60-v22|こさめならひろばでおどります。つよいあめのばあい、おどりはちゅうししますが、たいいくかんのしゃしんてんはよてい（　）です。|とおり|ていねいご|しゃりょう|おんりょう|Dancing goes ahead in light rain. Heavy rain cancels dancing but the gym photo show continues.
-n3-l60-v23|（　）をわたる。|おおどおり|もうふ|しはらい|げんだい|おおどおり (oodoori) — main street; avenue; boulevard
-n3-l60-v24|ちかくの（　）でかう。|しょうてん|かつどう|やまみち|たんとう|しょうてん (shouten) — shop; store; firm
-n3-l60-v25|（　）であつまる。|こうみんかん|ひしょち|きたい|しょうが|こうみんかん (kouminkan) — public hall; community center; community centre
-n3-l60-v26|ちいきの（　）をつかう。|しせつ|かんげい|いちば|しゃざい|しせつ (shisetsu) — facility; facilities; institution
-n3-l60-v27|としょかんは（　）だ。|こうきょうしせつ|かがいかつどう|かたづけ|じこく|こうきょうしせつ (koukyoushisetsu) — public facilities; utilities
-n3-l60-v28|（　）はこうじちゅうでとおれない。|どうろ|かいけい|きねん|こきゅう|どうろ (douro) — road; highway
-n3-l60-v29|（　）にかんしてせつめいがあった。|こうじ|ふうけいが|かんそう|すうじつ|There was an explanation concerning the construction.
-n3-l60-v30|どうろは（　）でとおれない。|こうじちゅう|かかくたい|おみやげ|にゅうこく|こうじちゅう (koujichuu) — under construction
-n3-l60-v31|かいじょうからのれんらくでは、さつえいは（　）とのことだ。|きんし|しりょく|しゅくじつ|しききん|The venue has informed us that photography is prohibited.
-n3-l60-v32|まちの（　）をまもる。|ルール|たいじゅう|だんボール|こてん|ルール (ruuru) — rule
-n3-l60-v33|（　）をかけるつもりではなかった。|めいわく|くうふく|せいけつ|まんぞく|I didn't mean to cause trouble.
-n3-l60-v34|まちのいちいんとして（　）したい。|きょうりょく|たいざい|うわさ|しょうじょ|I want to help as a member of this town.
-n3-l60-v35|かつどうの（　）をつのる。|きょうりょくしゃ|しょうがい|おないどし|でんごん|きょうりょくしゃ (kyouryokusha) — collaborator; cooperator; coworker
-n3-l60-v36|きんじょのひとと（　）。|つきあう|はく|ささえる|おこる|つきあう (tsukiau) — to associate with; to keep company with; to get on with
-n3-l60-v37|いつもお（　）になっております。|せわ|こむぎこ|だんかい|じょうしき|Thank you for your continued support.
-n3-l60-v38|（　）をとなりにまわす。|かいらんばん|ごぞんじ|やぬし|かがいかつどう|かいらんばん (kairanban) — circular notice (esp. in binder form; passed around households within a neighbourhood association, etc.)
-n3-l60-v39|（　）にかみをはる。|けいじばん|みそしる|あせ|てんぼう|けいじばん (keijiban) — bulletin board; display board; notice board
-n3-l60-v40|なつの（　）にさんかする。|おまつり|きせい|ぶた|くんれん|おまつり (omatsuri) — festival; feast; carnival
-n3-l60-v41|こうえんの（　）をする。|せいそう|じなん|すいどうすい|パスワード|せいそう (seisou) — cleaning; clean-up; garbage collection
-n3-l60-v42|そうじの（　）をきめる。|とうばん|ちょうせんしゃ|かんそう|しはつ|とうばん (touban) — being on duty; person on duty; one's turn
-n3-l60-v43|ごみを（　）する。|ふんべつ|とうろく|こうかん|しんど|ふんべつ (funbetsu) — discretion; prudence; good sense
-n3-l60-v44|こしは（　）だ。|しげんごみ|そくほう|ごうけい|もうしょ|しげんごみ (shigengomi) — recyclable garbage; recyclable waste
-n3-l60-v45|ごみの（　）がはじまる。|しゅうしゅう|ゆれ|ちゅうもん|せんぱい|しゅうしゅう (shuushuu) — collecting; accumulating; gathering
-n3-l60-v46|あきかんを（　）する。|かいしゅう|きょうきゅう|せいきゅう|しゅうでん|かいしゅう (kaishuu) — collection; recovery; withdrawal
-n3-l60-v47|まちに（　）する。|きふ|こうしん|こうずい|そだちざかり|きふ (kifu) — contribution; donation
-n3-l60-v48|かていを（　）する。|しえん|かんせん|スマートフォン|しんりょうじょ|しえん (shien) — support; backing; aid
-n3-l60-v49|（　）にせきをゆずる。|こうれいしゃ|かんどう|てきしょく|けんしゅう|こうれいしゃ (koureisha) — old person; elderly person; senior citizen
-n3-l60-v50|（　）をたすける。|こそだて|ひょうげんりょく|ぎょうじ|がっき|こそだて (kosodate) — child rearing; child raising; raising children
-n3-l60-v51|かじで（　）にれんらくする。|しょうぼうしょ|しょうがい|ぎょうじ|こうこく|しょうぼうしょ (shoubousho) — fire station
-n3-l60-v52|こどもを（　）。|みまもる|おくる|とく|いたむ|みまもる (mimamoru) — to watch over; to keep watch over; to keep an eye on
-n3-l60-v53|てつだいを（　）。|もうしでる|おいこす|こげる|のべる|もうしでる (moushideru) — to offer; to propose; to suggest
-n3-l60-v54|しんせいを（　）。|うけつける|つとめる|きらう|おくる|うけつける (uketsukeru) — to accept; to receive (an application); to take up
-n3-l60-v55|てがみを（　）。|くばる|ききとる|つく|であう|くばる (kubaru) — to distribute; to hand out; to deliver
-n3-l60-v56|ごみをしゅるいで（　）。|わける|そなえる|かんじる|おそれいる|わける (wakeru) — to divide (into); to split (into); to part
-n3-l60-v57|もんだいに（　）。|とりくむ|もりあがる|えらばれる|きまる|とりくむ (torikumu) — to grapple with; to wrestle with; to engage in a bout
-n3-l60-v58|あたらしい（　）をはじめる。|とりくみ|きろく|タイヤ|うすあじ|とりくみ (torikumi) — effort; initiative; dealing with
-n3-l60-v59|（　）をとってまつ。|ばんごうふだ|ちょうき|ぶかつどう|わらいごえ|ばんごうふだ (bangoufuda) — numbered tag; numbered ticket
-n3-l60-v60|かじの（　）をする。|てつだい|ちいき|しぜんほご|りょけん|てつだい (tetsudai) — helper; assistant
-n3-l60-v61|きんきゅうの（　）をつくる。|れんらくもう|ふうふ|どうわ|たいきん|れんらくもう (renrakumou) — contact network; phone tree; contact information for relevant people (in a given organization)
-n3-l60-v62|まいにちの（　）をささえる。|くらし|まよい|せいじん|げんば|くらし (kurashi) — (way of) life; lifestyle; living
-n3-l60-v63|いちがつの（　）をけいさんする。|せいかつひ|ていえん|ごらく|ひろう|せいかつひ (seikatsuhi) — living expenses
-n3-l60-v64|たてものの（　）だけがいれる。|きょじゅうしゃ|げき|しょうしか|ぶしょ|きょじゅうしゃ (kyojuusha) — resident; inhabitant
-n3-l60-v65|はじめて（　）をする。|ひとりぐらし|げっきゅう|ゆうきゅう|しゅうごう|ひとりぐらし (hitorigurashi) — living by oneself; living alone
-n3-l60-v66|いぬの（　）をさがす。|かいぬし|しょうひ|りょこうがいしゃ|トンネル|かいぬし (kainushi) — (pet) owner; keeper
-n3-l60-v67|（　）にえさをやる。|のらねこ|つうち|こづかい|つきあい|のらねこ (noraneko) — stray cat; alley cat
-n3-l60-v68|ちいきのかつどうに（　）。|かかわる|あらたまる|であう|だまる|かかわる (kakawaru) — to be involved (in); to get involved (in); to concern oneself (with)
-n3-l60-v69|どうろの（　）をけいさんする。|こうじひ|しょくざい|よそおい|ながし|こうじひ (koujihi) — construction costs; installation cost
-n3-l60-v70|はしを（　）する。|けんせつ|ゆだん|くも|ねむけ|けんせつ (kensetsu) — construction; establishment
-n3-l60-v71|せつびを（　）する。|いじ|かたづけ|しょくぎょう|しんこう|いじ (iji) — maintenance; preservation; improvement
-n3-l60-v72|こうえんの（　）をまかせる。|かんり|けんこうしんだん|まんいん|わりあい|かんり (kanri) — control; management (e.g. of a business)
-n3-l60-v73|こうえんのかんりを（　）。|まかせる|さしあげる|しめす|なのる|まかせる (makaseru) — to leave (a matter, decision, etc. to someone); to entrust (to someone); to entrust (someone) with
-n3-l60-v74|たいせつな（　）をはたす。|やくわり|たいちょう|ひかげん|ひやあせ|やくわり (yakuwari) — part; assigning (allotment of) parts; role
-n3-l60-v75|（　）をもってはたらく。|せきにん|たんご|けいかく|しゃどう|せきにん (sekinin) — duty; responsibility (incl. supervision of staff)
-n3-l60-v76|あんしんできる（　）をつくる。|いばしょ|さいかい|あてさき|しかく|いばしょ (ibasho) — whereabouts; place; location
-n3-l60-v77|いえのとなりに（　）がある。|あきち|じんこうちのう|きゃく|へい|あきち (akichi) — vacant land; unoccupied ground; empty lot
-n3-l60-v78|しょうがっこうの（　）があそぶ。|じどう|きおん|めやす|すうかげつ|じどう (jidou) — children; juvenile
-n3-l60-v79|（　）ではしずかにする。|こうきょうのば|おさきにしつれいします|ちかいしょうらい|きにする|こうきょうのば (koukyounoba) — public space; (in) public
+n3-l60-v1|工事の前に、（　）の住民に音が出る時間を知らせた。|きんりん|つかれ|まないた|かんとく|Before construction began, we told nearby residents when to expect noise.
+n3-l60-v2|隣の家と野菜を分け合うなど、（　）を大切にしている。|きんじょづきあい|けっこう|ちんぎん|きぶん|I value good relations with my neighbors and share vegetables with the family next door.
+n3-l60-v3|今度の日曜に、（　）の家をいっけんずつ回ってお知らせを配る。|ちょうない|げんご|すな|じじょう|This Sunday we'll deliver notices to every house in the neighborhood.
+n3-l60-v4|この町に引っ越してすぐ、（　）の会長があいさつに来た。|ちょうないかい|ちゅうしゃ|しゃしょう|けっていけん|Shortly after I moved here, the head of the neighborhood association came to introduce herself.
+n3-l60-v5|この団地の住民は、自分たちで（　）を作って話し合いを始めた。|じちかい|ほぞん|めした|きしゃかいけん|Residents of this housing complex formed their own residents' association and began meeting.
+n3-l60-v6|市長は（　）の意見を直接聞く会を開いた。|しみん|スーツケース|しなぎれ|しんぶんしゃ|The mayor held a meeting to hear directly from the city's residents.
+n3-l60-v7|住所を証明するため、市役所で（　）の写しをもらった。|じゅうみんひょう|あじつけ|にせもの|しんぞう|I got a copy of my resident record at city hall to prove my address.
+n3-l60-v8|手紙を出す前に、住所の上に七けたの（　）を書いた。|ゆうびんばんごう|れいがい|ひさいち|よごれ|Before mailing the letter, I wrote the seven-digit postal code above the address.
+n3-l60-v9|区長に会うため、私の住む区の（　）を訪ねた。|くやくしょ|じっさい|ほうめん|こうろん|I visited my local ward office to meet the ward mayor.
+n3-l60-v10|引っ越しの後、地元の（　）で住所の変更を届け出た。|やくしょ|せつやく|ゆうしょうしゃ|かいけつさく|After moving, I registered my change of address at the local government office.
+n3-l60-v11|銀行の（　）で、ガラスの向こうの係の人に書類を渡した。|まどぐち|つうがく|いどう|インタビュー|At the bank counter, I handed the documents to the clerk behind the glass.
+n3-l60-v12|パスポートの（　）には、顔写真が一枚必要です。|しんせい|よぼう|いたみ|ぎじゅつ|You need one photo of your face to apply for a passport.
+n3-l60-v13|子供が生まれたら、役所に出生の（　）をする必要がある。|とどけで|らんおう|こうげい|こくさいこうりゅう|When a child is born, you need to register the birth with the local government.
+n3-l60-v14|卒業したことを示す（　）を学校に発行してもらった。|しょうめいしょ|じょうけん|ちきゅうおんだんか|てんそう|I had my school issue a certificate showing that I had graduated.
+n3-l60-v15|この用紙に住所と名前を黒いペンで（　）してください。|きにゅう|よごれ|にんにく|としうえ|Please fill in your name and address on this form in black ink.
+n3-l60-v16|名前を書いた右側に、赤いインクで（　）を押した。|いんかん|れいがい|うけとり|そんけい|I stamped my personal seal in red ink to the right of my signature.
+n3-l60-v17|会社の（　）を調べるため、公式サイトで住所を確認した。|しょざいち|じゃぐち|しゃしんき|ひょうじ|I checked the address on the official website to find out where the company was located.
+n3-l60-v18|東京のように人口の多い大きな（　）で働きたい。|とし|タイヤ|さか|すいぞくかん|I want to work in a large, densely populated city like Tokyo.
+n3-l60-v19|二つの町が一つになり、新しい（　）が誕生した。|いち|けんさ|ちえん|ひょうじ|Two towns merged to form a new city.
+n3-l60-v20|東京には新宿や港など、特別な（　）が二十三ある。|く|ひとくち|しょほうせん|りょひ|Tokyo has twenty-three special wards, including Shinjuku and Minato.
+n3-l60-v21|市を東西二つの（　）に分けて、ごみを集めている。|ちく|げんご|けんり|ゆれ|The city is divided into eastern and western districts for garbage collection.
+n3-l60-v22|駅から続くこの（　）の両側には、花屋が並んでいる。|とおり|ていねいご|しゃりょう|おんりょう|Flower shops line both sides of this street leading from the station.
+n3-l60-v23|細い道をぬけると、車が何台も走る広い（　）に出た。|おおどおり|もうふ|しはらい|げんだい|I came out of the narrow street onto a broad avenue busy with cars.
+n3-l60-v24|昔からこの町にある小さな（　）で、毎朝野菜を買っている。|しょうてん|かつどう|やまみち|たんとう|Every morning I buy vegetables at a small shop that's been in town for years.
+n3-l60-v25|町の（　）では、住民向けの料理教室が開かれている。|こうみんかん|ひしょち|きたい|しょうが|The town community center offers cooking classes for residents.
+n3-l60-v26|この運動（　）には、体育館のほかにプールもある。|しせつ|かんげい|いちば|しゃざい|This sports facility has a swimming pool as well as a gym.
+n3-l60-v27|市が管理する図書館や体育館などの（　）を地図で探した。|こうきょうしせつ|かがいかつどう|かたづけ|じこく|I looked on the map for public facilities run by the city, such as libraries and gyms.
+n3-l60-v28|新しい（　）が開通して、車で隣町へ行きやすくなった。|どうろ|かいけい|きねん|こきゅう|A new road opened, making it easier to drive to the next town.
+n3-l60-v29|古い水道管を新しくする（　）が来月始まる。|こうじ|ふうけいが|かんそう|すうじつ|Work to replace the old water pipes starts next month.
+n3-l60-v30|橋はまだ（　）で、完成するまで渡れません。|こうじちゅう|かかくたい|おみやげ|にゅうこく|The bridge is still under construction and cannot be crossed until it's finished.
+n3-l60-v31|この公園では、たき火をすることが（　）されている。|きんし|しりょく|しゅくじつ|しききん|Lighting bonfires is prohibited in this park.
+n3-l60-v32|ごみを出す曜日など、町の（　）を守って暮らそう。|ルール|たいじゅう|だんボール|こてん|Let's follow local rules, including which days to put out the trash.
+n3-l60-v33|夜中に大声で歌うと、近所の人に（　）がかかる。|めいわく|くうふく|せいけつ|まんぞく|Singing loudly in the middle of the night disturbs the neighbors.
+n3-l60-v34|皆さんの（　）のおかげで、町のそうじが早く終わった。|きょうりょく|たいざい|うわさ|しょうじょ|Thanks to everyone's cooperation, we finished cleaning the neighborhood early.
+n3-l60-v35|祭りの準備を手伝ってくれる（　）を十人集めた。|きょうりょくしゃ|しょうがい|おないどし|でんごん|We recruited ten helpers to prepare for the festival.
+n3-l60-v36|近所の人と長く仲良く（　）には、あいさつが大切だ。|つきあう|はく|きざむ|うりきれる|Greeting your neighbors is important for getting along with them over the years.
+n3-l60-v37|留守の間、隣の人に犬の（　）をお願いした。|せわ|こむぎこ|だんかい|じょうしき|I asked my neighbor to take care of my dog while I was away.
+n3-l60-v38|町のお知らせを読んだら、（　）を次の家へ回してください。|かいらんばん|ごぞんじ|やぬし|かがいかつどう|After reading the neighborhood notices, please pass the circular board to the next household.
+n3-l60-v39|駅前の（　）に、夏祭りのポスターがはってあった。|けいじばん|みそしる|あせ|てんぼう|A summer festival poster was up on the bulletin board by the station.
+n3-l60-v40|神社の（　）の日は、屋台が並び、たいこの音が聞こえる。|おまつり|きせい|ぶた|くんれん|On the day of the shrine festival, stalls line the street and you can hear drums.
+n3-l60-v41|毎月、住民が集まって公園の（　）活動をしている。|せいそう|じなん|すいどうすい|パスワード|Every month residents get together to clean the park.
+n3-l60-v42|今週は私がごみ置き場をそうじする（　）だ。|とうばん|ちょうせんしゃ|かんそう|しはつ|It's my turn to clean the garbage collection area this week.
+n3-l60-v43|紙とびんを別々にするなど、ごみの（　）に協力してください。|ふんべつ|とうろく|こうかん|しんど|Please help sort the trash by keeping items like paper and glass bottles separate.
+n3-l60-v44|古い新聞や空き缶は、再利用できる（　）として出す。|しげんごみ|そくほう|ごうけい|もうしょ|We put out old newspapers and empty cans as recyclable waste.
+n3-l60-v45|燃えるごみの（　）は週に二回、月曜と木曜に行われる。|しゅうしゅう|じゅうでん|ゆうしょう|けっしょう|Burnable garbage is collected twice a week, on Mondays and Thursdays.
+n3-l60-v46|店の入り口に、使い終わった電池の（　）箱がある。|かいしゅう|きょうきゅう|せいきゅう|しゅうでん|There's a collection box for used batteries at the store entrance.
+n3-l60-v47|読み終えた本を百冊、町の図書館に（　）した。|きふ|こうしん|こうずい|そだちざかり|I donated a hundred books I'd finished reading to the town library.
+n3-l60-v48|仕事を探している人に、市が就職の（　）を行っている。|しえん|かんせん|スマートフォン|しんりょうじょ|The city provides employment support to people looking for work.
+n3-l60-v49|この市では六十五歳以上の（　）はバスに無料で乗れる。|こうれいしゃ|かんどう|てきしょく|けんしゅう|In this city, seniors aged 65 and over can ride the bus for free.
+n3-l60-v50|初めての育児で困った時は、（　）の相談窓口を利用した。|こそだて|ひょうげんりょく|ぎょうじ|がっき|When I struggled as a first-time parent, I used the parenting advice service.
+n3-l60-v51|火事の時に消防車が出動する（　）を、学校の授業で見学した。|しょうぼうしょ|しょうがい|ぎょうじ|こうこく|Our class toured the fire station that sends out fire engines when fires break out.
+n3-l60-v52|子供が安全に道を渡るのを、地域の人が（　）。|みまもる|おくる|とく|いたむ|Local residents watch over the children as they cross the road safely.
+n3-l60-v53|祭りの手伝いを自分から（　）人が増えてきた。|もうしでる|おいこす|こげる|かわかす|More people have begun volunteering to help with the festival.
+n3-l60-v54|電話で予約を（　）のは、平日の午前中だけです。|うけつける|たたむ|きざむ|ひっこす|We only accept reservations by phone on weekday mornings.
+n3-l60-v55|町の地図を参加者全員に一枚ずつ（　）予定だ。|くばる|ききとる|つく|であう|We plan to hand out one town map to each participant.
+n3-l60-v56|集めたびんを色ごとに（　）作業を手伝った。|わける|そなえる|かんじる|おそれいる|I helped sort the collected bottles by color.
+n3-l60-v57|町全体でごみの問題に（　）ことになった。|とりくむ|きざむ|ゆでる|はれる|The whole town has decided to tackle the waste problem.
+n3-l60-v58|町で始まった食品のむだを減らす（　）が全国に広がった。|とりくみ|たいじゅう|タイヤ|うすあじ|An initiative to reduce food waste that began in our town spread nationwide.
+n3-l60-v59|受付で（　）を取り、書いてある番号が呼ばれるまで待った。|ばんごうふだ|ちょうき|ぶかつどう|わらいごえ|I took a numbered ticket at reception and waited for my number to be called.
+n3-l60-v60|料理を運ぶ人が足りないので、お（　）をお願いできますか。|てつだい|ちいき|しぜんほご|りょけん|We're short of people to carry the food, so could you give us a hand?
+n3-l60-v61|急な予定変更を全員に伝えるため、電話の（　）を作った。|れんらくもう|ふうふ|どうわ|たいきん|We set up a phone tree to tell everyone about sudden schedule changes.
+n3-l60-v62|都会の忙しい生活より、田舎での静かな（　）が好きだ。|くらし|まよい|せいじん|げんば|I prefer a quiet life in the countryside to a busy life in the city.
+n3-l60-v63|家賃や食費を合わせると、毎月の（　）は十五万円になる。|せいかつひ|ていえん|ごらく|ひろう|Including rent and food, my monthly living expenses come to 150,000 yen.
+n3-l60-v64|このマンションの駐車場は、（　）専用だ。|きょじゅうしゃ|げき|しょうしか|ぶしょ|This apartment building's parking lot is reserved for residents.
+n3-l60-v65|大学に入って親元を離れ、初めて（　）を始めた。|ひとりぐらし|げっきゅう|ゆうきゅう|しゅうごう|When I started university, I moved away from my parents and began living alone for the first time.
+n3-l60-v66|散歩中の犬が逃げたが、すぐに（　）の所へ戻った。|かいぬし|しょうひ|りょこうがいしゃ|トンネル|A dog ran away on a walk but soon returned to its owner.
+n3-l60-v67|公園に住みついた飼い主のいない（　）に、子猫が生まれた。|のらねこ|つうち|こづかい|つきあい|A stray cat living in the park had kittens.
+n3-l60-v68|町の将来に（　）大事な問題なので、みんなで話し合おう。|かかわる|あらたまる|うりきれる|だまる|Let's all discuss this important issue because it affects our town's future.
+n3-l60-v69|橋を直すための（　）は、市の予算から出る。|こうじひ|しょくざい|よそおい|ながし|The cost of repairing the bridge comes out of the city budget.
+n3-l60-v70|駅前に新しい図書館を（　）する計画がある。|けんせつ|ゆだん|くも|ねむけ|There are plans to build a new library in front of the station.
+n3-l60-v71|公園の美しさを（　）するため、毎朝ごみを拾っている。|いじ|かたづけ|しょくぎょう|しんこう|I pick up litter every morning to keep the park beautiful.
+n3-l60-v72|会館のかぎの（　）は、受付の職員が担当している。|かんり|けんこうしんだん|まんいん|わりあい|The reception staff are responsible for managing the hall keys.
+n3-l60-v73|会の進行は、経験のある人に（　）ことにした。|まかせる|きざむ|ひっこす|たたむ|We decided to entrust the running of the meeting to someone with experience.
+n3-l60-v74|劇では私が旅人を助ける（　）を引き受けた。|やくわり|たいちょう|ひかげん|ひやあせ|I took on the role of helping a traveler in the play.
+n3-l60-v75|自分の行動には、自分で（　）を持つべきだ。|せきにん|たんご|けいかく|しゃどう|You should take responsibility for your own actions.
+n3-l60-v76|家にも学校にも自分の（　）がないと感じる子がいる。|いばしょ|さいかい|あてさき|しかく|Some children feel they have nowhere to belong at home or at school.
+n3-l60-v77|家を取りこわした後の（　）に、近所の人が花を植えた。|あきち|じんこうちのう|きゃく|へい|Neighbors planted flowers on the vacant lot left after the house was torn down.
+n3-l60-v78|この小学校に通う（　）は、全部で三百人いる。|じどう|きおん|めやす|すうかげつ|A total of three hundred pupils attend this elementary school.
+n3-l60-v79|図書館や駅などの（　）では、大声で話さないようにしよう。|こうきょうのば|せいねんがっぴ|ひるね|もちもの|Let's avoid talking loudly in public places like libraries and stations.

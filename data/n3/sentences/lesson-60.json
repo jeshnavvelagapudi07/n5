@@ -5,7 +5,7 @@
   {
    "id": "s-n3-l60-v1",
    "word": "n3-l60-v1",
-   "q": "（　）のじゅうみんとはなす。",
+   "q": "工事の前に、（　）の住民に音が出る時間を知らせた。",
    "choices": [
     "きんりん",
     "つかれ",
@@ -13,12 +13,12 @@
     "かんとく"
    ],
    "answer": 0,
-   "en": "きんりん (kinrin) — neighbourhood; neighborhood; vicinity"
+   "en": "Before construction began, we told nearby residents when to expect noise."
   },
   {
    "id": "s-n3-l60-v2",
    "word": "n3-l60-v2",
-   "q": "（　）をたいせつにする。",
+   "q": "隣の家と野菜を分け合うなど、（　）を大切にしている。",
    "choices": [
     "きんじょづきあい",
     "けっこう",
@@ -26,12 +26,12 @@
     "きぶん"
    ],
    "answer": 0,
-   "en": "きんじょづきあい (kinjozukiai) — interaction with one's neighbors; relationship with one's neighbors"
+   "en": "I value good relations with my neighbors and share vegetables with the family next door."
   },
   {
    "id": "s-n3-l60-v3",
    "word": "n3-l60-v3",
-   "q": "（　）をまわる。",
+   "q": "今度の日曜に、（　）の家をいっけんずつ回ってお知らせを配る。",
    "choices": [
     "ちょうない",
     "げんご",
@@ -39,12 +39,12 @@
     "じじょう"
    ],
    "answer": 0,
-   "en": "ちょうない (chounai) — neighborhood; neighbourhood; street"
+   "en": "This Sunday we'll deliver notices to every house in the neighborhood."
   },
   {
    "id": "s-n3-l60-v4",
    "word": "n3-l60-v4",
-   "q": "（　）にさんかする。",
+   "q": "この町に引っ越してすぐ、（　）の会長があいさつに来た。",
    "choices": [
     "ちょうないかい",
     "ちゅうしゃ",
@@ -52,12 +52,12 @@
     "けっていけん"
    ],
    "answer": 0,
-   "en": "ちょうないかい (chounaikai) — neighborhood association; neighbourhood association"
+   "en": "Shortly after I moved here, the head of the neighborhood association came to introduce herself."
   },
   {
    "id": "s-n3-l60-v5",
    "word": "n3-l60-v5",
-   "q": "ちいきの（　）にはいる。",
+   "q": "この団地の住民は、自分たちで（　）を作って話し合いを始めた。",
    "choices": [
     "じちかい",
     "ほぞん",
@@ -65,12 +65,12 @@
     "きしゃかいけん"
    ],
    "answer": 0,
-   "en": "じちかい (jichikai) — neighborhood council; neighbourhood council; residents' association"
+   "en": "Residents of this housing complex formed their own residents' association and began meeting."
   },
   {
    "id": "s-n3-l60-v6",
    "word": "n3-l60-v6",
-   "q": "（　）のこえをきく。",
+   "q": "市長は（　）の意見を直接聞く会を開いた。",
    "choices": [
     "しみん",
     "スーツケース",
@@ -78,12 +78,12 @@
     "しんぶんしゃ"
    ],
    "answer": 0,
-   "en": "しみん (shimin) — citizen (of a country); citizenry"
+   "en": "The mayor held a meeting to hear directly from the city's residents."
   },
   {
    "id": "s-n3-l60-v7",
    "word": "n3-l60-v7",
-   "q": "（　）のうつしをもらう。",
+   "q": "住所を証明するため、市役所で（　）の写しをもらった。",
    "choices": [
     "じゅうみんひょう",
     "あじつけ",
@@ -91,12 +91,12 @@
     "しんぞう"
    ],
    "answer": 0,
-   "en": "じゅうみんひょう (juuminhyou) — certificate of residence"
+   "en": "I got a copy of my resident record at city hall to prove my address."
   },
   {
    "id": "s-n3-l60-v8",
    "word": "n3-l60-v8",
-   "q": "ななけたの（　）をかく。",
+   "q": "手紙を出す前に、住所の上に七けたの（　）を書いた。",
    "choices": [
     "ゆうびんばんごう",
     "れいがい",
@@ -104,12 +104,12 @@
     "よごれ"
    ],
    "answer": 0,
-   "en": "ゆうびんばんごう (yuubinbangou) — postal code"
+   "en": "Before mailing the letter, I wrote the seven-digit postal code above the address."
   },
   {
    "id": "s-n3-l60-v9",
    "word": "n3-l60-v9",
-   "q": "くの（　）へいく。",
+   "q": "区長に会うため、私の住む区の（　）を訪ねた。",
    "choices": [
     "くやくしょ",
     "じっさい",
@@ -117,12 +117,12 @@
     "こうろん"
    ],
    "answer": 0,
-   "en": "くやくしょ (kuyakusho) — ward office; council (regional)"
+   "en": "I visited my local ward office to meet the ward mayor."
   },
   {
    "id": "s-n3-l60-v10",
    "word": "n3-l60-v10",
-   "q": "（　）でてつづきする。",
+   "q": "引っ越しの後、地元の（　）で住所の変更を届け出た。",
    "choices": [
     "やくしょ",
     "せつやく",
@@ -130,12 +130,12 @@
     "かいけつさく"
    ],
    "answer": 0,
-   "en": "やくしょ (yakusho) — government office; public office"
+   "en": "After moving, I registered my change of address at the local government office."
   },
   {
    "id": "s-n3-l60-v11",
    "word": "n3-l60-v11",
-   "q": "（　）でしんせいする。",
+   "q": "銀行の（　）で、ガラスの向こうの係の人に書類を渡した。",
    "choices": [
     "まどぐち",
     "つうがく",
@@ -143,12 +143,12 @@
     "インタビュー"
    ],
    "answer": 0,
-   "en": "まどぐち (madoguchi) — counter; window; teller window"
+   "en": "At the bank counter, I handed the documents to the clerk behind the glass."
   },
   {
    "id": "s-n3-l60-v12",
    "word": "n3-l60-v12",
-   "q": "まどぐちで（　）する。",
+   "q": "パスポートの（　）には、顔写真が一枚必要です。",
    "choices": [
     "しんせい",
     "よぼう",
@@ -156,12 +156,12 @@
     "ぎじゅつ"
    ],
    "answer": 0,
-   "en": "しんせい (shinsei) — application; request; petition"
+   "en": "You need one photo of your face to apply for a passport."
   },
   {
    "id": "s-n3-l60-v13",
    "word": "n3-l60-v13",
-   "q": "ひっこしの（　）をする。",
+   "q": "子供が生まれたら、役所に出生の（　）をする必要がある。",
    "choices": [
     "とどけで",
     "らんおう",
@@ -169,12 +169,12 @@
     "こくさいこうりゅう"
    ],
    "answer": 0,
-   "en": "とどけで (todokede) — report; notification"
+   "en": "When a child is born, you need to register the birth with the local government."
   },
   {
    "id": "s-n3-l60-v14",
    "word": "n3-l60-v14",
-   "q": "（　）にいんかんをおす。",
+   "q": "卒業したことを示す（　）を学校に発行してもらった。",
    "choices": [
     "しょうめいしょ",
     "じょうけん",
@@ -182,12 +182,12 @@
     "てんそう"
    ],
    "answer": 0,
-   "en": "しょうめいしょ (shoumeisho) — certificate; credentials; testimonial"
+   "en": "I had my school issue a certificate showing that I had graduated."
   },
   {
    "id": "s-n3-l60-v15",
    "word": "n3-l60-v15",
-   "q": "こちらにご（　）ねがえますか。",
+   "q": "この用紙に住所と名前を黒いペンで（　）してください。",
    "choices": [
     "きにゅう",
     "よごれ",
@@ -195,12 +195,12 @@
     "としうえ"
    ],
    "answer": 0,
-   "en": "Could you fill this in here?"
+   "en": "Please fill in your name and address on this form in black ink."
   },
   {
    "id": "s-n3-l60-v16",
    "word": "n3-l60-v16",
-   "q": "しょうめいしょに（　）をおす。",
+   "q": "名前を書いた右側に、赤いインクで（　）を押した。",
    "choices": [
     "いんかん",
     "れいがい",
@@ -208,12 +208,12 @@
     "そんけい"
    ],
    "answer": 0,
-   "en": "いんかん (inkan) — stamp; seal"
+   "en": "I stamped my personal seal in red ink to the right of my signature."
   },
   {
    "id": "s-n3-l60-v17",
    "word": "n3-l60-v17",
-   "q": "かいしゃの（　）をしらべる。",
+   "q": "会社の（　）を調べるため、公式サイトで住所を確認した。",
    "choices": [
     "しょざいち",
     "じゃぐち",
@@ -221,12 +221,12 @@
     "ひょうじ"
    ],
    "answer": 0,
-   "en": "しょざいち (shozaichi) — location; address"
+   "en": "I checked the address on the official website to find out where the company was located."
   },
   {
    "id": "s-n3-l60-v18",
    "word": "n3-l60-v18",
-   "q": "おおきな（　）にすむ。",
+   "q": "東京のように人口の多い大きな（　）で働きたい。",
    "choices": [
     "とし",
     "タイヤ",
@@ -234,12 +234,12 @@
     "すいぞくかん"
    ],
    "answer": 0,
-   "en": "とし (toshi) — town; city; municipal"
+   "en": "I want to work in a large, densely populated city like Tokyo."
   },
   {
    "id": "s-n3-l60-v19",
    "word": "n3-l60-v19",
-   "q": "よこはま（　）にすむ。",
+   "q": "二つの町が一つになり、新しい（　）が誕生した。",
    "choices": [
     "いち",
     "けんさ",
@@ -247,12 +247,12 @@
     "ひょうじ"
    ],
    "answer": 0,
-   "en": "いち (ichi) — market; fair"
+   "en": "Two towns merged to form a new city."
   },
   {
    "id": "s-n3-l60-v20",
    "word": "n3-l60-v20",
-   "q": "とうきょうの（　）をしらべる。",
+   "q": "東京には新宿や港など、特別な（　）が二十三ある。",
    "choices": [
     "く",
     "ひとくち",
@@ -260,12 +260,12 @@
     "りょひ"
    ],
    "answer": 0,
-   "en": "く (ku) — ward; borough; city (in Tokyo)"
+   "en": "Tokyo has twenty-three special wards, including Shinjuku and Minato."
   },
   {
    "id": "s-n3-l60-v21",
    "word": "n3-l60-v21",
-   "q": "おなじ（　）にすむ。",
+   "q": "市を東西二つの（　）に分けて、ごみを集めている。",
    "choices": [
     "ちく",
     "げんご",
@@ -273,12 +273,12 @@
     "ゆれ"
    ],
    "answer": 0,
-   "en": "ちく (chiku) — district; area; zone"
+   "en": "The city is divided into eastern and western districts for garbage collection."
   },
   {
    "id": "s-n3-l60-v22",
    "word": "n3-l60-v22",
-   "q": "こさめならひろばでおどります。つよいあめのばあい、おどりはちゅうししますが、たいいくかんのしゃしんてんはよてい（　）です。",
+   "q": "駅から続くこの（　）の両側には、花屋が並んでいる。",
    "choices": [
     "とおり",
     "ていねいご",
@@ -286,12 +286,12 @@
     "おんりょう"
    ],
    "answer": 0,
-   "en": "Dancing goes ahead in light rain. Heavy rain cancels dancing but the gym photo show continues."
+   "en": "Flower shops line both sides of this street leading from the station."
   },
   {
    "id": "s-n3-l60-v23",
    "word": "n3-l60-v23",
-   "q": "（　）をわたる。",
+   "q": "細い道をぬけると、車が何台も走る広い（　）に出た。",
    "choices": [
     "おおどおり",
     "もうふ",
@@ -299,12 +299,12 @@
     "げんだい"
    ],
    "answer": 0,
-   "en": "おおどおり (oodoori) — main street; avenue; boulevard"
+   "en": "I came out of the narrow street onto a broad avenue busy with cars."
   },
   {
    "id": "s-n3-l60-v24",
    "word": "n3-l60-v24",
-   "q": "ちかくの（　）でかう。",
+   "q": "昔からこの町にある小さな（　）で、毎朝野菜を買っている。",
    "choices": [
     "しょうてん",
     "かつどう",
@@ -312,12 +312,12 @@
     "たんとう"
    ],
    "answer": 0,
-   "en": "しょうてん (shouten) — shop; store; firm"
+   "en": "Every morning I buy vegetables at a small shop that's been in town for years."
   },
   {
    "id": "s-n3-l60-v25",
    "word": "n3-l60-v25",
-   "q": "（　）であつまる。",
+   "q": "町の（　）では、住民向けの料理教室が開かれている。",
    "choices": [
     "こうみんかん",
     "ひしょち",
@@ -325,12 +325,12 @@
     "しょうが"
    ],
    "answer": 0,
-   "en": "こうみんかん (kouminkan) — public hall; community center; community centre"
+   "en": "The town community center offers cooking classes for residents."
   },
   {
    "id": "s-n3-l60-v26",
    "word": "n3-l60-v26",
-   "q": "ちいきの（　）をつかう。",
+   "q": "この運動（　）には、体育館のほかにプールもある。",
    "choices": [
     "しせつ",
     "かんげい",
@@ -338,12 +338,12 @@
     "しゃざい"
    ],
    "answer": 0,
-   "en": "しせつ (shisetsu) — facility; facilities; institution"
+   "en": "This sports facility has a swimming pool as well as a gym."
   },
   {
    "id": "s-n3-l60-v27",
    "word": "n3-l60-v27",
-   "q": "としょかんは（　）だ。",
+   "q": "市が管理する図書館や体育館などの（　）を地図で探した。",
    "choices": [
     "こうきょうしせつ",
     "かがいかつどう",
@@ -351,12 +351,12 @@
     "じこく"
    ],
    "answer": 0,
-   "en": "こうきょうしせつ (koukyoushisetsu) — public facilities; utilities"
+   "en": "I looked on the map for public facilities run by the city, such as libraries and gyms."
   },
   {
    "id": "s-n3-l60-v28",
    "word": "n3-l60-v28",
-   "q": "（　）はこうじちゅうでとおれない。",
+   "q": "新しい（　）が開通して、車で隣町へ行きやすくなった。",
    "choices": [
     "どうろ",
     "かいけい",
@@ -364,12 +364,12 @@
     "こきゅう"
    ],
    "answer": 0,
-   "en": "どうろ (douro) — road; highway"
+   "en": "A new road opened, making it easier to drive to the next town."
   },
   {
    "id": "s-n3-l60-v29",
    "word": "n3-l60-v29",
-   "q": "（　）にかんしてせつめいがあった。",
+   "q": "古い水道管を新しくする（　）が来月始まる。",
    "choices": [
     "こうじ",
     "ふうけいが",
@@ -377,12 +377,12 @@
     "すうじつ"
    ],
    "answer": 0,
-   "en": "There was an explanation concerning the construction."
+   "en": "Work to replace the old water pipes starts next month."
   },
   {
    "id": "s-n3-l60-v30",
    "word": "n3-l60-v30",
-   "q": "どうろは（　）でとおれない。",
+   "q": "橋はまだ（　）で、完成するまで渡れません。",
    "choices": [
     "こうじちゅう",
     "かかくたい",
@@ -390,12 +390,12 @@
     "にゅうこく"
    ],
    "answer": 0,
-   "en": "こうじちゅう (koujichuu) — under construction"
+   "en": "The bridge is still under construction and cannot be crossed until it's finished."
   },
   {
    "id": "s-n3-l60-v31",
    "word": "n3-l60-v31",
-   "q": "かいじょうからのれんらくでは、さつえいは（　）とのことだ。",
+   "q": "この公園では、たき火をすることが（　）されている。",
    "choices": [
     "きんし",
     "しりょく",
@@ -403,12 +403,12 @@
     "しききん"
    ],
    "answer": 0,
-   "en": "The venue has informed us that photography is prohibited."
+   "en": "Lighting bonfires is prohibited in this park."
   },
   {
    "id": "s-n3-l60-v32",
    "word": "n3-l60-v32",
-   "q": "まちの（　）をまもる。",
+   "q": "ごみを出す曜日など、町の（　）を守って暮らそう。",
    "choices": [
     "ルール",
     "たいじゅう",
@@ -416,12 +416,12 @@
     "こてん"
    ],
    "answer": 0,
-   "en": "ルール (ruuru) — rule"
+   "en": "Let's follow local rules, including which days to put out the trash."
   },
   {
    "id": "s-n3-l60-v33",
    "word": "n3-l60-v33",
-   "q": "（　）をかけるつもりではなかった。",
+   "q": "夜中に大声で歌うと、近所の人に（　）がかかる。",
    "choices": [
     "めいわく",
     "くうふく",
@@ -429,12 +429,12 @@
     "まんぞく"
    ],
    "answer": 0,
-   "en": "I didn't mean to cause trouble."
+   "en": "Singing loudly in the middle of the night disturbs the neighbors."
   },
   {
    "id": "s-n3-l60-v34",
    "word": "n3-l60-v34",
-   "q": "まちのいちいんとして（　）したい。",
+   "q": "皆さんの（　）のおかげで、町のそうじが早く終わった。",
    "choices": [
     "きょうりょく",
     "たいざい",
@@ -442,12 +442,12 @@
     "しょうじょ"
    ],
    "answer": 0,
-   "en": "I want to help as a member of this town."
+   "en": "Thanks to everyone's cooperation, we finished cleaning the neighborhood early."
   },
   {
    "id": "s-n3-l60-v35",
    "word": "n3-l60-v35",
-   "q": "かつどうの（　）をつのる。",
+   "q": "祭りの準備を手伝ってくれる（　）を十人集めた。",
    "choices": [
     "きょうりょくしゃ",
     "しょうがい",
@@ -455,25 +455,25 @@
     "でんごん"
    ],
    "answer": 0,
-   "en": "きょうりょくしゃ (kyouryokusha) — collaborator; cooperator; coworker"
+   "en": "We recruited ten helpers to prepare for the festival."
   },
   {
    "id": "s-n3-l60-v36",
    "word": "n3-l60-v36",
-   "q": "きんじょのひとと（　）。",
+   "q": "近所の人と長く仲良く（　）には、あいさつが大切だ。",
    "choices": [
     "つきあう",
     "はく",
-    "ささえる",
-    "おこる"
+    "きざむ",
+    "うりきれる"
    ],
    "answer": 0,
-   "en": "つきあう (tsukiau) — to associate with; to keep company with; to get on with"
+   "en": "Greeting your neighbors is important for getting along with them over the years."
   },
   {
    "id": "s-n3-l60-v37",
    "word": "n3-l60-v37",
-   "q": "いつもお（　）になっております。",
+   "q": "留守の間、隣の人に犬の（　）をお願いした。",
    "choices": [
     "せわ",
     "こむぎこ",
@@ -481,12 +481,12 @@
     "じょうしき"
    ],
    "answer": 0,
-   "en": "Thank you for your continued support."
+   "en": "I asked my neighbor to take care of my dog while I was away."
   },
   {
    "id": "s-n3-l60-v38",
    "word": "n3-l60-v38",
-   "q": "（　）をとなりにまわす。",
+   "q": "町のお知らせを読んだら、（　）を次の家へ回してください。",
    "choices": [
     "かいらんばん",
     "ごぞんじ",
@@ -494,12 +494,12 @@
     "かがいかつどう"
    ],
    "answer": 0,
-   "en": "かいらんばん (kairanban) — circular notice (esp. in binder form; passed around households within a neighbourhood association, etc.)"
+   "en": "After reading the neighborhood notices, please pass the circular board to the next household."
   },
   {
    "id": "s-n3-l60-v39",
    "word": "n3-l60-v39",
-   "q": "（　）にかみをはる。",
+   "q": "駅前の（　）に、夏祭りのポスターがはってあった。",
    "choices": [
     "けいじばん",
     "みそしる",
@@ -507,12 +507,12 @@
     "てんぼう"
    ],
    "answer": 0,
-   "en": "けいじばん (keijiban) — bulletin board; display board; notice board"
+   "en": "A summer festival poster was up on the bulletin board by the station."
   },
   {
    "id": "s-n3-l60-v40",
    "word": "n3-l60-v40",
-   "q": "なつの（　）にさんかする。",
+   "q": "神社の（　）の日は、屋台が並び、たいこの音が聞こえる。",
    "choices": [
     "おまつり",
     "きせい",
@@ -520,12 +520,12 @@
     "くんれん"
    ],
    "answer": 0,
-   "en": "おまつり (omatsuri) — festival; feast; carnival"
+   "en": "On the day of the shrine festival, stalls line the street and you can hear drums."
   },
   {
    "id": "s-n3-l60-v41",
    "word": "n3-l60-v41",
-   "q": "こうえんの（　）をする。",
+   "q": "毎月、住民が集まって公園の（　）活動をしている。",
    "choices": [
     "せいそう",
     "じなん",
@@ -533,12 +533,12 @@
     "パスワード"
    ],
    "answer": 0,
-   "en": "せいそう (seisou) — cleaning; clean-up; garbage collection"
+   "en": "Every month residents get together to clean the park."
   },
   {
    "id": "s-n3-l60-v42",
    "word": "n3-l60-v42",
-   "q": "そうじの（　）をきめる。",
+   "q": "今週は私がごみ置き場をそうじする（　）だ。",
    "choices": [
     "とうばん",
     "ちょうせんしゃ",
@@ -546,12 +546,12 @@
     "しはつ"
    ],
    "answer": 0,
-   "en": "とうばん (touban) — being on duty; person on duty; one's turn"
+   "en": "It's my turn to clean the garbage collection area this week."
   },
   {
    "id": "s-n3-l60-v43",
    "word": "n3-l60-v43",
-   "q": "ごみを（　）する。",
+   "q": "紙とびんを別々にするなど、ごみの（　）に協力してください。",
    "choices": [
     "ふんべつ",
     "とうろく",
@@ -559,12 +559,12 @@
     "しんど"
    ],
    "answer": 0,
-   "en": "ふんべつ (funbetsu) — discretion; prudence; good sense"
+   "en": "Please help sort the trash by keeping items like paper and glass bottles separate."
   },
   {
    "id": "s-n3-l60-v44",
    "word": "n3-l60-v44",
-   "q": "こしは（　）だ。",
+   "q": "古い新聞や空き缶は、再利用できる（　）として出す。",
    "choices": [
     "しげんごみ",
     "そくほう",
@@ -572,25 +572,25 @@
     "もうしょ"
    ],
    "answer": 0,
-   "en": "しげんごみ (shigengomi) — recyclable garbage; recyclable waste"
+   "en": "We put out old newspapers and empty cans as recyclable waste."
   },
   {
    "id": "s-n3-l60-v45",
    "word": "n3-l60-v45",
-   "q": "ごみの（　）がはじまる。",
+   "q": "燃えるごみの（　）は週に二回、月曜と木曜に行われる。",
    "choices": [
     "しゅうしゅう",
-    "ゆれ",
-    "ちゅうもん",
-    "せんぱい"
+    "じゅうでん",
+    "ゆうしょう",
+    "けっしょう"
    ],
    "answer": 0,
-   "en": "しゅうしゅう (shuushuu) — collecting; accumulating; gathering"
+   "en": "Burnable garbage is collected twice a week, on Mondays and Thursdays."
   },
   {
    "id": "s-n3-l60-v46",
    "word": "n3-l60-v46",
-   "q": "あきかんを（　）する。",
+   "q": "店の入り口に、使い終わった電池の（　）箱がある。",
    "choices": [
     "かいしゅう",
     "きょうきゅう",
@@ -598,12 +598,12 @@
     "しゅうでん"
    ],
    "answer": 0,
-   "en": "かいしゅう (kaishuu) — collection; recovery; withdrawal"
+   "en": "There's a collection box for used batteries at the store entrance."
   },
   {
    "id": "s-n3-l60-v47",
    "word": "n3-l60-v47",
-   "q": "まちに（　）する。",
+   "q": "読み終えた本を百冊、町の図書館に（　）した。",
    "choices": [
     "きふ",
     "こうしん",
@@ -611,12 +611,12 @@
     "そだちざかり"
    ],
    "answer": 0,
-   "en": "きふ (kifu) — contribution; donation"
+   "en": "I donated a hundred books I'd finished reading to the town library."
   },
   {
    "id": "s-n3-l60-v48",
    "word": "n3-l60-v48",
-   "q": "かていを（　）する。",
+   "q": "仕事を探している人に、市が就職の（　）を行っている。",
    "choices": [
     "しえん",
     "かんせん",
@@ -624,12 +624,12 @@
     "しんりょうじょ"
    ],
    "answer": 0,
-   "en": "しえん (shien) — support; backing; aid"
+   "en": "The city provides employment support to people looking for work."
   },
   {
    "id": "s-n3-l60-v49",
    "word": "n3-l60-v49",
-   "q": "（　）にせきをゆずる。",
+   "q": "この市では六十五歳以上の（　）はバスに無料で乗れる。",
    "choices": [
     "こうれいしゃ",
     "かんどう",
@@ -637,12 +637,12 @@
     "けんしゅう"
    ],
    "answer": 0,
-   "en": "こうれいしゃ (koureisha) — old person; elderly person; senior citizen"
+   "en": "In this city, seniors aged 65 and over can ride the bus for free."
   },
   {
    "id": "s-n3-l60-v50",
    "word": "n3-l60-v50",
-   "q": "（　）をたすける。",
+   "q": "初めての育児で困った時は、（　）の相談窓口を利用した。",
    "choices": [
     "こそだて",
     "ひょうげんりょく",
@@ -650,12 +650,12 @@
     "がっき"
    ],
    "answer": 0,
-   "en": "こそだて (kosodate) — child rearing; child raising; raising children"
+   "en": "When I struggled as a first-time parent, I used the parenting advice service."
   },
   {
    "id": "s-n3-l60-v51",
    "word": "n3-l60-v51",
-   "q": "かじで（　）にれんらくする。",
+   "q": "火事の時に消防車が出動する（　）を、学校の授業で見学した。",
    "choices": [
     "しょうぼうしょ",
     "しょうがい",
@@ -663,12 +663,12 @@
     "こうこく"
    ],
    "answer": 0,
-   "en": "しょうぼうしょ (shoubousho) — fire station"
+   "en": "Our class toured the fire station that sends out fire engines when fires break out."
   },
   {
    "id": "s-n3-l60-v52",
    "word": "n3-l60-v52",
-   "q": "こどもを（　）。",
+   "q": "子供が安全に道を渡るのを、地域の人が（　）。",
    "choices": [
     "みまもる",
     "おくる",
@@ -676,38 +676,38 @@
     "いたむ"
    ],
    "answer": 0,
-   "en": "みまもる (mimamoru) — to watch over; to keep watch over; to keep an eye on"
+   "en": "Local residents watch over the children as they cross the road safely."
   },
   {
    "id": "s-n3-l60-v53",
    "word": "n3-l60-v53",
-   "q": "てつだいを（　）。",
+   "q": "祭りの手伝いを自分から（　）人が増えてきた。",
    "choices": [
     "もうしでる",
     "おいこす",
     "こげる",
-    "のべる"
+    "かわかす"
    ],
    "answer": 0,
-   "en": "もうしでる (moushideru) — to offer; to propose; to suggest"
+   "en": "More people have begun volunteering to help with the festival."
   },
   {
    "id": "s-n3-l60-v54",
    "word": "n3-l60-v54",
-   "q": "しんせいを（　）。",
+   "q": "電話で予約を（　）のは、平日の午前中だけです。",
    "choices": [
     "うけつける",
-    "つとめる",
-    "きらう",
-    "おくる"
+    "たたむ",
+    "きざむ",
+    "ひっこす"
    ],
    "answer": 0,
-   "en": "うけつける (uketsukeru) — to accept; to receive (an application); to take up"
+   "en": "We only accept reservations by phone on weekday mornings."
   },
   {
    "id": "s-n3-l60-v55",
    "word": "n3-l60-v55",
-   "q": "てがみを（　）。",
+   "q": "町の地図を参加者全員に一枚ずつ（　）予定だ。",
    "choices": [
     "くばる",
     "ききとる",
@@ -715,12 +715,12 @@
     "であう"
    ],
    "answer": 0,
-   "en": "くばる (kubaru) — to distribute; to hand out; to deliver"
+   "en": "We plan to hand out one town map to each participant."
   },
   {
    "id": "s-n3-l60-v56",
    "word": "n3-l60-v56",
-   "q": "ごみをしゅるいで（　）。",
+   "q": "集めたびんを色ごとに（　）作業を手伝った。",
    "choices": [
     "わける",
     "そなえる",
@@ -728,38 +728,38 @@
     "おそれいる"
    ],
    "answer": 0,
-   "en": "わける (wakeru) — to divide (into); to split (into); to part"
+   "en": "I helped sort the collected bottles by color."
   },
   {
    "id": "s-n3-l60-v57",
    "word": "n3-l60-v57",
-   "q": "もんだいに（　）。",
+   "q": "町全体でごみの問題に（　）ことになった。",
    "choices": [
     "とりくむ",
-    "もりあがる",
-    "えらばれる",
-    "きまる"
+    "きざむ",
+    "ゆでる",
+    "はれる"
    ],
    "answer": 0,
-   "en": "とりくむ (torikumu) — to grapple with; to wrestle with; to engage in a bout"
+   "en": "The whole town has decided to tackle the waste problem."
   },
   {
    "id": "s-n3-l60-v58",
    "word": "n3-l60-v58",
-   "q": "あたらしい（　）をはじめる。",
+   "q": "町で始まった食品のむだを減らす（　）が全国に広がった。",
    "choices": [
     "とりくみ",
-    "きろく",
+    "たいじゅう",
     "タイヤ",
     "うすあじ"
    ],
    "answer": 0,
-   "en": "とりくみ (torikumi) — effort; initiative; dealing with"
+   "en": "An initiative to reduce food waste that began in our town spread nationwide."
   },
   {
    "id": "s-n3-l60-v59",
    "word": "n3-l60-v59",
-   "q": "（　）をとってまつ。",
+   "q": "受付で（　）を取り、書いてある番号が呼ばれるまで待った。",
    "choices": [
     "ばんごうふだ",
     "ちょうき",
@@ -767,12 +767,12 @@
     "わらいごえ"
    ],
    "answer": 0,
-   "en": "ばんごうふだ (bangoufuda) — numbered tag; numbered ticket"
+   "en": "I took a numbered ticket at reception and waited for my number to be called."
   },
   {
    "id": "s-n3-l60-v60",
    "word": "n3-l60-v60",
-   "q": "かじの（　）をする。",
+   "q": "料理を運ぶ人が足りないので、お（　）をお願いできますか。",
    "choices": [
     "てつだい",
     "ちいき",
@@ -780,12 +780,12 @@
     "りょけん"
    ],
    "answer": 0,
-   "en": "てつだい (tetsudai) — helper; assistant"
+   "en": "We're short of people to carry the food, so could you give us a hand?"
   },
   {
    "id": "s-n3-l60-v61",
    "word": "n3-l60-v61",
-   "q": "きんきゅうの（　）をつくる。",
+   "q": "急な予定変更を全員に伝えるため、電話の（　）を作った。",
    "choices": [
     "れんらくもう",
     "ふうふ",
@@ -793,12 +793,12 @@
     "たいきん"
    ],
    "answer": 0,
-   "en": "れんらくもう (renrakumou) — contact network; phone tree; contact information for relevant people (in a given organization)"
+   "en": "We set up a phone tree to tell everyone about sudden schedule changes."
   },
   {
    "id": "s-n3-l60-v62",
    "word": "n3-l60-v62",
-   "q": "まいにちの（　）をささえる。",
+   "q": "都会の忙しい生活より、田舎での静かな（　）が好きだ。",
    "choices": [
     "くらし",
     "まよい",
@@ -806,12 +806,12 @@
     "げんば"
    ],
    "answer": 0,
-   "en": "くらし (kurashi) — (way of) life; lifestyle; living"
+   "en": "I prefer a quiet life in the countryside to a busy life in the city."
   },
   {
    "id": "s-n3-l60-v63",
    "word": "n3-l60-v63",
-   "q": "いちがつの（　）をけいさんする。",
+   "q": "家賃や食費を合わせると、毎月の（　）は十五万円になる。",
    "choices": [
     "せいかつひ",
     "ていえん",
@@ -819,12 +819,12 @@
     "ひろう"
    ],
    "answer": 0,
-   "en": "せいかつひ (seikatsuhi) — living expenses"
+   "en": "Including rent and food, my monthly living expenses come to 150,000 yen."
   },
   {
    "id": "s-n3-l60-v64",
    "word": "n3-l60-v64",
-   "q": "たてものの（　）だけがいれる。",
+   "q": "このマンションの駐車場は、（　）専用だ。",
    "choices": [
     "きょじゅうしゃ",
     "げき",
@@ -832,12 +832,12 @@
     "ぶしょ"
    ],
    "answer": 0,
-   "en": "きょじゅうしゃ (kyojuusha) — resident; inhabitant"
+   "en": "This apartment building's parking lot is reserved for residents."
   },
   {
    "id": "s-n3-l60-v65",
    "word": "n3-l60-v65",
-   "q": "はじめて（　）をする。",
+   "q": "大学に入って親元を離れ、初めて（　）を始めた。",
    "choices": [
     "ひとりぐらし",
     "げっきゅう",
@@ -845,12 +845,12 @@
     "しゅうごう"
    ],
    "answer": 0,
-   "en": "ひとりぐらし (hitorigurashi) — living by oneself; living alone"
+   "en": "When I started university, I moved away from my parents and began living alone for the first time."
   },
   {
    "id": "s-n3-l60-v66",
    "word": "n3-l60-v66",
-   "q": "いぬの（　）をさがす。",
+   "q": "散歩中の犬が逃げたが、すぐに（　）の所へ戻った。",
    "choices": [
     "かいぬし",
     "しょうひ",
@@ -858,12 +858,12 @@
     "トンネル"
    ],
    "answer": 0,
-   "en": "かいぬし (kainushi) — (pet) owner; keeper"
+   "en": "A dog ran away on a walk but soon returned to its owner."
   },
   {
    "id": "s-n3-l60-v67",
    "word": "n3-l60-v67",
-   "q": "（　）にえさをやる。",
+   "q": "公園に住みついた飼い主のいない（　）に、子猫が生まれた。",
    "choices": [
     "のらねこ",
     "つうち",
@@ -871,25 +871,25 @@
     "つきあい"
    ],
    "answer": 0,
-   "en": "のらねこ (noraneko) — stray cat; alley cat"
+   "en": "A stray cat living in the park had kittens."
   },
   {
    "id": "s-n3-l60-v68",
    "word": "n3-l60-v68",
-   "q": "ちいきのかつどうに（　）。",
+   "q": "町の将来に（　）大事な問題なので、みんなで話し合おう。",
    "choices": [
     "かかわる",
     "あらたまる",
-    "であう",
+    "うりきれる",
     "だまる"
    ],
    "answer": 0,
-   "en": "かかわる (kakawaru) — to be involved (in); to get involved (in); to concern oneself (with)"
+   "en": "Let's all discuss this important issue because it affects our town's future."
   },
   {
    "id": "s-n3-l60-v69",
    "word": "n3-l60-v69",
-   "q": "どうろの（　）をけいさんする。",
+   "q": "橋を直すための（　）は、市の予算から出る。",
    "choices": [
     "こうじひ",
     "しょくざい",
@@ -897,12 +897,12 @@
     "ながし"
    ],
    "answer": 0,
-   "en": "こうじひ (koujihi) — construction costs; installation cost"
+   "en": "The cost of repairing the bridge comes out of the city budget."
   },
   {
    "id": "s-n3-l60-v70",
    "word": "n3-l60-v70",
-   "q": "はしを（　）する。",
+   "q": "駅前に新しい図書館を（　）する計画がある。",
    "choices": [
     "けんせつ",
     "ゆだん",
@@ -910,12 +910,12 @@
     "ねむけ"
    ],
    "answer": 0,
-   "en": "けんせつ (kensetsu) — construction; establishment"
+   "en": "There are plans to build a new library in front of the station."
   },
   {
    "id": "s-n3-l60-v71",
    "word": "n3-l60-v71",
-   "q": "せつびを（　）する。",
+   "q": "公園の美しさを（　）するため、毎朝ごみを拾っている。",
    "choices": [
     "いじ",
     "かたづけ",
@@ -923,12 +923,12 @@
     "しんこう"
    ],
    "answer": 0,
-   "en": "いじ (iji) — maintenance; preservation; improvement"
+   "en": "I pick up litter every morning to keep the park beautiful."
   },
   {
    "id": "s-n3-l60-v72",
    "word": "n3-l60-v72",
-   "q": "こうえんの（　）をまかせる。",
+   "q": "会館のかぎの（　）は、受付の職員が担当している。",
    "choices": [
     "かんり",
     "けんこうしんだん",
@@ -936,25 +936,25 @@
     "わりあい"
    ],
    "answer": 0,
-   "en": "かんり (kanri) — control; management (e.g. of a business)"
+   "en": "The reception staff are responsible for managing the hall keys."
   },
   {
    "id": "s-n3-l60-v73",
    "word": "n3-l60-v73",
-   "q": "こうえんのかんりを（　）。",
+   "q": "会の進行は、経験のある人に（　）ことにした。",
    "choices": [
     "まかせる",
-    "さしあげる",
-    "しめす",
-    "なのる"
+    "きざむ",
+    "ひっこす",
+    "たたむ"
    ],
    "answer": 0,
-   "en": "まかせる (makaseru) — to leave (a matter, decision, etc. to someone); to entrust (to someone); to entrust (someone) with"
+   "en": "We decided to entrust the running of the meeting to someone with experience."
   },
   {
    "id": "s-n3-l60-v74",
    "word": "n3-l60-v74",
-   "q": "たいせつな（　）をはたす。",
+   "q": "劇では私が旅人を助ける（　）を引き受けた。",
    "choices": [
     "やくわり",
     "たいちょう",
@@ -962,12 +962,12 @@
     "ひやあせ"
    ],
    "answer": 0,
-   "en": "やくわり (yakuwari) — part; assigning (allotment of) parts; role"
+   "en": "I took on the role of helping a traveler in the play."
   },
   {
    "id": "s-n3-l60-v75",
    "word": "n3-l60-v75",
-   "q": "（　）をもってはたらく。",
+   "q": "自分の行動には、自分で（　）を持つべきだ。",
    "choices": [
     "せきにん",
     "たんご",
@@ -975,12 +975,12 @@
     "しゃどう"
    ],
    "answer": 0,
-   "en": "せきにん (sekinin) — duty; responsibility (incl. supervision of staff)"
+   "en": "You should take responsibility for your own actions."
   },
   {
    "id": "s-n3-l60-v76",
    "word": "n3-l60-v76",
-   "q": "あんしんできる（　）をつくる。",
+   "q": "家にも学校にも自分の（　）がないと感じる子がいる。",
    "choices": [
     "いばしょ",
     "さいかい",
@@ -988,12 +988,12 @@
     "しかく"
    ],
    "answer": 0,
-   "en": "いばしょ (ibasho) — whereabouts; place; location"
+   "en": "Some children feel they have nowhere to belong at home or at school."
   },
   {
    "id": "s-n3-l60-v77",
    "word": "n3-l60-v77",
-   "q": "いえのとなりに（　）がある。",
+   "q": "家を取りこわした後の（　）に、近所の人が花を植えた。",
    "choices": [
     "あきち",
     "じんこうちのう",
@@ -1001,12 +1001,12 @@
     "へい"
    ],
    "answer": 0,
-   "en": "あきち (akichi) — vacant land; unoccupied ground; empty lot"
+   "en": "Neighbors planted flowers on the vacant lot left after the house was torn down."
   },
   {
    "id": "s-n3-l60-v78",
    "word": "n3-l60-v78",
-   "q": "しょうがっこうの（　）があそぶ。",
+   "q": "この小学校に通う（　）は、全部で三百人いる。",
    "choices": [
     "じどう",
     "きおん",
@@ -1014,20 +1014,20 @@
     "すうかげつ"
    ],
    "answer": 0,
-   "en": "じどう (jidou) — children; juvenile"
+   "en": "A total of three hundred pupils attend this elementary school."
   },
   {
    "id": "s-n3-l60-v79",
    "word": "n3-l60-v79",
-   "q": "（　）ではしずかにする。",
+   "q": "図書館や駅などの（　）では、大声で話さないようにしよう。",
    "choices": [
     "こうきょうのば",
-    "おさきにしつれいします",
-    "ちかいしょうらい",
-    "きにする"
+    "せいねんがっぴ",
+    "ひるね",
+    "もちもの"
    ],
    "answer": 0,
-   "en": "こうきょうのば (koukyounoba) — public space; (in) public"
+   "en": "Let's avoid talking loudly in public places like libraries and stations."
   }
  ]
 }

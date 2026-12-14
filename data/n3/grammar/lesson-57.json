@@ -6,9 +6,10 @@
    "pattern": "～向け",
    "title": "designed for",
    "formation": "N + 向け",
-   "explanation": "Identify the group a service or product was deliberately designed for.",
+   "explanation": "Use this after the name of the people something was made for. A map designed for visitors might include directions in several languages. Muki describes how well something suits someone, whether or not it was designed for them.",
    "notes": [
-    "Use 向けの before a noun and 向けに before an action."
+    "Use 向けの before a noun and 向けに before an action.",
+    "Put the intended audience before muke. Putting the product there reverses the relationship."
    ],
    "examples": [
     {
@@ -33,9 +34,10 @@
    "pattern": "～向き",
    "title": "suitable for",
    "formation": "N + 向き",
-   "explanation": "Give your judgement about who or what something suits.",
+   "explanation": "Use this to say something is a good fit for a person or an activity. A quiet path can be ideal for walking even if nobody planned it that way. Choose muke when the designer's intended audience matters.",
    "notes": [
-    "向き describes a good fit. 向け focuses on the intended audience."
+    "向き describes a good fit. 向け focuses on the intended audience.",
+    "When describing another noun, add no after muki. At the end of a sentence, use da or desu instead."
    ],
    "examples": [
     {
@@ -60,9 +62,10 @@
    "pattern": "～によって違う",
    "title": "vary depending on",
    "formation": "N + によって + 違う / 変わる",
-   "explanation": "Name the factor that explains variation between cases.",
+   "explanation": "Use this to explain what makes a result vary from case to case. For example, hotel prices can depend on the season. A direct comparison names two cases, while this pattern can describe a whole range of possibilities.",
    "notes": [
-    "によっては singles out some cases."
+    "によっては singles out some cases.",
+    "Put the factor that varies before ni yotte. Keep the thing affected, such as the price, as the topic."
    ],
    "examples": [
     {
@@ -87,9 +90,10 @@
    "pattern": "～にわたって",
    "title": "over a span",
    "formation": "period / area + にわたって",
-   "explanation": "Emphasise the whole extent of a long period or broad area.",
+   "explanation": "Use this to show that an activity covers a whole period or a wide area. It draws attention to the scale, such as a trip lasting several days. A simple time expression gives the duration without that extra emphasis.",
    "notes": [
-    "Use にわたる before a noun describing what spans it."
+    "Use にわたる before a noun describing what spans it.",
+    "Give a span or an area before ni watatte. A single starting time alone does not tell the listener how far the activity extends."
    ],
    "examples": [
     {
@@ -114,9 +118,10 @@
    "pattern": "～を通して",
    "title": "throughout a period",
    "formation": "time span + を通して",
-   "explanation": "A condition continues or recurs across the whole period.",
+   "explanation": "Use this when a condition holds or an activity recurs throughout a period. For example, a warm climate may last through all four seasons. Ni watatte often stresses the length of a period, while this pattern highlights what stays true throughout it.",
    "notes": [
-    "一年を通して means all year round."
+    "一年を通して means all year round.",
+    "Do not use it for a single event that occurred once during the period. Use a phrase meaning “at some point during” instead."
    ],
    "examples": [
     {
@@ -141,9 +146,10 @@
    "pattern": "～こともある",
    "title": "happen occasionally",
    "formation": "V-dict / V-ない + こともある",
-   "explanation": "Describe an exception or an occasional possibility alongside the usual case.",
+   "explanation": "Use this to say that something happens sometimes, even if it is unusual. A traveler who usually eats out might occasionally cook. Mo presents this as one possibility among others.",
    "notes": [
-    "With V-た, ことがある usually means past experience."
+    "With V-た, ことがある usually means past experience.",
+    "Put the negative before koto to say you sometimes skip an action. A negative ending after koto can instead suggest the action never happens."
    ],
    "examples": [
     {

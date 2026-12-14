@@ -5,7 +5,7 @@
   {
    "id": "s-n3-l58-v1",
    "word": "n3-l58-v1",
-   "q": "ちいきの（　）におうじたたいさくがひつようだ。",
+   "q": "この島の（　）は一年を通して暖かく、冬でも花が咲く。",
    "choices": [
     "きこう",
     "でんせつ",
@@ -13,12 +13,12 @@
     "しょっき"
    ],
    "answer": 0,
-   "en": "We need measures suited to the local climate."
+   "en": "The island's climate is warm year-round, and flowers bloom even in winter."
   },
   {
    "id": "s-n3-l58-v2",
    "word": "n3-l58-v2",
-   "q": "（　）があっかする。",
+   "q": "明日の（　）しだいで、試合を外で行うか決めます。",
    "choices": [
     "てんこう",
     "みうち",
@@ -26,12 +26,12 @@
     "ようき"
    ],
    "answer": 0,
-   "en": "てんこう (tenkou) — weather"
+   "en": "Tomorrow's weather will determine whether we play the match outdoors."
   },
   {
    "id": "s-n3-l58-v3",
    "word": "n3-l58-v3",
-   "q": "（　）におうじてれいぼうのつよさをかえる。",
+   "q": "昼と夜の（　）の差が十五度もある町に住んでいる。",
    "choices": [
     "きおん",
     "ほぞん",
@@ -39,12 +39,12 @@
     "がいしゅつ"
    ],
    "answer": 0,
-   "en": "We adjust the air conditioning to suit the temperature."
+   "en": "I live in a town where the air temperature varies by fifteen degrees between day and night."
   },
   {
    "id": "s-n3-l58-v4",
    "word": "n3-l58-v4",
-   "q": "（　）がたかくてむしあつい。",
+   "q": "雨の日は部屋の（　）が八十パーセントをこえることもある。",
    "choices": [
     "しつど",
     "ははおや",
@@ -52,12 +52,12 @@
     "ひきわけ"
    ],
    "answer": 0,
-   "en": "しつど (shitsudo) — humidity"
+   "en": "On rainy days the humidity in the room sometimes exceeds eighty percent."
   },
   {
    "id": "s-n3-l58-v5",
    "word": "n3-l58-v5",
-   "q": "てんき（　）によると、ごごからゆきがふるそうだ。",
+   "q": "天気（　）によると、明日の午後から雪になるそうだ。",
    "choices": [
     "よほう",
     "へんぴん",
@@ -65,12 +65,12 @@
     "こっかい"
    ],
    "answer": 0,
-   "en": "According to the weather forecast, it'll snow from the afternoon."
+   "en": "According to the weather forecast, it will start snowing tomorrow afternoon."
   },
   {
    "id": "s-n3-l58-v6",
    "word": "n3-l58-v6",
-   "q": "（　）ははちじゅうパーセントだ。",
+   "q": "午後の（　）は九十パーセントなので、かさを持っていく。",
    "choices": [
     "こうすいかくりつ",
     "とうあん",
@@ -78,12 +78,12 @@
     "バイク"
    ],
    "answer": 0,
-   "en": "こうすいかくりつ (kousuikakuritsu) — chance of precipitation; chance of rain"
+   "en": "There's a ninety percent chance of rain this afternoon, so I'm taking an umbrella."
   },
   {
    "id": "s-n3-l58-v7",
    "word": "n3-l58-v7",
-   "q": "それいらい、（　）たひにも、ときどきおくのでぐちからかえるようにしている。",
+   "q": "昨日の雨がうそのように、今日は朝から（　）だ。",
    "choices": [
     "はれ",
     "ひっしゃ",
@@ -91,12 +91,12 @@
     "ルール"
    ],
    "answer": 0,
-   "en": "Since then I sometimes leave by the back exit even in fine weather."
+   "en": "It's been sunny since morning, as if yesterday's rain never happened."
   },
   {
    "id": "s-n3-l58-v8",
    "word": "n3-l58-v8",
-   "q": "（　）でかわがぞうすいする。",
+   "q": "川の水が増えるほどの（　）が三日も続いた。",
    "choices": [
     "おおあめ",
     "ふうけい",
@@ -104,12 +104,12 @@
     "うけとり"
    ],
    "answer": 0,
-   "en": "おおあめ (ooame) — heavy rain; torrential rainfall; downpour"
+   "en": "Heavy rain continued for three days, causing the river to rise."
   },
   {
    "id": "s-n3-l58-v9",
    "word": "n3-l58-v9",
-   "q": "しゅうちゅう（　）でみちがみずにしずむ。",
+   "q": "短時間に大量の雨が降る集中（　）で、道路が水につかった。",
    "choices": [
     "ごうう",
     "プロジェクト",
@@ -117,12 +117,12 @@
     "といあわせ"
    ],
    "answer": 0,
-   "en": "ごうう (gouu) — torrential rain; heavy rain; cloudburst"
+   "en": "A localized downpour dumped so much rain in a short time that the road flooded."
   },
   {
    "id": "s-n3-l58-v10",
    "word": "n3-l58-v10",
-   "q": "（　）ならひろばでおどります。つよいあめのばあい、おどりはちゅうししますが、たいいくかんのしゃしんてんはよていとおりです。",
+   "q": "かさがいらないほどの（　）だったので、そのまま歩いた。",
    "choices": [
     "こさめ",
     "くじ",
@@ -130,12 +130,12 @@
     "ちゅうりんじょう"
    ],
    "answer": 0,
-   "en": "Dancing goes ahead in light rain. Heavy rain cancels dancing but the gym photo show continues."
+   "en": "It was such a light drizzle that I kept walking without an umbrella."
   },
   {
    "id": "s-n3-l58-v11",
    "word": "n3-l58-v11",
-   "q": "（　）ででんしゃがとまる。",
+   "q": "夜の間に雪が一メートルも積もる（　）で、電車が止まった。",
    "choices": [
     "おおゆき",
     "きぼう",
@@ -143,12 +143,12 @@
     "みじたく"
    ],
    "answer": 0,
-   "en": "おおゆき (ooyuki) — heavy snow; heavy snowfall"
+   "en": "Heavy snow left a meter of snow overnight and brought trains to a halt."
   },
   {
    "id": "s-n3-l58-v12",
    "word": "n3-l58-v12",
-   "q": "はるからなつにかけて（　）がおおい。",
+   "q": "深い（　）で前がよく見えず、車の速度を落とした。",
    "choices": [
     "きり",
     "ほうこく",
@@ -156,12 +156,12 @@
     "せいふ"
    ],
    "answer": 0,
-   "en": "Fog is common from spring into summer."
+   "en": "I slowed the car because I couldn't see ahead in the thick fog."
   },
   {
    "id": "s-n3-l58-v13",
    "word": "n3-l58-v13",
-   "q": "（　）できがたおれる。",
+   "q": "強い風と雨をともなう（　）が去り、海は静かになった。",
    "choices": [
     "あらし",
     "えんりょ",
@@ -169,12 +169,12 @@
     "めんせつ"
    ],
    "answer": 0,
-   "en": "あらし (arashi) — storm; tempest"
+   "en": "The storm with strong winds and rain passed, and the sea grew calm."
   },
   {
    "id": "s-n3-l58-v14",
    "word": "n3-l58-v14",
-   "q": "（　）はあめがつづく。",
+   "q": "六月に（　）に入ってから、雨の日が続いている。",
    "choices": [
     "つゆ",
     "あいず",
@@ -182,12 +182,12 @@
     "みんしゅく"
    ],
    "answer": 0,
-   "en": "つゆ (tsuyu) — (East Asian) rainy season (in Japan, usu. from early June to mid-July)"
+   "en": "We've had one rainy day after another since the rainy season began in June."
   },
   {
    "id": "s-n3-l58-v15",
    "word": "n3-l58-v15",
-   "q": "（　）のうみでおよぐ。",
+   "q": "一年で一番暑い（　）には、毎日、海で泳いだ。",
    "choices": [
     "まなつ",
     "ごぶさた",
@@ -195,12 +195,12 @@
     "たび"
    ],
    "answer": 0,
-   "en": "まなつ (manatsu) — middle of summer; height of summer; midsummer"
+   "en": "I swam in the sea every day in midsummer, the hottest time of year."
   },
   {
    "id": "s-n3-l58-v16",
    "word": "n3-l58-v16",
-   "q": "（　）できおんがよんじゅうどになった。",
+   "q": "連日三十五度をこえる（　）で、夜もなかなか眠れない。",
    "choices": [
     "もうしょ",
     "だいひょうさく",
@@ -208,12 +208,12 @@
     "じょうけん"
    ],
    "answer": 0,
-   "en": "もうしょ (mousho) — heat wave; fierce heat"
+   "en": "With extreme heat above 35 degrees day after day, I struggle to sleep at night."
   },
   {
    "id": "s-n3-l58-v17",
    "word": "n3-l58-v17",
-   "q": "（　）にゆきがふる。",
+   "q": "一年で一番寒い（　）でも、弟は半ズボンで過ごす。",
    "choices": [
     "まふゆ",
     "せいふく",
@@ -221,12 +221,12 @@
     "つきあい"
    ],
    "answer": 0,
-   "en": "まふゆ (mafuyu) — midwinter; dead of winter"
+   "en": "My brother wears shorts even in midwinter, the coldest time of year."
   },
   {
    "id": "s-n3-l58-v18",
    "word": "n3-l58-v18",
-   "q": "ふゆの（　）にたえる。",
+   "q": "冬の朝は、手が動かなくなるほどの（　）だ。",
    "choices": [
     "さむさ",
     "パート",
@@ -234,25 +234,25 @@
     "トンネル"
    ],
    "answer": 0,
-   "en": "さむさ (samusa) — coldness"
+   "en": "Winter mornings are so cold that I can barely move my hands."
   },
   {
    "id": "s-n3-l58-v19",
    "word": "n3-l58-v19",
-   "q": "なつの（　）がつづく。",
+   "q": "夏の（　）をさけて、朝の涼しいうちに走っている。",
    "choices": [
     "あつさ",
-    "れいがい",
-    "めんせつ",
-    "おせん"
+    "どくしょ",
+    "じゅうしょ",
+    "かいだん"
    ],
    "answer": 0,
-   "en": "あつさ (atsusa) — heat (of the weather); hotness"
+   "en": "I run in the cool of the morning to avoid the summer heat."
   },
   {
    "id": "s-n3-l58-v20",
    "word": "n3-l58-v20",
-   "q": "くうきが（　）する。",
+   "q": "冬は空気が（　）して、のどが痛くなりやすい。",
    "choices": [
     "かんそう",
     "ちょしゃ",
@@ -260,12 +260,12 @@
     "けっか"
    ],
    "answer": 0,
-   "en": "かんそう (kansou) — dryness; aridity; drying (e.g. clothes)"
+   "en": "The air gets dry in winter, so I tend to get a sore throat."
   },
   {
    "id": "s-n3-l58-v21",
    "word": "n3-l58-v21",
-   "q": "（　）のきこうにおうじたたいさくがひつようだ。",
+   "q": "川の近くの低い（　）に住む人に、避難の知らせが届いた。",
    "choices": [
     "ちいき",
     "ぎむ",
@@ -273,12 +273,12 @@
     "ひとくち"
    ],
    "answer": 0,
-   "en": "We need measures suited to the local climate."
+   "en": "Residents of low-lying areas near the river received an evacuation notice."
   },
   {
    "id": "s-n3-l58-v22",
    "word": "n3-l58-v22",
-   "q": "きたの（　）はゆきがおおい。",
+   "q": "天気予報では、日本をいくつかの（　）に分けて説明する。",
    "choices": [
     "ちほう",
     "かんきょう",
@@ -286,12 +286,12 @@
     "たいおう"
    ],
    "answer": 0,
-   "en": "ちほう (chihou) — district; region; area"
+   "en": "Weather forecasts divide Japan into several regions."
   },
   {
    "id": "s-n3-l58-v23",
    "word": "n3-l58-v23",
-   "q": "（　）がかわってけむりがながれる。",
+   "q": "屋根の上のはたを見ると、（　）が北から南に変わったのが分かる。",
    "choices": [
     "かざむき",
     "ひとりっこ",
@@ -299,12 +299,12 @@
     "だいひょうさく"
    ],
    "answer": 0,
-   "en": "かざむき (kazamuki) — wind direction"
+   "en": "The flag on the roof shows that the wind has shifted from north to south."
   },
   {
    "id": "s-n3-l58-v24",
    "word": "n3-l58-v24",
-   "q": "つよい（　）をさける。",
+   "q": "夏の強い（　）から目を守るため、サングラスをかけた。",
    "choices": [
     "ひざし",
     "こし",
@@ -312,12 +312,12 @@
     "きごう"
    ],
    "answer": 0,
-   "en": "ひざし (hizashi) — sunlight; rays of the Sun"
+   "en": "I wore sunglasses to protect my eyes from the strong summer sunlight."
   },
   {
    "id": "s-n3-l58-v25",
    "word": "n3-l58-v25",
-   "q": "あめのあとに（　）がでる。",
+   "q": "雨がやんだ後、空に七色の（　）がかかった。",
    "choices": [
     "にじ",
     "むね",
@@ -325,12 +325,12 @@
     "わかれ"
    ],
    "answer": 0,
-   "en": "にじ (niji) — rainbow"
+   "en": "After the rain stopped, a seven-colored rainbow appeared in the sky."
   },
   {
    "id": "s-n3-l58-v26",
    "word": "n3-l58-v26",
-   "q": "きたからひがしにかけて（　）がひろがった。",
+   "q": "太陽が厚い（　）にかくれて、辺りが急に暗くなった。",
    "choices": [
     "くも",
     "ゆうじょう",
@@ -338,12 +338,12 @@
     "ていしゅつ"
    ],
    "answer": 0,
-   "en": "Clouds spread from the north to the east."
+   "en": "The sun disappeared behind thick clouds, and it suddenly grew dark."
   },
   {
    "id": "s-n3-l58-v27",
    "word": "n3-l58-v27",
-   "q": "はるは（　）がとぶ。",
+   "q": "春に風で飛んでくるすぎの（　）で、目がかゆくなる。",
    "choices": [
     "かふん",
     "たいほ",
@@ -351,12 +351,12 @@
     "いきかた"
    ],
    "answer": 0,
-   "en": "かふん (kafun) — pollen"
+   "en": "Cedar pollen carried by the spring wind makes my eyes itch."
   },
   {
    "id": "s-n3-l58-v28",
    "word": "n3-l58-v28",
-   "q": "みずがこおりに（　）。",
+   "q": "夜の気温が低いと、池の水が（　）ことがある。",
    "choices": [
     "こおる",
     "きらう",
@@ -364,12 +364,12 @@
     "たとえる"
    ],
    "answer": 0,
-   "en": "こおる (kooru) — to freeze; to become frozen; to freeze over"
+   "en": "The pond water sometimes freezes when the temperature drops at night."
   },
   {
    "id": "s-n3-l58-v29",
    "word": "n3-l58-v29",
-   "q": "ゆきがやねに（　）。",
+   "q": "屋根に雪が（　）と、重さで家が傷むことがある。",
    "choices": [
     "つもる",
     "ほほえむ",
@@ -377,12 +377,12 @@
     "ねがう"
    ],
    "answer": 0,
-   "en": "つもる (tsumoru) — to pile up; to accumulate"
+   "en": "When snow piles up on the roof, its weight can damage the house."
   },
   {
    "id": "s-n3-l58-v30",
    "word": "n3-l58-v30",
-   "q": "こおりがみずに（　）。",
+   "q": "こおりが全部（　）まで、コップを外に置いておいた。",
    "choices": [
     "とける",
     "もうしでる",
@@ -390,12 +390,12 @@
     "もりあがる"
    ],
    "answer": 0,
-   "en": "とける (tokeru) — to melt; to liquefy; to soften (e.g. through heat)"
+   "en": "I left the glass outside until all the ice melted."
   },
   {
    "id": "s-n3-l58-v31",
    "word": "n3-l58-v31",
-   "q": "ふゆのあさはてが（　）。",
+   "q": "夜になると足元が（　）ので、厚いくつ下をはく。",
    "choices": [
     "ひえる",
     "あらわす",
@@ -403,12 +403,12 @@
     "のこす"
    ],
    "answer": 0,
-   "en": "ひえる (hieru) — to grow cold; to get chilly; to cool down"
+   "en": "My feet get cold at night, so I wear thick socks."
   },
   {
    "id": "s-n3-l58-v32",
    "word": "n3-l58-v32",
-   "q": "ひでへやが（　）。",
+   "q": "このスープを飲むと、体の中から（　）気がする。",
    "choices": [
     "あたたまる",
     "のばす",
@@ -416,12 +416,12 @@
     "ことわる"
    ],
    "answer": 0,
-   "en": "あたたまる (atatamaru) — to warm oneself; to sun oneself; to warm up"
+   "en": "Drinking this soup makes me feel warm from the inside out."
   },
   {
    "id": "s-n3-l58-v33",
    "word": "n3-l58-v33",
-   "q": "あめが（　）。",
+   "q": "今にも雨が（　）ような暗い空になった。",
    "choices": [
     "ふりだす",
     "くるしむ",
@@ -429,12 +429,12 @@
     "まにあわせる"
    ],
    "answer": 0,
-   "en": "ふりだす (furidasu) — to begin to rain; to begin to snow"
+   "en": "The sky grew so dark that it looked as though it might start raining any moment."
   },
   {
    "id": "s-n3-l58-v34",
    "word": "n3-l58-v34",
-   "q": "じしんなどの（　）にそなえる。",
+   "q": "地震などの（　）が起きた時のために、水を用意している。",
    "choices": [
     "さいがい",
     "えいようし",
@@ -442,12 +442,12 @@
     "ぼうはん"
    ],
    "answer": 0,
-   "en": "さいがい (saigai) — calamity; disaster; misfortune"
+   "en": "I keep water on hand in case of a disaster such as an earthquake."
   },
   {
    "id": "s-n3-l58-v35",
    "word": "n3-l58-v35",
-   "q": "たいふうは（　）のひとつだ。",
+   "q": "地震や台風など、自然の力で起きる（　）について学んだ。",
    "choices": [
     "しぜんさいがい",
     "こきゅう",
@@ -455,12 +455,12 @@
     "せいかつひ"
    ],
    "answer": 0,
-   "en": "しぜんさいがい (shizensaigai) — natural disaster"
+   "en": "We learned about natural disasters caused by forces of nature, such as earthquakes and typhoons."
   },
   {
    "id": "s-n3-l58-v36",
    "word": "n3-l58-v36",
-   "q": "かわがあふれて（　）になる。",
+   "q": "川の水があふれて（　）が起こり、町が水につかった。",
    "choices": [
     "こうずい",
     "みとおし",
@@ -468,12 +468,12 @@
     "もり"
    ],
    "answer": 0,
-   "en": "こうずい (kouzui) — flood; flooding"
+   "en": "The river overflowed and caused a flood that submerged the town."
   },
   {
    "id": "s-n3-l58-v37",
    "word": "n3-l58-v37",
-   "q": "（　）でいえがもえる。",
+   "q": "工場で（　）が発生し、火を消すのに三時間かかった。",
    "choices": [
     "かさい",
     "やくざいし",
@@ -481,12 +481,12 @@
     "あいず"
    ],
    "answer": 0,
-   "en": "かさい (kasai) — conflagration; fire"
+   "en": "A fire broke out at the factory and took three hours to put out."
   },
   {
    "id": "s-n3-l58-v38",
    "word": "n3-l58-v38",
-   "q": "まちのひろばにじゅうきゃくのいすをおくことになった。しのたんとうしゃがさいしょにかんがえたのは、かわのけしきをたのしめるように、ぜんぶおなじむきにならべて（　）にこていすることだった。",
+   "q": "雨が降った後の（　）には、足のあとがくっきり残った。",
    "choices": [
     "じめん",
     "しょうこ",
@@ -494,12 +494,12 @@
     "せいちょう"
    ],
    "answer": 0,
-   "en": "The city planned ten chairs in the square, all fixed facing the river for the view."
+   "en": "Footprints left clear marks on the ground after the rain."
   },
   {
    "id": "s-n3-l58-v39",
    "word": "n3-l58-v39",
-   "q": "じしんは（　）さんだった。",
+   "q": "同じ地震でも、場所によって観測される（　）は違う。",
    "choices": [
     "しんど",
     "しちょうしゃ",
@@ -507,12 +507,12 @@
     "ごがく"
    ],
    "answer": 0,
-   "en": "しんど (shindo) — seismic intensity"
+   "en": "Even in the same earthquake, the measured shaking intensity varies by location."
   },
   {
    "id": "s-n3-l58-v40",
    "word": "n3-l58-v40",
-   "q": "となりでこうじがはじまり、いえが（　）はじめた。",
+   "q": "地震の強い（　）で、棚から本が何冊も落ちた。",
    "choices": [
     "ゆれ",
     "しょうひりょう",
@@ -520,12 +520,12 @@
     "スマートフォン"
    ],
    "answer": 0,
-   "en": "Work started next door and the house began shaking."
+   "en": "The strong shaking during the earthquake knocked several books off the shelf."
   },
   {
    "id": "s-n3-l58-v41",
    "word": "n3-l58-v41",
-   "q": "たいふうの（　）がおおきい。",
+   "q": "台風で家の屋根が飛ぶなど、大きな（　）が出た。",
    "choices": [
     "ひがい",
     "しげんごみ",
@@ -533,12 +533,12 @@
     "けんぶつにん"
    ],
    "answer": 0,
-   "en": "ひがい (higai) — (suffering) damage; injury; harm"
+   "en": "The typhoon caused serious damage, blowing roofs off houses."
   },
   {
    "id": "s-n3-l58-v42",
    "word": "n3-l58-v42",
-   "q": "（　）にみずをおくる。",
+   "q": "地震で大きな被害を受けた（　）に毛布を送った。",
    "choices": [
     "ひさいち",
     "していせき",
@@ -546,12 +546,12 @@
     "セール"
    ],
    "answer": 0,
-   "en": "ひさいち (hisaichi) — stricken area; disaster-stricken area; affected area"
+   "en": "We sent blankets to the disaster area hit hard by the earthquake."
   },
   {
    "id": "s-n3-l58-v43",
    "word": "n3-l58-v43",
-   "q": "がっこうをちゅうしんに（　）のれんしゅうをした。",
+   "q": "川の水が増えたため、住民は高い所へ（　）した。",
    "choices": [
     "ひなん",
     "ちょうないかい",
@@ -559,12 +559,12 @@
     "てんぽ"
    ],
    "answer": 0,
-   "en": "The evacuation drill centred on the school."
+   "en": "Residents evacuated to higher ground because the river was rising."
   },
   {
    "id": "s-n3-l58-v44",
    "word": "n3-l58-v44",
-   "q": "たいいくかんが（　）になる。",
+   "q": "家に戻れず、学校の体育館に設けられた（　）で夜を過ごした。",
    "choices": [
     "ひなんじょ",
     "ひざ",
@@ -572,12 +572,12 @@
     "ちんたい"
    ],
    "answer": 0,
-   "en": "ひなんじょ (hinanjo) — shelter; safe shelter; evacuation shelter"
+   "en": "Unable to return home, we spent the night at a shelter in the school gym."
   },
   {
    "id": "s-n3-l58-v45",
    "word": "n3-l58-v45",
-   "q": "（　）にかんするほんをかりた。",
+   "q": "災害に備えて、九月の（　）の日に家族で避難場所を確認した。",
    "choices": [
     "ぼうさい",
     "しょくよく",
@@ -585,12 +585,12 @@
     "みらいぞう"
    ],
    "answer": 0,
-   "en": "I borrowed a book on disaster prevention."
+   "en": "To prepare for disasters, our family checked the evacuation site on Disaster Prevention Day in September."
   },
   {
    "id": "s-n3-l58-v46",
    "word": "n3-l58-v46",
-   "q": "おおあめの（　）がでる。",
+   "q": "大きな災害のおそれがあり、大雨注意報が大雨（　）に変わった。",
    "choices": [
     "けいほう",
     "かいし",
@@ -598,12 +598,12 @@
     "きんにく"
    ],
    "answer": 0,
-   "en": "けいほう (keihou) — warning; alarm; alert"
+   "en": "With a serious disaster possible, the heavy rain advisory was upgraded to a heavy rain warning."
   },
   {
    "id": "s-n3-l58-v47",
    "word": "n3-l58-v47",
-   "q": "こいきりの（　）がでる。",
+   "q": "強風（　）が出たので、風で飛びそうな物を家に入れた。",
    "choices": [
     "ちゅういほう",
     "ゆうしょうしゃ",
@@ -611,25 +611,25 @@
     "けいき"
    ],
    "answer": 0,
-   "en": "ちゅういほう (chuuihou) — advisory"
+   "en": "A strong wind advisory was issued, so I brought inside anything that might blow away."
   },
   {
    "id": "s-n3-l58-v48",
    "word": "n3-l58-v48",
-   "q": "（　）ででんきがきえる。",
+   "q": "町全体が（　）して、信号も家の電気も消えた。",
    "choices": [
     "ていでん",
-    "じんせい",
-    "せつでん",
-    "さいよう"
+    "だんすい",
+    "じゅうたい",
+    "うんきゅう"
    ],
    "answer": 0,
-   "en": "ていでん (teiden) — power outage; power failure; power cut"
+   "en": "A power outage hit the whole town, knocking out traffic lights and lights in homes."
   },
   {
    "id": "s-n3-l58-v49",
    "word": "n3-l58-v49",
-   "q": "（　）でみずがでない。",
+   "q": "水道管の工事で、明日は朝から昼まで（　）になる。",
    "choices": [
     "だんすい",
     "せいど",
@@ -637,12 +637,12 @@
     "せんきょ"
    ],
    "answer": 0,
-   "en": "だんすい (dansui) — suspension of water supply; water outage"
+   "en": "Water service will be cut off from morning until noon tomorrow due to pipe repairs."
   },
   {
    "id": "s-n3-l58-v50",
    "word": "n3-l58-v50",
-   "q": "（　）のみずをよういする。",
+   "q": "万一に備え、（　）の食べ物を三日分しまってある。",
    "choices": [
     "ひじょうよう",
     "しんゆう",
@@ -650,12 +650,12 @@
     "そうたい"
    ],
    "answer": 0,
-   "en": "ひじょうよう (hijouyou) — for emergency use"
+   "en": "I keep three days' worth of emergency food just in case."
   },
   {
    "id": "s-n3-l58-v51",
    "word": "n3-l58-v51",
-   "q": "（　）のれんらくをうける。",
+   "q": "急いで助けが必要な（　）の場合は、このボタンを押してください。",
    "choices": [
     "きんきゅう",
     "こくさいてき",
@@ -663,12 +663,12 @@
     "ひっし"
    ],
    "answer": 0,
-   "en": "きんきゅう (kinkyuu) — urgency; emergency"
+   "en": "In an emergency when you need immediate help, press this button."
   },
   {
    "id": "s-n3-l58-v52",
    "word": "n3-l58-v52",
-   "q": "やまで（　）をまつ。",
+   "q": "山で動けなくなった二人は、その場で（　）を待った。",
    "choices": [
     "きゅうじょ",
     "ぎだい",
@@ -676,12 +676,12 @@
     "きょうぎ"
    ],
    "answer": 0,
-   "en": "きゅうじょ (kyuujo) — relief; aid; rescue"
+   "en": "The two people stranded on the mountain stayed where they were and waited for rescue."
   },
   {
    "id": "s-n3-l58-v53",
    "word": "n3-l58-v53",
-   "q": "ちいきのきこうにおうじた（　）がひつようだ。",
+   "q": "夏の暑さへの（　）として、校庭に日よけを付けた。",
    "choices": [
     "たいさく",
     "かたみち",
@@ -689,12 +689,12 @@
     "あい"
    ],
    "answer": 0,
-   "en": "We need measures suited to the local climate."
+   "en": "We put up a sunshade in the schoolyard as a measure against the summer heat."
   },
   {
    "id": "s-n3-l58-v54",
    "word": "n3-l58-v54",
-   "q": "じしんへの（　）をする。",
+   "q": "停電への（　）として、電池を多めに買っておいた。",
    "choices": [
     "そなえ",
     "うんきゅう",
@@ -702,12 +702,12 @@
     "ざせき"
    ],
    "answer": 0,
-   "en": "そなえ (sonae) — preparation; provision; arrangements"
+   "en": "I bought extra batteries to prepare for a power outage."
   },
   {
    "id": "s-n3-l58-v55",
    "word": "n3-l58-v55",
-   "q": "しょうぼうの（　）にさんかする。",
+   "q": "消防士たちは毎朝、火を消すための（　）を重ねている。",
    "choices": [
     "くんれん",
     "まえうり",
@@ -715,12 +715,12 @@
     "しんりん"
    ],
    "answer": 0,
-   "en": "くんれん (kunren) — training; drill; practice"
+   "en": "Firefighters train every morning to put out fires."
   },
   {
    "id": "s-n3-l58-v56",
    "word": "n3-l58-v56",
-   "q": "がっこうで（　）をする。",
+   "q": "地震の時に安全に逃げられるよう、学校で（　）を行った。",
    "choices": [
     "ひなんくんれん",
     "ごらく",
@@ -728,12 +728,12 @@
     "しぼう"
    ],
    "answer": 0,
-   "en": "ひなんくんれん (hinankunren) — disaster drill"
+   "en": "We held an evacuation drill at school to practice getting out safely in an earthquake."
   },
   {
    "id": "s-n3-l58-v57",
    "word": "n3-l58-v57",
-   "q": "みっかぶんの（　）をたくわえる。",
+   "q": "雪で町に出られないので、家に残った（　）で食事を作った。",
    "choices": [
     "しょくりょう",
     "じすい",
@@ -741,12 +741,12 @@
     "いきもの"
    ],
    "answer": 0,
-   "en": "しょくりょう (shokuryou) — food"
+   "en": "Snow kept us from getting into town, so we made a meal with the food left at home."
   },
   {
    "id": "s-n3-l58-v58",
    "word": "n3-l58-v58",
-   "q": "あんぜんな（　）をかくほする。",
+   "q": "この水は飲めないため、（　）は別に用意してください。",
    "choices": [
     "いんりょうすい",
     "がしつ",
@@ -754,12 +754,12 @@
     "じなん"
    ],
    "answer": 0,
-   "en": "いんりょうすい (inryousui) — drinking water"
+   "en": "This water isn't safe to drink, so please provide drinking water separately."
   },
   {
    "id": "s-n3-l58-v59",
    "word": "n3-l58-v59",
-   "q": "かぞくの（　）をかく。",
+   "q": "家族と電話で話せるよう、紙に全員の（　）を書いた。",
    "choices": [
     "れんらくさき",
     "とりくみ",
@@ -767,12 +767,12 @@
     "ぎろん"
    ],
    "answer": 0,
-   "en": "れんらくさき (renrakusaki) — contact information (address, phone number, etc.)"
+   "en": "I wrote everyone's contact details on paper so I could reach my family by phone."
   },
   {
    "id": "s-n3-l58-v60",
    "word": "n3-l58-v60",
-   "q": "じしんでたてものが（　）。",
+   "q": "地震で建物が（　）と、天井のライトも動いた。",
    "choices": [
     "ゆれる",
     "すすめる",
@@ -780,12 +780,12 @@
     "なさる"
    ],
    "answer": 0,
-   "en": "ゆれる (yureru) — to shake; to sway; to rock"
+   "en": "When the building shook in the earthquake, the ceiling lights moved too."
   },
   {
    "id": "s-n3-l58-v61",
    "word": "n3-l58-v61",
-   "q": "おおあめでやまが（　）。",
+   "q": "大雨で山の土が（　）おそれがあり、道が通行止めになった。",
    "choices": [
     "くずれる",
     "さそいあう",
@@ -793,12 +793,12 @@
     "ふくめる"
    ],
    "answer": 0,
-   "en": "くずれる (kuzureru) — to collapse; to crumble"
+   "en": "The road was closed because heavy rain might cause a landslide."
   },
   {
    "id": "s-n3-l58-v62",
    "word": "n3-l58-v62",
-   "q": "こうずいではしが（　）。",
+   "q": "川で遊んでいた時、強い流れに（　）ところだった。",
    "choices": [
     "ながされる",
     "あたためる",
@@ -806,12 +806,12 @@
     "さけぶ"
    ],
    "answer": 0,
-   "en": "ながされる (nagasareru) — to drift; to be carried away; to be swept away"
+   "en": "I nearly got swept away by a strong current while playing in the river."
   },
   {
    "id": "s-n3-l58-v63",
    "word": "n3-l58-v63",
-   "q": "たいふうに（　）。",
+   "q": "台風に（　）ため、庭のいすを家の中に入れた。",
    "choices": [
     "そなえる",
     "めをさます",
@@ -819,12 +819,12 @@
     "あたためる"
    ],
    "answer": 0,
-   "en": "そなえる (sonaeru) — to furnish with; to equip with; to provide"
+   "en": "I brought the garden chairs inside to prepare for the typhoon."
   },
   {
    "id": "s-n3-l58-v64",
    "word": "n3-l58-v64",
-   "q": "じしんが（　）。",
+   "q": "地震はいつどこで（　）か、正確には分からない。",
    "choices": [
     "おこる",
     "かきなおす",
@@ -832,12 +832,12 @@
     "おくる"
    ],
    "answer": 0,
-   "en": "おこる (okoru) — to occur; to happen"
+   "en": "We don't know exactly when or where an earthquake will occur."
   },
   {
    "id": "s-n3-l58-v65",
    "word": "n3-l58-v65",
-   "q": "はるが（　）とともに、ゆきがとけてきた。",
+   "q": "台風が島に（　）につれて、風が強くなってきた。",
    "choices": [
     "ちかづく",
     "まかせる",
@@ -845,12 +845,12 @@
     "ぶつける"
    ],
    "answer": 0,
-   "en": "As spring drew nearer, the snow began to melt."
+   "en": "The wind grew stronger as the typhoon approached the island."
   },
   {
    "id": "s-n3-l58-v66",
    "word": "n3-l58-v66",
-   "q": "あめがとても（　）。",
+   "q": "話し声が聞こえないほど（　）雨が屋根を打った。",
    "choices": [
     "はげしい",
     "くやしい",
@@ -858,12 +858,12 @@
     "むしあつい"
    ],
    "answer": 0,
-   "en": "はげしい (hageshii) — violent; furious; tempestuous"
+   "en": "Rain so heavy that we couldn't hear each other beat down on the roof."
   },
   {
    "id": "s-n3-l58-v67",
    "word": "n3-l58-v67",
-   "q": "（　）せいとがわらいだした。",
+   "q": "何の前ぶれもなく、（　）空が暗くなって雨が降り出した。",
    "choices": [
     "とつぜん",
     "かんけつ",
@@ -871,7 +871,7 @@
     "ふよう"
    ],
    "answer": 0,
-   "en": "The pupils suddenly burst out laughing."
+   "en": "Without any warning, the sky suddenly darkened and it started raining."
   }
  ]
 }

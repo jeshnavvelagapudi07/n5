@@ -6,9 +6,10 @@
    "pattern": "～として",
    "title": "in the role of",
    "formation": "N + として",
-   "explanation": "Name the role or capacity in which someone acts or something is used.",
+   "explanation": "Use this to name the role someone has when doing something. For instance, you may attend a meeting as a representative. Ni totte gives a person's point of view instead of their role.",
    "notes": [
-    "Use としての before another noun."
+    "Use としての before another noun.",
+    "Attach to shite directly to the role noun. Do not add da after the noun."
    ],
    "examples": [
     {
@@ -33,9 +34,10 @@
    "pattern": "～に関して",
    "title": "concerning a matter",
    "formation": "N + に関して",
-   "explanation": "Introduce a subject in a formal discussion, announcement or inquiry.",
+   "explanation": "Use this to introduce the subject of a question, statement or report. It is common in notices and meetings. Ni tsuite covers similar topics and often sounds more natural in everyday conversation.",
    "notes": [
-    "Use に関する to describe a document or question."
+    "Use に関する to describe a document or question.",
+    "When a noun immediately follows, use ni kansuru. Do not place the te form directly before the noun it describes."
    ],
    "examples": [
     {
@@ -60,9 +62,10 @@
    "pattern": "～について",
    "title": "on the subject of",
    "formation": "N + について",
-   "explanation": "Name the subject of speaking, writing, learning or thinking.",
+   "explanation": "Use this to say what you are discussing, studying or thinking about. It works in ordinary conversation as well as writing. Ni kanshite often sounds more formal, especially in official statements.",
    "notes": [
-    "Use についての to connect the topic to another noun."
+    "Use についての to connect the topic to another noun.",
+    "Use this for the topic of a conversation. Mark the person you speak with separately, or you may say you talked about that person."
    ],
    "examples": [
     {
@@ -87,9 +90,10 @@
    "pattern": "～にとって",
    "title": "from someone's perspective",
    "formation": "N + にとって",
-   "explanation": "Identify the person or group whose needs or judgement matter.",
+   "explanation": "Use this to show whose point of view matters in a judgment. A local park may be important to one family for very personal reasons. To shite names a role, while ni totte names the person making or experiencing the judgment.",
    "notes": [
-    "Common with judgements such as 大切だ and 必要だ."
+    "Common with judgements such as 大切だ and 必要だ.",
+    "Avoid using it simply to name the person receiving a gift. That person normally takes ni alone."
    ],
    "examples": [
     {
@@ -114,9 +118,10 @@
    "pattern": "～をはじめ",
    "title": "starting with a leading example",
    "formation": "N + をはじめ + group",
-   "explanation": "Give a prominent example to introduce a larger group.",
+   "explanation": "Use this to introduce a group by naming one important example first. Mentioning the mayor can help listeners picture the wider group of people who attended. Unlike a simple list, the order gives the first example special attention.",
    "notes": [
-    "The example should belong to the group that follows."
+    "The example should belong to the group that follows.",
+    "Do not translate hajime here as the first event in a sequence. The person named first need not have arrived first."
    ],
    "examples": [
     {
@@ -141,9 +146,10 @@
    "pattern": "～をきっかけに",
    "title": "prompted by",
    "formation": "N + をきっかけに",
-   "explanation": "An event gives someone the opportunity or motivation to make a lasting change.",
+   "explanation": "Use this for an event that starts a change or opens a new opportunity. Moving house might lead someone to join a neighborhood group. A simple expression of cause explains why something happened, while this one highlights the turning point.",
    "notes": [
-    "Use V-たことをきっかけに to describe an action as the trigger."
+    "Use V-たことをきっかけに to describe an action as the trigger.",
+    "Put the event that set things in motion first. Describe the new habit or change after the expression."
    ],
    "examples": [
     {
