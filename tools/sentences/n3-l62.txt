@@ -1,0 +1,70 @@
+n3-l62-v1|しょうらいの（　）をえらぶ。|しょくぎょう|じゃぐち|りょうがえ|もじにゅうりょく|しょくぎょう (shokugyou) — occupation; profession; job
+n3-l62-v2|だいがくをでて（　）する。|しゅうしょく|ひとつがい|おりがみ|りゅうこう|しゅうしょく (shuushoku) — finding employment; getting a job
+n3-l62-v3|（　）こうこくをよむ。|きゅうじん|ファン|ほぞん|せいせきひょう|きゅうじん (kyuujin) — recruiting; job offer; job vacancy
+n3-l62-v4|（　）なかでしごとをさがす。|きゅうしょく|しょうめいしょ|こうほ|しょどう|きゅうしょく (kyuushoku) — job hunting; seeking employment
+n3-l62-v5|べつのかいしゃに（　）する。|てんしょく|こうしん|くんれん|しゅっこく|てんしょく (tenshoku) — change of job; change of occupation; career change
+n3-l62-v6|ていねんで（　）する。|たいしょく|さいのう|ちらし|しょうどく|たいしょく (taishoku) — retirement; resignation
+n3-l62-v7|しゃいんを（　）する。|こよう|えいぞう|とい|しげんごみ|こよう (koyou) — employment; hire
+n3-l62-v8|さいごまで（　）をうしなうことなくすすんだ。|きぼう|しゅうでん|かんしん|たいちょう|We went forward without losing hope until the end.
+n3-l62-v9|（　）しゃがおおいため、しけんをおこなう。|おうぼ|かんじょう|いっけんや|ごがく|We'll hold a test because there are many applicants.
+n3-l62-v10|（　）にしょくれきをかく。|りれきしょ|げんしょう|きかくしょ|れいぎ|りれきしょ (rirekisho) — personal history document; curriculum vitae; resume
+n3-l62-v11|（　）のしつもんにこたえる。|めんせつかん|いちりゅう|かんきょうもんだい|こうほ|めんせつかん (mensetsukan) — interviewer (for job, school, etc. interviews)
+n3-l62-v12|りれきしょはすでにうけとりました。とうじつはがくせいしょうをおもちください。せいせきひょうは（　）がきまったほうだけごじつていしゅつしてください。|さいよう|ろうじん|さむさ|てつづき|We received your résumé. Bring your student ID. Only successful applicants submit transcripts later.
+n3-l62-v13|さいようの（　）をもらう。|ないてい|ほうこう|すうかげつ|ろうどうしゃ|ないてい (naitei) — tentative decision; unofficial offer (esp. job offer); informal offer
+n3-l62-v14|きゅうりょうの（　）をかくにんする。|じょうけん|よさん|けんさく|せなか|じょうけん (jouken) — condition; term; requirement
+n3-l62-v15|（　）をのばす。|のうりょく|あきち|てつだい|フォルダ|のうりょく (nouryoku) — ability; faculty
+n3-l62-v16|あたらしい（　）がせかいにひろがりつつあります。|ぎじゅつ|えいようし|じぎょう|いきかた|The new technology is spreading around the world.
+n3-l62-v17|しょうひんの（　）をつたえる。|とくちょう|ものおき|レシピ|さんこうしょ|とくちょう (tokuchou) — feature; trait; characteristic
+n3-l62-v18|じぶんの（　）とたんしょをはなす。|ちょうしょ|こむぎ|ふたん|ふうけい|ちょうしょ (chousho) — strong point; merit; virtue
+n3-l62-v19|じぶんのちょうしょと（　）をはなす。|たんしょ|ぶたい|さくひん|せいそう|たんしょ (tansho) — defect; demerit; weak point
+n3-l62-v20|なまえをいって（　）する。|じこしょうかい|しんちょう|あさひ|ほいくえん|じこしょうかい (jikoshoukai) — self-introduction
+n3-l62-v21|がっこうをでて（　）になる。|しゃかいじん|おせん|しつ|せいきゅう|しゃかいじん (shakaijin) — working adult; full-fledged member of society
+n3-l62-v22|（　）としてにゅうしゃする。|せいしゃいん|ちゅうしゃ|ていねいご|うかがい|せいしゃいん (seishain) — regular employee; permanent employee; full-time employee
+n3-l62-v23|しゅうみっか（　）ではたらく。|パート|えいよう|がくひ|すいどうすい|パート (paato) — part
+n3-l62-v24|（　）におけるかいわをれんしゅうした。|しょくば|きょうどう|じすい|せいせきひょう|We practised workplace conversations.
+n3-l62-v25|おおきな（　）につとめる。|きぎょう|しゅふ|しょうエネ|ふだん|きぎょう (kigyou) — enterprise; business; company
+n3-l62-v26|しの（　）になる。|しょくいん|ざせき|ほうこくしょ|しゃしんか|しょくいん (shokuin) — staff member; employee; worker
+n3-l62-v27|（　）はてんいんにたいしてもしんせつだ。|てんちょう|ふうみ|かいそく|ひしょち|The manager is kind to the staff too.
+n3-l62-v28|（　）にほうこくしょをかきなおさせられた。|じょうし|きしゃかいけん|きり|じぎょう|My supervisor made me rewrite the report.
+n3-l62-v29|じょうしが（　）をしどうする。|ぶか|ぼうはん|まえうり|とりひき|ぶか (buka) — subordinate person
+n3-l62-v30|かいしゃの（　）とちゅうしょくをとる。|どうりょう|きょうぎじょう|よふかし|がぞう|どうりょう (douryou) — coworker; co-worker; colleague
+n3-l62-v31|（　）にかいじょうをかたづけさせられた。|せんぱい|たいけん|ちょうなん|しゃりょう|A senior colleague made me tidy the hall.
+n3-l62-v32|（　）にしごとをおしえる。|こうはい|しょうがくきん|そうぞう|ごぞんじ|こうはい (kouhai) — junior (at work, school, etc.); younger people; younger student
+n3-l62-v33|（　）はぜんいんさんか。けいけんしゃはきぼうしゃのみ。オンラインさんかのばあいもきんようまでにとうろくがひつようです。しりょうはとうろくごにとどきます。|しんじん|しょくざい|ぎだい|かたづけ|All newcomers attend. Experienced staff may choose. Everyone must register by Friday even online. Materials arrive after registration.
+n3-l62-v34|はるに（　）をむかえる。|しんにゅうしゃいん|なま|さいご|はだ|しんにゅうしゃいん (shinnyuushain) — new employee; freshman employee; new hire
+n3-l62-v35|かいしゃの（　）にそうだんする。|うわやく|ほうこう|とうけい|ちょうかん|うわやく (uwayaku) — one's superior; higher-up; boss
+n3-l62-v36|（　）ぶでさいようをたんとうする。|じんじ|しょうきょ|ねびき|うんめい|じんじ (jinji) — human affairs; mundane matters; things human
+n3-l62-v37|そのひのひる、べつの（　）のひとから「さっきためしたら、せんげつのひょうにもまちがいがみつかったよ」といわれた。のこりのよんつは、つぎのきかいにはなそうとおもう。|ぶしょ|はいりょ|さっきょく|えんぜつ|At lunch someone from another department had already tried it and found a mistake in last month's table. I will save the other four for later.
+n3-l62-v38|（　）でおかねをかんりする。|けいり|すな|かんさつ|ねんど|けいり (keiri) — accounting; administration (of money)
+n3-l62-v39|（　）にしょうしんする。|かんりしょく|ぶかつ|りそう|へんしゅう|かんりしょく (kanrishoku) — management; managerial position; administrative post
+n3-l62-v40|（　）のしごとをする。|じむ|はんがく|しょうじょう|まちあわせ|じむ (jimu) — office work; clerical work; administration
+n3-l62-v41|りょこう（　）ではたらく。|ぎょうかい|りか|はなしあい|おさななじみ|ぎょうかい (gyoukai) — business world; business circles; (the) industry
+n3-l62-v42|まいにちの（　）をおえる。|ぎょうむ|ひじょうよう|スマホ|かんさつ|ぎょうむ (gyoumu) — business; work; operations
+n3-l62-v43|わたくしが（　）しております。|たんとう|めいわくこうい|かいけつさく|ひょうか|I'm responsible for this.
+n3-l62-v44|かいしゃの（　）をしらべる。|ぎょうしゅ|かんしん|さんかしゃ|こうりゅう|ぎょうしゅ (gyoushu) — type of industry
+n3-l62-v45|（　）をほうもんする。|とりひきさき|ひがいしゃ|りょっか|えがお|とりひきさき (torihikisaki) — customer; client; client company
+n3-l62-v46|かいがいで（　）する。|きんむ|こうれいしゃ|たとえ|しろみ|きんむ (kinmu) — service; duty; work
+n3-l62-v47|あさきゅうじに（　）する。|しゅっきん|しんこう|しょくぶつ|えんげき|しゅっきん (shukkin) — going to work; leaving for work; attendance (at work)
+n3-l62-v48|しごとをおえて（　）する。|たいきん|せいぞう|はなして|しなぎれ|たいきん (taikin) — leaving work; clocking out
+n3-l62-v49|（　）きゅうかをとる。|ゆうきゅう|やくざいし|はなびたいかい|こうじ|ゆうきゅう (yuukyuu) — salaried; paid; with pay
+n3-l62-v50|まいつき（　）がはいる。|きゅうよ|こうこく|たいおん|おりがみ|きゅうよ (kyuuyo) — pay; salary; wages
+n3-l62-v51|なつの（　）がでる。|しょうよ|けはい|あくしゅ|きんし|しょうよ (shouyo) — bonus
+n3-l62-v52|やちんが（　）のさんわりをしめている。|しゅうにゅう|かつやく|せんこう|さんかしゃ|Rent takes up thirty percent of my income.
+n3-l62-v53|いちがつの（　）をけいさんする。|げっきゅう|じゅうみんひょう|じんせい|せんこう|げっきゅう (gekkyuu) — monthly salary
+n3-l62-v54|いちじかんの（　）をしらべる。|じきゅう|けっしょう|あきち|たいき|じきゅう (jikyuu) — hourly pay; hourly wage
+n3-l62-v55|しんじんの（　）をみる。|めんどう|しんせん|かわいそう|あらた|めんどう (mendou) — trouble; bother
+n3-l62-v56|しゃいんを（　）。|やとう|よわる|くばる|くらべる|やとう (yatou) — to employ; to hire; to take on
+n3-l62-v57|かいしゃを（　）。|やめる|きづく|ちらかす|おどろく|やめる (yameru) — to resign; to retire; to quit
+n3-l62-v58|しごとをぶかに（　）。|まかす|おいこす|ためす|きづく|まかす (makasu) — to entrust (to someone); to leave (in someone's hands)
+n3-l62-v59|さそいを（　）。|ことわる|あせる|よみこむ|うしなう|ことわる (kotowaru) — to refuse; to reject; to dismiss
+n3-l62-v60|かぞくを（　）。|ささえる|おもいきる|おとずれる|ほほえむ|ささえる (sasaeru) — to support; to prop; to sustain
+n3-l62-v61|どりょくを（　）。|みとめる|そだつ|あたたまる|さけぶ|みとめる (mitomeru) — to recognize; to recognise; to observe
+n3-l62-v62|ちからが（　）。|みにつく|きく|きをつかう|きまる|みにつく (minitsuku) — to master (e.g. a skill); to become accustomed to (e.g. a lifestyle); to acquire (e.g. a habit)
+n3-l62-v63|しごとに（　）がでる。|やるき|そうぞう|さいばい|ちいき|やるき (yaruki) — will (to do something); drive; motivation
+n3-l62-v64|（　）にはたらく。|しんめんもく|ざいこ|わりかん|うかがい|しんめんもく (shinmenmoku) — one's true character; one's true self; one's true worth
+n3-l62-v65|しんじんの（　）をおこなう。|けんしゅう|きょうぎじょう|ねんしゅう|さいしん|けんしゅう (kenshuu) — training (esp. in-service); induction course
+n3-l62-v66|じぶんにあう（　）をさがす。|てきしょく|ふうけいが|ちゅうもん|しゅっこく|てきしょく (tekishoku) — suitable occupation
+n3-l62-v67|（　）をためす。|じつりょく|きごう|かんこうきゃく|じじょ|じつりょく (jitsuryoku) — (real) ability; true strength; merit
+n3-l62-v68|べつのぶしょに（　）する。|いどう|つうがく|もうふ|がしつ|いどう (idou) — (personnel) change; transfer; relocation
+n3-l62-v69|がくせいが（　）をはじめる。|しゅうしょくかつどう|ふだん|こし|そしき|しゅうしょくかつどう (shuushokukatsudou) — job hunting; job searching
+n3-l62-v70|かいしゃがなくなり（　）する。|しつぎょう|かのうせい|つうがく|ぶんかさい|しつぎょう (shitsugyou) — unemployment

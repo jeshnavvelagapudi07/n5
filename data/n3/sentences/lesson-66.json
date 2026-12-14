@@ -1,0 +1,786 @@
+{
+ "lesson": 66,
+ "about": "Original fill-in-the-blank sentences, one per word. choices[answer] is right; shuffle when shown.",
+ "questions": [
+  {
+   "id": "s-n3-l66-v1",
+   "word": "n3-l66-v1",
+   "q": "むかしの（　）とあう。",
+   "choices": [
+    "ゆうじん",
+    "じょうほうげん",
+    "ちょうなん",
+    "えいよう"
+   ],
+   "answer": 0,
+   "en": "ゆうじん (yuujin) — friend"
+  },
+  {
+   "id": "s-n3-l66-v2",
+   "word": "n3-l66-v2",
+   "q": "（　）のたんじょうひをわすれるわけがない。",
+   "choices": [
+    "しんゆう",
+    "そなえ",
+    "やくしょ",
+    "げんしょう"
+   ],
+   "answer": 0,
+   "en": "There's no way I'd forget my best friend's birthday."
+  },
+  {
+   "id": "s-n3-l66-v3",
+   "word": "n3-l66-v3",
+   "q": "えきで（　）にあう。",
+   "choices": [
+    "しりあい",
+    "やくわり",
+    "しょうじょう",
+    "しゅくはく"
+   ],
+   "answer": 0,
+   "en": "しりあい (shiriai) — acquaintance"
+  },
+  {
+   "id": "s-n3-l66-v4",
+   "word": "n3-l66-v4",
+   "q": "がっこうの（　）とはなす。",
+   "choices": [
+    "どうきゅうせい",
+    "そうぞう",
+    "もうしで",
+    "そくど"
+   ],
+   "answer": 0,
+   "en": "どうきゅうせい (doukyuusei) — classmate"
+  },
+  {
+   "id": "s-n3-l66-v5",
+   "word": "n3-l66-v5",
+   "q": "ふたりは（　）なのか。なかがいいわけだ。",
+   "choices": [
+    "おさななじみ",
+    "めじるし",
+    "しょうよ",
+    "でんごん"
+   ],
+   "answer": 0,
+   "en": "So they've known each other since childhood. No wonder they're close."
+  },
+  {
+   "id": "s-n3-l66-v6",
+   "word": "n3-l66-v6",
+   "q": "しょくばの（　）になやむ。",
+   "choices": [
+    "にんげんかんけい",
+    "しょとく",
+    "えんげき",
+    "じょうだん"
+   ],
+   "answer": 0,
+   "en": "にんげんかんけい (ningenkankei) — human relations; personal relationships"
+  },
+  {
+   "id": "s-n3-l66-v7",
+   "word": "n3-l66-v7",
+   "q": "ながい（　）をそだてる。",
+   "choices": [
+    "ゆうじょう",
+    "たいおう",
+    "こきゃく",
+    "しんりょうじょ"
+   ],
+   "answer": 0,
+   "en": "ゆうじょう (yuujou) — friendship; fellowship; camaraderie"
+  },
+  {
+   "id": "s-n3-l66-v8",
+   "word": "n3-l66-v8",
+   "q": "ともだちを（　）する。",
+   "choices": [
+    "しんらい",
+    "けっしょうせん",
+    "だんボール",
+    "ひふ"
+   ],
+   "answer": 0,
+   "en": "しんらい (shinrai) — trust (in); confidence; faith"
+  },
+  {
+   "id": "s-n3-l66-v9",
+   "word": "n3-l66-v9",
+   "q": "かれのはなしを（　）する。",
+   "choices": [
+    "しんよう",
+    "はなみず",
+    "じょゆう",
+    "せいちょう"
+   ],
+   "answer": 0,
+   "en": "しんよう (shinyou) — confidence; trust; faith"
+  },
+  {
+   "id": "s-n3-l66-v10",
+   "word": "n3-l66-v10",
+   "q": "こどもに（　）をそそぐ。",
+   "choices": [
+    "あいじょう",
+    "ねんど",
+    "きんじょづきあい",
+    "しかい"
+   ],
+   "answer": 0,
+   "en": "あいじょう (aijou) — love; affection"
+  },
+  {
+   "id": "s-n3-l66-v11",
+   "word": "n3-l66-v11",
+   "q": "かぞくへの（　）をかんじる。",
+   "choices": [
+    "あい",
+    "さべつ",
+    "まんせき",
+    "とどけで"
+   ],
+   "answer": 0,
+   "en": "あい (ai) — love; affection; care"
+  },
+  {
+   "id": "s-n3-l66-v12",
+   "word": "n3-l66-v12",
+   "q": "たべものの（　）がおおい。",
+   "choices": [
+    "すききらい",
+    "けいき",
+    "へんか",
+    "がっき"
+   ],
+   "answer": 0,
+   "en": "すききらい (sukikirai) — likes and dislikes; tastes; preferences"
+  },
+  {
+   "id": "s-n3-l66-v13",
+   "word": "n3-l66-v13",
+   "q": "まるでそらをとんでいるような（　）だ。",
+   "choices": [
+    "きぶん",
+    "にゅうじょう",
+    "ざいこ",
+    "ちりょう"
+   ],
+   "answer": 0,
+   "en": "I feel as if I'm flying."
+  },
+  {
+   "id": "s-n3-l66-v14",
+   "word": "n3-l66-v14",
+   "q": "きょうは（　）がいい。",
+   "choices": [
+    "きげん",
+    "じゅうみん",
+    "せわ",
+    "じんじ"
+   ],
+   "answer": 0,
+   "en": "きげん (kigen) — humour; humor; temper"
+  },
+  {
+   "id": "s-n3-l66-v15",
+   "word": "n3-l66-v15",
+   "q": "あたらしい（　）をたのしむ。",
+   "choices": [
+    "であい",
+    "りそう",
+    "さいがい",
+    "むね"
+   ],
+   "answer": 0,
+   "en": "であい (deai) — meeting; rendezvous; encounter"
+  },
+  {
+   "id": "s-n3-l66-v16",
+   "word": "n3-l66-v16",
+   "q": "もうお（　）なんて、さびしいね。",
+   "choices": [
+    "わかれ",
+    "きょじゅうしゃ",
+    "れんらくさき",
+    "ちゅうもん"
+   ],
+   "answer": 0,
+   "en": "It's sad that we're already saying goodbye."
+  },
+  {
+   "id": "s-n3-l66-v17",
+   "word": "n3-l66-v17",
+   "q": "じゅうねんぶりに（　）する。",
+   "choices": [
+    "さいかい",
+    "ぼうえき",
+    "アドレス",
+    "じょうたつ"
+   ],
+   "answer": 0,
+   "en": "さいかい (saikai) — meeting again; reunion"
+  },
+  {
+   "id": "s-n3-l66-v18",
+   "word": "n3-l66-v18",
+   "q": "あいてへの（　）をもつ。",
+   "choices": [
+    "おもいやり",
+    "こどもじだい",
+    "タイヤ",
+    "はんがく"
+   ],
+   "answer": 0,
+   "en": "おもいやり (omoiyari) — consideration; thoughtfulness; sympathy"
+  },
+  {
+   "id": "s-n3-l66-v19",
+   "word": "n3-l66-v19",
+   "q": "けんかのあとで（　）する。",
+   "choices": [
+    "なかなおり",
+    "えいぞう",
+    "ひがえり",
+    "かんじょう"
+   ],
+   "answer": 0,
+   "en": "なかなおり (nakanaori) — reconciliation; making up (with); making peace (with)"
+  },
+  {
+   "id": "s-n3-l66-v20",
+   "word": "n3-l66-v20",
+   "q": "ひとりを（　）にしない。",
+   "choices": [
+    "なかまはずれ",
+    "ひよう",
+    "しつぎょう",
+    "かんしん"
+   ],
+   "answer": 0,
+   "en": "なかまはずれ (nakamahazure) — being left out; being ostracized"
+  },
+  {
+   "id": "s-n3-l66-v21",
+   "word": "n3-l66-v21",
+   "q": "いけんがちがって（　）する。",
+   "choices": [
+    "こうろん",
+    "けんぶつ",
+    "みこみ",
+    "そだちざかり"
+   ],
+   "answer": 0,
+   "en": "こうろん (kouron) — quarrel; argument; row"
+  },
+  {
+   "id": "s-n3-l66-v22",
+   "word": "n3-l66-v22",
+   "q": "ほんとうの（　）をたしかめる。",
+   "choices": [
+    "じじつ",
+    "どうわ",
+    "いっぱく",
+    "しんるい"
+   ],
+   "answer": 0,
+   "en": "じじつ (jijitsu) — fact; truth; reality"
+  },
+  {
+   "id": "s-n3-l66-v23",
+   "word": "n3-l66-v23",
+   "q": "むかしみたいにまた（　）にあそぼう。",
+   "choices": [
+    "いっしょ",
+    "はんがく",
+    "かんごし",
+    "けっせき"
+   ],
+   "answer": 0,
+   "en": "Let's hang out again like we used to."
+  },
+  {
+   "id": "s-n3-l66-v24",
+   "word": "n3-l66-v24",
+   "q": "きをうえればいいというものではない。そだてることも（　）だ。",
+   "choices": [
+    "だいじ",
+    "ふけいき",
+    "めいわく",
+    "むちゅう"
+   ],
+   "answer": 0,
+   "en": "Planting trees alone isn't enough. Looking after them matters too."
+  },
+  {
+   "id": "s-n3-l66-v25",
+   "word": "n3-l66-v25",
+   "q": "かれとはとても（　）。",
+   "choices": [
+    "したしい",
+    "くるしい",
+    "ありがたい",
+    "こころぼそい"
+   ],
+   "answer": 0,
+   "en": "したしい (shitashii) — close (e.g. friend); familiar; friendly"
+  },
+  {
+   "id": "s-n3-l66-v26",
+   "word": "n3-l66-v26",
+   "q": "ふたりは（　）。",
+   "choices": [
+    "なかがいい",
+    "ちかいしょうらい",
+    "こうきょうのば",
+    "おさきにしつれいします"
+   ],
+   "answer": 0,
+   "en": "なかがいい (nakagaii) — close; intimate; on good terms"
+  },
+  {
+   "id": "s-n3-l66-v27",
+   "word": "n3-l66-v27",
+   "q": "あいてを（　）。",
+   "choices": [
+    "おもいやる",
+    "あわてる",
+    "なのる",
+    "しめす"
+   ],
+   "answer": 0,
+   "en": "おもいやる (omoiyaru) — to sympathize with; to sympathise with; to feel for"
+  },
+  {
+   "id": "s-n3-l66-v28",
+   "word": "n3-l66-v28",
+   "q": "たびさきでともだちに（　）。",
+   "choices": [
+    "であう",
+    "ぶつける",
+    "いいかえる",
+    "くずれる"
+   ],
+   "answer": 0,
+   "en": "であう (deau) — to meet (by chance); to come across; to run across"
+  },
+  {
+   "id": "s-n3-l66-v29",
+   "word": "n3-l66-v29",
+   "q": "えきで（　）をする。",
+   "choices": [
+    "まちあわせ",
+    "でんごん",
+    "てんそう",
+    "たね"
+   ],
+   "answer": 0,
+   "en": "まちあわせ (machiawase) — appointment"
+  },
+  {
+   "id": "s-n3-l66-v30",
+   "word": "n3-l66-v30",
+   "q": "えきまえで（　）。",
+   "choices": [
+    "まちあわせる",
+    "へらす",
+    "おそわる",
+    "なのる"
+   ],
+   "answer": 0,
+   "en": "まちあわせる (machiawaseru) — to rendezvous; to meet at a prearranged place and time; to arrange to meet"
+  },
+  {
+   "id": "s-n3-l66-v31",
+   "word": "n3-l66-v31",
+   "q": "てつだってくれると（　）。",
+   "choices": [
+    "たすかる",
+    "くりかえす",
+    "むす",
+    "くわえる"
+   ],
+   "answer": 0,
+   "en": "たすかる (tasukaru) — to be saved; to be rescued; to survive"
+  },
+  {
+   "id": "s-n3-l66-v32",
+   "word": "n3-l66-v32",
+   "q": "おやを（　）。",
+   "choices": [
+    "たよる",
+    "おとずれる",
+    "おこる",
+    "やすらぐ"
+   ],
+   "answer": 0,
+   "en": "たよる (tayoru) — to rely on; to depend on; to count on"
+  },
+  {
+   "id": "s-n3-l66-v33",
+   "word": "n3-l66-v33",
+   "q": "うそだと（　）。",
+   "choices": [
+    "うたがう",
+    "もやす",
+    "つもる",
+    "のりこえる"
+   ],
+   "answer": 0,
+   "en": "うたがう (utagau) — to doubt; to distrust; to be suspicious of"
+  },
+  {
+   "id": "s-n3-l66-v34",
+   "word": "n3-l66-v34",
+   "q": "ひとのめを（　）。",
+   "choices": [
+    "きにする",
+    "そらのびん",
+    "おさきにしつれいします",
+    "ちかいしょうらい"
+   ],
+   "answer": 0,
+   "en": "きにする (kinisuru) — to mind (negative nuance); to care about; to worry"
+  },
+  {
+   "id": "s-n3-l66-v35",
+   "word": "n3-l66-v35",
+   "q": "ごうかくを（　）。",
+   "choices": [
+    "よろこぶ",
+    "ゆるす",
+    "あらたまる",
+    "あずける"
+   ],
+   "answer": 0,
+   "en": "よろこぶ (yorokobu) — to be delighted; to be glad; to be pleased"
+  },
+  {
+   "id": "s-n3-l66-v36",
+   "word": "n3-l66-v36",
+   "q": "（　）ほどひとがあつまった。",
+   "choices": [
+    "おどろく",
+    "とける",
+    "ささえる",
+    "ゆめみる"
+   ],
+   "answer": 0,
+   "en": "A surprising number of people gathered."
+  },
+  {
+   "id": "s-n3-l66-v37",
+   "word": "n3-l66-v37",
+   "q": "やくそくをやぶると（　）。",
+   "choices": [
+    "おこる",
+    "いいかえる",
+    "つきあう",
+    "よみこむ"
+   ],
+   "answer": 0,
+   "en": "おこる (okoru) — to get angry; to get mad; to lose one's temper"
+  },
+  {
+   "id": "s-n3-l66-v38",
+   "word": "n3-l66-v38",
+   "q": "ともだちを（　）。",
+   "choices": [
+    "はげます",
+    "もやす",
+    "もうしあげる",
+    "あらそう"
+   ],
+   "answer": 0,
+   "en": "はげます (hagemasu) — to encourage; to cheer on; to cheer (someone) up"
+  },
+  {
+   "id": "s-n3-l66-v39",
+   "word": "n3-l66-v39",
+   "q": "なくこを（　）。",
+   "choices": [
+    "なぐさめる",
+    "むく",
+    "とおりすぎる",
+    "すむ"
+   ],
+   "answer": 0,
+   "en": "なぐさめる (nagusameru) — to comfort; to console; to amuse"
+  },
+  {
+   "id": "s-n3-l66-v40",
+   "word": "n3-l66-v40",
+   "q": "しずかなばしょを（　）。",
+   "choices": [
+    "このむ",
+    "ききとる",
+    "わける",
+    "としをとる"
+   ],
+   "answer": 0,
+   "en": "このむ (konomu) — to like; to prefer"
+  },
+  {
+   "id": "s-n3-l66-v41",
+   "word": "n3-l66-v41",
+   "q": "あらそいを（　）。",
+   "choices": [
+    "きらう",
+    "はなしあう",
+    "あじわう",
+    "めだつ"
+   ],
+   "answer": 0,
+   "en": "きらう (kirau) — to hate; to dislike; to loathe"
+  },
+  {
+   "id": "s-n3-l66-v42",
+   "word": "n3-l66-v42",
+   "q": "えいがの（　）をうける。",
+   "choices": [
+    "さそい",
+    "ほうそうきょく",
+    "せいちょう",
+    "せわ"
+   ],
+   "answer": 0,
+   "en": "さそい (sasoi) — invitation; introduction"
+  },
+  {
+   "id": "s-n3-l66-v43",
+   "word": "n3-l66-v43",
+   "q": "こきょうを（　）。",
+   "choices": [
+    "はなれる",
+    "つとめる",
+    "えんじる",
+    "つたわる"
+   ],
+   "answer": 0,
+   "en": "はなれる (hanareru) — to be separated; to be apart; to be distant"
+  },
+  {
+   "id": "s-n3-l66-v44",
+   "word": "n3-l66-v44",
+   "q": "かおがちちに（　）。",
+   "choices": [
+    "にる",
+    "きずく",
+    "ふるまう",
+    "こえをかける"
+   ],
+   "answer": 0,
+   "en": "にる (niru) — to resemble; to look like; to be like"
+  },
+  {
+   "id": "s-n3-l66-v45",
+   "word": "n3-l66-v45",
+   "q": "でんわが（　）。",
+   "choices": [
+    "つながる",
+    "みなおす",
+    "ひっこす",
+    "なやむ"
+   ],
+   "answer": 0,
+   "en": "つながる (tsunagaru) — to be connected (to); to be joined together; to be linked"
+  },
+  {
+   "id": "s-n3-l66-v46",
+   "word": "n3-l66-v46",
+   "q": "よろこびを（　）。",
+   "choices": [
+    "わかちあう",
+    "ちかづく",
+    "かんじる",
+    "あわてる"
+   ],
+   "answer": 0,
+   "en": "わかちあう (wakachiau) — to share"
+  },
+  {
+   "id": "s-n3-l66-v47",
+   "word": "n3-l66-v47",
+   "q": "ひみつを（　）。",
+   "choices": [
+    "うちあける",
+    "やりなおす",
+    "ながされる",
+    "ふくむ"
+   ],
+   "answer": 0,
+   "en": "うちあける (uchiakeru) — to confide; to reveal; to disclose"
+  },
+  {
+   "id": "s-n3-l66-v48",
+   "word": "n3-l66-v48",
+   "q": "じょうだんでともだちを（　）。",
+   "choices": [
+    "からかう",
+    "とりつける",
+    "まげる",
+    "すませる"
+   ],
+   "answer": 0,
+   "en": "からかう (karakau) — to tease; to make fun of; to poke fun at"
+  },
+  {
+   "id": "s-n3-l66-v49",
+   "word": "n3-l66-v49",
+   "q": "しんらいを（　）。",
+   "choices": [
+    "うらぎる",
+    "よみこむ",
+    "すすめる",
+    "おいこす"
+   ],
+   "answer": 0,
+   "en": "うらぎる (uragiru) — to betray; to turn traitor (to); to double-cross"
+  },
+  {
+   "id": "s-n3-l66-v50",
+   "word": "n3-l66-v50",
+   "q": "ゆうじんどうしで（　）。",
+   "choices": [
+    "さそいあう",
+    "やめる",
+    "すすめる",
+    "きざむ"
+   ],
+   "answer": 0,
+   "en": "さそいあう (sasoiau) — to ask each other"
+  },
+  {
+   "id": "s-n3-l66-v51",
+   "word": "n3-l66-v51",
+   "q": "ちちはずっとかぞくを（　）てきた。",
+   "choices": [
+    "ささえ",
+    "ちんもく",
+    "たはた",
+    "しばい"
+   ],
+   "answer": 0,
+   "en": "My father has supported our family all these years."
+  },
+  {
+   "id": "s-n3-l66-v52",
+   "word": "n3-l66-v52",
+   "q": "はつたいめんで（　）する。",
+   "choices": [
+    "あくしゅ",
+    "こうし",
+    "こさめ",
+    "かていよう"
+   ],
+   "answer": 0,
+   "en": "あくしゅ (akushu) — handshake"
+  },
+  {
+   "id": "s-n3-l66-v53",
+   "word": "n3-l66-v53",
+   "q": "ふまんがあって（　）をゆう。",
+   "choices": [
+    "もんく",
+    "こうつうひ",
+    "ネット",
+    "けはい"
+   ],
+   "answer": 0,
+   "en": "もんく (monku) — complaint; grumbling; objection"
+  },
+  {
+   "id": "s-n3-l66-v54",
+   "word": "n3-l66-v54",
+   "q": "けっかに（　）がある。",
+   "choices": [
+    "ふまん",
+    "ひっし",
+    "こうへい",
+    "ていねい"
+   ],
+   "answer": 0,
+   "en": "ふまん (fuman) — dissatisfaction; discontent; displeasure"
+  },
+  {
+   "id": "s-n3-l66-v55",
+   "word": "n3-l66-v55",
+   "q": "グループに（　）する。",
+   "choices": [
+    "なかまいり",
+    "ふうけいが",
+    "ていでん",
+    "せいそう"
+   ],
+   "answer": 0,
+   "en": "なかまいり (nakamairi) — joining (a group); becoming a member (of); joining the ranks (of)"
+  },
+  {
+   "id": "s-n3-l66-v56",
+   "word": "n3-l66-v56",
+   "q": "なんでもはなせる（　）だ。",
+   "choices": [
+    "あいだがら",
+    "りれきしょ",
+    "しゃしんか",
+    "こうじ"
+   ],
+   "answer": 0,
+   "en": "あいだがら (aidagara) — relationship; relation; terms (good, friendly, etc.)"
+  },
+  {
+   "id": "s-n3-l66-v57",
+   "word": "n3-l66-v57",
+   "q": "わたくしとかれは（　）だ。",
+   "choices": [
+    "おないどし",
+    "りょひ",
+    "かんせい",
+    "しょくよく"
+   ],
+   "answer": 0,
+   "en": "おないどし (onaidoshi) — the same age"
+  },
+  {
+   "id": "s-n3-l66-v58",
+   "word": "n3-l66-v58",
+   "q": "ともだちとの（　）をまもる。",
+   "choices": [
+    "やくそくごと",
+    "うんちん",
+    "けいじばん",
+    "いんさつ"
+   ],
+   "answer": 0,
+   "en": "やくそくごと (yakusokugoto) — promise; vow; engagement"
+  },
+  {
+   "id": "s-n3-l66-v59",
+   "word": "n3-l66-v59",
+   "q": "メールの（　）をする。",
+   "choices": [
+    "やりとり",
+    "こんちゅう",
+    "こてん",
+    "ぼうさい"
+   ],
+   "answer": 0,
+   "en": "やりとり (yaritori) — giving and taking; exchange (of letters); arguing back and forth"
+  },
+  {
+   "id": "s-n3-l66-v60",
+   "word": "n3-l66-v60",
+   "q": "ながい（　）がある。",
+   "choices": [
+    "つきあい",
+    "ししゅつ",
+    "きのこ",
+    "しょうみきげん"
+   ],
+   "answer": 0,
+   "en": "つきあい (tsukiai) — association; socializing; socialising"
+  }
+ ]
+}

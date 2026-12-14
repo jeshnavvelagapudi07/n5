@@ -1,0 +1,851 @@
+{
+ "lesson": 74,
+ "about": "Original fill-in-the-blank sentences, one per word. choices[answer] is right; shuffle when shown.",
+ "questions": [
+  {
+   "id": "s-n3-l74-v1",
+   "word": "n3-l74-v1",
+   "q": "くにの（　）がとうひょうする。",
+   "choices": [
+    "こくみん",
+    "よそう",
+    "かんらん",
+    "すききらい"
+   ],
+   "answer": 0,
+   "en": "こくみん (kokumin) — people (of a country); nation; citizen"
+  },
+  {
+   "id": "s-n3-l74-v2",
+   "word": "n3-l74-v2",
+   "q": "ちいきの（　）とともにかいがんをそうじした。",
+   "choices": [
+    "ひとびと",
+    "やくそくごと",
+    "ぶた",
+    "えがお"
+   ],
+   "answer": 0,
+   "en": "We cleaned the beach together with local residents."
+  },
+  {
+   "id": "s-n3-l74-v3",
+   "word": "n3-l74-v3",
+   "q": "（　）なかいぎをひらく。",
+   "choices": [
+    "こくさいてき",
+    "じゆう",
+    "こうふく",
+    "げひん"
+   ],
+   "answer": 0,
+   "en": "こくさいてき (kokusaiteki) — international; worldwide; cross-border"
+  },
+  {
+   "id": "s-n3-l74-v4",
+   "word": "n3-l74-v4",
+   "q": "にっぽんでおおくの（　）とはなす。",
+   "choices": [
+    "にほんじん",
+    "うんどうじょう",
+    "おまけ",
+    "ねんし"
+   ],
+   "answer": 0,
+   "en": "にほんじん (nihonjin) — Japanese person"
+  },
+  {
+   "id": "s-n3-l74-v5",
+   "word": "n3-l74-v5",
+   "q": "せかいの（　）をまなぶ。",
+   "choices": [
+    "しゅうきょう",
+    "く",
+    "じきゅう",
+    "きにゅう"
+   ],
+   "answer": 0,
+   "en": "しゅうきょう (shuukyou) — religion; religious affiliation; belief"
+  },
+  {
+   "id": "s-n3-l74-v6",
+   "word": "n3-l74-v6",
+   "q": "あたらしい（　）をつくる。",
+   "choices": [
+    "せいど",
+    "しゅざい",
+    "よそく",
+    "れい"
+   ],
+   "answer": 0,
+   "en": "せいど (seido) — system; institution; organization"
+  },
+  {
+   "id": "s-n3-l74-v7",
+   "word": "n3-l74-v7",
+   "q": "きょういくをうける（　）がある。",
+   "choices": [
+    "けんり",
+    "まんせき",
+    "もうしで",
+    "せいしゃいん"
+   ],
+   "answer": 0,
+   "en": "けんり (kenri) — right; privilege"
+  },
+  {
+   "id": "s-n3-l74-v8",
+   "word": "n3-l74-v8",
+   "q": "ぜいきんをはらう（　）がある。",
+   "choices": [
+    "ぎむ",
+    "しゅうりだい",
+    "しょうがい",
+    "せなか"
+   ],
+   "answer": 0,
+   "en": "ぎむ (gimu) — duty; obligation; responsibility"
+  },
+  {
+   "id": "s-n3-l74-v9",
+   "word": "n3-l74-v9",
+   "q": "しゃかい（　）のしごとをする。",
+   "choices": [
+    "ふくし",
+    "へんとう",
+    "ことわり",
+    "ハンドル"
+   ],
+   "answer": 0,
+   "en": "ふくし (fukushi) — welfare; well-being; social welfare"
+  },
+  {
+   "id": "s-n3-l74-v10",
+   "word": "n3-l74-v10",
+   "q": "おとしよりがふえて（　）がすすむ。",
+   "choices": [
+    "こうれいか",
+    "きゅうよ",
+    "きゅうじつ",
+    "かでん"
+   ],
+   "answer": 0,
+   "en": "こうれいか (koureika) — aging (of a population); ageing"
+  },
+  {
+   "id": "s-n3-l74-v11",
+   "word": "n3-l74-v11",
+   "q": "こどもがへって（　）がすすむ。",
+   "choices": [
+    "しょうしか",
+    "たび",
+    "せっきゃく",
+    "よそおい"
+   ],
+   "answer": 0,
+   "en": "しょうしか (shoushika) — declining birth rate; decline in the number of children; sub-replacement fertility"
+  },
+  {
+   "id": "s-n3-l74-v12",
+   "word": "n3-l74-v12",
+   "q": "しょうばいで（　）をうる。",
+   "choices": [
+    "りえき",
+    "けっしん",
+    "ししゅつ",
+    "こさめ"
+   ],
+   "answer": 0,
+   "en": "りえき (rieki) — profit; gains"
+  },
+  {
+   "id": "s-n3-l74-v13",
+   "word": "n3-l74-v13",
+   "q": "おおきな（　）をだす。",
+   "choices": [
+    "そんしつ",
+    "ていきけん",
+    "にゅうじょうけん",
+    "せたい"
+   ],
+   "answer": 0,
+   "en": "そんしつ (sonshitsu) — loss (of assets, profit, etc.)"
+  },
+  {
+   "id": "s-n3-l74-v14",
+   "word": "n3-l74-v14",
+   "q": "みせの（　）がのびる。",
+   "choices": [
+    "うりあげ",
+    "ひなんくんれん",
+    "せっすい",
+    "たいおん"
+   ],
+   "answer": 0,
+   "en": "うりあげ (uriage) — amount sold; sales; proceeds"
+  },
+  {
+   "id": "s-n3-l74-v15",
+   "word": "n3-l74-v15",
+   "q": "（　）がよくなる。",
+   "choices": [
+    "けいき",
+    "きふ",
+    "ゆうびんばんごう",
+    "いち"
+   ],
+   "answer": 0,
+   "en": "けいき (keiki) — business conditions; the market; economic activity"
+  },
+  {
+   "id": "s-n3-l74-v16",
+   "word": "n3-l74-v16",
+   "q": "（　）でみせがへる。",
+   "choices": [
+    "ふけいき",
+    "ふよう",
+    "むちゅう",
+    "まけずぎらい"
+   ],
+   "answer": 0,
+   "en": "ふけいき (fukeiki) — economic slump; hard times; depression"
+  },
+  {
+   "id": "s-n3-l74-v17",
+   "word": "n3-l74-v17",
+   "q": "かいがいの（　）をしらべる。",
+   "choices": [
+    "いちば",
+    "けっせき",
+    "ごうけい",
+    "まとめ"
+   ],
+   "answer": 0,
+   "en": "いちば (ichiba) — (town) market; (street) market; marketplace"
+  },
+  {
+   "id": "s-n3-l74-v18",
+   "word": "n3-l74-v18",
+   "q": "でんきを（　）する。",
+   "choices": [
+    "しょうひ",
+    "かいご",
+    "さくげん",
+    "てくび"
+   ],
+   "answer": 0,
+   "en": "しょうひ (shouhi) — consumption; expenditure; spending"
+  },
+  {
+   "id": "s-n3-l74-v19",
+   "word": "n3-l74-v19",
+   "q": "（　）のいけんをきく。",
+   "choices": [
+    "しょうひしゃ",
+    "さっか",
+    "あじつけ",
+    "きんし"
+   ],
+   "answer": 0,
+   "en": "しょうひしゃ (shouhisha) — consumer (of a product, service, etc.); customer; (end) user"
+  },
+  {
+   "id": "s-n3-l74-v20",
+   "word": "n3-l74-v20",
+   "q": "がいこくと（　）する。",
+   "choices": [
+    "ぼうえき",
+    "ゆうぐれ",
+    "えんそうかい",
+    "こうしん"
+   ],
+   "answer": 0,
+   "en": "ぼうえき (boueki) — (foreign) trade; (international) commerce; importing and exporting"
+  },
+  {
+   "id": "s-n3-l74-v21",
+   "word": "n3-l74-v21",
+   "q": "くるまを（　）する。",
+   "choices": [
+    "せいぞう",
+    "きほん",
+    "こくせき",
+    "しょうがくきん"
+   ],
+   "answer": 0,
+   "en": "せいぞう (seizou) — manufacture; production"
+  },
+  {
+   "id": "s-n3-l74-v22",
+   "word": "n3-l74-v22",
+   "q": "こうじょうがおおい（　）ちたいだ。",
+   "choices": [
+    "こうぎょう",
+    "りょけん",
+    "ぼしゅう",
+    "ゆうじょう"
+   ],
+   "answer": 0,
+   "en": "こうぎょう (kougyou) — (manufacturing) industry"
+  },
+  {
+   "id": "s-n3-l74-v23",
+   "word": "n3-l74-v23",
+   "q": "くにの（　）がはったつする。",
+   "choices": [
+    "さんぎょう",
+    "こうかい",
+    "ちょくつう",
+    "じょうしき"
+   ],
+   "answer": 0,
+   "en": "さんぎょう (sangyou) — industry"
+  },
+  {
+   "id": "s-n3-l74-v24",
+   "word": "n3-l74-v24",
+   "q": "ばいばいなどの（　）がさかんだ。",
+   "choices": [
+    "しょうぎょう",
+    "いいかた",
+    "しょだな",
+    "せつぞく"
+   ],
+   "answer": 0,
+   "en": "しょうぎょう (shougyou) — commerce; trade; business"
+  },
+  {
+   "id": "s-n3-l74-v25",
+   "word": "n3-l74-v25",
+   "q": "かいしゃを（　）する。",
+   "choices": [
+    "けいえい",
+    "ゆれ",
+    "せだい",
+    "さいご"
+   ],
+   "answer": 0,
+   "en": "けいえい (keiei) — management; administration; operation"
+  },
+  {
+   "id": "s-n3-l74-v26",
+   "word": "n3-l74-v26",
+   "q": "ぎんこうの（　）をおろす。",
+   "choices": [
+    "よきん",
+    "しゅうでん",
+    "かどう",
+    "かんげい"
+   ],
+   "answer": 0,
+   "en": "よきん (yokin) — deposit; bank account"
+  },
+  {
+   "id": "s-n3-l74-v27",
+   "word": "n3-l74-v27",
+   "q": "（　）をかえす。",
+   "choices": [
+    "しゃっきん",
+    "ひざ",
+    "きぶん",
+    "じんじ"
+   ],
+   "answer": 0,
+   "en": "しゃっきん (shakkin) — debt; loan; liabilities"
+  },
+  {
+   "id": "s-n3-l74-v28",
+   "word": "n3-l74-v28",
+   "q": "おかねがなくて（　）。",
+   "choices": [
+    "まずしい",
+    "はげしい",
+    "ありがたい",
+    "おそろしい"
+   ],
+   "answer": 0,
+   "en": "まずしい (mazushii) — poor; needy"
+  },
+  {
+   "id": "s-n3-l74-v29",
+   "word": "n3-l74-v29",
+   "q": "しぜんが（　）だ。",
+   "choices": [
+    "ゆたか",
+    "じゅうだい",
+    "きょうつう",
+    "ねぶそく"
+   ],
+   "answer": 0,
+   "en": "ゆたか (yutaka) — abundant; plentiful; rich"
+  },
+  {
+   "id": "s-n3-l74-v30",
+   "word": "n3-l74-v30",
+   "q": "（　）にわける。",
+   "choices": [
+    "こうへい",
+    "たっぷり",
+    "じどうてき",
+    "てきせつ"
+   ],
+   "answer": 0,
+   "en": "こうへい (kouhei) — fair; impartial; just"
+  },
+  {
+   "id": "s-n3-l74-v31",
+   "word": "n3-l74-v31",
+   "q": "ぜんいんを（　）にあつかう。",
+   "choices": [
+    "びょうどう",
+    "きょうつう",
+    "せいけつ",
+    "はで"
+   ],
+   "answer": 0,
+   "en": "びょうどう (byoudou) — equality; impartiality; evenness"
+  },
+  {
+   "id": "s-n3-l74-v32",
+   "word": "n3-l74-v32",
+   "q": "ひとを（　）しない。",
+   "choices": [
+    "さべつ",
+    "しょくざい",
+    "きゅうじん",
+    "ゆうかん"
+   ],
+   "answer": 0,
+   "en": "さべつ (sabetsu) — distinction; differentiation; discrimination"
+  },
+  {
+   "id": "s-n3-l74-v33",
+   "word": "n3-l74-v33",
+   "q": "しゅうにゅうの（　）がひろがる。",
+   "choices": [
+    "かくさ",
+    "とざん",
+    "こうしん",
+    "りょうきん"
+   ],
+   "answer": 0,
+   "en": "かくさ (kakusa) — qualitative difference; disparity; gap"
+  },
+  {
+   "id": "s-n3-l74-v34",
+   "word": "n3-l74-v34",
+   "q": "（　）でほうりつをきめる。",
+   "choices": [
+    "こっかい",
+    "けんぶつにん",
+    "きょうりょくしゃ",
+    "やぬし"
+   ],
+   "answer": 0,
+   "en": "こっかい (kokkai) — National Diet; legislative assembly of Japan (1947-)"
+  },
+  {
+   "id": "s-n3-l74-v35",
+   "word": "n3-l74-v35",
+   "q": "せんきょで（　）をえらぶ。",
+   "choices": [
+    "せいとう",
+    "けいたいでんわ",
+    "ひび",
+    "にゅうし"
+   ],
+   "answer": 0,
+   "en": "せいとう (seitou) — political party"
+  },
+  {
+   "id": "s-n3-l74-v36",
+   "word": "n3-l74-v36",
+   "q": "ふたつのくにの（　）をこえる。",
+   "choices": [
+    "こっきょう",
+    "てにもつ",
+    "きそ",
+    "そうぞう"
+   ],
+   "answer": 0,
+   "en": "こっきょう (kokkyou) — border (between countries); national border"
+  },
+  {
+   "id": "s-n3-l74-v37",
+   "word": "n3-l74-v37",
+   "q": "（　）をまもる。",
+   "choices": [
+    "じんけん",
+    "きねんひん",
+    "かしだし",
+    "かいけい"
+   ],
+   "answer": 0,
+   "en": "じんけん (jinken) — human rights; civil liberties"
+  },
+  {
+   "id": "s-n3-l74-v38",
+   "word": "n3-l74-v38",
+   "q": "さんせいは（　）だった。",
+   "choices": [
+    "しょうすう",
+    "いつまでも",
+    "ますます",
+    "いつもどおり"
+   ],
+   "answer": 0,
+   "en": "しょうすう (shousuu) — small number; few; minority"
+  },
+  {
+   "id": "s-n3-l74-v39",
+   "word": "n3-l74-v39",
+   "q": "（　）のひとがあつまる。",
+   "choices": [
+    "たすう",
+    "ほね",
+    "もくひょう",
+    "うんめい"
+   ],
+   "answer": 0,
+   "en": "たすう (tasuu) — large number (of); many"
+  },
+  {
+   "id": "s-n3-l74-v40",
+   "word": "n3-l74-v40",
+   "q": "しょくひがししゅつのなかでおおきな（　）をしめている。",
+   "choices": [
+    "わりあい",
+    "じゅしん",
+    "かのうせい",
+    "しゅうごう"
+   ],
+   "answer": 0,
+   "en": "Food accounts for a large share of expenses."
+  },
+  {
+   "id": "s-n3-l74-v41",
+   "word": "n3-l74-v41",
+   "q": "じんこうの（　）をしらべる。",
+   "choices": [
+    "ぞうげん",
+    "ひあたり",
+    "かんせん",
+    "ちゅうしゃ"
+   ],
+   "answer": 0,
+   "en": "ぞうげん (zougen) — increase and decrease; fluctuation"
+  },
+  {
+   "id": "s-n3-l74-v42",
+   "word": "n3-l74-v42",
+   "q": "（　）にあわせてきょうきゅうをふやす。",
+   "choices": [
+    "じゅよう",
+    "きぼう",
+    "とどけで",
+    "こさめ"
+   ],
+   "answer": 0,
+   "en": "じゅよう (juyou) — demand; need"
+  },
+  {
+   "id": "s-n3-l74-v43",
+   "word": "n3-l74-v43",
+   "q": "じゅようにあわせて（　）をふやす。",
+   "choices": [
+    "きょうきゅう",
+    "こうずい",
+    "じかんたい",
+    "ひょうばん"
+   ],
+   "answer": 0,
+   "en": "きょうきゅう (kyoukyuu) — supply; provision; service"
+  },
+  {
+   "id": "s-n3-l74-v44",
+   "word": "n3-l74-v44",
+   "q": "あきにべいを（　）する。",
+   "choices": [
+    "しゅうかく",
+    "ふんべつ",
+    "しんよう",
+    "まさか"
+   ],
+   "answer": 0,
+   "en": "しゅうかく (shuukaku) — harvest; crop; ingathering"
+  },
+  {
+   "id": "s-n3-l74-v45",
+   "word": "n3-l74-v45",
+   "q": "まちが（　）する。",
+   "choices": [
+    "はってん",
+    "せいせきひょう",
+    "れんぱく",
+    "いいかた"
+   ],
+   "answer": 0,
+   "en": "はってん (hatten) — development; growth; expansion"
+  },
+  {
+   "id": "s-n3-l74-v46",
+   "word": "n3-l74-v46",
+   "q": "（　）にくるしむ。",
+   "choices": [
+    "ひんこん",
+    "かのう",
+    "ぐたいてき",
+    "たいくつ"
+   ],
+   "answer": 0,
+   "en": "ひんこん (hinkon) — poverty; penury; need"
+  },
+  {
+   "id": "s-n3-l74-v47",
+   "word": "n3-l74-v47",
+   "q": "りょこうのさんかひにはちゅうしょくだいがふくまれています。バスにはむりょうでのれますが、しゅうごうばしょまでのこうつうひはかくじでおしはらいください。はくぶつかんのにゅうじょうりょうはかいが（　）します。",
+   "choices": [
+    "ふたん",
+    "こうろん",
+    "しんこん",
+    "はくしゅ"
+   ],
+   "answer": 0,
+   "en": "Lunch, bus and museum entry are covered. Pay for your journey to the meeting point yourself."
+  },
+  {
+   "id": "s-n3-l74-v48",
+   "word": "n3-l74-v48",
+   "q": "はたらいて（　）をうけとる。",
+   "choices": [
+    "ちんぎん",
+    "いそぎ",
+    "じたい",
+    "としした"
+   ],
+   "answer": 0,
+   "en": "ちんぎん (chingin) — wages; pay"
+  },
+  {
+   "id": "s-n3-l74-v49",
+   "word": "n3-l74-v49",
+   "q": "ひさいちに（　）をおくる。",
+   "choices": [
+    "ぶっし",
+    "おやこ",
+    "おかわり",
+    "きゅうじん"
+   ],
+   "answer": 0,
+   "en": "ぶっし (busshi) — goods; materials; commodities"
+  },
+  {
+   "id": "s-n3-l74-v50",
+   "word": "n3-l74-v50",
+   "q": "あたらしい（　）をはじめる。",
+   "choices": [
+    "じぎょう",
+    "はくしゅ",
+    "さいりよう",
+    "しょうじょ"
+   ],
+   "answer": 0,
+   "en": "じぎょう (jigyou) — business; enterprise; venture"
+  },
+  {
+   "id": "s-n3-l74-v51",
+   "word": "n3-l74-v51",
+   "q": "おおきな（　）にはいる。",
+   "choices": [
+    "そしき",
+    "ほんね",
+    "きし",
+    "えらびかた"
+   ],
+   "answer": 0,
+   "en": "そしき (soshiki) — organization; organisation; formation"
+  },
+  {
+   "id": "s-n3-l74-v52",
+   "word": "n3-l74-v52",
+   "q": "しゃかいてきな（　）があがる。",
+   "choices": [
+    "ちい",
+    "くも",
+    "たんじょう",
+    "げんご"
+   ],
+   "answer": 0,
+   "en": "ちい (chii) — (social) position; status; standing"
+  },
+  {
+   "id": "s-n3-l74-v53",
+   "word": "n3-l74-v53",
+   "q": "（　）なきかんにそうだんする。",
+   "choices": [
+    "こうてき",
+    "とくい",
+    "きらく",
+    "ねぶそく"
+   ],
+   "answer": 0,
+   "en": "こうてき (kouteki) — public; official"
+  },
+  {
+   "id": "s-n3-l74-v54",
+   "word": "n3-l74-v54",
+   "q": "かいがいに（　）する。",
+   "choices": [
+    "しんしゅつ",
+    "かみぶくろ",
+    "いじ",
+    "ひざ"
+   ],
+   "answer": 0,
+   "en": "しんしゅつ (shinshutsu) — advance (into a new market, industry, etc.); expansion (into); launch (into)"
+  },
+  {
+   "id": "s-n3-l74-v55",
+   "word": "n3-l74-v55",
+   "q": "かいしゃと（　）する。",
+   "choices": [
+    "とりひき",
+    "いくじ",
+    "さいよう",
+    "ちんもく"
+   ],
+   "answer": 0,
+   "en": "とりひき (torihiki) — transactions; dealings; business"
+  },
+  {
+   "id": "s-n3-l74-v56",
+   "word": "n3-l74-v56",
+   "q": "えんのかちがあがり（　）になる。",
+   "choices": [
+    "えんだか",
+    "うけとりにん",
+    "いかり",
+    "ちゅうもく"
+   ],
+   "answer": 0,
+   "en": "えんだか (endaka) — appreciation of the yen; strong yen"
+  },
+  {
+   "id": "s-n3-l74-v57",
+   "word": "n3-l74-v57",
+   "q": "えんのかちがさがり（　）になる。",
+   "choices": [
+    "えんやす",
+    "ちゅうしゃ",
+    "ひあたり",
+    "にせもの"
+   ],
+   "answer": 0,
+   "en": "えんやす (enyasu) — depreciation of the yen; weak yen"
+  },
+  {
+   "id": "s-n3-l74-v58",
+   "word": "n3-l74-v58",
+   "q": "えんを（　）にかえる。",
+   "choices": [
+    "がいか",
+    "だんすい",
+    "けってい",
+    "しょうねん"
+   ],
+   "answer": 0,
+   "en": "がいか (gaika) — foreign currency; foreign money; foreign exchange"
+  },
+  {
+   "id": "s-n3-l74-v59",
+   "word": "n3-l74-v59",
+   "q": "いちねんの（　）をしんこくする。",
+   "choices": [
+    "しょとく",
+    "かんちがい",
+    "こづかい",
+    "ほうこく"
+   ],
+   "answer": 0,
+   "en": "しょとく (shotoku) — income; earnings"
+  },
+  {
+   "id": "s-n3-l74-v60",
+   "word": "n3-l74-v60",
+   "q": "こどもの（　）をはらう。",
+   "choices": [
+    "きょういくひ",
+    "げきじょう",
+    "おおゆき",
+    "ひきわけ"
+   ],
+   "answer": 0,
+   "en": "きょういくひ (kyouikuhi) — education or school expenses"
+  },
+  {
+   "id": "s-n3-l74-v61",
+   "word": "n3-l74-v61",
+   "q": "しょくひんが（　）する。",
+   "choices": [
+    "ねあがり",
+    "かいらんばん",
+    "アドレス",
+    "ほうこう"
+   ],
+   "answer": 0,
+   "en": "ねあがり (neagari) — price increase; rise in price"
+  },
+  {
+   "id": "s-n3-l74-v62",
+   "word": "n3-l74-v62",
+   "q": "いちねんのしゅうにゅうを（　）とよぶ。",
+   "choices": [
+    "ねんしゅう",
+    "みじたく",
+    "じだい",
+    "こうこく"
+   ],
+   "answer": 0,
+   "en": "ねんしゅう (nenshuu) — annual income"
+  },
+  {
+   "id": "s-n3-l74-v63",
+   "word": "n3-l74-v63",
+   "q": "かいしゃいんが（　）をかく。",
+   "choices": [
+    "きんむさき",
+    "よそう",
+    "たんぺん",
+    "にってい"
+   ],
+   "answer": 0,
+   "en": "きんむさき (kinmusaki) — place of employment"
+  },
+  {
+   "id": "s-n3-l74-v64",
+   "word": "n3-l74-v64",
+   "q": "こうじょうの（　）があつまる。",
+   "choices": [
+    "ろうどうしゃ",
+    "いぜん",
+    "ながし",
+    "さんこうしょ"
+   ],
+   "answer": 0,
+   "en": "ろうどうしゃ (roudousha) — worker"
+  },
+  {
+   "id": "s-n3-l74-v65",
+   "word": "n3-l74-v65",
+   "q": "よきんに（　）がつく。",
+   "choices": [
+    "りし",
+    "にゅうし",
+    "きんじょづきあい",
+    "みらい"
+   ],
+   "answer": 0,
+   "en": "りし (rishi) — interest (on a deposit, loan, etc.)"
+  }
+ ]
+}

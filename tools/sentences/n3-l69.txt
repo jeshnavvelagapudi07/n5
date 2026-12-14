@@ -1,0 +1,69 @@
+n3-l69-v1|よんつの（　）からえらぶ。|せんたくし|けっせき|げいじゅつ|ぼうさい|せんたくし (sentakushi) — choices; alternatives; options
+n3-l69-v2|さいごの（　）をする。|けってい|てんしょく|にづくり|おんだんか|けってい (kettei) — decision; determination
+n3-l69-v3|かたい（　）をする。|けっしん|こうれいしゃ|しげん|なまり|けっしん (kesshin) — determination; resolution
+n3-l69-v4|しっぱいも（　）する。|かくご|しょうこ|ひよう|しはらい|かくご (kakugo) — readiness; (mental) preparedness
+n3-l69-v5|じぶんで（　）する。|はんだん|こうそくどうろ|アドレス|けんさく|はんだん (handan) — judgment; judgement; decision
+n3-l69-v6|せいこうの（　）がある。|かのうせい|にゅうじょう|こむぎ|いちば|かのうせい (kanousei) — possibility; chance; likelihood
+n3-l69-v7|もういちど（　）させてほしい。|ちょうせん|ぶしょ|じっし|そんけいご|I want another chance to try.
+n3-l69-v8|かんせいまでの（　）をきろくする。|かてい|せつでん|かんとく|おつかれさま|かてい (katei) — process; course; mechanism
+n3-l69-v9|まつりを（　）にともだちができた。|きっかけ|ひろう|きこく|しょくよく|I made friends thanks to the festival.
+n3-l69-v10|（　）をだしてはなす。|ゆうき|ごらく|レジぶくろ|しゅうしゅう|ゆうき (yuuki) — courage; bravery; valour
+n3-l69-v11|（　）とげんじつはちがう。|りそう|じゅんびうんどう|こうみんかん|こうりつ|りそう (risou) — ideal; ideals
+n3-l69-v12|りそうと（　）はちがう。|げんじつ|ろうどうしゃ|うりきれ|まくら|げんじつ (genjitsu) — reality; actuality; hard fact
+n3-l69-v13|（　）とけってんをくらべる。|りてん|いずれ|あつまり|けいき|りてん (riten) — advantage; point in favor; point in favour
+n3-l69-v14|りてんと（　）をくらべる。|けってん|じどう|しゅっこく|ものおき|けってん (ketten) — fault; defect; flaw
+n3-l69-v15|（　）にえらぶ。|じゆう|ねぶそく|めいわく|せいじょう|じゆう (jiyuu) — freedom; liberty
+n3-l69-v16|まなぶ（　）がある。|いよく|ほうそうきょく|げんだい|ひび|いよく (iyoku) — will; desire; eagerness
+n3-l69-v17|つめたいままでおくる（　）はいちこにつき300えんついか。ごうけい80センチいかのにもつにかぎります。|ばあい|きょうじゅ|ぶんたん|きねんひん|Chilled delivery costs ¥300 extra per parcel and is only available for totals up to 80 cm.
+n3-l69-v18|だいじな（　）でかつやくする。|ばめん|きぶん|あいじょう|ひしょち|ばめん (bamen) — scene; setting; place (where something happens)
+n3-l69-v19|おんがくの（　）がある。|さいのう|ファン|もうしこみ|ゆだん|さいのう (sainou) — talent; ability
+n3-l69-v20|（　）をしんじる。|じぶんじしん|ようき|まんいんでんしゃ|せっきゃく|じぶんじしん (jibunjishin) — oneself; myself
+n3-l69-v21|ちょうせんする（　）がある。|かち|おやつ|ひっしゃ|はくぶつかん|かち (kachi) — value; worth; merit
+n3-l69-v22|（　）にたちむかう。|こんなん|ふよう|きょうつう|ひろびろ|こんなん (konnan) — difficulty; hardship; trouble
+n3-l69-v23|かこのしっぱいを（　）する。|はんせい|アプリ|ちほう|だんたい|はんせい (hansei) — reflection; reconsideration; introspection
+n3-l69-v24|かがくが（　）する。|しんぽ|るすばんでんわ|じょうし|しゅうしょくかつどう|しんぽ (shinpo) — progress; advance; improvement
+n3-l69-v25|おやから（　）する。|じりつ|てんしょく|たいざい|うんどうじょう|じりつ (jiritsu) — independence; self-reliance
+n3-l69-v26|さんかに（　）だ。|しょうきょくてき|しょうじき|こうへい|ひんこん|しょうきょくてき (shoukyokuteki) — negative; passive; half-hearted
+n3-l69-v27|（　）にはしる。|ひっし|とくい|ふこう|はで|ひっし (hisshi) — frantic; frenetic; desperate
+n3-l69-v28|じつげんは（　）だ。|かのう|しょうじき|だいじ|びょうどう|かのう (kanou) — possible; potential; practicable
+n3-l69-v29|いまは（　）だ。|ふかのう|とつぜん|ねぶそく|ていきてき|ふかのう (fukanou) — impossible
+n3-l69-v30|（　）にとどける。|かくじつ|はで|てきせつ|ふこう|かくじつ (kakujitsu) — certain; sure; definite
+n3-l69-v31|（　）なもんだいだ。|じゅうだい|せいけつ|かんけつ|ひろびろ|じゅうだい (juudai) — serious; important; significant
+n3-l69-v32|（　）にえらぶ。|しんちょう|しょうじき|きろくてき|かび|しんちょう (shinchou) — careful; cautious; prudent
+n3-l69-v33|しんきろくに（　）。|いどむ|あたためる|あたたまる|さそいあう|いどむ (idomu) — to challenge to (a fight, game, etc.); to throw down the gauntlet; to contend for
+n3-l69-v34|こんなんを（　）。|のりこえる|にる|ゆめみる|たちよる|のりこえる (norikoeru) — to climb over; to get over; to cross (a mountain)
+n3-l69-v35|ぜんりょくを（　）。|つくす|たたむ|すむ|ささえる|つくす (tsukusu) — to use up; to exhaust; to run out of
+n3-l69-v36|さいごまできぼうを（　）ことなくすすんだ。|うしなう|ながれる|あらたまる|くるしむ|We went forward without losing hope until the end.
+n3-l69-v37|けいけんを（　）。|うる|ダウンロード|じたい|こきゅう|うる (uru) — to be able to ...; can ...
+n3-l69-v38|あたらしいほうほうを（　）。|ためす|ひろげる|まかせる|おそわる|ためす (tamesu) — to try (out); to have a try (at); to test
+n3-l69-v39|かいぜんに（　）。|つとめる|やとう|えがく|くらべる|つとめる (tsutomeru) — to endeavor (to do); to endeavour; to try hard
+n3-l69-v40|さいしょから（　）。|やりなおす|きずつく|ながされる|なさる|やりなおす (yarinaosu) — to do over again; to redo; to start over
+n3-l69-v41|（　）はやくきてください。|なるべく|なにより|あらためて|とうじつ|なるべく (narubeku) — as (much) as possible; as (much) as one can; wherever practicable
+n3-l69-v42|（　）ひとりでも、たびにでたい。|たとえ|どりょく|かざむき|きにゅう|Even if I have to go alone, I want to take the trip.
+n3-l69-v43|（　）あめならちゅうしだ。|もしも|しだいに|さくばん|あいかわらず|もしも (moshimo) — if; in case; supposing
+n3-l69-v44|（　）しごとをかえる。|おもいきって|とうじ|おもわず|あっというまに|おもいきって (omoikitte) — resolutely; boldly; decisively
+n3-l69-v45|どりょくして（　）せいこうした。|ついに|めったに|しっかり|まよなか|ついに (tsuini) — finally; in the end; at last
+n3-l69-v46|ながいたびのあと（　）ついた。|ようやく|まえもって|およそ|ついで|ようやく (youyaku) — finally; at last
+n3-l69-v47|まっていたひが（　）きた。|とうとう|まひる|そろそろ|わくわく|とうとう (toutou) — finally; at last; in the end
+n3-l69-v48|（　）にんきがでる。|ますます|さくばん|そろそろ|なにより|ますます (masumasu) — increasingly; more and more
+n3-l69-v49|（　）ほんばんだ。|いよいよ|いつまでも|たえず|さきほど|いよいよ (iyoiyo) — more and more; all the more; increasingly
+n3-l69-v50|しっぱいしても（　）する。|さいちょうせん|ふだん|かいけん|しつど|さいちょうせん (saichousen) — retry; another try; another go
+n3-l69-v51|つよい（　）をしめす。|けつい|なつまつり|とうあん|きげん|けつい (ketsui) — decision; determination; resolution
+n3-l69-v52|（　）にかんがえる。|まえむき|しんせん|ふけいき|ひろびろ|まえむき (maemuki) — front-facing
+n3-l69-v53|もんだいの（　）をさがす。|かいけつさく|たいじょう|しょうしか|ひょうばん|かいけつさく (kaiketsusaku) — solution; solution strategy
+n3-l69-v54|（　）でしあいにでる。|じしんまんまん|くうふく|にがて|せっきょくてき|じしんまんまん (jishinmanman) — full of confidence; brimming with (self-)confidence; having great faith in oneself
+n3-l69-v55|かれは（　）だ。|まけずぎらい|ゆたか|きんきゅう|かび|まけずぎらい (makezugirai) — hating to lose; unyielding; unbending
+n3-l69-v56|むかしの（　）をはなす。|しっぱいだん|でんわばんごう|おくがい|きゅうよ|しっぱいだん (shippaidan) — failure story; horror story
+n3-l69-v57|あたらしい（　）があらわれる。|ちょうせんしゃ|ちこく|よほう|せいかつひ|ちょうせんしゃ (chousensha) — challenger
+n3-l69-v58|どりょくの（　）がでる。|せいか|たいさく|しんせき|せいちょうき|せいか (seika) — (good) result; outcome; fruits (of one's labors)
+n3-l69-v59|しごとの（　）をならう。|やりかた|す|もうしこみ|こんちゅう|やりかた (yarikata) — way (of doing); manner; method
+n3-l69-v60|じぶんの（　）をかんがえる。|いきかた|こきゅう|つうきんじかん|もうふ|いきかた (ikikata) — way of life; how to live
+n3-l69-v61|さむさに（　）。|たえる|おいこす|むす|はげます|たえる (taeru) — to bear; to stand; to endure
+n3-l69-v62|さいごまで（　）。|やりとげる|なのる|うつる|うけとる|やりとげる (yaritogeru) — to accomplish; to finish; to carry through
+n3-l69-v63|ほんの（　）をまなぶ。|えらびかた|シーツ|でんせつ|ひさいち|えらびかた (erabikata) — choice
+n3-l69-v64|じぶんのちからでゆめを（　）してみせます。|じつげん|かんせん|たいちょう|じゅうでんき|I'll make my dream come true through my own efforts.
+n3-l69-v65|（　）でちょうせんする。|ほんき|てきせつ|くうふく|いっぱんてき|ほんき (honki) — seriousness; earnestness; sincerity
+n3-l69-v66|まよったすえに（　）。|おもいきる|みにつける|みまもる|さそいあう|おもいきる (omoikiru) — to give up (all thoughts of); to abandon; to despair of
+n3-l69-v67|じぶんの（　）をかえる。|うんめい|いずれ|しょうきょ|めんせつかん|うんめい (unmei) — fate; destiny; lot
+n3-l69-v68|かこを（　）。|くやむ|ねがう|つく|いらっしゃる|くやむ (kuyamu) — to mourn; to lament
+n3-l69-v69|ほうほうを（　）する。|しあん|がめん|でんごん|がいしょく|しあん (shian) — careful thought; consideration; deliberation

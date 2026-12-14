@@ -1,0 +1,62 @@
+n3-l72-v1|しんぶんの（　）をよむ。|きじ|しょうじょ|げいじゅつ|みずうみ|きじ (kiji) — article; news story; report
+n3-l72-v2|テレビでじけんを（　）する。|ほうどう|とりひきさき|たんとう|ひさいち|ほうどう (houdou) — report (of news); reporting; news
+n3-l72-v3|げんばで（　）する。|しゅざい|さいかい|えいようし|へんか|しゅざい (shuzai) — gathering material (for an article, novel, etc.); collecting information; covering (an event, incident, etc.)
+n3-l72-v4|（　）ちょうはすこしおくれるとのことです。|へんしゅう|しょうがい|ちょうせい|きょういくひ|The editor says they'll be a little late.
+n3-l72-v5|どくしゃからみれば、（　）がすこしながい。|みだし|けんせつ|そだち|けんさく|From a reader's point of view, the headline is a little long.
+n3-l72-v6|（　）のニュースをきく。|さいしん|こうしん|つきあい|ひょうげんりょく|さいしん (saishin) — latest; newest; late-breaking (news)
+n3-l72-v7|じょうほうを（　）する。|こうかい|しゅうごう|しげんごみ|こうつうきかん|こうかい (koukai) — opening to the public; making available to the public; exhibiting
+n3-l72-v8|だいじんが（　）をひらく。|かいけん|かたこり|えいようし|じどう|かいけん (kaiken) — interview; audience; meeting
+n3-l72-v9|きしゃが（　）にでる。|きしゃかいけん|おうぼ|ほうこく|ごぞんじ|きしゃかいけん (kishakaiken) — press conference; news conference
+n3-l72-v10|ひとまえで（　）する。|えんぜつ|きずな|せいねん|すな|えんぜつ (enzetsu) — speech; address
+n3-l72-v11|けっかを（　）する。|よそう|とざん|ぶっし|ねさげ|よそう (yosou) — expectation; anticipation; prediction
+n3-l72-v12|じけんの（　）をさがす。|しょうこ|たいせん|ちく|かふん|しょうこ (shouko) — evidence; proof
+n3-l72-v13|よろんを（　）する。|ちょうさ|がいこくじん|けっか|てんいん|ちょうさ (chousa) — investigation; examination; inquiry
+n3-l72-v14|（　）でじんこうのかずをみる。|とうけい|じんこうちのう|こうがい|とうあん|とうけい (toukei) — statistics
+n3-l72-v15|とうけいでじんこうの（　）をみる。|かず|きょうりょく|よごれ|ちかどう|かず (kazu) — number; amount
+n3-l72-v16|テレビの（　）からてがみがきた。|しちょうしゃ|みちじゅん|もうふ|さっか|しちょうしゃ (shichousha) — viewer (esp. of television, streaming video content); audience; viewership
+n3-l72-v17|ぶんしょうの（　）がかたる。|ひっしゃ|もんく|ひなんじょ|てんこう|ひっしゃ (hissha) — writer; author
+n3-l72-v18|このしゃしんからみると、（　）はかなりくらかったようだ。|げんば|しゃどう|うんてんめんきょ|ぶっし|Judging from this picture, the scene seems to have been quite dark.
+n3-l72-v19|じこの（　）をたすける。|ひがいしゃ|しょくぎょう|かんきょうもんだい|なかよし|ひがいしゃ (higaisha) — victim; injured party; sufferer
+n3-l72-v20|しんこくな（　）になる。|じたい|かだい|まんいん|うんきゅう|じたい (jitai) — situation; (present) state of affairs; circumstances
+n3-l72-v21|じこを（　）する。|もくげき|きゅうじん|うんきゅう|しゅうにゅう|もくげき (mokugeki) — witnessing; observing; sighting
+n3-l72-v22|（　）をふせぐ。|はんざい|ほうめん|ほぞん|ちく|はんざい (hanzai) — crime; offence; offense
+n3-l72-v23|はんにんを（　）する。|たいほ|げき|がっき|ぎょうむ|たいほ (taiho) — arrest; apprehension; capture
+n3-l72-v24|（　）にきをつける。|さぎ|みうち|めじるし|かくご|さぎ (sagi) — fraud; swindle; graft
+n3-l72-v25|きじの（　）をたしかめる。|じょうほうげん|さいかい|アレルギー|しょくいん|じょうほうげん (jouhougen) — source of information; intelligence source
+n3-l72-v26|せんしゅに（　）する。|インタビュー|さつえい|りょうきん|さいちょうせん|インタビュー (intabyuu) — interview (on television, in a newspaper, etc.)
+n3-l72-v27|まいしゅう（　）をかう。|しゅうかんし|ほどう|かおり|しゃっきん|しゅうかんし (shuukanshi) — weekly (publication); weekly magazine; weekly journal
+n3-l72-v28|しょうひんを（　）する。|せんでん|ちんぎん|ぜいかん|ぼうさい|せんでん (senden) — publicity; advertisement; advertising
+n3-l72-v29|（　）でとうひょうする。|せんきょ|たっせい|こきゃく|クラブ|せんきょ (senkyo) — election
+n3-l72-v30|くにの（　）になる。|だいじん|さいしんがた|あせ|ほうもん|だいじん (daijin) — cabinet minister
+n3-l72-v31|せんきょの（　）をえらぶ。|こうほ|さくげん|さんぎょう|さいばい|こうほ (kouho) — candidate; contender; prospect
+n3-l72-v32|（　）がせいさくをはっぴょうする。|せいふ|けんぶつにん|しつ|ひとりぐらし|せいふ (seifu) — government; administration; ministry
+n3-l72-v33|さくひんを（　）する。|ひょうか|しばい|ちょうない|もうふ|ひょうか (hyouka) — valuation; appraisal; evaluation
+n3-l72-v34|ほんを（　）する。|しゅっぱん|おやこ|やくそくごと|ふうふ|しゅっぱん (shuppan) — publication
+n3-l72-v35|（　）でざっしをつくる。|ざっししゃ|しゃしょう|やるき|おおよろこび|ざっししゃ (zasshisha) — magazine (company)
+n3-l72-v36|（　）でしんぶんをつくる。|しんぶんしゃ|かいそく|しはつ|しゅうごう|しんぶんしゃ (shinbunsha) — newspaper company
+n3-l72-v37|しんせいひんを（　）する。|はつばい|アレルギー|ふで|でんりょく|はつばい (hatsubai) — sale; offering for sale; putting on sale
+n3-l72-v38|しんぶんがじけんを（　）。|ほうじる|あわてる|みにつく|あつかう|ほうじる (houjiru) — to report; to inform
+n3-l72-v39|ニュースが（　）。|ながれる|おこる|おいこす|かかわる|ながれる (nagareru) — to stream; to flow (liquid, time, etc.); to run (ink)
+n3-l72-v40|ラジオできょくを（　）。|ながす|かきなおす|よわる|まかせる|ながす (nagasu) — to drain; to pour; to run
+n3-l72-v41|（　）あめらしい。|どうやら|おもいきって|えんりょなく|しだいに|どうやら (douyara) — possibly; apparently; (seem) likely
+n3-l72-v42|（　）ひゃくにんがあつまった。|およそ|こんご|ついに|さきほど|およそ (oyoso) — about; roughly; approximately
+n3-l72-v43|（　）さんねんかかる。|やく|わくわく|ますます|いつのまにか|やく (yaku) — approximately; about
+n3-l72-v44|（　）あすははれるだろう。|おそらく|いままで|いつのまにか|ふたたび|おそらく (osoraku) — probably; (most) likely; in all likelihood
+n3-l72-v45|かわのみずはふえる（　）だ。|いっぽう|すいみん|しゃない|めいわくこうい|The river keeps rising.
+n3-l72-v46|しんぶんしゃは（　）のひとつだ。|ほうどうきかん|いかり|うりきれ|うんちん|ほうどうきかん (houdoukikan) — information media; press; news organs
+n3-l72-v47|テレビの（　）をたずねる。|ほうそうきょく|みじたく|ちじょう|しゃざい|ほうそうきょく (housoukyoku) — broadcasting station; broadcaster
+n3-l72-v48|じもとの（　）をよむ。|ちほうし|ホームページ|さむさ|いきもの|ちほうし (chihoushi) — local newspaper; regional newspaper
+n3-l72-v49|ゆうがたに（　）がとどく。|ゆうかん|こうし|そんちょう|かんとく|ゆうかん (yuukan) — evening edition (of a daily newspaper); evening paper
+n3-l72-v50|あさの（　）をよむ。|ちょうかん|ぶた|どくしゃ|おつかれさま|ちょうかん (choukan) — morning edition (of a daily newspaper); morning paper
+n3-l72-v51|（　）ちょうさをおこなう。|よろん|げいじゅつ|くんれん|ホームページ|よろん (yoron) — public opinion; popular voice; public sentiment
+n3-l72-v52|せかいの（　）をあつめる。|ちゅうもく|へんきん|みずぶそく|めんせつ|ちゅうもく (chuumoku) — notice; attention; observation
+n3-l72-v53|じしんの（　）がはいる。|そくほう|たいけん|はかり|しんりん|そくほう (sokuhou) — news flash; prompt report; bulletin
+n3-l72-v54|（　）にげんこうをおくる。|しゅっぱんしゃ|どうか|とおり|そんけいご|しゅっぱんしゃ (shuppansha) — publisher; publishing house; publishing company
+n3-l72-v55|テレビで（　）する。|なまほうそう|こっせつ|うんてんし|しょくちゅうどく|なまほうそう (namahousou) — live broadcast
+n3-l72-v56|じけんの（　）にきじがでた。|よくあさ|とうとう|いらいら|まひる|よくあさ (yokuasa) — next morning
+n3-l72-v57|いけんを（　）する。|しゅちょう|つうきん|ソフトウェア|へんか|しゅちょう (shuchou) — claim; insistence; assertion
+n3-l72-v58|（　）なこうこくがめだつ。|はで|じゅうだい|かくじつ|かのう|はで (hade) — showy; loud; flashy
+n3-l72-v59|（　）なかんがえをしる。|いっぱんてき|ふあん|しんせん|まんぞく|いっぱんてき (ippanteki) — general; popular; common
+n3-l72-v60|せんもんかが（　）する。|かいせつ|さくげん|やくしゃ|えんしゅつ|かいせつ (kaisetsu) — explanation; commentary; exposition
+n3-l72-v61|うわさが（　）。|ひろがる|うつす|うけつける|からかう|ひろがる (hirogaru) — to spread (out); to extend; to stretch
+n3-l72-v62|（　）なおおあめがふる。|きろくてき|じどうてき|しんけん|ゆたか|きろくてき (kirokuteki) — record; record-setting; record-breaking

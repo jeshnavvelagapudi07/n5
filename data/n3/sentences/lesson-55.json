@@ -1,0 +1,968 @@
+{
+ "lesson": 55,
+ "about": "Original fill-in-the-blank sentences, one per word. choices[answer] is right; shuffle when shown.",
+ "questions": [
+  {
+   "id": "s-n3-l55-v1",
+   "word": "n3-l55-v1",
+   "q": "（　）がわるいのでたいおんをはかる。",
+   "choices": [
+    "たいちょう",
+    "たんしょ",
+    "ぼしゅう",
+    "りょっか"
+   ],
+   "answer": 0,
+   "en": "たいちょう (taichou) — physical condition; state of health; shape"
+  },
+  {
+   "id": "s-n3-l55-v2",
+   "word": "n3-l55-v2",
+   "q": "たいちょうがわるいので（　）をはかる。",
+   "choices": [
+    "たいおん",
+    "ちゅうもく",
+    "まないた",
+    "じじつ"
+   ],
+   "answer": 0,
+   "en": "たいおん (taion) — body temperature"
+  },
+  {
+   "id": "s-n3-l55-v3",
+   "word": "n3-l55-v3",
+   "q": "たいじゅうけいで（　）をはかる。",
+   "choices": [
+    "たいじゅう",
+    "ねがい",
+    "じかんたい",
+    "みじたく"
+   ],
+   "answer": 0,
+   "en": "たいじゅう (taijuu) — (body) weight"
+  },
+  {
+   "id": "s-n3-l55-v4",
+   "word": "n3-l55-v4",
+   "q": "（　）がじゅうセンチのびる。",
+   "choices": [
+    "しんちょう",
+    "どうきゅうせい",
+    "さくじょ",
+    "かんじょう"
+   ],
+   "answer": 0,
+   "en": "しんちょう (shinchou) — height (of a person); stature"
+  },
+  {
+   "id": "s-n3-l55-v5",
+   "word": "n3-l55-v5",
+   "q": "（　）をけんさする。",
+   "choices": [
+    "けつえき",
+    "こうねつひ",
+    "おどろき",
+    "ぎょうむ"
+   ],
+   "answer": 0,
+   "en": "けつえき (ketsueki) — blood"
+  },
+  {
+   "id": "s-n3-l55-v6",
+   "word": "n3-l55-v6",
+   "q": "（　）がたかい。",
+   "choices": [
+    "けつあつ",
+    "ぼしゅう",
+    "げっきゅう",
+    "おしょうがつ"
+   ],
+   "answer": 0,
+   "en": "けつあつ (ketsuatsu) — blood pressure"
+  },
+  {
+   "id": "s-n3-l55-v7",
+   "word": "n3-l55-v7",
+   "q": "ゆびから（　）がでる。",
+   "choices": [
+    "ち",
+    "もり",
+    "せいぞう",
+    "ていあんしょ"
+   ],
+   "answer": 0,
+   "en": "ち (chi) — blood"
+  },
+  {
+   "id": "s-n3-l55-v8",
+   "word": "n3-l55-v8",
+   "q": "（　）がかんそうする。",
+   "choices": [
+    "はだ",
+    "きしょう",
+    "こきゃく",
+    "えいきょう"
+   ],
+   "answer": 0,
+   "en": "はだ (hada) — skin"
+  },
+  {
+   "id": "s-n3-l55-v9",
+   "word": "n3-l55-v9",
+   "q": "（　）のびょうきだ。",
+   "choices": [
+    "ひふ",
+    "ちゅうりんじょう",
+    "しゃかいじん",
+    "みずぶそく"
+   ],
+   "answer": 0,
+   "en": "ひふ (hifu) — skin"
+  },
+  {
+   "id": "s-n3-l55-v10",
+   "word": "n3-l55-v10",
+   "q": "（　）にてをあてる。",
+   "choices": [
+    "むね",
+    "セール",
+    "きゅうか",
+    "パート"
+   ],
+   "answer": 0,
+   "en": "むね (mune) — chest; breast"
+  },
+  {
+   "id": "s-n3-l55-v11",
+   "word": "n3-l55-v11",
+   "q": "（　）ににもつをせおう。",
+   "choices": [
+    "せなか",
+    "おさななじみ",
+    "けんぶつにん",
+    "すうがく"
+   ],
+   "answer": 0,
+   "en": "せなか (senaka) — back (of the body)"
+  },
+  {
+   "id": "s-n3-l55-v12",
+   "word": "n3-l55-v12",
+   "q": "（　）をおろす。",
+   "choices": [
+    "こし",
+    "こよう",
+    "こうぎょう",
+    "しはつ"
+   ],
+   "answer": 0,
+   "en": "こし (koshi) — lower back; waist; hips"
+  },
+  {
+   "id": "s-n3-l55-v13",
+   "word": "n3-l55-v13",
+   "q": "ころんで（　）をすりむく。",
+   "choices": [
+    "ひざ",
+    "すうりょう",
+    "ごかい",
+    "せいねんがっぴ"
+   ],
+   "answer": 0,
+   "en": "ひざ (hiza) — knee"
+  },
+  {
+   "id": "s-n3-l55-v14",
+   "word": "n3-l55-v14",
+   "q": "（　）にとけいをまく。",
+   "choices": [
+    "てくび",
+    "じんせい",
+    "ひなん",
+    "もうしで"
+   ],
+   "answer": 0,
+   "en": "てくび (tekubi) — wrist"
+  },
+  {
+   "id": "s-n3-l55-v15",
+   "word": "n3-l55-v15",
+   "q": "はしって（　）をひねる。",
+   "choices": [
+    "あしくび",
+    "しえん",
+    "じすい",
+    "ちょうせん"
+   ],
+   "answer": 0,
+   "en": "あしくび (ashikubi) — ankle"
+  },
+  {
+   "id": "s-n3-l55-v16",
+   "word": "n3-l55-v16",
+   "q": "あしの（　）がおれる。",
+   "choices": [
+    "ほね",
+    "えんだか",
+    "おしょうがつ",
+    "よそく"
+   ],
+   "answer": 0,
+   "en": "ほね (hone) — bone"
+  },
+  {
+   "id": "s-n3-l55-v17",
+   "word": "n3-l55-v17",
+   "q": "（　）がどきどきする。",
+   "choices": [
+    "しんぞう",
+    "ハンドル",
+    "けんり",
+    "さくひん"
+   ],
+   "answer": 0,
+   "en": "しんぞう (shinzou) — heart"
+  },
+  {
+   "id": "s-n3-l55-v18",
+   "word": "n3-l55-v18",
+   "q": "うんどうで（　）をきたえる。",
+   "choices": [
+    "きんにく",
+    "そんしつ",
+    "シーツ",
+    "ぶっし"
+   ],
+   "answer": 0,
+   "en": "きんにく (kinniku) — muscle"
+  },
+  {
+   "id": "s-n3-l55-v19",
+   "word": "n3-l55-v19",
+   "q": "はしって（　）をつける。",
+   "choices": [
+    "たいりょく",
+    "そんちょう",
+    "みずぶそく",
+    "むだづかい"
+   ],
+   "answer": 0,
+   "en": "たいりょく (tairyoku) — physical strength; power; stamina"
+  },
+  {
+   "id": "s-n3-l55-v20",
+   "word": "n3-l55-v20",
+   "q": "ゆっくり（　）する。",
+   "choices": [
+    "こきゅう",
+    "にゅうじょう",
+    "はんせい",
+    "こじんじょうほう"
+   ],
+   "answer": 0,
+   "en": "こきゅう (kokyuu) — breathing; respiration"
+  },
+  {
+   "id": "s-n3-l55-v21",
+   "word": "n3-l55-v21",
+   "q": "おもわず（　）をつく。",
+   "choices": [
+    "ためいき",
+    "しゅっぱんしゃ",
+    "きしゃかいけん",
+    "だんたい"
+   ],
+   "answer": 0,
+   "en": "ためいき (tameiki) — sigh"
+  },
+  {
+   "id": "s-n3-l55-v22",
+   "word": "n3-l55-v22",
+   "q": "ひっこしのあとはたいちゅうが（　）だらけだった。",
+   "choices": [
+    "あせ",
+    "けっこんせいかつ",
+    "せいじん",
+    "かいけつ"
+   ],
+   "answer": 0,
+   "en": "I was covered in sweat after the move."
+  },
+  {
+   "id": "s-n3-l55-v23",
+   "word": "n3-l55-v23",
+   "q": "（　）がおちてめがねをかう。",
+   "choices": [
+    "しりょく",
+    "けいひん",
+    "スーツケース",
+    "くうせき"
+   ],
+   "answer": 0,
+   "en": "しりょく (shiryoku) — eyesight; vision; visual acuity"
+  },
+  {
+   "id": "s-n3-l55-v24",
+   "word": "n3-l55-v24",
+   "q": "（　）をがまんすべきではない。",
+   "choices": [
+    "いたみ",
+    "ごかい",
+    "こうれいしゃ",
+    "みとおし"
+   ],
+   "answer": 0,
+   "en": "You shouldn't put up with pain."
+  },
+  {
+   "id": "s-n3-l55-v25",
+   "word": "n3-l55-v25",
+   "q": "あたまがいたいので（　）のくすりをのむ。",
+   "choices": [
+    "ずつう",
+    "しょうひん",
+    "けんさく",
+    "じつりょく"
+   ],
+   "answer": 0,
+   "en": "ずつう (zutsuu) — headache"
+  },
+  {
+   "id": "s-n3-l55-v26",
+   "word": "n3-l55-v26",
+   "q": "（　）でおなかをおさえる。",
+   "choices": [
+    "ふくつう",
+    "じっこう",
+    "いはん",
+    "けっしん"
+   ],
+   "answer": 0,
+   "en": "ふくつう (fukutsuu) — stomach ache; abdominal pain"
+  },
+  {
+   "id": "s-n3-l55-v27",
+   "word": "n3-l55-v27",
+   "q": "（　）でこしがいたい。",
+   "choices": [
+    "ようつう",
+    "しょうり",
+    "けいゆ",
+    "りゅうがくさき"
+   ],
+   "answer": 0,
+   "en": "ようつう (youtsuu) — lower back pain; lumbago"
+  },
+  {
+   "id": "s-n3-l55-v28",
+   "word": "n3-l55-v28",
+   "q": "かたをもんで（　）をなおす。",
+   "choices": [
+    "かたこり",
+    "しっぱいだん",
+    "みとおし",
+    "よゆう"
+   ],
+   "answer": 0,
+   "en": "かたこり (katakori) — stiff neck; stiff shoulders"
+  },
+  {
+   "id": "s-n3-l55-v29",
+   "word": "n3-l55-v29",
+   "q": "（　）ではいしゃにいく。",
+   "choices": [
+    "しつう",
+    "ひきわけ",
+    "よごれ",
+    "ね"
+   ],
+   "answer": 0,
+   "en": "しつう (shitsuu) — toothache"
+  },
+  {
+   "id": "s-n3-l55-v30",
+   "word": "n3-l55-v30",
+   "q": "ねつがでて（　）がする。",
+   "choices": [
+    "さむけ",
+    "かいそう",
+    "うすあじ",
+    "ペットボトル"
+   ],
+   "answer": 0,
+   "en": "さむけ (samuke) — chill; the shivers; shivering fit"
+  },
+  {
+   "id": "s-n3-l55-v31",
+   "word": "n3-l55-v31",
+   "q": "ふねによって（　）がする。",
+   "choices": [
+    "はきけ",
+    "おくがい",
+    "ごぶさた",
+    "ねびき"
+   ],
+   "answer": 0,
+   "en": "はきけ (hakike) — nausea; feeling like throwing up; feeling sick"
+  },
+  {
+   "id": "s-n3-l55-v32",
+   "word": "n3-l55-v32",
+   "q": "（　）がたまる。",
+   "choices": [
+    "ひろう",
+    "フォルダ",
+    "かいご",
+    "ちく"
+   ],
+   "answer": 0,
+   "en": "ひろう (hirou) — fatigue; weariness; exhaustion"
+  },
+  {
+   "id": "s-n3-l55-v33",
+   "word": "n3-l55-v33",
+   "q": "びょうきの（　）をつたえる。",
+   "choices": [
+    "しょうじょう",
+    "ていあんしょ",
+    "いどう",
+    "こうかい"
+   ],
+   "answer": 0,
+   "en": "しょうじょう (shoujou) — symptoms; condition (of a patient)"
+  },
+  {
+   "id": "s-n3-l55-v34",
+   "word": "n3-l55-v34",
+   "q": "（　）がでてはなみずがとまらない。",
+   "choices": [
+    "くしゃみ",
+    "けっしょうせん",
+    "かてい",
+    "きねんび"
+   ],
+   "answer": 0,
+   "en": "くしゃみ (kushami) — sneeze; sneezing"
+  },
+  {
+   "id": "s-n3-l55-v35",
+   "word": "n3-l55-v35",
+   "q": "くしゃみがでて（　）がとまらない。",
+   "choices": [
+    "はなみず",
+    "ちょうない",
+    "アクセス",
+    "さむさ"
+   ],
+   "answer": 0,
+   "en": "はなみず (hanamizu) — nasal mucus; dripping nose; snot"
+  },
+  {
+   "id": "s-n3-l55-v36",
+   "word": "n3-l55-v36",
+   "q": "ころんでうでを（　）した。",
+   "choices": [
+    "こっせつ",
+    "めいさく",
+    "きり",
+    "きゃく"
+   ],
+   "answer": 0,
+   "en": "こっせつ (kossetsu) — bone fracture"
+  },
+  {
+   "id": "s-n3-l55-v37",
+   "word": "n3-l55-v37",
+   "q": "ふるいさかなで（　）になった。",
+   "choices": [
+    "しょくちゅうどく",
+    "こんざつ",
+    "おくりもの",
+    "ぜいかん"
+   ],
+   "answer": 0,
+   "en": "しょくちゅうどく (shokuchuudoku) — food poisoning"
+  },
+  {
+   "id": "s-n3-l55-v38",
+   "word": "n3-l55-v38",
+   "q": "かふんの（　）がある。",
+   "choices": [
+    "アレルギー",
+    "たとえ",
+    "いっしょ",
+    "ざせき"
+   ],
+   "answer": 0,
+   "en": "アレルギー (arerugii) — allergy"
+  },
+  {
+   "id": "s-n3-l55-v39",
+   "word": "n3-l55-v39",
+   "q": "びょうきを（　）する。",
+   "choices": [
+    "よぼう",
+    "きゅうじん",
+    "えいようし",
+    "ひとりっこ"
+   ],
+   "answer": 0,
+   "en": "よぼう (yobou) — prevention; protection (against); precaution"
+  },
+  {
+   "id": "s-n3-l55-v40",
+   "word": "n3-l55-v40",
+   "q": "（　）のおそれがあります。",
+   "choices": [
+    "かんせん",
+    "かいけん",
+    "せいきゅう",
+    "もり"
+   ],
+   "answer": 0,
+   "en": "There is a risk of infection."
+  },
+  {
+   "id": "s-n3-l55-v41",
+   "word": "n3-l55-v41",
+   "q": "けつえきの（　）をうける。",
+   "choices": [
+    "けんさ",
+    "みずぶそく",
+    "しゅうちゅう",
+    "りか"
+   ],
+   "answer": 0,
+   "en": "けんさ (kensa) — inspection (e.g. customs, factory); examination; test"
+  },
+  {
+   "id": "s-n3-l55-v42",
+   "word": "n3-l55-v42",
+   "q": "いしの（　）をうける。",
+   "choices": [
+    "しんさつ",
+    "きげん",
+    "じかんたい",
+    "えんそう"
+   ],
+   "answer": 0,
+   "en": "しんさつ (shinsatsu) — medical examination; checkup; consultation"
+  },
+  {
+   "id": "s-n3-l55-v43",
+   "word": "n3-l55-v43",
+   "q": "びょういんで（　）をつづける。",
+   "choices": [
+    "ちりょう",
+    "ネット",
+    "がいこくご",
+    "じゅうでん"
+   ],
+   "answer": 0,
+   "en": "ちりょう (chiryou) — (medical) treatment; care; therapy"
+  },
+  {
+   "id": "s-n3-l55-v44",
+   "word": "n3-l55-v44",
+   "q": "うでに（　）をうつ。",
+   "choices": [
+    "ちゅうしゃ",
+    "じぶんじしん",
+    "おどろき",
+    "りょっか"
+   ],
+   "answer": 0,
+   "en": "ちゅうしゃ (chuusha) — injection; jab; shot"
+  },
+  {
+   "id": "s-n3-l55-v45",
+   "word": "n3-l55-v45",
+   "q": "びょういんで（　）をうける。",
+   "choices": [
+    "しゅじゅつ",
+    "す",
+    "ひょうばん",
+    "ひょうげんりょく"
+   ],
+   "answer": 0,
+   "en": "しゅじゅつ (shujutsu) — surgery; operation; procedure"
+  },
+  {
+   "id": "s-n3-l55-v46",
+   "word": "n3-l55-v46",
+   "q": "たいりょくが（　）する。",
+   "choices": [
+    "かいふく",
+    "えんやす",
+    "しんらい",
+    "きたい"
+   ],
+   "answer": 0,
+   "en": "かいふく (kaifuku) — restoration; recovery; rehabilitation"
+  },
+  {
+   "id": "s-n3-l55-v47",
+   "word": "n3-l55-v47",
+   "q": "（　）くるまをよぶ。",
+   "choices": [
+    "きゅうきゅう",
+    "ちじょう",
+    "まふゆ",
+    "てんじかい"
+   ],
+   "answer": 0,
+   "en": "きゅうきゅう (kyuukyuu) — first-aid; emergency (aid)"
+  },
+  {
+   "id": "s-n3-l55-v48",
+   "word": "n3-l55-v48",
+   "q": "まちの（　）にかよう。",
+   "choices": [
+    "しんりょうじょ",
+    "しんりん",
+    "インタビュー",
+    "しんゆう"
+   ],
+   "answer": 0,
+   "en": "しんりょうじょ (shinryoujo) — clinic; medical office; infirmary"
+  },
+  {
+   "id": "s-n3-l55-v49",
+   "word": "n3-l55-v49",
+   "q": "びょういんに（　）がくる。",
+   "choices": [
+    "かんじゃ",
+    "さいご",
+    "えんき",
+    "ぼしゅう"
+   ],
+   "answer": 0,
+   "en": "かんじゃ (kanja) — patient"
+  },
+  {
+   "id": "s-n3-l55-v50",
+   "word": "n3-l55-v50",
+   "q": "（　）がかんじゃをたすける。",
+   "choices": [
+    "かんごし",
+    "がくひ",
+    "しゅちょう",
+    "しゅうしゅう"
+   ],
+   "answer": 0,
+   "en": "かんごし (kangoshi) — (hospital) nurse; registered nurse; RN"
+  },
+  {
+   "id": "s-n3-l55-v51",
+   "word": "n3-l55-v51",
+   "q": "（　）でやくざいしにそうだんする。",
+   "choices": [
+    "やっきょく",
+    "しんど",
+    "としうえ",
+    "ブレーキ"
+   ],
+   "answer": 0,
+   "en": "やっきょく (yakkyoku) — pharmacy; drugstore; chemist's (shop)"
+  },
+  {
+   "id": "s-n3-l55-v52",
+   "word": "n3-l55-v52",
+   "q": "やっきょくで（　）にそうだんする。",
+   "choices": [
+    "やくざいし",
+    "あきち",
+    "にゅうじょうりょう",
+    "しげんごみ"
+   ],
+   "answer": 0,
+   "en": "やくざいし (yakuzaishi) — pharmacist; chemist"
+  },
+  {
+   "id": "s-n3-l55-v53",
+   "word": "n3-l55-v53",
+   "q": "りょこうの（　）にはいる。",
+   "choices": [
+    "ほけん",
+    "けんじょうご",
+    "どうろ",
+    "しゃしょう"
+   ],
+   "answer": 0,
+   "en": "ほけん (hoken) — insurance"
+  },
+  {
+   "id": "s-n3-l55-v54",
+   "word": "n3-l55-v54",
+   "q": "かいしゃで（　）にかにゅうする。",
+   "choices": [
+    "けんこうほけん",
+    "みなり",
+    "ぶっし",
+    "こうみんかん"
+   ],
+   "answer": 0,
+   "en": "けんこうほけん (kenkouhoken) — health insurance"
+  },
+  {
+   "id": "s-n3-l55-v55",
+   "word": "n3-l55-v55",
+   "q": "いしが（　）をかく。",
+   "choices": [
+    "しょほうせん",
+    "ルール",
+    "とうふ",
+    "こくばん"
+   ],
+   "answer": 0,
+   "en": "しょほうせん (shohousen) — prescription"
+  },
+  {
+   "id": "s-n3-l55-v56",
+   "word": "n3-l55-v56",
+   "q": "きずに（　）をまく。",
+   "choices": [
+    "ほうたい",
+    "ひじょうよう",
+    "けいい",
+    "しゅっきん"
+   ],
+   "answer": 0,
+   "en": "ほうたい (houtai) — bandage; dressing"
+  },
+  {
+   "id": "s-n3-l55-v57",
+   "word": "n3-l55-v57",
+   "q": "（　）をみずでのむ。",
+   "choices": [
+    "じょうざい",
+    "いち",
+    "へやだい",
+    "こうそくどうろ"
+   ],
+   "answer": 0,
+   "en": "じょうざい (jouzai) — pill; lozenge; tablet"
+  },
+  {
+   "id": "s-n3-l55-v58",
+   "word": "n3-l55-v58",
+   "q": "くちに（　）をする。",
+   "choices": [
+    "マスク",
+    "たいきん",
+    "しんらい",
+    "ねあがり"
+   ],
+   "answer": 0,
+   "en": "マスク (masuku) — (face) mask"
+  },
+  {
+   "id": "s-n3-l55-v59",
+   "word": "n3-l55-v59",
+   "q": "てを（　）する。",
+   "choices": [
+    "しょうどく",
+    "でんとう",
+    "そうぞう",
+    "めうえ"
+   ],
+   "answer": 0,
+   "en": "しょうどく (shoudoku) — disinfection; sterilization; sterilisation"
+  },
+  {
+   "id": "s-n3-l55-v60",
+   "word": "n3-l55-v60",
+   "q": "あさの（　）でからだをうごかす。",
+   "choices": [
+    "たいそう",
+    "さか",
+    "かんしょう",
+    "さっきょく"
+   ],
+   "answer": 0,
+   "en": "たいそう (taisou) — gymnastics; physical exercises"
+  },
+  {
+   "id": "s-n3-l55-v61",
+   "word": "n3-l55-v61",
+   "q": "はしるまえに（　）をする。",
+   "choices": [
+    "じゅんびうんどう",
+    "そふぼ",
+    "ながめ",
+    "しせつ"
+   ],
+   "answer": 0,
+   "en": "じゅんびうんどう (junbiundou) — warming (limbering) up; warming-up exercises"
+  },
+  {
+   "id": "s-n3-l55-v62",
+   "word": "n3-l55-v62",
+   "q": "おちつくために（　）する。",
+   "choices": [
+    "しんこきゅう",
+    "しゅうごう",
+    "ブレーキ",
+    "こうほ"
+   ],
+   "answer": 0,
+   "en": "しんこきゅう (shinkokyuu) — deep breath"
+  },
+  {
+   "id": "s-n3-l55-v63",
+   "word": "n3-l55-v63",
+   "q": "まいとし（　）をうける。",
+   "choices": [
+    "けんこうしんだん",
+    "さんぎょう",
+    "いわい",
+    "きゅうしょく"
+   ],
+   "answer": 0,
+   "en": "けんこうしんだん (kenkoushindan) — health checkup; (general) medical examination; physical examination"
+  },
+  {
+   "id": "s-n3-l55-v64",
+   "word": "n3-l55-v64",
+   "q": "かぜを（　）。",
+   "choices": [
+    "なおす",
+    "きづく",
+    "うけとる",
+    "くわえる"
+   ],
+   "answer": 0,
+   "en": "なおす (naosu) — to cure; to heal"
+  },
+  {
+   "id": "s-n3-l55-v65",
+   "word": "n3-l55-v65",
+   "q": "はが（　）。",
+   "choices": [
+    "いたむ",
+    "つぶやく",
+    "ひろがる",
+    "ゆめみる"
+   ],
+   "answer": 0,
+   "en": "いたむ (itamu) — to hurt; to ache; to feel a pain"
+  },
+  {
+   "id": "s-n3-l55-v66",
+   "word": "n3-l55-v66",
+   "q": "びょうきで（　）。",
+   "choices": [
+    "くるしむ",
+    "いきる",
+    "のこす",
+    "そだつ"
+   ],
+   "answer": 0,
+   "en": "くるしむ (kurushimu) — to suffer; to groan; to be worried"
+  },
+  {
+   "id": "s-n3-l55-v67",
+   "word": "n3-l55-v67",
+   "q": "むしにさされて（　）。",
+   "choices": [
+    "かゆい",
+    "くやしい",
+    "なつかしい",
+    "ありがたい"
+   ],
+   "answer": 0,
+   "en": "かゆい (kayui) — itchy"
+  },
+  {
+   "id": "s-n3-l55-v68",
+   "word": "n3-l55-v68",
+   "q": "あしをひねると（　）。",
+   "choices": [
+    "はれる",
+    "みとめる",
+    "うけとる",
+    "まかせる"
+   ],
+   "answer": 0,
+   "en": "はれる (hareru) — to swell (from inflammation); to become swollen"
+  },
+  {
+   "id": "s-n3-l55-v69",
+   "word": "n3-l55-v69",
+   "q": "このくすりはかぜに（　）。",
+   "choices": [
+    "きく",
+    "もうしあげる",
+    "はなれる",
+    "うけつける"
+   ],
+   "answer": 0,
+   "en": "きく (kiku) — to be effective; to take effect; to be good (for)"
+  },
+  {
+   "id": "s-n3-l55-v70",
+   "word": "n3-l55-v70",
+   "q": "てあらいでびょうきを（　）。",
+   "choices": [
+    "ふせぐ",
+    "もりあがる",
+    "えがく",
+    "かなしむ"
+   ],
+   "answer": 0,
+   "en": "ふせぐ (fusegu) — to defend against; to protect against"
+  },
+  {
+   "id": "s-n3-l55-v71",
+   "word": "n3-l55-v71",
+   "q": "うでをまっすぐ（　）。",
+   "choices": [
+    "のばす",
+    "へらす",
+    "みにつく",
+    "いわう"
+   ],
+   "answer": 0,
+   "en": "のばす (nobasu) — to grow long (e.g. hair, nails)"
+  },
+  {
+   "id": "s-n3-l55-v72",
+   "word": "n3-l55-v72",
+   "q": "ひざを（　）。",
+   "choices": [
+    "まげる",
+    "おもいきる",
+    "つきあう",
+    "おどろく"
+   ],
+   "answer": 0,
+   "en": "まげる (mageru) — to bend; to crook; to bow"
+  },
+  {
+   "id": "s-n3-l55-v73",
+   "word": "n3-l55-v73",
+   "q": "いきをゆっくり（　）。",
+   "choices": [
+    "つく",
+    "ことわる",
+    "おくる",
+    "むく"
+   ],
+   "answer": 0,
+   "en": "つく (tsuku) — to breathe out; to breathe"
+  },
+  {
+   "id": "s-n3-l55-v74",
+   "word": "n3-l55-v74",
+   "q": "たべないとからだが（　）。",
+   "choices": [
+    "よわる",
+    "くばる",
+    "にる",
+    "あたためる"
+   ],
+   "answer": 0,
+   "en": "よわる (yowaru) — to weaken; to grow weak; to wane"
+  }
+ ]
+}

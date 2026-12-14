@@ -1,0 +1,60 @@
+n3-l66-v1|むかしの（　）とあう。|ゆうじん|じょうほうげん|ちょうなん|えいよう|ゆうじん (yuujin) — friend
+n3-l66-v2|（　）のたんじょうひをわすれるわけがない。|しんゆう|そなえ|やくしょ|げんしょう|There's no way I'd forget my best friend's birthday.
+n3-l66-v3|えきで（　）にあう。|しりあい|やくわり|しょうじょう|しゅくはく|しりあい (shiriai) — acquaintance
+n3-l66-v4|がっこうの（　）とはなす。|どうきゅうせい|そうぞう|もうしで|そくど|どうきゅうせい (doukyuusei) — classmate
+n3-l66-v5|ふたりは（　）なのか。なかがいいわけだ。|おさななじみ|めじるし|しょうよ|でんごん|So they've known each other since childhood. No wonder they're close.
+n3-l66-v6|しょくばの（　）になやむ。|にんげんかんけい|しょとく|えんげき|じょうだん|にんげんかんけい (ningenkankei) — human relations; personal relationships
+n3-l66-v7|ながい（　）をそだてる。|ゆうじょう|たいおう|こきゃく|しんりょうじょ|ゆうじょう (yuujou) — friendship; fellowship; camaraderie
+n3-l66-v8|ともだちを（　）する。|しんらい|けっしょうせん|だんボール|ひふ|しんらい (shinrai) — trust (in); confidence; faith
+n3-l66-v9|かれのはなしを（　）する。|しんよう|はなみず|じょゆう|せいちょう|しんよう (shinyou) — confidence; trust; faith
+n3-l66-v10|こどもに（　）をそそぐ。|あいじょう|ねんど|きんじょづきあい|しかい|あいじょう (aijou) — love; affection
+n3-l66-v11|かぞくへの（　）をかんじる。|あい|さべつ|まんせき|とどけで|あい (ai) — love; affection; care
+n3-l66-v12|たべものの（　）がおおい。|すききらい|けいき|へんか|がっき|すききらい (sukikirai) — likes and dislikes; tastes; preferences
+n3-l66-v13|まるでそらをとんでいるような（　）だ。|きぶん|にゅうじょう|ざいこ|ちりょう|I feel as if I'm flying.
+n3-l66-v14|きょうは（　）がいい。|きげん|じゅうみん|せわ|じんじ|きげん (kigen) — humour; humor; temper
+n3-l66-v15|あたらしい（　）をたのしむ。|であい|りそう|さいがい|むね|であい (deai) — meeting; rendezvous; encounter
+n3-l66-v16|もうお（　）なんて、さびしいね。|わかれ|きょじゅうしゃ|れんらくさき|ちゅうもん|It's sad that we're already saying goodbye.
+n3-l66-v17|じゅうねんぶりに（　）する。|さいかい|ぼうえき|アドレス|じょうたつ|さいかい (saikai) — meeting again; reunion
+n3-l66-v18|あいてへの（　）をもつ。|おもいやり|こどもじだい|タイヤ|はんがく|おもいやり (omoiyari) — consideration; thoughtfulness; sympathy
+n3-l66-v19|けんかのあとで（　）する。|なかなおり|えいぞう|ひがえり|かんじょう|なかなおり (nakanaori) — reconciliation; making up (with); making peace (with)
+n3-l66-v20|ひとりを（　）にしない。|なかまはずれ|ひよう|しつぎょう|かんしん|なかまはずれ (nakamahazure) — being left out; being ostracized
+n3-l66-v21|いけんがちがって（　）する。|こうろん|けんぶつ|みこみ|そだちざかり|こうろん (kouron) — quarrel; argument; row
+n3-l66-v22|ほんとうの（　）をたしかめる。|じじつ|どうわ|いっぱく|しんるい|じじつ (jijitsu) — fact; truth; reality
+n3-l66-v23|むかしみたいにまた（　）にあそぼう。|いっしょ|はんがく|かんごし|けっせき|Let's hang out again like we used to.
+n3-l66-v24|きをうえればいいというものではない。そだてることも（　）だ。|だいじ|ふけいき|めいわく|むちゅう|Planting trees alone isn't enough. Looking after them matters too.
+n3-l66-v25|かれとはとても（　）。|したしい|くるしい|ありがたい|こころぼそい|したしい (shitashii) — close (e.g. friend); familiar; friendly
+n3-l66-v26|ふたりは（　）。|なかがいい|ちかいしょうらい|こうきょうのば|おさきにしつれいします|なかがいい (nakagaii) — close; intimate; on good terms
+n3-l66-v27|あいてを（　）。|おもいやる|あわてる|なのる|しめす|おもいやる (omoiyaru) — to sympathize with; to sympathise with; to feel for
+n3-l66-v28|たびさきでともだちに（　）。|であう|ぶつける|いいかえる|くずれる|であう (deau) — to meet (by chance); to come across; to run across
+n3-l66-v29|えきで（　）をする。|まちあわせ|でんごん|てんそう|たね|まちあわせ (machiawase) — appointment
+n3-l66-v30|えきまえで（　）。|まちあわせる|へらす|おそわる|なのる|まちあわせる (machiawaseru) — to rendezvous; to meet at a prearranged place and time; to arrange to meet
+n3-l66-v31|てつだってくれると（　）。|たすかる|くりかえす|むす|くわえる|たすかる (tasukaru) — to be saved; to be rescued; to survive
+n3-l66-v32|おやを（　）。|たよる|おとずれる|おこる|やすらぐ|たよる (tayoru) — to rely on; to depend on; to count on
+n3-l66-v33|うそだと（　）。|うたがう|もやす|つもる|のりこえる|うたがう (utagau) — to doubt; to distrust; to be suspicious of
+n3-l66-v34|ひとのめを（　）。|きにする|そらのびん|おさきにしつれいします|ちかいしょうらい|きにする (kinisuru) — to mind (negative nuance); to care about; to worry
+n3-l66-v35|ごうかくを（　）。|よろこぶ|ゆるす|あらたまる|あずける|よろこぶ (yorokobu) — to be delighted; to be glad; to be pleased
+n3-l66-v36|（　）ほどひとがあつまった。|おどろく|とける|ささえる|ゆめみる|A surprising number of people gathered.
+n3-l66-v37|やくそくをやぶると（　）。|おこる|いいかえる|つきあう|よみこむ|おこる (okoru) — to get angry; to get mad; to lose one's temper
+n3-l66-v38|ともだちを（　）。|はげます|もやす|もうしあげる|あらそう|はげます (hagemasu) — to encourage; to cheer on; to cheer (someone) up
+n3-l66-v39|なくこを（　）。|なぐさめる|むく|とおりすぎる|すむ|なぐさめる (nagusameru) — to comfort; to console; to amuse
+n3-l66-v40|しずかなばしょを（　）。|このむ|ききとる|わける|としをとる|このむ (konomu) — to like; to prefer
+n3-l66-v41|あらそいを（　）。|きらう|はなしあう|あじわう|めだつ|きらう (kirau) — to hate; to dislike; to loathe
+n3-l66-v42|えいがの（　）をうける。|さそい|ほうそうきょく|せいちょう|せわ|さそい (sasoi) — invitation; introduction
+n3-l66-v43|こきょうを（　）。|はなれる|つとめる|えんじる|つたわる|はなれる (hanareru) — to be separated; to be apart; to be distant
+n3-l66-v44|かおがちちに（　）。|にる|きずく|ふるまう|こえをかける|にる (niru) — to resemble; to look like; to be like
+n3-l66-v45|でんわが（　）。|つながる|みなおす|ひっこす|なやむ|つながる (tsunagaru) — to be connected (to); to be joined together; to be linked
+n3-l66-v46|よろこびを（　）。|わかちあう|ちかづく|かんじる|あわてる|わかちあう (wakachiau) — to share
+n3-l66-v47|ひみつを（　）。|うちあける|やりなおす|ながされる|ふくむ|うちあける (uchiakeru) — to confide; to reveal; to disclose
+n3-l66-v48|じょうだんでともだちを（　）。|からかう|とりつける|まげる|すませる|からかう (karakau) — to tease; to make fun of; to poke fun at
+n3-l66-v49|しんらいを（　）。|うらぎる|よみこむ|すすめる|おいこす|うらぎる (uragiru) — to betray; to turn traitor (to); to double-cross
+n3-l66-v50|ゆうじんどうしで（　）。|さそいあう|やめる|すすめる|きざむ|さそいあう (sasoiau) — to ask each other
+n3-l66-v51|ちちはずっとかぞくを（　）てきた。|ささえ|ちんもく|たはた|しばい|My father has supported our family all these years.
+n3-l66-v52|はつたいめんで（　）する。|あくしゅ|こうし|こさめ|かていよう|あくしゅ (akushu) — handshake
+n3-l66-v53|ふまんがあって（　）をゆう。|もんく|こうつうひ|ネット|けはい|もんく (monku) — complaint; grumbling; objection
+n3-l66-v54|けっかに（　）がある。|ふまん|ひっし|こうへい|ていねい|ふまん (fuman) — dissatisfaction; discontent; displeasure
+n3-l66-v55|グループに（　）する。|なかまいり|ふうけいが|ていでん|せいそう|なかまいり (nakamairi) — joining (a group); becoming a member (of); joining the ranks (of)
+n3-l66-v56|なんでもはなせる（　）だ。|あいだがら|りれきしょ|しゃしんか|こうじ|あいだがら (aidagara) — relationship; relation; terms (good, friendly, etc.)
+n3-l66-v57|わたくしとかれは（　）だ。|おないどし|りょひ|かんせい|しょくよく|おないどし (onaidoshi) — the same age
+n3-l66-v58|ともだちとの（　）をまもる。|やくそくごと|うんちん|けいじばん|いんさつ|やくそくごと (yakusokugoto) — promise; vow; engagement
+n3-l66-v59|メールの（　）をする。|やりとり|こんちゅう|こてん|ぼうさい|やりとり (yaritori) — giving and taking; exchange (of letters); arguing back and forth
+n3-l66-v60|ながい（　）がある。|つきあい|ししゅつ|きのこ|しょうみきげん|つきあい (tsukiai) — association; socializing; socialising

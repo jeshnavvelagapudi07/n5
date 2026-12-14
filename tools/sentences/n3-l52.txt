@@ -1,0 +1,67 @@
+n3-l52-v1|あたらしい（　）をさがす。|すまい|いきもの|けっしん|らいねんど|すまい (sumai) — dwelling; house; residence
+n3-l52-v2|えきまえに（　）をたてる。|じゅうたく|ひょうじょう|かいひ|きんむさき|じゅうたく (juutaku) — residence; housing; residential building
+n3-l52-v3|じょうけんにあう（　）をさがす。|ぶっけん|しょうひしゃ|やっきょく|ゆれ|ぶっけん (bukken) — article; thing; object
+n3-l52-v4|（　）にやちんをはらう。|やぬし|トンネル|せいかつひ|がか|やぬし (yanushi) — landlord; landlady
+n3-l52-v5|（　）にとってべんりなえきだ。|じゅうみん|クラブ|どうきゅうせい|こうぎょう|It's a convenient station for residents.
+n3-l52-v6|にわつきの（　）をかう。|いっけんや|けつい|みほん|たんき|いっけんや (ikkenya) — detached house; single house; single building
+n3-l52-v7|マンションより（　）がすきだ。|いっこだて|かつやく|しんしゅつ|としうえ|いっこだて (ikkodate) — detached house; stand-alone house; single-family home
+n3-l52-v8|あたたかい（　）をきずく。|かてい|かいさん|さぎょう|じんけん|かてい (katei) — home; household; family
+n3-l52-v9|しずかな（　）にすむ。|じゅうたくがい|きせい|ひがいしゃ|しなぎれ|じゅうたくがい (juutakugai) — residential area
+n3-l52-v10|（　）のへやをかりる。|ちんたい|えいよう|こっせつ|ほどう|ちんたい (chintai) — leasing (out); renting out; hiring out
+n3-l52-v11|たいきょじに（　）がもどる。|しききん|どりょく|さいきどう|せんろ|しききん (shikikin) — (security) deposit; caution money
+n3-l52-v12|おおやに（　）をはらう。|れいきん|ねんし|じゅうでん|きんむさき|れいきん (reikin) — money (given as thanks); reward money; fee
+n3-l52-v13|へやの（　）をむすぶ。|けいやく|いのち|しょうエネ|こくご|けいやく (keiyaku) — contract; compact; agreement
+n3-l52-v14|けいやくを（　）する。|こうしん|しゅっぱんしゃ|へんしん|くやくしょ|こうしん (koushin) — renewal; update; replacement
+n3-l52-v15|とちやたてものは（　）だ。|ふどうさん|ちょくつう|ゆうひ|いんかん|ふどうさん (fudousan) — real estate
+n3-l52-v16|（　）でへやをさがす。|ふどうさんや|がくひ|ひてい|せいねん|ふどうさんや (fudousanya) — real estate agent; realtor
+n3-l52-v17|ひっこしの（　）をする。|にづくり|きんりん|たんじょう|なるほど|にづくり (nizukuri) — packing; baling; crating
+n3-l52-v18|おおさかに（　）する。|てんきょ|てじゅん|ちょうせい|じょうたい|てんきょ (tenkyo) — moving; changing residence; change of address
+n3-l52-v19|（　）のばこにほんをつめる。|だんボール|かくさ|こうし|ごぶさた|だんボール (danbooru) — (corrugated) cardboard
+n3-l52-v20|れいぞうこなどの（　）をかう。|かでん|どくしゃ|みずうみ|ひなんくんれん|かでん (kaden) — household (electrical) appliances; home appliances; consumer electronics
+n3-l52-v21|へやの（　）がたかい。|てんじょう|せんもんがっこう|アドレス|ほうどうきかん|てんじょう (tenjou) — ceiling
+n3-l52-v22|いえの（　）にゆきがつもる。|やね|じつりょく|きょうりょくしゃ|いたみ|やね (yane) — roof
+n3-l52-v23|ふとい（　）がいえをささえる。|はしら|うわさ|ぎょうしゅ|さくげん|はしら (hashira) — pillar; post
+n3-l52-v24|（　）でせんたくぶつをほす。|ベランダ|じんせい|けんぶつにん|れいとう|ベランダ (beranda) — balcony
+n3-l52-v25|（　）でかおをあらう。|せんめんじょ|マナー|パート|かんらん|せんめんじょ (senmenjo) — washroom; bathroom
+n3-l52-v26|だいどころの（　）でさらをあらう。|ながし|こうない|たいさく|ていか|ながし (nagashi) — sink (e.g. in a kitchen)
+n3-l52-v27|（　）をひねるとみずがでる。|じゃぐち|きょじゅうしゃ|しゅうりだい|せいちょうき|じゃぐち (jaguchi) — faucet; tap
+n3-l52-v28|でんきやガスの（　）をはらう。|こうねつひ|しゅうかく|おりがみ|さいご|こうねつひ (kounetsuhi) — cost of fuel and lighting; cost of heat and electricity; energy bill
+n3-l52-v29|いえのまわりに（　）をつくる。|へい|とりひき|えんりょ|すききらい|へい (hei) — wall
+n3-l52-v30|にわの（　）にどうぐをしまう。|ものおき|きゅうか|まんいん|じつげん|ものおき (monooki) — storage room; storeroom; lumber room
+n3-l52-v31|いるいの（　）をふやす。|しゅうのう|けんり|みそしる|おわび|しゅうのう (shuunou) — storage; putting away
+n3-l52-v32|（　）にほんをならべる。|しょだな|しゅっぱん|はんざい|ごうう|しょだな (shodana) — bookshelf
+n3-l52-v33|しょくごに（　）をあらう。|しょっき|きかく|にゅうじょうりょう|くらし|しょっき (shokki) — tableware
+n3-l52-v34|へやの（　）をあかるくする。|しょうめい|れっとう|しんよう|きりょく|しょうめい (shoumei) — illumination; lighting
+n3-l52-v35|さむいよるは（　）をかける。|もうふ|しゅくはく|こむぎ|さんちょう|もうふ (moufu) — blanket
+n3-l52-v36|あたまを（　）にのせる。|まくら|ひよう|うんめい|せいかつひ|まくら (makura) — pillow; bolster
+n3-l52-v37|ベッドの（　）をかえる。|シーツ|どうろ|しんしゅつ|つうわ|シーツ (shiitsu) — sheet; bed sheet
+n3-l52-v38|ゆかに（　）をしく。|じゅうたん|おやこ|かくえきていしゃ|さそい|じゅうたん (juutan) — carpet; rug; runner
+n3-l52-v39|せんたくに（　）をつかう。|せんざい|はいゆう|かんこうきゃく|じこく|せんざい (senzai) — detergent; cleanser; cleaning agent
+n3-l52-v40|（　）でゆかをふく。|ぞうきん|けんさ|ふうふ|かいせつ|ぞうきん (zoukin) — house-cloth; dust cloth
+n3-l52-v41|（　）でにわをはく。|ほうき|しょうねん|ひっしゃ|かんりしょく|ほうき (houki) — abandonment; renouncement; renunciation
+n3-l52-v42|たなのうえは（　）だらけだ。|ほこり|こくないせん|はいたつ|ぶっし|The top of the shelf is covered in dust.
+n3-l52-v43|シャツの（　）をおとす。|よごれ|いどう|やくしゃ|しる|よごれ (yogore) — dirt; filth; stain
+n3-l52-v44|しっけで（　）がはえる。|かび|ふあん|そん|おとく|かび (kabi) — splendor; splendour; gorgeousness
+n3-l52-v45|くるまの（　）でねむれない。|そうおん|さいりよう|しょうがい|しんちょう|そうおん (souon) — noise; din
+n3-l52-v46|（　）のためかぎをかける。|ぼうはん|なまほうそう|かんしん|しゃかいじん|ぼうはん (bouhan) — prevention of crime
+n3-l52-v47|せんぱいにかいじょうを（　）させられた。|かたづけ|ひふ|マスク|ふくそう|A senior colleague made me tidy the hall.
+n3-l52-v48|こどもがへやを（　）。|ちらかす|めだつ|とく|あずける|ちらかす (chirakasu) — to scatter around; to leave untidy; to make a mess
+n3-l52-v49|おもちゃがゆかに（　）。|ちらかる|つもる|よびかける|えらばれる|ちらかる (chirakaru) — to be in disorder; to lie scattered around
+n3-l52-v50|にわをほうきで（　）。|はく|あわてる|きにいる|ひろげる|はく (haku) — to sweep; to brush; to clean
+n3-l52-v51|せんたくぶつをそとに（　）。|ほす|であう|こむ|うけつける|ほす (hosu) — to air; to dry; to desiccate
+n3-l52-v52|かわいたふくを（　）。|たたむ|ゆずる|つもる|りゃくす|たたむ (tatamu) — to fold (clothes, umbrella)
+n3-l52-v53|ふるいでんちを（　）する。|こうかん|はなしあい|あつさ|どうきゅうせい|こうかん (koukan) — exchange; interchange; switching
+n3-l52-v54|かべにたなを（　）。|とりつける|あらたまる|わかちあう|ほうじる|とりつける (toritsukeru) — to install; to fit; to fix
+n3-l52-v55|つくえをとなりのへやに（　）。|うつす|ゆめみる|いわう|こえをかける|うつす (utsusu) — to transfer (to a different place, group, etc.); to change; to move (something)
+n3-l52-v56|あたらしいいえに（　）。|うつる|のぞむ|つながる|とく|うつる (utsuru) — to move (to another place or state); to change (e.g. of state, affiliation, scenery, etc.); to be transferred
+n3-l52-v57|らいげつとうきょうへ（　）。|ひっこす|ひえる|おもいきる|かなしむ|ひっこす (hikkosu) — to move (house); to change residence
+n3-l52-v58|えきの（　）をあるく。|しゅうへん|ごうう|たいりょく|こうぶつ|しゅうへん (shuuhen) — circumference; outskirts; environs
+n3-l52-v59|みなみむきで（　）がいい。|ひあたり|そだち|りょうがえ|きょうりょく|ひあたり (hiatari) — exposure to the sun; sunny place
+n3-l52-v60|まどからの（　）がうつくしい。|ながめ|しょざいち|サイト|せいぶつ|ながめ (nagame) — scene; view; prospect
+n3-l52-v61|れいぼうでへやが（　）だ。|かいてき|むちゅう|しょうきょくてき|じしんまんまん|かいてき (kaiteki) — pleasant; agreeable; comfortable
+n3-l52-v62|だいどころを（　）にたもつ。|せいけつ|れいせい|ほんき|せいじょう|せいけつ (seiketsu) — clean; hygienic; sanitary
+n3-l52-v63|にわが（　）としている。|ひろびろ|こうふく|とく|だいじ|ひろびろ (hirobiro) — extensive; spacious
+n3-l52-v64|しっけがおおくて（　）。|むしあつい|はげしい|したしい|ありがたい|むしあつい (mushiatsui) — humid; sultry
+n3-l52-v65|たながかべに（　）あう。|ぴったり|えんりょなく|おもわず|かこ|ぴったり (pittari) — tightly; closely
+n3-l52-v66|ざいりょうの（　）がよい。|しつ|つうこう|ちかどう|しんるい|しつ (shitsu) — quality; value
+n3-l52-v67|ぬれたくつを（　）。|かわかす|ためす|はげます|おそれいる|かわかす (kawakasu) — to dry (clothes, etc.); to desiccate

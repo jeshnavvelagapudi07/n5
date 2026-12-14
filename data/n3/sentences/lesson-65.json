@@ -1,0 +1,838 @@
+{
+ "lesson": 65,
+ "about": "Original fill-in-the-blank sentences, one per word. choices[answer] is right; shuffle when shown.",
+ "questions": [
+  {
+   "id": "s-n3-l65-v1",
+   "word": "n3-l65-v1",
+   "q": "かぞくでも（　）はたいせつなものだ。",
+   "choices": [
+    "れいぎ",
+    "しょうてんがい",
+    "いんかん",
+    "ほしょう"
+   ],
+   "answer": 0,
+   "en": "Good manners matter even among family members."
+  },
+  {
+   "id": "s-n3-l65-v2",
+   "word": "n3-l65-v2",
+   "q": "おちゃの（　）をならう。",
+   "choices": [
+    "さほう",
+    "きょうりょく",
+    "にゅうじょうりょう",
+    "かず"
+   ],
+   "answer": 0,
+   "en": "さほう (sahou) — manners; etiquette; propriety"
+  },
+  {
+   "id": "s-n3-l65-v3",
+   "word": "n3-l65-v3",
+   "q": "しょくじの（　）をまもる。",
+   "choices": [
+    "マナー",
+    "ながし",
+    "しんらい",
+    "ふうけい"
+   ],
+   "answer": 0,
+   "en": "マナー (manaa) — manners; etiquette; polite behaviour"
+  },
+  {
+   "id": "s-n3-l65-v4",
+   "word": "n3-l65-v4",
+   "q": "しゃかいの（　）をまなぶ。",
+   "choices": [
+    "じょうしき",
+    "けんせつ",
+    "しょうじょう",
+    "ひび"
+   ],
+   "answer": 0,
+   "en": "じょうしき (joushiki) — common sense; good sense; common knowledge"
+  },
+  {
+   "id": "s-n3-l65-v5",
+   "word": "n3-l65-v5",
+   "q": "せんせいを（　）する。",
+   "choices": [
+    "そんけい",
+    "おしょうがつ",
+    "ゆうしょく",
+    "ちんもく"
+   ],
+   "answer": 0,
+   "en": "そんけい (sonkei) — respect; esteem; reverence"
+  },
+  {
+   "id": "s-n3-l65-v6",
+   "word": "n3-l65-v6",
+   "q": "いけんを（　）する。",
+   "choices": [
+    "そんちょう",
+    "けはい",
+    "どうが",
+    "たんぺん"
+   ],
+   "answer": 0,
+   "en": "そんちょう (sonchou) — respect; esteem; regard"
+  },
+  {
+   "id": "s-n3-l65-v7",
+   "word": "n3-l65-v7",
+   "q": "ちこくを（　）する。",
+   "choices": [
+    "しゃざい",
+    "ざっししゃ",
+    "こづかい",
+    "かんそう"
+   ],
+   "answer": 0,
+   "en": "しゃざい (shazai) — apology"
+  },
+  {
+   "id": "s-n3-l65-v8",
+   "word": "n3-l65-v8",
+   "q": "しっぱいの（　）をする。",
+   "choices": [
+    "おわび",
+    "ひなんくんれん",
+    "ふうふ",
+    "かいさつ"
+   ],
+   "answer": 0,
+   "en": "おわび (owabi) — apology"
+  },
+  {
+   "id": "s-n3-l65-v9",
+   "word": "n3-l65-v9",
+   "q": "ふかく（　）する。",
+   "choices": [
+    "おじぎ",
+    "ながめ",
+    "はやおき",
+    "ぶた"
+   ],
+   "answer": 0,
+   "en": "おじぎ (ojigi) — bow; bowing"
+  },
+  {
+   "id": "s-n3-l65-v10",
+   "word": "n3-l65-v10",
+   "q": "かるく（　）する。",
+   "choices": [
+    "えしゃく",
+    "しゅっきん",
+    "じつりょく",
+    "ごがく"
+   ],
+   "answer": 0,
+   "en": "えしゃく (eshaku) — slight bow (as a greeting or sign of gratitude); nod; salutation"
+  },
+  {
+   "id": "s-n3-l65-v11",
+   "word": "n3-l65-v11",
+   "q": "こんかいは（　）する。",
+   "choices": [
+    "えんりょ",
+    "しんぱいごと",
+    "ほどう",
+    "あい"
+   ],
+   "answer": 0,
+   "en": "えんりょ (enryo) — reserve; constraint; restraint"
+  },
+  {
+   "id": "s-n3-l65-v12",
+   "word": "n3-l65-v12",
+   "q": "しゅういに（　）する。",
+   "choices": [
+    "はいりょ",
+    "なま",
+    "こうてい",
+    "やぬし"
+   ],
+   "answer": 0,
+   "en": "はいりょ (hairyo) — consideration; concern; attention"
+  },
+  {
+   "id": "s-n3-l65-v13",
+   "word": "n3-l65-v13",
+   "q": "ですますは（　）だ。",
+   "choices": [
+    "ていねいご",
+    "ぎだい",
+    "はんざい",
+    "そうりょう"
+   ],
+   "answer": 0,
+   "en": "ていねいご (teineigo) — polite language (e.g. masu, desu)"
+  },
+  {
+   "id": "s-n3-l65-v14",
+   "word": "n3-l65-v14",
+   "q": "あいてをたかめる（　）をつかう。",
+   "choices": [
+    "そんけいご",
+    "わらいごえ",
+    "せんでん",
+    "ほうこう"
+   ],
+   "answer": 0,
+   "en": "そんけいご (sonkeigo) — honorific language"
+  },
+  {
+   "id": "s-n3-l65-v15",
+   "word": "n3-l65-v15",
+   "q": "じぶんをひくくする（　）をまなぶ。",
+   "choices": [
+    "けんじょうご",
+    "てきしょく",
+    "はなみず",
+    "たんとう"
+   ],
+   "answer": 0,
+   "en": "けんじょうご (kenjougo) — humble language (e.g. itadaku)"
+  },
+  {
+   "id": "s-n3-l65-v16",
+   "word": "n3-l65-v16",
+   "q": "（　）なふくをえらぶ。",
+   "choices": [
+    "じょうひん",
+    "かくじつ",
+    "へいき",
+    "しんせん"
+   ],
+   "answer": 0,
+   "en": "じょうひん (jouhin) — elegant; refined; polished"
+  },
+  {
+   "id": "s-n3-l65-v17",
+   "word": "n3-l65-v17",
+   "q": "（　）なことばをさける。",
+   "choices": [
+    "げひん",
+    "めんどう",
+    "めいわく",
+    "かび"
+   ],
+   "answer": 0,
+   "en": "げひん (gehin) — vulgar; indecent; coarse"
+  },
+  {
+   "id": "s-n3-l65-v18",
+   "word": "n3-l65-v18",
+   "q": "えきでの（　）をやめる。",
+   "choices": [
+    "めいわくこうい",
+    "しょっき",
+    "いよく",
+    "きょうぎじょう"
+   ],
+   "answer": 0,
+   "en": "めいわくこうい (meiwakukoui) — disruptive behaviour; harassment; abusive behaviour"
+  },
+  {
+   "id": "s-n3-l65-v19",
+   "word": "n3-l65-v19",
+   "q": "（　）のひとをうやまう。",
+   "choices": [
+    "めうえ",
+    "いかり",
+    "せいふ",
+    "へんしゅう"
+   ],
+   "answer": 0,
+   "en": "めうえ (meue) — superior; superiors; senior"
+  },
+  {
+   "id": "s-n3-l65-v20",
+   "word": "n3-l65-v20",
+   "q": "（　）のひとにもていねいにはなす。",
+   "choices": [
+    "めした",
+    "しゅちょう",
+    "がしつ",
+    "じゅうたん"
+   ],
+   "answer": 0,
+   "en": "めした (meshita) — subordinate; subordinates; inferior"
+  },
+  {
+   "id": "s-n3-l65-v21",
+   "word": "n3-l65-v21",
+   "q": "さんさい（　）のあにがいる。",
+   "choices": [
+    "としうえ",
+    "げんち",
+    "えんき",
+    "てきしょく"
+   ],
+   "answer": 0,
+   "en": "としうえ (toshiue) — older; senior"
+  },
+  {
+   "id": "s-n3-l65-v22",
+   "word": "n3-l65-v22",
+   "q": "にさい（　）のいもうとがいる。",
+   "choices": [
+    "としした",
+    "ほうたい",
+    "むかえ",
+    "ちきゅうおんだんか"
+   ],
+   "answer": 0,
+   "en": "としした (toshishita) — younger; junior"
+  },
+  {
+   "id": "s-n3-l65-v23",
+   "word": "n3-l65-v23",
+   "q": "おせわになった（　）にかんしゃする。",
+   "choices": [
+    "かたがた",
+    "せいかい",
+    "きょうそう",
+    "かんごし"
+   ],
+   "answer": 0,
+   "en": "かたがた (katagata) — people; (all) persons; everyone"
+  },
+  {
+   "id": "s-n3-l65-v24",
+   "word": "n3-l65-v24",
+   "q": "（　）のつごうをきく。",
+   "choices": [
+    "せんぽう",
+    "みりょく",
+    "しゅつりょく",
+    "はっそう"
+   ],
+   "answer": 0,
+   "en": "せんぽう (senpou) — other party; other side"
+  },
+  {
+   "id": "s-n3-l65-v25",
+   "word": "n3-l65-v25",
+   "q": "（　）があつまる。",
+   "choices": [
+    "しんせき",
+    "じゅけんせい",
+    "しつぎょう",
+    "けっこんせいかつ"
+   ],
+   "answer": 0,
+   "en": "しんせき (shinseki) — relative; relation; kin"
+  },
+  {
+   "id": "s-n3-l65-v26",
+   "word": "n3-l65-v26",
+   "q": "せんせいのいえを（　）する。",
+   "choices": [
+    "ほうもん",
+    "きんちょうかん",
+    "こよう",
+    "ごうけい"
+   ],
+   "answer": 0,
+   "en": "ほうもん (houmon) — call; visit"
+  },
+  {
+   "id": "s-n3-l65-v27",
+   "word": "n3-l65-v27",
+   "q": "りょこうの（　）をかう。",
+   "choices": [
+    "おみやげ",
+    "けんさく",
+    "いっけんや",
+    "まんいんでんしゃ"
+   ],
+   "answer": 0,
+   "en": "おみやげ (omiyage) — local specialty or souvenir bought as a gift while traveling (travelling)"
+  },
+  {
+   "id": "s-n3-l65-v28",
+   "word": "n3-l65-v28",
+   "q": "たんじょうひの（　）をえらぶ。",
+   "choices": [
+    "おくりもの",
+    "じこく",
+    "すききらい",
+    "まえうり"
+   ],
+   "answer": 0,
+   "en": "おくりもの (okurimono) — present; gift"
+  },
+  {
+   "id": "s-n3-l65-v29",
+   "word": "n3-l65-v29",
+   "q": "はなをははに（　）。",
+   "choices": [
+    "おくる",
+    "かたる",
+    "みにつく",
+    "ゆでる"
+   ],
+   "answer": 0,
+   "en": "おくる (okuru) — to give (as a gift); to present"
+  },
+  {
+   "id": "s-n3-l65-v30",
+   "word": "n3-l65-v30",
+   "q": "たたみのうえで（　）する。",
+   "choices": [
+    "せいざ",
+    "はつでんしょ",
+    "まんいんでんしゃ",
+    "しゅうしゅう"
+   ],
+   "answer": 0,
+   "en": "せいざ (seiza) — seiza; kneeling with the tops of the feet flat on the floor, and sitting on the soles"
+  },
+  {
+   "id": "s-n3-l65-v31",
+   "word": "n3-l65-v31",
+   "q": "めんせつの（　）をきめる。",
+   "choices": [
+    "ふくそう",
+    "りてん",
+    "きんじょづきあい",
+    "しゅくはく"
+   ],
+   "answer": 0,
+   "en": "ふくそう (fukusou) — attire; dress; clothes"
+  },
+  {
+   "id": "s-n3-l65-v32",
+   "word": "n3-l65-v32",
+   "q": "（　）をととのえる。",
+   "choices": [
+    "みなり",
+    "こうはい",
+    "じこく",
+    "だんたい"
+   ],
+   "answer": 0,
+   "en": "みなり (minari) — dress; attire; clothing"
+  },
+  {
+   "id": "s-n3-l65-v33",
+   "word": "n3-l65-v33",
+   "q": "はしでの（　）をならう。",
+   "choices": [
+    "たべかた",
+    "いわい",
+    "たいけん",
+    "きり"
+   ],
+   "answer": 0,
+   "en": "たべかた (tabekata) — way of eating; how to eat"
+  },
+  {
+   "id": "s-n3-l65-v34",
+   "word": "n3-l65-v34",
+   "q": "（　）しております。",
+   "choices": [
+    "ごぶさた",
+    "しょほうせん",
+    "りょこうがいしゃ",
+    "けいえい"
+   ],
+   "answer": 0,
+   "en": "ごぶさた (gobusata) — not writing or contacting for a while; neglecting (failing) to write (call, visit, etc.); long silence"
+  },
+  {
+   "id": "s-n3-l65-v35",
+   "word": "n3-l65-v35",
+   "q": "ごしんせつに（　）。",
+   "choices": [
+    "おそれいる",
+    "ちらかる",
+    "こえをかける",
+    "やすめる"
+   ],
+   "answer": 0,
+   "en": "おそれいる (osoreiru) — to be sorry; to beg someone's pardon; to feel small"
+  },
+  {
+   "id": "s-n3-l65-v36",
+   "word": "n3-l65-v36",
+   "q": "おくれて（　）。",
+   "choices": [
+    "もうしわけない",
+    "まずしい",
+    "くるしい",
+    "すっぱい"
+   ],
+   "answer": 0,
+   "en": "もうしわけない (moushiwakenai) — I'm sorry; (it's) inexcusable; I feel regretful"
+  },
+  {
+   "id": "s-n3-l65-v37",
+   "word": "n3-l65-v37",
+   "q": "かんしゃを（　）。",
+   "choices": [
+    "もうしあげる",
+    "ほす",
+    "くやむ",
+    "はげます"
+   ],
+   "answer": 0,
+   "en": "もうしあげる (moushiageru) — to say; to tell; to state"
+  },
+  {
+   "id": "s-n3-l65-v38",
+   "word": "n3-l65-v38",
+   "q": "ごきげん（　）のてがみをかく。",
+   "choices": [
+    "うかがい",
+    "ちい",
+    "レジぶくろ",
+    "てにもつ"
+   ],
+   "answer": 0,
+   "en": "うかがい (ukagai) — call; visit"
+  },
+  {
+   "id": "s-n3-l65-v39",
+   "word": "n3-l65-v39",
+   "q": "せんせいにはなを（　）。",
+   "choices": [
+    "さしあげる",
+    "えらばれる",
+    "のこす",
+    "しめす"
+   ],
+   "answer": 0,
+   "en": "さしあげる (sashiageru) — to lift up; to hold up; to raise"
+  },
+  {
+   "id": "s-n3-l65-v40",
+   "word": "n3-l65-v40",
+   "q": "せんせいがほんを（　）。",
+   "choices": [
+    "くださる",
+    "おこる",
+    "おうじる",
+    "あたたまる"
+   ],
+   "answer": 0,
+   "en": "くださる (kudasaru) — to give; to confer; to bestow"
+  },
+  {
+   "id": "s-n3-l65-v41",
+   "word": "n3-l65-v41",
+   "q": "せんせいがこちらに（　）。",
+   "choices": [
+    "いらっしゃる",
+    "あたたまる",
+    "かたる",
+    "かなしむ"
+   ],
+   "answer": 0,
+   "en": "いらっしゃる (irassharu) — to come; to go; to be (somewhere)"
+  },
+  {
+   "id": "s-n3-l65-v42",
+   "word": "n3-l65-v42",
+   "q": "せんせいがけんきゅうを（　）。",
+   "choices": [
+    "なさる",
+    "ひろげる",
+    "きらう",
+    "つなぐ"
+   ],
+   "answer": 0,
+   "en": "なさる (nasaru) — to do"
+  },
+  {
+   "id": "s-n3-l65-v43",
+   "word": "n3-l65-v43",
+   "q": "せんせいがそう（　）。",
+   "choices": [
+    "おっしゃる",
+    "すすめる",
+    "ゆめみる",
+    "よわる"
+   ],
+   "answer": 0,
+   "en": "おっしゃる (ossharu) — to say; to speak; to tell"
+  },
+  {
+   "id": "s-n3-l65-v44",
+   "word": "n3-l65-v44",
+   "q": "どうぞ（　）。",
+   "choices": [
+    "おかまいなく",
+    "そらのびん",
+    "きにする",
+    "こうきょうのば"
+   ],
+   "answer": 0,
+   "en": "おかまいなく (okamainaku) — please don't fuss over me; don't go to any trouble; don't bother"
+  },
+  {
+   "id": "s-n3-l65-v45",
+   "word": "n3-l65-v45",
+   "q": "たなかさんを（　）ですか。",
+   "choices": [
+    "ごぞんじ",
+    "たね",
+    "せつやく",
+    "つうわ"
+   ],
+   "answer": 0,
+   "en": "ごぞんじ (gozonji) — knowing; being aware (of)"
+  },
+  {
+   "id": "s-n3-l65-v46",
+   "word": "n3-l65-v46",
+   "q": "（　）おゆるしください。",
+   "choices": [
+    "どうか",
+    "せいぶつ",
+    "しせつ",
+    "こてん"
+   ],
+   "answer": 0,
+   "en": "どうか (douka) — assimilation; absorption"
+  },
+  {
+   "id": "s-n3-l65-v47",
+   "word": "n3-l65-v47",
+   "q": "（　）たべてください。",
+   "choices": [
+    "えんりょなく",
+    "いまのところ",
+    "けっきょく",
+    "とうとう"
+   ],
+   "answer": 0,
+   "en": "えんりょなく (enryonaku) — without reservation; freely; frankly"
+  },
+  {
+   "id": "s-n3-l65-v48",
+   "word": "n3-l65-v48",
+   "q": "たいきんじに「（　）」とゆう。",
+   "choices": [
+    "おさきにしつれいします",
+    "きにする",
+    "しょうらいのゆめ",
+    "ちかいしょうらい"
+   ],
+   "answer": 0,
+   "en": "おさきにしつれいします (osakinishitsureishimasu) — pardon me for leaving (first)"
+  },
+  {
+   "id": "s-n3-l65-v49",
+   "word": "n3-l65-v49",
+   "q": "しごとのあとに「（　）」とゆう。",
+   "choices": [
+    "おつかれさま",
+    "がぞう",
+    "しゅうのう",
+    "たいしょく"
+   ],
+   "answer": 0,
+   "en": "おつかれさま (otsukaresama) — thank you (for your hard work); good work"
+  },
+  {
+   "id": "s-n3-l65-v50",
+   "word": "n3-l65-v50",
+   "q": "たすけてもらって（　）。",
+   "choices": [
+    "ありがたい",
+    "くやしい",
+    "こころぼそい",
+    "うらやましい"
+   ],
+   "answer": 0,
+   "en": "ありがたい (arigatai) — grateful; thankful; welcome"
+  },
+  {
+   "id": "s-n3-l65-v51",
+   "word": "n3-l65-v51",
+   "q": "きゃくにおちゃを（　）。",
+   "choices": [
+    "すすめる",
+    "のびる",
+    "まげる",
+    "こおる"
+   ],
+   "answer": 0,
+   "en": "すすめる (susumeru) — to recommend (someone to do); to advise; to encourage"
+  },
+  {
+   "id": "s-n3-l65-v52",
+   "word": "n3-l65-v52",
+   "q": "まわりに（　）。",
+   "choices": [
+    "きをつかう",
+    "たすかる",
+    "すませる",
+    "みまもる"
+   ],
+   "answer": 0,
+   "en": "きをつかう (kiwotsukau) — to worry (about); to fuss (over); to be careful (about)"
+  },
+  {
+   "id": "s-n3-l65-v53",
+   "word": "n3-l65-v53",
+   "q": "しっぱいを（　）。",
+   "choices": [
+    "ゆるす",
+    "もうしあわせる",
+    "きく",
+    "こおる"
+   ],
+   "answer": 0,
+   "en": "ゆるす (yurusu) — to permit; to allow; to approve"
+  },
+  {
+   "id": "s-n3-l65-v54",
+   "word": "n3-l65-v54",
+   "q": "じぜんに（　）をいれる。",
+   "choices": [
+    "ことわり",
+    "じっか",
+    "こうこく",
+    "ばめん"
+   ],
+   "answer": 0,
+   "en": "ことわり (kotowari) — notice; notification; warning"
+  },
+  {
+   "id": "s-n3-l65-v55",
+   "word": "n3-l65-v55",
+   "q": "あやまるために（　）。",
+   "choices": [
+    "あたまをさげる",
+    "いわう",
+    "のぞむ",
+    "おもいきる"
+   ],
+   "answer": 0,
+   "en": "あたまをさげる (atamawosageru) — to bow; to bow one's head"
+  },
+  {
+   "id": "s-n3-l65-v56",
+   "word": "n3-l65-v56",
+   "q": "せきを（　）。",
+   "choices": [
+    "ゆずる",
+    "むく",
+    "とりあげる",
+    "かんじる"
+   ],
+   "answer": 0,
+   "en": "ゆずる (yuzuru) — to hand over; to transfer; to turn over"
+  },
+  {
+   "id": "s-n3-l65-v57",
+   "word": "n3-l65-v57",
+   "q": "ばのふんいきが（　）。",
+   "choices": [
+    "あらたまる",
+    "ほす",
+    "りゃくす",
+    "はなしあう"
+   ],
+   "answer": 0,
+   "en": "あらたまる (aratamaru) — to be renewed; to change"
+  },
+  {
+   "id": "s-n3-l65-v58",
+   "word": "n3-l65-v58",
+   "q": "れいぎただしく（　）。",
+   "choices": [
+    "ふるまう",
+    "まげる",
+    "かきなおす",
+    "かれる"
+   ],
+   "answer": 0,
+   "en": "ふるまう (furumau) — to behave; to conduct oneself; to act"
+  },
+  {
+   "id": "s-n3-l65-v59",
+   "word": "n3-l65-v59",
+   "q": "しょうがつの（　）をする。",
+   "choices": [
+    "よそおい",
+    "どくしゃ",
+    "しゅちょう",
+    "ゆうじん"
+   ],
+   "answer": 0,
+   "en": "よそおい (yosooi) — dress; outfit; equipment"
+  },
+  {
+   "id": "s-n3-l65-v60",
+   "word": "n3-l65-v60",
+   "q": "せんせいに（　）をしめす。",
+   "choices": [
+    "けいい",
+    "じちかい",
+    "しえん",
+    "しらせ"
+   ],
+   "answer": 0,
+   "en": "けいい (keii) — respect; honour; honor"
+  },
+  {
+   "id": "s-n3-l65-v61",
+   "word": "n3-l65-v61",
+   "q": "しんせきに（　）。",
+   "choices": [
+    "おせわになる",
+    "いきる",
+    "こえをかける",
+    "あつかう"
+   ],
+   "answer": 0,
+   "en": "おせわになる (osewaninaru) — to receive favor; to receive assistance; to receive help"
+  },
+  {
+   "id": "s-n3-l65-v62",
+   "word": "n3-l65-v62",
+   "q": "しんせつなこうどうに（　）する。",
+   "choices": [
+    "かんしん",
+    "えんやす",
+    "てんじょう",
+    "おくがい"
+   ],
+   "answer": 0,
+   "en": "かんしん (kanshin) — admiration; being impressed"
+  },
+  {
+   "id": "s-n3-l65-v63",
+   "word": "n3-l65-v63",
+   "q": "（　）にありがとうございます。",
+   "choices": [
+    "まことに",
+    "まよなか",
+    "そつぎょうご",
+    "まひる"
+   ],
+   "answer": 0,
+   "en": "まことに (makotoni) — really; truly; very"
+  },
+  {
+   "id": "s-n3-l65-v64",
+   "word": "n3-l65-v64",
+   "q": "じょうけんを（　）する。",
+   "choices": [
+    "りょうしょう",
+    "たすう",
+    "せいきゅう",
+    "ていあん"
+   ],
+   "answer": 0,
+   "en": "りょうしょう (ryoushou) — acknowledgement; acknowledgment; understanding"
+  }
+ ]
+}

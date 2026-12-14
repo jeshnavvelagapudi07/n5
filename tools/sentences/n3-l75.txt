@@ -1,0 +1,53 @@
+n3-l75-v1|（　）のあるしごとをさがす。|しょうらいせい|みそしる|きこく|ほうどう|しょうらいせい (shouraisei) — future prospects; promise
+n3-l75-v2|そつぎょうごの（　）をえらぶ。|しんろ|にんげんかんけい|かんどう|ていあん|しんろ (shinro) — route; course; path
+n3-l75-v3|（　）でぎじゅつをまなぶ。|せんもんがっこう|とりひき|しょくいん|しんせき|せんもんがっこう (senmongakkou) — vocational school; technical school
+n3-l75-v4|（　）のけいかくをたてる。|ちょうき|やくざいし|しょうどく|りょこうがいしゃ|ちょうき (chouki) — long-term
+n3-l75-v5|（　）のりょこうにいく。|たんき|しんぞう|かどう|たっせい|たんき (tanki) — short-term
+n3-l75-v6|じぶんの（　）をえがく。|しょうらいぞう|あい|ざっししゃ|さくじょ|しょうらいぞう (shouraizou) — vision of the future
+n3-l75-v7|（　）のよていをはなす。|こんご|のんびり|もしも|しんや|こんご (kongo) — from now on; hereafter
+n3-l75-v8|（　）にじつげんしたい。|ちかいしょうらい|こうきょうのば|きにする|おさきにしつれいします|ちかいしょうらい (chikaishourai) — near future
+n3-l75-v9|そつぎょうした（　）にはたらきはじめた。|よくねん|たえず|ついで|ますます|よくねん (yokunen) — following year
+n3-l75-v10|（　）のよさんをきめる。|らいねんど|うんてんし|かんせい|ぎょうかい|らいねんど (rainendo) — next year; next fiscal year
+n3-l75-v11|（　）にだいそうじをする。|ねんまつ|つまり|げんざい|およそ|ねんまつ (nenmatsu) — end-of-year; year-end
+n3-l75-v12|（　）にあいさつする。|ねんし|じっし|しちゃく|げんち|ねんし (nenshi) — beginning of the year; new year
+n3-l75-v13|あたらしい（　）がはじまる。|ねんど|はなしあい|まふゆ|おうぼ|ねんど (nendo) — fiscal year (usu. April 1 to March 31 in Japan); financial year
+n3-l75-v14|（　）かけてまなぶ。|すうねん|ちゅうりんじょう|やまみち|きょうりょく|すうねん (suunen) — several years; a few years
+n3-l75-v15|（　）でてがみがとどく。|すうじつ|ろくが|レシート|いんたい|すうじつ (suujitsu) — few days
+n3-l75-v16|（　）かけてじゅんびする。|すうかげつ|あいじょう|ちんもく|しゃざい|すうかげつ (suukagetsu) — several months
+n3-l75-v17|（　）かえるじかんだ。|そろそろ|とちゅう|もしも|にっちゅう|そろそろ (sorosoro) — soon; before long; any time now
+n3-l75-v18|（　）やってみよう。|とにかく|おそらく|けっきょく|かこ|とにかく (tonikaku) — anyway; anyhow; at any rate
+n3-l75-v19|これが（　）たいせつだ。|もっとも|まえもって|やがて|よくあさ|もっとも (mottomo) — most; extremely
+n3-l75-v20|かれが（　）はやい。|ひとつがい|だいひょうさく|とい|まんいん|ひとつがい (hitotsugai) — pair; couple; brace
+n3-l75-v21|（　）あたたかくなる。|しだいに|バタバタ|ついで|しっかり|しだいに (shidaini) — gradually; by degrees; little by little
+n3-l75-v22|（　）どりょくをつづける。|さらに|さきほど|よなか|ちかごろ|さらに (sarani) — furthermore; again; after all
+n3-l75-v23|（　）げんきでいてください。|いつまでも|このころ|ついで|わざわざ|いつまでも (itsumademo) — forever; eternally; for good
+n3-l75-v24|（　）わかるひがくる。|いずれ|たいほ|けっこんせいかつ|ざっししゃ|いずれ (izure) — which; where; who
+n3-l75-v25|きょうはでかけない（　）だった。|つもり|ねふだ|つゆ|しぜんほご|I had planned to stay in today.
+n3-l75-v26|みらいを（　）する。|そうぞう|こうきょうしせつ|めいしょ|けっこう|そうぞう (souzou) — imagination; supposition; guess
+n3-l75-v27|せいこうを（　）。|のぞむ|まちあわせる|ふやす|つくす|のぞむ (nozomu) — to desire; to want; to wish for
+n3-l75-v28|しあわせを（　）。|ねがう|にる|くわえる|にあう|ねがう (negau) — to desire; to wish; to hope
+n3-l75-v29|かいがいで（　）する。|かつやく|ひび|がめん|いじ|かつやく (katsuyaku) — activity (esp. energetic or successful); great efforts; active participation
+n3-l75-v30|しんらいを（　）。|きずく|さけぶ|おせわになる|すすめる|きずく (kizuku) — to build; to construct; to erect
+n3-l75-v31|こんごの（　）をたてる。|みとおし|ほぞん|やくしゃ|さっきょく|みとおし (mitooshi) — unobstructed view; perspective; visibility
+n3-l75-v32|せいこうの（　）がある。|みこみ|ひんしつ|アプリ|こうきょう|みこみ (mikomi) — hope; promise; possibility
+n3-l75-v33|あすのてんきを（　）する。|よそく|せんしゅ|けはい|やくしょ|よそく (yosoku) — prediction; estimation
+n3-l75-v34|さんかの（　）をつのる。|きぼうしゃ|じゅうたく|へんこう|やくざいし|きぼうしゃ (kibousha) — applicant; candidate; person interested in doing something
+n3-l75-v35|じかんの（　）をしめす。|めやす|いんさつ|こっせつ|がっき|めやす (meyasu) — criterion; standard; yardstick
+n3-l75-v36|りゅうがくを（　）。|ゆめみる|うつす|ちらかる|あらたまる|ゆめみる (yumemiru) — to dream (of)
+n3-l75-v37|しょうらいの（　）をかたる。|てんぼう|しつぼう|ダウンロード|ゆだん|てんぼう (tenbou) — view; outlook; prospect
+n3-l75-v38|けいかくを（　）する。|じっこう|しんがく|たいけん|ひょうげんりょく|じっこう (jikkou) — execution (e.g. of a plan); carrying out; (putting into) practice
+n3-l75-v39|（　）ありがとう。|いままで|わざわざ|いつもどおり|さくばん|いままで (imamade) — until now; till now; up to now
+n3-l75-v40|（　）をけんきゅうにささげる。|しょうがい|うすあじ|きょうかしょ|みなり|しょうがい (shougai) — life; lifetime; career
+n3-l75-v41|（　）よていはない。|いまのところ|いつのまにか|さきほど|そっと|いまのところ (imanotokoro) — at present; currently; so far
+n3-l75-v42|（　）にはたらく。|そつぎょうご|さくばん|かこ|あっというまに|そつぎょうご (sotsugyougo) — after graduation
+n3-l75-v43|（　）をさがしてめんせつをうける。|しゅうしょくさき|しょだな|きょういくひ|とどけさき|しゅうしょくさき (shuushokusaki) — place of employment
+n3-l75-v44|かいがいの（　）をえらぶ。|りゅうがくさき|れんらくもう|せんたくし|パート|りゅうがくさき (ryuugakusaki) — study abroad destination
+n3-l75-v45|いがくぶを（　）する。|しぼう|きゅうしょく|すな|かてい|しぼう (shibou) — wish; desire; ambition
+n3-l75-v46|（　）にしゅっぱつする。|よていどおり|めったに|まよなか|さいしょ|よていどおり (yoteidoori) — as planned; according to plan
+n3-l75-v47|（　）なしゅっぱつだ。|あらた|しょうきょくてき|こくさいてき|とく|あらた (arata) — new; fresh; novel
+n3-l75-v48|（　）あう。|ふたたび|ちかごろ|ぜんじつ|えんりょなく|ふたたび (futatabi) — again; once more; a second time
+n3-l75-v49|やくそくした（　）にさいかいする。|すうねんご|わくわく|かこ|たった|すうねんご (suunengo) — a few years later
+n3-l75-v50|（　）ひっこす。|ちかぢか|とうとう|しょうすう|おもいきって|ちかぢか (chikajika) — soon; before long; shortly
+n3-l75-v51|ごじつ（　）れんらくする。|あらためて|どうやら|あっというまに|しんや|あらためて (aratamete) — another time; again; over again
+n3-l75-v52|まちの（　）をえがく。|みらいぞう|じょうしゃけん|ぶたい|かんどう|みらいぞう (miraizou) — vision of the future
+n3-l75-v53|（　）はいしゃになることだ。|しょうらいのゆめ|きにする|おかまいなく|そらのびん|しょうらいのゆめ (shourainoyume) — dream for the future; hopes for the future

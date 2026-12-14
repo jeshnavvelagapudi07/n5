@@ -1,0 +1,942 @@
+{
+ "lesson": 64,
+ "about": "Original fill-in-the-blank sentences, one per word. choices[answer] is right; shuffle when shown.",
+ "questions": [
+  {
+   "id": "s-n3-l64-v1",
+   "word": "n3-l64-v1",
+   "q": "せかいの（　）をまなぶ。",
+   "choices": [
+    "げんご",
+    "あしくび",
+    "たんじょう",
+    "せんきょ"
+   ],
+   "answer": 0,
+   "en": "げんご (gengo) — language"
+  },
+  {
+   "id": "s-n3-l64-v2",
+   "word": "n3-l64-v2",
+   "q": "（　）をのこす。",
+   "choices": [
+    "でんごん",
+    "オンライン",
+    "ないよう",
+    "せんこう"
+   ],
+   "answer": 0,
+   "en": "でんごん (dengon) — (verbal) message; word (from someone)"
+  },
+  {
+   "id": "s-n3-l64-v3",
+   "word": "n3-l64-v3",
+   "q": "でんわで（　）をつたえる。",
+   "choices": [
+    "ようけん",
+    "し",
+    "ぎょうじ",
+    "じっさい"
+   ],
+   "answer": 0,
+   "en": "ようけん (youken) — business; thing to be done; something that should be performed"
+  },
+  {
+   "id": "s-n3-l64-v4",
+   "word": "n3-l64-v4",
+   "q": "しつもんに（　）する。",
+   "choices": [
+    "へんとう",
+    "にんげんかんけい",
+    "じすい",
+    "こうかい"
+   ],
+   "answer": 0,
+   "en": "へんとう (hentou) — reply; answer"
+  },
+  {
+   "id": "s-n3-l64-v5",
+   "word": "n3-l64-v5",
+   "q": "まちの（　）をきく。",
+   "choices": [
+    "うわさ",
+    "フォルダ",
+    "いっけんや",
+    "ふくそう"
+   ],
+   "answer": 0,
+   "en": "うわさ (uwasa) — rumour; rumor; report"
+  },
+  {
+   "id": "s-n3-l64-v6",
+   "word": "n3-l64-v6",
+   "q": "（　）をとく。",
+   "choices": [
+    "ごかい",
+    "あそび",
+    "かいぬし",
+    "きんりん"
+   ],
+   "answer": 0,
+   "en": "ごかい (gokai) — misunderstanding"
+  },
+  {
+   "id": "s-n3-l64-v7",
+   "word": "n3-l64-v7",
+   "q": "たいせつなもんだいだけに、じかんをかけて（　）たい。",
+   "choices": [
+    "はなしあい",
+    "とくてん",
+    "ばめん",
+    "じゅうたくがい"
+   ],
+   "answer": 0,
+   "en": "Because the issue is so important, I want us to take our time discussing it."
+  },
+  {
+   "id": "s-n3-l64-v8",
+   "word": "n3-l64-v8",
+   "q": "ていねいな（　）をする。",
+   "choices": [
+    "はなしかた",
+    "たんご",
+    "のう",
+    "がっき"
+   ],
+   "answer": 0,
+   "en": "はなしかた (hanashikata) — way of talking; speaking style"
+  },
+  {
+   "id": "s-n3-l64-v9",
+   "word": "n3-l64-v9",
+   "q": "（　）をいってわらわせる。",
+   "choices": [
+    "じょうだん",
+    "りようしゃ",
+    "さくげん",
+    "せんでん"
+   ],
+   "answer": 0,
+   "en": "じょうだん (joudan) — joke; jest; funny story"
+  },
+  {
+   "id": "s-n3-l64-v10",
+   "word": "n3-l64-v10",
+   "q": "（　）だからはなすわけにはいきません。",
+   "choices": [
+    "ひみつ",
+    "とく",
+    "まんぞく",
+    "ふかのう"
+   ],
+   "answer": 0,
+   "en": "It's a secret, so I can't tell you."
+  },
+  {
+   "id": "s-n3-l64-v11",
+   "word": "n3-l64-v11",
+   "q": "（　）にこたえる。",
+   "choices": [
+    "しょうじき",
+    "しんぱいしょう",
+    "めんどう",
+    "こんなん"
+   ],
+   "answer": 0,
+   "en": "しょうじき (shoujiki) — honest; frank; candid"
+  },
+  {
+   "id": "s-n3-l64-v12",
+   "word": "n3-l64-v12",
+   "q": "（　）にあやまる。",
+   "choices": [
+    "すなお",
+    "とくい",
+    "へいき",
+    "けいかくてき"
+   ],
+   "answer": 0,
+   "en": "すなお (sunao) — obedient; meek; docile"
+  },
+  {
+   "id": "s-n3-l64-v13",
+   "word": "n3-l64-v13",
+   "q": "（　）をはなす。",
+   "choices": [
+    "ほんね",
+    "しょうじょ",
+    "ふうしゅう",
+    "ほしょう"
+   ],
+   "answer": 0,
+   "en": "ほんね (honne) — real intention; motive; true opinion"
+  },
+  {
+   "id": "s-n3-l64-v14",
+   "word": "n3-l64-v14",
+   "q": "ふたりで（　）する。",
+   "choices": [
+    "たいわ",
+    "ぶた",
+    "めじるし",
+    "あんないじょ"
+   ],
+   "answer": 0,
+   "en": "たいわ (taiwa) — dialogue; conversation; talk"
+  },
+  {
+   "id": "s-n3-l64-v15",
+   "word": "n3-l64-v15",
+   "q": "あいてへの（　）をあらためる。",
+   "choices": [
+    "たいど",
+    "めいしょ",
+    "さんこうしょ",
+    "ぶんかさい"
+   ],
+   "answer": 0,
+   "en": "たいど (taido) — attitude; manner; behaviour"
+  },
+  {
+   "id": "s-n3-l64-v16",
+   "word": "n3-l64-v16",
+   "q": "かおの（　）がかわる。",
+   "choices": [
+    "ひょうじょう",
+    "かんげい",
+    "ほうそうきょく",
+    "ちきゅうおんだんか"
+   ],
+   "answer": 0,
+   "en": "ひょうじょう (hyoujou) — facial expression; countenance"
+  },
+  {
+   "id": "s-n3-l64-v17",
+   "word": "n3-l64-v17",
+   "q": "（　）でむかえる。",
+   "choices": [
+    "えがお",
+    "しはらい",
+    "こくみん",
+    "しゃない"
+   ],
+   "answer": 0,
+   "en": "えがお (egao) — smiling face; smile"
+  },
+  {
+   "id": "s-n3-l64-v18",
+   "word": "n3-l64-v18",
+   "q": "とつぜんせいとが（　）だした。",
+   "choices": [
+    "わらい",
+    "かのうせい",
+    "ね",
+    "だんたい"
+   ],
+   "answer": 0,
+   "en": "The pupils suddenly burst out laughing."
+  },
+  {
+   "id": "s-n3-l64-v19",
+   "word": "n3-l64-v19",
+   "q": "せいふが（　）をはっぴょうした。",
+   "choices": [
+    "せいめい",
+    "くらし",
+    "しゅうのう",
+    "こきゃく"
+   ],
+   "answer": 0,
+   "en": "せいめい (seimei) — declaration; statement; proclamation"
+  },
+  {
+   "id": "s-n3-l64-v20",
+   "word": "n3-l64-v20",
+   "q": "えいぞうに（　）をつける。",
+   "choices": [
+    "おんせい",
+    "さいよう",
+    "けはい",
+    "てんすう"
+   ],
+   "answer": 0,
+   "en": "おんせい (onsei) — voice; speech"
+  },
+  {
+   "id": "s-n3-l64-v21",
+   "word": "n3-l64-v21",
+   "q": "（　）をおしえる。",
+   "choices": [
+    "でんわばんごう",
+    "ツアー",
+    "ぶっし",
+    "しつぼう"
+   ],
+   "answer": 0,
+   "en": "でんわばんごう (denwabangou) — telephone number; phone number"
+  },
+  {
+   "id": "s-n3-l64-v22",
+   "word": "n3-l64-v22",
+   "q": "（　）にメッセージをのこす。",
+   "choices": [
+    "るすばんでんわ",
+    "ほうどう",
+    "へんしん",
+    "しょうてん"
+   ],
+   "answer": 0,
+   "en": "るすばんでんわ (rusubandenwa) — answering machine; answerphone"
+  },
+  {
+   "id": "s-n3-l64-v23",
+   "word": "n3-l64-v23",
+   "q": "あたらしいきのうをつかうにはアプリのこうしんがひつようです。こうしんごもほぞんしたしゃしんはのこりますが、（　）のじかんはせっていしなおしてください。",
+   "choices": [
+    "つうち",
+    "つきあい",
+    "しせつ",
+    "にんしん"
+   ],
+   "answer": 0,
+   "en": "Update the app for new features. Photos remain but you need to set notification times again."
+  },
+  {
+   "id": "s-n3-l64-v24",
+   "word": "n3-l64-v24",
+   "q": "でんわの（　）がある。",
+   "choices": [
+    "ちゃくしん",
+    "しかく",
+    "ちえん",
+    "きぼう"
+   ],
+   "answer": 0,
+   "en": "ちゃくしん (chakushin) — arrival (of post, news, correspondence, etc.); receiving (a phone call, email, etc.)"
+  },
+  {
+   "id": "s-n3-l64-v25",
+   "word": "n3-l64-v25",
+   "q": "てがみの（　）をかく。",
+   "choices": [
+    "あてさき",
+    "こし",
+    "スーツケース",
+    "いんしょう"
+   ],
+   "answer": 0,
+   "en": "あてさき (atesaki) — address; destination"
+  },
+  {
+   "id": "s-n3-l64-v26",
+   "word": "n3-l64-v26",
+   "q": "ゆうじんから（　）がとどく。",
+   "choices": [
+    "たより",
+    "たいじゅう",
+    "みちじゅん",
+    "りょひ"
+   ],
+   "answer": 0,
+   "en": "たより (tayori) — news; tidings; information"
+  },
+  {
+   "id": "s-n3-l64-v27",
+   "word": "n3-l64-v27",
+   "q": "ともだちの（　）がきになってしょうがない。",
+   "choices": [
+    "しらせ",
+    "かいし",
+    "さいきどう",
+    "ぞうか"
+   ],
+   "answer": 0,
+   "en": "I can't stop wondering about my friend's news."
+  },
+  {
+   "id": "s-n3-l64-v28",
+   "word": "n3-l64-v28",
+   "q": "おくれた（　）をせつめいする。",
+   "choices": [
+    "じじょう",
+    "まないた",
+    "かいさん",
+    "せいふく"
+   ],
+   "answer": 0,
+   "en": "じじょう (jijou) — circumstances; conditions; situation"
+  },
+  {
+   "id": "s-n3-l64-v29",
+   "word": "n3-l64-v29",
+   "q": "（　）というのはあいてをうやまうことばです。",
+   "choices": [
+    "けいご",
+    "げしゃ",
+    "やど",
+    "しょくちゅうどく"
+   ],
+   "answer": 0,
+   "en": "Keigo is language that shows respect for others."
+  },
+  {
+   "id": "s-n3-l64-v30",
+   "word": "n3-l64-v30",
+   "q": "てで（　）をおくる。",
+   "choices": [
+    "あいず",
+    "ふごうかく",
+    "きょうそう",
+    "つかいかた"
+   ],
+   "answer": 0,
+   "en": "あいず (aizu) — sign; signal; cue"
+  },
+  {
+   "id": "s-n3-l64-v31",
+   "word": "n3-l64-v31",
+   "q": "ぐたいてきな（　）をあげる。",
+   "choices": [
+    "れい",
+    "きかくしょ",
+    "せんもんがっこう",
+    "うりあげ"
+   ],
+   "answer": 0,
+   "en": "れい (rei) — example; instance; illustration"
+  },
+  {
+   "id": "s-n3-l64-v32",
+   "word": "n3-l64-v32",
+   "q": "ほうそうはちゅうしだ。（　）きょうはしあいがみられないということだ。",
+   "choices": [
+    "つまり",
+    "あっというまに",
+    "のんびり",
+    "このころ"
+   ],
+   "answer": 0,
+   "en": "The broadcast has been cancelled. That means we can't watch the game today."
+  },
+  {
+   "id": "s-n3-l64-v33",
+   "word": "n3-l64-v33",
+   "q": "（　）そういういみか。",
+   "choices": [
+    "なるほど",
+    "ていねん",
+    "じめん",
+    "しょうよ"
+   ],
+   "answer": 0,
+   "en": "なるほど (naruhodo) — I see; that's right!; indeed"
+  },
+  {
+   "id": "s-n3-l64-v34",
+   "word": "n3-l64-v34",
+   "q": "とおくから（　）きてくれた。",
+   "choices": [
+    "わざわざ",
+    "とうとう",
+    "よなか",
+    "いつまでも"
+   ],
+   "answer": 0,
+   "en": "わざわざ (wazawaza) — expressly; especially; specially"
+  },
+  {
+   "id": "s-n3-l64-v35",
+   "word": "n3-l64-v35",
+   "q": "（　）なまえをわすれた。",
+   "choices": [
+    "うっかり",
+    "とちゅう",
+    "もっとも",
+    "しんや"
+   ],
+   "answer": 0,
+   "en": "うっかり (ukkari) — carelessly; thoughtlessly; inadvertently"
+  },
+  {
+   "id": "s-n3-l64-v36",
+   "word": "n3-l64-v36",
+   "q": "せつめいを（　）きく。",
+   "choices": [
+    "しっかり",
+    "あらためて",
+    "もっとも",
+    "いらいら"
+   ],
+   "answer": 0,
+   "en": "しっかり (shikkari) — tightly (holding on); firmly; securely"
+  },
+  {
+   "id": "s-n3-l64-v37",
+   "word": "n3-l64-v37",
+   "q": "ちいさなこえで（　）つたえる。",
+   "choices": [
+    "そっと",
+    "あらためて",
+    "さらに",
+    "なるべく"
+   ],
+   "answer": 0,
+   "en": "そっと (sotto) — softly; gently; quietly"
+  },
+  {
+   "id": "s-n3-l64-v38",
+   "word": "n3-l64-v38",
+   "q": "きもちが（　）。",
+   "choices": [
+    "つたわる",
+    "ためす",
+    "のこす",
+    "おくる"
+   ],
+   "answer": 0,
+   "en": "つたわる (tsutawaru) — to spread (of a rumour, news, etc.); to travel; to circulate"
+  },
+  {
+   "id": "s-n3-l64-v39",
+   "word": "n3-l64-v39",
+   "q": "となりのひとに（　）。",
+   "choices": [
+    "はなしかける",
+    "あつかう",
+    "えんじる",
+    "おどろく"
+   ],
+   "answer": 0,
+   "en": "はなしかける (hanashikakeru) — to address (someone); to accost a person; to talk (to someone)"
+  },
+  {
+   "id": "s-n3-l64-v40",
+   "word": "n3-l64-v40",
+   "q": "ともだちをみつけて（　）。",
+   "choices": [
+    "こえをかける",
+    "ほうじる",
+    "ひえる",
+    "ひろげる"
+   ],
+   "answer": 0,
+   "en": "こえをかける (koewokakeru) — to greet; to call out (to); to start talking (to)"
+  },
+  {
+   "id": "s-n3-l64-v41",
+   "word": "n3-l64-v41",
+   "q": "たのしく（　）。",
+   "choices": [
+    "しゃべる",
+    "あらそう",
+    "ながされる",
+    "もうしでる"
+   ],
+   "answer": 0,
+   "en": "しゃべる (shaberu) — to talk; to chat; to chatter"
+  },
+  {
+   "id": "s-n3-l64-v42",
+   "word": "n3-l64-v42",
+   "q": "むかしのはなしを（　）。",
+   "choices": [
+    "かたる",
+    "むく",
+    "まにあわせる",
+    "きづく"
+   ],
+   "answer": 0,
+   "en": "かたる (kataru) — to talk about; to speak of; to tell"
+  },
+  {
+   "id": "s-n3-l64-v43",
+   "word": "n3-l64-v43",
+   "q": "いけんを（　）。",
+   "choices": [
+    "のべる",
+    "くらべる",
+    "とりあげる",
+    "ひっこす"
+   ],
+   "answer": 0,
+   "en": "のべる (noberu) — to state; to express; to say"
+  },
+  {
+   "id": "s-n3-l64-v44",
+   "word": "n3-l64-v44",
+   "q": "めんせつに（　）。",
+   "choices": [
+    "おうじる",
+    "まかせる",
+    "つなぐ",
+    "はなしあう"
+   ],
+   "answer": 0,
+   "en": "おうじる (oujiru) — to respond; to answer; to reply"
+  },
+  {
+   "id": "s-n3-l64-v45",
+   "word": "n3-l64-v45",
+   "q": "きこえなくて（　）。",
+   "choices": [
+    "ききかえす",
+    "のびる",
+    "ゆめみる",
+    "とける"
+   ],
+   "answer": 0,
+   "en": "ききかえす (kikikaesu) — to listen repeatedly; to listen again"
+  },
+  {
+   "id": "s-n3-l64-v46",
+   "word": "n3-l64-v46",
+   "q": "おんせいを（　）。",
+   "choices": [
+    "ききとる",
+    "かなしむ",
+    "にる",
+    "つもる"
+   ],
+   "answer": 0,
+   "en": "ききとる (kikitoru) — to catch (someone's words); to make out; to follow"
+  },
+  {
+   "id": "s-n3-l64-v47",
+   "word": "n3-l64-v47",
+   "q": "まちがえて（　）。",
+   "choices": [
+    "いいなおす",
+    "うりきれる",
+    "つきあう",
+    "おちつく"
+   ],
+   "answer": 0,
+   "en": "いいなおす (iinaosu) — to correct oneself; to restate"
+  },
+  {
+   "id": "s-n3-l64-v48",
+   "word": "n3-l64-v48",
+   "q": "べつのことばで（　）。",
+   "choices": [
+    "いいかえる",
+    "もうしあげる",
+    "ひろがる",
+    "うちあける"
+   ],
+   "answer": 0,
+   "en": "いいかえる (iikaeru) — to say in other words; to put another way; to express in different words"
+  },
+  {
+   "id": "s-n3-l64-v49",
+   "word": "n3-l64-v49",
+   "q": "じぶんのなまえを（　）。",
+   "choices": [
+    "なのる",
+    "おもいやる",
+    "むく",
+    "のばす"
+   ],
+   "answer": 0,
+   "en": "なのる (nanoru) — to give one's name (as); to introduce oneself (as)"
+  },
+  {
+   "id": "s-n3-l64-v50",
+   "word": "n3-l64-v50",
+   "q": "おおごえで（　）。",
+   "choices": [
+    "さけぶ",
+    "やめる",
+    "あたためる",
+    "えんじる"
+   ],
+   "answer": 0,
+   "en": "さけぶ (sakebu) — to shout; to cry (out); to scream"
+  },
+  {
+   "id": "s-n3-l64-v51",
+   "word": "n3-l64-v51",
+   "q": "ちいさく（　）。",
+   "choices": [
+    "つぶやく",
+    "なおす",
+    "くわえる",
+    "あたまをさげる"
+   ],
+   "answer": 0,
+   "en": "つぶやく (tsubuyaku) — to mutter; to murmur; to grumble"
+  },
+  {
+   "id": "s-n3-l64-v52",
+   "word": "n3-l64-v52",
+   "q": "きゅうに（　）。",
+   "choices": [
+    "だまる",
+    "くらべる",
+    "みなおす",
+    "くるしむ"
+   ],
+   "answer": 0,
+   "en": "だまる (damaru) — to be silent; to say nothing"
+  },
+  {
+   "id": "s-n3-l64-v53",
+   "word": "n3-l64-v53",
+   "q": "はんだんを（　）。",
+   "choices": [
+    "あやまる",
+    "なおす",
+    "ことわる",
+    "いためる"
+   ],
+   "answer": 0,
+   "en": "あやまる (ayamaru) — to make a mistake (in); to commit an error; to do incorrectly"
+  },
+  {
+   "id": "s-n3-l64-v54",
+   "word": "n3-l64-v54",
+   "q": "さんせいして（　）。",
+   "choices": [
+    "うなずく",
+    "まにあわせる",
+    "さそいあう",
+    "なやむ"
+   ],
+   "answer": 0,
+   "en": "うなずく (unazuku) — to nod; to bow one's head in assent; to agree"
+  },
+  {
+   "id": "s-n3-l64-v55",
+   "word": "n3-l64-v55",
+   "q": "じじつを（　）する。",
+   "choices": [
+    "ひてい",
+    "けいえい",
+    "ひろう",
+    "きし"
+   ],
+   "answer": 0,
+   "en": "ひてい (hitei) — denial; negation; repudiation"
+  },
+  {
+   "id": "s-n3-l64-v56",
+   "word": "n3-l64-v56",
+   "q": "あいてを（　）する。",
+   "choices": [
+    "せっとく",
+    "しょうしか",
+    "じなん",
+    "つうしん"
+   ],
+   "answer": 0,
+   "en": "せっとく (settoku) — persuasion"
+  },
+  {
+   "id": "s-n3-l64-v57",
+   "word": "n3-l64-v57",
+   "q": "たいせつなてんを（　）する。",
+   "choices": [
+    "きょうちょう",
+    "てくび",
+    "めした",
+    "こうねつひ"
+   ],
+   "answer": 0,
+   "en": "きょうちょう (kyouchou) — emphasis; stress; highlighting"
+  },
+  {
+   "id": "s-n3-l64-v58",
+   "word": "n3-l64-v58",
+   "q": "じんせいをたびに（　）。",
+   "choices": [
+    "たとえる",
+    "おとずれる",
+    "おもいやる",
+    "わかちあう"
+   ],
+   "answer": 0,
+   "en": "たとえる (tatoeru) — to compare (something) to; to liken; to speak figuratively"
+  },
+  {
+   "id": "s-n3-l64-v59",
+   "word": "n3-l64-v59",
+   "q": "（　）しらせる。",
+   "choices": [
+    "まえもって",
+    "よていどおり",
+    "いままで",
+    "いつのまにか"
+   ],
+   "answer": 0,
+   "en": "まえもって (maemotte) — in advance; beforehand; previously"
+  },
+  {
+   "id": "s-n3-l64-v60",
+   "word": "n3-l64-v60",
+   "q": "（　）もういちどきく。",
+   "choices": [
+    "ねんのため",
+    "そうちょう",
+    "まことに",
+    "なるべく"
+   ],
+   "answer": 0,
+   "en": "ねんのため (nennotame) — just to make sure; just to be sure; for confirmation"
+  },
+  {
+   "id": "s-n3-l64-v61",
+   "word": "n3-l64-v61",
+   "q": "（　）にまとめる。",
+   "choices": [
+    "かんけつ",
+    "こうへい",
+    "じょうひん",
+    "まえむき"
+   ],
+   "answer": 0,
+   "en": "かんけつ (kanketsu) — concise; brief; succinct"
+  },
+  {
+   "id": "s-n3-l64-v62",
+   "word": "n3-l64-v62",
+   "q": "ていねいな（　）にする。",
+   "choices": [
+    "いいかた",
+    "しゅくはく",
+    "よぼう",
+    "ぜいきん"
+   ],
+   "answer": 0,
+   "en": "いいかた (iikata) — way of saying (something); way of putting it; wording"
+  },
+  {
+   "id": "s-n3-l64-v63",
+   "word": "n3-l64-v63",
+   "q": "はなしをきくひとが（　）だ。",
+   "choices": [
+    "ききて",
+    "やくわり",
+    "ブレーキ",
+    "あつさ"
+   ],
+   "answer": 0,
+   "en": "ききて (kikite) — hearer; listener; audience"
+  },
+  {
+   "id": "s-n3-l64-v64",
+   "word": "n3-l64-v64",
+   "q": "（　）のこえをきく。",
+   "choices": [
+    "はなして",
+    "ごうう",
+    "ゆうぐれ",
+    "おやつ"
+   ],
+   "answer": 0,
+   "en": "はなして (hanashite) — speaker"
+  },
+  {
+   "id": "s-n3-l64-v65",
+   "word": "n3-l64-v65",
+   "q": "にちじを（　）する。",
+   "choices": [
+    "かんちがい",
+    "ゆうびんばんごう",
+    "こうげい",
+    "しゅうにゅう"
+   ],
+   "answer": 0,
+   "en": "かんちがい (kanchigai) — misunderstanding; mistaken idea; wrong guess"
+  },
+  {
+   "id": "s-n3-l64-v66",
+   "word": "n3-l64-v66",
+   "q": "さんかを（　）。",
+   "choices": [
+    "よびかける",
+    "ほうじる",
+    "ゆれる",
+    "おとずれる"
+   ],
+   "answer": 0,
+   "en": "よびかける (yobikakeru) — to call out to; to hail; to address"
+  },
+  {
+   "id": "s-n3-l64-v67",
+   "word": "n3-l64-v67",
+   "q": "でんわで（　）をする。",
+   "choices": [
+    "といあわせ",
+    "としうえ",
+    "いんさつ",
+    "こくみん"
+   ],
+   "answer": 0,
+   "en": "といあわせ (toiawase) — inquiry; query; enquiry"
+  },
+  {
+   "id": "s-n3-l64-v68",
+   "word": "n3-l64-v68",
+   "q": "かいがいと（　）する。",
+   "choices": [
+    "つうわ",
+    "せいふく",
+    "だんたい",
+    "しゃしんき"
+   ],
+   "answer": 0,
+   "en": "つうわ (tsuuwa) — telephone call; speaking over the telephone; (Internet) voice call"
+  },
+  {
+   "id": "s-n3-l64-v69",
+   "word": "n3-l64-v69",
+   "q": "だれもはなさず（　）がつづく。",
+   "choices": [
+    "ちんもく",
+    "でんとう",
+    "しょくぶつ",
+    "こうがい"
+   ],
+   "answer": 0,
+   "en": "ちんもく (chinmoku) — silence; being silent; quiet"
+  },
+  {
+   "id": "s-n3-l64-v70",
+   "word": "n3-l64-v70",
+   "q": "ちほうの（　）がある。",
+   "choices": [
+    "なまり",
+    "レシピ",
+    "わだい",
+    "けいえい"
+   ],
+   "answer": 0,
+   "en": "なまり (namari) — lead (Pb)"
+  },
+  {
+   "id": "s-n3-l64-v71",
+   "word": "n3-l64-v71",
+   "q": "さくぶんで（　）をみがく。",
+   "choices": [
+    "ひょうげんりょく",
+    "こうかい",
+    "かんでんち",
+    "てんすう"
+   ],
+   "answer": 0,
+   "en": "ひょうげんりょく (hyougenryoku) — power of expression; expressiveness; expressive power"
+  },
+  {
+   "id": "s-n3-l64-v72",
+   "word": "n3-l64-v72",
+   "q": "ながいなまえを（　）。",
+   "choices": [
+    "りゃくす",
+    "おとずれる",
+    "しはらう",
+    "あきらめる"
+   ],
+   "answer": 0,
+   "en": "りゃくす (ryakusu) — to abbreviate; to abridge; to shorten"
+  }
+ ]
+}

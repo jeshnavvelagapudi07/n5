@@ -1,0 +1,74 @@
+n3-l55-v1|（　）がわるいのでたいおんをはかる。|たいちょう|たんしょ|ぼしゅう|りょっか|たいちょう (taichou) — physical condition; state of health; shape
+n3-l55-v2|たいちょうがわるいので（　）をはかる。|たいおん|ちゅうもく|まないた|じじつ|たいおん (taion) — body temperature
+n3-l55-v3|たいじゅうけいで（　）をはかる。|たいじゅう|ねがい|じかんたい|みじたく|たいじゅう (taijuu) — (body) weight
+n3-l55-v4|（　）がじゅうセンチのびる。|しんちょう|どうきゅうせい|さくじょ|かんじょう|しんちょう (shinchou) — height (of a person); stature
+n3-l55-v5|（　）をけんさする。|けつえき|こうねつひ|おどろき|ぎょうむ|けつえき (ketsueki) — blood
+n3-l55-v6|（　）がたかい。|けつあつ|ぼしゅう|げっきゅう|おしょうがつ|けつあつ (ketsuatsu) — blood pressure
+n3-l55-v7|ゆびから（　）がでる。|ち|もり|せいぞう|ていあんしょ|ち (chi) — blood
+n3-l55-v8|（　）がかんそうする。|はだ|きしょう|こきゃく|えいきょう|はだ (hada) — skin
+n3-l55-v9|（　）のびょうきだ。|ひふ|ちゅうりんじょう|しゃかいじん|みずぶそく|ひふ (hifu) — skin
+n3-l55-v10|（　）にてをあてる。|むね|セール|きゅうか|パート|むね (mune) — chest; breast
+n3-l55-v11|（　）ににもつをせおう。|せなか|おさななじみ|けんぶつにん|すうがく|せなか (senaka) — back (of the body)
+n3-l55-v12|（　）をおろす。|こし|こよう|こうぎょう|しはつ|こし (koshi) — lower back; waist; hips
+n3-l55-v13|ころんで（　）をすりむく。|ひざ|すうりょう|ごかい|せいねんがっぴ|ひざ (hiza) — knee
+n3-l55-v14|（　）にとけいをまく。|てくび|じんせい|ひなん|もうしで|てくび (tekubi) — wrist
+n3-l55-v15|はしって（　）をひねる。|あしくび|しえん|じすい|ちょうせん|あしくび (ashikubi) — ankle
+n3-l55-v16|あしの（　）がおれる。|ほね|えんだか|おしょうがつ|よそく|ほね (hone) — bone
+n3-l55-v17|（　）がどきどきする。|しんぞう|ハンドル|けんり|さくひん|しんぞう (shinzou) — heart
+n3-l55-v18|うんどうで（　）をきたえる。|きんにく|そんしつ|シーツ|ぶっし|きんにく (kinniku) — muscle
+n3-l55-v19|はしって（　）をつける。|たいりょく|そんちょう|みずぶそく|むだづかい|たいりょく (tairyoku) — physical strength; power; stamina
+n3-l55-v20|ゆっくり（　）する。|こきゅう|にゅうじょう|はんせい|こじんじょうほう|こきゅう (kokyuu) — breathing; respiration
+n3-l55-v21|おもわず（　）をつく。|ためいき|しゅっぱんしゃ|きしゃかいけん|だんたい|ためいき (tameiki) — sigh
+n3-l55-v22|ひっこしのあとはたいちゅうが（　）だらけだった。|あせ|けっこんせいかつ|せいじん|かいけつ|I was covered in sweat after the move.
+n3-l55-v23|（　）がおちてめがねをかう。|しりょく|けいひん|スーツケース|くうせき|しりょく (shiryoku) — eyesight; vision; visual acuity
+n3-l55-v24|（　）をがまんすべきではない。|いたみ|ごかい|こうれいしゃ|みとおし|You shouldn't put up with pain.
+n3-l55-v25|あたまがいたいので（　）のくすりをのむ。|ずつう|しょうひん|けんさく|じつりょく|ずつう (zutsuu) — headache
+n3-l55-v26|（　）でおなかをおさえる。|ふくつう|じっこう|いはん|けっしん|ふくつう (fukutsuu) — stomach ache; abdominal pain
+n3-l55-v27|（　）でこしがいたい。|ようつう|しょうり|けいゆ|りゅうがくさき|ようつう (youtsuu) — lower back pain; lumbago
+n3-l55-v28|かたをもんで（　）をなおす。|かたこり|しっぱいだん|みとおし|よゆう|かたこり (katakori) — stiff neck; stiff shoulders
+n3-l55-v29|（　）ではいしゃにいく。|しつう|ひきわけ|よごれ|ね|しつう (shitsuu) — toothache
+n3-l55-v30|ねつがでて（　）がする。|さむけ|かいそう|うすあじ|ペットボトル|さむけ (samuke) — chill; the shivers; shivering fit
+n3-l55-v31|ふねによって（　）がする。|はきけ|おくがい|ごぶさた|ねびき|はきけ (hakike) — nausea; feeling like throwing up; feeling sick
+n3-l55-v32|（　）がたまる。|ひろう|フォルダ|かいご|ちく|ひろう (hirou) — fatigue; weariness; exhaustion
+n3-l55-v33|びょうきの（　）をつたえる。|しょうじょう|ていあんしょ|いどう|こうかい|しょうじょう (shoujou) — symptoms; condition (of a patient)
+n3-l55-v34|（　）がでてはなみずがとまらない。|くしゃみ|けっしょうせん|かてい|きねんび|くしゃみ (kushami) — sneeze; sneezing
+n3-l55-v35|くしゃみがでて（　）がとまらない。|はなみず|ちょうない|アクセス|さむさ|はなみず (hanamizu) — nasal mucus; dripping nose; snot
+n3-l55-v36|ころんでうでを（　）した。|こっせつ|めいさく|きり|きゃく|こっせつ (kossetsu) — bone fracture
+n3-l55-v37|ふるいさかなで（　）になった。|しょくちゅうどく|こんざつ|おくりもの|ぜいかん|しょくちゅうどく (shokuchuudoku) — food poisoning
+n3-l55-v38|かふんの（　）がある。|アレルギー|たとえ|いっしょ|ざせき|アレルギー (arerugii) — allergy
+n3-l55-v39|びょうきを（　）する。|よぼう|きゅうじん|えいようし|ひとりっこ|よぼう (yobou) — prevention; protection (against); precaution
+n3-l55-v40|（　）のおそれがあります。|かんせん|かいけん|せいきゅう|もり|There is a risk of infection.
+n3-l55-v41|けつえきの（　）をうける。|けんさ|みずぶそく|しゅうちゅう|りか|けんさ (kensa) — inspection (e.g. customs, factory); examination; test
+n3-l55-v42|いしの（　）をうける。|しんさつ|きげん|じかんたい|えんそう|しんさつ (shinsatsu) — medical examination; checkup; consultation
+n3-l55-v43|びょういんで（　）をつづける。|ちりょう|ネット|がいこくご|じゅうでん|ちりょう (chiryou) — (medical) treatment; care; therapy
+n3-l55-v44|うでに（　）をうつ。|ちゅうしゃ|じぶんじしん|おどろき|りょっか|ちゅうしゃ (chuusha) — injection; jab; shot
+n3-l55-v45|びょういんで（　）をうける。|しゅじゅつ|す|ひょうばん|ひょうげんりょく|しゅじゅつ (shujutsu) — surgery; operation; procedure
+n3-l55-v46|たいりょくが（　）する。|かいふく|えんやす|しんらい|きたい|かいふく (kaifuku) — restoration; recovery; rehabilitation
+n3-l55-v47|（　）くるまをよぶ。|きゅうきゅう|ちじょう|まふゆ|てんじかい|きゅうきゅう (kyuukyuu) — first-aid; emergency (aid)
+n3-l55-v48|まちの（　）にかよう。|しんりょうじょ|しんりん|インタビュー|しんゆう|しんりょうじょ (shinryoujo) — clinic; medical office; infirmary
+n3-l55-v49|びょういんに（　）がくる。|かんじゃ|さいご|えんき|ぼしゅう|かんじゃ (kanja) — patient
+n3-l55-v50|（　）がかんじゃをたすける。|かんごし|がくひ|しゅちょう|しゅうしゅう|かんごし (kangoshi) — (hospital) nurse; registered nurse; RN
+n3-l55-v51|（　）でやくざいしにそうだんする。|やっきょく|しんど|としうえ|ブレーキ|やっきょく (yakkyoku) — pharmacy; drugstore; chemist's (shop)
+n3-l55-v52|やっきょくで（　）にそうだんする。|やくざいし|あきち|にゅうじょうりょう|しげんごみ|やくざいし (yakuzaishi) — pharmacist; chemist
+n3-l55-v53|りょこうの（　）にはいる。|ほけん|けんじょうご|どうろ|しゃしょう|ほけん (hoken) — insurance
+n3-l55-v54|かいしゃで（　）にかにゅうする。|けんこうほけん|みなり|ぶっし|こうみんかん|けんこうほけん (kenkouhoken) — health insurance
+n3-l55-v55|いしが（　）をかく。|しょほうせん|ルール|とうふ|こくばん|しょほうせん (shohousen) — prescription
+n3-l55-v56|きずに（　）をまく。|ほうたい|ひじょうよう|けいい|しゅっきん|ほうたい (houtai) — bandage; dressing
+n3-l55-v57|（　）をみずでのむ。|じょうざい|いち|へやだい|こうそくどうろ|じょうざい (jouzai) — pill; lozenge; tablet
+n3-l55-v58|くちに（　）をする。|マスク|たいきん|しんらい|ねあがり|マスク (masuku) — (face) mask
+n3-l55-v59|てを（　）する。|しょうどく|でんとう|そうぞう|めうえ|しょうどく (shoudoku) — disinfection; sterilization; sterilisation
+n3-l55-v60|あさの（　）でからだをうごかす。|たいそう|さか|かんしょう|さっきょく|たいそう (taisou) — gymnastics; physical exercises
+n3-l55-v61|はしるまえに（　）をする。|じゅんびうんどう|そふぼ|ながめ|しせつ|じゅんびうんどう (junbiundou) — warming (limbering) up; warming-up exercises
+n3-l55-v62|おちつくために（　）する。|しんこきゅう|しゅうごう|ブレーキ|こうほ|しんこきゅう (shinkokyuu) — deep breath
+n3-l55-v63|まいとし（　）をうける。|けんこうしんだん|さんぎょう|いわい|きゅうしょく|けんこうしんだん (kenkoushindan) — health checkup; (general) medical examination; physical examination
+n3-l55-v64|かぜを（　）。|なおす|きづく|うけとる|くわえる|なおす (naosu) — to cure; to heal
+n3-l55-v65|はが（　）。|いたむ|つぶやく|ひろがる|ゆめみる|いたむ (itamu) — to hurt; to ache; to feel a pain
+n3-l55-v66|びょうきで（　）。|くるしむ|いきる|のこす|そだつ|くるしむ (kurushimu) — to suffer; to groan; to be worried
+n3-l55-v67|むしにさされて（　）。|かゆい|くやしい|なつかしい|ありがたい|かゆい (kayui) — itchy
+n3-l55-v68|あしをひねると（　）。|はれる|みとめる|うけとる|まかせる|はれる (hareru) — to swell (from inflammation); to become swollen
+n3-l55-v69|このくすりはかぜに（　）。|きく|もうしあげる|はなれる|うけつける|きく (kiku) — to be effective; to take effect; to be good (for)
+n3-l55-v70|てあらいでびょうきを（　）。|ふせぐ|もりあがる|えがく|かなしむ|ふせぐ (fusegu) — to defend against; to protect against
+n3-l55-v71|うでをまっすぐ（　）。|のばす|へらす|みにつく|いわう|のばす (nobasu) — to grow long (e.g. hair, nails)
+n3-l55-v72|ひざを（　）。|まげる|おもいきる|つきあう|おどろく|まげる (mageru) — to bend; to crook; to bow
+n3-l55-v73|いきをゆっくり（　）。|つく|ことわる|おくる|むく|つく (tsuku) — to breathe out; to breathe
+n3-l55-v74|たべないとからだが（　）。|よわる|くばる|にる|あたためる|よわる (yowaru) — to weaken; to grow weak; to wane

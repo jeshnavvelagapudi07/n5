@@ -1,0 +1,62 @@
+n3-l73-v1|ちきゅうの（　）をまもる。|かんきょう|えんぜつ|ゆうかん|まえうり|かんきょう (kankyou) — environment; surroundings; circumstances
+n3-l73-v2|（　）のめんせきがへりつつある。|もり|おみやげ|たいおん|けいかく|The area of forest is shrinking.
+n3-l73-v3|やまの（　）をまもる。|しんりん|じつげん|かんしん|せんろ|しんりん (shinrin) — forest; woods
+n3-l73-v4|にわの（　）をとる。|くさ|こうぎょう|じんこうちのう|ほうどう|くさ (kusa) — grass; weed; herb
+n3-l73-v5|しゅから（　）をそだてる。|しょくぶつ|めいしょ|もじ|ぶっけん|しょくぶつ (shokubutsu) — plant; vegetation; flora
+n3-l73-v6|うみの（　）をしらべる。|せいぶつ|いどう|けっせき|かんせい|せいぶつ (seibutsu) — living thing; organism; creature
+n3-l73-v7|Ｃ　にちよう9じはつ　いけの（　）をさがす　60ふん　しょうがくせいいじょう|いきもの|へんしゅう|きんむさき|むね|C. Sunday 9 a.m. Pond animals, 60 minutes, primary school and above.
+n3-l73-v8|ちいさな（　）がとぶ。|むし|しゅうのう|そなえ|きげん|むし (mushi) — insect; bug; cricket
+n3-l73-v9|（　）はしおからい。|かいすい|じゅうでん|おつかれさま|よほう|かいすい (kaisui) — seawater; saltwater
+n3-l73-v10|こうじょうのけむりで（　）がよごれる。|たいき|さくしゃ|ひとりぐらし|なつまつり|たいき (taiki) — atmosphere; air
+n3-l73-v11|いえをたてる（　）をかう。|とち|でんせつ|てんちょう|じぶんじしん|とち (tochi) — plot of land; lot; soil
+n3-l73-v12|かいがんの（　）をあつめる。|すな|こうぶつ|じんこうちのう|はくしゅ|すな (suna) — sand; grit; fine gravel
+n3-l73-v13|かぎりある（　）をまもる。|しげん|やくそくごと|れっとう|ひつようせい|しげん (shigen) — resources
+n3-l73-v14|いえで（　）をのむ。|すいどうすい|いいかた|たに|てつだい|すいどうすい (suidousui) — tap water
+n3-l73-v15|（　）をはつでんしょでつくる。|でんりょく|じゅうでんき|つうきん|す|でんりょく (denryoku) — electric power
+n3-l73-v16|せつでんをすすめるいっぽうで、あたらしい（　）しょもつくっている。|はつでん|はくぶつかん|すうじつ|のこりもの|While promoting energy conservation, they're also building a new power plant.
+n3-l73-v17|でんりょくを（　）でつくる。|はつでんしょ|しつど|こうれいか|おおどおり|はつでんしょ (hatsudensho) — power plant; power station
+n3-l73-v18|せきゆにかわる（　）をさがしている。|エネルギー|かのうせい|めした|こうかい|We're looking for an alternative to oil.
+n3-l73-v19|かみを（　）する。|さいりよう|なまり|ききて|ししゅつ|さいりよう (sairiyou) — reuse; recycling
+n3-l73-v20|（　）のふくろをへらす。|プラスチック|かいさつぐち|じょうほうげん|うわやく|プラスチック (purasuchikku) — plastic
+n3-l73-v21|みせで（　）をことわる。|レジぶくろ|よゆう|ひがいしゃ|おさななじみ|レジぶくろ (rejibukuro) — (disposable) shopping bag; carrier bag
+n3-l73-v22|しょくひんを（　）にいれる。|ようき|うちあわせ|みらい|わかれ|ようき (youki) — container; receptacle; vessel
+n3-l73-v23|（　）ののみものをかう。|ペットボトル|しょうひしゃ|たんじょう|おやつ|ペットボトル (pettobotoru) — plastic bottle (made of polyethylene terephthalate); PET bottle
+n3-l73-v24|かわの（　）をふせぐ。|おせん|えび|ろうどうしゃ|こうほ|おせん (osen) — pollution; contamination
+n3-l73-v25|こうじょうのけむりで（　）がおきた。|こうがい|けってん|しぜんさいがい|もくてきち|こうがい (kougai) — pollution; public nuisance; contamination
+n3-l73-v26|ちきゅうの（　）がすすむ。|おんだんか|ちほうし|たいきん|ふごうかく|おんだんか (ondanka) — (global) warming
+n3-l73-v27|（　）でこおりがとける。|ちきゅうおんだんか|たいおん|ちょうさ|けっていけん|ちきゅうおんだんか (chikyuuondanka) — global warming
+n3-l73-v28|じんこうの（　）とともに、ごみのりょうもふえた。|ぞうか|しょくひん|かんらん|そうたい|As the population grew, the amount of rubbish also increased.
+n3-l73-v29|じんこうが（　）する。|げんしょう|だんかい|ぼうけん|ホームページ|げんしょう (genshou) — decrease; reduction; decline
+n3-l73-v30|こどもよう　1か500えん　（　）しゃといっしょにりようしてください。|ほご|がくねん|あんき|ゆうしょく|Children's bike. ¥500 for the day. A guardian must accompany the child.
+n3-l73-v31|（　）をすすめるいっぽうで、あたらしいはつでんしょもつくっている。|せつでん|ちいき|てんぼう|かいそう|While promoting energy conservation, they're also building a new power plant.
+n3-l73-v32|みずをたいせつにして（　）する。|せっすい|じょうほうげん|しょうめいしょ|せいちょう|せっすい (sessui) — saving water; water conservation; economizing on water
+n3-l73-v33|（　）のはしをへらす。|つかいすて|しゅつりょく|だんすい|ひっしゅう|つかいすて (tsukaisute) — throwaway; disposable; single-use
+n3-l73-v34|ごみを（　）。|へらす|くださる|あずける|たよる|へらす (herasu) — to abate; to decrease; to diminish
+n3-l73-v35|きを（　）。|ふやす|のぞむ|おいこす|いどむ|ふやす (fuyasu) — to increase; to add to; to augment
+n3-l73-v36|かみを（　）。|もやす|きまる|ぶつける|もうしあわせる|もやす (moyasu) — to burn
+n3-l73-v37|みずがないとはなが（　）。|かれる|きをつかう|かわかす|つなぐ|かれる (kareru) — to wither (of a plant); to dry up; to die
+n3-l73-v38|かつどうのわを（　）。|ひろげる|きまる|みにつける|すむ|ひろげる (hirogeru) — to spread; to extend; to expand
+n3-l73-v39|でんきをせつやくして（　）する。|しょうエネ|ものがたり|しゃどう|げんち|しょうエネ (shouene) — energy conservation; economical use of energy
+n3-l73-v40|やさいを（　）する。|せいさん|けんじょうご|じゅんびうんどう|じすい|せいさん (seisan) — production; manufacture
+n3-l73-v41|はたけで（　）をいとなむ。|のうぎょう|けつあつ|にんしん|えんげき|のうぎょう (nougyou) — agriculture; farming
+n3-l73-v42|うみで（　）をいとなむ。|ぎょぎょう|すうがく|しょうひん|こうずい|ぎょぎょう (gyogyou) — fishing industry; fishery
+n3-l73-v43|べいを（　）する。|さいばい|かんせん|つうち|かんさつ|さいばい (saibai) — cultivation
+n3-l73-v44|まちの（　）をすすめる。|りょっか|だいじん|みちじゅん|たんとうしゃ|りょっか (ryokka) — greening (i.e. planting to increase greenery); tree planting; afforestation
+n3-l73-v45|（　）ではつでんする。|たいようこう|こくさいせん|かいふく|じょうしゃ|たいようこう (taiyoukou) — sunlight
+n3-l73-v46|しぜんを（　）する。|はかい|しんど|のりかえ|かんとく|はかい (hakai) — destruction; disruption
+n3-l73-v47|（　）のどうぶつをみる。|やせい|かふん|ちょうじょ|ねんしゅう|やせい (yasei) — wild
+n3-l73-v48|めずらしいとりが（　）する。|ぜつめつ|もよう|はつげん|しんめんもく|ぜつめつ (zetsumetsu) — extinction; extermination
+n3-l73-v49|（　）からそらをみあげる。|ちじょう|ちゃくしん|けんさく|ほうこく|ちじょう (chijou) — above ground; on the ground; earth's surface
+n3-l73-v50|むらの（　）をたがやす。|たはた|れいきん|スマホ|ダウンロード|たはた (tahata) — fields (of rice and other crops)
+n3-l73-v51|ごみなどの（　）をかんがえる。|かんきょうもんだい|こくせき|げんだい|くろう|かんきょうもんだい (kankyoumondai) — environmental problem; environmental issue
+n3-l73-v52|きおんが（　）する。|じょうしょう|おおどおり|わだい|けはい|じょうしょう (joushou) — rising; ascending; climbing
+n3-l73-v53|きこうが（　）する。|へんどう|たび|ちょうせんしゃ|そうしん|へんどう (hendou) — change; fluctuation
+n3-l73-v54|あめがすくなく（　）になる。|みずぶそく|もじにゅうりょく|ちょうじょ|しょうてん|みずぶそく (mizubusoku) — water shortage; shortage of water supply
+n3-l73-v55|なつに（　）をあつめる。|こんちゅう|とざん|そんちょう|きぎょう|こんちゅう (konchuu) — insect; bug
+n3-l73-v56|もりの（　）をかんさつする。|どうしょくぶつ|りれきしょ|せんめんじょ|おうぼ|どうしょくぶつ (doushokubutsu) — plants and animals; flora and fauna
+n3-l73-v57|（　）のためもりをまもる。|しぜんほご|さほう|かんり|こうじちゅう|しぜんほご (shizenhogo) — nature conservation
+n3-l73-v58|でんきの（　）をしらべる。|しょうひりょう|はんせい|しょくば|とりひき|しょうひりょう (shouhiryou) — amount of consumption
+n3-l73-v59|ひようを（　）する。|さくげん|ちかどう|いたみ|かくえきていしゃ|さくげん (sakugen) — cut; reduction; curtailment
+n3-l73-v60|（　）のきかいをかう。|かていよう|がっき|きんむ|ちょうしょく|かていよう (kateiyou) — (for) household use; home use; domestic use
+n3-l73-v61|のみおえた（　）をあつめる。|あきかん|あぶら|とどけさき|まえうり|あきかん (akikan) — empty can
+n3-l73-v62|かみでつくった（　）をつかう。|かみぶくろ|ゆうびんばんごう|ほけん|せいざ|かみぶくろ (kamibukuro) — paper bag

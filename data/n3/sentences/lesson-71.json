@@ -1,0 +1,812 @@
+{
+ "lesson": 71,
+ "about": "Original fill-in-the-blank sentences, one per word. choices[answer] is right; shuffle when shown.",
+ "questions": [
+  {
+   "id": "s-n3-l71-v1",
+   "word": "n3-l71-v1",
+   "q": "でんちを（　）する。",
+   "choices": [
+    "じゅうでん",
+    "ぶた",
+    "セール",
+    "きかく"
+   ],
+   "answer": 0,
+   "en": "じゅうでん (juuden) — charging (electrically)"
+  },
+  {
+   "id": "s-n3-l71-v2",
+   "word": "n3-l71-v2",
+   "q": "きかいの（　）をくらべる。",
+   "choices": [
+    "せいのう",
+    "ちょうさ",
+    "かがいかつどう",
+    "りそう"
+   ],
+   "answer": 0,
+   "en": "せいのう (seinou) — ability; performance; efficiency"
+  },
+  {
+   "id": "s-n3-l71-v3",
+   "word": "n3-l71-v3",
+   "q": "ネットに（　）する。",
+   "choices": [
+    "せつぞく",
+    "わだい",
+    "りかい",
+    "わかもの"
+   ],
+   "answer": 0,
+   "en": "せつぞく (setsuzoku) — connection; attachment; union"
+  },
+  {
+   "id": "s-n3-l71-v4",
+   "word": "n3-l71-v4",
+   "q": "けいたいで（　）する。",
+   "choices": [
+    "つうしん",
+    "はかい",
+    "たとえ",
+    "かしだし"
+   ],
+   "answer": 0,
+   "en": "つうしん (tsuushin) — correspondence; communication; transmission"
+  },
+  {
+   "id": "s-n3-l71-v5",
+   "word": "n3-l71-v5",
+   "q": "でんきの（　）りょうにおうじてりょうきんがかわります。",
+   "choices": [
+    "しよう",
+    "しょざいち",
+    "はんがく",
+    "がくしゅう"
+   ],
+   "answer": 0,
+   "en": "The price varies according to how much electricity you use."
+  },
+  {
+   "id": "s-n3-l71-v6",
+   "word": "n3-l71-v6",
+   "q": "あたらしいきのうをつかうにはアプリのこうしんがひつようです。こうしんごもほぞんしたしゃしんはのこりますが、つうちのじかんは（　）しなおしてください。",
+   "choices": [
+    "せってい",
+    "はいたつ",
+    "とい",
+    "こうげい"
+   ],
+   "answer": 0,
+   "en": "Update the app for new features. Photos remain but you need to set notification times again."
+  },
+  {
+   "id": "s-n3-l71-v7",
+   "word": "n3-l71-v7",
+   "q": "なまえを（　）する。",
+   "choices": [
+    "とうろく",
+    "かち",
+    "よか",
+    "だいじん"
+   ],
+   "answer": 0,
+   "en": "とうろく (touroku) — registration; accession; register"
+  },
+  {
+   "id": "s-n3-l71-v8",
+   "word": "n3-l71-v8",
+   "q": "ぶんしょを（　）する。",
+   "choices": [
+    "さくせい",
+    "にゅうし",
+    "よさん",
+    "えがお"
+   ],
+   "answer": 0,
+   "en": "さくせい (sakusei) — making (a report, plan, contract, etc.); drawing up; writing out"
+  },
+  {
+   "id": "s-n3-l71-v9",
+   "word": "n3-l71-v9",
+   "q": "けっかをかみに（　）する。",
+   "choices": [
+    "しゅつりょく",
+    "けんとう",
+    "しゅうのう",
+    "しゅうごう"
+   ],
+   "answer": 0,
+   "en": "しゅつりょく (shutsuryoku) — output (electrical, signal, etc.)"
+  },
+  {
+   "id": "s-n3-l71-v10",
+   "word": "n3-l71-v10",
+   "q": "がめんに（　）する。",
+   "choices": [
+    "ひょうじ",
+    "ぎろん",
+    "しゃかいじん",
+    "やくしゃ"
+   ],
+   "answer": 0,
+   "en": "ひょうじ (hyouji) — indication; expression; showing"
+  },
+  {
+   "id": "s-n3-l71-v11",
+   "word": "n3-l71-v11",
+   "q": "ふようなしゃしんを（　）する。",
+   "choices": [
+    "さくじょ",
+    "いんかん",
+    "ていえん",
+    "ひなんじょ"
+   ],
+   "answer": 0,
+   "en": "さくじょ (sakujo) — deletion; elimination; erasure"
+  },
+  {
+   "id": "s-n3-l71-v12",
+   "word": "n3-l71-v12",
+   "q": "（　）はいちまいにつきじゅうえんです。",
+   "choices": [
+    "いんさつ",
+    "ほけん",
+    "せきにん",
+    "ていあん"
+   ],
+   "answer": 0,
+   "en": "Printing costs ten yen per sheet."
+  },
+  {
+   "id": "s-n3-l71-v13",
+   "word": "n3-l71-v13",
+   "q": "ことばを（　）する。",
+   "choices": [
+    "けんさく",
+    "とどけさき",
+    "しゅうしょくさき",
+    "げんご"
+   ],
+   "answer": 0,
+   "en": "けんさく (kensaku) — looking up (e.g. a word in a dictionary); search (e.g. on the Internet); retrieval (of information)"
+  },
+  {
+   "id": "s-n3-l71-v14",
+   "word": "n3-l71-v14",
+   "q": "メールを（　）する。",
+   "choices": [
+    "そうしん",
+    "にゅうじょう",
+    "ひがい",
+    "ちんぎん"
+   ],
+   "answer": 0,
+   "en": "そうしん (soushin) — transmission; sending"
+  },
+  {
+   "id": "s-n3-l71-v15",
+   "word": "n3-l71-v15",
+   "q": "メールを（　）する。",
+   "choices": [
+    "じゅしん",
+    "じょうだん",
+    "こくさいこうりゅう",
+    "ちかみち"
+   ],
+   "answer": 0,
+   "en": "じゅしん (jushin) — receiving (a message, letter, email, etc.); reception (radio, TV, etc.)"
+  },
+  {
+   "id": "s-n3-l71-v16",
+   "word": "n3-l71-v16",
+   "q": "みじかい（　）をみる。",
+   "choices": [
+    "どうが",
+    "しはつ",
+    "ぶんかさい",
+    "ろうじん"
+   ],
+   "answer": 0,
+   "en": "どうが (douga) — video (esp. digital); video clip; clip"
+  },
+  {
+   "id": "s-n3-l71-v17",
+   "word": "n3-l71-v17",
+   "q": "（　）をほぞんする。",
+   "choices": [
+    "がぞう",
+    "しんさつ",
+    "げいじゅつ",
+    "ちょうない"
+   ],
+   "answer": 0,
+   "en": "がぞう (gazou) — image; picture; portrait"
+  },
+  {
+   "id": "s-n3-l71-v18",
+   "word": "n3-l71-v18",
+   "q": "ふるい（　）でとる。",
+   "choices": [
+    "しゃしんき",
+    "まちあわせ",
+    "しょうしか",
+    "いっぽう"
+   ],
+   "answer": 0,
+   "en": "しゃしんき (shashinki) — (photographic) camera"
+  },
+  {
+   "id": "s-n3-l71-v19",
+   "word": "n3-l71-v19",
+   "q": "（　）をまもるためパスワードをかえる。",
+   "choices": [
+    "こじんじょうほう",
+    "せいねんがっぴ",
+    "けっか",
+    "そだちざかり"
+   ],
+   "answer": 0,
+   "en": "こじんじょうほう (kojinjouhou) — personal information"
+  },
+  {
+   "id": "s-n3-l71-v20",
+   "word": "n3-l71-v20",
+   "q": "こじんじょうほうをまもるため（　）をかえる。",
+   "choices": [
+    "パスワード",
+    "けつあつ",
+    "ぎろん",
+    "せんぽう"
+   ],
+   "answer": 0,
+   "en": "パスワード (pasuwaado) — password"
+  },
+  {
+   "id": "s-n3-l71-v21",
+   "word": "n3-l71-v21",
+   "q": "とくべつな（　）をにゅうりょくする。",
+   "choices": [
+    "きごう",
+    "ふうけいが",
+    "きょうか",
+    "とうばん"
+   ],
+   "answer": 0,
+   "en": "きごう (kigou) — sign; symbol; mark"
+  },
+  {
+   "id": "s-n3-l71-v22",
+   "word": "n3-l71-v22",
+   "q": "このきしゅにも（　）する。",
+   "choices": [
+    "たいおう",
+    "てにもつ",
+    "きゅうじん",
+    "さくしゃ"
+   ],
+   "answer": 0,
+   "en": "たいおう (taiou) — correspondence (to); equivalence"
+  },
+  {
+   "id": "s-n3-l71-v23",
+   "word": "n3-l71-v23",
+   "q": "きかいは（　）にうごく。",
+   "choices": [
+    "せいじょう",
+    "にがて",
+    "しんぱいしょう",
+    "ひんこん"
+   ],
+   "answer": 0,
+   "en": "せいじょう (seijou) — normal; regular"
+  },
+  {
+   "id": "s-n3-l71-v24",
+   "word": "n3-l71-v24",
+   "q": "（　）でほぞんされるから、まいかいボタンをおさないですむ。",
+   "choices": [
+    "じどう",
+    "てんじょう",
+    "かいさん",
+    "こうろん"
+   ],
+   "answer": 0,
+   "en": "It saves automatically, so you don't need to press a button each time."
+  },
+  {
+   "id": "s-n3-l71-v25",
+   "word": "n3-l71-v25",
+   "q": "（　）にほぞんされる。",
+   "choices": [
+    "じどうてき",
+    "こうてき",
+    "ほんき",
+    "おとく"
+   ],
+   "answer": 0,
+   "en": "じどうてき (jidouteki) — automatic"
+  },
+  {
+   "id": "s-n3-l71-v26",
+   "word": "n3-l71-v26",
+   "q": "ポケットから（　）をだす。",
+   "choices": [
+    "スマホ",
+    "たね",
+    "ひなんじょ",
+    "しる"
+   ],
+   "answer": 0,
+   "en": "スマホ (sumaho) — smartphone; smart phone"
+  },
+  {
+   "id": "s-n3-l71-v27",
+   "word": "n3-l71-v27",
+   "q": "（　）でちずをみる。",
+   "choices": [
+    "スマートフォン",
+    "おどろき",
+    "ひふ",
+    "えんしゅつ"
+   ],
+   "answer": 0,
+   "en": "スマートフォン (sumaatofon) — smartphone; smart phone"
+  },
+  {
+   "id": "s-n3-l71-v28",
+   "word": "n3-l71-v28",
+   "q": "（　）ででんわする。",
+   "choices": [
+    "けいたいでんわ",
+    "かんごし",
+    "せんろ",
+    "しゃしんか"
+   ],
+   "answer": 0,
+   "en": "けいたいでんわ (keitaidenwa) — mobile phone; cell phone"
+  },
+  {
+   "id": "s-n3-l71-v29",
+   "word": "n3-l71-v29",
+   "q": "（　）のじょうほうがぜんぶただしいとはかぎらない。",
+   "choices": [
+    "ネット",
+    "はいたつ",
+    "はんせい",
+    "ひとりっこ"
+   ],
+   "answer": 0,
+   "en": "Not everything online is necessarily true."
+  },
+  {
+   "id": "s-n3-l71-v30",
+   "word": "n3-l71-v30",
+   "q": "こうしき（　）をひらく。",
+   "choices": [
+    "サイト",
+    "すうじつ",
+    "インタビュー",
+    "おやつ"
+   ],
+   "answer": 0,
+   "en": "サイト (saito) — site"
+  },
+  {
+   "id": "s-n3-l71-v31",
+   "word": "n3-l71-v31",
+   "q": "かいしゃの（　）をみる。",
+   "choices": [
+    "ホームページ",
+    "しょくいん",
+    "しょうてんがい",
+    "しゃっきん"
+   ],
+   "answer": 0,
+   "en": "ホームページ (hoomupeeji) — home page (of a website or browser); homepage"
+  },
+  {
+   "id": "s-n3-l71-v32",
+   "word": "n3-l71-v32",
+   "q": "メールの（　）をかく。",
+   "choices": [
+    "アドレス",
+    "そうぞう",
+    "こころ",
+    "しょどう"
+   ],
+   "answer": 0,
+   "en": "アドレス (adoresu) — address"
+  },
+  {
+   "id": "s-n3-l71-v33",
+   "word": "n3-l71-v33",
+   "q": "（　）にファイルをいれる。",
+   "choices": [
+    "フォルダ",
+    "めいさく",
+    "しげんごみ",
+    "きょうそう"
+   ],
+   "answer": 0,
+   "en": "フォルダ (foruda) — folder"
+  },
+  {
+   "id": "s-n3-l71-v34",
+   "word": "n3-l71-v34",
+   "q": "この（　）はひらくごとにしゃしんがかわる。",
+   "choices": [
+    "アプリ",
+    "ちょうない",
+    "ぞうきん",
+    "せいちょうき"
+   ],
+   "answer": 0,
+   "en": "This app shows a different photo each time you open it."
+  },
+  {
+   "id": "s-n3-l71-v35",
+   "word": "n3-l71-v35",
+   "q": "あたらしい（　）をどうにゅうする。",
+   "choices": [
+    "システム",
+    "せいふ",
+    "かいが",
+    "くらし"
+   ],
+   "answer": 0,
+   "en": "システム (shisutemu) — system"
+  },
+  {
+   "id": "s-n3-l71-v36",
+   "word": "n3-l71-v36",
+   "q": "（　）をかいてうごかす。",
+   "choices": [
+    "プログラム",
+    "しちょうしゃ",
+    "こくさいこうりゅう",
+    "かんせん"
+   ],
+   "answer": 0,
+   "en": "プログラム (puroguramu) — program (of events, music, etc.); programme"
+  },
+  {
+   "id": "s-n3-l71-v37",
+   "word": "n3-l71-v37",
+   "q": "（　）をこうしんする。",
+   "choices": [
+    "ソフトウェア",
+    "ごがく",
+    "いちりゅう",
+    "せんでん"
+   ],
+   "answer": 0,
+   "en": "ソフトウェア (sofutouea) — software"
+  },
+  {
+   "id": "s-n3-l71-v38",
+   "word": "n3-l71-v38",
+   "q": "（　）でもじをうつ。",
+   "choices": [
+    "キーボード",
+    "しょくひ",
+    "うる",
+    "しゃざい"
+   ],
+   "answer": 0,
+   "en": "キーボード (kiiboodo) — keyboard (of a computer, typewriter, etc.)"
+  },
+  {
+   "id": "s-n3-l71-v39",
+   "word": "n3-l71-v39",
+   "q": "（　）とけいをつかう。",
+   "choices": [
+    "デジタル",
+    "たいそう",
+    "そうおん",
+    "たいわ"
+   ],
+   "answer": 0,
+   "en": "デジタル (dejitaru) — digital"
+  },
+  {
+   "id": "s-n3-l71-v40",
+   "word": "n3-l71-v40",
+   "q": "しりょうを（　）する。",
+   "choices": [
+    "ダウンロード",
+    "ちょうき",
+    "きり",
+    "がいしょく"
+   ],
+   "answer": 0,
+   "en": "ダウンロード (daunroodo) — download"
+  },
+  {
+   "id": "s-n3-l71-v41",
+   "word": "n3-l71-v41",
+   "q": "（　）でじゅぎょうをうける。",
+   "choices": [
+    "オンライン",
+    "じまん",
+    "かんじょう",
+    "せいか"
+   ],
+   "answer": 0,
+   "en": "オンライン (onrain) — online"
+  },
+  {
+   "id": "s-n3-l71-v42",
+   "word": "n3-l71-v42",
+   "q": "サイトに（　）する。",
+   "choices": [
+    "アクセス",
+    "ものがたり",
+    "ほご",
+    "こうしん"
+   ],
+   "answer": 0,
+   "en": "アクセス (akusesu) — access (to a place, esp. using public transport)"
+  },
+  {
+   "id": "s-n3-l71-v43",
+   "word": "n3-l71-v43",
+   "q": "きかいの（　）をまなぶ。",
+   "choices": [
+    "つかいかた",
+    "しゅうしょくかつどう",
+    "しょくちゅうどく",
+    "さんかしゃ"
+   ],
+   "answer": 0,
+   "en": "つかいかた (tsukaikata) — way of using (something); way to use; how to use"
+  },
+  {
+   "id": "s-n3-l71-v44",
+   "word": "n3-l71-v44",
+   "q": "どうぐをていねいに（　）。",
+   "choices": [
+    "あつかう",
+    "あせる",
+    "こむ",
+    "ちらかる"
+   ],
+   "answer": 0,
+   "en": "あつかう (atsukau) — to deal with (a person); to treat; to handle"
+  },
+  {
+   "id": "s-n3-l71-v45",
+   "word": "n3-l71-v45",
+   "q": "でんせんを（　）。",
+   "choices": [
+    "つなぐ",
+    "はなれる",
+    "いいかえる",
+    "おうじる"
+   ],
+   "answer": 0,
+   "en": "つなぐ (tsunagu) — to connect; to link together"
+  },
+  {
+   "id": "s-n3-l71-v46",
+   "word": "n3-l71-v46",
+   "q": "でんちのために（　）をつかう。",
+   "choices": [
+    "じゅうでんき",
+    "にってい",
+    "たね",
+    "じじつ"
+   ],
+   "answer": 0,
+   "en": "じゅうでんき (juudenki) — (battery) charger; AC adapter"
+  },
+  {
+   "id": "s-n3-l71-v47",
+   "word": "n3-l71-v47",
+   "q": "（　）でぶんしょうをつくる。",
+   "choices": [
+    "じんこうちのう",
+    "ほね",
+    "おせん",
+    "あそび"
+   ],
+   "answer": 0,
+   "en": "じんこうちのう (jinkouchinou) — artificial intelligence; AI"
+  },
+  {
+   "id": "s-n3-l71-v48",
+   "word": "n3-l71-v48",
+   "q": "アプリの（　）がふえる。",
+   "choices": [
+    "りようしゃ",
+    "かたがた",
+    "いそぎ",
+    "きょうふ"
+   ],
+   "answer": 0,
+   "en": "りようしゃ (riyousha) — user; end-user; consumer"
+  },
+  {
+   "id": "s-n3-l71-v49",
+   "word": "n3-l71-v49",
+   "q": "ばんぐみを（　）する。",
+   "choices": [
+    "ろくが",
+    "とうけい",
+    "あらし",
+    "げっきゅう"
+   ],
+   "answer": 0,
+   "en": "ろくが (rokuga) — (video) recording"
+  },
+  {
+   "id": "s-n3-l71-v50",
+   "word": "n3-l71-v50",
+   "q": "とけいの（　）をこうかんする。",
+   "choices": [
+    "かんでんち",
+    "はきけ",
+    "かつどう",
+    "かだい"
+   ],
+   "answer": 0,
+   "en": "かんでんち (kandenchi) — dry cell battery"
+  },
+  {
+   "id": "s-n3-l71-v51",
+   "word": "n3-l71-v51",
+   "q": "きろくを（　）する。",
+   "choices": [
+    "しょうきょ",
+    "げいじゅつ",
+    "とざん",
+    "かがいかつどう"
+   ],
+   "answer": 0,
+   "en": "しょうきょ (shoukyo) — erasure; deletion; elimination"
+  },
+  {
+   "id": "s-n3-l71-v52",
+   "word": "n3-l71-v52",
+   "q": "おんがくを（　）する。",
+   "choices": [
+    "さいせい",
+    "じょうけん",
+    "しんこん",
+    "おさななじみ"
+   ],
+   "answer": 0,
+   "en": "さいせい (saisei) — restoration to life; coming to life again; resuscitation"
+  },
+  {
+   "id": "s-n3-l71-v53",
+   "word": "n3-l71-v53",
+   "q": "データを（　）。",
+   "choices": [
+    "よみこむ",
+    "しめす",
+    "のりこえる",
+    "なおす"
+   ],
+   "answer": 0,
+   "en": "よみこむ (yomikomu) — to read thoroughly; to read repeatedly"
+  },
+  {
+   "id": "s-n3-l71-v54",
+   "word": "n3-l71-v54",
+   "q": "でんわの（　）がこむ。",
+   "choices": [
+    "かいせん",
+    "かんさつ",
+    "さぎ",
+    "ひつようせい"
+   ],
+   "answer": 0,
+   "en": "かいせん (kaisen) — circuit; line"
+  },
+  {
+   "id": "s-n3-l71-v55",
+   "word": "n3-l71-v55",
+   "q": "こしょうして（　）をはらう。",
+   "choices": [
+    "しゅうりだい",
+    "ばめん",
+    "しなぎれ",
+    "こうぶつ"
+   ],
+   "answer": 0,
+   "en": "しゅうりだい (shuuridai) — cost of repairs"
+  },
+  {
+   "id": "s-n3-l71-v56",
+   "word": "n3-l71-v56",
+   "q": "（　）のけいたいをかう。",
+   "choices": [
+    "さいしんがた",
+    "じゅんい",
+    "しょうどく",
+    "いのち"
+   ],
+   "answer": 0,
+   "en": "さいしんがた (saishingata) — latest model; newest model; latest type"
+  },
+  {
+   "id": "s-n3-l71-v57",
+   "word": "n3-l71-v57",
+   "q": "えいぞうの（　）がよい。",
+   "choices": [
+    "がしつ",
+    "たより",
+    "げしゃ",
+    "はっそう"
+   ],
+   "answer": 0,
+   "en": "がしつ (gashitsu) — image quality (film, video, etc.)"
+  },
+  {
+   "id": "s-n3-l71-v58",
+   "word": "n3-l71-v58",
+   "q": "メールを（　）する。",
+   "choices": [
+    "てんそう",
+    "ゆだん",
+    "ばんごうふだ",
+    "ずつう"
+   ],
+   "answer": 0,
+   "en": "てんそう (tensou) — transfer (of a call, patient, etc.); forwarding (a letter, email, etc.); redirection"
+  },
+  {
+   "id": "s-n3-l71-v59",
+   "word": "n3-l71-v59",
+   "q": "どうぐの（　）をしる。",
+   "choices": [
+    "べんりさ",
+    "はっしゃ",
+    "しょうてんがい",
+    "みだし"
+   ],
+   "answer": 0,
+   "en": "べんりさ (benrisa) — convenience; handiness; usefulness"
+  },
+  {
+   "id": "s-n3-l71-v60",
+   "word": "n3-l71-v60",
+   "q": "おとがおおきすぎたら、（　）をさげればいいだけだ。",
+   "choices": [
+    "おんりょう",
+    "かおり",
+    "しりょく",
+    "ちいき"
+   ],
+   "answer": 0,
+   "en": "If it's too loud, just turn down the volume."
+  },
+  {
+   "id": "s-n3-l71-v61",
+   "word": "n3-l71-v61",
+   "q": "にっぽんごの（　）をする。",
+   "choices": [
+    "もじにゅうりょく",
+    "ちょうへん",
+    "しょうひ",
+    "らんおう"
+   ],
+   "answer": 0,
+   "en": "もじにゅうりょく (mojinyuuryoku) — text entry; character entry"
+  },
+  {
+   "id": "s-n3-l71-v62",
+   "word": "n3-l71-v62",
+   "q": "パソコンを（　）する。",
+   "choices": [
+    "さいきどう",
+    "とうふ",
+    "せたい",
+    "ひざ"
+   ],
+   "answer": 0,
+   "en": "さいきどう (saikidou) — restart; reboot"
+  }
+ ]
+}

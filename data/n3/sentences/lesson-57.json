@@ -1,0 +1,903 @@
+{
+ "lesson": 57,
+ "about": "Original fill-in-the-blank sentences, one per word. choices[answer] is right; shuffle when shown.",
+ "questions": [
+  {
+   "id": "s-n3-l57-v1",
+   "word": "n3-l57-v1",
+   "q": "（　）をとおしててんきがよかった。",
+   "choices": [
+    "たび",
+    "しゅうへん",
+    "よそく",
+    "ファン"
+   ],
+   "answer": 0,
+   "en": "The weather was good throughout the trip."
+  },
+  {
+   "id": "s-n3-l57-v2",
+   "word": "n3-l57-v2",
+   "q": "なつをとおして（　）きゃくがおおい。",
+   "choices": [
+    "かんこう",
+    "ちい",
+    "ちゅうもく",
+    "みらい"
+   ],
+   "answer": 0,
+   "en": "There are many visitors all summer long."
+  },
+  {
+   "id": "s-n3-l57-v3",
+   "word": "n3-l57-v3",
+   "q": "にんきの（　）をたずねる。",
+   "choices": [
+    "かんこうち",
+    "しゅうしょくかつどう",
+    "きゅうきゅう",
+    "きのこ"
+   ],
+   "answer": 0,
+   "en": "かんこうち (kankouchi) — tourist attraction; sight-seeing area"
+  },
+  {
+   "id": "s-n3-l57-v4",
+   "word": "n3-l57-v4",
+   "q": "さくらの（　）ではなをけんぶつする。",
+   "choices": [
+    "めいしょ",
+    "ちい",
+    "じょうたい",
+    "ていえん"
+   ],
+   "answer": 0,
+   "en": "めいしょ (meisho) — famous place; noted place; place of (scenic or historical) interest"
+  },
+  {
+   "id": "s-n3-l57-v5",
+   "word": "n3-l57-v5",
+   "q": "さくらのめいしょではなを（　）する。",
+   "choices": [
+    "けんぶつ",
+    "ていねいご",
+    "しゅつりょく",
+    "でんごん"
+   ],
+   "answer": 0,
+   "en": "けんぶつ (kenbutsu) — sightseeing; watching; viewing"
+  },
+  {
+   "id": "s-n3-l57-v6",
+   "word": "n3-l57-v6",
+   "q": "（　）につく。",
+   "choices": [
+    "もくてきち",
+    "はつでんしょ",
+    "えがお",
+    "むかえ"
+   ],
+   "answer": 0,
+   "en": "もくてきち (mokutekichi) — destination (one is heading towards); goal"
+  },
+  {
+   "id": "s-n3-l57-v7",
+   "word": "n3-l57-v7",
+   "q": "ちずで（　）をきめる。",
+   "choices": [
+    "いきさき",
+    "せたい",
+    "ぶんたん",
+    "じゅうでんき"
+   ],
+   "answer": 0,
+   "en": "いきさき (ikisaki) — destination"
+  },
+  {
+   "id": "s-n3-l57-v8",
+   "word": "n3-l57-v8",
+   "q": "（　）をりょこうする。",
+   "choices": [
+    "こくない",
+    "どうか",
+    "じなん",
+    "しつぎょう"
+   ],
+   "answer": 0,
+   "en": "こくない (kokunai) — within the country; inside the county; domestic"
+  },
+  {
+   "id": "s-n3-l57-v9",
+   "word": "n3-l57-v9",
+   "q": "（　）のかんこうきゃくがおおい。",
+   "choices": [
+    "がいこくじん",
+    "こうない",
+    "ちゅうしょく",
+    "しゅざい"
+   ],
+   "answer": 0,
+   "en": "がいこくじん (gaikokujin) — foreigner; foreign citizen; foreign national"
+  },
+  {
+   "id": "s-n3-l57-v10",
+   "word": "n3-l57-v10",
+   "q": "がいこくじんの（　）がおおい。",
+   "choices": [
+    "かんこうきゃく",
+    "けんり",
+    "すいどうすい",
+    "いっしょ"
+   ],
+   "answer": 0,
+   "en": "かんこうきゃく (kankoukyaku) — tourist"
+  },
+  {
+   "id": "s-n3-l57-v11",
+   "word": "n3-l57-v11",
+   "q": "（　）をかくにんしたうえでへんじをします。",
+   "choices": [
+    "にってい",
+    "じゅんばん",
+    "きゅうそく",
+    "ゆうじん"
+   ],
+   "answer": 0,
+   "en": "I'll reply after checking the schedule."
+  },
+  {
+   "id": "s-n3-l57-v12",
+   "word": "n3-l57-v12",
+   "q": "まいしゅう（　）をみなおすことにしている。",
+   "choices": [
+    "けいかく",
+    "さっきょく",
+    "ぼうえき",
+    "はつげん"
+   ],
+   "answer": 0,
+   "en": "I review my plans every week as a rule."
+  },
+  {
+   "id": "s-n3-l57-v13",
+   "word": "n3-l57-v13",
+   "q": "しゅっぱつの（　）をする。",
+   "choices": [
+    "てつづき",
+    "きりょく",
+    "よさん",
+    "ちらし"
+   ],
+   "answer": 0,
+   "en": "てつづき (tetsuzuki) — procedure; process; proceedings"
+  },
+  {
+   "id": "s-n3-l57-v14",
+   "word": "n3-l57-v14",
+   "q": "（　）のツアーにもうしこむ。",
+   "choices": [
+    "りょこうがいしゃ",
+    "やくしょ",
+    "けんこうしんだん",
+    "じかんたい"
+   ],
+   "answer": 0,
+   "en": "りょこうがいしゃ (ryokougaisha) — travel agent; travel agency"
+  },
+  {
+   "id": "s-n3-l57-v15",
+   "word": "n3-l57-v15",
+   "q": "りょこうがいしゃの（　）にもうしこむ。",
+   "choices": [
+    "ツアー",
+    "しょくひ",
+    "ごうう",
+    "ひんしつ"
+   ],
+   "answer": 0,
+   "en": "ツアー (tsuaa) — tour"
+  },
+  {
+   "id": "s-n3-l57-v16",
+   "word": "n3-l57-v16",
+   "q": "（　）でりょこうする。",
+   "choices": [
+    "だんたい",
+    "じぎょう",
+    "よろこび",
+    "ごがく"
+   ],
+   "answer": 0,
+   "en": "だんたい (dantai) — group; party; team"
+  },
+  {
+   "id": "s-n3-l57-v17",
+   "word": "n3-l57-v17",
+   "q": "（　）にいちしゅうかんたいざいする。",
+   "choices": [
+    "げんち",
+    "えんそう",
+    "ごかい",
+    "どうきゅうせい"
+   ],
+   "answer": 0,
+   "en": "げんち (genchi) — actual place; actual location; the spot"
+  },
+  {
+   "id": "s-n3-l57-v18",
+   "word": "n3-l57-v18",
+   "q": "げんちにいちしゅうかん（　）する。",
+   "choices": [
+    "たいざい",
+    "げんば",
+    "しょうぎょう",
+    "いちば"
+   ],
+   "answer": 0,
+   "en": "たいざい (taizai) — stay; sojourn"
+  },
+  {
+   "id": "s-n3-l57-v19",
+   "word": "n3-l57-v19",
+   "q": "ホテルに（　）する。",
+   "choices": [
+    "しゅくはく",
+    "そんけいご",
+    "きんりん",
+    "うんてんめんきょ"
+   ],
+   "answer": 0,
+   "en": "しゅくはく (shukuhaku) — accommodation; lodging"
+  },
+  {
+   "id": "s-n3-l57-v20",
+   "word": "n3-l57-v20",
+   "q": "（　）がやすいみんしゅくをさがす。",
+   "choices": [
+    "しゅくはくひ",
+    "えんげき",
+    "はっしゃ",
+    "のらねこ"
+   ],
+   "answer": 0,
+   "en": "しゅくはくひ (shukuhakuhi) — hotel charge; lodging expense"
+  },
+  {
+   "id": "s-n3-l57-v21",
+   "word": "n3-l57-v21",
+   "q": "しゅくはくひがやすい（　）をさがす。",
+   "choices": [
+    "みんしゅく",
+    "けっていけん",
+    "かいけい",
+    "やくそくごと"
+   ],
+   "answer": 0,
+   "en": "みんしゅく (minshuku) — guest house; private home providing lodging for travelers; bed and breakfast"
+  },
+  {
+   "id": "s-n3-l57-v22",
+   "word": "n3-l57-v22",
+   "q": "（　）のねだんはきせつによってちがう。",
+   "choices": [
+    "やど",
+    "みどころ",
+    "のりかえ",
+    "どりょく"
+   ],
+   "answer": 0,
+   "en": "Room rates differ by season."
+  },
+  {
+   "id": "s-n3-l57-v23",
+   "word": "n3-l57-v23",
+   "q": "ひとりぶんの（　）をはらう。",
+   "choices": [
+    "へやだい",
+    "はつでん",
+    "こきゃく",
+    "ちちおや"
+   ],
+   "answer": 0,
+   "en": "へやだい (heyadai) — room rent"
+  },
+  {
+   "id": "s-n3-l57-v24",
+   "word": "n3-l57-v24",
+   "q": "おんせんに（　）する。",
+   "choices": [
+    "いっぱく",
+    "こうない",
+    "あせ",
+    "ちょうせい"
+   ],
+   "answer": 0,
+   "en": "いっぱく (ippaku) — (staying) one night; overnight stay"
+  },
+  {
+   "id": "s-n3-l57-v25",
+   "word": "n3-l57-v25",
+   "q": "おなじやどに（　）する。",
+   "choices": [
+    "れんぱく",
+    "こくさいこうりゅう",
+    "なかよし",
+    "かいそう"
+   ],
+   "answer": 0,
+   "en": "れんぱく (renpaku) — staying for two or more nights in a row (e.g. at a hotel)"
+  },
+  {
+   "id": "s-n3-l57-v26",
+   "word": "n3-l57-v26",
+   "q": "えきの（　）でちずをもらう。",
+   "choices": [
+    "あんないじょ",
+    "ベランダ",
+    "けんちく",
+    "よほう"
+   ],
+   "answer": 0,
+   "en": "あんないじょ (annaijo) — information desk"
+  },
+  {
+   "id": "s-n3-l57-v27",
+   "word": "n3-l57-v27",
+   "q": "りょこうの（　）にしゃしんをとる。",
+   "choices": [
+    "きねん",
+    "じじょ",
+    "かんげい",
+    "しんじん"
+   ],
+   "answer": 0,
+   "en": "きねん (kinen) — commemoration; celebration; remembrance"
+  },
+  {
+   "id": "s-n3-l57-v28",
+   "word": "n3-l57-v28",
+   "q": "（　）をかってかえる。",
+   "choices": [
+    "きねんひん",
+    "やっきょく",
+    "まちあわせ",
+    "こむぎこ"
+   ],
+   "answer": 0,
+   "en": "きねんひん (kinenhin) — souvenir; memento"
+  },
+  {
+   "id": "s-n3-l57-v29",
+   "word": "n3-l57-v29",
+   "q": "まちの（　）をたべる。",
+   "choices": [
+    "めいぶつ",
+    "ちょくつう",
+    "たんご",
+    "ルール"
+   ],
+   "answer": 0,
+   "en": "めいぶつ (meibutsu) — famous product; special product; speciality"
+  },
+  {
+   "id": "s-n3-l57-v30",
+   "word": "n3-l57-v30",
+   "q": "やまの（　）をたのしむ。",
+   "choices": [
+    "ふうけい",
+    "けんこうしんだん",
+    "ぎょうむ",
+    "ばんごうふだ"
+   ],
+   "answer": 0,
+   "en": "ふうけい (fuukei) — scenery; scene; landscape"
+  },
+  {
+   "id": "s-n3-l57-v31",
+   "word": "n3-l57-v31",
+   "q": "（　）のきしをあるく。",
+   "choices": [
+    "みずうみ",
+    "こめつぶ",
+    "なまり",
+    "よそう"
+   ],
+   "answer": 0,
+   "en": "みずうみ (mizuumi) — lake"
+  },
+  {
+   "id": "s-n3-l57-v32",
+   "word": "n3-l57-v32",
+   "q": "みずうみの（　）をあるく。",
+   "choices": [
+    "きし",
+    "しゅっきん",
+    "きしゃかいけん",
+    "とうあん"
+   ],
+   "answer": 0,
+   "en": "きし (kishi) — bank; coast; shore"
+  },
+  {
+   "id": "s-n3-l57-v33",
+   "word": "n3-l57-v33",
+   "q": "ぶかい（　）をわたる。",
+   "choices": [
+    "たに",
+    "かだい",
+    "ひなん",
+    "ひとびと"
+   ],
+   "answer": 0,
+   "en": "たに (tani) — valley; ravine; gorge"
+  },
+  {
+   "id": "s-n3-l57-v34",
+   "word": "n3-l57-v34",
+   "q": "（　）からしたをみる。",
+   "choices": [
+    "さんちょう",
+    "にほんじん",
+    "せいきゅう",
+    "きゅうじん"
+   ],
+   "answer": 0,
+   "en": "さんちょう (sanchou) — summit (of a mountain)"
+  },
+  {
+   "id": "s-n3-l57-v35",
+   "word": "n3-l57-v35",
+   "q": "（　）でしまへわたる。",
+   "choices": [
+    "そらのびん",
+    "おかまいなく",
+    "しょうらいのゆめ",
+    "おさきにしつれいします"
+   ],
+   "answer": 0,
+   "en": "そらのびん (soranobin) — flight (plane)"
+  },
+  {
+   "id": "s-n3-l57-v36",
+   "word": "n3-l57-v36",
+   "q": "かいがいへは（　）にのる。",
+   "choices": [
+    "こくさいせん",
+    "けんちく",
+    "ちちおや",
+    "ちじょう"
+   ],
+   "answer": 0,
+   "en": "こくさいせん (kokusaisen) — international air route"
+  },
+  {
+   "id": "s-n3-l57-v37",
+   "word": "n3-l57-v37",
+   "q": "にっぽんのなかを（　）でいどうする。",
+   "choices": [
+    "こくないせん",
+    "しゃざい",
+    "ひび",
+    "しげん"
+   ],
+   "answer": 0,
+   "en": "こくないせん (kokunaisen) — domestic air route; domestic airline (company)"
+  },
+  {
+   "id": "s-n3-l57-v38",
+   "word": "n3-l57-v38",
+   "q": "にっぽんを（　）する。",
+   "choices": [
+    "しゅっこく",
+    "きょうちょう",
+    "あんき",
+    "てんいん"
+   ],
+   "answer": 0,
+   "en": "しゅっこく (shukkoku) — departure from a country; leaving a country"
+  },
+  {
+   "id": "s-n3-l57-v39",
+   "word": "n3-l57-v39",
+   "q": "がいこくに（　）する。",
+   "choices": [
+    "にゅうこく",
+    "ねあげ",
+    "さんぎょう",
+    "はっそう"
+   ],
+   "answer": 0,
+   "en": "にゅうこく (nyuukoku) — entry into a country"
+  },
+  {
+   "id": "s-n3-l57-v40",
+   "word": "n3-l57-v40",
+   "q": "（　）でにもつをみせる。",
+   "choices": [
+    "ぜいかん",
+    "ちょくつう",
+    "しょくば",
+    "せいとう"
+   ],
+   "answer": 0,
+   "en": "ぜいかん (zeikan) — customs; customs house"
+  },
+  {
+   "id": "s-n3-l57-v41",
+   "word": "n3-l57-v41",
+   "q": "ひこうきに（　）する。",
+   "choices": [
+    "とうじょう",
+    "ふうふ",
+    "かいせつ",
+    "こうじ"
+   ],
+   "answer": 0,
+   "en": "とうじょう (toujou) — embarkation; boarding (a ship or aircraft)"
+  },
+  {
+   "id": "s-n3-l57-v42",
+   "word": "n3-l57-v42",
+   "q": "ゲートで（　）をみせる。",
+   "choices": [
+    "とうじょうけん",
+    "いそぎ",
+    "ぼうはん",
+    "のうりょく"
+   ],
+   "answer": 0,
+   "en": "とうじょうけん (toujouken) — boarding pass; boarding ticket"
+  },
+  {
+   "id": "s-n3-l57-v43",
+   "word": "n3-l57-v43",
+   "q": "（　）をあずける。",
+   "choices": [
+    "てにもつ",
+    "やくざいし",
+    "じっか",
+    "そうたい"
+   ],
+   "answer": 0,
+   "en": "てにもつ (tenimotsu) — hand luggage; hand baggage"
+  },
+  {
+   "id": "s-n3-l57-v44",
+   "word": "n3-l57-v44",
+   "q": "（　）にふくをつめる。",
+   "choices": [
+    "スーツケース",
+    "がめん",
+    "しゅうかんし",
+    "みうち"
+   ],
+   "answer": 0,
+   "en": "スーツケース (suutsukeesu) — suitcase"
+  },
+  {
+   "id": "s-n3-l57-v45",
+   "word": "n3-l57-v45",
+   "q": "えんをドルに（　）する。",
+   "choices": [
+    "りょうがえ",
+    "けんじょうご",
+    "しなぎれ",
+    "すいどうすい"
+   ],
+   "answer": 0,
+   "en": "りょうがえ (ryougae) — change; money exchange"
+  },
+  {
+   "id": "s-n3-l57-v46",
+   "word": "n3-l57-v46",
+   "q": "（　）をたいしかんでしんせいする。",
+   "choices": [
+    "りょけん",
+    "そくほう",
+    "ぎょかいるい",
+    "めいわくこうい"
+   ],
+   "answer": 0,
+   "en": "りょけん (ryoken) — passport"
+  },
+  {
+   "id": "s-n3-l57-v47",
+   "word": "n3-l57-v47",
+   "q": "いきだけの（　）きっぷだ。",
+   "choices": [
+    "かたみち",
+    "うすあじ",
+    "きゅうじん",
+    "はいたつ"
+   ],
+   "answer": 0,
+   "en": "かたみち (katamichi) — one-way (trip)"
+  },
+  {
+   "id": "s-n3-l57-v48",
+   "word": "n3-l57-v48",
+   "q": "いきかえりの（　）きっぷをかう。",
+   "choices": [
+    "おうふく",
+    "かつどう",
+    "じっし",
+    "わふく"
+   ],
+   "answer": 0,
+   "en": "おうふく (oufuku) — making a round trip; going and returning; coming and going"
+  },
+  {
+   "id": "s-n3-l57-v49",
+   "word": "n3-l57-v49",
+   "q": "おおさか（　）できょうとへいく。",
+   "choices": [
+    "けいゆ",
+    "ゆうしょうしゃ",
+    "たいおん",
+    "じんこうちのう"
+   ],
+   "answer": 0,
+   "en": "けいゆ (keiyu) — going through; going via; going by way of"
+  },
+  {
+   "id": "s-n3-l57-v50",
+   "word": "n3-l57-v50",
+   "q": "でんしゃで（　）する。",
+   "choices": [
+    "いどう",
+    "ひやあせ",
+    "りようしゃ",
+    "しげんごみ"
+   ],
+   "answer": 0,
+   "en": "いどう (idou) — movement; transfer; migration"
+  },
+  {
+   "id": "s-n3-l57-v51",
+   "word": "n3-l57-v51",
+   "q": "じぶんのくにへ（　）する。",
+   "choices": [
+    "きこく",
+    "しょうひぜい",
+    "てすうりょう",
+    "ゆだん"
+   ],
+   "answer": 0,
+   "en": "きこく (kikoku) — return to one's country"
+  },
+  {
+   "id": "s-n3-l57-v52",
+   "word": "n3-l57-v52",
+   "q": "おぼんにじっかへ（　）する。",
+   "choices": [
+    "きせい",
+    "とどけさき",
+    "やっきょく",
+    "けいやく"
+   ],
+   "answer": 0,
+   "en": "きせい (kisei) — homecoming; returning home"
+  },
+  {
+   "id": "s-n3-l57-v53",
+   "word": "n3-l57-v53",
+   "q": "なつの（　）をとる。",
+   "choices": [
+    "きゅうか",
+    "しんじん",
+    "ふどうさん",
+    "ずつう"
+   ],
+   "answer": 0,
+   "en": "きゅうか (kyuuka) — holiday; vacation; day off"
+  },
+  {
+   "id": "s-n3-l57-v54",
+   "word": "n3-l57-v54",
+   "q": "とまらず（　）でいく。",
+   "choices": [
+    "ひがえり",
+    "しぜんほご",
+    "めんせつかん",
+    "こくご"
+   ],
+   "answer": 0,
+   "en": "ひがえり (higaeri) — day trip"
+  },
+  {
+   "id": "s-n3-l57-v55",
+   "word": "n3-l57-v55",
+   "q": "りょこうの（　）をけいさんする。",
+   "choices": [
+    "ひよう",
+    "ようき",
+    "もうしで",
+    "ひてい"
+   ],
+   "answer": 0,
+   "en": "ひよう (hiyou) — cost; expense"
+  },
+  {
+   "id": "s-n3-l57-v56",
+   "word": "n3-l57-v56",
+   "q": "かいしゃが（　）をだす。",
+   "choices": [
+    "りょひ",
+    "だいじん",
+    "よろこび",
+    "ぶんかさい"
+   ],
+   "answer": 0,
+   "en": "りょひ (ryohi) — travel expenses"
+  },
+  {
+   "id": "s-n3-l57-v57",
+   "word": "n3-l57-v57",
+   "q": "しょくひは（　）にする。",
+   "choices": [
+    "わりかん",
+    "せんぱい",
+    "まちあわせ",
+    "せんきょ"
+   ],
+   "answer": 0,
+   "en": "わりかん (warikan) — splitting the bill (usu. evenly); splitting the check"
+  },
+  {
+   "id": "s-n3-l57-v58",
+   "word": "n3-l57-v58",
+   "q": "ふるいまちを（　）。",
+   "choices": [
+    "おとずれる",
+    "ひっこす",
+    "くるしむ",
+    "めざめる"
+   ],
+   "answer": 0,
+   "en": "おとずれる (otozureru) — to visit; to call on"
+  },
+  {
+   "id": "s-n3-l57-v59",
+   "word": "n3-l57-v59",
+   "q": "かのじょは（　）ことなくこたえた。",
+   "choices": [
+    "まよう",
+    "ためす",
+    "あげる",
+    "つきあう"
+   ],
+   "answer": 0,
+   "en": "She answered without hesitation."
+  },
+  {
+   "id": "s-n3-l57-v60",
+   "word": "n3-l57-v60",
+   "q": "かえりにみせに（　）。",
+   "choices": [
+    "たちよる",
+    "のりおくれる",
+    "このむ",
+    "みまもる"
+   ],
+   "answer": 0,
+   "en": "たちよる (tachiyoru) — to drop by; to stop by; to drop in"
+  },
+  {
+   "id": "s-n3-l57-v61",
+   "word": "n3-l57-v61",
+   "q": "かいじょうからのれんらくでは、（　）はきんしとのことだ。",
+   "choices": [
+    "さつえい",
+    "ひやあせ",
+    "しょうひぜい",
+    "めいわくこうい"
+   ],
+   "answer": 0,
+   "en": "The venue has informed us that photography is prohibited."
+  },
+  {
+   "id": "s-n3-l57-v62",
+   "word": "n3-l57-v62",
+   "q": "けしきに（　）する。",
+   "choices": [
+    "かんどう",
+    "かいさん",
+    "くんれん",
+    "ちょうへん"
+   ],
+   "answer": 0,
+   "en": "かんどう (kandou) — being deeply moved emotionally; excitement; passion"
+  },
+  {
+   "id": "s-n3-l57-v63",
+   "word": "n3-l57-v63",
+   "q": "しまを（　）する。",
+   "choices": [
+    "いっしゅう",
+    "こんちゅう",
+    "せいかつひ",
+    "こづかい"
+   ],
+   "answer": 0,
+   "en": "いっしゅう (isshuu) — one round; one circuit; one revolution"
+  },
+  {
+   "id": "s-n3-l57-v64",
+   "word": "n3-l57-v64",
+   "q": "（　）でかいをひろう。",
+   "choices": [
+    "うみべ",
+    "しょざいち",
+    "どうか",
+    "ようけん"
+   ],
+   "answer": 0,
+   "en": "うみべ (umibe) — beach; seashore; seaside"
+  },
+  {
+   "id": "s-n3-l57-v65",
+   "word": "n3-l57-v65",
+   "q": "すずしい（　）でなつをすごす。",
+   "choices": [
+    "ひしょち",
+    "しょほうせん",
+    "うんきゅう",
+    "こうげい"
+   ],
+   "answer": 0,
+   "en": "ひしょち (hishochi) — place that is cool in the summer; place one goes to escape the heat of summer; summer retreat"
+  },
+  {
+   "id": "s-n3-l57-v66",
+   "word": "n3-l57-v66",
+   "q": "あきに（　）をする。",
+   "choices": [
+    "とざん",
+    "としうえ",
+    "つきあい",
+    "ふどうさん"
+   ],
+   "answer": 0,
+   "en": "とざん (tozan) — mountain climbing; mountaineering; ascent of a mountain"
+  },
+  {
+   "id": "s-n3-l57-v67",
+   "word": "n3-l57-v67",
+   "q": "せまい（　）をあるく。",
+   "choices": [
+    "やまみち",
+    "けってん",
+    "かもく",
+    "さいかい"
+   ],
+   "answer": 0,
+   "en": "やまみち (yamamichi) — mountain road; mountain trail"
+  },
+  {
+   "id": "s-n3-l57-v68",
+   "word": "n3-l57-v68",
+   "q": "にしに（　）がしずむ。",
+   "choices": [
+    "ゆうひ",
+    "ひなんじょ",
+    "しゅうしょくさき",
+    "いんしょう"
+   ],
+   "answer": 0,
+   "en": "ゆうひ (yuuhi) — evening sun; setting sun"
+  },
+  {
+   "id": "s-n3-l57-v69",
+   "word": "n3-l57-v69",
+   "q": "このちほうの（　）はももだ。",
+   "choices": [
+    "めいさん",
+    "みどころ",
+    "けいたいでんわ",
+    "ゆうじょう"
+   ],
+   "answer": 0,
+   "en": "めいさん (meisan) — noted product; local specialty"
+  }
+ ]
+}

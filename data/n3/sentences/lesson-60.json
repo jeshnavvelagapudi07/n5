@@ -1,0 +1,1033 @@
+{
+ "lesson": 60,
+ "about": "Original fill-in-the-blank sentences, one per word. choices[answer] is right; shuffle when shown.",
+ "questions": [
+  {
+   "id": "s-n3-l60-v1",
+   "word": "n3-l60-v1",
+   "q": "（　）のじゅうみんとはなす。",
+   "choices": [
+    "きんりん",
+    "つかれ",
+    "まないた",
+    "かんとく"
+   ],
+   "answer": 0,
+   "en": "きんりん (kinrin) — neighbourhood; neighborhood; vicinity"
+  },
+  {
+   "id": "s-n3-l60-v2",
+   "word": "n3-l60-v2",
+   "q": "（　）をたいせつにする。",
+   "choices": [
+    "きんじょづきあい",
+    "けっこう",
+    "ちんぎん",
+    "きぶん"
+   ],
+   "answer": 0,
+   "en": "きんじょづきあい (kinjozukiai) — interaction with one's neighbors; relationship with one's neighbors"
+  },
+  {
+   "id": "s-n3-l60-v3",
+   "word": "n3-l60-v3",
+   "q": "（　）をまわる。",
+   "choices": [
+    "ちょうない",
+    "げんご",
+    "すな",
+    "じじょう"
+   ],
+   "answer": 0,
+   "en": "ちょうない (chounai) — neighborhood; neighbourhood; street"
+  },
+  {
+   "id": "s-n3-l60-v4",
+   "word": "n3-l60-v4",
+   "q": "（　）にさんかする。",
+   "choices": [
+    "ちょうないかい",
+    "ちゅうしゃ",
+    "しゃしょう",
+    "けっていけん"
+   ],
+   "answer": 0,
+   "en": "ちょうないかい (chounaikai) — neighborhood association; neighbourhood association"
+  },
+  {
+   "id": "s-n3-l60-v5",
+   "word": "n3-l60-v5",
+   "q": "ちいきの（　）にはいる。",
+   "choices": [
+    "じちかい",
+    "ほぞん",
+    "めした",
+    "きしゃかいけん"
+   ],
+   "answer": 0,
+   "en": "じちかい (jichikai) — neighborhood council; neighbourhood council; residents' association"
+  },
+  {
+   "id": "s-n3-l60-v6",
+   "word": "n3-l60-v6",
+   "q": "（　）のこえをきく。",
+   "choices": [
+    "しみん",
+    "スーツケース",
+    "しなぎれ",
+    "しんぶんしゃ"
+   ],
+   "answer": 0,
+   "en": "しみん (shimin) — citizen (of a country); citizenry"
+  },
+  {
+   "id": "s-n3-l60-v7",
+   "word": "n3-l60-v7",
+   "q": "（　）のうつしをもらう。",
+   "choices": [
+    "じゅうみんひょう",
+    "あじつけ",
+    "にせもの",
+    "しんぞう"
+   ],
+   "answer": 0,
+   "en": "じゅうみんひょう (juuminhyou) — certificate of residence"
+  },
+  {
+   "id": "s-n3-l60-v8",
+   "word": "n3-l60-v8",
+   "q": "ななけたの（　）をかく。",
+   "choices": [
+    "ゆうびんばんごう",
+    "れいがい",
+    "ひさいち",
+    "よごれ"
+   ],
+   "answer": 0,
+   "en": "ゆうびんばんごう (yuubinbangou) — postal code"
+  },
+  {
+   "id": "s-n3-l60-v9",
+   "word": "n3-l60-v9",
+   "q": "くの（　）へいく。",
+   "choices": [
+    "くやくしょ",
+    "じっさい",
+    "ほうめん",
+    "こうろん"
+   ],
+   "answer": 0,
+   "en": "くやくしょ (kuyakusho) — ward office; council (regional)"
+  },
+  {
+   "id": "s-n3-l60-v10",
+   "word": "n3-l60-v10",
+   "q": "（　）でてつづきする。",
+   "choices": [
+    "やくしょ",
+    "せつやく",
+    "ゆうしょうしゃ",
+    "かいけつさく"
+   ],
+   "answer": 0,
+   "en": "やくしょ (yakusho) — government office; public office"
+  },
+  {
+   "id": "s-n3-l60-v11",
+   "word": "n3-l60-v11",
+   "q": "（　）でしんせいする。",
+   "choices": [
+    "まどぐち",
+    "つうがく",
+    "いどう",
+    "インタビュー"
+   ],
+   "answer": 0,
+   "en": "まどぐち (madoguchi) — counter; window; teller window"
+  },
+  {
+   "id": "s-n3-l60-v12",
+   "word": "n3-l60-v12",
+   "q": "まどぐちで（　）する。",
+   "choices": [
+    "しんせい",
+    "よぼう",
+    "いたみ",
+    "ぎじゅつ"
+   ],
+   "answer": 0,
+   "en": "しんせい (shinsei) — application; request; petition"
+  },
+  {
+   "id": "s-n3-l60-v13",
+   "word": "n3-l60-v13",
+   "q": "ひっこしの（　）をする。",
+   "choices": [
+    "とどけで",
+    "らんおう",
+    "こうげい",
+    "こくさいこうりゅう"
+   ],
+   "answer": 0,
+   "en": "とどけで (todokede) — report; notification"
+  },
+  {
+   "id": "s-n3-l60-v14",
+   "word": "n3-l60-v14",
+   "q": "（　）にいんかんをおす。",
+   "choices": [
+    "しょうめいしょ",
+    "じょうけん",
+    "ちきゅうおんだんか",
+    "てんそう"
+   ],
+   "answer": 0,
+   "en": "しょうめいしょ (shoumeisho) — certificate; credentials; testimonial"
+  },
+  {
+   "id": "s-n3-l60-v15",
+   "word": "n3-l60-v15",
+   "q": "こちらにご（　）ねがえますか。",
+   "choices": [
+    "きにゅう",
+    "よごれ",
+    "にんにく",
+    "としうえ"
+   ],
+   "answer": 0,
+   "en": "Could you fill this in here?"
+  },
+  {
+   "id": "s-n3-l60-v16",
+   "word": "n3-l60-v16",
+   "q": "しょうめいしょに（　）をおす。",
+   "choices": [
+    "いんかん",
+    "れいがい",
+    "うけとり",
+    "そんけい"
+   ],
+   "answer": 0,
+   "en": "いんかん (inkan) — stamp; seal"
+  },
+  {
+   "id": "s-n3-l60-v17",
+   "word": "n3-l60-v17",
+   "q": "かいしゃの（　）をしらべる。",
+   "choices": [
+    "しょざいち",
+    "じゃぐち",
+    "しゃしんき",
+    "ひょうじ"
+   ],
+   "answer": 0,
+   "en": "しょざいち (shozaichi) — location; address"
+  },
+  {
+   "id": "s-n3-l60-v18",
+   "word": "n3-l60-v18",
+   "q": "おおきな（　）にすむ。",
+   "choices": [
+    "とし",
+    "タイヤ",
+    "さか",
+    "すいぞくかん"
+   ],
+   "answer": 0,
+   "en": "とし (toshi) — town; city; municipal"
+  },
+  {
+   "id": "s-n3-l60-v19",
+   "word": "n3-l60-v19",
+   "q": "よこはま（　）にすむ。",
+   "choices": [
+    "いち",
+    "けんさ",
+    "ちえん",
+    "ひょうじ"
+   ],
+   "answer": 0,
+   "en": "いち (ichi) — market; fair"
+  },
+  {
+   "id": "s-n3-l60-v20",
+   "word": "n3-l60-v20",
+   "q": "とうきょうの（　）をしらべる。",
+   "choices": [
+    "く",
+    "ひとくち",
+    "しょほうせん",
+    "りょひ"
+   ],
+   "answer": 0,
+   "en": "く (ku) — ward; borough; city (in Tokyo)"
+  },
+  {
+   "id": "s-n3-l60-v21",
+   "word": "n3-l60-v21",
+   "q": "おなじ（　）にすむ。",
+   "choices": [
+    "ちく",
+    "げんご",
+    "けんり",
+    "ゆれ"
+   ],
+   "answer": 0,
+   "en": "ちく (chiku) — district; area; zone"
+  },
+  {
+   "id": "s-n3-l60-v22",
+   "word": "n3-l60-v22",
+   "q": "こさめならひろばでおどります。つよいあめのばあい、おどりはちゅうししますが、たいいくかんのしゃしんてんはよてい（　）です。",
+   "choices": [
+    "とおり",
+    "ていねいご",
+    "しゃりょう",
+    "おんりょう"
+   ],
+   "answer": 0,
+   "en": "Dancing goes ahead in light rain. Heavy rain cancels dancing but the gym photo show continues."
+  },
+  {
+   "id": "s-n3-l60-v23",
+   "word": "n3-l60-v23",
+   "q": "（　）をわたる。",
+   "choices": [
+    "おおどおり",
+    "もうふ",
+    "しはらい",
+    "げんだい"
+   ],
+   "answer": 0,
+   "en": "おおどおり (oodoori) — main street; avenue; boulevard"
+  },
+  {
+   "id": "s-n3-l60-v24",
+   "word": "n3-l60-v24",
+   "q": "ちかくの（　）でかう。",
+   "choices": [
+    "しょうてん",
+    "かつどう",
+    "やまみち",
+    "たんとう"
+   ],
+   "answer": 0,
+   "en": "しょうてん (shouten) — shop; store; firm"
+  },
+  {
+   "id": "s-n3-l60-v25",
+   "word": "n3-l60-v25",
+   "q": "（　）であつまる。",
+   "choices": [
+    "こうみんかん",
+    "ひしょち",
+    "きたい",
+    "しょうが"
+   ],
+   "answer": 0,
+   "en": "こうみんかん (kouminkan) — public hall; community center; community centre"
+  },
+  {
+   "id": "s-n3-l60-v26",
+   "word": "n3-l60-v26",
+   "q": "ちいきの（　）をつかう。",
+   "choices": [
+    "しせつ",
+    "かんげい",
+    "いちば",
+    "しゃざい"
+   ],
+   "answer": 0,
+   "en": "しせつ (shisetsu) — facility; facilities; institution"
+  },
+  {
+   "id": "s-n3-l60-v27",
+   "word": "n3-l60-v27",
+   "q": "としょかんは（　）だ。",
+   "choices": [
+    "こうきょうしせつ",
+    "かがいかつどう",
+    "かたづけ",
+    "じこく"
+   ],
+   "answer": 0,
+   "en": "こうきょうしせつ (koukyoushisetsu) — public facilities; utilities"
+  },
+  {
+   "id": "s-n3-l60-v28",
+   "word": "n3-l60-v28",
+   "q": "（　）はこうじちゅうでとおれない。",
+   "choices": [
+    "どうろ",
+    "かいけい",
+    "きねん",
+    "こきゅう"
+   ],
+   "answer": 0,
+   "en": "どうろ (douro) — road; highway"
+  },
+  {
+   "id": "s-n3-l60-v29",
+   "word": "n3-l60-v29",
+   "q": "（　）にかんしてせつめいがあった。",
+   "choices": [
+    "こうじ",
+    "ふうけいが",
+    "かんそう",
+    "すうじつ"
+   ],
+   "answer": 0,
+   "en": "There was an explanation concerning the construction."
+  },
+  {
+   "id": "s-n3-l60-v30",
+   "word": "n3-l60-v30",
+   "q": "どうろは（　）でとおれない。",
+   "choices": [
+    "こうじちゅう",
+    "かかくたい",
+    "おみやげ",
+    "にゅうこく"
+   ],
+   "answer": 0,
+   "en": "こうじちゅう (koujichuu) — under construction"
+  },
+  {
+   "id": "s-n3-l60-v31",
+   "word": "n3-l60-v31",
+   "q": "かいじょうからのれんらくでは、さつえいは（　）とのことだ。",
+   "choices": [
+    "きんし",
+    "しりょく",
+    "しゅくじつ",
+    "しききん"
+   ],
+   "answer": 0,
+   "en": "The venue has informed us that photography is prohibited."
+  },
+  {
+   "id": "s-n3-l60-v32",
+   "word": "n3-l60-v32",
+   "q": "まちの（　）をまもる。",
+   "choices": [
+    "ルール",
+    "たいじゅう",
+    "だんボール",
+    "こてん"
+   ],
+   "answer": 0,
+   "en": "ルール (ruuru) — rule"
+  },
+  {
+   "id": "s-n3-l60-v33",
+   "word": "n3-l60-v33",
+   "q": "（　）をかけるつもりではなかった。",
+   "choices": [
+    "めいわく",
+    "くうふく",
+    "せいけつ",
+    "まんぞく"
+   ],
+   "answer": 0,
+   "en": "I didn't mean to cause trouble."
+  },
+  {
+   "id": "s-n3-l60-v34",
+   "word": "n3-l60-v34",
+   "q": "まちのいちいんとして（　）したい。",
+   "choices": [
+    "きょうりょく",
+    "たいざい",
+    "うわさ",
+    "しょうじょ"
+   ],
+   "answer": 0,
+   "en": "I want to help as a member of this town."
+  },
+  {
+   "id": "s-n3-l60-v35",
+   "word": "n3-l60-v35",
+   "q": "かつどうの（　）をつのる。",
+   "choices": [
+    "きょうりょくしゃ",
+    "しょうがい",
+    "おないどし",
+    "でんごん"
+   ],
+   "answer": 0,
+   "en": "きょうりょくしゃ (kyouryokusha) — collaborator; cooperator; coworker"
+  },
+  {
+   "id": "s-n3-l60-v36",
+   "word": "n3-l60-v36",
+   "q": "きんじょのひとと（　）。",
+   "choices": [
+    "つきあう",
+    "はく",
+    "ささえる",
+    "おこる"
+   ],
+   "answer": 0,
+   "en": "つきあう (tsukiau) — to associate with; to keep company with; to get on with"
+  },
+  {
+   "id": "s-n3-l60-v37",
+   "word": "n3-l60-v37",
+   "q": "いつもお（　）になっております。",
+   "choices": [
+    "せわ",
+    "こむぎこ",
+    "だんかい",
+    "じょうしき"
+   ],
+   "answer": 0,
+   "en": "Thank you for your continued support."
+  },
+  {
+   "id": "s-n3-l60-v38",
+   "word": "n3-l60-v38",
+   "q": "（　）をとなりにまわす。",
+   "choices": [
+    "かいらんばん",
+    "ごぞんじ",
+    "やぬし",
+    "かがいかつどう"
+   ],
+   "answer": 0,
+   "en": "かいらんばん (kairanban) — circular notice (esp. in binder form; passed around households within a neighbourhood association, etc.)"
+  },
+  {
+   "id": "s-n3-l60-v39",
+   "word": "n3-l60-v39",
+   "q": "（　）にかみをはる。",
+   "choices": [
+    "けいじばん",
+    "みそしる",
+    "あせ",
+    "てんぼう"
+   ],
+   "answer": 0,
+   "en": "けいじばん (keijiban) — bulletin board; display board; notice board"
+  },
+  {
+   "id": "s-n3-l60-v40",
+   "word": "n3-l60-v40",
+   "q": "なつの（　）にさんかする。",
+   "choices": [
+    "おまつり",
+    "きせい",
+    "ぶた",
+    "くんれん"
+   ],
+   "answer": 0,
+   "en": "おまつり (omatsuri) — festival; feast; carnival"
+  },
+  {
+   "id": "s-n3-l60-v41",
+   "word": "n3-l60-v41",
+   "q": "こうえんの（　）をする。",
+   "choices": [
+    "せいそう",
+    "じなん",
+    "すいどうすい",
+    "パスワード"
+   ],
+   "answer": 0,
+   "en": "せいそう (seisou) — cleaning; clean-up; garbage collection"
+  },
+  {
+   "id": "s-n3-l60-v42",
+   "word": "n3-l60-v42",
+   "q": "そうじの（　）をきめる。",
+   "choices": [
+    "とうばん",
+    "ちょうせんしゃ",
+    "かんそう",
+    "しはつ"
+   ],
+   "answer": 0,
+   "en": "とうばん (touban) — being on duty; person on duty; one's turn"
+  },
+  {
+   "id": "s-n3-l60-v43",
+   "word": "n3-l60-v43",
+   "q": "ごみを（　）する。",
+   "choices": [
+    "ふんべつ",
+    "とうろく",
+    "こうかん",
+    "しんど"
+   ],
+   "answer": 0,
+   "en": "ふんべつ (funbetsu) — discretion; prudence; good sense"
+  },
+  {
+   "id": "s-n3-l60-v44",
+   "word": "n3-l60-v44",
+   "q": "こしは（　）だ。",
+   "choices": [
+    "しげんごみ",
+    "そくほう",
+    "ごうけい",
+    "もうしょ"
+   ],
+   "answer": 0,
+   "en": "しげんごみ (shigengomi) — recyclable garbage; recyclable waste"
+  },
+  {
+   "id": "s-n3-l60-v45",
+   "word": "n3-l60-v45",
+   "q": "ごみの（　）がはじまる。",
+   "choices": [
+    "しゅうしゅう",
+    "ゆれ",
+    "ちゅうもん",
+    "せんぱい"
+   ],
+   "answer": 0,
+   "en": "しゅうしゅう (shuushuu) — collecting; accumulating; gathering"
+  },
+  {
+   "id": "s-n3-l60-v46",
+   "word": "n3-l60-v46",
+   "q": "あきかんを（　）する。",
+   "choices": [
+    "かいしゅう",
+    "きょうきゅう",
+    "せいきゅう",
+    "しゅうでん"
+   ],
+   "answer": 0,
+   "en": "かいしゅう (kaishuu) — collection; recovery; withdrawal"
+  },
+  {
+   "id": "s-n3-l60-v47",
+   "word": "n3-l60-v47",
+   "q": "まちに（　）する。",
+   "choices": [
+    "きふ",
+    "こうしん",
+    "こうずい",
+    "そだちざかり"
+   ],
+   "answer": 0,
+   "en": "きふ (kifu) — contribution; donation"
+  },
+  {
+   "id": "s-n3-l60-v48",
+   "word": "n3-l60-v48",
+   "q": "かていを（　）する。",
+   "choices": [
+    "しえん",
+    "かんせん",
+    "スマートフォン",
+    "しんりょうじょ"
+   ],
+   "answer": 0,
+   "en": "しえん (shien) — support; backing; aid"
+  },
+  {
+   "id": "s-n3-l60-v49",
+   "word": "n3-l60-v49",
+   "q": "（　）にせきをゆずる。",
+   "choices": [
+    "こうれいしゃ",
+    "かんどう",
+    "てきしょく",
+    "けんしゅう"
+   ],
+   "answer": 0,
+   "en": "こうれいしゃ (koureisha) — old person; elderly person; senior citizen"
+  },
+  {
+   "id": "s-n3-l60-v50",
+   "word": "n3-l60-v50",
+   "q": "（　）をたすける。",
+   "choices": [
+    "こそだて",
+    "ひょうげんりょく",
+    "ぎょうじ",
+    "がっき"
+   ],
+   "answer": 0,
+   "en": "こそだて (kosodate) — child rearing; child raising; raising children"
+  },
+  {
+   "id": "s-n3-l60-v51",
+   "word": "n3-l60-v51",
+   "q": "かじで（　）にれんらくする。",
+   "choices": [
+    "しょうぼうしょ",
+    "しょうがい",
+    "ぎょうじ",
+    "こうこく"
+   ],
+   "answer": 0,
+   "en": "しょうぼうしょ (shoubousho) — fire station"
+  },
+  {
+   "id": "s-n3-l60-v52",
+   "word": "n3-l60-v52",
+   "q": "こどもを（　）。",
+   "choices": [
+    "みまもる",
+    "おくる",
+    "とく",
+    "いたむ"
+   ],
+   "answer": 0,
+   "en": "みまもる (mimamoru) — to watch over; to keep watch over; to keep an eye on"
+  },
+  {
+   "id": "s-n3-l60-v53",
+   "word": "n3-l60-v53",
+   "q": "てつだいを（　）。",
+   "choices": [
+    "もうしでる",
+    "おいこす",
+    "こげる",
+    "のべる"
+   ],
+   "answer": 0,
+   "en": "もうしでる (moushideru) — to offer; to propose; to suggest"
+  },
+  {
+   "id": "s-n3-l60-v54",
+   "word": "n3-l60-v54",
+   "q": "しんせいを（　）。",
+   "choices": [
+    "うけつける",
+    "つとめる",
+    "きらう",
+    "おくる"
+   ],
+   "answer": 0,
+   "en": "うけつける (uketsukeru) — to accept; to receive (an application); to take up"
+  },
+  {
+   "id": "s-n3-l60-v55",
+   "word": "n3-l60-v55",
+   "q": "てがみを（　）。",
+   "choices": [
+    "くばる",
+    "ききとる",
+    "つく",
+    "であう"
+   ],
+   "answer": 0,
+   "en": "くばる (kubaru) — to distribute; to hand out; to deliver"
+  },
+  {
+   "id": "s-n3-l60-v56",
+   "word": "n3-l60-v56",
+   "q": "ごみをしゅるいで（　）。",
+   "choices": [
+    "わける",
+    "そなえる",
+    "かんじる",
+    "おそれいる"
+   ],
+   "answer": 0,
+   "en": "わける (wakeru) — to divide (into); to split (into); to part"
+  },
+  {
+   "id": "s-n3-l60-v57",
+   "word": "n3-l60-v57",
+   "q": "もんだいに（　）。",
+   "choices": [
+    "とりくむ",
+    "もりあがる",
+    "えらばれる",
+    "きまる"
+   ],
+   "answer": 0,
+   "en": "とりくむ (torikumu) — to grapple with; to wrestle with; to engage in a bout"
+  },
+  {
+   "id": "s-n3-l60-v58",
+   "word": "n3-l60-v58",
+   "q": "あたらしい（　）をはじめる。",
+   "choices": [
+    "とりくみ",
+    "きろく",
+    "タイヤ",
+    "うすあじ"
+   ],
+   "answer": 0,
+   "en": "とりくみ (torikumi) — effort; initiative; dealing with"
+  },
+  {
+   "id": "s-n3-l60-v59",
+   "word": "n3-l60-v59",
+   "q": "（　）をとってまつ。",
+   "choices": [
+    "ばんごうふだ",
+    "ちょうき",
+    "ぶかつどう",
+    "わらいごえ"
+   ],
+   "answer": 0,
+   "en": "ばんごうふだ (bangoufuda) — numbered tag; numbered ticket"
+  },
+  {
+   "id": "s-n3-l60-v60",
+   "word": "n3-l60-v60",
+   "q": "かじの（　）をする。",
+   "choices": [
+    "てつだい",
+    "ちいき",
+    "しぜんほご",
+    "りょけん"
+   ],
+   "answer": 0,
+   "en": "てつだい (tetsudai) — helper; assistant"
+  },
+  {
+   "id": "s-n3-l60-v61",
+   "word": "n3-l60-v61",
+   "q": "きんきゅうの（　）をつくる。",
+   "choices": [
+    "れんらくもう",
+    "ふうふ",
+    "どうわ",
+    "たいきん"
+   ],
+   "answer": 0,
+   "en": "れんらくもう (renrakumou) — contact network; phone tree; contact information for relevant people (in a given organization)"
+  },
+  {
+   "id": "s-n3-l60-v62",
+   "word": "n3-l60-v62",
+   "q": "まいにちの（　）をささえる。",
+   "choices": [
+    "くらし",
+    "まよい",
+    "せいじん",
+    "げんば"
+   ],
+   "answer": 0,
+   "en": "くらし (kurashi) — (way of) life; lifestyle; living"
+  },
+  {
+   "id": "s-n3-l60-v63",
+   "word": "n3-l60-v63",
+   "q": "いちがつの（　）をけいさんする。",
+   "choices": [
+    "せいかつひ",
+    "ていえん",
+    "ごらく",
+    "ひろう"
+   ],
+   "answer": 0,
+   "en": "せいかつひ (seikatsuhi) — living expenses"
+  },
+  {
+   "id": "s-n3-l60-v64",
+   "word": "n3-l60-v64",
+   "q": "たてものの（　）だけがいれる。",
+   "choices": [
+    "きょじゅうしゃ",
+    "げき",
+    "しょうしか",
+    "ぶしょ"
+   ],
+   "answer": 0,
+   "en": "きょじゅうしゃ (kyojuusha) — resident; inhabitant"
+  },
+  {
+   "id": "s-n3-l60-v65",
+   "word": "n3-l60-v65",
+   "q": "はじめて（　）をする。",
+   "choices": [
+    "ひとりぐらし",
+    "げっきゅう",
+    "ゆうきゅう",
+    "しゅうごう"
+   ],
+   "answer": 0,
+   "en": "ひとりぐらし (hitorigurashi) — living by oneself; living alone"
+  },
+  {
+   "id": "s-n3-l60-v66",
+   "word": "n3-l60-v66",
+   "q": "いぬの（　）をさがす。",
+   "choices": [
+    "かいぬし",
+    "しょうひ",
+    "りょこうがいしゃ",
+    "トンネル"
+   ],
+   "answer": 0,
+   "en": "かいぬし (kainushi) — (pet) owner; keeper"
+  },
+  {
+   "id": "s-n3-l60-v67",
+   "word": "n3-l60-v67",
+   "q": "（　）にえさをやる。",
+   "choices": [
+    "のらねこ",
+    "つうち",
+    "こづかい",
+    "つきあい"
+   ],
+   "answer": 0,
+   "en": "のらねこ (noraneko) — stray cat; alley cat"
+  },
+  {
+   "id": "s-n3-l60-v68",
+   "word": "n3-l60-v68",
+   "q": "ちいきのかつどうに（　）。",
+   "choices": [
+    "かかわる",
+    "あらたまる",
+    "であう",
+    "だまる"
+   ],
+   "answer": 0,
+   "en": "かかわる (kakawaru) — to be involved (in); to get involved (in); to concern oneself (with)"
+  },
+  {
+   "id": "s-n3-l60-v69",
+   "word": "n3-l60-v69",
+   "q": "どうろの（　）をけいさんする。",
+   "choices": [
+    "こうじひ",
+    "しょくざい",
+    "よそおい",
+    "ながし"
+   ],
+   "answer": 0,
+   "en": "こうじひ (koujihi) — construction costs; installation cost"
+  },
+  {
+   "id": "s-n3-l60-v70",
+   "word": "n3-l60-v70",
+   "q": "はしを（　）する。",
+   "choices": [
+    "けんせつ",
+    "ゆだん",
+    "くも",
+    "ねむけ"
+   ],
+   "answer": 0,
+   "en": "けんせつ (kensetsu) — construction; establishment"
+  },
+  {
+   "id": "s-n3-l60-v71",
+   "word": "n3-l60-v71",
+   "q": "せつびを（　）する。",
+   "choices": [
+    "いじ",
+    "かたづけ",
+    "しょくぎょう",
+    "しんこう"
+   ],
+   "answer": 0,
+   "en": "いじ (iji) — maintenance; preservation; improvement"
+  },
+  {
+   "id": "s-n3-l60-v72",
+   "word": "n3-l60-v72",
+   "q": "こうえんの（　）をまかせる。",
+   "choices": [
+    "かんり",
+    "けんこうしんだん",
+    "まんいん",
+    "わりあい"
+   ],
+   "answer": 0,
+   "en": "かんり (kanri) — control; management (e.g. of a business)"
+  },
+  {
+   "id": "s-n3-l60-v73",
+   "word": "n3-l60-v73",
+   "q": "こうえんのかんりを（　）。",
+   "choices": [
+    "まかせる",
+    "さしあげる",
+    "しめす",
+    "なのる"
+   ],
+   "answer": 0,
+   "en": "まかせる (makaseru) — to leave (a matter, decision, etc. to someone); to entrust (to someone); to entrust (someone) with"
+  },
+  {
+   "id": "s-n3-l60-v74",
+   "word": "n3-l60-v74",
+   "q": "たいせつな（　）をはたす。",
+   "choices": [
+    "やくわり",
+    "たいちょう",
+    "ひかげん",
+    "ひやあせ"
+   ],
+   "answer": 0,
+   "en": "やくわり (yakuwari) — part; assigning (allotment of) parts; role"
+  },
+  {
+   "id": "s-n3-l60-v75",
+   "word": "n3-l60-v75",
+   "q": "（　）をもってはたらく。",
+   "choices": [
+    "せきにん",
+    "たんご",
+    "けいかく",
+    "しゃどう"
+   ],
+   "answer": 0,
+   "en": "せきにん (sekinin) — duty; responsibility (incl. supervision of staff)"
+  },
+  {
+   "id": "s-n3-l60-v76",
+   "word": "n3-l60-v76",
+   "q": "あんしんできる（　）をつくる。",
+   "choices": [
+    "いばしょ",
+    "さいかい",
+    "あてさき",
+    "しかく"
+   ],
+   "answer": 0,
+   "en": "いばしょ (ibasho) — whereabouts; place; location"
+  },
+  {
+   "id": "s-n3-l60-v77",
+   "word": "n3-l60-v77",
+   "q": "いえのとなりに（　）がある。",
+   "choices": [
+    "あきち",
+    "じんこうちのう",
+    "きゃく",
+    "へい"
+   ],
+   "answer": 0,
+   "en": "あきち (akichi) — vacant land; unoccupied ground; empty lot"
+  },
+  {
+   "id": "s-n3-l60-v78",
+   "word": "n3-l60-v78",
+   "q": "しょうがっこうの（　）があそぶ。",
+   "choices": [
+    "じどう",
+    "きおん",
+    "めやす",
+    "すうかげつ"
+   ],
+   "answer": 0,
+   "en": "じどう (jidou) — children; juvenile"
+  },
+  {
+   "id": "s-n3-l60-v79",
+   "word": "n3-l60-v79",
+   "q": "（　）ではしずかにする。",
+   "choices": [
+    "こうきょうのば",
+    "おさきにしつれいします",
+    "ちかいしょうらい",
+    "きにする"
+   ],
+   "answer": 0,
+   "en": "こうきょうのば (koukyounoba) — public space; (in) public"
+  }
+ ]
+}

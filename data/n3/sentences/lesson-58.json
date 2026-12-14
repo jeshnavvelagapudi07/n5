@@ -1,0 +1,877 @@
+{
+ "lesson": 58,
+ "about": "Original fill-in-the-blank sentences, one per word. choices[answer] is right; shuffle when shown.",
+ "questions": [
+  {
+   "id": "s-n3-l58-v1",
+   "word": "n3-l58-v1",
+   "q": "ちいきの（　）におうじたたいさくがひつようだ。",
+   "choices": [
+    "きこう",
+    "でんせつ",
+    "べんりさ",
+    "しょっき"
+   ],
+   "answer": 0,
+   "en": "We need measures suited to the local climate."
+  },
+  {
+   "id": "s-n3-l58-v2",
+   "word": "n3-l58-v2",
+   "q": "（　）があっかする。",
+   "choices": [
+    "てんこう",
+    "みうち",
+    "デジタル",
+    "ようき"
+   ],
+   "answer": 0,
+   "en": "てんこう (tenkou) — weather"
+  },
+  {
+   "id": "s-n3-l58-v3",
+   "word": "n3-l58-v3",
+   "q": "（　）におうじてれいぼうのつよさをかえる。",
+   "choices": [
+    "きおん",
+    "ほぞん",
+    "ぶんたん",
+    "がいしゅつ"
+   ],
+   "answer": 0,
+   "en": "We adjust the air conditioning to suit the temperature."
+  },
+  {
+   "id": "s-n3-l58-v4",
+   "word": "n3-l58-v4",
+   "q": "（　）がたかくてむしあつい。",
+   "choices": [
+    "しつど",
+    "ははおや",
+    "みこみ",
+    "ひきわけ"
+   ],
+   "answer": 0,
+   "en": "しつど (shitsudo) — humidity"
+  },
+  {
+   "id": "s-n3-l58-v5",
+   "word": "n3-l58-v5",
+   "q": "てんき（　）によると、ごごからゆきがふるそうだ。",
+   "choices": [
+    "よほう",
+    "へんぴん",
+    "じじょ",
+    "こっかい"
+   ],
+   "answer": 0,
+   "en": "According to the weather forecast, it'll snow from the afternoon."
+  },
+  {
+   "id": "s-n3-l58-v6",
+   "word": "n3-l58-v6",
+   "q": "（　）ははちじゅうパーセントだ。",
+   "choices": [
+    "こうすいかくりつ",
+    "とうあん",
+    "でんごん",
+    "バイク"
+   ],
+   "answer": 0,
+   "en": "こうすいかくりつ (kousuikakuritsu) — chance of precipitation; chance of rain"
+  },
+  {
+   "id": "s-n3-l58-v7",
+   "word": "n3-l58-v7",
+   "q": "それいらい、（　）たひにも、ときどきおくのでぐちからかえるようにしている。",
+   "choices": [
+    "はれ",
+    "ひっしゃ",
+    "りょうきん",
+    "ルール"
+   ],
+   "answer": 0,
+   "en": "Since then I sometimes leave by the back exit even in fine weather."
+  },
+  {
+   "id": "s-n3-l58-v8",
+   "word": "n3-l58-v8",
+   "q": "（　）でかわがぞうすいする。",
+   "choices": [
+    "おおあめ",
+    "ふうけい",
+    "ほうそうきょく",
+    "うけとり"
+   ],
+   "answer": 0,
+   "en": "おおあめ (ooame) — heavy rain; torrential rainfall; downpour"
+  },
+  {
+   "id": "s-n3-l58-v9",
+   "word": "n3-l58-v9",
+   "q": "しゅうちゅう（　）でみちがみずにしずむ。",
+   "choices": [
+    "ごうう",
+    "プロジェクト",
+    "にってい",
+    "といあわせ"
+   ],
+   "answer": 0,
+   "en": "ごうう (gouu) — torrential rain; heavy rain; cloudburst"
+  },
+  {
+   "id": "s-n3-l58-v10",
+   "word": "n3-l58-v10",
+   "q": "（　）ならひろばでおどります。つよいあめのばあい、おどりはちゅうししますが、たいいくかんのしゃしんてんはよていとおりです。",
+   "choices": [
+    "こさめ",
+    "くじ",
+    "きにゅう",
+    "ちゅうりんじょう"
+   ],
+   "answer": 0,
+   "en": "Dancing goes ahead in light rain. Heavy rain cancels dancing but the gym photo show continues."
+  },
+  {
+   "id": "s-n3-l58-v11",
+   "word": "n3-l58-v11",
+   "q": "（　）ででんしゃがとまる。",
+   "choices": [
+    "おおゆき",
+    "きぼう",
+    "ひろう",
+    "みじたく"
+   ],
+   "answer": 0,
+   "en": "おおゆき (ooyuki) — heavy snow; heavy snowfall"
+  },
+  {
+   "id": "s-n3-l58-v12",
+   "word": "n3-l58-v12",
+   "q": "はるからなつにかけて（　）がおおい。",
+   "choices": [
+    "きり",
+    "ほうこく",
+    "せなか",
+    "せいふ"
+   ],
+   "answer": 0,
+   "en": "Fog is common from spring into summer."
+  },
+  {
+   "id": "s-n3-l58-v13",
+   "word": "n3-l58-v13",
+   "q": "（　）できがたおれる。",
+   "choices": [
+    "あらし",
+    "えんりょ",
+    "きゅうしょく",
+    "めんせつ"
+   ],
+   "answer": 0,
+   "en": "あらし (arashi) — storm; tempest"
+  },
+  {
+   "id": "s-n3-l58-v14",
+   "word": "n3-l58-v14",
+   "q": "（　）はあめがつづく。",
+   "choices": [
+    "つゆ",
+    "あいず",
+    "そくど",
+    "みんしゅく"
+   ],
+   "answer": 0,
+   "en": "つゆ (tsuyu) — (East Asian) rainy season (in Japan, usu. from early June to mid-July)"
+  },
+  {
+   "id": "s-n3-l58-v15",
+   "word": "n3-l58-v15",
+   "q": "（　）のうみでおよぐ。",
+   "choices": [
+    "まなつ",
+    "ごぶさた",
+    "こうはい",
+    "たび"
+   ],
+   "answer": 0,
+   "en": "まなつ (manatsu) — middle of summer; height of summer; midsummer"
+  },
+  {
+   "id": "s-n3-l58-v16",
+   "word": "n3-l58-v16",
+   "q": "（　）できおんがよんじゅうどになった。",
+   "choices": [
+    "もうしょ",
+    "だいひょうさく",
+    "よそおい",
+    "じょうけん"
+   ],
+   "answer": 0,
+   "en": "もうしょ (mousho) — heat wave; fierce heat"
+  },
+  {
+   "id": "s-n3-l58-v17",
+   "word": "n3-l58-v17",
+   "q": "（　）にゆきがふる。",
+   "choices": [
+    "まふゆ",
+    "せいふく",
+    "みそしる",
+    "つきあい"
+   ],
+   "answer": 0,
+   "en": "まふゆ (mafuyu) — midwinter; dead of winter"
+  },
+  {
+   "id": "s-n3-l58-v18",
+   "word": "n3-l58-v18",
+   "q": "ふゆの（　）にたえる。",
+   "choices": [
+    "さむさ",
+    "パート",
+    "おんりょう",
+    "トンネル"
+   ],
+   "answer": 0,
+   "en": "さむさ (samusa) — coldness"
+  },
+  {
+   "id": "s-n3-l58-v19",
+   "word": "n3-l58-v19",
+   "q": "なつの（　）がつづく。",
+   "choices": [
+    "あつさ",
+    "れいがい",
+    "めんせつ",
+    "おせん"
+   ],
+   "answer": 0,
+   "en": "あつさ (atsusa) — heat (of the weather); hotness"
+  },
+  {
+   "id": "s-n3-l58-v20",
+   "word": "n3-l58-v20",
+   "q": "くうきが（　）する。",
+   "choices": [
+    "かんそう",
+    "ちょしゃ",
+    "つうしん",
+    "けっか"
+   ],
+   "answer": 0,
+   "en": "かんそう (kansou) — dryness; aridity; drying (e.g. clothes)"
+  },
+  {
+   "id": "s-n3-l58-v21",
+   "word": "n3-l58-v21",
+   "q": "（　）のきこうにおうじたたいさくがひつようだ。",
+   "choices": [
+    "ちいき",
+    "ぎむ",
+    "ゆだん",
+    "ひとくち"
+   ],
+   "answer": 0,
+   "en": "We need measures suited to the local climate."
+  },
+  {
+   "id": "s-n3-l58-v22",
+   "word": "n3-l58-v22",
+   "q": "きたの（　）はゆきがおおい。",
+   "choices": [
+    "ちほう",
+    "かんきょう",
+    "ちきゅうおんだんか",
+    "たいおう"
+   ],
+   "answer": 0,
+   "en": "ちほう (chihou) — district; region; area"
+  },
+  {
+   "id": "s-n3-l58-v23",
+   "word": "n3-l58-v23",
+   "q": "（　）がかわってけむりがながれる。",
+   "choices": [
+    "かざむき",
+    "ひとりっこ",
+    "はやおき",
+    "だいひょうさく"
+   ],
+   "answer": 0,
+   "en": "かざむき (kazamuki) — wind direction"
+  },
+  {
+   "id": "s-n3-l58-v24",
+   "word": "n3-l58-v24",
+   "q": "つよい（　）をさける。",
+   "choices": [
+    "ひざし",
+    "こし",
+    "ひょうか",
+    "きごう"
+   ],
+   "answer": 0,
+   "en": "ひざし (hizashi) — sunlight; rays of the Sun"
+  },
+  {
+   "id": "s-n3-l58-v25",
+   "word": "n3-l58-v25",
+   "q": "あめのあとに（　）がでる。",
+   "choices": [
+    "にじ",
+    "むね",
+    "おどろき",
+    "わかれ"
+   ],
+   "answer": 0,
+   "en": "にじ (niji) — rainbow"
+  },
+  {
+   "id": "s-n3-l58-v26",
+   "word": "n3-l58-v26",
+   "q": "きたからひがしにかけて（　）がひろがった。",
+   "choices": [
+    "くも",
+    "ゆうじょう",
+    "こうがい",
+    "ていしゅつ"
+   ],
+   "answer": 0,
+   "en": "Clouds spread from the north to the east."
+  },
+  {
+   "id": "s-n3-l58-v27",
+   "word": "n3-l58-v27",
+   "q": "はるは（　）がとぶ。",
+   "choices": [
+    "かふん",
+    "たいほ",
+    "だんボール",
+    "いきかた"
+   ],
+   "answer": 0,
+   "en": "かふん (kafun) — pollen"
+  },
+  {
+   "id": "s-n3-l58-v28",
+   "word": "n3-l58-v28",
+   "q": "みずがこおりに（　）。",
+   "choices": [
+    "こおる",
+    "きらう",
+    "なさる",
+    "たとえる"
+   ],
+   "answer": 0,
+   "en": "こおる (kooru) — to freeze; to become frozen; to freeze over"
+  },
+  {
+   "id": "s-n3-l58-v29",
+   "word": "n3-l58-v29",
+   "q": "ゆきがやねに（　）。",
+   "choices": [
+    "つもる",
+    "ほほえむ",
+    "むす",
+    "ねがう"
+   ],
+   "answer": 0,
+   "en": "つもる (tsumoru) — to pile up; to accumulate"
+  },
+  {
+   "id": "s-n3-l58-v30",
+   "word": "n3-l58-v30",
+   "q": "こおりがみずに（　）。",
+   "choices": [
+    "とける",
+    "もうしでる",
+    "えらばれる",
+    "もりあがる"
+   ],
+   "answer": 0,
+   "en": "とける (tokeru) — to melt; to liquefy; to soften (e.g. through heat)"
+  },
+  {
+   "id": "s-n3-l58-v31",
+   "word": "n3-l58-v31",
+   "q": "ふゆのあさはてが（　）。",
+   "choices": [
+    "ひえる",
+    "あらわす",
+    "いためる",
+    "のこす"
+   ],
+   "answer": 0,
+   "en": "ひえる (hieru) — to grow cold; to get chilly; to cool down"
+  },
+  {
+   "id": "s-n3-l58-v32",
+   "word": "n3-l58-v32",
+   "q": "ひでへやが（　）。",
+   "choices": [
+    "あたたまる",
+    "のばす",
+    "りゃくす",
+    "ことわる"
+   ],
+   "answer": 0,
+   "en": "あたたまる (atatamaru) — to warm oneself; to sun oneself; to warm up"
+  },
+  {
+   "id": "s-n3-l58-v33",
+   "word": "n3-l58-v33",
+   "q": "あめが（　）。",
+   "choices": [
+    "ふりだす",
+    "くるしむ",
+    "めをさます",
+    "まにあわせる"
+   ],
+   "answer": 0,
+   "en": "ふりだす (furidasu) — to begin to rain; to begin to snow"
+  },
+  {
+   "id": "s-n3-l58-v34",
+   "word": "n3-l58-v34",
+   "q": "じしんなどの（　）にそなえる。",
+   "choices": [
+    "さいがい",
+    "えいようし",
+    "じどう",
+    "ぼうはん"
+   ],
+   "answer": 0,
+   "en": "さいがい (saigai) — calamity; disaster; misfortune"
+  },
+  {
+   "id": "s-n3-l58-v35",
+   "word": "n3-l58-v35",
+   "q": "たいふうは（　）のひとつだ。",
+   "choices": [
+    "しぜんさいがい",
+    "こきゅう",
+    "く",
+    "せいかつひ"
+   ],
+   "answer": 0,
+   "en": "しぜんさいがい (shizensaigai) — natural disaster"
+  },
+  {
+   "id": "s-n3-l58-v36",
+   "word": "n3-l58-v36",
+   "q": "かわがあふれて（　）になる。",
+   "choices": [
+    "こうずい",
+    "みとおし",
+    "うんちん",
+    "もり"
+   ],
+   "answer": 0,
+   "en": "こうずい (kouzui) — flood; flooding"
+  },
+  {
+   "id": "s-n3-l58-v37",
+   "word": "n3-l58-v37",
+   "q": "（　）でいえがもえる。",
+   "choices": [
+    "かさい",
+    "やくざいし",
+    "しゅうへん",
+    "あいず"
+   ],
+   "answer": 0,
+   "en": "かさい (kasai) — conflagration; fire"
+  },
+  {
+   "id": "s-n3-l58-v38",
+   "word": "n3-l58-v38",
+   "q": "まちのひろばにじゅうきゃくのいすをおくことになった。しのたんとうしゃがさいしょにかんがえたのは、かわのけしきをたのしめるように、ぜんぶおなじむきにならべて（　）にこていすることだった。",
+   "choices": [
+    "じめん",
+    "しょうこ",
+    "しんぱいごと",
+    "せいちょう"
+   ],
+   "answer": 0,
+   "en": "The city planned ten chairs in the square, all fixed facing the river for the view."
+  },
+  {
+   "id": "s-n3-l58-v39",
+   "word": "n3-l58-v39",
+   "q": "じしんは（　）さんだった。",
+   "choices": [
+    "しんど",
+    "しちょうしゃ",
+    "きょうぎじょう",
+    "ごがく"
+   ],
+   "answer": 0,
+   "en": "しんど (shindo) — seismic intensity"
+  },
+  {
+   "id": "s-n3-l58-v40",
+   "word": "n3-l58-v40",
+   "q": "となりでこうじがはじまり、いえが（　）はじめた。",
+   "choices": [
+    "ゆれ",
+    "しょうひりょう",
+    "クラブ",
+    "スマートフォン"
+   ],
+   "answer": 0,
+   "en": "Work started next door and the house began shaking."
+  },
+  {
+   "id": "s-n3-l58-v41",
+   "word": "n3-l58-v41",
+   "q": "たいふうの（　）がおおきい。",
+   "choices": [
+    "ひがい",
+    "しげんごみ",
+    "こうじちゅう",
+    "けんぶつにん"
+   ],
+   "answer": 0,
+   "en": "ひがい (higai) — (suffering) damage; injury; harm"
+  },
+  {
+   "id": "s-n3-l58-v42",
+   "word": "n3-l58-v42",
+   "q": "（　）にみずをおくる。",
+   "choices": [
+    "ひさいち",
+    "していせき",
+    "しょくひん",
+    "セール"
+   ],
+   "answer": 0,
+   "en": "ひさいち (hisaichi) — stricken area; disaster-stricken area; affected area"
+  },
+  {
+   "id": "s-n3-l58-v43",
+   "word": "n3-l58-v43",
+   "q": "がっこうをちゅうしんに（　）のれんしゅうをした。",
+   "choices": [
+    "ひなん",
+    "ちょうないかい",
+    "ほうき",
+    "てんぽ"
+   ],
+   "answer": 0,
+   "en": "The evacuation drill centred on the school."
+  },
+  {
+   "id": "s-n3-l58-v44",
+   "word": "n3-l58-v44",
+   "q": "たいいくかんが（　）になる。",
+   "choices": [
+    "ひなんじょ",
+    "ひざ",
+    "ホームページ",
+    "ちんたい"
+   ],
+   "answer": 0,
+   "en": "ひなんじょ (hinanjo) — shelter; safe shelter; evacuation shelter"
+  },
+  {
+   "id": "s-n3-l58-v45",
+   "word": "n3-l58-v45",
+   "q": "（　）にかんするほんをかりた。",
+   "choices": [
+    "ぼうさい",
+    "しょくよく",
+    "いちりゅう",
+    "みらいぞう"
+   ],
+   "answer": 0,
+   "en": "I borrowed a book on disaster prevention."
+  },
+  {
+   "id": "s-n3-l58-v46",
+   "word": "n3-l58-v46",
+   "q": "おおあめの（　）がでる。",
+   "choices": [
+    "けいほう",
+    "かいし",
+    "わらい",
+    "きんにく"
+   ],
+   "answer": 0,
+   "en": "けいほう (keihou) — warning; alarm; alert"
+  },
+  {
+   "id": "s-n3-l58-v47",
+   "word": "n3-l58-v47",
+   "q": "こいきりの（　）がでる。",
+   "choices": [
+    "ちゅういほう",
+    "ゆうしょうしゃ",
+    "おせん",
+    "けいき"
+   ],
+   "answer": 0,
+   "en": "ちゅういほう (chuuihou) — advisory"
+  },
+  {
+   "id": "s-n3-l58-v48",
+   "word": "n3-l58-v48",
+   "q": "（　）ででんきがきえる。",
+   "choices": [
+    "ていでん",
+    "じんせい",
+    "せつでん",
+    "さいよう"
+   ],
+   "answer": 0,
+   "en": "ていでん (teiden) — power outage; power failure; power cut"
+  },
+  {
+   "id": "s-n3-l58-v49",
+   "word": "n3-l58-v49",
+   "q": "（　）でみずがでない。",
+   "choices": [
+    "だんすい",
+    "せいど",
+    "ほどう",
+    "せんきょ"
+   ],
+   "answer": 0,
+   "en": "だんすい (dansui) — suspension of water supply; water outage"
+  },
+  {
+   "id": "s-n3-l58-v50",
+   "word": "n3-l58-v50",
+   "q": "（　）のみずをよういする。",
+   "choices": [
+    "ひじょうよう",
+    "しんゆう",
+    "とうろく",
+    "そうたい"
+   ],
+   "answer": 0,
+   "en": "ひじょうよう (hijouyou) — for emergency use"
+  },
+  {
+   "id": "s-n3-l58-v51",
+   "word": "n3-l58-v51",
+   "q": "（　）のれんらくをうける。",
+   "choices": [
+    "きんきゅう",
+    "こくさいてき",
+    "あらた",
+    "ひっし"
+   ],
+   "answer": 0,
+   "en": "きんきゅう (kinkyuu) — urgency; emergency"
+  },
+  {
+   "id": "s-n3-l58-v52",
+   "word": "n3-l58-v52",
+   "q": "やまで（　）をまつ。",
+   "choices": [
+    "きゅうじょ",
+    "ぎだい",
+    "ファン",
+    "きょうぎ"
+   ],
+   "answer": 0,
+   "en": "きゅうじょ (kyuujo) — relief; aid; rescue"
+  },
+  {
+   "id": "s-n3-l58-v53",
+   "word": "n3-l58-v53",
+   "q": "ちいきのきこうにおうじた（　）がひつようだ。",
+   "choices": [
+    "たいさく",
+    "かたみち",
+    "きょうじゅ",
+    "あい"
+   ],
+   "answer": 0,
+   "en": "We need measures suited to the local climate."
+  },
+  {
+   "id": "s-n3-l58-v54",
+   "word": "n3-l58-v54",
+   "q": "じしんへの（　）をする。",
+   "choices": [
+    "そなえ",
+    "うんきゅう",
+    "りか",
+    "ざせき"
+   ],
+   "answer": 0,
+   "en": "そなえ (sonae) — preparation; provision; arrangements"
+  },
+  {
+   "id": "s-n3-l58-v55",
+   "word": "n3-l58-v55",
+   "q": "しょうぼうの（　）にさんかする。",
+   "choices": [
+    "くんれん",
+    "まえうり",
+    "ちじょう",
+    "しんりん"
+   ],
+   "answer": 0,
+   "en": "くんれん (kunren) — training; drill; practice"
+  },
+  {
+   "id": "s-n3-l58-v56",
+   "word": "n3-l58-v56",
+   "q": "がっこうで（　）をする。",
+   "choices": [
+    "ひなんくんれん",
+    "ごらく",
+    "せいど",
+    "しぼう"
+   ],
+   "answer": 0,
+   "en": "ひなんくんれん (hinankunren) — disaster drill"
+  },
+  {
+   "id": "s-n3-l58-v57",
+   "word": "n3-l58-v57",
+   "q": "みっかぶんの（　）をたくわえる。",
+   "choices": [
+    "しょくりょう",
+    "じすい",
+    "ちんたい",
+    "いきもの"
+   ],
+   "answer": 0,
+   "en": "しょくりょう (shokuryou) — food"
+  },
+  {
+   "id": "s-n3-l58-v58",
+   "word": "n3-l58-v58",
+   "q": "あんぜんな（　）をかくほする。",
+   "choices": [
+    "いんりょうすい",
+    "がしつ",
+    "ぶしょ",
+    "じなん"
+   ],
+   "answer": 0,
+   "en": "いんりょうすい (inryousui) — drinking water"
+  },
+  {
+   "id": "s-n3-l58-v59",
+   "word": "n3-l58-v59",
+   "q": "かぞくの（　）をかく。",
+   "choices": [
+    "れんらくさき",
+    "とりくみ",
+    "ぶんかさい",
+    "ぎろん"
+   ],
+   "answer": 0,
+   "en": "れんらくさき (renrakusaki) — contact information (address, phone number, etc.)"
+  },
+  {
+   "id": "s-n3-l58-v60",
+   "word": "n3-l58-v60",
+   "q": "じしんでたてものが（　）。",
+   "choices": [
+    "ゆれる",
+    "すすめる",
+    "たよる",
+    "なさる"
+   ],
+   "answer": 0,
+   "en": "ゆれる (yureru) — to shake; to sway; to rock"
+  },
+  {
+   "id": "s-n3-l58-v61",
+   "word": "n3-l58-v61",
+   "q": "おおあめでやまが（　）。",
+   "choices": [
+    "くずれる",
+    "さそいあう",
+    "ととのえる",
+    "ふくめる"
+   ],
+   "answer": 0,
+   "en": "くずれる (kuzureru) — to collapse; to crumble"
+  },
+  {
+   "id": "s-n3-l58-v62",
+   "word": "n3-l58-v62",
+   "q": "こうずいではしが（　）。",
+   "choices": [
+    "ながされる",
+    "あたためる",
+    "むく",
+    "さけぶ"
+   ],
+   "answer": 0,
+   "en": "ながされる (nagasareru) — to drift; to be carried away; to be swept away"
+  },
+  {
+   "id": "s-n3-l58-v63",
+   "word": "n3-l58-v63",
+   "q": "たいふうに（　）。",
+   "choices": [
+    "そなえる",
+    "めをさます",
+    "くわえる",
+    "あたためる"
+   ],
+   "answer": 0,
+   "en": "そなえる (sonaeru) — to furnish with; to equip with; to provide"
+  },
+  {
+   "id": "s-n3-l58-v64",
+   "word": "n3-l58-v64",
+   "q": "じしんが（　）。",
+   "choices": [
+    "おこる",
+    "かきなおす",
+    "みにつける",
+    "おくる"
+   ],
+   "answer": 0,
+   "en": "おこる (okoru) — to occur; to happen"
+  },
+  {
+   "id": "s-n3-l58-v65",
+   "word": "n3-l58-v65",
+   "q": "はるが（　）とともに、ゆきがとけてきた。",
+   "choices": [
+    "ちかづく",
+    "まかせる",
+    "あらそう",
+    "ぶつける"
+   ],
+   "answer": 0,
+   "en": "As spring drew nearer, the snow began to melt."
+  },
+  {
+   "id": "s-n3-l58-v66",
+   "word": "n3-l58-v66",
+   "q": "あめがとても（　）。",
+   "choices": [
+    "はげしい",
+    "くやしい",
+    "うらやましい",
+    "むしあつい"
+   ],
+   "answer": 0,
+   "en": "はげしい (hageshii) — violent; furious; tempestuous"
+  },
+  {
+   "id": "s-n3-l58-v67",
+   "word": "n3-l58-v67",
+   "q": "（　）せいとがわらいだした。",
+   "choices": [
+    "とつぜん",
+    "かんけつ",
+    "しんけん",
+    "ふよう"
+   ],
+   "answer": 0,
+   "en": "The pupils suddenly burst out laughing."
+  }
+ ]
+}

@@ -110,3 +110,29 @@ test("N4 and N5 still combine language and reading into one 120-point score", as
     assert.deepEqual([score.lang, score.reading, score.listen, score.total, score.passed], [120, undefined, 60, 180, true]);
   }
 });
+
+test("N3 lessons cover every word with one playable fill-in question", async () => {
+  const load = async path => JSON.parse(await readFile("data/n3/" + path, "utf8"));
+  const lessons = await load("lessons.json");
+  assert.deepEqual(lessons.map(l => l.id), Array.from({ length: 25 }, (_, i) => i + 51));
+  const ids = new Set();
+  for (const lesson of lessons) {
+    assert.ok(lesson.files.includes("sentences"));
+    const { words } = await load(lesson.vocab.file);
+    assert.equal(words.length, lesson.vocab.count);
+    assert.deepEqual(new Set(words.map(w => w.part)), new Set([1, 2, 3, 4]));
+    const { questions } = await load("sentences/lesson-" + lesson.id + ".json");
+    const byWord = new Map(questions.map(q => [q.word, q]));
+    assert.equal(questions.length, words.length);
+    for (const word of words) {
+      assert.ok(word.jmdict && !ids.has(word.id), word.id);
+      ids.add(word.id);
+      const item = byWord.get(word.id);
+      assert.equal(item.q.split("（　）").length, 2, word.id);
+      assert.equal(item.choices.length, 4);
+      assert.equal(new Set(item.choices).size, 4);
+      assert.equal(item.choices[item.answer], word.kana, word.id);
+    }
+  }
+  assert.equal(ids.size, 1687);
+});

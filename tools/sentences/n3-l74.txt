@@ -1,0 +1,65 @@
+n3-l74-v1|くにの（　）がとうひょうする。|こくみん|よそう|かんらん|すききらい|こくみん (kokumin) — people (of a country); nation; citizen
+n3-l74-v2|ちいきの（　）とともにかいがんをそうじした。|ひとびと|やくそくごと|ぶた|えがお|We cleaned the beach together with local residents.
+n3-l74-v3|（　）なかいぎをひらく。|こくさいてき|じゆう|こうふく|げひん|こくさいてき (kokusaiteki) — international; worldwide; cross-border
+n3-l74-v4|にっぽんでおおくの（　）とはなす。|にほんじん|うんどうじょう|おまけ|ねんし|にほんじん (nihonjin) — Japanese person
+n3-l74-v5|せかいの（　）をまなぶ。|しゅうきょう|く|じきゅう|きにゅう|しゅうきょう (shuukyou) — religion; religious affiliation; belief
+n3-l74-v6|あたらしい（　）をつくる。|せいど|しゅざい|よそく|れい|せいど (seido) — system; institution; organization
+n3-l74-v7|きょういくをうける（　）がある。|けんり|まんせき|もうしで|せいしゃいん|けんり (kenri) — right; privilege
+n3-l74-v8|ぜいきんをはらう（　）がある。|ぎむ|しゅうりだい|しょうがい|せなか|ぎむ (gimu) — duty; obligation; responsibility
+n3-l74-v9|しゃかい（　）のしごとをする。|ふくし|へんとう|ことわり|ハンドル|ふくし (fukushi) — welfare; well-being; social welfare
+n3-l74-v10|おとしよりがふえて（　）がすすむ。|こうれいか|きゅうよ|きゅうじつ|かでん|こうれいか (koureika) — aging (of a population); ageing
+n3-l74-v11|こどもがへって（　）がすすむ。|しょうしか|たび|せっきゃく|よそおい|しょうしか (shoushika) — declining birth rate; decline in the number of children; sub-replacement fertility
+n3-l74-v12|しょうばいで（　）をうる。|りえき|けっしん|ししゅつ|こさめ|りえき (rieki) — profit; gains
+n3-l74-v13|おおきな（　）をだす。|そんしつ|ていきけん|にゅうじょうけん|せたい|そんしつ (sonshitsu) — loss (of assets, profit, etc.)
+n3-l74-v14|みせの（　）がのびる。|うりあげ|ひなんくんれん|せっすい|たいおん|うりあげ (uriage) — amount sold; sales; proceeds
+n3-l74-v15|（　）がよくなる。|けいき|きふ|ゆうびんばんごう|いち|けいき (keiki) — business conditions; the market; economic activity
+n3-l74-v16|（　）でみせがへる。|ふけいき|ふよう|むちゅう|まけずぎらい|ふけいき (fukeiki) — economic slump; hard times; depression
+n3-l74-v17|かいがいの（　）をしらべる。|いちば|けっせき|ごうけい|まとめ|いちば (ichiba) — (town) market; (street) market; marketplace
+n3-l74-v18|でんきを（　）する。|しょうひ|かいご|さくげん|てくび|しょうひ (shouhi) — consumption; expenditure; spending
+n3-l74-v19|（　）のいけんをきく。|しょうひしゃ|さっか|あじつけ|きんし|しょうひしゃ (shouhisha) — consumer (of a product, service, etc.); customer; (end) user
+n3-l74-v20|がいこくと（　）する。|ぼうえき|ゆうぐれ|えんそうかい|こうしん|ぼうえき (boueki) — (foreign) trade; (international) commerce; importing and exporting
+n3-l74-v21|くるまを（　）する。|せいぞう|きほん|こくせき|しょうがくきん|せいぞう (seizou) — manufacture; production
+n3-l74-v22|こうじょうがおおい（　）ちたいだ。|こうぎょう|りょけん|ぼしゅう|ゆうじょう|こうぎょう (kougyou) — (manufacturing) industry
+n3-l74-v23|くにの（　）がはったつする。|さんぎょう|こうかい|ちょくつう|じょうしき|さんぎょう (sangyou) — industry
+n3-l74-v24|ばいばいなどの（　）がさかんだ。|しょうぎょう|いいかた|しょだな|せつぞく|しょうぎょう (shougyou) — commerce; trade; business
+n3-l74-v25|かいしゃを（　）する。|けいえい|ゆれ|せだい|さいご|けいえい (keiei) — management; administration; operation
+n3-l74-v26|ぎんこうの（　）をおろす。|よきん|しゅうでん|かどう|かんげい|よきん (yokin) — deposit; bank account
+n3-l74-v27|（　）をかえす。|しゃっきん|ひざ|きぶん|じんじ|しゃっきん (shakkin) — debt; loan; liabilities
+n3-l74-v28|おかねがなくて（　）。|まずしい|はげしい|ありがたい|おそろしい|まずしい (mazushii) — poor; needy
+n3-l74-v29|しぜんが（　）だ。|ゆたか|じゅうだい|きょうつう|ねぶそく|ゆたか (yutaka) — abundant; plentiful; rich
+n3-l74-v30|（　）にわける。|こうへい|たっぷり|じどうてき|てきせつ|こうへい (kouhei) — fair; impartial; just
+n3-l74-v31|ぜんいんを（　）にあつかう。|びょうどう|きょうつう|せいけつ|はで|びょうどう (byoudou) — equality; impartiality; evenness
+n3-l74-v32|ひとを（　）しない。|さべつ|しょくざい|きゅうじん|ゆうかん|さべつ (sabetsu) — distinction; differentiation; discrimination
+n3-l74-v33|しゅうにゅうの（　）がひろがる。|かくさ|とざん|こうしん|りょうきん|かくさ (kakusa) — qualitative difference; disparity; gap
+n3-l74-v34|（　）でほうりつをきめる。|こっかい|けんぶつにん|きょうりょくしゃ|やぬし|こっかい (kokkai) — National Diet; legislative assembly of Japan (1947-)
+n3-l74-v35|せんきょで（　）をえらぶ。|せいとう|けいたいでんわ|ひび|にゅうし|せいとう (seitou) — political party
+n3-l74-v36|ふたつのくにの（　）をこえる。|こっきょう|てにもつ|きそ|そうぞう|こっきょう (kokkyou) — border (between countries); national border
+n3-l74-v37|（　）をまもる。|じんけん|きねんひん|かしだし|かいけい|じんけん (jinken) — human rights; civil liberties
+n3-l74-v38|さんせいは（　）だった。|しょうすう|いつまでも|ますます|いつもどおり|しょうすう (shousuu) — small number; few; minority
+n3-l74-v39|（　）のひとがあつまる。|たすう|ほね|もくひょう|うんめい|たすう (tasuu) — large number (of); many
+n3-l74-v40|しょくひがししゅつのなかでおおきな（　）をしめている。|わりあい|じゅしん|かのうせい|しゅうごう|Food accounts for a large share of expenses.
+n3-l74-v41|じんこうの（　）をしらべる。|ぞうげん|ひあたり|かんせん|ちゅうしゃ|ぞうげん (zougen) — increase and decrease; fluctuation
+n3-l74-v42|（　）にあわせてきょうきゅうをふやす。|じゅよう|きぼう|とどけで|こさめ|じゅよう (juyou) — demand; need
+n3-l74-v43|じゅようにあわせて（　）をふやす。|きょうきゅう|こうずい|じかんたい|ひょうばん|きょうきゅう (kyoukyuu) — supply; provision; service
+n3-l74-v44|あきにべいを（　）する。|しゅうかく|ふんべつ|しんよう|まさか|しゅうかく (shuukaku) — harvest; crop; ingathering
+n3-l74-v45|まちが（　）する。|はってん|せいせきひょう|れんぱく|いいかた|はってん (hatten) — development; growth; expansion
+n3-l74-v46|（　）にくるしむ。|ひんこん|かのう|ぐたいてき|たいくつ|ひんこん (hinkon) — poverty; penury; need
+n3-l74-v47|りょこうのさんかひにはちゅうしょくだいがふくまれています。バスにはむりょうでのれますが、しゅうごうばしょまでのこうつうひはかくじでおしはらいください。はくぶつかんのにゅうじょうりょうはかいが（　）します。|ふたん|こうろん|しんこん|はくしゅ|Lunch, bus and museum entry are covered. Pay for your journey to the meeting point yourself.
+n3-l74-v48|はたらいて（　）をうけとる。|ちんぎん|いそぎ|じたい|としした|ちんぎん (chingin) — wages; pay
+n3-l74-v49|ひさいちに（　）をおくる。|ぶっし|おやこ|おかわり|きゅうじん|ぶっし (busshi) — goods; materials; commodities
+n3-l74-v50|あたらしい（　）をはじめる。|じぎょう|はくしゅ|さいりよう|しょうじょ|じぎょう (jigyou) — business; enterprise; venture
+n3-l74-v51|おおきな（　）にはいる。|そしき|ほんね|きし|えらびかた|そしき (soshiki) — organization; organisation; formation
+n3-l74-v52|しゃかいてきな（　）があがる。|ちい|くも|たんじょう|げんご|ちい (chii) — (social) position; status; standing
+n3-l74-v53|（　）なきかんにそうだんする。|こうてき|とくい|きらく|ねぶそく|こうてき (kouteki) — public; official
+n3-l74-v54|かいがいに（　）する。|しんしゅつ|かみぶくろ|いじ|ひざ|しんしゅつ (shinshutsu) — advance (into a new market, industry, etc.); expansion (into); launch (into)
+n3-l74-v55|かいしゃと（　）する。|とりひき|いくじ|さいよう|ちんもく|とりひき (torihiki) — transactions; dealings; business
+n3-l74-v56|えんのかちがあがり（　）になる。|えんだか|うけとりにん|いかり|ちゅうもく|えんだか (endaka) — appreciation of the yen; strong yen
+n3-l74-v57|えんのかちがさがり（　）になる。|えんやす|ちゅうしゃ|ひあたり|にせもの|えんやす (enyasu) — depreciation of the yen; weak yen
+n3-l74-v58|えんを（　）にかえる。|がいか|だんすい|けってい|しょうねん|がいか (gaika) — foreign currency; foreign money; foreign exchange
+n3-l74-v59|いちねんの（　）をしんこくする。|しょとく|かんちがい|こづかい|ほうこく|しょとく (shotoku) — income; earnings
+n3-l74-v60|こどもの（　）をはらう。|きょういくひ|げきじょう|おおゆき|ひきわけ|きょういくひ (kyouikuhi) — education or school expenses
+n3-l74-v61|しょくひんが（　）する。|ねあがり|かいらんばん|アドレス|ほうこう|ねあがり (neagari) — price increase; rise in price
+n3-l74-v62|いちねんのしゅうにゅうを（　）とよぶ。|ねんしゅう|みじたく|じだい|こうこく|ねんしゅう (nenshuu) — annual income
+n3-l74-v63|かいしゃいんが（　）をかく。|きんむさき|よそう|たんぺん|にってい|きんむさき (kinmusaki) — place of employment
+n3-l74-v64|こうじょうの（　）があつまる。|ろうどうしゃ|いぜん|ながし|さんこうしょ|ろうどうしゃ (roudousha) — worker
+n3-l74-v65|よきんに（　）がつく。|りし|にゅうし|きんじょづきあい|みらい|りし (rishi) — interest (on a deposit, loan, etc.)

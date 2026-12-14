@@ -1,0 +1,72 @@
+n3-l64-v1|せかいの（　）をまなぶ。|げんご|あしくび|たんじょう|せんきょ|げんご (gengo) — language
+n3-l64-v2|（　）をのこす。|でんごん|オンライン|ないよう|せんこう|でんごん (dengon) — (verbal) message; word (from someone)
+n3-l64-v3|でんわで（　）をつたえる。|ようけん|し|ぎょうじ|じっさい|ようけん (youken) — business; thing to be done; something that should be performed
+n3-l64-v4|しつもんに（　）する。|へんとう|にんげんかんけい|じすい|こうかい|へんとう (hentou) — reply; answer
+n3-l64-v5|まちの（　）をきく。|うわさ|フォルダ|いっけんや|ふくそう|うわさ (uwasa) — rumour; rumor; report
+n3-l64-v6|（　）をとく。|ごかい|あそび|かいぬし|きんりん|ごかい (gokai) — misunderstanding
+n3-l64-v7|たいせつなもんだいだけに、じかんをかけて（　）たい。|はなしあい|とくてん|ばめん|じゅうたくがい|Because the issue is so important, I want us to take our time discussing it.
+n3-l64-v8|ていねいな（　）をする。|はなしかた|たんご|のう|がっき|はなしかた (hanashikata) — way of talking; speaking style
+n3-l64-v9|（　）をいってわらわせる。|じょうだん|りようしゃ|さくげん|せんでん|じょうだん (joudan) — joke; jest; funny story
+n3-l64-v10|（　）だからはなすわけにはいきません。|ひみつ|とく|まんぞく|ふかのう|It's a secret, so I can't tell you.
+n3-l64-v11|（　）にこたえる。|しょうじき|しんぱいしょう|めんどう|こんなん|しょうじき (shoujiki) — honest; frank; candid
+n3-l64-v12|（　）にあやまる。|すなお|とくい|へいき|けいかくてき|すなお (sunao) — obedient; meek; docile
+n3-l64-v13|（　）をはなす。|ほんね|しょうじょ|ふうしゅう|ほしょう|ほんね (honne) — real intention; motive; true opinion
+n3-l64-v14|ふたりで（　）する。|たいわ|ぶた|めじるし|あんないじょ|たいわ (taiwa) — dialogue; conversation; talk
+n3-l64-v15|あいてへの（　）をあらためる。|たいど|めいしょ|さんこうしょ|ぶんかさい|たいど (taido) — attitude; manner; behaviour
+n3-l64-v16|かおの（　）がかわる。|ひょうじょう|かんげい|ほうそうきょく|ちきゅうおんだんか|ひょうじょう (hyoujou) — facial expression; countenance
+n3-l64-v17|（　）でむかえる。|えがお|しはらい|こくみん|しゃない|えがお (egao) — smiling face; smile
+n3-l64-v18|とつぜんせいとが（　）だした。|わらい|かのうせい|ね|だんたい|The pupils suddenly burst out laughing.
+n3-l64-v19|せいふが（　）をはっぴょうした。|せいめい|くらし|しゅうのう|こきゃく|せいめい (seimei) — declaration; statement; proclamation
+n3-l64-v20|えいぞうに（　）をつける。|おんせい|さいよう|けはい|てんすう|おんせい (onsei) — voice; speech
+n3-l64-v21|（　）をおしえる。|でんわばんごう|ツアー|ぶっし|しつぼう|でんわばんごう (denwabangou) — telephone number; phone number
+n3-l64-v22|（　）にメッセージをのこす。|るすばんでんわ|ほうどう|へんしん|しょうてん|るすばんでんわ (rusubandenwa) — answering machine; answerphone
+n3-l64-v23|あたらしいきのうをつかうにはアプリのこうしんがひつようです。こうしんごもほぞんしたしゃしんはのこりますが、（　）のじかんはせっていしなおしてください。|つうち|つきあい|しせつ|にんしん|Update the app for new features. Photos remain but you need to set notification times again.
+n3-l64-v24|でんわの（　）がある。|ちゃくしん|しかく|ちえん|きぼう|ちゃくしん (chakushin) — arrival (of post, news, correspondence, etc.); receiving (a phone call, email, etc.)
+n3-l64-v25|てがみの（　）をかく。|あてさき|こし|スーツケース|いんしょう|あてさき (atesaki) — address; destination
+n3-l64-v26|ゆうじんから（　）がとどく。|たより|たいじゅう|みちじゅん|りょひ|たより (tayori) — news; tidings; information
+n3-l64-v27|ともだちの（　）がきになってしょうがない。|しらせ|かいし|さいきどう|ぞうか|I can't stop wondering about my friend's news.
+n3-l64-v28|おくれた（　）をせつめいする。|じじょう|まないた|かいさん|せいふく|じじょう (jijou) — circumstances; conditions; situation
+n3-l64-v29|（　）というのはあいてをうやまうことばです。|けいご|げしゃ|やど|しょくちゅうどく|Keigo is language that shows respect for others.
+n3-l64-v30|てで（　）をおくる。|あいず|ふごうかく|きょうそう|つかいかた|あいず (aizu) — sign; signal; cue
+n3-l64-v31|ぐたいてきな（　）をあげる。|れい|きかくしょ|せんもんがっこう|うりあげ|れい (rei) — example; instance; illustration
+n3-l64-v32|ほうそうはちゅうしだ。（　）きょうはしあいがみられないということだ。|つまり|あっというまに|のんびり|このころ|The broadcast has been cancelled. That means we can't watch the game today.
+n3-l64-v33|（　）そういういみか。|なるほど|ていねん|じめん|しょうよ|なるほど (naruhodo) — I see; that's right!; indeed
+n3-l64-v34|とおくから（　）きてくれた。|わざわざ|とうとう|よなか|いつまでも|わざわざ (wazawaza) — expressly; especially; specially
+n3-l64-v35|（　）なまえをわすれた。|うっかり|とちゅう|もっとも|しんや|うっかり (ukkari) — carelessly; thoughtlessly; inadvertently
+n3-l64-v36|せつめいを（　）きく。|しっかり|あらためて|もっとも|いらいら|しっかり (shikkari) — tightly (holding on); firmly; securely
+n3-l64-v37|ちいさなこえで（　）つたえる。|そっと|あらためて|さらに|なるべく|そっと (sotto) — softly; gently; quietly
+n3-l64-v38|きもちが（　）。|つたわる|ためす|のこす|おくる|つたわる (tsutawaru) — to spread (of a rumour, news, etc.); to travel; to circulate
+n3-l64-v39|となりのひとに（　）。|はなしかける|あつかう|えんじる|おどろく|はなしかける (hanashikakeru) — to address (someone); to accost a person; to talk (to someone)
+n3-l64-v40|ともだちをみつけて（　）。|こえをかける|ほうじる|ひえる|ひろげる|こえをかける (koewokakeru) — to greet; to call out (to); to start talking (to)
+n3-l64-v41|たのしく（　）。|しゃべる|あらそう|ながされる|もうしでる|しゃべる (shaberu) — to talk; to chat; to chatter
+n3-l64-v42|むかしのはなしを（　）。|かたる|むく|まにあわせる|きづく|かたる (kataru) — to talk about; to speak of; to tell
+n3-l64-v43|いけんを（　）。|のべる|くらべる|とりあげる|ひっこす|のべる (noberu) — to state; to express; to say
+n3-l64-v44|めんせつに（　）。|おうじる|まかせる|つなぐ|はなしあう|おうじる (oujiru) — to respond; to answer; to reply
+n3-l64-v45|きこえなくて（　）。|ききかえす|のびる|ゆめみる|とける|ききかえす (kikikaesu) — to listen repeatedly; to listen again
+n3-l64-v46|おんせいを（　）。|ききとる|かなしむ|にる|つもる|ききとる (kikitoru) — to catch (someone's words); to make out; to follow
+n3-l64-v47|まちがえて（　）。|いいなおす|うりきれる|つきあう|おちつく|いいなおす (iinaosu) — to correct oneself; to restate
+n3-l64-v48|べつのことばで（　）。|いいかえる|もうしあげる|ひろがる|うちあける|いいかえる (iikaeru) — to say in other words; to put another way; to express in different words
+n3-l64-v49|じぶんのなまえを（　）。|なのる|おもいやる|むく|のばす|なのる (nanoru) — to give one's name (as); to introduce oneself (as)
+n3-l64-v50|おおごえで（　）。|さけぶ|やめる|あたためる|えんじる|さけぶ (sakebu) — to shout; to cry (out); to scream
+n3-l64-v51|ちいさく（　）。|つぶやく|なおす|くわえる|あたまをさげる|つぶやく (tsubuyaku) — to mutter; to murmur; to grumble
+n3-l64-v52|きゅうに（　）。|だまる|くらべる|みなおす|くるしむ|だまる (damaru) — to be silent; to say nothing
+n3-l64-v53|はんだんを（　）。|あやまる|なおす|ことわる|いためる|あやまる (ayamaru) — to make a mistake (in); to commit an error; to do incorrectly
+n3-l64-v54|さんせいして（　）。|うなずく|まにあわせる|さそいあう|なやむ|うなずく (unazuku) — to nod; to bow one's head in assent; to agree
+n3-l64-v55|じじつを（　）する。|ひてい|けいえい|ひろう|きし|ひてい (hitei) — denial; negation; repudiation
+n3-l64-v56|あいてを（　）する。|せっとく|しょうしか|じなん|つうしん|せっとく (settoku) — persuasion
+n3-l64-v57|たいせつなてんを（　）する。|きょうちょう|てくび|めした|こうねつひ|きょうちょう (kyouchou) — emphasis; stress; highlighting
+n3-l64-v58|じんせいをたびに（　）。|たとえる|おとずれる|おもいやる|わかちあう|たとえる (tatoeru) — to compare (something) to; to liken; to speak figuratively
+n3-l64-v59|（　）しらせる。|まえもって|よていどおり|いままで|いつのまにか|まえもって (maemotte) — in advance; beforehand; previously
+n3-l64-v60|（　）もういちどきく。|ねんのため|そうちょう|まことに|なるべく|ねんのため (nennotame) — just to make sure; just to be sure; for confirmation
+n3-l64-v61|（　）にまとめる。|かんけつ|こうへい|じょうひん|まえむき|かんけつ (kanketsu) — concise; brief; succinct
+n3-l64-v62|ていねいな（　）にする。|いいかた|しゅくはく|よぼう|ぜいきん|いいかた (iikata) — way of saying (something); way of putting it; wording
+n3-l64-v63|はなしをきくひとが（　）だ。|ききて|やくわり|ブレーキ|あつさ|ききて (kikite) — hearer; listener; audience
+n3-l64-v64|（　）のこえをきく。|はなして|ごうう|ゆうぐれ|おやつ|はなして (hanashite) — speaker
+n3-l64-v65|にちじを（　）する。|かんちがい|ゆうびんばんごう|こうげい|しゅうにゅう|かんちがい (kanchigai) — misunderstanding; mistaken idea; wrong guess
+n3-l64-v66|さんかを（　）。|よびかける|ほうじる|ゆれる|おとずれる|よびかける (yobikakeru) — to call out to; to hail; to address
+n3-l64-v67|でんわで（　）をする。|といあわせ|としうえ|いんさつ|こくみん|といあわせ (toiawase) — inquiry; query; enquiry
+n3-l64-v68|かいがいと（　）する。|つうわ|せいふく|だんたい|しゃしんき|つうわ (tsuuwa) — telephone call; speaking over the telephone; (Internet) voice call
+n3-l64-v69|だれもはなさず（　）がつづく。|ちんもく|でんとう|しょくぶつ|こうがい|ちんもく (chinmoku) — silence; being silent; quiet
+n3-l64-v70|ちほうの（　）がある。|なまり|レシピ|わだい|けいえい|なまり (namari) — lead (Pb)
+n3-l64-v71|さくぶんで（　）をみがく。|ひょうげんりょく|こうかい|かんでんち|てんすう|ひょうげんりょく (hyougenryoku) — power of expression; expressiveness; expressive power
+n3-l64-v72|ながいなまえを（　）。|りゃくす|おとずれる|しはらう|あきらめる|りゃくす (ryakusu) — to abbreviate; to abridge; to shorten

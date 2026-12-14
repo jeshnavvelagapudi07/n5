@@ -1,0 +1,69 @@
+n3-l57-v1|（　）をとおしててんきがよかった。|たび|しゅうへん|よそく|ファン|The weather was good throughout the trip.
+n3-l57-v2|なつをとおして（　）きゃくがおおい。|かんこう|ちい|ちゅうもく|みらい|There are many visitors all summer long.
+n3-l57-v3|にんきの（　）をたずねる。|かんこうち|しゅうしょくかつどう|きゅうきゅう|きのこ|かんこうち (kankouchi) — tourist attraction; sight-seeing area
+n3-l57-v4|さくらの（　）ではなをけんぶつする。|めいしょ|ちい|じょうたい|ていえん|めいしょ (meisho) — famous place; noted place; place of (scenic or historical) interest
+n3-l57-v5|さくらのめいしょではなを（　）する。|けんぶつ|ていねいご|しゅつりょく|でんごん|けんぶつ (kenbutsu) — sightseeing; watching; viewing
+n3-l57-v6|（　）につく。|もくてきち|はつでんしょ|えがお|むかえ|もくてきち (mokutekichi) — destination (one is heading towards); goal
+n3-l57-v7|ちずで（　）をきめる。|いきさき|せたい|ぶんたん|じゅうでんき|いきさき (ikisaki) — destination
+n3-l57-v8|（　）をりょこうする。|こくない|どうか|じなん|しつぎょう|こくない (kokunai) — within the country; inside the county; domestic
+n3-l57-v9|（　）のかんこうきゃくがおおい。|がいこくじん|こうない|ちゅうしょく|しゅざい|がいこくじん (gaikokujin) — foreigner; foreign citizen; foreign national
+n3-l57-v10|がいこくじんの（　）がおおい。|かんこうきゃく|けんり|すいどうすい|いっしょ|かんこうきゃく (kankoukyaku) — tourist
+n3-l57-v11|（　）をかくにんしたうえでへんじをします。|にってい|じゅんばん|きゅうそく|ゆうじん|I'll reply after checking the schedule.
+n3-l57-v12|まいしゅう（　）をみなおすことにしている。|けいかく|さっきょく|ぼうえき|はつげん|I review my plans every week as a rule.
+n3-l57-v13|しゅっぱつの（　）をする。|てつづき|きりょく|よさん|ちらし|てつづき (tetsuzuki) — procedure; process; proceedings
+n3-l57-v14|（　）のツアーにもうしこむ。|りょこうがいしゃ|やくしょ|けんこうしんだん|じかんたい|りょこうがいしゃ (ryokougaisha) — travel agent; travel agency
+n3-l57-v15|りょこうがいしゃの（　）にもうしこむ。|ツアー|しょくひ|ごうう|ひんしつ|ツアー (tsuaa) — tour
+n3-l57-v16|（　）でりょこうする。|だんたい|じぎょう|よろこび|ごがく|だんたい (dantai) — group; party; team
+n3-l57-v17|（　）にいちしゅうかんたいざいする。|げんち|えんそう|ごかい|どうきゅうせい|げんち (genchi) — actual place; actual location; the spot
+n3-l57-v18|げんちにいちしゅうかん（　）する。|たいざい|げんば|しょうぎょう|いちば|たいざい (taizai) — stay; sojourn
+n3-l57-v19|ホテルに（　）する。|しゅくはく|そんけいご|きんりん|うんてんめんきょ|しゅくはく (shukuhaku) — accommodation; lodging
+n3-l57-v20|（　）がやすいみんしゅくをさがす。|しゅくはくひ|えんげき|はっしゃ|のらねこ|しゅくはくひ (shukuhakuhi) — hotel charge; lodging expense
+n3-l57-v21|しゅくはくひがやすい（　）をさがす。|みんしゅく|けっていけん|かいけい|やくそくごと|みんしゅく (minshuku) — guest house; private home providing lodging for travelers; bed and breakfast
+n3-l57-v22|（　）のねだんはきせつによってちがう。|やど|みどころ|のりかえ|どりょく|Room rates differ by season.
+n3-l57-v23|ひとりぶんの（　）をはらう。|へやだい|はつでん|こきゃく|ちちおや|へやだい (heyadai) — room rent
+n3-l57-v24|おんせんに（　）する。|いっぱく|こうない|あせ|ちょうせい|いっぱく (ippaku) — (staying) one night; overnight stay
+n3-l57-v25|おなじやどに（　）する。|れんぱく|こくさいこうりゅう|なかよし|かいそう|れんぱく (renpaku) — staying for two or more nights in a row (e.g. at a hotel)
+n3-l57-v26|えきの（　）でちずをもらう。|あんないじょ|ベランダ|けんちく|よほう|あんないじょ (annaijo) — information desk
+n3-l57-v27|りょこうの（　）にしゃしんをとる。|きねん|じじょ|かんげい|しんじん|きねん (kinen) — commemoration; celebration; remembrance
+n3-l57-v28|（　）をかってかえる。|きねんひん|やっきょく|まちあわせ|こむぎこ|きねんひん (kinenhin) — souvenir; memento
+n3-l57-v29|まちの（　）をたべる。|めいぶつ|ちょくつう|たんご|ルール|めいぶつ (meibutsu) — famous product; special product; speciality
+n3-l57-v30|やまの（　）をたのしむ。|ふうけい|けんこうしんだん|ぎょうむ|ばんごうふだ|ふうけい (fuukei) — scenery; scene; landscape
+n3-l57-v31|（　）のきしをあるく。|みずうみ|こめつぶ|なまり|よそう|みずうみ (mizuumi) — lake
+n3-l57-v32|みずうみの（　）をあるく。|きし|しゅっきん|きしゃかいけん|とうあん|きし (kishi) — bank; coast; shore
+n3-l57-v33|ぶかい（　）をわたる。|たに|かだい|ひなん|ひとびと|たに (tani) — valley; ravine; gorge
+n3-l57-v34|（　）からしたをみる。|さんちょう|にほんじん|せいきゅう|きゅうじん|さんちょう (sanchou) — summit (of a mountain)
+n3-l57-v35|（　）でしまへわたる。|そらのびん|おかまいなく|しょうらいのゆめ|おさきにしつれいします|そらのびん (soranobin) — flight (plane)
+n3-l57-v36|かいがいへは（　）にのる。|こくさいせん|けんちく|ちちおや|ちじょう|こくさいせん (kokusaisen) — international air route
+n3-l57-v37|にっぽんのなかを（　）でいどうする。|こくないせん|しゃざい|ひび|しげん|こくないせん (kokunaisen) — domestic air route; domestic airline (company)
+n3-l57-v38|にっぽんを（　）する。|しゅっこく|きょうちょう|あんき|てんいん|しゅっこく (shukkoku) — departure from a country; leaving a country
+n3-l57-v39|がいこくに（　）する。|にゅうこく|ねあげ|さんぎょう|はっそう|にゅうこく (nyuukoku) — entry into a country
+n3-l57-v40|（　）でにもつをみせる。|ぜいかん|ちょくつう|しょくば|せいとう|ぜいかん (zeikan) — customs; customs house
+n3-l57-v41|ひこうきに（　）する。|とうじょう|ふうふ|かいせつ|こうじ|とうじょう (toujou) — embarkation; boarding (a ship or aircraft)
+n3-l57-v42|ゲートで（　）をみせる。|とうじょうけん|いそぎ|ぼうはん|のうりょく|とうじょうけん (toujouken) — boarding pass; boarding ticket
+n3-l57-v43|（　）をあずける。|てにもつ|やくざいし|じっか|そうたい|てにもつ (tenimotsu) — hand luggage; hand baggage
+n3-l57-v44|（　）にふくをつめる。|スーツケース|がめん|しゅうかんし|みうち|スーツケース (suutsukeesu) — suitcase
+n3-l57-v45|えんをドルに（　）する。|りょうがえ|けんじょうご|しなぎれ|すいどうすい|りょうがえ (ryougae) — change; money exchange
+n3-l57-v46|（　）をたいしかんでしんせいする。|りょけん|そくほう|ぎょかいるい|めいわくこうい|りょけん (ryoken) — passport
+n3-l57-v47|いきだけの（　）きっぷだ。|かたみち|うすあじ|きゅうじん|はいたつ|かたみち (katamichi) — one-way (trip)
+n3-l57-v48|いきかえりの（　）きっぷをかう。|おうふく|かつどう|じっし|わふく|おうふく (oufuku) — making a round trip; going and returning; coming and going
+n3-l57-v49|おおさか（　）できょうとへいく。|けいゆ|ゆうしょうしゃ|たいおん|じんこうちのう|けいゆ (keiyu) — going through; going via; going by way of
+n3-l57-v50|でんしゃで（　）する。|いどう|ひやあせ|りようしゃ|しげんごみ|いどう (idou) — movement; transfer; migration
+n3-l57-v51|じぶんのくにへ（　）する。|きこく|しょうひぜい|てすうりょう|ゆだん|きこく (kikoku) — return to one's country
+n3-l57-v52|おぼんにじっかへ（　）する。|きせい|とどけさき|やっきょく|けいやく|きせい (kisei) — homecoming; returning home
+n3-l57-v53|なつの（　）をとる。|きゅうか|しんじん|ふどうさん|ずつう|きゅうか (kyuuka) — holiday; vacation; day off
+n3-l57-v54|とまらず（　）でいく。|ひがえり|しぜんほご|めんせつかん|こくご|ひがえり (higaeri) — day trip
+n3-l57-v55|りょこうの（　）をけいさんする。|ひよう|ようき|もうしで|ひてい|ひよう (hiyou) — cost; expense
+n3-l57-v56|かいしゃが（　）をだす。|りょひ|だいじん|よろこび|ぶんかさい|りょひ (ryohi) — travel expenses
+n3-l57-v57|しょくひは（　）にする。|わりかん|せんぱい|まちあわせ|せんきょ|わりかん (warikan) — splitting the bill (usu. evenly); splitting the check
+n3-l57-v58|ふるいまちを（　）。|おとずれる|ひっこす|くるしむ|めざめる|おとずれる (otozureru) — to visit; to call on
+n3-l57-v59|かのじょは（　）ことなくこたえた。|まよう|ためす|あげる|つきあう|She answered without hesitation.
+n3-l57-v60|かえりにみせに（　）。|たちよる|のりおくれる|このむ|みまもる|たちよる (tachiyoru) — to drop by; to stop by; to drop in
+n3-l57-v61|かいじょうからのれんらくでは、（　）はきんしとのことだ。|さつえい|ひやあせ|しょうひぜい|めいわくこうい|The venue has informed us that photography is prohibited.
+n3-l57-v62|けしきに（　）する。|かんどう|かいさん|くんれん|ちょうへん|かんどう (kandou) — being deeply moved emotionally; excitement; passion
+n3-l57-v63|しまを（　）する。|いっしゅう|こんちゅう|せいかつひ|こづかい|いっしゅう (isshuu) — one round; one circuit; one revolution
+n3-l57-v64|（　）でかいをひろう。|うみべ|しょざいち|どうか|ようけん|うみべ (umibe) — beach; seashore; seaside
+n3-l57-v65|すずしい（　）でなつをすごす。|ひしょち|しょほうせん|うんきゅう|こうげい|ひしょち (hishochi) — place that is cool in the summer; place one goes to escape the heat of summer; summer retreat
+n3-l57-v66|あきに（　）をする。|とざん|としうえ|つきあい|ふどうさん|とざん (tozan) — mountain climbing; mountaineering; ascent of a mountain
+n3-l57-v67|せまい（　）をあるく。|やまみち|けってん|かもく|さいかい|やまみち (yamamichi) — mountain road; mountain trail
+n3-l57-v68|にしに（　）がしずむ。|ゆうひ|ひなんじょ|しゅうしょくさき|いんしょう|ゆうひ (yuuhi) — evening sun; setting sun
+n3-l57-v69|このちほうの（　）はももだ。|めいさん|みどころ|けいたいでんわ|ゆうじょう|めいさん (meisan) — noted product; local specialty

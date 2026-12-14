@@ -1,0 +1,68 @@
+n3-l70-v1|（　）にふれる。|げいじゅつ|きねんひん|アクセス|そんちょう|げいじゅつ (geijutsu) — art; the arts
+n3-l70-v2|にっぽんの（　）をまもる。|でんとう|かみぶくろ|うちあわせ|いそぎ|でんとう (dentou) — tradition; convention
+n3-l70-v3|えど（　）をまなぶ。|じだい|プログラム|せっきゃく|えらびかた|じだい (jidai) — period; epoch; era
+n3-l70-v4|（　）のしゃかいをかんがえる。|げんだい|いそぎ|かんじゃ|そんけい|げんだい (gendai) — present age; present day; contemporary
+n3-l70-v5|（　）のゆめをかたる。|みらい|こうじひ|せいさん|きょうぎじょう|みらい (mirai) — (distant) future
+n3-l70-v6|このえはゆうめいながかの（　）にちがいない。|さくひん|しんちょう|まめ|あさひ|This painting must be the work of a famous artist.
+n3-l70-v7|（　）でむかしのどうぐをみる。|はくぶつかん|きふ|さんかしゃ|ひあたり|はくぶつかん (hakubutsukan) — museum
+n3-l70-v8|びじゅつかんで（　）をかんしょうする。|かいが|けつろん|せきにん|かんごし|かいが (kaiga) — painting; picture
+n3-l70-v9|（　）はいろによってきせつをあらわした。|がか|しゅくはくひ|めんせつかん|げきじょう|The painter expressed the seasons through colour.
+n3-l70-v10|カメラで（　）をとる。|えいぞう|ねふだ|しゅっさん|いんりょうすい|えいぞう (eizou) — image (on a screen); picture (e.g. on a TV)
+n3-l70-v11|えいがの（　）になる。|かんとく|れいとう|まくら|じじょ|かんとく (kantoku) — supervision; control; superintendence
+n3-l70-v12|（　）はねたふりをした。|はいゆう|たいおう|きこく|ほうめん|The actor pretended to be asleep.
+n3-l70-v13|しゅやくの（　）にあう。|じょゆう|こくみん|ふうけい|みんしゅく|じょゆう (joyuu) — actress; female actor
+n3-l70-v14|きょくを（　）する。|さっきょく|さいしんがた|じゅうでんき|ちこく|さっきょく (sakkyoku) — composition (of music); setting; writing music
+n3-l70-v15|（　）をひく。|がっき|はいりょ|しききん|ひょうげんりょく|がっき (gakki) — musical instrument
+n3-l70-v16|ぶたいで（　）をみる。|えんげき|じむ|しょうひん|けんじょうご|えんげき (engeki) — drama; theatre; theater
+n3-l70-v17|はいゆうの（　）がじょうずだ。|えんぎ|ペットボトル|かんしん|しんしゅつ|えんぎ (engi) — acting; performance
+n3-l70-v18|がっこうで（　）をする。|げき|はんせい|スマートフォン|かんせい|げき (geki) — drama; play
+n3-l70-v19|しょうせつをよむのがすきで（　）になった。|さっか|こどもじだい|あいだがら|こうねつひ|さっか (sakka) — author; writer; novelist
+n3-l70-v20|さくひんの（　）にきく。|さくしゃ|おまけ|はかい|かんこうち|さくしゃ (sakusha) — creator (of a work); author; writer
+n3-l70-v21|むかしの（　）をかたる。|ものがたり|けっしょうせん|いっけんや|ゆうじん|ものがたり (monogatari) — story; tale; narrative
+n3-l70-v22|みじかい（　）をかく。|し|かいものぶくろ|ほうめん|しゅうちゅう|し (shi) — poem; poetry; verse
+n3-l70-v23|こどもに（　）をよむ。|どうわ|こうすいかくりつ|しつぼう|やっきょく|どうわ (douwa) — children's story; fairy tale
+n3-l70-v24|ふるい（　）をまなぶ。|けんちく|えがお|ちょくつう|じっか|けんちく (kenchiku) — construction; architecture (of buildings)
+n3-l70-v25|にっぽんの（　）をさんぽする。|ていえん|わらい|ちんぎん|ひろう|ていえん (teien) — garden; park
+n3-l70-v26|はなびたいかいで（　）をきる。|ゆかた|じじつ|こうかん|まどぐち|ゆかた (yukata) — yukata; light cotton kimono worn in the summer or used as a bathrobe
+n3-l70-v27|にっぽんの（　）をきる。|わふく|かいし|みとおし|しゃない|わふく (wafuku) — Japanese clothes
+n3-l70-v28|おちゃと（　）をたのしむ。|わがし|かんしょう|じっさい|はきけ|わがし (wagashi) — wagashi; traditional Japanese confectionery
+n3-l70-v29|はなをいける（　）をまなぶ。|かどう|そくほう|じすい|どうりょう|かどう (kadou) — flower arrangement; floral art; ikebana
+n3-l70-v30|ふででかく（　）をならう。|しょどう|せんたくし|ざせき|うかがい|しょどう (shodou) — calligraphy (esp. Asian calligraphy based on Chinese characters)
+n3-l70-v31|（　）でつるをつくる。|おりがみ|むね|あいじょう|うけとり|おりがみ (origami) — origami; art of paper folding
+n3-l70-v32|でんとうげいのうの（　）をみる。|のう|けんとう|だいず|こうがい|のう (nou) — talent; gift; function
+n3-l70-v33|（　）にかぞくがあつまる。|おしょうがつ|そうしん|そだちざかり|つゆ|おしょうがつ (oshougatsu) — New Year (esp. first three days)
+n3-l70-v34|がっこうの（　）ではっぴょうする。|ぶんかさい|かみぶくろ|アクセス|すえっこ|ぶんかさい (bunkasai) — school festival; cultural festival; annual open day school event showcasing student talent
+n3-l70-v35|じぶんの（　）をかく。|こくせき|ひろう|おうぼ|こうつうひ|こくせき (kokuseki) — nationality; citizenship
+n3-l70-v36|かいがいのがくせいと（　）をする。|こくさいこうりゅう|じゅうみん|かつどう|へんきん|こくさいこうりゅう (kokusaikouryuu) — international exchange
+n3-l70-v37|おんがくの（　）をうける。|えいきょう|べんりさ|ねんど|ひなんくんれん|えいきょう (eikyou) — influence; effect; impact
+n3-l70-v38|まちの（　）をつたえる。|みりょく|よそう|ちょうないかい|かんさつ|みりょく (miryoku) — charm; fascination; glamour
+n3-l70-v39|えいがの（　）がよい。|ひょうばん|さいよう|じょうたつ|いっけんや|ひょうばん (hyouban) — reputation; (public) estimation; popularity
+n3-l70-v40|ぬのの（　）がうつくしい。|もよう|ちりょう|ほうちょう|ぼうさい|もよう (moyou) — pattern; figure; design
+n3-l70-v41|えを（　）。|えがく|しゃべる|うりきれる|そなえる|えがく (egaku) — to draw; to paint; to sketch
+n3-l70-v42|きろくを（　）。|のこす|ゆれる|はなしかける|つたわる|のこす (nokosu) — to leave (behind)
+n3-l70-v43|きもちを（　）。|あらわす|ちかづく|みなおす|きざむ|あらわす (arawasu) — to represent; to signify; to stand for
+n3-l70-v44|しゅやくを（　）。|えんじる|ひえる|ちらかす|ひっこす|えんじる (enjiru) — to act (a part); to play (a role)
+n3-l70-v45|すみをつけた（　）でかく。|ふで|はいりょ|せんぱい|りょこうがいしゃ|ふで (fude) — writing brush; paintbrush; pen
+n3-l70-v46|ゆうめいな（　）のしゃしんをみる。|しゃしんか|しゅうしょく|のりかえ|うちあわせ|しゃしんか (shashinka) — photographer
+n3-l70-v47|むかしの（　）がのこる。|ふうしゅう|たとえ|へやだい|かんせい|ふうしゅう (fuushuu) — custom
+n3-l70-v48|ごふんたつと（　）がくらくなるようになっています。|がめん|いっしょ|こくご|ちょうなん|The screen is set to dim after five minutes.
+n3-l70-v49|ぶんがくの（　）をよむ。|めいさく|りかい|すききらい|くやくしょ|めいさく (meisaku) — masterpiece; masterwork
+n3-l70-v50|かんこうの（　）をきく。|みどころ|きゅうじょ|じょうだん|レジ|みどころ (midokoro) — point worthy of note; good point; part worth seeing
+n3-l70-v51|がかの（　）をみる。|だいひょうさく|いどう|めやす|しょうひぜい|だいひょうさく (daihyousaku) — most important work (of a writer, artist, etc.); representative work; masterpiece
+n3-l70-v52|むらの（　）をきく。|でんせつ|しょとく|シーツ|ひろう|でんせつ (densetsu) — legend; folklore; tradition
+n3-l70-v53|にっぽん（　）をたびする。|れっとう|でんわばんごう|たっせい|たいおん|れっとう (rettou) — archipelago; chain of islands
+n3-l70-v54|（　）からみれば、みだしがすこしながい。|どくしゃ|さいせい|たび|えいよう|From a reader's point of view, the headline is a little long.
+n3-l70-v55|ほんの（　）にあう。|ちょしゃ|こっせつ|てんぼう|しゅくはくひ|ちょしゃ (chosha) — author (usu. of a particular book); writer
+n3-l70-v56|（　）をかってはいる。|にゅうじょうけん|きょういくひ|ぎょぎょう|こうてい|にゅうじょうけん (nyuujouken) — admission ticket; entrance ticket
+n3-l70-v57|やまの（　）をえがく。|ふうけいが|こくさいせん|そくほう|けいり|ふうけいが (fuukeiga) — landscape painting
+n3-l70-v58|ぶたいの（　）をする。|えんしゅつ|そふぼ|とち|にってい|えんしゅつ (enshutsu) — direction (of a play, film, etc.); production
+n3-l70-v59|えいがを（　）する。|じょうえい|そせん|しょうきょ|みずぶそく|じょうえい (jouei) — screening (a movie); showing
+n3-l70-v60|げきを（　）する。|じょうえん|えいよう|うかがい|なまり|じょうえん (jouen) — performance (of a play, opera, etc.); staging; presentation
+n3-l70-v61|（　）がぶたいにたつ。|やくしゃ|ふごうかく|こくない|ねむけ|やくしゃ (yakusha) — actor; actress
+n3-l70-v62|（　）をみにげきじょうにいく。|しばい|うかがい|かいせん|にんしん|しばい (shibai) — play; drama
+n3-l70-v63|（　）のげいじゅつかだ。|いちりゅう|もり|きたい|とうじょうけん|いちりゅう (ichiryuu) — first-class; first-rate; top-flight
+n3-l70-v64|さくひんの（　）をひらく。|てんじかい|おどろき|きこう|よか|てんじかい (tenjikai) — exhibition
+n3-l70-v65|むかしの（　）をよむ。|こてん|かいさん|とざん|しりょく|こてん (koten) — classic (work, esp. book); the classics
+n3-l70-v66|（　）しょうせつをいちじかんでよむ。|たんぺん|さむさ|ぶんたん|にづくり|たんぺん (tanpen) — short story; short film; short poem
+n3-l70-v67|（　）しょうせつをいちねんかけてかく。|ちょうへん|えんだか|こうねつひ|ていでん|ちょうへん (chouhen) — long work; (full-length) novel; feature-length film
+n3-l70-v68|でんとう（　）のぎじゅつをまなぶ。|こうげい|よごれ|がぞう|マスク|こうげい (kougei) — industrial arts; craft

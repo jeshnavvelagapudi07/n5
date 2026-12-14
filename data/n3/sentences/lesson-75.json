@@ -1,0 +1,695 @@
+{
+ "lesson": 75,
+ "about": "Original fill-in-the-blank sentences, one per word. choices[answer] is right; shuffle when shown.",
+ "questions": [
+  {
+   "id": "s-n3-l75-v1",
+   "word": "n3-l75-v1",
+   "q": "（　）のあるしごとをさがす。",
+   "choices": [
+    "しょうらいせい",
+    "みそしる",
+    "きこく",
+    "ほうどう"
+   ],
+   "answer": 0,
+   "en": "しょうらいせい (shouraisei) — future prospects; promise"
+  },
+  {
+   "id": "s-n3-l75-v2",
+   "word": "n3-l75-v2",
+   "q": "そつぎょうごの（　）をえらぶ。",
+   "choices": [
+    "しんろ",
+    "にんげんかんけい",
+    "かんどう",
+    "ていあん"
+   ],
+   "answer": 0,
+   "en": "しんろ (shinro) — route; course; path"
+  },
+  {
+   "id": "s-n3-l75-v3",
+   "word": "n3-l75-v3",
+   "q": "（　）でぎじゅつをまなぶ。",
+   "choices": [
+    "せんもんがっこう",
+    "とりひき",
+    "しょくいん",
+    "しんせき"
+   ],
+   "answer": 0,
+   "en": "せんもんがっこう (senmongakkou) — vocational school; technical school"
+  },
+  {
+   "id": "s-n3-l75-v4",
+   "word": "n3-l75-v4",
+   "q": "（　）のけいかくをたてる。",
+   "choices": [
+    "ちょうき",
+    "やくざいし",
+    "しょうどく",
+    "りょこうがいしゃ"
+   ],
+   "answer": 0,
+   "en": "ちょうき (chouki) — long-term"
+  },
+  {
+   "id": "s-n3-l75-v5",
+   "word": "n3-l75-v5",
+   "q": "（　）のりょこうにいく。",
+   "choices": [
+    "たんき",
+    "しんぞう",
+    "かどう",
+    "たっせい"
+   ],
+   "answer": 0,
+   "en": "たんき (tanki) — short-term"
+  },
+  {
+   "id": "s-n3-l75-v6",
+   "word": "n3-l75-v6",
+   "q": "じぶんの（　）をえがく。",
+   "choices": [
+    "しょうらいぞう",
+    "あい",
+    "ざっししゃ",
+    "さくじょ"
+   ],
+   "answer": 0,
+   "en": "しょうらいぞう (shouraizou) — vision of the future"
+  },
+  {
+   "id": "s-n3-l75-v7",
+   "word": "n3-l75-v7",
+   "q": "（　）のよていをはなす。",
+   "choices": [
+    "こんご",
+    "のんびり",
+    "もしも",
+    "しんや"
+   ],
+   "answer": 0,
+   "en": "こんご (kongo) — from now on; hereafter"
+  },
+  {
+   "id": "s-n3-l75-v8",
+   "word": "n3-l75-v8",
+   "q": "（　）にじつげんしたい。",
+   "choices": [
+    "ちかいしょうらい",
+    "こうきょうのば",
+    "きにする",
+    "おさきにしつれいします"
+   ],
+   "answer": 0,
+   "en": "ちかいしょうらい (chikaishourai) — near future"
+  },
+  {
+   "id": "s-n3-l75-v9",
+   "word": "n3-l75-v9",
+   "q": "そつぎょうした（　）にはたらきはじめた。",
+   "choices": [
+    "よくねん",
+    "たえず",
+    "ついで",
+    "ますます"
+   ],
+   "answer": 0,
+   "en": "よくねん (yokunen) — following year"
+  },
+  {
+   "id": "s-n3-l75-v10",
+   "word": "n3-l75-v10",
+   "q": "（　）のよさんをきめる。",
+   "choices": [
+    "らいねんど",
+    "うんてんし",
+    "かんせい",
+    "ぎょうかい"
+   ],
+   "answer": 0,
+   "en": "らいねんど (rainendo) — next year; next fiscal year"
+  },
+  {
+   "id": "s-n3-l75-v11",
+   "word": "n3-l75-v11",
+   "q": "（　）にだいそうじをする。",
+   "choices": [
+    "ねんまつ",
+    "つまり",
+    "げんざい",
+    "およそ"
+   ],
+   "answer": 0,
+   "en": "ねんまつ (nenmatsu) — end-of-year; year-end"
+  },
+  {
+   "id": "s-n3-l75-v12",
+   "word": "n3-l75-v12",
+   "q": "（　）にあいさつする。",
+   "choices": [
+    "ねんし",
+    "じっし",
+    "しちゃく",
+    "げんち"
+   ],
+   "answer": 0,
+   "en": "ねんし (nenshi) — beginning of the year; new year"
+  },
+  {
+   "id": "s-n3-l75-v13",
+   "word": "n3-l75-v13",
+   "q": "あたらしい（　）がはじまる。",
+   "choices": [
+    "ねんど",
+    "はなしあい",
+    "まふゆ",
+    "おうぼ"
+   ],
+   "answer": 0,
+   "en": "ねんど (nendo) — fiscal year (usu. April 1 to March 31 in Japan); financial year"
+  },
+  {
+   "id": "s-n3-l75-v14",
+   "word": "n3-l75-v14",
+   "q": "（　）かけてまなぶ。",
+   "choices": [
+    "すうねん",
+    "ちゅうりんじょう",
+    "やまみち",
+    "きょうりょく"
+   ],
+   "answer": 0,
+   "en": "すうねん (suunen) — several years; a few years"
+  },
+  {
+   "id": "s-n3-l75-v15",
+   "word": "n3-l75-v15",
+   "q": "（　）でてがみがとどく。",
+   "choices": [
+    "すうじつ",
+    "ろくが",
+    "レシート",
+    "いんたい"
+   ],
+   "answer": 0,
+   "en": "すうじつ (suujitsu) — few days"
+  },
+  {
+   "id": "s-n3-l75-v16",
+   "word": "n3-l75-v16",
+   "q": "（　）かけてじゅんびする。",
+   "choices": [
+    "すうかげつ",
+    "あいじょう",
+    "ちんもく",
+    "しゃざい"
+   ],
+   "answer": 0,
+   "en": "すうかげつ (suukagetsu) — several months"
+  },
+  {
+   "id": "s-n3-l75-v17",
+   "word": "n3-l75-v17",
+   "q": "（　）かえるじかんだ。",
+   "choices": [
+    "そろそろ",
+    "とちゅう",
+    "もしも",
+    "にっちゅう"
+   ],
+   "answer": 0,
+   "en": "そろそろ (sorosoro) — soon; before long; any time now"
+  },
+  {
+   "id": "s-n3-l75-v18",
+   "word": "n3-l75-v18",
+   "q": "（　）やってみよう。",
+   "choices": [
+    "とにかく",
+    "おそらく",
+    "けっきょく",
+    "かこ"
+   ],
+   "answer": 0,
+   "en": "とにかく (tonikaku) — anyway; anyhow; at any rate"
+  },
+  {
+   "id": "s-n3-l75-v19",
+   "word": "n3-l75-v19",
+   "q": "これが（　）たいせつだ。",
+   "choices": [
+    "もっとも",
+    "まえもって",
+    "やがて",
+    "よくあさ"
+   ],
+   "answer": 0,
+   "en": "もっとも (mottomo) — most; extremely"
+  },
+  {
+   "id": "s-n3-l75-v20",
+   "word": "n3-l75-v20",
+   "q": "かれが（　）はやい。",
+   "choices": [
+    "ひとつがい",
+    "だいひょうさく",
+    "とい",
+    "まんいん"
+   ],
+   "answer": 0,
+   "en": "ひとつがい (hitotsugai) — pair; couple; brace"
+  },
+  {
+   "id": "s-n3-l75-v21",
+   "word": "n3-l75-v21",
+   "q": "（　）あたたかくなる。",
+   "choices": [
+    "しだいに",
+    "バタバタ",
+    "ついで",
+    "しっかり"
+   ],
+   "answer": 0,
+   "en": "しだいに (shidaini) — gradually; by degrees; little by little"
+  },
+  {
+   "id": "s-n3-l75-v22",
+   "word": "n3-l75-v22",
+   "q": "（　）どりょくをつづける。",
+   "choices": [
+    "さらに",
+    "さきほど",
+    "よなか",
+    "ちかごろ"
+   ],
+   "answer": 0,
+   "en": "さらに (sarani) — furthermore; again; after all"
+  },
+  {
+   "id": "s-n3-l75-v23",
+   "word": "n3-l75-v23",
+   "q": "（　）げんきでいてください。",
+   "choices": [
+    "いつまでも",
+    "このころ",
+    "ついで",
+    "わざわざ"
+   ],
+   "answer": 0,
+   "en": "いつまでも (itsumademo) — forever; eternally; for good"
+  },
+  {
+   "id": "s-n3-l75-v24",
+   "word": "n3-l75-v24",
+   "q": "（　）わかるひがくる。",
+   "choices": [
+    "いずれ",
+    "たいほ",
+    "けっこんせいかつ",
+    "ざっししゃ"
+   ],
+   "answer": 0,
+   "en": "いずれ (izure) — which; where; who"
+  },
+  {
+   "id": "s-n3-l75-v25",
+   "word": "n3-l75-v25",
+   "q": "きょうはでかけない（　）だった。",
+   "choices": [
+    "つもり",
+    "ねふだ",
+    "つゆ",
+    "しぜんほご"
+   ],
+   "answer": 0,
+   "en": "I had planned to stay in today."
+  },
+  {
+   "id": "s-n3-l75-v26",
+   "word": "n3-l75-v26",
+   "q": "みらいを（　）する。",
+   "choices": [
+    "そうぞう",
+    "こうきょうしせつ",
+    "めいしょ",
+    "けっこう"
+   ],
+   "answer": 0,
+   "en": "そうぞう (souzou) — imagination; supposition; guess"
+  },
+  {
+   "id": "s-n3-l75-v27",
+   "word": "n3-l75-v27",
+   "q": "せいこうを（　）。",
+   "choices": [
+    "のぞむ",
+    "まちあわせる",
+    "ふやす",
+    "つくす"
+   ],
+   "answer": 0,
+   "en": "のぞむ (nozomu) — to desire; to want; to wish for"
+  },
+  {
+   "id": "s-n3-l75-v28",
+   "word": "n3-l75-v28",
+   "q": "しあわせを（　）。",
+   "choices": [
+    "ねがう",
+    "にる",
+    "くわえる",
+    "にあう"
+   ],
+   "answer": 0,
+   "en": "ねがう (negau) — to desire; to wish; to hope"
+  },
+  {
+   "id": "s-n3-l75-v29",
+   "word": "n3-l75-v29",
+   "q": "かいがいで（　）する。",
+   "choices": [
+    "かつやく",
+    "ひび",
+    "がめん",
+    "いじ"
+   ],
+   "answer": 0,
+   "en": "かつやく (katsuyaku) — activity (esp. energetic or successful); great efforts; active participation"
+  },
+  {
+   "id": "s-n3-l75-v30",
+   "word": "n3-l75-v30",
+   "q": "しんらいを（　）。",
+   "choices": [
+    "きずく",
+    "さけぶ",
+    "おせわになる",
+    "すすめる"
+   ],
+   "answer": 0,
+   "en": "きずく (kizuku) — to build; to construct; to erect"
+  },
+  {
+   "id": "s-n3-l75-v31",
+   "word": "n3-l75-v31",
+   "q": "こんごの（　）をたてる。",
+   "choices": [
+    "みとおし",
+    "ほぞん",
+    "やくしゃ",
+    "さっきょく"
+   ],
+   "answer": 0,
+   "en": "みとおし (mitooshi) — unobstructed view; perspective; visibility"
+  },
+  {
+   "id": "s-n3-l75-v32",
+   "word": "n3-l75-v32",
+   "q": "せいこうの（　）がある。",
+   "choices": [
+    "みこみ",
+    "ひんしつ",
+    "アプリ",
+    "こうきょう"
+   ],
+   "answer": 0,
+   "en": "みこみ (mikomi) — hope; promise; possibility"
+  },
+  {
+   "id": "s-n3-l75-v33",
+   "word": "n3-l75-v33",
+   "q": "あすのてんきを（　）する。",
+   "choices": [
+    "よそく",
+    "せんしゅ",
+    "けはい",
+    "やくしょ"
+   ],
+   "answer": 0,
+   "en": "よそく (yosoku) — prediction; estimation"
+  },
+  {
+   "id": "s-n3-l75-v34",
+   "word": "n3-l75-v34",
+   "q": "さんかの（　）をつのる。",
+   "choices": [
+    "きぼうしゃ",
+    "じゅうたく",
+    "へんこう",
+    "やくざいし"
+   ],
+   "answer": 0,
+   "en": "きぼうしゃ (kibousha) — applicant; candidate; person interested in doing something"
+  },
+  {
+   "id": "s-n3-l75-v35",
+   "word": "n3-l75-v35",
+   "q": "じかんの（　）をしめす。",
+   "choices": [
+    "めやす",
+    "いんさつ",
+    "こっせつ",
+    "がっき"
+   ],
+   "answer": 0,
+   "en": "めやす (meyasu) — criterion; standard; yardstick"
+  },
+  {
+   "id": "s-n3-l75-v36",
+   "word": "n3-l75-v36",
+   "q": "りゅうがくを（　）。",
+   "choices": [
+    "ゆめみる",
+    "うつす",
+    "ちらかる",
+    "あらたまる"
+   ],
+   "answer": 0,
+   "en": "ゆめみる (yumemiru) — to dream (of)"
+  },
+  {
+   "id": "s-n3-l75-v37",
+   "word": "n3-l75-v37",
+   "q": "しょうらいの（　）をかたる。",
+   "choices": [
+    "てんぼう",
+    "しつぼう",
+    "ダウンロード",
+    "ゆだん"
+   ],
+   "answer": 0,
+   "en": "てんぼう (tenbou) — view; outlook; prospect"
+  },
+  {
+   "id": "s-n3-l75-v38",
+   "word": "n3-l75-v38",
+   "q": "けいかくを（　）する。",
+   "choices": [
+    "じっこう",
+    "しんがく",
+    "たいけん",
+    "ひょうげんりょく"
+   ],
+   "answer": 0,
+   "en": "じっこう (jikkou) — execution (e.g. of a plan); carrying out; (putting into) practice"
+  },
+  {
+   "id": "s-n3-l75-v39",
+   "word": "n3-l75-v39",
+   "q": "（　）ありがとう。",
+   "choices": [
+    "いままで",
+    "わざわざ",
+    "いつもどおり",
+    "さくばん"
+   ],
+   "answer": 0,
+   "en": "いままで (imamade) — until now; till now; up to now"
+  },
+  {
+   "id": "s-n3-l75-v40",
+   "word": "n3-l75-v40",
+   "q": "（　）をけんきゅうにささげる。",
+   "choices": [
+    "しょうがい",
+    "うすあじ",
+    "きょうかしょ",
+    "みなり"
+   ],
+   "answer": 0,
+   "en": "しょうがい (shougai) — life; lifetime; career"
+  },
+  {
+   "id": "s-n3-l75-v41",
+   "word": "n3-l75-v41",
+   "q": "（　）よていはない。",
+   "choices": [
+    "いまのところ",
+    "いつのまにか",
+    "さきほど",
+    "そっと"
+   ],
+   "answer": 0,
+   "en": "いまのところ (imanotokoro) — at present; currently; so far"
+  },
+  {
+   "id": "s-n3-l75-v42",
+   "word": "n3-l75-v42",
+   "q": "（　）にはたらく。",
+   "choices": [
+    "そつぎょうご",
+    "さくばん",
+    "かこ",
+    "あっというまに"
+   ],
+   "answer": 0,
+   "en": "そつぎょうご (sotsugyougo) — after graduation"
+  },
+  {
+   "id": "s-n3-l75-v43",
+   "word": "n3-l75-v43",
+   "q": "（　）をさがしてめんせつをうける。",
+   "choices": [
+    "しゅうしょくさき",
+    "しょだな",
+    "きょういくひ",
+    "とどけさき"
+   ],
+   "answer": 0,
+   "en": "しゅうしょくさき (shuushokusaki) — place of employment"
+  },
+  {
+   "id": "s-n3-l75-v44",
+   "word": "n3-l75-v44",
+   "q": "かいがいの（　）をえらぶ。",
+   "choices": [
+    "りゅうがくさき",
+    "れんらくもう",
+    "せんたくし",
+    "パート"
+   ],
+   "answer": 0,
+   "en": "りゅうがくさき (ryuugakusaki) — study abroad destination"
+  },
+  {
+   "id": "s-n3-l75-v45",
+   "word": "n3-l75-v45",
+   "q": "いがくぶを（　）する。",
+   "choices": [
+    "しぼう",
+    "きゅうしょく",
+    "すな",
+    "かてい"
+   ],
+   "answer": 0,
+   "en": "しぼう (shibou) — wish; desire; ambition"
+  },
+  {
+   "id": "s-n3-l75-v46",
+   "word": "n3-l75-v46",
+   "q": "（　）にしゅっぱつする。",
+   "choices": [
+    "よていどおり",
+    "めったに",
+    "まよなか",
+    "さいしょ"
+   ],
+   "answer": 0,
+   "en": "よていどおり (yoteidoori) — as planned; according to plan"
+  },
+  {
+   "id": "s-n3-l75-v47",
+   "word": "n3-l75-v47",
+   "q": "（　）なしゅっぱつだ。",
+   "choices": [
+    "あらた",
+    "しょうきょくてき",
+    "こくさいてき",
+    "とく"
+   ],
+   "answer": 0,
+   "en": "あらた (arata) — new; fresh; novel"
+  },
+  {
+   "id": "s-n3-l75-v48",
+   "word": "n3-l75-v48",
+   "q": "（　）あう。",
+   "choices": [
+    "ふたたび",
+    "ちかごろ",
+    "ぜんじつ",
+    "えんりょなく"
+   ],
+   "answer": 0,
+   "en": "ふたたび (futatabi) — again; once more; a second time"
+  },
+  {
+   "id": "s-n3-l75-v49",
+   "word": "n3-l75-v49",
+   "q": "やくそくした（　）にさいかいする。",
+   "choices": [
+    "すうねんご",
+    "わくわく",
+    "かこ",
+    "たった"
+   ],
+   "answer": 0,
+   "en": "すうねんご (suunengo) — a few years later"
+  },
+  {
+   "id": "s-n3-l75-v50",
+   "word": "n3-l75-v50",
+   "q": "（　）ひっこす。",
+   "choices": [
+    "ちかぢか",
+    "とうとう",
+    "しょうすう",
+    "おもいきって"
+   ],
+   "answer": 0,
+   "en": "ちかぢか (chikajika) — soon; before long; shortly"
+  },
+  {
+   "id": "s-n3-l75-v51",
+   "word": "n3-l75-v51",
+   "q": "ごじつ（　）れんらくする。",
+   "choices": [
+    "あらためて",
+    "どうやら",
+    "あっというまに",
+    "しんや"
+   ],
+   "answer": 0,
+   "en": "あらためて (aratamete) — another time; again; over again"
+  },
+  {
+   "id": "s-n3-l75-v52",
+   "word": "n3-l75-v52",
+   "q": "まちの（　）をえがく。",
+   "choices": [
+    "みらいぞう",
+    "じょうしゃけん",
+    "ぶたい",
+    "かんどう"
+   ],
+   "answer": 0,
+   "en": "みらいぞう (miraizou) — vision of the future"
+  },
+  {
+   "id": "s-n3-l75-v53",
+   "word": "n3-l75-v53",
+   "q": "（　）はいしゃになることだ。",
+   "choices": [
+    "しょうらいのゆめ",
+    "きにする",
+    "おかまいなく",
+    "そらのびん"
+   ],
+   "answer": 0,
+   "en": "しょうらいのゆめ (shourainoyume) — dream for the future; hopes for the future"
+  }
+ ]
+}

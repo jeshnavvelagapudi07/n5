@@ -1,0 +1,62 @@
+n3-l71-v1|でんちを（　）する。|じゅうでん|ぶた|セール|きかく|じゅうでん (juuden) — charging (electrically)
+n3-l71-v2|きかいの（　）をくらべる。|せいのう|ちょうさ|かがいかつどう|りそう|せいのう (seinou) — ability; performance; efficiency
+n3-l71-v3|ネットに（　）する。|せつぞく|わだい|りかい|わかもの|せつぞく (setsuzoku) — connection; attachment; union
+n3-l71-v4|けいたいで（　）する。|つうしん|はかい|たとえ|かしだし|つうしん (tsuushin) — correspondence; communication; transmission
+n3-l71-v5|でんきの（　）りょうにおうじてりょうきんがかわります。|しよう|しょざいち|はんがく|がくしゅう|The price varies according to how much electricity you use.
+n3-l71-v6|あたらしいきのうをつかうにはアプリのこうしんがひつようです。こうしんごもほぞんしたしゃしんはのこりますが、つうちのじかんは（　）しなおしてください。|せってい|はいたつ|とい|こうげい|Update the app for new features. Photos remain but you need to set notification times again.
+n3-l71-v7|なまえを（　）する。|とうろく|かち|よか|だいじん|とうろく (touroku) — registration; accession; register
+n3-l71-v8|ぶんしょを（　）する。|さくせい|にゅうし|よさん|えがお|さくせい (sakusei) — making (a report, plan, contract, etc.); drawing up; writing out
+n3-l71-v9|けっかをかみに（　）する。|しゅつりょく|けんとう|しゅうのう|しゅうごう|しゅつりょく (shutsuryoku) — output (electrical, signal, etc.)
+n3-l71-v10|がめんに（　）する。|ひょうじ|ぎろん|しゃかいじん|やくしゃ|ひょうじ (hyouji) — indication; expression; showing
+n3-l71-v11|ふようなしゃしんを（　）する。|さくじょ|いんかん|ていえん|ひなんじょ|さくじょ (sakujo) — deletion; elimination; erasure
+n3-l71-v12|（　）はいちまいにつきじゅうえんです。|いんさつ|ほけん|せきにん|ていあん|Printing costs ten yen per sheet.
+n3-l71-v13|ことばを（　）する。|けんさく|とどけさき|しゅうしょくさき|げんご|けんさく (kensaku) — looking up (e.g. a word in a dictionary); search (e.g. on the Internet); retrieval (of information)
+n3-l71-v14|メールを（　）する。|そうしん|にゅうじょう|ひがい|ちんぎん|そうしん (soushin) — transmission; sending
+n3-l71-v15|メールを（　）する。|じゅしん|じょうだん|こくさいこうりゅう|ちかみち|じゅしん (jushin) — receiving (a message, letter, email, etc.); reception (radio, TV, etc.)
+n3-l71-v16|みじかい（　）をみる。|どうが|しはつ|ぶんかさい|ろうじん|どうが (douga) — video (esp. digital); video clip; clip
+n3-l71-v17|（　）をほぞんする。|がぞう|しんさつ|げいじゅつ|ちょうない|がぞう (gazou) — image; picture; portrait
+n3-l71-v18|ふるい（　）でとる。|しゃしんき|まちあわせ|しょうしか|いっぽう|しゃしんき (shashinki) — (photographic) camera
+n3-l71-v19|（　）をまもるためパスワードをかえる。|こじんじょうほう|せいねんがっぴ|けっか|そだちざかり|こじんじょうほう (kojinjouhou) — personal information
+n3-l71-v20|こじんじょうほうをまもるため（　）をかえる。|パスワード|けつあつ|ぎろん|せんぽう|パスワード (pasuwaado) — password
+n3-l71-v21|とくべつな（　）をにゅうりょくする。|きごう|ふうけいが|きょうか|とうばん|きごう (kigou) — sign; symbol; mark
+n3-l71-v22|このきしゅにも（　）する。|たいおう|てにもつ|きゅうじん|さくしゃ|たいおう (taiou) — correspondence (to); equivalence
+n3-l71-v23|きかいは（　）にうごく。|せいじょう|にがて|しんぱいしょう|ひんこん|せいじょう (seijou) — normal; regular
+n3-l71-v24|（　）でほぞんされるから、まいかいボタンをおさないですむ。|じどう|てんじょう|かいさん|こうろん|It saves automatically, so you don't need to press a button each time.
+n3-l71-v25|（　）にほぞんされる。|じどうてき|こうてき|ほんき|おとく|じどうてき (jidouteki) — automatic
+n3-l71-v26|ポケットから（　）をだす。|スマホ|たね|ひなんじょ|しる|スマホ (sumaho) — smartphone; smart phone
+n3-l71-v27|（　）でちずをみる。|スマートフォン|おどろき|ひふ|えんしゅつ|スマートフォン (sumaatofon) — smartphone; smart phone
+n3-l71-v28|（　）ででんわする。|けいたいでんわ|かんごし|せんろ|しゃしんか|けいたいでんわ (keitaidenwa) — mobile phone; cell phone
+n3-l71-v29|（　）のじょうほうがぜんぶただしいとはかぎらない。|ネット|はいたつ|はんせい|ひとりっこ|Not everything online is necessarily true.
+n3-l71-v30|こうしき（　）をひらく。|サイト|すうじつ|インタビュー|おやつ|サイト (saito) — site
+n3-l71-v31|かいしゃの（　）をみる。|ホームページ|しょくいん|しょうてんがい|しゃっきん|ホームページ (hoomupeeji) — home page (of a website or browser); homepage
+n3-l71-v32|メールの（　）をかく。|アドレス|そうぞう|こころ|しょどう|アドレス (adoresu) — address
+n3-l71-v33|（　）にファイルをいれる。|フォルダ|めいさく|しげんごみ|きょうそう|フォルダ (foruda) — folder
+n3-l71-v34|この（　）はひらくごとにしゃしんがかわる。|アプリ|ちょうない|ぞうきん|せいちょうき|This app shows a different photo each time you open it.
+n3-l71-v35|あたらしい（　）をどうにゅうする。|システム|せいふ|かいが|くらし|システム (shisutemu) — system
+n3-l71-v36|（　）をかいてうごかす。|プログラム|しちょうしゃ|こくさいこうりゅう|かんせん|プログラム (puroguramu) — program (of events, music, etc.); programme
+n3-l71-v37|（　）をこうしんする。|ソフトウェア|ごがく|いちりゅう|せんでん|ソフトウェア (sofutouea) — software
+n3-l71-v38|（　）でもじをうつ。|キーボード|しょくひ|うる|しゃざい|キーボード (kiiboodo) — keyboard (of a computer, typewriter, etc.)
+n3-l71-v39|（　）とけいをつかう。|デジタル|たいそう|そうおん|たいわ|デジタル (dejitaru) — digital
+n3-l71-v40|しりょうを（　）する。|ダウンロード|ちょうき|きり|がいしょく|ダウンロード (daunroodo) — download
+n3-l71-v41|（　）でじゅぎょうをうける。|オンライン|じまん|かんじょう|せいか|オンライン (onrain) — online
+n3-l71-v42|サイトに（　）する。|アクセス|ものがたり|ほご|こうしん|アクセス (akusesu) — access (to a place, esp. using public transport)
+n3-l71-v43|きかいの（　）をまなぶ。|つかいかた|しゅうしょくかつどう|しょくちゅうどく|さんかしゃ|つかいかた (tsukaikata) — way of using (something); way to use; how to use
+n3-l71-v44|どうぐをていねいに（　）。|あつかう|あせる|こむ|ちらかる|あつかう (atsukau) — to deal with (a person); to treat; to handle
+n3-l71-v45|でんせんを（　）。|つなぐ|はなれる|いいかえる|おうじる|つなぐ (tsunagu) — to connect; to link together
+n3-l71-v46|でんちのために（　）をつかう。|じゅうでんき|にってい|たね|じじつ|じゅうでんき (juudenki) — (battery) charger; AC adapter
+n3-l71-v47|（　）でぶんしょうをつくる。|じんこうちのう|ほね|おせん|あそび|じんこうちのう (jinkouchinou) — artificial intelligence; AI
+n3-l71-v48|アプリの（　）がふえる。|りようしゃ|かたがた|いそぎ|きょうふ|りようしゃ (riyousha) — user; end-user; consumer
+n3-l71-v49|ばんぐみを（　）する。|ろくが|とうけい|あらし|げっきゅう|ろくが (rokuga) — (video) recording
+n3-l71-v50|とけいの（　）をこうかんする。|かんでんち|はきけ|かつどう|かだい|かんでんち (kandenchi) — dry cell battery
+n3-l71-v51|きろくを（　）する。|しょうきょ|げいじゅつ|とざん|かがいかつどう|しょうきょ (shoukyo) — erasure; deletion; elimination
+n3-l71-v52|おんがくを（　）する。|さいせい|じょうけん|しんこん|おさななじみ|さいせい (saisei) — restoration to life; coming to life again; resuscitation
+n3-l71-v53|データを（　）。|よみこむ|しめす|のりこえる|なおす|よみこむ (yomikomu) — to read thoroughly; to read repeatedly
+n3-l71-v54|でんわの（　）がこむ。|かいせん|かんさつ|さぎ|ひつようせい|かいせん (kaisen) — circuit; line
+n3-l71-v55|こしょうして（　）をはらう。|しゅうりだい|ばめん|しなぎれ|こうぶつ|しゅうりだい (shuuridai) — cost of repairs
+n3-l71-v56|（　）のけいたいをかう。|さいしんがた|じゅんい|しょうどく|いのち|さいしんがた (saishingata) — latest model; newest model; latest type
+n3-l71-v57|えいぞうの（　）がよい。|がしつ|たより|げしゃ|はっそう|がしつ (gashitsu) — image quality (film, video, etc.)
+n3-l71-v58|メールを（　）する。|てんそう|ゆだん|ばんごうふだ|ずつう|てんそう (tensou) — transfer (of a call, patient, etc.); forwarding (a letter, email, etc.); redirection
+n3-l71-v59|どうぐの（　）をしる。|べんりさ|はっしゃ|しょうてんがい|みだし|べんりさ (benrisa) — convenience; handiness; usefulness
+n3-l71-v60|おとがおおきすぎたら、（　）をさげればいいだけだ。|おんりょう|かおり|しりょく|ちいき|If it's too loud, just turn down the volume.
+n3-l71-v61|にっぽんごの（　）をする。|もじにゅうりょく|ちょうへん|しょうひ|らんおう|もじにゅうりょく (mojinyuuryoku) — text entry; character entry
+n3-l71-v62|パソコンを（　）する。|さいきどう|とうふ|せたい|ひざ|さいきどう (saikidou) — restart; reboot

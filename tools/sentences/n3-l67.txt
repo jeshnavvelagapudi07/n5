@@ -1,0 +1,61 @@
+n3-l67-v1|じぶんの（　）をかんがえる。|じんせい|きょうぎじょう|きそ|しゃない|じんせい (jinsei) — (one's) life
+n3-l67-v2|とうきょう（　）です。|うまれ|しゅくじつ|すうじつ|だいひょうさく|うまれ (umare) — birth; birthplace
+n3-l67-v3|しょるいに（　）をかく。|せいねんがっぴ|じじつ|しゅうりょう|かかくたい|せいねんがっぴ (seinengappi) — birth date; date of birth; DOB
+n3-l67-v4|おやとこは（　）がちがう。|せだい|じつげん|かち|じたい|せだい (sedai) — generation
+n3-l67-v5|（　）をおもいだす。|こどもじだい|きにゅう|ネット|ソフトウェア|こどもじだい (kodomojidai) — childhood
+n3-l67-v6|おとこのこを（　）とよぶ。|しょうねん|ねあげ|しょうきょ|たいきん|しょうねん (shounen) — boy
+n3-l67-v7|おんなのこを（　）とよぶ。|しょうじょ|れっとう|パート|めいわくこうい|しょうじょ (shoujo) — girl (usu. between 7 and 17); young lady
+n3-l67-v8|（　）がおとなになる。|せいねん|じゅしん|よほう|わらいごえ|せいねん (seinen) — youth; young man
+n3-l67-v9|いまの（　）ににんきだ。|わかもの|いちりゅう|どうが|せつでん|わかもの (wakamono) — young person; youngster; young people
+n3-l67-v10|（　）にせきをゆずる。|ろうじん|いきさき|がいこくじん|けいき|ろうじん (roujin) — old person; senior citizen; the aged
+n3-l67-v11|こどもの（　）にあう。|ははおや|かんきょうもんだい|やくわり|へんしゅう|ははおや (hahaoya) — mother
+n3-l67-v12|こどもの（　）にれんらくする。|ちちおや|かんせい|おうよう|ぎょうしゅ|ちちおや (chichioya) — father
+n3-l67-v13|（　）でてをつなぐ。|おやこ|おやつ|めいさん|やるき|おやこ (oyako) — parent and child
+n3-l67-v14|（　）でかじをわける。|ふうふ|せいげん|きゅうじん|おじぎ|ふうふ (fuufu) — married couple; husband and wife; man and wife
+n3-l67-v15|きょうだいのいない（　）だ。|ひとりっこ|せっきゃく|じすい|いずれ|ひとりっこ (hitorikko) — (an) only child
+n3-l67-v16|いちばんうえのむすこは（　）だ。|ちょうなん|しんこう|いっこだて|つかれ|ちょうなん (chounan) — eldest son (may be the only son); first-born son
+n3-l67-v17|さいしょのむすめは（　）だ。|ちょうじょ|ペットボトル|よきん|ゆうしょく|ちょうじょ (choujo) — eldest daughter; first-born daughter
+n3-l67-v18|にばんめのむすこは（　）だ。|じなん|ほうそうきょく|りょけん|しょくひん|じなん (jinan) — second son
+n3-l67-v19|にばんめのむすめは（　）だ。|じじょ|てんじかい|じゅしん|そくほう|じじょ (jijo) — second daughter
+n3-l67-v20|いちばんしたのこは（　）だ。|すえっこ|こうみんかん|かいしゅう|けんじょうご|すえっこ (suekko) — youngest child
+n3-l67-v21|りょうしんのおやは（　）だ。|そふぼ|しんりん|かたこり|こくご|そふぼ (sofubo) — grandparents
+n3-l67-v22|（　）のはかをおとずれる。|そせん|ぜいきん|こうみんかん|しょうひしゃ|そせん (sosen) — ancestor
+n3-l67-v23|（　）のいえにとまる。|しんるい|ゆうきゅう|していせき|きょうそう|しんるい (shinrui) — relative; relation; kin
+n3-l67-v24|せんぎょう（　）としてはたらく。|しゅふ|そうしん|こうほ|アクセス|しゅふ (shufu) — housewife; mistress (of the house); homemaker
+n3-l67-v25|ふたりの（　）がはじまる。|けっこんせいかつ|しょうひん|ひきわけ|あそび|けっこんせいかつ (kekkonseikatsu) — wedded life; married life
+n3-l67-v26|あかちゃんを（　）する。|しゅっさん|しょうがくきん|ひじょうよう|いっしょ|しゅっさん (shussan) — childbirth; (giving) birth; delivery
+n3-l67-v27|（　）なかはからだにきをつける。|にんしん|やぬし|ぜつめつ|めんせつかん|にんしん (ninshin) — pregnancy; conception; gestation
+n3-l67-v28|しんゆうの（　）ひをわすれるわけがない。|たんじょう|しゅうにゅう|こうない|ほうちょう|There's no way I'd forget my best friend's birthday.
+n3-l67-v29|ふうふで（　）をする。|いくじ|みとおし|こくないせん|ながめ|いくじ (ikuji) — childcare; child-rearing; nursing
+n3-l67-v30|こどもを（　）にあずける。|ほいくえん|けんさく|かいけん|しかく|ほいくえん (hoikuen) — nursery school; day nursery; day care center
+n3-l67-v31|せんしゅが（　）する。|いんたい|じょうけん|きょうじゅ|みじたく|いんたい (intai) — retirement
+n3-l67-v32|（　）でかいしゃをやめる。|ていねん|れいぎ|せつでん|とどけさき|ていねん (teinen) — (compulsory) retirement age; age limit
+n3-l67-v33|（　）のせいかつをかんがえる。|ろうご|ちゅうもん|はつげん|じゅんびうんどう|ろうご (rougo) — old age
+n3-l67-v34|しょうがつは（　）にかえる。|じっか|しはつ|くやくしょ|おんだんか|じっか (jikka) — (one's parents') home
+n3-l67-v35|（　）がししゅつのなかでおおきなわりあいをしめている。|しょくひ|システム|はっしゃ|ふで|Food accounts for a large share of expenses.
+n3-l67-v36|しょくひが（　）のなかでおおきなわりあいをしめている。|ししゅつ|たいわ|むかえ|ぼうさい|Food accounts for a large share of expenses.
+n3-l67-v37|そふの（　）をする。|かいご|かんりしょく|てんすう|ていか|かいご (kaigo) — nursing; care; caregiving
+n3-l67-v38|びょうきのいもうとを（　）する。|かんびょう|きねん|ツアー|しょうが|かんびょう (kanbyou) — nursing (a patient)
+n3-l67-v39|こどもの（　）をよろこぶ。|せいちょう|にせもの|しりょく|ホームページ|せいちょう (seichou) — growth; development; growing up
+n3-l67-v40|せいかつが（　）する。|へんか|ちく|しりあい|ぜいきん|へんか (henka) — change; variation; alteration
+n3-l67-v41|かぞくの（　）をねがう。|こうふく|ふかのう|じょうひん|ひろびろ|こうふく (koufuku) — happiness; well-being; joy
+n3-l67-v42|ながくげんきに（　）。|いきる|かきなおす|はなしあう|つく|いきる (ikiru) — to live; to exist
+n3-l67-v43|こどもが（　）。|そだつ|かなしむ|あたたまる|はれる|そだつ (sodatsu) — to be raised (e.g. child); to be brought up; to grow (up)
+n3-l67-v44|ひとはまいとし（　）。|としをとる|すすめる|くるしむ|わかちあう|としをとる (toshiwotoru) — to grow old; to age
+n3-l67-v45|（　）をふりかえる。|かこ|たった|いつもどおり|にっちゅう|かこ (kako) — the past; bygone days
+n3-l67-v46|けっこん（　）をいわう。|きねんび|かいが|セール|アドレス|きねんび (kinenbi) — memorial day; commemoration day; anniversary
+n3-l67-v47|（　）のおもいでだ。|いっしょう|しだいに|よなか|しょくご|いっしょう (isshou) — whole life; a lifetime; all through life
+n3-l67-v48|たいせつな（　）をまもる。|いのち|じきゅう|めんせつ|きょうりょくしゃ|いのち (inochi) — life; life force
+n3-l67-v49|まちにひゃく（　）がすむ。|せたい|きゅうしょく|ひじょうよう|りそう|せたい (setai) — household; family
+n3-l67-v50|おおさか（　）です。|そだち|こうろん|バイク|ききて|そだち (sodachi) — growth; breeding
+n3-l67-v51|（　）のこどもはよくたべる。|そだちざかり|ぶか|さいきどう|ちんたい|そだちざかり (sodachizakari) — growth period (in children)
+n3-l67-v52|（　）にせがのびる。|せいちょうき|たんとうしゃ|じょうえん|かいけん|せいちょうき (seichouki) — growth period; growing season
+n3-l67-v53|このえいがは（　）のじけんをもとにしている。|じっさい|やくざいし|ぎだい|ひょうじ|This film is based on a real incident.
+n3-l67-v54|（　）にたすけあう。|おたがい|とちゅう|さくや|いよいよ|おたがい (otagai) — each other; one another
+n3-l67-v55|かぞくの（　）をふかめる。|きずな|きゅうじん|こうはい|レシピ|きずな (kizuna) — bond (between people); (emotional) ties; bonds
+n3-l67-v56|（　）りょこうにいく。|しんこん|がいこくご|かたみち|きんにく|しんこん (shinkon) — newly-wed; newly married
+n3-l67-v57|りょうしんと（　）する。|どうきょ|かんこうきゃく|ホーム|うけとりにん|どうきょ (doukyo) — living together; coexistence
+n3-l67-v58|（　）だけであつまる。|みうち|しあん|ゆうじょう|けいご|みうち (miuchi) — relatives; one's family
+n3-l67-v59|（　）しておとなになる。|せいじん|すうねん|こうしん|ソフトウェア|せいじん (seijin) — adult; grown-up
+n3-l67-v60|（　）をささえる。|かけい|きょういくひ|こうれいか|たいじょう|かけい (kakei) — household economy; family finances
+n3-l67-v61|（　）をそうだんする。|しんぱいごと|ゆうきゅう|しみん|ゆうしょうしゃ|しんぱいごと (shinpaigoto) — worries; cares; troubles

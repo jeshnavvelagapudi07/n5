@@ -1,0 +1,71 @@
+n3-l56-v1|でんしゃなどの（　）をつかう。|こうつうきかん|きぎょう|しゅうしょくかつどう|しんゆう|こうつうきかん (koutsuukikan) — (means of) transportation; transport; transportation facilities
+n3-l56-v2|（　）のバスにのる。|こうきょう|ちゅうしゃ|じたい|こよう|こうきょう (koukyou) — public (facilities, service, etc.); communal
+n3-l56-v3|かいしゃが（　）をはらう。|こうつうひ|しつぼう|ながめ|やまみち|こうつうひ (koutsuuhi) — traveling expenses; travelling expenses; carfare
+n3-l56-v4|バスの（　）をはらう。|うんちん|しゅくじつ|きほん|しんにゅうしゃいん|うんちん (unchin) — (passenger) fare
+n3-l56-v5|（　）のせいでおくれた。|じゅうたい|はくぶつかん|しつぎょう|せんざい|I was late because of traffic.
+n3-l56-v6|（　）をわたる。|おうだんほどう|でんわばんごう|やりとり|きょうちょう|おうだんほどう (oudanhodou) — pedestrian crossing; crosswalk
+n3-l56-v7|ひとは（　）をあるく。|ほどう|ツアー|たんじょう|かしだし|ほどう (hodou) — footpath; walkway; sidewalk
+n3-l56-v8|くるまは（　）をはしる。|しゃどう|かくご|しょくいん|ねんど|しゃどう (shadou) — roadway; road; carriageway
+n3-l56-v9|（　）をとおってえきにでる。|ちかどう|なるほど|しんじん|のこりもの|ちかどう (chikadou) — subterranean tunnel
+n3-l56-v10|（　）でとおくにいく。|こうそくどうろ|かいぬし|のうぎょう|かいせん|こうそくどうろ (kousokudouro) — highway; freeway; expressway
+n3-l56-v11|きゅうな（　）でげんそくする。|カーブ|こうずい|ちんぎん|ゆうじょう|カーブ (kaabu) — curve; turn; bend
+n3-l56-v12|きゅうな（　）をのぼる。|さか|たいじょう|おかわり|あくしゅ|さか (saka) — slope; incline; hill
+n3-l56-v13|やまの（　）をぬける。|トンネル|しゃかいじん|しょうてんがい|しんこきゅう|トンネル (tonneru) — tunnel
+n3-l56-v14|とうきょう（　）のでんしゃにのる。|ほうめん|きこく|まふゆ|かんどう|ほうめん (houmen) — direction; district; area
+n3-l56-v15|すすむ（　）をかえる。|ほうこう|にんにく|しょうめいしょ|れいきん|ほうこう (houkou) — direction; orientation; bearing
+n3-l56-v16|あかいかんばんが（　）だ。|めじるし|しんよう|せなか|ふうふ|めじるし (mejirushi) — mark (for quick identification or recognition); sign
+n3-l56-v17|えきまでの（　）をきく。|みちじゅん|ふうみ|しょうみきげん|こづかい|みちじゅん (michijun) — route; way; course
+n3-l56-v18|はしった（　）をはかる。|きょり|ささえ|りゅうがくさき|あい|きょり (kyori) — distance; range; interval
+n3-l56-v19|くるまの（　）をおとす。|そくど|きそ|いっぽう|こうがい|そくど (sokudo) — speed; velocity; pace
+n3-l56-v20|じかんを（　）する。|せいげん|しんよう|ちょうへん|じんせい|せいげん (seigen) — restriction; restraint; limitation
+n3-l56-v21|まえのくるまを（　）。|おいこす|しゃべる|さけぶ|ながされる|おいこす (oikosu) — to pass (e.g. car); to overtake
+n3-l56-v22|えきを（　）。|とおりすぎる|はれる|しゃべる|うらぎる|とおりすぎる (toorisugiru) — to go past; to pass; to pass by
+n3-l56-v23|くるまの（　）をきんしする。|つうこう|けんせつ|やくわり|こうずい|つうこう (tsuukou) — passage (of people or vehicles); passing (through); traffic
+n3-l56-v24|（　）はかたみちいちじかんだ。|つうきんじかん|どうか|えいようし|しゅじゅつ|つうきんじかん (tsuukinjikan) — commuting time
+n3-l56-v25|こうじで（　）する。|とおまわり|もじにゅうりょく|かたがた|さいちょうせん|とおまわり (toomawari) — detour; roundabout way
+n3-l56-v26|（　）をとおっていそぐ。|ちかみち|ちょうさ|ゆうぐれ|たいほ|ちかみち (chikamichi) — shorter way; shortcut
+n3-l56-v27|でんしゃに（　）する。|じょうしゃ|うかがい|ろうどうしゃ|こうねつひ|じょうしゃ (jousha) — boarding (a train, bus, etc.); getting into (e.g. a taxi)
+n3-l56-v28|つぎのえきで（　）する。|げしゃ|そうしん|さんちょう|うちあわせ|げしゃ (gesha) — alighting (from a train, bus, etc.); getting off; getting out (of a car)
+n3-l56-v29|バスに（　）がひつようだ。|のりかえ|こくせき|つうがく|きしゃかいけん|のりかえ (norikae) — transfer (trains, buses, etc.); change; connection
+n3-l56-v30|あさの（　）にのる。|しはつ|だんかい|いっぽう|ちょうせん|しはつ (shihatsu) — first departure (of the day); first train; first bus
+n3-l56-v31|よるの（　）にまにあう。|しゅうでん|けんぶつ|さいばい|レジ|しゅうでん (shuuden) — last train (of the day)
+n3-l56-v32|（　）はちいさなえきをつうかする。|かいそく|しんこん|きねんび|ふうけいが|かいそく (kaisoku) — high speed; rapidity
+n3-l56-v33|（　）はすべてのえきにとまる。|かくえきていしゃ|さんこうしょ|はつばい|やど|かくえきていしゃ (kakuekiteisha) — train that stops at every station; local train
+n3-l56-v34|せんとうの（　）にのる。|しゃりょう|めいぶつ|ひしょち|えんそう|しゃりょう (sharyou) — (wheeled) vehicle; car; (railroad) car
+n3-l56-v35|（　）でのつうわをひかえる。|しゃない|ひよう|たいおう|はきけ|しゃない (shanai) — inside a car (train, bus, etc.)
+n3-l56-v36|バスは（　）だ。|まんいん|せいじん|ひっしゅう|セール|まんいん (man'in) — full house; no vacancy; sold out
+n3-l56-v37|あさの（　）にのる。|まんいんでんしゃ|じっか|すうじ|しょだな|まんいんでんしゃ (man'indensha) — crowded train
+n3-l56-v38|（　）をおとしよりにゆずる。|ゆうせんせき|ねあがり|きゅうよ|しみん|ゆうせんせき (yuusenseki) — priority seat; courtesy seat; seat provided in trains, buses, etc. for the use of the disabled, young children, the elderly, pregnant women, etc.
+n3-l56-v39|まどがわの（　）にすわる。|ざせき|てくび|みずうみ|けいかく|ざせき (zaseki) — seat (esp. in public places or places with assigned seating); seating
+n3-l56-v40|（　）をよやくする。|していせき|ようけん|じょゆう|しあん|していせき (shiteiseki) — reserved seat
+n3-l56-v41|よやくなしで（　）にすわる。|じゆうせき|せなか|げいじゅつ|ははおや|じゆうせき (jiyuuseki) — unreserved seat; non-reserved seat
+n3-l56-v42|えきの（　）をあるく。|こうない|ひじょうよう|あしくび|しあん|こうない (kounai) — premises; grounds; campus
+n3-l56-v43|きっぷをいれて（　）をとおる。|かいさつ|たんとう|けんぶつ|じゅんい|かいさつ (kaisatsu) — examination of tickets
+n3-l56-v44|えきの（　）でまつ。|かいさつぐち|ちじょう|あきち|えがお|かいさつぐち (kaisatsuguchi) — ticket barrier; ticket gate; wicket
+n3-l56-v45|（　）をけんばいきでかう。|じょうしゃけん|きのこ|しょほうせん|つかれ|じょうしゃけん (joushaken) — ticket (for bus, train, etc.); passenger ticket
+n3-l56-v46|つうきんようの（　）をこうしんする。|ていきけん|ネット|がいこくご|ちょうなん|ていきけん (teikiken) — commuter pass; season ticket
+n3-l56-v47|でんしゃが（　）をはしる。|せんろ|ぶっし|じんじ|ソフトウェア|せんろ (senro) — railway track; railway line; railroad
+n3-l56-v48|えきの（　）ででんしゃをまつ。|ホーム|しょざいち|てんちょう|せいせきひょう|ホーム (hoomu) — platform
+n3-l56-v49|（　）がでんしゃをおりる。|じょうきゃく|しあん|せたい|サイト|じょうきゃく (joukyaku) — passenger
+n3-l56-v50|（　）がでんしゃをうんてんする。|うんてんし|アドレス|しんぞう|きこう|うんてんし (untenshi) — (professional) driver (of a taxi, train, etc.); motorman
+n3-l56-v51|（　）がきっぷをしらべる。|しゃしょう|ふで|こてん|しょうひぜい|しゃしょう (shashou) — (train) conductor
+n3-l56-v52|れっしゃが（　）する。|はっしゃ|おまけ|みずうみ|れっとう|はっしゃ (hassha) — departure (of a train, car, etc.); starting; leaving
+n3-l56-v53|ゆきででんしゃが（　）する。|ちえん|とうばん|きこう|ひざ|ちえん (chien) — delay; latency
+n3-l56-v54|たいふうでれっしゃが（　）になる。|うんきゅう|うけとり|おないどし|がいこくじん|うんきゅう (unkyuu) — suspension (of a transportation service); cancellation; stoppage
+n3-l56-v55|ひこうきが（　）になる。|けっこう|けんさく|だんかい|しぜんほご|けっこう (kekkou) — cancellation (of a flight or sea voyage)
+n3-l56-v56|とうちゃくの（　）をしらべる。|じこく|ぶたい|しゅっさん|ぶんかさい|じこく (jikoku) — time; (the) hour
+n3-l56-v57|ヘルメットをかぶって（　）にのる。|バイク|きんりん|ささえ|ひなんじょ|バイク (baiku) — motorcycle; motorbike; bike
+n3-l56-v58|くるまを（　）する。|ちゅうしゃ|きゅうよ|せいちょう|たんとうしゃ|ちゅうしゃ (chuusha) — parking (a vehicle)
+n3-l56-v59|（　）にじてんしゃをおく。|ちゅうりんじょう|ひがえり|きょうそう|しょうらいぞう|ちゅうりんじょう (chuurinjou) — parking area for bicycles; bicycle parking
+n3-l56-v60|くるまの（　）をとる。|めんきょ|さむけ|えいようし|きょうぎ|めんきょ (menkyo) — license; licence; permission
+n3-l56-v61|（　）のしけんをうける。|うんてんめんきょ|すいぞくかん|かたがた|りょうしょう|うんてんめんきょ (untenmenkyo) — driver's license; driver's licence; driving licence
+n3-l56-v62|（　）をまわす。|ハンドル|スマートフォン|ぶしょ|ぎょうれつ|ハンドル (handoru) — handle
+n3-l56-v63|（　）をふむ。|ブレーキ|どうきょ|しゅくはくひ|せいぞう|ブレーキ (bureeki) — brake
+n3-l56-v64|くるまの（　）をこうかんする。|タイヤ|みんしゅく|ふごうかく|いどう|タイヤ (taiya) — tire; tyre
+n3-l56-v65|こうつうきそくに（　）する。|いはん|ひさいち|せんたくし|がいこくご|いはん (ihan) — violation; offense; offence
+n3-l56-v66|あさはみちが（　）。|こむ|みなおす|ためす|えがく|こむ (komu) — to be crowded; to be packed; to be congested
+n3-l56-v67|くるまをかべに（　）。|ぶつける|かわかす|えらばれる|つとめる|ぶつける (butsukeru) — to hit (e.g. one's head); to strike; to knock
+n3-l56-v68|ねぼうしてバスに（　）。|のりおくれる|えがく|あたためる|おそわる|のりおくれる (noriokureru) — to miss (a train, bus, etc.)
+n3-l56-v69|うれしいことに、ともだちが（　）にきてくれた。|むかえ|ひとつがい|ひなん|ほうたい|To my delight, a friend came to meet me.
+n3-l56-v70|えきまで（　）にいく。|みおくり|ふうけい|なつまつり|ぶかつ|みおくり (miokuri) — seeing (someone) off; send-off
+n3-l56-v71|くうこうまで（　）のでんしゃだ。|ちょくつう|しんせい|としうえ|きょうちょう|ちょくつう (chokutsuu) — direct line; direct communication; connecting directly

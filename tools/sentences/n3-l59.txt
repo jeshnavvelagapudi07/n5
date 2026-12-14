@@ -1,0 +1,77 @@
+n3-l59-v1|がっこうの（　）にさんかする。|ぎょうじ|ぶんかさい|りえき|たね|ぎょうじ (gyouji) — event; function
+n3-l59-v2|まちの（　）をみにいく。|もよおし|れんぱく|みずぶそく|つうきんじかん|もよおし (moyooshi) — event; festivities; function
+n3-l59-v3|ゆかたで（　）にいく。|なつまつり|かざむき|はっそう|じょゆう|なつまつり (natsumatsuri) — summer festival; summer matsuri
+n3-l59-v4|かわで（　）をかいさいする。|はなびたいかい|てつだい|しぼう|のりかえ|はなびたいかい (hanabitaikai) — fireworks display; display of fireworks
+n3-l59-v5|かわではなびたいかいを（　）する。|かいさい|しょうらいせい|いっぽう|しょうぎょう|かいさい (kaisai) — holding (a conference, exhibition, etc.); opening; hosting (e.g. the Olympics)
+n3-l59-v6|（　）をちゅうせんできめる。|さんかしゃ|かいさつぐち|せいざ|もくてきち|さんかしゃ (sankasha) — participant; entrant; player
+n3-l59-v7|ことしはさくひんをうるひとだけでなく、つくりかたをおしえるひとも（　）しています。おしえるひとには、ざいりょうをこちらでよういしますので、ひつようなものをもうしこみのときにかいてください。|ぼしゅう|ふだん|たんとう|ふんべつ|We welcome instructors as well as sellers. We provide instructors with materials. List what you need on the form.
+n3-l59-v8|さんかしゃを（　）できめる。|ちゅうせん|りれきしょ|すいどうすい|こてん|ちゅうせん (chuusen) — lottery; raffle; drawing (of lots)
+n3-l59-v9|りょこうのさんかひにはちゅうしょくだいがふくまれています。バスにはむりょうでのれますが、しゅうごうばしょまでのこうつうひはかくじでおしはらいください。はくぶつかんの（　）りょうはかいがふたんします。|にゅうじょう|けいやく|ほうめん|きんにく|Lunch, bus and museum entry are covered. Pay for your journey to the meeting point yourself.
+n3-l59-v10|（　）をはらう。|にゅうじょうりょう|たとえ|けんせつ|すいみん|にゅうじょうりょう (nyuujouryou) — entrance fee; admission fee; admission
+n3-l59-v11|（　）けんをかう。|まえうり|プラスチック|こうし|りょひ|まえうり (maeuri) — advance sale; booking
+n3-l59-v12|ＡとＣはぜんじつしょうごまでにでんわでよやく。ＢとＤは（　）、しゅっぱつの30ふんまえからもりのいりぐちでうけつけます。|とうじつ|ちかごろ|おもいきって|にちじょう|Book A and C by phone by noon on the previous day. Sign up for B and D at the forest entrance starting 30 minutes before departure.
+n3-l59-v13|まいつき（　）をはらう。|かいひ|かんそう|じゅうみんひょう|けつろん|かいひ (kaihi) — membership fee
+n3-l59-v14|ごぜんのぶはこどもむけでいちじかん。ごごのぶはおとなむけでにじかん。どちらもこうえんに（　）し、えきでかいさんします。うてんちゅうし。|しゅうごう|ふうけい|けっしん|にゅうじょうけん|The morning walk is for children and lasts one hour. Adults walk two hours in the afternoon. Meet at the park and finish at the station. Rain cancels both.
+n3-l59-v15|ゆうじんの（　）にでる。|あつまり|こうし|しゅうにゅう|すうがく|あつまり (atsumari) — gathering; meeting; assembly
+n3-l59-v16|けっこんの（　）をおくる。|いわい|こうねつひ|ホーム|トンネル|いわい (iwai) — congratulation; congratulations; celebration
+n3-l59-v17|えいがはわたくしの（　）だ。|ごらく|はやおき|こうきょうしせつ|どりょく|ごらく (goraku) — amusement; entertainment; recreation
+n3-l59-v18|（　）にしゅみをたのしむ。|よか|ほけん|どうろ|いどう|よか (yoka) — leisure; leisure time; spare time
+n3-l59-v19|きゅうじつに（　）する。|がいしゅつ|はっそう|しょどう|まさか|がいしゅつ (gaishutsu) — going out; outing; leaving (one's home, office, etc.)
+n3-l59-v20|こどもにとって（　）はたいせつだ。|あそび|せいぶつ|いっしゅう|ほうこく|Play matters to children.
+n3-l59-v21|（　）でのりものにのる。|ゆうえんち|しちょうしゃ|にんげんかんけい|じんじ|ゆうえんち (yuuenchi) — amusement park
+n3-l59-v22|（　）でさかなをみる。|すいぞくかん|けつろん|どうか|わりかん|すいぞくかん (suizokukan) — aquarium (building); oceanarium
+n3-l59-v23|（　）でしばいをみる。|げきじょう|しょだな|さっきょく|すうじ|げきじょう (gekijou) — theatre; theater; playhouse
+n3-l59-v24|おとうとは（　）のうえでねこのふりをした。|ぶたい|なま|しょくせいかつ|とどけさき|My brother pretended to be a cat on stage.
+n3-l59-v25|ピアノを（　）する。|えんそう|おやつ|いじ|しゅうかんし|えんそう (ensou) — musical performance
+n3-l59-v26|（　）のあとではくしゅする。|えんそうかい|ひがえり|あじつけ|けんさく|えんそうかい (ensoukai) — concert; recital
+n3-l59-v27|えんそうかいのあとで（　）する。|はくしゅ|ながめ|でんりょく|うる|はくしゅ (hakushu) — clapping hands; applause
+n3-l59-v28|（　）がせきにすわる。|かんきゃく|てんぽ|くらし|こうみんかん|かんきゃく (kankyaku) — spectator; audience
+n3-l59-v29|かしゅの（　）があつまる。|ファン|れいきん|せいぞう|じゅうみんひょう|ファン (fan) — fan; enthusiast; lover (of)
+n3-l59-v30|（　）できょうぎをおこなう。|きょうぎじょう|きぶん|やるき|やぬし|きょうぎじょう (kyougijou) — stadium; (sports) ground; (playing) field
+n3-l59-v31|きょうぎじょうで（　）をおこなう。|きょうぎ|かんりしょく|たんご|ペットボトル|きょうぎ (kyougi) — game; match; contest
+n3-l59-v32|（　）はいちどもやすむことなくはしりつづけた。|せんしゅ|そだちざかり|わりかん|うる|The athlete kept running without taking a single break.
+n3-l59-v33|（　）がしんぱいでたまらない。|けっか|てつだい|こめつぶ|じょうきゃく|I'm terribly worried about the result.
+n3-l59-v34|チームの（　）をよろこぶ。|しょうり|ひざし|いかり|おじぎ|しょうり (shouri) — victory; triumph; win
+n3-l59-v35|いちてんさでわたくしの（　）だ。|かち|しょうがい|せいふ|しつど|かち (kachi) — win; victory
+n3-l59-v36|いちどの（　）であきらめない。|まけ|くやくしょ|ツアー|パスワード|まけ (make) — defeat; loss; losing (a game)
+n3-l59-v37|どうてんで（　）になる。|ひきわけ|せいねんがっぴ|おまけ|じゅよう|ひきわけ (hikiwake) — draw (in competition); tie game
+n3-l59-v38|つよいあいてと（　）する。|たいせん|かち|さんこうしょ|ちゅういほう|たいせん (taisen) — fighting (against); taking on (an opponent); facing
+n3-l59-v39|がっこうの（　）でかつどうする。|クラブ|ひてい|きょうりょくしゃ|ぎむ|クラブ (kurabu) — nightclub
+n3-l59-v40|がっこうのクラブで（　）する。|かつどう|えいようし|れんらくもう|じゅうでん|かつどう (katsudou) — activity (of a person, organization, animal, volcano, etc.); action; operation
+n3-l59-v41|やきゅうを（　）する。|かんせん|うんてんめんきょ|みらいぞう|きかくしょ|かんせん (kansen) — watching a (sports) game; spectating; observing (military operations)
+n3-l59-v42|たんじょうひを（　）。|いわう|はなしかける|ゆるす|たよる|いわう (iwau) — to celebrate; to congratulate; to observe (a festival)
+n3-l59-v43|しあいでかいじょうが（　）。|もりあがる|こおる|きざむ|くずれる|もりあがる (moriagaru) — to swell; to rise; to bulge
+n3-l59-v44|あかいふくで（　）。|めだつ|あじわう|だまる|ふるまう|めだつ (medatsu) — to be conspicuous; to stand out
+n3-l59-v45|（　）がなくてすわれない。|くうせき|しせつ|じゅうたく|じどう|くうせき (kuuseki) — empty seat; unoccupied seat
+n3-l59-v46|（　）だからつぎのかいをまつしかない。|まんせき|しちゃく|ちほう|きじ|It's full, so we'll have to wait for the next showing.
+n3-l59-v47|しあいごに（　）する。|たいじょう|やくしょ|ちいき|こうつうひ|たいじょう (taijou) — leaving (a hall, meeting, stadium, etc.); exit; walkout
+n3-l59-v48|あめでたいかいを（　）する。|えんき|ぎょうむ|うりあげ|つうこう|えんき (enki) — postponement; deferment; adjournment
+n3-l59-v49|かいの（　）をつとめる。|しかい|しえん|そうりょう|けんせつ|しかい (shikai) — leading a meeting; presiding over a meeting; officiating at a ceremony
+n3-l59-v50|うけつけの（　）にきく。|かかり|かいけん|かたがた|おどろき|かかり (kakari) — charge; duty; person in charge
+n3-l59-v51|（　）をひいてけいひんをもらう。|くじ|しゅざい|じょうほうげん|おりがみ|くじ (kuji) — lottery; lot; raffle
+n3-l59-v52|くじをひいて（　）をもらう。|けいひん|しはつ|こし|みずうみ|けいひん (keihin) — gift; premium; freebie
+n3-l59-v53|そうじをてつだったことをきっかけに（　）がはじまった。|こうりゅう|おんだんか|めいわくこうい|きずな|We got to know each other after I helped clean up.
+n3-l59-v54|（　）でしょくじする。|おくがい|セール|しゅざい|じょうし|おくがい (okugai) — outdoors; outside
+n3-l59-v55|がっこうの（　）ではしる。|うんどうじょう|きずな|じゅうでんき|いっけんや|うんどうじょう (undoujou) — sports ground; playing field; playground
+n3-l59-v56|はやさを（　）する。|きょうそう|じっし|かんそう|せいど|きょうそう (kyousou) — competition; contest; rivalry
+n3-l59-v57|パレードを（　）する。|かんらん|ぜいきん|しゅうかんし|ひび|かんらん (kanran) — viewing
+n3-l59-v58|しんじんを（　）する。|かんげい|ちく|さいしんがた|みほん|かんげい (kangei) — welcome; (warm) reception
+n3-l59-v59|うたを（　）する。|ひろう|じつげん|がくひ|れんらくもう|ひろう (hirou) — announcement; presentation; demonstration
+n3-l59-v60|おおきな（　）があがる。|かんせい|いきかた|かんきょう|さいよう|かんせい (kansei) — cheer; shout of joy
+n3-l59-v61|（　）がみちにあつまる。|けんぶつにん|わふく|プラスチック|あいじょう|けんぶつにん (kenbutsunin) — spectator; sightseer; onlooker
+n3-l59-v62|しゅうごうじかんを（　）。|もうしあわせる|おちつく|ちらかる|すすめる|もうしあわせる (moushiawaseru) — to arrange; to agree (on); to prearrange
+n3-l59-v63|ふつうしゃの1かコースにかぎり、ついかりょうきん200えんでえきまえにもかえせます。しゅっぱつまえにお（　）ください。|もうしで|かいけつ|としうえ|いんりょうすい|Only the full-day standard hire allows station returns, for ¥200 extra. Request before leaving.
+n3-l59-v64|いちいを（　）。|あらそう|たとえる|もる|へらす|あらそう (arasou) — to compete; to contest; to contend
+n3-l59-v65|だいひょうに（　）。|えらばれる|おそわる|きずつく|まにあわせる|えらばれる (erabareru) — to be elected
+n3-l59-v66|しあいの（　）をきろくする。|とくてん|うんめい|ていしゅつ|もうしょ|とくてん (tokuten) — scoring; score; points made
+n3-l59-v67|よせんから（　）にすすむ。|けっしょう|しゅうのう|おしょうがつ|えいぞう|けっしょう (kesshou) — decision of a contest
+n3-l59-v68|さいごの（　）にかつ。|けっしょうせん|じょうほうげん|プロジェクト|けんさ|けっしょうせん (kesshousen) — championship game; finals (of a tournament); deciding round
+n3-l59-v69|（　）にきんメダルをわたす。|ゆうしょうしゃ|れんぱく|れんらくもう|システム|ゆうしょうしゃ (yuushousha) — champion; (first-prize) winner; victor
+n3-l59-v70|たいかいの（　）をはっぴょうする。|じゅんい|しんさつ|れっとう|しゅじゅつ|じゅんい (jun'i) — order; rank; position (e.g. in a race)
+n3-l59-v71|はじめての（　）だ。|たいけん|たはた|しつぎょう|そなえ|たいけん (taiken) — (practical) experience; personal experience; hands-on experience
+n3-l59-v72|もりのなかで（　）する。|ぼうけん|とどけで|バイク|ひんしつ|ぼうけん (bouken) — adventure; venture
+n3-l59-v73|はしるたびに（　）をつける。|きろく|きぼう|しんちょう|こくない|I keep a record each time I run.
+n3-l59-v74|ふたりは（　）だ。|なかよし|ほしょう|おないどし|すうかげつ|なかよし (nakayoshi) — close friendship; close friend; good friend
+n3-l59-v75|えいがを（　）する。|かんしょう|じゅしん|しせつ|しゅうしゅう|かんしょう (kanshou) — appreciation (of art, music, poetry, etc.)
+n3-l59-v76|はなを（　）する。|かんしょう|みおくり|れんぱく|ひんしつ|かんしょう (kanshou) — admiration; appreciation; enjoyment
+n3-l59-v77|こんちゅうを（　）する。|かんさつ|じゅけん|こじんじょうほう|せっきゃく|かんさつ (kansatsu) — observation; survey; watching

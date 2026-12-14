@@ -1,0 +1,812 @@
+{
+ "lesson": 72,
+ "about": "Original fill-in-the-blank sentences, one per word. choices[answer] is right; shuffle when shown.",
+ "questions": [
+  {
+   "id": "s-n3-l72-v1",
+   "word": "n3-l72-v1",
+   "q": "しんぶんの（　）をよむ。",
+   "choices": [
+    "きじ",
+    "しょうじょ",
+    "げいじゅつ",
+    "みずうみ"
+   ],
+   "answer": 0,
+   "en": "きじ (kiji) — article; news story; report"
+  },
+  {
+   "id": "s-n3-l72-v2",
+   "word": "n3-l72-v2",
+   "q": "テレビでじけんを（　）する。",
+   "choices": [
+    "ほうどう",
+    "とりひきさき",
+    "たんとう",
+    "ひさいち"
+   ],
+   "answer": 0,
+   "en": "ほうどう (houdou) — report (of news); reporting; news"
+  },
+  {
+   "id": "s-n3-l72-v3",
+   "word": "n3-l72-v3",
+   "q": "げんばで（　）する。",
+   "choices": [
+    "しゅざい",
+    "さいかい",
+    "えいようし",
+    "へんか"
+   ],
+   "answer": 0,
+   "en": "しゅざい (shuzai) — gathering material (for an article, novel, etc.); collecting information; covering (an event, incident, etc.)"
+  },
+  {
+   "id": "s-n3-l72-v4",
+   "word": "n3-l72-v4",
+   "q": "（　）ちょうはすこしおくれるとのことです。",
+   "choices": [
+    "へんしゅう",
+    "しょうがい",
+    "ちょうせい",
+    "きょういくひ"
+   ],
+   "answer": 0,
+   "en": "The editor says they'll be a little late."
+  },
+  {
+   "id": "s-n3-l72-v5",
+   "word": "n3-l72-v5",
+   "q": "どくしゃからみれば、（　）がすこしながい。",
+   "choices": [
+    "みだし",
+    "けんせつ",
+    "そだち",
+    "けんさく"
+   ],
+   "answer": 0,
+   "en": "From a reader's point of view, the headline is a little long."
+  },
+  {
+   "id": "s-n3-l72-v6",
+   "word": "n3-l72-v6",
+   "q": "（　）のニュースをきく。",
+   "choices": [
+    "さいしん",
+    "こうしん",
+    "つきあい",
+    "ひょうげんりょく"
+   ],
+   "answer": 0,
+   "en": "さいしん (saishin) — latest; newest; late-breaking (news)"
+  },
+  {
+   "id": "s-n3-l72-v7",
+   "word": "n3-l72-v7",
+   "q": "じょうほうを（　）する。",
+   "choices": [
+    "こうかい",
+    "しゅうごう",
+    "しげんごみ",
+    "こうつうきかん"
+   ],
+   "answer": 0,
+   "en": "こうかい (koukai) — opening to the public; making available to the public; exhibiting"
+  },
+  {
+   "id": "s-n3-l72-v8",
+   "word": "n3-l72-v8",
+   "q": "だいじんが（　）をひらく。",
+   "choices": [
+    "かいけん",
+    "かたこり",
+    "えいようし",
+    "じどう"
+   ],
+   "answer": 0,
+   "en": "かいけん (kaiken) — interview; audience; meeting"
+  },
+  {
+   "id": "s-n3-l72-v9",
+   "word": "n3-l72-v9",
+   "q": "きしゃが（　）にでる。",
+   "choices": [
+    "きしゃかいけん",
+    "おうぼ",
+    "ほうこく",
+    "ごぞんじ"
+   ],
+   "answer": 0,
+   "en": "きしゃかいけん (kishakaiken) — press conference; news conference"
+  },
+  {
+   "id": "s-n3-l72-v10",
+   "word": "n3-l72-v10",
+   "q": "ひとまえで（　）する。",
+   "choices": [
+    "えんぜつ",
+    "きずな",
+    "せいねん",
+    "すな"
+   ],
+   "answer": 0,
+   "en": "えんぜつ (enzetsu) — speech; address"
+  },
+  {
+   "id": "s-n3-l72-v11",
+   "word": "n3-l72-v11",
+   "q": "けっかを（　）する。",
+   "choices": [
+    "よそう",
+    "とざん",
+    "ぶっし",
+    "ねさげ"
+   ],
+   "answer": 0,
+   "en": "よそう (yosou) — expectation; anticipation; prediction"
+  },
+  {
+   "id": "s-n3-l72-v12",
+   "word": "n3-l72-v12",
+   "q": "じけんの（　）をさがす。",
+   "choices": [
+    "しょうこ",
+    "たいせん",
+    "ちく",
+    "かふん"
+   ],
+   "answer": 0,
+   "en": "しょうこ (shouko) — evidence; proof"
+  },
+  {
+   "id": "s-n3-l72-v13",
+   "word": "n3-l72-v13",
+   "q": "よろんを（　）する。",
+   "choices": [
+    "ちょうさ",
+    "がいこくじん",
+    "けっか",
+    "てんいん"
+   ],
+   "answer": 0,
+   "en": "ちょうさ (chousa) — investigation; examination; inquiry"
+  },
+  {
+   "id": "s-n3-l72-v14",
+   "word": "n3-l72-v14",
+   "q": "（　）でじんこうのかずをみる。",
+   "choices": [
+    "とうけい",
+    "じんこうちのう",
+    "こうがい",
+    "とうあん"
+   ],
+   "answer": 0,
+   "en": "とうけい (toukei) — statistics"
+  },
+  {
+   "id": "s-n3-l72-v15",
+   "word": "n3-l72-v15",
+   "q": "とうけいでじんこうの（　）をみる。",
+   "choices": [
+    "かず",
+    "きょうりょく",
+    "よごれ",
+    "ちかどう"
+   ],
+   "answer": 0,
+   "en": "かず (kazu) — number; amount"
+  },
+  {
+   "id": "s-n3-l72-v16",
+   "word": "n3-l72-v16",
+   "q": "テレビの（　）からてがみがきた。",
+   "choices": [
+    "しちょうしゃ",
+    "みちじゅん",
+    "もうふ",
+    "さっか"
+   ],
+   "answer": 0,
+   "en": "しちょうしゃ (shichousha) — viewer (esp. of television, streaming video content); audience; viewership"
+  },
+  {
+   "id": "s-n3-l72-v17",
+   "word": "n3-l72-v17",
+   "q": "ぶんしょうの（　）がかたる。",
+   "choices": [
+    "ひっしゃ",
+    "もんく",
+    "ひなんじょ",
+    "てんこう"
+   ],
+   "answer": 0,
+   "en": "ひっしゃ (hissha) — writer; author"
+  },
+  {
+   "id": "s-n3-l72-v18",
+   "word": "n3-l72-v18",
+   "q": "このしゃしんからみると、（　）はかなりくらかったようだ。",
+   "choices": [
+    "げんば",
+    "しゃどう",
+    "うんてんめんきょ",
+    "ぶっし"
+   ],
+   "answer": 0,
+   "en": "Judging from this picture, the scene seems to have been quite dark."
+  },
+  {
+   "id": "s-n3-l72-v19",
+   "word": "n3-l72-v19",
+   "q": "じこの（　）をたすける。",
+   "choices": [
+    "ひがいしゃ",
+    "しょくぎょう",
+    "かんきょうもんだい",
+    "なかよし"
+   ],
+   "answer": 0,
+   "en": "ひがいしゃ (higaisha) — victim; injured party; sufferer"
+  },
+  {
+   "id": "s-n3-l72-v20",
+   "word": "n3-l72-v20",
+   "q": "しんこくな（　）になる。",
+   "choices": [
+    "じたい",
+    "かだい",
+    "まんいん",
+    "うんきゅう"
+   ],
+   "answer": 0,
+   "en": "じたい (jitai) — situation; (present) state of affairs; circumstances"
+  },
+  {
+   "id": "s-n3-l72-v21",
+   "word": "n3-l72-v21",
+   "q": "じこを（　）する。",
+   "choices": [
+    "もくげき",
+    "きゅうじん",
+    "うんきゅう",
+    "しゅうにゅう"
+   ],
+   "answer": 0,
+   "en": "もくげき (mokugeki) — witnessing; observing; sighting"
+  },
+  {
+   "id": "s-n3-l72-v22",
+   "word": "n3-l72-v22",
+   "q": "（　）をふせぐ。",
+   "choices": [
+    "はんざい",
+    "ほうめん",
+    "ほぞん",
+    "ちく"
+   ],
+   "answer": 0,
+   "en": "はんざい (hanzai) — crime; offence; offense"
+  },
+  {
+   "id": "s-n3-l72-v23",
+   "word": "n3-l72-v23",
+   "q": "はんにんを（　）する。",
+   "choices": [
+    "たいほ",
+    "げき",
+    "がっき",
+    "ぎょうむ"
+   ],
+   "answer": 0,
+   "en": "たいほ (taiho) — arrest; apprehension; capture"
+  },
+  {
+   "id": "s-n3-l72-v24",
+   "word": "n3-l72-v24",
+   "q": "（　）にきをつける。",
+   "choices": [
+    "さぎ",
+    "みうち",
+    "めじるし",
+    "かくご"
+   ],
+   "answer": 0,
+   "en": "さぎ (sagi) — fraud; swindle; graft"
+  },
+  {
+   "id": "s-n3-l72-v25",
+   "word": "n3-l72-v25",
+   "q": "きじの（　）をたしかめる。",
+   "choices": [
+    "じょうほうげん",
+    "さいかい",
+    "アレルギー",
+    "しょくいん"
+   ],
+   "answer": 0,
+   "en": "じょうほうげん (jouhougen) — source of information; intelligence source"
+  },
+  {
+   "id": "s-n3-l72-v26",
+   "word": "n3-l72-v26",
+   "q": "せんしゅに（　）する。",
+   "choices": [
+    "インタビュー",
+    "さつえい",
+    "りょうきん",
+    "さいちょうせん"
+   ],
+   "answer": 0,
+   "en": "インタビュー (intabyuu) — interview (on television, in a newspaper, etc.)"
+  },
+  {
+   "id": "s-n3-l72-v27",
+   "word": "n3-l72-v27",
+   "q": "まいしゅう（　）をかう。",
+   "choices": [
+    "しゅうかんし",
+    "ほどう",
+    "かおり",
+    "しゃっきん"
+   ],
+   "answer": 0,
+   "en": "しゅうかんし (shuukanshi) — weekly (publication); weekly magazine; weekly journal"
+  },
+  {
+   "id": "s-n3-l72-v28",
+   "word": "n3-l72-v28",
+   "q": "しょうひんを（　）する。",
+   "choices": [
+    "せんでん",
+    "ちんぎん",
+    "ぜいかん",
+    "ぼうさい"
+   ],
+   "answer": 0,
+   "en": "せんでん (senden) — publicity; advertisement; advertising"
+  },
+  {
+   "id": "s-n3-l72-v29",
+   "word": "n3-l72-v29",
+   "q": "（　）でとうひょうする。",
+   "choices": [
+    "せんきょ",
+    "たっせい",
+    "こきゃく",
+    "クラブ"
+   ],
+   "answer": 0,
+   "en": "せんきょ (senkyo) — election"
+  },
+  {
+   "id": "s-n3-l72-v30",
+   "word": "n3-l72-v30",
+   "q": "くにの（　）になる。",
+   "choices": [
+    "だいじん",
+    "さいしんがた",
+    "あせ",
+    "ほうもん"
+   ],
+   "answer": 0,
+   "en": "だいじん (daijin) — cabinet minister"
+  },
+  {
+   "id": "s-n3-l72-v31",
+   "word": "n3-l72-v31",
+   "q": "せんきょの（　）をえらぶ。",
+   "choices": [
+    "こうほ",
+    "さくげん",
+    "さんぎょう",
+    "さいばい"
+   ],
+   "answer": 0,
+   "en": "こうほ (kouho) — candidate; contender; prospect"
+  },
+  {
+   "id": "s-n3-l72-v32",
+   "word": "n3-l72-v32",
+   "q": "（　）がせいさくをはっぴょうする。",
+   "choices": [
+    "せいふ",
+    "けんぶつにん",
+    "しつ",
+    "ひとりぐらし"
+   ],
+   "answer": 0,
+   "en": "せいふ (seifu) — government; administration; ministry"
+  },
+  {
+   "id": "s-n3-l72-v33",
+   "word": "n3-l72-v33",
+   "q": "さくひんを（　）する。",
+   "choices": [
+    "ひょうか",
+    "しばい",
+    "ちょうない",
+    "もうふ"
+   ],
+   "answer": 0,
+   "en": "ひょうか (hyouka) — valuation; appraisal; evaluation"
+  },
+  {
+   "id": "s-n3-l72-v34",
+   "word": "n3-l72-v34",
+   "q": "ほんを（　）する。",
+   "choices": [
+    "しゅっぱん",
+    "おやこ",
+    "やくそくごと",
+    "ふうふ"
+   ],
+   "answer": 0,
+   "en": "しゅっぱん (shuppan) — publication"
+  },
+  {
+   "id": "s-n3-l72-v35",
+   "word": "n3-l72-v35",
+   "q": "（　）でざっしをつくる。",
+   "choices": [
+    "ざっししゃ",
+    "しゃしょう",
+    "やるき",
+    "おおよろこび"
+   ],
+   "answer": 0,
+   "en": "ざっししゃ (zasshisha) — magazine (company)"
+  },
+  {
+   "id": "s-n3-l72-v36",
+   "word": "n3-l72-v36",
+   "q": "（　）でしんぶんをつくる。",
+   "choices": [
+    "しんぶんしゃ",
+    "かいそく",
+    "しはつ",
+    "しゅうごう"
+   ],
+   "answer": 0,
+   "en": "しんぶんしゃ (shinbunsha) — newspaper company"
+  },
+  {
+   "id": "s-n3-l72-v37",
+   "word": "n3-l72-v37",
+   "q": "しんせいひんを（　）する。",
+   "choices": [
+    "はつばい",
+    "アレルギー",
+    "ふで",
+    "でんりょく"
+   ],
+   "answer": 0,
+   "en": "はつばい (hatsubai) — sale; offering for sale; putting on sale"
+  },
+  {
+   "id": "s-n3-l72-v38",
+   "word": "n3-l72-v38",
+   "q": "しんぶんがじけんを（　）。",
+   "choices": [
+    "ほうじる",
+    "あわてる",
+    "みにつく",
+    "あつかう"
+   ],
+   "answer": 0,
+   "en": "ほうじる (houjiru) — to report; to inform"
+  },
+  {
+   "id": "s-n3-l72-v39",
+   "word": "n3-l72-v39",
+   "q": "ニュースが（　）。",
+   "choices": [
+    "ながれる",
+    "おこる",
+    "おいこす",
+    "かかわる"
+   ],
+   "answer": 0,
+   "en": "ながれる (nagareru) — to stream; to flow (liquid, time, etc.); to run (ink)"
+  },
+  {
+   "id": "s-n3-l72-v40",
+   "word": "n3-l72-v40",
+   "q": "ラジオできょくを（　）。",
+   "choices": [
+    "ながす",
+    "かきなおす",
+    "よわる",
+    "まかせる"
+   ],
+   "answer": 0,
+   "en": "ながす (nagasu) — to drain; to pour; to run"
+  },
+  {
+   "id": "s-n3-l72-v41",
+   "word": "n3-l72-v41",
+   "q": "（　）あめらしい。",
+   "choices": [
+    "どうやら",
+    "おもいきって",
+    "えんりょなく",
+    "しだいに"
+   ],
+   "answer": 0,
+   "en": "どうやら (douyara) — possibly; apparently; (seem) likely"
+  },
+  {
+   "id": "s-n3-l72-v42",
+   "word": "n3-l72-v42",
+   "q": "（　）ひゃくにんがあつまった。",
+   "choices": [
+    "およそ",
+    "こんご",
+    "ついに",
+    "さきほど"
+   ],
+   "answer": 0,
+   "en": "およそ (oyoso) — about; roughly; approximately"
+  },
+  {
+   "id": "s-n3-l72-v43",
+   "word": "n3-l72-v43",
+   "q": "（　）さんねんかかる。",
+   "choices": [
+    "やく",
+    "わくわく",
+    "ますます",
+    "いつのまにか"
+   ],
+   "answer": 0,
+   "en": "やく (yaku) — approximately; about"
+  },
+  {
+   "id": "s-n3-l72-v44",
+   "word": "n3-l72-v44",
+   "q": "（　）あすははれるだろう。",
+   "choices": [
+    "おそらく",
+    "いままで",
+    "いつのまにか",
+    "ふたたび"
+   ],
+   "answer": 0,
+   "en": "おそらく (osoraku) — probably; (most) likely; in all likelihood"
+  },
+  {
+   "id": "s-n3-l72-v45",
+   "word": "n3-l72-v45",
+   "q": "かわのみずはふえる（　）だ。",
+   "choices": [
+    "いっぽう",
+    "すいみん",
+    "しゃない",
+    "めいわくこうい"
+   ],
+   "answer": 0,
+   "en": "The river keeps rising."
+  },
+  {
+   "id": "s-n3-l72-v46",
+   "word": "n3-l72-v46",
+   "q": "しんぶんしゃは（　）のひとつだ。",
+   "choices": [
+    "ほうどうきかん",
+    "いかり",
+    "うりきれ",
+    "うんちん"
+   ],
+   "answer": 0,
+   "en": "ほうどうきかん (houdoukikan) — information media; press; news organs"
+  },
+  {
+   "id": "s-n3-l72-v47",
+   "word": "n3-l72-v47",
+   "q": "テレビの（　）をたずねる。",
+   "choices": [
+    "ほうそうきょく",
+    "みじたく",
+    "ちじょう",
+    "しゃざい"
+   ],
+   "answer": 0,
+   "en": "ほうそうきょく (housoukyoku) — broadcasting station; broadcaster"
+  },
+  {
+   "id": "s-n3-l72-v48",
+   "word": "n3-l72-v48",
+   "q": "じもとの（　）をよむ。",
+   "choices": [
+    "ちほうし",
+    "ホームページ",
+    "さむさ",
+    "いきもの"
+   ],
+   "answer": 0,
+   "en": "ちほうし (chihoushi) — local newspaper; regional newspaper"
+  },
+  {
+   "id": "s-n3-l72-v49",
+   "word": "n3-l72-v49",
+   "q": "ゆうがたに（　）がとどく。",
+   "choices": [
+    "ゆうかん",
+    "こうし",
+    "そんちょう",
+    "かんとく"
+   ],
+   "answer": 0,
+   "en": "ゆうかん (yuukan) — evening edition (of a daily newspaper); evening paper"
+  },
+  {
+   "id": "s-n3-l72-v50",
+   "word": "n3-l72-v50",
+   "q": "あさの（　）をよむ。",
+   "choices": [
+    "ちょうかん",
+    "ぶた",
+    "どくしゃ",
+    "おつかれさま"
+   ],
+   "answer": 0,
+   "en": "ちょうかん (choukan) — morning edition (of a daily newspaper); morning paper"
+  },
+  {
+   "id": "s-n3-l72-v51",
+   "word": "n3-l72-v51",
+   "q": "（　）ちょうさをおこなう。",
+   "choices": [
+    "よろん",
+    "げいじゅつ",
+    "くんれん",
+    "ホームページ"
+   ],
+   "answer": 0,
+   "en": "よろん (yoron) — public opinion; popular voice; public sentiment"
+  },
+  {
+   "id": "s-n3-l72-v52",
+   "word": "n3-l72-v52",
+   "q": "せかいの（　）をあつめる。",
+   "choices": [
+    "ちゅうもく",
+    "へんきん",
+    "みずぶそく",
+    "めんせつ"
+   ],
+   "answer": 0,
+   "en": "ちゅうもく (chuumoku) — notice; attention; observation"
+  },
+  {
+   "id": "s-n3-l72-v53",
+   "word": "n3-l72-v53",
+   "q": "じしんの（　）がはいる。",
+   "choices": [
+    "そくほう",
+    "たいけん",
+    "はかり",
+    "しんりん"
+   ],
+   "answer": 0,
+   "en": "そくほう (sokuhou) — news flash; prompt report; bulletin"
+  },
+  {
+   "id": "s-n3-l72-v54",
+   "word": "n3-l72-v54",
+   "q": "（　）にげんこうをおくる。",
+   "choices": [
+    "しゅっぱんしゃ",
+    "どうか",
+    "とおり",
+    "そんけいご"
+   ],
+   "answer": 0,
+   "en": "しゅっぱんしゃ (shuppansha) — publisher; publishing house; publishing company"
+  },
+  {
+   "id": "s-n3-l72-v55",
+   "word": "n3-l72-v55",
+   "q": "テレビで（　）する。",
+   "choices": [
+    "なまほうそう",
+    "こっせつ",
+    "うんてんし",
+    "しょくちゅうどく"
+   ],
+   "answer": 0,
+   "en": "なまほうそう (namahousou) — live broadcast"
+  },
+  {
+   "id": "s-n3-l72-v56",
+   "word": "n3-l72-v56",
+   "q": "じけんの（　）にきじがでた。",
+   "choices": [
+    "よくあさ",
+    "とうとう",
+    "いらいら",
+    "まひる"
+   ],
+   "answer": 0,
+   "en": "よくあさ (yokuasa) — next morning"
+  },
+  {
+   "id": "s-n3-l72-v57",
+   "word": "n3-l72-v57",
+   "q": "いけんを（　）する。",
+   "choices": [
+    "しゅちょう",
+    "つうきん",
+    "ソフトウェア",
+    "へんか"
+   ],
+   "answer": 0,
+   "en": "しゅちょう (shuchou) — claim; insistence; assertion"
+  },
+  {
+   "id": "s-n3-l72-v58",
+   "word": "n3-l72-v58",
+   "q": "（　）なこうこくがめだつ。",
+   "choices": [
+    "はで",
+    "じゅうだい",
+    "かくじつ",
+    "かのう"
+   ],
+   "answer": 0,
+   "en": "はで (hade) — showy; loud; flashy"
+  },
+  {
+   "id": "s-n3-l72-v59",
+   "word": "n3-l72-v59",
+   "q": "（　）なかんがえをしる。",
+   "choices": [
+    "いっぱんてき",
+    "ふあん",
+    "しんせん",
+    "まんぞく"
+   ],
+   "answer": 0,
+   "en": "いっぱんてき (ippanteki) — general; popular; common"
+  },
+  {
+   "id": "s-n3-l72-v60",
+   "word": "n3-l72-v60",
+   "q": "せんもんかが（　）する。",
+   "choices": [
+    "かいせつ",
+    "さくげん",
+    "やくしゃ",
+    "えんしゅつ"
+   ],
+   "answer": 0,
+   "en": "かいせつ (kaisetsu) — explanation; commentary; exposition"
+  },
+  {
+   "id": "s-n3-l72-v61",
+   "word": "n3-l72-v61",
+   "q": "うわさが（　）。",
+   "choices": [
+    "ひろがる",
+    "うつす",
+    "うけつける",
+    "からかう"
+   ],
+   "answer": 0,
+   "en": "ひろがる (hirogaru) — to spread (out); to extend; to stretch"
+  },
+  {
+   "id": "s-n3-l72-v62",
+   "word": "n3-l72-v62",
+   "q": "（　）なおおあめがふる。",
+   "choices": [
+    "きろくてき",
+    "じどうてき",
+    "しんけん",
+    "ゆたか"
+   ],
+   "answer": 0,
+   "en": "きろくてき (kirokuteki) — record; record-setting; record-breaking"
+  }
+ ]
+}

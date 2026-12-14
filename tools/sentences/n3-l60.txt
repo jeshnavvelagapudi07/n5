@@ -1,0 +1,79 @@
+n3-l60-v1|（　）のじゅうみんとはなす。|きんりん|つかれ|まないた|かんとく|きんりん (kinrin) — neighbourhood; neighborhood; vicinity
+n3-l60-v2|（　）をたいせつにする。|きんじょづきあい|けっこう|ちんぎん|きぶん|きんじょづきあい (kinjozukiai) — interaction with one's neighbors; relationship with one's neighbors
+n3-l60-v3|（　）をまわる。|ちょうない|げんご|すな|じじょう|ちょうない (chounai) — neighborhood; neighbourhood; street
+n3-l60-v4|（　）にさんかする。|ちょうないかい|ちゅうしゃ|しゃしょう|けっていけん|ちょうないかい (chounaikai) — neighborhood association; neighbourhood association
+n3-l60-v5|ちいきの（　）にはいる。|じちかい|ほぞん|めした|きしゃかいけん|じちかい (jichikai) — neighborhood council; neighbourhood council; residents' association
+n3-l60-v6|（　）のこえをきく。|しみん|スーツケース|しなぎれ|しんぶんしゃ|しみん (shimin) — citizen (of a country); citizenry
+n3-l60-v7|（　）のうつしをもらう。|じゅうみんひょう|あじつけ|にせもの|しんぞう|じゅうみんひょう (juuminhyou) — certificate of residence
+n3-l60-v8|ななけたの（　）をかく。|ゆうびんばんごう|れいがい|ひさいち|よごれ|ゆうびんばんごう (yuubinbangou) — postal code
+n3-l60-v9|くの（　）へいく。|くやくしょ|じっさい|ほうめん|こうろん|くやくしょ (kuyakusho) — ward office; council (regional)
+n3-l60-v10|（　）でてつづきする。|やくしょ|せつやく|ゆうしょうしゃ|かいけつさく|やくしょ (yakusho) — government office; public office
+n3-l60-v11|（　）でしんせいする。|まどぐち|つうがく|いどう|インタビュー|まどぐち (madoguchi) — counter; window; teller window
+n3-l60-v12|まどぐちで（　）する。|しんせい|よぼう|いたみ|ぎじゅつ|しんせい (shinsei) — application; request; petition
+n3-l60-v13|ひっこしの（　）をする。|とどけで|らんおう|こうげい|こくさいこうりゅう|とどけで (todokede) — report; notification
+n3-l60-v14|（　）にいんかんをおす。|しょうめいしょ|じょうけん|ちきゅうおんだんか|てんそう|しょうめいしょ (shoumeisho) — certificate; credentials; testimonial
+n3-l60-v15|こちらにご（　）ねがえますか。|きにゅう|よごれ|にんにく|としうえ|Could you fill this in here?
+n3-l60-v16|しょうめいしょに（　）をおす。|いんかん|れいがい|うけとり|そんけい|いんかん (inkan) — stamp; seal
+n3-l60-v17|かいしゃの（　）をしらべる。|しょざいち|じゃぐち|しゃしんき|ひょうじ|しょざいち (shozaichi) — location; address
+n3-l60-v18|おおきな（　）にすむ。|とし|タイヤ|さか|すいぞくかん|とし (toshi) — town; city; municipal
+n3-l60-v19|よこはま（　）にすむ。|いち|けんさ|ちえん|ひょうじ|いち (ichi) — market; fair
+n3-l60-v20|とうきょうの（　）をしらべる。|く|ひとくち|しょほうせん|りょひ|く (ku) — ward; borough; city (in Tokyo)
+n3-l60-v21|おなじ（　）にすむ。|ちく|げんご|けんり|ゆれ|ちく (chiku) — district; area; zone
+n3-l60-v22|こさめならひろばでおどります。つよいあめのばあい、おどりはちゅうししますが、たいいくかんのしゃしんてんはよてい（　）です。|とおり|ていねいご|しゃりょう|おんりょう|Dancing goes ahead in light rain. Heavy rain cancels dancing but the gym photo show continues.
+n3-l60-v23|（　）をわたる。|おおどおり|もうふ|しはらい|げんだい|おおどおり (oodoori) — main street; avenue; boulevard
+n3-l60-v24|ちかくの（　）でかう。|しょうてん|かつどう|やまみち|たんとう|しょうてん (shouten) — shop; store; firm
+n3-l60-v25|（　）であつまる。|こうみんかん|ひしょち|きたい|しょうが|こうみんかん (kouminkan) — public hall; community center; community centre
+n3-l60-v26|ちいきの（　）をつかう。|しせつ|かんげい|いちば|しゃざい|しせつ (shisetsu) — facility; facilities; institution
+n3-l60-v27|としょかんは（　）だ。|こうきょうしせつ|かがいかつどう|かたづけ|じこく|こうきょうしせつ (koukyoushisetsu) — public facilities; utilities
+n3-l60-v28|（　）はこうじちゅうでとおれない。|どうろ|かいけい|きねん|こきゅう|どうろ (douro) — road; highway
+n3-l60-v29|（　）にかんしてせつめいがあった。|こうじ|ふうけいが|かんそう|すうじつ|There was an explanation concerning the construction.
+n3-l60-v30|どうろは（　）でとおれない。|こうじちゅう|かかくたい|おみやげ|にゅうこく|こうじちゅう (koujichuu) — under construction
+n3-l60-v31|かいじょうからのれんらくでは、さつえいは（　）とのことだ。|きんし|しりょく|しゅくじつ|しききん|The venue has informed us that photography is prohibited.
+n3-l60-v32|まちの（　）をまもる。|ルール|たいじゅう|だんボール|こてん|ルール (ruuru) — rule
+n3-l60-v33|（　）をかけるつもりではなかった。|めいわく|くうふく|せいけつ|まんぞく|I didn't mean to cause trouble.
+n3-l60-v34|まちのいちいんとして（　）したい。|きょうりょく|たいざい|うわさ|しょうじょ|I want to help as a member of this town.
+n3-l60-v35|かつどうの（　）をつのる。|きょうりょくしゃ|しょうがい|おないどし|でんごん|きょうりょくしゃ (kyouryokusha) — collaborator; cooperator; coworker
+n3-l60-v36|きんじょのひとと（　）。|つきあう|はく|ささえる|おこる|つきあう (tsukiau) — to associate with; to keep company with; to get on with
+n3-l60-v37|いつもお（　）になっております。|せわ|こむぎこ|だんかい|じょうしき|Thank you for your continued support.
+n3-l60-v38|（　）をとなりにまわす。|かいらんばん|ごぞんじ|やぬし|かがいかつどう|かいらんばん (kairanban) — circular notice (esp. in binder form; passed around households within a neighbourhood association, etc.)
+n3-l60-v39|（　）にかみをはる。|けいじばん|みそしる|あせ|てんぼう|けいじばん (keijiban) — bulletin board; display board; notice board
+n3-l60-v40|なつの（　）にさんかする。|おまつり|きせい|ぶた|くんれん|おまつり (omatsuri) — festival; feast; carnival
+n3-l60-v41|こうえんの（　）をする。|せいそう|じなん|すいどうすい|パスワード|せいそう (seisou) — cleaning; clean-up; garbage collection
+n3-l60-v42|そうじの（　）をきめる。|とうばん|ちょうせんしゃ|かんそう|しはつ|とうばん (touban) — being on duty; person on duty; one's turn
+n3-l60-v43|ごみを（　）する。|ふんべつ|とうろく|こうかん|しんど|ふんべつ (funbetsu) — discretion; prudence; good sense
+n3-l60-v44|こしは（　）だ。|しげんごみ|そくほう|ごうけい|もうしょ|しげんごみ (shigengomi) — recyclable garbage; recyclable waste
+n3-l60-v45|ごみの（　）がはじまる。|しゅうしゅう|ゆれ|ちゅうもん|せんぱい|しゅうしゅう (shuushuu) — collecting; accumulating; gathering
+n3-l60-v46|あきかんを（　）する。|かいしゅう|きょうきゅう|せいきゅう|しゅうでん|かいしゅう (kaishuu) — collection; recovery; withdrawal
+n3-l60-v47|まちに（　）する。|きふ|こうしん|こうずい|そだちざかり|きふ (kifu) — contribution; donation
+n3-l60-v48|かていを（　）する。|しえん|かんせん|スマートフォン|しんりょうじょ|しえん (shien) — support; backing; aid
+n3-l60-v49|（　）にせきをゆずる。|こうれいしゃ|かんどう|てきしょく|けんしゅう|こうれいしゃ (koureisha) — old person; elderly person; senior citizen
+n3-l60-v50|（　）をたすける。|こそだて|ひょうげんりょく|ぎょうじ|がっき|こそだて (kosodate) — child rearing; child raising; raising children
+n3-l60-v51|かじで（　）にれんらくする。|しょうぼうしょ|しょうがい|ぎょうじ|こうこく|しょうぼうしょ (shoubousho) — fire station
+n3-l60-v52|こどもを（　）。|みまもる|おくる|とく|いたむ|みまもる (mimamoru) — to watch over; to keep watch over; to keep an eye on
+n3-l60-v53|てつだいを（　）。|もうしでる|おいこす|こげる|のべる|もうしでる (moushideru) — to offer; to propose; to suggest
+n3-l60-v54|しんせいを（　）。|うけつける|つとめる|きらう|おくる|うけつける (uketsukeru) — to accept; to receive (an application); to take up
+n3-l60-v55|てがみを（　）。|くばる|ききとる|つく|であう|くばる (kubaru) — to distribute; to hand out; to deliver
+n3-l60-v56|ごみをしゅるいで（　）。|わける|そなえる|かんじる|おそれいる|わける (wakeru) — to divide (into); to split (into); to part
+n3-l60-v57|もんだいに（　）。|とりくむ|もりあがる|えらばれる|きまる|とりくむ (torikumu) — to grapple with; to wrestle with; to engage in a bout
+n3-l60-v58|あたらしい（　）をはじめる。|とりくみ|きろく|タイヤ|うすあじ|とりくみ (torikumi) — effort; initiative; dealing with
+n3-l60-v59|（　）をとってまつ。|ばんごうふだ|ちょうき|ぶかつどう|わらいごえ|ばんごうふだ (bangoufuda) — numbered tag; numbered ticket
+n3-l60-v60|かじの（　）をする。|てつだい|ちいき|しぜんほご|りょけん|てつだい (tetsudai) — helper; assistant
+n3-l60-v61|きんきゅうの（　）をつくる。|れんらくもう|ふうふ|どうわ|たいきん|れんらくもう (renrakumou) — contact network; phone tree; contact information for relevant people (in a given organization)
+n3-l60-v62|まいにちの（　）をささえる。|くらし|まよい|せいじん|げんば|くらし (kurashi) — (way of) life; lifestyle; living
+n3-l60-v63|いちがつの（　）をけいさんする。|せいかつひ|ていえん|ごらく|ひろう|せいかつひ (seikatsuhi) — living expenses
+n3-l60-v64|たてものの（　）だけがいれる。|きょじゅうしゃ|げき|しょうしか|ぶしょ|きょじゅうしゃ (kyojuusha) — resident; inhabitant
+n3-l60-v65|はじめて（　）をする。|ひとりぐらし|げっきゅう|ゆうきゅう|しゅうごう|ひとりぐらし (hitorigurashi) — living by oneself; living alone
+n3-l60-v66|いぬの（　）をさがす。|かいぬし|しょうひ|りょこうがいしゃ|トンネル|かいぬし (kainushi) — (pet) owner; keeper
+n3-l60-v67|（　）にえさをやる。|のらねこ|つうち|こづかい|つきあい|のらねこ (noraneko) — stray cat; alley cat
+n3-l60-v68|ちいきのかつどうに（　）。|かかわる|あらたまる|であう|だまる|かかわる (kakawaru) — to be involved (in); to get involved (in); to concern oneself (with)
+n3-l60-v69|どうろの（　）をけいさんする。|こうじひ|しょくざい|よそおい|ながし|こうじひ (koujihi) — construction costs; installation cost
+n3-l60-v70|はしを（　）する。|けんせつ|ゆだん|くも|ねむけ|けんせつ (kensetsu) — construction; establishment
+n3-l60-v71|せつびを（　）する。|いじ|かたづけ|しょくぎょう|しんこう|いじ (iji) — maintenance; preservation; improvement
+n3-l60-v72|こうえんの（　）をまかせる。|かんり|けんこうしんだん|まんいん|わりあい|かんり (kanri) — control; management (e.g. of a business)
+n3-l60-v73|こうえんのかんりを（　）。|まかせる|さしあげる|しめす|なのる|まかせる (makaseru) — to leave (a matter, decision, etc. to someone); to entrust (to someone); to entrust (someone) with
+n3-l60-v74|たいせつな（　）をはたす。|やくわり|たいちょう|ひかげん|ひやあせ|やくわり (yakuwari) — part; assigning (allotment of) parts; role
+n3-l60-v75|（　）をもってはたらく。|せきにん|たんご|けいかく|しゃどう|せきにん (sekinin) — duty; responsibility (incl. supervision of staff)
+n3-l60-v76|あんしんできる（　）をつくる。|いばしょ|さいかい|あてさき|しかく|いばしょ (ibasho) — whereabouts; place; location
+n3-l60-v77|いえのとなりに（　）がある。|あきち|じんこうちのう|きゃく|へい|あきち (akichi) — vacant land; unoccupied ground; empty lot
+n3-l60-v78|しょうがっこうの（　）があそぶ。|じどう|きおん|めやす|すうかげつ|じどう (jidou) — children; juvenile
+n3-l60-v79|（　）ではしずかにする。|こうきょうのば|おさきにしつれいします|ちかいしょうらい|きにする|こうきょうのば (koukyounoba) — public space; (in) public

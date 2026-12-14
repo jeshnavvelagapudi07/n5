@@ -1,0 +1,877 @@
+{
+ "lesson": 52,
+ "about": "Original fill-in-the-blank sentences, one per word. choices[answer] is right; shuffle when shown.",
+ "questions": [
+  {
+   "id": "s-n3-l52-v1",
+   "word": "n3-l52-v1",
+   "q": "あたらしい（　）をさがす。",
+   "choices": [
+    "すまい",
+    "いきもの",
+    "けっしん",
+    "らいねんど"
+   ],
+   "answer": 0,
+   "en": "すまい (sumai) — dwelling; house; residence"
+  },
+  {
+   "id": "s-n3-l52-v2",
+   "word": "n3-l52-v2",
+   "q": "えきまえに（　）をたてる。",
+   "choices": [
+    "じゅうたく",
+    "ひょうじょう",
+    "かいひ",
+    "きんむさき"
+   ],
+   "answer": 0,
+   "en": "じゅうたく (juutaku) — residence; housing; residential building"
+  },
+  {
+   "id": "s-n3-l52-v3",
+   "word": "n3-l52-v3",
+   "q": "じょうけんにあう（　）をさがす。",
+   "choices": [
+    "ぶっけん",
+    "しょうひしゃ",
+    "やっきょく",
+    "ゆれ"
+   ],
+   "answer": 0,
+   "en": "ぶっけん (bukken) — article; thing; object"
+  },
+  {
+   "id": "s-n3-l52-v4",
+   "word": "n3-l52-v4",
+   "q": "（　）にやちんをはらう。",
+   "choices": [
+    "やぬし",
+    "トンネル",
+    "せいかつひ",
+    "がか"
+   ],
+   "answer": 0,
+   "en": "やぬし (yanushi) — landlord; landlady"
+  },
+  {
+   "id": "s-n3-l52-v5",
+   "word": "n3-l52-v5",
+   "q": "（　）にとってべんりなえきだ。",
+   "choices": [
+    "じゅうみん",
+    "クラブ",
+    "どうきゅうせい",
+    "こうぎょう"
+   ],
+   "answer": 0,
+   "en": "It's a convenient station for residents."
+  },
+  {
+   "id": "s-n3-l52-v6",
+   "word": "n3-l52-v6",
+   "q": "にわつきの（　）をかう。",
+   "choices": [
+    "いっけんや",
+    "けつい",
+    "みほん",
+    "たんき"
+   ],
+   "answer": 0,
+   "en": "いっけんや (ikkenya) — detached house; single house; single building"
+  },
+  {
+   "id": "s-n3-l52-v7",
+   "word": "n3-l52-v7",
+   "q": "マンションより（　）がすきだ。",
+   "choices": [
+    "いっこだて",
+    "かつやく",
+    "しんしゅつ",
+    "としうえ"
+   ],
+   "answer": 0,
+   "en": "いっこだて (ikkodate) — detached house; stand-alone house; single-family home"
+  },
+  {
+   "id": "s-n3-l52-v8",
+   "word": "n3-l52-v8",
+   "q": "あたたかい（　）をきずく。",
+   "choices": [
+    "かてい",
+    "かいさん",
+    "さぎょう",
+    "じんけん"
+   ],
+   "answer": 0,
+   "en": "かてい (katei) — home; household; family"
+  },
+  {
+   "id": "s-n3-l52-v9",
+   "word": "n3-l52-v9",
+   "q": "しずかな（　）にすむ。",
+   "choices": [
+    "じゅうたくがい",
+    "きせい",
+    "ひがいしゃ",
+    "しなぎれ"
+   ],
+   "answer": 0,
+   "en": "じゅうたくがい (juutakugai) — residential area"
+  },
+  {
+   "id": "s-n3-l52-v10",
+   "word": "n3-l52-v10",
+   "q": "（　）のへやをかりる。",
+   "choices": [
+    "ちんたい",
+    "えいよう",
+    "こっせつ",
+    "ほどう"
+   ],
+   "answer": 0,
+   "en": "ちんたい (chintai) — leasing (out); renting out; hiring out"
+  },
+  {
+   "id": "s-n3-l52-v11",
+   "word": "n3-l52-v11",
+   "q": "たいきょじに（　）がもどる。",
+   "choices": [
+    "しききん",
+    "どりょく",
+    "さいきどう",
+    "せんろ"
+   ],
+   "answer": 0,
+   "en": "しききん (shikikin) — (security) deposit; caution money"
+  },
+  {
+   "id": "s-n3-l52-v12",
+   "word": "n3-l52-v12",
+   "q": "おおやに（　）をはらう。",
+   "choices": [
+    "れいきん",
+    "ねんし",
+    "じゅうでん",
+    "きんむさき"
+   ],
+   "answer": 0,
+   "en": "れいきん (reikin) — money (given as thanks); reward money; fee"
+  },
+  {
+   "id": "s-n3-l52-v13",
+   "word": "n3-l52-v13",
+   "q": "へやの（　）をむすぶ。",
+   "choices": [
+    "けいやく",
+    "いのち",
+    "しょうエネ",
+    "こくご"
+   ],
+   "answer": 0,
+   "en": "けいやく (keiyaku) — contract; compact; agreement"
+  },
+  {
+   "id": "s-n3-l52-v14",
+   "word": "n3-l52-v14",
+   "q": "けいやくを（　）する。",
+   "choices": [
+    "こうしん",
+    "しゅっぱんしゃ",
+    "へんしん",
+    "くやくしょ"
+   ],
+   "answer": 0,
+   "en": "こうしん (koushin) — renewal; update; replacement"
+  },
+  {
+   "id": "s-n3-l52-v15",
+   "word": "n3-l52-v15",
+   "q": "とちやたてものは（　）だ。",
+   "choices": [
+    "ふどうさん",
+    "ちょくつう",
+    "ゆうひ",
+    "いんかん"
+   ],
+   "answer": 0,
+   "en": "ふどうさん (fudousan) — real estate"
+  },
+  {
+   "id": "s-n3-l52-v16",
+   "word": "n3-l52-v16",
+   "q": "（　）でへやをさがす。",
+   "choices": [
+    "ふどうさんや",
+    "がくひ",
+    "ひてい",
+    "せいねん"
+   ],
+   "answer": 0,
+   "en": "ふどうさんや (fudousanya) — real estate agent; realtor"
+  },
+  {
+   "id": "s-n3-l52-v17",
+   "word": "n3-l52-v17",
+   "q": "ひっこしの（　）をする。",
+   "choices": [
+    "にづくり",
+    "きんりん",
+    "たんじょう",
+    "なるほど"
+   ],
+   "answer": 0,
+   "en": "にづくり (nizukuri) — packing; baling; crating"
+  },
+  {
+   "id": "s-n3-l52-v18",
+   "word": "n3-l52-v18",
+   "q": "おおさかに（　）する。",
+   "choices": [
+    "てんきょ",
+    "てじゅん",
+    "ちょうせい",
+    "じょうたい"
+   ],
+   "answer": 0,
+   "en": "てんきょ (tenkyo) — moving; changing residence; change of address"
+  },
+  {
+   "id": "s-n3-l52-v19",
+   "word": "n3-l52-v19",
+   "q": "（　）のばこにほんをつめる。",
+   "choices": [
+    "だんボール",
+    "かくさ",
+    "こうし",
+    "ごぶさた"
+   ],
+   "answer": 0,
+   "en": "だんボール (danbooru) — (corrugated) cardboard"
+  },
+  {
+   "id": "s-n3-l52-v20",
+   "word": "n3-l52-v20",
+   "q": "れいぞうこなどの（　）をかう。",
+   "choices": [
+    "かでん",
+    "どくしゃ",
+    "みずうみ",
+    "ひなんくんれん"
+   ],
+   "answer": 0,
+   "en": "かでん (kaden) — household (electrical) appliances; home appliances; consumer electronics"
+  },
+  {
+   "id": "s-n3-l52-v21",
+   "word": "n3-l52-v21",
+   "q": "へやの（　）がたかい。",
+   "choices": [
+    "てんじょう",
+    "せんもんがっこう",
+    "アドレス",
+    "ほうどうきかん"
+   ],
+   "answer": 0,
+   "en": "てんじょう (tenjou) — ceiling"
+  },
+  {
+   "id": "s-n3-l52-v22",
+   "word": "n3-l52-v22",
+   "q": "いえの（　）にゆきがつもる。",
+   "choices": [
+    "やね",
+    "じつりょく",
+    "きょうりょくしゃ",
+    "いたみ"
+   ],
+   "answer": 0,
+   "en": "やね (yane) — roof"
+  },
+  {
+   "id": "s-n3-l52-v23",
+   "word": "n3-l52-v23",
+   "q": "ふとい（　）がいえをささえる。",
+   "choices": [
+    "はしら",
+    "うわさ",
+    "ぎょうしゅ",
+    "さくげん"
+   ],
+   "answer": 0,
+   "en": "はしら (hashira) — pillar; post"
+  },
+  {
+   "id": "s-n3-l52-v24",
+   "word": "n3-l52-v24",
+   "q": "（　）でせんたくぶつをほす。",
+   "choices": [
+    "ベランダ",
+    "じんせい",
+    "けんぶつにん",
+    "れいとう"
+   ],
+   "answer": 0,
+   "en": "ベランダ (beranda) — balcony"
+  },
+  {
+   "id": "s-n3-l52-v25",
+   "word": "n3-l52-v25",
+   "q": "（　）でかおをあらう。",
+   "choices": [
+    "せんめんじょ",
+    "マナー",
+    "パート",
+    "かんらん"
+   ],
+   "answer": 0,
+   "en": "せんめんじょ (senmenjo) — washroom; bathroom"
+  },
+  {
+   "id": "s-n3-l52-v26",
+   "word": "n3-l52-v26",
+   "q": "だいどころの（　）でさらをあらう。",
+   "choices": [
+    "ながし",
+    "こうない",
+    "たいさく",
+    "ていか"
+   ],
+   "answer": 0,
+   "en": "ながし (nagashi) — sink (e.g. in a kitchen)"
+  },
+  {
+   "id": "s-n3-l52-v27",
+   "word": "n3-l52-v27",
+   "q": "（　）をひねるとみずがでる。",
+   "choices": [
+    "じゃぐち",
+    "きょじゅうしゃ",
+    "しゅうりだい",
+    "せいちょうき"
+   ],
+   "answer": 0,
+   "en": "じゃぐち (jaguchi) — faucet; tap"
+  },
+  {
+   "id": "s-n3-l52-v28",
+   "word": "n3-l52-v28",
+   "q": "でんきやガスの（　）をはらう。",
+   "choices": [
+    "こうねつひ",
+    "しゅうかく",
+    "おりがみ",
+    "さいご"
+   ],
+   "answer": 0,
+   "en": "こうねつひ (kounetsuhi) — cost of fuel and lighting; cost of heat and electricity; energy bill"
+  },
+  {
+   "id": "s-n3-l52-v29",
+   "word": "n3-l52-v29",
+   "q": "いえのまわりに（　）をつくる。",
+   "choices": [
+    "へい",
+    "とりひき",
+    "えんりょ",
+    "すききらい"
+   ],
+   "answer": 0,
+   "en": "へい (hei) — wall"
+  },
+  {
+   "id": "s-n3-l52-v30",
+   "word": "n3-l52-v30",
+   "q": "にわの（　）にどうぐをしまう。",
+   "choices": [
+    "ものおき",
+    "きゅうか",
+    "まんいん",
+    "じつげん"
+   ],
+   "answer": 0,
+   "en": "ものおき (monooki) — storage room; storeroom; lumber room"
+  },
+  {
+   "id": "s-n3-l52-v31",
+   "word": "n3-l52-v31",
+   "q": "いるいの（　）をふやす。",
+   "choices": [
+    "しゅうのう",
+    "けんり",
+    "みそしる",
+    "おわび"
+   ],
+   "answer": 0,
+   "en": "しゅうのう (shuunou) — storage; putting away"
+  },
+  {
+   "id": "s-n3-l52-v32",
+   "word": "n3-l52-v32",
+   "q": "（　）にほんをならべる。",
+   "choices": [
+    "しょだな",
+    "しゅっぱん",
+    "はんざい",
+    "ごうう"
+   ],
+   "answer": 0,
+   "en": "しょだな (shodana) — bookshelf"
+  },
+  {
+   "id": "s-n3-l52-v33",
+   "word": "n3-l52-v33",
+   "q": "しょくごに（　）をあらう。",
+   "choices": [
+    "しょっき",
+    "きかく",
+    "にゅうじょうりょう",
+    "くらし"
+   ],
+   "answer": 0,
+   "en": "しょっき (shokki) — tableware"
+  },
+  {
+   "id": "s-n3-l52-v34",
+   "word": "n3-l52-v34",
+   "q": "へやの（　）をあかるくする。",
+   "choices": [
+    "しょうめい",
+    "れっとう",
+    "しんよう",
+    "きりょく"
+   ],
+   "answer": 0,
+   "en": "しょうめい (shoumei) — illumination; lighting"
+  },
+  {
+   "id": "s-n3-l52-v35",
+   "word": "n3-l52-v35",
+   "q": "さむいよるは（　）をかける。",
+   "choices": [
+    "もうふ",
+    "しゅくはく",
+    "こむぎ",
+    "さんちょう"
+   ],
+   "answer": 0,
+   "en": "もうふ (moufu) — blanket"
+  },
+  {
+   "id": "s-n3-l52-v36",
+   "word": "n3-l52-v36",
+   "q": "あたまを（　）にのせる。",
+   "choices": [
+    "まくら",
+    "ひよう",
+    "うんめい",
+    "せいかつひ"
+   ],
+   "answer": 0,
+   "en": "まくら (makura) — pillow; bolster"
+  },
+  {
+   "id": "s-n3-l52-v37",
+   "word": "n3-l52-v37",
+   "q": "ベッドの（　）をかえる。",
+   "choices": [
+    "シーツ",
+    "どうろ",
+    "しんしゅつ",
+    "つうわ"
+   ],
+   "answer": 0,
+   "en": "シーツ (shiitsu) — sheet; bed sheet"
+  },
+  {
+   "id": "s-n3-l52-v38",
+   "word": "n3-l52-v38",
+   "q": "ゆかに（　）をしく。",
+   "choices": [
+    "じゅうたん",
+    "おやこ",
+    "かくえきていしゃ",
+    "さそい"
+   ],
+   "answer": 0,
+   "en": "じゅうたん (juutan) — carpet; rug; runner"
+  },
+  {
+   "id": "s-n3-l52-v39",
+   "word": "n3-l52-v39",
+   "q": "せんたくに（　）をつかう。",
+   "choices": [
+    "せんざい",
+    "はいゆう",
+    "かんこうきゃく",
+    "じこく"
+   ],
+   "answer": 0,
+   "en": "せんざい (senzai) — detergent; cleanser; cleaning agent"
+  },
+  {
+   "id": "s-n3-l52-v40",
+   "word": "n3-l52-v40",
+   "q": "（　）でゆかをふく。",
+   "choices": [
+    "ぞうきん",
+    "けんさ",
+    "ふうふ",
+    "かいせつ"
+   ],
+   "answer": 0,
+   "en": "ぞうきん (zoukin) — house-cloth; dust cloth"
+  },
+  {
+   "id": "s-n3-l52-v41",
+   "word": "n3-l52-v41",
+   "q": "（　）でにわをはく。",
+   "choices": [
+    "ほうき",
+    "しょうねん",
+    "ひっしゃ",
+    "かんりしょく"
+   ],
+   "answer": 0,
+   "en": "ほうき (houki) — abandonment; renouncement; renunciation"
+  },
+  {
+   "id": "s-n3-l52-v42",
+   "word": "n3-l52-v42",
+   "q": "たなのうえは（　）だらけだ。",
+   "choices": [
+    "ほこり",
+    "こくないせん",
+    "はいたつ",
+    "ぶっし"
+   ],
+   "answer": 0,
+   "en": "The top of the shelf is covered in dust."
+  },
+  {
+   "id": "s-n3-l52-v43",
+   "word": "n3-l52-v43",
+   "q": "シャツの（　）をおとす。",
+   "choices": [
+    "よごれ",
+    "いどう",
+    "やくしゃ",
+    "しる"
+   ],
+   "answer": 0,
+   "en": "よごれ (yogore) — dirt; filth; stain"
+  },
+  {
+   "id": "s-n3-l52-v44",
+   "word": "n3-l52-v44",
+   "q": "しっけで（　）がはえる。",
+   "choices": [
+    "かび",
+    "ふあん",
+    "そん",
+    "おとく"
+   ],
+   "answer": 0,
+   "en": "かび (kabi) — splendor; splendour; gorgeousness"
+  },
+  {
+   "id": "s-n3-l52-v45",
+   "word": "n3-l52-v45",
+   "q": "くるまの（　）でねむれない。",
+   "choices": [
+    "そうおん",
+    "さいりよう",
+    "しょうがい",
+    "しんちょう"
+   ],
+   "answer": 0,
+   "en": "そうおん (souon) — noise; din"
+  },
+  {
+   "id": "s-n3-l52-v46",
+   "word": "n3-l52-v46",
+   "q": "（　）のためかぎをかける。",
+   "choices": [
+    "ぼうはん",
+    "なまほうそう",
+    "かんしん",
+    "しゃかいじん"
+   ],
+   "answer": 0,
+   "en": "ぼうはん (bouhan) — prevention of crime"
+  },
+  {
+   "id": "s-n3-l52-v47",
+   "word": "n3-l52-v47",
+   "q": "せんぱいにかいじょうを（　）させられた。",
+   "choices": [
+    "かたづけ",
+    "ひふ",
+    "マスク",
+    "ふくそう"
+   ],
+   "answer": 0,
+   "en": "A senior colleague made me tidy the hall."
+  },
+  {
+   "id": "s-n3-l52-v48",
+   "word": "n3-l52-v48",
+   "q": "こどもがへやを（　）。",
+   "choices": [
+    "ちらかす",
+    "めだつ",
+    "とく",
+    "あずける"
+   ],
+   "answer": 0,
+   "en": "ちらかす (chirakasu) — to scatter around; to leave untidy; to make a mess"
+  },
+  {
+   "id": "s-n3-l52-v49",
+   "word": "n3-l52-v49",
+   "q": "おもちゃがゆかに（　）。",
+   "choices": [
+    "ちらかる",
+    "つもる",
+    "よびかける",
+    "えらばれる"
+   ],
+   "answer": 0,
+   "en": "ちらかる (chirakaru) — to be in disorder; to lie scattered around"
+  },
+  {
+   "id": "s-n3-l52-v50",
+   "word": "n3-l52-v50",
+   "q": "にわをほうきで（　）。",
+   "choices": [
+    "はく",
+    "あわてる",
+    "きにいる",
+    "ひろげる"
+   ],
+   "answer": 0,
+   "en": "はく (haku) — to sweep; to brush; to clean"
+  },
+  {
+   "id": "s-n3-l52-v51",
+   "word": "n3-l52-v51",
+   "q": "せんたくぶつをそとに（　）。",
+   "choices": [
+    "ほす",
+    "であう",
+    "こむ",
+    "うけつける"
+   ],
+   "answer": 0,
+   "en": "ほす (hosu) — to air; to dry; to desiccate"
+  },
+  {
+   "id": "s-n3-l52-v52",
+   "word": "n3-l52-v52",
+   "q": "かわいたふくを（　）。",
+   "choices": [
+    "たたむ",
+    "ゆずる",
+    "つもる",
+    "りゃくす"
+   ],
+   "answer": 0,
+   "en": "たたむ (tatamu) — to fold (clothes, umbrella)"
+  },
+  {
+   "id": "s-n3-l52-v53",
+   "word": "n3-l52-v53",
+   "q": "ふるいでんちを（　）する。",
+   "choices": [
+    "こうかん",
+    "はなしあい",
+    "あつさ",
+    "どうきゅうせい"
+   ],
+   "answer": 0,
+   "en": "こうかん (koukan) — exchange; interchange; switching"
+  },
+  {
+   "id": "s-n3-l52-v54",
+   "word": "n3-l52-v54",
+   "q": "かべにたなを（　）。",
+   "choices": [
+    "とりつける",
+    "あらたまる",
+    "わかちあう",
+    "ほうじる"
+   ],
+   "answer": 0,
+   "en": "とりつける (toritsukeru) — to install; to fit; to fix"
+  },
+  {
+   "id": "s-n3-l52-v55",
+   "word": "n3-l52-v55",
+   "q": "つくえをとなりのへやに（　）。",
+   "choices": [
+    "うつす",
+    "ゆめみる",
+    "いわう",
+    "こえをかける"
+   ],
+   "answer": 0,
+   "en": "うつす (utsusu) — to transfer (to a different place, group, etc.); to change; to move (something)"
+  },
+  {
+   "id": "s-n3-l52-v56",
+   "word": "n3-l52-v56",
+   "q": "あたらしいいえに（　）。",
+   "choices": [
+    "うつる",
+    "のぞむ",
+    "つながる",
+    "とく"
+   ],
+   "answer": 0,
+   "en": "うつる (utsuru) — to move (to another place or state); to change (e.g. of state, affiliation, scenery, etc.); to be transferred"
+  },
+  {
+   "id": "s-n3-l52-v57",
+   "word": "n3-l52-v57",
+   "q": "らいげつとうきょうへ（　）。",
+   "choices": [
+    "ひっこす",
+    "ひえる",
+    "おもいきる",
+    "かなしむ"
+   ],
+   "answer": 0,
+   "en": "ひっこす (hikkosu) — to move (house); to change residence"
+  },
+  {
+   "id": "s-n3-l52-v58",
+   "word": "n3-l52-v58",
+   "q": "えきの（　）をあるく。",
+   "choices": [
+    "しゅうへん",
+    "ごうう",
+    "たいりょく",
+    "こうぶつ"
+   ],
+   "answer": 0,
+   "en": "しゅうへん (shuuhen) — circumference; outskirts; environs"
+  },
+  {
+   "id": "s-n3-l52-v59",
+   "word": "n3-l52-v59",
+   "q": "みなみむきで（　）がいい。",
+   "choices": [
+    "ひあたり",
+    "そだち",
+    "りょうがえ",
+    "きょうりょく"
+   ],
+   "answer": 0,
+   "en": "ひあたり (hiatari) — exposure to the sun; sunny place"
+  },
+  {
+   "id": "s-n3-l52-v60",
+   "word": "n3-l52-v60",
+   "q": "まどからの（　）がうつくしい。",
+   "choices": [
+    "ながめ",
+    "しょざいち",
+    "サイト",
+    "せいぶつ"
+   ],
+   "answer": 0,
+   "en": "ながめ (nagame) — scene; view; prospect"
+  },
+  {
+   "id": "s-n3-l52-v61",
+   "word": "n3-l52-v61",
+   "q": "れいぼうでへやが（　）だ。",
+   "choices": [
+    "かいてき",
+    "むちゅう",
+    "しょうきょくてき",
+    "じしんまんまん"
+   ],
+   "answer": 0,
+   "en": "かいてき (kaiteki) — pleasant; agreeable; comfortable"
+  },
+  {
+   "id": "s-n3-l52-v62",
+   "word": "n3-l52-v62",
+   "q": "だいどころを（　）にたもつ。",
+   "choices": [
+    "せいけつ",
+    "れいせい",
+    "ほんき",
+    "せいじょう"
+   ],
+   "answer": 0,
+   "en": "せいけつ (seiketsu) — clean; hygienic; sanitary"
+  },
+  {
+   "id": "s-n3-l52-v63",
+   "word": "n3-l52-v63",
+   "q": "にわが（　）としている。",
+   "choices": [
+    "ひろびろ",
+    "こうふく",
+    "とく",
+    "だいじ"
+   ],
+   "answer": 0,
+   "en": "ひろびろ (hirobiro) — extensive; spacious"
+  },
+  {
+   "id": "s-n3-l52-v64",
+   "word": "n3-l52-v64",
+   "q": "しっけがおおくて（　）。",
+   "choices": [
+    "むしあつい",
+    "はげしい",
+    "したしい",
+    "ありがたい"
+   ],
+   "answer": 0,
+   "en": "むしあつい (mushiatsui) — humid; sultry"
+  },
+  {
+   "id": "s-n3-l52-v65",
+   "word": "n3-l52-v65",
+   "q": "たながかべに（　）あう。",
+   "choices": [
+    "ぴったり",
+    "えんりょなく",
+    "おもわず",
+    "かこ"
+   ],
+   "answer": 0,
+   "en": "ぴったり (pittari) — tightly; closely"
+  },
+  {
+   "id": "s-n3-l52-v66",
+   "word": "n3-l52-v66",
+   "q": "ざいりょうの（　）がよい。",
+   "choices": [
+    "しつ",
+    "つうこう",
+    "ちかどう",
+    "しんるい"
+   ],
+   "answer": 0,
+   "en": "しつ (shitsu) — quality; value"
+  },
+  {
+   "id": "s-n3-l52-v67",
+   "word": "n3-l52-v67",
+   "q": "ぬれたくつを（　）。",
+   "choices": [
+    "かわかす",
+    "ためす",
+    "はげます",
+    "おそれいる"
+   ],
+   "answer": 0,
+   "en": "かわかす (kawakasu) — to dry (clothes, etc.); to desiccate"
+  }
+ ]
+}

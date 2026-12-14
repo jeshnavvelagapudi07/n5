@@ -1,0 +1,916 @@
+{
+ "lesson": 62,
+ "about": "Original fill-in-the-blank sentences, one per word. choices[answer] is right; shuffle when shown.",
+ "questions": [
+  {
+   "id": "s-n3-l62-v1",
+   "word": "n3-l62-v1",
+   "q": "しょうらいの（　）をえらぶ。",
+   "choices": [
+    "しょくぎょう",
+    "じゃぐち",
+    "りょうがえ",
+    "もじにゅうりょく"
+   ],
+   "answer": 0,
+   "en": "しょくぎょう (shokugyou) — occupation; profession; job"
+  },
+  {
+   "id": "s-n3-l62-v2",
+   "word": "n3-l62-v2",
+   "q": "だいがくをでて（　）する。",
+   "choices": [
+    "しゅうしょく",
+    "ひとつがい",
+    "おりがみ",
+    "りゅうこう"
+   ],
+   "answer": 0,
+   "en": "しゅうしょく (shuushoku) — finding employment; getting a job"
+  },
+  {
+   "id": "s-n3-l62-v3",
+   "word": "n3-l62-v3",
+   "q": "（　）こうこくをよむ。",
+   "choices": [
+    "きゅうじん",
+    "ファン",
+    "ほぞん",
+    "せいせきひょう"
+   ],
+   "answer": 0,
+   "en": "きゅうじん (kyuujin) — recruiting; job offer; job vacancy"
+  },
+  {
+   "id": "s-n3-l62-v4",
+   "word": "n3-l62-v4",
+   "q": "（　）なかでしごとをさがす。",
+   "choices": [
+    "きゅうしょく",
+    "しょうめいしょ",
+    "こうほ",
+    "しょどう"
+   ],
+   "answer": 0,
+   "en": "きゅうしょく (kyuushoku) — job hunting; seeking employment"
+  },
+  {
+   "id": "s-n3-l62-v5",
+   "word": "n3-l62-v5",
+   "q": "べつのかいしゃに（　）する。",
+   "choices": [
+    "てんしょく",
+    "こうしん",
+    "くんれん",
+    "しゅっこく"
+   ],
+   "answer": 0,
+   "en": "てんしょく (tenshoku) — change of job; change of occupation; career change"
+  },
+  {
+   "id": "s-n3-l62-v6",
+   "word": "n3-l62-v6",
+   "q": "ていねんで（　）する。",
+   "choices": [
+    "たいしょく",
+    "さいのう",
+    "ちらし",
+    "しょうどく"
+   ],
+   "answer": 0,
+   "en": "たいしょく (taishoku) — retirement; resignation"
+  },
+  {
+   "id": "s-n3-l62-v7",
+   "word": "n3-l62-v7",
+   "q": "しゃいんを（　）する。",
+   "choices": [
+    "こよう",
+    "えいぞう",
+    "とい",
+    "しげんごみ"
+   ],
+   "answer": 0,
+   "en": "こよう (koyou) — employment; hire"
+  },
+  {
+   "id": "s-n3-l62-v8",
+   "word": "n3-l62-v8",
+   "q": "さいごまで（　）をうしなうことなくすすんだ。",
+   "choices": [
+    "きぼう",
+    "しゅうでん",
+    "かんしん",
+    "たいちょう"
+   ],
+   "answer": 0,
+   "en": "We went forward without losing hope until the end."
+  },
+  {
+   "id": "s-n3-l62-v9",
+   "word": "n3-l62-v9",
+   "q": "（　）しゃがおおいため、しけんをおこなう。",
+   "choices": [
+    "おうぼ",
+    "かんじょう",
+    "いっけんや",
+    "ごがく"
+   ],
+   "answer": 0,
+   "en": "We'll hold a test because there are many applicants."
+  },
+  {
+   "id": "s-n3-l62-v10",
+   "word": "n3-l62-v10",
+   "q": "（　）にしょくれきをかく。",
+   "choices": [
+    "りれきしょ",
+    "げんしょう",
+    "きかくしょ",
+    "れいぎ"
+   ],
+   "answer": 0,
+   "en": "りれきしょ (rirekisho) — personal history document; curriculum vitae; resume"
+  },
+  {
+   "id": "s-n3-l62-v11",
+   "word": "n3-l62-v11",
+   "q": "（　）のしつもんにこたえる。",
+   "choices": [
+    "めんせつかん",
+    "いちりゅう",
+    "かんきょうもんだい",
+    "こうほ"
+   ],
+   "answer": 0,
+   "en": "めんせつかん (mensetsukan) — interviewer (for job, school, etc. interviews)"
+  },
+  {
+   "id": "s-n3-l62-v12",
+   "word": "n3-l62-v12",
+   "q": "りれきしょはすでにうけとりました。とうじつはがくせいしょうをおもちください。せいせきひょうは（　）がきまったほうだけごじつていしゅつしてください。",
+   "choices": [
+    "さいよう",
+    "ろうじん",
+    "さむさ",
+    "てつづき"
+   ],
+   "answer": 0,
+   "en": "We received your résumé. Bring your student ID. Only successful applicants submit transcripts later."
+  },
+  {
+   "id": "s-n3-l62-v13",
+   "word": "n3-l62-v13",
+   "q": "さいようの（　）をもらう。",
+   "choices": [
+    "ないてい",
+    "ほうこう",
+    "すうかげつ",
+    "ろうどうしゃ"
+   ],
+   "answer": 0,
+   "en": "ないてい (naitei) — tentative decision; unofficial offer (esp. job offer); informal offer"
+  },
+  {
+   "id": "s-n3-l62-v14",
+   "word": "n3-l62-v14",
+   "q": "きゅうりょうの（　）をかくにんする。",
+   "choices": [
+    "じょうけん",
+    "よさん",
+    "けんさく",
+    "せなか"
+   ],
+   "answer": 0,
+   "en": "じょうけん (jouken) — condition; term; requirement"
+  },
+  {
+   "id": "s-n3-l62-v15",
+   "word": "n3-l62-v15",
+   "q": "（　）をのばす。",
+   "choices": [
+    "のうりょく",
+    "あきち",
+    "てつだい",
+    "フォルダ"
+   ],
+   "answer": 0,
+   "en": "のうりょく (nouryoku) — ability; faculty"
+  },
+  {
+   "id": "s-n3-l62-v16",
+   "word": "n3-l62-v16",
+   "q": "あたらしい（　）がせかいにひろがりつつあります。",
+   "choices": [
+    "ぎじゅつ",
+    "えいようし",
+    "じぎょう",
+    "いきかた"
+   ],
+   "answer": 0,
+   "en": "The new technology is spreading around the world."
+  },
+  {
+   "id": "s-n3-l62-v17",
+   "word": "n3-l62-v17",
+   "q": "しょうひんの（　）をつたえる。",
+   "choices": [
+    "とくちょう",
+    "ものおき",
+    "レシピ",
+    "さんこうしょ"
+   ],
+   "answer": 0,
+   "en": "とくちょう (tokuchou) — feature; trait; characteristic"
+  },
+  {
+   "id": "s-n3-l62-v18",
+   "word": "n3-l62-v18",
+   "q": "じぶんの（　）とたんしょをはなす。",
+   "choices": [
+    "ちょうしょ",
+    "こむぎ",
+    "ふたん",
+    "ふうけい"
+   ],
+   "answer": 0,
+   "en": "ちょうしょ (chousho) — strong point; merit; virtue"
+  },
+  {
+   "id": "s-n3-l62-v19",
+   "word": "n3-l62-v19",
+   "q": "じぶんのちょうしょと（　）をはなす。",
+   "choices": [
+    "たんしょ",
+    "ぶたい",
+    "さくひん",
+    "せいそう"
+   ],
+   "answer": 0,
+   "en": "たんしょ (tansho) — defect; demerit; weak point"
+  },
+  {
+   "id": "s-n3-l62-v20",
+   "word": "n3-l62-v20",
+   "q": "なまえをいって（　）する。",
+   "choices": [
+    "じこしょうかい",
+    "しんちょう",
+    "あさひ",
+    "ほいくえん"
+   ],
+   "answer": 0,
+   "en": "じこしょうかい (jikoshoukai) — self-introduction"
+  },
+  {
+   "id": "s-n3-l62-v21",
+   "word": "n3-l62-v21",
+   "q": "がっこうをでて（　）になる。",
+   "choices": [
+    "しゃかいじん",
+    "おせん",
+    "しつ",
+    "せいきゅう"
+   ],
+   "answer": 0,
+   "en": "しゃかいじん (shakaijin) — working adult; full-fledged member of society"
+  },
+  {
+   "id": "s-n3-l62-v22",
+   "word": "n3-l62-v22",
+   "q": "（　）としてにゅうしゃする。",
+   "choices": [
+    "せいしゃいん",
+    "ちゅうしゃ",
+    "ていねいご",
+    "うかがい"
+   ],
+   "answer": 0,
+   "en": "せいしゃいん (seishain) — regular employee; permanent employee; full-time employee"
+  },
+  {
+   "id": "s-n3-l62-v23",
+   "word": "n3-l62-v23",
+   "q": "しゅうみっか（　）ではたらく。",
+   "choices": [
+    "パート",
+    "えいよう",
+    "がくひ",
+    "すいどうすい"
+   ],
+   "answer": 0,
+   "en": "パート (paato) — part"
+  },
+  {
+   "id": "s-n3-l62-v24",
+   "word": "n3-l62-v24",
+   "q": "（　）におけるかいわをれんしゅうした。",
+   "choices": [
+    "しょくば",
+    "きょうどう",
+    "じすい",
+    "せいせきひょう"
+   ],
+   "answer": 0,
+   "en": "We practised workplace conversations."
+  },
+  {
+   "id": "s-n3-l62-v25",
+   "word": "n3-l62-v25",
+   "q": "おおきな（　）につとめる。",
+   "choices": [
+    "きぎょう",
+    "しゅふ",
+    "しょうエネ",
+    "ふだん"
+   ],
+   "answer": 0,
+   "en": "きぎょう (kigyou) — enterprise; business; company"
+  },
+  {
+   "id": "s-n3-l62-v26",
+   "word": "n3-l62-v26",
+   "q": "しの（　）になる。",
+   "choices": [
+    "しょくいん",
+    "ざせき",
+    "ほうこくしょ",
+    "しゃしんか"
+   ],
+   "answer": 0,
+   "en": "しょくいん (shokuin) — staff member; employee; worker"
+  },
+  {
+   "id": "s-n3-l62-v27",
+   "word": "n3-l62-v27",
+   "q": "（　）はてんいんにたいしてもしんせつだ。",
+   "choices": [
+    "てんちょう",
+    "ふうみ",
+    "かいそく",
+    "ひしょち"
+   ],
+   "answer": 0,
+   "en": "The manager is kind to the staff too."
+  },
+  {
+   "id": "s-n3-l62-v28",
+   "word": "n3-l62-v28",
+   "q": "（　）にほうこくしょをかきなおさせられた。",
+   "choices": [
+    "じょうし",
+    "きしゃかいけん",
+    "きり",
+    "じぎょう"
+   ],
+   "answer": 0,
+   "en": "My supervisor made me rewrite the report."
+  },
+  {
+   "id": "s-n3-l62-v29",
+   "word": "n3-l62-v29",
+   "q": "じょうしが（　）をしどうする。",
+   "choices": [
+    "ぶか",
+    "ぼうはん",
+    "まえうり",
+    "とりひき"
+   ],
+   "answer": 0,
+   "en": "ぶか (buka) — subordinate person"
+  },
+  {
+   "id": "s-n3-l62-v30",
+   "word": "n3-l62-v30",
+   "q": "かいしゃの（　）とちゅうしょくをとる。",
+   "choices": [
+    "どうりょう",
+    "きょうぎじょう",
+    "よふかし",
+    "がぞう"
+   ],
+   "answer": 0,
+   "en": "どうりょう (douryou) — coworker; co-worker; colleague"
+  },
+  {
+   "id": "s-n3-l62-v31",
+   "word": "n3-l62-v31",
+   "q": "（　）にかいじょうをかたづけさせられた。",
+   "choices": [
+    "せんぱい",
+    "たいけん",
+    "ちょうなん",
+    "しゃりょう"
+   ],
+   "answer": 0,
+   "en": "A senior colleague made me tidy the hall."
+  },
+  {
+   "id": "s-n3-l62-v32",
+   "word": "n3-l62-v32",
+   "q": "（　）にしごとをおしえる。",
+   "choices": [
+    "こうはい",
+    "しょうがくきん",
+    "そうぞう",
+    "ごぞんじ"
+   ],
+   "answer": 0,
+   "en": "こうはい (kouhai) — junior (at work, school, etc.); younger people; younger student"
+  },
+  {
+   "id": "s-n3-l62-v33",
+   "word": "n3-l62-v33",
+   "q": "（　）はぜんいんさんか。けいけんしゃはきぼうしゃのみ。オンラインさんかのばあいもきんようまでにとうろくがひつようです。しりょうはとうろくごにとどきます。",
+   "choices": [
+    "しんじん",
+    "しょくざい",
+    "ぎだい",
+    "かたづけ"
+   ],
+   "answer": 0,
+   "en": "All newcomers attend. Experienced staff may choose. Everyone must register by Friday even online. Materials arrive after registration."
+  },
+  {
+   "id": "s-n3-l62-v34",
+   "word": "n3-l62-v34",
+   "q": "はるに（　）をむかえる。",
+   "choices": [
+    "しんにゅうしゃいん",
+    "なま",
+    "さいご",
+    "はだ"
+   ],
+   "answer": 0,
+   "en": "しんにゅうしゃいん (shinnyuushain) — new employee; freshman employee; new hire"
+  },
+  {
+   "id": "s-n3-l62-v35",
+   "word": "n3-l62-v35",
+   "q": "かいしゃの（　）にそうだんする。",
+   "choices": [
+    "うわやく",
+    "ほうこう",
+    "とうけい",
+    "ちょうかん"
+   ],
+   "answer": 0,
+   "en": "うわやく (uwayaku) — one's superior; higher-up; boss"
+  },
+  {
+   "id": "s-n3-l62-v36",
+   "word": "n3-l62-v36",
+   "q": "（　）ぶでさいようをたんとうする。",
+   "choices": [
+    "じんじ",
+    "しょうきょ",
+    "ねびき",
+    "うんめい"
+   ],
+   "answer": 0,
+   "en": "じんじ (jinji) — human affairs; mundane matters; things human"
+  },
+  {
+   "id": "s-n3-l62-v37",
+   "word": "n3-l62-v37",
+   "q": "そのひのひる、べつの（　）のひとから「さっきためしたら、せんげつのひょうにもまちがいがみつかったよ」といわれた。のこりのよんつは、つぎのきかいにはなそうとおもう。",
+   "choices": [
+    "ぶしょ",
+    "はいりょ",
+    "さっきょく",
+    "えんぜつ"
+   ],
+   "answer": 0,
+   "en": "At lunch someone from another department had already tried it and found a mistake in last month's table. I will save the other four for later."
+  },
+  {
+   "id": "s-n3-l62-v38",
+   "word": "n3-l62-v38",
+   "q": "（　）でおかねをかんりする。",
+   "choices": [
+    "けいり",
+    "すな",
+    "かんさつ",
+    "ねんど"
+   ],
+   "answer": 0,
+   "en": "けいり (keiri) — accounting; administration (of money)"
+  },
+  {
+   "id": "s-n3-l62-v39",
+   "word": "n3-l62-v39",
+   "q": "（　）にしょうしんする。",
+   "choices": [
+    "かんりしょく",
+    "ぶかつ",
+    "りそう",
+    "へんしゅう"
+   ],
+   "answer": 0,
+   "en": "かんりしょく (kanrishoku) — management; managerial position; administrative post"
+  },
+  {
+   "id": "s-n3-l62-v40",
+   "word": "n3-l62-v40",
+   "q": "（　）のしごとをする。",
+   "choices": [
+    "じむ",
+    "はんがく",
+    "しょうじょう",
+    "まちあわせ"
+   ],
+   "answer": 0,
+   "en": "じむ (jimu) — office work; clerical work; administration"
+  },
+  {
+   "id": "s-n3-l62-v41",
+   "word": "n3-l62-v41",
+   "q": "りょこう（　）ではたらく。",
+   "choices": [
+    "ぎょうかい",
+    "りか",
+    "はなしあい",
+    "おさななじみ"
+   ],
+   "answer": 0,
+   "en": "ぎょうかい (gyoukai) — business world; business circles; (the) industry"
+  },
+  {
+   "id": "s-n3-l62-v42",
+   "word": "n3-l62-v42",
+   "q": "まいにちの（　）をおえる。",
+   "choices": [
+    "ぎょうむ",
+    "ひじょうよう",
+    "スマホ",
+    "かんさつ"
+   ],
+   "answer": 0,
+   "en": "ぎょうむ (gyoumu) — business; work; operations"
+  },
+  {
+   "id": "s-n3-l62-v43",
+   "word": "n3-l62-v43",
+   "q": "わたくしが（　）しております。",
+   "choices": [
+    "たんとう",
+    "めいわくこうい",
+    "かいけつさく",
+    "ひょうか"
+   ],
+   "answer": 0,
+   "en": "I'm responsible for this."
+  },
+  {
+   "id": "s-n3-l62-v44",
+   "word": "n3-l62-v44",
+   "q": "かいしゃの（　）をしらべる。",
+   "choices": [
+    "ぎょうしゅ",
+    "かんしん",
+    "さんかしゃ",
+    "こうりゅう"
+   ],
+   "answer": 0,
+   "en": "ぎょうしゅ (gyoushu) — type of industry"
+  },
+  {
+   "id": "s-n3-l62-v45",
+   "word": "n3-l62-v45",
+   "q": "（　）をほうもんする。",
+   "choices": [
+    "とりひきさき",
+    "ひがいしゃ",
+    "りょっか",
+    "えがお"
+   ],
+   "answer": 0,
+   "en": "とりひきさき (torihikisaki) — customer; client; client company"
+  },
+  {
+   "id": "s-n3-l62-v46",
+   "word": "n3-l62-v46",
+   "q": "かいがいで（　）する。",
+   "choices": [
+    "きんむ",
+    "こうれいしゃ",
+    "たとえ",
+    "しろみ"
+   ],
+   "answer": 0,
+   "en": "きんむ (kinmu) — service; duty; work"
+  },
+  {
+   "id": "s-n3-l62-v47",
+   "word": "n3-l62-v47",
+   "q": "あさきゅうじに（　）する。",
+   "choices": [
+    "しゅっきん",
+    "しんこう",
+    "しょくぶつ",
+    "えんげき"
+   ],
+   "answer": 0,
+   "en": "しゅっきん (shukkin) — going to work; leaving for work; attendance (at work)"
+  },
+  {
+   "id": "s-n3-l62-v48",
+   "word": "n3-l62-v48",
+   "q": "しごとをおえて（　）する。",
+   "choices": [
+    "たいきん",
+    "せいぞう",
+    "はなして",
+    "しなぎれ"
+   ],
+   "answer": 0,
+   "en": "たいきん (taikin) — leaving work; clocking out"
+  },
+  {
+   "id": "s-n3-l62-v49",
+   "word": "n3-l62-v49",
+   "q": "（　）きゅうかをとる。",
+   "choices": [
+    "ゆうきゅう",
+    "やくざいし",
+    "はなびたいかい",
+    "こうじ"
+   ],
+   "answer": 0,
+   "en": "ゆうきゅう (yuukyuu) — salaried; paid; with pay"
+  },
+  {
+   "id": "s-n3-l62-v50",
+   "word": "n3-l62-v50",
+   "q": "まいつき（　）がはいる。",
+   "choices": [
+    "きゅうよ",
+    "こうこく",
+    "たいおん",
+    "おりがみ"
+   ],
+   "answer": 0,
+   "en": "きゅうよ (kyuuyo) — pay; salary; wages"
+  },
+  {
+   "id": "s-n3-l62-v51",
+   "word": "n3-l62-v51",
+   "q": "なつの（　）がでる。",
+   "choices": [
+    "しょうよ",
+    "けはい",
+    "あくしゅ",
+    "きんし"
+   ],
+   "answer": 0,
+   "en": "しょうよ (shouyo) — bonus"
+  },
+  {
+   "id": "s-n3-l62-v52",
+   "word": "n3-l62-v52",
+   "q": "やちんが（　）のさんわりをしめている。",
+   "choices": [
+    "しゅうにゅう",
+    "かつやく",
+    "せんこう",
+    "さんかしゃ"
+   ],
+   "answer": 0,
+   "en": "Rent takes up thirty percent of my income."
+  },
+  {
+   "id": "s-n3-l62-v53",
+   "word": "n3-l62-v53",
+   "q": "いちがつの（　）をけいさんする。",
+   "choices": [
+    "げっきゅう",
+    "じゅうみんひょう",
+    "じんせい",
+    "せんこう"
+   ],
+   "answer": 0,
+   "en": "げっきゅう (gekkyuu) — monthly salary"
+  },
+  {
+   "id": "s-n3-l62-v54",
+   "word": "n3-l62-v54",
+   "q": "いちじかんの（　）をしらべる。",
+   "choices": [
+    "じきゅう",
+    "けっしょう",
+    "あきち",
+    "たいき"
+   ],
+   "answer": 0,
+   "en": "じきゅう (jikyuu) — hourly pay; hourly wage"
+  },
+  {
+   "id": "s-n3-l62-v55",
+   "word": "n3-l62-v55",
+   "q": "しんじんの（　）をみる。",
+   "choices": [
+    "めんどう",
+    "しんせん",
+    "かわいそう",
+    "あらた"
+   ],
+   "answer": 0,
+   "en": "めんどう (mendou) — trouble; bother"
+  },
+  {
+   "id": "s-n3-l62-v56",
+   "word": "n3-l62-v56",
+   "q": "しゃいんを（　）。",
+   "choices": [
+    "やとう",
+    "よわる",
+    "くばる",
+    "くらべる"
+   ],
+   "answer": 0,
+   "en": "やとう (yatou) — to employ; to hire; to take on"
+  },
+  {
+   "id": "s-n3-l62-v57",
+   "word": "n3-l62-v57",
+   "q": "かいしゃを（　）。",
+   "choices": [
+    "やめる",
+    "きづく",
+    "ちらかす",
+    "おどろく"
+   ],
+   "answer": 0,
+   "en": "やめる (yameru) — to resign; to retire; to quit"
+  },
+  {
+   "id": "s-n3-l62-v58",
+   "word": "n3-l62-v58",
+   "q": "しごとをぶかに（　）。",
+   "choices": [
+    "まかす",
+    "おいこす",
+    "ためす",
+    "きづく"
+   ],
+   "answer": 0,
+   "en": "まかす (makasu) — to entrust (to someone); to leave (in someone's hands)"
+  },
+  {
+   "id": "s-n3-l62-v59",
+   "word": "n3-l62-v59",
+   "q": "さそいを（　）。",
+   "choices": [
+    "ことわる",
+    "あせる",
+    "よみこむ",
+    "うしなう"
+   ],
+   "answer": 0,
+   "en": "ことわる (kotowaru) — to refuse; to reject; to dismiss"
+  },
+  {
+   "id": "s-n3-l62-v60",
+   "word": "n3-l62-v60",
+   "q": "かぞくを（　）。",
+   "choices": [
+    "ささえる",
+    "おもいきる",
+    "おとずれる",
+    "ほほえむ"
+   ],
+   "answer": 0,
+   "en": "ささえる (sasaeru) — to support; to prop; to sustain"
+  },
+  {
+   "id": "s-n3-l62-v61",
+   "word": "n3-l62-v61",
+   "q": "どりょくを（　）。",
+   "choices": [
+    "みとめる",
+    "そだつ",
+    "あたたまる",
+    "さけぶ"
+   ],
+   "answer": 0,
+   "en": "みとめる (mitomeru) — to recognize; to recognise; to observe"
+  },
+  {
+   "id": "s-n3-l62-v62",
+   "word": "n3-l62-v62",
+   "q": "ちからが（　）。",
+   "choices": [
+    "みにつく",
+    "きく",
+    "きをつかう",
+    "きまる"
+   ],
+   "answer": 0,
+   "en": "みにつく (minitsuku) — to master (e.g. a skill); to become accustomed to (e.g. a lifestyle); to acquire (e.g. a habit)"
+  },
+  {
+   "id": "s-n3-l62-v63",
+   "word": "n3-l62-v63",
+   "q": "しごとに（　）がでる。",
+   "choices": [
+    "やるき",
+    "そうぞう",
+    "さいばい",
+    "ちいき"
+   ],
+   "answer": 0,
+   "en": "やるき (yaruki) — will (to do something); drive; motivation"
+  },
+  {
+   "id": "s-n3-l62-v64",
+   "word": "n3-l62-v64",
+   "q": "（　）にはたらく。",
+   "choices": [
+    "しんめんもく",
+    "ざいこ",
+    "わりかん",
+    "うかがい"
+   ],
+   "answer": 0,
+   "en": "しんめんもく (shinmenmoku) — one's true character; one's true self; one's true worth"
+  },
+  {
+   "id": "s-n3-l62-v65",
+   "word": "n3-l62-v65",
+   "q": "しんじんの（　）をおこなう。",
+   "choices": [
+    "けんしゅう",
+    "きょうぎじょう",
+    "ねんしゅう",
+    "さいしん"
+   ],
+   "answer": 0,
+   "en": "けんしゅう (kenshuu) — training (esp. in-service); induction course"
+  },
+  {
+   "id": "s-n3-l62-v66",
+   "word": "n3-l62-v66",
+   "q": "じぶんにあう（　）をさがす。",
+   "choices": [
+    "てきしょく",
+    "ふうけいが",
+    "ちゅうもん",
+    "しゅっこく"
+   ],
+   "answer": 0,
+   "en": "てきしょく (tekishoku) — suitable occupation"
+  },
+  {
+   "id": "s-n3-l62-v67",
+   "word": "n3-l62-v67",
+   "q": "（　）をためす。",
+   "choices": [
+    "じつりょく",
+    "きごう",
+    "かんこうきゃく",
+    "じじょ"
+   ],
+   "answer": 0,
+   "en": "じつりょく (jitsuryoku) — (real) ability; true strength; merit"
+  },
+  {
+   "id": "s-n3-l62-v68",
+   "word": "n3-l62-v68",
+   "q": "べつのぶしょに（　）する。",
+   "choices": [
+    "いどう",
+    "つうがく",
+    "もうふ",
+    "がしつ"
+   ],
+   "answer": 0,
+   "en": "いどう (idou) — (personnel) change; transfer; relocation"
+  },
+  {
+   "id": "s-n3-l62-v69",
+   "word": "n3-l62-v69",
+   "q": "がくせいが（　）をはじめる。",
+   "choices": [
+    "しゅうしょくかつどう",
+    "ふだん",
+    "こし",
+    "そしき"
+   ],
+   "answer": 0,
+   "en": "しゅうしょくかつどう (shuushokukatsudou) — job hunting; job searching"
+  },
+  {
+   "id": "s-n3-l62-v70",
+   "word": "n3-l62-v70",
+   "q": "かいしゃがなくなり（　）する。",
+   "choices": [
+    "しつぎょう",
+    "かのうせい",
+    "つうがく",
+    "ぶんかさい"
+   ],
+   "answer": 0,
+   "en": "しつぎょう (shitsugyou) — unemployment"
+  }
+ ]
+}

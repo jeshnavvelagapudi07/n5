@@ -1,0 +1,1007 @@
+{
+ "lesson": 59,
+ "about": "Original fill-in-the-blank sentences, one per word. choices[answer] is right; shuffle when shown.",
+ "questions": [
+  {
+   "id": "s-n3-l59-v1",
+   "word": "n3-l59-v1",
+   "q": "がっこうの（　）にさんかする。",
+   "choices": [
+    "ぎょうじ",
+    "ぶんかさい",
+    "りえき",
+    "たね"
+   ],
+   "answer": 0,
+   "en": "ぎょうじ (gyouji) — event; function"
+  },
+  {
+   "id": "s-n3-l59-v2",
+   "word": "n3-l59-v2",
+   "q": "まちの（　）をみにいく。",
+   "choices": [
+    "もよおし",
+    "れんぱく",
+    "みずぶそく",
+    "つうきんじかん"
+   ],
+   "answer": 0,
+   "en": "もよおし (moyooshi) — event; festivities; function"
+  },
+  {
+   "id": "s-n3-l59-v3",
+   "word": "n3-l59-v3",
+   "q": "ゆかたで（　）にいく。",
+   "choices": [
+    "なつまつり",
+    "かざむき",
+    "はっそう",
+    "じょゆう"
+   ],
+   "answer": 0,
+   "en": "なつまつり (natsumatsuri) — summer festival; summer matsuri"
+  },
+  {
+   "id": "s-n3-l59-v4",
+   "word": "n3-l59-v4",
+   "q": "かわで（　）をかいさいする。",
+   "choices": [
+    "はなびたいかい",
+    "てつだい",
+    "しぼう",
+    "のりかえ"
+   ],
+   "answer": 0,
+   "en": "はなびたいかい (hanabitaikai) — fireworks display; display of fireworks"
+  },
+  {
+   "id": "s-n3-l59-v5",
+   "word": "n3-l59-v5",
+   "q": "かわではなびたいかいを（　）する。",
+   "choices": [
+    "かいさい",
+    "しょうらいせい",
+    "いっぽう",
+    "しょうぎょう"
+   ],
+   "answer": 0,
+   "en": "かいさい (kaisai) — holding (a conference, exhibition, etc.); opening; hosting (e.g. the Olympics)"
+  },
+  {
+   "id": "s-n3-l59-v6",
+   "word": "n3-l59-v6",
+   "q": "（　）をちゅうせんできめる。",
+   "choices": [
+    "さんかしゃ",
+    "かいさつぐち",
+    "せいざ",
+    "もくてきち"
+   ],
+   "answer": 0,
+   "en": "さんかしゃ (sankasha) — participant; entrant; player"
+  },
+  {
+   "id": "s-n3-l59-v7",
+   "word": "n3-l59-v7",
+   "q": "ことしはさくひんをうるひとだけでなく、つくりかたをおしえるひとも（　）しています。おしえるひとには、ざいりょうをこちらでよういしますので、ひつようなものをもうしこみのときにかいてください。",
+   "choices": [
+    "ぼしゅう",
+    "ふだん",
+    "たんとう",
+    "ふんべつ"
+   ],
+   "answer": 0,
+   "en": "We welcome instructors as well as sellers. We provide instructors with materials. List what you need on the form."
+  },
+  {
+   "id": "s-n3-l59-v8",
+   "word": "n3-l59-v8",
+   "q": "さんかしゃを（　）できめる。",
+   "choices": [
+    "ちゅうせん",
+    "りれきしょ",
+    "すいどうすい",
+    "こてん"
+   ],
+   "answer": 0,
+   "en": "ちゅうせん (chuusen) — lottery; raffle; drawing (of lots)"
+  },
+  {
+   "id": "s-n3-l59-v9",
+   "word": "n3-l59-v9",
+   "q": "りょこうのさんかひにはちゅうしょくだいがふくまれています。バスにはむりょうでのれますが、しゅうごうばしょまでのこうつうひはかくじでおしはらいください。はくぶつかんの（　）りょうはかいがふたんします。",
+   "choices": [
+    "にゅうじょう",
+    "けいやく",
+    "ほうめん",
+    "きんにく"
+   ],
+   "answer": 0,
+   "en": "Lunch, bus and museum entry are covered. Pay for your journey to the meeting point yourself."
+  },
+  {
+   "id": "s-n3-l59-v10",
+   "word": "n3-l59-v10",
+   "q": "（　）をはらう。",
+   "choices": [
+    "にゅうじょうりょう",
+    "たとえ",
+    "けんせつ",
+    "すいみん"
+   ],
+   "answer": 0,
+   "en": "にゅうじょうりょう (nyuujouryou) — entrance fee; admission fee; admission"
+  },
+  {
+   "id": "s-n3-l59-v11",
+   "word": "n3-l59-v11",
+   "q": "（　）けんをかう。",
+   "choices": [
+    "まえうり",
+    "プラスチック",
+    "こうし",
+    "りょひ"
+   ],
+   "answer": 0,
+   "en": "まえうり (maeuri) — advance sale; booking"
+  },
+  {
+   "id": "s-n3-l59-v12",
+   "word": "n3-l59-v12",
+   "q": "ＡとＣはぜんじつしょうごまでにでんわでよやく。ＢとＤは（　）、しゅっぱつの30ふんまえからもりのいりぐちでうけつけます。",
+   "choices": [
+    "とうじつ",
+    "ちかごろ",
+    "おもいきって",
+    "にちじょう"
+   ],
+   "answer": 0,
+   "en": "Book A and C by phone by noon on the previous day. Sign up for B and D at the forest entrance starting 30 minutes before departure."
+  },
+  {
+   "id": "s-n3-l59-v13",
+   "word": "n3-l59-v13",
+   "q": "まいつき（　）をはらう。",
+   "choices": [
+    "かいひ",
+    "かんそう",
+    "じゅうみんひょう",
+    "けつろん"
+   ],
+   "answer": 0,
+   "en": "かいひ (kaihi) — membership fee"
+  },
+  {
+   "id": "s-n3-l59-v14",
+   "word": "n3-l59-v14",
+   "q": "ごぜんのぶはこどもむけでいちじかん。ごごのぶはおとなむけでにじかん。どちらもこうえんに（　）し、えきでかいさんします。うてんちゅうし。",
+   "choices": [
+    "しゅうごう",
+    "ふうけい",
+    "けっしん",
+    "にゅうじょうけん"
+   ],
+   "answer": 0,
+   "en": "The morning walk is for children and lasts one hour. Adults walk two hours in the afternoon. Meet at the park and finish at the station. Rain cancels both."
+  },
+  {
+   "id": "s-n3-l59-v15",
+   "word": "n3-l59-v15",
+   "q": "ゆうじんの（　）にでる。",
+   "choices": [
+    "あつまり",
+    "こうし",
+    "しゅうにゅう",
+    "すうがく"
+   ],
+   "answer": 0,
+   "en": "あつまり (atsumari) — gathering; meeting; assembly"
+  },
+  {
+   "id": "s-n3-l59-v16",
+   "word": "n3-l59-v16",
+   "q": "けっこんの（　）をおくる。",
+   "choices": [
+    "いわい",
+    "こうねつひ",
+    "ホーム",
+    "トンネル"
+   ],
+   "answer": 0,
+   "en": "いわい (iwai) — congratulation; congratulations; celebration"
+  },
+  {
+   "id": "s-n3-l59-v17",
+   "word": "n3-l59-v17",
+   "q": "えいがはわたくしの（　）だ。",
+   "choices": [
+    "ごらく",
+    "はやおき",
+    "こうきょうしせつ",
+    "どりょく"
+   ],
+   "answer": 0,
+   "en": "ごらく (goraku) — amusement; entertainment; recreation"
+  },
+  {
+   "id": "s-n3-l59-v18",
+   "word": "n3-l59-v18",
+   "q": "（　）にしゅみをたのしむ。",
+   "choices": [
+    "よか",
+    "ほけん",
+    "どうろ",
+    "いどう"
+   ],
+   "answer": 0,
+   "en": "よか (yoka) — leisure; leisure time; spare time"
+  },
+  {
+   "id": "s-n3-l59-v19",
+   "word": "n3-l59-v19",
+   "q": "きゅうじつに（　）する。",
+   "choices": [
+    "がいしゅつ",
+    "はっそう",
+    "しょどう",
+    "まさか"
+   ],
+   "answer": 0,
+   "en": "がいしゅつ (gaishutsu) — going out; outing; leaving (one's home, office, etc.)"
+  },
+  {
+   "id": "s-n3-l59-v20",
+   "word": "n3-l59-v20",
+   "q": "こどもにとって（　）はたいせつだ。",
+   "choices": [
+    "あそび",
+    "せいぶつ",
+    "いっしゅう",
+    "ほうこく"
+   ],
+   "answer": 0,
+   "en": "Play matters to children."
+  },
+  {
+   "id": "s-n3-l59-v21",
+   "word": "n3-l59-v21",
+   "q": "（　）でのりものにのる。",
+   "choices": [
+    "ゆうえんち",
+    "しちょうしゃ",
+    "にんげんかんけい",
+    "じんじ"
+   ],
+   "answer": 0,
+   "en": "ゆうえんち (yuuenchi) — amusement park"
+  },
+  {
+   "id": "s-n3-l59-v22",
+   "word": "n3-l59-v22",
+   "q": "（　）でさかなをみる。",
+   "choices": [
+    "すいぞくかん",
+    "けつろん",
+    "どうか",
+    "わりかん"
+   ],
+   "answer": 0,
+   "en": "すいぞくかん (suizokukan) — aquarium (building); oceanarium"
+  },
+  {
+   "id": "s-n3-l59-v23",
+   "word": "n3-l59-v23",
+   "q": "（　）でしばいをみる。",
+   "choices": [
+    "げきじょう",
+    "しょだな",
+    "さっきょく",
+    "すうじ"
+   ],
+   "answer": 0,
+   "en": "げきじょう (gekijou) — theatre; theater; playhouse"
+  },
+  {
+   "id": "s-n3-l59-v24",
+   "word": "n3-l59-v24",
+   "q": "おとうとは（　）のうえでねこのふりをした。",
+   "choices": [
+    "ぶたい",
+    "なま",
+    "しょくせいかつ",
+    "とどけさき"
+   ],
+   "answer": 0,
+   "en": "My brother pretended to be a cat on stage."
+  },
+  {
+   "id": "s-n3-l59-v25",
+   "word": "n3-l59-v25",
+   "q": "ピアノを（　）する。",
+   "choices": [
+    "えんそう",
+    "おやつ",
+    "いじ",
+    "しゅうかんし"
+   ],
+   "answer": 0,
+   "en": "えんそう (ensou) — musical performance"
+  },
+  {
+   "id": "s-n3-l59-v26",
+   "word": "n3-l59-v26",
+   "q": "（　）のあとではくしゅする。",
+   "choices": [
+    "えんそうかい",
+    "ひがえり",
+    "あじつけ",
+    "けんさく"
+   ],
+   "answer": 0,
+   "en": "えんそうかい (ensoukai) — concert; recital"
+  },
+  {
+   "id": "s-n3-l59-v27",
+   "word": "n3-l59-v27",
+   "q": "えんそうかいのあとで（　）する。",
+   "choices": [
+    "はくしゅ",
+    "ながめ",
+    "でんりょく",
+    "うる"
+   ],
+   "answer": 0,
+   "en": "はくしゅ (hakushu) — clapping hands; applause"
+  },
+  {
+   "id": "s-n3-l59-v28",
+   "word": "n3-l59-v28",
+   "q": "（　）がせきにすわる。",
+   "choices": [
+    "かんきゃく",
+    "てんぽ",
+    "くらし",
+    "こうみんかん"
+   ],
+   "answer": 0,
+   "en": "かんきゃく (kankyaku) — spectator; audience"
+  },
+  {
+   "id": "s-n3-l59-v29",
+   "word": "n3-l59-v29",
+   "q": "かしゅの（　）があつまる。",
+   "choices": [
+    "ファン",
+    "れいきん",
+    "せいぞう",
+    "じゅうみんひょう"
+   ],
+   "answer": 0,
+   "en": "ファン (fan) — fan; enthusiast; lover (of)"
+  },
+  {
+   "id": "s-n3-l59-v30",
+   "word": "n3-l59-v30",
+   "q": "（　）できょうぎをおこなう。",
+   "choices": [
+    "きょうぎじょう",
+    "きぶん",
+    "やるき",
+    "やぬし"
+   ],
+   "answer": 0,
+   "en": "きょうぎじょう (kyougijou) — stadium; (sports) ground; (playing) field"
+  },
+  {
+   "id": "s-n3-l59-v31",
+   "word": "n3-l59-v31",
+   "q": "きょうぎじょうで（　）をおこなう。",
+   "choices": [
+    "きょうぎ",
+    "かんりしょく",
+    "たんご",
+    "ペットボトル"
+   ],
+   "answer": 0,
+   "en": "きょうぎ (kyougi) — game; match; contest"
+  },
+  {
+   "id": "s-n3-l59-v32",
+   "word": "n3-l59-v32",
+   "q": "（　）はいちどもやすむことなくはしりつづけた。",
+   "choices": [
+    "せんしゅ",
+    "そだちざかり",
+    "わりかん",
+    "うる"
+   ],
+   "answer": 0,
+   "en": "The athlete kept running without taking a single break."
+  },
+  {
+   "id": "s-n3-l59-v33",
+   "word": "n3-l59-v33",
+   "q": "（　）がしんぱいでたまらない。",
+   "choices": [
+    "けっか",
+    "てつだい",
+    "こめつぶ",
+    "じょうきゃく"
+   ],
+   "answer": 0,
+   "en": "I'm terribly worried about the result."
+  },
+  {
+   "id": "s-n3-l59-v34",
+   "word": "n3-l59-v34",
+   "q": "チームの（　）をよろこぶ。",
+   "choices": [
+    "しょうり",
+    "ひざし",
+    "いかり",
+    "おじぎ"
+   ],
+   "answer": 0,
+   "en": "しょうり (shouri) — victory; triumph; win"
+  },
+  {
+   "id": "s-n3-l59-v35",
+   "word": "n3-l59-v35",
+   "q": "いちてんさでわたくしの（　）だ。",
+   "choices": [
+    "かち",
+    "しょうがい",
+    "せいふ",
+    "しつど"
+   ],
+   "answer": 0,
+   "en": "かち (kachi) — win; victory"
+  },
+  {
+   "id": "s-n3-l59-v36",
+   "word": "n3-l59-v36",
+   "q": "いちどの（　）であきらめない。",
+   "choices": [
+    "まけ",
+    "くやくしょ",
+    "ツアー",
+    "パスワード"
+   ],
+   "answer": 0,
+   "en": "まけ (make) — defeat; loss; losing (a game)"
+  },
+  {
+   "id": "s-n3-l59-v37",
+   "word": "n3-l59-v37",
+   "q": "どうてんで（　）になる。",
+   "choices": [
+    "ひきわけ",
+    "せいねんがっぴ",
+    "おまけ",
+    "じゅよう"
+   ],
+   "answer": 0,
+   "en": "ひきわけ (hikiwake) — draw (in competition); tie game"
+  },
+  {
+   "id": "s-n3-l59-v38",
+   "word": "n3-l59-v38",
+   "q": "つよいあいてと（　）する。",
+   "choices": [
+    "たいせん",
+    "かち",
+    "さんこうしょ",
+    "ちゅういほう"
+   ],
+   "answer": 0,
+   "en": "たいせん (taisen) — fighting (against); taking on (an opponent); facing"
+  },
+  {
+   "id": "s-n3-l59-v39",
+   "word": "n3-l59-v39",
+   "q": "がっこうの（　）でかつどうする。",
+   "choices": [
+    "クラブ",
+    "ひてい",
+    "きょうりょくしゃ",
+    "ぎむ"
+   ],
+   "answer": 0,
+   "en": "クラブ (kurabu) — nightclub"
+  },
+  {
+   "id": "s-n3-l59-v40",
+   "word": "n3-l59-v40",
+   "q": "がっこうのクラブで（　）する。",
+   "choices": [
+    "かつどう",
+    "えいようし",
+    "れんらくもう",
+    "じゅうでん"
+   ],
+   "answer": 0,
+   "en": "かつどう (katsudou) — activity (of a person, organization, animal, volcano, etc.); action; operation"
+  },
+  {
+   "id": "s-n3-l59-v41",
+   "word": "n3-l59-v41",
+   "q": "やきゅうを（　）する。",
+   "choices": [
+    "かんせん",
+    "うんてんめんきょ",
+    "みらいぞう",
+    "きかくしょ"
+   ],
+   "answer": 0,
+   "en": "かんせん (kansen) — watching a (sports) game; spectating; observing (military operations)"
+  },
+  {
+   "id": "s-n3-l59-v42",
+   "word": "n3-l59-v42",
+   "q": "たんじょうひを（　）。",
+   "choices": [
+    "いわう",
+    "はなしかける",
+    "ゆるす",
+    "たよる"
+   ],
+   "answer": 0,
+   "en": "いわう (iwau) — to celebrate; to congratulate; to observe (a festival)"
+  },
+  {
+   "id": "s-n3-l59-v43",
+   "word": "n3-l59-v43",
+   "q": "しあいでかいじょうが（　）。",
+   "choices": [
+    "もりあがる",
+    "こおる",
+    "きざむ",
+    "くずれる"
+   ],
+   "answer": 0,
+   "en": "もりあがる (moriagaru) — to swell; to rise; to bulge"
+  },
+  {
+   "id": "s-n3-l59-v44",
+   "word": "n3-l59-v44",
+   "q": "あかいふくで（　）。",
+   "choices": [
+    "めだつ",
+    "あじわう",
+    "だまる",
+    "ふるまう"
+   ],
+   "answer": 0,
+   "en": "めだつ (medatsu) — to be conspicuous; to stand out"
+  },
+  {
+   "id": "s-n3-l59-v45",
+   "word": "n3-l59-v45",
+   "q": "（　）がなくてすわれない。",
+   "choices": [
+    "くうせき",
+    "しせつ",
+    "じゅうたく",
+    "じどう"
+   ],
+   "answer": 0,
+   "en": "くうせき (kuuseki) — empty seat; unoccupied seat"
+  },
+  {
+   "id": "s-n3-l59-v46",
+   "word": "n3-l59-v46",
+   "q": "（　）だからつぎのかいをまつしかない。",
+   "choices": [
+    "まんせき",
+    "しちゃく",
+    "ちほう",
+    "きじ"
+   ],
+   "answer": 0,
+   "en": "It's full, so we'll have to wait for the next showing."
+  },
+  {
+   "id": "s-n3-l59-v47",
+   "word": "n3-l59-v47",
+   "q": "しあいごに（　）する。",
+   "choices": [
+    "たいじょう",
+    "やくしょ",
+    "ちいき",
+    "こうつうひ"
+   ],
+   "answer": 0,
+   "en": "たいじょう (taijou) — leaving (a hall, meeting, stadium, etc.); exit; walkout"
+  },
+  {
+   "id": "s-n3-l59-v48",
+   "word": "n3-l59-v48",
+   "q": "あめでたいかいを（　）する。",
+   "choices": [
+    "えんき",
+    "ぎょうむ",
+    "うりあげ",
+    "つうこう"
+   ],
+   "answer": 0,
+   "en": "えんき (enki) — postponement; deferment; adjournment"
+  },
+  {
+   "id": "s-n3-l59-v49",
+   "word": "n3-l59-v49",
+   "q": "かいの（　）をつとめる。",
+   "choices": [
+    "しかい",
+    "しえん",
+    "そうりょう",
+    "けんせつ"
+   ],
+   "answer": 0,
+   "en": "しかい (shikai) — leading a meeting; presiding over a meeting; officiating at a ceremony"
+  },
+  {
+   "id": "s-n3-l59-v50",
+   "word": "n3-l59-v50",
+   "q": "うけつけの（　）にきく。",
+   "choices": [
+    "かかり",
+    "かいけん",
+    "かたがた",
+    "おどろき"
+   ],
+   "answer": 0,
+   "en": "かかり (kakari) — charge; duty; person in charge"
+  },
+  {
+   "id": "s-n3-l59-v51",
+   "word": "n3-l59-v51",
+   "q": "（　）をひいてけいひんをもらう。",
+   "choices": [
+    "くじ",
+    "しゅざい",
+    "じょうほうげん",
+    "おりがみ"
+   ],
+   "answer": 0,
+   "en": "くじ (kuji) — lottery; lot; raffle"
+  },
+  {
+   "id": "s-n3-l59-v52",
+   "word": "n3-l59-v52",
+   "q": "くじをひいて（　）をもらう。",
+   "choices": [
+    "けいひん",
+    "しはつ",
+    "こし",
+    "みずうみ"
+   ],
+   "answer": 0,
+   "en": "けいひん (keihin) — gift; premium; freebie"
+  },
+  {
+   "id": "s-n3-l59-v53",
+   "word": "n3-l59-v53",
+   "q": "そうじをてつだったことをきっかけに（　）がはじまった。",
+   "choices": [
+    "こうりゅう",
+    "おんだんか",
+    "めいわくこうい",
+    "きずな"
+   ],
+   "answer": 0,
+   "en": "We got to know each other after I helped clean up."
+  },
+  {
+   "id": "s-n3-l59-v54",
+   "word": "n3-l59-v54",
+   "q": "（　）でしょくじする。",
+   "choices": [
+    "おくがい",
+    "セール",
+    "しゅざい",
+    "じょうし"
+   ],
+   "answer": 0,
+   "en": "おくがい (okugai) — outdoors; outside"
+  },
+  {
+   "id": "s-n3-l59-v55",
+   "word": "n3-l59-v55",
+   "q": "がっこうの（　）ではしる。",
+   "choices": [
+    "うんどうじょう",
+    "きずな",
+    "じゅうでんき",
+    "いっけんや"
+   ],
+   "answer": 0,
+   "en": "うんどうじょう (undoujou) — sports ground; playing field; playground"
+  },
+  {
+   "id": "s-n3-l59-v56",
+   "word": "n3-l59-v56",
+   "q": "はやさを（　）する。",
+   "choices": [
+    "きょうそう",
+    "じっし",
+    "かんそう",
+    "せいど"
+   ],
+   "answer": 0,
+   "en": "きょうそう (kyousou) — competition; contest; rivalry"
+  },
+  {
+   "id": "s-n3-l59-v57",
+   "word": "n3-l59-v57",
+   "q": "パレードを（　）する。",
+   "choices": [
+    "かんらん",
+    "ぜいきん",
+    "しゅうかんし",
+    "ひび"
+   ],
+   "answer": 0,
+   "en": "かんらん (kanran) — viewing"
+  },
+  {
+   "id": "s-n3-l59-v58",
+   "word": "n3-l59-v58",
+   "q": "しんじんを（　）する。",
+   "choices": [
+    "かんげい",
+    "ちく",
+    "さいしんがた",
+    "みほん"
+   ],
+   "answer": 0,
+   "en": "かんげい (kangei) — welcome; (warm) reception"
+  },
+  {
+   "id": "s-n3-l59-v59",
+   "word": "n3-l59-v59",
+   "q": "うたを（　）する。",
+   "choices": [
+    "ひろう",
+    "じつげん",
+    "がくひ",
+    "れんらくもう"
+   ],
+   "answer": 0,
+   "en": "ひろう (hirou) — announcement; presentation; demonstration"
+  },
+  {
+   "id": "s-n3-l59-v60",
+   "word": "n3-l59-v60",
+   "q": "おおきな（　）があがる。",
+   "choices": [
+    "かんせい",
+    "いきかた",
+    "かんきょう",
+    "さいよう"
+   ],
+   "answer": 0,
+   "en": "かんせい (kansei) — cheer; shout of joy"
+  },
+  {
+   "id": "s-n3-l59-v61",
+   "word": "n3-l59-v61",
+   "q": "（　）がみちにあつまる。",
+   "choices": [
+    "けんぶつにん",
+    "わふく",
+    "プラスチック",
+    "あいじょう"
+   ],
+   "answer": 0,
+   "en": "けんぶつにん (kenbutsunin) — spectator; sightseer; onlooker"
+  },
+  {
+   "id": "s-n3-l59-v62",
+   "word": "n3-l59-v62",
+   "q": "しゅうごうじかんを（　）。",
+   "choices": [
+    "もうしあわせる",
+    "おちつく",
+    "ちらかる",
+    "すすめる"
+   ],
+   "answer": 0,
+   "en": "もうしあわせる (moushiawaseru) — to arrange; to agree (on); to prearrange"
+  },
+  {
+   "id": "s-n3-l59-v63",
+   "word": "n3-l59-v63",
+   "q": "ふつうしゃの1かコースにかぎり、ついかりょうきん200えんでえきまえにもかえせます。しゅっぱつまえにお（　）ください。",
+   "choices": [
+    "もうしで",
+    "かいけつ",
+    "としうえ",
+    "いんりょうすい"
+   ],
+   "answer": 0,
+   "en": "Only the full-day standard hire allows station returns, for ¥200 extra. Request before leaving."
+  },
+  {
+   "id": "s-n3-l59-v64",
+   "word": "n3-l59-v64",
+   "q": "いちいを（　）。",
+   "choices": [
+    "あらそう",
+    "たとえる",
+    "もる",
+    "へらす"
+   ],
+   "answer": 0,
+   "en": "あらそう (arasou) — to compete; to contest; to contend"
+  },
+  {
+   "id": "s-n3-l59-v65",
+   "word": "n3-l59-v65",
+   "q": "だいひょうに（　）。",
+   "choices": [
+    "えらばれる",
+    "おそわる",
+    "きずつく",
+    "まにあわせる"
+   ],
+   "answer": 0,
+   "en": "えらばれる (erabareru) — to be elected"
+  },
+  {
+   "id": "s-n3-l59-v66",
+   "word": "n3-l59-v66",
+   "q": "しあいの（　）をきろくする。",
+   "choices": [
+    "とくてん",
+    "うんめい",
+    "ていしゅつ",
+    "もうしょ"
+   ],
+   "answer": 0,
+   "en": "とくてん (tokuten) — scoring; score; points made"
+  },
+  {
+   "id": "s-n3-l59-v67",
+   "word": "n3-l59-v67",
+   "q": "よせんから（　）にすすむ。",
+   "choices": [
+    "けっしょう",
+    "しゅうのう",
+    "おしょうがつ",
+    "えいぞう"
+   ],
+   "answer": 0,
+   "en": "けっしょう (kesshou) — decision of a contest"
+  },
+  {
+   "id": "s-n3-l59-v68",
+   "word": "n3-l59-v68",
+   "q": "さいごの（　）にかつ。",
+   "choices": [
+    "けっしょうせん",
+    "じょうほうげん",
+    "プロジェクト",
+    "けんさ"
+   ],
+   "answer": 0,
+   "en": "けっしょうせん (kesshousen) — championship game; finals (of a tournament); deciding round"
+  },
+  {
+   "id": "s-n3-l59-v69",
+   "word": "n3-l59-v69",
+   "q": "（　）にきんメダルをわたす。",
+   "choices": [
+    "ゆうしょうしゃ",
+    "れんぱく",
+    "れんらくもう",
+    "システム"
+   ],
+   "answer": 0,
+   "en": "ゆうしょうしゃ (yuushousha) — champion; (first-prize) winner; victor"
+  },
+  {
+   "id": "s-n3-l59-v70",
+   "word": "n3-l59-v70",
+   "q": "たいかいの（　）をはっぴょうする。",
+   "choices": [
+    "じゅんい",
+    "しんさつ",
+    "れっとう",
+    "しゅじゅつ"
+   ],
+   "answer": 0,
+   "en": "じゅんい (jun'i) — order; rank; position (e.g. in a race)"
+  },
+  {
+   "id": "s-n3-l59-v71",
+   "word": "n3-l59-v71",
+   "q": "はじめての（　）だ。",
+   "choices": [
+    "たいけん",
+    "たはた",
+    "しつぎょう",
+    "そなえ"
+   ],
+   "answer": 0,
+   "en": "たいけん (taiken) — (practical) experience; personal experience; hands-on experience"
+  },
+  {
+   "id": "s-n3-l59-v72",
+   "word": "n3-l59-v72",
+   "q": "もりのなかで（　）する。",
+   "choices": [
+    "ぼうけん",
+    "とどけで",
+    "バイク",
+    "ひんしつ"
+   ],
+   "answer": 0,
+   "en": "ぼうけん (bouken) — adventure; venture"
+  },
+  {
+   "id": "s-n3-l59-v73",
+   "word": "n3-l59-v73",
+   "q": "はしるたびに（　）をつける。",
+   "choices": [
+    "きろく",
+    "きぼう",
+    "しんちょう",
+    "こくない"
+   ],
+   "answer": 0,
+   "en": "I keep a record each time I run."
+  },
+  {
+   "id": "s-n3-l59-v74",
+   "word": "n3-l59-v74",
+   "q": "ふたりは（　）だ。",
+   "choices": [
+    "なかよし",
+    "ほしょう",
+    "おないどし",
+    "すうかげつ"
+   ],
+   "answer": 0,
+   "en": "なかよし (nakayoshi) — close friendship; close friend; good friend"
+  },
+  {
+   "id": "s-n3-l59-v75",
+   "word": "n3-l59-v75",
+   "q": "えいがを（　）する。",
+   "choices": [
+    "かんしょう",
+    "じゅしん",
+    "しせつ",
+    "しゅうしゅう"
+   ],
+   "answer": 0,
+   "en": "かんしょう (kanshou) — appreciation (of art, music, poetry, etc.)"
+  },
+  {
+   "id": "s-n3-l59-v76",
+   "word": "n3-l59-v76",
+   "q": "はなを（　）する。",
+   "choices": [
+    "かんしょう",
+    "みおくり",
+    "れんぱく",
+    "ひんしつ"
+   ],
+   "answer": 0,
+   "en": "かんしょう (kanshou) — admiration; appreciation; enjoyment"
+  },
+  {
+   "id": "s-n3-l59-v77",
+   "word": "n3-l59-v77",
+   "q": "こんちゅうを（　）する。",
+   "choices": [
+    "かんさつ",
+    "じゅけん",
+    "こじんじょうほう",
+    "せっきゃく"
+   ],
+   "answer": 0,
+   "en": "かんさつ (kansatsu) — observation; survey; watching"
+  }
+ ]
+}

@@ -1,0 +1,890 @@
+{
+ "lesson": 70,
+ "about": "Original fill-in-the-blank sentences, one per word. choices[answer] is right; shuffle when shown.",
+ "questions": [
+  {
+   "id": "s-n3-l70-v1",
+   "word": "n3-l70-v1",
+   "q": "（　）にふれる。",
+   "choices": [
+    "げいじゅつ",
+    "きねんひん",
+    "アクセス",
+    "そんちょう"
+   ],
+   "answer": 0,
+   "en": "げいじゅつ (geijutsu) — art; the arts"
+  },
+  {
+   "id": "s-n3-l70-v2",
+   "word": "n3-l70-v2",
+   "q": "にっぽんの（　）をまもる。",
+   "choices": [
+    "でんとう",
+    "かみぶくろ",
+    "うちあわせ",
+    "いそぎ"
+   ],
+   "answer": 0,
+   "en": "でんとう (dentou) — tradition; convention"
+  },
+  {
+   "id": "s-n3-l70-v3",
+   "word": "n3-l70-v3",
+   "q": "えど（　）をまなぶ。",
+   "choices": [
+    "じだい",
+    "プログラム",
+    "せっきゃく",
+    "えらびかた"
+   ],
+   "answer": 0,
+   "en": "じだい (jidai) — period; epoch; era"
+  },
+  {
+   "id": "s-n3-l70-v4",
+   "word": "n3-l70-v4",
+   "q": "（　）のしゃかいをかんがえる。",
+   "choices": [
+    "げんだい",
+    "いそぎ",
+    "かんじゃ",
+    "そんけい"
+   ],
+   "answer": 0,
+   "en": "げんだい (gendai) — present age; present day; contemporary"
+  },
+  {
+   "id": "s-n3-l70-v5",
+   "word": "n3-l70-v5",
+   "q": "（　）のゆめをかたる。",
+   "choices": [
+    "みらい",
+    "こうじひ",
+    "せいさん",
+    "きょうぎじょう"
+   ],
+   "answer": 0,
+   "en": "みらい (mirai) — (distant) future"
+  },
+  {
+   "id": "s-n3-l70-v6",
+   "word": "n3-l70-v6",
+   "q": "このえはゆうめいながかの（　）にちがいない。",
+   "choices": [
+    "さくひん",
+    "しんちょう",
+    "まめ",
+    "あさひ"
+   ],
+   "answer": 0,
+   "en": "This painting must be the work of a famous artist."
+  },
+  {
+   "id": "s-n3-l70-v7",
+   "word": "n3-l70-v7",
+   "q": "（　）でむかしのどうぐをみる。",
+   "choices": [
+    "はくぶつかん",
+    "きふ",
+    "さんかしゃ",
+    "ひあたり"
+   ],
+   "answer": 0,
+   "en": "はくぶつかん (hakubutsukan) — museum"
+  },
+  {
+   "id": "s-n3-l70-v8",
+   "word": "n3-l70-v8",
+   "q": "びじゅつかんで（　）をかんしょうする。",
+   "choices": [
+    "かいが",
+    "けつろん",
+    "せきにん",
+    "かんごし"
+   ],
+   "answer": 0,
+   "en": "かいが (kaiga) — painting; picture"
+  },
+  {
+   "id": "s-n3-l70-v9",
+   "word": "n3-l70-v9",
+   "q": "（　）はいろによってきせつをあらわした。",
+   "choices": [
+    "がか",
+    "しゅくはくひ",
+    "めんせつかん",
+    "げきじょう"
+   ],
+   "answer": 0,
+   "en": "The painter expressed the seasons through colour."
+  },
+  {
+   "id": "s-n3-l70-v10",
+   "word": "n3-l70-v10",
+   "q": "カメラで（　）をとる。",
+   "choices": [
+    "えいぞう",
+    "ねふだ",
+    "しゅっさん",
+    "いんりょうすい"
+   ],
+   "answer": 0,
+   "en": "えいぞう (eizou) — image (on a screen); picture (e.g. on a TV)"
+  },
+  {
+   "id": "s-n3-l70-v11",
+   "word": "n3-l70-v11",
+   "q": "えいがの（　）になる。",
+   "choices": [
+    "かんとく",
+    "れいとう",
+    "まくら",
+    "じじょ"
+   ],
+   "answer": 0,
+   "en": "かんとく (kantoku) — supervision; control; superintendence"
+  },
+  {
+   "id": "s-n3-l70-v12",
+   "word": "n3-l70-v12",
+   "q": "（　）はねたふりをした。",
+   "choices": [
+    "はいゆう",
+    "たいおう",
+    "きこく",
+    "ほうめん"
+   ],
+   "answer": 0,
+   "en": "The actor pretended to be asleep."
+  },
+  {
+   "id": "s-n3-l70-v13",
+   "word": "n3-l70-v13",
+   "q": "しゅやくの（　）にあう。",
+   "choices": [
+    "じょゆう",
+    "こくみん",
+    "ふうけい",
+    "みんしゅく"
+   ],
+   "answer": 0,
+   "en": "じょゆう (joyuu) — actress; female actor"
+  },
+  {
+   "id": "s-n3-l70-v14",
+   "word": "n3-l70-v14",
+   "q": "きょくを（　）する。",
+   "choices": [
+    "さっきょく",
+    "さいしんがた",
+    "じゅうでんき",
+    "ちこく"
+   ],
+   "answer": 0,
+   "en": "さっきょく (sakkyoku) — composition (of music); setting; writing music"
+  },
+  {
+   "id": "s-n3-l70-v15",
+   "word": "n3-l70-v15",
+   "q": "（　）をひく。",
+   "choices": [
+    "がっき",
+    "はいりょ",
+    "しききん",
+    "ひょうげんりょく"
+   ],
+   "answer": 0,
+   "en": "がっき (gakki) — musical instrument"
+  },
+  {
+   "id": "s-n3-l70-v16",
+   "word": "n3-l70-v16",
+   "q": "ぶたいで（　）をみる。",
+   "choices": [
+    "えんげき",
+    "じむ",
+    "しょうひん",
+    "けんじょうご"
+   ],
+   "answer": 0,
+   "en": "えんげき (engeki) — drama; theatre; theater"
+  },
+  {
+   "id": "s-n3-l70-v17",
+   "word": "n3-l70-v17",
+   "q": "はいゆうの（　）がじょうずだ。",
+   "choices": [
+    "えんぎ",
+    "ペットボトル",
+    "かんしん",
+    "しんしゅつ"
+   ],
+   "answer": 0,
+   "en": "えんぎ (engi) — acting; performance"
+  },
+  {
+   "id": "s-n3-l70-v18",
+   "word": "n3-l70-v18",
+   "q": "がっこうで（　）をする。",
+   "choices": [
+    "げき",
+    "はんせい",
+    "スマートフォン",
+    "かんせい"
+   ],
+   "answer": 0,
+   "en": "げき (geki) — drama; play"
+  },
+  {
+   "id": "s-n3-l70-v19",
+   "word": "n3-l70-v19",
+   "q": "しょうせつをよむのがすきで（　）になった。",
+   "choices": [
+    "さっか",
+    "こどもじだい",
+    "あいだがら",
+    "こうねつひ"
+   ],
+   "answer": 0,
+   "en": "さっか (sakka) — author; writer; novelist"
+  },
+  {
+   "id": "s-n3-l70-v20",
+   "word": "n3-l70-v20",
+   "q": "さくひんの（　）にきく。",
+   "choices": [
+    "さくしゃ",
+    "おまけ",
+    "はかい",
+    "かんこうち"
+   ],
+   "answer": 0,
+   "en": "さくしゃ (sakusha) — creator (of a work); author; writer"
+  },
+  {
+   "id": "s-n3-l70-v21",
+   "word": "n3-l70-v21",
+   "q": "むかしの（　）をかたる。",
+   "choices": [
+    "ものがたり",
+    "けっしょうせん",
+    "いっけんや",
+    "ゆうじん"
+   ],
+   "answer": 0,
+   "en": "ものがたり (monogatari) — story; tale; narrative"
+  },
+  {
+   "id": "s-n3-l70-v22",
+   "word": "n3-l70-v22",
+   "q": "みじかい（　）をかく。",
+   "choices": [
+    "し",
+    "かいものぶくろ",
+    "ほうめん",
+    "しゅうちゅう"
+   ],
+   "answer": 0,
+   "en": "し (shi) — poem; poetry; verse"
+  },
+  {
+   "id": "s-n3-l70-v23",
+   "word": "n3-l70-v23",
+   "q": "こどもに（　）をよむ。",
+   "choices": [
+    "どうわ",
+    "こうすいかくりつ",
+    "しつぼう",
+    "やっきょく"
+   ],
+   "answer": 0,
+   "en": "どうわ (douwa) — children's story; fairy tale"
+  },
+  {
+   "id": "s-n3-l70-v24",
+   "word": "n3-l70-v24",
+   "q": "ふるい（　）をまなぶ。",
+   "choices": [
+    "けんちく",
+    "えがお",
+    "ちょくつう",
+    "じっか"
+   ],
+   "answer": 0,
+   "en": "けんちく (kenchiku) — construction; architecture (of buildings)"
+  },
+  {
+   "id": "s-n3-l70-v25",
+   "word": "n3-l70-v25",
+   "q": "にっぽんの（　）をさんぽする。",
+   "choices": [
+    "ていえん",
+    "わらい",
+    "ちんぎん",
+    "ひろう"
+   ],
+   "answer": 0,
+   "en": "ていえん (teien) — garden; park"
+  },
+  {
+   "id": "s-n3-l70-v26",
+   "word": "n3-l70-v26",
+   "q": "はなびたいかいで（　）をきる。",
+   "choices": [
+    "ゆかた",
+    "じじつ",
+    "こうかん",
+    "まどぐち"
+   ],
+   "answer": 0,
+   "en": "ゆかた (yukata) — yukata; light cotton kimono worn in the summer or used as a bathrobe"
+  },
+  {
+   "id": "s-n3-l70-v27",
+   "word": "n3-l70-v27",
+   "q": "にっぽんの（　）をきる。",
+   "choices": [
+    "わふく",
+    "かいし",
+    "みとおし",
+    "しゃない"
+   ],
+   "answer": 0,
+   "en": "わふく (wafuku) — Japanese clothes"
+  },
+  {
+   "id": "s-n3-l70-v28",
+   "word": "n3-l70-v28",
+   "q": "おちゃと（　）をたのしむ。",
+   "choices": [
+    "わがし",
+    "かんしょう",
+    "じっさい",
+    "はきけ"
+   ],
+   "answer": 0,
+   "en": "わがし (wagashi) — wagashi; traditional Japanese confectionery"
+  },
+  {
+   "id": "s-n3-l70-v29",
+   "word": "n3-l70-v29",
+   "q": "はなをいける（　）をまなぶ。",
+   "choices": [
+    "かどう",
+    "そくほう",
+    "じすい",
+    "どうりょう"
+   ],
+   "answer": 0,
+   "en": "かどう (kadou) — flower arrangement; floral art; ikebana"
+  },
+  {
+   "id": "s-n3-l70-v30",
+   "word": "n3-l70-v30",
+   "q": "ふででかく（　）をならう。",
+   "choices": [
+    "しょどう",
+    "せんたくし",
+    "ざせき",
+    "うかがい"
+   ],
+   "answer": 0,
+   "en": "しょどう (shodou) — calligraphy (esp. Asian calligraphy based on Chinese characters)"
+  },
+  {
+   "id": "s-n3-l70-v31",
+   "word": "n3-l70-v31",
+   "q": "（　）でつるをつくる。",
+   "choices": [
+    "おりがみ",
+    "むね",
+    "あいじょう",
+    "うけとり"
+   ],
+   "answer": 0,
+   "en": "おりがみ (origami) — origami; art of paper folding"
+  },
+  {
+   "id": "s-n3-l70-v32",
+   "word": "n3-l70-v32",
+   "q": "でんとうげいのうの（　）をみる。",
+   "choices": [
+    "のう",
+    "けんとう",
+    "だいず",
+    "こうがい"
+   ],
+   "answer": 0,
+   "en": "のう (nou) — talent; gift; function"
+  },
+  {
+   "id": "s-n3-l70-v33",
+   "word": "n3-l70-v33",
+   "q": "（　）にかぞくがあつまる。",
+   "choices": [
+    "おしょうがつ",
+    "そうしん",
+    "そだちざかり",
+    "つゆ"
+   ],
+   "answer": 0,
+   "en": "おしょうがつ (oshougatsu) — New Year (esp. first three days)"
+  },
+  {
+   "id": "s-n3-l70-v34",
+   "word": "n3-l70-v34",
+   "q": "がっこうの（　）ではっぴょうする。",
+   "choices": [
+    "ぶんかさい",
+    "かみぶくろ",
+    "アクセス",
+    "すえっこ"
+   ],
+   "answer": 0,
+   "en": "ぶんかさい (bunkasai) — school festival; cultural festival; annual open day school event showcasing student talent"
+  },
+  {
+   "id": "s-n3-l70-v35",
+   "word": "n3-l70-v35",
+   "q": "じぶんの（　）をかく。",
+   "choices": [
+    "こくせき",
+    "ひろう",
+    "おうぼ",
+    "こうつうひ"
+   ],
+   "answer": 0,
+   "en": "こくせき (kokuseki) — nationality; citizenship"
+  },
+  {
+   "id": "s-n3-l70-v36",
+   "word": "n3-l70-v36",
+   "q": "かいがいのがくせいと（　）をする。",
+   "choices": [
+    "こくさいこうりゅう",
+    "じゅうみん",
+    "かつどう",
+    "へんきん"
+   ],
+   "answer": 0,
+   "en": "こくさいこうりゅう (kokusaikouryuu) — international exchange"
+  },
+  {
+   "id": "s-n3-l70-v37",
+   "word": "n3-l70-v37",
+   "q": "おんがくの（　）をうける。",
+   "choices": [
+    "えいきょう",
+    "べんりさ",
+    "ねんど",
+    "ひなんくんれん"
+   ],
+   "answer": 0,
+   "en": "えいきょう (eikyou) — influence; effect; impact"
+  },
+  {
+   "id": "s-n3-l70-v38",
+   "word": "n3-l70-v38",
+   "q": "まちの（　）をつたえる。",
+   "choices": [
+    "みりょく",
+    "よそう",
+    "ちょうないかい",
+    "かんさつ"
+   ],
+   "answer": 0,
+   "en": "みりょく (miryoku) — charm; fascination; glamour"
+  },
+  {
+   "id": "s-n3-l70-v39",
+   "word": "n3-l70-v39",
+   "q": "えいがの（　）がよい。",
+   "choices": [
+    "ひょうばん",
+    "さいよう",
+    "じょうたつ",
+    "いっけんや"
+   ],
+   "answer": 0,
+   "en": "ひょうばん (hyouban) — reputation; (public) estimation; popularity"
+  },
+  {
+   "id": "s-n3-l70-v40",
+   "word": "n3-l70-v40",
+   "q": "ぬのの（　）がうつくしい。",
+   "choices": [
+    "もよう",
+    "ちりょう",
+    "ほうちょう",
+    "ぼうさい"
+   ],
+   "answer": 0,
+   "en": "もよう (moyou) — pattern; figure; design"
+  },
+  {
+   "id": "s-n3-l70-v41",
+   "word": "n3-l70-v41",
+   "q": "えを（　）。",
+   "choices": [
+    "えがく",
+    "しゃべる",
+    "うりきれる",
+    "そなえる"
+   ],
+   "answer": 0,
+   "en": "えがく (egaku) — to draw; to paint; to sketch"
+  },
+  {
+   "id": "s-n3-l70-v42",
+   "word": "n3-l70-v42",
+   "q": "きろくを（　）。",
+   "choices": [
+    "のこす",
+    "ゆれる",
+    "はなしかける",
+    "つたわる"
+   ],
+   "answer": 0,
+   "en": "のこす (nokosu) — to leave (behind)"
+  },
+  {
+   "id": "s-n3-l70-v43",
+   "word": "n3-l70-v43",
+   "q": "きもちを（　）。",
+   "choices": [
+    "あらわす",
+    "ちかづく",
+    "みなおす",
+    "きざむ"
+   ],
+   "answer": 0,
+   "en": "あらわす (arawasu) — to represent; to signify; to stand for"
+  },
+  {
+   "id": "s-n3-l70-v44",
+   "word": "n3-l70-v44",
+   "q": "しゅやくを（　）。",
+   "choices": [
+    "えんじる",
+    "ひえる",
+    "ちらかす",
+    "ひっこす"
+   ],
+   "answer": 0,
+   "en": "えんじる (enjiru) — to act (a part); to play (a role)"
+  },
+  {
+   "id": "s-n3-l70-v45",
+   "word": "n3-l70-v45",
+   "q": "すみをつけた（　）でかく。",
+   "choices": [
+    "ふで",
+    "はいりょ",
+    "せんぱい",
+    "りょこうがいしゃ"
+   ],
+   "answer": 0,
+   "en": "ふで (fude) — writing brush; paintbrush; pen"
+  },
+  {
+   "id": "s-n3-l70-v46",
+   "word": "n3-l70-v46",
+   "q": "ゆうめいな（　）のしゃしんをみる。",
+   "choices": [
+    "しゃしんか",
+    "しゅうしょく",
+    "のりかえ",
+    "うちあわせ"
+   ],
+   "answer": 0,
+   "en": "しゃしんか (shashinka) — photographer"
+  },
+  {
+   "id": "s-n3-l70-v47",
+   "word": "n3-l70-v47",
+   "q": "むかしの（　）がのこる。",
+   "choices": [
+    "ふうしゅう",
+    "たとえ",
+    "へやだい",
+    "かんせい"
+   ],
+   "answer": 0,
+   "en": "ふうしゅう (fuushuu) — custom"
+  },
+  {
+   "id": "s-n3-l70-v48",
+   "word": "n3-l70-v48",
+   "q": "ごふんたつと（　）がくらくなるようになっています。",
+   "choices": [
+    "がめん",
+    "いっしょ",
+    "こくご",
+    "ちょうなん"
+   ],
+   "answer": 0,
+   "en": "The screen is set to dim after five minutes."
+  },
+  {
+   "id": "s-n3-l70-v49",
+   "word": "n3-l70-v49",
+   "q": "ぶんがくの（　）をよむ。",
+   "choices": [
+    "めいさく",
+    "りかい",
+    "すききらい",
+    "くやくしょ"
+   ],
+   "answer": 0,
+   "en": "めいさく (meisaku) — masterpiece; masterwork"
+  },
+  {
+   "id": "s-n3-l70-v50",
+   "word": "n3-l70-v50",
+   "q": "かんこうの（　）をきく。",
+   "choices": [
+    "みどころ",
+    "きゅうじょ",
+    "じょうだん",
+    "レジ"
+   ],
+   "answer": 0,
+   "en": "みどころ (midokoro) — point worthy of note; good point; part worth seeing"
+  },
+  {
+   "id": "s-n3-l70-v51",
+   "word": "n3-l70-v51",
+   "q": "がかの（　）をみる。",
+   "choices": [
+    "だいひょうさく",
+    "いどう",
+    "めやす",
+    "しょうひぜい"
+   ],
+   "answer": 0,
+   "en": "だいひょうさく (daihyousaku) — most important work (of a writer, artist, etc.); representative work; masterpiece"
+  },
+  {
+   "id": "s-n3-l70-v52",
+   "word": "n3-l70-v52",
+   "q": "むらの（　）をきく。",
+   "choices": [
+    "でんせつ",
+    "しょとく",
+    "シーツ",
+    "ひろう"
+   ],
+   "answer": 0,
+   "en": "でんせつ (densetsu) — legend; folklore; tradition"
+  },
+  {
+   "id": "s-n3-l70-v53",
+   "word": "n3-l70-v53",
+   "q": "にっぽん（　）をたびする。",
+   "choices": [
+    "れっとう",
+    "でんわばんごう",
+    "たっせい",
+    "たいおん"
+   ],
+   "answer": 0,
+   "en": "れっとう (rettou) — archipelago; chain of islands"
+  },
+  {
+   "id": "s-n3-l70-v54",
+   "word": "n3-l70-v54",
+   "q": "（　）からみれば、みだしがすこしながい。",
+   "choices": [
+    "どくしゃ",
+    "さいせい",
+    "たび",
+    "えいよう"
+   ],
+   "answer": 0,
+   "en": "From a reader's point of view, the headline is a little long."
+  },
+  {
+   "id": "s-n3-l70-v55",
+   "word": "n3-l70-v55",
+   "q": "ほんの（　）にあう。",
+   "choices": [
+    "ちょしゃ",
+    "こっせつ",
+    "てんぼう",
+    "しゅくはくひ"
+   ],
+   "answer": 0,
+   "en": "ちょしゃ (chosha) — author (usu. of a particular book); writer"
+  },
+  {
+   "id": "s-n3-l70-v56",
+   "word": "n3-l70-v56",
+   "q": "（　）をかってはいる。",
+   "choices": [
+    "にゅうじょうけん",
+    "きょういくひ",
+    "ぎょぎょう",
+    "こうてい"
+   ],
+   "answer": 0,
+   "en": "にゅうじょうけん (nyuujouken) — admission ticket; entrance ticket"
+  },
+  {
+   "id": "s-n3-l70-v57",
+   "word": "n3-l70-v57",
+   "q": "やまの（　）をえがく。",
+   "choices": [
+    "ふうけいが",
+    "こくさいせん",
+    "そくほう",
+    "けいり"
+   ],
+   "answer": 0,
+   "en": "ふうけいが (fuukeiga) — landscape painting"
+  },
+  {
+   "id": "s-n3-l70-v58",
+   "word": "n3-l70-v58",
+   "q": "ぶたいの（　）をする。",
+   "choices": [
+    "えんしゅつ",
+    "そふぼ",
+    "とち",
+    "にってい"
+   ],
+   "answer": 0,
+   "en": "えんしゅつ (enshutsu) — direction (of a play, film, etc.); production"
+  },
+  {
+   "id": "s-n3-l70-v59",
+   "word": "n3-l70-v59",
+   "q": "えいがを（　）する。",
+   "choices": [
+    "じょうえい",
+    "そせん",
+    "しょうきょ",
+    "みずぶそく"
+   ],
+   "answer": 0,
+   "en": "じょうえい (jouei) — screening (a movie); showing"
+  },
+  {
+   "id": "s-n3-l70-v60",
+   "word": "n3-l70-v60",
+   "q": "げきを（　）する。",
+   "choices": [
+    "じょうえん",
+    "えいよう",
+    "うかがい",
+    "なまり"
+   ],
+   "answer": 0,
+   "en": "じょうえん (jouen) — performance (of a play, opera, etc.); staging; presentation"
+  },
+  {
+   "id": "s-n3-l70-v61",
+   "word": "n3-l70-v61",
+   "q": "（　）がぶたいにたつ。",
+   "choices": [
+    "やくしゃ",
+    "ふごうかく",
+    "こくない",
+    "ねむけ"
+   ],
+   "answer": 0,
+   "en": "やくしゃ (yakusha) — actor; actress"
+  },
+  {
+   "id": "s-n3-l70-v62",
+   "word": "n3-l70-v62",
+   "q": "（　）をみにげきじょうにいく。",
+   "choices": [
+    "しばい",
+    "うかがい",
+    "かいせん",
+    "にんしん"
+   ],
+   "answer": 0,
+   "en": "しばい (shibai) — play; drama"
+  },
+  {
+   "id": "s-n3-l70-v63",
+   "word": "n3-l70-v63",
+   "q": "（　）のげいじゅつかだ。",
+   "choices": [
+    "いちりゅう",
+    "もり",
+    "きたい",
+    "とうじょうけん"
+   ],
+   "answer": 0,
+   "en": "いちりゅう (ichiryuu) — first-class; first-rate; top-flight"
+  },
+  {
+   "id": "s-n3-l70-v64",
+   "word": "n3-l70-v64",
+   "q": "さくひんの（　）をひらく。",
+   "choices": [
+    "てんじかい",
+    "おどろき",
+    "きこう",
+    "よか"
+   ],
+   "answer": 0,
+   "en": "てんじかい (tenjikai) — exhibition"
+  },
+  {
+   "id": "s-n3-l70-v65",
+   "word": "n3-l70-v65",
+   "q": "むかしの（　）をよむ。",
+   "choices": [
+    "こてん",
+    "かいさん",
+    "とざん",
+    "しりょく"
+   ],
+   "answer": 0,
+   "en": "こてん (koten) — classic (work, esp. book); the classics"
+  },
+  {
+   "id": "s-n3-l70-v66",
+   "word": "n3-l70-v66",
+   "q": "（　）しょうせつをいちじかんでよむ。",
+   "choices": [
+    "たんぺん",
+    "さむさ",
+    "ぶんたん",
+    "にづくり"
+   ],
+   "answer": 0,
+   "en": "たんぺん (tanpen) — short story; short film; short poem"
+  },
+  {
+   "id": "s-n3-l70-v67",
+   "word": "n3-l70-v67",
+   "q": "（　）しょうせつをいちねんかけてかく。",
+   "choices": [
+    "ちょうへん",
+    "えんだか",
+    "こうねつひ",
+    "ていでん"
+   ],
+   "answer": 0,
+   "en": "ちょうへん (chouhen) — long work; (full-length) novel; feature-length film"
+  },
+  {
+   "id": "s-n3-l70-v68",
+   "word": "n3-l70-v68",
+   "q": "でんとう（　）のぎじゅつをまなぶ。",
+   "choices": [
+    "こうげい",
+    "よごれ",
+    "がぞう",
+    "マスク"
+   ],
+   "answer": 0,
+   "en": "こうげい (kougei) — industrial arts; craft"
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+n3-l65-v1|かぞくでも（　）はたいせつなものだ。|れいぎ|しょうてんがい|いんかん|ほしょう|Good manners matter even among family members.
+n3-l65-v2|おちゃの（　）をならう。|さほう|きょうりょく|にゅうじょうりょう|かず|さほう (sahou) — manners; etiquette; propriety
+n3-l65-v3|しょくじの（　）をまもる。|マナー|ながし|しんらい|ふうけい|マナー (manaa) — manners; etiquette; polite behaviour
+n3-l65-v4|しゃかいの（　）をまなぶ。|じょうしき|けんせつ|しょうじょう|ひび|じょうしき (joushiki) — common sense; good sense; common knowledge
+n3-l65-v5|せんせいを（　）する。|そんけい|おしょうがつ|ゆうしょく|ちんもく|そんけい (sonkei) — respect; esteem; reverence
+n3-l65-v6|いけんを（　）する。|そんちょう|けはい|どうが|たんぺん|そんちょう (sonchou) — respect; esteem; regard
+n3-l65-v7|ちこくを（　）する。|しゃざい|ざっししゃ|こづかい|かんそう|しゃざい (shazai) — apology
+n3-l65-v8|しっぱいの（　）をする。|おわび|ひなんくんれん|ふうふ|かいさつ|おわび (owabi) — apology
+n3-l65-v9|ふかく（　）する。|おじぎ|ながめ|はやおき|ぶた|おじぎ (ojigi) — bow; bowing
+n3-l65-v10|かるく（　）する。|えしゃく|しゅっきん|じつりょく|ごがく|えしゃく (eshaku) — slight bow (as a greeting or sign of gratitude); nod; salutation
+n3-l65-v11|こんかいは（　）する。|えんりょ|しんぱいごと|ほどう|あい|えんりょ (enryo) — reserve; constraint; restraint
+n3-l65-v12|しゅういに（　）する。|はいりょ|なま|こうてい|やぬし|はいりょ (hairyo) — consideration; concern; attention
+n3-l65-v13|ですますは（　）だ。|ていねいご|ぎだい|はんざい|そうりょう|ていねいご (teineigo) — polite language (e.g. masu, desu)
+n3-l65-v14|あいてをたかめる（　）をつかう。|そんけいご|わらいごえ|せんでん|ほうこう|そんけいご (sonkeigo) — honorific language
+n3-l65-v15|じぶんをひくくする（　）をまなぶ。|けんじょうご|てきしょく|はなみず|たんとう|けんじょうご (kenjougo) — humble language (e.g. itadaku)
+n3-l65-v16|（　）なふくをえらぶ。|じょうひん|かくじつ|へいき|しんせん|じょうひん (jouhin) — elegant; refined; polished
+n3-l65-v17|（　）なことばをさける。|げひん|めんどう|めいわく|かび|げひん (gehin) — vulgar; indecent; coarse
+n3-l65-v18|えきでの（　）をやめる。|めいわくこうい|しょっき|いよく|きょうぎじょう|めいわくこうい (meiwakukoui) — disruptive behaviour; harassment; abusive behaviour
+n3-l65-v19|（　）のひとをうやまう。|めうえ|いかり|せいふ|へんしゅう|めうえ (meue) — superior; superiors; senior
+n3-l65-v20|（　）のひとにもていねいにはなす。|めした|しゅちょう|がしつ|じゅうたん|めした (meshita) — subordinate; subordinates; inferior
+n3-l65-v21|さんさい（　）のあにがいる。|としうえ|げんち|えんき|てきしょく|としうえ (toshiue) — older; senior
+n3-l65-v22|にさい（　）のいもうとがいる。|としした|ほうたい|むかえ|ちきゅうおんだんか|としした (toshishita) — younger; junior
+n3-l65-v23|おせわになった（　）にかんしゃする。|かたがた|せいかい|きょうそう|かんごし|かたがた (katagata) — people; (all) persons; everyone
+n3-l65-v24|（　）のつごうをきく。|せんぽう|みりょく|しゅつりょく|はっそう|せんぽう (senpou) — other party; other side
+n3-l65-v25|（　）があつまる。|しんせき|じゅけんせい|しつぎょう|けっこんせいかつ|しんせき (shinseki) — relative; relation; kin
+n3-l65-v26|せんせいのいえを（　）する。|ほうもん|きんちょうかん|こよう|ごうけい|ほうもん (houmon) — call; visit
+n3-l65-v27|りょこうの（　）をかう。|おみやげ|けんさく|いっけんや|まんいんでんしゃ|おみやげ (omiyage) — local specialty or souvenir bought as a gift while traveling (travelling)
+n3-l65-v28|たんじょうひの（　）をえらぶ。|おくりもの|じこく|すききらい|まえうり|おくりもの (okurimono) — present; gift
+n3-l65-v29|はなをははに（　）。|おくる|かたる|みにつく|ゆでる|おくる (okuru) — to give (as a gift); to present
+n3-l65-v30|たたみのうえで（　）する。|せいざ|はつでんしょ|まんいんでんしゃ|しゅうしゅう|せいざ (seiza) — seiza; kneeling with the tops of the feet flat on the floor, and sitting on the soles
+n3-l65-v31|めんせつの（　）をきめる。|ふくそう|りてん|きんじょづきあい|しゅくはく|ふくそう (fukusou) — attire; dress; clothes
+n3-l65-v32|（　）をととのえる。|みなり|こうはい|じこく|だんたい|みなり (minari) — dress; attire; clothing
+n3-l65-v33|はしでの（　）をならう。|たべかた|いわい|たいけん|きり|たべかた (tabekata) — way of eating; how to eat
+n3-l65-v34|（　）しております。|ごぶさた|しょほうせん|りょこうがいしゃ|けいえい|ごぶさた (gobusata) — not writing or contacting for a while; neglecting (failing) to write (call, visit, etc.); long silence
+n3-l65-v35|ごしんせつに（　）。|おそれいる|ちらかる|こえをかける|やすめる|おそれいる (osoreiru) — to be sorry; to beg someone's pardon; to feel small
+n3-l65-v36|おくれて（　）。|もうしわけない|まずしい|くるしい|すっぱい|もうしわけない (moushiwakenai) — I'm sorry; (it's) inexcusable; I feel regretful
+n3-l65-v37|かんしゃを（　）。|もうしあげる|ほす|くやむ|はげます|もうしあげる (moushiageru) — to say; to tell; to state
+n3-l65-v38|ごきげん（　）のてがみをかく。|うかがい|ちい|レジぶくろ|てにもつ|うかがい (ukagai) — call; visit
+n3-l65-v39|せんせいにはなを（　）。|さしあげる|えらばれる|のこす|しめす|さしあげる (sashiageru) — to lift up; to hold up; to raise
+n3-l65-v40|せんせいがほんを（　）。|くださる|おこる|おうじる|あたたまる|くださる (kudasaru) — to give; to confer; to bestow
+n3-l65-v41|せんせいがこちらに（　）。|いらっしゃる|あたたまる|かたる|かなしむ|いらっしゃる (irassharu) — to come; to go; to be (somewhere)
+n3-l65-v42|せんせいがけんきゅうを（　）。|なさる|ひろげる|きらう|つなぐ|なさる (nasaru) — to do
+n3-l65-v43|せんせいがそう（　）。|おっしゃる|すすめる|ゆめみる|よわる|おっしゃる (ossharu) — to say; to speak; to tell
+n3-l65-v44|どうぞ（　）。|おかまいなく|そらのびん|きにする|こうきょうのば|おかまいなく (okamainaku) — please don't fuss over me; don't go to any trouble; don't bother
+n3-l65-v45|たなかさんを（　）ですか。|ごぞんじ|たね|せつやく|つうわ|ごぞんじ (gozonji) — knowing; being aware (of)
+n3-l65-v46|（　）おゆるしください。|どうか|せいぶつ|しせつ|こてん|どうか (douka) — assimilation; absorption
+n3-l65-v47|（　）たべてください。|えんりょなく|いまのところ|けっきょく|とうとう|えんりょなく (enryonaku) — without reservation; freely; frankly
+n3-l65-v48|たいきんじに「（　）」とゆう。|おさきにしつれいします|きにする|しょうらいのゆめ|ちかいしょうらい|おさきにしつれいします (osakinishitsureishimasu) — pardon me for leaving (first)
+n3-l65-v49|しごとのあとに「（　）」とゆう。|おつかれさま|がぞう|しゅうのう|たいしょく|おつかれさま (otsukaresama) — thank you (for your hard work); good work
+n3-l65-v50|たすけてもらって（　）。|ありがたい|くやしい|こころぼそい|うらやましい|ありがたい (arigatai) — grateful; thankful; welcome
+n3-l65-v51|きゃくにおちゃを（　）。|すすめる|のびる|まげる|こおる|すすめる (susumeru) — to recommend (someone to do); to advise; to encourage
+n3-l65-v52|まわりに（　）。|きをつかう|たすかる|すませる|みまもる|きをつかう (kiwotsukau) — to worry (about); to fuss (over); to be careful (about)
+n3-l65-v53|しっぱいを（　）。|ゆるす|もうしあわせる|きく|こおる|ゆるす (yurusu) — to permit; to allow; to approve
+n3-l65-v54|じぜんに（　）をいれる。|ことわり|じっか|こうこく|ばめん|ことわり (kotowari) — notice; notification; warning
+n3-l65-v55|あやまるために（　）。|あたまをさげる|いわう|のぞむ|おもいきる|あたまをさげる (atamawosageru) — to bow; to bow one's head
+n3-l65-v56|せきを（　）。|ゆずる|むく|とりあげる|かんじる|ゆずる (yuzuru) — to hand over; to transfer; to turn over
+n3-l65-v57|ばのふんいきが（　）。|あらたまる|ほす|りゃくす|はなしあう|あらたまる (aratamaru) — to be renewed; to change
+n3-l65-v58|れいぎただしく（　）。|ふるまう|まげる|かきなおす|かれる|ふるまう (furumau) — to behave; to conduct oneself; to act
+n3-l65-v59|しょうがつの（　）をする。|よそおい|どくしゃ|しゅちょう|ゆうじん|よそおい (yosooi) — dress; outfit; equipment
+n3-l65-v60|せんせいに（　）をしめす。|けいい|じちかい|しえん|しらせ|けいい (keii) — respect; honour; honor
+n3-l65-v61|しんせきに（　）。|おせわになる|いきる|こえをかける|あつかう|おせわになる (osewaninaru) — to receive favor; to receive assistance; to receive help
+n3-l65-v62|しんせつなこうどうに（　）する。|かんしん|えんやす|てんじょう|おくがい|かんしん (kanshin) — admiration; being impressed
+n3-l65-v63|（　）にありがとうございます。|まことに|まよなか|そつぎょうご|まひる|まことに (makotoni) — really; truly; very
+n3-l65-v64|じょうけんを（　）する。|りょうしょう|たすう|せいきゅう|ていあん|りょうしょう (ryoushou) — acknowledgement; acknowledgment; understanding

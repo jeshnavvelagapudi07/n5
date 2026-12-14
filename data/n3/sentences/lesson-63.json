@@ -1,0 +1,851 @@
+{
+ "lesson": 63,
+ "about": "Original fill-in-the-blank sentences, one per word. choices[answer] is right; shuffle when shown.",
+ "questions": [
+  {
+   "id": "s-n3-l63-v1",
+   "word": "n3-l63-v1",
+   "q": "つきいちどの（　）にでる。",
+   "choices": [
+    "かいごう",
+    "しゅくはくひ",
+    "あしくび",
+    "しんじん"
+   ],
+   "answer": 0,
+   "en": "かいごう (kaigou) — meeting; assembly; gathering"
+  },
+  {
+   "id": "s-n3-l63-v2",
+   "word": "n3-l63-v2",
+   "q": "じぜんに（　）をする。",
+   "choices": [
+    "うちあわせ",
+    "じすい",
+    "じかんたい",
+    "こうぶつ"
+   ],
+   "answer": 0,
+   "en": "うちあわせ (uchiawase) — (preparatory) meeting; briefing session; (making) advance arrangements"
+  },
+  {
+   "id": "s-n3-l63-v3",
+   "word": "n3-l63-v3",
+   "q": "じょうしに（　）しょをかきなおさせられた。",
+   "choices": [
+    "ほうこく",
+    "じょうしゃ",
+    "しゅっぱんしゃ",
+    "にゅうじょう"
+   ],
+   "answer": 0,
+   "en": "My supervisor made me rewrite the report."
+  },
+  {
+   "id": "s-n3-l63-v4",
+   "word": "n3-l63-v4",
+   "q": "あたらしい（　）をけんとうする。",
+   "choices": [
+    "ていあん",
+    "きょり",
+    "しょうぼうしょ",
+    "じゅんびうんどう"
+   ],
+   "answer": 0,
+   "en": "ていあん (teian) — proposal; proposition; suggestion"
+  },
+  {
+   "id": "s-n3-l63-v5",
+   "word": "n3-l63-v5",
+   "q": "（　）というのはへんじのことです。",
+   "choices": [
+    "へんしん",
+    "いぜん",
+    "りえき",
+    "しんぽ"
+   ],
+   "answer": 0,
+   "en": "A reply means an answer."
+  },
+  {
+   "id": "s-n3-l63-v6",
+   "word": "n3-l63-v6",
+   "q": "あたらしいていあんを（　）する。",
+   "choices": [
+    "けんとう",
+    "ぼうけん",
+    "かんさつ",
+    "インタビュー"
+   ],
+   "answer": 0,
+   "en": "けんとう (kentou) — consideration; examination; investigation"
+  },
+  {
+   "id": "s-n3-l63-v7",
+   "word": "n3-l63-v7",
+   "q": "いけんをだして（　）する。",
+   "choices": [
+    "ぎろん",
+    "しんぽ",
+    "かでん",
+    "ちゅうもく"
+   ],
+   "answer": 0,
+   "en": "ぎろん (giron) — argument; discussion; dispute"
+  },
+  {
+   "id": "s-n3-l63-v8",
+   "word": "n3-l63-v8",
+   "q": "かいぎで（　）する。",
+   "choices": [
+    "はつげん",
+    "ひやあせ",
+    "せつでん",
+    "なっとく"
+   ],
+   "answer": 0,
+   "en": "はつげん (hatsugen) — statement; remark; observation"
+  },
+  {
+   "id": "s-n3-l63-v9",
+   "word": "n3-l63-v9",
+   "q": "はなしの（　）をかく。",
+   "choices": [
+    "まとめ",
+    "けっせき",
+    "じんこうちのう",
+    "とうあん"
+   ],
+   "answer": 0,
+   "en": "まとめ (matome) — summary; recapitulation; aggregation"
+  },
+  {
+   "id": "s-n3-l63-v10",
+   "word": "n3-l63-v10",
+   "q": "てがみの（　）をよむ。",
+   "choices": [
+    "ないよう",
+    "しぼう",
+    "そうぞう",
+    "せいぞう"
+   ],
+   "answer": 0,
+   "en": "ないよう (naiyou) — contents; content; substance"
+  },
+  {
+   "id": "s-n3-l63-v11",
+   "word": "n3-l63-v11",
+   "q": "さいきんの（　）をはなす。",
+   "choices": [
+    "わだい",
+    "おりがみ",
+    "セール",
+    "かんじょう"
+   ],
+   "answer": 0,
+   "en": "わだい (wadai) — topic; subject"
+  },
+  {
+   "id": "s-n3-l63-v12",
+   "word": "n3-l63-v12",
+   "q": "きょうの（　）をきめる。",
+   "choices": [
+    "ぎだい",
+    "さんかしゃ",
+    "あいず",
+    "くさ"
+   ],
+   "answer": 0,
+   "en": "ぎだい (gidai) — topic of discussion; agenda"
+  },
+  {
+   "id": "s-n3-l63-v13",
+   "word": "n3-l63-v13",
+   "q": "（　）をたてる。",
+   "choices": [
+    "もくひょう",
+    "ちゅうしゃ",
+    "しんこん",
+    "パスワード"
+   ],
+   "answer": 0,
+   "en": "もくひょう (mokuhyou) — goal; target; aim"
+  },
+  {
+   "id": "s-n3-l63-v14",
+   "word": "n3-l63-v14",
+   "q": "あたらしい（　）をだす。",
+   "choices": [
+    "きかく",
+    "さくしゃ",
+    "さいしんがた",
+    "じょうざい"
+   ],
+   "answer": 0,
+   "en": "きかく (kikaku) — planning; plan; project"
+  },
+  {
+   "id": "s-n3-l63-v15",
+   "word": "n3-l63-v15",
+   "q": "（　）のチームにはいる。",
+   "choices": [
+    "プロジェクト",
+    "りょっか",
+    "そんちょう",
+    "しゃりょう"
+   ],
+   "answer": 0,
+   "en": "プロジェクト (purojiekuto) — project"
+  },
+  {
+   "id": "s-n3-l63-v16",
+   "word": "n3-l63-v16",
+   "q": "（　）のこうていをかくにんする。",
+   "choices": [
+    "さぎょう",
+    "しゅくはくひ",
+    "せっすい",
+    "かいが"
+   ],
+   "answer": 0,
+   "en": "さぎょう (sagyou) — work; operation; task"
+  },
+  {
+   "id": "s-n3-l63-v17",
+   "word": "n3-l63-v17",
+   "q": "さぎょうの（　）をかくにんする。",
+   "choices": [
+    "こうてい",
+    "ひょうじ",
+    "ふだん",
+    "よそおい"
+   ],
+   "answer": 0,
+   "en": "こうてい (koutei) — process; operation; stage of a process"
+  },
+  {
+   "id": "s-n3-l63-v18",
+   "word": "n3-l63-v18",
+   "q": "かいの（　）をまかせる。",
+   "choices": [
+    "しんこう",
+    "けんぶつ",
+    "けんじょうご",
+    "こきゅう"
+   ],
+   "answer": 0,
+   "en": "しんこう (shinkou) — moving forward (e.g. of a vehicle); onward movement"
+  },
+  {
+   "id": "s-n3-l63-v19",
+   "word": "n3-l63-v19",
+   "q": "しのはっぴょうによると、あたらしいはしはらいげつ（　）するそうだ。",
+   "choices": [
+    "かんせい",
+    "うんどうじょう",
+    "こうげい",
+    "きろく"
+   ],
+   "answer": 0,
+   "en": "The city says the new bridge will be finished next month."
+  },
+  {
+   "id": "s-n3-l63-v20",
+   "word": "n3-l63-v20",
+   "q": "しごとが（　）する。",
+   "choices": [
+    "しゅうりょう",
+    "こよう",
+    "のこりもの",
+    "てつづき"
+   ],
+   "answer": 0,
+   "en": "しゅうりょう (shuuryou) — end; close; conclusion"
+  },
+  {
+   "id": "s-n3-l63-v21",
+   "word": "n3-l63-v21",
+   "q": "かいぎを（　）する。",
+   "choices": [
+    "かいし",
+    "いぜん",
+    "てくび",
+    "そうたい"
+   ],
+   "answer": 0,
+   "en": "かいし (kaishi) — start; commencement; beginning"
+  },
+  {
+   "id": "s-n3-l63-v22",
+   "word": "n3-l63-v22",
+   "q": "はっぴょうはあすに（　）するとのことでした。",
+   "choices": [
+    "へんこう",
+    "とくちょう",
+    "ゆうきゅう",
+    "ひょうげんりょく"
+   ],
+   "answer": 0,
+   "en": "We were told the announcement would be moved to tomorrow."
+  },
+  {
+   "id": "s-n3-l63-v23",
+   "word": "n3-l63-v23",
+   "q": "げんばの（　）をせつめいする。",
+   "choices": [
+    "じょうきょう",
+    "かたがた",
+    "りょうしょう",
+    "きんりん"
+   ],
+   "answer": 0,
+   "en": "じょうきょう (joukyou) — state of affairs; situation; conditions"
+  },
+  {
+   "id": "s-n3-l63-v24",
+   "word": "n3-l63-v24",
+   "q": "きかいの（　）をしらべる。",
+   "choices": [
+    "じょうたい",
+    "ほどう",
+    "ちょうき",
+    "しえん"
+   ],
+   "answer": 0,
+   "en": "じょうたい (joutai) — state; condition; situation"
+  },
+  {
+   "id": "s-n3-l63-v25",
+   "word": "n3-l63-v25",
+   "q": "もんだいを（　）する。",
+   "choices": [
+    "かいけつ",
+    "とうばん",
+    "へんきん",
+    "さほう"
+   ],
+   "answer": 0,
+   "en": "かいけつ (kaiketsu) — settlement; solution; resolution"
+  },
+  {
+   "id": "s-n3-l63-v26",
+   "word": "n3-l63-v26",
+   "q": "れんらくの（　）をえらぶ。",
+   "choices": [
+    "しゅだん",
+    "ながし",
+    "ししゅつ",
+    "りようしゃ"
+   ],
+   "answer": 0,
+   "en": "しゅだん (shudan) — means; way; method"
+  },
+  {
+   "id": "s-n3-l63-v27",
+   "word": "n3-l63-v27",
+   "q": "いまではまいかい、みほんをみせたあと、ふたりいちくみで（　）をせつめいしあってもらう。わたくしもそばでみみをかたむけ、つぎのじゅぎょうのためにメモをとっている。",
+   "choices": [
+    "てじゅん",
+    "こそだて",
+    "ねんしゅう",
+    "じどう"
+   ],
+   "answer": 0,
+   "en": "Now pairs explain the steps to each other after my demonstration. I listen and take notes for the next lesson."
+  },
+  {
+   "id": "s-n3-l63-v28",
+   "word": "n3-l63-v28",
+   "q": "（　）をていしゅつする。",
+   "choices": [
+    "ほうこくしょ",
+    "きゅうじょ",
+    "こうじちゅう",
+    "おまけ"
+   ],
+   "answer": 0,
+   "en": "ほうこくしょ (houkokusho) — (written) report"
+  },
+  {
+   "id": "s-n3-l63-v29",
+   "word": "n3-l63-v29",
+   "q": "（　）からみると、りようしゃはへっている。",
+   "choices": [
+    "すうじ",
+    "しんせき",
+    "せんろ",
+    "ぞうか"
+   ],
+   "answer": 0,
+   "en": "Judging by the figures, the number of users is falling."
+  },
+  {
+   "id": "s-n3-l63-v30",
+   "word": "n3-l63-v30",
+   "q": "ちゅうもんの（　）をしらべる。",
+   "choices": [
+    "すうりょう",
+    "えいようし",
+    "たいしょく",
+    "きのこ"
+   ],
+   "answer": 0,
+   "en": "すうりょう (suuryou) — quantity; volume; amount"
+  },
+  {
+   "id": "s-n3-l63-v31",
+   "word": "n3-l63-v31",
+   "q": "しごとの（　）をあげる。",
+   "choices": [
+    "こうりつ",
+    "ちほう",
+    "あいじょう",
+    "どっかい"
+   ],
+   "answer": 0,
+   "en": "こうりつ (kouritsu) — efficiency"
+  },
+  {
+   "id": "s-n3-l63-v32",
+   "word": "n3-l63-v32",
+   "q": "もくひょうを（　）する。",
+   "choices": [
+    "たっせい",
+    "ちんもく",
+    "ぎょうかい",
+    "しょくひ"
+   ],
+   "answer": 0,
+   "en": "たっせい (tassei) — achievement; attainment; accomplishment"
+  },
+  {
+   "id": "s-n3-l63-v33",
+   "word": "n3-l63-v33",
+   "q": "さくぶんを（　）からかきなおした。",
+   "choices": [
+    "さいしょ",
+    "しだいに",
+    "さきほど",
+    "かこ"
+   ],
+   "answer": 0,
+   "en": "I rewrote the essay from scratch."
+  },
+  {
+   "id": "s-n3-l63-v34",
+   "word": "n3-l63-v34",
+   "q": "ひきうけたからには（　）までやる。",
+   "choices": [
+    "さいご",
+    "りし",
+    "ねんし",
+    "えんやす"
+   ],
+   "answer": 0,
+   "en": "Now that I've taken it on, I'll see it through."
+  },
+  {
+   "id": "s-n3-l63-v35",
+   "word": "n3-l63-v35",
+   "q": "かいぎの（　）でかえる。",
+   "choices": [
+    "とちゅう",
+    "なるべく",
+    "ぼんやり",
+    "いまのところ"
+   ],
+   "answer": 0,
+   "en": "とちゅう (tochuu) — on the way; en route"
+  },
+  {
+   "id": "s-n3-l63-v36",
+   "word": "n3-l63-v36",
+   "q": "（　）なれいをだす。",
+   "choices": [
+    "ぐたいてき",
+    "めいわく",
+    "めんどう",
+    "へいき"
+   ],
+   "answer": 0,
+   "en": "ぐたいてき (gutaiteki) — concrete; definite; specific"
+  },
+  {
+   "id": "s-n3-l63-v37",
+   "word": "n3-l63-v37",
+   "q": "じょうほうをたしかめることが（　）だとされている。",
+   "choices": [
+    "じゅうよう",
+    "ふあん",
+    "たっぷり",
+    "ふまん"
+   ],
+   "answer": 0,
+   "en": "Checking information is considered important."
+  },
+  {
+   "id": "s-n3-l63-v38",
+   "word": "n3-l63-v38",
+   "q": "ふつうしゃ　2じかんまで400えん／1か900えん　よやく（　）",
+   "choices": [
+    "ふよう",
+    "かいてき",
+    "こんなん",
+    "ひろびろ"
+   ],
+   "answer": 0,
+   "en": "Standard bike. Up to two hours ¥400 or all day ¥900. No booking needed."
+  },
+  {
+   "id": "s-n3-l63-v39",
+   "word": "n3-l63-v39",
+   "q": "ふたりの（　）てんをさがす。",
+   "choices": [
+    "きょうつう",
+    "にがて",
+    "すなお",
+    "ほんき"
+   ],
+   "answer": 0,
+   "en": "きょうつう (kyoutsuu) — common; shared; mutual"
+  },
+  {
+   "id": "s-n3-l63-v40",
+   "word": "n3-l63-v40",
+   "q": "（　）にさんかする。",
+   "choices": [
+    "せっきょくてき",
+    "ていきてき",
+    "ゆたか",
+    "しんちょう"
+   ],
+   "answer": 0,
+   "en": "せっきょくてき (sekkyokuteki) — positive; assertive; active"
+  },
+  {
+   "id": "s-n3-l63-v41",
+   "word": "n3-l63-v41",
+   "q": "（　）なほうほうをえらぶ。",
+   "choices": [
+    "てきせつ",
+    "かんけつ",
+    "かのう",
+    "めいわく"
+   ],
+   "answer": 0,
+   "en": "てきせつ (tekisetsu) — appropriate; suitable; fitting"
+  },
+  {
+   "id": "s-n3-l63-v42",
+   "word": "n3-l63-v42",
+   "q": "じかんが（　）。",
+   "choices": [
+    "きまる",
+    "くずれる",
+    "うつる",
+    "もりあがる"
+   ],
+   "answer": 0,
+   "en": "きまる (kimaru) — to be decided; to be settled; to be fixed"
+  },
+  {
+   "id": "s-n3-l63-v43",
+   "word": "n3-l63-v43",
+   "q": "ぜんいんで（　）。",
+   "choices": [
+    "はなしあう",
+    "みにつく",
+    "だまる",
+    "きづく"
+   ],
+   "answer": 0,
+   "en": "はなしあう (hanashiau) — to discuss; to talk together"
+  },
+  {
+   "id": "s-n3-l63-v44",
+   "word": "n3-l63-v44",
+   "q": "しめきりに（　）。",
+   "choices": [
+    "まにあわせる",
+    "めをさます",
+    "ゆめみる",
+    "おこる"
+   ],
+   "answer": 0,
+   "en": "まにあわせる (maniawaseru) — to make do with; to manage with; to make shift"
+  },
+  {
+   "id": "s-n3-l63-v45",
+   "word": "n3-l63-v45",
+   "q": "（　）のしごとがはいる。",
+   "choices": [
+    "いそぎ",
+    "じゅうたん",
+    "にんにく",
+    "いっけんや"
+   ],
+   "answer": 0,
+   "en": "いそぎ (isogi) — haste; hurry; urgency"
+  },
+  {
+   "id": "s-n3-l63-v46",
+   "word": "n3-l63-v46",
+   "q": "チームに（　）。",
+   "choices": [
+    "くわわる",
+    "くりかえす",
+    "ゆめみる",
+    "きく"
+   ],
+   "answer": 0,
+   "en": "くわわる (kuwawaru) — to be added to; to be appended"
+  },
+  {
+   "id": "s-n3-l63-v47",
+   "word": "n3-l63-v47",
+   "q": "ぜいきんを（　）。",
+   "choices": [
+    "ふくむ",
+    "よろこぶ",
+    "かれる",
+    "きく"
+   ],
+   "answer": 0,
+   "en": "ふくむ (fukumu) — to contain; to comprise; to have"
+  },
+  {
+   "id": "s-n3-l63-v48",
+   "word": "n3-l63-v48",
+   "q": "きんがくにそうりょうを（　）。",
+   "choices": [
+    "ふくめる",
+    "ひっこす",
+    "のぞむ",
+    "としをとる"
+   ],
+   "answer": 0,
+   "en": "ふくめる (fukumeru) — to include (in a group or scope)"
+  },
+  {
+   "id": "s-n3-l63-v49",
+   "word": "n3-l63-v49",
+   "q": "しんぶんでもんだいを（　）。",
+   "choices": [
+    "とりあげる",
+    "ちらかる",
+    "くらべる",
+    "おもいやる"
+   ],
+   "answer": 0,
+   "en": "とりあげる (toriageru) — to pick up"
+  },
+  {
+   "id": "s-n3-l63-v50",
+   "word": "n3-l63-v50",
+   "q": "しりょうでけっかを（　）。",
+   "choices": [
+    "しめす",
+    "うけつける",
+    "のばす",
+    "えがく"
+   ],
+   "answer": 0,
+   "en": "しめす (shimesu) — to (take out and) show; to demonstrate; to tell"
+  },
+  {
+   "id": "s-n3-l63-v51",
+   "word": "n3-l63-v51",
+   "q": "しごとを（　）する。",
+   "choices": [
+    "ぶんたん",
+    "とりひきさき",
+    "えび",
+    "ひやあせ"
+   ],
+   "answer": 0,
+   "en": "ぶんたん (buntan) — taking on one's share (e.g. of work); dividing (work, expenses, etc.) between; apportionment"
+  },
+  {
+   "id": "s-n3-l63-v52",
+   "word": "n3-l63-v52",
+   "q": "ちょうさを（　）する。",
+   "choices": [
+    "じっし",
+    "しょうひん",
+    "シーツ",
+    "こうてい"
+   ],
+   "answer": 0,
+   "en": "じっし (jisshi) — enforcement; implementation; putting into practice"
+  },
+  {
+   "id": "s-n3-l63-v53",
+   "word": "n3-l63-v53",
+   "q": "にっていを（　）する。",
+   "choices": [
+    "ちょうせい",
+    "とりひきさき",
+    "つうがく",
+    "しょうが"
+   ],
+   "answer": 0,
+   "en": "ちょうせい (chousei) — adjustment; regulation; coordination"
+  },
+  {
+   "id": "s-n3-l63-v54",
+   "word": "n3-l63-v54",
+   "q": "つぎの（　）にすすむ。",
+   "choices": [
+    "だんかい",
+    "しゅざい",
+    "ていか",
+    "こじんじょうほう"
+   ],
+   "answer": 0,
+   "en": "だんかい (dankai) — stage; step; phase"
+  },
+  {
+   "id": "s-n3-l63-v55",
+   "word": "n3-l63-v55",
+   "q": "（　）をぶちょうにみせる。",
+   "choices": [
+    "きかくしょ",
+    "じこく",
+    "じゅうでんき",
+    "きしょう"
+   ],
+   "answer": 0,
+   "en": "きかくしょ (kikakusho) — (written) proposal"
+  },
+  {
+   "id": "s-n3-l63-v56",
+   "word": "n3-l63-v56",
+   "q": "じゆうに（　）をする。",
+   "choices": [
+    "いけんこうかん",
+    "にゅうこく",
+    "こうげい",
+    "かんじょう"
+   ],
+   "answer": 0,
+   "en": "いけんこうかん (ikenkoukan) — exchange of ideas; exchange of opinions; brainstorming"
+  },
+  {
+   "id": "s-n3-l63-v57",
+   "word": "n3-l63-v57",
+   "q": "さいごに（　）をだす。",
+   "choices": [
+    "けつろん",
+    "ひょうか",
+    "ためいき",
+    "しゅっさん"
+   ],
+   "answer": 0,
+   "en": "けつろん (ketsuron) — conclusion (of an argument, discussion, study, etc.)"
+  },
+  {
+   "id": "s-n3-l63-v58",
+   "word": "n3-l63-v58",
+   "q": "（　）にれんらくする。",
+   "choices": [
+    "たんとうしゃ",
+    "かんどう",
+    "せいかつひ",
+    "ぎょうしゅ"
+   ],
+   "answer": 0,
+   "en": "たんとうしゃ (tantousha) — person in charge (e.g. of an area of work); person responsible; contact (person)"
+  },
+  {
+   "id": "s-n3-l63-v59",
+   "word": "n3-l63-v59",
+   "q": "へんこうの（　）をせつめいする。",
+   "choices": [
+    "ひつようせい",
+    "せいげん",
+    "さべつ",
+    "しんりん"
+   ],
+   "answer": 0,
+   "en": "ひつようせい (hitsuyousei) — necessity; need"
+  },
+  {
+   "id": "s-n3-l63-v60",
+   "word": "n3-l63-v60",
+   "q": "（　）にすすめる。",
+   "choices": [
+    "けいかくてき",
+    "しんけん",
+    "じゅうだい",
+    "しょうじき"
+   ],
+   "answer": 0,
+   "en": "けいかくてき (keikakuteki) — planned; scheduled; systematic"
+  },
+  {
+   "id": "s-n3-l63-v61",
+   "word": "n3-l63-v61",
+   "q": "ごぜんのぶはこどもむけでいちじかん。ごごのぶはおとなむけでにじかん。どちらもこうえんにしゅうごうし、えきで（　）します。うてんちゅうし。",
+   "choices": [
+    "かいさん",
+    "しょうエネ",
+    "きおん",
+    "ふたん"
+   ],
+   "answer": 0,
+   "en": "The morning walk is for children and lasts one hour. Adults walk two hours in the afternoon. Meet at the park and finish at the station. Rain cancels both."
+  },
+  {
+   "id": "s-n3-l63-v62",
+   "word": "n3-l63-v62",
+   "q": "げんそくに（　）がある。",
+   "choices": [
+    "れいがい",
+    "ひなんくんれん",
+    "たいせん",
+    "さべつ"
+   ],
+   "answer": 0,
+   "en": "れいがい (reigai) — exception"
+  },
+  {
+   "id": "s-n3-l63-v63",
+   "word": "n3-l63-v63",
+   "q": "にしゃで（　）かいはつする。",
+   "choices": [
+    "きょうどう",
+    "かんりしょく",
+    "かいそう",
+    "めいさく"
+   ],
+   "answer": 0,
+   "en": "きょうどう (kyoudou) — cooperation; collaboration; association"
+  },
+  {
+   "id": "s-n3-l63-v64",
+   "word": "n3-l63-v64",
+   "q": "（　）をかいぎにだす。",
+   "choices": [
+    "ていあんしょ",
+    "けんじょうご",
+    "でんわばんごう",
+    "つきあい"
+   ],
+   "answer": 0,
+   "en": "ていあんしょ (teiansho) — (written) proposal"
+  },
+  {
+   "id": "s-n3-l63-v65",
+   "word": "n3-l63-v65",
+   "q": "しゃちょうに（　）がある。",
+   "choices": [
+    "けっていけん",
+    "けはい",
+    "ほんね",
+    "しりあい"
+   ],
+   "answer": 0,
+   "en": "けっていけん (ketteiken) — right to decide; having say (in a decision)"
+  }
+ ]
+}

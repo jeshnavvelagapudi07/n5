@@ -1,6 +1,6 @@
-"""Build data/n5|n4/sentences/lesson-XX.json from tools/sentences/*.txt and check them.
+"""Build data/n5|n4|n3/sentences/lesson-XX.json from tools/sentences/*.txt and check them.
 
-N5 lines are in l*.txt, N4 lines in n4-*.txt (the word id says which level).
+N5 lines are in l*.txt, N4 lines in n4-*.txt and N3 lines in n3-*.txt (the word id says which level).
 
 Line format: word-id | sentence with （　） | answer | wrong1 | wrong2 | wrong3 | English
 Run: python3 -I tools/build_sentences.py
@@ -8,7 +8,7 @@ Run: python3 -I tools/build_sentences.py
 import json, re, sys, pathlib
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 words = {}
-for f in sorted(ROOT.glob("data/n[45]/vocab/lesson-*.json")):
+for f in sorted(ROOT.glob("data/n[345]/vocab/lesson-*.json")):
     for w in json.loads(f.read_text())["words"]:
         words[w["id"]] = w
 KANJI = re.compile(r"[一-鿿]")
@@ -40,12 +40,12 @@ for f in sorted((ROOT / "tools/sentences").glob("*.txt")):
 for msg in warnings: print("warn:", msg)
 if errors:
     print("\n".join(errors)); sys.exit(1)
-for level, first, last in (("n5", 1, 25), ("n4", 26, 50)):
+for level, first, last in (("n5", 1, 25), ("n4", 26, 50), ("n3", 51, 75)):
     out = ROOT / f"data/{level}/sentences"; out.mkdir(exist_ok=True)
     for lesson in range(first, last + 1):
         qs = by_lesson.get(lesson, [])
-        if level == "n4" and not qs:
-            continue  # N4 lessons list their files; only write lessons that have sentences
+        if level != "n5" and not qs:
+            continue  # N3 and N4 lessons list their files; only write lessons that have sentences
         total = sum(1 for w in words.values() if w["id"].startswith(f"{level}-l{lesson}-"))
         (out / f"lesson-{lesson:02d}.json").write_text(json.dumps({"lesson": lesson, "about": "Original fill-in-the-blank sentences, one per word. choices[answer] is right; shuffle when shown.", "questions": qs}, ensure_ascii=False, indent=1) + "\n")
         print(f"lesson {lesson}: {len(qs)}/{total} words")

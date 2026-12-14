@@ -1,0 +1,812 @@
+{
+ "lesson": 73,
+ "about": "Original fill-in-the-blank sentences, one per word. choices[answer] is right; shuffle when shown.",
+ "questions": [
+  {
+   "id": "s-n3-l73-v1",
+   "word": "n3-l73-v1",
+   "q": "ちきゅうの（　）をまもる。",
+   "choices": [
+    "かんきょう",
+    "えんぜつ",
+    "ゆうかん",
+    "まえうり"
+   ],
+   "answer": 0,
+   "en": "かんきょう (kankyou) — environment; surroundings; circumstances"
+  },
+  {
+   "id": "s-n3-l73-v2",
+   "word": "n3-l73-v2",
+   "q": "（　）のめんせきがへりつつある。",
+   "choices": [
+    "もり",
+    "おみやげ",
+    "たいおん",
+    "けいかく"
+   ],
+   "answer": 0,
+   "en": "The area of forest is shrinking."
+  },
+  {
+   "id": "s-n3-l73-v3",
+   "word": "n3-l73-v3",
+   "q": "やまの（　）をまもる。",
+   "choices": [
+    "しんりん",
+    "じつげん",
+    "かんしん",
+    "せんろ"
+   ],
+   "answer": 0,
+   "en": "しんりん (shinrin) — forest; woods"
+  },
+  {
+   "id": "s-n3-l73-v4",
+   "word": "n3-l73-v4",
+   "q": "にわの（　）をとる。",
+   "choices": [
+    "くさ",
+    "こうぎょう",
+    "じんこうちのう",
+    "ほうどう"
+   ],
+   "answer": 0,
+   "en": "くさ (kusa) — grass; weed; herb"
+  },
+  {
+   "id": "s-n3-l73-v5",
+   "word": "n3-l73-v5",
+   "q": "しゅから（　）をそだてる。",
+   "choices": [
+    "しょくぶつ",
+    "めいしょ",
+    "もじ",
+    "ぶっけん"
+   ],
+   "answer": 0,
+   "en": "しょくぶつ (shokubutsu) — plant; vegetation; flora"
+  },
+  {
+   "id": "s-n3-l73-v6",
+   "word": "n3-l73-v6",
+   "q": "うみの（　）をしらべる。",
+   "choices": [
+    "せいぶつ",
+    "いどう",
+    "けっせき",
+    "かんせい"
+   ],
+   "answer": 0,
+   "en": "せいぶつ (seibutsu) — living thing; organism; creature"
+  },
+  {
+   "id": "s-n3-l73-v7",
+   "word": "n3-l73-v7",
+   "q": "Ｃ　にちよう9じはつ　いけの（　）をさがす　60ふん　しょうがくせいいじょう",
+   "choices": [
+    "いきもの",
+    "へんしゅう",
+    "きんむさき",
+    "むね"
+   ],
+   "answer": 0,
+   "en": "C. Sunday 9 a.m. Pond animals, 60 minutes, primary school and above."
+  },
+  {
+   "id": "s-n3-l73-v8",
+   "word": "n3-l73-v8",
+   "q": "ちいさな（　）がとぶ。",
+   "choices": [
+    "むし",
+    "しゅうのう",
+    "そなえ",
+    "きげん"
+   ],
+   "answer": 0,
+   "en": "むし (mushi) — insect; bug; cricket"
+  },
+  {
+   "id": "s-n3-l73-v9",
+   "word": "n3-l73-v9",
+   "q": "（　）はしおからい。",
+   "choices": [
+    "かいすい",
+    "じゅうでん",
+    "おつかれさま",
+    "よほう"
+   ],
+   "answer": 0,
+   "en": "かいすい (kaisui) — seawater; saltwater"
+  },
+  {
+   "id": "s-n3-l73-v10",
+   "word": "n3-l73-v10",
+   "q": "こうじょうのけむりで（　）がよごれる。",
+   "choices": [
+    "たいき",
+    "さくしゃ",
+    "ひとりぐらし",
+    "なつまつり"
+   ],
+   "answer": 0,
+   "en": "たいき (taiki) — atmosphere; air"
+  },
+  {
+   "id": "s-n3-l73-v11",
+   "word": "n3-l73-v11",
+   "q": "いえをたてる（　）をかう。",
+   "choices": [
+    "とち",
+    "でんせつ",
+    "てんちょう",
+    "じぶんじしん"
+   ],
+   "answer": 0,
+   "en": "とち (tochi) — plot of land; lot; soil"
+  },
+  {
+   "id": "s-n3-l73-v12",
+   "word": "n3-l73-v12",
+   "q": "かいがんの（　）をあつめる。",
+   "choices": [
+    "すな",
+    "こうぶつ",
+    "じんこうちのう",
+    "はくしゅ"
+   ],
+   "answer": 0,
+   "en": "すな (suna) — sand; grit; fine gravel"
+  },
+  {
+   "id": "s-n3-l73-v13",
+   "word": "n3-l73-v13",
+   "q": "かぎりある（　）をまもる。",
+   "choices": [
+    "しげん",
+    "やくそくごと",
+    "れっとう",
+    "ひつようせい"
+   ],
+   "answer": 0,
+   "en": "しげん (shigen) — resources"
+  },
+  {
+   "id": "s-n3-l73-v14",
+   "word": "n3-l73-v14",
+   "q": "いえで（　）をのむ。",
+   "choices": [
+    "すいどうすい",
+    "いいかた",
+    "たに",
+    "てつだい"
+   ],
+   "answer": 0,
+   "en": "すいどうすい (suidousui) — tap water"
+  },
+  {
+   "id": "s-n3-l73-v15",
+   "word": "n3-l73-v15",
+   "q": "（　）をはつでんしょでつくる。",
+   "choices": [
+    "でんりょく",
+    "じゅうでんき",
+    "つうきん",
+    "す"
+   ],
+   "answer": 0,
+   "en": "でんりょく (denryoku) — electric power"
+  },
+  {
+   "id": "s-n3-l73-v16",
+   "word": "n3-l73-v16",
+   "q": "せつでんをすすめるいっぽうで、あたらしい（　）しょもつくっている。",
+   "choices": [
+    "はつでん",
+    "はくぶつかん",
+    "すうじつ",
+    "のこりもの"
+   ],
+   "answer": 0,
+   "en": "While promoting energy conservation, they're also building a new power plant."
+  },
+  {
+   "id": "s-n3-l73-v17",
+   "word": "n3-l73-v17",
+   "q": "でんりょくを（　）でつくる。",
+   "choices": [
+    "はつでんしょ",
+    "しつど",
+    "こうれいか",
+    "おおどおり"
+   ],
+   "answer": 0,
+   "en": "はつでんしょ (hatsudensho) — power plant; power station"
+  },
+  {
+   "id": "s-n3-l73-v18",
+   "word": "n3-l73-v18",
+   "q": "せきゆにかわる（　）をさがしている。",
+   "choices": [
+    "エネルギー",
+    "かのうせい",
+    "めした",
+    "こうかい"
+   ],
+   "answer": 0,
+   "en": "We're looking for an alternative to oil."
+  },
+  {
+   "id": "s-n3-l73-v19",
+   "word": "n3-l73-v19",
+   "q": "かみを（　）する。",
+   "choices": [
+    "さいりよう",
+    "なまり",
+    "ききて",
+    "ししゅつ"
+   ],
+   "answer": 0,
+   "en": "さいりよう (sairiyou) — reuse; recycling"
+  },
+  {
+   "id": "s-n3-l73-v20",
+   "word": "n3-l73-v20",
+   "q": "（　）のふくろをへらす。",
+   "choices": [
+    "プラスチック",
+    "かいさつぐち",
+    "じょうほうげん",
+    "うわやく"
+   ],
+   "answer": 0,
+   "en": "プラスチック (purasuchikku) — plastic"
+  },
+  {
+   "id": "s-n3-l73-v21",
+   "word": "n3-l73-v21",
+   "q": "みせで（　）をことわる。",
+   "choices": [
+    "レジぶくろ",
+    "よゆう",
+    "ひがいしゃ",
+    "おさななじみ"
+   ],
+   "answer": 0,
+   "en": "レジぶくろ (rejibukuro) — (disposable) shopping bag; carrier bag"
+  },
+  {
+   "id": "s-n3-l73-v22",
+   "word": "n3-l73-v22",
+   "q": "しょくひんを（　）にいれる。",
+   "choices": [
+    "ようき",
+    "うちあわせ",
+    "みらい",
+    "わかれ"
+   ],
+   "answer": 0,
+   "en": "ようき (youki) — container; receptacle; vessel"
+  },
+  {
+   "id": "s-n3-l73-v23",
+   "word": "n3-l73-v23",
+   "q": "（　）ののみものをかう。",
+   "choices": [
+    "ペットボトル",
+    "しょうひしゃ",
+    "たんじょう",
+    "おやつ"
+   ],
+   "answer": 0,
+   "en": "ペットボトル (pettobotoru) — plastic bottle (made of polyethylene terephthalate); PET bottle"
+  },
+  {
+   "id": "s-n3-l73-v24",
+   "word": "n3-l73-v24",
+   "q": "かわの（　）をふせぐ。",
+   "choices": [
+    "おせん",
+    "えび",
+    "ろうどうしゃ",
+    "こうほ"
+   ],
+   "answer": 0,
+   "en": "おせん (osen) — pollution; contamination"
+  },
+  {
+   "id": "s-n3-l73-v25",
+   "word": "n3-l73-v25",
+   "q": "こうじょうのけむりで（　）がおきた。",
+   "choices": [
+    "こうがい",
+    "けってん",
+    "しぜんさいがい",
+    "もくてきち"
+   ],
+   "answer": 0,
+   "en": "こうがい (kougai) — pollution; public nuisance; contamination"
+  },
+  {
+   "id": "s-n3-l73-v26",
+   "word": "n3-l73-v26",
+   "q": "ちきゅうの（　）がすすむ。",
+   "choices": [
+    "おんだんか",
+    "ちほうし",
+    "たいきん",
+    "ふごうかく"
+   ],
+   "answer": 0,
+   "en": "おんだんか (ondanka) — (global) warming"
+  },
+  {
+   "id": "s-n3-l73-v27",
+   "word": "n3-l73-v27",
+   "q": "（　）でこおりがとける。",
+   "choices": [
+    "ちきゅうおんだんか",
+    "たいおん",
+    "ちょうさ",
+    "けっていけん"
+   ],
+   "answer": 0,
+   "en": "ちきゅうおんだんか (chikyuuondanka) — global warming"
+  },
+  {
+   "id": "s-n3-l73-v28",
+   "word": "n3-l73-v28",
+   "q": "じんこうの（　）とともに、ごみのりょうもふえた。",
+   "choices": [
+    "ぞうか",
+    "しょくひん",
+    "かんらん",
+    "そうたい"
+   ],
+   "answer": 0,
+   "en": "As the population grew, the amount of rubbish also increased."
+  },
+  {
+   "id": "s-n3-l73-v29",
+   "word": "n3-l73-v29",
+   "q": "じんこうが（　）する。",
+   "choices": [
+    "げんしょう",
+    "だんかい",
+    "ぼうけん",
+    "ホームページ"
+   ],
+   "answer": 0,
+   "en": "げんしょう (genshou) — decrease; reduction; decline"
+  },
+  {
+   "id": "s-n3-l73-v30",
+   "word": "n3-l73-v30",
+   "q": "こどもよう　1か500えん　（　）しゃといっしょにりようしてください。",
+   "choices": [
+    "ほご",
+    "がくねん",
+    "あんき",
+    "ゆうしょく"
+   ],
+   "answer": 0,
+   "en": "Children's bike. ¥500 for the day. A guardian must accompany the child."
+  },
+  {
+   "id": "s-n3-l73-v31",
+   "word": "n3-l73-v31",
+   "q": "（　）をすすめるいっぽうで、あたらしいはつでんしょもつくっている。",
+   "choices": [
+    "せつでん",
+    "ちいき",
+    "てんぼう",
+    "かいそう"
+   ],
+   "answer": 0,
+   "en": "While promoting energy conservation, they're also building a new power plant."
+  },
+  {
+   "id": "s-n3-l73-v32",
+   "word": "n3-l73-v32",
+   "q": "みずをたいせつにして（　）する。",
+   "choices": [
+    "せっすい",
+    "じょうほうげん",
+    "しょうめいしょ",
+    "せいちょう"
+   ],
+   "answer": 0,
+   "en": "せっすい (sessui) — saving water; water conservation; economizing on water"
+  },
+  {
+   "id": "s-n3-l73-v33",
+   "word": "n3-l73-v33",
+   "q": "（　）のはしをへらす。",
+   "choices": [
+    "つかいすて",
+    "しゅつりょく",
+    "だんすい",
+    "ひっしゅう"
+   ],
+   "answer": 0,
+   "en": "つかいすて (tsukaisute) — throwaway; disposable; single-use"
+  },
+  {
+   "id": "s-n3-l73-v34",
+   "word": "n3-l73-v34",
+   "q": "ごみを（　）。",
+   "choices": [
+    "へらす",
+    "くださる",
+    "あずける",
+    "たよる"
+   ],
+   "answer": 0,
+   "en": "へらす (herasu) — to abate; to decrease; to diminish"
+  },
+  {
+   "id": "s-n3-l73-v35",
+   "word": "n3-l73-v35",
+   "q": "きを（　）。",
+   "choices": [
+    "ふやす",
+    "のぞむ",
+    "おいこす",
+    "いどむ"
+   ],
+   "answer": 0,
+   "en": "ふやす (fuyasu) — to increase; to add to; to augment"
+  },
+  {
+   "id": "s-n3-l73-v36",
+   "word": "n3-l73-v36",
+   "q": "かみを（　）。",
+   "choices": [
+    "もやす",
+    "きまる",
+    "ぶつける",
+    "もうしあわせる"
+   ],
+   "answer": 0,
+   "en": "もやす (moyasu) — to burn"
+  },
+  {
+   "id": "s-n3-l73-v37",
+   "word": "n3-l73-v37",
+   "q": "みずがないとはなが（　）。",
+   "choices": [
+    "かれる",
+    "きをつかう",
+    "かわかす",
+    "つなぐ"
+   ],
+   "answer": 0,
+   "en": "かれる (kareru) — to wither (of a plant); to dry up; to die"
+  },
+  {
+   "id": "s-n3-l73-v38",
+   "word": "n3-l73-v38",
+   "q": "かつどうのわを（　）。",
+   "choices": [
+    "ひろげる",
+    "きまる",
+    "みにつける",
+    "すむ"
+   ],
+   "answer": 0,
+   "en": "ひろげる (hirogeru) — to spread; to extend; to expand"
+  },
+  {
+   "id": "s-n3-l73-v39",
+   "word": "n3-l73-v39",
+   "q": "でんきをせつやくして（　）する。",
+   "choices": [
+    "しょうエネ",
+    "ものがたり",
+    "しゃどう",
+    "げんち"
+   ],
+   "answer": 0,
+   "en": "しょうエネ (shouene) — energy conservation; economical use of energy"
+  },
+  {
+   "id": "s-n3-l73-v40",
+   "word": "n3-l73-v40",
+   "q": "やさいを（　）する。",
+   "choices": [
+    "せいさん",
+    "けんじょうご",
+    "じゅんびうんどう",
+    "じすい"
+   ],
+   "answer": 0,
+   "en": "せいさん (seisan) — production; manufacture"
+  },
+  {
+   "id": "s-n3-l73-v41",
+   "word": "n3-l73-v41",
+   "q": "はたけで（　）をいとなむ。",
+   "choices": [
+    "のうぎょう",
+    "けつあつ",
+    "にんしん",
+    "えんげき"
+   ],
+   "answer": 0,
+   "en": "のうぎょう (nougyou) — agriculture; farming"
+  },
+  {
+   "id": "s-n3-l73-v42",
+   "word": "n3-l73-v42",
+   "q": "うみで（　）をいとなむ。",
+   "choices": [
+    "ぎょぎょう",
+    "すうがく",
+    "しょうひん",
+    "こうずい"
+   ],
+   "answer": 0,
+   "en": "ぎょぎょう (gyogyou) — fishing industry; fishery"
+  },
+  {
+   "id": "s-n3-l73-v43",
+   "word": "n3-l73-v43",
+   "q": "べいを（　）する。",
+   "choices": [
+    "さいばい",
+    "かんせん",
+    "つうち",
+    "かんさつ"
+   ],
+   "answer": 0,
+   "en": "さいばい (saibai) — cultivation"
+  },
+  {
+   "id": "s-n3-l73-v44",
+   "word": "n3-l73-v44",
+   "q": "まちの（　）をすすめる。",
+   "choices": [
+    "りょっか",
+    "だいじん",
+    "みちじゅん",
+    "たんとうしゃ"
+   ],
+   "answer": 0,
+   "en": "りょっか (ryokka) — greening (i.e. planting to increase greenery); tree planting; afforestation"
+  },
+  {
+   "id": "s-n3-l73-v45",
+   "word": "n3-l73-v45",
+   "q": "（　）ではつでんする。",
+   "choices": [
+    "たいようこう",
+    "こくさいせん",
+    "かいふく",
+    "じょうしゃ"
+   ],
+   "answer": 0,
+   "en": "たいようこう (taiyoukou) — sunlight"
+  },
+  {
+   "id": "s-n3-l73-v46",
+   "word": "n3-l73-v46",
+   "q": "しぜんを（　）する。",
+   "choices": [
+    "はかい",
+    "しんど",
+    "のりかえ",
+    "かんとく"
+   ],
+   "answer": 0,
+   "en": "はかい (hakai) — destruction; disruption"
+  },
+  {
+   "id": "s-n3-l73-v47",
+   "word": "n3-l73-v47",
+   "q": "（　）のどうぶつをみる。",
+   "choices": [
+    "やせい",
+    "かふん",
+    "ちょうじょ",
+    "ねんしゅう"
+   ],
+   "answer": 0,
+   "en": "やせい (yasei) — wild"
+  },
+  {
+   "id": "s-n3-l73-v48",
+   "word": "n3-l73-v48",
+   "q": "めずらしいとりが（　）する。",
+   "choices": [
+    "ぜつめつ",
+    "もよう",
+    "はつげん",
+    "しんめんもく"
+   ],
+   "answer": 0,
+   "en": "ぜつめつ (zetsumetsu) — extinction; extermination"
+  },
+  {
+   "id": "s-n3-l73-v49",
+   "word": "n3-l73-v49",
+   "q": "（　）からそらをみあげる。",
+   "choices": [
+    "ちじょう",
+    "ちゃくしん",
+    "けんさく",
+    "ほうこく"
+   ],
+   "answer": 0,
+   "en": "ちじょう (chijou) — above ground; on the ground; earth's surface"
+  },
+  {
+   "id": "s-n3-l73-v50",
+   "word": "n3-l73-v50",
+   "q": "むらの（　）をたがやす。",
+   "choices": [
+    "たはた",
+    "れいきん",
+    "スマホ",
+    "ダウンロード"
+   ],
+   "answer": 0,
+   "en": "たはた (tahata) — fields (of rice and other crops)"
+  },
+  {
+   "id": "s-n3-l73-v51",
+   "word": "n3-l73-v51",
+   "q": "ごみなどの（　）をかんがえる。",
+   "choices": [
+    "かんきょうもんだい",
+    "こくせき",
+    "げんだい",
+    "くろう"
+   ],
+   "answer": 0,
+   "en": "かんきょうもんだい (kankyoumondai) — environmental problem; environmental issue"
+  },
+  {
+   "id": "s-n3-l73-v52",
+   "word": "n3-l73-v52",
+   "q": "きおんが（　）する。",
+   "choices": [
+    "じょうしょう",
+    "おおどおり",
+    "わだい",
+    "けはい"
+   ],
+   "answer": 0,
+   "en": "じょうしょう (joushou) — rising; ascending; climbing"
+  },
+  {
+   "id": "s-n3-l73-v53",
+   "word": "n3-l73-v53",
+   "q": "きこうが（　）する。",
+   "choices": [
+    "へんどう",
+    "たび",
+    "ちょうせんしゃ",
+    "そうしん"
+   ],
+   "answer": 0,
+   "en": "へんどう (hendou) — change; fluctuation"
+  },
+  {
+   "id": "s-n3-l73-v54",
+   "word": "n3-l73-v54",
+   "q": "あめがすくなく（　）になる。",
+   "choices": [
+    "みずぶそく",
+    "もじにゅうりょく",
+    "ちょうじょ",
+    "しょうてん"
+   ],
+   "answer": 0,
+   "en": "みずぶそく (mizubusoku) — water shortage; shortage of water supply"
+  },
+  {
+   "id": "s-n3-l73-v55",
+   "word": "n3-l73-v55",
+   "q": "なつに（　）をあつめる。",
+   "choices": [
+    "こんちゅう",
+    "とざん",
+    "そんちょう",
+    "きぎょう"
+   ],
+   "answer": 0,
+   "en": "こんちゅう (konchuu) — insect; bug"
+  },
+  {
+   "id": "s-n3-l73-v56",
+   "word": "n3-l73-v56",
+   "q": "もりの（　）をかんさつする。",
+   "choices": [
+    "どうしょくぶつ",
+    "りれきしょ",
+    "せんめんじょ",
+    "おうぼ"
+   ],
+   "answer": 0,
+   "en": "どうしょくぶつ (doushokubutsu) — plants and animals; flora and fauna"
+  },
+  {
+   "id": "s-n3-l73-v57",
+   "word": "n3-l73-v57",
+   "q": "（　）のためもりをまもる。",
+   "choices": [
+    "しぜんほご",
+    "さほう",
+    "かんり",
+    "こうじちゅう"
+   ],
+   "answer": 0,
+   "en": "しぜんほご (shizenhogo) — nature conservation"
+  },
+  {
+   "id": "s-n3-l73-v58",
+   "word": "n3-l73-v58",
+   "q": "でんきの（　）をしらべる。",
+   "choices": [
+    "しょうひりょう",
+    "はんせい",
+    "しょくば",
+    "とりひき"
+   ],
+   "answer": 0,
+   "en": "しょうひりょう (shouhiryou) — amount of consumption"
+  },
+  {
+   "id": "s-n3-l73-v59",
+   "word": "n3-l73-v59",
+   "q": "ひようを（　）する。",
+   "choices": [
+    "さくげん",
+    "ちかどう",
+    "いたみ",
+    "かくえきていしゃ"
+   ],
+   "answer": 0,
+   "en": "さくげん (sakugen) — cut; reduction; curtailment"
+  },
+  {
+   "id": "s-n3-l73-v60",
+   "word": "n3-l73-v60",
+   "q": "（　）のきかいをかう。",
+   "choices": [
+    "かていよう",
+    "がっき",
+    "きんむ",
+    "ちょうしょく"
+   ],
+   "answer": 0,
+   "en": "かていよう (kateiyou) — (for) household use; home use; domestic use"
+  },
+  {
+   "id": "s-n3-l73-v61",
+   "word": "n3-l73-v61",
+   "q": "のみおえた（　）をあつめる。",
+   "choices": [
+    "あきかん",
+    "あぶら",
+    "とどけさき",
+    "まえうり"
+   ],
+   "answer": 0,
+   "en": "あきかん (akikan) — empty can"
+  },
+  {
+   "id": "s-n3-l73-v62",
+   "word": "n3-l73-v62",
+   "q": "かみでつくった（　）をつかう。",
+   "choices": [
+    "かみぶくろ",
+    "ゆうびんばんごう",
+    "ほけん",
+    "せいざ"
+   ],
+   "answer": 0,
+   "en": "かみぶくろ (kamibukuro) — paper bag"
+  }
+ ]
+}

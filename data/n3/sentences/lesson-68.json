@@ -1,0 +1,851 @@
+{
+ "lesson": 68,
+ "about": "Original fill-in-the-blank sentences, one per word. choices[answer] is right; shuffle when shown.",
+ "questions": [
+  {
+   "id": "s-n3-l68-v1",
+   "word": "n3-l68-v1",
+   "q": "（　）をあらわす。",
+   "choices": [
+    "かんじょう",
+    "はつばい",
+    "せいふ",
+    "おかわり"
+   ],
+   "answer": 0,
+   "en": "かんじょう (kanjou) — emotion; feeling; feelings"
+  },
+  {
+   "id": "s-n3-l68-v2",
+   "word": "n3-l68-v2",
+   "q": "おんがくによってひとの（　）をうごかしたい。",
+   "choices": [
+    "こころ",
+    "こぜに",
+    "レジぶくろ",
+    "アドレス"
+   ],
+   "answer": 0,
+   "en": "I want to move people through music."
+  },
+  {
+   "id": "s-n3-l68-v3",
+   "word": "n3-l68-v3",
+   "q": "はっぴょうのまえは（　）でしょうがなかった。",
+   "choices": [
+    "ふあん",
+    "ていねい",
+    "しょうじき",
+    "にがて"
+   ],
+   "answer": 0,
+   "en": "I was incredibly nervous before my presentation."
+  },
+  {
+   "id": "s-n3-l68-v4",
+   "word": "n3-l68-v4",
+   "q": "ごうかくの（　）をわけあう。",
+   "choices": [
+    "よろこび",
+    "やせい",
+    "じゅうたい",
+    "とおまわり"
+   ],
+   "answer": 0,
+   "en": "よろこび (yorokobi) — joy; delight; rapture"
+  },
+  {
+   "id": "s-n3-l68-v5",
+   "word": "n3-l68-v5",
+   "q": "わかれの（　）をかんじる。",
+   "choices": [
+    "かなしみ",
+    "ダウンロード",
+    "やるき",
+    "こうぶつ"
+   ],
+   "answer": 0,
+   "en": "かなしみ (kanashimi) — sadness; sorrow; grief"
+  },
+  {
+   "id": "s-n3-l68-v6",
+   "word": "n3-l68-v6",
+   "q": "（　）をおさえる。",
+   "choices": [
+    "いかり",
+    "くんれん",
+    "きおん",
+    "こうろん"
+   ],
+   "answer": 0,
+   "en": "いかり (ikari) — anger; rage; fury"
+  },
+  {
+   "id": "s-n3-l68-v7",
+   "word": "n3-l68-v7",
+   "q": "えいがの（　）をはなす。",
+   "choices": [
+    "かんそう",
+    "きろく",
+    "かんとく",
+    "ゆうせんせき"
+   ],
+   "answer": 0,
+   "en": "かんそう (kansou) — impressions; thoughts; feelings"
+  },
+  {
+   "id": "s-n3-l68-v8",
+   "word": "n3-l68-v8",
+   "q": "せつめいをきいて（　）する。",
+   "choices": [
+    "なっとく",
+    "ひよう",
+    "もよう",
+    "こうかん"
+   ],
+   "answer": 0,
+   "en": "なっとく (nattoku) — consent; agreement; acceptance"
+  },
+  {
+   "id": "s-n3-l68-v9",
+   "word": "n3-l68-v9",
+   "q": "はつたいめんの（　）がのこる。",
+   "choices": [
+    "いんしょう",
+    "かくさ",
+    "かいけつさく",
+    "ぎょかいるい"
+   ],
+   "answer": 0,
+   "en": "いんしょう (inshou) — impression"
+  },
+  {
+   "id": "s-n3-l68-v10",
+   "word": "n3-l68-v10",
+   "q": "かんきょうに（　）をもつ。",
+   "choices": [
+    "かんしん",
+    "しんぞう",
+    "しょうひぜい",
+    "しょくひ"
+   ],
+   "answer": 0,
+   "en": "かんしん (kanshin) — concern; interest"
+  },
+  {
+   "id": "s-n3-l68-v11",
+   "word": "n3-l68-v11",
+   "q": "（　）がおおきかっただけに、しつぼうもおおきかった。",
+   "choices": [
+    "きたい",
+    "がぞう",
+    "まけ",
+    "ちほうし"
+   ],
+   "answer": 0,
+   "en": "Precisely because expectations were high, the disappointment was great."
+  },
+  {
+   "id": "s-n3-l68-v12",
+   "word": "n3-l68-v12",
+   "q": "けっかに（　）する。",
+   "choices": [
+    "まんぞく",
+    "けいかくてき",
+    "ていきてき",
+    "かいてき"
+   ],
+   "answer": 0,
+   "en": "まんぞく (manzoku) — satisfaction; contentment; gratification"
+  },
+  {
+   "id": "s-n3-l68-v13",
+   "word": "n3-l68-v13",
+   "q": "（　）にはなす。",
+   "choices": [
+    "きらく",
+    "いっぱんてき",
+    "こうへい",
+    "けいかくてき"
+   ],
+   "answer": 0,
+   "en": "きらく (kiraku) — carefree; comfortable; at ease"
+  },
+  {
+   "id": "s-n3-l68-v14",
+   "word": "n3-l68-v14",
+   "q": "（　）なことに、しあいはちゅうしになった。",
+   "choices": [
+    "ざんねん",
+    "にがて",
+    "かのう",
+    "きょうつう"
+   ],
+   "answer": 0,
+   "en": "Unfortunately, the game was cancelled."
+  },
+  {
+   "id": "s-n3-l68-v15",
+   "word": "n3-l68-v15",
+   "q": "たいへんな（　）をする。",
+   "choices": [
+    "くろう",
+    "ぜいかん",
+    "けっこんせいかつ",
+    "かんどう"
+   ],
+   "answer": 0,
+   "en": "くろう (kurou) — trouble; hardship; difficulty"
+  },
+  {
+   "id": "s-n3-l68-v16",
+   "word": "n3-l68-v16",
+   "q": "こころの（　）がきえる。",
+   "choices": [
+    "まよい",
+    "こっせつ",
+    "きょり",
+    "していせき"
+   ],
+   "answer": 0,
+   "en": "まよい (mayoi) — hesitation; bewilderment; perplexity"
+  },
+  {
+   "id": "s-n3-l68-v17",
+   "word": "n3-l68-v17",
+   "q": "かぞくの（　）をかなしむ。",
+   "choices": [
+    "ふこう",
+    "はで",
+    "げひん",
+    "ていねい"
+   ],
+   "answer": 0,
+   "en": "ふこう (fukou) — unhappiness; sorrow; misfortune"
+  },
+  {
+   "id": "s-n3-l68-v18",
+   "word": "n3-l68-v18",
+   "q": "きたいがおおきかっただけに、（　）もおおきかった。",
+   "choices": [
+    "しつぼう",
+    "かんせい",
+    "ひょうか",
+    "はつげん"
+   ],
+   "answer": 0,
+   "en": "Precisely because expectations were high, the disappointment was great."
+  },
+  {
+   "id": "s-n3-l68-v19",
+   "word": "n3-l68-v19",
+   "q": "（　）のこえをあげる。",
+   "choices": [
+    "おどろき",
+    "かいさん",
+    "せいめい",
+    "めいわくこうい"
+   ],
+   "answer": 0,
+   "en": "おどろき (odoroki) — surprise; astonishment; wonder"
+  },
+  {
+   "id": "s-n3-l68-v20",
+   "word": "n3-l68-v20",
+   "q": "くらやみに（　）をかんじる。",
+   "choices": [
+    "きょうふ",
+    "すうねん",
+    "かんどう",
+    "おわび"
+   ],
+   "answer": 0,
+   "en": "きょうふ (kyoufu) — fear; dread; dismay"
+  },
+  {
+   "id": "s-n3-l68-v21",
+   "word": "n3-l68-v21",
+   "q": "ひとりでも（　）だ。",
+   "choices": [
+    "へいき",
+    "とく",
+    "じどうてき",
+    "くうふく"
+   ],
+   "answer": 0,
+   "en": "へいき (heiki) — cool; calm; composed"
+  },
+  {
+   "id": "s-n3-l68-v22",
+   "word": "n3-l68-v22",
+   "q": "（　）にはんだんする。",
+   "choices": [
+    "れいせい",
+    "かんけつ",
+    "いっぱんてき",
+    "せっきょくてき"
+   ],
+   "answer": 0,
+   "en": "れいせい (reisei) — calmness; composure; coolness"
+  },
+  {
+   "id": "s-n3-l68-v23",
+   "word": "n3-l68-v23",
+   "q": "（　）にかんがえる。",
+   "choices": [
+    "しんけん",
+    "ふよう",
+    "すなお",
+    "まけずぎらい"
+   ],
+   "answer": 0,
+   "en": "しんけん (shinken) — serious; earnest"
+  },
+  {
+   "id": "s-n3-l68-v24",
+   "word": "n3-l68-v24",
+   "q": "しあいまえの（　）がある。",
+   "choices": [
+    "きんちょうかん",
+    "おじぎ",
+    "しょうどく",
+    "さんぎょう"
+   ],
+   "answer": 0,
+   "en": "きんちょうかん (kinchoukan) — feeling of tension; air of tension; tension"
+  },
+  {
+   "id": "s-n3-l68-v25",
+   "word": "n3-l68-v25",
+   "q": "まけて（　）。",
+   "choices": [
+    "くやしい",
+    "したしい",
+    "はげしい",
+    "ありがたい"
+   ],
+   "answer": 0,
+   "en": "くやしい (kuyashii) — frustrated (over a failure, humiliation or injustice); annoyed; chagrined"
+  },
+  {
+   "id": "s-n3-l68-v26",
+   "word": "n3-l68-v26",
+   "q": "わかれが（　）。",
+   "choices": [
+    "つらい",
+    "もうしわけない",
+    "したしい",
+    "かゆい"
+   ],
+   "answer": 0,
+   "en": "つらい (tsurai) — painful; bitter; heart-breaking"
+  },
+  {
+   "id": "s-n3-l68-v27",
+   "word": "n3-l68-v27",
+   "q": "いきが（　）。",
+   "choices": [
+    "くるしい",
+    "したしい",
+    "ありがたい",
+    "しおからい"
+   ],
+   "answer": 0,
+   "en": "くるしい (kurushii) — painful; difficult; tough"
+  },
+  {
+   "id": "s-n3-l68-v28",
+   "word": "n3-l68-v28",
+   "q": "ともだちのさいのうが（　）。",
+   "choices": [
+    "うらやましい",
+    "したしい",
+    "むしあつい",
+    "すっぱい"
+   ],
+   "answer": 0,
+   "en": "うらやましい (urayamashii) — envious; jealous"
+  },
+  {
+   "id": "s-n3-l68-v29",
+   "word": "n3-l68-v29",
+   "q": "じしんは（　）。",
+   "choices": [
+    "おそろしい",
+    "かゆい",
+    "したしい",
+    "しおからい"
+   ],
+   "answer": 0,
+   "en": "おそろしい (osoroshii) — terrible; dreadful; terrifying"
+  },
+  {
+   "id": "s-n3-l68-v30",
+   "word": "n3-l68-v30",
+   "q": "むかしのうたが（　）。",
+   "choices": [
+    "なつかしい",
+    "かゆい",
+    "すっぱい",
+    "むしあつい"
+   ],
+   "answer": 0,
+   "en": "なつかしい (natsukashii) — dear (old); fondly remembered; beloved"
+  },
+  {
+   "id": "s-n3-l68-v31",
+   "word": "n3-l68-v31",
+   "q": "けがをしたいぬが（　）だ。",
+   "choices": [
+    "かわいそう",
+    "だいじ",
+    "ていきてき",
+    "ぐたいてき"
+   ],
+   "answer": 0,
+   "en": "かわいそう (kawaisou) — poor; pitiable; pathetic"
+  },
+  {
+   "id": "s-n3-l68-v32",
+   "word": "n3-l68-v32",
+   "q": "まちじかんが（　）だ。",
+   "choices": [
+    "たいくつ",
+    "かび",
+    "せっきょくてき",
+    "あらた"
+   ],
+   "answer": 0,
+   "en": "たいくつ (taikutsu) — tedious; boring; dull"
+  },
+  {
+   "id": "s-n3-l68-v33",
+   "word": "n3-l68-v33",
+   "q": "ひとりでは（　）。",
+   "choices": [
+    "こころぼそい",
+    "まずしい",
+    "むしあつい",
+    "すっぱい"
+   ],
+   "answer": 0,
+   "en": "こころぼそい (kokorobosoi) — helpless; forlorn; hopeless"
+  },
+  {
+   "id": "s-n3-l68-v34",
+   "word": "n3-l68-v34",
+   "q": "しっぱいして（　）。",
+   "choices": [
+    "なさけない",
+    "ありがたい",
+    "すっぱい",
+    "はげしい"
+   ],
+   "answer": 0,
+   "en": "なさけない (nasakenai) — miserable; pitiable; shameful"
+  },
+  {
+   "id": "s-n3-l68-v35",
+   "word": "n3-l68-v35",
+   "q": "（　）けがはなかった。",
+   "choices": [
+    "さいわい",
+    "てきせつ",
+    "じどうてき",
+    "とくい"
+   ],
+   "answer": 0,
+   "en": "さいわい (saiwai) — happiness; blessedness; luck"
+  },
+  {
+   "id": "s-n3-l68-v36",
+   "word": "n3-l68-v36",
+   "q": "わかれを（　）。",
+   "choices": [
+    "かなしむ",
+    "くるしむ",
+    "いたむ",
+    "ながれる"
+   ],
+   "answer": 0,
+   "en": "かなしむ (kanashimu) — to be sad; to mourn for; to regret"
+  },
+  {
+   "id": "s-n3-l68-v37",
+   "word": "n3-l68-v37",
+   "q": "しあわせを（　）。",
+   "choices": [
+    "かんじる",
+    "いいかえる",
+    "おそわる",
+    "あわてる"
+   ],
+   "answer": 0,
+   "en": "かんじる (kanjiru) — to feel; to sense; to experience"
+  },
+  {
+   "id": "s-n3-l68-v38",
+   "word": "n3-l68-v38",
+   "q": "またされて（　）する。",
+   "choices": [
+    "いらいら",
+    "とうじつ",
+    "やく",
+    "あいかわらず"
+   ],
+   "answer": 0,
+   "en": "いらいら (iraira) — to get irritated; to get annoyed; to be on the edge"
+  },
+  {
+   "id": "s-n3-l68-v39",
+   "word": "n3-l68-v39",
+   "q": "りょこうがたのしみで（　）する。",
+   "choices": [
+    "わくわく",
+    "まひる",
+    "ぐっすり",
+    "いつのまにか"
+   ],
+   "answer": 0,
+   "en": "わくわく (wakuwaku) — to be excited; to be nervous; to be thrilled"
+  },
+  {
+   "id": "s-n3-l68-v40",
+   "word": "n3-l68-v40",
+   "q": "むねが（　）する。",
+   "choices": [
+    "ドキドキ",
+    "にちじょう",
+    "さくばん",
+    "バタバタ"
+   ],
+   "answer": 0,
+   "en": "ドキドキ (dokidoki) — thump-thump; bang-bang; pit-a-pat"
+  },
+  {
+   "id": "s-n3-l68-v41",
+   "word": "n3-l68-v41",
+   "q": "しずかなへやで（　）。",
+   "choices": [
+    "おちつく",
+    "あたまをさげる",
+    "いわう",
+    "もる"
+   ],
+   "answer": 0,
+   "en": "おちつく (ochitsuku) — to calm down; to compose oneself; to regain presence of mind"
+  },
+  {
+   "id": "s-n3-l68-v42",
+   "word": "n3-l68-v42",
+   "q": "じかんがなくて（　）。",
+   "choices": [
+    "あせる",
+    "へらす",
+    "のべる",
+    "かれる"
+   ],
+   "answer": 0,
+   "en": "あせる (aseru) — to be in a hurry; to be impatient; to be anxious (to do)"
+  },
+  {
+   "id": "s-n3-l68-v43",
+   "word": "n3-l68-v43",
+   "q": "しょうらいに（　）。",
+   "choices": [
+    "なやむ",
+    "ゆめみる",
+    "みまもる",
+    "うしなう"
+   ],
+   "answer": 0,
+   "en": "なやむ (nayamu) — to be worried; to be troubled"
+  },
+  {
+   "id": "s-n3-l68-v44",
+   "word": "n3-l68-v44",
+   "q": "ゆめを（　）。",
+   "choices": [
+    "あきらめる",
+    "あずける",
+    "めざめる",
+    "こおる"
+   ],
+   "answer": 0,
+   "en": "あきらめる (akirameru) — to elucidate; to shed light on; to clarify"
+  },
+  {
+   "id": "s-n3-l68-v45",
+   "word": "n3-l68-v45",
+   "q": "しっぱいを（　）する。",
+   "choices": [
+    "こうかい",
+    "きゃく",
+    "とどけさき",
+    "ちゅうせん"
+   ],
+   "answer": 0,
+   "en": "こうかい (koukai) — regret; repentance; remorse"
+  },
+  {
+   "id": "s-n3-l68-v46",
+   "word": "n3-l68-v46",
+   "q": "こころが（　）。",
+   "choices": [
+    "やすらぐ",
+    "やりなおす",
+    "ひえる",
+    "きらう"
+   ],
+   "answer": 0,
+   "en": "やすらぐ (yasuragu) — to feel at ease"
+  },
+  {
+   "id": "s-n3-l68-v47",
+   "word": "n3-l68-v47",
+   "q": "わるぐちで（　）。",
+   "choices": [
+    "きずつく",
+    "とりつける",
+    "めざめる",
+    "つもる"
+   ],
+   "answer": 0,
+   "en": "きずつく (kizutsuku) — to be wounded; to get injured"
+  },
+  {
+   "id": "s-n3-l68-v48",
+   "word": "n3-l68-v48",
+   "q": "やさしく（　）。",
+   "choices": [
+    "ほほえむ",
+    "ひえる",
+    "あらわす",
+    "ゆるす"
+   ],
+   "answer": 0,
+   "en": "ほほえむ (hohoemu) — to smile"
+  },
+  {
+   "id": "s-n3-l68-v49",
+   "word": "n3-l68-v49",
+   "q": "まちがいに（　）。",
+   "choices": [
+    "きづく",
+    "えんじる",
+    "のべる",
+    "すませる"
+   ],
+   "answer": 0,
+   "en": "きづく (kizuku) — to notice; to realize; to realise"
+  },
+  {
+   "id": "s-n3-l68-v50",
+   "word": "n3-l68-v50",
+   "q": "（　）かれがくるとは。",
+   "choices": [
+    "まさか",
+    "きょうぎじょう",
+    "よぼう",
+    "みじたく"
+   ],
+   "answer": 0,
+   "en": "まさか (masaka) — by no means; never!; well, I never!"
+  },
+  {
+   "id": "s-n3-l68-v51",
+   "word": "n3-l68-v51",
+   "q": "りゆうはないが（　）さびしい。",
+   "choices": [
+    "なんとなく",
+    "ぴったり",
+    "さっさと",
+    "ふたたび"
+   ],
+   "answer": 0,
+   "en": "なんとなく (nantonaku) — somehow; for some reason (or other); without knowing why"
+  },
+  {
+   "id": "s-n3-l68-v52",
+   "word": "n3-l68-v52",
+   "q": "（　）ごうかくしたい。",
+   "choices": [
+    "どうしても",
+    "おたがい",
+    "よくねん",
+    "いよいよ"
+   ],
+   "answer": 0,
+   "en": "どうしても (doushitemo) — by all means; at any cost; no matter what"
+  },
+  {
+   "id": "s-n3-l68-v53",
+   "word": "n3-l68-v53",
+   "q": "おどろいて（　）さけんだ。",
+   "choices": [
+    "おもわず",
+    "よなか",
+    "いつのまにか",
+    "さらに"
+   ],
+   "answer": 0,
+   "en": "おもわず (omowazu) — unconsciously; involuntarily; instinctively"
+  },
+  {
+   "id": "s-n3-l68-v54",
+   "word": "n3-l68-v54",
+   "q": "（　）わすれていた。",
+   "choices": [
+    "すっかり",
+    "いつのまにか",
+    "ようやく",
+    "かこ"
+   ],
+   "answer": 0,
+   "en": "すっかり (sukkari) — all; completely; totally"
+  },
+  {
+   "id": "s-n3-l68-v55",
+   "word": "n3-l68-v55",
+   "q": "けんこうが（　）たいせつだ。",
+   "choices": [
+    "なにより",
+    "ようやく",
+    "わざわざ",
+    "このころ"
+   ],
+   "answer": 0,
+   "en": "なにより (naniyori) — above anything else; above all; more than anything"
+  },
+  {
+   "id": "s-n3-l68-v56",
+   "word": "n3-l68-v56",
+   "q": "きんちょうして（　）をかく。",
+   "choices": [
+    "ひやあせ",
+    "もくひょう",
+    "ざっししゃ",
+    "てつだい"
+   ],
+   "answer": 0,
+   "en": "ひやあせ (hiyaase) — cold sweat"
+  },
+  {
+   "id": "s-n3-l68-v57",
+   "word": "n3-l68-v57",
+   "q": "おとうとの（　）をする。",
+   "choices": [
+    "じまん",
+    "げんち",
+    "わがし",
+    "けってん"
+   ],
+   "answer": 0,
+   "en": "じまん (jiman) — pride (in one's achievements, possessions, etc.); self-praise; boast"
+  },
+  {
+   "id": "s-n3-l68-v58",
+   "word": "n3-l68-v58",
+   "q": "とうじつはあるきやすいくつでおこしください。こうじょうのなかでつかうぼうしとうわぎはこちらでかします。しゃしんはそとだけでお（　）します。",
+   "choices": [
+    "ねがい",
+    "にんげんかんけい",
+    "ながし",
+    "あくしゅ"
+   ],
+   "answer": 0,
+   "en": "Wear comfortable shoes. We lend hats and jackets inside. Photography is permitted outside only."
+  },
+  {
+   "id": "s-n3-l68-v59",
+   "word": "n3-l68-v59",
+   "q": "こどもが（　）する。",
+   "choices": [
+    "おおよろこび",
+    "じっか",
+    "せいとう",
+    "らんおう"
+   ],
+   "answer": 0,
+   "en": "おおよろこび (ooyorokobi) — great joy; delight; jubilation"
+  },
+  {
+   "id": "s-n3-l68-v60",
+   "word": "n3-l68-v60",
+   "q": "きょうしつから（　）がきこえる。",
+   "choices": [
+    "わらいごえ",
+    "しょうひりょう",
+    "ひきわけ",
+    "きっかけ"
+   ],
+   "answer": 0,
+   "en": "わらいごえ (waraigoe) — (sound of) laughter; laughing voice"
+  },
+  {
+   "id": "s-n3-l68-v61",
+   "word": "n3-l68-v61",
+   "q": "やる（　）がでない。",
+   "choices": [
+    "きりょく",
+    "とおまわり",
+    "しょうらいぞう",
+    "ぎょうむ"
+   ],
+   "answer": 0,
+   "en": "きりょく (kiryoku) — willpower; energy; vitality"
+  },
+  {
+   "id": "s-n3-l68-v62",
+   "word": "n3-l68-v62",
+   "q": "ははは（　）だ。",
+   "choices": [
+    "しんぱいしょう",
+    "ひみつ",
+    "とくい",
+    "ふよう"
+   ],
+   "answer": 0,
+   "en": "しんぱいしょう (shinpaishou) — nervous temperament; worrier's disposition"
+  },
+  {
+   "id": "s-n3-l68-v63",
+   "word": "n3-l68-v63",
+   "q": "だれかの（　）をかんじる。",
+   "choices": [
+    "けはい",
+    "あきち",
+    "ぜつめつ",
+    "おうだんほどう"
+   ],
+   "answer": 0,
+   "en": "けはい (kehai) — indication; sign; hint"
+  },
+  {
+   "id": "s-n3-l68-v64",
+   "word": "n3-l68-v64",
+   "q": "さいごまで（　）しない。",
+   "choices": [
+    "ゆだん",
+    "しつぎょう",
+    "ねむけ",
+    "りょひ"
+   ],
+   "answer": 0,
+   "en": "ゆだん (yudan) — negligence; carelessness; inattention"
+  },
+  {
+   "id": "s-n3-l68-v65",
+   "word": "n3-l68-v65",
+   "q": "ぶじだときいて（　）した。",
+   "choices": [
+    "ほっと",
+    "そつぎょうご",
+    "まもなく",
+    "すうねんご"
+   ],
+   "answer": 0,
+   "en": "ほっと (hotto) — with a feeling of relief; with a sigh of relief"
+  }
+ ]
+}

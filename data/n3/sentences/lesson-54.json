@@ -1,0 +1,955 @@
+{
+ "lesson": 54,
+ "about": "Original fill-in-the-blank sentences, one per word. choices[answer] is right; shuffle when shown.",
+ "questions": [
+  {
+   "id": "s-n3-l54-v1",
+   "word": "n3-l54-v1",
+   "q": "（　）のかかくをねふだにかく。",
+   "choices": [
+    "しょうひん",
+    "せいふ",
+    "うんてんし",
+    "にんしん"
+   ],
+   "answer": 0,
+   "en": "しょうひん (shouhin) — commodity; article of commerce; goods"
+  },
+  {
+   "id": "s-n3-l54-v2",
+   "word": "n3-l54-v2",
+   "q": "しょうひんの（　）をねふだにかく。",
+   "choices": [
+    "かかく",
+    "げいじゅつ",
+    "しろみ",
+    "せんしゅ"
+   ],
+   "answer": 0,
+   "en": "かかく (kakaku) — price; value; cost"
+  },
+  {
+   "id": "s-n3-l54-v3",
+   "word": "n3-l54-v3",
+   "q": "でんきのしようりょうにおうじて（　）がかわります。",
+   "choices": [
+    "りょうきん",
+    "まどぐち",
+    "まめ",
+    "しかく"
+   ],
+   "answer": 0,
+   "en": "The price varies according to how much electricity you use."
+  },
+  {
+   "id": "s-n3-l54-v4",
+   "word": "n3-l54-v4",
+   "q": "しょうひんのかかくを（　）にかく。",
+   "choices": [
+    "ねふだ",
+    "てんじょう",
+    "しつ",
+    "なかなおり"
+   ],
+   "answer": 0,
+   "en": "ねふだ (nefuda) — price tag; price label"
+  },
+  {
+   "id": "s-n3-l54-v5",
+   "word": "n3-l54-v5",
+   "q": "この（　）ならかえる。",
+   "choices": [
+    "かかくたい",
+    "がくもん",
+    "うりあげ",
+    "うんちん"
+   ],
+   "answer": 0,
+   "en": "かかくたい (kakakutai) — price range"
+  },
+  {
+   "id": "s-n3-l54-v6",
+   "word": "n3-l54-v6",
+   "q": "（　）のはんがくでかう。",
+   "choices": [
+    "ていか",
+    "がか",
+    "あんき",
+    "てんきょ"
+   ],
+   "answer": 0,
+   "en": "ていか (teika) — list price; regular price; established price"
+  },
+  {
+   "id": "s-n3-l54-v7",
+   "word": "n3-l54-v7",
+   "q": "ていかの（　）でかう。",
+   "choices": [
+    "はんがく",
+    "おどろき",
+    "こうすいかくりつ",
+    "てきしょく"
+   ],
+   "answer": 0,
+   "en": "はんがく (hangaku) — half the amount (of money); half price; half fare"
+  },
+  {
+   "id": "s-n3-l54-v8",
+   "word": "n3-l54-v8",
+   "q": "（　）をたのむ。",
+   "choices": [
+    "ねびき",
+    "きりょく",
+    "ふごうかく",
+    "ほうこくしょ"
+   ],
+   "answer": 0,
+   "en": "ねびき (nebiki) — price reduction; discount"
+  },
+  {
+   "id": "s-n3-l54-v9",
+   "word": "n3-l54-v9",
+   "q": "（　）のあんないがとどく。",
+   "choices": [
+    "セール",
+    "ばめん",
+    "ふんべつ",
+    "まちあわせ"
+   ],
+   "answer": 0,
+   "en": "セール (seeru) — sale"
+  },
+  {
+   "id": "s-n3-l54-v10",
+   "word": "n3-l54-v10",
+   "q": "（　）のこうこくをだす。",
+   "choices": [
+    "とくばい",
+    "なっとく",
+    "ちんぎん",
+    "しらせ"
+   ],
+   "answer": 0,
+   "en": "とくばい (tokubai) — special sale; bargain sale"
+  },
+  {
+   "id": "s-n3-l54-v11",
+   "word": "n3-l54-v11",
+   "q": "とくばいの（　）をだす。",
+   "choices": [
+    "こうこく",
+    "しよう",
+    "うんめい",
+    "ひとつがい"
+   ],
+   "answer": 0,
+   "en": "こうこく (koukoku) — advertisement; advertising"
+  },
+  {
+   "id": "s-n3-l54-v12",
+   "word": "n3-l54-v12",
+   "q": "みせの（　）をくばる。",
+   "choices": [
+    "ちらし",
+    "ひろう",
+    "さいしん",
+    "あい"
+   ],
+   "answer": 0,
+   "en": "ちらし (chirashi) — leaflet; flyer; handbill"
+  },
+  {
+   "id": "s-n3-l54-v13",
+   "word": "n3-l54-v13",
+   "q": "（　）がなくなりうりきれだ。",
+   "choices": [
+    "ざいこ",
+    "じぶんじしん",
+    "すまい",
+    "もくてきち"
+   ],
+   "answer": 0,
+   "en": "ざいこ (zaiko) — stock; inventory"
+  },
+  {
+   "id": "s-n3-l54-v14",
+   "word": "n3-l54-v14",
+   "q": "ざいこがなくなり（　）だ。",
+   "choices": [
+    "うりきれ",
+    "うみべ",
+    "ちょうしょ",
+    "ちゅうしゃ"
+   ],
+   "answer": 0,
+   "en": "うりきれ (urikire) — sold-out"
+  },
+  {
+   "id": "s-n3-l54-v15",
+   "word": "n3-l54-v15",
+   "q": "（　）でにゅうかをまつ。",
+   "choices": [
+    "しなぎれ",
+    "ていきけん",
+    "よか",
+    "せんたくし"
+   ],
+   "answer": 0,
+   "en": "しなぎれ (shinagire) — out of stock; sold out"
+  },
+  {
+   "id": "s-n3-l54-v16",
+   "word": "n3-l54-v16",
+   "q": "（　）せずにみせをでた。",
+   "choices": [
+    "ちゅうもん",
+    "ようき",
+    "かみぶくろ",
+    "しょうねん"
+   ],
+   "answer": 0,
+   "en": "We left the restaurant without ordering."
+  },
+  {
+   "id": "s-n3-l54-v17",
+   "word": "n3-l54-v17",
+   "q": "（　）してへんきんをうける。",
+   "choices": [
+    "へんぴん",
+    "かんせい",
+    "うみべ",
+    "ひとつがい"
+   ],
+   "answer": 0,
+   "en": "へんぴん (henpin) — returned goods; returning purchased goods"
+  },
+  {
+   "id": "s-n3-l54-v18",
+   "word": "n3-l54-v18",
+   "q": "へんぴんして（　）をうける。",
+   "choices": [
+    "へんきん",
+    "いよく",
+    "ひがい",
+    "かんこうち"
+   ],
+   "answer": 0,
+   "en": "へんきん (henkin) — refund; repayment; reimbursement"
+  },
+  {
+   "id": "s-n3-l54-v19",
+   "word": "n3-l54-v19",
+   "q": "（　）こみではいたつする。",
+   "choices": [
+    "そうりょう",
+    "しりあい",
+    "せっとく",
+    "きしょう"
+   ],
+   "answer": 0,
+   "en": "そうりょう (souryou) — postage; carriage; shipping charge"
+  },
+  {
+   "id": "s-n3-l54-v20",
+   "word": "n3-l54-v20",
+   "q": "そうりょうこみで（　）する。",
+   "choices": [
+    "はいたつ",
+    "じつりょく",
+    "ほうめん",
+    "けんしゅう"
+   ],
+   "answer": 0,
+   "en": "はいたつ (haitatsu) — delivery"
+  },
+  {
+   "id": "s-n3-l54-v21",
+   "word": "n3-l54-v21",
+   "q": "（　）まえにとどけさきをかくにんする。",
+   "choices": [
+    "はっそう",
+    "かんせい",
+    "やりかた",
+    "りょこうがいしゃ"
+   ],
+   "answer": 0,
+   "en": "はっそう (hassou) — sending; forwarding; shipping"
+  },
+  {
+   "id": "s-n3-l54-v22",
+   "word": "n3-l54-v22",
+   "q": "りれきしょはすでに（　）ました。とうじつはがくせいしょうをおもちください。せいせきひょうはさいようがきまったほうだけごじつていしゅつしてください。",
+   "choices": [
+    "うけとり",
+    "ざっししゃ",
+    "えらびかた",
+    "さつえい"
+   ],
+   "answer": 0,
+   "en": "We received your résumé. Bring your student ID. Only successful applicants submit transcripts later."
+  },
+  {
+   "id": "s-n3-l54-v23",
+   "word": "n3-l54-v23",
+   "q": "はっそうまえに（　）をかくにんする。",
+   "choices": [
+    "とどけさき",
+    "めんせつかん",
+    "けっせき",
+    "きぼうしゃ"
+   ],
+   "answer": 0,
+   "en": "とどけさき (todokesaki) — destination (of a letter, parcel, etc.); receiver's address; consignee"
+  },
+  {
+   "id": "s-n3-l54-v24",
+   "word": "n3-l54-v24",
+   "q": "（　）のなまえをかく。",
+   "choices": [
+    "うけとりにん",
+    "しゃっきん",
+    "きせい",
+    "かんしん"
+   ],
+   "answer": 0,
+   "en": "うけとりにん (uketorinin) — recipient (e.g. of mail); addressee; payee"
+  },
+  {
+   "id": "s-n3-l54-v25",
+   "word": "n3-l54-v25",
+   "q": "りょこうのさんかひにはちゅうしょくだいがふくまれています。バスにはむりょうでのれますが、しゅうごうばしょまでのこうつうひはかくじでお（　）ください。はくぶつかんのにゅうじょうりょうはかいがふたんします。",
+   "choices": [
+    "しはらい",
+    "ほうどうきかん",
+    "アレルギー",
+    "わがし"
+   ],
+   "answer": 0,
+   "en": "Lunch, bus and museum entry are covered. Pay for your journey to the meeting point yourself."
+  },
+  {
+   "id": "s-n3-l54-v26",
+   "word": "n3-l54-v26",
+   "q": "（　）でこぜにをだす。",
+   "choices": [
+    "かいけい",
+    "てんぼう",
+    "はつでんしょ",
+    "おうぼ"
+   ],
+   "answer": 0,
+   "en": "かいけい (kaikei) — accounting; finance; account"
+  },
+  {
+   "id": "s-n3-l54-v27",
+   "word": "n3-l54-v27",
+   "q": "かいけいで（　）をだす。",
+   "choices": [
+    "こぜに",
+    "しゅうりだい",
+    "しんらい",
+    "しゅだん"
+   ],
+   "answer": 0,
+   "en": "こぜに (kozeni) — small change; pocket change; coins"
+  },
+  {
+   "id": "s-n3-l54-v28",
+   "word": "n3-l54-v28",
+   "q": "つめたいままでおくるばあいはいちこにつき300えんついか。（　）80センチいかのにもつにかぎります。",
+   "choices": [
+    "ごうけい",
+    "けんじょうご",
+    "しょうねん",
+    "こどもじだい"
+   ],
+   "answer": 0,
+   "en": "Chilled delivery costs ¥300 extra per parcel and is only available for totals up to 80 cm."
+  },
+  {
+   "id": "s-n3-l54-v29",
+   "word": "n3-l54-v29",
+   "q": "（　）をもらう。",
+   "choices": [
+    "レシート",
+    "うまれ",
+    "サイト",
+    "じっし"
+   ],
+   "answer": 0,
+   "en": "レシート (reshiito) — receipt; cash-register slip"
+  },
+  {
+   "id": "s-n3-l54-v30",
+   "word": "n3-l54-v30",
+   "q": "りょうきんを（　）する。",
+   "choices": [
+    "せいきゅう",
+    "まけ",
+    "パート",
+    "ふんべつ"
+   ],
+   "answer": 0,
+   "en": "せいきゅう (seikyuu) — claim; demand; charge"
+  },
+  {
+   "id": "s-n3-l54-v31",
+   "word": "n3-l54-v31",
+   "q": "くにに（　）をはらう。",
+   "choices": [
+    "ぜいきん",
+    "おおゆき",
+    "あいず",
+    "レジぶくろ"
+   ],
+   "answer": 0,
+   "en": "ぜいきん (zeikin) — tax; duty"
+  },
+  {
+   "id": "s-n3-l54-v32",
+   "word": "n3-l54-v32",
+   "q": "（　）こみのねだんだ。",
+   "choices": [
+    "しょうひぜい",
+    "れいぎ",
+    "きおん",
+    "やせい"
+   ],
+   "answer": 0,
+   "en": "しょうひぜい (shouhizei) — consumption tax (incl. sales tax, VAT, excise duty, etc.)"
+  },
+  {
+   "id": "s-n3-l54-v33",
+   "word": "n3-l54-v33",
+   "q": "ちゅうしゃじょうは（　）だ。",
+   "choices": [
+    "ゆうりょう",
+    "さいよう",
+    "かもく",
+    "はなびたいかい"
+   ],
+   "answer": 0,
+   "en": "ゆうりょう (yuuryou) — fee-charging; paid; not free"
+  },
+  {
+   "id": "s-n3-l54-v34",
+   "word": "n3-l54-v34",
+   "q": "（　）がきまらないことにははじめられない。",
+   "choices": [
+    "よさん",
+    "こそだて",
+    "ばあい",
+    "ねあがり"
+   ],
+   "answer": 0,
+   "en": "We can't start until the budget is set."
+  },
+  {
+   "id": "s-n3-l54-v35",
+   "word": "n3-l54-v35",
+   "q": "にこかうと（　）だ。",
+   "choices": [
+    "おとく",
+    "ていねい",
+    "かんけつ",
+    "ふよう"
+   ],
+   "answer": 0,
+   "en": "おとく (otoku) — good-value; economical; advantageous (price, deal, etc.)"
+  },
+  {
+   "id": "s-n3-l54-v36",
+   "word": "n3-l54-v36",
+   "q": "（　）をやめてせつやくする。",
+   "choices": [
+    "むだづかい",
+    "けいじばん",
+    "とりひき",
+    "おおどおり"
+   ],
+   "answer": 0,
+   "en": "むだづかい (mudazukai) — waste (of money, time, etc.); squandering; frittering away"
+  },
+  {
+   "id": "s-n3-l54-v37",
+   "word": "n3-l54-v37",
+   "q": "むだづかいをやめて（　）する。",
+   "choices": [
+    "せつやく",
+    "ちゅうしゃ",
+    "ひふ",
+    "しよう"
+   ],
+   "answer": 0,
+   "en": "せつやく (setsuyaku) — saving (e.g. time, money, resources); economising; economizing"
+  },
+  {
+   "id": "s-n3-l54-v38",
+   "word": "n3-l54-v38",
+   "q": "まいつき（　）をもらう。",
+   "choices": [
+    "こづかい",
+    "しょくぎょう",
+    "こし",
+    "きげん"
+   ],
+   "answer": 0,
+   "en": "こづかい (kozukai) — pocket money; spending money; pin money"
+  },
+  {
+   "id": "s-n3-l54-v39",
+   "word": "n3-l54-v39",
+   "q": "（　）をじさんする。",
+   "choices": [
+    "かいものぶくろ",
+    "へんか",
+    "せんざい",
+    "じちかい"
+   ],
+   "answer": 0,
+   "en": "かいものぶくろ (kaimonobukuro) — shopping bag"
+  },
+  {
+   "id": "s-n3-l54-v40",
+   "word": "n3-l54-v40",
+   "q": "あたらしい（　）をひらく。",
+   "choices": [
+    "てんぽ",
+    "じょうし",
+    "おみやげ",
+    "とち"
+   ],
+   "answer": 0,
+   "en": "てんぽ (tenpo) — shop; store; establishment"
+  },
+  {
+   "id": "s-n3-l54-v41",
+   "word": "n3-l54-v41",
+   "q": "（　）のみせにはいる。",
+   "choices": [
+    "しょうてんがい",
+    "かおり",
+    "けいき",
+    "ぎじゅつ"
+   ],
+   "answer": 0,
+   "en": "しょうてんがい (shoutengai) — shopping district; shopping street; downtown"
+  },
+  {
+   "id": "s-n3-l54-v42",
+   "word": "n3-l54-v42",
+   "q": "（　）にたいしてていねいにはなす。",
+   "choices": [
+    "きゃく",
+    "さか",
+    "ようき",
+    "じょうしき"
+   ],
+   "answer": 0,
+   "en": "I speak politely to customers."
+  },
+  {
+   "id": "s-n3-l54-v43",
+   "word": "n3-l54-v43",
+   "q": "（　）のきぼうをきく。",
+   "choices": [
+    "こきゃく",
+    "つきあい",
+    "よふかし",
+    "しょくりょう"
+   ],
+   "answer": 0,
+   "en": "こきゃく (kokyaku) — customer; client; patron"
+  },
+  {
+   "id": "s-n3-l54-v44",
+   "word": "n3-l54-v44",
+   "q": "（　）さえつかいかたをしらない。",
+   "choices": [
+    "てんいん",
+    "あつさ",
+    "ホーム",
+    "ちんもく"
+   ],
+   "answer": 0,
+   "en": "Even the shop assistant doesn't know how to use it."
+  },
+  {
+   "id": "s-n3-l54-v45",
+   "word": "n3-l54-v45",
+   "q": "（　）でしはらう。",
+   "choices": [
+    "レジ",
+    "つもり",
+    "ひっしゅう",
+    "アドレス"
+   ],
+   "answer": 0,
+   "en": "レジ (reji) — (cash) register"
+  },
+  {
+   "id": "s-n3-l54-v46",
+   "word": "n3-l54-v46",
+   "q": "えがおで（　）する。",
+   "choices": [
+    "せっきゃく",
+    "どくしゃ",
+    "えいぞう",
+    "ブレーキ"
+   ],
+   "answer": 0,
+   "en": "せっきゃく (sekkyaku) — serving customers; looking after visitors; reception"
+  },
+  {
+   "id": "s-n3-l54-v47",
+   "word": "n3-l54-v47",
+   "q": "（　）にならんでじゅんばんをまつ。",
+   "choices": [
+    "ぎょうれつ",
+    "ダウンロード",
+    "ひろう",
+    "じょうしゃ"
+   ],
+   "answer": 0,
+   "en": "ぎょうれつ (gyouretsu) — line; queue; procession"
+  },
+  {
+   "id": "s-n3-l54-v48",
+   "word": "n3-l54-v48",
+   "q": "ぎょうれつにならんで（　）をまつ。",
+   "choices": [
+    "じゅんばん",
+    "えんき",
+    "しゃしょう",
+    "ふうしゅう"
+   ],
+   "answer": 0,
+   "en": "じゅんばん (junban) — order; turn"
+  },
+  {
+   "id": "s-n3-l54-v49",
+   "word": "n3-l54-v49",
+   "q": "ふくを（　）する。",
+   "choices": [
+    "しちゃく",
+    "さつえい",
+    "しゅうしょく",
+    "とどけで"
+   ],
+   "answer": 0,
+   "en": "しちゃく (shichaku) — trying on clothes"
+  },
+  {
+   "id": "s-n3-l54-v50",
+   "word": "n3-l54-v50",
+   "q": "せいひんの（　）をしらべる。",
+   "choices": [
+    "ひんしつ",
+    "みりょく",
+    "とくちょう",
+    "かどう"
+   ],
+   "answer": 0,
+   "en": "ひんしつ (hinshitsu) — quality (of a product or a service)"
+  },
+  {
+   "id": "s-n3-l54-v51",
+   "word": "n3-l54-v51",
+   "q": "これはほんものではなく（　）だ。",
+   "choices": [
+    "にせもの",
+    "ちょうかん",
+    "かいけん",
+    "きねん"
+   ],
+   "answer": 0,
+   "en": "にせもの (nisemono) — spurious article; forgery; counterfeit"
+  },
+  {
+   "id": "s-n3-l54-v52",
+   "word": "n3-l54-v52",
+   "q": "いまではまいかい、（　）をみせたあと、ふたりいちくみでてじゅんをせつめいしあってもらう。わたくしもそばでみみをかたむけ、つぎのじゅぎょうのためにメモをとっている。",
+   "choices": [
+    "みほん",
+    "ぎろん",
+    "ためいき",
+    "かんどう"
+   ],
+   "answer": 0,
+   "en": "Now pairs explain the steps to each other after my demonstration. I listen and take notes for the next lesson."
+  },
+  {
+   "id": "s-n3-l54-v53",
+   "word": "n3-l54-v53",
+   "q": "てんいんの（　）をきく。",
+   "choices": [
+    "おすすめ",
+    "しゅじゅつ",
+    "しんちょう",
+    "もじにゅうりょく"
+   ],
+   "answer": 0,
+   "en": "おすすめ (osusume) — recommendation; advice; suggestion"
+  },
+  {
+   "id": "s-n3-l54-v54",
+   "word": "n3-l54-v54",
+   "q": "いまの（　）をおう。",
+   "choices": [
+    "りゅうこう",
+    "あんき",
+    "ちかどう",
+    "ぶた"
+   ],
+   "answer": 0,
+   "en": "りゅうこう (ryuukou) — fashion; trend; vogue"
+  },
+  {
+   "id": "s-n3-l54-v55",
+   "word": "n3-l54-v55",
+   "q": "ぶっかがあがり（　）する。",
+   "choices": [
+    "ねあげ",
+    "そなえ",
+    "あくしゅ",
+    "みちじゅん"
+   ],
+   "answer": 0,
+   "en": "ねあげ (neage) — price increase; rise in price; wage increase"
+  },
+  {
+   "id": "s-n3-l54-v56",
+   "word": "n3-l54-v56",
+   "q": "やすくうるため（　）する。",
+   "choices": [
+    "ねさげ",
+    "きんりん",
+    "かず",
+    "ものおき"
+   ],
+   "answer": 0,
+   "en": "ねさげ (nesage) — price reduction; price cut; reduction in price"
+  },
+  {
+   "id": "s-n3-l54-v57",
+   "word": "n3-l54-v57",
+   "q": "ふたつのねだんを（　）。",
+   "choices": [
+    "くらべる",
+    "ためす",
+    "うしなう",
+    "もうしあげる"
+   ],
+   "answer": 0,
+   "en": "くらべる (kuraberu) — to compare; to make a comparison (between)"
+  },
+  {
+   "id": "s-n3-l54-v58",
+   "word": "n3-l54-v58",
+   "q": "あたらしいくつを（　）。",
+   "choices": [
+    "きにいる",
+    "おっしゃる",
+    "はなしあう",
+    "よみかえす"
+   ],
+   "answer": 0,
+   "en": "きにいる (kiniiru) — to like; to be pleased with; to be delighted with"
+  },
+  {
+   "id": "s-n3-l54-v59",
+   "word": "n3-l54-v59",
+   "q": "そのいろはきみに（　）。",
+   "choices": [
+    "にあう",
+    "まよう",
+    "はなしかける",
+    "えらばれる"
+   ],
+   "answer": 0,
+   "en": "にあう (niau) — to suit; to match; to become"
+  },
+  {
+   "id": "s-n3-l54-v60",
+   "word": "n3-l54-v60",
+   "q": "にんきでぜんぶ（　）。",
+   "choices": [
+    "うりきれる",
+    "ながれる",
+    "うつす",
+    "うなずく"
+   ],
+   "answer": 0,
+   "en": "うりきれる (urikireru) — to be sold out"
+  },
+  {
+   "id": "s-n3-l54-v61",
+   "word": "n3-l54-v61",
+   "q": "だいきんを（　）。",
+   "choices": [
+    "しはらう",
+    "おもいきる",
+    "あきらめる",
+    "のぞむ"
+   ],
+   "answer": 0,
+   "en": "しはらう (shiharau) — to pay"
+  },
+  {
+   "id": "s-n3-l54-v62",
+   "word": "n3-l54-v62",
+   "q": "にもつを（　）。",
+   "choices": [
+    "うけとる",
+    "ゆるす",
+    "たたむ",
+    "きずつく"
+   ],
+   "answer": 0,
+   "en": "うけとる (uketoru) — to receive; to get; to accept"
+  },
+  {
+   "id": "s-n3-l54-v63",
+   "word": "n3-l54-v63",
+   "q": "りょこうしゃむけにえきのちかくでにもつを（　）。",
+   "choices": [
+    "あずかる",
+    "うしなう",
+    "はなしかける",
+    "ちらかす"
+   ],
+   "answer": 0,
+   "en": "We store luggage near the station for travellers."
+  },
+  {
+   "id": "s-n3-l54-v64",
+   "word": "n3-l54-v64",
+   "q": "えきでにもつを（　）。",
+   "choices": [
+    "あずける",
+    "いわう",
+    "ながれる",
+    "あせる"
+   ],
+   "answer": 0,
+   "en": "あずける (azukeru) — to leave (in someone's keeping); to put (in someone's care); to place (in someone's custody)"
+  },
+  {
+   "id": "s-n3-l54-v65",
+   "word": "n3-l54-v65",
+   "q": "ちゅうもんを（　）。",
+   "choices": [
+    "とりけす",
+    "ゆれる",
+    "ゆるす",
+    "きざむ"
+   ],
+   "answer": 0,
+   "en": "とりけす (torikesu) — to cancel; to withdraw; to retract"
+  },
+  {
+   "id": "s-n3-l54-v66",
+   "word": "n3-l54-v66",
+   "q": "やすくかえて（　）をした。",
+   "choices": [
+    "とく",
+    "さいわい",
+    "こうへい",
+    "まんぞく"
+   ],
+   "answer": 0,
+   "en": "とく (toku) — profit; advantage; benefit"
+  },
+  {
+   "id": "s-n3-l54-v67",
+   "word": "n3-l54-v67",
+   "q": "うって（　）をした。",
+   "choices": [
+    "そん",
+    "はで",
+    "びょうどう",
+    "てきせつ"
+   ],
+   "answer": 0,
+   "en": "そん (son) — loss; damage; harm"
+  },
+  {
+   "id": "s-n3-l54-v68",
+   "word": "n3-l54-v68",
+   "q": "（　）のシールがつく。",
+   "choices": [
+    "おまけ",
+    "かんどう",
+    "まえうり",
+    "けいやく"
+   ],
+   "answer": 0,
+   "en": "おまけ (omake) — something thrown in (with a purchase); something extra; free gift"
+  },
+  {
+   "id": "s-n3-l54-v69",
+   "word": "n3-l54-v69",
+   "q": "ふりこみの（　）をはらう。",
+   "choices": [
+    "てすうりょう",
+    "スマホ",
+    "おおよろこび",
+    "うんどうじょう"
+   ],
+   "answer": 0,
+   "en": "てすうりょう (tesuuryou) — (handling) fee; charge (e.g. for a cancellation); commission"
+  },
+  {
+   "id": "s-n3-l54-v70",
+   "word": "n3-l54-v70",
+   "q": "いちねんの（　）がつく。",
+   "choices": [
+    "ほしょう",
+    "ひじょうよう",
+    "たんき",
+    "どうろ"
+   ],
+   "answer": 0,
+   "en": "ほしょう (hoshou) — guarantee; security; assurance"
+  },
+  {
+   "id": "s-n3-l54-v71",
+   "word": "n3-l54-v71",
+   "q": "（　）は9じから。17じまでにみなとへかえしてください。",
+   "choices": [
+    "かしだし",
+    "あてさき",
+    "ことわり",
+    "きにゅう"
+   ],
+   "answer": 0,
+   "en": "Hire starts at 9 a.m. Return to the harbour by 5 p.m."
+  },
+  {
+   "id": "s-n3-l54-v72",
+   "word": "n3-l54-v72",
+   "q": "ことしはさくひんをうるひとだけでなく、つくりかたをおしえるひともぼしゅうしています。おしえるひとには、ざいりょうをこちらでよういしますので、ひつようなものを（　）のときにかいてください。",
+   "choices": [
+    "もうしこみ",
+    "めやす",
+    "ひょうじょう",
+    "しゅっぱん"
+   ],
+   "answer": 0,
+   "en": "We welcome instructors as well as sellers. We provide instructors with materials. List what you need on the form."
+  },
+  {
+   "id": "s-n3-l54-v73",
+   "word": "n3-l54-v73",
+   "q": "さんぽの（　）にてがみをだした。",
+   "choices": [
+    "ついで",
+    "わざわざ",
+    "ようやく",
+    "いつまでも"
+   ],
+   "answer": 0,
+   "en": "I posted a letter while out for a walk."
+  }
+ ]
+}

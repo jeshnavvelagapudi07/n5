@@ -1,0 +1,67 @@
+n3-l53-v1|けんこうのため（　）をかえる。|しょくせいかつ|ねふだ|ひてい|てんこう|しょくせいかつ (shokuseikatsu) — eating habits; diet; dietary pattern
+n3-l53-v2|やさいは（　）がほうふだ。|えいよう|じめん|えんそう|もうしょ|えいよう (eiyou) — nutrition; nourishment
+n3-l53-v3|こんだてを（　）にそうだんする。|えいようし|せんきょ|がくねん|ちゅうせん|えいようし (eiyoushi) — dietitian; (licensed) nutritionist
+n3-l53-v4|れいとう（　）をかう。|しょくひん|きしょう|つうこう|そんちょう|しょくひん (shokuhin) — food; food products; foodstuffs
+n3-l53-v5|りょうりにひつような（　）をそろえる。|しょくざい|そうしん|せいしゃいん|くうせき|しょくざい (shokuzai) — foodstuff; ingredient
+n3-l53-v6|はたけで（　）をそだてる。|こむぎ|のうりょく|おくがい|くやくしょ|こむぎ (komugi) — wheat
+n3-l53-v7|（　）をつかってパンをやく。|こむぎこ|ほうこう|じょうしょう|ほうめん|こむぎこ (komugiko) — wheat flour
+n3-l53-v8|（　）をみそしるにいれる。|とうふ|めやす|しょうきょ|うちあわせ|とうふ (toufu) — tofu; bean curd; beancurd
+n3-l53-v9|（　）をいちばんみずにつける。|まめ|かんしん|ぜいきん|じゅうでん|まめ (mame) — legume (esp. edible legumes or their seeds, e.g. beans, peas, pulses); bean; pea
+n3-l53-v10|（　）からとうふをつくる。|だいず|けっしょう|ぎょうしゅ|しばい|だいず (daizu) — soya bean (Glycine max); soybean; soy
+n3-l53-v11|（　）をあらってたく。|なまごめ|さつえい|つうがく|げんば|なまごめ (namagome) — uncooked rice
+n3-l53-v12|ちゃわんに（　）がのこる。|こめつぶ|たび|しつぎょう|かんしん|こめつぶ (kometsubu) — grain of rice
+n3-l53-v13|たまごをわって（　）をとりだす。|らんおう|もよう|ぎょうじ|むし|らんおう (ran'ou) — egg yolk
+n3-l53-v14|たまごの（　）をあわだてる。|しろみ|しょうがい|ししゅつ|いのち|しろみ (shiromi) — egg white
+n3-l53-v15|さかなやかいなどの（　）をかう。|ぎょかいるい|めじるし|かんしょう|じゅうでん|ぎょかいるい (gyokairui) — marine products; seafood; fish and shellfish
+n3-l53-v16|わかめは（　）のいっしゅだ。|かいそう|しつぎょう|じょうし|かたこり|かいそう (kaisou) — seaweed
+n3-l53-v17|（　）のからをむく。|えび|さくひん|しゃざい|とざん|えび (ebi) — prawn; shrimp; lobster
+n3-l53-v18|ぎゅうにくなどの（　）をひかえる。|にくるい|ひあたり|ひとりっこ|たんとうしゃ|にくるい (nikurui) — (kinds of) meat
+n3-l53-v19|もりで（　）をとる。|きのこ|ゆうせんせき|こくないせん|きほん|きのこ (kinoko) — mushroom
+n3-l53-v20|きの（　）がちちゅうにのびる。|ね|しょうこ|さいせい|ちょうじょ|ね (ne) — root (of a plant)
+n3-l53-v21|はたけに（　）をまく。|たね|いけんこうかん|きずな|きんむさき|たね (tane) — seed (e.g. of a plant); pip; kernel
+n3-l53-v22|のうじょうで（　）をかう。|ぶた|ていあん|こくさいこうりゅう|しつど|ぶた (buta) — pig (Sus scrofa domesticus)
+n3-l53-v23|（　）をすりおろす。|しょうが|しききん|つうきんじかん|ほうこく|しょうが (shouga) — ginger (Zingiber officinale)
+n3-l53-v24|すっぱい（　）をくわえる。|す|カーブ|こてん|めいさん|す (su) — vinegar
+n3-l53-v25|フライパンに（　）をひく。|あぶら|かいらんばん|かていよう|おまつり|あぶら (abura) — oil
+n3-l53-v26|（　）をきざむ。|にんにく|りょうきん|きょうどう|さか|にんにく (ninniku) — garlic (Allium sativum)
+n3-l53-v27|しおで（　）をする。|あじつけ|かさい|ほうめん|にゅうじょう|あじつけ (ajitsuke) — seasoning; flavour; flavor
+n3-l53-v28|はなの（　）をたのしむ。|かおり|げんしょう|キーボード|へんどう|かおり (kaori) — aroma; fragrance; scent
+n3-l53-v29|おちゃの（　）をいかす。|ふうみ|やくしょ|うんどうじょう|おすすめ|ふうみ (fuumi) — taste; flavor; flavour
+n3-l53-v30|レモンは（　）。|すっぱい|こころぼそい|うらやましい|おそろしい|すっぱい (suppai) — sour; acid
+n3-l53-v31|しおがおおくて（　）。|しおからい|なつかしい|うらやましい|かゆい|しおからい (shiokarai) — salty (taste); briny
+n3-l53-v32|けんこうのため（　）にする。|うすあじ|たいけん|きたい|けっか|うすあじ (usuaji) — light seasoning; mild flavour; bland taste
+n3-l53-v33|（　）なさかなをえらぶ。|しんせん|ゆたか|じゅうだい|ひっし|しんせん (shinsen) — fresh; new
+n3-l53-v34|Ｂ　どよう14じはつ　きの（　）えをしらべる　60ふん　ちゅうがくせいいじょう|なま|たんとうしゃ|じょうきょう|こうきょうしせつ|B. Saturday 2 p.m. Tree identification, 60 minutes, junior high and above.
+n3-l53-v35|にくを（　）してほぞんする。|れいとう|いずれ|じょうきゃく|あつまり|れいとう (reitou) — freezing; cold storage; refrigeration
+n3-l53-v36|じゅうふんごとにデータを（　）してください。|ほぞん|たいど|ふうけいが|ダウンロード|Please save your data every ten minutes.
+n3-l53-v37|ふくろの（　）をかくにんする。|しょうみきげん|しょうひしゃ|ちく|ながし|しょうみきげん (shoumikigen) — best-before date (on food); use-by date; expiry date
+n3-l53-v38|くだものの（　）をしぼる。|しる|かくさ|スーツケース|きんちょうかん|しる (shiru) — juice; sap
+n3-l53-v39|あさはごはんと（　）をたべる。|みそしる|げんしょう|いっしゅう|しゅうかく|みそしる (misoshiru) — miso soup
+n3-l53-v40|さんじに（　）をたべる。|おやつ|けっこんせいかつ|しんるい|まけ|おやつ (oyatsu) — between-meal snack
+n3-l53-v41|ごはんを（　）する。|おかわり|しょうらいせい|ちょうせい|ぞうきん|おかわり (okawari) — another helping; second helping; seconds
+n3-l53-v42|おとうとの（　）はカレーだ。|こうぶつ|せいさん|けんり|ないよう|こうぶつ (koubutsu) — favourite dish; favorite dish; favourite food
+n3-l53-v43|なつは（　）がおちる。|しょくよく|しゅっこく|たいじゅう|ぎょうかい|しょくよく (shokuyoku) — appetite (for food)
+n3-l53-v44|たべすぎて（　）だ。|まんぷく|しんちょう|ひろびろ|きろくてき|まんぷく (manpuku) — full stomach; filling one's stomach; eating one's fill
+n3-l53-v45|（　）でおなかがなる。|くうふく|こうてき|せいじょう|ふあん|くうふく (kuufuku) — empty stomach; hunger
+n3-l53-v46|いえでつくらず（　）する。|がいしょく|のらねこ|こうこく|ほこり|がいしょく (gaishoku) — eating out; dining out
+n3-l53-v47|しょくひをおさえるため（　）する。|じすい|かず|ひさいち|にんげんかんけい|じすい (jisui) — cooking for oneself; cooking one's own food; doing one's own cooking
+n3-l53-v48|（　）をみてりょうりする。|レシピ|さんちょう|にほんじん|えんげき|レシピ (reshipi) — recipe
+n3-l53-v49|ははの（　）のケーキだ。|てづくり|さくひん|ばあい|しょうきょ|てづくり (tezukuri) — handmade; handcrafted; homemade
+n3-l53-v50|（　）のうえでやさいをきる。|まないた|きょうふ|じゅんい|さんかしゃ|まないた (manaita) — chopping board; cutting board
+n3-l53-v51|（　）をつかわずにつくれる。|ほうちょう|せんたくし|たんしょ|しょうひりょう|You can make it without using a knife.
+n3-l53-v52|よわびにして（　）をみる。|ひかげん|えいきょう|ブレーキ|せんぱい|ひかげん (hikagen) — condition of fire; heat level; fire strength
+n3-l53-v53|すこしみずを（　）。|くわえる|おそれいる|まかせる|やりとげる|くわえる (kuwaeru) — to add; to add up; to sum up
+n3-l53-v54|やさいをこまかく（　）。|きざむ|ひっこす|ひろがる|やりなおす|きざむ (kizamu) — to mince; to cut fine; to chop up
+n3-l53-v55|りんごのかわを（　）。|むく|えんじる|いどむ|はげます|むく (muku) — to turn toward; to look (up, down, etc.)
+n3-l53-v56|じょうきでやさいを（　）。|むす|あたまをさげる|つなぐ|ききとる|むす (musu) — to steam (food, towel, etc.)
+n3-l53-v57|あぶらでてんぷらを（　）。|あげる|やりなおす|くださる|うりきれる|あげる (ageru) — to deep-fry; to make deep-fried food
+n3-l53-v58|やさいをあぶらでさっと（　）。|いためる|つとめる|あらわす|いたむ|いためる (itameru) — to fry; to saute; to stir-fry
+n3-l53-v59|おゆでたまごを（　）。|ゆでる|おとずれる|うたがう|あつかう|ゆでる (yuderu) — to boil (something in hot water)
+n3-l53-v60|あついおちゃを（　）。|さます|ぶつける|のばす|くずれる|さます (samasu) — to cool (e.g. from a high temperature to room temperature); to let cool
+n3-l53-v61|つめたいスープを（　）。|あたためる|しゃべる|のばす|くらべる|あたためる (atatameru) — to warm (up); to heat (up)
+n3-l53-v62|さらにりょうりを（　）。|もる|きずく|ふせぐ|めざめる|もる (moru) — to serve (in a bowl, on a plate, etc.); to dish out; to dish up
+n3-l53-v63|ゆっくりりょうりを（　）。|あじわう|くりかえす|うけつける|やりなおす|あじわう (ajiwau) — to taste; to savor; to savour
+n3-l53-v64|ひがつよいとパンが（　）。|こげる|はく|ちかづく|ふせぐ|こげる (kogeru) — to burn; to scorch; to char
+n3-l53-v65|（　）でおもさをはかる。|はかり|おわび|りょひ|しゅうしょくさき|はかり (hakari) — scales; weighing machine
+n3-l53-v66|（　）だけあじみする。|ひとくち|ひょうじ|まえうり|しつう|ひとくち (hitokuchi) — mouthful; morsel; bite
+n3-l53-v67|きのうの（　）をたべる。|のこりもの|たいおう|しょうぼうしょ|にゅうこく|のこりもの (nokorimono) — leftovers (esp. food); remnants

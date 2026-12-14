@@ -1,0 +1,67 @@
+n3-l58-v1|ちいきの（　）におうじたたいさくがひつようだ。|きこう|でんせつ|べんりさ|しょっき|We need measures suited to the local climate.
+n3-l58-v2|（　）があっかする。|てんこう|みうち|デジタル|ようき|てんこう (tenkou) — weather
+n3-l58-v3|（　）におうじてれいぼうのつよさをかえる。|きおん|ほぞん|ぶんたん|がいしゅつ|We adjust the air conditioning to suit the temperature.
+n3-l58-v4|（　）がたかくてむしあつい。|しつど|ははおや|みこみ|ひきわけ|しつど (shitsudo) — humidity
+n3-l58-v5|てんき（　）によると、ごごからゆきがふるそうだ。|よほう|へんぴん|じじょ|こっかい|According to the weather forecast, it'll snow from the afternoon.
+n3-l58-v6|（　）ははちじゅうパーセントだ。|こうすいかくりつ|とうあん|でんごん|バイク|こうすいかくりつ (kousuikakuritsu) — chance of precipitation; chance of rain
+n3-l58-v7|それいらい、（　）たひにも、ときどきおくのでぐちからかえるようにしている。|はれ|ひっしゃ|りょうきん|ルール|Since then I sometimes leave by the back exit even in fine weather.
+n3-l58-v8|（　）でかわがぞうすいする。|おおあめ|ふうけい|ほうそうきょく|うけとり|おおあめ (ooame) — heavy rain; torrential rainfall; downpour
+n3-l58-v9|しゅうちゅう（　）でみちがみずにしずむ。|ごうう|プロジェクト|にってい|といあわせ|ごうう (gouu) — torrential rain; heavy rain; cloudburst
+n3-l58-v10|（　）ならひろばでおどります。つよいあめのばあい、おどりはちゅうししますが、たいいくかんのしゃしんてんはよていとおりです。|こさめ|くじ|きにゅう|ちゅうりんじょう|Dancing goes ahead in light rain. Heavy rain cancels dancing but the gym photo show continues.
+n3-l58-v11|（　）ででんしゃがとまる。|おおゆき|きぼう|ひろう|みじたく|おおゆき (ooyuki) — heavy snow; heavy snowfall
+n3-l58-v12|はるからなつにかけて（　）がおおい。|きり|ほうこく|せなか|せいふ|Fog is common from spring into summer.
+n3-l58-v13|（　）できがたおれる。|あらし|えんりょ|きゅうしょく|めんせつ|あらし (arashi) — storm; tempest
+n3-l58-v14|（　）はあめがつづく。|つゆ|あいず|そくど|みんしゅく|つゆ (tsuyu) — (East Asian) rainy season (in Japan, usu. from early June to mid-July)
+n3-l58-v15|（　）のうみでおよぐ。|まなつ|ごぶさた|こうはい|たび|まなつ (manatsu) — middle of summer; height of summer; midsummer
+n3-l58-v16|（　）できおんがよんじゅうどになった。|もうしょ|だいひょうさく|よそおい|じょうけん|もうしょ (mousho) — heat wave; fierce heat
+n3-l58-v17|（　）にゆきがふる。|まふゆ|せいふく|みそしる|つきあい|まふゆ (mafuyu) — midwinter; dead of winter
+n3-l58-v18|ふゆの（　）にたえる。|さむさ|パート|おんりょう|トンネル|さむさ (samusa) — coldness
+n3-l58-v19|なつの（　）がつづく。|あつさ|れいがい|めんせつ|おせん|あつさ (atsusa) — heat (of the weather); hotness
+n3-l58-v20|くうきが（　）する。|かんそう|ちょしゃ|つうしん|けっか|かんそう (kansou) — dryness; aridity; drying (e.g. clothes)
+n3-l58-v21|（　）のきこうにおうじたたいさくがひつようだ。|ちいき|ぎむ|ゆだん|ひとくち|We need measures suited to the local climate.
+n3-l58-v22|きたの（　）はゆきがおおい。|ちほう|かんきょう|ちきゅうおんだんか|たいおう|ちほう (chihou) — district; region; area
+n3-l58-v23|（　）がかわってけむりがながれる。|かざむき|ひとりっこ|はやおき|だいひょうさく|かざむき (kazamuki) — wind direction
+n3-l58-v24|つよい（　）をさける。|ひざし|こし|ひょうか|きごう|ひざし (hizashi) — sunlight; rays of the Sun
+n3-l58-v25|あめのあとに（　）がでる。|にじ|むね|おどろき|わかれ|にじ (niji) — rainbow
+n3-l58-v26|きたからひがしにかけて（　）がひろがった。|くも|ゆうじょう|こうがい|ていしゅつ|Clouds spread from the north to the east.
+n3-l58-v27|はるは（　）がとぶ。|かふん|たいほ|だんボール|いきかた|かふん (kafun) — pollen
+n3-l58-v28|みずがこおりに（　）。|こおる|きらう|なさる|たとえる|こおる (kooru) — to freeze; to become frozen; to freeze over
+n3-l58-v29|ゆきがやねに（　）。|つもる|ほほえむ|むす|ねがう|つもる (tsumoru) — to pile up; to accumulate
+n3-l58-v30|こおりがみずに（　）。|とける|もうしでる|えらばれる|もりあがる|とける (tokeru) — to melt; to liquefy; to soften (e.g. through heat)
+n3-l58-v31|ふゆのあさはてが（　）。|ひえる|あらわす|いためる|のこす|ひえる (hieru) — to grow cold; to get chilly; to cool down
+n3-l58-v32|ひでへやが（　）。|あたたまる|のばす|りゃくす|ことわる|あたたまる (atatamaru) — to warm oneself; to sun oneself; to warm up
+n3-l58-v33|あめが（　）。|ふりだす|くるしむ|めをさます|まにあわせる|ふりだす (furidasu) — to begin to rain; to begin to snow
+n3-l58-v34|じしんなどの（　）にそなえる。|さいがい|えいようし|じどう|ぼうはん|さいがい (saigai) — calamity; disaster; misfortune
+n3-l58-v35|たいふうは（　）のひとつだ。|しぜんさいがい|こきゅう|く|せいかつひ|しぜんさいがい (shizensaigai) — natural disaster
+n3-l58-v36|かわがあふれて（　）になる。|こうずい|みとおし|うんちん|もり|こうずい (kouzui) — flood; flooding
+n3-l58-v37|（　）でいえがもえる。|かさい|やくざいし|しゅうへん|あいず|かさい (kasai) — conflagration; fire
+n3-l58-v38|まちのひろばにじゅうきゃくのいすをおくことになった。しのたんとうしゃがさいしょにかんがえたのは、かわのけしきをたのしめるように、ぜんぶおなじむきにならべて（　）にこていすることだった。|じめん|しょうこ|しんぱいごと|せいちょう|The city planned ten chairs in the square, all fixed facing the river for the view.
+n3-l58-v39|じしんは（　）さんだった。|しんど|しちょうしゃ|きょうぎじょう|ごがく|しんど (shindo) — seismic intensity
+n3-l58-v40|となりでこうじがはじまり、いえが（　）はじめた。|ゆれ|しょうひりょう|クラブ|スマートフォン|Work started next door and the house began shaking.
+n3-l58-v41|たいふうの（　）がおおきい。|ひがい|しげんごみ|こうじちゅう|けんぶつにん|ひがい (higai) — (suffering) damage; injury; harm
+n3-l58-v42|（　）にみずをおくる。|ひさいち|していせき|しょくひん|セール|ひさいち (hisaichi) — stricken area; disaster-stricken area; affected area
+n3-l58-v43|がっこうをちゅうしんに（　）のれんしゅうをした。|ひなん|ちょうないかい|ほうき|てんぽ|The evacuation drill centred on the school.
+n3-l58-v44|たいいくかんが（　）になる。|ひなんじょ|ひざ|ホームページ|ちんたい|ひなんじょ (hinanjo) — shelter; safe shelter; evacuation shelter
+n3-l58-v45|（　）にかんするほんをかりた。|ぼうさい|しょくよく|いちりゅう|みらいぞう|I borrowed a book on disaster prevention.
+n3-l58-v46|おおあめの（　）がでる。|けいほう|かいし|わらい|きんにく|けいほう (keihou) — warning; alarm; alert
+n3-l58-v47|こいきりの（　）がでる。|ちゅういほう|ゆうしょうしゃ|おせん|けいき|ちゅういほう (chuuihou) — advisory
+n3-l58-v48|（　）ででんきがきえる。|ていでん|じんせい|せつでん|さいよう|ていでん (teiden) — power outage; power failure; power cut
+n3-l58-v49|（　）でみずがでない。|だんすい|せいど|ほどう|せんきょ|だんすい (dansui) — suspension of water supply; water outage
+n3-l58-v50|（　）のみずをよういする。|ひじょうよう|しんゆう|とうろく|そうたい|ひじょうよう (hijouyou) — for emergency use
+n3-l58-v51|（　）のれんらくをうける。|きんきゅう|こくさいてき|あらた|ひっし|きんきゅう (kinkyuu) — urgency; emergency
+n3-l58-v52|やまで（　）をまつ。|きゅうじょ|ぎだい|ファン|きょうぎ|きゅうじょ (kyuujo) — relief; aid; rescue
+n3-l58-v53|ちいきのきこうにおうじた（　）がひつようだ。|たいさく|かたみち|きょうじゅ|あい|We need measures suited to the local climate.
+n3-l58-v54|じしんへの（　）をする。|そなえ|うんきゅう|りか|ざせき|そなえ (sonae) — preparation; provision; arrangements
+n3-l58-v55|しょうぼうの（　）にさんかする。|くんれん|まえうり|ちじょう|しんりん|くんれん (kunren) — training; drill; practice
+n3-l58-v56|がっこうで（　）をする。|ひなんくんれん|ごらく|せいど|しぼう|ひなんくんれん (hinankunren) — disaster drill
+n3-l58-v57|みっかぶんの（　）をたくわえる。|しょくりょう|じすい|ちんたい|いきもの|しょくりょう (shokuryou) — food
+n3-l58-v58|あんぜんな（　）をかくほする。|いんりょうすい|がしつ|ぶしょ|じなん|いんりょうすい (inryousui) — drinking water
+n3-l58-v59|かぞくの（　）をかく。|れんらくさき|とりくみ|ぶんかさい|ぎろん|れんらくさき (renrakusaki) — contact information (address, phone number, etc.)
+n3-l58-v60|じしんでたてものが（　）。|ゆれる|すすめる|たよる|なさる|ゆれる (yureru) — to shake; to sway; to rock
+n3-l58-v61|おおあめでやまが（　）。|くずれる|さそいあう|ととのえる|ふくめる|くずれる (kuzureru) — to collapse; to crumble
+n3-l58-v62|こうずいではしが（　）。|ながされる|あたためる|むく|さけぶ|ながされる (nagasareru) — to drift; to be carried away; to be swept away
+n3-l58-v63|たいふうに（　）。|そなえる|めをさます|くわえる|あたためる|そなえる (sonaeru) — to furnish with; to equip with; to provide
+n3-l58-v64|じしんが（　）。|おこる|かきなおす|みにつける|おくる|おこる (okoru) — to occur; to happen
+n3-l58-v65|はるが（　）とともに、ゆきがとけてきた。|ちかづく|まかせる|あらそう|ぶつける|As spring drew nearer, the snow began to melt.
+n3-l58-v66|あめがとても（　）。|はげしい|くやしい|うらやましい|むしあつい|はげしい (hageshii) — violent; furious; tempestuous
+n3-l58-v67|（　）せいとがわらいだした。|とつぜん|かんけつ|しんけん|ふよう|The pupils suddenly burst out laughing.

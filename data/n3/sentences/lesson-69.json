@@ -1,0 +1,903 @@
+{
+ "lesson": 69,
+ "about": "Original fill-in-the-blank sentences, one per word. choices[answer] is right; shuffle when shown.",
+ "questions": [
+  {
+   "id": "s-n3-l69-v1",
+   "word": "n3-l69-v1",
+   "q": "よんつの（　）からえらぶ。",
+   "choices": [
+    "せんたくし",
+    "けっせき",
+    "げいじゅつ",
+    "ぼうさい"
+   ],
+   "answer": 0,
+   "en": "せんたくし (sentakushi) — choices; alternatives; options"
+  },
+  {
+   "id": "s-n3-l69-v2",
+   "word": "n3-l69-v2",
+   "q": "さいごの（　）をする。",
+   "choices": [
+    "けってい",
+    "てんしょく",
+    "にづくり",
+    "おんだんか"
+   ],
+   "answer": 0,
+   "en": "けってい (kettei) — decision; determination"
+  },
+  {
+   "id": "s-n3-l69-v3",
+   "word": "n3-l69-v3",
+   "q": "かたい（　）をする。",
+   "choices": [
+    "けっしん",
+    "こうれいしゃ",
+    "しげん",
+    "なまり"
+   ],
+   "answer": 0,
+   "en": "けっしん (kesshin) — determination; resolution"
+  },
+  {
+   "id": "s-n3-l69-v4",
+   "word": "n3-l69-v4",
+   "q": "しっぱいも（　）する。",
+   "choices": [
+    "かくご",
+    "しょうこ",
+    "ひよう",
+    "しはらい"
+   ],
+   "answer": 0,
+   "en": "かくご (kakugo) — readiness; (mental) preparedness"
+  },
+  {
+   "id": "s-n3-l69-v5",
+   "word": "n3-l69-v5",
+   "q": "じぶんで（　）する。",
+   "choices": [
+    "はんだん",
+    "こうそくどうろ",
+    "アドレス",
+    "けんさく"
+   ],
+   "answer": 0,
+   "en": "はんだん (handan) — judgment; judgement; decision"
+  },
+  {
+   "id": "s-n3-l69-v6",
+   "word": "n3-l69-v6",
+   "q": "せいこうの（　）がある。",
+   "choices": [
+    "かのうせい",
+    "にゅうじょう",
+    "こむぎ",
+    "いちば"
+   ],
+   "answer": 0,
+   "en": "かのうせい (kanousei) — possibility; chance; likelihood"
+  },
+  {
+   "id": "s-n3-l69-v7",
+   "word": "n3-l69-v7",
+   "q": "もういちど（　）させてほしい。",
+   "choices": [
+    "ちょうせん",
+    "ぶしょ",
+    "じっし",
+    "そんけいご"
+   ],
+   "answer": 0,
+   "en": "I want another chance to try."
+  },
+  {
+   "id": "s-n3-l69-v8",
+   "word": "n3-l69-v8",
+   "q": "かんせいまでの（　）をきろくする。",
+   "choices": [
+    "かてい",
+    "せつでん",
+    "かんとく",
+    "おつかれさま"
+   ],
+   "answer": 0,
+   "en": "かてい (katei) — process; course; mechanism"
+  },
+  {
+   "id": "s-n3-l69-v9",
+   "word": "n3-l69-v9",
+   "q": "まつりを（　）にともだちができた。",
+   "choices": [
+    "きっかけ",
+    "ひろう",
+    "きこく",
+    "しょくよく"
+   ],
+   "answer": 0,
+   "en": "I made friends thanks to the festival."
+  },
+  {
+   "id": "s-n3-l69-v10",
+   "word": "n3-l69-v10",
+   "q": "（　）をだしてはなす。",
+   "choices": [
+    "ゆうき",
+    "ごらく",
+    "レジぶくろ",
+    "しゅうしゅう"
+   ],
+   "answer": 0,
+   "en": "ゆうき (yuuki) — courage; bravery; valour"
+  },
+  {
+   "id": "s-n3-l69-v11",
+   "word": "n3-l69-v11",
+   "q": "（　）とげんじつはちがう。",
+   "choices": [
+    "りそう",
+    "じゅんびうんどう",
+    "こうみんかん",
+    "こうりつ"
+   ],
+   "answer": 0,
+   "en": "りそう (risou) — ideal; ideals"
+  },
+  {
+   "id": "s-n3-l69-v12",
+   "word": "n3-l69-v12",
+   "q": "りそうと（　）はちがう。",
+   "choices": [
+    "げんじつ",
+    "ろうどうしゃ",
+    "うりきれ",
+    "まくら"
+   ],
+   "answer": 0,
+   "en": "げんじつ (genjitsu) — reality; actuality; hard fact"
+  },
+  {
+   "id": "s-n3-l69-v13",
+   "word": "n3-l69-v13",
+   "q": "（　）とけってんをくらべる。",
+   "choices": [
+    "りてん",
+    "いずれ",
+    "あつまり",
+    "けいき"
+   ],
+   "answer": 0,
+   "en": "りてん (riten) — advantage; point in favor; point in favour"
+  },
+  {
+   "id": "s-n3-l69-v14",
+   "word": "n3-l69-v14",
+   "q": "りてんと（　）をくらべる。",
+   "choices": [
+    "けってん",
+    "じどう",
+    "しゅっこく",
+    "ものおき"
+   ],
+   "answer": 0,
+   "en": "けってん (ketten) — fault; defect; flaw"
+  },
+  {
+   "id": "s-n3-l69-v15",
+   "word": "n3-l69-v15",
+   "q": "（　）にえらぶ。",
+   "choices": [
+    "じゆう",
+    "ねぶそく",
+    "めいわく",
+    "せいじょう"
+   ],
+   "answer": 0,
+   "en": "じゆう (jiyuu) — freedom; liberty"
+  },
+  {
+   "id": "s-n3-l69-v16",
+   "word": "n3-l69-v16",
+   "q": "まなぶ（　）がある。",
+   "choices": [
+    "いよく",
+    "ほうそうきょく",
+    "げんだい",
+    "ひび"
+   ],
+   "answer": 0,
+   "en": "いよく (iyoku) — will; desire; eagerness"
+  },
+  {
+   "id": "s-n3-l69-v17",
+   "word": "n3-l69-v17",
+   "q": "つめたいままでおくる（　）はいちこにつき300えんついか。ごうけい80センチいかのにもつにかぎります。",
+   "choices": [
+    "ばあい",
+    "きょうじゅ",
+    "ぶんたん",
+    "きねんひん"
+   ],
+   "answer": 0,
+   "en": "Chilled delivery costs ¥300 extra per parcel and is only available for totals up to 80 cm."
+  },
+  {
+   "id": "s-n3-l69-v18",
+   "word": "n3-l69-v18",
+   "q": "だいじな（　）でかつやくする。",
+   "choices": [
+    "ばめん",
+    "きぶん",
+    "あいじょう",
+    "ひしょち"
+   ],
+   "answer": 0,
+   "en": "ばめん (bamen) — scene; setting; place (where something happens)"
+  },
+  {
+   "id": "s-n3-l69-v19",
+   "word": "n3-l69-v19",
+   "q": "おんがくの（　）がある。",
+   "choices": [
+    "さいのう",
+    "ファン",
+    "もうしこみ",
+    "ゆだん"
+   ],
+   "answer": 0,
+   "en": "さいのう (sainou) — talent; ability"
+  },
+  {
+   "id": "s-n3-l69-v20",
+   "word": "n3-l69-v20",
+   "q": "（　）をしんじる。",
+   "choices": [
+    "じぶんじしん",
+    "ようき",
+    "まんいんでんしゃ",
+    "せっきゃく"
+   ],
+   "answer": 0,
+   "en": "じぶんじしん (jibunjishin) — oneself; myself"
+  },
+  {
+   "id": "s-n3-l69-v21",
+   "word": "n3-l69-v21",
+   "q": "ちょうせんする（　）がある。",
+   "choices": [
+    "かち",
+    "おやつ",
+    "ひっしゃ",
+    "はくぶつかん"
+   ],
+   "answer": 0,
+   "en": "かち (kachi) — value; worth; merit"
+  },
+  {
+   "id": "s-n3-l69-v22",
+   "word": "n3-l69-v22",
+   "q": "（　）にたちむかう。",
+   "choices": [
+    "こんなん",
+    "ふよう",
+    "きょうつう",
+    "ひろびろ"
+   ],
+   "answer": 0,
+   "en": "こんなん (konnan) — difficulty; hardship; trouble"
+  },
+  {
+   "id": "s-n3-l69-v23",
+   "word": "n3-l69-v23",
+   "q": "かこのしっぱいを（　）する。",
+   "choices": [
+    "はんせい",
+    "アプリ",
+    "ちほう",
+    "だんたい"
+   ],
+   "answer": 0,
+   "en": "はんせい (hansei) — reflection; reconsideration; introspection"
+  },
+  {
+   "id": "s-n3-l69-v24",
+   "word": "n3-l69-v24",
+   "q": "かがくが（　）する。",
+   "choices": [
+    "しんぽ",
+    "るすばんでんわ",
+    "じょうし",
+    "しゅうしょくかつどう"
+   ],
+   "answer": 0,
+   "en": "しんぽ (shinpo) — progress; advance; improvement"
+  },
+  {
+   "id": "s-n3-l69-v25",
+   "word": "n3-l69-v25",
+   "q": "おやから（　）する。",
+   "choices": [
+    "じりつ",
+    "てんしょく",
+    "たいざい",
+    "うんどうじょう"
+   ],
+   "answer": 0,
+   "en": "じりつ (jiritsu) — independence; self-reliance"
+  },
+  {
+   "id": "s-n3-l69-v26",
+   "word": "n3-l69-v26",
+   "q": "さんかに（　）だ。",
+   "choices": [
+    "しょうきょくてき",
+    "しょうじき",
+    "こうへい",
+    "ひんこん"
+   ],
+   "answer": 0,
+   "en": "しょうきょくてき (shoukyokuteki) — negative; passive; half-hearted"
+  },
+  {
+   "id": "s-n3-l69-v27",
+   "word": "n3-l69-v27",
+   "q": "（　）にはしる。",
+   "choices": [
+    "ひっし",
+    "とくい",
+    "ふこう",
+    "はで"
+   ],
+   "answer": 0,
+   "en": "ひっし (hisshi) — frantic; frenetic; desperate"
+  },
+  {
+   "id": "s-n3-l69-v28",
+   "word": "n3-l69-v28",
+   "q": "じつげんは（　）だ。",
+   "choices": [
+    "かのう",
+    "しょうじき",
+    "だいじ",
+    "びょうどう"
+   ],
+   "answer": 0,
+   "en": "かのう (kanou) — possible; potential; practicable"
+  },
+  {
+   "id": "s-n3-l69-v29",
+   "word": "n3-l69-v29",
+   "q": "いまは（　）だ。",
+   "choices": [
+    "ふかのう",
+    "とつぜん",
+    "ねぶそく",
+    "ていきてき"
+   ],
+   "answer": 0,
+   "en": "ふかのう (fukanou) — impossible"
+  },
+  {
+   "id": "s-n3-l69-v30",
+   "word": "n3-l69-v30",
+   "q": "（　）にとどける。",
+   "choices": [
+    "かくじつ",
+    "はで",
+    "てきせつ",
+    "ふこう"
+   ],
+   "answer": 0,
+   "en": "かくじつ (kakujitsu) — certain; sure; definite"
+  },
+  {
+   "id": "s-n3-l69-v31",
+   "word": "n3-l69-v31",
+   "q": "（　）なもんだいだ。",
+   "choices": [
+    "じゅうだい",
+    "せいけつ",
+    "かんけつ",
+    "ひろびろ"
+   ],
+   "answer": 0,
+   "en": "じゅうだい (juudai) — serious; important; significant"
+  },
+  {
+   "id": "s-n3-l69-v32",
+   "word": "n3-l69-v32",
+   "q": "（　）にえらぶ。",
+   "choices": [
+    "しんちょう",
+    "しょうじき",
+    "きろくてき",
+    "かび"
+   ],
+   "answer": 0,
+   "en": "しんちょう (shinchou) — careful; cautious; prudent"
+  },
+  {
+   "id": "s-n3-l69-v33",
+   "word": "n3-l69-v33",
+   "q": "しんきろくに（　）。",
+   "choices": [
+    "いどむ",
+    "あたためる",
+    "あたたまる",
+    "さそいあう"
+   ],
+   "answer": 0,
+   "en": "いどむ (idomu) — to challenge to (a fight, game, etc.); to throw down the gauntlet; to contend for"
+  },
+  {
+   "id": "s-n3-l69-v34",
+   "word": "n3-l69-v34",
+   "q": "こんなんを（　）。",
+   "choices": [
+    "のりこえる",
+    "にる",
+    "ゆめみる",
+    "たちよる"
+   ],
+   "answer": 0,
+   "en": "のりこえる (norikoeru) — to climb over; to get over; to cross (a mountain)"
+  },
+  {
+   "id": "s-n3-l69-v35",
+   "word": "n3-l69-v35",
+   "q": "ぜんりょくを（　）。",
+   "choices": [
+    "つくす",
+    "たたむ",
+    "すむ",
+    "ささえる"
+   ],
+   "answer": 0,
+   "en": "つくす (tsukusu) — to use up; to exhaust; to run out of"
+  },
+  {
+   "id": "s-n3-l69-v36",
+   "word": "n3-l69-v36",
+   "q": "さいごまできぼうを（　）ことなくすすんだ。",
+   "choices": [
+    "うしなう",
+    "ながれる",
+    "あらたまる",
+    "くるしむ"
+   ],
+   "answer": 0,
+   "en": "We went forward without losing hope until the end."
+  },
+  {
+   "id": "s-n3-l69-v37",
+   "word": "n3-l69-v37",
+   "q": "けいけんを（　）。",
+   "choices": [
+    "うる",
+    "ダウンロード",
+    "じたい",
+    "こきゅう"
+   ],
+   "answer": 0,
+   "en": "うる (uru) — to be able to ...; can ..."
+  },
+  {
+   "id": "s-n3-l69-v38",
+   "word": "n3-l69-v38",
+   "q": "あたらしいほうほうを（　）。",
+   "choices": [
+    "ためす",
+    "ひろげる",
+    "まかせる",
+    "おそわる"
+   ],
+   "answer": 0,
+   "en": "ためす (tamesu) — to try (out); to have a try (at); to test"
+  },
+  {
+   "id": "s-n3-l69-v39",
+   "word": "n3-l69-v39",
+   "q": "かいぜんに（　）。",
+   "choices": [
+    "つとめる",
+    "やとう",
+    "えがく",
+    "くらべる"
+   ],
+   "answer": 0,
+   "en": "つとめる (tsutomeru) — to endeavor (to do); to endeavour; to try hard"
+  },
+  {
+   "id": "s-n3-l69-v40",
+   "word": "n3-l69-v40",
+   "q": "さいしょから（　）。",
+   "choices": [
+    "やりなおす",
+    "きずつく",
+    "ながされる",
+    "なさる"
+   ],
+   "answer": 0,
+   "en": "やりなおす (yarinaosu) — to do over again; to redo; to start over"
+  },
+  {
+   "id": "s-n3-l69-v41",
+   "word": "n3-l69-v41",
+   "q": "（　）はやくきてください。",
+   "choices": [
+    "なるべく",
+    "なにより",
+    "あらためて",
+    "とうじつ"
+   ],
+   "answer": 0,
+   "en": "なるべく (narubeku) — as (much) as possible; as (much) as one can; wherever practicable"
+  },
+  {
+   "id": "s-n3-l69-v42",
+   "word": "n3-l69-v42",
+   "q": "（　）ひとりでも、たびにでたい。",
+   "choices": [
+    "たとえ",
+    "どりょく",
+    "かざむき",
+    "きにゅう"
+   ],
+   "answer": 0,
+   "en": "Even if I have to go alone, I want to take the trip."
+  },
+  {
+   "id": "s-n3-l69-v43",
+   "word": "n3-l69-v43",
+   "q": "（　）あめならちゅうしだ。",
+   "choices": [
+    "もしも",
+    "しだいに",
+    "さくばん",
+    "あいかわらず"
+   ],
+   "answer": 0,
+   "en": "もしも (moshimo) — if; in case; supposing"
+  },
+  {
+   "id": "s-n3-l69-v44",
+   "word": "n3-l69-v44",
+   "q": "（　）しごとをかえる。",
+   "choices": [
+    "おもいきって",
+    "とうじ",
+    "おもわず",
+    "あっというまに"
+   ],
+   "answer": 0,
+   "en": "おもいきって (omoikitte) — resolutely; boldly; decisively"
+  },
+  {
+   "id": "s-n3-l69-v45",
+   "word": "n3-l69-v45",
+   "q": "どりょくして（　）せいこうした。",
+   "choices": [
+    "ついに",
+    "めったに",
+    "しっかり",
+    "まよなか"
+   ],
+   "answer": 0,
+   "en": "ついに (tsuini) — finally; in the end; at last"
+  },
+  {
+   "id": "s-n3-l69-v46",
+   "word": "n3-l69-v46",
+   "q": "ながいたびのあと（　）ついた。",
+   "choices": [
+    "ようやく",
+    "まえもって",
+    "およそ",
+    "ついで"
+   ],
+   "answer": 0,
+   "en": "ようやく (youyaku) — finally; at last"
+  },
+  {
+   "id": "s-n3-l69-v47",
+   "word": "n3-l69-v47",
+   "q": "まっていたひが（　）きた。",
+   "choices": [
+    "とうとう",
+    "まひる",
+    "そろそろ",
+    "わくわく"
+   ],
+   "answer": 0,
+   "en": "とうとう (toutou) — finally; at last; in the end"
+  },
+  {
+   "id": "s-n3-l69-v48",
+   "word": "n3-l69-v48",
+   "q": "（　）にんきがでる。",
+   "choices": [
+    "ますます",
+    "さくばん",
+    "そろそろ",
+    "なにより"
+   ],
+   "answer": 0,
+   "en": "ますます (masumasu) — increasingly; more and more"
+  },
+  {
+   "id": "s-n3-l69-v49",
+   "word": "n3-l69-v49",
+   "q": "（　）ほんばんだ。",
+   "choices": [
+    "いよいよ",
+    "いつまでも",
+    "たえず",
+    "さきほど"
+   ],
+   "answer": 0,
+   "en": "いよいよ (iyoiyo) — more and more; all the more; increasingly"
+  },
+  {
+   "id": "s-n3-l69-v50",
+   "word": "n3-l69-v50",
+   "q": "しっぱいしても（　）する。",
+   "choices": [
+    "さいちょうせん",
+    "ふだん",
+    "かいけん",
+    "しつど"
+   ],
+   "answer": 0,
+   "en": "さいちょうせん (saichousen) — retry; another try; another go"
+  },
+  {
+   "id": "s-n3-l69-v51",
+   "word": "n3-l69-v51",
+   "q": "つよい（　）をしめす。",
+   "choices": [
+    "けつい",
+    "なつまつり",
+    "とうあん",
+    "きげん"
+   ],
+   "answer": 0,
+   "en": "けつい (ketsui) — decision; determination; resolution"
+  },
+  {
+   "id": "s-n3-l69-v52",
+   "word": "n3-l69-v52",
+   "q": "（　）にかんがえる。",
+   "choices": [
+    "まえむき",
+    "しんせん",
+    "ふけいき",
+    "ひろびろ"
+   ],
+   "answer": 0,
+   "en": "まえむき (maemuki) — front-facing"
+  },
+  {
+   "id": "s-n3-l69-v53",
+   "word": "n3-l69-v53",
+   "q": "もんだいの（　）をさがす。",
+   "choices": [
+    "かいけつさく",
+    "たいじょう",
+    "しょうしか",
+    "ひょうばん"
+   ],
+   "answer": 0,
+   "en": "かいけつさく (kaiketsusaku) — solution; solution strategy"
+  },
+  {
+   "id": "s-n3-l69-v54",
+   "word": "n3-l69-v54",
+   "q": "（　）でしあいにでる。",
+   "choices": [
+    "じしんまんまん",
+    "くうふく",
+    "にがて",
+    "せっきょくてき"
+   ],
+   "answer": 0,
+   "en": "じしんまんまん (jishinmanman) — full of confidence; brimming with (self-)confidence; having great faith in oneself"
+  },
+  {
+   "id": "s-n3-l69-v55",
+   "word": "n3-l69-v55",
+   "q": "かれは（　）だ。",
+   "choices": [
+    "まけずぎらい",
+    "ゆたか",
+    "きんきゅう",
+    "かび"
+   ],
+   "answer": 0,
+   "en": "まけずぎらい (makezugirai) — hating to lose; unyielding; unbending"
+  },
+  {
+   "id": "s-n3-l69-v56",
+   "word": "n3-l69-v56",
+   "q": "むかしの（　）をはなす。",
+   "choices": [
+    "しっぱいだん",
+    "でんわばんごう",
+    "おくがい",
+    "きゅうよ"
+   ],
+   "answer": 0,
+   "en": "しっぱいだん (shippaidan) — failure story; horror story"
+  },
+  {
+   "id": "s-n3-l69-v57",
+   "word": "n3-l69-v57",
+   "q": "あたらしい（　）があらわれる。",
+   "choices": [
+    "ちょうせんしゃ",
+    "ちこく",
+    "よほう",
+    "せいかつひ"
+   ],
+   "answer": 0,
+   "en": "ちょうせんしゃ (chousensha) — challenger"
+  },
+  {
+   "id": "s-n3-l69-v58",
+   "word": "n3-l69-v58",
+   "q": "どりょくの（　）がでる。",
+   "choices": [
+    "せいか",
+    "たいさく",
+    "しんせき",
+    "せいちょうき"
+   ],
+   "answer": 0,
+   "en": "せいか (seika) — (good) result; outcome; fruits (of one's labors)"
+  },
+  {
+   "id": "s-n3-l69-v59",
+   "word": "n3-l69-v59",
+   "q": "しごとの（　）をならう。",
+   "choices": [
+    "やりかた",
+    "す",
+    "もうしこみ",
+    "こんちゅう"
+   ],
+   "answer": 0,
+   "en": "やりかた (yarikata) — way (of doing); manner; method"
+  },
+  {
+   "id": "s-n3-l69-v60",
+   "word": "n3-l69-v60",
+   "q": "じぶんの（　）をかんがえる。",
+   "choices": [
+    "いきかた",
+    "こきゅう",
+    "つうきんじかん",
+    "もうふ"
+   ],
+   "answer": 0,
+   "en": "いきかた (ikikata) — way of life; how to live"
+  },
+  {
+   "id": "s-n3-l69-v61",
+   "word": "n3-l69-v61",
+   "q": "さむさに（　）。",
+   "choices": [
+    "たえる",
+    "おいこす",
+    "むす",
+    "はげます"
+   ],
+   "answer": 0,
+   "en": "たえる (taeru) — to bear; to stand; to endure"
+  },
+  {
+   "id": "s-n3-l69-v62",
+   "word": "n3-l69-v62",
+   "q": "さいごまで（　）。",
+   "choices": [
+    "やりとげる",
+    "なのる",
+    "うつる",
+    "うけとる"
+   ],
+   "answer": 0,
+   "en": "やりとげる (yaritogeru) — to accomplish; to finish; to carry through"
+  },
+  {
+   "id": "s-n3-l69-v63",
+   "word": "n3-l69-v63",
+   "q": "ほんの（　）をまなぶ。",
+   "choices": [
+    "えらびかた",
+    "シーツ",
+    "でんせつ",
+    "ひさいち"
+   ],
+   "answer": 0,
+   "en": "えらびかた (erabikata) — choice"
+  },
+  {
+   "id": "s-n3-l69-v64",
+   "word": "n3-l69-v64",
+   "q": "じぶんのちからでゆめを（　）してみせます。",
+   "choices": [
+    "じつげん",
+    "かんせん",
+    "たいちょう",
+    "じゅうでんき"
+   ],
+   "answer": 0,
+   "en": "I'll make my dream come true through my own efforts."
+  },
+  {
+   "id": "s-n3-l69-v65",
+   "word": "n3-l69-v65",
+   "q": "（　）でちょうせんする。",
+   "choices": [
+    "ほんき",
+    "てきせつ",
+    "くうふく",
+    "いっぱんてき"
+   ],
+   "answer": 0,
+   "en": "ほんき (honki) — seriousness; earnestness; sincerity"
+  },
+  {
+   "id": "s-n3-l69-v66",
+   "word": "n3-l69-v66",
+   "q": "まよったすえに（　）。",
+   "choices": [
+    "おもいきる",
+    "みにつける",
+    "みまもる",
+    "さそいあう"
+   ],
+   "answer": 0,
+   "en": "おもいきる (omoikiru) — to give up (all thoughts of); to abandon; to despair of"
+  },
+  {
+   "id": "s-n3-l69-v67",
+   "word": "n3-l69-v67",
+   "q": "じぶんの（　）をかえる。",
+   "choices": [
+    "うんめい",
+    "いずれ",
+    "しょうきょ",
+    "めんせつかん"
+   ],
+   "answer": 0,
+   "en": "うんめい (unmei) — fate; destiny; lot"
+  },
+  {
+   "id": "s-n3-l69-v68",
+   "word": "n3-l69-v68",
+   "q": "かこを（　）。",
+   "choices": [
+    "くやむ",
+    "ねがう",
+    "つく",
+    "いらっしゃる"
+   ],
+   "answer": 0,
+   "en": "くやむ (kuyamu) — to mourn; to lament"
+  },
+  {
+   "id": "s-n3-l69-v69",
+   "word": "n3-l69-v69",
+   "q": "ほうほうを（　）する。",
+   "choices": [
+    "しあん",
+    "がめん",
+    "でんごん",
+    "がいしょく"
+   ],
+   "answer": 0,
+   "en": "しあん (shian) — careful thought; consideration; deliberation"
+  }
+ ]
+}

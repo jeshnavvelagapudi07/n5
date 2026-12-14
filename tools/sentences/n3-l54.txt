@@ -1,0 +1,73 @@
+n3-l54-v1|（　）のかかくをねふだにかく。|しょうひん|せいふ|うんてんし|にんしん|しょうひん (shouhin) — commodity; article of commerce; goods
+n3-l54-v2|しょうひんの（　）をねふだにかく。|かかく|げいじゅつ|しろみ|せんしゅ|かかく (kakaku) — price; value; cost
+n3-l54-v3|でんきのしようりょうにおうじて（　）がかわります。|りょうきん|まどぐち|まめ|しかく|The price varies according to how much electricity you use.
+n3-l54-v4|しょうひんのかかくを（　）にかく。|ねふだ|てんじょう|しつ|なかなおり|ねふだ (nefuda) — price tag; price label
+n3-l54-v5|この（　）ならかえる。|かかくたい|がくもん|うりあげ|うんちん|かかくたい (kakakutai) — price range
+n3-l54-v6|（　）のはんがくでかう。|ていか|がか|あんき|てんきょ|ていか (teika) — list price; regular price; established price
+n3-l54-v7|ていかの（　）でかう。|はんがく|おどろき|こうすいかくりつ|てきしょく|はんがく (hangaku) — half the amount (of money); half price; half fare
+n3-l54-v8|（　）をたのむ。|ねびき|きりょく|ふごうかく|ほうこくしょ|ねびき (nebiki) — price reduction; discount
+n3-l54-v9|（　）のあんないがとどく。|セール|ばめん|ふんべつ|まちあわせ|セール (seeru) — sale
+n3-l54-v10|（　）のこうこくをだす。|とくばい|なっとく|ちんぎん|しらせ|とくばい (tokubai) — special sale; bargain sale
+n3-l54-v11|とくばいの（　）をだす。|こうこく|しよう|うんめい|ひとつがい|こうこく (koukoku) — advertisement; advertising
+n3-l54-v12|みせの（　）をくばる。|ちらし|ひろう|さいしん|あい|ちらし (chirashi) — leaflet; flyer; handbill
+n3-l54-v13|（　）がなくなりうりきれだ。|ざいこ|じぶんじしん|すまい|もくてきち|ざいこ (zaiko) — stock; inventory
+n3-l54-v14|ざいこがなくなり（　）だ。|うりきれ|うみべ|ちょうしょ|ちゅうしゃ|うりきれ (urikire) — sold-out
+n3-l54-v15|（　）でにゅうかをまつ。|しなぎれ|ていきけん|よか|せんたくし|しなぎれ (shinagire) — out of stock; sold out
+n3-l54-v16|（　）せずにみせをでた。|ちゅうもん|ようき|かみぶくろ|しょうねん|We left the restaurant without ordering.
+n3-l54-v17|（　）してへんきんをうける。|へんぴん|かんせい|うみべ|ひとつがい|へんぴん (henpin) — returned goods; returning purchased goods
+n3-l54-v18|へんぴんして（　）をうける。|へんきん|いよく|ひがい|かんこうち|へんきん (henkin) — refund; repayment; reimbursement
+n3-l54-v19|（　）こみではいたつする。|そうりょう|しりあい|せっとく|きしょう|そうりょう (souryou) — postage; carriage; shipping charge
+n3-l54-v20|そうりょうこみで（　）する。|はいたつ|じつりょく|ほうめん|けんしゅう|はいたつ (haitatsu) — delivery
+n3-l54-v21|（　）まえにとどけさきをかくにんする。|はっそう|かんせい|やりかた|りょこうがいしゃ|はっそう (hassou) — sending; forwarding; shipping
+n3-l54-v22|りれきしょはすでに（　）ました。とうじつはがくせいしょうをおもちください。せいせきひょうはさいようがきまったほうだけごじつていしゅつしてください。|うけとり|ざっししゃ|えらびかた|さつえい|We received your résumé. Bring your student ID. Only successful applicants submit transcripts later.
+n3-l54-v23|はっそうまえに（　）をかくにんする。|とどけさき|めんせつかん|けっせき|きぼうしゃ|とどけさき (todokesaki) — destination (of a letter, parcel, etc.); receiver's address; consignee
+n3-l54-v24|（　）のなまえをかく。|うけとりにん|しゃっきん|きせい|かんしん|うけとりにん (uketorinin) — recipient (e.g. of mail); addressee; payee
+n3-l54-v25|りょこうのさんかひにはちゅうしょくだいがふくまれています。バスにはむりょうでのれますが、しゅうごうばしょまでのこうつうひはかくじでお（　）ください。はくぶつかんのにゅうじょうりょうはかいがふたんします。|しはらい|ほうどうきかん|アレルギー|わがし|Lunch, bus and museum entry are covered. Pay for your journey to the meeting point yourself.
+n3-l54-v26|（　）でこぜにをだす。|かいけい|てんぼう|はつでんしょ|おうぼ|かいけい (kaikei) — accounting; finance; account
+n3-l54-v27|かいけいで（　）をだす。|こぜに|しゅうりだい|しんらい|しゅだん|こぜに (kozeni) — small change; pocket change; coins
+n3-l54-v28|つめたいままでおくるばあいはいちこにつき300えんついか。（　）80センチいかのにもつにかぎります。|ごうけい|けんじょうご|しょうねん|こどもじだい|Chilled delivery costs ¥300 extra per parcel and is only available for totals up to 80 cm.
+n3-l54-v29|（　）をもらう。|レシート|うまれ|サイト|じっし|レシート (reshiito) — receipt; cash-register slip
+n3-l54-v30|りょうきんを（　）する。|せいきゅう|まけ|パート|ふんべつ|せいきゅう (seikyuu) — claim; demand; charge
+n3-l54-v31|くにに（　）をはらう。|ぜいきん|おおゆき|あいず|レジぶくろ|ぜいきん (zeikin) — tax; duty
+n3-l54-v32|（　）こみのねだんだ。|しょうひぜい|れいぎ|きおん|やせい|しょうひぜい (shouhizei) — consumption tax (incl. sales tax, VAT, excise duty, etc.)
+n3-l54-v33|ちゅうしゃじょうは（　）だ。|ゆうりょう|さいよう|かもく|はなびたいかい|ゆうりょう (yuuryou) — fee-charging; paid; not free
+n3-l54-v34|（　）がきまらないことにははじめられない。|よさん|こそだて|ばあい|ねあがり|We can't start until the budget is set.
+n3-l54-v35|にこかうと（　）だ。|おとく|ていねい|かんけつ|ふよう|おとく (otoku) — good-value; economical; advantageous (price, deal, etc.)
+n3-l54-v36|（　）をやめてせつやくする。|むだづかい|けいじばん|とりひき|おおどおり|むだづかい (mudazukai) — waste (of money, time, etc.); squandering; frittering away
+n3-l54-v37|むだづかいをやめて（　）する。|せつやく|ちゅうしゃ|ひふ|しよう|せつやく (setsuyaku) — saving (e.g. time, money, resources); economising; economizing
+n3-l54-v38|まいつき（　）をもらう。|こづかい|しょくぎょう|こし|きげん|こづかい (kozukai) — pocket money; spending money; pin money
+n3-l54-v39|（　）をじさんする。|かいものぶくろ|へんか|せんざい|じちかい|かいものぶくろ (kaimonobukuro) — shopping bag
+n3-l54-v40|あたらしい（　）をひらく。|てんぽ|じょうし|おみやげ|とち|てんぽ (tenpo) — shop; store; establishment
+n3-l54-v41|（　）のみせにはいる。|しょうてんがい|かおり|けいき|ぎじゅつ|しょうてんがい (shoutengai) — shopping district; shopping street; downtown
+n3-l54-v42|（　）にたいしてていねいにはなす。|きゃく|さか|ようき|じょうしき|I speak politely to customers.
+n3-l54-v43|（　）のきぼうをきく。|こきゃく|つきあい|よふかし|しょくりょう|こきゃく (kokyaku) — customer; client; patron
+n3-l54-v44|（　）さえつかいかたをしらない。|てんいん|あつさ|ホーム|ちんもく|Even the shop assistant doesn't know how to use it.
+n3-l54-v45|（　）でしはらう。|レジ|つもり|ひっしゅう|アドレス|レジ (reji) — (cash) register
+n3-l54-v46|えがおで（　）する。|せっきゃく|どくしゃ|えいぞう|ブレーキ|せっきゃく (sekkyaku) — serving customers; looking after visitors; reception
+n3-l54-v47|（　）にならんでじゅんばんをまつ。|ぎょうれつ|ダウンロード|ひろう|じょうしゃ|ぎょうれつ (gyouretsu) — line; queue; procession
+n3-l54-v48|ぎょうれつにならんで（　）をまつ。|じゅんばん|えんき|しゃしょう|ふうしゅう|じゅんばん (junban) — order; turn
+n3-l54-v49|ふくを（　）する。|しちゃく|さつえい|しゅうしょく|とどけで|しちゃく (shichaku) — trying on clothes
+n3-l54-v50|せいひんの（　）をしらべる。|ひんしつ|みりょく|とくちょう|かどう|ひんしつ (hinshitsu) — quality (of a product or a service)
+n3-l54-v51|これはほんものではなく（　）だ。|にせもの|ちょうかん|かいけん|きねん|にせもの (nisemono) — spurious article; forgery; counterfeit
+n3-l54-v52|いまではまいかい、（　）をみせたあと、ふたりいちくみでてじゅんをせつめいしあってもらう。わたくしもそばでみみをかたむけ、つぎのじゅぎょうのためにメモをとっている。|みほん|ぎろん|ためいき|かんどう|Now pairs explain the steps to each other after my demonstration. I listen and take notes for the next lesson.
+n3-l54-v53|てんいんの（　）をきく。|おすすめ|しゅじゅつ|しんちょう|もじにゅうりょく|おすすめ (osusume) — recommendation; advice; suggestion
+n3-l54-v54|いまの（　）をおう。|りゅうこう|あんき|ちかどう|ぶた|りゅうこう (ryuukou) — fashion; trend; vogue
+n3-l54-v55|ぶっかがあがり（　）する。|ねあげ|そなえ|あくしゅ|みちじゅん|ねあげ (neage) — price increase; rise in price; wage increase
+n3-l54-v56|やすくうるため（　）する。|ねさげ|きんりん|かず|ものおき|ねさげ (nesage) — price reduction; price cut; reduction in price
+n3-l54-v57|ふたつのねだんを（　）。|くらべる|ためす|うしなう|もうしあげる|くらべる (kuraberu) — to compare; to make a comparison (between)
+n3-l54-v58|あたらしいくつを（　）。|きにいる|おっしゃる|はなしあう|よみかえす|きにいる (kiniiru) — to like; to be pleased with; to be delighted with
+n3-l54-v59|そのいろはきみに（　）。|にあう|まよう|はなしかける|えらばれる|にあう (niau) — to suit; to match; to become
+n3-l54-v60|にんきでぜんぶ（　）。|うりきれる|ながれる|うつす|うなずく|うりきれる (urikireru) — to be sold out
+n3-l54-v61|だいきんを（　）。|しはらう|おもいきる|あきらめる|のぞむ|しはらう (shiharau) — to pay
+n3-l54-v62|にもつを（　）。|うけとる|ゆるす|たたむ|きずつく|うけとる (uketoru) — to receive; to get; to accept
+n3-l54-v63|りょこうしゃむけにえきのちかくでにもつを（　）。|あずかる|うしなう|はなしかける|ちらかす|We store luggage near the station for travellers.
+n3-l54-v64|えきでにもつを（　）。|あずける|いわう|ながれる|あせる|あずける (azukeru) — to leave (in someone's keeping); to put (in someone's care); to place (in someone's custody)
+n3-l54-v65|ちゅうもんを（　）。|とりけす|ゆれる|ゆるす|きざむ|とりけす (torikesu) — to cancel; to withdraw; to retract
+n3-l54-v66|やすくかえて（　）をした。|とく|さいわい|こうへい|まんぞく|とく (toku) — profit; advantage; benefit
+n3-l54-v67|うって（　）をした。|そん|はで|びょうどう|てきせつ|そん (son) — loss; damage; harm
+n3-l54-v68|（　）のシールがつく。|おまけ|かんどう|まえうり|けいやく|おまけ (omake) — something thrown in (with a purchase); something extra; free gift
+n3-l54-v69|ふりこみの（　）をはらう。|てすうりょう|スマホ|おおよろこび|うんどうじょう|てすうりょう (tesuuryou) — (handling) fee; charge (e.g. for a cancellation); commission
+n3-l54-v70|いちねんの（　）がつく。|ほしょう|ひじょうよう|たんき|どうろ|ほしょう (hoshou) — guarantee; security; assurance
+n3-l54-v71|（　）は9じから。17じまでにみなとへかえしてください。|かしだし|あてさき|ことわり|きにゅう|Hire starts at 9 a.m. Return to the harbour by 5 p.m.
+n3-l54-v72|ことしはさくひんをうるひとだけでなく、つくりかたをおしえるひともぼしゅうしています。おしえるひとには、ざいりょうをこちらでよういしますので、ひつようなものを（　）のときにかいてください。|もうしこみ|めやす|ひょうじょう|しゅっぱん|We welcome instructors as well as sellers. We provide instructors with materials. List what you need on the form.
+n3-l54-v73|さんぽの（　）にてがみをだした。|ついで|わざわざ|ようやく|いつまでも|I posted a letter while out for a walk.

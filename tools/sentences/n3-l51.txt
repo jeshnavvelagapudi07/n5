@@ -1,0 +1,77 @@
+n3-l51-v1|（　）せいかつをみなおす。|にちじょう|おもいきって|わざわざ|とうじつ|にちじょう (nichijou) — everyday; daily; ordinary
+n3-l51-v2|いそがしい（　）をおくる。|ひび|ひとびと|ぜつめつ|てつづき|ひび (hibi) — daily; everyday
+n3-l51-v3|さんぽが（　）だ。|にっか|けはい|けつえき|こさめ|にっか (nikka) — daily routine; daily work; daily lesson
+n3-l51-v4|（　）してあさひをみる。|はやおき|しんせき|ちりょう|いっぱく|はやおき (hayaoki) — getting up early; early rising
+n3-l51-v5|（　）をととのえてでかける。|みじたく|さむけ|ひんしつ|めいわくこうい|みじたく (mijitaku) — dress; outfit; getup
+n3-l51-v6|ろくじに（　）する。|きしょう|かくご|すうじつ|ほけん|きしょう (kishou) — rising (from one's bed); getting up; getting out of bed
+n3-l51-v7|じゅうぶんな（　）をとる。|すいみん|おどろき|こっきょう|しょくひん|すいみん (suimin) — sleep
+n3-l51-v8|うみから（　）がのぼる。|あさひ|なかまいり|すうがく|にってい|あさひ (asahi) — morning sun
+n3-l51-v9|（　）してえいがをみる。|よふかし|おどろき|ざせき|しょくば|よふかし (yofukashi) — staying up late; sitting up late at night; keeping late hours
+n3-l51-v10|（　）であたまがいたい。|ねぶそく|しんぱいしょう|じゆう|じしんまんまん|ねぶそく (nebusoku) — lack of sleep; insufficient sleep
+n3-l51-v11|でんしゃでかいしゃに（　）する。|つうきん|けいゆ|かがいかつどう|けいひん|つうきん (tsuukin) — commuting to work
+n3-l51-v12|じてんしゃでがっこうに（　）する。|つうがく|よか|しゅっぱんしゃ|ふくそう|つうがく (tsuugaku) — commuting to school; school commute
+n3-l51-v13|えきの（　）をさける。|こんざつ|てんいん|じゃぐち|せいしゃいん|こんざつ (konzatsu) — congestion; crush; crowding
+n3-l51-v14|じかんに（　）がある。|よゆう|げしゃ|とうふ|あいじょう|よゆう (yoyuu) — surplus; margin; leeway
+n3-l51-v15|（　）のじかんはホテルによってちがう。|ちょうしょく|えがお|せんたくし|しゃしんか|Breakfast times vary from hotel to hotel.
+n3-l51-v16|りょこうのさんかひには（　）だいがふくまれています。バスにはむりょうでのれますが、しゅうごうばしょまでのこうつうひはかくじでおしはらいください。はくぶつかんのにゅうじょうりょうはかいがふたんします。|ちゅうしょく|まんせき|むだづかい|もくてきち|Lunch, bus and museum entry are covered. Pay for your journey to the meeting point yourself.
+n3-l51-v17|かぞくで（　）をとる。|ゆうしょく|ぶたい|もよおし|こうほ|ゆうしょく (yuushoku) — evening meal; dinner
+n3-l51-v18|（　）にくすりをのむ。|しょくご|ねんまつ|よていどおり|やく|しょくご (shokugo) — after a meal
+n3-l51-v19|きょうは（　）をしないことにします。|ひるね|じだい|もんく|ちょしゃ|I've decided to skip my nap today.
+n3-l51-v20|（　）にめがさめた。|よなか|ほっと|とちゅう|ちかぢか|よなか (yonaka) — middle of the night; dead of night
+n3-l51-v21|（　）はみせではたらく。|にっちゅう|そろそろ|ほっと|ぴったり|にっちゅう (nitchuu) — daytime; during the day
+n3-l51-v22|（　）はいえでやすむ。|きゅうじつ|れいとう|まんいんでんしゃ|ひてい|きゅうじつ (kyuujitsu) — holiday; day off
+n3-l51-v23|げつようはこくみんの（　）だ。|しゅくじつ|いけんこうかん|うかがい|あんないじょ|しゅくじつ (shukujitsu) — national holiday; public holiday
+n3-l51-v24|ごごさんじまでにみせでうけつけたにもつはそのひのうちにはっそうします。しゅうかぶんはすべて（　）はっそうです。|よくじつ|わざわざ|とちゅう|よていどおり|Parcels accepted in store by 3 p.m. leave the same day. All home collections leave the following day.
+n3-l51-v25|でんどうじてんしゃ　2じかんまで700えん／1か1,400えん　（　）までによやく|ぜんじつ|しっかり|そろそろ|ほっと|Electric bike. Up to two hours ¥700 or all day ¥1,400. Book by the previous day.
+n3-l51-v26|（　）のおんがくかいでくろいかさのわすれものがにぽんありました。もちてのいろがちがいます。こころあたりのあるかたはいろをおしらせください。かいかんでらいしゅうまつまでおあずかりします。|せんじつ|わくわく|ドキドキ|まことに|Two black umbrellas with different handles were left at the concert. Tell us the handle colour. We keep them until next weekend.
+n3-l51-v27|（　）ははやくかえらせていただきます。|ほんじつ|そろそろ|どうしても|よていどおり|With your permission I'll leave early today.
+n3-l51-v28|（　）はよくねむれなかった。|さくや|どうしても|おもわず|なるべく|さくや (sakuya) — last night; yesterday evening
+n3-l51-v29|（　）のゆうはんはさかなだった。|さくばん|まことに|よくねん|そつぎょうご|さくばん (sakuban) — last night
+n3-l51-v30|（　）にそらがあかるくなる。|あけがた|ねんまつ|なんとなく|いよいよ|あけがた (akegata) — dawn; daybreak
+n3-l51-v31|（　）ににしのそらがあかくなる。|ゆうぐれ|ね|しょうめい|やくわり|ゆうぐれ (yuugure) — evening; dusk; twilight
+n3-l51-v32|（　）にとけいがじゅうにじをうつ。|まよなか|よくねん|ねんまつ|しだいに|まよなか (mayonaka) — dead of night; midnight
+n3-l51-v33|（　）までざんぎょうする。|しんや|おたがい|おそらく|よくねん|しんや (shinya) — late at night
+n3-l51-v34|（　）のしはつにのる。|そうちょう|まえもって|いよいよ|うっかり|そうちょう (souchou) — early morning
+n3-l51-v35|（　）のたいようはたかい。|まひる|ついに|しだいに|よくねん|まひる (mahiru) — midday; broad daylight
+n3-l51-v36|（　）はあるいてかよう。|ふだん|しんぱいごと|すうかげつ|しんせい|ふだん (fudan) — usual; normal; everyday
+n3-l51-v37|（　）はここにかわがあった。|いぜん|しゃかいじん|しゅうしょくかつどう|せきにん|いぜん (izen) — before; prior to; ago
+n3-l51-v38|がくせいだった（　）をおもいだす。|とうじ|もっとも|わざわざ|いまのところ|とうじ (touji) — at that time; in those days
+n3-l51-v39|（　）きゅうにさむくなった。|ちかごろ|えんりょなく|いままで|いよいよ|ちかごろ (chikagoro) — lately; recently; nowadays
+n3-l51-v40|（　）よくねむれない。|このころ|うっかり|いよいよ|ふたたび|このころ (konokoro) — at the time; in those days; then
+n3-l51-v41|（　）でんわしたものです。|さきほど|つまり|およそ|よくねん|さきほど (sakihodo) — a short while ago; a moment ago; just now
+n3-l51-v42|（　）こうじちゅうです。|げんざい|うっかり|ふたたび|そつぎょうご|げんざい (genzai) — the present; present time; now
+n3-l51-v43|じどうでほぞんされるから、（　）ボタンをおさないですむ。|まいかい|ついで|なんとなく|うっかり|It saves automatically, so you don't need to press a button each time.
+n3-l51-v44|まてば（　）なれる。|そのうち|やく|よていどおり|どうやら|そのうち (sonouchi) — before very long; soon; someday
+n3-l51-v45|（　）、しはうごかせるいすをかい、ひろばのはしにいすのえをじゅうこえがいた。「かえるときはえのうえにもどして」とかいたちいさなかんばんもたてた。|けっきょく|おもいきって|なるべく|どうしても|The city bought movable chairs, painted ten chair outlines at the edge of the square and asked people to return them there.
+n3-l51-v46|（　）ねむっていた。|いつのまにか|いまのところ|しだいに|おもわず|いつのまにか (itsunomanika) — before one knows; before one becomes aware of; unnoticed
+n3-l51-v47|（　）りょこうしない。|めったに|ぴったり|とちゅう|よくねん|めったに (mettani) — rarely; seldom
+n3-l51-v48|かれは（　）ちこくする。|しょっちゅう|いまのところ|とうとう|いつまでも|しょっちゅう (shotchuu) — always; all the time; constantly
+n3-l51-v49|あめが（　）ふっている。|たえず|うっかり|しょうすう|とにかく|たえず (taezu) — constantly; always; continually
+n3-l51-v50|きょうも（　）おきる。|いつもどおり|いよいよ|どうしても|やく|いつもどおり (itsumodoori) — as always; as usual
+n3-l51-v51|（　）にけんさをうける。|ていきてき|まんぞく|だいじ|ふあん|ていきてき (teikiteki) — periodic; regular; routine
+n3-l51-v52|むかしと（　）げんきだ。|あいかわらず|やく|いままで|かこ|あいかわらず (aikawarazu) — as usual; as always; as before
+n3-l51-v53|おなじしっぱいを（　）。|くりかえす|かきなおす|えがく|つなぐ|くりかえす (kurikaesu) — to repeat; to do over again
+n3-l51-v54|あさのようじを（　）。|すませる|はなしあう|くわえる|おそわる|すませる (sumaseru) — to finish; to make an end of; to get through with
+n3-l51-v55|じどうでほぞんされるから、まいかいボタンをおさないで（　）。|すむ|ことわる|あじわう|くやむ|It saves automatically, so you don't need to press a button each time.
+n3-l51-v56|ふくそうを（　）。|ととのえる|ちらかる|つく|おうじる|ととのえる (totonoeru) — to put in order; to arrange; to tidy up
+n3-l51-v57|もしいちねん（　）としたら、なんをしますか？|やすめる|くやむ|もる|たえる|If you could take a year off, what would you do?
+n3-l51-v58|ねぼうして（　）。|あわてる|つくす|なのる|はれる|あわてる (awateru) — to become confused (disconcerted, disorganized, disorganised); to be flustered; to panic
+n3-l51-v59|とりのこえで（　）。|めざめる|よみかえす|かわかす|すすめる|めざめる (mezameru) — to wake up; to awake
+n3-l51-v60|あさろくじに（　）。|めをさます|きく|たちよる|ぶつける|めをさます (mewosamasu) — to wake up
+n3-l51-v61|ゲームに（　）だ。|むちゅう|とつぜん|にがて|くうふく|むちゅう (muchuu) — absorbed in; immersed in; crazy about
+n3-l51-v62|さいきんすこし（　）きみです。|つかれ|しょどう|しょくひん|ちんたい|I've been feeling a little tired lately.
+n3-l51-v63|（　）をがまんする。|ねむけ|やりとり|こうぎょう|しゅうでん|ねむけ (nemuke) — sleepiness; drowsiness
+n3-l51-v64|すこし（　）をとる。|きゅうそく|かんさつ|がいこくご|かいせつ|きゅうそく (kyuusoku) — rest; relief; relaxation
+n3-l51-v65|こむ（　）をさける。|じかんたい|しんせい|しゅうでん|こうはい|じかんたい (jikantai) — period of time; time slot
+n3-l51-v66|みずを（　）のむ。|たっぷり|けいかくてき|しんちょう|まけずぎらい|たっぷり (tappuri) — plentifully; amply; abundantly
+n3-l51-v67|（　）ひとりできた。|たった|まえもって|とちゅう|ついで|たった (tatta) — only; merely; but
+n3-l51-v68|おおくても（　）じゅうにんだ。|せいぜい|すっかり|とうとう|まえもって|せいぜい (seizei) — at the most; at best
+n3-l51-v69|（　）そらをながめる。|ぼんやり|ついで|いまのところ|ふたたび|ぼんやり (bonyari) — dimly; faintly; indistinctly
+n3-l51-v70|たのしいじかんは（　）すぎる。|あっというまに|かこ|さらに|いつまでも|あっというまに (attoiumani) — in an instant; in a flash; in the blink of an eye
+n3-l51-v71|（　）しごとをかたづける。|さっさと|まえもって|とうじつ|さらに|さっさと (sassato) — quickly; promptly; immediately
+n3-l51-v72|きゅうじつは（　）すごす。|のんびり|おもわず|なんとなく|とうとう|のんびり (nonbiri) — at leisure; in a relaxed manner; in a carefree manner
+n3-l51-v73|さくやは（　）ねむれた。|ぐっすり|さいしょ|とうじつ|おたがい|ぐっすり (gussuri) — soundly (sleeping); fast (asleep)
+n3-l51-v74|あさはじゅんびで（　）する。|バタバタ|いままで|およそ|とにかく|バタバタ (batabata) — flapping; rattling; fluttering
+n3-l51-v75|れっしゃが（　）とうちゃくする。|まもなく|さいしょ|ますます|わざわざ|まもなく (mamonaku) — soon; shortly; before long
+n3-l51-v76|ふゆがおわり（　）はるになる。|やがて|どうしても|ようやく|つまり|やがて (yagate) — before long; soon; shortly
+n3-l51-v77|かれは（　）かえった。|とっくに|なるべく|ねんのため|もしも|とっくに (tokkuni) — long ago; a long time ago; already

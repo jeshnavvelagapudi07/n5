@@ -1,0 +1,877 @@
+{
+ "lesson": 53,
+ "about": "Original fill-in-the-blank sentences, one per word. choices[answer] is right; shuffle when shown.",
+ "questions": [
+  {
+   "id": "s-n3-l53-v1",
+   "word": "n3-l53-v1",
+   "q": "けんこうのため（　）をかえる。",
+   "choices": [
+    "しょくせいかつ",
+    "ねふだ",
+    "ひてい",
+    "てんこう"
+   ],
+   "answer": 0,
+   "en": "しょくせいかつ (shokuseikatsu) — eating habits; diet; dietary pattern"
+  },
+  {
+   "id": "s-n3-l53-v2",
+   "word": "n3-l53-v2",
+   "q": "やさいは（　）がほうふだ。",
+   "choices": [
+    "えいよう",
+    "じめん",
+    "えんそう",
+    "もうしょ"
+   ],
+   "answer": 0,
+   "en": "えいよう (eiyou) — nutrition; nourishment"
+  },
+  {
+   "id": "s-n3-l53-v3",
+   "word": "n3-l53-v3",
+   "q": "こんだてを（　）にそうだんする。",
+   "choices": [
+    "えいようし",
+    "せんきょ",
+    "がくねん",
+    "ちゅうせん"
+   ],
+   "answer": 0,
+   "en": "えいようし (eiyoushi) — dietitian; (licensed) nutritionist"
+  },
+  {
+   "id": "s-n3-l53-v4",
+   "word": "n3-l53-v4",
+   "q": "れいとう（　）をかう。",
+   "choices": [
+    "しょくひん",
+    "きしょう",
+    "つうこう",
+    "そんちょう"
+   ],
+   "answer": 0,
+   "en": "しょくひん (shokuhin) — food; food products; foodstuffs"
+  },
+  {
+   "id": "s-n3-l53-v5",
+   "word": "n3-l53-v5",
+   "q": "りょうりにひつような（　）をそろえる。",
+   "choices": [
+    "しょくざい",
+    "そうしん",
+    "せいしゃいん",
+    "くうせき"
+   ],
+   "answer": 0,
+   "en": "しょくざい (shokuzai) — foodstuff; ingredient"
+  },
+  {
+   "id": "s-n3-l53-v6",
+   "word": "n3-l53-v6",
+   "q": "はたけで（　）をそだてる。",
+   "choices": [
+    "こむぎ",
+    "のうりょく",
+    "おくがい",
+    "くやくしょ"
+   ],
+   "answer": 0,
+   "en": "こむぎ (komugi) — wheat"
+  },
+  {
+   "id": "s-n3-l53-v7",
+   "word": "n3-l53-v7",
+   "q": "（　）をつかってパンをやく。",
+   "choices": [
+    "こむぎこ",
+    "ほうこう",
+    "じょうしょう",
+    "ほうめん"
+   ],
+   "answer": 0,
+   "en": "こむぎこ (komugiko) — wheat flour"
+  },
+  {
+   "id": "s-n3-l53-v8",
+   "word": "n3-l53-v8",
+   "q": "（　）をみそしるにいれる。",
+   "choices": [
+    "とうふ",
+    "めやす",
+    "しょうきょ",
+    "うちあわせ"
+   ],
+   "answer": 0,
+   "en": "とうふ (toufu) — tofu; bean curd; beancurd"
+  },
+  {
+   "id": "s-n3-l53-v9",
+   "word": "n3-l53-v9",
+   "q": "（　）をいちばんみずにつける。",
+   "choices": [
+    "まめ",
+    "かんしん",
+    "ぜいきん",
+    "じゅうでん"
+   ],
+   "answer": 0,
+   "en": "まめ (mame) — legume (esp. edible legumes or their seeds, e.g. beans, peas, pulses); bean; pea"
+  },
+  {
+   "id": "s-n3-l53-v10",
+   "word": "n3-l53-v10",
+   "q": "（　）からとうふをつくる。",
+   "choices": [
+    "だいず",
+    "けっしょう",
+    "ぎょうしゅ",
+    "しばい"
+   ],
+   "answer": 0,
+   "en": "だいず (daizu) — soya bean (Glycine max); soybean; soy"
+  },
+  {
+   "id": "s-n3-l53-v11",
+   "word": "n3-l53-v11",
+   "q": "（　）をあらってたく。",
+   "choices": [
+    "なまごめ",
+    "さつえい",
+    "つうがく",
+    "げんば"
+   ],
+   "answer": 0,
+   "en": "なまごめ (namagome) — uncooked rice"
+  },
+  {
+   "id": "s-n3-l53-v12",
+   "word": "n3-l53-v12",
+   "q": "ちゃわんに（　）がのこる。",
+   "choices": [
+    "こめつぶ",
+    "たび",
+    "しつぎょう",
+    "かんしん"
+   ],
+   "answer": 0,
+   "en": "こめつぶ (kometsubu) — grain of rice"
+  },
+  {
+   "id": "s-n3-l53-v13",
+   "word": "n3-l53-v13",
+   "q": "たまごをわって（　）をとりだす。",
+   "choices": [
+    "らんおう",
+    "もよう",
+    "ぎょうじ",
+    "むし"
+   ],
+   "answer": 0,
+   "en": "らんおう (ran'ou) — egg yolk"
+  },
+  {
+   "id": "s-n3-l53-v14",
+   "word": "n3-l53-v14",
+   "q": "たまごの（　）をあわだてる。",
+   "choices": [
+    "しろみ",
+    "しょうがい",
+    "ししゅつ",
+    "いのち"
+   ],
+   "answer": 0,
+   "en": "しろみ (shiromi) — egg white"
+  },
+  {
+   "id": "s-n3-l53-v15",
+   "word": "n3-l53-v15",
+   "q": "さかなやかいなどの（　）をかう。",
+   "choices": [
+    "ぎょかいるい",
+    "めじるし",
+    "かんしょう",
+    "じゅうでん"
+   ],
+   "answer": 0,
+   "en": "ぎょかいるい (gyokairui) — marine products; seafood; fish and shellfish"
+  },
+  {
+   "id": "s-n3-l53-v16",
+   "word": "n3-l53-v16",
+   "q": "わかめは（　）のいっしゅだ。",
+   "choices": [
+    "かいそう",
+    "しつぎょう",
+    "じょうし",
+    "かたこり"
+   ],
+   "answer": 0,
+   "en": "かいそう (kaisou) — seaweed"
+  },
+  {
+   "id": "s-n3-l53-v17",
+   "word": "n3-l53-v17",
+   "q": "（　）のからをむく。",
+   "choices": [
+    "えび",
+    "さくひん",
+    "しゃざい",
+    "とざん"
+   ],
+   "answer": 0,
+   "en": "えび (ebi) — prawn; shrimp; lobster"
+  },
+  {
+   "id": "s-n3-l53-v18",
+   "word": "n3-l53-v18",
+   "q": "ぎゅうにくなどの（　）をひかえる。",
+   "choices": [
+    "にくるい",
+    "ひあたり",
+    "ひとりっこ",
+    "たんとうしゃ"
+   ],
+   "answer": 0,
+   "en": "にくるい (nikurui) — (kinds of) meat"
+  },
+  {
+   "id": "s-n3-l53-v19",
+   "word": "n3-l53-v19",
+   "q": "もりで（　）をとる。",
+   "choices": [
+    "きのこ",
+    "ゆうせんせき",
+    "こくないせん",
+    "きほん"
+   ],
+   "answer": 0,
+   "en": "きのこ (kinoko) — mushroom"
+  },
+  {
+   "id": "s-n3-l53-v20",
+   "word": "n3-l53-v20",
+   "q": "きの（　）がちちゅうにのびる。",
+   "choices": [
+    "ね",
+    "しょうこ",
+    "さいせい",
+    "ちょうじょ"
+   ],
+   "answer": 0,
+   "en": "ね (ne) — root (of a plant)"
+  },
+  {
+   "id": "s-n3-l53-v21",
+   "word": "n3-l53-v21",
+   "q": "はたけに（　）をまく。",
+   "choices": [
+    "たね",
+    "いけんこうかん",
+    "きずな",
+    "きんむさき"
+   ],
+   "answer": 0,
+   "en": "たね (tane) — seed (e.g. of a plant); pip; kernel"
+  },
+  {
+   "id": "s-n3-l53-v22",
+   "word": "n3-l53-v22",
+   "q": "のうじょうで（　）をかう。",
+   "choices": [
+    "ぶた",
+    "ていあん",
+    "こくさいこうりゅう",
+    "しつど"
+   ],
+   "answer": 0,
+   "en": "ぶた (buta) — pig (Sus scrofa domesticus)"
+  },
+  {
+   "id": "s-n3-l53-v23",
+   "word": "n3-l53-v23",
+   "q": "（　）をすりおろす。",
+   "choices": [
+    "しょうが",
+    "しききん",
+    "つうきんじかん",
+    "ほうこく"
+   ],
+   "answer": 0,
+   "en": "しょうが (shouga) — ginger (Zingiber officinale)"
+  },
+  {
+   "id": "s-n3-l53-v24",
+   "word": "n3-l53-v24",
+   "q": "すっぱい（　）をくわえる。",
+   "choices": [
+    "す",
+    "カーブ",
+    "こてん",
+    "めいさん"
+   ],
+   "answer": 0,
+   "en": "す (su) — vinegar"
+  },
+  {
+   "id": "s-n3-l53-v25",
+   "word": "n3-l53-v25",
+   "q": "フライパンに（　）をひく。",
+   "choices": [
+    "あぶら",
+    "かいらんばん",
+    "かていよう",
+    "おまつり"
+   ],
+   "answer": 0,
+   "en": "あぶら (abura) — oil"
+  },
+  {
+   "id": "s-n3-l53-v26",
+   "word": "n3-l53-v26",
+   "q": "（　）をきざむ。",
+   "choices": [
+    "にんにく",
+    "りょうきん",
+    "きょうどう",
+    "さか"
+   ],
+   "answer": 0,
+   "en": "にんにく (ninniku) — garlic (Allium sativum)"
+  },
+  {
+   "id": "s-n3-l53-v27",
+   "word": "n3-l53-v27",
+   "q": "しおで（　）をする。",
+   "choices": [
+    "あじつけ",
+    "かさい",
+    "ほうめん",
+    "にゅうじょう"
+   ],
+   "answer": 0,
+   "en": "あじつけ (ajitsuke) — seasoning; flavour; flavor"
+  },
+  {
+   "id": "s-n3-l53-v28",
+   "word": "n3-l53-v28",
+   "q": "はなの（　）をたのしむ。",
+   "choices": [
+    "かおり",
+    "げんしょう",
+    "キーボード",
+    "へんどう"
+   ],
+   "answer": 0,
+   "en": "かおり (kaori) — aroma; fragrance; scent"
+  },
+  {
+   "id": "s-n3-l53-v29",
+   "word": "n3-l53-v29",
+   "q": "おちゃの（　）をいかす。",
+   "choices": [
+    "ふうみ",
+    "やくしょ",
+    "うんどうじょう",
+    "おすすめ"
+   ],
+   "answer": 0,
+   "en": "ふうみ (fuumi) — taste; flavor; flavour"
+  },
+  {
+   "id": "s-n3-l53-v30",
+   "word": "n3-l53-v30",
+   "q": "レモンは（　）。",
+   "choices": [
+    "すっぱい",
+    "こころぼそい",
+    "うらやましい",
+    "おそろしい"
+   ],
+   "answer": 0,
+   "en": "すっぱい (suppai) — sour; acid"
+  },
+  {
+   "id": "s-n3-l53-v31",
+   "word": "n3-l53-v31",
+   "q": "しおがおおくて（　）。",
+   "choices": [
+    "しおからい",
+    "なつかしい",
+    "うらやましい",
+    "かゆい"
+   ],
+   "answer": 0,
+   "en": "しおからい (shiokarai) — salty (taste); briny"
+  },
+  {
+   "id": "s-n3-l53-v32",
+   "word": "n3-l53-v32",
+   "q": "けんこうのため（　）にする。",
+   "choices": [
+    "うすあじ",
+    "たいけん",
+    "きたい",
+    "けっか"
+   ],
+   "answer": 0,
+   "en": "うすあじ (usuaji) — light seasoning; mild flavour; bland taste"
+  },
+  {
+   "id": "s-n3-l53-v33",
+   "word": "n3-l53-v33",
+   "q": "（　）なさかなをえらぶ。",
+   "choices": [
+    "しんせん",
+    "ゆたか",
+    "じゅうだい",
+    "ひっし"
+   ],
+   "answer": 0,
+   "en": "しんせん (shinsen) — fresh; new"
+  },
+  {
+   "id": "s-n3-l53-v34",
+   "word": "n3-l53-v34",
+   "q": "Ｂ　どよう14じはつ　きの（　）えをしらべる　60ふん　ちゅうがくせいいじょう",
+   "choices": [
+    "なま",
+    "たんとうしゃ",
+    "じょうきょう",
+    "こうきょうしせつ"
+   ],
+   "answer": 0,
+   "en": "B. Saturday 2 p.m. Tree identification, 60 minutes, junior high and above."
+  },
+  {
+   "id": "s-n3-l53-v35",
+   "word": "n3-l53-v35",
+   "q": "にくを（　）してほぞんする。",
+   "choices": [
+    "れいとう",
+    "いずれ",
+    "じょうきゃく",
+    "あつまり"
+   ],
+   "answer": 0,
+   "en": "れいとう (reitou) — freezing; cold storage; refrigeration"
+  },
+  {
+   "id": "s-n3-l53-v36",
+   "word": "n3-l53-v36",
+   "q": "じゅうふんごとにデータを（　）してください。",
+   "choices": [
+    "ほぞん",
+    "たいど",
+    "ふうけいが",
+    "ダウンロード"
+   ],
+   "answer": 0,
+   "en": "Please save your data every ten minutes."
+  },
+  {
+   "id": "s-n3-l53-v37",
+   "word": "n3-l53-v37",
+   "q": "ふくろの（　）をかくにんする。",
+   "choices": [
+    "しょうみきげん",
+    "しょうひしゃ",
+    "ちく",
+    "ながし"
+   ],
+   "answer": 0,
+   "en": "しょうみきげん (shoumikigen) — best-before date (on food); use-by date; expiry date"
+  },
+  {
+   "id": "s-n3-l53-v38",
+   "word": "n3-l53-v38",
+   "q": "くだものの（　）をしぼる。",
+   "choices": [
+    "しる",
+    "かくさ",
+    "スーツケース",
+    "きんちょうかん"
+   ],
+   "answer": 0,
+   "en": "しる (shiru) — juice; sap"
+  },
+  {
+   "id": "s-n3-l53-v39",
+   "word": "n3-l53-v39",
+   "q": "あさはごはんと（　）をたべる。",
+   "choices": [
+    "みそしる",
+    "げんしょう",
+    "いっしゅう",
+    "しゅうかく"
+   ],
+   "answer": 0,
+   "en": "みそしる (misoshiru) — miso soup"
+  },
+  {
+   "id": "s-n3-l53-v40",
+   "word": "n3-l53-v40",
+   "q": "さんじに（　）をたべる。",
+   "choices": [
+    "おやつ",
+    "けっこんせいかつ",
+    "しんるい",
+    "まけ"
+   ],
+   "answer": 0,
+   "en": "おやつ (oyatsu) — between-meal snack"
+  },
+  {
+   "id": "s-n3-l53-v41",
+   "word": "n3-l53-v41",
+   "q": "ごはんを（　）する。",
+   "choices": [
+    "おかわり",
+    "しょうらいせい",
+    "ちょうせい",
+    "ぞうきん"
+   ],
+   "answer": 0,
+   "en": "おかわり (okawari) — another helping; second helping; seconds"
+  },
+  {
+   "id": "s-n3-l53-v42",
+   "word": "n3-l53-v42",
+   "q": "おとうとの（　）はカレーだ。",
+   "choices": [
+    "こうぶつ",
+    "せいさん",
+    "けんり",
+    "ないよう"
+   ],
+   "answer": 0,
+   "en": "こうぶつ (koubutsu) — favourite dish; favorite dish; favourite food"
+  },
+  {
+   "id": "s-n3-l53-v43",
+   "word": "n3-l53-v43",
+   "q": "なつは（　）がおちる。",
+   "choices": [
+    "しょくよく",
+    "しゅっこく",
+    "たいじゅう",
+    "ぎょうかい"
+   ],
+   "answer": 0,
+   "en": "しょくよく (shokuyoku) — appetite (for food)"
+  },
+  {
+   "id": "s-n3-l53-v44",
+   "word": "n3-l53-v44",
+   "q": "たべすぎて（　）だ。",
+   "choices": [
+    "まんぷく",
+    "しんちょう",
+    "ひろびろ",
+    "きろくてき"
+   ],
+   "answer": 0,
+   "en": "まんぷく (manpuku) — full stomach; filling one's stomach; eating one's fill"
+  },
+  {
+   "id": "s-n3-l53-v45",
+   "word": "n3-l53-v45",
+   "q": "（　）でおなかがなる。",
+   "choices": [
+    "くうふく",
+    "こうてき",
+    "せいじょう",
+    "ふあん"
+   ],
+   "answer": 0,
+   "en": "くうふく (kuufuku) — empty stomach; hunger"
+  },
+  {
+   "id": "s-n3-l53-v46",
+   "word": "n3-l53-v46",
+   "q": "いえでつくらず（　）する。",
+   "choices": [
+    "がいしょく",
+    "のらねこ",
+    "こうこく",
+    "ほこり"
+   ],
+   "answer": 0,
+   "en": "がいしょく (gaishoku) — eating out; dining out"
+  },
+  {
+   "id": "s-n3-l53-v47",
+   "word": "n3-l53-v47",
+   "q": "しょくひをおさえるため（　）する。",
+   "choices": [
+    "じすい",
+    "かず",
+    "ひさいち",
+    "にんげんかんけい"
+   ],
+   "answer": 0,
+   "en": "じすい (jisui) — cooking for oneself; cooking one's own food; doing one's own cooking"
+  },
+  {
+   "id": "s-n3-l53-v48",
+   "word": "n3-l53-v48",
+   "q": "（　）をみてりょうりする。",
+   "choices": [
+    "レシピ",
+    "さんちょう",
+    "にほんじん",
+    "えんげき"
+   ],
+   "answer": 0,
+   "en": "レシピ (reshipi) — recipe"
+  },
+  {
+   "id": "s-n3-l53-v49",
+   "word": "n3-l53-v49",
+   "q": "ははの（　）のケーキだ。",
+   "choices": [
+    "てづくり",
+    "さくひん",
+    "ばあい",
+    "しょうきょ"
+   ],
+   "answer": 0,
+   "en": "てづくり (tezukuri) — handmade; handcrafted; homemade"
+  },
+  {
+   "id": "s-n3-l53-v50",
+   "word": "n3-l53-v50",
+   "q": "（　）のうえでやさいをきる。",
+   "choices": [
+    "まないた",
+    "きょうふ",
+    "じゅんい",
+    "さんかしゃ"
+   ],
+   "answer": 0,
+   "en": "まないた (manaita) — chopping board; cutting board"
+  },
+  {
+   "id": "s-n3-l53-v51",
+   "word": "n3-l53-v51",
+   "q": "（　）をつかわずにつくれる。",
+   "choices": [
+    "ほうちょう",
+    "せんたくし",
+    "たんしょ",
+    "しょうひりょう"
+   ],
+   "answer": 0,
+   "en": "You can make it without using a knife."
+  },
+  {
+   "id": "s-n3-l53-v52",
+   "word": "n3-l53-v52",
+   "q": "よわびにして（　）をみる。",
+   "choices": [
+    "ひかげん",
+    "えいきょう",
+    "ブレーキ",
+    "せんぱい"
+   ],
+   "answer": 0,
+   "en": "ひかげん (hikagen) — condition of fire; heat level; fire strength"
+  },
+  {
+   "id": "s-n3-l53-v53",
+   "word": "n3-l53-v53",
+   "q": "すこしみずを（　）。",
+   "choices": [
+    "くわえる",
+    "おそれいる",
+    "まかせる",
+    "やりとげる"
+   ],
+   "answer": 0,
+   "en": "くわえる (kuwaeru) — to add; to add up; to sum up"
+  },
+  {
+   "id": "s-n3-l53-v54",
+   "word": "n3-l53-v54",
+   "q": "やさいをこまかく（　）。",
+   "choices": [
+    "きざむ",
+    "ひっこす",
+    "ひろがる",
+    "やりなおす"
+   ],
+   "answer": 0,
+   "en": "きざむ (kizamu) — to mince; to cut fine; to chop up"
+  },
+  {
+   "id": "s-n3-l53-v55",
+   "word": "n3-l53-v55",
+   "q": "りんごのかわを（　）。",
+   "choices": [
+    "むく",
+    "えんじる",
+    "いどむ",
+    "はげます"
+   ],
+   "answer": 0,
+   "en": "むく (muku) — to turn toward; to look (up, down, etc.)"
+  },
+  {
+   "id": "s-n3-l53-v56",
+   "word": "n3-l53-v56",
+   "q": "じょうきでやさいを（　）。",
+   "choices": [
+    "むす",
+    "あたまをさげる",
+    "つなぐ",
+    "ききとる"
+   ],
+   "answer": 0,
+   "en": "むす (musu) — to steam (food, towel, etc.)"
+  },
+  {
+   "id": "s-n3-l53-v57",
+   "word": "n3-l53-v57",
+   "q": "あぶらでてんぷらを（　）。",
+   "choices": [
+    "あげる",
+    "やりなおす",
+    "くださる",
+    "うりきれる"
+   ],
+   "answer": 0,
+   "en": "あげる (ageru) — to deep-fry; to make deep-fried food"
+  },
+  {
+   "id": "s-n3-l53-v58",
+   "word": "n3-l53-v58",
+   "q": "やさいをあぶらでさっと（　）。",
+   "choices": [
+    "いためる",
+    "つとめる",
+    "あらわす",
+    "いたむ"
+   ],
+   "answer": 0,
+   "en": "いためる (itameru) — to fry; to saute; to stir-fry"
+  },
+  {
+   "id": "s-n3-l53-v59",
+   "word": "n3-l53-v59",
+   "q": "おゆでたまごを（　）。",
+   "choices": [
+    "ゆでる",
+    "おとずれる",
+    "うたがう",
+    "あつかう"
+   ],
+   "answer": 0,
+   "en": "ゆでる (yuderu) — to boil (something in hot water)"
+  },
+  {
+   "id": "s-n3-l53-v60",
+   "word": "n3-l53-v60",
+   "q": "あついおちゃを（　）。",
+   "choices": [
+    "さます",
+    "ぶつける",
+    "のばす",
+    "くずれる"
+   ],
+   "answer": 0,
+   "en": "さます (samasu) — to cool (e.g. from a high temperature to room temperature); to let cool"
+  },
+  {
+   "id": "s-n3-l53-v61",
+   "word": "n3-l53-v61",
+   "q": "つめたいスープを（　）。",
+   "choices": [
+    "あたためる",
+    "しゃべる",
+    "のばす",
+    "くらべる"
+   ],
+   "answer": 0,
+   "en": "あたためる (atatameru) — to warm (up); to heat (up)"
+  },
+  {
+   "id": "s-n3-l53-v62",
+   "word": "n3-l53-v62",
+   "q": "さらにりょうりを（　）。",
+   "choices": [
+    "もる",
+    "きずく",
+    "ふせぐ",
+    "めざめる"
+   ],
+   "answer": 0,
+   "en": "もる (moru) — to serve (in a bowl, on a plate, etc.); to dish out; to dish up"
+  },
+  {
+   "id": "s-n3-l53-v63",
+   "word": "n3-l53-v63",
+   "q": "ゆっくりりょうりを（　）。",
+   "choices": [
+    "あじわう",
+    "くりかえす",
+    "うけつける",
+    "やりなおす"
+   ],
+   "answer": 0,
+   "en": "あじわう (ajiwau) — to taste; to savor; to savour"
+  },
+  {
+   "id": "s-n3-l53-v64",
+   "word": "n3-l53-v64",
+   "q": "ひがつよいとパンが（　）。",
+   "choices": [
+    "こげる",
+    "はく",
+    "ちかづく",
+    "ふせぐ"
+   ],
+   "answer": 0,
+   "en": "こげる (kogeru) — to burn; to scorch; to char"
+  },
+  {
+   "id": "s-n3-l53-v65",
+   "word": "n3-l53-v65",
+   "q": "（　）でおもさをはかる。",
+   "choices": [
+    "はかり",
+    "おわび",
+    "りょひ",
+    "しゅうしょくさき"
+   ],
+   "answer": 0,
+   "en": "はかり (hakari) — scales; weighing machine"
+  },
+  {
+   "id": "s-n3-l53-v66",
+   "word": "n3-l53-v66",
+   "q": "（　）だけあじみする。",
+   "choices": [
+    "ひとくち",
+    "ひょうじ",
+    "まえうり",
+    "しつう"
+   ],
+   "answer": 0,
+   "en": "ひとくち (hitokuchi) — mouthful; morsel; bite"
+  },
+  {
+   "id": "s-n3-l53-v67",
+   "word": "n3-l53-v67",
+   "q": "きのうの（　）をたべる。",
+   "choices": [
+    "のこりもの",
+    "たいおう",
+    "しょうぼうしょ",
+    "にゅうこく"
+   ],
+   "answer": 0,
+   "en": "のこりもの (nokorimono) — leftovers (esp. food); remnants"
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+n3-l63-v1|つきいちどの（　）にでる。|かいごう|しゅくはくひ|あしくび|しんじん|かいごう (kaigou) — meeting; assembly; gathering
+n3-l63-v2|じぜんに（　）をする。|うちあわせ|じすい|じかんたい|こうぶつ|うちあわせ (uchiawase) — (preparatory) meeting; briefing session; (making) advance arrangements
+n3-l63-v3|じょうしに（　）しょをかきなおさせられた。|ほうこく|じょうしゃ|しゅっぱんしゃ|にゅうじょう|My supervisor made me rewrite the report.
+n3-l63-v4|あたらしい（　）をけんとうする。|ていあん|きょり|しょうぼうしょ|じゅんびうんどう|ていあん (teian) — proposal; proposition; suggestion
+n3-l63-v5|（　）というのはへんじのことです。|へんしん|いぜん|りえき|しんぽ|A reply means an answer.
+n3-l63-v6|あたらしいていあんを（　）する。|けんとう|ぼうけん|かんさつ|インタビュー|けんとう (kentou) — consideration; examination; investigation
+n3-l63-v7|いけんをだして（　）する。|ぎろん|しんぽ|かでん|ちゅうもく|ぎろん (giron) — argument; discussion; dispute
+n3-l63-v8|かいぎで（　）する。|はつげん|ひやあせ|せつでん|なっとく|はつげん (hatsugen) — statement; remark; observation
+n3-l63-v9|はなしの（　）をかく。|まとめ|けっせき|じんこうちのう|とうあん|まとめ (matome) — summary; recapitulation; aggregation
+n3-l63-v10|てがみの（　）をよむ。|ないよう|しぼう|そうぞう|せいぞう|ないよう (naiyou) — contents; content; substance
+n3-l63-v11|さいきんの（　）をはなす。|わだい|おりがみ|セール|かんじょう|わだい (wadai) — topic; subject
+n3-l63-v12|きょうの（　）をきめる。|ぎだい|さんかしゃ|あいず|くさ|ぎだい (gidai) — topic of discussion; agenda
+n3-l63-v13|（　）をたてる。|もくひょう|ちゅうしゃ|しんこん|パスワード|もくひょう (mokuhyou) — goal; target; aim
+n3-l63-v14|あたらしい（　）をだす。|きかく|さくしゃ|さいしんがた|じょうざい|きかく (kikaku) — planning; plan; project
+n3-l63-v15|（　）のチームにはいる。|プロジェクト|りょっか|そんちょう|しゃりょう|プロジェクト (purojiekuto) — project
+n3-l63-v16|（　）のこうていをかくにんする。|さぎょう|しゅくはくひ|せっすい|かいが|さぎょう (sagyou) — work; operation; task
+n3-l63-v17|さぎょうの（　）をかくにんする。|こうてい|ひょうじ|ふだん|よそおい|こうてい (koutei) — process; operation; stage of a process
+n3-l63-v18|かいの（　）をまかせる。|しんこう|けんぶつ|けんじょうご|こきゅう|しんこう (shinkou) — moving forward (e.g. of a vehicle); onward movement
+n3-l63-v19|しのはっぴょうによると、あたらしいはしはらいげつ（　）するそうだ。|かんせい|うんどうじょう|こうげい|きろく|The city says the new bridge will be finished next month.
+n3-l63-v20|しごとが（　）する。|しゅうりょう|こよう|のこりもの|てつづき|しゅうりょう (shuuryou) — end; close; conclusion
+n3-l63-v21|かいぎを（　）する。|かいし|いぜん|てくび|そうたい|かいし (kaishi) — start; commencement; beginning
+n3-l63-v22|はっぴょうはあすに（　）するとのことでした。|へんこう|とくちょう|ゆうきゅう|ひょうげんりょく|We were told the announcement would be moved to tomorrow.
+n3-l63-v23|げんばの（　）をせつめいする。|じょうきょう|かたがた|りょうしょう|きんりん|じょうきょう (joukyou) — state of affairs; situation; conditions
+n3-l63-v24|きかいの（　）をしらべる。|じょうたい|ほどう|ちょうき|しえん|じょうたい (joutai) — state; condition; situation
+n3-l63-v25|もんだいを（　）する。|かいけつ|とうばん|へんきん|さほう|かいけつ (kaiketsu) — settlement; solution; resolution
+n3-l63-v26|れんらくの（　）をえらぶ。|しゅだん|ながし|ししゅつ|りようしゃ|しゅだん (shudan) — means; way; method
+n3-l63-v27|いまではまいかい、みほんをみせたあと、ふたりいちくみで（　）をせつめいしあってもらう。わたくしもそばでみみをかたむけ、つぎのじゅぎょうのためにメモをとっている。|てじゅん|こそだて|ねんしゅう|じどう|Now pairs explain the steps to each other after my demonstration. I listen and take notes for the next lesson.
+n3-l63-v28|（　）をていしゅつする。|ほうこくしょ|きゅうじょ|こうじちゅう|おまけ|ほうこくしょ (houkokusho) — (written) report
+n3-l63-v29|（　）からみると、りようしゃはへっている。|すうじ|しんせき|せんろ|ぞうか|Judging by the figures, the number of users is falling.
+n3-l63-v30|ちゅうもんの（　）をしらべる。|すうりょう|えいようし|たいしょく|きのこ|すうりょう (suuryou) — quantity; volume; amount
+n3-l63-v31|しごとの（　）をあげる。|こうりつ|ちほう|あいじょう|どっかい|こうりつ (kouritsu) — efficiency
+n3-l63-v32|もくひょうを（　）する。|たっせい|ちんもく|ぎょうかい|しょくひ|たっせい (tassei) — achievement; attainment; accomplishment
+n3-l63-v33|さくぶんを（　）からかきなおした。|さいしょ|しだいに|さきほど|かこ|I rewrote the essay from scratch.
+n3-l63-v34|ひきうけたからには（　）までやる。|さいご|りし|ねんし|えんやす|Now that I've taken it on, I'll see it through.
+n3-l63-v35|かいぎの（　）でかえる。|とちゅう|なるべく|ぼんやり|いまのところ|とちゅう (tochuu) — on the way; en route
+n3-l63-v36|（　）なれいをだす。|ぐたいてき|めいわく|めんどう|へいき|ぐたいてき (gutaiteki) — concrete; definite; specific
+n3-l63-v37|じょうほうをたしかめることが（　）だとされている。|じゅうよう|ふあん|たっぷり|ふまん|Checking information is considered important.
+n3-l63-v38|ふつうしゃ　2じかんまで400えん／1か900えん　よやく（　）|ふよう|かいてき|こんなん|ひろびろ|Standard bike. Up to two hours ¥400 or all day ¥900. No booking needed.
+n3-l63-v39|ふたりの（　）てんをさがす。|きょうつう|にがて|すなお|ほんき|きょうつう (kyoutsuu) — common; shared; mutual
+n3-l63-v40|（　）にさんかする。|せっきょくてき|ていきてき|ゆたか|しんちょう|せっきょくてき (sekkyokuteki) — positive; assertive; active
+n3-l63-v41|（　）なほうほうをえらぶ。|てきせつ|かんけつ|かのう|めいわく|てきせつ (tekisetsu) — appropriate; suitable; fitting
+n3-l63-v42|じかんが（　）。|きまる|くずれる|うつる|もりあがる|きまる (kimaru) — to be decided; to be settled; to be fixed
+n3-l63-v43|ぜんいんで（　）。|はなしあう|みにつく|だまる|きづく|はなしあう (hanashiau) — to discuss; to talk together
+n3-l63-v44|しめきりに（　）。|まにあわせる|めをさます|ゆめみる|おこる|まにあわせる (maniawaseru) — to make do with; to manage with; to make shift
+n3-l63-v45|（　）のしごとがはいる。|いそぎ|じゅうたん|にんにく|いっけんや|いそぎ (isogi) — haste; hurry; urgency
+n3-l63-v46|チームに（　）。|くわわる|くりかえす|ゆめみる|きく|くわわる (kuwawaru) — to be added to; to be appended
+n3-l63-v47|ぜいきんを（　）。|ふくむ|よろこぶ|かれる|きく|ふくむ (fukumu) — to contain; to comprise; to have
+n3-l63-v48|きんがくにそうりょうを（　）。|ふくめる|ひっこす|のぞむ|としをとる|ふくめる (fukumeru) — to include (in a group or scope)
+n3-l63-v49|しんぶんでもんだいを（　）。|とりあげる|ちらかる|くらべる|おもいやる|とりあげる (toriageru) — to pick up
+n3-l63-v50|しりょうでけっかを（　）。|しめす|うけつける|のばす|えがく|しめす (shimesu) — to (take out and) show; to demonstrate; to tell
+n3-l63-v51|しごとを（　）する。|ぶんたん|とりひきさき|えび|ひやあせ|ぶんたん (buntan) — taking on one's share (e.g. of work); dividing (work, expenses, etc.) between; apportionment
+n3-l63-v52|ちょうさを（　）する。|じっし|しょうひん|シーツ|こうてい|じっし (jisshi) — enforcement; implementation; putting into practice
+n3-l63-v53|にっていを（　）する。|ちょうせい|とりひきさき|つうがく|しょうが|ちょうせい (chousei) — adjustment; regulation; coordination
+n3-l63-v54|つぎの（　）にすすむ。|だんかい|しゅざい|ていか|こじんじょうほう|だんかい (dankai) — stage; step; phase
+n3-l63-v55|（　）をぶちょうにみせる。|きかくしょ|じこく|じゅうでんき|きしょう|きかくしょ (kikakusho) — (written) proposal
+n3-l63-v56|じゆうに（　）をする。|いけんこうかん|にゅうこく|こうげい|かんじょう|いけんこうかん (ikenkoukan) — exchange of ideas; exchange of opinions; brainstorming
+n3-l63-v57|さいごに（　）をだす。|けつろん|ひょうか|ためいき|しゅっさん|けつろん (ketsuron) — conclusion (of an argument, discussion, study, etc.)
+n3-l63-v58|（　）にれんらくする。|たんとうしゃ|かんどう|せいかつひ|ぎょうしゅ|たんとうしゃ (tantousha) — person in charge (e.g. of an area of work); person responsible; contact (person)
+n3-l63-v59|へんこうの（　）をせつめいする。|ひつようせい|せいげん|さべつ|しんりん|ひつようせい (hitsuyousei) — necessity; need
+n3-l63-v60|（　）にすすめる。|けいかくてき|しんけん|じゅうだい|しょうじき|けいかくてき (keikakuteki) — planned; scheduled; systematic
+n3-l63-v61|ごぜんのぶはこどもむけでいちじかん。ごごのぶはおとなむけでにじかん。どちらもこうえんにしゅうごうし、えきで（　）します。うてんちゅうし。|かいさん|しょうエネ|きおん|ふたん|The morning walk is for children and lasts one hour. Adults walk two hours in the afternoon. Meet at the park and finish at the station. Rain cancels both.
+n3-l63-v62|げんそくに（　）がある。|れいがい|ひなんくんれん|たいせん|さべつ|れいがい (reigai) — exception
+n3-l63-v63|にしゃで（　）かいはつする。|きょうどう|かんりしょく|かいそう|めいさく|きょうどう (kyoudou) — cooperation; collaboration; association
+n3-l63-v64|（　）をかいぎにだす。|ていあんしょ|けんじょうご|でんわばんごう|つきあい|ていあんしょ (teiansho) — (written) proposal
+n3-l63-v65|しゃちょうに（　）がある。|けっていけん|けはい|ほんね|しりあい|けっていけん (ketteiken) — right to decide; having say (in a decision)

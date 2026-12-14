@@ -1,0 +1,1007 @@
+{
+ "lesson": 51,
+ "about": "Original fill-in-the-blank sentences, one per word. choices[answer] is right; shuffle when shown.",
+ "questions": [
+  {
+   "id": "s-n3-l51-v1",
+   "word": "n3-l51-v1",
+   "q": "（　）せいかつをみなおす。",
+   "choices": [
+    "にちじょう",
+    "おもいきって",
+    "わざわざ",
+    "とうじつ"
+   ],
+   "answer": 0,
+   "en": "にちじょう (nichijou) — everyday; daily; ordinary"
+  },
+  {
+   "id": "s-n3-l51-v2",
+   "word": "n3-l51-v2",
+   "q": "いそがしい（　）をおくる。",
+   "choices": [
+    "ひび",
+    "ひとびと",
+    "ぜつめつ",
+    "てつづき"
+   ],
+   "answer": 0,
+   "en": "ひび (hibi) — daily; everyday"
+  },
+  {
+   "id": "s-n3-l51-v3",
+   "word": "n3-l51-v3",
+   "q": "さんぽが（　）だ。",
+   "choices": [
+    "にっか",
+    "けはい",
+    "けつえき",
+    "こさめ"
+   ],
+   "answer": 0,
+   "en": "にっか (nikka) — daily routine; daily work; daily lesson"
+  },
+  {
+   "id": "s-n3-l51-v4",
+   "word": "n3-l51-v4",
+   "q": "（　）してあさひをみる。",
+   "choices": [
+    "はやおき",
+    "しんせき",
+    "ちりょう",
+    "いっぱく"
+   ],
+   "answer": 0,
+   "en": "はやおき (hayaoki) — getting up early; early rising"
+  },
+  {
+   "id": "s-n3-l51-v5",
+   "word": "n3-l51-v5",
+   "q": "（　）をととのえてでかける。",
+   "choices": [
+    "みじたく",
+    "さむけ",
+    "ひんしつ",
+    "めいわくこうい"
+   ],
+   "answer": 0,
+   "en": "みじたく (mijitaku) — dress; outfit; getup"
+  },
+  {
+   "id": "s-n3-l51-v6",
+   "word": "n3-l51-v6",
+   "q": "ろくじに（　）する。",
+   "choices": [
+    "きしょう",
+    "かくご",
+    "すうじつ",
+    "ほけん"
+   ],
+   "answer": 0,
+   "en": "きしょう (kishou) — rising (from one's bed); getting up; getting out of bed"
+  },
+  {
+   "id": "s-n3-l51-v7",
+   "word": "n3-l51-v7",
+   "q": "じゅうぶんな（　）をとる。",
+   "choices": [
+    "すいみん",
+    "おどろき",
+    "こっきょう",
+    "しょくひん"
+   ],
+   "answer": 0,
+   "en": "すいみん (suimin) — sleep"
+  },
+  {
+   "id": "s-n3-l51-v8",
+   "word": "n3-l51-v8",
+   "q": "うみから（　）がのぼる。",
+   "choices": [
+    "あさひ",
+    "なかまいり",
+    "すうがく",
+    "にってい"
+   ],
+   "answer": 0,
+   "en": "あさひ (asahi) — morning sun"
+  },
+  {
+   "id": "s-n3-l51-v9",
+   "word": "n3-l51-v9",
+   "q": "（　）してえいがをみる。",
+   "choices": [
+    "よふかし",
+    "おどろき",
+    "ざせき",
+    "しょくば"
+   ],
+   "answer": 0,
+   "en": "よふかし (yofukashi) — staying up late; sitting up late at night; keeping late hours"
+  },
+  {
+   "id": "s-n3-l51-v10",
+   "word": "n3-l51-v10",
+   "q": "（　）であたまがいたい。",
+   "choices": [
+    "ねぶそく",
+    "しんぱいしょう",
+    "じゆう",
+    "じしんまんまん"
+   ],
+   "answer": 0,
+   "en": "ねぶそく (nebusoku) — lack of sleep; insufficient sleep"
+  },
+  {
+   "id": "s-n3-l51-v11",
+   "word": "n3-l51-v11",
+   "q": "でんしゃでかいしゃに（　）する。",
+   "choices": [
+    "つうきん",
+    "けいゆ",
+    "かがいかつどう",
+    "けいひん"
+   ],
+   "answer": 0,
+   "en": "つうきん (tsuukin) — commuting to work"
+  },
+  {
+   "id": "s-n3-l51-v12",
+   "word": "n3-l51-v12",
+   "q": "じてんしゃでがっこうに（　）する。",
+   "choices": [
+    "つうがく",
+    "よか",
+    "しゅっぱんしゃ",
+    "ふくそう"
+   ],
+   "answer": 0,
+   "en": "つうがく (tsuugaku) — commuting to school; school commute"
+  },
+  {
+   "id": "s-n3-l51-v13",
+   "word": "n3-l51-v13",
+   "q": "えきの（　）をさける。",
+   "choices": [
+    "こんざつ",
+    "てんいん",
+    "じゃぐち",
+    "せいしゃいん"
+   ],
+   "answer": 0,
+   "en": "こんざつ (konzatsu) — congestion; crush; crowding"
+  },
+  {
+   "id": "s-n3-l51-v14",
+   "word": "n3-l51-v14",
+   "q": "じかんに（　）がある。",
+   "choices": [
+    "よゆう",
+    "げしゃ",
+    "とうふ",
+    "あいじょう"
+   ],
+   "answer": 0,
+   "en": "よゆう (yoyuu) — surplus; margin; leeway"
+  },
+  {
+   "id": "s-n3-l51-v15",
+   "word": "n3-l51-v15",
+   "q": "（　）のじかんはホテルによってちがう。",
+   "choices": [
+    "ちょうしょく",
+    "えがお",
+    "せんたくし",
+    "しゃしんか"
+   ],
+   "answer": 0,
+   "en": "Breakfast times vary from hotel to hotel."
+  },
+  {
+   "id": "s-n3-l51-v16",
+   "word": "n3-l51-v16",
+   "q": "りょこうのさんかひには（　）だいがふくまれています。バスにはむりょうでのれますが、しゅうごうばしょまでのこうつうひはかくじでおしはらいください。はくぶつかんのにゅうじょうりょうはかいがふたんします。",
+   "choices": [
+    "ちゅうしょく",
+    "まんせき",
+    "むだづかい",
+    "もくてきち"
+   ],
+   "answer": 0,
+   "en": "Lunch, bus and museum entry are covered. Pay for your journey to the meeting point yourself."
+  },
+  {
+   "id": "s-n3-l51-v17",
+   "word": "n3-l51-v17",
+   "q": "かぞくで（　）をとる。",
+   "choices": [
+    "ゆうしょく",
+    "ぶたい",
+    "もよおし",
+    "こうほ"
+   ],
+   "answer": 0,
+   "en": "ゆうしょく (yuushoku) — evening meal; dinner"
+  },
+  {
+   "id": "s-n3-l51-v18",
+   "word": "n3-l51-v18",
+   "q": "（　）にくすりをのむ。",
+   "choices": [
+    "しょくご",
+    "ねんまつ",
+    "よていどおり",
+    "やく"
+   ],
+   "answer": 0,
+   "en": "しょくご (shokugo) — after a meal"
+  },
+  {
+   "id": "s-n3-l51-v19",
+   "word": "n3-l51-v19",
+   "q": "きょうは（　）をしないことにします。",
+   "choices": [
+    "ひるね",
+    "じだい",
+    "もんく",
+    "ちょしゃ"
+   ],
+   "answer": 0,
+   "en": "I've decided to skip my nap today."
+  },
+  {
+   "id": "s-n3-l51-v20",
+   "word": "n3-l51-v20",
+   "q": "（　）にめがさめた。",
+   "choices": [
+    "よなか",
+    "ほっと",
+    "とちゅう",
+    "ちかぢか"
+   ],
+   "answer": 0,
+   "en": "よなか (yonaka) — middle of the night; dead of night"
+  },
+  {
+   "id": "s-n3-l51-v21",
+   "word": "n3-l51-v21",
+   "q": "（　）はみせではたらく。",
+   "choices": [
+    "にっちゅう",
+    "そろそろ",
+    "ほっと",
+    "ぴったり"
+   ],
+   "answer": 0,
+   "en": "にっちゅう (nitchuu) — daytime; during the day"
+  },
+  {
+   "id": "s-n3-l51-v22",
+   "word": "n3-l51-v22",
+   "q": "（　）はいえでやすむ。",
+   "choices": [
+    "きゅうじつ",
+    "れいとう",
+    "まんいんでんしゃ",
+    "ひてい"
+   ],
+   "answer": 0,
+   "en": "きゅうじつ (kyuujitsu) — holiday; day off"
+  },
+  {
+   "id": "s-n3-l51-v23",
+   "word": "n3-l51-v23",
+   "q": "げつようはこくみんの（　）だ。",
+   "choices": [
+    "しゅくじつ",
+    "いけんこうかん",
+    "うかがい",
+    "あんないじょ"
+   ],
+   "answer": 0,
+   "en": "しゅくじつ (shukujitsu) — national holiday; public holiday"
+  },
+  {
+   "id": "s-n3-l51-v24",
+   "word": "n3-l51-v24",
+   "q": "ごごさんじまでにみせでうけつけたにもつはそのひのうちにはっそうします。しゅうかぶんはすべて（　）はっそうです。",
+   "choices": [
+    "よくじつ",
+    "わざわざ",
+    "とちゅう",
+    "よていどおり"
+   ],
+   "answer": 0,
+   "en": "Parcels accepted in store by 3 p.m. leave the same day. All home collections leave the following day."
+  },
+  {
+   "id": "s-n3-l51-v25",
+   "word": "n3-l51-v25",
+   "q": "でんどうじてんしゃ　2じかんまで700えん／1か1,400えん　（　）までによやく",
+   "choices": [
+    "ぜんじつ",
+    "しっかり",
+    "そろそろ",
+    "ほっと"
+   ],
+   "answer": 0,
+   "en": "Electric bike. Up to two hours ¥700 or all day ¥1,400. Book by the previous day."
+  },
+  {
+   "id": "s-n3-l51-v26",
+   "word": "n3-l51-v26",
+   "q": "（　）のおんがくかいでくろいかさのわすれものがにぽんありました。もちてのいろがちがいます。こころあたりのあるかたはいろをおしらせください。かいかんでらいしゅうまつまでおあずかりします。",
+   "choices": [
+    "せんじつ",
+    "わくわく",
+    "ドキドキ",
+    "まことに"
+   ],
+   "answer": 0,
+   "en": "Two black umbrellas with different handles were left at the concert. Tell us the handle colour. We keep them until next weekend."
+  },
+  {
+   "id": "s-n3-l51-v27",
+   "word": "n3-l51-v27",
+   "q": "（　）ははやくかえらせていただきます。",
+   "choices": [
+    "ほんじつ",
+    "そろそろ",
+    "どうしても",
+    "よていどおり"
+   ],
+   "answer": 0,
+   "en": "With your permission I'll leave early today."
+  },
+  {
+   "id": "s-n3-l51-v28",
+   "word": "n3-l51-v28",
+   "q": "（　）はよくねむれなかった。",
+   "choices": [
+    "さくや",
+    "どうしても",
+    "おもわず",
+    "なるべく"
+   ],
+   "answer": 0,
+   "en": "さくや (sakuya) — last night; yesterday evening"
+  },
+  {
+   "id": "s-n3-l51-v29",
+   "word": "n3-l51-v29",
+   "q": "（　）のゆうはんはさかなだった。",
+   "choices": [
+    "さくばん",
+    "まことに",
+    "よくねん",
+    "そつぎょうご"
+   ],
+   "answer": 0,
+   "en": "さくばん (sakuban) — last night"
+  },
+  {
+   "id": "s-n3-l51-v30",
+   "word": "n3-l51-v30",
+   "q": "（　）にそらがあかるくなる。",
+   "choices": [
+    "あけがた",
+    "ねんまつ",
+    "なんとなく",
+    "いよいよ"
+   ],
+   "answer": 0,
+   "en": "あけがた (akegata) — dawn; daybreak"
+  },
+  {
+   "id": "s-n3-l51-v31",
+   "word": "n3-l51-v31",
+   "q": "（　）ににしのそらがあかくなる。",
+   "choices": [
+    "ゆうぐれ",
+    "ね",
+    "しょうめい",
+    "やくわり"
+   ],
+   "answer": 0,
+   "en": "ゆうぐれ (yuugure) — evening; dusk; twilight"
+  },
+  {
+   "id": "s-n3-l51-v32",
+   "word": "n3-l51-v32",
+   "q": "（　）にとけいがじゅうにじをうつ。",
+   "choices": [
+    "まよなか",
+    "よくねん",
+    "ねんまつ",
+    "しだいに"
+   ],
+   "answer": 0,
+   "en": "まよなか (mayonaka) — dead of night; midnight"
+  },
+  {
+   "id": "s-n3-l51-v33",
+   "word": "n3-l51-v33",
+   "q": "（　）までざんぎょうする。",
+   "choices": [
+    "しんや",
+    "おたがい",
+    "おそらく",
+    "よくねん"
+   ],
+   "answer": 0,
+   "en": "しんや (shinya) — late at night"
+  },
+  {
+   "id": "s-n3-l51-v34",
+   "word": "n3-l51-v34",
+   "q": "（　）のしはつにのる。",
+   "choices": [
+    "そうちょう",
+    "まえもって",
+    "いよいよ",
+    "うっかり"
+   ],
+   "answer": 0,
+   "en": "そうちょう (souchou) — early morning"
+  },
+  {
+   "id": "s-n3-l51-v35",
+   "word": "n3-l51-v35",
+   "q": "（　）のたいようはたかい。",
+   "choices": [
+    "まひる",
+    "ついに",
+    "しだいに",
+    "よくねん"
+   ],
+   "answer": 0,
+   "en": "まひる (mahiru) — midday; broad daylight"
+  },
+  {
+   "id": "s-n3-l51-v36",
+   "word": "n3-l51-v36",
+   "q": "（　）はあるいてかよう。",
+   "choices": [
+    "ふだん",
+    "しんぱいごと",
+    "すうかげつ",
+    "しんせい"
+   ],
+   "answer": 0,
+   "en": "ふだん (fudan) — usual; normal; everyday"
+  },
+  {
+   "id": "s-n3-l51-v37",
+   "word": "n3-l51-v37",
+   "q": "（　）はここにかわがあった。",
+   "choices": [
+    "いぜん",
+    "しゃかいじん",
+    "しゅうしょくかつどう",
+    "せきにん"
+   ],
+   "answer": 0,
+   "en": "いぜん (izen) — before; prior to; ago"
+  },
+  {
+   "id": "s-n3-l51-v38",
+   "word": "n3-l51-v38",
+   "q": "がくせいだった（　）をおもいだす。",
+   "choices": [
+    "とうじ",
+    "もっとも",
+    "わざわざ",
+    "いまのところ"
+   ],
+   "answer": 0,
+   "en": "とうじ (touji) — at that time; in those days"
+  },
+  {
+   "id": "s-n3-l51-v39",
+   "word": "n3-l51-v39",
+   "q": "（　）きゅうにさむくなった。",
+   "choices": [
+    "ちかごろ",
+    "えんりょなく",
+    "いままで",
+    "いよいよ"
+   ],
+   "answer": 0,
+   "en": "ちかごろ (chikagoro) — lately; recently; nowadays"
+  },
+  {
+   "id": "s-n3-l51-v40",
+   "word": "n3-l51-v40",
+   "q": "（　）よくねむれない。",
+   "choices": [
+    "このころ",
+    "うっかり",
+    "いよいよ",
+    "ふたたび"
+   ],
+   "answer": 0,
+   "en": "このころ (konokoro) — at the time; in those days; then"
+  },
+  {
+   "id": "s-n3-l51-v41",
+   "word": "n3-l51-v41",
+   "q": "（　）でんわしたものです。",
+   "choices": [
+    "さきほど",
+    "つまり",
+    "およそ",
+    "よくねん"
+   ],
+   "answer": 0,
+   "en": "さきほど (sakihodo) — a short while ago; a moment ago; just now"
+  },
+  {
+   "id": "s-n3-l51-v42",
+   "word": "n3-l51-v42",
+   "q": "（　）こうじちゅうです。",
+   "choices": [
+    "げんざい",
+    "うっかり",
+    "ふたたび",
+    "そつぎょうご"
+   ],
+   "answer": 0,
+   "en": "げんざい (genzai) — the present; present time; now"
+  },
+  {
+   "id": "s-n3-l51-v43",
+   "word": "n3-l51-v43",
+   "q": "じどうでほぞんされるから、（　）ボタンをおさないですむ。",
+   "choices": [
+    "まいかい",
+    "ついで",
+    "なんとなく",
+    "うっかり"
+   ],
+   "answer": 0,
+   "en": "It saves automatically, so you don't need to press a button each time."
+  },
+  {
+   "id": "s-n3-l51-v44",
+   "word": "n3-l51-v44",
+   "q": "まてば（　）なれる。",
+   "choices": [
+    "そのうち",
+    "やく",
+    "よていどおり",
+    "どうやら"
+   ],
+   "answer": 0,
+   "en": "そのうち (sonouchi) — before very long; soon; someday"
+  },
+  {
+   "id": "s-n3-l51-v45",
+   "word": "n3-l51-v45",
+   "q": "（　）、しはうごかせるいすをかい、ひろばのはしにいすのえをじゅうこえがいた。「かえるときはえのうえにもどして」とかいたちいさなかんばんもたてた。",
+   "choices": [
+    "けっきょく",
+    "おもいきって",
+    "なるべく",
+    "どうしても"
+   ],
+   "answer": 0,
+   "en": "The city bought movable chairs, painted ten chair outlines at the edge of the square and asked people to return them there."
+  },
+  {
+   "id": "s-n3-l51-v46",
+   "word": "n3-l51-v46",
+   "q": "（　）ねむっていた。",
+   "choices": [
+    "いつのまにか",
+    "いまのところ",
+    "しだいに",
+    "おもわず"
+   ],
+   "answer": 0,
+   "en": "いつのまにか (itsunomanika) — before one knows; before one becomes aware of; unnoticed"
+  },
+  {
+   "id": "s-n3-l51-v47",
+   "word": "n3-l51-v47",
+   "q": "（　）りょこうしない。",
+   "choices": [
+    "めったに",
+    "ぴったり",
+    "とちゅう",
+    "よくねん"
+   ],
+   "answer": 0,
+   "en": "めったに (mettani) — rarely; seldom"
+  },
+  {
+   "id": "s-n3-l51-v48",
+   "word": "n3-l51-v48",
+   "q": "かれは（　）ちこくする。",
+   "choices": [
+    "しょっちゅう",
+    "いまのところ",
+    "とうとう",
+    "いつまでも"
+   ],
+   "answer": 0,
+   "en": "しょっちゅう (shotchuu) — always; all the time; constantly"
+  },
+  {
+   "id": "s-n3-l51-v49",
+   "word": "n3-l51-v49",
+   "q": "あめが（　）ふっている。",
+   "choices": [
+    "たえず",
+    "うっかり",
+    "しょうすう",
+    "とにかく"
+   ],
+   "answer": 0,
+   "en": "たえず (taezu) — constantly; always; continually"
+  },
+  {
+   "id": "s-n3-l51-v50",
+   "word": "n3-l51-v50",
+   "q": "きょうも（　）おきる。",
+   "choices": [
+    "いつもどおり",
+    "いよいよ",
+    "どうしても",
+    "やく"
+   ],
+   "answer": 0,
+   "en": "いつもどおり (itsumodoori) — as always; as usual"
+  },
+  {
+   "id": "s-n3-l51-v51",
+   "word": "n3-l51-v51",
+   "q": "（　）にけんさをうける。",
+   "choices": [
+    "ていきてき",
+    "まんぞく",
+    "だいじ",
+    "ふあん"
+   ],
+   "answer": 0,
+   "en": "ていきてき (teikiteki) — periodic; regular; routine"
+  },
+  {
+   "id": "s-n3-l51-v52",
+   "word": "n3-l51-v52",
+   "q": "むかしと（　）げんきだ。",
+   "choices": [
+    "あいかわらず",
+    "やく",
+    "いままで",
+    "かこ"
+   ],
+   "answer": 0,
+   "en": "あいかわらず (aikawarazu) — as usual; as always; as before"
+  },
+  {
+   "id": "s-n3-l51-v53",
+   "word": "n3-l51-v53",
+   "q": "おなじしっぱいを（　）。",
+   "choices": [
+    "くりかえす",
+    "かきなおす",
+    "えがく",
+    "つなぐ"
+   ],
+   "answer": 0,
+   "en": "くりかえす (kurikaesu) — to repeat; to do over again"
+  },
+  {
+   "id": "s-n3-l51-v54",
+   "word": "n3-l51-v54",
+   "q": "あさのようじを（　）。",
+   "choices": [
+    "すませる",
+    "はなしあう",
+    "くわえる",
+    "おそわる"
+   ],
+   "answer": 0,
+   "en": "すませる (sumaseru) — to finish; to make an end of; to get through with"
+  },
+  {
+   "id": "s-n3-l51-v55",
+   "word": "n3-l51-v55",
+   "q": "じどうでほぞんされるから、まいかいボタンをおさないで（　）。",
+   "choices": [
+    "すむ",
+    "ことわる",
+    "あじわう",
+    "くやむ"
+   ],
+   "answer": 0,
+   "en": "It saves automatically, so you don't need to press a button each time."
+  },
+  {
+   "id": "s-n3-l51-v56",
+   "word": "n3-l51-v56",
+   "q": "ふくそうを（　）。",
+   "choices": [
+    "ととのえる",
+    "ちらかる",
+    "つく",
+    "おうじる"
+   ],
+   "answer": 0,
+   "en": "ととのえる (totonoeru) — to put in order; to arrange; to tidy up"
+  },
+  {
+   "id": "s-n3-l51-v57",
+   "word": "n3-l51-v57",
+   "q": "もしいちねん（　）としたら、なんをしますか？",
+   "choices": [
+    "やすめる",
+    "くやむ",
+    "もる",
+    "たえる"
+   ],
+   "answer": 0,
+   "en": "If you could take a year off, what would you do?"
+  },
+  {
+   "id": "s-n3-l51-v58",
+   "word": "n3-l51-v58",
+   "q": "ねぼうして（　）。",
+   "choices": [
+    "あわてる",
+    "つくす",
+    "なのる",
+    "はれる"
+   ],
+   "answer": 0,
+   "en": "あわてる (awateru) — to become confused (disconcerted, disorganized, disorganised); to be flustered; to panic"
+  },
+  {
+   "id": "s-n3-l51-v59",
+   "word": "n3-l51-v59",
+   "q": "とりのこえで（　）。",
+   "choices": [
+    "めざめる",
+    "よみかえす",
+    "かわかす",
+    "すすめる"
+   ],
+   "answer": 0,
+   "en": "めざめる (mezameru) — to wake up; to awake"
+  },
+  {
+   "id": "s-n3-l51-v60",
+   "word": "n3-l51-v60",
+   "q": "あさろくじに（　）。",
+   "choices": [
+    "めをさます",
+    "きく",
+    "たちよる",
+    "ぶつける"
+   ],
+   "answer": 0,
+   "en": "めをさます (mewosamasu) — to wake up"
+  },
+  {
+   "id": "s-n3-l51-v61",
+   "word": "n3-l51-v61",
+   "q": "ゲームに（　）だ。",
+   "choices": [
+    "むちゅう",
+    "とつぜん",
+    "にがて",
+    "くうふく"
+   ],
+   "answer": 0,
+   "en": "むちゅう (muchuu) — absorbed in; immersed in; crazy about"
+  },
+  {
+   "id": "s-n3-l51-v62",
+   "word": "n3-l51-v62",
+   "q": "さいきんすこし（　）きみです。",
+   "choices": [
+    "つかれ",
+    "しょどう",
+    "しょくひん",
+    "ちんたい"
+   ],
+   "answer": 0,
+   "en": "I've been feeling a little tired lately."
+  },
+  {
+   "id": "s-n3-l51-v63",
+   "word": "n3-l51-v63",
+   "q": "（　）をがまんする。",
+   "choices": [
+    "ねむけ",
+    "やりとり",
+    "こうぎょう",
+    "しゅうでん"
+   ],
+   "answer": 0,
+   "en": "ねむけ (nemuke) — sleepiness; drowsiness"
+  },
+  {
+   "id": "s-n3-l51-v64",
+   "word": "n3-l51-v64",
+   "q": "すこし（　）をとる。",
+   "choices": [
+    "きゅうそく",
+    "かんさつ",
+    "がいこくご",
+    "かいせつ"
+   ],
+   "answer": 0,
+   "en": "きゅうそく (kyuusoku) — rest; relief; relaxation"
+  },
+  {
+   "id": "s-n3-l51-v65",
+   "word": "n3-l51-v65",
+   "q": "こむ（　）をさける。",
+   "choices": [
+    "じかんたい",
+    "しんせい",
+    "しゅうでん",
+    "こうはい"
+   ],
+   "answer": 0,
+   "en": "じかんたい (jikantai) — period of time; time slot"
+  },
+  {
+   "id": "s-n3-l51-v66",
+   "word": "n3-l51-v66",
+   "q": "みずを（　）のむ。",
+   "choices": [
+    "たっぷり",
+    "けいかくてき",
+    "しんちょう",
+    "まけずぎらい"
+   ],
+   "answer": 0,
+   "en": "たっぷり (tappuri) — plentifully; amply; abundantly"
+  },
+  {
+   "id": "s-n3-l51-v67",
+   "word": "n3-l51-v67",
+   "q": "（　）ひとりできた。",
+   "choices": [
+    "たった",
+    "まえもって",
+    "とちゅう",
+    "ついで"
+   ],
+   "answer": 0,
+   "en": "たった (tatta) — only; merely; but"
+  },
+  {
+   "id": "s-n3-l51-v68",
+   "word": "n3-l51-v68",
+   "q": "おおくても（　）じゅうにんだ。",
+   "choices": [
+    "せいぜい",
+    "すっかり",
+    "とうとう",
+    "まえもって"
+   ],
+   "answer": 0,
+   "en": "せいぜい (seizei) — at the most; at best"
+  },
+  {
+   "id": "s-n3-l51-v69",
+   "word": "n3-l51-v69",
+   "q": "（　）そらをながめる。",
+   "choices": [
+    "ぼんやり",
+    "ついで",
+    "いまのところ",
+    "ふたたび"
+   ],
+   "answer": 0,
+   "en": "ぼんやり (bonyari) — dimly; faintly; indistinctly"
+  },
+  {
+   "id": "s-n3-l51-v70",
+   "word": "n3-l51-v70",
+   "q": "たのしいじかんは（　）すぎる。",
+   "choices": [
+    "あっというまに",
+    "かこ",
+    "さらに",
+    "いつまでも"
+   ],
+   "answer": 0,
+   "en": "あっというまに (attoiumani) — in an instant; in a flash; in the blink of an eye"
+  },
+  {
+   "id": "s-n3-l51-v71",
+   "word": "n3-l51-v71",
+   "q": "（　）しごとをかたづける。",
+   "choices": [
+    "さっさと",
+    "まえもって",
+    "とうじつ",
+    "さらに"
+   ],
+   "answer": 0,
+   "en": "さっさと (sassato) — quickly; promptly; immediately"
+  },
+  {
+   "id": "s-n3-l51-v72",
+   "word": "n3-l51-v72",
+   "q": "きゅうじつは（　）すごす。",
+   "choices": [
+    "のんびり",
+    "おもわず",
+    "なんとなく",
+    "とうとう"
+   ],
+   "answer": 0,
+   "en": "のんびり (nonbiri) — at leisure; in a relaxed manner; in a carefree manner"
+  },
+  {
+   "id": "s-n3-l51-v73",
+   "word": "n3-l51-v73",
+   "q": "さくやは（　）ねむれた。",
+   "choices": [
+    "ぐっすり",
+    "さいしょ",
+    "とうじつ",
+    "おたがい"
+   ],
+   "answer": 0,
+   "en": "ぐっすり (gussuri) — soundly (sleeping); fast (asleep)"
+  },
+  {
+   "id": "s-n3-l51-v74",
+   "word": "n3-l51-v74",
+   "q": "あさはじゅんびで（　）する。",
+   "choices": [
+    "バタバタ",
+    "いままで",
+    "およそ",
+    "とにかく"
+   ],
+   "answer": 0,
+   "en": "バタバタ (batabata) — flapping; rattling; fluttering"
+  },
+  {
+   "id": "s-n3-l51-v75",
+   "word": "n3-l51-v75",
+   "q": "れっしゃが（　）とうちゃくする。",
+   "choices": [
+    "まもなく",
+    "さいしょ",
+    "ますます",
+    "わざわざ"
+   ],
+   "answer": 0,
+   "en": "まもなく (mamonaku) — soon; shortly; before long"
+  },
+  {
+   "id": "s-n3-l51-v76",
+   "word": "n3-l51-v76",
+   "q": "ふゆがおわり（　）はるになる。",
+   "choices": [
+    "やがて",
+    "どうしても",
+    "ようやく",
+    "つまり"
+   ],
+   "answer": 0,
+   "en": "やがて (yagate) — before long; soon; shortly"
+  },
+  {
+   "id": "s-n3-l51-v77",
+   "word": "n3-l51-v77",
+   "q": "かれは（　）かえった。",
+   "choices": [
+    "とっくに",
+    "なるべく",
+    "ねんのため",
+    "もしも"
+   ],
+   "answer": 0,
+   "en": "とっくに (tokkuni) — long ago; a long time ago; already"
+  }
+ ]
+}

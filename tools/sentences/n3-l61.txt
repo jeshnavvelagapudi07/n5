@@ -1,0 +1,68 @@
+n3-l61-v1|にっぽんごを（　）する。|がくしゅう|さぎょう|かざむき|こうずい|がくしゅう (gakushuu) — learning; study
+n3-l61-v2|だいがくで（　）をふかめる。|がくもん|よきん|やりとり|ろくが|がくもん (gakumon) — study; scholarship; learning
+n3-l61-v3|がっこうの（　）をえらぶ。|きょうか|たすう|ひしょち|へんきん|きょうか (kyouka) — subject; curriculum
+n3-l61-v4|（　）をひらいてよむ。|きょうかしょ|じまん|よごれ|いはん|きょうかしょ (kyoukasho) — textbook; coursebook; schoolbook
+n3-l61-v5|しけんの（　）をえらぶ。|かもく|かたがた|やくざいし|はいたつ|かもく (kamoku) — (school) subject; curriculum; course
+n3-l61-v6|あたらしい（　）がはじまる。|がっき|みどころ|さくひん|ゆだん|がっき (gakki) — school term; semester
+n3-l61-v7|おなじ（　）のゆうじんだ。|がくねん|あいず|はっしゃ|こっせつ|がくねん (gakunen) — academic year; school year
+n3-l61-v8|だいがくの（　）にきく。|きょうじゅ|けいじばん|きしゃかいけん|よゆう|きょうじゅ (kyouju) — professor
+n3-l61-v9|じゅくの（　）がおしえる。|こうし|おまけ|あきち|こうかい|こうし (koushi) — speaker; lecturer
+n3-l61-v10|れきしを（　）する。|せんこう|じょうきゃく|とうじょうけん|はいたつ|せんこう (senkou) — major subject; special study
+n3-l61-v11|だいがくに（　）する。|しんがく|こうかん|もんく|はつでん|しんがく (shingaku) — advancing to the next stage of education; going on to (high school, college, etc.)
+n3-l61-v12|らいねんの（　）にそなえる。|にゅうし|ほけん|きょり|ながし|にゅうし (nyuushi) — entrance examination
+n3-l61-v13|しけんの（　）はへいきんよりうえだ。|てんすう|こうつうひ|きたい|さいのう|てんすう (tensuu) — marks; points; score
+n3-l61-v14|しけんのてんすうは（　）よりうえだ。|へいきん|しゃっきん|かんどう|しゅうりょう|へいきん (heikin) — average; mean
+n3-l61-v15|しけんに（　）だった。|ふごうかく|クラブ|かんきょうもんだい|ひざし|ふごうかく (fugoukaku) — (examination) failure; rejection; disqualification
+n3-l61-v16|だいがくを（　）する。|じゅけん|ねんど|とうふ|そだち|じゅけん (juken) — taking an examination (esp. for entrance to a school or university)
+n3-l61-v17|なつに（　）のしけんをうけようかとおもっている。|しかく|まくら|はっしゃ|いんかん|I'm thinking of taking a qualification exam this summer.
+n3-l61-v18|（　）でながくまたされた。|めんせつ|ひょうじょう|ためいき|しんりん|I was kept waiting a long time at the interview.
+n3-l61-v19|（　）のきげんをまもる。|かだい|しゅうしょく|うんめい|のこりもの|かだい (kadai) — subject; theme; issue
+n3-l61-v20|りれきしょはすでにうけとりました。とうじつはがくせいしょうをおもちください。せいせきひょうはさいようがきまったほうだけごじつ（　）してください。|ていしゅつ|かかり|こくない|へんしゅう|We received your résumé. Bring your student ID. Only successful applicants submit transcripts later.
+n3-l61-v21|かだいの（　）をまもる。|きげん|きんし|いはん|ゆうえんち|きげん (kigen) — term; period; time frame
+n3-l61-v22|びょうきでじゅぎょうを（　）する。|けっせき|れっとう|かてい|しょくぶつ|けっせき (kesseki) — absence; non-attendance
+n3-l61-v23|でんしゃがおくれたため、めんせつに（　）した。|ちこく|へやだい|しんちょう|きぼうしゃ|I was late for the interview because the train was delayed.
+n3-l61-v24|ねつがでて（　）する。|そうたい|しょうひぜい|しょうどく|きかく|そうたい (soutai) — leaving early
+n3-l61-v25|せんせいはきゅうに（　）にえをえがきだした。|こくばん|たに|すうねん|デジタル|The teacher suddenly started drawing on the board.
+n3-l61-v26|きょうのれんしゅうはたいいくかんです。いつもの（　）にはいかないでください。たいいくかんのしょうめんのいりぐちはこうじちゅうなので、プールのよこのちいさなドアからはいってください。|こうてい|れい|プロジェクト|にづくり|Practice is in the gym today. Skip the schoolyard. Enter by the small door next to the pool as the main entrance is under repair.
+n3-l61-v27|がっこうの（　）をきる。|せいふく|ほご|せいふ|アドレス|せいふく (seifuku) — uniform
+n3-l61-v28|ほうかごは（　）だ。|ぶかつ|さいがい|けいじばん|かふん|ぶかつ (bukatsu) — club activities; extracurricular activities
+n3-l61-v29|がっこうの（　）にさんかする。|ぶかつどう|もんく|こむぎ|しみん|ぶかつどう (bukatsudou) — club activities; extracurricular activities
+n3-l61-v30|（　）をはらうためしょうがくきんをうける。|がくひ|ダウンロード|みじたく|ぜいかん|がくひ (gakuhi) — tuition; school expenses
+n3-l61-v31|がくひをはらうため（　）をうける。|しょうがくきん|じっさい|たいほ|ちゃくしん|しょうがくきん (shougakukin) — scholarship; stipend; bursary
+n3-l61-v32|（　）でけいさんする。|すうがく|にゅうじょう|ち|けんさく|すうがく (suugaku) — mathematics
+n3-l61-v33|（　）でかんじをまなぶ。|こくご|しょうぼうしょ|ごかい|ろくが|こくご (kokugo) — national language
+n3-l61-v34|（　）でじっけんする。|りか|ひとつがい|じゆうせき|こうはい|りか (rika) — science (natural sciences and related fields, incl. mathematics, engineering, medicine, etc.)
+n3-l61-v35|（　）をならう。|がいこくご|すえっこ|やくわり|しゅくはく|がいこくご (gaikokugo) — foreign language
+n3-l61-v36|ぶんの（　）をれんしゅうする。|どっかい|かんびょう|じょうけん|うみべ|どっかい (dokkai) — reading comprehension
+n3-l61-v37|（　）をいちじずつかく。|もじ|むだづかい|きゅうじつ|しゃしんか|もじ (moji) — letter (of an alphabet); character
+n3-l61-v38|あたらしい（　）をおぼえる。|たんご|しょとく|せいか|げきじょう|たんご (tango) — word; vocabulary
+n3-l61-v39|（　）をこえにだしてよむ。|ぶんしょう|きたい|こむぎこ|せつぞく|ぶんしょう (bunshou) — writing; composition; essay
+n3-l61-v40|（　）をまなぶ。|ごがく|いかり|あんないじょ|ペットボトル|ごがく (gogaku) — study of foreign languages
+n3-l61-v41|もんだいの（　）をかくにんする。|せいかい|てづくり|りょっか|ちちおや|せいかい (seikai) — correct answer; right solution; correct interpretation
+n3-l61-v42|こうしきを（　）する。|あんき|だいひょうさく|しょくぎょう|ひざし|あんき (anki) — memorization; memorisation; learning by heart
+n3-l61-v43|わたくしはけいさんが（　）だ。|にがて|せいじょう|ひみつ|めんどう|にがて (nigate) — poor (at); weak (in); not very good (at)
+n3-l61-v44|あにはえいごが（　）だ。|とくい|おとく|しんせん|ふこう|とくい (tokui) — satisfaction; pride; triumph
+n3-l61-v45|せつめいを（　）する。|りかい|はってん|もくてきち|スマホ|りかい (rikai) — understanding; comprehension; appreciation
+n3-l61-v46|れきしを（　）。|まなぶ|たえる|やとう|はれる|まなぶ (manabu) — to learn; to study; to take lessons in
+n3-l61-v47|ぎじゅつを（　）。|みにつける|うけつける|おいこす|つとめる|みにつける (minitsukeru) — to learn; to acquire knowledge
+n3-l61-v48|せんせいに（　）。|おそわる|つもる|むす|かんじる|おそわる (osowaru) — to be taught; to learn; to take lessons in
+n3-l61-v49|まいしゅうけいかくを（　）ことにしている。|みなおす|とりくむ|はく|いためる|I review my plans every week as a rule.
+n3-l61-v50|てがみを（　）。|よみかえす|ひろげる|つもる|ふせぐ|よみかえす (yomikaesu) — to reread; to read again
+n3-l61-v51|さくぶんを（　）。|かきなおす|このむ|しはらう|たたむ|かきなおす (kakinaosu) — to write out; to make a fair copy; to rewrite
+n3-l61-v52|もんだいを（　）。|とく|あずかる|あやまる|ふりだす|とく (toku) — to untie; to unfasten; to unwrap
+n3-l61-v53|せいせきが（　）。|のびる|うちあける|いたむ|さしあげる|のびる (nobiru) — to stretch; to extend; to lengthen
+n3-l61-v54|せつでんを（　）いっぽうで、あたらしいはつでんしょもつくっている。|すすめる|たたむ|もる|まよう|While promoting energy conservation, they're also building a new power plant.
+n3-l61-v55|きゃくにたいして（　）にはなす。|ていねい|じしんまんまん|むちゅう|きょうつう|I speak politely to customers.
+n3-l61-v56|べんきょうに（　）する。|しゅうちゅう|しよう|かかく|いばしょ|しゅうちゅう (shuuchuu) — concentration (on a task); focusing one's attention
+n3-l61-v57|しけんにおちたとしても、（　）はむだにならない。|どりょく|むだづかい|じすい|まめ|Even if I failed the exam, my efforts wouldn't be wasted.
+n3-l61-v58|ぶんぽうの（　）をまなぶ。|きほん|ぶんかさい|もじにゅうりょく|ごうう|きほん (kihon) — basics; fundamentals; basis
+n3-l61-v59|ちしきを（　）する。|おうよう|ばあい|いちりゅう|かんこうきゃく|おうよう (ouyou) — (practical) application; putting to practical use
+n3-l61-v60|にっぽんごの（　）をかためる。|きそ|じつげん|しげん|ねさげ|きそ (kiso) — foundation; basis
+n3-l61-v61|かいわが（　）する。|じょうたつ|まとめ|てんそう|たいざい|じょうたつ (joutatsu) — improvement (e.g. in skill, ability); advance; progress
+n3-l61-v62|（　）のじゅぎょうにでる。|ひっしゅう|けいき|しょうこ|どうか|ひっしゅう (hisshuu) — required (subject)
+n3-l61-v63|じゅぎょうごの（　）にさんかする。|かがいかつどう|ねあがり|すうじつ|かんせい|かがいかつどう (kagaikatsudou) — extracurricular activities
+n3-l61-v64|（　）をおやにみせる。|せいせきひょう|もんく|どくしゃ|ぎだい|せいせきひょう (seisekihyou) — report card; result sheet
+n3-l61-v65|しけんの（　）をかう。|さんこうしょ|とうろく|いきさき|かんこうち|さんこうしょ (sankousho) — reference book; study-aid book; supplemental textbook
+n3-l61-v66|せんせいの（　）にこたえる。|とい|そしき|めやす|ホームページ|とい (toi) — question; query
+n3-l61-v67|（　）をていしゅつする。|とうあん|こくない|ささえ|やくざいし|とうあん (touan) — examination paper; examination script; answer sheet
+n3-l61-v68|にゅうしまえの（　）をおうえんする。|じゅけんせい|とどけさき|あてさき|じこしょうかい|じゅけんせい (jukensei) — student preparing for or taking examinations (usu. entrance exams); test-taker

@@ -1,0 +1,890 @@
+{
+ "lesson": 61,
+ "about": "Original fill-in-the-blank sentences, one per word. choices[answer] is right; shuffle when shown.",
+ "questions": [
+  {
+   "id": "s-n3-l61-v1",
+   "word": "n3-l61-v1",
+   "q": "にっぽんごを（　）する。",
+   "choices": [
+    "がくしゅう",
+    "さぎょう",
+    "かざむき",
+    "こうずい"
+   ],
+   "answer": 0,
+   "en": "がくしゅう (gakushuu) — learning; study"
+  },
+  {
+   "id": "s-n3-l61-v2",
+   "word": "n3-l61-v2",
+   "q": "だいがくで（　）をふかめる。",
+   "choices": [
+    "がくもん",
+    "よきん",
+    "やりとり",
+    "ろくが"
+   ],
+   "answer": 0,
+   "en": "がくもん (gakumon) — study; scholarship; learning"
+  },
+  {
+   "id": "s-n3-l61-v3",
+   "word": "n3-l61-v3",
+   "q": "がっこうの（　）をえらぶ。",
+   "choices": [
+    "きょうか",
+    "たすう",
+    "ひしょち",
+    "へんきん"
+   ],
+   "answer": 0,
+   "en": "きょうか (kyouka) — subject; curriculum"
+  },
+  {
+   "id": "s-n3-l61-v4",
+   "word": "n3-l61-v4",
+   "q": "（　）をひらいてよむ。",
+   "choices": [
+    "きょうかしょ",
+    "じまん",
+    "よごれ",
+    "いはん"
+   ],
+   "answer": 0,
+   "en": "きょうかしょ (kyoukasho) — textbook; coursebook; schoolbook"
+  },
+  {
+   "id": "s-n3-l61-v5",
+   "word": "n3-l61-v5",
+   "q": "しけんの（　）をえらぶ。",
+   "choices": [
+    "かもく",
+    "かたがた",
+    "やくざいし",
+    "はいたつ"
+   ],
+   "answer": 0,
+   "en": "かもく (kamoku) — (school) subject; curriculum; course"
+  },
+  {
+   "id": "s-n3-l61-v6",
+   "word": "n3-l61-v6",
+   "q": "あたらしい（　）がはじまる。",
+   "choices": [
+    "がっき",
+    "みどころ",
+    "さくひん",
+    "ゆだん"
+   ],
+   "answer": 0,
+   "en": "がっき (gakki) — school term; semester"
+  },
+  {
+   "id": "s-n3-l61-v7",
+   "word": "n3-l61-v7",
+   "q": "おなじ（　）のゆうじんだ。",
+   "choices": [
+    "がくねん",
+    "あいず",
+    "はっしゃ",
+    "こっせつ"
+   ],
+   "answer": 0,
+   "en": "がくねん (gakunen) — academic year; school year"
+  },
+  {
+   "id": "s-n3-l61-v8",
+   "word": "n3-l61-v8",
+   "q": "だいがくの（　）にきく。",
+   "choices": [
+    "きょうじゅ",
+    "けいじばん",
+    "きしゃかいけん",
+    "よゆう"
+   ],
+   "answer": 0,
+   "en": "きょうじゅ (kyouju) — professor"
+  },
+  {
+   "id": "s-n3-l61-v9",
+   "word": "n3-l61-v9",
+   "q": "じゅくの（　）がおしえる。",
+   "choices": [
+    "こうし",
+    "おまけ",
+    "あきち",
+    "こうかい"
+   ],
+   "answer": 0,
+   "en": "こうし (koushi) — speaker; lecturer"
+  },
+  {
+   "id": "s-n3-l61-v10",
+   "word": "n3-l61-v10",
+   "q": "れきしを（　）する。",
+   "choices": [
+    "せんこう",
+    "じょうきゃく",
+    "とうじょうけん",
+    "はいたつ"
+   ],
+   "answer": 0,
+   "en": "せんこう (senkou) — major subject; special study"
+  },
+  {
+   "id": "s-n3-l61-v11",
+   "word": "n3-l61-v11",
+   "q": "だいがくに（　）する。",
+   "choices": [
+    "しんがく",
+    "こうかん",
+    "もんく",
+    "はつでん"
+   ],
+   "answer": 0,
+   "en": "しんがく (shingaku) — advancing to the next stage of education; going on to (high school, college, etc.)"
+  },
+  {
+   "id": "s-n3-l61-v12",
+   "word": "n3-l61-v12",
+   "q": "らいねんの（　）にそなえる。",
+   "choices": [
+    "にゅうし",
+    "ほけん",
+    "きょり",
+    "ながし"
+   ],
+   "answer": 0,
+   "en": "にゅうし (nyuushi) — entrance examination"
+  },
+  {
+   "id": "s-n3-l61-v13",
+   "word": "n3-l61-v13",
+   "q": "しけんの（　）はへいきんよりうえだ。",
+   "choices": [
+    "てんすう",
+    "こうつうひ",
+    "きたい",
+    "さいのう"
+   ],
+   "answer": 0,
+   "en": "てんすう (tensuu) — marks; points; score"
+  },
+  {
+   "id": "s-n3-l61-v14",
+   "word": "n3-l61-v14",
+   "q": "しけんのてんすうは（　）よりうえだ。",
+   "choices": [
+    "へいきん",
+    "しゃっきん",
+    "かんどう",
+    "しゅうりょう"
+   ],
+   "answer": 0,
+   "en": "へいきん (heikin) — average; mean"
+  },
+  {
+   "id": "s-n3-l61-v15",
+   "word": "n3-l61-v15",
+   "q": "しけんに（　）だった。",
+   "choices": [
+    "ふごうかく",
+    "クラブ",
+    "かんきょうもんだい",
+    "ひざし"
+   ],
+   "answer": 0,
+   "en": "ふごうかく (fugoukaku) — (examination) failure; rejection; disqualification"
+  },
+  {
+   "id": "s-n3-l61-v16",
+   "word": "n3-l61-v16",
+   "q": "だいがくを（　）する。",
+   "choices": [
+    "じゅけん",
+    "ねんど",
+    "とうふ",
+    "そだち"
+   ],
+   "answer": 0,
+   "en": "じゅけん (juken) — taking an examination (esp. for entrance to a school or university)"
+  },
+  {
+   "id": "s-n3-l61-v17",
+   "word": "n3-l61-v17",
+   "q": "なつに（　）のしけんをうけようかとおもっている。",
+   "choices": [
+    "しかく",
+    "まくら",
+    "はっしゃ",
+    "いんかん"
+   ],
+   "answer": 0,
+   "en": "I'm thinking of taking a qualification exam this summer."
+  },
+  {
+   "id": "s-n3-l61-v18",
+   "word": "n3-l61-v18",
+   "q": "（　）でながくまたされた。",
+   "choices": [
+    "めんせつ",
+    "ひょうじょう",
+    "ためいき",
+    "しんりん"
+   ],
+   "answer": 0,
+   "en": "I was kept waiting a long time at the interview."
+  },
+  {
+   "id": "s-n3-l61-v19",
+   "word": "n3-l61-v19",
+   "q": "（　）のきげんをまもる。",
+   "choices": [
+    "かだい",
+    "しゅうしょく",
+    "うんめい",
+    "のこりもの"
+   ],
+   "answer": 0,
+   "en": "かだい (kadai) — subject; theme; issue"
+  },
+  {
+   "id": "s-n3-l61-v20",
+   "word": "n3-l61-v20",
+   "q": "りれきしょはすでにうけとりました。とうじつはがくせいしょうをおもちください。せいせきひょうはさいようがきまったほうだけごじつ（　）してください。",
+   "choices": [
+    "ていしゅつ",
+    "かかり",
+    "こくない",
+    "へんしゅう"
+   ],
+   "answer": 0,
+   "en": "We received your résumé. Bring your student ID. Only successful applicants submit transcripts later."
+  },
+  {
+   "id": "s-n3-l61-v21",
+   "word": "n3-l61-v21",
+   "q": "かだいの（　）をまもる。",
+   "choices": [
+    "きげん",
+    "きんし",
+    "いはん",
+    "ゆうえんち"
+   ],
+   "answer": 0,
+   "en": "きげん (kigen) — term; period; time frame"
+  },
+  {
+   "id": "s-n3-l61-v22",
+   "word": "n3-l61-v22",
+   "q": "びょうきでじゅぎょうを（　）する。",
+   "choices": [
+    "けっせき",
+    "れっとう",
+    "かてい",
+    "しょくぶつ"
+   ],
+   "answer": 0,
+   "en": "けっせき (kesseki) — absence; non-attendance"
+  },
+  {
+   "id": "s-n3-l61-v23",
+   "word": "n3-l61-v23",
+   "q": "でんしゃがおくれたため、めんせつに（　）した。",
+   "choices": [
+    "ちこく",
+    "へやだい",
+    "しんちょう",
+    "きぼうしゃ"
+   ],
+   "answer": 0,
+   "en": "I was late for the interview because the train was delayed."
+  },
+  {
+   "id": "s-n3-l61-v24",
+   "word": "n3-l61-v24",
+   "q": "ねつがでて（　）する。",
+   "choices": [
+    "そうたい",
+    "しょうひぜい",
+    "しょうどく",
+    "きかく"
+   ],
+   "answer": 0,
+   "en": "そうたい (soutai) — leaving early"
+  },
+  {
+   "id": "s-n3-l61-v25",
+   "word": "n3-l61-v25",
+   "q": "せんせいはきゅうに（　）にえをえがきだした。",
+   "choices": [
+    "こくばん",
+    "たに",
+    "すうねん",
+    "デジタル"
+   ],
+   "answer": 0,
+   "en": "The teacher suddenly started drawing on the board."
+  },
+  {
+   "id": "s-n3-l61-v26",
+   "word": "n3-l61-v26",
+   "q": "きょうのれんしゅうはたいいくかんです。いつもの（　）にはいかないでください。たいいくかんのしょうめんのいりぐちはこうじちゅうなので、プールのよこのちいさなドアからはいってください。",
+   "choices": [
+    "こうてい",
+    "れい",
+    "プロジェクト",
+    "にづくり"
+   ],
+   "answer": 0,
+   "en": "Practice is in the gym today. Skip the schoolyard. Enter by the small door next to the pool as the main entrance is under repair."
+  },
+  {
+   "id": "s-n3-l61-v27",
+   "word": "n3-l61-v27",
+   "q": "がっこうの（　）をきる。",
+   "choices": [
+    "せいふく",
+    "ほご",
+    "せいふ",
+    "アドレス"
+   ],
+   "answer": 0,
+   "en": "せいふく (seifuku) — uniform"
+  },
+  {
+   "id": "s-n3-l61-v28",
+   "word": "n3-l61-v28",
+   "q": "ほうかごは（　）だ。",
+   "choices": [
+    "ぶかつ",
+    "さいがい",
+    "けいじばん",
+    "かふん"
+   ],
+   "answer": 0,
+   "en": "ぶかつ (bukatsu) — club activities; extracurricular activities"
+  },
+  {
+   "id": "s-n3-l61-v29",
+   "word": "n3-l61-v29",
+   "q": "がっこうの（　）にさんかする。",
+   "choices": [
+    "ぶかつどう",
+    "もんく",
+    "こむぎ",
+    "しみん"
+   ],
+   "answer": 0,
+   "en": "ぶかつどう (bukatsudou) — club activities; extracurricular activities"
+  },
+  {
+   "id": "s-n3-l61-v30",
+   "word": "n3-l61-v30",
+   "q": "（　）をはらうためしょうがくきんをうける。",
+   "choices": [
+    "がくひ",
+    "ダウンロード",
+    "みじたく",
+    "ぜいかん"
+   ],
+   "answer": 0,
+   "en": "がくひ (gakuhi) — tuition; school expenses"
+  },
+  {
+   "id": "s-n3-l61-v31",
+   "word": "n3-l61-v31",
+   "q": "がくひをはらうため（　）をうける。",
+   "choices": [
+    "しょうがくきん",
+    "じっさい",
+    "たいほ",
+    "ちゃくしん"
+   ],
+   "answer": 0,
+   "en": "しょうがくきん (shougakukin) — scholarship; stipend; bursary"
+  },
+  {
+   "id": "s-n3-l61-v32",
+   "word": "n3-l61-v32",
+   "q": "（　）でけいさんする。",
+   "choices": [
+    "すうがく",
+    "にゅうじょう",
+    "ち",
+    "けんさく"
+   ],
+   "answer": 0,
+   "en": "すうがく (suugaku) — mathematics"
+  },
+  {
+   "id": "s-n3-l61-v33",
+   "word": "n3-l61-v33",
+   "q": "（　）でかんじをまなぶ。",
+   "choices": [
+    "こくご",
+    "しょうぼうしょ",
+    "ごかい",
+    "ろくが"
+   ],
+   "answer": 0,
+   "en": "こくご (kokugo) — national language"
+  },
+  {
+   "id": "s-n3-l61-v34",
+   "word": "n3-l61-v34",
+   "q": "（　）でじっけんする。",
+   "choices": [
+    "りか",
+    "ひとつがい",
+    "じゆうせき",
+    "こうはい"
+   ],
+   "answer": 0,
+   "en": "りか (rika) — science (natural sciences and related fields, incl. mathematics, engineering, medicine, etc.)"
+  },
+  {
+   "id": "s-n3-l61-v35",
+   "word": "n3-l61-v35",
+   "q": "（　）をならう。",
+   "choices": [
+    "がいこくご",
+    "すえっこ",
+    "やくわり",
+    "しゅくはく"
+   ],
+   "answer": 0,
+   "en": "がいこくご (gaikokugo) — foreign language"
+  },
+  {
+   "id": "s-n3-l61-v36",
+   "word": "n3-l61-v36",
+   "q": "ぶんの（　）をれんしゅうする。",
+   "choices": [
+    "どっかい",
+    "かんびょう",
+    "じょうけん",
+    "うみべ"
+   ],
+   "answer": 0,
+   "en": "どっかい (dokkai) — reading comprehension"
+  },
+  {
+   "id": "s-n3-l61-v37",
+   "word": "n3-l61-v37",
+   "q": "（　）をいちじずつかく。",
+   "choices": [
+    "もじ",
+    "むだづかい",
+    "きゅうじつ",
+    "しゃしんか"
+   ],
+   "answer": 0,
+   "en": "もじ (moji) — letter (of an alphabet); character"
+  },
+  {
+   "id": "s-n3-l61-v38",
+   "word": "n3-l61-v38",
+   "q": "あたらしい（　）をおぼえる。",
+   "choices": [
+    "たんご",
+    "しょとく",
+    "せいか",
+    "げきじょう"
+   ],
+   "answer": 0,
+   "en": "たんご (tango) — word; vocabulary"
+  },
+  {
+   "id": "s-n3-l61-v39",
+   "word": "n3-l61-v39",
+   "q": "（　）をこえにだしてよむ。",
+   "choices": [
+    "ぶんしょう",
+    "きたい",
+    "こむぎこ",
+    "せつぞく"
+   ],
+   "answer": 0,
+   "en": "ぶんしょう (bunshou) — writing; composition; essay"
+  },
+  {
+   "id": "s-n3-l61-v40",
+   "word": "n3-l61-v40",
+   "q": "（　）をまなぶ。",
+   "choices": [
+    "ごがく",
+    "いかり",
+    "あんないじょ",
+    "ペットボトル"
+   ],
+   "answer": 0,
+   "en": "ごがく (gogaku) — study of foreign languages"
+  },
+  {
+   "id": "s-n3-l61-v41",
+   "word": "n3-l61-v41",
+   "q": "もんだいの（　）をかくにんする。",
+   "choices": [
+    "せいかい",
+    "てづくり",
+    "りょっか",
+    "ちちおや"
+   ],
+   "answer": 0,
+   "en": "せいかい (seikai) — correct answer; right solution; correct interpretation"
+  },
+  {
+   "id": "s-n3-l61-v42",
+   "word": "n3-l61-v42",
+   "q": "こうしきを（　）する。",
+   "choices": [
+    "あんき",
+    "だいひょうさく",
+    "しょくぎょう",
+    "ひざし"
+   ],
+   "answer": 0,
+   "en": "あんき (anki) — memorization; memorisation; learning by heart"
+  },
+  {
+   "id": "s-n3-l61-v43",
+   "word": "n3-l61-v43",
+   "q": "わたくしはけいさんが（　）だ。",
+   "choices": [
+    "にがて",
+    "せいじょう",
+    "ひみつ",
+    "めんどう"
+   ],
+   "answer": 0,
+   "en": "にがて (nigate) — poor (at); weak (in); not very good (at)"
+  },
+  {
+   "id": "s-n3-l61-v44",
+   "word": "n3-l61-v44",
+   "q": "あにはえいごが（　）だ。",
+   "choices": [
+    "とくい",
+    "おとく",
+    "しんせん",
+    "ふこう"
+   ],
+   "answer": 0,
+   "en": "とくい (tokui) — satisfaction; pride; triumph"
+  },
+  {
+   "id": "s-n3-l61-v45",
+   "word": "n3-l61-v45",
+   "q": "せつめいを（　）する。",
+   "choices": [
+    "りかい",
+    "はってん",
+    "もくてきち",
+    "スマホ"
+   ],
+   "answer": 0,
+   "en": "りかい (rikai) — understanding; comprehension; appreciation"
+  },
+  {
+   "id": "s-n3-l61-v46",
+   "word": "n3-l61-v46",
+   "q": "れきしを（　）。",
+   "choices": [
+    "まなぶ",
+    "たえる",
+    "やとう",
+    "はれる"
+   ],
+   "answer": 0,
+   "en": "まなぶ (manabu) — to learn; to study; to take lessons in"
+  },
+  {
+   "id": "s-n3-l61-v47",
+   "word": "n3-l61-v47",
+   "q": "ぎじゅつを（　）。",
+   "choices": [
+    "みにつける",
+    "うけつける",
+    "おいこす",
+    "つとめる"
+   ],
+   "answer": 0,
+   "en": "みにつける (minitsukeru) — to learn; to acquire knowledge"
+  },
+  {
+   "id": "s-n3-l61-v48",
+   "word": "n3-l61-v48",
+   "q": "せんせいに（　）。",
+   "choices": [
+    "おそわる",
+    "つもる",
+    "むす",
+    "かんじる"
+   ],
+   "answer": 0,
+   "en": "おそわる (osowaru) — to be taught; to learn; to take lessons in"
+  },
+  {
+   "id": "s-n3-l61-v49",
+   "word": "n3-l61-v49",
+   "q": "まいしゅうけいかくを（　）ことにしている。",
+   "choices": [
+    "みなおす",
+    "とりくむ",
+    "はく",
+    "いためる"
+   ],
+   "answer": 0,
+   "en": "I review my plans every week as a rule."
+  },
+  {
+   "id": "s-n3-l61-v50",
+   "word": "n3-l61-v50",
+   "q": "てがみを（　）。",
+   "choices": [
+    "よみかえす",
+    "ひろげる",
+    "つもる",
+    "ふせぐ"
+   ],
+   "answer": 0,
+   "en": "よみかえす (yomikaesu) — to reread; to read again"
+  },
+  {
+   "id": "s-n3-l61-v51",
+   "word": "n3-l61-v51",
+   "q": "さくぶんを（　）。",
+   "choices": [
+    "かきなおす",
+    "このむ",
+    "しはらう",
+    "たたむ"
+   ],
+   "answer": 0,
+   "en": "かきなおす (kakinaosu) — to write out; to make a fair copy; to rewrite"
+  },
+  {
+   "id": "s-n3-l61-v52",
+   "word": "n3-l61-v52",
+   "q": "もんだいを（　）。",
+   "choices": [
+    "とく",
+    "あずかる",
+    "あやまる",
+    "ふりだす"
+   ],
+   "answer": 0,
+   "en": "とく (toku) — to untie; to unfasten; to unwrap"
+  },
+  {
+   "id": "s-n3-l61-v53",
+   "word": "n3-l61-v53",
+   "q": "せいせきが（　）。",
+   "choices": [
+    "のびる",
+    "うちあける",
+    "いたむ",
+    "さしあげる"
+   ],
+   "answer": 0,
+   "en": "のびる (nobiru) — to stretch; to extend; to lengthen"
+  },
+  {
+   "id": "s-n3-l61-v54",
+   "word": "n3-l61-v54",
+   "q": "せつでんを（　）いっぽうで、あたらしいはつでんしょもつくっている。",
+   "choices": [
+    "すすめる",
+    "たたむ",
+    "もる",
+    "まよう"
+   ],
+   "answer": 0,
+   "en": "While promoting energy conservation, they're also building a new power plant."
+  },
+  {
+   "id": "s-n3-l61-v55",
+   "word": "n3-l61-v55",
+   "q": "きゃくにたいして（　）にはなす。",
+   "choices": [
+    "ていねい",
+    "じしんまんまん",
+    "むちゅう",
+    "きょうつう"
+   ],
+   "answer": 0,
+   "en": "I speak politely to customers."
+  },
+  {
+   "id": "s-n3-l61-v56",
+   "word": "n3-l61-v56",
+   "q": "べんきょうに（　）する。",
+   "choices": [
+    "しゅうちゅう",
+    "しよう",
+    "かかく",
+    "いばしょ"
+   ],
+   "answer": 0,
+   "en": "しゅうちゅう (shuuchuu) — concentration (on a task); focusing one's attention"
+  },
+  {
+   "id": "s-n3-l61-v57",
+   "word": "n3-l61-v57",
+   "q": "しけんにおちたとしても、（　）はむだにならない。",
+   "choices": [
+    "どりょく",
+    "むだづかい",
+    "じすい",
+    "まめ"
+   ],
+   "answer": 0,
+   "en": "Even if I failed the exam, my efforts wouldn't be wasted."
+  },
+  {
+   "id": "s-n3-l61-v58",
+   "word": "n3-l61-v58",
+   "q": "ぶんぽうの（　）をまなぶ。",
+   "choices": [
+    "きほん",
+    "ぶんかさい",
+    "もじにゅうりょく",
+    "ごうう"
+   ],
+   "answer": 0,
+   "en": "きほん (kihon) — basics; fundamentals; basis"
+  },
+  {
+   "id": "s-n3-l61-v59",
+   "word": "n3-l61-v59",
+   "q": "ちしきを（　）する。",
+   "choices": [
+    "おうよう",
+    "ばあい",
+    "いちりゅう",
+    "かんこうきゃく"
+   ],
+   "answer": 0,
+   "en": "おうよう (ouyou) — (practical) application; putting to practical use"
+  },
+  {
+   "id": "s-n3-l61-v60",
+   "word": "n3-l61-v60",
+   "q": "にっぽんごの（　）をかためる。",
+   "choices": [
+    "きそ",
+    "じつげん",
+    "しげん",
+    "ねさげ"
+   ],
+   "answer": 0,
+   "en": "きそ (kiso) — foundation; basis"
+  },
+  {
+   "id": "s-n3-l61-v61",
+   "word": "n3-l61-v61",
+   "q": "かいわが（　）する。",
+   "choices": [
+    "じょうたつ",
+    "まとめ",
+    "てんそう",
+    "たいざい"
+   ],
+   "answer": 0,
+   "en": "じょうたつ (joutatsu) — improvement (e.g. in skill, ability); advance; progress"
+  },
+  {
+   "id": "s-n3-l61-v62",
+   "word": "n3-l61-v62",
+   "q": "（　）のじゅぎょうにでる。",
+   "choices": [
+    "ひっしゅう",
+    "けいき",
+    "しょうこ",
+    "どうか"
+   ],
+   "answer": 0,
+   "en": "ひっしゅう (hisshuu) — required (subject)"
+  },
+  {
+   "id": "s-n3-l61-v63",
+   "word": "n3-l61-v63",
+   "q": "じゅぎょうごの（　）にさんかする。",
+   "choices": [
+    "かがいかつどう",
+    "ねあがり",
+    "すうじつ",
+    "かんせい"
+   ],
+   "answer": 0,
+   "en": "かがいかつどう (kagaikatsudou) — extracurricular activities"
+  },
+  {
+   "id": "s-n3-l61-v64",
+   "word": "n3-l61-v64",
+   "q": "（　）をおやにみせる。",
+   "choices": [
+    "せいせきひょう",
+    "もんく",
+    "どくしゃ",
+    "ぎだい"
+   ],
+   "answer": 0,
+   "en": "せいせきひょう (seisekihyou) — report card; result sheet"
+  },
+  {
+   "id": "s-n3-l61-v65",
+   "word": "n3-l61-v65",
+   "q": "しけんの（　）をかう。",
+   "choices": [
+    "さんこうしょ",
+    "とうろく",
+    "いきさき",
+    "かんこうち"
+   ],
+   "answer": 0,
+   "en": "さんこうしょ (sankousho) — reference book; study-aid book; supplemental textbook"
+  },
+  {
+   "id": "s-n3-l61-v66",
+   "word": "n3-l61-v66",
+   "q": "せんせいの（　）にこたえる。",
+   "choices": [
+    "とい",
+    "そしき",
+    "めやす",
+    "ホームページ"
+   ],
+   "answer": 0,
+   "en": "とい (toi) — question; query"
+  },
+  {
+   "id": "s-n3-l61-v67",
+   "word": "n3-l61-v67",
+   "q": "（　）をていしゅつする。",
+   "choices": [
+    "とうあん",
+    "こくない",
+    "ささえ",
+    "やくざいし"
+   ],
+   "answer": 0,
+   "en": "とうあん (touan) — examination paper; examination script; answer sheet"
+  },
+  {
+   "id": "s-n3-l61-v68",
+   "word": "n3-l61-v68",
+   "q": "にゅうしまえの（　）をおうえんする。",
+   "choices": [
+    "じゅけんせい",
+    "とどけさき",
+    "あてさき",
+    "じこしょうかい"
+   ],
+   "answer": 0,
+   "en": "じゅけんせい (jukensei) — student preparing for or taking examinations (usu. entrance exams); test-taker"
+  }
+ ]
+}
