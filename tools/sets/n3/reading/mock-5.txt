@@ -7,20 +7,25 @@
 ?［４］|だけでなく|とはいえの|ばかりの|ほどの|The writer could do two things.
 ?［５］|ものだ|次第で|一方の|ようにの|The author draws a general conclusion.
 # short お弁当の注文
-明日の会議のお弁当は本日三時までにご注文ください。魚を希望する方だけ、私に直接メールをください。それ以外の方は机の上の紙にお名前を書いてください。|あすのかいぎのおべんとうはほんじつさんじまでにごちゅうもんください。さかなをきぼうするほうだけ、わたくしにちょくせつメールをください。それいがいのほうはつくえのうえのかみにおなまえをかいてください。|Order tomorrow's lunch by three today. Only those choosing fish should email me directly. Others should sign the sheet.
+明日の会議のお弁当は本日三時までにご注文ください。魚を希望する方だけ、私に直接メールをください。それ以外の方は机の上の紙にお名前を書いてください。|あすのかいぎのおべんとうはほんじつさんじまでにごちゅうもんください。さかなをきぼうするかただけ、わたくしにちょくせつメールをください。それいがいのかたはつくえのうえのかみにおなまえをかいてください。|Order tomorrow's lunch by three today. Only those choosing fish should email me directly. Others should sign the sheet.
+どちらも一つ八百円で、お茶が付きます。代金は明日、会議室の入り口でお弁当と引き換えに集めます。お店からは、注文をまとめてから数を変えることはできないと言われています。|どちらもひとつはっぴゃくえんで、おちゃがつきます。だいきんはあす、かいぎしつのいりぐちでおべんとうとひきかえにあつめます。おみせからは、ちゅうもんをまとめてからかずをかえることはできないといわれています。|Both options cost 800 yen and include tea. Pay when collecting lunch at the meeting room door tomorrow. The shop cannot change quantities once the combined order is in.
 ?魚を食べたい人はどうするか。|今日三時までにメールする|明日紙に書く|今日紙に書く|明日メールする|Fish orders go by email today.
 # short 忘れ物
-先日の音楽会で黒い傘の忘れ物が二本ありました。持ち手の色が違います。心当たりのある方は色をお知らせください。会館で来週末までお預かりします。|せんじつのおんがくかいでくろいかさのわすれものがにぽんありました。もちてのいろがちがいます。こころあたりのあるかたはいろをおしらせください。かいかんでらいしゅうまつまでおあずかりします。|Two black umbrellas with different handles were left at the concert. Tell us the handle colour. We keep them until next weekend.
+先日の音楽会で黒い傘の忘れ物が二本ありました。持ち手の色が違います。心当たりのある方は色をお知らせください。会館で来週末までお預かりします。|せんじつのおんがくかいでくろいかさのわすれものがにほんありました。もちてのいろがちがいます。こころあたりのあるかたはいろをおしらせください。かいかんでらいしゅうまつまでおあずかりします。|Two black umbrellas with different handles were left at the concert. Tell us the handle colour. We keep them until next weekend.
+なお、当日受付に届いた青い手袋については、すでに持ち主が見つかりました。ほかにも探している物がありましたら、座っていた場所を覚えている範囲でお伝えいただけると助かります。|なお、とうじつうけつけにとどいたあおいてぶくろについては、すでにもちぬしがみつかりました。ほかにもさがしているものがありましたら、すわっていたばしょをおぼえているはんいでおつたえいただけるとたすかります。|We have found the owner of the blue gloves left at reception. If you lost anything else, it would help to hear what you remember about where you sat.
 ?何を伝える必要があるか。|持ち手の色|傘の値段|購入した店|会館の住所|Only the handles distinguish the umbrellas.
 # short 工場見学
 当日は歩きやすい靴でお越しください。工場の中で使う帽子と上着はこちらで貸します。写真は外だけでお願いします。|とうじつはあるきやすいくつでおこしください。こうじょうのなかでつかうぼうしとうわぎはこちらでかします。しゃしんはそとだけでおねがいします。|Wear comfortable shoes. We lend hats and jackets inside. Photography is permitted outside only.
+見学には約一時間半かかります。途中で何度か階段を上り下りしますので、大きな荷物は受付の横にある無料のロッカーに入れておいてください。見学の最後には、できたばかりのお菓子を味わう時間もあります。|けんがくにはやくいちじかんはんかかります。とちゅうでなんどかかいだんをのぼりおりしますので、おおきなにもつはうけつけのよこにあるむりょうのロッカーにいれておいてください。けんがくのさいごには、できたばかりのおかしをあじわうじかんもあります。|The tour takes about ninety minutes. There are several flights of stairs, so leave large bags in the free lockers beside reception. You can sample freshly made sweets at the end.
 ?見学者が自分で用意するのは何か。|歩きやすい靴|作業用の帽子|工場用の上着|撮影の許可書|Footwear is the visitor's responsibility.
 # short 読書会
 来月は同じ本を全員で読む代わりに、それぞれ好きな本を紹介します。本を持ってくる必要はありませんが、一番好きな一文を紙に書いてきてください。|らいげつはおなじほんをぜんいんでよむかわりに、それぞれすきなほんをしょうかいします。ほんをもってくるひつようはありませんが、いちばんすきないちぶんをかみにかいてきてください。|Next month introduce your own favourite book. Bring a favourite sentence on paper. The book itself is optional.
+当日はまず、集めた紙を机に並べ、読んでみたいと思った文を一つ選びます。その後、その文を選んだ理由を話してから、紹介する人に本の題名や作者を教えてもらう予定です。|とうじつはまず、あつめたかみをつくえにならべ、よんでみたいとおもったぶんをひとつえらびます。そのご、そのぶんをえらんだりゆうをはなしてから、しょうかいするひとにほんのだいめいやさくしゃをおしえてもらうよていです。|First we will lay the slips on a table and each pick a sentence that makes us want to read more. After we explain our choices, the presenters will reveal the titles and authors.
 ?次回必ず持ってくるのは何か。|好きな文を書いた紙|全員が読む本|自分の写真|新しい本|Bring a written sentence.
 # mid 配達の時間
 私はパンを作って近くの会社に届けている。以前は昼休みが始まる十二時に着くようにしていた。しかし、ちょうどその時間に食事に出る人が多く、エレベーターになかなか乗れなかった。|わたくしはパンをつくってちかくのかいしゃにとどけている。いぜんはひるやすみがはじまるじゅうにじにつくようにしていた。しかし、ちょうどそのじかんにしょくじにでるひとがおおく、エレベーターになかなかのれなかった。|I deliver bread to an office at noon. People leaving for lunch made catching a lift difficult.
 早く届けるとパンが冷めてしまうので、十分遅らせてみた。すると今度は、もう別の物を買ったという人が何人もいた。困って受付の人に聞いてみると、一階の空いた場所を使うよう勧められた。|はやくとどけるとパンがさめてしまうので、じゅうぶんおくらせてみた。するとこんどは、もうべつのものをかったというひとがなんにんもいた。こまってうけつけのひとにきいてみると、いちかいのあいたばしょをつかうようすすめられた。|I tried arriving ten minutes later so bread would stay warm. Customers had already bought lunch. Reception suggested a space downstairs.
+そこは以前、新聞や雑誌が並んでいた場所で、今は小さな机が一つ残っているだけだった。試しに、机に店の名前を書いた紙を立て、注文した人には下まで取りに来てもらえないかと頼んでみた。昼休みに外へ出るついでに寄れるので、その方がいいという返事が多かった。|そこはいぜん、しんぶんやざっしがならんでいたばしょで、いまはちいさなつくえがひとつのこっているだけだった。ためしに、つくえにみせのなまえをかいたかみをたて、ちゅうもんしたひとにはしたまでとりにきてもらえないかとたのんでみた。ひるやすみにそとへでるついでによれるので、そのほうがいいというへんじがおおかった。|The old newspaper and magazine corner had only a small table left. I put up the shop name there and asked customers to come downstairs. Many preferred stopping by on their way out at lunchtime.
 今は十二時にそこでパンを渡す。ほかの階の人にも店を知ってもらえるようになり、注文まで増えた。|いまはじゅうにじにそこでパンをわたす。ほかのきざはしのひとにもみせをしってもらえるようになり、ちゅうもんまでふえた。|Now I hand out bread downstairs at noon. People on other floors discovered my shop and orders grew.
 ?十二時の問題は何だったか。|上の階に行きにくかった|パンが売り切れた|受付が閉まっていた|道に迷った|The lift was crowded.
 ?遅くした結果はどうだったか。|別の昼食を買った人がいた|パンが熱すぎた|全員が待っていた|会社が休みだった|Customers had already bought something.
@@ -28,6 +33,7 @@
 # mid 雨の音
 娘が学校の宿題で、家の中の音を記録することになった。冷蔵庫の音や家族の声はすぐに集まったが、一番好きな音がまだ録音できないと言う。何の音か聞いても、雨が降れば分かるとしか答えなかった。|むすめががっこうのしゅくだいで、いえのなかのおとをきろくすることになった。れいぞうこのおとやかぞくのこえはすぐにあつまったが、いちばんすきなおとがまだろくおんできないとゆう。なんのおとかきいても、あめがふればわかるとしかこたえなかった。|My daughter recorded household sounds for school. She captured the fridge and voices but needed rain for her favourite sound.
 三日後、雨が降り出すと娘は台所へ走った。窓を開けるのかと思ったら、私が夕食を作り始めるのを待っている。雨の日には私がよく作るスープがある。娘が好きなのは、そのスープが鍋の中で静かに煮える音だった。|みっかご、あめがふりだすとむすめはだいどころへはしった。まどをあけるのかとおもったら、わたくしがゆうしょくをつくりはじめるのをまっている。あめのひにはわたくしがよくつくるスープがある。むすめがすきなのは、そのスープがなべのなかでしずかににえるおとだった。|Three days later she ran to the kitchen when it rained. She waited for my rainy-day soup to simmer. That was her favourite sound.
+娘はしばらく鍋のそばに立って、音が大きくなるたびに首を振った。「もう少し火を弱くして」と言われて、いつものようにふたを少しずらすと、小さな泡がゆっくり消えていく。その音を聞いた娘は、やっと満足した顔で録音を始めた。|むすめはしばらくなべのそばにたって、おとがおおきくなるたびにくびをふった。「もうすこしひをよわくして」といわれて、いつものようにふたをすこしずらすと、ちいさなあわがゆっくりきえていく。そのおとをきいたむすめは、やっとまんぞくしたかおでろくおんをはじめた。|My daughter stood beside the pot, shaking her head whenever it got loud. She asked me to turn down the heat. As I shifted the lid slightly as usual, little bubbles slowly disappeared. At that sound she finally smiled and started recording.
 私は自分が天気によって料理を選んでいることに、その時初めて気づいた。|わたくしはじぶんがてんきによってりょうりをえらんでいることに、そのときはじめてきづいた。|Only then did I notice how weather influenced my cooking.
 ?娘は何のために音を集めたか。|学校の課題|料理の研究|天気予報|家の修理|The first line identifies homework.
 ?娘が待っていた音は何か。|スープが煮える音|雨が窓に当たる音|家族の話し声|冷蔵庫の音|The soup was her favourite.
@@ -36,6 +42,7 @@
 私の町の映画館は、古くて小さい。新しい映画をすぐに見ることはできないし、駅からも少し遠い。それでも、私は月に一度は必ずここに足を運ぶ。映画を見た後の時間が好きだからだ。|わたくしのまちのえいがかんは、ふるくてちいさい。あたらしいえいがをすぐにみることはできないし、えきからもすこしとおい。それでも、わたくしはつきにいちどはかならずここにあしをはこぶ。えいがをみたあとのじかんがすきだからだ。|My small old cinema is far from the station and gets new films late. I still visit monthly because I love the time after each film.
 入り口の横に、小さな机と椅子が一つだけ置いてある。机には厚いノートがあり、誰でも自由に感想を書ける。初めて見た時は、何人も待っていたので、椅子を増やせばいいのにと思った。|いりぐちのよこに、ちいさなつくえといすがひとつだけおいてある。つくえにはあついノートがあり、だれでもじゆうにかんそうをかける。はじめてみたときは、なんにんもまっていたので、いすをふやせばいいのにとおもった。|A single chair and a desk hold a thick notebook for reviews. Seeing the queue, I wished for more chairs.
 ある日、仕事で失敗して、誰にも会いたくない気持ちで映画を見に行った。笑える映画のはずだったが、主人公が一人で夕食を食べる場面で、なぜか涙が出た。帰りにノートを開くと、同じ場面で泣いたと書いている人がいた。|あるひ、しごとでしっぱいして、だれにもあいたくないきもちでえいがをみにいった。わらえるえいがのはずだったが、しゅじんこうがひとりでゆうしょくをたべるばめんで、なぜかなみだがでた。かえりにノートをひらくと、おなじばめんでないたとかいているひとがいた。|After a setback at work I went alone. A comedy made me cry when the hero ate dinner alone. Someone in the notebook had cried at the same moment.
+その人の字はとても小さく、行の終わりに近づくにつれて、ますます小さくなっていた。何度も読み返しているうちに、映画の中で主人公が茶わんをそっと机に置いた時の音まで、はっきりと思い出した。|そのひとのじはとてもちいさく、ぎょうのおわりにちかづくにつれて、ますますちいさくなっていた。なんどもよみかえしているうちに、えいがのなかでしゅじんこうがちゃわんをそっとつくえにおいたときのおとまで、はっきりとおもいだした。|The handwriting was tiny and grew even smaller toward the end of the line. As I reread it, I could clearly recall even the sound of the main character gently setting the bowl on the table.
 私はその言葉の下に、私もです、とだけ書いた。もし隣に誰かが座っていたら、人の目が気になって書けなかっただろう。後で館長に聞くと、一人になれるように、わざと椅子を一つにしているそうだ。|わたくしはそのことばのしたに、わたくしもです、とだけかいた。もしとなりにだれかがすわっていたら、ひとのめがきになってかけなかっただろう。あとでかんちょうにきくと、ひとりになれるように、わざといすをひとつにしているそうだ。|I added just two words in agreement. With someone watching I could not have written them. The manager said the single chair deliberately offers privacy.
 知らない人と同じ気持ちを分け合うために、一人でいられる場所が必要なこともある。今では先に座っている人がどんなに長く書いていても、少し離れた所で静かに待っている。|しらないひととおなじきもちをわけあうために、ひとりでいられるばしょがひつようなこともある。いまではさきにすわっているひとがどんなにながくかいていても、すこしはなれたところでしずかにまっている。|Sometimes sharing a feeling with a stranger requires privacy. Now I wait quietly at a distance.
 ?毎月この映画館に行く一番の理由は何か。|映画の後の時間を楽しめる|新作が早い|駅に近い|仕事で必要だ|The opening gives the motivation.

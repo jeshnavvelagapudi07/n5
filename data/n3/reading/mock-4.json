@@ -94,13 +94,16 @@
    "type": "short",
    "title": "受け取り",
    "text": [
-    "ご注文の本が届きました。今週中にご来店ください。ご本人以外の方でも、注文番号が分かれば受け取れます。なお、駅前店では受け取れません。注文した店に直接お越しください。"
+    "ご注文の本が届きました。今週中にご来店ください。ご本人以外の方でも、注文番号が分かれば受け取れます。なお、駅前店では受け取れません。注文した店に直接お越しください。",
+    "店内に入って右側の階段を上がると、奥に注文品専用のカウンターがあります。土曜日は大変混み合いますので、お急ぎの方は平日の夕方にいらっしゃることをおすすめします。"
    ],
    "kana": [
-    "ごちゅうもんのほんがとどきました。こんしゅうちゅうにごらいてんください。ごほんにんいがいのほうでも、ちゅうもんばんごうがわかればうけとれます。なお、えきまえてんではうけとれません。ちゅうもんしたみせにちょくせつおこしください。"
+    "ごちゅうもんのほんがとどきました。こんしゅうちゅうにごらいてんください。ごほんにんいがいのほうでも、ちゅうもんばんごうがわかればうけとれます。なお、えきまえてんではうけとれません。ちゅうもんしたみせにちょくせつおこしください。",
+    "てんないにはいってみぎがわのかいだんをあがると、おくにちゅうもんひんせんようのカウンターがあります。どようひはたいへんこみあいますので、おいそぎのかたはへいじつのゆうがたにいらっしゃることをおすすめします。"
    ],
    "en": [
-    "Your book is here. Come this week. Anyone with the order number may collect it at the shop where you ordered, not the station branch."
+    "Your book is here. Come this week. Anyone with the order number may collect it at the shop where you ordered, not the station branch.",
+    "Go upstairs on the right to the special orders counter at the back. Saturdays are busy, so we recommend a weekday evening if you are in a hurry."
    ],
    "questions": [
     {
@@ -123,13 +126,16 @@
    "type": "short",
    "title": "会費",
    "text": [
-    "旅行の参加費には昼食代が含まれています。バスには無料で乗れますが、集合場所までの交通費は各自でお支払いください。博物館の入場料は会が負担します。"
+    "旅行の参加費には昼食代が含まれています。バスには無料で乗れますが、集合場所までの交通費は各自でお支払いください。博物館の入場料は会が負担します。",
+    "当日は駅の東口に九時にお集まりください。昼食は湖の近くの食堂で取る予定ですが、雨の場合は博物館の中の広い部屋でお弁当を食べます。どちらの場合も参加費は同じです。"
    ],
    "kana": [
-    "りょこうのさんかひにはちゅうしょくだいがふくまれています。バスにはむりょうでのれますが、しゅうごうばしょまでのこうつうひはかくじでおしはらいください。はくぶつかんのにゅうじょうりょうはかいがふたんします。"
+    "りょこうのさんかひにはちゅうしょくだいがふくまれています。バスにはむりょうでのれますが、しゅうごうばしょまでのこうつうひはかくじでおしはらいください。はくぶつかんのにゅうじょうりょうはかいがふたんします。",
+    "とうじつはえきのひがしぐちにきゅうじにおあつまりください。ちゅうしょくはみずうみのちかくのしょくどうでとるよていですが、あめのばあいははくぶつかんのなかのひろいへやでおべんとうをたべます。どちらのばあいもさんかひはおなじです。"
    ],
    "en": [
-    "Lunch, bus and museum entry are covered. Pay for your journey to the meeting point yourself."
+    "Lunch, bus and museum entry are covered. Pay for your journey to the meeting point yourself.",
+    "Meet at the east exit of the station at nine. We plan to eat by the lake, but if it rains we will have boxed lunches in a large room inside the museum. The fee is the same either way."
    ],
    "questions": [
     {
@@ -152,13 +158,16 @@
    "type": "short",
    "title": "朝の連絡",
    "text": [
-    "今日の練習は体育館です。いつもの校庭には行かないでください。体育館の正面の入り口は工事中なので、プールの横の小さなドアから入ってください。"
+    "今日の練習は体育館です。いつもの校庭には行かないでください。体育館の正面の入り口は工事中なので、プールの横の小さなドアから入ってください。",
+    "このドアは普段は閉まっていますが、今日は練習が始まる三十分前に先生が開けてくださいます。早く着いた人は、車の通りが少ない図書室の前で待つようにしてください。"
    ],
    "kana": [
-    "きょうのれんしゅうはたいいくかんです。いつものこうていにはいかないでください。たいいくかんのしょうめんのいりぐちはこうじちゅうなので、プールのよこのちいさなドアからはいってください。"
+    "きょうのれんしゅうはたいいくかんです。いつものこうていにはいかないでください。たいいくかんのしょうめんのいりぐちはこうじちゅうなので、プールのよこのちいさなドアからはいってください。",
+    "このドアはふだんはしまっていますが、きょうはれんしゅうがはじまるさんじゅうふんまえにせんせいがあけてくださいます。はやくついたひとは、くるまのとおりがすくないとしょしつのまえでまつようにしてください。"
    ],
    "en": [
-    "Practice is in the gym today. Skip the schoolyard. Enter by the small door next to the pool as the main entrance is under repair."
+    "Practice is in the gym today. Skip the schoolyard. Enter by the small door next to the pool as the main entrance is under repair.",
+    "The teacher will open this normally locked door thirty minutes before practice. If you arrive early, wait outside the library where there is little traffic."
    ],
    "questions": [
     {
@@ -181,13 +190,16 @@
    "type": "short",
    "title": "手作り市",
    "text": [
-    "今年は作品を売る人だけでなく、作り方を教える人も募集しています。教える人には、材料をこちらで用意しますので、必要な物を申し込みの時に書いてください。"
+    "今年は作品を売る人だけでなく、作り方を教える人も募集しています。教える人には、材料をこちらで用意しますので、必要な物を申し込みの時に書いてください。",
+    "一回の教室に参加できるのは五人までで、時間は準備や片付けも含めて一時間です。小学生が一人で作れる作品を特に歓迎します。去年の教室の様子は市のホームページでご覧になれます。"
    ],
    "kana": [
-    "ことしはさくひんをうるひとだけでなく、つくりかたをおしえるひともぼしゅうしています。おしえるひとには、ざいりょうをこちらでよういしますので、ひつようなものをもうしこみのときにかいてください。"
+    "ことしはさくひんをうるひとだけでなく、つくりかたをおしえるひともぼしゅうしています。おしえるひとには、ざいりょうをこちらでよういしますので、ひつようなものをもうしこみのときにかいてください。",
+    "いちかいのきょうしつにさんかできるのはごにんまでで、じかんはじゅんびやかたづけもふくめていちじかんです。しょうがくせいがひとりでつくれるさくひんをとくにかんげいします。きょねんのきょうしつのようすはしのホームページでごらんになれます。"
    ],
    "en": [
-    "We welcome instructors as well as sellers. We provide instructors with materials. List what you need on the form."
+    "We welcome instructors as well as sellers. We provide instructors with materials. List what you need on the form.",
+    "Each class can take five people and lasts an hour including setup and cleanup. We especially welcome projects children can make independently. See last year's classes on the city website."
    ],
    "questions": [
     {
@@ -212,16 +224,19 @@
    "text": [
     "父の喫茶店にはメニューが一枚しかなかった。お客さんはそれを順番に読んで、飲み物を決めていた。私が店を手伝い始めた時、待たせてはいけないと思い、すぐに人数分のメニューを印刷した。",
     "ところが、ある常連客は一枚しか取らなかった。友達と同じ紙を見ながら、今日は何にしようかと相談する時間も楽しみだと言うのだ。",
+    "その日も二人は写真の下の説明を読みながら、初めてこの店に来た頃の話をしていた。「昔はこればかりだったね」と一人が指を置くと、もう一人が「じゃ、久しぶりにそれにしようか」と笑った。注文を聞きに行った私は、しばらく黙って二人のそばに立っていた。",
     "それから私は、お客さんが一人で決めたいのか、相談したいのかを見て、残りのメニューを出すようになった。便利にするつもりで、楽しい時間を短くしてしまうこともある。"
    ],
    "kana": [
     "ちちのきっさてんにはメニューがいちまいしかなかった。おきゃくさんはそれをじゅんばんによんで、のみものをきめていた。わたくしがみせをてつだいはじめたとき、またせてはいけないとおもい、すぐににんずうぶんのメニューをいんさつした。",
     "ところが、あるじょうれんきゃくはいちまいしかとらなかった。ともだちとおなじかみをみながら、きょうはなんにしようかとそうだんするじかんもたのしみだというのだ。",
+    "そのひもふたりはしゃしんのしたのせつめいをよみながら、はじめてこのみせにきたころのはなしをしていた。「むかしはこればかりだったね」とひとりがゆびをおくと、もうひとりが「じゃ、ひさしぶりにそれにしようか」とわらった。ちゅうもんをききにいったわたくしは、しばらくだまってふたりのそばにたっていた。",
     "それからわたくしは、おきゃくさんがひとりできめたいのか、そうだんしたいのかをみて、のこりのメニューをだすようになった。べんりにするつもりで、たのしいじかんをみじかくしてしまうこともある。"
    ],
    "en": [
     "Dad's café had one menu. People took turns. When I began helping I printed one for everyone to save time.",
     "A regular took only one. Discussing choices with friends over the same page was part of the fun.",
+    "That day the two read the captions and remembered their earliest visits. One pointed and said they used to order that all the time. The other laughed and suggested having it again for old times’ sake. I stood quietly beside them for a while.",
     "Now I watch before offering extra copies. Convenience can shorten an enjoyable moment."
    ],
    "questions": [
@@ -273,16 +288,19 @@
    "text": [
     "駅の裏にある小学校では、毎年春に地域の人を招き、子供と野菜を育てている。以前は先生が育てやすい野菜を決めていたが、去年から子供が食べたい物を選ぶことになった。",
     "最も人気があったのは夏に実がなる野菜だった。夏休みには水をやる人がいない。先生は別の物を勧めたが、子供たちは近所の人に相談し、朝の散歩のついでに庭を見てもらうことにした。",
+    "近所の人が朝見つけた小さな変化は、庭の入り口につるしたノートに書いておく。そこに「赤くなったよ」と書いてあれば、その日の夕方、子供が家族と一緒に取りに来るという仕組みだ。休みが終わる頃には、用意したノートがいっぱいになり、裏表紙にまで子供の絵が描かれていた。",
     "秋には写真とお礼の手紙を渡した。今では道で会うと、子供の方から声をかけるそうだ。"
    ],
    "kana": [
     "えきのうらにあるしょうがっこうでは、まいとしはるにちいきのひとをまねき、こどもとやさいをそだてている。いぜんはせんせいがそだてやすいやさいをきめていたが、きょねんからこどもがたべたいものをえらぶことになった。",
     "もっともにんきがあったのはなつにじつがなるやさいだった。なつやすみにはみずをやるひとがいない。せんせいはべつのものをすすめたが、こどもたちはきんじょのひとにそうだんし、あさのさんぽのついでににわをみてもらうことにした。",
+    "きんじょのひとがあさみつけたちいさなへんかは、にわのいりぐちにつるしたノートにかいておく。そこに「あかくなったよ」とかいてあれば、そのひのゆうがた、こどもがかぞくといっしょにとりにくるというしくみだ。やすみがおわるころには、よういしたノートがいっぱいになり、うらひょうしにまでこどものえがえがかれていた。",
     "あきにはしゃしんとおれいのてがみをわたした。いまではみちであうと、こどものほうからこえをかけるそうだ。"
    ],
    "en": [
     "A school invites neighbours to garden with children. Teachers once selected easy crops. Since last year children choose what they want to eat.",
     "Summer vegetables were popular but nobody would water them over break. Teachers suggested alternatives. Children asked neighbours to check the garden on morning walks.",
+    "Neighbours noted changes in a notebook hanging at the garden entrance. A message that something had turned red brought children and their families to pick it that evening. By the end of vacation the book was full, with drawings even on the back cover.",
     "In autumn they gave photos and thank-you letters. Now the children greet neighbours first."
    ],
    "questions": [
@@ -335,6 +353,7 @@
     "私は町を歩く人のための地図を作る仕事をしている。新しい道ができたり、店がなくなったりするたびに地図を直す。以前は、正しい情報さえ載せれば十分だと考えていた。",
     "ある日、町に来たばかりの人に、駅から図書館まで一緒に歩いてほしいと頼まれた。地図では一本道なのに、何度歩いても迷うと言う。不思議に思いながら出かけた。",
     "駅の出口には大きな時計がある。私たちはいつも時計を背にして歩き始める。ところが出口は二つあり、反対側にも同じ時計が付いていた。町の人には当たり前のことだったので、誰も話題にしなかったのだ。",
+    "試しに私もその人がいつも使う出口に立ってみた。時計の位置も階段の幅も、見慣れた景色とそっくりだ。振り返って駅の建物を見ているうちは、自分が反対の方向を向いているとはとても思えなかった。",
     "まず時計の下にある店の名前を地図に書こうと思った。しかし、店が変わればまた分からなくなる。そこで、片方の出口からしか見えない川を青い線で大きく描いた。さらに、駅を出たら川が右に見えることを確かめてくださいと書き加えた。",
     "その人に新しい地図だけで歩いてもらうと、今度は迷わず着いた。それ以来、地図を完成させる前に、初めて町に来た人に使ってもらう。毎日見ていると気づかないことを、教えてもらえるからだ。"
    ],
@@ -342,6 +361,7 @@
     "わたくしはまちをあるくひとのためのちずをつくるしごとをしている。あたらしいみちができたり、みせがなくなったりするたびにちずをなおす。いぜんは、ただしいじょうほうさえのせればじゅうぶんだとかんがえていた。",
     "あるひ、まちにきたばかりのひとに、えきからとしょかんまでいっしょにあるいてほしいとたのまれた。ちずではいちほんどうなのに、なんどあるいてもまようとゆう。ふしぎにおもいながらでかけた。",
     "えきのでぐちにはおおきなとけいがある。わたくしたちはいつもとけいをせにしてあるきはじめる。ところがでぐちはふたつあり、はんたいがわにもおなじとけいがついていた。まちのひとにはあたりまえのことだったので、だれもわだいにしなかったのだ。",
+    "ためしにわたくしもそのひとがいつもつかうでぐちにたってみた。とけいのいちもかいだんのはばも、みなれたけしきとそっくりだ。ふりかえってえきのたてものをみているうちは、じぶんがはんたいのほうこうをむいているとはとてもおもえなかった。",
     "まずとけいのしたにあるみせのなまえをちずにかこうとおもった。しかし、みせがかわればまたわからなくなる。そこで、かたほうのでぐちからしかみえないかわをあおいせんでおおきくえがいた。さらに、えきをでたらかわがみぎにみえることをたしかめてくださいとかきくわえた。",
     "そのひとにあたらしいちずだけであるいてもらうと、こんどはまよわずついた。それいらい、ちずをかんせいさせるまえに、はじめてまちにきたひとにつかってもらう。まいにちみているときづかないことを、おしえてもらえるからだ。"
    ],
@@ -349,6 +369,7 @@
     "I update walking maps whenever roads open or shops close. I used to think accuracy was enough.",
     "A newcomer asked me to walk from the station to the library. The route looked straight but they kept getting lost.",
     "We always started with the big clock behind us. Both exits had identical clocks. Locals took this for granted.",
+    "I tried standing at the exit my companion used. Everything from the clock position to the width of the stairs looked familiar. Looking back at the station, I could hardly believe I was facing the opposite way.",
     "I considered labelling shops but they change. I drew the river visible from just one exit and advised checking that it was on the right.",
     "The newcomer succeeded alone. Now I invite first-time visitors to test each map because they spot what familiarity hides."
    ],
