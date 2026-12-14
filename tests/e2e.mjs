@@ -158,6 +158,36 @@ await t("kanji step and kanji quiz", async () => {
   await p.close();
 });
 
+await t("two lesson tests draw disjoint questions when enough are available", async () => {
+  const p = await newPage();
+  // Include earlier material so this also exercises a large pool before the bank expansion.
+  await p.route("**/tests/lesson-04.json", async (route) => {
+    const questions = ["01", "02", "03", "04"].flatMap((n) =>
+      JSON.parse(readFileSync(new URL(`../data/n5/tests/lesson-${n}.json`, import.meta.url))).questions);
+    await route.fulfill({ json: { lesson: 4, questions } });
+  });
+  async function attempt() {
+    await go(p, "#/lesson/4/test");
+    await p.evaluate(() => {
+      window.ids = new Set();
+      new MutationObserver(() => {
+        const id = document.querySelector(".quiz")?.dataset.questionId;
+        if (id) window.ids.add(id);
+      }).observe(document.body, { subtree: true, childList: true, attributes: true });
+    });
+    await p.click("text=Start the test");
+    await answerAll(p, 1);
+    return p.evaluate(() => [...window.ids]);
+  }
+  const first = await attempt();
+  await go(p, "#/lesson/4");
+  const second = await attempt();
+  assert.equal(first.length, 20);
+  assert.equal(second.length, 20);
+  assert.ok(second.every((id) => !first.includes(id)));
+  await p.close();
+});
+
 await t("lesson test (exam mode) passes and marks lesson passed", async () => {
   const p = await newPage();
   await go(p, "#/lesson/4/test");

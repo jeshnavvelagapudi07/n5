@@ -456,3 +456,30 @@ test("fonts: every Japanese character in the data and app code is in the subset 
   }
   assert.deepEqual([...missing], [], "run: bash tools/subset-fonts.sh");
 });
+
+test("pickFresh exhausts unseen questions before recycling the oldest across devices", async () => {
+  const store = await import("../app/js/store.js");
+  const state = store.get(), previous = state.seen;
+  try {
+    state.seen = {};
+    const pool = Array.from({ length: 12 }, (_, i) => ({ id: "test-" + i }));
+    const r = rng(12);
+    for (let i = 1; i <= 4; i++) {
+      for (const q of G.pickFresh(pool, 3, r)) {
+        assert.ok(!state.seen[q.id]);
+        state.seen[q.id] = i;
+      }
+    }
+    assert.equal(state.seen[G.pickFresh(pool, 1, r)[0].id], 1);
+    const other = { ...state, seen: { "test-0": 50 } };
+    assert.equal(store.merge(state, other).seen["test-0"], 50);
+    assert.deepEqual(store.trimSeen({ a: 2, b: 3, c: 1 }, 2), { b: 3, a: 2 });
+  } finally { state.seen = previous; }
+});
+
+test("generated question ids survive reload and choice shuffling", async () => {
+  const reloaded = await import("../app/js/gen.js?reload");
+  const id = G.variantId("meaning", "m:a", "a", ["a", "b", "c", "d"]);
+  assert.equal(id, reloaded.variantId("meaning", "m:a", "a", ["d", "a", "b", "c"]));
+  assert.notEqual(id, G.variantId("meaning", "m:a", "a", ["a", "b", "c", "e"]));
+});

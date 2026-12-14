@@ -2,6 +2,10 @@
 
 Updated incrementally. Newest entry first.
 
+## 2026-12-14 — question history
+
+- Lesson tests, checkpoints, drills and random exams now prefer unseen material. Progress merges the latest timestamps across devices and retains up to 20,000 entries. Fixed papers keep their seeded selections.
+
 ## 2026-12-14 — N3 lessons and checkpoint listening
 
 - Completed the sentence and grammar revisions through lesson 75. All 1,687 prompts have kana entries.

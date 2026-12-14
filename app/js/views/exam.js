@@ -3,7 +3,7 @@ import * as D from "../data.js";
 import * as G from "../gen.js";
 import * as store from "../store.js";
 import { runQuiz, results } from "../quiz.js";
-import { rng, sample, shuffle, pct } from "../util.js";
+import { rng, pct } from "../util.js";
 import * as audio from "../audio.js";
 
 const SECTION_LABEL = { kanji: "Kanji", vocab: "Vocabulary", grammar: "Grammar", reading: "Reading", listening: "Listening" };
@@ -14,12 +14,12 @@ const SECTION_LABEL = { kanji: "Kanji", vocab: "Vocabulary", grammar: "Grammar",
 function vocabQs(words, tests, ks, r, { reading, ortho, context }, upto) {
   const learned = G.learnedKanji(ks.list, upto);
   const eligible = G.wordsWithLearnedKanji(words, learned);
-  const picked = sample(eligible, reading + ortho, r);
+  const picked = G.freshWords(eligible, reading + ortho, r);
   const asKanji = (q) => ({ ...q, section: "kanji" });
   return [
     ...picked.slice(0, reading).map((w) => asKanji(G.readingQ(w, eligible, r))),
     ...picked.slice(reading).map((w) => asKanji(G.orthographyQ(w, [...learned], r))),
-    ...sample(tests.filter((t) => t.type === "vocab"), context, r).map((t) => G.fromTest(t, r)),
+    ...G.pickFresh(tests.filter((t) => t.type === "vocab"), context, r).map((t) => G.fromTest(t, r)),
   ];
 }
 
@@ -28,9 +28,9 @@ function grammarQs(tests, r, { form, order }) {
   const seen = new Set();
   const take = (list, n) => {
     const out = [], skipped = [];
-    for (const t of shuffle(list, r)) {
+    for (const t of G.pickFresh(list, list.length, r)) {
       if (out.length === n) break;
-      if (t.grammar.some((g) => seen.has(g)) && list.length > n * 2) { skipped.push(t); continue; }
+      if (store.get().seen[t.id] && t.grammar.some((g) => seen.has(g)) && list.length > n * 2) { skipped.push(t); continue; }
       t.grammar.forEach((g) => seen.add(g));
       out.push(G.fromTest(t, r));
     }
@@ -83,7 +83,7 @@ export async function checkpoint({ k }) {
     // and where those aren't written yet, more grammar questions take their place.
     const byId = Object.fromEntries(words.map((w) => [w.id, w]));
     const extra = 5 - vocab.filter((q) => q.section !== "kanji").length;
-    vocab.push(...sample(Object.values(sents).filter((s) => byId[s.word]), Math.max(0, extra), r).map((s) => G.sentenceQ(s, byId[s.word], r)));
+    vocab.push(...G.pickFresh(Object.values(sents).filter((s) => byId[s.word]), Math.max(0, extra), r).map((s) => G.sentenceQ(s, byId[s.word], r)));
     const missing = 5 - vocab.filter((q) => q.section !== "kanji").length;
     const qs = [...vocab, ...grammarQs(tests, r, { form: 7 + missing, order: 3 }), ...sets.reading, ...sets.listening];
     const next = k === 5 ? "#/mock" : k === 10 ? "#/n4" : k === 15 ? "#/n3/mock" : `#/lesson/${b + 1}`;

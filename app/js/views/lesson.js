@@ -6,7 +6,7 @@ import * as D from "../data.js";
 import * as G from "../gen.js";
 import * as store from "../store.js";
 import { runQuiz } from "../quiz.js";
-import { rng, sample, shuffle, pct } from "../util.js";
+import { rng, shuffle, pct } from "../util.js";
 import { go } from "../router.js";
 import { T, getMode } from "../kana.js";
 
@@ -214,7 +214,7 @@ export async function grammar({ n, id }) {
   function quiz() {
     const r = rng();
     runQuiz(root, {
-      title: `Check: ${T(g.pattern)}`, questions: shuffle(tests, r).map((t) => G.fromTest(t, r)), mode: "practice", passMark: PASS_STEP,
+      title: `Check: ${T(g.pattern)}`, questions: G.pickFresh(tests, 4, r).map((t) => G.fromTest(t, r)), mode: "practice", passMark: PASS_STEP,
       onDone: (res) => {
         const passed = res.score >= PASS_STEP;
         store.completeStep(l.id, key, res.score, passed);
@@ -309,9 +309,9 @@ export async function practice({ n }) {
     const r = rng();
     // Kanji come after practice in the lesson, so practice is words and grammar only.
     const kq = [];
-    const gq = sample(tests, 4, r).map((t) => G.fromTest(t, r));
+    const gq = G.pickFresh(tests, 4, r).map((t) => G.fromTest(t, r));
     // Always 12 questions: words fill whatever kanji/grammar can't.
-    const wq = sample(words.filter((w) => w.type !== "name"), 12 - kq.length - gq.length, r).map((w, i) => (i % 2 ? G.reverseQ(w, pool, r) : G.meaningQ(w, pool, r)));
+    const wq = G.freshWords(words.filter((w) => w.type !== "name"), 12 - kq.length - gq.length, r).map((w, i) => (i % 2 ? G.reverseQ(w, pool, r) : G.meaningQ(w, pool, r)));
     const qs = shuffle([...wq, ...gq, ...kq], r);
     runQuiz(root, {
       title: `Lesson ${l.id} · Mixed practice`, questions: qs, mode: "practice", passMark: 0,
@@ -332,7 +332,7 @@ export async function lessonTest({ n }) {
     const { words, pool, tests } = await lessonPools(l);
     const r = rng();
     const gen = G.lessonVocabQs(words, pool, r, 10, await D.sentences(l.id));
-    const hand = tests.map((t) => G.fromTest(t, r));
+    const hand = G.pickFresh(tests, 10, r).map((t) => G.fromTest(t, r));
     // JLPT order: vocabulary first, then grammar. Kanji have their own test.
     const order = { sentence: 0, meaning: 1, reverse: 2, context: 3, grammar: 4, order: 5 };
     const qs = [...gen, ...hand].sort((a, b) => order[a.type] - order[b.type]);

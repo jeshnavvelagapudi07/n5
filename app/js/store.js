@@ -21,7 +21,24 @@ export const DEFAULT_SETTINGS = {
 };
 
 function fresh() {
-  return { v: VERSION, created: Date.now(), settings: { ...DEFAULT_SETTINGS }, lessons: {}, srs: {}, tests: {}, drills: {}, talks: {}, streak: { last: null, count: 0 }, activity: {}, plan: null, mistakes: {} };
+  return { v: VERSION, created: Date.now(), settings: { ...DEFAULT_SETTINGS }, lessons: {}, srs: {}, tests: {}, drills: {}, talks: {}, streak: { last: null, count: 0 }, activity: {}, plan: null, mistakes: {}, seen: {} };
+}
+
+export function trimSeen(seen, limit = 20000) {
+  const entries = Object.entries(seen || {});
+  if (entries.length <= limit) return seen || {};
+  return Object.fromEntries(entries.sort((a, b) => b[1] - a[1]).slice(0, limit));
+}
+
+export function markSeen(questions) {
+  const now = Date.now();
+  for (const q of questions) {
+    if (!q.id) continue;
+    state.seen[q.id] = now;
+    if (q.ref?.vocabId) state.seen["word:" + q.ref.vocabId] = now;
+  }
+  state.seen = trimSeen(state.seen);
+  save();
 }
 
 function migrate(d) {
@@ -29,7 +46,7 @@ function migrate(d) {
   const f = fresh();
   const settings = { ...f.settings, ...(d.settings || {}) };
   delete settings.kana; // replaced by "script"
-  return { ...f, ...d, settings, v: VERSION };
+  return { ...f, ...d, seen: trimSeen(d.seen), settings, v: VERSION };
 }
 
 let state = fresh();
@@ -95,6 +112,9 @@ export function merge(a, b, newerHint) {
   out.created = Math.min(a.created || Infinity, b.created || Infinity);
   out.updated = Math.max(a.updated || 0, b.updated || 0);
   out.settings = { ...newer.settings };
+  out.seen = { ...a.seen };
+  for (const [id, at] of Object.entries(b.seen)) out.seen[id] = Math.max(out.seen[id] || 0, at);
+  out.seen = trimSeen(out.seen);
   for (const n of new Set([...Object.keys(a.lessons), ...Object.keys(b.lessons)])) {
     const x = a.lessons[n] || { done: {}, scores: {} }, y = b.lessons[n] || { done: {}, scores: {} };
     const scores = { ...x.scores };

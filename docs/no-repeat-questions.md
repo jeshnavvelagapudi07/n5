@@ -1,6 +1,6 @@
 # Idea: no repeated questions (N5–N3)
 
-Status: **planned, not built**. Written 2026-12-14. Give the prompt below to Codex in one go.
+Stage 1 implemented. Learner history prioritizes unused questions, then older questions. Numbered mocks retain their original selections. Bank expansion is pending.
 
 ## The idea (from the owner)
 

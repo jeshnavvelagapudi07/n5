@@ -34,6 +34,7 @@ export function studyLink(ref) {
  */
 export function runQuiz(root, opts) {
   const qs = opts.questions;
+  const visited = new Set();
   const exam = opts.mode === "exam";
   const picked = new Array(qs.length).fill(null);
   const locked = new Array(qs.length).fill(false);
@@ -112,6 +113,11 @@ export function runQuiz(root, opts) {
 
   function render(keepFocus = false) {
     const q = qs[i];
+    if (!visited.has(i)) {
+      visited.add(i);
+      wrap.dataset.questionId = q.id;
+      store.markSeen([q]);
+    }
     const answered = picked[i] !== null;
     const reveal = !exam && locked[i];
     const lang = EN_TYPES.has(q.type) ? "en" : "ja";

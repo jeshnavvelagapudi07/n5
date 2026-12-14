@@ -134,9 +134,10 @@ export async function buildExam(n, counts = {}, lv = "n5", seed = null) {
   const r = rng(seed ?? examSeed(n, lv));
   // The five N3 exams have their own vocabulary blocks and disjoint selections
   // of kanji and grammar. Keep the existing seeded N5 and N4 papers stable.
+  const fresh = n === "random";
   const fixedN3 = lv === "n3" && n !== "random";
   const block = (pool, size) => pool.slice((n - 1) * size, n * size);
-  const vocabItems = (pool, size) => fixedN3 ? block(pool, size) : sample(pool, size, r);
+  const vocabItems = (pool, size) => fixedN3 ? block(pool, size) : fresh ? G.pickFresh(pool, size, r) : sample(pool, size, r);
   const prevMode = kana.getMode();
   kana.setMode("kanji"); // like the real test: kanji are used, not kana-only
   try {
@@ -158,11 +159,12 @@ export async function buildExam(n, counts = {}, lv = "n5", seed = null) {
     const sentenceFor = (w) => sample(examples.filter((s) => s.includes(w.kanji) && s.length <= 40), 1, r)[0] || null;
     // Prefer words that appear in an example sentence, so the word is underlined in context like the real test.
     const withSentence = shuffle(eligible, fixedN3 ? rng("n3-kanji") : r).map((w) => ({ w, s: sentenceFor(w) })).sort((a, b) => !!b.s - !!a.s);
-    const wordSet = fixedN3 ? block(withSentence, C.kreading + C.ortho) : withSentence;
+    const wordSet = fixedN3 ? block(withSentence, C.kreading + C.ortho) : fresh ? G.pickFresh(withSentence, C.kreading + C.ortho, r, ({ w }) => "word:" + w.id) : withSentence;
     const kr = wordSet.slice(0, C.kreading), or = wordSet.slice(C.kreading, C.kreading + C.ortho);
     const grammarItems = (kind) => {
       const pool = tests.filter((t) => t.type === kind);
       if (fixedN3) return block(shuffle(pool, rng(`n3-${kind}`)), C[kind]).map((t) => G.fromTest(t, r));
+      if (fresh) return G.pickFresh(pool, C[kind], r).map((t) => G.fromTest(t, r));
       return pickTests(pool, C[kind], r);
     };
 
@@ -170,12 +172,13 @@ export async function buildExam(n, counts = {}, lv = "n5", seed = null) {
     const k = n === "random" ? Math.floor(r() * sets.length) : sets.indexOf(Number(n) <= L.own ? `mock-${n}` : `checkpoint-${L.checkpoints[Number(n) - 1]}`);
     const passagesOf = (type, i) => reads[i].passages.filter((p) => p.type === type).map((p) => ({ set: reads[i], p }));
     const pickP = (type, count) => {
-      if (lv === "n3" && n === "random") {
+      if (fresh) {
         // A checkpoint has shorter mid and information sets. Draw whole passages
         // with the right number of questions so random papers have the same length.
         const perPassage = L.sections[1].mondai.find((m) => m.kind === type).count / L.counts[type];
         const pool = reads.flatMap((_, i) => passagesOf(type, i));
-        return sample(pool.filter(({ p }) => p.questions.length === perPassage), count, r);
+        const matching = pool.filter(({ p }) => p.questions.length === perPassage);
+        return G.pickFresh(matching.length >= count ? matching : pool, count, r, ({ p }) => p.questions[0].id);
       }
       const own = passagesOf(type, k);
       // Shuffle the whole pool before excluding the chosen set to retain the
@@ -184,8 +187,8 @@ export async function buildExam(n, counts = {}, lv = "n5", seed = null) {
       return [...own, ...extra].slice(0, count);
     };
     const listenPool = (type) => {
-      if (lv === "n3" && n === "random") {
-        return shuffle(listens.flatMap((set) => set.items.filter((x) => x.type === type).map((it) => ({ set, it }))), r);
+      if (fresh) {
+        return G.pickFresh(listens.flatMap((set) => set.items.filter((x) => x.type === type).map((it) => ({ set, it }))), C[type], r, ({ it }) => it.id);
       }
       const own = listens[k].items.filter((i) => i.type === type).map((it) => ({ set: listens[k], it }));
       const extra = shuffle(listens.flatMap((s, i) => (i === k ? [] : s.items.filter((x) => x.type === type).map((it) => ({ set: s, it })))), r);
@@ -385,7 +388,7 @@ export function exam({ n, drill: dr = null }, lv = "n5") {
   const save = (si, left) => {
     if (dr || practice) return;
     saveAt = Date.now();
-    try { sessionStorage.setItem(SAVE, JSON.stringify({ seed, si, left, answers, flags: [...flags], candidate, startedAt, savedAt: Date.now() })); } catch {}
+    try { sessionStorage.setItem(SAVE, JSON.stringify({ paper: n === "random" ? sections : undefined, seed, si, left, answers, flags: [...flags], candidate, startedAt, savedAt: Date.now() })); } catch {}
   };
   const unsave = () => { try { sessionStorage.removeItem(SAVE); } catch {} };
 
@@ -395,6 +398,7 @@ export function exam({ n, drill: dr = null }, lv = "n5") {
     root.replaceChildren(h("p", { class: "loading-text", role: "status" }, "Preparing your question booklet…"));
     try {
       ({ sections, furi } = await buildExam(n, dr ? { [dr.kind]: dr.drill.n ?? dr.drill.p } : {}, lv, seed));
+      if (from?.paper) sections = from.paper;
       if (dr) { const s = sections.find((x) => x.key === dr.section.key); sections = [{ ...s, minutes: dr.drill.min, mondai: s.mondai.filter((m) => m.kind === dr.kind) }]; }
     } catch (e) { root.replaceChildren(h("p", { class: "notice error" }, `Couldn't prepare the exam: ${e.message}`)); return; }
     document.body.classList.add("in-exam");
@@ -405,6 +409,7 @@ export function exam({ n, drill: dr = null }, lv = "n5") {
 
   function runSection(si, leftSec = null) {
     const s = sections[si];
+    store.markSeen(s.mondai.flatMap((m) => m.qs));
     const ids = s.mondai.flatMap((m) => m.qs.map((_, i) => `${s.key}-${m.no}-${i}`));
     const endsAt = Date.now() + (leftSec ?? s.minutes * 60) * 1000;
     const leftNow = () => Math.max(0, Math.round((endsAt - Date.now()) / 1000));
@@ -621,6 +626,7 @@ export function exam({ n, drill: dr = null }, lv = "n5") {
   function breakScreen(si, timeUp) {
     const nx = sections[si + 1];
     const s = sections[si];
+    store.markSeen(s.mondai.flatMap((m) => m.qs));
     const answered = s.mondai.reduce((a, m) => a + m.qs.filter((_, i) => answers[`${s.key}-${m.no}-${i}`] != null).length, 0);
     const total = s.mondai.reduce((a, m) => a + m.qs.length, 0);
     save(si + 1, null);
