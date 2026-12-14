@@ -1,0 +1,216 @@
+{
+ "set": "checkpoint-13",
+ "uptoLesson": 65,
+ "passages": [
+  {
+   "id": "n3-cp13-r1",
+   "type": "text-grammar",
+   "title": "発表の準備",
+   "text": [
+    "初めての発表を任された［１］、最後までやりたい。資料を作り［２］から、説明の順番が悪いことに気づいた。先輩に見て［３］、全部書き直した。声に出して読んで［４］、時間が足りないと分かった。次からは準備ができ［５］、練習を始めよう。"
+   ],
+   "kana": [
+    "はじめてのはっぴょうをまかされた［１］、さいごまでやりたい。しりょうをつくり［２］から、せつめいのじゅんばんがわるいことにきづいた。せんぱいにみて［３］、ぜんぶかきなおした。こえにだしてよんで［４］、じかんがたりないとわかった。つぎからはじゅんびができ［５］、れんしゅうをはじめよう。"
+   ],
+   "en": [
+    "I wanted to see my first presentation through. After finishing my materials I noticed the order was wrong. A senior reviewed them and I rewrote everything. Only reading aloud revealed I was short of time. Next time I will practise as soon as I am ready."
+   ],
+   "questions": [
+    {
+     "id": "n3-cp13-r1-q1",
+     "q": "［１］",
+     "choices": [
+      "次第で",
+      "において",
+      "の最中",
+      "からには"
+     ],
+     "answer": 3,
+     "why": "The speaker accepts a responsibility.",
+     "shuffled": true
+    },
+    {
+     "id": "n3-cp13-r1-q2",
+     "q": "［２］",
+     "choices": [
+      "直しを",
+      "たての",
+      "終わって",
+      "ながらに"
+     ],
+     "answer": 2,
+     "why": "The materials were complete.",
+     "shuffled": true
+    },
+    {
+     "id": "n3-cp13-r1-q3",
+     "q": "［３］",
+     "choices": [
+      "いらっしゃって",
+      "まいって",
+      "いただいて",
+      "さしあげて"
+     ],
+     "answer": 2,
+     "why": "The speaker receives a favour.",
+     "shuffled": true
+    },
+    {
+     "id": "n3-cp13-r1-q4",
+     "q": "［４］",
+     "choices": [
+      "だけの",
+      "次第",
+      "限り",
+      "初めて"
+     ],
+     "answer": 3,
+     "why": "Only doing this revealed the problem.",
+     "shuffled": true
+    },
+    {
+     "id": "n3-cp13-r1-q5",
+     "q": "［５］",
+     "choices": [
+      "続けてが",
+      "次第",
+      "からにはの",
+      "て初めての"
+     ],
+     "answer": 1,
+     "why": "The stem plus 次第 means immediately on completion.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n3-cp13-r2",
+   "type": "short",
+   "title": "面接",
+   "text": [
+    "履歴書はすでに受け取りました。当日は学生証をお持ちください。成績表は採用が決まった方だけ後日提出してください。"
+   ],
+   "kana": [
+    "りれきしょはすでにうけとりました。とうじつはがくせいしょうをおもちください。せいせきひょうはさいようがきまったほうだけごじつていしゅつしてください。"
+   ],
+   "en": [
+    "We received your résumé. Bring your student ID. Only successful applicants submit transcripts later."
+   ],
+   "questions": [
+    {
+     "id": "n3-cp13-r2-q1",
+     "q": "面接に必要なのは何か。",
+     "choices": [
+      "履歴書のコピー",
+      "学生証",
+      "写真だけ",
+      "成績表"
+     ],
+     "answer": 1,
+     "why": "The other paperwork is already received or due later.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n3-cp13-r3",
+   "type": "short",
+   "title": "自習室",
+   "text": [
+    "試験期間中は閉館を二時間遅らせます。ただし、午後六時以降は新しく入ることができません。"
+   ],
+   "kana": [
+    "しけんきかんちゅうはへいかんをにじかんおくらせます。ただし、ごごろくじいこうはあたらしくはいることができません。"
+   ],
+   "en": [
+    "We close two hours later during exams. No new entry from six."
+   ],
+   "questions": [
+    {
+     "id": "n3-cp13-r3-q1",
+     "q": "午後七時に利用したい人はどうするか。",
+     "choices": [
+      "六時前から中にいる",
+      "六時に予約する",
+      "七時に受付で待つ",
+      "七時に入る"
+     ],
+     "answer": 0,
+     "why": "Only learners already inside may stay.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n3-cp13-r4",
+   "type": "mid",
+   "title": "会議を変える",
+   "text": [
+    "以前、会議で意見を求めても、話すのはいつも同じ三人だった。ほかの人は関心がないと思っていた。そこで、会議の前日に議題を知らせ、当日はまず紙に考えを書いてもらった。すると全員から提案が出た。急に聞かれると言葉にできない人にも、考えがあるのだ。今は紙を集めた上で似た意見をまとめ、話し合っている。"
+   ],
+   "kana": [
+    "いぜん、かいぎでいけんをもとめても、はなすのはいつもおなじさんにんだった。ほかのひとはかんしんがないとおもっていた。そこで、かいぎのぜんじつにぎだいをしらせ、とうじつはまずかみにかんがえをかいてもらった。するとぜんいんからていあんがでた。きゅうにきかれるとことばにできないひとにも、かんがえがあるのだ。いまはかみをあつめたうえでにたいけんをまとめ、はなしあっている。"
+   ],
+   "en": [
+    "The same three people always spoke. I thought others lacked interest. Announcing the topic a day earlier and collecting written ideas brought proposals from everyone. People need time to express themselves. Now we group ideas for discussion."
+   ],
+   "questions": [
+    {
+     "id": "n3-cp13-r4-q1",
+     "q": "以前、筆者はほかの人をどう見ていたか。",
+     "choices": [
+      "興味がないと思った",
+      "忙しいと思った",
+      "準備が十分だと思った",
+      "話しすぎると思った"
+     ],
+     "answer": 0,
+     "why": "The initial assumption was lack of interest.",
+     "shuffled": true
+    },
+    {
+     "id": "n3-cp13-r4-q2",
+     "q": "今の会議では何をするか。",
+     "choices": [
+      "三人だけが決める",
+      "その場で議題を選ぶ",
+      "書いた意見を整理して話す",
+      "紙を読まずに返す"
+     ],
+     "answer": 2,
+     "why": "Similar proposals are grouped before discussion.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n3-cp13-r5",
+   "type": "info",
+   "title": "研修申し込み",
+   "text": [
+    "新人は全員参加。経験者は希望者のみ。オンライン参加の場合も金曜までに登録が必要です。資料は登録後に届きます。"
+   ],
+   "kana": [
+    "しんじんはぜんいんさんか。けいけんしゃはきぼうしゃのみ。オンラインさんかのばあいもきんようまでにとうろくがひつようです。しりょうはとうろくごにとどきます。"
+   ],
+   "en": [
+    "All newcomers attend. Experienced staff may choose. Everyone must register by Friday even online. Materials arrive after registration."
+   ],
+   "questions": [
+    {
+     "id": "n3-cp13-r5-q1",
+     "q": "オンラインで参加する新人はどうするか。",
+     "choices": [
+      "登録せずに参加する",
+      "金曜までに登録する",
+      "資料が来るまで待つ",
+      "経験者に頼む"
+     ],
+     "answer": 1,
+     "why": "Online attendance still requires registration.",
+     "shuffled": true
+    }
+   ]
+  }
+ ]
+}

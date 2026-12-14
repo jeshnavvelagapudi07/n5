@@ -1,0 +1,216 @@
+{
+ "set": "checkpoint-12",
+ "uptoLesson": 60,
+ "passages": [
+  {
+   "id": "n3-cp12-r1",
+   "type": "text-grammar",
+   "title": "川の道",
+   "text": [
+    "雨が強くなる［１］、川の水が増えてきた。橋を渡ろうとした［２］、係の人に止められた。工事の［３］、遠回りしなければならない。［４］、係の人が近道を教えてくれた［５］、約束に間に合った。"
+   ],
+   "kana": [
+    "あめがつよくなる［１］、かわのみずがふえてきた。はしをわたろうとした［２］、かかりのひとにとめられた。こうじの［３］、とおまわりしなければならない。［４］、かかりのひとがちかみちをおしえてくれた［５］、やくそくにまにあった。"
+   ],
+   "en": [
+    "As the rain intensified the river rose. Just as I tried to cross, an attendant stopped me. Works required a detour, but thanks to a shortcut the attendant suggested, I arrived on time."
+   ],
+   "questions": [
+    {
+     "id": "n3-cp12-r1-q1",
+     "q": "［１］",
+     "choices": [
+      "向け",
+      "代わりを",
+      "につれて",
+      "を通して"
+     ],
+     "answer": 2,
+     "why": "Two changes happen together.",
+     "shuffled": true
+    },
+    {
+     "id": "n3-cp12-r1-q2",
+     "q": "［２］",
+     "choices": [
+      "おかげを",
+      "とたんに",
+      "最中を",
+      "向きに"
+     ],
+     "answer": 1,
+     "why": "The interruption was sudden.",
+     "shuffled": true
+    },
+    {
+     "id": "n3-cp12-r1-q3",
+     "q": "［３］",
+     "choices": [
+      "ため",
+      "として",
+      "向け",
+      "にとって"
+     ],
+     "answer": 0,
+     "why": "Construction caused the detour.",
+     "shuffled": true
+    },
+    {
+     "id": "n3-cp12-r1-q4",
+     "q": "［４］",
+     "choices": [
+      "つまり",
+      "例えば",
+      "その上に",
+      "しかし"
+     ],
+     "answer": 3,
+     "why": "A good outcome contrasts with the delay.",
+     "shuffled": true
+    },
+    {
+     "id": "n3-cp12-r1-q5",
+     "q": "［５］",
+     "choices": [
+      "おかげで",
+      "せいに",
+      "一方である",
+      "どころを"
+     ],
+     "answer": 0,
+     "why": "Credit a helpful action.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n3-cp12-r2",
+   "type": "short",
+   "title": "乗り場",
+   "text": [
+    "駅前広場の工事中、海岸行きのバスは郵便局の前から出ます。駅に戻るバスは今まで通り広場に着きます。"
+   ],
+   "kana": [
+    "えきまえひろばのこうじちゅう、かいがんいきのバスはゆうびんきょくのまえからでます。えきにもどるバスはいままでとおりひろばにつきます。"
+   ],
+   "en": [
+    "Buses for the beach leave from the post office during construction. Returning buses still arrive at the square."
+   ],
+   "questions": [
+    {
+     "id": "n3-cp12-r2-q1",
+     "q": "海岸に行きたい人はどこで乗るか。",
+     "choices": [
+      "広場",
+      "郵便局前",
+      "海岸",
+      "駅の中"
+     ],
+     "answer": 1,
+     "why": "Only the outward stop changes.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n3-cp12-r3",
+   "type": "short",
+   "title": "雨の祭り",
+   "text": [
+    "小雨なら広場で踊ります。強い雨の場合、踊りは中止しますが、体育館の写真展は予定通りです。"
+   ],
+   "kana": [
+    "こさめならひろばでおどります。つよいあめのばあい、おどりはちゅうししますが、たいいくかんのしゃしんてんはよていとおりです。"
+   ],
+   "en": [
+    "Dancing goes ahead in light rain. Heavy rain cancels dancing but the gym photo show continues."
+   ],
+   "questions": [
+    {
+     "id": "n3-cp12-r3-q1",
+     "q": "大雨でも楽しめるのは何か。",
+     "choices": [
+      "写真展",
+      "広場の踊り",
+      "体育館の踊り",
+      "広場の写真展"
+     ],
+     "answer": 0,
+     "why": "The indoor show continues.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n3-cp12-r4",
+   "type": "mid",
+   "title": "旅の記録",
+   "text": [
+    "旅行のたびに有名な建物の写真を撮っていたが、後で見ても、その日何をしたか思い出せなかった。ある日、駅で道を教えてくれた人が地図に短い言葉を書いてくれた。それを見ると、話した内容まで思い出せる。それ以来、旅先では人に会うたびに、心に残った言葉を手帳に書くようになった。"
+   ],
+   "kana": [
+    "りょこうのたびにゆうめいなたてもののしゃしんをとっていたが、あとでみても、そのひなんをしたかおもいだせなかった。あるひ、えきでみちをおしえてくれたひとがちずにみじかいことばをかいてくれた。それをみると、はなしたないようまでおもいだせる。それいらい、たびさきではひとにあうたびに、こころにのこったことばをてちょうにかくようになった。"
+   ],
+   "en": [
+    "Photos of famous buildings did not bring back the day. A note from someone who gave directions brought back even our conversation. Now I record memorable words in a notebook."
+   ],
+   "questions": [
+    {
+     "id": "n3-cp12-r4-q1",
+     "q": "写真だけでは何が難しかったか。",
+     "choices": [
+      "建物を探すこと",
+      "駅へ戻ること",
+      "道を聞くこと",
+      "その日の行動を思い出すこと"
+     ],
+     "answer": 3,
+     "why": "Photos failed to recover daily events.",
+     "shuffled": true
+    },
+    {
+     "id": "n3-cp12-r4-q2",
+     "q": "今は何を記録するか。",
+     "choices": [
+      "出会った人の言葉",
+      "建物の高さ",
+      "列車の時間",
+      "地図の値段"
+     ],
+     "answer": 0,
+     "why": "The note inspired recording people's words.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n3-cp12-r5",
+   "type": "info",
+   "title": "町の散歩会",
+   "text": [
+    "午前の部は子供向けで一時間。午後の部は大人向けで二時間。どちらも公園に集合し、駅で解散します。雨天中止。"
+   ],
+   "kana": [
+    "ごぜんのぶはこどもむけでいちじかん。ごごのぶはおとなむけでにじかん。どちらもこうえんにしゅうごうし、えきでかいさんします。うてんちゅうし。"
+   ],
+   "en": [
+    "The morning walk is for children and lasts one hour. Adults walk two hours in the afternoon. Meet at the park and finish at the station. Rain cancels both."
+   ],
+   "questions": [
+    {
+     "id": "n3-cp12-r5-q1",
+     "q": "大人向けの会に参加する人はどうするか。",
+     "choices": [
+      "午後、駅に集まる",
+      "午後、公園に行く",
+      "午前、公園に行く",
+      "朝、駅に集まる"
+     ],
+     "answer": 1,
+     "why": "Both start at the park and adults go in the afternoon.",
+     "shuffled": true
+    }
+   ]
+  }
+ ]
+}

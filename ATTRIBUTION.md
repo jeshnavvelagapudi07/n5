@@ -20,3 +20,12 @@ Self-hosted in `app/fonts/`, subset to the characters the site uses (`tools/subs
 - Figtree — Copyright 2022 The Figtree Project Authors, SIL Open Font License 1.1 (`app/fonts/OFL-Figtree.txt`)
 - Zen Kaku Gothic New — Copyright 2022 The Zen Kaku Gothic Project Authors, SIL Open Font License 1.1 (`app/fonts/OFL-ZenKakuGothicNew.txt`)
 - Shippori Mincho B1 — Copyright 2021 The Shippori Mincho Project Authors, SIL Open Font License 1.1 (`app/fonts/OFL-ShipporiMinchoB1.txt`)
+
+## N3 audio
+
+N3 listening scripts are original. The recordings use Open JTalk via
+[pyopenjtalk-plus](https://github.com/tsukumijima/pyopenjtalk-plus) with the
+[Tohoku University Japanese HTS voice](https://github.com/icn-lab/htsvoice-tohoku-f01),
+Mei (MMDAgent, Nagoya Institute of Technology) and
+[NIT Japanese male voice](https://open-jtalk.sourceforge.net/) by the Nagoya Institute of Technology.
+See [recording instructions](tools/sets/n3/listening/README.md).

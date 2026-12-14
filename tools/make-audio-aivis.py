@@ -1,4 +1,4 @@
-"""Make the listening audio (audio/listening/*.mp3) with AivisSpeech, from the scripts in data/n5/listening and data/n4/listening.
+"""Make the listening audio (audio/listening/*.mp3) with AivisSpeech, from the scripts in data/n{3,4,5}/listening.
 
 Voices (AivisHub models, ACML 1.0 licence, credit required — see ATTRIBUTION.md):
   narrator  morioki ノーマル      "AivisSpeech: morioki"
@@ -10,6 +10,8 @@ Setup (once): run AivisSpeech Engine (github.com/Aivis-Project/AivisSpeech-Engin
 (POST /aivm_models/install with url=https://hub.aivis-project.com/aivm-models/<uuid>).
 Run:
   python3 -I tools/make-audio-aivis.py [ids...]          (AIVIS=http://127.0.0.1:10101)
+  python3 -I tools/make-audio-aivis.py --n3             (N3 only)
+  python3 -I tools/make-audio-aivis.py --n3-openjtalk   (offline N3 recordings, see tools/sets/n3/listening/README.md)
 Needs ffmpeg with libmp3lame.
 """
 import glob, io, json, os, re, subprocess, sys, tempfile, urllib.parse, urllib.request, wave
@@ -31,9 +33,24 @@ def call(path, body=None, **params):
     with urllib.request.urlopen(req, timeout=300) as r:
         return r.read()
 
-speakers = json.loads(call("/speakers"))
-STYLE = {k: next(st["id"] for sp in speakers if sp["name"] == name for st in sp["styles"] if st["name"] == style)
-         for k, (name, style) in VOICES.items()}
+OFFLINE = "--n3-openjtalk" in sys.argv
+if OFFLINE:
+    import numpy as np
+    import pyopenjtalk
+    from pyopenjtalk.htsengine import HTSEngine
+
+    folder = os.environ.get("HTS_VOICES") or os.path.join(ROOT, "tools", "voices")
+    engines = {
+        "N": HTSEngine(os.fsencode(os.path.join(folder, "tohoku-f01-neutral.htsvoice"))),
+        "F": HTSEngine(os.fsencode(os.path.join(os.path.dirname(pyopenjtalk.__file__), "htsvoice", "mei_normal.htsvoice"))),
+        "M": HTSEngine(os.fsencode(os.path.join(folder, "nitech_jp_atr503_m001.htsvoice"))),
+    }
+    SR = 48000
+    assert all(engine.get_sampling_frequency() == SR for engine in engines.values())
+else:
+    speakers = json.loads(call("/speakers"))
+    STYLE = {k: next(st["id"] for sp in speakers if sp["name"] == name for st in sp["styles"] if st["name"] == style)
+             for k, (name, style) in VOICES.items()}
 
 def kata(s):
     return "".join(chr(ord(c) + 0x60) if "ぁ" <= c <= "ゖ" else c for c in s)
@@ -81,6 +98,14 @@ def query(ja, kana, who):
     return q
 
 def synth(ja, kana, who):
+    if OFFLINE:
+        engine = engines[who]
+        text = tight(ja)
+        labels = pyopenjtalk.extract_fullcontext(text)
+        engine.set_speed(1.0)
+        pcm = engine.synthesize(labels)
+        engine.refresh()
+        return np.clip(pcm, -32768, 32767).astype("<i2").tobytes(), 1
     data = call("/synthesis", query(ja, kana, who), speaker=STYLE[who])
     with wave.open(io.BytesIO(data)) as w:
         assert w.getframerate() == SR and w.getsampwidth() == 2, (w.getframerate(), w.getsampwidth())
@@ -103,7 +128,7 @@ def render(parts, path):
         tmp = f.name
     with wave.open(tmp, "wb") as w:
         w.setnchannels(ch); w.setsampwidth(2); w.setframerate(SR); w.writeframes(b"".join(pcm))
-    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", tmp, "-af", "loudnorm=I=-17:TP=-1.5", "-ar", str(SR), "-ac", "1",
+    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", tmp, "-af", "loudnorm=I=-17:TP=-1.5", "-ar", "24000", "-ac", "1",
                     "-c:a", "libmp3lame", "-b:a", "64k", path], check=True)
     os.remove(tmp)
 
@@ -118,7 +143,7 @@ def item_parts(it, kana_choices):
         p += [(l["ja"], l["kana"], l["speaker"]), GAP]
     if it.get("question"):
         p += [(None, 0.5, None), (it["question"]["ja"], it["question"]["kana"], "N")]
-    if it["type"] in ("expression", "response"):
+    if it["type"] in ("summary", "expression", "response"):
         for n, c in enumerate(it["choices"]):
             k = kana_choices[n] if kana_choices else None
             p += [(None, 0.8, None), (f"{n + 1}。{c}", f"{n + 1}。{k}" if k else None, "N")]
@@ -131,18 +156,30 @@ MONDAI = {
     "response": (4, "もんだい４は、えなどが ありません。ぶんを きいて、１から３の なかから、いちばん いい ものを ひとつ えらんで ください。"),
 }
 
+N3_MONDAI = {
+    "task": "まず質問を聞いてください。次に会話を聞き、何をすればいいか、用紙の一番から四番までの中から一つ選んでください。",
+    "point": "先に質問を聞いて、用紙の選択肢に目を通してください。それから会話を聞いて、一番いい答えを一つ選んでください。",
+    "summary": "用紙には何も書いてありません。まず話を聞きます。そのあとで質問と四つの答えを聞いて、最も合うものを一つ選んでください。",
+    "expression": "絵の中で、矢印の人は何と言いますか。場面の説明を聞いて、三つの中から一番いい表現を一つ選んでください。",
+    "response": "絵も文字もありません。相手の言葉にどう答えますか。続けて聞こえる三つの返事の中から、一番いいものを一つ選んでください。",
+}
+
 def main():
     only = [a for a in sys.argv[1:] if not a.startswith("-")]
     os.makedirs(OUT, exist_ok=True)
     kana = json.load(open(os.path.join(ROOT, "data", "n5", "kana.json"), encoding="utf-8"))["tests"]
     jobs = []
-    for f in sorted(glob.glob(os.path.join(ROOT, "data", "n[45]", "listening", "*.json"))):
+    for f in sorted(glob.glob(os.path.join(ROOT, "data", "n[345]", "listening", "*.json"))):
         for it in json.load(open(f, encoding="utf-8"))["items"]:
             jobs.append((it["id"], item_parts(it, (kana.get(it["id"]) or {}).get("choices"))))
     for kind, (no, text) in MONDAI.items():
         jobs.append((f"mondai-{kind}", [(f"もんだい{no}。", None, "N"), (None, 0.6, None), (text, None, "N")]))
     for n in range(1, 31):
         jobs.append((f"ban-{n}", [(f"{n}ばん。", None, "N")]))
+    for n, (kind, text) in enumerate(N3_MONDAI.items(), 1):
+        jobs.append((f"n3-mondai-{kind}", [(f"問題{n}。", None, "N"), (None, 0.6, None), (text, None, "N")]))
+    if OFFLINE or "--n3" in sys.argv:
+        jobs = [(name, parts) for name, parts in jobs if name.startswith("n3-")]
     skip = set()
     if "--skip" in sys.argv:  # a file listing ids to leave as they are
         skip = set(open(sys.argv[sys.argv.index("--skip") + 1]).read().split())
@@ -152,7 +189,7 @@ def main():
     for name, parts in jobs:
         if (only and name not in only) or name in skip:
             continue
-        level_speed = N4_SPEED / SPEED["F"] if name.startswith("n4-") else 1.0
+        level_speed = N4_SPEED / SPEED["F"] if name.startswith(("n4-", "n3-")) else 1.0
         print(name, flush=True)
         render(parts, os.path.join(OUT, f"{name}.mp3"))
         made += 1

@@ -1,0 +1,20 @@
+# text-grammar 友達の舞台
+友達が初めて舞台に立つ。見に行きたくて［１］が、その日は仕事を休む［２］。行けないからといって、応援していない［３］。せめて花を届けよう。［４］小さな花束でも、気持ちは伝わる［５］。|ともだちがはじめてぶたいにたつ。みにいきたくて［１］が、そのひはしごとをやすむ［２］。いけないからといって、おうえんしていない［３］。せめてはなをとどけよう。［４］ちいさなはなたばでも、きもちはつたわる［５］。|I desperately want to see my friend's debut but I cannot take leave. My absence does not mean I am unsupportive. I will send flowers. Even a small bouquet will surely convey my feelings.
+?［１］|たまらない|みたいの|ことだろうと|しょうがある|The desire is overwhelming.
+?［２］|わけにはいかない|ものをした|ことにある|わけのない|Work prevents taking leave.
+?［３］|わけではない|わけには|みたいのだ|ことにした|The author denies an inference.
+?［４］|たとえ|まるで|つまりは|せっかくの|たとえ pairs with でも.
+?［５］|に違いない|ふりをする|ための|ことなく|This expresses strong confidence.
+# short 兄の手紙
+母には帰る日を知らせないで。誕生日の朝、突然帰って驚かせたいんだ。駅から歩くから迎えもいらないよ。|ははにはかえるひをしらせないで。たんじょうひのあさ、とつぜんかえっておどろかせたいんだ。えきからあるくからむかえもいらないよ。|Keep my return secret. I want to surprise Mum on her birthday. I'll walk from the station.
+?兄が頼んだことは何か。|帰る日を秘密にする|駅に来る|母を駅に連れてくる|誕生日を教える|He wants a surprise.
+# short 美術部
+作品の題名はまだ決めなくていいです。今週は作品の大きさだけ教えてください。壁のどこに何をかけるか決めたいのです。|さくひんのだいめいはまだきめなくていいです。こんしゅうはさくひんのおおきさだけおしえてください。かべのどこになんをかけるかきめたいのです。|Titles can wait. Tell us the sizes this week so we can plan wall space.
+?今週必要な情報は何か。|作品の大きさ|題名|作者の年齢|値段|Size determines where to hang each work.
+# mid 古い写真
+祖父は写真を撮るのが好きだった。家族の写真は何百枚もあるのに、祖父が写っているものはほとんどない。最近、昔の家を写した写真を大きくしてみた。すると、窓にカメラを持った祖父が小さく写っていた。子供のころは失敗した写真だと思っていたが、今ではこれが一番大切な一枚だ。|そふはしゃしんをとるのがすきだった。かぞくのしゃしんはなんびゃくまいもあるのに、そふがうつっているものはほとんどない。さいきん、むかしのいえをうつしたしゃしんをおおきくしてみた。すると、まどにカメラをもったそふがちいさくうつっていた。こどものころはしっぱいしたしゃしんだとおもっていたが、いまではこれがいちばんたいせつないちまいだ。|Grandpa took hundreds of family photos but rarely appeared. Enlarging a photo of our old house revealed him holding his camera in the window reflection. I once thought the photo a failure. Now I treasure it most.
+?祖父の写真が少ないのはなぜか。|祖父が撮る側だったから|家族が写真を嫌ったから|写真をなくしたから|カメラが壊れたから|He usually held the camera.
+?写真を大切にする理由は何か。|窓に祖父の姿が見えるから|新しい家だから|自分が撮ったから|最初の写真だから|The enlarged image revealed his reflection.
+# info 市民劇場
+親子券は大人一人と小学生一人で千円です。大人一人は八百円、小学生一人は五百円です。親子券は前日までの販売です。|おやこけんはおとなひとりとしょうがくせいひとりでせんえんです。おとなひとりははっぴゃくえん、しょうがくせいひとりはごひゃくえんです。おやこけんはぜんじつまでのはんばいです。|A parent and child ticket costs 1,000 yen until the previous day. Individual tickets cost 800 for adults and 500 for pupils.
+?当日、大人一人と小学生一人はいくら払うか。|千三百円|千円|八百円|千五百円|On the day only individual tickets remain.

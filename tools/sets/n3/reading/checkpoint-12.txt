@@ -1,0 +1,20 @@
+# text-grammar 川の道
+雨が強くなる［１］、川の水が増えてきた。橋を渡ろうとした［２］、係の人に止められた。工事の［３］、遠回りしなければならない。［４］、係の人が近道を教えてくれた［５］、約束に間に合った。|あめがつよくなる［１］、かわのみずがふえてきた。はしをわたろうとした［２］、かかりのひとにとめられた。こうじの［３］、とおまわりしなければならない。［４］、かかりのひとがちかみちをおしえてくれた［５］、やくそくにまにあった。|As the rain intensified the river rose. Just as I tried to cross, an attendant stopped me. Works required a detour, but thanks to a shortcut the attendant suggested, I arrived on time.
+?［１］|につれて|を通して|代わりを|向け|Two changes happen together.
+?［２］|とたんに|最中を|おかげを|向きに|The interruption was sudden.
+?［３］|ため|向け|として|にとって|Construction caused the detour.
+?［４］|しかし|つまり|例えば|その上に|A good outcome contrasts with the delay.
+?［５］|おかげで|せいに|一方である|どころを|Credit a helpful action.
+# short 乗り場
+駅前広場の工事中、海岸行きのバスは郵便局の前から出ます。駅に戻るバスは今まで通り広場に着きます。|えきまえひろばのこうじちゅう、かいがんいきのバスはゆうびんきょくのまえからでます。えきにもどるバスはいままでとおりひろばにつきます。|Buses for the beach leave from the post office during construction. Returning buses still arrive at the square.
+?海岸に行きたい人はどこで乗るか。|郵便局前|広場|海岸|駅の中|Only the outward stop changes.
+# short 雨の祭り
+小雨なら広場で踊ります。強い雨の場合、踊りは中止しますが、体育館の写真展は予定通りです。|こさめならひろばでおどります。つよいあめのばあい、おどりはちゅうししますが、たいいくかんのしゃしんてんはよていとおりです。|Dancing goes ahead in light rain. Heavy rain cancels dancing but the gym photo show continues.
+?大雨でも楽しめるのは何か。|写真展|広場の踊り|体育館の踊り|広場の写真展|The indoor show continues.
+# mid 旅の記録
+旅行のたびに有名な建物の写真を撮っていたが、後で見ても、その日何をしたか思い出せなかった。ある日、駅で道を教えてくれた人が地図に短い言葉を書いてくれた。それを見ると、話した内容まで思い出せる。それ以来、旅先では人に会うたびに、心に残った言葉を手帳に書くようになった。|りょこうのたびにゆうめいなたてもののしゃしんをとっていたが、あとでみても、そのひなんをしたかおもいだせなかった。あるひ、えきでみちをおしえてくれたひとがちずにみじかいことばをかいてくれた。それをみると、はなしたないようまでおもいだせる。それいらい、たびさきではひとにあうたびに、こころにのこったことばをてちょうにかくようになった。|Photos of famous buildings did not bring back the day. A note from someone who gave directions brought back even our conversation. Now I record memorable words in a notebook.
+?写真だけでは何が難しかったか。|その日の行動を思い出すこと|建物を探すこと|道を聞くこと|駅へ戻ること|Photos failed to recover daily events.
+?今は何を記録するか。|出会った人の言葉|列車の時間|建物の高さ|地図の値段|The note inspired recording people's words.
+# info 町の散歩会
+午前の部は子供向けで一時間。午後の部は大人向けで二時間。どちらも公園に集合し、駅で解散します。雨天中止。|ごぜんのぶはこどもむけでいちじかん。ごごのぶはおとなむけでにじかん。どちらもこうえんにしゅうごうし、えきでかいさんします。うてんちゅうし。|The morning walk is for children and lasts one hour. Adults walk two hours in the afternoon. Meet at the park and finish at the station. Rain cancels both.
+?大人向けの会に参加する人はどうするか。|午後、公園に行く|午前、公園に行く|午後、駅に集まる|朝、駅に集まる|Both start at the park and adults go in the afternoon.

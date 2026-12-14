@@ -1,0 +1,216 @@
+{
+ "set": "checkpoint-14",
+ "uptoLesson": 70,
+ "passages": [
+  {
+   "id": "n3-cp14-r1",
+   "type": "text-grammar",
+   "title": "友達の舞台",
+   "text": [
+    "友達が初めて舞台に立つ。見に行きたくて［１］が、その日は仕事を休む［２］。行けないからといって、応援していない［３］。せめて花を届けよう。［４］小さな花束でも、気持ちは伝わる［５］。"
+   ],
+   "kana": [
+    "ともだちがはじめてぶたいにたつ。みにいきたくて［１］が、そのひはしごとをやすむ［２］。いけないからといって、おうえんしていない［３］。せめてはなをとどけよう。［４］ちいさなはなたばでも、きもちはつたわる［５］。"
+   ],
+   "en": [
+    "I desperately want to see my friend's debut but I cannot take leave. My absence does not mean I am unsupportive. I will send flowers. Even a small bouquet will surely convey my feelings."
+   ],
+   "questions": [
+    {
+     "id": "n3-cp14-r1-q1",
+     "q": "［１］",
+     "choices": [
+      "みたいの",
+      "たまらない",
+      "ことだろうと",
+      "しょうがある"
+     ],
+     "answer": 1,
+     "why": "The desire is overwhelming.",
+     "shuffled": true
+    },
+    {
+     "id": "n3-cp14-r1-q2",
+     "q": "［２］",
+     "choices": [
+      "ことにある",
+      "わけのない",
+      "わけにはいかない",
+      "ものをした"
+     ],
+     "answer": 2,
+     "why": "Work prevents taking leave.",
+     "shuffled": true
+    },
+    {
+     "id": "n3-cp14-r1-q3",
+     "q": "［３］",
+     "choices": [
+      "わけには",
+      "みたいのだ",
+      "わけではない",
+      "ことにした"
+     ],
+     "answer": 2,
+     "why": "The author denies an inference.",
+     "shuffled": true
+    },
+    {
+     "id": "n3-cp14-r1-q4",
+     "q": "［４］",
+     "choices": [
+      "せっかくの",
+      "たとえ",
+      "つまりは",
+      "まるで"
+     ],
+     "answer": 1,
+     "why": "たとえ pairs with でも.",
+     "shuffled": true
+    },
+    {
+     "id": "n3-cp14-r1-q5",
+     "q": "［５］",
+     "choices": [
+      "ための",
+      "ふりをする",
+      "ことなく",
+      "に違いない"
+     ],
+     "answer": 3,
+     "why": "This expresses strong confidence.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n3-cp14-r2",
+   "type": "short",
+   "title": "兄の手紙",
+   "text": [
+    "母には帰る日を知らせないで。誕生日の朝、突然帰って驚かせたいんだ。駅から歩くから迎えもいらないよ。"
+   ],
+   "kana": [
+    "ははにはかえるひをしらせないで。たんじょうひのあさ、とつぜんかえっておどろかせたいんだ。えきからあるくからむかえもいらないよ。"
+   ],
+   "en": [
+    "Keep my return secret. I want to surprise Mum on her birthday. I'll walk from the station."
+   ],
+   "questions": [
+    {
+     "id": "n3-cp14-r2-q1",
+     "q": "兄が頼んだことは何か。",
+     "choices": [
+      "帰る日を秘密にする",
+      "誕生日を教える",
+      "母を駅に連れてくる",
+      "駅に来る"
+     ],
+     "answer": 0,
+     "why": "He wants a surprise.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n3-cp14-r3",
+   "type": "short",
+   "title": "美術部",
+   "text": [
+    "作品の題名はまだ決めなくていいです。今週は作品の大きさだけ教えてください。壁のどこに何をかけるか決めたいのです。"
+   ],
+   "kana": [
+    "さくひんのだいめいはまだきめなくていいです。こんしゅうはさくひんのおおきさだけおしえてください。かべのどこになんをかけるかきめたいのです。"
+   ],
+   "en": [
+    "Titles can wait. Tell us the sizes this week so we can plan wall space."
+   ],
+   "questions": [
+    {
+     "id": "n3-cp14-r3-q1",
+     "q": "今週必要な情報は何か。",
+     "choices": [
+      "作品の大きさ",
+      "作者の年齢",
+      "題名",
+      "値段"
+     ],
+     "answer": 0,
+     "why": "Size determines where to hang each work.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n3-cp14-r4",
+   "type": "mid",
+   "title": "古い写真",
+   "text": [
+    "祖父は写真を撮るのが好きだった。家族の写真は何百枚もあるのに、祖父が写っているものはほとんどない。最近、昔の家を写した写真を大きくしてみた。すると、窓にカメラを持った祖父が小さく写っていた。子供のころは失敗した写真だと思っていたが、今ではこれが一番大切な一枚だ。"
+   ],
+   "kana": [
+    "そふはしゃしんをとるのがすきだった。かぞくのしゃしんはなんびゃくまいもあるのに、そふがうつっているものはほとんどない。さいきん、むかしのいえをうつしたしゃしんをおおきくしてみた。すると、まどにカメラをもったそふがちいさくうつっていた。こどものころはしっぱいしたしゃしんだとおもっていたが、いまではこれがいちばんたいせつないちまいだ。"
+   ],
+   "en": [
+    "Grandpa took hundreds of family photos but rarely appeared. Enlarging a photo of our old house revealed him holding his camera in the window reflection. I once thought the photo a failure. Now I treasure it most."
+   ],
+   "questions": [
+    {
+     "id": "n3-cp14-r4-q1",
+     "q": "祖父の写真が少ないのはなぜか。",
+     "choices": [
+      "家族が写真を嫌ったから",
+      "カメラが壊れたから",
+      "祖父が撮る側だったから",
+      "写真をなくしたから"
+     ],
+     "answer": 2,
+     "why": "He usually held the camera.",
+     "shuffled": true
+    },
+    {
+     "id": "n3-cp14-r4-q2",
+     "q": "写真を大切にする理由は何か。",
+     "choices": [
+      "窓に祖父の姿が見えるから",
+      "新しい家だから",
+      "自分が撮ったから",
+      "最初の写真だから"
+     ],
+     "answer": 0,
+     "why": "The enlarged image revealed his reflection.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n3-cp14-r5",
+   "type": "info",
+   "title": "市民劇場",
+   "text": [
+    "親子券は大人一人と小学生一人で千円です。大人一人は八百円、小学生一人は五百円です。親子券は前日までの販売です。"
+   ],
+   "kana": [
+    "おやこけんはおとなひとりとしょうがくせいひとりでせんえんです。おとなひとりははっぴゃくえん、しょうがくせいひとりはごひゃくえんです。おやこけんはぜんじつまでのはんばいです。"
+   ],
+   "en": [
+    "A parent and child ticket costs 1,000 yen until the previous day. Individual tickets cost 800 for adults and 500 for pupils."
+   ],
+   "questions": [
+    {
+     "id": "n3-cp14-r5-q1",
+     "q": "当日、大人一人と小学生一人はいくら払うか。",
+     "choices": [
+      "千五百円",
+      "千円",
+      "八百円",
+      "千三百円"
+     ],
+     "answer": 3,
+     "why": "On the day only individual tickets remain.",
+     "shuffled": true
+    }
+   ]
+  }
+ ]
+}

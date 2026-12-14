@@ -1,0 +1,20 @@
+# text-grammar 発表の準備
+初めての発表を任された［１］、最後までやりたい。資料を作り［２］から、説明の順番が悪いことに気づいた。先輩に見て［３］、全部書き直した。声に出して読んで［４］、時間が足りないと分かった。次からは準備ができ［５］、練習を始めよう。|はじめてのはっぴょうをまかされた［１］、さいごまでやりたい。しりょうをつくり［２］から、せつめいのじゅんばんがわるいことにきづいた。せんぱいにみて［３］、ぜんぶかきなおした。こえにだしてよんで［４］、じかんがたりないとわかった。つぎからはじゅんびができ［５］、れんしゅうをはじめよう。|I wanted to see my first presentation through. After finishing my materials I noticed the order was wrong. A senior reviewed them and I rewrote everything. Only reading aloud revealed I was short of time. Next time I will practise as soon as I am ready.
+?［１］|からには|において|の最中|次第で|The speaker accepts a responsibility.
+?［２］|終わって|直しを|たての|ながらに|The materials were complete.
+?［３］|いただいて|さしあげて|まいって|いらっしゃって|The speaker receives a favour.
+?［４］|初めて|限り|次第|だけの|Only doing this revealed the problem.
+?［５］|次第|て初めての|からにはの|続けてが|The stem plus 次第 means immediately on completion.
+# short 面接
+履歴書はすでに受け取りました。当日は学生証をお持ちください。成績表は採用が決まった方だけ後日提出してください。|りれきしょはすでにうけとりました。とうじつはがくせいしょうをおもちください。せいせきひょうはさいようがきまったほうだけごじつていしゅつしてください。|We received your résumé. Bring your student ID. Only successful applicants submit transcripts later.
+?面接に必要なのは何か。|学生証|成績表|履歴書のコピー|写真だけ|The other paperwork is already received or due later.
+# short 自習室
+試験期間中は閉館を二時間遅らせます。ただし、午後六時以降は新しく入ることができません。|しけんきかんちゅうはへいかんをにじかんおくらせます。ただし、ごごろくじいこうはあたらしくはいることができません。|We close two hours later during exams. No new entry from six.
+?午後七時に利用したい人はどうするか。|六時前から中にいる|七時に入る|六時に予約する|七時に受付で待つ|Only learners already inside may stay.
+# mid 会議を変える
+以前、会議で意見を求めても、話すのはいつも同じ三人だった。ほかの人は関心がないと思っていた。そこで、会議の前日に議題を知らせ、当日はまず紙に考えを書いてもらった。すると全員から提案が出た。急に聞かれると言葉にできない人にも、考えがあるのだ。今は紙を集めた上で似た意見をまとめ、話し合っている。|いぜん、かいぎでいけんをもとめても、はなすのはいつもおなじさんにんだった。ほかのひとはかんしんがないとおもっていた。そこで、かいぎのぜんじつにぎだいをしらせ、とうじつはまずかみにかんがえをかいてもらった。するとぜんいんからていあんがでた。きゅうにきかれるとことばにできないひとにも、かんがえがあるのだ。いまはかみをあつめたうえでにたいけんをまとめ、はなしあっている。|The same three people always spoke. I thought others lacked interest. Announcing the topic a day earlier and collecting written ideas brought proposals from everyone. People need time to express themselves. Now we group ideas for discussion.
+?以前、筆者はほかの人をどう見ていたか。|興味がないと思った|忙しいと思った|準備が十分だと思った|話しすぎると思った|The initial assumption was lack of interest.
+?今の会議では何をするか。|書いた意見を整理して話す|三人だけが決める|その場で議題を選ぶ|紙を読まずに返す|Similar proposals are grouped before discussion.
+# info 研修申し込み
+新人は全員参加。経験者は希望者のみ。オンライン参加の場合も金曜までに登録が必要です。資料は登録後に届きます。|しんじんはぜんいんさんか。けいけんしゃはきぼうしゃのみ。オンラインさんかのばあいもきんようまでにとうろくがひつようです。しりょうはとうろくごにとどきます。|All newcomers attend. Experienced staff may choose. Everyone must register by Friday even online. Materials arrive after registration.
+?オンラインで参加する新人はどうするか。|金曜までに登録する|資料が来るまで待つ|登録せずに参加する|経験者に頼む|Online attendance still requires registration.

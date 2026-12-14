@@ -1,0 +1,20 @@
+# text-grammar 電気の使い方
+電力会社の発表［１］、家庭の電気代は上がり［２］。節約したければ、ただ電気を消せ［３］。古い機械を新しくすると、最初は費用がかかる［４］、電気の使用量は減る。家庭の状況［５］、方法を選ぶことが大切だ。|でんりょくかいしゃのはっぴょう［１］、かていのでんきだいはあがり［２］。せつやくしたければ、ただでんきをけせ［３］。ふるいきかいをあたらしくすると、さいしょはひようがかかる［４］、でんきのしようりょうはへる。かていのじょうきょう［５］、ほうほうをえらぶことがたいせつだ。|According to the power company bills are rising. Switching lights off alone is not enough. Replacing older equipment costs money initially but reduces consumption. Choose based on your household.
+?［１］|によると|とは限らず|に代わっての|につきの|This identifies a news source.
+?［２］|つつある|つつの|というふうの|ごとを|An ongoing trend takes the stem plus つつある.
+?［３］|ばいいというものではない|ないで済む|ればこそだ|るものに|The next sentence adds another solution.
+?［４］|反面|に応じ|に限りの|につきの|The second clause gives the other side.
+?［５］|に応じて|を占めて|を通る|に限らないでの|The method should suit the circumstances.
+# short 更新のお知らせ
+新しい機能を使うにはアプリの更新が必要です。更新後も保存した写真は残りますが、通知の時間は設定し直してください。|あたらしいきのうをつかうにはアプリのこうしんがひつようです。こうしんごもほぞんしたしゃしんはのこりますが、つうちのじかんはせっていしなおしてください。|Update the app for new features. Photos remain but you need to set notification times again.
+?更新後に必要なことは何か。|通知の時間を選ぶ|写真を消す|新しい機種を買う|写真を送り直す|The notification time must be reset.
+# short 駅前の店
+新聞によると、駅前の店は建物の工事のため来月から半年間休むそうだ。店を閉めるという話は正確ではなかった。|しんぶんによると、えきまえのみせはたてもののこうじのためらいげつからはんとしかんやすむそうだ。みせをしめるというはなしはせいかくではなかった。|The paper reports a six-month pause for construction from next month. The rumour of permanent closure was inaccurate.
+?新聞が伝えたのは何か。|一時的に休む|来月移転する|半年後に閉店する|駅を建て直す|The break has a defined length.
+# mid 未来の仕事
+子供のころ、将来何になりたいか聞かれるたびに、答えに困った。好きなことが多すぎて、一つの職業を選べなかったからだ。今、私は地域の新聞を作っている。写真も撮るし、絵も描く。時には外国語で取材することもある。一つの仕事を選ぶことは、ほかの好きなことを全部やめることではなかった。|こどものころ、しょうらいなんになりたいかきかれるたびに、こたえにこまった。すきなことがおおすぎて、ひとつのしょくぎょうをえらべなかったからだ。いま、わたくしはちいきのしんぶんをつくっている。しゃしんもとるし、えもえがく。じにはがいこくごでしゅざいすることもある。ひとつのしごとをえらぶことは、ほかのすきなことをぜんぶやめることではなかった。|As a child I had too many interests to choose a career. Working for a community newspaper lets me take photos, draw and sometimes interview in a foreign language. One career need not exclude other interests.
+?子供のころ困った理由は何か。|やりたいことが多かった|好きなことがなかった|質問が聞こえなかった|外国語が嫌いだった|There were too many appealing options.
+?仕事をして何に気づいたか。|一つの職業でいろいろな興味を生かせる|仕事を何度も変える必要がある|写真の仕事しかできない|新聞には絵がいらない|The newspaper combines multiple interests.
+# info 資源回収
+紙は毎週火曜日、瓶は第一金曜日に回収します。雨の日は紙の回収だけ翌週に延びます。朝八時までに出してください。|かみはまいしゅうかようひ、びんはだいいちきんようひにかいしゅうします。あめのひはかみのかいしゅうだけよくしゅうにのびます。あさはちじまでにだしてください。|Paper goes out Tuesdays and bottles on the first Friday. Rain postpones only paper until the next week. Put items out by eight.
+?雨の第一金曜日、何を出せるか。|瓶だけ|紙だけ|紙と瓶|何も出せない|Only paper collection changes in rain.

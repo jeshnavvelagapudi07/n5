@@ -15,6 +15,6 @@ have complete data. See the [syllabus](n3-syllabus.md) for exam conventions.
 | 5 | Kanji, vocabulary examples and stroke paths | ✅ 370 characters |
 | 6 | Lesson questions and sentence ordering | ✅ |
 | 7 | Vocabulary fill-in exercises | ⬜ |
-| 8 | Checkpoints 11–15 with reading and listening | ⬜ |
+| 8 | Checkpoints 11–15 with reading and listening | ✅ 50 reading questions and 45 listening items |
 | 9 | Five mock exams, drills and three scoring sections | ⬜ |
 | 10 | Placement, plans, progress, search, reminders, admin and regression tests | ⬜ |

@@ -1,0 +1,216 @@
+{
+ "set": "checkpoint-11",
+ "uptoLesson": 55,
+ "passages": [
+  {
+   "id": "n3-cp11-r1",
+   "type": "text-grammar",
+   "title": "朝の台所",
+   "text": [
+    "朝は忙しくて、朝食を抜き［１］だった。そこで、夜の［２］野菜を切っておくことにした。朝はパンを焼く［３］、その野菜も焼く。焼き［４］のパンと野菜を食べると、昼までおなかがすかない。以前［５］、準備も楽になった。"
+   ],
+   "kana": [
+    "あさはいそがしくて、ちょうしょくをぬき［１］だった。そこで、よるの［２］やさいをきっておくことにした。あさはパンをやく［３］、そのやさいもやく。やき［４］のパンとやさいをたべると、ひるまでおなかがすかない。いぜん［５］、じゅんびもらくになった。"
+   ],
+   "en": [
+    "I often skipped breakfast. Now I cut vegetables at night and roast them as I toast bread. Fresh toast and vegetables keep me full until lunch. Preparation is easier too."
+   ],
+   "questions": [
+    {
+     "id": "n3-cp11-r1-q1",
+     "q": "［１］",
+     "choices": [
+      "ず",
+      "向け",
+      "さえ",
+      "がち"
+     ],
+     "answer": 3,
+     "why": "The verb stem takes がち for an unwanted tendency.",
+     "shuffled": true
+    },
+    {
+     "id": "n3-cp11-r1-q2",
+     "q": "［２］",
+     "choices": [
+      "ままにして",
+      "うちに",
+      "たびを",
+      "あとを"
+     ],
+     "answer": 1,
+     "why": "The work is done while it is still night.",
+     "shuffled": true
+    },
+    {
+     "id": "n3-cp11-r1-q3",
+     "q": "［３］",
+     "choices": [
+      "ついでに",
+      "気味で",
+      "だらけで",
+      "っぱなしで"
+     ],
+     "answer": 0,
+     "why": "Use the opportunity of making toast.",
+     "shuffled": true
+    },
+    {
+     "id": "n3-cp11-r1-q4",
+     "q": "［４］",
+     "choices": [
+      "たて",
+      "ほど",
+      "まま",
+      "ずに"
+     ],
+     "answer": 0,
+     "why": "Freshly baked bread takes the stem plus たて.",
+     "shuffled": true
+    },
+    {
+     "id": "n3-cp11-r1-q5",
+     "q": "［５］",
+     "choices": [
+      "に対する",
+      "から比べる",
+      "を比べて",
+      "に比べて"
+     ],
+     "answer": 3,
+     "why": "Compare the present routine with the former one.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n3-cp11-r2",
+   "type": "short",
+   "title": "冷蔵庫のメモ",
+   "text": [
+    "買い物に行くなら、牛乳だけお願い。卵もないと思っていたけど、奥に一箱あった。パンは昨日の残りがあるので、明日でいいよ。"
+   ],
+   "kana": [
+    "かいものにいくなら、ぎゅうにゅうだけおねがい。たまごもないとおもっていたけど、おくにいちばこあった。パンはきのうののこりがあるので、あすでいいよ。"
+   ],
+   "en": [
+    "If you shop, please buy only milk. I found eggs at the back. We have bread left so it can wait until tomorrow."
+   ],
+   "questions": [
+    {
+     "id": "n3-cp11-r2-q1",
+     "q": "今日買ってほしい物は何か。",
+     "choices": [
+      "卵",
+      "卵と牛乳",
+      "牛乳",
+      "パン"
+     ],
+     "answer": 2,
+     "why": "だけ singles out milk.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n3-cp11-r3",
+   "type": "short",
+   "title": "修理のお願い",
+   "text": [
+    "窓を閉めても風が入ります。昼は留守ですが、木曜日だけは午後から家にいます。来る前に電話をいただけませんか。"
+   ],
+   "kana": [
+    "まどをしめてもかぜがはいります。ひるはるすですが、もくようひだけはごごからいえにいます。くるまえにでんわをいただけませんか。"
+   ],
+   "en": [
+    "The window lets in wind even when closed. I am home on Thursday afternoons. Please phone before coming."
+   ],
+   "questions": [
+    {
+     "id": "n3-cp11-r3-q1",
+     "q": "いつ修理に行けばいいか。",
+     "choices": [
+      "金曜の昼",
+      "木曜の午後",
+      "木曜の朝",
+      "水曜の昼"
+     ],
+     "answer": 1,
+     "why": "Only Thursday afternoon is specified.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n3-cp11-r4",
+   "type": "mid",
+   "title": "小さな店",
+   "text": [
+    "駅前に安いスーパーができた。ところが、私は今も近所の小さな店で野菜を買う。そこでなら、大きな野菜を半分に切って売ってくれるからだ。一人暮らしを始めたころは、安いと思って丸ごと買い、食べ切れずに捨てることが多かった。少し高くても、必要な分だけ買う方が結局お金が残る。"
+   ],
+   "kana": [
+    "えきまえにやすいスーパーができた。ところが、わたくしはいまもきんじょのちいさなみせでやさいをかう。そこでなら、おおきなやさいをはんぶんにきってうってくれるからだ。ひとりぐらしをはじめたころは、やすいとおもってまるごとかい、たべきれずにすてることがおおかった。すこしたかくても、ひつようなぶんだけかうかたがけっきょくおかねがのこる。"
+   ],
+   "en": [
+    "A cheap supermarket opened near the station. I still buy vegetables at the little shop nearby because they sell halves. When I first lived alone I wasted whole vegetables. Even at a higher unit price, smaller portions save money."
+   ],
+   "questions": [
+    {
+     "id": "n3-cp11-r4-q1",
+     "q": "小さな店の利点は何か。",
+     "choices": [
+      "いつも一番安い",
+      "量を選べる",
+      "配達が無料だ",
+      "駅に近い"
+     ],
+     "answer": 1,
+     "why": "The shop cuts vegetables in half.",
+     "shuffled": true
+    },
+    {
+     "id": "n3-cp11-r4-q2",
+     "q": "以前の問題は何か。",
+     "choices": [
+      "買った物を食べ切れなかった",
+      "料理ができなかった",
+      "野菜がなかった",
+      "店が遠かった"
+     ],
+     "answer": 0,
+     "why": "The writer used to discard leftovers.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n3-cp11-r5",
+   "type": "info",
+   "title": "健康相談",
+   "text": [
+    "月曜と水曜は予約が必要。金曜は当日受付。どの日も受付は九時から十一時半まで。初めての方は十一時までにお越しください。"
+   ],
+   "kana": [
+    "げつようとすいようはよやくがひつよう。きんようはとうじつうけつけ。どのひもうけつけはきゅうじからじゅういちじはんまで。はじめてのほうはじゅういちじまでにおこしください。"
+   ],
+   "en": [
+    "Book for Monday or Wednesday. Friday takes walk-ins. Reception runs from nine to eleven thirty. New visitors must arrive by eleven."
+   ],
+   "questions": [
+    {
+     "id": "n3-cp11-r5-q1",
+     "q": "予約のない初めての人が相談できるのはいつか。",
+     "choices": [
+      "水曜九時半",
+      "金曜十時半",
+      "月曜十時",
+      "金曜十一時十五分"
+     ],
+     "answer": 1,
+     "why": "A new walk-in must come before eleven on Friday.",
+     "shuffled": true
+    }
+   ]
+  }
+ ]
+}

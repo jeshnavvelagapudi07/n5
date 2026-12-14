@@ -1,0 +1,216 @@
+{
+ "set": "checkpoint-15",
+ "uptoLesson": 75,
+ "passages": [
+  {
+   "id": "n3-cp15-r1",
+   "type": "text-grammar",
+   "title": "電気の使い方",
+   "text": [
+    "電力会社の発表［１］、家庭の電気代は上がり［２］。節約したければ、ただ電気を消せ［３］。古い機械を新しくすると、最初は費用がかかる［４］、電気の使用量は減る。家庭の状況［５］、方法を選ぶことが大切だ。"
+   ],
+   "kana": [
+    "でんりょくかいしゃのはっぴょう［１］、かていのでんきだいはあがり［２］。せつやくしたければ、ただでんきをけせ［３］。ふるいきかいをあたらしくすると、さいしょはひようがかかる［４］、でんきのしようりょうはへる。かていのじょうきょう［５］、ほうほうをえらぶことがたいせつだ。"
+   ],
+   "en": [
+    "According to the power company bills are rising. Switching lights off alone is not enough. Replacing older equipment costs money initially but reduces consumption. Choose based on your household."
+   ],
+   "questions": [
+    {
+     "id": "n3-cp15-r1-q1",
+     "q": "［１］",
+     "choices": [
+      "とは限らず",
+      "によると",
+      "に代わっての",
+      "につきの"
+     ],
+     "answer": 1,
+     "why": "This identifies a news source.",
+     "shuffled": true
+    },
+    {
+     "id": "n3-cp15-r1-q2",
+     "q": "［２］",
+     "choices": [
+      "つつある",
+      "ごとを",
+      "というふうの",
+      "つつの"
+     ],
+     "answer": 0,
+     "why": "An ongoing trend takes the stem plus つつある.",
+     "shuffled": true
+    },
+    {
+     "id": "n3-cp15-r1-q3",
+     "q": "［３］",
+     "choices": [
+      "るものに",
+      "ないで済む",
+      "ればこそだ",
+      "ばいいというものではない"
+     ],
+     "answer": 3,
+     "why": "The next sentence adds another solution.",
+     "shuffled": true
+    },
+    {
+     "id": "n3-cp15-r1-q4",
+     "q": "［４］",
+     "choices": [
+      "につきの",
+      "に応じ",
+      "に限りの",
+      "反面"
+     ],
+     "answer": 3,
+     "why": "The second clause gives the other side.",
+     "shuffled": true
+    },
+    {
+     "id": "n3-cp15-r1-q5",
+     "q": "［５］",
+     "choices": [
+      "に限らないでの",
+      "に応じて",
+      "を占めて",
+      "を通る"
+     ],
+     "answer": 1,
+     "why": "The method should suit the circumstances.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n3-cp15-r2",
+   "type": "short",
+   "title": "更新のお知らせ",
+   "text": [
+    "新しい機能を使うにはアプリの更新が必要です。更新後も保存した写真は残りますが、通知の時間は設定し直してください。"
+   ],
+   "kana": [
+    "あたらしいきのうをつかうにはアプリのこうしんがひつようです。こうしんごもほぞんしたしゃしんはのこりますが、つうちのじかんはせっていしなおしてください。"
+   ],
+   "en": [
+    "Update the app for new features. Photos remain but you need to set notification times again."
+   ],
+   "questions": [
+    {
+     "id": "n3-cp15-r2-q1",
+     "q": "更新後に必要なことは何か。",
+     "choices": [
+      "通知の時間を選ぶ",
+      "新しい機種を買う",
+      "写真を送り直す",
+      "写真を消す"
+     ],
+     "answer": 0,
+     "why": "The notification time must be reset.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n3-cp15-r3",
+   "type": "short",
+   "title": "駅前の店",
+   "text": [
+    "新聞によると、駅前の店は建物の工事のため来月から半年間休むそうだ。店を閉めるという話は正確ではなかった。"
+   ],
+   "kana": [
+    "しんぶんによると、えきまえのみせはたてもののこうじのためらいげつからはんとしかんやすむそうだ。みせをしめるというはなしはせいかくではなかった。"
+   ],
+   "en": [
+    "The paper reports a six-month pause for construction from next month. The rumour of permanent closure was inaccurate."
+   ],
+   "questions": [
+    {
+     "id": "n3-cp15-r3-q1",
+     "q": "新聞が伝えたのは何か。",
+     "choices": [
+      "一時的に休む",
+      "来月移転する",
+      "半年後に閉店する",
+      "駅を建て直す"
+     ],
+     "answer": 0,
+     "why": "The break has a defined length.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n3-cp15-r4",
+   "type": "mid",
+   "title": "未来の仕事",
+   "text": [
+    "子供のころ、将来何になりたいか聞かれるたびに、答えに困った。好きなことが多すぎて、一つの職業を選べなかったからだ。今、私は地域の新聞を作っている。写真も撮るし、絵も描く。時には外国語で取材することもある。一つの仕事を選ぶことは、ほかの好きなことを全部やめることではなかった。"
+   ],
+   "kana": [
+    "こどものころ、しょうらいなんになりたいかきかれるたびに、こたえにこまった。すきなことがおおすぎて、ひとつのしょくぎょうをえらべなかったからだ。いま、わたくしはちいきのしんぶんをつくっている。しゃしんもとるし、えもえがく。じにはがいこくごでしゅざいすることもある。ひとつのしごとをえらぶことは、ほかのすきなことをぜんぶやめることではなかった。"
+   ],
+   "en": [
+    "As a child I had too many interests to choose a career. Working for a community newspaper lets me take photos, draw and sometimes interview in a foreign language. One career need not exclude other interests."
+   ],
+   "questions": [
+    {
+     "id": "n3-cp15-r4-q1",
+     "q": "子供のころ困った理由は何か。",
+     "choices": [
+      "質問が聞こえなかった",
+      "やりたいことが多かった",
+      "好きなことがなかった",
+      "外国語が嫌いだった"
+     ],
+     "answer": 1,
+     "why": "There were too many appealing options.",
+     "shuffled": true
+    },
+    {
+     "id": "n3-cp15-r4-q2",
+     "q": "仕事をして何に気づいたか。",
+     "choices": [
+      "一つの職業でいろいろな興味を生かせる",
+      "仕事を何度も変える必要がある",
+      "新聞には絵がいらない",
+      "写真の仕事しかできない"
+     ],
+     "answer": 0,
+     "why": "The newspaper combines multiple interests.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n3-cp15-r5",
+   "type": "info",
+   "title": "資源回収",
+   "text": [
+    "紙は毎週火曜日、瓶は第一金曜日に回収します。雨の日は紙の回収だけ翌週に延びます。朝八時までに出してください。"
+   ],
+   "kana": [
+    "かみはまいしゅうかようひ、びんはだいいちきんようひにかいしゅうします。あめのひはかみのかいしゅうだけよくしゅうにのびます。あさはちじまでにだしてください。"
+   ],
+   "en": [
+    "Paper goes out Tuesdays and bottles on the first Friday. Rain postpones only paper until the next week. Put items out by eight."
+   ],
+   "questions": [
+    {
+     "id": "n3-cp15-r5-q1",
+     "q": "雨の第一金曜日、何を出せるか。",
+     "choices": [
+      "紙だけ",
+      "紙と瓶",
+      "瓶だけ",
+      "何も出せない"
+     ],
+     "answer": 2,
+     "why": "Only paper collection changes in rain.",
+     "shuffled": true
+    }
+   ]
+  }
+ ]
+}
