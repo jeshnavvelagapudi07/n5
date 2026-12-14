@@ -2,6 +2,13 @@
 
 Updated incrementally. Newest entry first.
 
+## 2026-12-14 — N3 audio with AivisSpeech; review of Codex's question banks
+
+- All 190 N3 listening clips were made again with AivisSpeech (morioki, まお, fumifumi), like N5 and N4. Every file decodes, and none is under 2 s.
+- The reading check found 22 wrong kana in N3 listening (お父さん→おちちさん, 日曜日→にちようひ, 辛い→つらい for spicy, 家→や, 一か月→いちかげつ, 四日→よんか, 九時→きゅうじ, この後で→このごで…). They are fixed in FIXES (build_listening.py), the data and data/n3/kana.json are rebuilt, and those 24 clips were made again.
+- Codex's Stage 2 banks (2,256 "practice" questions) have quality problems: English in the question gives the answer away, many vocab items have several correct answers, and there are too many N5 particle drills at N4/N3. See "Review of Stage 2" and its fix prompt in docs/no-repeat-questions.md.
+- Codex's full `npm test` had one failure: the AI e2e timed out while the machine was busy. It passes alone.
+
 ## 2026-12-14 — larger practice banks
 
 - Expanded 75 lessons to 3,000 stored questions and added 30 checkpoint reading passages. Existing course examples also support new bilingual cloze and order exercises. Added N4 kana data and refreshed N5 and N3 readings.

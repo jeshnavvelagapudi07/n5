@@ -1,6 +1,6 @@
 # How the listening audio is made (AivisSpeech) and the Codex prompt
 
-Status 2026-12-14: all N5 and N4 clips use AivisSpeech. `tools/sets/n3/listening/README.md` says the first
+**Done 2026-12-14 (by Claude):** all 190 N3 clips were made again with AivisSpeech, and 22 wrong kana readings were fixed (FIXES in tools/sets/n3/build_listening.py). Earlier status: all N5 and N4 clips use AivisSpeech. `tools/sets/n3/listening/README.md` says the first
 N3 clips (190 files, `audio/listening/n3-*.mp3`) used the offline Open JTalk fallback (`--n3-openjtalk`),
 which sounds more robotic. They should be made again with AivisSpeech.
 

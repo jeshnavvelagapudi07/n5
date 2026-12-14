@@ -66,3 +66,26 @@ Report: number of questions per level and section before and after, the tests yo
 ## After Codex finishes
 
 Ask Claude to "check now". The review should cover ids, the no-repeat behaviour, a sample of the new questions for correctness and level, kana mode, fonts and the tests.
+
+## Review of Stage 2 (2026-12-14) and fix prompt
+
+Codex added 2,256 questions marked `"practice": true` (N5 734, N4 772, N3 750). Problems found:
+- 2,069 have the English translation inside the question. For vocabulary this gives the answer away ("I made holes in **paper**" → かみ).
+- Without the English, many vocabulary questions have several correct answers (「（　）に パソコンで メールを おくりました」: せんせい, ともだち and がくせい all fit).
+- 1,209 are "pick the particle" questions. 470 N4/N3 questions test N5 grammar, which is too easy for those levels.
+
+Codex prompt:
+
+```text
+Repository: jeshnavvelagapudi07/n5. Read docs/PROJECT_GUIDE_0_TO_100.md and docs/no-repeat-questions.md (section "Review of Stage 2").
+TASK: rewrite the questions marked "practice": true in data/n5|n4|n3/tests/lesson-NN.json so that each is a real test question at its level. Keep ids, the file format and the 40-per-lesson count. Do 5 lessons per commit.
+RULES
+1. No English translation inside "q". Put the translation at the end of "why" instead.
+2. Each question must have exactly ONE correct answer from the Japanese alone. The sentence context must rule out every distractor (e.g. 「先生に 宿題を（　）」 with 出しました / 書きました / 読みました only works if the context forces one). If you cannot make it unique, write a different question.
+3. Level: in N4 lessons at most 4 of the 40 may test N5 grammar; in N3 lessons at most 4 may test N5/N4 grammar. Particle-only questions: at most 6 per lesson. The rest test that lesson's own grammar (grammar ids of the lesson, e.g. n3-l62-g1…g6) and vocabulary, using the existing types: grammar form, sentence order (★), context vocab, paraphrase, usage, kanji reading/orthography.
+4. N3: write words with kanji the learner has met up to that lesson (no 「りれきしょ」 if 履歴書 is taught), no furigana. N5: kana spacing as in the existing questions.
+5. Distractors: same word class and plausible but clearly wrong in the context.
+6. Original sentences only. Rebuild kana data (tools/*kana*.py), and check the fonts if new kanji appear.
+7. Add a check to tools/check_tests.py (run by npm run check:data): fail if a "q" contains “ or " translation quotes, and report particle-only counts per lesson against rule 3.
+CHECKS: npm run lint && npm run check:data && npm test && python3 -I tools/audit_checklist.py --check. Report counts per rule before/after.
+```

@@ -11,7 +11,7 @@ From the repo root, run `python3 -I tools/sets/n3/build_listening.py` with
 fugashi and unidic-lite installed. Generate MP3 files using ffmpeg and
 `python3 -I tools/make-audio-aivis.py --n3` with the local AivisSpeech service.
 
-The initial N3 audio uses the offline alternative. Install pyopenjtalk-plus
+Since 2026-12-14 all N3 audio is AivisSpeech (same voices as N5/N4). The offline route below is only a fallback. Install pyopenjtalk-plus
 0.4.1.post10, numpy and ffmpeg. Set HTS_VOICES to a folder containing
 tohoku-f01-neutral.htsvoice and nitech_jp_atr503_m001.htsvoice. The Mei
 voice comes with pyopenjtalk-plus. Run
