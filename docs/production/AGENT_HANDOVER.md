@@ -4,6 +4,9 @@ Start here. Do **not** re-audit the repository: the findings below are evidence-
 
 ## Documents
 
+**Start with [docs/PROJECT_GUIDE_0_TO_100.md](../PROJECT_GUIDE_0_TO_100.md)**: the whole project from 0 to 100, keys, and the step-by-step N3 plan with prompts.
+
+
 | File | Use |
 |---|---|
 | [CODEBASE_CONTEXT.md](CODEBASE_CONTEXT.md) | Stack, files, workflows, conventions, what must not break — read first |
