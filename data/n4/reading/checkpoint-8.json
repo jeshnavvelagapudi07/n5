@@ -259,6 +259,66 @@
      "shuffled": true
     }
    ]
+  },
+  {
+   "id": "n4-cp8-r6",
+   "type": "short",
+   "title": "駅の工事",
+   "text": [
+    "来週から駅の東口が使えなくなります。西口からホームまで十分ほどかかりますので、いつもより少しはやくお出かけください。"
+   ],
+   "kana": [
+    "らいしゅうからえきのひがしぐちがつかえなくなります。にしぐちからホームまでじゅっぷんほどかかりますので、いつもよりすこしはやくおでかけください。"
+   ],
+   "en": [
+    "The east entrance will close next week. It takes about ten minutes from the west entrance to the platform, so please leave a little earlier."
+   ],
+   "practice": true,
+   "questions": [
+    {
+     "id": "n4-cp8-r6-q1",
+     "q": "来週からどうしたらいいですか。",
+     "choices": [
+      "はやく家を出る",
+      "東口を使う",
+      "電車をおりる",
+      "西口で待つ"
+     ],
+     "answer": 0,
+     "why": "The walk from the remaining entrance takes longer.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n4-cp8-r7",
+   "type": "short",
+   "title": "日本語のれんしゅう",
+   "text": [
+    "前はしらないことばが出るたびにじしょをひいていました。さいきんは一度さいごまで読んでから、まだいみが分からないことばだけしらべるようにしています。"
+   ],
+   "kana": [
+    "まえはしらないことばがでるたびにじしょをひいていました。さいきんはいちどさいごまでよんでから、まだいみがわからないことばだけしらべるようにしています。"
+   ],
+   "en": [
+    "I used to consult a dictionary for every unfamiliar word. Now I read to the end first and look up only words I still don't understand."
+   ],
+   "practice": true,
+   "questions": [
+    {
+     "id": "n4-cp8-r7-q1",
+     "q": "今はいつじしょを使いますか。",
+     "choices": [
+      "ことばを見つけた時すぐ",
+      "ぜんぶ読んだ後",
+      "一行読むたびに",
+      "読み始める前"
+     ],
+     "answer": 1,
+     "why": "The reader finishes the passage first.",
+     "shuffled": true
+    }
+   ]
   }
  ]
 }

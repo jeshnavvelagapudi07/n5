@@ -211,6 +211,66 @@
      "shuffled": true
     }
    ]
+  },
+  {
+   "id": "n3-cp13-r6",
+   "type": "short",
+   "title": "写真てん",
+   "text": [
+    "去年の写真てんでは、作品の横にさつえいした場所と日付だけを出した。今年は、なぜその一まいを選んだのか、出した人にみじかいぶんしょうを書いてもらった。写真の見方が変わったというかんそうが多かった。"
+   ],
+   "kana": [
+    "きょねんのしゃしんてんでは、さくひんのよこにさつえいしたばしょとひづけだけをだした。ことしは、なぜそのいちまいをえらんだのか、だしたひとにみじかいぶんしょうをかいてもらった。しゃしんのみかたがかわったというかんそうがおおかった。"
+   ],
+   "en": [
+    "Last year's exhibition listed only locations and dates. This year photographers wrote briefly about why they chose each picture. Many visitors said it changed how they saw the photos."
+   ],
+   "practice": true,
+   "questions": [
+    {
+     "id": "n3-cp13-r6-q1",
+     "q": "今年、新たにしょうかいしたのは何か。",
+     "choices": [
+      "さつえいした日付",
+      "見に来た人の数",
+      "作品を選んだ理由",
+      "さつえいした場所"
+     ],
+     "answer": 2,
+     "why": "The photographers explained their selections.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n3-cp13-r7",
+   "type": "short",
+   "title": "会議のくふう",
+   "text": [
+    "会議で意見を求めても、いつも同じ人しか話さなかった。そこで、話し合う前にぜんいんが考えを紙に書く時間を取った。すると、それまで一度も発言しなかった社員からも案が出た。"
+   ],
+   "kana": [
+    "かいぎでいけんをもとめても、いつもおなじひとしかはなさなかった。そこで、はなしあうまえにぜんいんがかんがえをかみにかくじかんをとった。すると、それまでいちどもはつげんしなかったしゃいんからもあんがでた。"
+   ],
+   "en": [
+    "The same people always spoke at meetings. We gave everyone time to write down ideas first. Even employees who had never spoken contributed suggestions."
+   ],
+   "practice": true,
+   "questions": [
+    {
+     "id": "n3-cp13-r7-q1",
+     "q": "どんなこうかがあったか。",
+     "choices": [
+      "発言する人がふえた",
+      "紙が不要になった",
+      "同じ案ばかり出た",
+      "会議の回数が減った"
+     ],
+     "answer": 0,
+     "why": "Previously silent employees contributed.",
+     "shuffled": true
+    }
+   ]
   }
  ]
 }

@@ -271,6 +271,66 @@
      "shuffled": true
     }
    ]
+  },
+  {
+   "id": "n5-cp4-r6",
+   "type": "short",
+   "title": "やまの りょこう",
+   "text": [
+    "にちようびに やまに のぼりたいです。やまの うえでは みずを かう ことが できません。えきで みずを かってから、バスに のります。"
+   ],
+   "kana": [
+    "にちようびにやまにのぼりたいです。やまのうえではみずをかうことができません。えきでみずをかってから、バスにのります。"
+   ],
+   "en": [
+    "I want to climb a mountain on Sunday. You can't buy water at the top. I'll buy some at the station before taking the bus."
+   ],
+   "practice": true,
+   "questions": [
+    {
+     "id": "n5-cp4-r6-q1",
+     "q": "バスに のる まえに なにを しますか。",
+     "choices": [
+      "うちにかえる",
+      "やまにのぼる",
+      "みずをかう",
+      "みずをのむ"
+     ],
+     "answer": 2,
+     "why": "The water purchase comes before the bus ride.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n5-cp4-r7",
+   "type": "short",
+   "title": "あねの しゅみ",
+   "text": [
+    "あねは まえは よく えを かいて いました。きょねん カメラを もらってから、しゃしんを とる ことが すきに なりました。"
+   ],
+   "kana": [
+    "あねはまえはよくえをかいていました。きょねんカメラをもらってから、しゃしんをとることがすきになりました。"
+   ],
+   "en": [
+    "My older sister used to draw a lot. After getting a camera last year, she took up photography."
+   ],
+   "practice": true,
+   "questions": [
+    {
+     "id": "n5-cp4-r7-q1",
+     "q": "あねは いま なにが すきですか。",
+     "choices": [
+      "しゃしんをとること",
+      "カメラをつくること",
+      "うたをうたうこと",
+      "えをかくこと"
+     ],
+     "answer": 0,
+     "why": "Getting a camera changed her hobby.",
+     "shuffled": true
+    }
+   ]
   }
  ]
 }

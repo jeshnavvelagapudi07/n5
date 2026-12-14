@@ -259,6 +259,66 @@
      "shuffled": true
     }
    ]
+  },
+  {
+   "id": "n4-cp9-r6",
+   "type": "short",
+   "title": "おべんとう",
+   "text": [
+    "注文したおべんとうは昼までにかいぎ室にとどくはずでしたが、車がこしょうしたそうです。一時にはとどくそうなので、先に午後の説明を始めます。"
+   ],
+   "kana": [
+    "ちゅうもんしたおべんとうはひるまでにかいぎしつにとどくはずでしたが、くるまがこしょうしたそうです。いちじにはとどくそうなので、さきにごごのせつめいをはじめます。"
+   ],
+   "en": [
+    "The lunches were due in the meeting room by noon, but the vehicle apparently broke down. They should arrive by one, so we'll start the afternoon briefing first."
+   ],
+   "practice": true,
+   "questions": [
+    {
+     "id": "n4-cp9-r6-q1",
+     "q": "これからすぐ何をしますか。",
+     "choices": [
+      "説明を聞く",
+      "注文をとりけす",
+      "おべんとうを食べる",
+      "車をなおす"
+     ],
+     "answer": 0,
+     "why": "The briefing moves ahead of lunch.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n4-cp9-r7",
+   "type": "short",
+   "title": "へやさがし",
+   "text": [
+    "駅からとおくても、しずかなへやがいいと思っていました。ところが、夜一人で歩いてみると道がくらくてこわかったので、駅の近くのへやにきめました。"
+   ],
+   "kana": [
+    "えきからとおくても、しずかなへやがいいとおもっていました。ところが、よるひとりであるいてみるとみちがくらくてこわかったので、えきのちかくのへやにきめました。"
+   ],
+   "en": [
+    "I wanted a quiet room even if it was far from the station. But when I walked alone at night the road was dark and frightening, so I chose a room near the station."
+   ],
+   "practice": true,
+   "questions": [
+    {
+     "id": "n4-cp9-r7-q1",
+     "q": "とおいへやをえらばなかった理由は何ですか。",
+     "choices": [
+      "夜道がこわかった",
+      "へやがくらかった",
+      "やちんが高かった",
+      "音がうるさかった"
+     ],
+     "answer": 0,
+     "why": "The problem was the road at night.",
+     "shuffled": true
+    }
+   ]
   }
  ]
 }

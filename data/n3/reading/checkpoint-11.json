@@ -211,6 +211,66 @@
      "shuffled": true
     }
    ]
+  },
+  {
+   "id": "n3-cp11-r6",
+   "type": "short",
+   "title": "朝の店",
+   "text": [
+    "駅の売店で朝早くからべんとうを売り始めた。つうきん客が買うと考えていたが、じっさいに多いのは、夜の仕事を終えて家に帰る人だった。そこで、朝はかるい食事もえらべるようにした。"
+   ],
+   "kana": [
+    "えきのばいてんであさはやくからべんとうをうりはじめた。つうきんきゃくがかうとかんがえていたが、じっさいにおおいのは、よるのしごとをおえていえにかえるひとだった。そこで、あさはかるいしょくじもえらべるようにした。"
+   ],
+   "en": [
+    "The station kiosk began selling boxed meals early. We expected commuters, but most buyers were heading home from night work. We added lighter morning options."
+   ],
+   "practice": true,
+   "questions": [
+    {
+     "id": "n3-cp11-r6-q1",
+     "q": "朝のべんとうを特によく買うのはだれか。",
+     "choices": [
+      "これからしゅっきんする人",
+      "旅行中の家族",
+      "売店の店員",
+      "夜はたらいた人"
+     ],
+     "answer": 3,
+     "why": "Actual customers differed from the expected commuters.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n3-cp11-r7",
+   "type": "short",
+   "title": "れんしゅうのきろく",
+   "text": [
+    "毎日のれんしゅう時間をきろくしていたが、長くれんしゅうした日に限って同じまちがいをくりかえすことがあった。今は時間より、昨日できなかったことが一つでもできたかを書くことにしている。"
+   ],
+   "kana": [
+    "まいにちのれんしゅうじかんをきろくしていたが、ながくれんしゅうしたひにかぎっておなじまちがいをくりかえすことがあった。いまはじかんより、きのうできなかったことがひとつでもできたかをかくことにしている。"
+   ],
+   "en": [
+    "I logged my practice time, but sometimes repeated mistakes on long practice days. Now I record whether I managed even one thing I couldn't do yesterday."
+   ],
+   "practice": true,
+   "questions": [
+    {
+     "id": "n3-cp11-r7-q1",
+     "q": "今のきろくで大切にしているのは何か。",
+     "choices": [
+      "れんしゅう時間の長さ",
+      "まちがいのかず",
+      "れんしゅうを始めた時刻",
+      "前日からのしんぽ"
+     ],
+     "answer": 3,
+     "why": "The new measure is improvement since yesterday.",
+     "shuffled": true
+    }
+   ]
   }
  ]
 }

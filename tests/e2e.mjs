@@ -160,12 +160,6 @@ await t("kanji step and kanji quiz", async () => {
 
 await t("two lesson tests draw disjoint questions when enough are available", async () => {
   const p = await newPage();
-  // Include earlier material so this also exercises a large pool before the bank expansion.
-  await p.route("**/tests/lesson-04.json", async (route) => {
-    const questions = ["01", "02", "03", "04"].flatMap((n) =>
-      JSON.parse(readFileSync(new URL(`../data/n5/tests/lesson-${n}.json`, import.meta.url))).questions);
-    await route.fulfill({ json: { lesson: 4, questions } });
-  });
   async function attempt() {
     await go(p, "#/lesson/4/test");
     await p.evaluate(() => {

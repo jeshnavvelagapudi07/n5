@@ -277,6 +277,66 @@
      "shuffled": true
     }
    ]
+  },
+  {
+   "id": "n5-cp2-r6",
+   "type": "short",
+   "title": "ひるごはん",
+   "text": [
+    "いつも かいしゃの しょくどうで ごはんを たべます。きょうは しょくどうが やすみですから、こうえんで パンを たべました。"
+   ],
+   "kana": [
+    "いつもかいしゃのしょくどうでごはんをたべます。きょうはしょくどうがやすみですから、こうえんでパンをたべました。"
+   ],
+   "en": [
+    "I usually eat in the company cafeteria. Today it was closed, so I ate bread in the park."
+   ],
+   "practice": true,
+   "questions": [
+    {
+     "id": "n5-cp2-r6-q1",
+     "q": "きょう どこで ひるごはんを たべましたか。",
+     "choices": [
+      "うち",
+      "えき",
+      "しょくどう",
+      "こうえん"
+     ],
+     "answer": 3,
+     "why": "The park was today's lunch spot.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n5-cp2-r7",
+   "type": "short",
+   "title": "ねこの しゃしん",
+   "text": [
+    "つくえの うえに しゃしんが あります。しゃしんの なかに いぬと ねこが います。いぬの みぎに ねこが います。"
+   ],
+   "kana": [
+    "つくえのうえにしゃしんがあります。しゃしんのなかにいぬとねこがいます。いぬのみぎにねこがいます。"
+   ],
+   "en": [
+    "There is a photo on the desk. It shows a dog and a cat. The cat is to the right of the dog."
+   ],
+   "practice": true,
+   "questions": [
+    {
+     "id": "n5-cp2-r7-q1",
+     "q": "しゃしんの なかで ねこは どこに いますか。",
+     "choices": [
+      "いぬのひだり",
+      "いぬのみぎ",
+      "いぬのまえ",
+      "いぬのうしろ"
+     ],
+     "answer": 1,
+     "why": "The cat is on the dog's right in the picture.",
+     "shuffled": true
+    }
+   ]
   }
  ]
 }

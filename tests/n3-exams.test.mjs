@@ -136,3 +136,25 @@ test("N3 lessons cover every word with one playable fill-in question", async () 
   }
   assert.equal(ids.size, 1687);
 });
+
+test("numbered papers ignore history and fresh papers rotate available pools at every level", async () => {
+  const store = await import("../app/js/store.js");
+  const state = store.get(), previous = state.seen;
+  try {
+    for (const lv of ["n5", "n4", "n3"]) {
+      state.seen = {};
+      const fixed = (await buildExam("1", {}, lv)).sections;
+      const a = (await buildExam("random", {}, lv, 200)).sections;
+      state.seen = Object.fromEntries(questions(a).map((q) => [q.id, 1]));
+      const b = (await buildExam("random", {}, lv, 200)).sections;
+      assert.deepEqual(questions((await buildExam("1", {}, lv)).sections), questions(fixed));
+      assert.deepEqual(b.map((s) => s.minutes), fixed.map((s) => s.minutes));
+      for (const m of b.flatMap((s) => s.mondai)) {
+        assert.equal(m.qs.length, m.count, lv + " " + m.kind);
+        if (["context", "grammar", "order", "short", "task", "point"].includes(m.kind)) {
+          assert.ok(m.qs.every((q) => !state.seen[q.id]), lv + " " + m.kind);
+        }
+      }
+    }
+  } finally { state.seen = previous; }
+});

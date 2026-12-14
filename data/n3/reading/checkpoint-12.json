@@ -211,6 +211,66 @@
      "shuffled": true
     }
    ]
+  },
+  {
+   "id": "n3-cp12-r6",
+   "type": "short",
+   "title": "公園のいす",
+   "text": [
+    "公園にいすをふやしてほしいという意見が集まった。調べてみると、日なたのいすはほとんど空いていた。市はまず、今あるいすの一部を木の下にうつして様子を見ることにした。"
+   ],
+   "kana": [
+    "こうえんにいすをふやしてほしいといういけんがあつまった。しらべてみると、ひなたのいすはほとんどあいていた。しはまず、いまあるいすのいちぶをきのしたにうつしてようすをみることにした。"
+   ],
+   "en": [
+    "Residents requested more park seats. A survey found sunny seats mostly empty. The city decided to move some existing seats under trees first and see what happens."
+   ],
+   "practice": true,
+   "questions": [
+    {
+     "id": "n3-cp12-r6-q1",
+     "q": "市がさいしょに行うことは何か。",
+     "choices": [
+      "木をふやす",
+      "新しいいすを買う",
+      "いすを減らす",
+      "いすの位置を変える"
+     ],
+     "answer": 3,
+     "why": "The city will try moving existing seats.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n3-cp12-r7",
+   "type": "short",
+   "title": "はいたつのれんらく",
+   "text": [
+    "金曜日におとどけするよていの本ですが、一さつだけ入荷が遅れています。お急ぎの場合は、ほかの本を先にお送りします。木曜の正午までにごれんらくがなければ、ぜんぶそろってから発送します。"
+   ],
+   "kana": [
+    "きんようびにおとどけするよていのほんですが、いっさつだけにゅうかがおくれています。おいそぎのばあいは、ほかのほんをさきにおおくりします。もくようのしょうごまでにごれんらくがなければ、ぜんぶそろってからはっそうします。"
+   ],
+   "en": [
+    "One book due Friday is delayed. We can send the others first if needed. Without a reply by noon Thursday, we'll wait and ship everything together."
+   ],
+   "practice": true,
+   "questions": [
+    {
+     "id": "n3-cp12-r7-q1",
+     "q": "れんらくしない場合、本はどうなるか。",
+     "choices": [
+      "ぜんぶいっしょにとどく",
+      "一さつだけ先にとどく",
+      "金曜に必ずとどく",
+      "注文がとりけされる"
+     ],
+     "answer": 0,
+     "why": "A split shipment requires a request.",
+     "shuffled": true
+    }
+   ]
   }
  ]
 }

@@ -2,6 +2,11 @@
 
 Updated incrementally. Newest entry first.
 
+## 2026-12-14 — larger practice banks
+
+- Expanded 75 lessons to 3,000 stored questions and added 30 checkpoint reading passages. Existing course examples also support new bilingual cloze and order exercises. Added N4 kana data and refreshed N5 and N3 readings.
+- Drills and fresh practice exams use the expanded pools. The 15 numbered papers retain their selections. The listening expansion and N3 voice replacement remain blocked by AivisHub HTTP 403 during startup.
+
 ## 2026-12-14 — review of Codex's N3 lessons 56–75, checkpoint listening and question history
 
 - Checked: 1,687 N3 sentence questions (lessons 51–75) all use kanji, are 16–34 characters long, have one blank, 4 different choices, an answer that matches the word and an English translation, with no duplicates. 150 grammar points, explanations 121–268 characters (lessons 66–75 went from about 85 to about 170). Checkpoint 11–15 listening: 45 items, conversations 100–196 characters. A sampled answer was right.

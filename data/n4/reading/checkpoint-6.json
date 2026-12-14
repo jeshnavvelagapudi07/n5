@@ -271,6 +271,66 @@
      "shuffled": true
     }
    ]
+  },
+  {
+   "id": "n4-cp6-r6",
+   "type": "short",
+   "title": "きょうしつのじゅんび",
+   "text": [
+    "きょうしつのつくえはもうまるくならべてあります。いすが二つ足りないので、となりのへやからもって来てください。こくばんはわたしがきれいにしておきます。"
+   ],
+   "kana": [
+    "きょうしつのつくえはもうまるくならべてあります。いすがふたつたりないので、となりのへやからもってきてください。こくばんはわたしがきれいにしておきます。"
+   ],
+   "en": [
+    "The desks are already arranged in a circle. Please bring two more chairs from next door. I'll clean the board."
+   ],
+   "practice": true,
+   "questions": [
+    {
+     "id": "n4-cp6-r6-q1",
+     "q": "この人は何をたのんでいますか。",
+     "choices": [
+      "いすを運ぶ",
+      "へやをそうじする",
+      "こくばんをけす",
+      "つくえをならべる"
+     ],
+     "answer": 0,
+     "why": "The writer needs two more chairs.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n4-cp6-r7",
+   "type": "short",
+   "title": "じてん車",
+   "text": [
+    "駅まで歩いていたころは、毎朝はやく家を出ていました。今はじてん車で行けるので、あさごはんをゆっくり食べています。雨の日だけ歩きます。"
+   ],
+   "kana": [
+    "えきまであるいていたころは、まいあさはやくいえをでていました。いまはじてんしゃでいけるので、あさごはんをゆっくりたべています。あめのひだけあるきます。"
+   ],
+   "en": [
+    "When I walked to the station, I left early every morning. Now I can cycle and enjoy a leisurely breakfast. I only walk on rainy days."
+   ],
+   "practice": true,
+   "questions": [
+    {
+     "id": "n4-cp6-r7-q1",
+     "q": "今も歩いて駅へ行くのはいつですか。",
+     "choices": [
+      "毎朝",
+      "はれた日",
+      "雨の日",
+      "休みの日"
+     ],
+     "answer": 2,
+     "why": "Walking is now limited to rainy days.",
+     "shuffled": true
+    }
+   ]
   }
  ]
 }

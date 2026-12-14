@@ -265,6 +265,66 @@
      "shuffled": true
     }
    ]
+  },
+  {
+   "id": "n5-cp3-r6",
+   "type": "short",
+   "title": "かいもの",
+   "text": [
+    "りんごを ６つ かいました。あさ ２つ たべました。ひるに ともだちに １つ あげました。あとは れいぞうこに あります。"
+   ],
+   "kana": [
+    "りんごを６つかいました。あさ２つたべました。ひるにともだちに１つあげました。あとはれいぞうこにあります。"
+   ],
+   "en": [
+    "I bought six apples. I ate two in the morning and gave a friend one at noon. The rest are in the fridge."
+   ],
+   "practice": true,
+   "questions": [
+    {
+     "id": "n5-cp3-r6-q1",
+     "q": "れいぞうこに りんごが いくつ ありますか。",
+     "choices": [
+      "４つ",
+      "３つ",
+      "５つ",
+      "２つ"
+     ],
+     "answer": 1,
+     "why": "Three of the original six remain.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n5-cp3-r7",
+   "type": "short",
+   "title": "でんわ",
+   "text": [
+    "いま えきに います。あめが ひどいですから、バスで いきます。すみませんが、きっさてんの なかで まって いて ください。"
+   ],
+   "kana": [
+    "いまえきにいます。あめがひどいですから、バスでいきます。すみませんが、きっさてんのなかでまっていてください。"
+   ],
+   "en": [
+    "I'm at the station now. It's raining hard, so I'll come by bus. Please wait inside the café."
+   ],
+   "practice": true,
+   "questions": [
+    {
+     "id": "n5-cp3-r7-q1",
+     "q": "ともだちは どこで まちますか。",
+     "choices": [
+      "バスのなか",
+      "えきのまえ",
+      "きっさてんのなか",
+      "きっさてんのそと"
+     ],
+     "answer": 2,
+     "why": "The caller asks their friend to wait indoors at the café.",
+     "shuffled": true
+    }
+   ]
   }
  ]
 }

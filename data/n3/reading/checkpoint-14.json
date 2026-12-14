@@ -211,6 +211,66 @@
      "shuffled": true
     }
    ]
+  },
+  {
+   "id": "n3-cp14-r6",
+   "type": "short",
+   "title": "しゅうりの受付",
+   "text": [
+    "しゅうりに出す前に、でんちを新しいものにかえてみてください。それでも動かない場合は、こうにゅうした店へお持ちください。説明書は不要ですが、ほしょう書を忘れると無料で直せない場合があります。"
+   ],
+   "kana": [
+    "しゅうりにだすまえに、でんちをあたらしいものにかえてみてください。それでもうごかないばあいは、こうにゅうしたみせへおもちください。せつめいしょはふようですが、ほしょうしょをわすれるとむりょうでなおせないばあいがあります。"
+   ],
+   "en": [
+    "Try replacing the batteries before requesting repairs. If that fails, take the item to the store. You don't need the manual, but without the warranty repairs may cost money."
+   ],
+   "practice": true,
+   "questions": [
+    {
+     "id": "n3-cp14-r6-q1",
+     "q": "無料でしゅうりしてもらうために特に必要な物は何か。",
+     "choices": [
+      "商品のばこ",
+      "説明書",
+      "ほしょう書",
+      "古いでんち"
+     ],
+     "answer": 2,
+     "why": "The warranty may be required for free repairs.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n3-cp14-r7",
+   "type": "short",
+   "title": "はたけの見学",
+   "text": [
+    "やさいの形が少し悪いだけで、店にならばないものがある。はたけを見学した学生たちは、そうしたやさいを使って料理を作り、味に違いがあるかどうかを来場者に確かめてもらう会を開いた。"
+   ],
+   "kana": [
+    "やさいのかたちがすこしわるいだけで、みせにならばないものがある。はたけをけんがくしたがくせいたちは、そうしたやさいをつかってりょうりをつくり、あじにちがいがあるかどうかをらいじょうしゃにたしかめてもらうかいをひらいた。"
+   ],
+   "en": [
+    "Some vegetables never reach shops because of their shape. Students who toured a farm cooked them and held an event where visitors could judge whether they tasted different."
+   ],
+   "practice": true,
+   "questions": [
+    {
+     "id": "n3-cp14-r7-q1",
+     "q": "来場者に何をしてもらったか。",
+     "choices": [
+      "値段を決める",
+      "形をととのえる",
+      "はたけを選ぶ",
+      "味をくらべる"
+     ],
+     "answer": 3,
+     "why": "Visitors judged the taste themselves.",
+     "shuffled": true
+    }
+   ]
   }
  ]
 }

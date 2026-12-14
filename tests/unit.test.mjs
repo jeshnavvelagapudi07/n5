@@ -496,3 +496,28 @@ test("a retaken lesson test keeps its sentence questions after they have been se
     assert.ok(G.vocabPartQuiz(words, words, rng(3), sentences).some((q) => q.type === "sentence"));
   } finally { state.seen = previous; }
 });
+
+test("expanded lesson banks have unique practice prompts, taught kanji and distinct kana options", () => {
+  const ids = new Set(), prompts = new Set(), taught = new Map();
+  const load = (lv, file) => JSON.parse(readFileSync(new URL(`../data/${lv}/${file}.json`, import.meta.url)));
+  for (const lv of ["n5", "n4", "n3"]) {
+    const table = load(lv, "kana").tests;
+    for (const k of load(lv, "kanji")) taught.set(k.char, k.lesson);
+    for (const { id } of load(lv, "lessons")) {
+      const { questions } = load(lv, "tests/lesson-" + pad(id));
+      assert.ok(questions.length >= 40, "lesson " + id);
+      for (const q of questions) {
+        assert.ok(!ids.has(q.id), q.id);
+        ids.add(q.id);
+        if (!q.practice) continue;
+        const ja = q.q.split("\n")[0];
+        assert.ok(!prompts.has(ja), q.id);
+        prompts.add(ja);
+        for (const c of JSON.stringify(q).match(/[一-鿿]/gu) || []) assert.ok(taught.get(c) <= id, q.id + " " + c);
+        const k = { ...q, ...table[q.id] };
+        assert.equal(new Set(k.choices || k.pieces).size, 4, q.id);
+        assert.ok(!hasKanji([k.q, k.why, ...(k.choices || k.pieces)].join("")), q.id);
+      }
+    }
+  }
+});

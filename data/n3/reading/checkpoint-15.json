@@ -211,6 +211,66 @@
      "shuffled": true
     }
    ]
+  },
+  {
+   "id": "n3-cp15-r6",
+   "type": "short",
+   "title": "新聞の配達",
+   "text": [
+    "町の新聞を紙から電子ばんにきりかえる計画があった。しかし、ちょうさで紙をきぼうする世帯が予想以上に多いことが分かったため、当面はきぼう者に限って紙の配達を続けることになった。"
+   ],
+   "kana": [
+    "まちのしんぶんをかみからでんしばんにきりかえるけいかくがあった。しかし、ちょうさでかみをきぼうするせたいがよそういじょうにおおいことがわかったため、とうめんはきぼうしゃにかぎってかみのはいたつをつづけることになった。"
+   ],
+   "en": [
+    "The town planned to switch its newspaper to digital delivery. More households wanted paper than expected, so for now those requesting it will still receive paper copies."
+   ],
+   "practice": true,
+   "questions": [
+    {
+     "id": "n3-cp15-r6-q1",
+     "q": "今後、紙の新聞を受け取るのはだれか。",
+     "choices": [
+      "町の全世帯",
+      "ちょうさに答えた人全員",
+      "新しく来た世帯だけ",
+      "配達をきぼうした世帯"
+     ],
+     "answer": 3,
+     "why": "Only households requesting paper will receive it.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n3-cp15-r7",
+   "type": "short",
+   "title": "道具の貸し出し",
+   "text": [
+    "図書館で本に加えて道具も貸すようになった。年に一度しか使わない物を買わずに済むとこうひょうだ。一方で、返す前によごれを落とすという決まりが守られず、次の人がすぐ使えないこともある。"
+   ],
+   "kana": [
+    "としょかんでほんにくわえてどうぐもかすようになった。ねんにいちどしかつかわないものをかわずにすむとこうひょうだ。いっぽうで、かえすまえによごれをおとすというきまりがまもられず、つぎのひとがすぐつかえないこともある。"
+   ],
+   "en": [
+    "The library now lends tools as well as books. People like avoiding purchases for annual use. But some borrowers fail to clean tools, so the next person cannot use them straight away."
+   ],
+   "practice": true,
+   "questions": [
+    {
+     "id": "n3-cp15-r7-q1",
+     "q": "今、問題になっているのは何か。",
+     "choices": [
+      "よごれたまま返す人がいる",
+      "本を借りられない",
+      "毎年買う必要がある",
+      "借りる人が少ない"
+     ],
+     "answer": 0,
+     "why": "Some borrowers ignore the cleaning rule.",
+     "shuffled": true
+    }
+   ]
   }
  ]
 }

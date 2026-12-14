@@ -238,6 +238,66 @@
      "shuffled": true
     }
    ]
+  },
+  {
+   "id": "n5-cp1-r6",
+   "type": "short",
+   "title": "えきで",
+   "text": [
+    "わたしは きのう きょうとへ いきました。あしたは おおさかへ いきます。たなかさんも あした おおさかへ いきます。"
+   ],
+   "kana": [
+    "わたしはきのうきょうとへいきました。あしたはおおさかへいきます。たなかさんもあしたおおさかへいきます。"
+   ],
+   "en": [
+    "I went to Kyoto yesterday. Tomorrow I'll go to Osaka. Tanaka is going to Osaka tomorrow too."
+   ],
+   "practice": true,
+   "questions": [
+    {
+     "id": "n5-cp1-r6-q1",
+     "q": "たなかさんは いつ おおさかへ いきますか。",
+     "choices": [
+      "あさって",
+      "きのう",
+      "きょう",
+      "あした"
+     ],
+     "answer": 3,
+     "why": "Tanaka is also going tomorrow.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n5-cp1-r7",
+   "type": "short",
+   "title": "としょかん",
+   "text": [
+    "としょかんは げつようびから きんようびまで あさ９じから ごご６じまでです。どようびは あさ１０じから ごご４じまでです。"
+   ],
+   "kana": [
+    "としょかんはげつようびからきんようびまであさ９じからごご６じまでです。どようびはあさ１０じからごご４じまでです。"
+   ],
+   "en": [
+    "The library is open from 9 a.m. to 6 p.m. Monday through Friday and from 10 a.m. to 4 p.m. on Saturdays."
+   ],
+   "practice": true,
+   "questions": [
+    {
+     "id": "n5-cp1-r7-q1",
+     "q": "どようびは なんじからですか。",
+     "choices": [
+      "ごご４じ",
+      "あさ１０じ",
+      "あさ９じ",
+      "ごご６じ"
+     ],
+     "answer": 1,
+     "why": "Saturday has a later opening time.",
+     "shuffled": true
+    }
+   ]
   }
  ]
 }

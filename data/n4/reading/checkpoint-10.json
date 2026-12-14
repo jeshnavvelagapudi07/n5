@@ -259,6 +259,66 @@
      "shuffled": true
     }
    ]
+  },
+  {
+   "id": "n4-cp10-r6",
+   "type": "short",
+   "title": "店からのおねがい",
+   "text": [
+    "お買い上げいただいたしょうひんに問題があった場合は、一週間いないにレシートといっしょにお持ちください。お名前だけでは、いつお買い上げになったかかくにんできません。"
+   ],
+   "kana": [
+    "おかいあげいただいたしょうひんにもんだいがあったばあいは、いっしゅうかんいないにレシートといっしょにおもちください。おなまえだけでは、いつおかいあげになったかかくにんできません。"
+   ],
+   "en": [
+    "If there is a problem with your purchase, please bring it back with the receipt within a week. Your name alone cannot confirm the purchase date."
+   ],
+   "practice": true,
+   "questions": [
+    {
+     "id": "n4-cp10-r6-q1",
+     "q": "レシートがひつようなのはなぜですか。",
+     "choices": [
+      "しょうひんを注文するため",
+      "名前を書くため",
+      "ねだんを下げるため",
+      "買った日を調べるため"
+     ],
+     "answer": 3,
+     "why": "The receipt shows the purchase date.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n4-cp10-r7",
+   "type": "short",
+   "title": "見学のよやく",
+   "text": [
+    "工場を見学したい方は、前の日までにお電話ください。五人以上のグループの場合は、あんないする人を二人用意しますので、三日前までにおねがいします。"
+   ],
+   "kana": [
+    "こうじょうをけんがくしたいかたは、まえのひまでにおでんわください。ごにんいじょうのグループのばあいは、あんないするひとをふたりよういしますので、みっかまえまでにおねがいします。"
+   ],
+   "en": [
+    "Please call by the day before to tour the factory. Groups of five or more should call at least three days ahead so we can arrange two guides."
+   ],
+   "practice": true,
+   "questions": [
+    {
+     "id": "n4-cp10-r7-q1",
+     "q": "五人で見学する場合、いつまでに電話しますか。",
+     "choices": [
+      "とうじつの朝",
+      "前の日",
+      "一週間前",
+      "三日前"
+     ],
+     "answer": 3,
+     "why": "Five visitors already qualify for the group rule.",
+     "shuffled": true
+    }
+   ]
   }
  ]
 }

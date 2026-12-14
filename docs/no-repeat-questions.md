@@ -1,6 +1,13 @@
 # Idea: no repeated questions (N5–N3)
 
-Stage 1 implemented. Learner history prioritizes unused questions, then older questions. Numbered mocks retain their original selections. Bank expansion is pending.
+## Status on 2026-12-14
+
+- Done — learner history, cloud merging, unseen-first selection and format rotation. The history is bounded. Once a pool is exhausted, the oldest items can return.
+- Done — 40 stored questions in each of the 75 lessons. Each attempt draws ten from the lesson bank and adds ten generated vocabulary questions. Some new questions use the course's own example sentences with a different task and a meaning cue. A scene or word can therefore be familiar.
+- Done — two extra short passages per checkpoint. The checkpoint draws two of four. Longer passages and recordings can still repeat when every item of a required type is needed.
+- Done — drills pool eligible material across the level. After all five numbered exams, the random paper is labelled Fresh practice exam. It uses the same section sizes and timing. Numbered papers exclude the additions marked `practice`.
+- Pending — two new listening items per checkpoint. AivisHub denied the engine's startup downloads with HTTP 403. Use the required voices in [the audio guide](audio-howto-codex.md) before publishing these items.
+- Editorial review is still needed for naturalness, exact lesson boundaries, readings and unique answers. Automated checks cover structure and selection.
 
 ## The idea (from the owner)
 
@@ -8,7 +15,7 @@ A learner should never see the same question twice in quizzes, lesson tests, che
 or mock exams, from N5 to N3. Every attempt should bring new questions, so learners get much
 more practice.
 
-## Where things stand today
+## Before implementation
 
 | Part | Where the questions come from | Repeats? |
 |---|---|---|
@@ -23,7 +30,7 @@ more practice.
 - **Done:** the Words, Kanji and Grammar tiles on Progress open lists of what you've learned (`#/progress/words|kanji|grammar`), grouped by lesson, with a filter. Tap an item to revise it.
 - **Done:** "Mock exams" was removed from the sidebar. Mocks open from the N5, N4 and N3 course pages.
 - **Done:** "Search" was renamed "Dictionary".
-- **Planned:** the no-repeat question banks (this file).
+- The implementation status is at the top of this file.
 
 ## Codex prompt (copy everything in the box)
 

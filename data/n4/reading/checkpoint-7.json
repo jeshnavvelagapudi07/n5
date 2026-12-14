@@ -259,6 +259,66 @@
      "shuffled": true
     }
    ]
+  },
+  {
+   "id": "n4-cp7-r6",
+   "type": "short",
+   "title": "しあいのおしらせ",
+   "text": [
+    "明日のしあいは、雨ならたいいく館で行います。場所がかわっても、集まる時間は同じです。朝八時までに学校のもんの前に来てください。"
+   ],
+   "kana": [
+    "あしたのしあいは、あめならたいいくかんでおこないます。ばしょがかわっても、あつまるじかんはおなじです。あさはちじまでにがっこうのもんのまえにきてください。"
+   ],
+   "en": [
+    "If it rains tomorrow, the game will be in the gym. The meeting time stays the same even if the venue changes. Come to the school gate by eight."
+   ],
+   "practice": true,
+   "questions": [
+    {
+     "id": "n4-cp7-r6-q1",
+     "q": "雨のばあい、さいしょにどこへ行きますか。",
+     "choices": [
+      "たいいく館",
+      "きょうしつ",
+      "運動場",
+      "学校のもん"
+     ],
+     "answer": 3,
+     "why": "The meeting point and the game venue are different.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n4-cp7-r7",
+   "type": "short",
+   "title": "花のせわ",
+   "text": [
+    "旅行の間、まどのそばの花に毎朝水をやってください。げんかんの花はきのう水をやったばかりですから、金曜日までやらなくてもいいです。"
+   ],
+   "kana": [
+    "りょこうのあいだ、まどのそばのはなにまいあさみずをやってください。げんかんのはなはきのうみずをやったばかりですから、きんようびまでやらなくてもいいです。"
+   ],
+   "en": [
+    "While I'm away, please water the flowers by the window every morning. I just watered the ones at the entrance yesterday, so they can wait until Friday."
+   ],
+   "practice": true,
+   "questions": [
+    {
+     "id": "n4-cp7-r7-q1",
+     "q": "毎日水がひつようなのはどの花ですか。",
+     "choices": [
+      "まどのそばの花",
+      "りょうほうの花",
+      "にわの花",
+      "げんかんの花"
+     ],
+     "answer": 0,
+     "why": "Only the flowers by the window need daily watering.",
+     "shuffled": true
+    }
+   ]
   }
  ]
 }

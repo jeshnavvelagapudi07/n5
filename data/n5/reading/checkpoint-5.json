@@ -265,6 +265,66 @@
      "shuffled": true
     }
    ]
+  },
+  {
+   "id": "n5-cp5-r6",
+   "type": "short",
+   "title": "わすれもの",
+   "text": [
+    "きのう かりた ほんを かえしに としょかんへ いきました。でも、かばんを あけたら、ほんが ありませんでした。うちの つくえの うえに おいて きたんです。"
+   ],
+   "kana": [
+    "きのうかりたほんをかえしにとしょかんへいきました。でも、かばんをあけたら、ほんがありませんでした。うちのつくえのうえにおいてきたんです。"
+   ],
+   "en": [
+    "I went to the library to return a book I'd borrowed yesterday. When I opened my bag, it wasn't there. I'd left it on my desk at home."
+   ],
+   "practice": true,
+   "questions": [
+    {
+     "id": "n5-cp5-r6-q1",
+     "q": "どうして ほんを かえしませんでしたか。",
+     "choices": [
+      "としょかんがやすみだったから",
+      "まだよんでいるから",
+      "ともだちにかしたから",
+      "うちにわすれたから"
+     ],
+     "answer": 3,
+     "why": "The book was still at home.",
+     "shuffled": true
+    }
+   ]
+  },
+  {
+   "id": "n5-cp5-r7",
+   "type": "short",
+   "title": "えいがの あと",
+   "text": [
+    "えいがが おわったら、いっしょに ばんごはんを たべませんか。えきの ちかくに やすくて おいしい みせが あります。こみますから、わたしが でんわを して おきます。"
+   ],
+   "kana": [
+    "えいががおわったら、いっしょにばんごはんをたべませんか。えきのちかくにやすくておいしいみせがあります。こみますから、わたしがでんわをしておきます。"
+   ],
+   "en": [
+    "Shall we have dinner together after the movie? There's a good, inexpensive place near the station. It gets busy, so I'll call ahead."
+   ],
+   "practice": true,
+   "questions": [
+    {
+     "id": "n5-cp5-r7-q1",
+     "q": "いつ ばんごはんを たべますか。",
+     "choices": [
+      "えいがのあと",
+      "でんわのまえ",
+      "えいがをみながら",
+      "えいがのまえ"
+     ],
+     "answer": 0,
+     "why": "Dinner is proposed for after the movie.",
+     "shuffled": true
+    }
+   ]
   }
  ]
 }
