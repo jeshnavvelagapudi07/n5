@@ -36,6 +36,10 @@ for lesson in read(base / "lessons.json"):
         add(p["pattern"], p["title"], p["formation"], p["explanation"], *p["notes"])
     for q in read(base / "tests" / filename)["questions"]:
         question(q)
+    sentences = base / "sentences" / filename
+    if sentences.exists():  # fill-in sentences are written with kanji; kana mode shows these readings
+        for q in read(sentences)["questions"]:
+            add(q["q"])
 for path in sorted(base.glob("reading/*.json")):
     for passage in read(path)["passages"]:
         add(passage["title"])

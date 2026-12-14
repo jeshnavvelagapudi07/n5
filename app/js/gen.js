@@ -4,7 +4,7 @@
 // - type:    finer label used in the per-type breakdown
 // - ref:     { lesson, grammar?: [ids], vocabId?, kanji? }  for "go back and study" links
 import { shuffle, sample, pick, hasKanji, KANJI_RE } from "./util.js";
-import { kanaOnly, forQuestion, T } from "./kana.js";
+import { kanaOnly, forQuestion, T, getMode, kanaStrings } from "./kana.js";
 
 export const TYPE_LABELS = {
   meaning: "Word → meaning",
@@ -266,8 +266,10 @@ export function generatedFor(words, allWords, kanjiSet, kanjiList, r, n = 10) {
 export function sentenceQ(s, w, r) {
   const right = s.choices[s.answer];
   const choices = shuffle(s.choices, r);
-  return { id: s.id, section: "vocab", type: "sentence", label: "Which word fits in （　）?", prompt: s.q, choices, answer: choices.indexOf(right),
-    full: s.q.replace("（　）", `【${right}】`), why: s.en, ref: ref(w) };
+  // N3 sentences are written with kanji: kana mode shows their kana version, "both" adds it as a second line.
+  const q = T(s.q), reading = getMode() === "both" ? kanaStrings()[s.q] : null;
+  return { id: s.id, section: "vocab", type: "sentence", label: "Which word fits in （　）?", prompt: q, sub: reading && reading !== q ? reading : null, choices, answer: choices.indexOf(right),
+    full: q.replace("（　）", `【${right}】`), why: s.en, ref: ref(w) };
 }
 
 /** A part's quiz: one question per word. Mostly sentences (when written), plus meaning ↔ word. */
