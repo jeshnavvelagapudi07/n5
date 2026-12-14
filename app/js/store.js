@@ -1,5 +1,6 @@
 // Learner progress, saved in localStorage. One versioned JSON object.
 import { today, hash } from "./util.js";
+import { LAST_LESSON } from "./data.js";
 import * as SRS from "./srs.js";
 
 const GUEST_KEY = "n5-progress";
@@ -14,7 +15,7 @@ export const DEFAULT_SETTINGS = {
   batch: 20,         // reviews per session
   sfx: true,         // sound effects in quizzes
   examDate: null,    // "yyyy-mm-dd": the JLPT date the study plan counts down to
-  examLevel: null,   // "n5" | "n4": which JLPT the learner is taking
+  examLevel: null,   // "n5" | "n4" | "n3": which JLPT the learner is taking
   known: 0,          // "I already studied up to lesson n" before joining (those lessons count as done)
   motion: "auto",    // auto | reduce — animations
 };
@@ -174,7 +175,7 @@ export const lessonDone = (n) => ["passed", "mastered", "skipped"].includes(less
 
 /** "I already studied up to lesson n" (0 = none). */
 export function setKnown(n) {
-  state.settings.known = Math.max(0, Math.min(50, Math.floor(Number(n)) || 0));
+  state.settings.known = Math.max(0, Math.min(LAST_LESSON, Math.floor(Number(n)) || 0));
   save(true);
 }
 

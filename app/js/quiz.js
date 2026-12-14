@@ -4,7 +4,7 @@
 import { h, fill, jp, btn, btnLink, chip, bar, ring, icon, speakBtn } from "./ui.js";
 import { choicePanel, scene } from "./pictures.js";
 import * as fx from "./fx.js";
-import { TYPE_LABELS } from "./gen.js";
+import { TYPE_LABELS, heardOnly } from "./gen.js";
 import { pct, fmtClock } from "./util.js";
 import * as tts from "./tts.js";
 import * as audio from "./audio.js";
@@ -120,16 +120,16 @@ export function runQuiz(root, opts) {
       bar(pct(exam ? picked.filter((p) => p !== null).length : i + (reveal ? 1 : 0), qs.length), "Progress"),
       exam && endsAt ? h("span", { class: "timer", role: "timer", "aria-live": "off" }, icon("timer", { size: 16 }), h("span", { class: "tv" }, fmtClock((endsAt - Date.now()) / 1000))) : null);
 
-    // Listening もんだい3–4: the choices are heard, not printed (shown after answering).
-    const heardOnly = q.listening && ["expression", "response"].includes(q.listening.type);
+    // Reveal spoken options only after the learner answers.
+    const hideOptions = q.listening && heardOnly(q.listening.type) && !reveal;
     const choiceEls = q.choices.map((c, n) => {
       let cls = "choice";
       if (reveal && n === q.answer) cls += " right";
       else if (reveal && n === picked[i]) cls += " wrong";
       else if (exam && n === picked[i]) cls += " picked";
-      return h("button", { type: "button", class: cls, lang, "aria-pressed": String(picked[i] === n), disabled: reveal,
+      return h("button", { type: "button", class: cls, lang, "aria-pressed": String(picked[i] === n), "aria-label": hideOptions ? String(n + 1) : null, disabled: reveal,
         "data-correct": globalThis.__N5_TEST__ && n === q.answer ? "1" : null,
-        onclick: () => choose(n) }, h("span", { class: "num", "aria-hidden": "true" }, n + 1), " ", heardOnly && !reveal ? "" : c,
+        onclick: () => choose(n) }, h("span", { class: "num", "aria-hidden": "true" }, n + 1), " ", hideOptions ? "" : c,
         reveal && n === q.answer ? h("span", { class: "mark" }, icon("circle-check", { size: 22, label: "Correct answer" }))
           : reveal && n === picked[i] ? h("span", { class: "mark" }, icon("circle-x", { size: 22, label: "Your answer" })) : null);
     });
@@ -139,7 +139,7 @@ export function runQuiz(root, opts) {
       q.passage ? passageView(q.passage, reveal) : null,
       q.listening ? listeningView(q.listening, reveal) : null,
       h("p", { class: "q-label" }, q.label, " ", chip(TYPE_LABELS[q.type] || q.type)),
-      promptView(q, noVoice),
+      hideOptions && q.type === "summary" ? null : promptView(q, noVoice),
       answerArea);
 
     const nav = exam

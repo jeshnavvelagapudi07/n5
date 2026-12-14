@@ -8,15 +8,24 @@ import { today } from "../util.js";
 import { kanaProgress } from "./kana.js";
 import { bestMock } from "./jlpt.js";
 
-const TOTAL = { vocab: 1027, kanji: 120, grammar: 134 };
 const fmtDay = new Intl.DateTimeFormat("en", { weekday: "short", day: "numeric", month: "short" });
 const fmtMonth = new Intl.DateTimeFormat("en", { month: "short" });
 const plural = (n, w) => `${n.toLocaleString("en")} ${w}${n === 1 ? "" : "s"}`;
 
 export async function progress() {
-  const [lessons, n4] = await Promise.all([D.lessons(), D.lessons("n4")]);
   const s = store.get();
-  const n4Started = n4.some((l) => s.lessons[l.id]);
+  // Keep the dashboard focused on the learner's courses. Include earlier levels when
+  // placing into a later one, even if no local lesson records exist for them.
+  const target = D.LEVELS[s.settings.examLevel]?.last || D.LEVELS.n5.last;
+  const levels = Object.keys(D.LEVELS).filter((lv) => {
+    const first = D.LEVELS[lv].first;
+    return first <= target || first <= s.settings.known || Object.keys(s.lessons).some((n) => n >= first);
+  });
+  const courses = await Promise.all(levels.map(D.lessons));
+  const lessons = courses.flat();
+  const totalWords = lessons.reduce((sum, l) => sum + l.vocab.count, 0);
+  const totalKanji = lessons.reduce((sum, l) => sum + l.kanji.length, 0);
+  const totalGrammar = lessons.reduce((sum, l) => sum + l.grammar.length, 0);
   const c = store.counts();
   const hp = kanaProgress("h"), kp = kanaProgress("k");
   const passed = lessons.filter((l) => store.lessonDone(l.id)).length;
@@ -24,20 +33,20 @@ export async function progress() {
   const month = new Date(); month.setDate(month.getDate() - 29);
   const recent = active.filter(([d]) => d >= today(month)).length;
   const head = { title: "Progress", eyebrow: "Your journey so far", lead: "Everything you've learned, how well you remember it, and when you studied." };
-  if (!active.length && !Object.keys(s.srs).length && !Object.keys(s.tests).length) {
+  if (!active.length && !Object.keys(s.srs).length && !Object.keys(s.tests).length && !passed) {
     return page(head, empty({ title: "Nothing here yet", text: "Finish a kana unit or a lesson step and your progress will show up here.", action: btnLink("#/", "Start learning →", "primary") }));
   }
   return page(head,
     h("div", { class: "kpis" },
-      stat({ label: "Words", value: c.vocab, sub: `of ${TOTAL.vocab.toLocaleString("en")} N5 words`, ico: "book-open", tone: "shu" }),
-      stat({ label: "Kanji", value: c.kanji, sub: `of ${TOTAL.kanji}`, ico: "pen-line", tone: "ai" }),
-      stat({ label: "Grammar", value: c.grammar, sub: `of ${TOTAL.grammar} points`, ico: "list-checks", tone: "matcha" }),
-      stat({ label: "Lessons passed", value: passed, sub: "of 25", ico: "train-front" }),
+      stat({ label: "Words", value: c.vocab, sub: `of ${totalWords.toLocaleString("en")} ${levels.length === 1 ? "N5 " : ""}words`, ico: "book-open", tone: "shu" }),
+      stat({ label: "Kanji", value: c.kanji, sub: `of ${totalKanji}`, ico: "pen-line", tone: "ai" }),
+      stat({ label: "Grammar", value: c.grammar, sub: `of ${totalGrammar} points`, ico: "list-checks", tone: "matcha" }),
+      stat({ label: s.settings.known ? "Lessons done" : "Lessons passed", value: passed, sub: `of ${lessons.length}`, ico: "train-front" }),
       stat({ label: "Kana units", value: hp.done + kp.done, sub: `of ${hp.total + kp.total}`, ico: "languages" }),
       stat({ label: "Study days", value: active.length, sub: `${recent} in the last 30 days`, ico: "calendar-days" })),
     heatCard(s.activity),
-    h("div", { class: "viz-two" }, memoryCard(s.srs), lessonsCard(lessons)),
-    n4Started ? lessonsCard(n4, "N4 lessons") : null,
+    h("div", { class: "viz-two" }, memoryCard(s.srs), lessonsCard(courses[0])),
+    courses.slice(1).map((ls) => lessonsCard(ls, `${ls[0].level} lessons`)),
     testsCard());
 }
 
@@ -111,15 +120,20 @@ function lessonsCard(lessons, title = "N5 lessons") {
     h("div", { class: "mastery" }, lessons.map((l, i) => vizTip(h("a", { class: st[i], href: `#/lesson/${l.id}`, "aria-label": `Lesson ${l.id}, ${l.theme}: ${STATUS_LABEL[st[i]]}` }, l.id),
       () => [`Lesson ${l.id} · ${STATUS_LABEL[st[i]]}`, l.theme]))),
     h("ul", { class: "legend", "aria-label": "Legend" }, ["new", "started", "skipped", "passed", "mastered"].filter((k) => k !== "skipped" || n(k)).map((k) => h("li", {}, h("span", { class: `sw st-${k}`, "aria-hidden": "true" }), `${STATUS_LABEL[k]} ${n(k)}`))),
-    tableView(["Lesson", "Theme", "Status", "Best test"], lessons.map((l, i) => [l.id, l.theme, STATUS_LABEL[st[i]], store.lesson(l.id).scores.test != null ? `${store.lesson(l.id).scores.test}%` : "—"])));
+    tableView(["Lesson", "Theme", "Status", "Best test"], lessons.map((l, i) => [l.id, l.theme, STATUS_LABEL[st[i]], store.get().lessons[l.id]?.scores?.test != null ? `${store.get().lessons[l.id].scores.test}%` : "—"])));
 }
 
 /* ---------- tests: best scores against the pass mark ---------- */
 
 function testsCard() {
-  const rows = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10].filter((k) => k <= 5 || store.testInfo(`cp${k}`)).map((k) => ({ name: `Checkpoint ${k}`, t: store.testInfo(`cp${k}`), href: `#/checkpoint/${k}` }));
-  const mock = bestMock();
-  const mock4 = bestMock("n4");
+  const rows = Array.from({ length: D.LAST_LESSON / 5 }, (_, i) => i + 1).filter((k) => k <= 5 || store.testInfo(`cp${k}`)).map((k) => ({ name: `Checkpoint ${k}`, t: store.testInfo(`cp${k}`), href: `#/checkpoint/${k}` }));
+  const mocks = [["n5", 80], ["n4", 90], ["n3", 95]].map(([lv, pass]) => ({
+    lv, name: lv === "n5" ? "Mock exam" : `${lv.toUpperCase()} mock exam`, href: lv === "n5" ? "#/mock" : `#/${lv}/mock`,
+    pass, result: bestMock(lv),
+  })).filter(({ result, lv }) => lv === "n5" || result);
+  const latestN3 = Object.entries(store.get().tests)
+    .filter(([k]) => k.startsWith("jlpt-n3-"))
+    .flatMap(([, t]) => t.history || []).sort((a, b) => b.date - a.date)[0];
   const meter = (value, ref, label) => h("div", { class: "meter", role: "img", "aria-label": label },
     h("span", { style: `width:${Math.max(0, Math.min(100, value))}%` }), h("i", { class: "ref", style: `left:${ref}%`, "aria-hidden": "true" }));
   return h("section", { class: "card viz-card" },
@@ -130,15 +144,13 @@ function testsCard() {
         h("a", { class: "name", href }, name),
         meter(t?.best ?? 0, 70, `${name}: ${t ? `best ${t.best}%` : "not taken"}, pass mark 70%`),
         h("span", { class: "val" }, t ? `${t.best}%` : "—"))),
-      h("li", {},
-        h("a", { class: "name", href: "#/mock" }, "Mock exam"),
-        meter(mock ? (mock.best / 180) * 100 : 0, (80 / 180) * 100, `Mock exam: ${mock ? `best ${mock.best} of 180` : "not taken"}, pass mark 80 of 180`),
-        h("span", { class: "val" }, mock ? `${mock.best}/180` : "—")),
-      mock4 ? h("li", {},
-        h("a", { class: "name", href: "#/n4/mock" }, "N4 mock exam"),
-        meter((mock4.best / 180) * 100, (90 / 180) * 100, `N4 mock exam: best ${mock4.best} of 180, pass mark 90 of 180`),
-        h("span", { class: "val" }, `${mock4.best}/180`)) : null),
-    h("p", { class: "ref-note" }, "Pass mark: 70% for checkpoints, 80 of 180 for the mock exam"));
+      mocks.map(({ name, href, pass, result }) => h("li", {},
+        h("a", { class: "name", href }, name),
+        meter(((result?.best ?? 0) / 180) * 100, (pass / 180) * 100, `${name}: ${result ? `best ${result.best} of 180` : "not taken"}, pass mark ${pass} of 180`),
+        h("span", { class: "val" }, result ? `${result.best}/180` : "—")))),
+    h("p", { class: "ref-note" }, "Checkpoints need 70%. Mock exams need 80/180 for N5, 90/180 for N4 and 95/180 for N3, plus the minimum in each section."),
+    latestN3?.reading != null ? h("p", { class: "sub" },
+      `Latest N3 mock · language knowledge ${latestN3.lang}/60 · reading ${latestN3.reading}/60 · listening ${latestN3.listen}/60. Each section needs 19 points.`) : null);
 }
 
 /** A chart's data as a plain table, folded away under the chart. */

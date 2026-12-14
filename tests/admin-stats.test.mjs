@@ -24,7 +24,7 @@ test("the admin job marks only the admin and writes totals without personal data
     assert.equal(s.learners.active1, 1);
     assert.equal(s.learners.active30, 1);
     assert.deepEqual(s.lessons[0], { n: 1, started: 2, passed: 1 });
-    assert.deepEqual(s.levels, { n5: 1, n4: 0, none: 1 });
+    assert.deepEqual(s.levels, { n5: 1, n4: 0, n3: 0, none: 1 });
     assert.equal(s.signups.at(-2)[1], 1);
     assert.doesNotMatch(JSON.stringify(s), /owner@example|u1|u2|boss/, "no emails or uids in the totals");
   } finally {

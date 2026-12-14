@@ -1,5 +1,6 @@
 import { h, page, crumbs, btn, toast, link, seg, switchEl } from "../ui.js";
 import * as store from "../store.js";
+import { LAST_LESSON, LEVELS } from "../data.js";
 import * as tts from "../tts.js";
 import { applyTheme, switchTheme } from "../theme.js";
 import * as install from "../install.js";
@@ -60,12 +61,12 @@ export async function settings() {
     h("div", { class: "settings-group" },
       row("Items per review session", null,
         h("select", { "aria-label": "Items per review session", onchange: (e) => store.setSetting("batch", Number(e.target.value)) }, [10, 20, 30, 50, 100].map((n) => h("option", { value: n, selected: s.batch === n }, n)))),
-      row("JLPT level", "The exam you're studying for. Home plans the lessons it needs (N4 includes the N5 lessons).",
+      row("JLPT level", "The exam you're studying for. Home plans the lessons it needs, including earlier levels. N3 covers lessons 1–75.",
         h("select", { "aria-label": "JLPT level", onchange: (e) => { store.setSetting("examLevel", e.target.value || null); toast("Level saved."); } },
-          [["", "Not chosen"], ["n5", "JLPT N5"], ["n4", "JLPT N4"]].map(([v, t]) => h("option", { value: v, selected: (s.examLevel || "") === v }, t)))),
+          ["", ...Object.keys(LEVELS)].map((v) => h("option", { value: v, selected: (s.examLevel || "") === v }, v ? `JLPT ${v.toUpperCase()}` : "Not chosen")))),
       row("Lessons studied before", ["Lessons you studied elsewhere count as done here, and the plan skips them. Their tests stay open. Not sure? ", link("#/placement", "Take the placement test"), "."],
         h("select", { "aria-label": "Lessons studied before", onchange: (e) => { store.setKnown(e.target.value); toast("Saved."); } },
-          Array.from({ length: 51 }, (_, n) => h("option", { value: n, selected: (s.known || 0) === n }, n ? `Up to lesson ${n}` : "None")))),
+          Array.from({ length: LAST_LESSON + 1 }, (_, n) => h("option", { value: n, selected: (s.known || 0) === n }, n ? `Up to lesson ${n}` : "None")))),
       row("JLPT exam date", "Home counts down to it, shows the pace by day and week, and makes a study plan. Leave empty for no plan.",
         h("input", { type: "date", class: "answer-input set-date", "aria-label": "JLPT exam date", value: s.examDate || "",
           onchange: (e) => { store.setSetting("examDate", e.target.value || null); toast(e.target.value ? "Exam date saved." : "Exam date cleared."); } }))),
@@ -99,7 +100,7 @@ export async function settings() {
     h("h2", {}, "About"),
     h("p", {}, link("privacy.html", "Privacy policy"), " — what is stored about you, and how to delete it. ", link("terms.html", "Terms of use"), ". When you're logged in, this site is protected by reCAPTCHA and the Google ", h("a", { href: "https://policies.google.com/privacy", target: "_blank", rel: "noopener" }, "Privacy Policy"), " and ", h("a", { href: "https://policies.google.com/terms", target: "_blank", rel: "noopener" }, "Terms of Service"), " apply."),
     h("p", {}, link("#/styleguide", "Design system"), " — the colours, type and components this site is built from."),
-    h("p", {}, "This course follows the lesson order of Minna no Nihongo Shokyu I (lessons 1–25), so you can use it with the book. All explanations, example sentences, tests, reading passages and listening scripts are original, and this site is not affiliated with 3A Corporation or the JLPT."),
+    h("p", {}, "Lessons 1–50 follow the order of Minna no Nihongo Shokyu I and II. Lessons 51–75 follow our own N3 syllabus. All explanations, example sentences, tests, reading passages and listening scripts are original, and this site is not affiliated with 3A Corporation or the JLPT."),
     h("p", {}, "Word meanings come from JMdict and kanji data from KANJIDIC (both © EDRDG, CC BY-SA 4.0). ",
       link("https://github.com/jeshnavvelagapudi07/n5/blob/main/ATTRIBUTION.md", "Full attribution"), "."));
 }

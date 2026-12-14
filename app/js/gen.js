@@ -26,9 +26,11 @@ export const TYPE_LABELS = {
   "text-grammar": "Text grammar",
   short: "Short passage",
   mid: "Mid passage",
+  long: "Long passage",
   info: "Information search",
   task: "Task listening",
   point: "Point listening",
+  summary: "Listening for the main idea",
   expression: "Expressions",
   response: "Quick response",
 };
@@ -231,9 +233,13 @@ export function fromListening(set, it0) {
     choices: it.choices, answer: it.answer, why: it.why, listening: it0, ref: { lesson: set.uptoLesson } };
 }
 
+/** For these listening types the recording reads the options aloud in stored order. */
+export const heardOnly = (kind) => ["summary", "expression", "response"].includes(kind);
+
 const LISTEN_LABEL = {
   task: "Listen, then choose what the person will do.",
   point: "Listen for the key point.",
+  summary: "Listen to the whole talk, then choose the best summary.",
   expression: "What do you say in this situation?",
   response: "Choose the best reply.",
 };

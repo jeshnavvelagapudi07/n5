@@ -610,6 +610,7 @@ a.level-card:hover .lc-rail { animation: rail-run 900ms var(--ease-out); }
 .talk-card p { margin: 2px 0 0; }
 
 /* ---------- N4 line ---------- */
+.level-card.n3, .path.n3, .course.line-n3 { --c: var(--line-n3); }
 .level-card.n4, .path.n4, .course.line-n4 { --c: var(--line-n4); }
 /* accounts: Google button, inline forms */
 .auth-google { margin-top: var(--s-5); display: grid; gap: var(--s-3); }

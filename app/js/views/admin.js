@@ -78,7 +78,7 @@ function columnsCard(title, sub, data, unit, dates = true) {
     tableView([dates ? "Day" : "Streak (days)", "Learners"], data.map(([x, v]) => [dates ? day(x) : x, v])));
 }
 
-/** Lessons 1–50: learners who passed each lesson, with those still working on it stacked above. */
+/** Lessons 1–75: learners who passed each lesson, with those still working on it stacked above. */
 function lessonsCard(lessons) {
   const max = Math.max(1, ...lessons.map((x) => x.started));
   const busiest = lessons.reduce((b, x) => (x.started > b.started ? x : b), lessons[0]);
@@ -91,7 +91,8 @@ function lessonsCard(lessons) {
         x.started > x.passed ? h("i", { class: "s-started", style: `height:${((x.started - x.passed) / max) * 100}%` }) : null,
         x.passed ? h("i", { class: "s-passed", style: `height:${(x.passed / max) * 100}%` }) : null),
       () => [`${fmt(x.passed)} passed · ${fmt(x.started - x.passed)} in progress`, `Lesson ${x.n}`]))),
-    h("div", { class: "cols-axis", "aria-hidden": "true" }, h("span", {}, "Lesson 1"), h("span", {}, "25"), h("span", {}, "50")),
+    h("div", { class: "cols-axis", "aria-hidden": "true" }, h("span", {}, "Lesson 1"),
+      lessons.filter((x) => x.n % 25 === 0).map((x) => h("span", {}, x.n))),
     h("ul", { class: "legend", "aria-label": "Legend" },
       h("li", {}, h("span", { class: "sw st-passed", "aria-hidden": "true" }), "Passed (both tests 70%+)"),
       h("li", {}, h("span", { class: "sw st-started", "aria-hidden": "true" }), "In progress")),
@@ -99,7 +100,7 @@ function lessonsCard(lessons) {
 }
 
 function levelsCard(s) {
-  const rows = [["JLPT N5", s.levels.n5], ["JLPT N4", s.levels.n4], ["Not chosen", s.levels.none]];
+  const rows = [["JLPT N5", s.levels.n5], ["JLPT N4", s.levels.n4], ["JLPT N3", s.levels.n3 ?? 0], ["Not chosen", s.levels.none]];
   const total = rows.reduce((t, [, n]) => t + n, 0);
   return h("section", { class: "card viz-card" },
     h("h2", {}, "Goals"),

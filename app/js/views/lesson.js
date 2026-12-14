@@ -42,7 +42,7 @@ async function meta(n) {
   return l;
 }
 
-/** "n5" or "n4", and that level's first and last lesson. */
+/** The level and its first and last lesson. */
 export const lineOf = (l) => D.levelOf(l.id);
 const span = (l) => D.LEVELS[lineOf(l)];
 const levelCrumb = (l) => [`#/${lineOf(l)}`, lineOf(l).toUpperCase()];
@@ -52,7 +52,7 @@ const lessonCrumbs = (l, last) => crumbs(["#/", "Home"], levelCrumb(l), [`#/less
 export function onward(l) {
   if (l.checkpointAfter) return { href: `#/checkpoint/${l.id / 5}`, title: `Checkpoint ${l.id / 5}` };
   if (l.id < span(l).last) return { href: `#/lesson/${l.id + 1}`, title: `Lesson ${l.id + 1}` };
-  return lineOf(l) === "n5" ? { href: "#/mock", title: "N5 mock exam" } : { href: "#/n4", title: "The N4 line" };
+  return lineOf(l) === "n5" ? { href: "#/mock", title: "N5 mock exam" } : { href: `#/${lineOf(l)}`, title: `The ${l.level} line` };
 }
 
 function nextButton(l, key) {
@@ -98,7 +98,7 @@ export async function overview({ n }) {
     h("nav", { class: "row pager" },
       l.id > span(l).first ? link(`#/lesson/${l.id - 1}`, `← Lesson ${l.id - 1}`) : h("span"),
       l.checkpointAfter ? link(`#/checkpoint/${l.id / 5}`, `Checkpoint ${l.id / 5} →`) : null,
-      l.id < span(l).last ? link(`#/lesson/${l.id + 1}`, `Lesson ${l.id + 1} →`) : lineOf(l) === "n5" ? link("#/mock", "N5 mock exam →") : link("#/n4", "The N4 line →")));
+      l.id < span(l).last ? link(`#/lesson/${l.id + 1}`, `Lesson ${l.id + 1} →`) : lineOf(l) === "n5" ? link("#/mock", "N5 mock exam →") : link(`#/${lineOf(l)}`, `The ${l.level} line →`)));
 }
 
 /* ---------- goal ---------- */
@@ -226,7 +226,7 @@ export async function grammar({ n, id }) {
   return page(`Grammar ${k + 1} of ${points.length}`, lessonCrumbs(l, `Grammar ${k + 1}`), root);
 }
 
-/** An N4 grammar point whose full explanation isn't written yet: the pattern, its use, and the AI to ask. */
+/** A grammar point whose full explanation isn't written yet: the pattern, its use, and the AI to ask. */
 function grammarSoon(l, id) {
   const k = l.grammar.findIndex((g) => g.id === id);
   const g = l.grammar[k];
@@ -235,7 +235,7 @@ function grammarSoon(l, id) {
     h("p", { class: "pattern", lang: "ja" }, T(g.pattern)),
     h("p", { class: "lead" }, T(g.function)),
     h("p", { class: "notice" }, icon("pen-line", { size: 20 }), h("span", {}, "The full explanation, examples and questions for this point are being written. Until then, ask the AI below for an explanation and examples.")),
-    askBox(`N4 grammar point from lesson ${l.id} (${l.theme}): ${g.pattern} — ${g.function}. The learner has finished N5 (Minna no Nihongo 1–25).`,
+    askBox(`${l.level} grammar point from lesson ${l.id} (${l.theme}): ${g.pattern} — ${g.function}. The learner has finished N5 (Minna no Nihongo 1–25).`,
       { label: "Ask the AI about this grammar", placeholder: "For example: explain this with 3 easy examples" }),
     h("div", { class: "row sticky-actions" },
       btn("Mark as understood ✓", () => { store.completeStep(l.id, key); go(after(l, key).href.slice(1)); }, "primary"),

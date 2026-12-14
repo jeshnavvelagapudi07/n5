@@ -1,6 +1,8 @@
 // Totals for the owner's admin dashboard (#/admin), computed from every account by tools/admin-stats.mjs.
 // Only counts and averages leave this function: no emails, names or uids, so the dashboard holds no personal data.
 
+import { LAST_LESSON, LEVELS } from "../app/js/data.js";
+
 const DAY = 86_400_000;
 const iso = (t) => new Date(t).toISOString().slice(0, 10);
 const days = (now, n) => Array.from({ length: n }, (_, i) => iso(now - (n - 1 - i) * DAY));
@@ -34,8 +36,8 @@ export function summarize({ users = [], progress = [], remind = [], now = Date.n
   const today = iso(now);
   const since = (n) => iso(now - (n - 1) * DAY);
   let a1 = 0, a7 = 0, a30 = 0;
-  const lessons = Array.from({ length: 50 }, (_, i) => ({ n: i + 1, started: 0, passed: 0 }));
-  const levels = { n5: 0, n4: 0, none: 0 };
+  const lessons = Array.from({ length: LAST_LESSON }, (_, i) => ({ n: i + 1, started: 0, passed: 0 }));
+  const levels = { n5: 0, n4: 0, n3: 0, none: 0 };
   const streaks = { "0": 0, "1–2": 0, "3–6": 0, "7–29": 0, "30+": 0 };
   const tests = {};
   const items = {};
@@ -57,7 +59,7 @@ export function summarize({ users = [], progress = [], remind = [], now = Date.n
       if (st === "passed") l.passed++;
     }
     const lv = s.settings?.examLevel;
-    levels[lv === "n5" || lv === "n4" ? lv : "none"]++;
+    levels[typeof lv === "string" && Object.hasOwn(LEVELS, lv) ? lv : "none"]++;
     if (s.settings?.examDate && s.settings.examDate >= today) examDates++;
 
     // the streak is alive if the last active day was today or yesterday (freezes aside)

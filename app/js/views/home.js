@@ -24,6 +24,8 @@ export function recommend(lessons) {
       return { href: `#/checkpoint/${l.id / 5}`, title: `Checkpoint test ${l.id / 5}`, sub: `Lessons ${l.id - 4}–${l.id}`, no: `C${l.id / 5}` };
     }
   }
+  if (lv === "n3") return bestMock("n3")?.passed ? { href: "#/reviews", title: "Keep reviewing", sub: "N3 complete: keep your words and kanji fresh", no: "✓" }
+    : { href: "#/n3/mock", title: "JLPT N3 mock exam", sub: "Language knowledge, reading and listening", no: "試" };
   if (lv === "n4") return bestMock("n4")?.passed ? { href: "#/reviews", title: "Keep reviewing", sub: "N4 complete: keep your words and kanji fresh", no: "✓" }
     : { href: "#/n4/mock", title: "JLPT N4 mock exam", sub: "The full exam format, timing and scoring", no: "試" };
   if (!bestMock()?.passed) return { href: "#/mock", title: "JLPT N5 mock exam", sub: "The full exam format, timing and scoring", no: "試" };
@@ -45,8 +47,7 @@ function streakLine() {
 
 /* ---------- home: dashboard + the route of levels ---------- */
 
-const LEVELS = [
-  { id: "n3", name: "N3", title: "Intermediate", desc: "The bridge to real Japanese: headlines and natural speed. About 3,750 words." },
+const UPCOMING = [
   { id: "n2", name: "N2", title: "Upper intermediate", desc: "Work and university level. About 6,000 words and 1,000 kanji." },
   { id: "n1", name: "N1", title: "Advanced", desc: "Complex texts and fast speech. About 10,000 words and 2,000 kanji." },
 ];
@@ -58,7 +59,9 @@ function greeting() {
 
 /** Landing page: what to do now, and every level as a line on the route map. */
 export async function levels() {
-  const [lessons, n4] = await Promise.all([D.lessons(), D.lessons("n4")]);
+  const [lessons, n4, n3] = await Promise.all([D.lessons(), D.lessons("n4"), D.lessons("n3")]);
+  const n3Passed = n3.filter((l) => store.lessonDone(l.id)).length;
+  const startedN3 = n3.some((l) => store.get().lessons[l.id]) || (store.settings().known || 0) > 50;
   const n4Passed = n4.filter((l) => store.lessonDone(l.id)).length;
   const startedN4 = n4.some((l) => store.get().lessons[l.id]) || (store.settings().known || 0) > 25;
   const hp = kanaProgress("h"), kp = kanaProgress("k");
@@ -67,13 +70,14 @@ export async function levels() {
   const startedN5 = lessons.some((l) => store.get().lessons[l.id]) || (store.settings().known || 0) > 0;
   const due = store.dueKeys().length;
   const nd = nextDue(store.get().srs, Date.now());
-  const rec = startedN4 && passedLessons === lessons.length ? recommend(n4) : recommend(lessons);
-  const recLine = startedN4 && passedLessons === lessons.length ? "n4" : "n5";
+  const current = startedN3 ? n3 : startedN4 && passedLessons === lessons.length ? n4 : lessons;
+  const rec = recommend(current);
+  const recLine = D.levelOf(current[0].id);
   const [jaHi, enHi] = greeting();
   const name = accountsEnabled() && auth.user()?.name ? auth.user().name.trim().split(/\s+/)[0] : "";
   const nextKana = !hp.done || hp.done < hp.total ? "h" : "k";
 
-  const cont = startedN5
+  const cont = startedN5 || startedN3
     ? { eyebrow: `Continue on the ${recLine.toUpperCase()} line`, title: rec.title, sub: rec.sub, href: rec.href, plate: station(recLine, rec.no, "lg"), glyph: "道", cta: "Continue →" }
     : kanaDone && kanaDone < kanaTotal
       ? { eyebrow: "Continue the kana course", title: nextKana === "h" ? "Hiragana" : "Katakana", sub: `${kanaDone} of ${kanaTotal} units passed`, href: `#/kana/${nextKana}`, plate: station("kana", kanaDone + 1, "lg"), glyph: nextKana === "h" ? "あ" : "ア", cta: "Continue →" }
@@ -96,7 +100,7 @@ export async function levels() {
           due ? h("div", { class: "row" }, btnLink("#/reviews", "Review now →", "primary small")) : null),
         streakLine(),
         h("a", { class: "btn btn-block progress-btn", href: "#/progress" }, icon("chart-column", { size: 18 }), h("span", { class: "lbl" }, "See your progress"), h("span", { class: "arr", "aria-hidden": "true" }, "→")))),
-    !startedN5 && !store.settings().placed ? h("a", { class: "card placement-cta", href: "#/placement" },
+    !startedN5 && !startedN3 && !store.settings().placed ? h("a", { class: "card placement-cta", href: "#/placement" },
       icon("gauge", { size: 22 }), h("span", {}, h("strong", {}, "Studied Japanese before? "), "Take the placement test to skip what you know."), h("span", { class: "arr", "aria-hidden": "true" }, "→")) : null,
     planCard(),
     h("div", { class: "section-title" }, h("h2", {}, "Your route"), h("p", { class: "sub" }, "Start with kana, then ride the N5 line lesson by lesson.")),
@@ -131,7 +135,17 @@ export async function levels() {
           ring(n4Passed / n4.length, { size: 44, stroke: 9, label: `${n4Passed} of ${n4.length} lessons done` }),
           h("span", { class: "lc-n" }, h("strong", {}, `${n4Passed}/${n4.length}`), "lessons done"),
           h("span", { class: "go" }, startedN4 ? "Continue" : "Start N4", icon("arrow-right", { size: 16 })))),
-      LEVELS.map((lv, i) => h("div", { class: "card level-card soon", "data-line": lv.id, "aria-disabled": "true", style: `--i:${i + 3}` },
+      h("a", { class: "card level-card n3", "data-line": "n3", href: "#/n3", style: "--i:3" },
+        h("div", { class: "lc-top" }, h("span", { class: "line-badge" }, "N3"), h("span", { class: "lc-rail" }), chip("New", "started")),
+        h("span", { class: "art", lang: "ja", "aria-hidden": "true" }, "三"),
+        h("p", { class: "eyebrow" }, "Line 3 · JLPT N3"),
+        h("p", { class: "big-title" }, "Intermediate Japanese"),
+        h("p", { class: "sub" }, "Lessons 51–75 take you from everyday conversations to workplace discussions, news reports and longer reading passages."),
+        h("div", { class: "lc-foot" },
+          ring(n3Passed / n3.length, { size: 44, stroke: 9, label: `${n3Passed} of ${n3.length} lessons done` }),
+          h("span", { class: "lc-n" }, h("strong", {}, `${n3Passed}/${n3.length}`), "lessons done"),
+          h("span", { class: "go" }, startedN3 ? "Continue" : "Start N3", icon("arrow-right", { size: 16 })))),
+      UPCOMING.map((lv, i) => h("div", { class: "card level-card soon", "data-line": lv.id, "aria-disabled": "true", style: `--i:${i + 4}` },
         h("div", { class: "lc-top" }, h("span", { class: "line-badge" }, lv.name), h("span", { class: "lc-rail" }), chip("Coming soon", "locked")),
         h("p", { class: "eyebrow" }, `JLPT ${lv.name}`),
         h("p", { class: "big-title" }, lv.title),
@@ -174,7 +188,8 @@ export function planCard() {
       return setup("Exam goal", "Which JLPT are you taking?", "Pick your level, then your exam day. You get a countdown and a study plan that finishes the lessons with time left for mock exams.",
         h("div", { class: "row" },
           h("button", { type: "button", class: "btn small", onclick: () => set("examLevel", "n5") }, "JLPT N5"),
-          h("button", { type: "button", class: "btn small", onclick: () => set("examLevel", "n4") }, "JLPT N4")));
+          h("button", { type: "button", class: "btn small", onclick: () => set("examLevel", "n4") }, "JLPT N4"),
+          h("button", { type: "button", class: "btn small", onclick: () => set("examLevel", "n3") }, "JLPT N3")));
     }
     if (!p || p.past) {
       const [a, b] = nextExamDates();
@@ -205,7 +220,7 @@ export function planCard() {
           : plan ? planView(plan, left) : null,
         aiErr ? aiError(aiErr) : null,
         h("div", { class: "row" },
-          left.length ? null : btnLink(level === "n4" ? "#/n4/mock" : "#/mock", "Mock exams →", "primary small"),
+          left.length ? null : btnLink(level === "n5" ? "#/mock" : `#/${level}/mock`, "Mock exams →", "primary small"),
           h("button", { type: "button", class: "btn ghost small", onclick: () => set("examDate", null) }, "Change goal"),
           plan && !making ? h("button", { type: "button", class: "btn ghost small", onclick: remake }, "Make a new plan") : null)));
   };
@@ -238,9 +253,10 @@ function planView(plan, left) {
       : "An even pace through the lessons left. With the AI on (Settings), the plan is made from your progress."));
 }
 
-/* ---------- a line's course page (N5 or N4) ---------- */
+/* ---------- a line's course page ---------- */
 
 const LINE = {
+  n3: { title: "JLPT N3", eyebrow: "The N3 line · Intermediate Japanese", lead: "Build on N4 in 25 themed lessons. Learn to compare options, explain a change of plan and follow a news report. Check your progress every five lessons, then try the five timed mock exams." },
   n5: { title: "JLPT N5", eyebrow: "The N5 line · Basic Japanese", lead: "25 short lessons that follow the Minna no Nihongo order: words, then grammar, then kanji. After each lesson there's a JLPT-style test, plus spaced reviews so you don't forget." },
   n4: { title: "JLPT N4", eyebrow: "The N4 line · Elementary Japanese", lead: "Lessons 26–50 follow on from N5 in the Minna no Nihongo order: plain form, giving and receiving, conditionals, passive, causative and polite speech. Words, grammar and kanji are ready; grammar questions, checkpoints and the N4 mock exam are being added." },
 };
@@ -258,6 +274,7 @@ function levelCounts(lv, lessons) {
 
 export const home = () => course("n5");
 export const homeN4 = () => course("n4");
+export const homeN3 = () => course("n3");
 
 async function course(lv) {
   const lessons = await D.lessons(lv);
@@ -276,6 +293,7 @@ async function course(lv) {
   return page({ title: L.title, eyebrow: L.eyebrow, crumbs: crumbs(["#/", "Home"], lv.toUpperCase()), cls: `course line-${lv}`,
     lead: fresh ? L.lead : null },
     fresh && lv === "n5" ? h("p", { class: "sub" }, "New to Japanese? Learn hiragana and katakana first: ", link("#/kana", "the kana course"), ".") : null,
+    fresh && lv === "n3" ? h("p", { class: "sub" }, "Need a refresher? ", link("#/n4", "Review the N4 line"), " before lesson 51.") : null,
     fresh && lv === "n4" ? h("p", { class: "sub" }, "Coming from another course? N4 assumes everything in N5: ", link("#/n5", "the N5 line"), " is there to review.") : null,
     h("div", { class: "course-top" },
       h("div", { class: "card next" },
@@ -291,7 +309,7 @@ async function course(lv) {
         h("div", { class: "stat-rows" }, statRow("Words", c.vocab, total.vocab), total.kanji ? statRow("Kanji", c.kanji, total.kanji) : null, statRow("Grammar", c.grammar, total.grammar)),
         h("div", { class: "foot today-foot" + (streak ? " lit" : "") }, icon("flame", { size: 18 }), streak ? streakText(streak) : "Study today to start a streak.",
           h("span", { style: "margin-left:auto" }, due ? link("#/reviews", `${due} reviews due`) : nd ? `Next review in ${fmtDuration(nd - Date.now())}` : null)))),
-    h("div", { class: "section-title" }, h("h2", {}, `The ${lv.toUpperCase()} line`), h("p", { class: "sub" }, lv === "n5" ? "25 stations · 5 checkpoints · the mock exam" : "25 stations · checkpoints and the mock exam are coming")),
+    h("div", { class: "section-title" }, h("h2", {}, `The ${lv.toUpperCase()} line`), h("p", { class: "sub" }, lv === "n3" ? "25 stations · 5 checkpoints · 5 mock exams" : lv === "n5" ? "25 stations · 5 checkpoints · the mock exam" : "25 stations · checkpoints and the mock exam are coming")),
     pathView(lessons, rec.lesson));
 }
 
@@ -331,6 +349,6 @@ function mockNode(n, lv = "n5") {
   const t = bestMock(lv);
   return h("li", { class: `node test mock ${t?.passed ? "passed" : ""}`, style: `--n:${n}` }, h("a", { href: lv === "n5" ? "#/mock" : `#/${lv}/mock` },
     h("span", { class: "num" }, icon("graduation-cap", { size: 22 })),
-    h("span", { class: "info" }, h("span", { class: "t" }, `JLPT ${lv.toUpperCase()} mock exams`), h("span", { class: "sub" }, lv === "n5" ? "5 full exams + random: real format, timing and scoring" : "A full exam + random: real N4 format, timing and scoring")),
+    h("span", { class: "info" }, h("span", { class: "t" }, `JLPT ${lv.toUpperCase()} mock exams`), h("span", { class: "sub" }, lv === "n3" ? "5 full exams + random · 3 scored sections" : lv === "n5" ? "5 full exams + random: real format, timing and scoring" : "A full exam + random: real N4 format, timing and scoring")),
     h("span", { class: "state" }, t ? chip(`Best ${t.best}/180`, t.passed ? "passed" : "started") : chip("Not taken", "new"))));
 }

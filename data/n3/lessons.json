@@ -1,0 +1,1772 @@
+[
+ {
+  "id": 51,
+  "level": "N3",
+  "theme": "Everyday routines",
+  "canDo": "Explain a new habit and when it fits into your day.",
+  "vocab": {
+   "count": 77,
+   "parts": 4,
+   "file": "vocab/lesson-51.json"
+  },
+  "grammar": [
+   {
+    "id": "n3-l51-g1",
+    "pattern": "～ことにする",
+    "function": "decide for yourself",
+    "file": "grammar/lesson-51.json"
+   },
+   {
+    "id": "n3-l51-g2",
+    "pattern": "～ことになる",
+    "function": "a decision made for you",
+    "file": "grammar/lesson-51.json"
+   },
+   {
+    "id": "n3-l51-g3",
+    "pattern": "～うちに",
+    "function": "while there is still time",
+    "file": "grammar/lesson-51.json"
+   },
+   {
+    "id": "n3-l51-g4",
+    "pattern": "～たびに",
+    "function": "each time",
+    "file": "grammar/lesson-51.json"
+   },
+   {
+    "id": "n3-l51-g5",
+    "pattern": "～ついでに",
+    "function": "while you are at it",
+    "file": "grammar/lesson-51.json"
+   },
+   {
+    "id": "n3-l51-g6",
+    "pattern": "～がち",
+    "function": "tend to",
+    "file": "grammar/lesson-51.json"
+   }
+  ],
+  "files": [
+   "grammar",
+   "tests"
+  ],
+  "kanji": [
+   "局",
+   "息",
+   "深",
+   "変",
+   "昨",
+   "晩",
+   "余",
+   "夢",
+   "済",
+   "寝",
+   "段",
+   "眠",
+   "絶",
+   "更",
+   "雑",
+   "暮",
+   "疲"
+  ],
+  "checkpointAfter": false
+ },
+ {
+  "id": 52,
+  "level": "N3",
+  "theme": "Making a home",
+  "canDo": "Describe the state of a room and what you still need to finish.",
+  "vocab": {
+   "count": 67,
+   "parts": 4,
+   "file": "vocab/lesson-52.json"
+  },
+  "grammar": [
+   {
+    "id": "n3-l52-g1",
+    "pattern": "～まま",
+    "function": "leave a state unchanged",
+    "file": "grammar/lesson-52.json"
+   },
+   {
+    "id": "n3-l52-g2",
+    "pattern": "～っぱなし",
+    "function": "leave something unattended",
+    "file": "grammar/lesson-52.json"
+   },
+   {
+    "id": "n3-l52-g3",
+    "pattern": "～だらけ",
+    "function": "covered in",
+    "file": "grammar/lesson-52.json"
+   },
+   {
+    "id": "n3-l52-g4",
+    "pattern": "～かけ",
+    "function": "partly done",
+    "file": "grammar/lesson-52.json"
+   },
+   {
+    "id": "n3-l52-g5",
+    "pattern": "～始める",
+    "function": "begin an action",
+    "file": "grammar/lesson-52.json"
+   },
+   {
+    "id": "n3-l52-g6",
+    "pattern": "～終わる",
+    "function": "finish an action",
+    "file": "grammar/lesson-52.json"
+   }
+  ],
+  "files": [
+   "grammar",
+   "tests"
+  ],
+  "kanji": [
+   "光",
+   "民",
+   "庭",
+   "約",
+   "洗",
+   "犯",
+   "件",
+   "置",
+   "収",
+   "宅",
+   "居",
+   "適",
+   "越",
+   "散",
+   "防",
+   "器",
+   "暑"
+  ],
+  "checkpointAfter": false
+ },
+ {
+  "id": 53,
+  "level": "N3",
+  "theme": "In the kitchen",
+  "canDo": "Give cooking instructions and suggest a substitute ingredient.",
+  "vocab": {
+   "count": 67,
+   "parts": 4,
+   "file": "vocab/lesson-53.json"
+  },
+  "grammar": [
+   {
+    "id": "n3-l53-g1",
+    "pattern": "～切る",
+    "function": "do completely",
+    "file": "grammar/lesson-53.json"
+   },
+   {
+    "id": "n3-l53-g2",
+    "pattern": "～たて",
+    "function": "freshly made",
+    "file": "grammar/lesson-53.json"
+   },
+   {
+    "id": "n3-l53-g3",
+    "pattern": "～てみると",
+    "function": "discover by trying",
+    "file": "grammar/lesson-53.json"
+   },
+   {
+    "id": "n3-l53-g4",
+    "pattern": "～代わりに",
+    "function": "in place of",
+    "file": "grammar/lesson-53.json"
+   },
+   {
+    "id": "n3-l53-g5",
+    "pattern": "～くらい",
+    "function": "an approximate degree",
+    "file": "grammar/lesson-53.json"
+   },
+   {
+    "id": "n3-l53-g6",
+    "pattern": "～ずに",
+    "function": "without doing",
+    "file": "grammar/lesson-53.json"
+   }
+  ],
+  "files": [
+   "grammar",
+   "tests"
+  ],
+  "kanji": [
+   "米",
+   "好",
+   "老",
+   "残",
+   "存",
+   "種",
+   "類",
+   "加",
+   "限",
+   "腹",
+   "冷",
+   "欲",
+   "刻",
+   "保",
+   "減",
+   "賞",
+   "板"
+  ],
+  "checkpointAfter": false
+ },
+ {
+  "id": 54,
+  "level": "N3",
+  "theme": "Shopping and services",
+  "canDo": "Compare two offers and explain whether a service met your expectations.",
+  "vocab": {
+   "count": 73,
+   "parts": 4,
+   "file": "vocab/lesson-54.json"
+  },
+  "grammar": [
+   {
+    "id": "n3-l54-g1",
+    "pattern": "～に比べて",
+    "function": "compared with",
+    "file": "grammar/lesson-54.json"
+   },
+   {
+    "id": "n3-l54-g2",
+    "pattern": "～わりに",
+    "function": "considering",
+    "file": "grammar/lesson-54.json"
+   },
+   {
+    "id": "n3-l54-g3",
+    "pattern": "～ほど…ない",
+    "function": "less than",
+    "file": "grammar/lesson-54.json"
+   },
+   {
+    "id": "n3-l54-g4",
+    "pattern": "～さえ",
+    "function": "even",
+    "file": "grammar/lesson-54.json"
+   },
+   {
+    "id": "n3-l54-g5",
+    "pattern": "～に対して",
+    "function": "in contrast to",
+    "file": "grammar/lesson-54.json"
+   },
+   {
+    "id": "n3-l54-g6",
+    "pattern": "～だけでなく",
+    "function": "as well as",
+    "file": "grammar/lesson-54.json"
+   }
+  ],
+  "files": [
+   "grammar",
+   "tests"
+  ],
+  "kanji": [
+   "受",
+   "客",
+   "商",
+   "求",
+   "格",
+   "列",
+   "告",
+   "達",
+   "在",
+   "値",
+   "似",
+   "込",
+   "払",
+   "価",
+   "接",
+   "順",
+   "札"
+  ],
+  "checkpointAfter": false
+ },
+ {
+  "id": 55,
+  "level": "N3",
+  "theme": "Health and habits",
+  "canDo": "Describe a symptom, explain a risk and offer advice.",
+  "vocab": {
+   "count": 74,
+   "parts": 4,
+   "file": "vocab/lesson-55.json"
+  },
+  "grammar": [
+   {
+    "id": "n3-l55-g1",
+    "pattern": "～気味",
+    "function": "show slight signs",
+    "file": "grammar/lesson-55.json"
+   },
+   {
+    "id": "n3-l55-g2",
+    "pattern": "～ようとする",
+    "function": "try to act",
+    "file": "grammar/lesson-55.json"
+   },
+   {
+    "id": "n3-l55-g3",
+    "pattern": "～おそれがある",
+    "function": "a risk of",
+    "file": "grammar/lesson-55.json"
+   },
+   {
+    "id": "n3-l55-g4",
+    "pattern": "～ことだ",
+    "function": "practical advice",
+    "file": "grammar/lesson-55.json"
+   },
+   {
+    "id": "n3-l55-g5",
+    "pattern": "～べきだ",
+    "function": "what someone should do",
+    "file": "grammar/lesson-55.json"
+   },
+   {
+    "id": "n3-l55-g6",
+    "pattern": "～ずにはいられない",
+    "function": "cannot help doing",
+    "file": "grammar/lesson-55.json"
+   }
+  ],
+  "files": [
+   "grammar",
+   "tests"
+  ],
+  "kanji": [
+   "曲",
+   "首",
+   "頭",
+   "寒",
+   "歯",
+   "折",
+   "治",
+   "険",
+   "薬",
+   "察",
+   "吸",
+   "状",
+   "師",
+   "備",
+   "痛",
+   "処",
+   "背"
+  ],
+  "checkpointAfter": true
+ },
+ {
+  "id": 56,
+  "level": "N3",
+  "theme": "On the move",
+  "canDo": "Explain a delay and put the events of a journey in order.",
+  "vocab": {
+   "count": 71,
+   "parts": 4,
+   "file": "vocab/lesson-56.json"
+  },
+  "grammar": [
+   {
+    "id": "n3-l56-g1",
+    "pattern": "～たとたんに",
+    "function": "the instant after",
+    "file": "grammar/lesson-56.json"
+   },
+   {
+    "id": "n3-l56-g2",
+    "pattern": "～と同時に",
+    "function": "at the same time",
+    "file": "grammar/lesson-56.json"
+   },
+   {
+    "id": "n3-l56-g3",
+    "pattern": "～ところに",
+    "function": "just as",
+    "file": "grammar/lesson-56.json"
+   },
+   {
+    "id": "n3-l56-g4",
+    "pattern": "～最中に",
+    "function": "in the middle of",
+    "file": "grammar/lesson-56.json"
+   },
+   {
+    "id": "n3-l56-g5",
+    "pattern": "～おかげで",
+    "function": "thanks to",
+    "file": "grammar/lesson-56.json"
+   },
+   {
+    "id": "n3-l56-g6",
+    "pattern": "～せいで",
+    "function": "because of an unwelcome cause",
+    "file": "grammar/lesson-56.json"
+   }
+  ],
+  "files": [
+   "grammar",
+   "tests"
+  ],
+  "kanji": [
+   "両",
+   "向",
+   "欠",
+   "速",
+   "路",
+   "横",
+   "共",
+   "追",
+   "反",
+   "遠",
+   "座",
+   "許",
+   "制",
+   "違",
+   "構",
+   "迎",
+   "遅"
+  ],
+  "checkpointAfter": false
+ },
+ {
+  "id": 57,
+  "level": "N3",
+  "theme": "Planning a trip",
+  "canDo": "Choose a route and explain which travellers it suits.",
+  "vocab": {
+   "count": 69,
+   "parts": 4,
+   "file": "vocab/lesson-57.json"
+  },
+  "grammar": [
+   {
+    "id": "n3-l57-g1",
+    "pattern": "～向け",
+    "function": "designed for",
+    "file": "grammar/lesson-57.json"
+   },
+   {
+    "id": "n3-l57-g2",
+    "pattern": "～向き",
+    "function": "suitable for",
+    "file": "grammar/lesson-57.json"
+   },
+   {
+    "id": "n3-l57-g3",
+    "pattern": "～によって違う",
+    "function": "varies according to",
+    "file": "grammar/lesson-57.json"
+   },
+   {
+    "id": "n3-l57-g4",
+    "pattern": "～にわたって",
+    "function": "over a span",
+    "file": "grammar/lesson-57.json"
+   },
+   {
+    "id": "n3-l57-g5",
+    "pattern": "～を通して",
+    "function": "throughout or by means of",
+    "file": "grammar/lesson-57.json"
+   },
+   {
+    "id": "n3-l57-g6",
+    "pattern": "～こともある",
+    "function": "sometimes happens",
+    "file": "grammar/lesson-57.json"
+   }
+  ],
+  "files": [
+   "grammar",
+   "tests"
+  ],
+  "kanji": [
+   "部",
+   "乗",
+   "登",
+   "宿",
+   "感",
+   "続",
+   "経",
+   "観",
+   "割",
+   "訪",
+   "程",
+   "寄",
+   "頂",
+   "券",
+   "線",
+   "避",
+   "泊"
+  ],
+  "checkpointAfter": false
+ },
+ {
+  "id": 58,
+  "level": "N3",
+  "theme": "Weather and emergencies",
+  "canDo": "Follow a weather warning and explain how conditions are changing.",
+  "vocab": {
+   "count": 67,
+   "parts": 4,
+   "file": "vocab/lesson-58.json"
+  },
+  "grammar": [
+   {
+    "id": "n3-l58-g1",
+    "pattern": "～につれて",
+    "function": "as something changes",
+    "file": "grammar/lesson-58.json"
+   },
+   {
+    "id": "n3-l58-g2",
+    "pattern": "～にしたがって",
+    "function": "in step with",
+    "file": "grammar/lesson-58.json"
+   },
+   {
+    "id": "n3-l58-g3",
+    "pattern": "～一方だ",
+    "function": "keeps changing in one direction",
+    "file": "grammar/lesson-58.json"
+   },
+   {
+    "id": "n3-l58-g4",
+    "pattern": "～そうになる",
+    "function": "almost happened",
+    "file": "grammar/lesson-58.json"
+   },
+   {
+    "id": "n3-l58-g5",
+    "pattern": "～から…にかけて",
+    "function": "from one area or time to another",
+    "file": "grammar/lesson-58.json"
+   },
+   {
+    "id": "n3-l58-g6",
+    "pattern": "～を中心に",
+    "function": "centred on",
+    "file": "grammar/lesson-58.json"
+   }
+  ],
+  "files": [
+   "grammar",
+   "tests"
+  ],
+  "kanji": [
+   "雪",
+   "助",
+   "対",
+   "然",
+   "晴",
+   "常",
+   "非",
+   "警",
+   "害",
+   "難",
+   "確",
+   "差",
+   "候",
+   "突",
+   "積",
+   "降",
+   "災"
+  ],
+  "checkpointAfter": false
+ },
+ {
+  "id": 59,
+  "level": "N3",
+  "theme": "Events and free time",
+  "canDo": "Recommend an activity and negotiate a change of plans.",
+  "vocab": {
+   "count": 77,
+   "parts": 4,
+   "file": "vocab/lesson-59.json"
+  },
+  "grammar": [
+   {
+    "id": "n3-l59-g1",
+    "pattern": "～ほど",
+    "function": "to such an extent",
+    "file": "grammar/lesson-59.json"
+   },
+   {
+    "id": "n3-l59-g2",
+    "pattern": "～しかない",
+    "function": "no alternative",
+    "file": "grammar/lesson-59.json"
+   },
+   {
+    "id": "n3-l59-g3",
+    "pattern": "～こそ",
+    "function": "exactly this",
+    "file": "grammar/lesson-59.json"
+   },
+   {
+    "id": "n3-l59-g4",
+    "pattern": "～てばかりいる",
+    "function": "do little else",
+    "file": "grammar/lesson-59.json"
+   },
+   {
+    "id": "n3-l59-g5",
+    "pattern": "～なんか",
+    "function": "casual examples",
+    "file": "grammar/lesson-59.json"
+   },
+   {
+    "id": "n3-l59-g6",
+    "pattern": "～というより",
+    "function": "rather than",
+    "file": "grammar/lesson-59.json"
+   }
+  ],
+  "files": [
+   "grammar",
+   "tests"
+  ],
+  "kanji": [
+   "声",
+   "点",
+   "決",
+   "負",
+   "勝",
+   "争",
+   "位",
+   "戦",
+   "良",
+   "選",
+   "園",
+   "果",
+   "演",
+   "優",
+   "遊",
+   "舞",
+   "仲"
+  ],
+  "checkpointAfter": false
+ },
+ {
+  "id": 60,
+  "level": "N3",
+  "theme": "In the neighbourhood",
+  "canDo": "Discuss a local project from different residents’ points of view.",
+  "vocab": {
+   "count": 79,
+   "parts": 4,
+   "file": "vocab/lesson-60.json"
+  },
+  "grammar": [
+   {
+    "id": "n3-l60-g1",
+    "pattern": "～として",
+    "function": "in the role of",
+    "file": "grammar/lesson-60.json"
+   },
+   {
+    "id": "n3-l60-g2",
+    "pattern": "～に関して",
+    "function": "concerning",
+    "file": "grammar/lesson-60.json"
+   },
+   {
+    "id": "n3-l60-g3",
+    "pattern": "～について",
+    "function": "about a topic",
+    "file": "grammar/lesson-60.json"
+   },
+   {
+    "id": "n3-l60-g4",
+    "pattern": "～にとって",
+    "function": "from someone's perspective",
+    "file": "grammar/lesson-60.json"
+   },
+   {
+    "id": "n3-l60-g5",
+    "pattern": "～をはじめ",
+    "function": "starting with",
+    "file": "grammar/lesson-60.json"
+   },
+   {
+    "id": "n3-l60-g6",
+    "pattern": "～をきっかけに",
+    "function": "prompted by",
+    "file": "grammar/lesson-60.json"
+   }
+  ],
+  "files": [
+   "grammar",
+   "tests"
+  ],
+  "kanji": [
+   "市",
+   "号",
+   "回",
+   "役",
+   "便",
+   "都",
+   "猫",
+   "守",
+   "資",
+   "任",
+   "責",
+   "示",
+   "迷",
+   "窓",
+   "設",
+   "印",
+   "区"
+  ],
+  "checkpointAfter": true
+ },
+ {
+  "id": 61,
+  "level": "N3",
+  "theme": "Learning to learn",
+  "canDo": "Describe a study routine and a breakthrough in your learning.",
+  "vocab": {
+   "count": 68,
+   "parts": 4,
+   "file": "vocab/lesson-61.json"
+  },
+  "grammar": [
+   {
+    "id": "n3-l61-g1",
+    "pattern": "～出す",
+    "function": "start suddenly",
+    "file": "grammar/lesson-61.json"
+   },
+   {
+    "id": "n3-l61-g2",
+    "pattern": "～続ける",
+    "function": "keep doing",
+    "file": "grammar/lesson-61.json"
+   },
+   {
+    "id": "n3-l61-g3",
+    "pattern": "～直す",
+    "function": "do over",
+    "file": "grammar/lesson-61.json"
+   },
+   {
+    "id": "n3-l61-g4",
+    "pattern": "～込む",
+    "function": "do deeply",
+    "file": "grammar/lesson-61.json"
+   },
+   {
+    "id": "n3-l61-g5",
+    "pattern": "～て初めて",
+    "function": "realise only after",
+    "file": "grammar/lesson-61.json"
+   },
+   {
+    "id": "n3-l61-g6",
+    "pattern": "～ことになっている",
+    "function": "an established rule",
+    "file": "grammar/lesson-61.json"
+   }
+  ],
+  "files": [
+   "grammar",
+   "tests"
+  ],
+  "kanji": [
+   "平",
+   "直",
+   "活",
+   "科",
+   "数",
+   "苦",
+   "進",
+   "努",
+   "返",
+   "暗",
+   "単",
+   "面",
+   "解",
+   "退",
+   "案",
+   "応",
+   "提"
+  ],
+  "checkpointAfter": false
+ },
+ {
+  "id": 62,
+  "level": "N3",
+  "theme": "Finding work",
+  "canDo": "Discuss job requirements and ask for a chance to try a task.",
+  "vocab": {
+   "count": 70,
+   "parts": 4,
+   "file": "vocab/lesson-62.json"
+  },
+  "grammar": [
+   {
+    "id": "n3-l62-g1",
+    "pattern": "～させられる",
+    "function": "be made to do",
+    "file": "grammar/lesson-62.json"
+   },
+   {
+    "id": "n3-l62-g2",
+    "pattern": "～させてほしい",
+    "function": "ask to be allowed",
+    "file": "grammar/lesson-62.json"
+   },
+   {
+    "id": "n3-l62-g3",
+    "pattern": "～において",
+    "function": "in a setting",
+    "file": "grammar/lesson-62.json"
+   },
+   {
+    "id": "n3-l62-g4",
+    "pattern": "～ため",
+    "function": "because of a circumstance",
+    "file": "grammar/lesson-62.json"
+   },
+   {
+    "id": "n3-l62-g5",
+    "pattern": "～ばかりか",
+    "function": "more than just",
+    "file": "grammar/lesson-62.json"
+   },
+   {
+    "id": "n3-l62-g6",
+    "pattern": "～以外",
+    "function": "except for",
+    "file": "grammar/lesson-62.json"
+   }
+  ],
+  "files": [
+   "grammar",
+   "tests"
+  ],
+  "kanji": [
+   "当",
+   "支",
+   "望",
+   "能",
+   "術",
+   "辞",
+   "官",
+   "倒",
+   "務",
+   "認",
+   "職",
+   "与",
+   "給",
+   "勤",
+   "担",
+   "技",
+   "企"
+  ],
+  "checkpointAfter": false
+ },
+ {
+  "id": 63,
+  "level": "N3",
+  "theme": "Meetings and projects",
+  "canDo": "Agree on what must happen before a team can move ahead.",
+  "vocab": {
+   "count": 65,
+   "parts": 4,
+   "file": "vocab/lesson-63.json"
+  },
+  "grammar": [
+   {
+    "id": "n3-l63-g1",
+    "pattern": "～ないことには",
+    "function": "unless a condition is met",
+    "file": "grammar/lesson-63.json"
+   },
+   {
+    "id": "n3-l63-g2",
+    "pattern": "～上で",
+    "function": "after a preliminary step",
+    "file": "grammar/lesson-63.json"
+   },
+   {
+    "id": "n3-l63-g3",
+    "pattern": "～からには",
+    "function": "now that you have committed",
+    "file": "grammar/lesson-63.json"
+   },
+   {
+    "id": "n3-l63-g4",
+    "pattern": "～限り",
+    "function": "as long as",
+    "file": "grammar/lesson-63.json"
+   },
+   {
+    "id": "n3-l63-g5",
+    "pattern": "～次第",
+    "function": "as soon as",
+    "file": "grammar/lesson-63.json"
+   },
+   {
+    "id": "n3-l63-g6",
+    "pattern": "～ことにしている",
+    "function": "a personal rule",
+    "file": "grammar/lesson-63.json"
+   }
+  ],
+  "files": [
+   "grammar",
+   "tests"
+  ],
+  "kanji": [
+   "打",
+   "交",
+   "要",
+   "最",
+   "初",
+   "例",
+   "完",
+   "性",
+   "信",
+   "報",
+   "容",
+   "議",
+   "論",
+   "権",
+   "途",
+   "結",
+   "換"
+  ],
+  "checkpointAfter": false
+ },
+ {
+  "id": 64,
+  "level": "N3",
+  "theme": "Getting your point across",
+  "canDo": "Clarify a misunderstood expression and rephrase an opinion.",
+  "vocab": {
+   "count": 72,
+   "parts": 4,
+   "file": "vocab/lesson-64.json"
+  },
+  "grammar": [
+   {
+    "id": "n3-l64-g1",
+    "pattern": "～って",
+    "function": "casual quotation or topic",
+    "file": "grammar/lesson-64.json"
+   },
+   {
+    "id": "n3-l64-g2",
+    "pattern": "～というと",
+    "function": "on hearing a name",
+    "file": "grammar/lesson-64.json"
+   },
+   {
+    "id": "n3-l64-g3",
+    "pattern": "～といえば",
+    "function": "speaking of",
+    "file": "grammar/lesson-64.json"
+   },
+   {
+    "id": "n3-l64-g4",
+    "pattern": "～というのは",
+    "function": "define a term",
+    "file": "grammar/lesson-64.json"
+   },
+   {
+    "id": "n3-l64-g5",
+    "pattern": "～といっても",
+    "function": "qualify a statement",
+    "file": "grammar/lesson-64.json"
+   },
+   {
+    "id": "n3-l64-g6",
+    "pattern": "～というか",
+    "function": "put it another way",
+    "file": "grammar/lesson-64.json"
+   }
+  ],
+  "files": [
+   "grammar",
+   "tests"
+  ],
+  "kanji": [
+   "定",
+   "談",
+   "顔",
+   "情",
+   "念",
+   "取",
+   "笑",
+   "留",
+   "得",
+   "現",
+   "呼",
+   "否",
+   "誤",
+   "敬"
+  ],
+  "checkpointAfter": false
+ },
+ {
+  "id": 65,
+  "level": "N3",
+  "theme": "Manners and respect",
+  "canDo": "Welcome a guest, make a polite request and explain your role.",
+  "vocab": {
+   "count": 64,
+   "parts": 4,
+   "file": "vocab/lesson-65.json"
+  },
+  "grammar": [
+   {
+    "id": "n3-l65-g1",
+    "pattern": "～ていただけないでしょうか",
+    "function": "a considerate request",
+    "file": "grammar/lesson-65.json"
+   },
+   {
+    "id": "n3-l65-g2",
+    "pattern": "～させていただく",
+    "function": "act with permission",
+    "file": "grammar/lesson-65.json"
+   },
+   {
+    "id": "n3-l65-g3",
+    "pattern": "お～いたす",
+    "function": "offer a service humbly",
+    "file": "grammar/lesson-65.json"
+   },
+   {
+    "id": "n3-l65-g4",
+    "pattern": "お～願えますか",
+    "function": "request a favour formally",
+    "file": "grammar/lesson-65.json"
+   },
+   {
+    "id": "n3-l65-g5",
+    "pattern": "～でいらっしゃる",
+    "function": "respectful identification",
+    "file": "grammar/lesson-65.json"
+   },
+   {
+    "id": "n3-l65-g6",
+    "pattern": "～ております",
+    "function": "humble ongoing action",
+    "file": "grammar/lesson-65.json"
+   }
+  ],
+  "files": [
+   "grammar",
+   "tests"
+  ],
+  "kanji": [
+   "配",
+   "法",
+   "識",
+   "産",
+   "罪",
+   "断",
+   "招",
+   "恐",
+   "富",
+   "御",
+   "身",
+   "改"
+  ],
+  "checkpointAfter": true
+ },
+ {
+  "id": 66,
+  "level": "N3",
+  "theme": "Friendships",
+  "canDo": "Explain a friend’s behaviour and decline an invitation tactfully.",
+  "vocab": {
+   "count": 60,
+   "parts": 4,
+   "file": "vocab/lesson-66.json"
+  },
+  "grammar": [
+   {
+    "id": "n3-l66-g1",
+    "pattern": "～わけだ",
+    "function": "that explains it",
+    "file": "grammar/lesson-66.json"
+   },
+   {
+    "id": "n3-l66-g2",
+    "pattern": "～わけがない",
+    "function": "impossible",
+    "file": "grammar/lesson-66.json"
+   },
+   {
+    "id": "n3-l66-g3",
+    "pattern": "～わけではない",
+    "function": "qualify a conclusion",
+    "file": "grammar/lesson-66.json"
+   },
+   {
+    "id": "n3-l66-g4",
+    "pattern": "～わけにはいかない",
+    "function": "cannot in the circumstances",
+    "file": "grammar/lesson-66.json"
+   },
+   {
+    "id": "n3-l66-g5",
+    "pattern": "～ことはない",
+    "function": "no need to",
+    "file": "grammar/lesson-66.json"
+   },
+   {
+    "id": "n3-l66-g6",
+    "pattern": "～みたいだ",
+    "function": "seems like",
+    "file": "grammar/lesson-66.json"
+   }
+  ],
+  "files": [
+   "grammar",
+   "tests"
+  ],
+  "kanji": [
+   "実",
+   "疑",
+   "束",
+   "喜",
+   "愛",
+   "機",
+   "満",
+   "怒",
+   "頼",
+   "緒",
+   "再",
+   "嫌"
+  ],
+  "checkpointAfter": false
+ },
+ {
+  "id": 67,
+  "level": "N3",
+  "theme": "Family and life changes",
+  "canDo": "Recall a family tradition and describe how someone has changed.",
+  "vocab": {
+   "count": 61,
+   "parts": 4,
+   "file": "vocab/lesson-67.json"
+  },
+  "grammar": [
+   {
+    "id": "n3-l67-g1",
+    "pattern": "～にしては",
+    "function": "surprising for",
+    "file": "grammar/lesson-67.json"
+   },
+   {
+    "id": "n3-l67-g2",
+    "pattern": "～らしい",
+    "function": "typical of",
+    "file": "grammar/lesson-67.json"
+   },
+   {
+    "id": "n3-l67-g3",
+    "pattern": "～っぽい",
+    "function": "having a tendency",
+    "file": "grammar/lesson-67.json"
+   },
+   {
+    "id": "n3-l67-g4",
+    "pattern": "～たものだ",
+    "function": "used to",
+    "file": "grammar/lesson-67.json"
+   },
+   {
+    "id": "n3-l67-g5",
+    "pattern": "～てきた",
+    "function": "change up to now",
+    "file": "grammar/lesson-67.json"
+   },
+   {
+    "id": "n3-l67-g6",
+    "pattern": "～ものだ",
+    "function": "a general truth",
+    "file": "grammar/lesson-67.json"
+   }
+  ],
+  "files": [
+   "grammar",
+   "tests"
+  ],
+  "kanji": [
+   "内",
+   "引",
+   "次",
+   "末",
+   "記",
+   "期",
+   "福",
+   "夫",
+   "幸",
+   "若",
+   "際",
+   "過",
+   "婦",
+   "祖",
+   "互",
+   "帯",
+   "護"
+  ],
+  "checkpointAfter": false
+ },
+ {
+  "id": 68,
+  "level": "N3",
+  "theme": "Feelings and reactions",
+  "canDo": "Share a strong reaction and interpret how another person feels.",
+  "vocab": {
+   "count": 65,
+   "parts": 4,
+   "file": "vocab/lesson-68.json"
+  },
+  "grammar": [
+   {
+    "id": "n3-l68-g1",
+    "pattern": "～てたまらない",
+    "function": "overwhelming feeling",
+    "file": "grammar/lesson-68.json"
+   },
+   {
+    "id": "n3-l68-g2",
+    "pattern": "～てしょうがない",
+    "function": "cannot help feeling",
+    "file": "grammar/lesson-68.json"
+   },
+   {
+    "id": "n3-l68-g3",
+    "pattern": "～がる",
+    "function": "outward signs of a feeling",
+    "file": "grammar/lesson-68.json"
+   },
+   {
+    "id": "n3-l68-g4",
+    "pattern": "～ことに",
+    "function": "an emotional introduction",
+    "file": "grammar/lesson-68.json"
+   },
+   {
+    "id": "n3-l68-g5",
+    "pattern": "～なんて",
+    "function": "surprise or disbelief",
+    "file": "grammar/lesson-68.json"
+   },
+   {
+    "id": "n3-l68-g6",
+    "pattern": "～といい",
+    "function": "a wish",
+    "file": "grammar/lesson-68.json"
+   }
+  ],
+  "files": [
+   "grammar",
+   "tests"
+  ],
+  "kanji": [
+   "落",
+   "労",
+   "悲",
+   "想",
+   "願",
+   "危",
+   "静",
+   "徒",
+   "靴",
+   "怖",
+   "探",
+   "吹"
+  ],
+  "checkpointAfter": false
+ },
+ {
+  "id": 69,
+  "level": "N3",
+  "theme": "Choices and challenges",
+  "canDo": "Compare difficult options and express determination.",
+  "vocab": {
+   "count": 69,
+   "parts": 4,
+   "file": "vocab/lesson-69.json"
+  },
+  "grammar": [
+   {
+    "id": "n3-l69-g1",
+    "pattern": "たとえ～ても",
+    "function": "even if",
+    "file": "grammar/lesson-69.json"
+   },
+   {
+    "id": "n3-l69-g2",
+    "pattern": "～としても",
+    "function": "even assuming",
+    "file": "grammar/lesson-69.json"
+   },
+   {
+    "id": "n3-l69-g3",
+    "pattern": "～くらいなら",
+    "function": "rather than face",
+    "file": "grammar/lesson-69.json"
+   },
+   {
+    "id": "n3-l69-g4",
+    "pattern": "～ないことはない",
+    "function": "possible with reservations",
+    "file": "grammar/lesson-69.json"
+   },
+   {
+    "id": "n3-l69-g5",
+    "pattern": "～ことなく",
+    "function": "without doing",
+    "file": "grammar/lesson-69.json"
+   },
+   {
+    "id": "n3-l69-g6",
+    "pattern": "～てみせる",
+    "function": "resolve to succeed",
+    "file": "grammar/lesson-69.json"
+   }
+  ],
+  "files": [
+   "grammar",
+   "tests"
+  ],
+  "kanji": [
+   "才",
+   "利",
+   "消",
+   "敗",
+   "困",
+   "飛",
+   "判",
+   "精",
+   "賛",
+   "到",
+   "的",
+   "挑"
+  ],
+  "checkpointAfter": false
+ },
+ {
+  "id": 70,
+  "level": "N3",
+  "theme": "Arts and culture",
+  "canDo": "Describe a performance and explain what inspired it.",
+  "vocab": {
+   "count": 68,
+   "parts": 4,
+   "file": "vocab/lesson-70.json"
+  },
+  "grammar": [
+   {
+    "id": "n3-l70-g1",
+    "pattern": "まるで～ようだ",
+    "function": "as if",
+    "file": "grammar/lesson-70.json"
+   },
+   {
+    "id": "n3-l70-g2",
+    "pattern": "～ふりをする",
+    "function": "pretend to",
+    "file": "grammar/lesson-70.json"
+   },
+   {
+    "id": "n3-l70-g3",
+    "pattern": "～によって（手段）",
+    "function": "by means of",
+    "file": "grammar/lesson-70.json"
+   },
+   {
+    "id": "n3-l70-g4",
+    "pattern": "～をもとに",
+    "function": "based on",
+    "file": "grammar/lesson-70.json"
+   },
+   {
+    "id": "n3-l70-g5",
+    "pattern": "～という名の",
+    "function": "called by the name",
+    "file": "grammar/lesson-70.json"
+   },
+   {
+    "id": "n3-l70-g6",
+    "pattern": "～に違いない",
+    "function": "strong inference",
+    "file": "grammar/lesson-70.json"
+   }
+  ],
+  "files": [
+   "grammar",
+   "tests"
+  ],
+  "kanji": [
+   "未",
+   "絵",
+   "和",
+   "神",
+   "流",
+   "原",
+   "妻",
+   "景",
+   "杯",
+   "閉",
+   "髪",
+   "像"
+  ],
+  "checkpointAfter": true
+ },
+ {
+  "id": 71,
+  "level": "N3",
+  "theme": "Everyday technology",
+  "canDo": "Explain how a device works and a problem it helps you avoid.",
+  "vocab": {
+   "count": 62,
+   "parts": 4,
+   "file": "vocab/lesson-71.json"
+  },
+  "grammar": [
+   {
+    "id": "n3-l71-g1",
+    "pattern": "～とは限らない",
+    "function": "not necessarily",
+    "file": "grammar/lesson-71.json"
+   },
+   {
+    "id": "n3-l71-g2",
+    "pattern": "～ないで済む",
+    "function": "manage without",
+    "file": "grammar/lesson-71.json"
+   },
+   {
+    "id": "n3-l71-g3",
+    "pattern": "～ようになっている",
+    "function": "designed to",
+    "file": "grammar/lesson-71.json"
+   },
+   {
+    "id": "n3-l71-g4",
+    "pattern": "～につき",
+    "function": "per unit",
+    "file": "grammar/lesson-71.json"
+   },
+   {
+    "id": "n3-l71-g5",
+    "pattern": "～ごとに",
+    "function": "at each interval",
+    "file": "grammar/lesson-71.json"
+   },
+   {
+    "id": "n3-l71-g6",
+    "pattern": "～ばいいだけだ",
+    "function": "all you need to do",
+    "file": "grammar/lesson-71.json"
+   }
+  ],
+  "files": [
+   "grammar",
+   "tests"
+  ],
+  "kanji": [
+   "石",
+   "全",
+   "投",
+   "美",
+   "港",
+   "側",
+   "規",
+   "娘",
+   "除",
+   "彼",
+   "歳",
+   "録"
+  ],
+  "checkpointAfter": false
+ },
+ {
+  "id": 72,
+  "level": "N3",
+  "theme": "News and media",
+  "canDo": "Summarise a report and distinguish a source from an inference.",
+  "vocab": {
+   "count": 62,
+   "parts": 4,
+   "file": "vocab/lesson-72.json"
+  },
+  "grammar": [
+   {
+    "id": "n3-l72-g1",
+    "pattern": "～によると",
+    "function": "according to",
+    "file": "grammar/lesson-72.json"
+   },
+   {
+    "id": "n3-l72-g2",
+    "pattern": "～とのことだ",
+    "function": "pass on a message",
+    "file": "grammar/lesson-72.json"
+   },
+   {
+    "id": "n3-l72-g3",
+    "pattern": "～ということだ",
+    "function": "report or interpret",
+    "file": "grammar/lesson-72.json"
+   },
+   {
+    "id": "n3-l72-g4",
+    "pattern": "～とされている",
+    "function": "generally considered",
+    "file": "grammar/lesson-72.json"
+   },
+   {
+    "id": "n3-l72-g5",
+    "pattern": "～とみられる",
+    "function": "believed by observers",
+    "file": "grammar/lesson-72.json"
+   },
+   {
+    "id": "n3-l72-g6",
+    "pattern": "～から見ると",
+    "function": "judging from",
+    "file": "grammar/lesson-72.json"
+   }
+  ],
+  "files": [
+   "grammar",
+   "tests"
+  ],
+  "kanji": [
+   "船",
+   "馬",
+   "酒",
+   "放",
+   "亡",
+   "政",
+   "因",
+   "渡",
+   "捕",
+   "押",
+   "恥",
+   "偶"
+  ],
+  "checkpointAfter": false
+ },
+ {
+  "id": 73,
+  "level": "N3",
+  "theme": "The environment",
+  "canDo": "Discuss an environmental trend and balance benefits against costs.",
+  "vocab": {
+   "count": 62,
+   "parts": 4,
+   "file": "vocab/lesson-73.json"
+  },
+  "grammar": [
+   {
+    "id": "n3-l73-g1",
+    "pattern": "～ばいいというものではない",
+    "function": "one measure is not enough",
+    "file": "grammar/lesson-73.json"
+   },
+   {
+    "id": "n3-l73-g2",
+    "pattern": "～つつある",
+    "function": "in the process of",
+    "file": "grammar/lesson-73.json"
+   },
+   {
+    "id": "n3-l73-g3",
+    "pattern": "～反面",
+    "function": "the other side",
+    "file": "grammar/lesson-73.json"
+   },
+   {
+    "id": "n3-l73-g4",
+    "pattern": "～に応じて",
+    "function": "according to needs",
+    "file": "grammar/lesson-73.json"
+   },
+   {
+    "id": "n3-l73-g5",
+    "pattern": "～とともに",
+    "function": "together with",
+    "file": "grammar/lesson-73.json"
+   },
+   {
+    "id": "n3-l73-g6",
+    "pattern": "～一方で",
+    "function": "on the other hand",
+    "file": "grammar/lesson-73.json"
+   }
+  ],
+  "files": [
+   "grammar",
+   "tests"
+  ],
+  "kanji": [
+   "草",
+   "球",
+   "陽",
+   "殺",
+   "煙",
+   "増",
+   "費",
+   "抜",
+   "浮",
+   "破",
+   "戻",
+   "偉"
+  ],
+  "checkpointAfter": false
+ },
+ {
+  "id": 74,
+  "level": "N3",
+  "theme": "Society and the economy",
+  "canDo": "Explain a change in prices or jobs using a simple statistic.",
+  "vocab": {
+   "count": 65,
+   "parts": 4,
+   "file": "vocab/lesson-74.json"
+  },
+  "grammar": [
+   {
+    "id": "n3-l74-g1",
+    "pattern": "～さえ…ば",
+    "function": "if only",
+    "file": "grammar/lesson-74.json"
+   },
+   {
+    "id": "n3-l74-g2",
+    "pattern": "～に限らず",
+    "function": "beyond a single group",
+    "file": "grammar/lesson-74.json"
+   },
+   {
+    "id": "n3-l74-g3",
+    "pattern": "～に代わって",
+    "function": "in place of",
+    "file": "grammar/lesson-74.json"
+   },
+   {
+    "id": "n3-l74-g4",
+    "pattern": "～だけに",
+    "function": "all the more because",
+    "file": "grammar/lesson-74.json"
+   },
+   {
+    "id": "n3-l74-g5",
+    "pattern": "～ことから",
+    "function": "from the fact that",
+    "file": "grammar/lesson-74.json"
+   },
+   {
+    "id": "n3-l74-g6",
+    "pattern": "～を占める",
+    "function": "account for a share",
+    "file": "grammar/lesson-74.json"
+   }
+  ],
+  "files": [
+   "grammar",
+   "tests"
+  ],
+  "kanji": [
+   "葉",
+   "働",
+   "皆",
+   "等",
+   "易",
+   "財",
+   "供",
+   "慣",
+   "貧",
+   "盗",
+   "抱"
+  ],
+  "checkpointAfter": false
+ },
+ {
+  "id": 75,
+  "level": "N3",
+  "theme": "Looking ahead",
+  "canDo": "Reflect on an earlier plan and describe an alternative future.",
+  "vocab": {
+   "count": 53,
+   "parts": 4,
+   "file": "vocab/lesson-75.json"
+  },
+  "grammar": [
+   {
+    "id": "n3-l75-g1",
+    "pattern": "～ていく",
+    "function": "change from now on",
+    "file": "grammar/lesson-75.json"
+   },
+   {
+    "id": "n3-l75-g2",
+    "pattern": "～つもりだった",
+    "function": "an earlier intention",
+    "file": "grammar/lesson-75.json"
+   },
+   {
+    "id": "n3-l75-g3",
+    "pattern": "～ようかと思う",
+    "function": "consider doing",
+    "file": "grammar/lesson-75.json"
+   },
+   {
+    "id": "n3-l75-g4",
+    "pattern": "～ばよかった",
+    "function": "regret a missed opportunity",
+    "file": "grammar/lesson-75.json"
+   },
+   {
+    "id": "n3-l75-g5",
+    "pattern": "～ように願う",
+    "function": "hope for an outcome",
+    "file": "grammar/lesson-75.json"
+   },
+   {
+    "id": "n3-l75-g6",
+    "pattern": "～としたら",
+    "function": "suppose that",
+    "file": "grammar/lesson-75.json"
+   }
+  ],
+  "files": [
+   "grammar",
+   "tests"
+  ],
+  "kanji": [
+   "王",
+   "他",
+   "君",
+   "泳",
+   "鳴",
+   "箱",
+   "忙",
+   "掛",
+   "幾",
+   "逃",
+   "将"
+  ],
+  "checkpointAfter": true
+ }
+]

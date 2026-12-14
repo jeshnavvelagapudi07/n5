@@ -5,8 +5,9 @@ import { h, page, btn, link, fill, notice, toast, loading, errorBox, crumbs } fr
 import * as github from "../github.js";
 import { patch } from "../jsonfmt.js";
 import { setGuard } from "../router.js";
+import { LAST_LESSON, levelOf } from "../data.js";
 
-const HIDDEN = /^data\/(strokes\.json|n[45]\/kana\.json)$/; // made by tools from other sources, not hand-edited
+const HIDDEN = /^data\/(strokes\.json|n[345]\/kana\.json)$/; // made by tools from other sources, not hand-edited
 const enc = (p) => p.replace(/^data\//, "").replaceAll("/", "~");
 const dec = (s) => `data/${s.replaceAll("~", "/")}`;
 const isObj = (v) => v !== null && typeof v === "object" && !Array.isArray(v);
@@ -18,15 +19,15 @@ const SINGLE = {
   "vocab-questions.json": "Word questions (mock exams)",
   "outline.json": "Course outline",
 };
-const sentenceFile = (path) => /^data\/n[45]\/sentences\/lesson-(\d+)\.json$/.exec(path);
+const sentenceFile = (path) => /^data\/n[345]\/sentences\/lesson-(\d+)\.json$/.exec(path);
 
 /** A file's name for people: "N5 lesson 3 · Words". */
 export function describe(path) {
-  let m = /^data\/(n[45])\/(vocab|grammar|tests|sentences)\/lesson-(\d+)\.json$/.exec(path);
+  let m = /^data\/(n[345])\/(vocab|grammar|tests|sentences)\/lesson-(\d+)\.json$/.exec(path);
   if (m) return `${m[1].toUpperCase()} lesson ${Number(m[3])} · ${KIND[m[2]]}`;
-  m = /^data\/(n[45])\/(reading|listening)\/(checkpoint|mock)-(\d+)\.json$/.exec(path);
+  m = /^data\/(n[345])\/(reading|listening)\/(checkpoint|mock)-(\d+)\.json$/.exec(path);
   if (m) return `${m[1].toUpperCase()} ${m[2] === "reading" ? "Reading" : "Listening"} · ${m[3] === "mock" ? "mock exam" : "checkpoint"} ${m[4]}`;
-  m = /^data\/(n[45])\/([\w-]+\.json)$/.exec(path);
+  m = /^data\/(n[345])\/([\w-]+\.json)$/.exec(path);
   if (m) return `${m[1].toUpperCase()} · ${SINGLE[m[2]] || m[2]}`;
   if (path === "data/kana-reading.json") return "Kana reading passages";
   return path.replace(/^data\//, "");
@@ -91,8 +92,8 @@ export async function contentHome() {
 
 function lessonsCard(files) {
   const has = new Set(files);
-  const rows = Array.from({ length: 50 }, (_, i) => i + 1).map((n) => {
-    const lv = n > 25 ? "n4" : "n5", p = String(n).padStart(2, "0");
+  const rows = Array.from({ length: LAST_LESSON }, (_, i) => i + 1).map((n) => {
+    const lv = levelOf(n), p = String(n).padStart(2, "0");
     const cells = Object.entries(KIND).map(([k, name]) => {
       const f = `data/${lv}/${k}/lesson-${p}.json`;
       return h("td", {}, has.has(f) ? link(`#/admin/content/${enc(f)}`, name) : h("span", { class: "sub" }, "—"));

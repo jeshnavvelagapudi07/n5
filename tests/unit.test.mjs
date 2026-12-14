@@ -363,7 +363,7 @@ test("admin stats: totals, active days, lesson funnel, hardest items, streak buc
   assert.deepEqual([s.learners.active1, s.learners.active7, s.learners.active30, s.learners.examDates], [1, 2, 2, 1]);
   assert.deepEqual(s.active.at(-1), ["2027-03-10", 1]);
   assert.deepEqual(s.lessons[1], { n: 2, started: 2, passed: 1 });
-  assert.deepEqual(s.levels, { n5: 0, n4: 1, none: 2 });
+  assert.deepEqual(s.levels, { n5: 0, n4: 1, n3: 0, none: 2 });
   assert.deepEqual(Object.fromEntries(s.streaks), { "0": 2, "1–2": 0, "3–6": 0, "7–29": 1, "30+": 0 }, "a streak last active 5 days ago is over");
   assert.deepEqual(s.tests, [{ id: "jlpt-n5-1", group: "Mock exams", learners: 2, passed: 1, attempts: 3, avgBest: 60 }], "speed reading is left out");
   assert.deepEqual(s.hardest, [{ key: "v:n5-l1-v1", learners: 3, ok: 3, bad: 9, missRate: 75 }]);

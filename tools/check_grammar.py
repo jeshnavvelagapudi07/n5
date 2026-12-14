@@ -1,13 +1,13 @@
-"""Validate data/<level>/grammar/*.json against data/<level>/lessons.json (N5 and N4).
+"""Validate data/<level>/grammar/*.json against data/<level>/lessons.json (N5, N4 and N3).
 
 usage: python3 -I tools/check_grammar.py [repo dir]
 """
 import json, re, sys, pathlib
 repo = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else ".")
-lessons = {l["id"]: l for lv in ("n5", "n4") for l in json.load(open(repo / f"data/{lv}/lessons.json", encoding="utf-8"))}
+lessons = {l["id"]: l for lv in ("n5", "n4", "n3") for l in json.load(open(repo / f"data/{lv}/lessons.json", encoding="utf-8"))}
 KANJI = re.compile(r"[一-鿿々]")
 errors, done = [], 0
-for f in sorted((repo / "data/n5/grammar").glob("lesson-*.json")) + sorted((repo / "data/n4/grammar").glob("lesson-*.json")):
+for f in sorted(repo.glob("data/n[345]/grammar/lesson-*.json")):
     d = json.load(open(f, encoding="utf-8"))
     want = [g["id"] for g in lessons[d["lesson"]]["grammar"]]
     got = [p["id"] for p in d["points"]]

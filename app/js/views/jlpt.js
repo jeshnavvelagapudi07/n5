@@ -1,5 +1,5 @@
-// JLPT N5 and N4 mock exams, run like the paper test at an exam centre:
-// three timed sections, a question booklet grouped by もんだい with furigana over kanji,
+// JLPT N5, N4 and N3 mock exams, run like the paper test at an exam centre:
+// three timed sections, a question booklet grouped by もんだい (furigana on N5 only),
 // listening played once, and a score report in the format of the official result notice.
 import { h, page, crumbs, btn, btnLink, chip, ring, notFound, icon } from "../ui.js";
 import * as D from "../data.js";
@@ -69,6 +69,34 @@ const N4_SECTIONS = [
   ] },
 ];
 
+// N3 has three timed papers but scores grammar with vocabulary. These are practice
+// weights: vocabulary + grammar = 35 + 25, reading = 60 and listening = 60.
+const N3_SECTIONS = [
+  { key: "s1", jp: "言語知識（文字・語彙）", en: "Language knowledge: vocabulary", minutes: 30, mondai: [
+    { no: 1, kind: "kreading", count: 8, points: 8, area: "vocab", jp: "下線の言葉の読み方を、１から４の中から一つ選んでください。", en: "How is the underlined word read?" },
+    { no: 2, kind: "ortho", count: 6, points: 6, area: "vocab", jp: "下線の言葉を漢字で書くとどうなりますか。正しいものを一つ選んでください。", en: "How is the underlined word written in kanji?" },
+    { no: 3, kind: "context", count: 11, points: 11, area: "vocab", jp: "文の意味に合うように、（　）に入る言葉を一つ選んでください。", en: "Which word fits the sentence?" },
+    { no: 4, kind: "paraphrase", count: 5, points: 5, area: "vocab", jp: "下線の部分と意味が一番近いものを一つ選んでください。", en: "Which expression is closest in meaning to the underlined part?" },
+    { no: 5, kind: "usage", count: 5, points: 5, area: "vocab", jp: "次の言葉の使い方が正しい文を一つ選んでください。", en: "Which sentence uses the word correctly?" },
+  ] },
+  { key: "s2", jp: "言語知識（文法）・読解", en: "Language knowledge: grammar · Reading", minutes: 70, mondai: [
+    { no: 1, kind: "grammar", count: 13, points: 13, area: "grammar", jp: "（　）に入れるのに最もよいものを一つ選んでください。", en: "Which form fits the sentence?" },
+    { no: 2, kind: "order", count: 5, points: 5, area: "grammar", jp: "正しい文になるように並べて、★の位置に来るものを一つ選んでください。", en: "Put the pieces in order. Which one goes in ★?" },
+    { no: 3, kind: "text-grammar", count: 5, points: 7, area: "grammar", jp: "文章全体の流れを考えて、（１）から（５）に入るものをそれぞれ一つ選んでください。", en: "Read the text and choose what goes in each numbered gap." },
+    { no: 4, kind: "short", count: 4, points: 12, area: "reading", jp: "四つの短い文章を読み、それぞれの質問に答えてください。", en: "Short passages: read and answer." },
+    { no: 5, kind: "mid", count: 6, points: 24, area: "reading", jp: "次の文章を読んで、質問の答えを一つずつ選んでください。", en: "Mid-length passages: read and answer." },
+    { no: 6, kind: "long", count: 4, points: 16, area: "reading", jp: "次の長い文章を読んで、内容に合う答えを一つずつ選んでください。", en: "Long passage: read and answer." },
+    { no: 7, kind: "info", count: 2, points: 8, area: "reading", jp: "案内から必要な情報を探し、質問に答えてください。", en: "Information search: find the answers in the notice." },
+  ] },
+  { key: "s3", jp: "聴解", en: "Listening", minutes: 40, mondai: [
+    { no: 1, kind: "task", count: 6, points: 12, area: "listening", jp: "質問と会話を聞いて、次に何をするか、１から４の中から選んでください。", en: "Task: what will the person do next?" },
+    { no: 2, kind: "point", count: 6, points: 12, area: "listening", jp: "質問を聞いてから、選択肢を見てください。話を聞いて、答えを一つ選んでください。", en: "Point: listen for the key information." },
+    { no: 3, kind: "summary", count: 3, points: 9, area: "listening", jp: "話を最後まで聞き、その後に聞こえる質問と四つの選択肢から、答えを一つ選んでください。", en: "Summary: listen for the main idea, then choose one of four spoken answers." },
+    { no: 4, kind: "expression", count: 4, points: 9, area: "listening", jp: "絵を見てください。矢印の人が何と言うか、三つの中から一つ選んでください。", en: "Expressions: what does the person with the arrow say?" },
+    { no: 5, kind: "response", count: 9, points: 18, area: "listening", jp: "短い文を聞いて、最も自然な返事を三つの中から一つ選んでください。", en: "Quick response: choose the best reply." },
+  ] },
+];
+
 /* Everything that differs between the levels. own: mock exams with reading and listening written just for them
    (data/<level>/reading/mock-N.json and listening/mock-N.json); the others borrow the checkpoints' sets. */
 const LEVELS = {
@@ -78,6 +106,9 @@ const LEVELS = {
   n4: { lv: "n4", LV: "N4", base: "#/n4/mock", home: "#/n4", lessons: [26, 50], checkpoints: [6, 7, 8, 9, 10], exams: 5, own: 1,
     sections: N4_SECTIONS, pass: { total: 90, lang: 38, listen: 19 }, hours: "about 2 hours",
     counts: { kreading: 7, ortho: 5, context: 8, paraphrase: 4, usage: 4, grammar: 13, order: 4, "text-grammar": 1, short: 3, mid: 1, info: 1, task: 8, point: 7, expression: 5, response: 8 } },
+  n3: { lv: "n3", LV: "N3", base: "#/n3/mock", home: "#/n3", lessons: [51, 75], checkpoints: [11, 12, 13, 14, 15], exams: 5, own: 5,
+    sections: N3_SECTIONS, pass: { total: 95, lang: 19, reading: 19, listen: 19 }, hours: "about 2 hours 30 minutes",
+    counts: { kreading: 8, ortho: 6, context: 11, paraphrase: 5, usage: 5, grammar: 13, order: 5, "text-grammar": 1, short: 4, mid: 2, long: 1, info: 1, task: 6, point: 6, summary: 3, expression: 4, response: 9 } },
 };
 const cfg = (lv) => LEVELS[lv] || LEVELS.n5;
 
@@ -89,29 +120,35 @@ const examSeed = (n, lv) => (n === "random" ? Date.now() : `jlpt-${lv}-${n}`);
 const DRILL = {
   kreading: { n: 10, min: 6 }, ortho: { n: 10, min: 6 }, context: { n: 10, min: 7 }, paraphrase: { n: 6, min: 5 }, usage: { n: 6, min: 7 },
   grammar: { n: 12, min: 12 }, order: { n: 6, min: 9 }, "text-grammar": { p: 2, min: 12 }, short: { p: 5, min: 12 }, mid: { p: 2, min: 14 }, info: { p: 4, min: 12 },
-  task: { n: 7, min: 9 }, point: { n: 6, min: 8 }, expression: { n: 5, min: 5 }, response: { n: 6, min: 5 },
+  long: { p: 1, min: 12 },
+  task: { n: 7, min: 9 }, point: { n: 6, min: 8 }, summary: { n: 4, min: 7 }, expression: { n: 5, min: 5 }, response: { n: 6, min: 5 },
 };
 export const drillKinds = (lv = "n5") => cfg(lv).sections.flatMap((s) => s.mondai.map((m) => ({ ...m, section: s, drill: DRILL[m.kind] })));
-/** Drill bests are stored per kind; N4 ones carry the level so they don't mix with N5's. */
+/** Drill bests are stored per kind. Preserve N5's original keys. */
 const drillKey = (lv, kind) => (lv === "n5" ? kind : `${lv}-${kind}`);
 
 /** counts: questions per kind (passages for reading kinds); defaults are the real exam's. */
-async function buildExam(n, counts = {}, lv = "n5", seed = null) {
+export async function buildExam(n, counts = {}, lv = "n5", seed = null) {
   const L = cfg(lv);
   const C = { ...L.counts, ...counts };
   const r = rng(seed ?? examSeed(n, lv));
+  // The five N3 exams have their own vocabulary blocks and disjoint selections
+  // of kanji and grammar. Keep the existing seeded N5 and N4 papers stable.
+  const fixedN3 = lv === "n3" && n !== "random";
+  const block = (pool, size) => pool.slice((n - 1) * size, n * size);
+  const vocabItems = (pool, size) => fixedN3 ? block(pool, size) : sample(pool, size, r);
   const prevMode = kana.getMode();
   kana.setMode("kanji"); // like the real test: kanji are used, not kana-only
   try {
     // Mocks with their own reading and listening; the others borrow a checkpoint's set.
     const [a, b] = L.lessons;
     const mocks = Array.from({ length: L.own }, (_, i) => `mock-${i + 1}`);
-    const sets = [...mocks, ...L.checkpoints.map((k) => `checkpoint-${k}`)];
+    const sets = fixedN3 ? [`mock-${n}`] : [...mocks, ...L.checkpoints.map((k) => `checkpoint-${k}`)];
     const [words, tests, ks, grammar, vq, reads, listens] = await Promise.all([
       D.vocabRange(a, b), D.testsRange(a, b), D.kanjiSet(a), D.grammarRange(a, b), lv === "n5" ? D.json("paraphrase.json") : D.json("vocab-questions.json", lv),
       Promise.all(sets.map((s) => D.reading(s, lv))), Promise.all(sets.map((s) => D.listening(s, lv)))]);
     const para = lv === "n5" ? vq : { questions: vq.paraphrase };
-    // Words-in-context questions: N5 has them in the lesson tests, N4 in vocab-questions.json.
+    // Words-in-context questions: N5 has them in the lesson tests, N4 and N3 in vocab-questions.json.
     const contextPool = lv === "n5" ? tests.filter((t) => t.type === "vocab") : vq.context.map((t) => ({ ...t, type: "vocab", grammar: [] }));
     const learned = G.learnedKanji(ks.list, b);
     // Kanji questions use this level's words: N4 exams test N4 words (their kanji may be from N5 or N4).
@@ -120,19 +157,36 @@ async function buildExam(n, counts = {}, lv = "n5", seed = null) {
     const examples = grammar.flatMap((g) => g.examples.map((e) => e.ja)).filter((s) => !/[→／]/.test(s));
     const sentenceFor = (w) => sample(examples.filter((s) => s.includes(w.kanji) && s.length <= 40), 1, r)[0] || null;
     // Prefer words that appear in an example sentence, so the word is underlined in context like the real test.
-    const withSentence = shuffle(eligible, r).map((w) => ({ w, s: sentenceFor(w) })).sort((a, b) => !!b.s - !!a.s);
-    const kr = withSentence.slice(0, C.kreading), or = withSentence.slice(C.kreading, C.kreading + C.ortho);
+    const withSentence = shuffle(eligible, fixedN3 ? rng("n3-kanji") : r).map((w) => ({ w, s: sentenceFor(w) })).sort((a, b) => !!b.s - !!a.s);
+    const wordSet = fixedN3 ? block(withSentence, C.kreading + C.ortho) : withSentence;
+    const kr = wordSet.slice(0, C.kreading), or = wordSet.slice(C.kreading, C.kreading + C.ortho);
+    const grammarItems = (kind) => {
+      const pool = tests.filter((t) => t.type === kind);
+      if (fixedN3) return block(shuffle(pool, rng(`n3-${kind}`)), C[kind]).map((t) => G.fromTest(t, r));
+      return pickTests(pool, C[kind], r);
+    };
 
     // Reading and listening: a mock with its own set uses it; otherwise mock n takes checkpoint n's set, plus a mix.
     const k = n === "random" ? Math.floor(r() * sets.length) : sets.indexOf(Number(n) <= L.own ? `mock-${n}` : `checkpoint-${L.checkpoints[Number(n) - 1]}`);
     const passagesOf = (type, i) => reads[i].passages.filter((p) => p.type === type).map((p) => ({ set: reads[i], p }));
-    const allPassages = (type) => reads.flatMap((_, i) => passagesOf(type, i));
     const pickP = (type, count) => {
+      if (lv === "n3" && n === "random") {
+        // A checkpoint has shorter mid and information sets. Draw whole passages
+        // with the right number of questions so random papers have the same length.
+        const perPassage = L.sections[1].mondai.find((m) => m.kind === type).count / L.counts[type];
+        const pool = reads.flatMap((_, i) => passagesOf(type, i));
+        return sample(pool.filter(({ p }) => p.questions.length === perPassage), count, r);
+      }
       const own = passagesOf(type, k);
-      const extra = shuffle(allPassages(type).filter((x) => !own.includes(x)), r);
+      // Shuffle the whole pool before excluding the chosen set to retain the
+      // existing random sequence for saved N5 and N4 exams.
+      const extra = shuffle(reads.flatMap((_, i) => passagesOf(type, i)), r).filter(({ set }) => set !== reads[k]);
       return [...own, ...extra].slice(0, count);
     };
     const listenPool = (type) => {
+      if (lv === "n3" && n === "random") {
+        return shuffle(listens.flatMap((set) => set.items.filter((x) => x.type === type).map((it) => ({ set, it }))), r);
+      }
       const own = listens[k].items.filter((i) => i.type === type).map((it) => ({ set: listens[k], it }));
       const extra = shuffle(listens.flatMap((s, i) => (i === k ? [] : s.items.filter((x) => x.type === type).map((it) => ({ set: s, it })))), r);
       return [...own, ...extra];
@@ -141,20 +195,21 @@ async function buildExam(n, counts = {}, lv = "n5", seed = null) {
     const q = {
       kreading: kr.map(({ w, s }) => ({ ...G.readingQ(w, eligible, r), sentence: s || w.kanji, underline: w.kanji })),
       ortho: or.map(({ w, s }) => ({ ...G.orthographyQ(w, [...learned], r), sentence: s ? s.replace(w.kanji, w.kana) : w.kana, underline: w.kana, orig: s || w.kanji, word: w })),
-      context: sample(contextPool, C.context, r).map((t) => G.fromTest(t, r)),
-      paraphrase: sample(para.questions, C.paraphrase, r).map((p) => { const ch = shuffle(p.choices, r); return { id: p.id, type: "paraphrase", section: "vocab", prompt: p.q, sentence: p.q, underline: p.u, choices: ch, answer: ch.indexOf(p.choices[p.answer]), why: p.why }; }),
-      usage: sample(lv === "n5" ? [] : vq.usage, C.usage, r).map((u) => { const ch = shuffle(u.choices, r); return { id: u.id, type: "usage", section: "vocab", prompt: u.word, sentence: u.word, choices: ch, answer: ch.indexOf(u.choices[u.answer]), why: u.why }; }),
-      grammar: pickTests(tests.filter((t) => t.type === "grammar"), C.grammar, r),
-      order: pickTests(tests.filter((t) => t.type === "order"), C.order, r),
-      "text-grammar": pickP("text-grammar", C["text-grammar"]).flatMap(({ set, p }) => p.questions.map((x) => G.fromReading(set, p, x, r))),
-      short: pickP("short", C.short).flatMap(({ set, p }) => p.questions.map((x) => G.fromReading(set, p, x, r))),
-      mid: pickP("mid", C.mid).flatMap(({ set, p }) => p.questions.map((x) => G.fromReading(set, p, x, r))),
-      info: pickP("info", C.info).flatMap(({ set, p }) => p.questions.map((x) => G.fromReading(set, p, x, r))),
+      context: vocabItems(contextPool, C.context).map((t) => G.fromTest(t, r)),
+      paraphrase: vocabItems(para.questions, C.paraphrase).map((p) => { const ch = shuffle(p.choices, r); return { id: p.id, type: "paraphrase", section: "vocab", prompt: p.q, sentence: p.q, underline: p.u, choices: ch, answer: ch.indexOf(p.choices[p.answer]), why: p.why }; }),
+      usage: vocabItems(lv === "n5" ? [] : vq.usage, C.usage).map((u) => { const ch = shuffle(u.choices, r); return { id: u.id, type: "usage", section: "vocab", prompt: u.word, sentence: u.word, choices: ch, answer: ch.indexOf(u.choices[u.answer]), why: u.why }; }),
+      grammar: grammarItems("grammar"),
+      order: grammarItems("order"),
     };
-    for (const kind of ["task", "point", "expression", "response"]) {
+    for (const { kind } of L.sections[1].mondai.slice(2)) {
+      q[kind] = pickP(kind, C[kind]).flatMap(({ set, p }) => p.questions.map((x) => G.fromReading(set, p, x, r)));
+    }
+    for (const { kind } of L.sections[2].mondai) {
       q[kind] = listenPool(kind).slice(0, C[kind]).map(({ set, it }) => G.fromListening(set, it));
     }
-    // Furigana: every stored kanji text paired with its kana version.
+    const sections = L.sections.map((s) => ({ ...s, mondai: s.mondai.map((m) => ({ ...m, qs: q[m.kind] })) }));
+    // Only the N5 booklet uses furigana. Skip dictionary building on the other levels.
+    if (lv !== "n5") return { furi: { segs: (t) => [{ t }] }, sections };
     const furi = dictionary();
     for (const [ja, k] of Object.entries(kana.kanaStrings())) furi.add(ja, k);
     for (const w of words) furi.add(w.kanji, w.kana);
@@ -169,15 +224,12 @@ async function buildExam(n, counts = {}, lv = "n5", seed = null) {
     tests.forEach(addTest);
     for (const t of contextPool) { furi.add(t.q, t.kana?.q); (t.choices || []).forEach((c, i) => furi.add(c, t.kana?.choices?.[i])); }
     for (const p of para.questions) { furi.add(p.q, p.kana?.q); p.choices.forEach((c, i) => furi.add(c, p.kana?.choices?.[i])); }
-    for (const u of lv === "n5" ? [] : vq.usage) { furi.add(u.word, u.kana?.word); u.choices.forEach((c, i) => furi.add(c, u.kana?.choices?.[i])); }
     for (const set of reads) for (const p of set.passages) { p.text.forEach((t, i) => furi.add(t, p.kana?.[i])); p.questions.forEach(addTest); }
     for (const set of listens) for (const it of set.items) {
       for (const x of [it.intro, it.situation, it.question, ...it.script]) if (x) furi.add(x.ja, x.kana);
       addTest(it);
     }
-    // N4 booklets are printed without furigana, like the real N4 test: kanji only.
-    const noFuri = { segs: (t) => [{ t }] };
-    return { furi: lv === "n5" ? furi : noFuri, sections: L.sections.map((s) => ({ ...s, mondai: s.mondai.map((m) => ({ ...m, qs: q[m.kind] })) })) };
+    return { furi, sections };
   } finally {
     kana.setMode(prevMode);
   }
@@ -200,24 +252,26 @@ function pickTests(list, n, r) {
 export function scoreExam(sections, answers, lv = "n5") {
   const PASS = cfg(lv).pass;
   const rows = [];
-  let lang = 0, listen = 0;
+  let lang = 0, reading = 0, listen = 0;
   const area = {};
   for (const s of sections) for (const m of s.mondai) {
     const each = m.qs.length ? m.points / m.qs.length : 0;
     let ok = 0;
     m.qs.forEach((q, i) => { if (answers[`${s.key}-${m.no}-${i}`] === q.answer) ok++; });
     const pts = ok * each;
-    if (s.key === "s3") listen += pts; else lang += pts;
+    if (s.key === "s3") listen += pts;
+    else if (PASS.reading && m.area === "reading") reading += pts;
+    else lang += pts;
     (area[m.area] ||= { ok: 0, total: 0 });
     area[m.area].ok += ok; area[m.area].total += m.qs.length;
     rows.push({ section: s.key, no: m.no, kind: m.kind, en: m.en, ok, total: m.qs.length, points: Math.round(pts * 10) / 10, max: m.points });
   }
-  lang = Math.round(lang); listen = Math.round(listen);
-  const total = lang + listen;
+  lang = Math.round(lang); reading = Math.round(reading); listen = Math.round(listen);
+  const total = lang + reading + listen;
   const grade = (a) => (a && a.total ? (a.ok / a.total >= 0.67 ? "A" : a.ok / a.total >= 0.34 ? "B" : "C") : "—");
   const vocab = area.vocab, gram = area.grammar;
-  return { lang, listen, total, rows, area,
-    passed: total >= PASS.total && lang >= PASS.lang && listen >= PASS.listen,
+  return { lang, ...(PASS.reading ? { reading } : {}), listen, total, rows, area,
+    passed: total >= PASS.total && lang >= PASS.lang && reading >= (PASS.reading ?? 0) && listen >= PASS.listen,
     reference: { vocab: grade(vocab), grammar: grade(gram) } };
 }
 
@@ -245,7 +299,9 @@ export function examList(_params, lv = "n5") {
     h("table", { class: "breakdown" }, h("thead", {}, h("tr", {}, h("th", {}, "Section"), h("th", {}, "Time"), h("th", {}, "Questions"))),
       h("tbody", {}, L.sections.map((s) => h("tr", {}, h("td", {}, h("span", { lang: "ja" }, s.jp), h("br"), h("span", { class: "sub" }, s.en)), h("td", {}, `${s.minutes} min`),
         h("td", {}, s.mondai.map((m) => `もんだい${m.no}: ${m.count}`).join(" · ")))))),
-    h("p", {}, `Scored on the JLPT scale: language knowledge and reading 0–120, listening 0–60, total 0–180. You pass with ${PASS.total} or more, as long as you also reach ${PASS.lang} and ${PASS.listen} in the two parts.`),
+    h("p", {}, PASS.reading
+      ? `Language knowledge (vocabulary and grammar), reading and listening are each scored out of 60. You pass with ${PASS.total} or more out of 180 and at least ${PASS.reading} in each of the three sections. Scores are practice estimates.`
+      : `Scored on the JLPT scale: language knowledge and reading 0–120, listening 0–60, total 0–180. You pass with ${PASS.total} or more, as long as you also reach ${PASS.lang} and ${PASS.listen} in the two parts.`),
     h("ol", { class: "path" },
       Array.from({ length: L.exams }, (_, i) => row(i + 1, `Mock exam ${i + 1}`, i < L.own ? "Its own questions and recordings: retake it to see your progress"
         : `Its own language questions; reading and listening from checkpoint ${L.checkpoints[i]} plus a mix. Retake it to see your progress`)),
@@ -273,7 +329,7 @@ export function drill({ kind }, lv = "n5") {
 
 export function exam({ n, drill: dr = null }, lv = "n5") {
   const L = cfg(lv), { LV, pass: PASS } = L;
-  if (!(n === "random" || (Number(n) >= 1 && Number(n) <= L.exams))) throw notFound(L.exams === 1 ? "There is one fixed mock exam, and a random one." : `There are mock exams 1 to ${L.exams}.`);
+  if (!(n === "random" || (Number.isInteger(+n) && +n >= 1 && +n <= L.exams && String(+n) === String(n)))) throw notFound(L.exams === 1 ? "There is one fixed mock exam, and a random one." : `There are mock exams 1 to ${L.exams}.`);
   const root = h("div", { class: "exam-root" });
   const key = `jlpt-${lv}-${n}`;
   const title = dr ? `Drill: ${dr.section.key === "s3" ? "聴解" : dr.section.key === "s1" ? "文字・語彙" : "文法・読解"} もんだい${dr.no}` : n === "random" ? "Random mock exam" : `Mock exam ${n}`;
@@ -304,7 +360,7 @@ export function exam({ n, drill: dr = null }, lv = "n5") {
       h("li", {}, "Once a section is handed in you can't go back to it, just like the real exam."),
       h("li", {}, "Listening is one recording for the whole section, like the test centre: it starts by itself, plays once without stopping, and pauses after each question so you can answer. The script is not shown until the exam is over."),
       h("li", {}, `No dictionaries or notes. Find a quiet place for ${L.hours}, with short breaks between sections.`),
-      h("li", {}, "Like the real test, kanji have their reading (ふりがな) printed above them, except in the questions that test how a kanji word is read.")),
+      h("li", {}, lv === "n5" ? "Like the real test, kanji have their reading (ふりがな) printed above them, except in the questions that test how a kanji word is read." : "This booklet uses kanji without furigana.")),
     voice,
     info ? h("p", {}, "Your best on this exam: ", h("strong", {}, `${info.best} / 180`), info.passed ? " 合格 ✓" : "") : null,
     h("div", { class: "row" }, btn("I'm ready — start section 1 →", () => { candidate.name = nameInput.value.trim(); begin(); }, "primary")));
@@ -431,13 +487,13 @@ export function exam({ n, drill: dr = null }, lv = "n5") {
     const qBlock = (m, q, i) => {
       const id = `${s.key}-${m.no}-${i}`;
       // Listening pictures: もんだい1–2 a numbered 2×2 panel (words only when a choice can't be drawn),
-      // もんだい3 a scene with an arrow at the speaker, もんだい4 nothing. もんだい3–4 choices are only heard.
+      // Expressions have a scene with an arrow at the speaker. The rest are audio only.
       const L = isListen ? q.listening : null;
       const panel = L && ["task", "point"].includes(m.kind) ? choicePanel(L.choices, L.question?.ja) : null;
       const pic = panel || (L && m.kind === "expression"
         ? h("figure", { class: "scene-box" }, scene(L.situation?.ja))
         : null);
-      const showChoiceText = !isListen || (!panel && !["expression", "response"].includes(m.kind));
+      const showChoiceText = !isListen || (!panel && !G.heardOnly(m.kind));
       return h("div", { class: `eq${isListen ? " listen" : ""}`, id, "data-q": id },
         q.passage && !passageOnce.has(q.passage) ? (passageOnce.add(q.passage), passage(q.passage)) : null,
         h("div", { class: "eq-head" },
@@ -463,7 +519,7 @@ export function exam({ n, drill: dr = null }, lv = "n5") {
       const steps = [], at = [];
       const push = (step, m, id = null, label = "") => { steps.push(step); at.push({ m: m.no, id, label }); };
       for (const m of s.mondai) {
-        push({ file: `mondai-${m.kind}` }, m, null, "せつめい");
+        push({ file: `${lv === "n3" ? "n3-" : ""}mondai-${m.kind}` }, m, null, "せつめい");
         push({ pause: 1500 }, m, null, "せつめい");
         m.qs.forEach((q, i) => {
           const id = `${s.key}-${m.no}-${i}`, label = `${numberOf[id]}ばん`;
@@ -587,7 +643,7 @@ export function exam({ n, drill: dr = null }, lv = "n5") {
     for (const s of sections) for (const m of s.mondai) m.qs.forEach((q, i) => { const a = answers[`${s.key}-${m.no}-${i}`]; if (a != null) store.noteAnswer(q, a === q.answer); });
     if (dr || practice) return drillDone();
     const sc = scoreExam(sections, answers, lv);
-    store.recordTest(key, { score: sc.total, passed: sc.passed, lang: sc.lang, listen: sc.listen, minutes: Math.round((Date.now() - startedAt) / 60000) });
+    store.recordTest(key, { score: sc.total, passed: sc.passed, lang: sc.lang, reading: sc.reading, listen: sc.listen, minutes: Math.round((Date.now() - startedAt) / 60000) });
     root.replaceChildren(report(sc));
     root.querySelector("h2")?.focus();
   }
@@ -606,8 +662,10 @@ export function exam({ n, drill: dr = null }, lv = "n5") {
         h("table", { class: "breakdown score-table" },
           h("thead", {}, h("tr", {}, h("th", {}, "得点区分 Section"), h("th", {}, "得点 Score"), h("th", {}, "基準点 Minimum"))),
           h("tbody", {},
-            h("tr", {}, h("td", { lang: "ja" }, "言語知識（文字・語彙・文法）・読解", h("br"), h("span", { class: "sub" }, "Language knowledge (vocabulary, grammar) · Reading")),
-              h("td", {}, h("strong", {}, `${sc.lang} / 120`)), h("td", {}, `${PASS.lang} `, sc.lang >= PASS.lang ? "✓" : "✗")),
+            h("tr", {}, h("td", { lang: "ja" }, PASS.reading ? "言語知識（文字・語彙・文法）" : "言語知識（文字・語彙・文法）・読解", h("br"), h("span", { class: "sub" }, PASS.reading ? "Language knowledge (vocabulary, grammar)" : "Language knowledge (vocabulary, grammar) · Reading")),
+              h("td", {}, h("strong", {}, `${sc.lang} / ${PASS.reading ? 60 : 120}`)), h("td", {}, `${PASS.lang} `, sc.lang >= PASS.lang ? "✓" : "✗")),
+            PASS.reading ? h("tr", {}, h("td", { lang: "ja" }, "読解", h("br"), h("span", { class: "sub" }, "Reading")),
+              h("td", {}, h("strong", {}, `${sc.reading} / 60`)), h("td", {}, `${PASS.reading} `, sc.reading >= PASS.reading ? "✓" : "✗")) : null,
             h("tr", {}, h("td", { lang: "ja" }, "聴解", h("br"), h("span", { class: "sub" }, "Listening")),
               h("td", {}, h("strong", {}, `${sc.listen} / 60`)), h("td", {}, `${PASS.listen} `, sc.listen >= PASS.listen ? "✓" : "✗")),
             h("tr", {}, h("th", {}, "総合得点 Total"), h("th", {}, `${sc.total} / 180`), h("th", {}, `合格点 ${PASS.total} `, sc.total >= PASS.total ? "✓" : "✗")))),
@@ -617,6 +675,7 @@ export function exam({ n, drill: dr = null }, lv = "n5") {
           h("div", {}, h("span", { lang: "ja" }, "文法"), h("span", { class: `grade g${sc.reference.grammar}` }, sc.reference.grammar))),
         h("p", { class: "sub" }, "A: 67% or more correct · B: 34–66% · C: under 34% (the same bands as the official notice)."),
         h("p", {}, sc.passed ? `合格 — a result like this suggests you are on track for the real JLPT ${LV}.`
+          : PASS.reading ? `Not a pass yet. You need ${PASS.total}/180 in total and at least ${PASS.reading}/60 in each of language knowledge, reading and listening.`
           : `Not a pass yet. You need ${PASS.total}/180 in total, at least ${PASS.lang} in language knowledge & reading and at least ${PASS.listen} in listening.`),
         h("p", { class: "sub disclaimer" }, "Practice estimate from this mock's points — not an official JLPT result. The real test uses scaled scores, so a real score can differ. Not affiliated with the JLPT organisers.")),
       h("h3", {}, "Score by もんだい"),
@@ -624,7 +683,7 @@ export function exam({ n, drill: dr = null }, lv = "n5") {
         h("tbody", {}, sc.rows.map((r) => h("tr", {}, h("td", {}, h("span", { lang: "ja" }, `${r.section === "s1" ? "文字・語彙" : r.section === "s2" ? "文法・読解" : "聴解"} もんだい${r.no}`), h("br"), h("span", { class: "sub" }, r.en)),
           h("td", {}, `${r.ok}/${r.total}`), h("td", {}, `${r.points} / ${r.max}`))))),
       weak.length ? [h("h3", {}, "Focus next on"), h("ul", {}, weak.map((r) => h("li", {}, `${r.en} — ${r.ok}/${r.total} correct`)))] : null,
-      hist.length > 1 ? [h("h3", {}, "Your attempts at this exam"), h("ul", {}, hist.map((x) => h("li", {}, `${new Date(x.date).toLocaleDateString()}: ${x.score}/180 (${x.lang ?? "?"} + ${x.listen ?? "?"}) ${x.passed ? "合格" : ""}`)))] : null,
+      hist.length > 1 ? [h("h3", {}, "Your attempts at this exam"), h("ul", {}, hist.map((x) => h("li", {}, `${new Date(x.date).toLocaleDateString()}: ${x.score}/180 (${x.lang ?? "?"} + ${PASS.reading ? `${x.reading ?? "?"} + ` : ""}${x.listen ?? "?"}) ${x.passed ? "合格" : ""}`)))] : null,
       h("h3", {}, "Answers and explanations"),
       reviewList(),
       h("div", { class: "row no-print" },
@@ -714,6 +773,6 @@ function listenLines(it) {
   if (it.situation) lines.push({ speaker: "N", text: it.situation.ja });
   it.script.forEach((l) => lines.push({ speaker: l.speaker, text: l.ja }));
   if (it.question) lines.push({ speaker: "N", text: it.question.ja });
-  if (it.type === "expression" || it.type === "response") it.choices.forEach((c, n) => lines.push({ speaker: "N", text: `${n + 1}。${c}` }));
+  if (G.heardOnly(it.type)) it.choices.forEach((c, n) => lines.push({ speaker: "N", text: `${n + 1}。${c}` }));
   return lines;
 }

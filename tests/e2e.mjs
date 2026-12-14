@@ -66,7 +66,7 @@ await t("home: level picker, then the N5 path: 25 lessons, 5 checkpoints, mock",
   const p = await newPage();
   await go(p, "#/");
   assert.equal(await p.locator(".level-card").count(), 6, "kana, N5, N4 and N3–N1");
-  assert.equal(await p.locator(".level-card.soon").count(), 3);
+  assert.equal(await p.locator(".level-card.soon").count(), 2);
   await p.click(".level-card.n5");
   await p.locator(".path").waitFor();
   assert.equal(await p.locator(".path .node").count(), 31);
@@ -88,7 +88,7 @@ await t("accessibility: no serious or critical axe problems on the main pages, l
   for (const theme of ["light", "dark"]) {
     await p.goto(BASE + "#/");
     await p.evaluate((t) => localStorage.setItem("n5-progress", JSON.stringify({ v: 1, settings: { theme: t } })), theme);
-    for (const hash of ["#/", "#/n5", "#/n4", "#/kana", "#/lesson/1", "#/lesson/1/vocab/1", "#/reviews", "#/mock", "#/mock/1", "#/progress", "#/settings", "#/search"]) {
+    for (const hash of ["#/", "#/n5", "#/n4", "#/n3", "#/kana", "#/lesson/1", "#/lesson/1/vocab/1", "#/reviews", "#/mock", "#/mock/1", "#/progress", "#/settings", "#/search"]) {
       await p.goto(BASE + hash); await p.reload();
       await p.locator("main h1").first().waitFor();
       await p.evaluate(axeSrc); // evaluated through DevTools, so the page's CSP isn't involved
@@ -1082,7 +1082,7 @@ await t("placement test: stages of 5 lessons, stops at the first stage not passe
   await p.click("a.placement-cta");
   await p.locator("main h1:has-text('Placement test')").waitFor();
   await p.click("button:has-text('Start the test')");
-  assert.match(await p.locator(".quiz-title").innerText(), /stage 1 of 10 \(lessons 1–5\)/);
+  assert.match(await p.locator(".quiz-title").innerText(), /stage 1 of 15 \(lessons 1–5\)/);
   assert.equal(await p.locator(".q-card .choice:has-text(\"I don't know\")").count(), 1, "an I-don't-know choice");
   await answerStage(p, 5);
   await p.locator(".placement-step h2:has-text('Stage 1: 5 of 5')").waitFor();
@@ -1167,7 +1167,7 @@ await t("admin: only the admin sees the dashboard; totals, charts with table vie
   const kpis = await p.locator(".kpis").innerText();
   assert.match(kpis, /Accounts\s*1/);
   assert.match(kpis, /Active today\s*3/);
-  assert.equal(await p.locator(".lessons-cols .col").count(), 50);
+  assert.equal(await p.locator(".lessons-cols .col").count(), 75);
   assert.equal(await p.locator(".lessons-cols .col").first().getAttribute("aria-label"), "Lesson 1: 3 started, 3 passed");
   await p.locator(".lessons-cols .col").nth(1).hover();
   await p.locator(".viz-tip.on:has-text('Lesson 2')").waitFor();
@@ -1943,6 +1943,36 @@ await t("N4: the line, a lesson, its words and grammar", async () => {
   await go(p, "#/search?q=graduate");
   await p.locator("main :text('lesson 31')").first().waitFor();
   assert.equal(await p.locator(".site-nav a[data-mock]").first().getAttribute("href"), "#/n4/mock", "the Mock tab follows the level being studied");
+  await p.context().close();
+});
+
+await t("N3: all 25 lessons, grammar, writing, review and mock navigation", async () => {
+  const p = await newPage();
+  await go(p, "#/");
+  await p.click(".level-card.n3");
+  await p.locator("main h1:has-text('JLPT N3')").waitFor();
+  assert.equal(await p.locator(".path .node:not(.test)").count(), 25);
+  for (let n = 51; n <= 75; n++) {
+    await go(p, `#/lesson/${n}`);
+    await p.locator(`main a[href='#/lesson/${n}/grammar/n3-l${n}-g6']`).first().waitFor();
+  }
+  await go(p, "#/lesson/51/vocab/1");
+  await p.locator(".cards .word").nth(7).waitFor();
+  await p.click("text=Take the quiz");
+  await answerAll(p);
+  await go(p, "#/lesson/51/grammar/n3-l51-g1");
+  await p.locator(".examples li").nth(2).waitFor();
+  await p.click("text=Check yourself");
+  await answerAll(p);
+  assert.equal(await p.locator(".site-nav a[data-mock]").first().getAttribute("href"), "#/n3/mock");
+  const st = await p.evaluate(() => JSON.parse(localStorage.getItem("n5-progress")));
+  assert.ok(st.lessons[51].done["g:n3-l51-g1"]);
+  assert.ok(Object.keys(st.srs).some((k) => k.startsWith("v:n3-l51-")));
+  await go(p, "#/lesson/75/write");
+  await p.locator(".write-char").waitFor();
+  await go(p, "#/lesson/75/kanji-test");
+  await p.click("text=Start the kanji test");
+  await p.locator(".q-card").waitFor();
   await p.context().close();
 });
 

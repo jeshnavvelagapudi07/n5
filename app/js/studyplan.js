@@ -19,8 +19,8 @@ export function current() {
   return p && p.key === goalKey() ? p : null;
 }
 
-/** Lessons the goal's level needs (N4 builds on N5, so it covers lessons 1–50). */
-export const lastLesson = (level) => D.LEVELS[level === "n4" ? "n4" : "n5"].last;
+/** Each goal includes all earlier levels. */
+export const lastLesson = (level) => D.LEVELS[level]?.last ?? D.LEVELS.n5.last;
 
 /** Lessons still to do for the goal, in course order. */
 export function lessonsLeft(level) {
@@ -98,8 +98,8 @@ const SCHEMA = {
   required: ["prediction", "summary", "weeks", "mocks", "tips"],
 };
 
-const SYSTEM = `You plan study for a learner of Japanese using a website course that follows the Minna no Nihongo lesson order
-(lessons 1–25 cover JLPT N5, lessons 26–50 cover N4). Each lesson has words, grammar, kanji, a lesson test and a kanji test,
+const SYSTEM = `You plan study for a learner of Japanese. Lessons 1–25 cover JLPT N5 and 26–50 cover N4 in Minna no Nihongo order.
+Lessons 51–75 cover N3 in thematic units. Each lesson has words, grammar, kanji, a lesson test and a kanji test,
 and takes about 1–2 hours. There is a checkpoint test after every 5 lessons, and mock exams in the real JLPT format.
 First predict, from the learner's own pace on the site so far, whether they will finish the lessons and be ready by the exam,
 and when they would finish if they keep going like this. Then make a week-by-week plan from the data you get.
@@ -115,7 +115,8 @@ Plain English, no Japanese script, no markdown.`;
 async function facts(level, date, left, p) {
   const s = store.get();
   const pace = currentPace(level, left.length);
-  const all = await (level === "n4" ? D.allLessons() : D.lessons("n5"));
+  const needed = new Set(left.map(D.levelOf));
+  const all = (await Promise.all([...needed].map(D.lessons))).flat();
   const theme = Object.fromEntries(all.map((l) => [l.id, l.theme]));
   const scores = Object.entries(s.lessons).filter(([, l]) => l.scores?.test != null)
     .map(([n, l]) => `lesson ${n}: test ${l.scores.test}%, kanji ${l.scores.ktest ?? "–"}%`).slice(-12);

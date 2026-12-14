@@ -1,12 +1,13 @@
 // Loads the JSON data once and caches it in memory.
-// Lessons 1–25 are N5 (data/n5/), lessons 26–50 are N4 (data/n4/): per-lesson loaders pick the folder from the lesson number.
+// Lesson numbers and progress IDs remain unique across course levels.
 const DATA = new URL("../../data/", import.meta.url);
 const cache = new Map();
 const pad = (n) => String(n).padStart(2, "0");
 
-export const LEVELS = { n5: { first: 1, last: 25 }, n4: { first: 26, last: 50 } };
-/** "n5" or "n4" for a lesson number. */
-export const levelOf = (n) => (Number(n) > 25 ? "n4" : "n5");
+export const LEVELS = { n5: { first: 1, last: 25 }, n4: { first: 26, last: 50 }, n3: { first: 51, last: 75 } };
+export const LAST_LESSON = LEVELS.n3.last;
+const levels = Object.keys(LEVELS);
+export const levelOf = (n) => levels.find((lv) => Number(n) <= LEVELS[lv].last) || "n3";
 
 export function json(path, level = "n5") {
   const key = `${level}/${path}`;
@@ -23,17 +24,23 @@ export function json(path, level = "n5") {
 
 /** A level's lessons (N5 by default). */
 export const lessons = (level = "n5") => json("lessons.json", level);
-export const allLessons = () => Promise.all([lessons("n5"), lessons("n4")]).then(([a, b]) => [...a, ...b]);
+export const allLessons = () => Promise.all(levels.map(lessons)).then((lists) => lists.flat());
 export const lesson = (n) => lessons(levelOf(n)).then((ls) => ls.find((l) => l.id === Number(n)));
 /** N5 kanji (what N5 tests and mocks use). */
 export const kanji = () => json("kanji.json");
-/** N5 and N4 kanji together (each knows its lesson). */
-export const kanjiAll = () => Promise.all([json("kanji.json"), json("kanji.json", "n4")]).then(([a, b]) => [...a, ...b]);
-/** The kanji a lesson's pages need: N5 lessons see the N5 set, N4 lessons both. */
-export const kanjiFor = (n) => (levelOf(n) === "n4" ? kanjiAll() : kanji());
-export const kanaTable = () => json("kana.json");
+/** Keep later levels out of earlier lessons and their distractor pools. */
+export const kanjiFor = (n) => Promise.all(levels
+  .filter((lv) => LEVELS[lv].first <= LEVELS[levelOf(n)].last)
+  .map((lv) => json("kanji.json", lv))).then((lists) => lists.flat());
+export const kanjiAll = () => kanjiFor(LAST_LESSON);
+export const kanaTable = async () => {
+  const base = await json("kana.json");
+  // Keep the beginner readings intact even if the optional intermediate table is offline.
+  const extra = await json("kana.json", "n3").catch(() => ({}));
+  return { strings: { ...extra.strings, ...base.strings }, tests: { ...extra.tests, ...base.tests } };
+};
 export const vocab = (n) => json(`vocab/lesson-${pad(n)}.json`, levelOf(n)).then((d) => d.words.map((w) => ({ ...w, lesson: n })));
-// N4 lessons get their grammar explanations, tests and sentence questions stage by stage;
+// N4 and N3 lessons get their grammar explanations, tests and sentence questions stage by stage;
 // lessons.json says which files exist so nothing missing is fetched.
 const has = async (n, kind) => levelOf(n) === "n5" || !!(await lesson(n))?.files?.includes(kind);
 export const grammar = async (n) => ((await has(n, "grammar")) ? json(`grammar/lesson-${pad(n)}.json`, levelOf(n)).then((d) => d.points) : []);

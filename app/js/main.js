@@ -14,7 +14,7 @@ import * as audio from "./audio.js";
 import * as fx from "./fx.js";
 import * as adminmode from "./adminmode.js";
 import "./install.js"; // catches the browser's install prompt early
-import { home, homeN4, levels } from "./views/home.js";
+import { home, homeN4, homeN3, levels } from "./views/home.js";
 import { reviews } from "./views/reviews.js";
 import { settings } from "./views/settings.js";
 
@@ -44,6 +44,7 @@ store.onChange((s) => kana.setMode(s.settings.script));
 route("/", levels);
 route("/n5", home);
 route("/n4", homeN4);
+route("/n3", homeN3);
 route("/kana", KV.kanaHome);
 route("/kana/read", KV.readingList);
 route("/kana/read/:id", KV.readingSession);
@@ -68,9 +69,11 @@ route("/checkpoint/:k", checkpoint);
 route("/mock", J.examList);
 route("/mock/drill/:kind", J.drill);
 route("/mock/:n", J.exam);
-route("/n4/mock", (p) => J.examList(p, "n4"));
-route("/n4/mock/drill/:kind", (p) => J.drill(p, "n4"));
-route("/n4/mock/:n", (p) => J.exam(p, "n4"));
+for (const lv of ["n4", "n3"]) {
+  route(`/${lv}/mock`, (p) => J.examList(p, lv));
+  route(`/${lv}/mock/drill/:kind`, (p) => J.drill(p, lv));
+  route(`/${lv}/mock/:n`, (p) => J.exam(p, lv));
+}
 route("/progress", progress);
 route("/admin", AD.admin);
 route("/admin/content", CE.contentHome);
@@ -95,7 +98,7 @@ route("/verify", A.verify);
 
 const PUBLIC = new Set(["/login", "/signup", "/reset", "/action"]);
 /** Skeleton shape while a page loads. */
-const SKELETON = [[/^\/$/, "dash"], [/^\/(n5|n4|kana\/[hk]|mock|kana\/read)$/, "path"], [/\/(vocab|kanji)\b|^\/kana\/[hk]\/\d+$/, "cards"], [/\/(test|practice|final)$/, "quiz"]];
+const SKELETON = [[/^\/$/, "dash"], [/^\/(n5|n4|n3|kana\/[hk]|mock|kana\/read)$/, "path"], [/\/(vocab|kanji)\b|^\/kana\/[hk]\/\d+$/, "cards"], [/\/(test|practice|final)$/, "quiz"]];
 
 const main = document.getElementById("main");
 const badge = document.getElementById("due-badge");
@@ -156,11 +159,16 @@ async function render(handler, params, path) {
   tts.stop();
   const section = path === "/" ? "/" : `/${path.split("/")[1]}`;
   // Courses are opened from Home, so their pages light up Home in the nav.
-  // The Mock tab opens the mock exams of the level being studied: N4 once an N4 lesson is started.
-  const n4 = Array.from({ length: 25 }, (_, i) => 26 + i).some((n) => store.lessonStatus(n) !== "new");
-  document.querySelectorAll('.site-nav a[data-mock]').forEach((a) => a.setAttribute("href", n4 ? "#/n4/mock" : "#/mock"));
-  const navFor = path.startsWith("/admin/content") ? "/admin/content" : path.startsWith("/n4/mock") ? "/n4/mock" : ["/lesson", "/checkpoint", "/n5", "/n4", "/kana"].includes(section) ? "/" : section;
-  document.querySelectorAll(".site-nav a").forEach((a) => a.toggleAttribute("aria-current", a.getAttribute("href") === `#${navFor}` || (a.hasAttribute("data-mock") && /^\/(n4\/)?mock/.test(path))));
+  // Follow the highest line started, including lessons credited at placement.
+  const started = ({ first, last }) => {
+    for (let n = first; n <= last; n++) if (store.lessonStatus(n) !== "new") return true;
+    return false;
+  };
+  const mock = started(D.LEVELS.n3) ? "#/n3/mock" : started(D.LEVELS.n4) ? "#/n4/mock" : "#/mock";
+  document.querySelectorAll('.site-nav a[data-mock]').forEach((a) => a.setAttribute("href", mock));
+  const isMock = /^\/(n[34]\/)?mock(?:\/|$)/.test(path);
+  const navFor = path.startsWith("/admin/content") ? "/admin/content" : ["/lesson", "/checkpoint", "/n5", "/n4", "/n3", "/kana"].includes(section) ? "/" : section;
+  document.querySelectorAll(".site-nav a").forEach((a) => a.toggleAttribute("aria-current", isMock ? a.hasAttribute("data-mock") : a.getAttribute("href") === `#${navFor}`));
   if (!handler) {
     show(page({ title: "Page not found", eyebrow: "404" }, empty({ title: "This station doesn't exist", text: "The page you were looking for isn't on the line.", action: btnLink("#/", "Go home", "primary") })));
     return;

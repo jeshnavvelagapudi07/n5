@@ -1,0 +1,5832 @@
+{
+ "strings": {
+  "～始める": "～はじめる",
+  "～終わる": "～おわる",
+  "Use 開けたまま when someone has opened something and left it open.": "Use あけたまま when someone has opened something and left it open.",
+  "V-stem + 始める": "V-stem + はじめる",
+  "Change 始める to show tense.": "Change はじめる to show tense.",
+  "V-stem + 終わる": "V-stem + おわる",
+  "～切る": "～きる",
+  "～代わりに": "～かわりに",
+  "V-stem + 切る": "V-stem + きる",
+  "The negative potential 切れない means there is too much to finish.": "The negative potential きれない means there is too much to finish.",
+  "N + の / V-dict + 代わりに": "N + の / V-dict + かわりに",
+  "～に比べて": "～にくらべて",
+  "～に対して": "～にたいして",
+  "N + に比べて": "N + にくらべて",
+  "Use と比べて for the same comparison.": "Use とくらべて for the same comparison.",
+  "Finish with a negative expression such as 高くない.": "Finish with a negative expression such as たかくない.",
+  "N + に対して": "N + にたいして",
+  "Use に対する before a noun.": "Use にたいする before a noun.",
+  "～気味": "～きみ",
+  "V-stem / N + 気味": "V-stem / N + きみ",
+  "ようとした時 often introduces an interruption.": "ようとしたとき often introduces an interruption.",
+  "～と同時に": "～とどうじに",
+  "～最中に": "～さいちゅうに",
+  "V-dict / N + と同時に": "V-dict / N + とどうじに",
+  "V-ている / N + の + 最中に": "V-ている / N + の + さいちゅうに",
+  "Read 最中 here as さいちゅう.": "Read さいちゅう here as さいちゅう.",
+  "～向け": "～むけ",
+  "～向き": "～むき",
+  "～によって違う": "～によってちがう",
+  "～を通して": "～をとおして",
+  "N + 向け": "N + むけ",
+  "Use 向けの before a noun and 向けに before an action.": "Use むけの before a noun and むけに before an action.",
+  "N + 向き": "N + むき",
+  "向き describes a good fit. 向け focuses on the intended audience.": "むき describes a good fit. むけ focuses on the intended audience.",
+  "N + によって + 違う / 変わる": "N + によって + ちがう / かわる",
+  "time span + を通して": "time span + をとおして",
+  "一年を通して means all year round.": "いちねんをとおして means all year round.",
+  "～一方だ": "～いっぽうだ",
+  "～を中心に": "～をちゅうしんに",
+  "V-dict + 一方だ": "V-dict + いっぽうだ",
+  "Use a verb of change such as 増える.": "Use a verb of change such as ふえる.",
+  "N + を中心に": "N + をちゅうしんに",
+  "Use を中心とした to modify a noun.": "Use をちゅうしんとした to modify a noun.",
+  "今度こそ expresses determination after a previous disappointment.": "こんどこそ expresses determination after a previous disappointment.",
+  "～に関して": "～にかんして",
+  "N + に関して": "N + にかんして",
+  "Use に関する to describe a document or question.": "Use にかんする to describe a document or question.",
+  "Common with judgements such as 大切だ and 必要だ.": "Common with judgements such as たいせつだ and ひつようだ.",
+  "～出す": "～だす",
+  "～続ける": "～つづける",
+  "～直す": "～なおす",
+  "～込む": "～ごむ",
+  "～て初めて": "～てはじめて",
+  "V-stem + 出す": "V-stem + だす",
+  "Compare the more neutral 始める.": "Compare the more neutral はじめる.",
+  "V-stem + 続ける": "V-stem + つづける",
+  "For a continuing event on its own, use 続く.": "For a continuing event on its own, use つづく.",
+  "V-stem + 直す": "V-stem + なおす",
+  "V-stem + 込む": "V-stem + ごむ",
+  "In verbs of thought or concentration, 込む suggests getting deeply involved in an action.": "In verbs of thought or concentration, ごむ suggests getting deeply involved in an action.",
+  "With movement verbs, 込む often means moving inside.": "With movement verbs, ごむ often means moving inside.",
+  "V-て + 初めて": "V-て + はじめて",
+  "The result often uses 分かる or 気づく.": "The result often uses わかる or きづく.",
+  "～以外": "～いがい",
+  "する becomes させられる and 来る becomes 来させられる. 書かせられる often shortens to 書かされる.": "する becomes させられる and くる becomes きさせられる. かかせられる often shortens to かかされる.",
+  "N + 以外": "N + いがい",
+  "以外は marks an exception. 以外にも introduces additions.": "いがいは marks an exception. いがいにも introduces additions.",
+  "～上で": "～うえで",
+  "～限り": "～かぎり",
+  "～次第": "～しだい",
+  "V-た / action N + の + 上で": "V-た / action N + の + うえで",
+  "The form V-dict + 上で instead describes what matters when doing something.": "The form V-dict + うえで instead describes what matters when doing something.",
+  "V-dict / V-ている / V-ない + 限り": "V-dict / V-ている / V-ない + かぎり",
+  "V-stem + 次第": "V-stem + しだい",
+  "Read 次第 as しだい. It is common in work messages.": "Read しだい as しだい. It is common in work messages.",
+  "お～願えますか": "お～ねがえますか",
+  "Choose お or ご according to the expression, as in お届け and ご案内.": "Choose お or ご according to the expression, as in おとどけ and ごあんない.",
+  "お + V-stem / ご + action N + 願えますか": "お + V-stem / ご + action N + ねがえますか",
+  "願えますでしょうか is quite formal. 願えますか is usually sufficient.": "ねがえますでしょうか is quite formal. ねがえますか is usually sufficient.",
+  "With いつも or 全部 the denial is often partial. The casual form is わけじゃない.": "With いつも or ぜんぶ the denial is often partial. The casual form is わけじゃない.",
+  "A time phrase like この数年 or a word like だんだん makes the direction of change clear.": "A time phrase like このすうねん or a word like だんだん makes the direction of change clear.",
+  "Use がっている for a feeling you can see now. A thing someone wants usually takes を with 欲しがる.": "Use がっている for a feeling you can see now. A thing someone wants usually takes を with ほしがる.",
+  "Common openings include 驚いたことに, うれしいことに and 残念なことに.": "Common openings include おどろいたことに, うれしいことに and ざんねんなことに.",
+  "This use often comes with 必ず or きっと. In another context the same form can mean to demonstrate a skill.": "This use often comes with かならず or きっと. In another context the same form can mean to demonstrate a skill.",
+  "～によって（手段）": "～によって（しゅだん）",
+  "～という名の": "～というなの",
+  "～に違いない": "～にちがいない",
+  "知らないふり means pretending not to know. 寝たふり means pretending to be asleep.": "しらないふり means pretending not to know. ねたふり means pretending to be asleep.",
+  "Name + という名の + N": "Name + というなの + N",
+  "Plain V / i-adj / N or na-adj stem + に違いない": "Plain V / i-adj / N or na-adj stem + にちがいない",
+  "For nouns attach に違いない directly. The polite ending is に違いありません.": "For nouns attach にちがいない directly. The polite ending is にちがいありません.",
+  "～とは限らない": "～とはかぎらない",
+  "～ないで済む": "～ないですむ",
+  "Plain clause + とは限らない": "Plain clause + とはかぎらない",
+  "With 必ずしも the meaning is especially clear. A noun or na-adjective can take だ before とは.": "With かならずしも the meaning is especially clear. A noun or na-adjective can take だ before とは.",
+  "V-ない + で済む": "V-ない + ですむ",
+  "The slightly more formal equivalent is ずに済む. For する that becomes せずに済む.": "The slightly more formal equivalent is ずにすむ. For する that becomes せずにすむ.",
+  "五分ごとに means every five minutes. You count the time between events.": "ごふんごとに means every five minutes. You count the time between events.",
+  "～から見ると": "～からみると",
+  "With a noun, だ may be omitted in expressions such as 休みとのことです.": "With a noun, だ may be omitted in expressions such as やすみとのことです.",
+  "N + から見ると / から見れば": "N + からみると / からみれば",
+  "～反面": "～はんめん",
+  "～に応じて": "～におうじて",
+  "～一方で": "～いっぽうで",
+  "Choose verbs of change, such as 減る and 広がる. An ordinary action happening right now usually takes ている.": "Choose verbs of change, such as へる and ひろがる. An ordinary action happening right now usually takes ている.",
+  "Plain V / i-adj + 反面, na-adj + な + 反面": "Plain V / i-adj + はんめん, na-adj + な + はんめん",
+  "Both sides should refer to the same thing. Use 一方で when comparing different groups.": "Both sides should refer to the same thing. Use いっぽうで when comparing different groups.",
+  "N + に応じて": "N + におうじて",
+  "Use に応じた before a noun, as in 季節に応じた服.": "Use におうじた before a noun, as in きせつにおうじたふく.",
+  "With two changes the first sets the background for the second. With a person the meaning is close to と一緒に.": "With two changes the first sets the background for the second. With a person the meaning is close to といっしょに.",
+  "Plain V / i-adj + 一方で, na-adj + な + 一方で": "Plain V / i-adj + いっぽうで, na-adj + な + いっぽうで",
+  "Compare 一方だ for a change that continues in just one direction.": "Compare いっぽうだ for a change that continues in just one direction.",
+  "～に限らず": "～にかぎらず",
+  "～に代わって": "～にかわって",
+  "～を占める": "～をしめる",
+  "N + に限らず": "N + にかぎらず",
+  "The second part often contains も or a word for a wider group, such as 誰でも.": "The second part often contains も or a word for a wider group, such as だれでも.",
+  "N + に代わって": "N + にかわって",
+  "Use に代わる directly before the noun that names the replacement.": "Use にかわる directly before the noun that names the replacement.",
+  "Part + が + whole + の + proportion + を占める": "Part + が + whole + の + proportion + をしめる",
+  "～ようかと思う": "～ようかとおもう",
+  "～ように願う": "～ようにねがう",
+  "V-volitional + かと思う": "V-volitional + かとおもう",
+  "For a plan you've been considering for some time, use かと思っている.": "For a plan you've been considering for some time, use かとおもっている.",
+  "V-dict / V-ない + ように願う": "V-dict / V-ない + ようにねがう",
+  "ようにと願う adds a quotative と before 願う. A potential verb is useful when wishing someone success.": "ようにとねがう adds a quotative と before ねがう. A potential verb is useful when wishing someone success.",
+  "朝の台所": "あさのだいどころ",
+  "冷蔵庫のメモ": "れいぞうこのメモ",
+  "修理のお願い": "しゅうりのおねがい",
+  "小さな店": "ちいさなみせ",
+  "健康相談": "けんこうそうだん",
+  "川の道": "かわのみち",
+  "乗り場": "のりば",
+  "雨の祭り": "あめのまつり",
+  "旅の記録": "たびのきろく",
+  "町の散歩会": "まちのさんぽかい",
+  "発表の準備": "はっぴょうのじゅんび",
+  "面接": "めんせつ",
+  "自習室": "じしゅうしつ",
+  "会議を変える": "かいぎをかえる",
+  "研修申し込み": "けんしゅうもうしこみ",
+  "友達の舞台": "ともだちのぶたい",
+  "兄の手紙": "あにのてがみ",
+  "美術部": "びじゅつぶ",
+  "古い写真": "ふるいしゃしん",
+  "市民劇場": "しみんげきじょう",
+  "電気の使い方": "でんきのつかいかた",
+  "更新のお知らせ": "こうしんのおしらせ",
+  "駅前の店": "えきまえのみせ",
+  "未来の仕事": "みらいのしごと",
+  "資源回収": "しげんかいしゅう",
+  "朝の駅で": "あさのえきで",
+  "白い箱": "しろいばこ",
+  "映画の後で": "えいがのあとで",
+  "試作品の写真": "しさくひんのしゃしん",
+  "花屋の時計": "はなやのとけい",
+  "二度目の説明": "にどめのせつめい",
+  "椅子の向き": "いすのむき",
+  "名前のない写真": "なまえのないしゃしん",
+  "自転車の貸し出し": "じてんしゃのかしだし",
+  "辞書を閉じる時間": "じしょをとじるじかん",
+  "会議室の予約": "かいぎしつのよやく",
+  "折り畳み傘": "おりたたみかさ",
+  "旅館からの返事": "りょかんからのへんじ",
+  "一行の日記": "いっこうのにっき",
+  "工場の窓": "こうじょうのまど",
+  "三分間の発表": "さんふんかんのはっぴょう",
+  "受け取る練習": "うけとるれんしゅう",
+  "森の観察会": "もりのかんさつかい",
+  "冷蔵庫の一段": "れいぞうこのいちだん",
+  "声の手紙": "こえのてがみ",
+  "部活の連絡": "ぶかつのれんらく",
+  "古い切符": "ふるいきっぷ",
+  "配達のお知らせ": "はいたつのおしらせ",
+  "落ち葉の行き先": "おちばのいきさき",
+  "もう一つの出口": "もうひとつのでぐち",
+  "できるまでの記録": "できるまでのきろく",
+  "荷物を送る方へ": "にもつをおくるほうへ",
+  "修理の日": "しゅうりのひ",
+  "受け取り": "うけとり",
+  "会費": "かいひ",
+  "朝の連絡": "あさのれんらく",
+  "手作り市": "てづくりし",
+  "小さな注文": "ちいさなちゅうもん",
+  "庭の教室": "にわのきょうしつ",
+  "地図にない道": "ちずにないみち",
+  "貸し会議室": "かしかいぎしつ",
+  "古い服": "ふるいふく",
+  "お弁当の注文": "おべんとうのちゅうもん",
+  "忘れ物": "わすれもの",
+  "工場見学": "こうじょうけんがく",
+  "読書会": "どくしょかい",
+  "配達の時間": "はいたつのじかん",
+  "雨の音": "あめのおと",
+  "一人分の席": "ひとりぶんのせき",
+  "自転車貸し出し": "じてんしゃかしだし"
+ },
+ "tests": {
+  "n3-l51-q1": {
+   "q": "じぶんでかんがえて、まいあさはしる（　）。",
+   "choices": [
+    "ことでした",
+    "ことをした",
+    "ことがした",
+    "ことにした"
+   ],
+   "why": "ことにした → じぶんでかんがえて、まいあさはしることにした。 Use this for a choice you make yourself. The past form announces what you have decided."
+  },
+  "n3-l51-q2": {
+   "q": "かいしゃのけっていで、しゅっきんじかんがかわる（　）。",
+   "choices": [
+    "ことになった",
+    "ことになれた",
+    "ことをなった",
+    "ことのなった"
+   ],
+   "why": "ことになった → かいしゃのけっていで、しゅっきんじかんがかわることになった。 Announce an arrangement without naming the person who made the decision."
+  },
+  "n3-l51-q3": {
+   "q": "さめない（　）おちゃをどうぞ。",
+   "choices": [
+    "たびに",
+    "うちに",
+    "あとで",
+    "ところを"
+   ],
+   "why": "うちに → さめないうちにおちゃをどうぞ。 Act while a situation lasts because the opportunity might disappear."
+  },
+  "n3-l51-q4": {
+   "q": "あさのたいそう（　）このきょくをかける。",
+   "choices": [
+    "のたびに",
+    "なたびに",
+    "をたびに",
+    "とたびに"
+   ],
+   "why": "のたびに → あさのたいそうのたびにこのきょくをかける。 One event repeatedly triggers the same action or feeling."
+  },
+  "n3-l51-q5": {
+   "q": "かいものの（　）くすりもうけとった。",
+   "choices": [
+    "ばかりを",
+    "ついでに",
+    "つもりが",
+    "うえを"
+   ],
+   "why": "ついでに → かいもののついでにくすりもうけとった。 Do a small additional task while taking care of the main one."
+  },
+  "n3-l51-q6": {
+   "q": "いそがしいとちょうしょくを（　）がちだ。",
+   "choices": [
+    "ぬく",
+    "ぬき",
+    "ぬいて",
+    "ぬいた"
+   ],
+   "why": "ぬき → いそがしいとちょうしょくをぬきがちだ。 Describe a recurring tendency you usually consider a problem."
+  },
+  "n3-l51-q7": {
+   "q": "きょうから ＿＿ ★ ＿＿ ＿＿。",
+   "pieces": [
+    "しました",
+    "ことに",
+    "ぬかない",
+    "あさごはんを"
+   ],
+   "why": "きょうからあさごはんをぬかないことにしました。 V-dict / V-ない + ことにする."
+  },
+  "n3-l51-q8": {
+   "q": "らいしゅうから ＿＿ ★ ＿＿ ＿＿。",
+   "pieces": [
+    "みせをあける",
+    "なった",
+    "まいあさ",
+    "ことに"
+   ],
+   "why": "らいしゅうからまいあさてんをあけることになった。 V-dict / V-ない + ことになる."
+  },
+  "n3-l51-q9": {
+   "q": "あさの ＿＿ ★ ＿＿ ＿＿。",
+   "pieces": [
+    "みちが",
+    "さんぽする",
+    "しずかな",
+    "うちに"
+   ],
+   "why": "あさのみちがしずかなうちにさんぽする。 V-ない / V-ている / i-adj / na-adj + な / N + の + うちに."
+  },
+  "n3-l51-q10": {
+   "q": "ちちを ＿＿ ＿＿ ★ ＿＿。",
+   "pieces": [
+    "ついでに",
+    "かう",
+    "ぎゅうにゅうを",
+    "むかえにいく"
+   ],
+   "why": "ちちをむかえにいくついでにぎゅうにゅうをかう。 V-dict / V-た / N + の + ついでに."
+  },
+  "n3-l52-q1": {
+   "q": "ふるいじゅうしょをかえない（　）いちねんがすぎた。",
+   "choices": [
+    "まま",
+    "ばかりに",
+    "たび",
+    "ながら"
+   ],
+   "why": "まま → ふるいじゅうしょをかえないままいちねんがすぎた。 The first state continues while something else happens."
+  },
+  "n3-l52-q2": {
+   "q": "げんかんのとを（　）っぱなしにした。",
+   "choices": [
+    "あける",
+    "あけた",
+    "ひらく",
+    "あけ"
+   ],
+   "why": "あけ → げんかんのとをあけっぱなしにした。 An action keeps going or someone fails to put things back. The speaker often disapproves."
+  },
+  "n3-l52-q3": {
+   "q": "にわであそんだいぬのあしがどろ（　）だ。",
+   "choices": [
+    "じょうず",
+    "かけ",
+    "たび",
+    "だらけ"
+   ],
+   "why": "だらけ → にわであそんだいぬのあしがどろだらけだ。 Describe many unwanted things spread over a surface or throughout something."
+  },
+  "n3-l52-q4": {
+   "q": "だいどころに（　）かけのおちゃがある。",
+   "choices": [
+    "のんで",
+    "のむ",
+    "のんだ",
+    "のみ"
+   ],
+   "why": "のみ → だいどころにのみかけのおちゃがある。 Point to something started but left unfinished."
+  },
+  "n3-l52-q5": {
+   "q": "いもうとはあたらしいいえを（　）はじめた。",
+   "choices": [
+    "さがす",
+    "さがし",
+    "さがした",
+    "さがして"
+   ],
+   "why": "さがし → いもうとはあたらしいいえをさがしはじめた。 Mark the beginning of a process that continues for a while."
+  },
+  "n3-l52-q6": {
+   "q": "ぜんぶのにもつを（　）おわった。",
+   "choices": [
+    "はこび",
+    "はこんだ",
+    "はこぶ",
+    "はこんで"
+   ],
+   "why": "はこび → ぜんぶのにもつをはこびおわった。 Say that a particular task has reached its end."
+  },
+  "n3-l52-q7": {
+   "q": "ひっこしても ＿＿ ＿＿ ★ ＿＿。",
+   "pieces": [
+    "ままだ",
+    "かぐの",
+    "いちは",
+    "まえの"
+   ],
+   "why": "ひっこしてもかぐのいちはまえのままだ。 V-た / V-ない / N + の + まま."
+  },
+  "n3-l52-q8": {
+   "q": "おとうとは ＿＿ ＿＿ ★ ＿＿。",
+   "pieces": [
+    "している",
+    "へやの",
+    "つけっぱなしに",
+    "だんぼうを"
+   ],
+   "why": "おとうとはへやのだんぼうをつけっぱなしにしている。 V-stem + っぱなし."
+  },
+  "n3-l52-q9": {
+   "q": "ゆかに ＿＿ ★ ＿＿ ＿＿。",
+   "pieces": [
+    "いすが",
+    "かけの",
+    "ある",
+    "くみたて"
+   ],
+   "why": "ゆかにくみたてかけのいすがある。 V-stem + かけ."
+  },
+  "n3-l52-q10": {
+   "q": "まだ ＿＿ ＿＿ ★ ＿＿。",
+   "pieces": [
+    "いろを",
+    "かべの",
+    "おわっていない",
+    "ぬり"
+   ],
+   "why": "まだかべのいろをぬりおわっていない。 V-stem + おわる."
+  },
+  "n3-l53-q1": {
+   "q": "ひとりではこのおおきなパンを（　）。",
+   "choices": [
+    "たべてきらない",
+    "たべきりたいだ",
+    "たべるきれない",
+    "たべきれない"
+   ],
+   "why": "たべきれない → ひとりではこのおおきなパンをたべきれない。 Emphasise reaching the very end or using up the entire amount."
+  },
+  "n3-l53-q2": {
+   "q": "（　）たてのてんぷらをどうぞ。",
+   "choices": [
+    "あげる",
+    "あげ",
+    "あげた",
+    "あげて"
+   ],
+   "why": "あげ → あげたてのてんぷらをどうぞ。 Describe something immediately after it was made, while it still feels fresh."
+  },
+  "n3-l53-q3": {
+   "q": "（　）みると、よそうよりあまかった。",
+   "choices": [
+    "のむ",
+    "のみ",
+    "のんで",
+    "のんだ"
+   ],
+   "why": "のんで → のんでみると、よそうよりあまかった。 Trying something leads to a discovery, often a surprise."
+  },
+  "n3-l53-q4": {
+   "q": "ぎゅうにゅう（　）かわりにみずをいれる。",
+   "choices": [
+    "が",
+    "に",
+    "を",
+    "の"
+   ],
+   "why": "の → ぎゅうにゅうのかわりにみずをいれる。 Replace one ingredient, person or action with another."
+  },
+  "n3-l53-q5": {
+   "q": "はでかめない（　）かたい。",
+   "choices": [
+    "ところで",
+    "くらい",
+    "ついでに",
+    "たびに"
+   ],
+   "why": "くらい → はでかめないくらいかたい。 Use a concrete situation to show the degree of something."
+  },
+  "n3-l53-q6": {
+   "q": "あさごはんを（　）でかけた。",
+   "choices": [
+    "たべずに",
+    "たべるずに",
+    "たべたずに",
+    "たべないずに"
+   ],
+   "why": "たべずに → あさごはんをたべずにでかけた。 Connect a skipped action to what happens instead. This is a little more formal than ないで."
+  },
+  "n3-l53-q7": {
+   "q": "こんにちちゅうに ＿＿ ★ ＿＿ ＿＿。",
+   "pieces": [
+    "きろう",
+    "れいぞうこの",
+    "つかい",
+    "にくを"
+   ],
+   "why": "こんにちちゅうにれいぞうこのにくをつかいきろう。 V-stem + きる."
+  },
+  "n3-l53-q8": {
+   "q": "このみせでは ＿＿ ★ ＿＿ ＿＿。",
+   "pieces": [
+    "とうふが",
+    "かえる",
+    "たての",
+    "つくり"
+   ],
+   "why": "このみせではつくりたてのとうふがかえる。 V-stem + たて."
+  },
+  "n3-l53-q9": {
+   "q": "きょうは ＿＿ ＿＿ ★ ＿＿。",
+   "pieces": [
+    "さかなを",
+    "やく",
+    "にくの",
+    "かわりに"
+   ],
+   "why": "きょうはにくのかわりにさかなをやく。 N + の / V-dict + かわりに."
+  },
+  "n3-l53-q10": {
+   "q": "おとうとは ＿＿ ★ ＿＿ ＿＿。",
+   "pieces": [
+    "てを",
+    "たべはじめた",
+    "あらわ",
+    "ずに"
+   ],
+   "why": "おとうとはてをあらわずにたべはじめた。 V-ない without ない + ずに."
+  },
+  "n3-l54-q1": {
+   "q": "ほかのみせ（　）しなかずがすくない。",
+   "choices": [
+    "をくらべて",
+    "がくらべて",
+    "でくらべて",
+    "にくらべて"
+   ],
+   "why": "にくらべて → ほかのみせにくらべてしなかずがすくない。 Introduce a reference point before describing a difference."
+  },
+  "n3-l54-q2": {
+   "q": "このくつはやすい（　）ながもちする。",
+   "choices": [
+    "わりの",
+    "わりが",
+    "わりを",
+    "わりに"
+   ],
+   "why": "わりに → このくつはやすいわりにながもちする。 The result differs from what you would expect given the price, effort or other standard."
+  },
+  "n3-l54-q3": {
+   "q": "このふくろはまえのふくろ（　）じょうぶではない。",
+   "choices": [
+    "では",
+    "よりもは",
+    "ほど",
+    "さえもが"
+   ],
+   "why": "ほど → このふくろはまえのふくろほどじょうぶではない。 Use B as the higher standard and say A falls short of it."
+  },
+  "n3-l54-q4": {
+   "q": "なまえ（　）かければ、すぐかいいんになれます。",
+   "choices": [
+    "さえ",
+    "かぎり",
+    "ごと",
+    "むき"
+   ],
+   "why": "さえ → なまえさえかければ、すぐかいいんになれます。 Give an extreme example that makes the point especially clear."
+  },
+  "n3-l54-q5": {
+   "q": "おきゃくさま（　）しつれいなことをいった。",
+   "choices": [
+    "のたいして",
+    "をたいして",
+    "にたいして",
+    "でたいして"
+   ],
+   "why": "にたいして → おきゃくさまにたいしてしつれいなことをいった。 Mark the person or group who receives an attitude or action."
+  },
+  "n3-l54-q6": {
+   "q": "てんとう（　）ネットでもかえる。",
+   "choices": [
+    "だけからの",
+    "だけにしては",
+    "だけしか",
+    "だけでなく"
+   ],
+   "why": "だけでなく → てんとうだけでなくネットでもかえる。 Include a second item in addition to the first one."
+  },
+  "n3-l54-q7": {
+   "q": "ここは ＿＿ ＿＿ ★ ＿＿。",
+   "pieces": [
+    "あいている",
+    "ちゅうしんに",
+    "くらべて",
+    "まちの"
+   ],
+   "why": "ここはまちのちゅうしんにくらべてあいている。 N + にくらべて."
+  },
+  "n3-l54-q8": {
+   "q": "このみせは ＿＿ ＿＿ ★ ＿＿。",
+   "pieces": [
+    "にんきの",
+    "わりに",
+    "すくない",
+    "きゃくが"
+   ],
+   "why": "このみせはにんきのわりにきゃくがすくない。 V-plain / i-adj / na-adj + な / N + の + わりに."
+  },
+  "n3-l54-q9": {
+   "q": "あたらしいみせは ＿＿ ★ ＿＿ ＿＿。",
+   "pieces": [
+    "こない",
+    "きゃくが",
+    "さえ",
+    "にちようひで"
+   ],
+   "why": "あたらしいみせはにちようひでさえきゃくがこない。 N (+ particle) + さえ."
+  },
+  "n3-l54-q10": {
+   "q": "ここでは ＿＿ ＿＿ ★ ＿＿。",
+   "pieces": [
+    "でなく",
+    "きってだけ",
+    "ふうとうも",
+    "うっている"
+   ],
+   "why": "ここではきってだけでなくふうとうもうっている。 N / plain clause + だけでなく…も."
+  },
+  "n3-l55-q1": {
+   "q": "しごとがつづいて、すこし（　）きみです。",
+   "choices": [
+    "つかれて",
+    "つかれた",
+    "つかれ",
+    "つかれる"
+   ],
+   "why": "つかれ → しごとがつづいて、すこしつかれきみです。 Express a mild, usually unwelcome condition or tendency."
+  },
+  "n3-l55-q2": {
+   "q": "ベッドから（　）としたら、あたまがいたくなった。",
+   "choices": [
+    "おきる",
+    "おきよう",
+    "おきて",
+    "おきた"
+   ],
+   "why": "おきよう → ベッドからおきようとしたら、あたまがいたくなった。 Show an attempt or the moment just before an action begins."
+  },
+  "n3-l55-q3": {
+   "q": "このくすりをのむとねむくなる（　）あります。",
+   "choices": [
+    "おそれが",
+    "おそれと",
+    "おそれに",
+    "おそれを"
+   ],
+   "why": "おそれが → このくすりをのむとねむくなるおそれがあります。 Warn that an undesirable event could happen. This is common in formal notices."
+  },
+  "n3-l55-q4": {
+   "q": "たいりょくをつけたいなら、まいにちすこしずつ（　）ことだ。",
+   "choices": [
+    "あるきます",
+    "あるく",
+    "あるき",
+    "あるいて"
+   ],
+   "why": "あるく → たいりょくをつけたいなら、まいにちすこしずつあるくことだ。 Recommend a specific step to someone who wants a result."
+  },
+  "n3-l55-q5": {
+   "q": "きになるしょうじょうはいしゃに（　）べきだ。",
+   "choices": [
+    "そうだんする",
+    "そうだんし",
+    "そうだんした",
+    "そうだんして"
+   ],
+   "why": "そうだんする → きになるしょうじょうはいしゃにそうだんするべきだ。 Express a duty or a strong judgement about the right action."
+  },
+  "n3-l55-q6": {
+   "q": "こどものねつがたかくて、しんぱい（　）いられない。",
+   "choices": [
+    "するずには",
+    "せないずには",
+    "せずには",
+    "しずには"
+   ],
+   "why": "せずには → こどものねつがたかくて、しんぱいせずにはいられない。 An urge or emotion is so strong that you cannot suppress the action."
+  },
+  "n3-l55-q7": {
+   "q": "きょうは ＿＿ ★ ＿＿ ＿＿。",
+   "pieces": [
+    "ねふそく",
+    "です",
+    "きみ",
+    "すこし"
+   ],
+   "why": "きょうはすこしねふそくきみです。 V-stem / N + きみ."
+  },
+  "n3-l55-q8": {
+   "q": "ははが ＿＿ ★ ＿＿ ＿＿。",
+   "pieces": [
+    "でんわを",
+    "びょういんに",
+    "かけようと",
+    "している"
+   ],
+   "why": "ははがびょういんにでんわをかけようとしている。 V-volitional + とする."
+  },
+  "n3-l55-q9": {
+   "q": "よくねむりたいなら ＿＿ ＿＿ ★ ＿＿。",
+   "pieces": [
+    "ことだ",
+    "コーヒーを",
+    "よるは",
+    "のまない"
+   ],
+   "why": "よくねむりたいならよるはコーヒーをのまないことだ。 V-dict / V-ない + ことだ."
+  },
+  "n3-l55-q10": {
+   "q": "かゆくて ＿＿ ★ ＿＿ ＿＿。",
+   "pieces": [
+    "かかず",
+    "には",
+    "うでを",
+    "いられない"
+   ],
+   "why": "かゆくてうでをかかずにはいられない。 V-ない without ない + ずにはいられない."
+  },
+  "n3-l56-q1": {
+   "q": "ホームに（　）とたん、でんしゃのドアがしまった。",
+   "choices": [
+    "ついた",
+    "つく",
+    "ついて",
+    "つき"
+   ],
+   "why": "ついた → ホームについたとたん、でんしゃのドアがしまった。 A sudden, unexpected event follows immediately after the first action."
+  },
+  "n3-l56-q2": {
+   "q": "ベルが（　）とどうじにれっしゃがしゅっぱつした。",
+   "choices": [
+    "なって",
+    "なる",
+    "なったら",
+    "なり"
+   ],
+   "why": "なる → ベルがなるとどうじにれっしゃがしゅっぱつした。 Two events coincide. Neither has to cause the other."
+  },
+  "n3-l56-q3": {
+   "q": "えきでこまっている（　）、せんせいがとおりかかった。",
+   "choices": [
+    "あとの",
+    "かわりに",
+    "つもりで",
+    "ところに"
+   ],
+   "why": "ところに → えきでこまっているところに、せんせいがとおりかかった。 Describe an action in progress or at a boundary when someone arrives or something intervenes."
+  },
+  "n3-l56-q4": {
+   "q": "にもつを（　）さいちゅうにおおきなおとがした。",
+   "choices": [
+    "つんで",
+    "つんでいる",
+    "つんだら",
+    "つみ"
+   ],
+   "why": "つんでいる → にもつをつんでいるさいちゅうにおおきなおとがした。 An interruption happens while the first activity is in full swing."
+  },
+  "n3-l56-q5": {
+   "q": "きみがおくってくれた（　）、ぶじにでんしゃにのれたよ。ありがとう！",
+   "choices": [
+    "おかげで",
+    "かわりの",
+    "ところを",
+    "つもりで"
+   ],
+   "why": "おかげで → きみがおくってくれたおかげで、ぶじにでんしゃにのれたよ。ありがとう！ Credit a person or circumstance for a good outcome."
+  },
+  "n3-l56-q6": {
+   "q": "けさはじこ（　）バスがいちじかんもおくれた。",
+   "choices": [
+    "のついでに",
+    "にむかって",
+    "にとって",
+    "のせいで"
+   ],
+   "why": "のせいで → けさはじこのせいでバスがいちじかんもおくれた。 Blame a person or situation for an unwanted result."
+  },
+  "n3-l56-q7": {
+   "q": "バスが ＿＿ ＿＿ ★ ＿＿。",
+   "pieces": [
+    "だした",
+    "うごき",
+    "とたんに",
+    "ころんだ"
+   ],
+   "why": "バスがうごきだしたとたんにころんだ。 V-た + とたんに."
+  },
+  "n3-l56-q8": {
+   "q": "ちずを ＿＿ ★ ＿＿ ＿＿。",
+   "pieces": [
+    "きた",
+    "ところに",
+    "ともだちが",
+    "ひろげた"
+   ],
+   "why": "ちずをひろげたところにともだちがきた。 V-dict / V-ている / V-た + ところに."
+  },
+  "n3-l56-q9": {
+   "q": "はしを ＿＿ ★ ＿＿ ＿＿。",
+   "pieces": [
+    "かぜが",
+    "つよくなった",
+    "わたっている",
+    "さいちゅうに"
+   ],
+   "why": "はしをわたっているさいちゅうにかぜがつよくなった。 V-ている / N + の + さいちゅうに."
+  },
+  "n3-l56-q10": {
+   "q": "わたくしは ＿＿ ＿＿ ★ ＿＿。",
+   "pieces": [
+    "ちこくした",
+    "まちがえた",
+    "のりばを",
+    "せいで"
+   ],
+   "why": "わたくしはのりばをまちがえたせいでちこくした。 V-plain / i-adj / na-adj + な / N + の + せいで."
+  },
+  "n3-l57-q1": {
+   "q": "このほんははじめてにっぽんにくるひと（　）かかれた。",
+   "choices": [
+    "むけに",
+    "ばかりに",
+    "についての",
+    "ごとで"
+   ],
+   "why": "むけに → このほんははじめてにっぽんにくるひとむけにかかれた。 Identify the group a service or product was deliberately designed for."
+  },
+  "n3-l57-q2": {
+   "q": "このさかはきゅうで、ちいさなこども（　）ではない。",
+   "choices": [
+    "むき",
+    "だらけ",
+    "っぽく",
+    "がち"
+   ],
+   "why": "むき → このさかはきゅうで、ちいさなこどもむきではない。 Give your judgement about who or what something suits."
+  },
+  "n3-l57-q3": {
+   "q": "ふねのでるじかんはようび（　）ちがいます。",
+   "choices": [
+    "をちゅうしんに",
+    "をとおして",
+    "のおかげに",
+    "によって"
+   ],
+   "why": "によって → ふねのでるじかんはようびによってちがいます。 Name the factor that explains variation between cases."
+  },
+  "n3-l57-q4": {
+   "q": "いちかげつ（　）たびのしゃしんをみせた。",
+   "choices": [
+    "がわたって",
+    "をわたる",
+    "にわたる",
+    "にわたって"
+   ],
+   "why": "にわたる → いちかげつにわたるたびのしゃしんをみせた。 Emphasise the whole extent of a long period or broad area."
+  },
+  "n3-l57-q5": {
+   "q": "このこうえんはいちねん（　）はながたのしめる。",
+   "choices": [
+    "のたびに",
+    "をとおして",
+    "にくらべて",
+    "にむけて"
+   ],
+   "why": "をとおして → このこうえんはいちねんをとおしてはながたのしめる。 A condition continues or recurs across the whole period."
+  },
+  "n3-l57-q6": {
+   "q": "ふだんはともだちといくが、ひとりで（　）こともある。",
+   "choices": [
+    "たびする",
+    "たびして",
+    "たびすれば",
+    "たびし"
+   ],
+   "why": "たびする → ふだんはともだちといくが、ひとりでたびすることもある。 Describe an exception or an occasional possibility alongside the usual case."
+  },
+  "n3-l57-q7": {
+   "q": "ここには ＿＿ ★ ＿＿ ＿＿。",
+   "pieces": [
+    "ひろいへやが",
+    "むけの",
+    "かぞく",
+    "ある"
+   ],
+   "why": "ここにはかぞくむけのひろいへやがある。 N + むけ."
+  },
+  "n3-l57-q8": {
+   "q": "たびのひようは ＿＿ ＿＿ ★ ＿＿。",
+   "pieces": [
+    "とまる",
+    "よって",
+    "かわる",
+    "ばしょに"
+   ],
+   "why": "たびのひようはとまるばしょによってかわる。 N + によって + ちがう / かわる."
+  },
+  "n3-l57-q9": {
+   "q": "かいがんには ＿＿ ＿＿ ★ ＿＿。",
+   "pieces": [
+    "すなはまが",
+    "わたって",
+    "つづく",
+    "すうキロに"
+   ],
+   "why": "かいがんにはすうキロにわたってすなはまがつづく。 period / area + にわたって."
+  },
+  "n3-l57-q10": {
+   "q": "このまちでは ＿＿ ★ ＿＿ ＿＿。",
+   "pieces": [
+    "こともある",
+    "はるでも",
+    "ふる",
+    "ゆきが"
+   ],
+   "why": "このまちでははるでもゆきがふることもある。 V-dict / V-ない + こともある."
+  },
+  "n3-l58-q1": {
+   "q": "たいふうが（　）につれてなみがたかくなった。",
+   "choices": [
+    "ちかづいた",
+    "ちかづき",
+    "ちかづく",
+    "ちかづいて"
+   ],
+   "why": "ちかづく → たいふうがちかづくにつれてなみがたかくなった。 Two gradual changes develop together. The second tends to happen naturally."
+  },
+  "n3-l58-q2": {
+   "q": "ひなんしょのあんない（　）ならんでください。",
+   "choices": [
+    "をきっかけで",
+    "からみての",
+    "にしたがって",
+    "のせいに"
+   ],
+   "why": "にしたがって → ひなんしょのあんないにしたがってならんでください。 Use a rule, instruction or signal as a guide for what you do."
+  },
+  "n3-l58-q3": {
+   "q": "そらはくらく（　）いっぽうだ。",
+   "choices": [
+    "なり",
+    "なる",
+    "なった",
+    "なって"
+   ],
+   "why": "なる → そらはくらくなるいっぽうだ。 Describe a continuing trend with no sign of reversal. Speakers often express concern."
+  },
+  "n3-l58-q4": {
+   "q": "おおあめでいえにみずが（　）そうになったが、なんとかふせいだ。",
+   "choices": [
+    "はいった",
+    "いり",
+    "はいって",
+    "はいる"
+   ],
+   "why": "いり → おおあめでいえにみずがはいりそうになったが、なんとかふせいだ。 An event comes close to happening but is avoided."
+  },
+  "n3-l58-q5": {
+   "q": "こんやからあすのあさ（　）おおゆきのよほうだ。",
+   "choices": [
+    "にかけて",
+    "がちに",
+    "のわりに",
+    "をもとに"
+   ],
+   "why": "にかけて → こんやからあすのあさにかけておおゆきのよほうだ。 Give an approximate range in time or space, especially in forecasts."
+  },
+  "n3-l58-q6": {
+   "q": "やまぞい（　）おおあめがふるでしょう。",
+   "choices": [
+    "とちゅうしんを",
+    "でちゅうしんに",
+    "がちゅうしんに",
+    "をちゅうしんに"
+   ],
+   "why": "をちゅうしんに → やまぞいをちゅうしんにおおあめがふるでしょう。 Identify the main area or focus of an event that also reaches elsewhere."
+  },
+  "n3-l58-q7": {
+   "q": "ひが ＿＿ ＿＿ ★ ＿＿。",
+   "pieces": [
+    "きおんが",
+    "さがった",
+    "つれて",
+    "くれるに"
+   ],
+   "why": "ひがくれるにつれてきおんがさがった。 V-dict / N + につれて."
+  },
+  "n3-l58-q8": {
+   "q": "やまかじの ＿＿ ★ ＿＿ ＿＿。",
+   "pieces": [
+    "いっぽう",
+    "ひがいは",
+    "ひろがる",
+    "だった"
+   ],
+   "why": "やまかじのひがいはひろがるいっぽうだった。 V-dict + いっぽうだ."
+  },
+  "n3-l58-q9": {
+   "q": "ふうで ＿＿ ★ ＿＿ ＿＿。",
+   "pieces": [
+    "そうに",
+    "なった",
+    "とび",
+    "ぼうしが"
+   ],
+   "why": "かぜでぼうしがとびそうになった。 V-stem + そうになる."
+  },
+  "n3-l58-q10": {
+   "q": "ゆうがたから ＿＿ ★ ＿＿ ＿＿。",
+   "pieces": [
+    "かぜが",
+    "よるに",
+    "つよまる",
+    "かけて"
+   ],
+   "why": "ゆうがたからよるにかけてかぜがつよまる。 N + から + N + にかけて."
+  },
+  "n3-l59-q1": {
+   "q": "かいじょうはたつばしょもない（　）こんでいた。",
+   "choices": [
+    "ほど",
+    "うちで",
+    "かわりを",
+    "たびに"
+   ],
+   "why": "ほど → かいじょうはたつばしょもないほどこんでいた。 Give a vivid comparison to express the intensity of a feeling or event."
+  },
+  "n3-l59-q2": {
+   "q": "しゅうでんがないから、あるいて（　）しかない。",
+   "choices": [
+    "かえった",
+    "かえって",
+    "かえりたいで",
+    "かえる"
+   ],
+   "why": "かえる → しゅうでんがないから、あるいてかえるしかない。 Present the only remaining course of action after considering alternatives."
+  },
+  "n3-l59-q3": {
+   "q": "にかいまけた。こんど（　）はぜったいにかつぞ。",
+   "choices": [
+    "のせいに",
+    "だらけ",
+    "こそ",
+    "くらいに"
+   ],
+   "why": "こそ → にかいまけた。こんどこそはぜったいにかつぞ。 Single out one time, person or thing with special emphasis."
+  },
+  "n3-l59-q4": {
+   "q": "かいじょうで（　）ばかりいないで、おどろう。",
+   "choices": [
+    "すわった",
+    "すわり",
+    "すわって",
+    "すわる"
+   ],
+   "why": "すわって → かいじょうですわってばかりいないで、おどろう。 Point out that someone spends too much time doing one thing."
+  },
+  "n3-l59-q5": {
+   "q": "ひまなら、しょうぎ（　）どう？",
+   "choices": [
+    "むき",
+    "なんか",
+    "のさいちゅう",
+    "がち"
+   ],
+   "why": "なんか → ひまなら、しょうぎなんかどう？ Present something casually as an example or play down its importance."
+  },
+  "n3-l59-q6": {
+   "q": "このあつまりはかいぎ（　）むしろおまつりだ。",
+   "choices": [
+    "のせいに",
+    "というより",
+    "するために",
+    "になっても"
+   ],
+   "why": "というより → このあつまりはかいぎというよりむしろおまつりだ。 Replace a first description with one you think is more accurate."
+  },
+  "n3-l59-q7": {
+   "q": "まつりには ＿＿ ★ ＿＿ ＿＿。",
+   "pieces": [
+    "きれない",
+    "ひとがきた",
+    "かぞえ",
+    "ほどの"
+   ],
+   "why": "まつりにはかぞえきれないほどのひとがきた。 V-plain / N + ほど."
+  },
+  "n3-l59-q8": {
+   "q": "あいてが ＿＿ ★ ＿＿ ＿＿。",
+   "pieces": [
+    "ここで",
+    "くるまで",
+    "しかない",
+    "まつ"
+   ],
+   "why": "あいてがくるまでここでまつしかない。 V-dict + しかない."
+  },
+  "n3-l59-q9": {
+   "q": "あには ＿＿ ＿＿ ★ ＿＿。",
+   "pieces": [
+    "ばかり",
+    "えいがを",
+    "いる",
+    "みて"
+   ],
+   "why": "あにはえいがをみてばかりいる。 V-て + ばかりいる."
+  },
+  "n3-l59-q10": {
+   "q": "これは ＿＿ ★ ＿＿ ＿＿。",
+   "pieces": [
+    "しゅみと",
+    "より",
+    "しごとだ",
+    "いう"
+   ],
+   "why": "これはしゅみというよりしごとだ。 plain clause / N + というより."
+  },
+  "n3-l60-q1": {
+   "q": "わたくしはボランティア（　）まつりをてつだった。",
+   "choices": [
+    "として",
+    "をちゅうしんに",
+    "につれて",
+    "をつうじた"
+   ],
+   "why": "として → わたくしはボランティアとしてまつりをてつだった。 Name the role or capacity in which someone acts or something is used."
+  },
+  "n3-l60-q2": {
+   "q": "こうつうあんぜん（　）しりょうをくばった。",
+   "choices": [
+    "にかんする",
+    "にかんしたら",
+    "にかんしながら",
+    "にかんして"
+   ],
+   "why": "にかんする → こうつうあんぜんにかんするしりょうをくばった。 Introduce a subject in a formal discussion, announcement or inquiry."
+  },
+  "n3-l60-q3": {
+   "q": "きんじょのもんだい（　）いけんをきいた。",
+   "choices": [
+    "にとって",
+    "にわたって",
+    "について",
+    "をはじめにの"
+   ],
+   "why": "について → きんじょのもんだいについていけんをきいた。 Name the subject of speaking, writing, learning or thinking."
+  },
+  "n3-l60-q4": {
+   "q": "ひとりぐらしのわたくし（　）、きんじょのひとはかぞくのようだ。",
+   "choices": [
+    "によって",
+    "のたびに",
+    "にとって",
+    "にそう"
+   ],
+   "why": "にとって → ひとりぐらしのわたくしにとって、きんじょのひとはかぞくのようだ。 Identify the person or group whose needs or judgement matter."
+  },
+  "n3-l60-q5": {
+   "q": "せんせい（　）がっこうのみなさんにおれいをいいたい。",
+   "choices": [
+    "にかけて",
+    "にわたる",
+    "をこそ",
+    "をはじめ"
+   ],
+   "why": "をはじめ → せんせいをはじめがっこうのみなさんにおれいをいいたい。 Give a prominent example to introduce a larger group."
+  },
+  "n3-l60-q6": {
+   "q": "あるであい（　）まちづくりにきょうみをもった。",
+   "choices": [
+    "をきっかけに",
+    "のさいちゅうを",
+    "のうちから",
+    "にわたって"
+   ],
+   "why": "をきっかけに → あるであいをきっかけにまちづくりにきょうみをもった。 An event gives someone the opportunity or motivation to make a lasting change."
+  },
+  "n3-l60-q7": {
+   "q": "ちちは ＿＿ ＿＿ ★ ＿＿。",
+   "pieces": [
+    "して",
+    "だいひょうと",
+    "まちの",
+    "はなした"
+   ],
+   "why": "ちちはまちのだいひょうとしてはなした。 N + として."
+  },
+  "n3-l60-q8": {
+   "q": "かいぎで ＿＿ ★ ＿＿ ＿＿。",
+   "pieces": [
+    "としょかんに",
+    "はなしあった",
+    "ついて",
+    "あたらしい"
+   ],
+   "why": "かいぎであたらしいとしょかんについてはなしあった。 N + について."
+  },
+  "n3-l60-q9": {
+   "q": "このはしは ＿＿ ★ ＿＿ ＿＿。",
+   "pieces": [
+    "むらの",
+    "ひつようだ",
+    "とって",
+    "ひとびとに"
+   ],
+   "why": "このはしはむらのひとびとにとってひつようだ。 N + にとって."
+  },
+  "n3-l60-q10": {
+   "q": "あの ＿＿ ＿＿ ★ ＿＿。",
+   "pieces": [
+    "きっかけに",
+    "きそくが",
+    "かわった",
+    "じこを"
+   ],
+   "why": "あのじこをきっかけにきそくがかわった。 N + をきっかけに."
+  },
+  "n3-l61-q1": {
+   "q": "はっぴょうのとちゅうでこどもがきゅうに（　）だした。",
+   "choices": [
+    "なく",
+    "ないて",
+    "ないた",
+    "なき"
+   ],
+   "why": "なき → はっぴょうのとちゅうでこどもがきゅうになきだした。 Focus on the sudden onset of an action, especially one you did not expect."
+  },
+  "n3-l61-q2": {
+   "q": "なんどしっぱいしてもちょうせん（　）つづける。",
+   "choices": [
+    "して",
+    "した",
+    "する",
+    "し"
+   ],
+   "why": "し → なんどしっぱいしてもちょうせんしつづける。 The same action goes on over a period of time despite distractions or difficulty."
+  },
+  "n3-l61-q3": {
+   "q": "いちどこたえたあとで、もういちど（　）なおした。",
+   "choices": [
+    "かんがえて",
+    "かんがえた",
+    "かんがえる",
+    "かんがえ"
+   ],
+   "why": "かんがえ → いちどこたえたあとで、もういちどかんがえなおした。 Return to an action and do it again to check or correct it."
+  },
+  "n3-l61-q4": {
+   "q": "ひとりでつくえにむかい、ふかく（　）こんだ。",
+   "choices": [
+    "かんがえて",
+    "かんがえた",
+    "かんがえる",
+    "かんがえ"
+   ],
+   "why": "かんがえ → ひとりでつくえにむかい、ふかくかんがえこんだ。 In verbs of thought or concentration, ごむ suggests getting deeply involved in an action."
+  },
+  "n3-l61-q5": {
+   "q": "じっさいに（　）はじめてこのひょうげんのむずかしさがわかった。",
+   "choices": [
+    "つかって",
+    "つかう",
+    "つかい",
+    "つかったらの"
+   ],
+   "why": "つかって → じっさいにつかってはじめてこのひょうげんのむずかしさがわかった。 An experience leads to a discovery or makes something possible for the first time."
+  },
+  "n3-l61-q6": {
+   "q": "がっこうのきまりで、きょうしつではぼうしを（　）ことになっている。",
+   "choices": [
+    "とって",
+    "とります",
+    "とる",
+    "とり"
+   ],
+   "why": "とる → がっこうのきまりで、きょうしつではぼうしをとることになっている。 Explain a rule or standing arrangement that already applies."
+  },
+  "n3-l61-q7": {
+   "q": "クラスの ＿＿ ★ ＿＿ ＿＿。",
+   "pieces": [
+    "だした",
+    "わらい",
+    "きゅうに",
+    "ぜんいんが"
+   ],
+   "why": "クラスのぜんいんがきゅうにわらいだした。 V-stem + だす."
+  },
+  "n3-l61-q8": {
+   "q": "ていしゅつするまえに ＿＿ ＿＿ ★ ＿＿。",
+   "pieces": [
+    "まちがえた",
+    "もんだいを",
+    "なおした",
+    "ほどき"
+   ],
+   "why": "ていしゅつするまえにまちがえたもんだいをときなおした。 V-stem + なおす."
+  },
+  "n3-l61-q9": {
+   "q": "じゅぎょうを ＿＿ ★ ＿＿ ＿＿。",
+   "pieces": [
+    "すうがくが",
+    "すきになった",
+    "はじめて",
+    "うけて"
+   ],
+   "why": "じゅぎょうをうけてはじめてすうがくがすきになった。 V-て + はじめて."
+  },
+  "n3-l61-q10": {
+   "q": "このがっこうでは ＿＿ ★ ＿＿ ＿＿。",
+   "pieces": [
+    "まいあさ",
+    "なっている",
+    "ことに",
+    "ほんをよむ"
+   ],
+   "why": "このがっこうではまいあさほんをよむことになっている。 V-dict / V-ない + ことになっている."
+  },
+  "n3-l62-q1": {
+   "q": "いそいでいたのに、わたくしはてんちょうにいちじかんも（　）。",
+   "choices": [
+    "ざんぎょうしてあげた",
+    "ざんぎょうさせられた",
+    "ざんぎょうさせた",
+    "ざんぎょうしたがった"
+   ],
+   "why": "ざんぎょうさせられた → いそいでいたのに、わたくしはてんちょうにいちじかんもざんぎょうさせられた。 The subject is made to act, usually against their wishes. Mark the person imposing the action with に."
+  },
+  "n3-l62-q2": {
+   "q": "わたくしもさんかしたい。かいぎに（　）ほしい。",
+   "choices": [
+    "だしたら",
+    "ださせて",
+    "でて",
+    "でられて"
+   ],
+   "why": "ださせて → わたくしもさんかしたい。かいぎにださせてほしい。 State that you want someone to let you do something."
+  },
+  "n3-l62-q3": {
+   "q": "らいげつ、しやくしょ（　）せつめいかいをひらきます。",
+   "choices": [
+    "における",
+    "にむかう",
+    "のあいだを",
+    "において"
+   ],
+   "why": "において → らいげつ、しやくしょにおいてせつめいかいをひらきます。 Identify the setting, time or field of an event in formal language."
+  },
+  "n3-l62-q4": {
+   "q": "たんとうしゃがしゅっちょうちゅう（　）、れんらくはげつようひになります。",
+   "choices": [
+    "のため",
+    "にため",
+    "をため",
+    "でため"
+   ],
+   "why": "のため → たんとうしゃがしゅっちょうちゅうのため、れんらくはげつようひになります。 State a cause in a formal explanation, often for an unexpected problem or change."
+  },
+  "n3-l62-q5": {
+   "q": "このかいしゃはきゅうりょうがたかい（　）、やすみもおおい。",
+   "choices": [
+    "くせで",
+    "ことからの",
+    "にかわる",
+    "ばかりか"
+   ],
+   "why": "ばかりか → このかいしゃはきゅうりょうがたかいばかりか、やすみもおおい。 Add a second fact that goes beyond what the first one suggests."
+  },
+  "n3-l62-q6": {
+   "q": "せいふく（　）よういするものはありますか。",
+   "choices": [
+    "いないの",
+    "いかで",
+    "いがいに",
+    "いじょうの"
+   ],
+   "why": "いがいに → せいふくいがいによういするものはありますか。 Exclude one item from a larger group, or introduce an extra item beyond it."
+  },
+  "n3-l62-q7": {
+   "q": "わたくしは ＿＿ ＿＿ ★ ＿＿。",
+   "pieces": [
+    "かちょうに",
+    "せつめい",
+    "なんども",
+    "させられた"
+   ],
+   "why": "わたくしはかちょうになんどもせつめいさせられた。 Group I あ-row + せられる / Group II stem + させられる."
+  },
+  "n3-l62-q8": {
+   "q": "いちどでいいから ＿＿ ＿＿ ★ ＿＿。",
+   "pieces": [
+    "やらせて",
+    "ほしい",
+    "わたくしにも",
+    "そのしごとを"
+   ],
+   "why": "いちどでいいからわたくしにもそのしごとをやらせてほしい。 V-causative て-form + ほしい."
+  },
+  "n3-l62-q9": {
+   "q": "あくてんこうの ＿＿ ★ ＿＿ ＿＿。",
+   "pieces": [
+    "ほんじつの",
+    "えんきになった",
+    "めんせつは",
+    "ため"
+   ],
+   "why": "あくてんこうのためほんじつのめんせつはえんきになった。 V-plain / i-adj / na-adj + な / N + の + ため."
+  },
+  "n3-l62-q10": {
+   "q": "うちのかいしゃは ＿＿ ＿＿ ★ ＿＿。",
+   "pieces": [
+    "えいぎょうしている",
+    "どにち",
+    "いがいは",
+    "まいにち"
+   ],
+   "why": "うちのかいしゃはどにちいがいはまいにちえいぎょうしている。 N + いがい."
+  },
+  "n3-l63-q1": {
+   "q": "しりょうを（　）ことにはいけんがいえない。",
+   "choices": [
+    "よみ",
+    "よまない",
+    "よむ",
+    "よんで"
+   ],
+   "why": "よまない → しりょうをよまないことにはいけんがいえない。 Something cannot proceed until a necessary condition is met."
+  },
+  "n3-l63-q2": {
+   "q": "ないようを（　）うえで、しょめいしてください。",
+   "choices": [
+    "かくにんすれば",
+    "かくにんしよう",
+    "かくにんして",
+    "かくにんした"
+   ],
+   "why": "かくにんした → ないようをかくにんしたうえで、しょめいしてください。 Complete a preparation or check before making a considered decision."
+  },
+  "n3-l63-q3": {
+   "q": "せきにんしゃになった（　）、さいごまでせきにんをもとう。",
+   "choices": [
+    "からには",
+    "たびにも",
+    "だけではが",
+    "うちを"
+   ],
+   "why": "からには → せきにんしゃになったからには、さいごまでせきにんをもとう。 A fact or promise creates a responsibility. Follow it with a firm intention or judgement."
+  },
+  "n3-l63-q4": {
+   "q": "ほうしんが（　）かぎり、けいかくはつづきます。",
+   "choices": [
+    "かわらなくて",
+    "かわらず",
+    "かわらなければ",
+    "かわらない"
+   ],
+   "why": "かわらない → ほうしんがかわらないかぎり、けいかくはつづきます。 The second situation holds for as long as the first condition remains true."
+  },
+  "n3-l63-q5": {
+   "q": "かいぎが（　）しだい、そちらへむかいます。",
+   "choices": [
+    "おわり",
+    "おわる",
+    "おわって",
+    "おわれば"
+   ],
+   "why": "おわり → かいぎがおわりしだい、そちらへむかいます。 Promise or request prompt action once a prerequisite is complete."
+  },
+  "n3-l63-q6": {
+   "q": "じぶんできめて、かいぎちゅうはけいたいを（　）ことにしています。",
+   "choices": [
+    "みて",
+    "みない",
+    "みなく",
+    "みず"
+   ],
+   "why": "みない → じぶんできめて、かいぎちゅうはけいたいをみないことにしています。 Describe a habit that comes from a deliberate personal decision."
+  },
+  "n3-l63-q7": {
+   "q": "ぜんいんが ＿＿ ★ ＿＿ ＿＿。",
+   "pieces": [
+    "はじめられない",
+    "あつまらない",
+    "かいぎを",
+    "ことには"
+   ],
+   "why": "ぜんいんがあつまらないことにはかいぎをはじめられない。 V-ない + ことには + negative result."
+  },
+  "n3-l63-q8": {
+   "q": "たんとうしゃと ＿＿ ★ ＿＿ ＿＿。",
+   "pieces": [
+    "きめます",
+    "はなしあった",
+    "にっていを",
+    "うえで"
+   ],
+   "why": "たんとうしゃとはなしあったうえでにっていをきめます。 V-た / action N + の + うえで."
+  },
+  "n3-l63-q9": {
+   "q": "よさんが ＿＿ ＿＿ ★ ＿＿。",
+   "pieces": [
+    "つづけたい",
+    "ちょうさを",
+    "かぎり",
+    "ゆるす"
+   ],
+   "why": "よさんがゆるすかぎりちょうさをつづけたい。 V-dict / V-ている / V-ない + かぎり."
+  },
+  "n3-l63-q10": {
+   "q": "けっかが ＿＿ ＿＿ ★ ＿＿。",
+   "pieces": [
+    "わかり",
+    "おしらせします",
+    "しだい",
+    "メールで"
+   ],
+   "why": "けっかがわかりしだいメールでおしらせします。 V-stem + しだい."
+  },
+  "n3-l64-q1": {
+   "q": "おとうとはきょうはいかない（　）いっていた。",
+   "choices": [
+    "って",
+    "には",
+    "を",
+    "だけに"
+   ],
+   "why": "って → おとうとはきょうはいかないっていっていた。 Use って to quote what someone said in a relaxed conversation."
+  },
+  "n3-l64-q2": {
+   "q": "「むかしのせんせいにあったよ」「むかしのせんせい（　）、さとうせんせい？」",
+   "choices": [
+    "にたいしての",
+    "をもとに",
+    "にわたって",
+    "というと"
+   ],
+   "why": "というと → 「むかしのせんせいにあったよ」「むかしのせんせいというと、さとうせんせい？」 Repeat what someone said to check which person or thing they mean."
+  },
+  "n3-l64-q3": {
+   "q": "「らいげつはきょうとにいくよ」「きょうと（　）、あにがいまそこにすんでいるよ」",
+   "choices": [
+    "をちゅうしんと",
+    "のおかげの",
+    "といえば",
+    "につれて"
+   ],
+   "why": "といえば → 「らいげつはきょうとにいくよ」「きょうとといえば、あにがいまそこにすんでいるよ」 Pick up a word from the conversation and introduce a related memory or topic."
+  },
+  "n3-l64-q4": {
+   "q": "「しきゅう」（　）どういういみですか。",
+   "choices": [
+    "というのへ",
+    "というのを",
+    "というのは",
+    "というのに"
+   ],
+   "why": "というのは → 「しきゅう」というのはどういういみですか。 Set up a term that you want to explain or ask about."
+  },
+  "n3-l64-q5": {
+   "q": "がいこくごができる（　）、なまえがかけるていどです。",
+   "choices": [
+    "にたいして",
+    "にわたって",
+    "において",
+    "といっても"
+   ],
+   "why": "といっても → がいこくごができるといっても、なまえがかけるていどです。 Correct an impression that your first description might give."
+  },
+  "n3-l64-q6": {
+   "q": "かれのへんじはみじかいというか、つめたい（　）、すこしきになった。",
+   "choices": [
+    "というか",
+    "において",
+    "をはじめ",
+    "というのを"
+   ],
+   "why": "というか → かれのへんじはみじかいというか、つめたいというか、すこしきになった。 Offer alternative descriptions while you try to express an impression."
+  },
+  "n3-l64-q7": {
+   "q": "せんせいは ＿＿ ＿＿ ★ ＿＿。",
+   "pieces": [
+    "しけんがある",
+    "いってたよ",
+    "って",
+    "あす"
+   ],
+   "why": "せんせいはあすしけんがあるっていってたよ。 plain clause + って + reporting verb."
+  },
+  "n3-l64-q8": {
+   "q": "なつと ＿＿ ★ ＿＿ ＿＿。",
+   "pieces": [
+    "いえば",
+    "おもいだす",
+    "やっぱり",
+    "うみを"
+   ],
+   "why": "なつといえばやっぱりうみをおもいだす。 N + といえば."
+  },
+  "n3-l64-q9": {
+   "q": "ほうげんと ＿＿ ★ ＿＿ ＿＿。",
+   "pieces": [
+    "いうのは",
+    "ことばの",
+    "ことだ",
+    "そのちほうの"
+   ],
+   "why": "ほうげんというのはそのちほうのことばのことだ。 word + というのは + definition."
+  },
+  "n3-l64-q10": {
+   "q": "そのこえは ＿＿ ＿＿ ★ ＿＿。",
+   "pieces": [
+    "というか",
+    "あたたかい",
+    "というか、あんしんする",
+    "やさしい"
+   ],
+   "why": "そのこえはやさしいというかあたたかいというか、あんしんする。 A + というか + B + というか."
+  },
+  "n3-l65-q1": {
+   "q": "もういちど（　）いただけないでしょうか。",
+   "choices": [
+    "せつめいしよう",
+    "せつめいする",
+    "せつめいした",
+    "せつめいして"
+   ],
+   "why": "せつめいして → もういちどせつめいしていただけないでしょうか。 Give the listener room to decline by asking indirectly whether a favour is possible."
+  },
+  "n3-l65-q2": {
+   "q": "きょかをいただいたので、わたくしがはっぴょう（　）いただきます。",
+   "choices": [
+    "させる",
+    "くださって",
+    "させて",
+    "なさって"
+   ],
+   "why": "させて → きょかをいただいたので、わたくしがはっぴょうさせていただきます。 Acknowledge that someone is allowing you to do something that benefits you."
+  },
+  "n3-l65-q3": {
+   "q": "うけつけかかり「わたくしがおへやまでごあんない（　）」",
+   "choices": [
+    "いたします",
+    "くださいます",
+    "いらっしゃいます",
+    "なさいます"
+   ],
+   "why": "いたします → うけつけかかり「わたくしがおへやまでごあんないいたします」 Lower the speaker's own action when doing something for a guest or customer."
+  },
+  "n3-l65-q4": {
+   "q": "もうすこしゆっくりお（　）ねがえますか。",
+   "choices": [
+    "はなし",
+    "はなして",
+    "はなした",
+    "はなす"
+   ],
+   "why": "はなし → もうすこしゆっくりおはなしねがえますか。 Ask politely for help or cooperation, especially in a formal setting."
+  },
+  "n3-l65-q5": {
+   "q": "うけつけできゃくに「ごよやくのきむらさまで（　）か」",
+   "choices": [
+    "いらっしゃいます",
+    "いたします",
+    "おります",
+    "まいります"
+   ],
+   "why": "いらっしゃいます → うけつけできゃくに「ごよやくのきむらさまでいらっしゃいますか」 Show respect for the person being described by using the honorific equivalent of です."
+  },
+  "n3-l65-q6": {
+   "q": "かいしゃのものがそちらにむかって（　）。",
+   "choices": [
+    "くださいます",
+    "おります",
+    "いらっしゃいます",
+    "なさいます"
+   ],
+   "why": "おります → かいしゃのものがそちらにむかっております。 Use the humble equivalent of ています for the continuing actions or states of your own side."
+  },
+  "n3-l65-q7": {
+   "q": "しりょうを ＿＿ ★ ＿＿ ＿＿。",
+   "pieces": [
+    "でしょうか",
+    "ない",
+    "みせて",
+    "いただけ"
+   ],
+   "why": "しりょうをみせていただけないでしょうか。 V-て + いただけないでしょうか."
+  },
+  "n3-l65-q8": {
+   "q": "おかりした ＿＿ ★ ＿＿ ＿＿。",
+   "pieces": [
+    "いただき",
+    "ます",
+    "つかわせて",
+    "しゃしんを"
+   ],
+   "why": "おかりしたしゃしんをつかわせていただきます。 V-causative て-form + いただく."
+  },
+  "n3-l65-q9": {
+   "q": "こちらの ＿＿ ＿＿ ★ ＿＿。",
+   "pieces": [
+    "ないようを",
+    "ごかくにん",
+    "ますか",
+    "ねがえ"
+   ],
+   "why": "こちらのないようをごかくにんねがえますか。 お + V-stem / ご + action N + ねがえますか."
+  },
+  "n3-l65-q10": {
+   "q": "わたくしどもは ＿＿ ★ ＿＿ ＿＿。",
+   "pieces": [
+    "えいぎょうして",
+    "すいようひに",
+    "まいしゅう",
+    "おります"
+   ],
+   "why": "わたくしどもはまいしゅうすいようひにえいぎょうしております。 V-て + おります."
+  },
+  "n3-l66-q1": {
+   "q": "きょうだいだったんですね。なるほど、かおがにている（　）。",
+   "choices": [
+    "わけにした",
+    "わけをする",
+    "わけにはいかない",
+    "わけだ"
+   ],
+   "why": "わけだ → きょうだいだったんですね。なるほど、かおがにているわけだ。 Use this when a new fact explains something you have noticed. In English you might say “no wonder” or “that explains it.”"
+  },
+  "n3-l66-q2": {
+   "q": "かれはいま、がいこくにいる。ここにこられる（　）。",
+   "choices": [
+    "わけをしない",
+    "うちに",
+    "わけがない",
+    "たびだ"
+   ],
+   "why": "わけがない → かれはいま、がいこくにいる。ここにこられるわけがない。 Reject an idea strongly because it conflicts with what you know."
+  },
+  "n3-l66-q3": {
+   "q": "てがみをかかないからといって、きみをわすれた（　）。",
+   "choices": [
+    "ようになった",
+    "わけではない",
+    "ための",
+    "ばかりの"
+   ],
+   "why": "わけではない → てがみをかかないからといって、きみをわすれたわけではない。 Correct an inference without rejecting every part of what someone said."
+  },
+  "n3-l66-q4": {
+   "q": "まだともだちがまっている。わたくしだけさきにかえる（　）。",
+   "choices": [
+    "ことにいかない",
+    "ことのない",
+    "わけにはいかない",
+    "わけもなく"
+   ],
+   "why": "わけにはいかない → まだともだちがまっている。わたくしだけさきにかえるわけにはいかない。 Explain why a promise, duty or social rule prevents you from doing something that would otherwise be possible."
+  },
+  "n3-l66-q5": {
+   "q": "もうあやまってくれたから、なんども（　）ことはないよ。",
+   "choices": [
+    "あやまったら",
+    "あやまり",
+    "あやまる",
+    "あやまって"
+   ],
+   "why": "あやまる → もうあやまってくれたから、なんどもあやまることはないよ。 Reassure someone that an action is unnecessary or that they need not worry."
+  },
+  "n3-l66-q6": {
+   "q": "あのふたりはまるでふたご（　）よくにている。",
+   "choices": [
+    "みたいの",
+    "みたいな",
+    "みたいだと",
+    "みたいに"
+   ],
+   "why": "みたいに → あのふたりはまるでふたごみたいによくにている。 Give an informal impression based on a clue, or compare someone or something to something else."
+  },
+  "n3-l66-q7": {
+   "q": "あのふたりは ＿＿ ＿＿ ★ ＿＿。",
+   "pieces": [
+    "すんでいる",
+    "りょうに",
+    "わけだ",
+    "おなじ"
+   ],
+   "why": "あのふたりはおなじりょうにすんでいるわけだ。 V / i-adj plain form + わけだ, na-adj + な + わけだ."
+  },
+  "n3-l66-q8": {
+   "q": "かのじょが ＿＿ ＿＿ ★ ＿＿。",
+   "pieces": [
+    "うそを",
+    "そんな",
+    "つく",
+    "わけがない"
+   ],
+   "why": "かのじょがそんなうそをつくわけがない。 V / i-adj plain form + わけがない, N / na-adj + な + わけがない."
+  },
+  "n3-l66-q9": {
+   "q": "ふたりのいけんがいつも ＿＿ ＿＿ ★ ＿＿。",
+   "pieces": [
+    "おなじ",
+    "わけではない",
+    "いう",
+    "だと"
+   ],
+   "why": "ふたりのいけんがいつもおなじだというわけではない。 V / i-adj plain form + わけではない, na-adj + な + わけではない."
+  },
+  "n3-l66-q10": {
+   "q": "こまっている ＿＿ ＿＿ ★ ＿＿。",
+   "pieces": [
+    "する",
+    "わけにはいかない",
+    "ともだちを",
+    "ひとりに"
+   ],
+   "why": "こまっているともだちをひとりにするわけにはいかない。 V-dict + わけにはいかない."
+  },
+  "n3-l67-q1": {
+   "q": "このこはまださんさいなのに、さんさい（　）ずいぶんむずかしいことばをしっている。",
+   "choices": [
+    "にしては",
+    "のたびに",
+    "において",
+    "によって"
+   ],
+   "why": "にしては → このこはまださんさいなのに、さんさいにしてはずいぶんむずかしいことばをしっている。 Point out a result that goes against your expectations for that person's age, experience or situation."
+  },
+  "n3-l67-q2": {
+   "q": "そつぎょうしてもじぶん（　）いきてほしい。",
+   "choices": [
+    "らしくな",
+    "らしいを",
+    "らしく",
+    "らしいに"
+   ],
+   "why": "らしく → そつぎょうしてもじぶんらしくいきてほしい。 Say that someone shows qualities you associate with them, or that something feels just right for a season or occasion."
+  },
+  "n3-l67-q3": {
+   "q": "ちちはむかしより（　）っぽくなった。",
+   "choices": [
+    "おこった",
+    "いかり",
+    "おこる",
+    "おこって"
+   ],
+   "why": "いかり → ちちはむかしよりおこりっぽくなった。 Describe a strong tendency or a quality that stands out. This ending is common in conversation and sometimes sounds critical."
+  },
+  "n3-l67-q4": {
+   "q": "ちいさいころは、よくははにえほんをよんで（　）ものだ。",
+   "choices": [
+    "もらい",
+    "もらって",
+    "もらった",
+    "もらおう"
+   ],
+   "why": "もらった → ちいさいころは、よくははにえほんをよんでもらったものだ。 Look back on a repeated action from an earlier time. The speaker is remembering how life used to be."
+  },
+  "n3-l67-q5": {
+   "q": "このじゅうねんで、まちのようすがずいぶん（　）。",
+   "choices": [
+    "かわってきた",
+    "かわるきた",
+    "かわったきた",
+    "かわりきた"
+   ],
+   "why": "かわってきた → このじゅうねんで、まちのようすがずいぶんかわってきた。 Trace a change or continuing effort from some point in the past to the present."
+  },
+  "n3-l67-q6": {
+   "q": "たすけてもらったら、おれいを（　）ものだよ。",
+   "choices": [
+    "いえ",
+    "いって",
+    "ゆう",
+    "いい"
+   ],
+   "why": "ゆう → たすけてもらったら、おれいをいうものだよ。 Present something as the usual way people behave, or the way they are expected to behave."
+  },
+  "n3-l67-q7": {
+   "q": "いもうとが ＿＿ ★ ＿＿ ＿＿パンだ。",
+   "pieces": [
+    "おいしい",
+    "はじめて",
+    "にしては",
+    "やいた"
+   ],
+   "why": "いもうとがはじめてやいたにしてはおいしいパンだ。 N / plain V + にしては."
+  },
+  "n3-l67-q8": {
+   "q": "きょうは ＿＿ ★ ＿＿ ＿＿。",
+   "pieces": [
+    "なつらしい",
+    "ひさしぶりに",
+    "あおぞらが",
+    "ひろがった"
+   ],
+   "why": "きょうはひさしぶりになつらしいあおぞらがひろがった。 N + らしい."
+  },
+  "n3-l67-q9": {
+   "q": "むかしはちちの ＿＿ ＿＿ ★ ＿＿。",
+   "pieces": [
+    "ものだ",
+    "かえりを",
+    "まった",
+    "げんかんで"
+   ],
+   "why": "むかしはちちのかえりをげんかんでまったものだ。 V-た + ものだ."
+  },
+  "n3-l67-q10": {
+   "q": "さいきん、むすめは ＿＿ ＿＿ ★ ＿＿。",
+   "pieces": [
+    "ははに",
+    "ようだ",
+    "にて",
+    "きた"
+   ],
+   "why": "さいきん、むすめはははににてきたようだ。 V-て + きた."
+  },
+  "n3-l68-q1": {
+   "q": "きのうはいっすいもできず、いまは（　）たまらない。",
+   "choices": [
+    "ねむいと",
+    "ねむくて",
+    "ねむさに",
+    "ねむいで"
+   ],
+   "why": "ねむくて → きのうはいっすいもできず、いまはねむくてたまらない。 Describe a strong feeling, desire or physical sensation that you can hardly bear."
+  },
+  "n3-l68-q2": {
+   "q": "このしゃしんをみると、おかしくてわらいが（　）しょうがない。",
+   "choices": [
+    "でように",
+    "でて",
+    "でないが",
+    "でたと"
+   ],
+   "why": "でて → このしゃしんをみると、おかしくてわらいがでてしょうがない。 Say that a feeling or sensation is so strong that you cannot help it. This is common in conversation."
+  },
+  "n3-l68-q3": {
+   "q": "はじめてのぶたいで、いもうとはとても（　）がっていた。",
+   "choices": [
+    "はずかし",
+    "はずかしさに",
+    "はずかしい",
+    "はずかしくて"
+   ],
+   "why": "はずかし → はじめてのぶたいで、いもうとはとてもはずかしがっていた。 Describe the signs you observe of another person's feelings or wishes."
+  },
+  "n3-l68-q4": {
+   "q": "（　）ことに、さっきのふあんがきえた。",
+   "choices": [
+    "ふしぎで",
+    "ふしぎに",
+    "ふしぎの",
+    "ふしぎな"
+   ],
+   "why": "ふしぎな → ふしぎなことに、さっきのふあんがきえた。 Put your reaction first, then explain what happened. The opening usually contains a word for a feeling."
+  },
+  "n3-l68-q5": {
+   "q": "まさかじぶんがえらばれる（　）、ゆめにもおもわなかった。",
+   "choices": [
+    "でこそ",
+    "なんて",
+    "のうちに",
+    "のたびに"
+   ],
+   "why": "なんて → まさかじぶんがえらばれるなんて、ゆめにもおもわなかった。 React to an unexpected event. The phrase before なんて is the thing you find surprising."
+  },
+  "n3-l68-q6": {
+   "q": "らいしゅうのりょこうまでに、かぜが（　）いいな。",
+   "choices": [
+    "なおると",
+    "なおれるを",
+    "なおったの",
+    "なおってに"
+   ],
+   "why": "なおると → らいしゅうのりょこうまでに、かぜがなおるといいな。 Say what you hope will happen, especially when you cannot make it happen yourself."
+  },
+  "n3-l68-q7": {
+   "q": "しあいに ＿＿ ＿＿ ★ ＿＿。",
+   "pieces": [
+    "たまらない",
+    "まけた",
+    "ことが",
+    "くやしくて"
+   ],
+   "why": "しあいにまけたことがくやしくてたまらない。 V-て / i-adj + くて / na-adj + で + たまらない."
+  },
+  "n3-l68-q8": {
+   "q": "かれの ＿＿ ＿＿ ★ ＿＿。",
+   "pieces": [
+    "しょうがない",
+    "なって",
+    "へんじが",
+    "きに"
+   ],
+   "why": "かれのへんじがきになってしょうがない。 V-て / i-adj + くて / na-adj + で + しょうがない."
+  },
+  "n3-l68-q9": {
+   "q": "こどもは ＿＿ ＿＿ ★ ＿＿。",
+   "pieces": [
+    "こわがって",
+    "いぬを",
+    "かくれた",
+    "ははのうしろに"
+   ],
+   "why": "こどもはいぬをこわがってははのうしろにかくれた。 i-adj without い / na-adj stem + がる, V-ます stem + たがる."
+  },
+  "n3-l68-q10": {
+   "q": "かれが ＿＿ ★ ＿＿ ＿＿。",
+   "pieces": [
+    "しんじられない",
+    "やまをのぼった",
+    "ひとりで",
+    "なんて"
+   ],
+   "why": "かれがひとりでやまをのぼったなんてしんじられない。 N / plain clause + なんて."
+  },
+  "n3-l69-q1": {
+   "q": "たとえまわりのひとが（　）、ゆめをあきらめない。",
+   "choices": [
+    "はんたいしたので",
+    "はんたいするうちに",
+    "はんたいしても",
+    "はんたいしたところに"
+   ],
+   "why": "はんたいしても → たとえまわりのひとがはんたいしても、ゆめをあきらめない。 Imagine a difficult situation and say that your decision or the result would stay the same."
+  },
+  "n3-l69-q2": {
+   "q": "そのはなしがじじつ（　）、まだきぼうはある。",
+   "choices": [
+    "をとしても",
+    "でとしても",
+    "なとしても",
+    "だとしても"
+   ],
+   "why": "だとしても → そのはなしがじじつだとしても、まだきぼうはある。 Temporarily accept a possibility, then explain what would still hold true under that assumption."
+  },
+  "n3-l69-q3": {
+   "q": "ともだちをうらぎる（　）、じぶんがそんをするほうがましだ。",
+   "choices": [
+    "とどうじに",
+    "ついでに",
+    "くらいなら",
+    "うちに"
+   ],
+   "why": "くらいなら → ともだちをうらぎるくらいなら、じぶんがそんをするほうがましだ。 Describe an option you dislike so much that you would prefer the alternative, even if it is difficult."
+  },
+  "n3-l69-q4": {
+   "q": "じかんをくれれば、できない（　）けれど、こんにちちゅうはむりだ。",
+   "choices": [
+    "ことはない",
+    "ものだけ",
+    "ことにして",
+    "ためでは"
+   ],
+   "why": "ことはない → じかんをくれれば、できないことはないけれど、こんにちちゅうはむりだ。 Soften a positive answer by denying that something is impossible. This often suggests hesitation or a condition."
+  },
+  "n3-l69-q5": {
+   "q": "なんどしっぱいしても、（　）ことなくけんきゅうをつづけた。",
+   "choices": [
+    "あきらめて",
+    "あきらめた",
+    "あきらめる",
+    "あきらめよう"
+   ],
+   "why": "あきらめる → なんどしっぱいしても、あきらめることなくけんきゅうをつづけた。 Say that an action continued or finished without another action happening. This is common in writing and speeches."
+  },
+  "n3-l69-q6": {
+   "q": "こんどこそ、かならずしけんに（　）みせる。",
+   "choices": [
+    "ごうかくした",
+    "ごうかくし",
+    "ごうかくして",
+    "ごうかくする"
+   ],
+   "why": "ごうかくして → こんどこそ、かならずしけんにごうかくしてみせる。 Promise to achieve something and show the result through your actions."
+  },
+  "n3-l69-q7": {
+   "q": "わたくしはたとえ ＿＿ ★ ＿＿ ＿＿。",
+   "pieces": [
+    "ちょうせんを",
+    "まけても",
+    "つづける",
+    "なんど"
+   ],
+   "why": "わたくしはたとえなんどまけてもちょうせんをつづける。 たとえ + V-ても / i-adj + くても / N or na-adj + でも."
+  },
+  "n3-l69-q8": {
+   "q": "いまから ＿＿ ★ ＿＿ ＿＿。",
+   "pieces": [
+    "としても",
+    "はしった",
+    "まにあわない",
+    "しゅうでんには"
+   ],
+   "why": "いまからはしったとしてもしゅうでんにはまにあわない。 Plain clause + としても."
+  },
+  "n3-l69-q9": {
+   "q": "たかい ＿＿ ★ ＿＿ ＿＿。",
+   "pieces": [
+    "やちんを",
+    "ひっこそう",
+    "くらいなら",
+    "はらう"
+   ],
+   "why": "たかいやちんをはらうくらいならひっこそう。 V-dict + くらいなら."
+  },
+  "n3-l69-q10": {
+   "q": "このもんだいはぜったいに ＿＿ ★ ＿＿ ＿＿よ。",
+   "pieces": [
+    "ちからで",
+    "みせる",
+    "じぶんの",
+    "といて"
+   ],
+   "why": "このもんだいはぜったいにじぶんのちからでといてみせるよ。 V-て + みせる."
+  },
+  "n3-l70-q1": {
+   "q": "ぶたいのゆきはまるでほんもの（　）みえた。",
+   "choices": [
+    "だのように",
+    "にような",
+    "のように",
+    "をように"
+   ],
+   "why": "のように → ぶたいのゆきはまるでほんもののようにみえた。 Make a vivid comparison by saying that the scene is almost like something else."
+  },
+  "n3-l70-q2": {
+   "q": "ほんとうはなんもわからなかったが、（　）ふりをした。",
+   "choices": [
+    "わかろう",
+    "わかって",
+    "わかった",
+    "わかり"
+   ],
+   "why": "わかった → ほんとうはなんもわからなかったが、わかったふりをした。 Behave as if something were true even though you know it is not."
+  },
+  "n3-l70-q3": {
+   "q": "このさくひんでは、ひかりとかげ（　）じかんのながれをあらわしている。",
+   "choices": [
+    "によって",
+    "のわけで",
+    "にとって",
+    "にたいして"
+   ],
+   "why": "によって → このさくひんでは、ひかりとかげによってじかんのながれをあらわしている。 Identify the method or medium used to achieve or express something."
+  },
+  "n3-l70-q4": {
+   "q": "そふのにっき（　）かぞくのれきしをえがいた。",
+   "choices": [
+    "にとって",
+    "をもとに",
+    "とどうじに",
+    "につれて"
+   ],
+   "why": "をもとに → そふのにっきをもとにかぞくのれきしをえがいた。 Name the material, evidence or real event that served as the starting point for a creation or decision."
+  },
+  "n3-l70-q5": {
+   "q": "「あおいとり」という（　）えいがをみた。",
+   "choices": [
+    "なの",
+    "なに",
+    "なを",
+    "なが"
+   ],
+   "why": "なの → 「あおいとり」というなのえいがをみた。 Introduce the name or title of a work, place or person before saying what it is."
+  },
+  "n3-l70-q6": {
+   "q": "このうつくしいじはせんせいがかいた（　）。",
+   "choices": [
+    "でちがいない",
+    "をちがいない",
+    "とはちがいない",
+    "にちがいない"
+   ],
+   "why": "にちがいない → このうつくしいじはせんせいがかいたにちがいない。 Give a confident conclusion based on the evidence available to you."
+  },
+  "n3-l70-q7": {
+   "q": "そのうたごえは ＿＿ ＿＿ ★ ＿＿。",
+   "pieces": [
+    "まるで",
+    "ようだった",
+    "はるの",
+    "かぜの"
+   ],
+   "why": "そのうたごえはまるではるのかぜのようだった。 まるで + N + の / plain V + ようだ."
+  },
+  "n3-l70-q8": {
+   "q": "かれは ＿＿ ＿＿ ★ ＿＿。",
+   "pieces": [
+    "きこえない",
+    "した",
+    "おとが",
+    "ふりを"
+   ],
+   "why": "かれはおとがきこえないふりをした。 Plain V / i-adj / na-adj + な / N + の + ふりをする."
+  },
+  "n3-l70-q9": {
+   "q": "あねは ＿＿ ★ ＿＿ ＿＿。",
+   "pieces": [
+    "たびの",
+    "もとに",
+    "おもいでを",
+    "うたをつくった"
+   ],
+   "why": "あねはたびのおもいでをもとにうたをつくった。 N + をもとに + V."
+  },
+  "n3-l70-q10": {
+   "q": "あのひとは ＿＿ ＿＿ ★ ＿＿ちがいない。",
+   "pieces": [
+    "つくった",
+    "ほんにんに",
+    "きょくを",
+    "この"
+   ],
+   "why": "あのひとはこのきょくをつくったほんにんにちがいない。 Plain V / i-adj / N or na-adj stem + にちがいない."
+  },
+  "n3-l71-q1": {
+   "q": "このアプリはにんきがあるが、だれにでもべんりだ（　）。",
+   "choices": [
+    "にかぎりなく",
+    "をかぎらない",
+    "とはかぎらない",
+    "とはかぎった"
+   ],
+   "why": "とはかぎらない → このアプリはにんきがあるが、だれにでもべんりだとはかぎらない。 Challenge a general rule by pointing out that there may be exceptions."
+  },
+  "n3-l71-q2": {
+   "q": "しゃしんのコピーがあったので、もういちど（　）すんだ。",
+   "choices": [
+    "とらなく",
+    "とらないで",
+    "とらずを",
+    "とらなかったで"
+   ],
+   "why": "とらないで → しゃしんのコピーがあったので、もういちどとらないですんだ。 Say you avoided an expense, action or difficulty you had expected to face."
+  },
+  "n3-l71-q3": {
+   "q": "じゅうでんがおわると、ランプがきえる（　）。",
+   "choices": [
+    "ようだとしている",
+    "ようをしている",
+    "ようでなっている",
+    "ようになっている"
+   ],
+   "why": "ようになっている → じゅうでんがおわると、ランプがきえるようになっている。 Explain how a device or system is designed to work, especially what happens automatically."
+  },
+  "n3-l71-q4": {
+   "q": "りようりょうはいちじかん（　）さんびゃくえんです。",
+   "choices": [
+    "にむけて",
+    "にくらべて",
+    "につき",
+    "にわたって"
+   ],
+   "why": "につき → りようりょうはいちじかんにつきさんびゃくえんです。 Explain how much is allowed or charged for each unit, person or use."
+  },
+  "n3-l71-q5": {
+   "q": "いちにちになんどもこうしんされる。あたらしいすうじはさんじゅうふん（　）ひょうじされる。",
+   "choices": [
+    "いらいに",
+    "ごとに",
+    "ほどでさえ",
+    "ぶりに"
+   ],
+   "why": "ごとに → いちにちになんどもこうしんされる。あたらしいすうじはさんじゅうふんごとにひょうじされる。 Describe a regular interval or an action that happens each time an event occurs."
+  },
+  "n3-l71-q6": {
+   "q": "せっていをもどすには、このこうもくを（　）いいだけです。",
+   "choices": [
+    "えらぶとき",
+    "えらぼう",
+    "えらぶのに",
+    "えらべば"
+   ],
+   "why": "えらべば → せっていをもどすには、このこうもくをえらべばいいだけです。 Present one simple action as enough to solve a problem or get a result."
+  },
+  "n3-l71-q7": {
+   "q": "やすい ＿＿ ★ ＿＿ ＿＿。",
+   "pieces": [
+    "かならずしも",
+    "かぎらない",
+    "しょうひんが",
+    "わるいとは"
+   ],
+   "why": "やすいしょうひんがかならずしもわるいとはかぎらない。 Plain clause + とはかぎらない."
+  },
+  "n3-l71-q8": {
+   "q": "このサービスなら ＿＿ ★ ＿＿ ＿＿。",
+   "pieces": [
+    "すむ",
+    "いかない",
+    "で",
+    "みせまで"
+   ],
+   "why": "このサービスならみせまでいかないですむ。 V-ない + ですむ."
+  },
+  "n3-l71-q9": {
+   "q": "このきかいは ＿＿ ★ ＿＿ ＿＿なっている。",
+   "pieces": [
+    "ように",
+    "あると",
+    "とまる",
+    "いじょうが"
+   ],
+   "why": "このきかいはいじょうがあるととまるようになっている。 V-dict / V-ない + ようになっている."
+  },
+  "n3-l71-q10": {
+   "q": "このソフトは ＿＿ ＿＿ ★ ＿＿。",
+   "pieces": [
+    "さんふん",
+    "ごとに",
+    "ほぞんする",
+    "さぎょうのないようを"
+   ],
+   "why": "このソフトはさんふんごとにさぎょうのないようをほぞんする。 N or quantity / V-dict + ごとに."
+  },
+  "n3-l72-q1": {
+   "q": "けさのニュース（　）、でんしゃはもううごいているそうだ。",
+   "choices": [
+    "によると",
+    "をとおると",
+    "にかわって",
+    "にむかって"
+   ],
+   "why": "によると → けさのニュースによると、でんしゃはもううごいているそうだ。 Name the source of a report before telling someone what it said."
+  },
+  "n3-l72-q2": {
+   "q": "たんとうしゃからでんわがあり、ほうそうはきゅうじにはじまる（　）。",
+   "choices": [
+    "とのことです",
+    "とのためです",
+    "とのものです",
+    "とのわけに"
+   ],
+   "why": "とのことです → たんとうしゃからでんわがあり、ほうそうはきゅうじにはじまるとのことです。 Pass on a message or announcement. It often sounds polite or formal, especially in a workplace."
+  },
+  "n3-l72-q3": {
+   "q": "きしゃはひとりもこなかった。つまり、しゅざいするひとがいなかった（　）。",
+   "choices": [
+    "ということだ",
+    "といったのだろうか",
+    "としてのことだ",
+    "についてことだ"
+   ],
+   "why": "ということだ → きしゃはひとりもこなかった。つまり、しゅざいするひとがいなかったということだ。 Restate the consequence or meaning of a fact in your own words. つまり often introduces this explanation."
+  },
+  "n3-l72-q4": {
+   "q": "このしりょうはとうじのせいかつをしるうえでじゅうようだ（　）。",
+   "choices": [
+    "のされている",
+    "とされている",
+    "をされている",
+    "としたがっている"
+   ],
+   "why": "とされている → このしりょうはとうじのせいかつをしるうえでじゅうようだとされている。 Report an accepted view, classification or convention without naming a particular speaker."
+  },
+  "n3-l72-q5": {
+   "q": "さいしんのよそくでは、たいふうはあすのあさ、かいがんにちかづく（　）。",
+   "choices": [
+    "のみられる",
+    "でみられる",
+    "をみられる",
+    "とみられる"
+   ],
+   "why": "とみられる → さいしんのよそくでは、たいふうはあすのあさ、かいがんにちかづくとみられる。 Present an informed estimate or inference in a neutral reporting style. News reports often use it for a likely cause or prediction."
+  },
+  "n3-l72-q6": {
+   "q": "このひょう（　）、うりあげはじゅんちょうにのびているようだ。",
+   "choices": [
+    "とはみれば",
+    "までみれば",
+    "からみると",
+    "にみると"
+   ],
+   "why": "からみると → このひょうからみると、うりあげはじゅんちょうにのびているようだ。 Identify whose point of view you are taking or which evidence supports your judgement."
+  },
+  "n3-l72-q7": {
+   "q": "しの ＿＿ ＿＿ ★ ＿＿そうだ。",
+   "pieces": [
+    "ふえた",
+    "ちょうさに",
+    "よると",
+    "じんこうが"
+   ],
+   "why": "しのちょうさによるとじんこうがふえたそうだ。 N + によると / によれば + reported information."
+  },
+  "n3-l72-q8": {
+   "q": "しゅざいの ＿＿ ＿＿ ★ ＿＿。",
+   "pieces": [
+    "ことです",
+    "じかんが",
+    "かわった",
+    "との"
+   ],
+   "why": "しゅざいのじかんがかわったとのことです。 Plain clause + とのことだ."
+  },
+  "n3-l72-q9": {
+   "q": "このしんぶんは ＿＿ ★ ＿＿ ＿＿。",
+   "pieces": [
+    "されている",
+    "こくないで",
+    "もっとも",
+    "ふるいと"
+   ],
+   "why": "このしんぶんはこくないでもっともふるいとされている。 Plain clause + とされている."
+  },
+  "n3-l72-q10": {
+   "q": "どくしゃの ＿＿ ＿＿ ★ ＿＿。",
+   "pieces": [
+    "たちばから",
+    "せつめいが",
+    "たりない",
+    "みると"
+   ],
+   "why": "どくしゃのたちばからみるとせつめいがたりない。 N + からみると / からみれば."
+  },
+  "n3-l73-q1": {
+   "q": "かんきょうをまもるには、ごみをひろえ（　）。ごみをへらすこともひつようだ。",
+   "choices": [
+    "ばいいとのものではない",
+    "ばいいをいうものではない",
+    "ばいいというものではない",
+    "ばいいでいうものではない"
+   ],
+   "why": "ばいいというものではない → かんきょうをまもるには、ごみをひろえばいいというものではない。ごみをへらすこともひつようだ。 Reject the idea that one simple action or condition is enough. Explain what else matters."
+  },
+  "n3-l73-q2": {
+   "q": "このしまではめずらしいとりのかずが（　）つつある。",
+   "choices": [
+    "へって",
+    "へり",
+    "へる",
+    "へった"
+   ],
+   "why": "へり → このしまではめずらしいとりのかずがへりつつある。 Report an ongoing change that is already under way. This form is common in writing about trends."
+  },
+  "n3-l73-q3": {
+   "q": "このはつでんほうほうは（　）はんめん、ひようがかかる。",
+   "choices": [
+    "あんぜんで",
+    "あんぜんに",
+    "あんぜんな",
+    "あんぜんを"
+   ],
+   "why": "あんぜんな → このはつでんほうほうはあんぜんなはんめん、ひようがかかる。 Describe two contrasting aspects of the same situation, often one benefit and one drawback."
+  },
+  "n3-l73-q4": {
+   "q": "つちのかわきぐあい（　）、みずのりょうをちょうせつする。",
+   "choices": [
+    "にかぎらず",
+    "にむかって",
+    "におうじて",
+    "にとって"
+   ],
+   "why": "におうじて → つちのかわきぐあいにおうじて、みずのりょうをちょうせつする。 Adjust one thing to suit changing conditions, needs or amounts."
+  },
+  "n3-l73-q5": {
+   "q": "まちがはってんする（　）、くるまのかずもふえた。",
+   "choices": [
+    "にとって",
+    "のはんめんで",
+    "とともに",
+    "のきっかけに"
+   ],
+   "why": "とともに → まちがはってんするとともに、くるまのかずもふえた。 Describe two changes that develop together, or name someone you work with."
+  },
+  "n3-l73-q6": {
+   "q": "きたのもりがへっている（　）、みなみではきがふえている。",
+   "choices": [
+    "いっぽうにとって",
+    "いっぽうで",
+    "いっぽうだ",
+    "いっぽうを"
+   ],
+   "why": "いっぽうで → きたのもりがへっているいっぽうで、みなみではきがふえている。 Set one fact beside a contrasting fact. The two facts may concern different people, places or trends."
+  },
+  "n3-l73-q7": {
+   "q": "みずは ＿＿ ★ ＿＿ ＿＿。",
+   "pieces": [
+    "りょうが",
+    "ものではない",
+    "おおければ",
+    "いいという"
+   ],
+   "why": "みずはりょうがおおければいいというものではない。 V-ば + いいというものではない."
+  },
+  "n3-l73-q8": {
+   "q": "うしなわれた ＿＿ ★ ＿＿ ＿＿。",
+   "pieces": [
+    "つつある",
+    "もどり",
+    "もりが",
+    "すこしずつ"
+   ],
+   "why": "うしなわれたもりがすこしずつもどりつつある。 V-ます stem + つつある."
+  },
+  "n3-l73-q9": {
+   "q": "この ＿＿ ★ ＿＿ ＿＿。",
+   "pieces": [
+    "おもい",
+    "じょうぶな",
+    "はんめん",
+    "ようきは"
+   ],
+   "why": "このようきはじょうぶなはんめんおもい。 Plain V / i-adj + はんめん, na-adj + な + はんめん."
+  },
+  "n3-l73-q10": {
+   "q": "まちの ＿＿ ＿＿ ★ ＿＿。",
+   "pieces": [
+    "へった",
+    "もりが",
+    "ともに",
+    "せいちょうと"
+   ],
+   "why": "まちのせいちょうとともにもりがへった。 N / V-dict + とともに."
+  },
+  "n3-l74-q1": {
+   "q": "みずとしょくりょうさえ（　）、ほかにはなんもいらない。",
+   "choices": [
+    "あっても",
+    "あったから",
+    "あるのに",
+    "あれば"
+   ],
+   "why": "あれば → みずとしょくりょうさえあれば、ほかにはなんもいらない。 Emphasize a single condition as sufficient for a result. Other conditions are treated as less important."
+  },
+  "n3-l74-q2": {
+   "q": "このせいどはわかもの（　）、こうれいしゃもりようできる。",
+   "choices": [
+    "をつうじて",
+    "にかぎらず",
+    "だけにかぎり",
+    "にたいする"
+   ],
+   "why": "にかぎらず → このせいどはわかものにかぎらず、こうれいしゃもりようできる。 Introduce one familiar example, then broaden the statement to cover more cases."
+  },
+  "n3-l74-q3": {
+   "q": "びょうきでけっせきしたしちょう（　）、ふくしちょうがあいさつした。",
+   "choices": [
+    "にかわって",
+    "といっしょに",
+    "のついでに",
+    "をちゅうしんに"
+   ],
+   "why": "にかわって → びょうきでけっせきしたしちょうにかわって、ふくしちょうがあいさつした。 Say who acts for another person or what takes over a previous role."
+  },
+  "n3-l74-q4": {
+   "q": "おおくのひとがりようするえき（　）、あんぜんにはとくにきをくばっている。",
+   "choices": [
+    "だけに",
+    "だけを",
+    "だけまで",
+    "だけへ"
+   ],
+   "why": "だけに → おおくのひとがりようするえきだけに、あんぜんにはとくにきをくばっている。 Highlight a circumstance that makes the following feeling or result especially understandable."
+  },
+  "n3-l74-q5": {
+   "q": "みちが（　）ことから、つうがくろがへんこうされた。",
+   "choices": [
+    "きけんに",
+    "きけんの",
+    "きけんを",
+    "きけんな"
+   ],
+   "why": "きけんな → みちがきけんなことから、つうがくろがへんこうされた。 Give the evidence behind a conclusion, the reason for a decision or the origin of a name."
+  },
+  "n3-l74-q6": {
+   "q": "ことしはじょせいがしんにゅうしゃいんのろくわり（　）。",
+   "choices": [
+    "としめた",
+    "をしめた",
+    "でしめた",
+    "にしめた"
+   ],
+   "why": "をしめた → ことしはじょせいがしんにゅうしゃいんのろくわりをしめた。 State how much of a total belongs to one category. This expression is common in reports on statistics."
+  },
+  "n3-l74-q7": {
+   "q": "じかんさえ ＿＿ ＿＿ ★ ＿＿。",
+   "pieces": [
+    "あれば",
+    "もうすこし",
+    "せつめいできる",
+    "くわしく"
+   ],
+   "why": "じかんさえあればもうすこしくわしくせつめいできる。 N + さえ + V-ば, V-ます stem + さえすれば."
+  },
+  "n3-l74-q8": {
+   "q": "このもんだいは ＿＿ ＿＿ ★ ＿＿。",
+   "pieces": [
+    "だいとしに",
+    "ちほうにも",
+    "かぎらず",
+    "ある"
+   ],
+   "why": "このもんだいはだいとしにかぎらずちほうにもある。 N + にかぎらず."
+  },
+  "n3-l74-q9": {
+   "q": "ふるい ＿＿ ＿＿ ★ ＿＿はじまる。",
+   "pieces": [
+    "かわって",
+    "あたらしい",
+    "せいどが",
+    "せいどに"
+   ],
+   "why": "ふるいせいどにかわってあたらしいせいどがはじまる。 N + にかわって."
+  },
+  "n3-l74-q10": {
+   "q": "わかものが ＿＿ ＿＿ ★ ＿＿。",
+   "pieces": [
+    "さんかしゃ",
+    "ぜんたいの",
+    "しめている",
+    "はんぶんを"
+   ],
+   "why": "わかものがさんかしゃぜんたいのはんぶんをしめている。 Part + が + whole + の + proportion + をしめる."
+  },
+  "n3-l75-q1": {
+   "q": "これまでまなんできたことを、こんごもしごとに（　）いきたい。",
+   "choices": [
+    "いかせば",
+    "いかした",
+    "いかして",
+    "いかす"
+   ],
+   "why": "いかして → これまでまなんできたことを、こんごもしごとにいかしていきたい。 Describe a change or continuing effort seen from now into the future."
+  },
+  "n3-l75-q2": {
+   "q": "きょねんりゅうがくする（　）が、びょうきでいけなかった。",
+   "choices": [
+    "つもりだった",
+    "つもりのように",
+    "つもりにいた",
+    "つもりをした"
+   ],
+   "why": "つもりだった → きょねんりゅうがくするつもりだったが、びょうきでいけなかった。 Report what you intended to do at an earlier time. A following clause often explains why the plan changed."
+  },
+  "n3-l75-q3": {
+   "q": "そろそろあたらしいしごとを（　）かとおもっています。",
+   "choices": [
+    "さがそう",
+    "さがしたら",
+    "さがすに",
+    "さがすと"
+   ],
+   "why": "さがそう → そろそろあたらしいしごとをさがそうかとおもっています。 Tell someone about a plan you are still considering. The question marker か makes the decision sound tentative."
+  },
+  "n3-l75-q4": {
+   "q": "しめきりにまにあわなかった。きのうのうちにしょるいを（　）よかった。",
+   "choices": [
+    "だせば",
+    "だそうが",
+    "だすには",
+    "ださずは"
+   ],
+   "why": "だせば → しめきりにまにあわなかった。きのうのうちにしょるいをだせばよかった。 Look back and express regret about what you did or failed to do."
+  },
+  "n3-l75-q5": {
+   "q": "ともだちがぶじにかえれる（　）ねがっている。",
+   "choices": [
+    "ような",
+    "ように",
+    "ようで",
+    "ようだ"
+   ],
+   "why": "ように → ともだちがぶじにかえれるようにねがっている。 Express a sincere wish for something to happen. You can also express a wish for someone else."
+  },
+  "n3-l75-q6": {
+   "q": "もしあすがやすみ（　）、どこへいきたいですか？",
+   "choices": [
+    "だとしたら",
+    "をしたら",
+    "としたのに",
+    "でとしたら"
+   ],
+   "why": "だとしたら → もしあすがやすみだとしたら、どこへいきたいですか？ Imagine a situation and explore what you would do, think or choose if it were true."
+  },
+  "n3-l75-q7": {
+   "q": "これからも ＿＿ ★ ＿＿ ＿＿。",
+   "pieces": [
+    "ぎじゅつを",
+    "まなんで",
+    "いく",
+    "あたらしい"
+   ],
+   "why": "これからもあたらしいぎじゅつをまなんでいく。 V-て + いく."
+  },
+  "n3-l75-q8": {
+   "q": "さいしょは ＿＿ ★ ＿＿ ＿＿が、しゅうしょくした。",
+   "pieces": [
+    "だった",
+    "だいがくに",
+    "つもり",
+    "すすむ"
+   ],
+   "why": "さいしょはだいがくにすすむつもりだったが、しゅうしょくした。 V-dict / V-ない + つもりだった."
+  },
+  "n3-l75-q9": {
+   "q": "しょうらいは ＿＿ ★ ＿＿ ＿＿。",
+   "pieces": [
+    "みせを",
+    "おもう",
+    "ひらこうかと",
+    "じぶんの"
+   ],
+   "why": "しょうらいはじぶんのみせをひらこうかとおもう。 V-volitional + かとおもう."
+  },
+  "n3-l75-q10": {
+   "q": "もし ＿＿ ★ ＿＿ ＿＿かえたいですか？",
+   "pieces": [
+    "したら",
+    "じかんを",
+    "なんを",
+    "もどせると"
+   ],
+   "why": "もしじかんをもどせるとしたらなんをかえたいですか？ Plain clause + としたら."
+  },
+  "n3-cp11-r1-q1": {
+   "q": "［１］",
+   "choices": [
+    "ず",
+    "むけ",
+    "さえ",
+    "がち"
+   ],
+   "why": "The verb stem takes がち for an unwanted tendency."
+  },
+  "n3-cp11-r1-q2": {
+   "q": "［２］",
+   "choices": [
+    "ままにして",
+    "うちに",
+    "たびを",
+    "あとを"
+   ],
+   "why": "The work is done while it is still night."
+  },
+  "n3-cp11-r1-q3": {
+   "q": "［３］",
+   "choices": [
+    "ついでに",
+    "きみで",
+    "だらけで",
+    "っぱなしで"
+   ],
+   "why": "Use the opportunity of making toast."
+  },
+  "n3-cp11-r1-q4": {
+   "q": "［４］",
+   "choices": [
+    "たて",
+    "ほど",
+    "まま",
+    "ずに"
+   ],
+   "why": "Freshly baked bread takes the stem plus たて."
+  },
+  "n3-cp11-r1-q5": {
+   "q": "［５］",
+   "choices": [
+    "にたいする",
+    "からくらべる",
+    "をくらべて",
+    "にくらべて"
+   ],
+   "why": "Compare the present routine with the former one."
+  },
+  "n3-cp11-r2-q1": {
+   "q": "きょうかってほしいものはなんか。",
+   "choices": [
+    "たまご",
+    "たまごとぎゅうにゅう",
+    "ぎゅうにゅう",
+    "パン"
+   ],
+   "why": "だけ singles out milk."
+  },
+  "n3-cp11-r3-q1": {
+   "q": "いつしゅうりにいけばいいか。",
+   "choices": [
+    "きんようのひる",
+    "もくようのごご",
+    "もくようのあさ",
+    "すいようのひる"
+   ],
+   "why": "Only Thursday afternoon is specified."
+  },
+  "n3-cp11-r4-q1": {
+   "q": "ちいさなみせのりてんはなんか。",
+   "choices": [
+    "いつもいちばんやすい",
+    "りょうをえらべる",
+    "はいたつがむりょうだ",
+    "えきにちかい"
+   ],
+   "why": "The shop cuts vegetables in half."
+  },
+  "n3-cp11-r4-q2": {
+   "q": "いぜんのもんだいはなんか。",
+   "choices": [
+    "かったものをたべきれなかった",
+    "りょうりができなかった",
+    "やさいがなかった",
+    "みせがとおかった"
+   ],
+   "why": "The writer used to discard leftovers."
+  },
+  "n3-cp11-r5-q1": {
+   "q": "よやくのないはじめてのひとがそうだんできるのはいつか。",
+   "choices": [
+    "すいようきゅうじはん",
+    "きんようじゅうじはん",
+    "げつようじゅうじ",
+    "きんようじゅういちじじゅうごふん"
+   ],
+   "why": "A new walk-in must come before eleven on Friday."
+  },
+  "n3-cp12-r1-q1": {
+   "q": "［１］",
+   "choices": [
+    "むけ",
+    "かわりを",
+    "につれて",
+    "をとおして"
+   ],
+   "why": "Two changes happen together."
+  },
+  "n3-cp12-r1-q2": {
+   "q": "［２］",
+   "choices": [
+    "おかげを",
+    "とたんに",
+    "さいちゅうを",
+    "むきに"
+   ],
+   "why": "The interruption was sudden."
+  },
+  "n3-cp12-r1-q3": {
+   "q": "［３］",
+   "choices": [
+    "ため",
+    "として",
+    "むけ",
+    "にとって"
+   ],
+   "why": "Construction caused the detour."
+  },
+  "n3-cp12-r1-q4": {
+   "q": "［４］",
+   "choices": [
+    "つまり",
+    "たとえば",
+    "そのうえに",
+    "しかし"
+   ],
+   "why": "A good outcome contrasts with the delay."
+  },
+  "n3-cp12-r1-q5": {
+   "q": "［５］",
+   "choices": [
+    "おかげで",
+    "せいに",
+    "いっぽうである",
+    "どころを"
+   ],
+   "why": "Credit a helpful action."
+  },
+  "n3-cp12-r2-q1": {
+   "q": "かいがんにいきたいひとはどこでのるか。",
+   "choices": [
+    "ひろば",
+    "ゆうびんきょくまえ",
+    "かいがん",
+    "えきのなか"
+   ],
+   "why": "Only the outward stop changes."
+  },
+  "n3-cp12-r3-q1": {
+   "q": "おおあめでもたのしめるのはなんか。",
+   "choices": [
+    "しゃしんてん",
+    "ひろばのおどり",
+    "たいいくかんのおどり",
+    "ひろばのしゃしんてん"
+   ],
+   "why": "The indoor show continues."
+  },
+  "n3-cp12-r4-q1": {
+   "q": "しゃしんだけではなんがむずかしかったか。",
+   "choices": [
+    "たてものをさがすこと",
+    "えきへもどること",
+    "みちをきくこと",
+    "そのひのこうどうをおもいだすこと"
+   ],
+   "why": "Photos failed to recover daily events."
+  },
+  "n3-cp12-r4-q2": {
+   "q": "いまはなんをきろくするか。",
+   "choices": [
+    "であったひとのことば",
+    "たてもののたかさ",
+    "れっしゃのじかん",
+    "ちずのねだん"
+   ],
+   "why": "The note inspired recording people's words."
+  },
+  "n3-cp12-r5-q1": {
+   "q": "おとなむけのかいにさんかするひとはどうするか。",
+   "choices": [
+    "ごご、えきにあつまる",
+    "ごご、こうえんにいく",
+    "ごぜん、こうえんにいく",
+    "あさ、えきにあつまる"
+   ],
+   "why": "Both start at the park and adults go in the afternoon."
+  },
+  "n3-cp13-r1-q1": {
+   "q": "［１］",
+   "choices": [
+    "しだいで",
+    "において",
+    "のさいちゅう",
+    "からには"
+   ],
+   "why": "The speaker accepts a responsibility."
+  },
+  "n3-cp13-r1-q2": {
+   "q": "［２］",
+   "choices": [
+    "なおしを",
+    "たての",
+    "おわって",
+    "ながらに"
+   ],
+   "why": "The materials were complete."
+  },
+  "n3-cp13-r1-q3": {
+   "q": "［３］",
+   "choices": [
+    "いらっしゃって",
+    "まいって",
+    "いただいて",
+    "さしあげて"
+   ],
+   "why": "The speaker receives a favour."
+  },
+  "n3-cp13-r1-q4": {
+   "q": "［４］",
+   "choices": [
+    "だけの",
+    "しだい",
+    "かぎり",
+    "はじめて"
+   ],
+   "why": "Only doing this revealed the problem."
+  },
+  "n3-cp13-r1-q5": {
+   "q": "［５］",
+   "choices": [
+    "つづけてが",
+    "しだい",
+    "からにはの",
+    "てはじめての"
+   ],
+   "why": "The stem plus しだい means immediately on completion."
+  },
+  "n3-cp13-r2-q1": {
+   "q": "めんせつにひつようなのはなんか。",
+   "choices": [
+    "りれきしょのコピー",
+    "がくせいしょう",
+    "しゃしんだけ",
+    "せいせきひょう"
+   ],
+   "why": "The other paperwork is already received or due later."
+  },
+  "n3-cp13-r3-q1": {
+   "q": "ごごしちじにりようしたいひとはどうするか。",
+   "choices": [
+    "ろくじまえからなかにいる",
+    "ろくじによやくする",
+    "ななじにうけつけでまつ",
+    "ななじにはいる"
+   ],
+   "why": "Only learners already inside may stay."
+  },
+  "n3-cp13-r4-q1": {
+   "q": "いぜん、ひっしゃはほかのひとをどうみていたか。",
+   "choices": [
+    "きょうみがないとおもった",
+    "いそがしいとおもった",
+    "じゅんびがじゅうぶんだとおもった",
+    "はなしすぎるとおもった"
+   ],
+   "why": "The initial assumption was lack of interest."
+  },
+  "n3-cp13-r4-q2": {
+   "q": "いまのかいぎではなんをするか。",
+   "choices": [
+    "さんにんだけがきめる",
+    "そのばでぎだいをえらぶ",
+    "かいたいけんをせいりしてはなす",
+    "かみをよまずにかえす"
+   ],
+   "why": "Similar proposals are grouped before discussion."
+  },
+  "n3-cp13-r5-q1": {
+   "q": "オンラインでさんかするしんじんはどうするか。",
+   "choices": [
+    "とうろくせずにさんかする",
+    "きんようまでにとうろくする",
+    "しりょうがくるまでまつ",
+    "けいけんしゃにたのむ"
+   ],
+   "why": "Online attendance still requires registration."
+  },
+  "n3-cp14-r1-q1": {
+   "q": "［１］",
+   "choices": [
+    "みたいの",
+    "たまらない",
+    "ことだろうと",
+    "しょうがある"
+   ],
+   "why": "The desire is overwhelming."
+  },
+  "n3-cp14-r1-q2": {
+   "q": "［２］",
+   "choices": [
+    "ことにある",
+    "わけのない",
+    "わけにはいかない",
+    "ものをした"
+   ],
+   "why": "Work prevents taking leave."
+  },
+  "n3-cp14-r1-q3": {
+   "q": "［３］",
+   "choices": [
+    "わけには",
+    "みたいのだ",
+    "わけではない",
+    "ことにした"
+   ],
+   "why": "The author denies an inference."
+  },
+  "n3-cp14-r1-q4": {
+   "q": "［４］",
+   "choices": [
+    "せっかくの",
+    "たとえ",
+    "つまりは",
+    "まるで"
+   ],
+   "why": "たとえ pairs with でも."
+  },
+  "n3-cp14-r1-q5": {
+   "q": "［５］",
+   "choices": [
+    "ための",
+    "ふりをする",
+    "ことなく",
+    "にちがいない"
+   ],
+   "why": "This expresses strong confidence."
+  },
+  "n3-cp14-r2-q1": {
+   "q": "あにがたのんだことはなんか。",
+   "choices": [
+    "かえるひをひみつにする",
+    "たんじょうひをおしえる",
+    "ははをえきにつれてくる",
+    "えきにくる"
+   ],
+   "why": "He wants a surprise."
+  },
+  "n3-cp14-r3-q1": {
+   "q": "こんしゅうひつようなじょうほうはなんか。",
+   "choices": [
+    "さくひんのおおきさ",
+    "さくしゃのねんれい",
+    "だいめい",
+    "ねだん"
+   ],
+   "why": "Size determines where to hang each work."
+  },
+  "n3-cp14-r4-q1": {
+   "q": "そふのしゃしんがすくないのはなぜか。",
+   "choices": [
+    "かぞくがしゃしんをきらったから",
+    "カメラがこわれたから",
+    "そふがとるがわだったから",
+    "しゃしんをなくしたから"
+   ],
+   "why": "He usually held the camera."
+  },
+  "n3-cp14-r4-q2": {
+   "q": "しゃしんをたいせつにするりゆうはなんか。",
+   "choices": [
+    "まどにそふのすがたがみえるから",
+    "あたらしいいえだから",
+    "じぶんがとったから",
+    "さいしょのしゃしんだから"
+   ],
+   "why": "The enlarged image revealed his reflection."
+  },
+  "n3-cp14-r5-q1": {
+   "q": "とうじつ、おとなひとりとしょうがくせいひとりはいくらはらうか。",
+   "choices": [
+    "せんごひゃくえん",
+    "せんえん",
+    "はっぴゃくえん",
+    "せんさんびゃくえん"
+   ],
+   "why": "On the day only individual tickets remain."
+  },
+  "n3-cp15-r1-q1": {
+   "q": "［１］",
+   "choices": [
+    "とはかぎらず",
+    "によると",
+    "にかわっての",
+    "につきの"
+   ],
+   "why": "This identifies a news source."
+  },
+  "n3-cp15-r1-q2": {
+   "q": "［２］",
+   "choices": [
+    "つつある",
+    "ごとを",
+    "というふうの",
+    "つつの"
+   ],
+   "why": "An ongoing trend takes the stem plus つつある."
+  },
+  "n3-cp15-r1-q3": {
+   "q": "［３］",
+   "choices": [
+    "るものに",
+    "ないですむ",
+    "ればこそだ",
+    "ばいいというものではない"
+   ],
+   "why": "The next sentence adds another solution."
+  },
+  "n3-cp15-r1-q4": {
+   "q": "［４］",
+   "choices": [
+    "につきの",
+    "におうじ",
+    "にかぎりの",
+    "はんめん"
+   ],
+   "why": "The second clause gives the other side."
+  },
+  "n3-cp15-r1-q5": {
+   "q": "［５］",
+   "choices": [
+    "にかぎらないでの",
+    "におうじて",
+    "をしめて",
+    "をとおる"
+   ],
+   "why": "The method should suit the circumstances."
+  },
+  "n3-cp15-r2-q1": {
+   "q": "こうしんごにひつようなことはなんか。",
+   "choices": [
+    "つうちのじかんをえらぶ",
+    "あたらしいきしゅをかう",
+    "しゃしんをおくりなおす",
+    "しゃしんをけす"
+   ],
+   "why": "The notification time must be reset."
+  },
+  "n3-cp15-r3-q1": {
+   "q": "しんぶんがつたえたのはなんか。",
+   "choices": [
+    "いちじてきにやすむ",
+    "らいげついてんする",
+    "はんとしごにへいてんする",
+    "えきをたてなおす"
+   ],
+   "why": "The break has a defined length."
+  },
+  "n3-cp15-r4-q1": {
+   "q": "こどものころこまったりゆうはなんか。",
+   "choices": [
+    "しつもんがきこえなかった",
+    "やりたいことがおおかった",
+    "すきなことがなかった",
+    "がいこくごがきらいだった"
+   ],
+   "why": "There were too many appealing options."
+  },
+  "n3-cp15-r4-q2": {
+   "q": "しごとをしてなんにきづいたか。",
+   "choices": [
+    "ひとつのしょくぎょうでいろいろなきょうみをいかせる",
+    "しごとをなんどもかえるひつようがある",
+    "しんぶんにはえがいらない",
+    "しゃしんのしごとしかできない"
+   ],
+   "why": "The newspaper combines multiple interests."
+  },
+  "n3-cp15-r5-q1": {
+   "q": "あめのだいいちきんようひ、なんをだせるか。",
+   "choices": [
+    "かみだけ",
+    "かみとびん",
+    "びんだけ",
+    "なんもだせない"
+   ],
+   "why": "Only paper collection changes in rain."
+  },
+  "n3-mock1-r1-q1": {
+   "q": "［１］",
+   "choices": [
+    "ところだった",
+    "ことになった",
+    "ことがある",
+    "わけがない"
+   ],
+   "why": "The arrangement was made at a friend's request. ことになった introduces an externally decided role."
+  },
+  "n3-mock1-r1-q2": {
+   "q": "［２］",
+   "choices": [
+    "ところが",
+    "そのため",
+    "つまり",
+    "たとえば"
+   ],
+   "why": "More questions contradicted the expectation of independent travel."
+  },
+  "n3-mock1-r1-q3": {
+   "q": "［３］",
+   "choices": [
+    "のための",
+    "のかわりに",
+    "にとって",
+    "によって"
+   ],
+   "why": "A route varies depending on these factors. にとって would introduce someone's standpoint."
+  },
+  "n3-mock1-r1-q4": {
+   "q": "［４］",
+   "choices": [
+    "うちに",
+    "あいだで",
+    "たびで",
+    "まえに"
+   ],
+   "why": "まず signals asking first, before drawing the route."
+  },
+  "n3-mock1-r1-q5": {
+   "q": "［５］",
+   "choices": [
+    "ところではない",
+    "ことはない",
+    "わけにはいかない",
+    "ようにしている"
+   ],
+   "why": "ようにしている describes a deliberate ongoing habit."
+  },
+  "n3-mock1-r2-q1": {
+   "q": "このおしらせのないようにあうものはどれか。",
+   "choices": [
+    "とうじつのあさ、しょっきをしろいばこにいれてもよい。",
+    "ぜんじつまでになかにわでしょっきをえらぶ。",
+    "しょっきをださなくてもとうじつもらうことができる。",
+    "ひっこすひとしかかいにさんかできない。"
+   ],
+   "why": "もらうだけ permits taking without contributing. The earlier deadline only applies to donations."
+  },
+  "n3-mock1-r3-q1": {
+   "q": "ふたりはなぜまえのえきまであるいたとかんがえられるか。",
+   "choices": [
+    "あたらしいえきではまだでんしゃにのれなかったから",
+    "えいがについてはなすじかんがもっとほしかったから",
+    "つぎにみるえいがをはやくきめたかったから",
+    "あたらしいえきのばしょがわからなかったから"
+   ],
+   "why": "They had already reached the new gate. Their unanswered questions about the film kept the conversation going."
+  },
+  "n3-mock1-r4-q1": {
+   "q": "きょう、きゃくにしゃしんをみせるひつようがあるしゃいんはどうすればよいか。",
+   "choices": [
+    "うちがわのしゃしんだけをみせてせつめいをくわえる。",
+    "あたらしいしゃしんがきょうとどくまでまつ。",
+    "きのうのしゃしんをぜんぶみせてからちゅうもんをうける。",
+    "きのうとどいたしゃしんのうちさいしょのいちまいだけつかう。"
+   ],
+   "why": "Today's exception allows only いちまいめ, which shows the unchanged exterior."
+  },
+  "n3-mock1-r5-q1": {
+   "q": "つぎのあさのとけいからわかることはなんか。",
+   "choices": [
+    "てんいんがとけいをなおしわすれたこと",
+    "まえのひよりはやくはながみせについたこと",
+    "みせがまえのひよりおそくひらいたこと",
+    "はなをかうきゃくがななじはんにきたこと"
+   ],
+   "why": "The clock records arrival, and 7:30 is half an hour earlier than eight."
+  },
+  "n3-mock1-r6-q1": {
+   "q": "はじめ、ひっしゃがせつめいはじゅうぶんだとおもったのはなぜか。",
+   "choices": [
+    "ぜんいんがいえでもパンをつくっていたから",
+    "こどもがてじゅんをかみにかいていたから",
+    "こどもがだまってみほんをみていたから",
+    "しつもんがまいしゅうすくなくなったから"
+   ],
+   "why": "どのこもしずかにみている describes the misleading sign of understanding."
+  },
+  "n3-mock1-r6-q2": {
+   "q": "おくれてきたこのとなりにいたこのせつめいは、ひっしゃとどうちがったか。",
+   "choices": [
+    "つくるまえにてをあらうりゆうをおしえた。",
+    "まぜるどうぐのなまえをただしくおしえた。",
+    "みずをなんかいにわけていれるかつたえた。",
+    "なんをみてまぜおわりをはんだんするかつたえた。"
+   ],
+   "why": "The child gave a visible stopping point, when no white flour remains."
+  },
+  "n3-mock1-r6-q3": {
+   "q": "いま、ひっしゃはなんのためにメモをとっているか。",
+   "choices": [
+    "おくれてくるこのなまえをきろくするため",
+    "こどものことばをこんごのおしえかたにいかすため",
+    "ふたりのうちじょうずなかたにてんをつけるため",
+    "しつもんのかずをせんしゅうとくらべるため"
+   ],
+   "why": "The teacher now listens for useful explanations to use in future classes."
+  },
+  "n3-mock1-r7-q1": {
+   "q": "いちかげつかん、いすをかりたもくてきはなんか。",
+   "choices": [
+    "きんじょのひとにいすをうるため",
+    "こうじのあいだだけやすむばしょをよういするため",
+    "かわのけしきがみえるばしょをさがすため",
+    "じっさいにひとがどのようにつかうかしらべるため"
+   ],
+   "why": "The resident wanted to see how people used chairs before fixing them permanently."
+  },
+  "n3-mock1-r7-q2": {
+   "q": "しらべてわかったことはどれか。",
+   "choices": [
+    "おやはすなばからはなれてやすみたがる。",
+    "じかんやすごしかたによってすわりたいばしょがかわる。",
+    "かわのほうをむいてすわるひとはひとりもいない。",
+    "きのもとではあさからいちにちちゅうしんぶんをよむひとがおおい。"
+   ],
+   "why": "Reading, sharing lunch and supervising children called for different positions."
+  },
+  "n3-mock1-r7-q3": {
+   "q": "じめんにえをえがいたのはなぜか。",
+   "choices": [
+    "つかいおわったいすがつうこうのじゃまにならないようにするため",
+    "よるでもかわのばしょがわかるようにするため",
+    "えのあるところからいすをうごかせないようにするため",
+    "こどもがひろばであそべるようにするため"
+   ],
+   "why": "The outlines mark parking spots so abandoned chairs do not obstruct the route."
+  },
+  "n3-mock1-r8-q1": {
+   "q": "ひっしゃがふるいしんぶんをしらべたのはなぜか。",
+   "choices": [
+    "しゃしんをとったひとのなまえをしんぶんにのせたかったから",
+    "てんじのときにしゃしんをせつめいできるじょうほうがほしかったから",
+    "ゆうめいなたてものがうつったしゃしんをあつめたかったから",
+    "そふぼがしんぶんをとっていたかたしかめたかったから"
+   ],
+   "why": "The writer worried about exhibiting photos with no captions and looked for clues."
+  },
+  "n3-mock1-r8-q2": {
+   "q": "しゃしんのよこにしろいかみがあったのはなんのためか。",
+   "choices": [
+    "しゃしんをかいたいひとにれんらくさきをかいてもらうため",
+    "いたんだしゃしんをあたらしくかきなおすため",
+    "ゆうじんがしらべたはしのなまえをいんさつするため",
+    "みにきたひとにしっていることをのこしてもらうため"
+   ],
+   "why": "Visitors filled the blank space with memories and maps."
+  },
+  "n3-mock1-r8-q3": {
+   "q": "おなじばしょについてちがうはなしがあったとき、ゆうじんはどうしたか。",
+   "choices": [
+    "ふたりにそうだんしてはなしをひとつになおしてもらった。",
+    "りょうほうのはなしがいつのことかたしかめた。",
+    "くわしくかいたほうだけをのこした。",
+    "みせのひとにあたらしいしゃしんをとってもらった。"
+   ],
+   "why": "Both accounts were kept. The dates explained why they differed."
+  },
+  "n3-mock1-r8-q4": {
+   "q": "さいごのぶんでひっしゃがつたえたいことはなんか。",
+   "choices": [
+    "ひとりでじゅうぶんにしらべればどんなばしょのなまえもわかる。",
+    "ふるいちずのほうがひとのきおくよりせいかくだ。",
+    "ひとのきおくをあわせるとしゃしんだけではわからないまちのようすがみえてくる。",
+    "まちのきろくにはゆうめいなたてものをえらぶべきだ。"
+   ],
+   "why": "The unseen shortcut illustrates how collective memories add what a photograph omits."
+  },
+  "n3-mock1-r9-q1": {
+   "q": "きょうはじめてきたおとなが、あさからゆうがたまでかりてえきまえでかえしたい。いくらひつようか。",
+   "choices": [
+    "1,100えん",
+    "1,600えん",
+    "600えん",
+    "900えん"
+   ],
+   "why": "Only standard full-day hire qualifies, at ¥900 plus ¥200."
+  },
+  "n3-mock1-r9-q2": {
+   "q": "あす、でんどうじてんしゃを2じかんかりたいひとは、どうしなければならないか。",
+   "choices": [
+    "あすちょくせつこうにいき、みなとにかえす。",
+    "こんにちちゅうによやくし、えきまえにかえす。",
+    "あすえきまえでよやくし、みなとにかえす。",
+    "こんにちちゅうによやくし、あすはみなとにかえす。"
+   ],
+   "why": "Electric bikes require advance booking and must return to the harbour."
+  },
+  "n3-mock2-r1-q1": {
+   "q": "［１］",
+   "choices": [
+    "さいちゅうの",
+    "いらい",
+    "たびに",
+    "からには"
+   ],
+   "why": "たびに links every occurrence of an unfamiliar word with a dictionary search."
+  },
+  "n3-mock2-r1-q2": {
+   "q": "［２］",
+   "choices": [
+    "ものの",
+    "おかげで",
+    "はずの",
+    "とたんに"
+   ],
+   "why": "ものの contrasts understanding the parts with losing the thread of the story."
+  },
+  "n3-mock2-r1-q3": {
+   "q": "［３］",
+   "choices": [
+    "たとえば",
+    "それなのに",
+    "ところで",
+    "そこで"
+   ],
+   "why": "そこで introduces the response to a problem, here a new approach to reading."
+  },
+  "n3-mock2-r1-q4": {
+   "q": "［４］",
+   "choices": [
+    "から",
+    "まで",
+    "ため",
+    "ほど"
+   ],
+   "why": "The sequence is よみおえてから, finishing the chapter before checking vocabulary."
+  },
+  "n3-mock2-r1-q5": {
+   "q": "［５］",
+   "choices": [
+    "いがいは",
+    "かわりの",
+    "ものなら",
+    "だけで"
+   ],
+   "why": "だけで means this single change is enough to restore enjoyment."
+  },
+  "n3-mock2-r2-q1": {
+   "q": "らいげつ、じゅうじからよやくしたへやにはいったひとはどうするか。",
+   "choices": [
+    "じゅうじじゅうふんになってからへやにはいる。",
+    "じゅうじじゅうふんまでにがめんをそうさする。",
+    "あさきゅうじまでにうけつけにれんらくする。",
+    "ひとがいればなんもするひつようはない。"
+   ],
+   "why": "Ten o'clock bookings have the usual ten-minute window. Only nine o'clock bookings are exempt."
+  },
+  "n3-mock2-r3-q1": {
+   "q": "ひっしゃがもちてをみせたのはなぜだとかんがえられるか。",
+   "choices": [
+    "じぶんのなまえをおぼえてほしかったため",
+    "じぶんにちょくせつかえさなくてもいいとつたえるため",
+    "かさがこわれていることをせつめいするため",
+    "かえるみせのなまえをしらせるため"
+   ],
+   "why": "The return instructions remove the worry of borrowing a stranger's personal umbrella."
+  },
+  "n3-mock2-r4-q1": {
+   "q": "りょかんのくるまをいきもかえりもりようしたいきゃくは、どうすればよいか。",
+   "choices": [
+    "ついかりょうきんをはらっていきもちゅうおうえきでおりる。",
+    "きょうれんらくし、いきはみなみまちえきでおりる。",
+    "きょうれんらくし、かえりもみなみまちえきをりようする。",
+    "ちゅうおうえきまでいき、ついてからでんわする。"
+   ],
+   "why": "The alternative pickup requires a reply today. The return journey is unchanged."
+  },
+  "n3-mock2-r5-q1": {
+   "q": "ことし、にっきがつづいているりゆうはなんか。",
+   "choices": [
+    "かきわすれたひをあとからぜんぶうめるから",
+    "かならずいちにちいっこうときめたから",
+    "ひづけをかくてまがなくなったから",
+    "かかないひがあってもきにせずにすむから"
+   ],
+   "why": "An undated notebook removes the pressure of leaving a dated page empty."
+  },
+  "n3-mock2-r6-q1": {
+   "q": "ひっしゃはどこでぶひんのつかいみちをしったか。",
+   "choices": [
+    "でんしゃのドアのまえで",
+    "きんじょのひとのいえで",
+    "えきのあんないしょで",
+    "こうじょうのまどのよこで"
+   ],
+   "why": "The displayed component came with an explanation beside the window."
+  },
+  "n3-mock2-r6-q2": {
+   "q": "こうじょうがまどをつくるきっかけになったのはなんか。",
+   "choices": [
+    "ながくすむひとにもしごとのないようがつたわっていないとしったこと",
+    "きかいのおとをもっとちいさくするひつようがあったこと",
+    "でんしゃのぶひんをちょくせつうることにしたこと",
+    "こどもからえをかざってほしいといわれたこと"
+   ],
+   "why": "The remark about ten years without knowing the source of the noise prompted the change."
+  },
+  "n3-mock2-r6-q3": {
+   "q": "ひっしゃにとって、きかいのおとはいまどんなものか。",
+   "choices": [
+    "ちいさくなってきにならなくなったもの",
+    "きんじょにひっこしてきたひをおもいだすもの",
+    "じぶんのせいかつをささえるしごとをおもいださせるもの",
+    "えきへいそぐじかんをしらせるもの"
+   ],
+   "why": "The noise itself stayed the same. Its connection to the daily train now matters to the writer."
+  },
+  "n3-mock2-r7-q1": {
+   "q": "かいしゃがはっぴょうをはじめたのはなんのためか。",
+   "choices": [
+    "せきをかえるかいすうをへらすため",
+    "しゃいんどうしがおたがいのしごとをしるため",
+    "まいしゅうあたらしいソフトをえらぶため",
+    "ぜんいんがさんふんでけいさんできるようにするため"
+   ],
+   "why": "The talks address the reduced contact between employees as the company grows."
+  },
+  "n3-mock2-r7-q2": {
+   "q": "せんぱいのしつもんのあと、ひっしゃははっぴょうをどうかえたか。",
+   "choices": [
+    "ひょうのまちがいをきくひとにさがしてもらった。",
+    "いつつのきのうをさんふんではなせるまでれんしゅうした。",
+    "せんぱいにはんぶんせつめいしてもらった。",
+    "すぐためせるきのうをひとつえらんでみせた。"
+   ],
+   "why": "The question shifted the focus to what listeners could use right away."
+  },
+  "n3-mock2-r7-q3": {
+   "q": "さいごのだんらくから、なんがわかるか。",
+   "choices": [
+    "ひるやすみにもういちどはっぴょうすることになった。",
+    "ほかのぶしょではそのソフトをつかえなかった。",
+    "せつめいしたことがそのひのうちにやくにたった。",
+    "ひっしゃのひょうにいつつのまちがいがあった。"
+   ],
+   "why": "A colleague had already found an error using the method by lunchtime."
+  },
+  "n3-mock2-r8-q1": {
+   "q": "はじめ、ちちはなぜおかねをうけとらなかったか。",
+   "choices": [
+    "しゅうりにじしんがなかったから",
+    "あとでまとめてはらってほしかったから",
+    "しごとをやめたひとはおかねをもらえないから",
+    "じぶんもなおすじかんをたのしんでいたから"
+   ],
+   "why": "Father described the pleasure of using his free time as a benefit in itself."
+  },
+  "n3-mock2-r8-q2": {
+   "q": "となりのひとがいすのしゅうりをたのまなかったのはなぜか。",
+   "choices": [
+    "なんもかえさずになんどもたのむのはわるいとおもったから",
+    "ちちはもうどうぐをもっていないとおもったから",
+    "かぐをなおすおかねがたりなかったから",
+    "じぶんでなおすじかんができたから"
+   ],
+   "why": "The neighbour felt uncomfortable repeatedly receiving unpaid help."
+  },
+  "n3-mock2-r8-q3": {
+   "q": "となりのひとがいすのはなしをしたのはいつか。",
+   "choices": [
+    "ひっしゃがいすをもっていったとき",
+    "ちちがしょくたくのあしをとりかえたちょくご",
+    "がくせいがしゃしんのおくりかたをおしえたとき",
+    "ちちにはたけのことでちからをかしたあと"
+   ],
+   "why": "They spoke on the way home from the plot, after the neighbour had shared a skill."
+  },
+  "n3-mock2-r8-q4": {
+   "q": "「うけとるれんしゅう」というだいにもっともあうかんがえはどれか。",
+   "choices": [
+    "ぎじゅつをひとにおしえるときはかならずおかねをうけとるべきだ。",
+    "きんじょのひとにはおなじものをかえすのがいちばんよい。",
+    "たいしょくごはあたらしいしごとをひとりではじめるといい。",
+    "ひとのたすけをうけることが、あいてをたすけやすくすることもある。"
+   ],
+   "why": "Father practises accepting help. Reciprocity makes neighbours comfortable asking him for repairs again."
+  },
+  "n3-mock2-r9-q1": {
+   "q": "しょうがくせいのこどもと、よやくせずにさんかできるのはどれか。",
+   "choices": [
+    "Ｃ",
+    "Ｄ",
+    "Ｂ",
+    "Ａ"
+   ],
+   "why": "B and D take walk-ins. Only D also accepts primary school pupils."
+  },
+  "n3-mock2-r9-q2": {
+   "q": "いけのいきものをさがすかいにもうしこむにはどうするか。",
+   "choices": [
+    "にちようのあさ8じはんにいりぐちでもうしこむ。",
+    "どようのごごにいりぐちでもうしこむ。",
+    "どようのひる12ときまでにでんわする。",
+    "にちようのひる12ときまでにでんわする。"
+   ],
+   "why": "C takes place on Sunday, so the deadline is noon on Saturday."
+  },
+  "n3-mock3-r1-q1": {
+   "q": "［１］",
+   "choices": [
+    "のに",
+    "ために",
+    "とたん",
+    "ので"
+   ],
+   "why": "のに marks the contradiction between having supplies and buying more."
+  },
+  "n3-mock3-r1-q2": {
+   "q": "［２］",
+   "choices": [
+    "ことができたばかりだ",
+    "ことにしている",
+    "つもりだっただけだ",
+    "ためにする"
+   ],
+   "why": "ことにしている describes a consciously maintained personal rule."
+  },
+  "n3-mock3-r1-q3": {
+   "q": "［３］",
+   "choices": [
+    "ただし",
+    "ところで",
+    "すると",
+    "たとえば"
+   ],
+   "why": "ただし adds a restriction to the rule just introduced."
+  },
+  "n3-mock3-r1-q4": {
+   "q": "［４］",
+   "choices": [
+    "にきまっている",
+    "にちがいない",
+    "わけではない",
+    "はずだ"
+   ],
+   "why": "わけではない rejects the easy interpretation of the rule."
+  },
+  "n3-mock3-r1-q5": {
+   "q": "［５］",
+   "choices": [
+    "よりも",
+    "だけあって",
+    "ようなら",
+    "からこそ"
+   ],
+   "why": "よりも sets shopping as the standard for comparison."
+  },
+  "n3-mock3-r2-q1": {
+   "q": "ははがさいごになんもいわないのは、どうしてか。",
+   "choices": [
+    "ゆうじんがはなしはじめるのをまっているから",
+    "ろくおんがおわったかたしかめたいから",
+    "いいたいことをおもいだせないから",
+    "みのまわりのおとをゆうじんにとどけたいから"
+   ],
+   "why": "The friend can hear the insects precisely because the recording continues while the speaker is silent."
+  },
+  "n3-mock3-r3-q1": {
+   "q": "「よていしていたばしょ」とはどこか。",
+   "choices": [
+    "ちゅうしょくをたべるばしょ",
+    "おんがくしつのドアのまえ",
+    "たいいくかん",
+    "こえのたかさべつにつかうきょうしつ"
+   ],
+   "why": "The first sentence about the original venue names the gym. Only the morning arrangement changed."
+  },
+  "n3-mock3-r4-q1": {
+   "q": "ひっしゃはレシートのどんなてんをきにはいっているか。",
+   "choices": [
+    "たびさきのきおんまでいんさつされているてん",
+    "つぎのりょこうのひようがせいかくにわかるてん",
+    "ちいさなきろくからたびのばめんがよみがえるてん",
+    "きっぷのかわりにでんしゃにのれるてん"
+   ],
+   "why": "A small purchase brings back the experience. The temperature is remembered, not printed."
+  },
+  "n3-mock3-r5-q1": {
+   "q": "すいようひのはやいはいたつではこまるきゃくは、どうすればよいか。",
+   "choices": [
+    "ぜんじつのごごさんじまでにでんわし、みせでうけとるじかんをつたえる。",
+    "とうじつにでんわして、はいたつをさんじゅうふんおそくしてもらう。",
+    "なんもしないで、いつものじこくにはいたつをまつ。",
+    "すいようひのあさ、みせでちゅうもんしなおす。"
+   ],
+   "why": "The offered alternative is shop pickup arranged by Tuesday afternoon."
+  },
+  "n3-mock3-r6-q1": {
+   "q": "せんせいはなんを「おしい」とおもったか。",
+   "choices": [
+    "しのしゅうしゅうしゃをまいあさまたせること",
+    "あさのそうじにじかんをかけないこと",
+    "がっこうのきをふゆのまえにきってしまうこと",
+    "はなをそだてるのにつかえるものをすべてすてること"
+   ],
+   "why": "Leaves that could enrich the flower beds were all leaving as rubbish."
+  },
+  "n3-mock3-r6-q2": {
+   "q": "せいとがしっぱいしたとおもったのはなぜか。",
+   "choices": [
+    "はをはこぶふくろがやぶれていたから",
+    "はのかたちにへんかがみえなかったから",
+    "はながよていよりはやくさいたから",
+    "ばこのそとのきおんがごどもあがったから"
+   ],
+   "why": "The leaves still had their original shape when the pupils looked in."
+  },
+  "n3-mock3-r6-q3": {
+   "q": "おんどをはかったけっかからなんがわかったか。",
+   "choices": [
+    "はのなかにはいきものがいなかった。",
+    "そとからみえなくてもはのなかでへんかがすすんでいた。",
+    "ばこのなかはそととおなじようにひえていた。",
+    "ふゆにははをとりだすひつようがあった。"
+   ],
+   "why": "The much higher internal temperature revealed activity that was invisible from the surface."
+  },
+  "n3-mock3-r7-q1": {
+   "q": "はじめのさんかげつ、ひっしゃがいりぐちのちかくしかりようしなかったのはなぜか。",
+   "choices": [
+    "おくのでぐちはこうじちゅうだったから",
+    "そこでひつようなことがぜんぶできたから",
+    "おくのへやはよやくしないといれなかったから",
+    "ごふんいじょうちゅうにいてはいけなかったから"
+   ],
+   "why": "The entrance had everything needed to return and collect books."
+  },
+  "n3-mock3-r7-q2": {
+   "q": "ひっしゃがそのばんもちかえったほんはどんなほんか。",
+   "choices": [
+    "にわのつくりかたをせつめいしたほん",
+    "まえからよみたくてよやくしておいたほん",
+    "にわでみたしょくぶつへのぎもんにこたえてくれたほん",
+    "でぐちのばしょをしょうかいしたほん"
+   ],
+   "why": "A plant prompted a question, and the book explained that the apparent flower was a leaf."
+  },
+  "n3-mock3-r7-q3": {
+   "q": "はれたひにもおくをとおるようになったのはなぜだとかんがえられるか。",
+   "choices": [
+    "しろいはなをもちかえりたいから",
+    "よていしていなかったはっけんをまたたのしみたいから",
+    "ほんをかえすきかいがおくへうつったから",
+    "あめがふるまえにはやくいえにかえりたいから"
+   ],
+   "why": "Taking home a book outside the usual choices shows the pleasure of accidental discovery."
+  },
+  "n3-mock3-r8-q1": {
+   "q": "きょねんまでのさくひんてんで、ひっしゃがすこしものたりなかったのはなぜか。",
+   "choices": [
+    "きたるひとのかずがまいとしへっていたから",
+    "きゃくはほめてくれるが、すぐべつのえにうつってしまったから",
+    "じぶんのさくひんをかんせいさせるじかんがみじかかったから",
+    "たいいくかんにえをならべるばしょがたりなかったから"
+   ],
+   "why": "Visitors gave a quick compliment after weeks of work and moved on."
+  },
+  "n3-mock3-r8-q2": {
+   "q": "はじめにひっしゃがぶちょうのていあんにはんたいしたりゆうはなんか。",
+   "choices": [
+    "かんせいしたえをてんじできなくなるとおもったから",
+    "いろをつくったかみがもうのこっていなかったから",
+    "とちゅうのしっぱいをみせるとかんせいしたえまでわるくみえそうだったから",
+    "ぶいんぜんいんがおなじえをえがくことになったから"
+   ],
+   "why": "The writer worried that mistakes would affect the audience's view of the finished picture."
+  },
+  "n3-mock3-r8-q3": {
+   "q": "「ここだね」といったこどもはなんをみつけたか。",
+   "choices": [
+    "えのしたにかいてあったさくしゃのなまえ",
+    "えのなかでかおをかきなおしたぶぶん",
+    "かみをおくためにあけてあったばしょ",
+    "かみのはいいろがつかわれている、うみのうわのそら"
+   ],
+   "why": "The child connected a grey paint trial to the cloudy sky just above the horizon."
+  },
+  "n3-mock3-r8-q4": {
+   "q": "ひっしゃはいま、とちゅうのかみについてどうかんがえているか。",
+   "choices": [
+    "かんせいしたえよりもたかくひょうかしてもらえる。",
+    "さくひんについてみるひととはなすきっかけになる。",
+    "きれいにせいりしてしっぱいをけしてからだすべきだ。",
+    "できるだけちいさいものをえらぶのがたいせつだ。"
+   ],
+   "why": "The conversation with the child changed the writer's view of visible revisions."
+  },
+  "n3-mock3-r9-q1": {
+   "q": "たて30、よこ25、たかさ20センチ、おもさ5キロのばこを、つめたいままでおくりたい。みせにもちこむといくらか。",
+   "choices": [
+    "850えん",
+    "1,150えん",
+    "800えん",
+    "1,050えん"
+   ],
+   "why": "The 75 cm total costs ¥850, plus ¥300 for chilling, minus ¥100 for drop-off."
+  },
+  "n3-mock3-r9-q2": {
+   "q": "きょうはっそうしてもらえるのはどれか。すべてふつうのにもつである。",
+   "choices": [
+    "ごうけい70センチ、12キロのばこをしょうごにみせにもっていく。",
+    "ごうけい60センチ、5キロのばこをごぜんちゅうにしゅうかしてもらう。",
+    "ごうけい80センチ、6キロのばこをごごしじにみせにもっていく。",
+    "ごうけい90センチ、8キロのばこをごごにじにみせにもっていく。"
+   ],
+   "why": "Only the 2 p.m. drop-off meets both the weight limit and the same-day cutoff."
+  },
+  "n3-mock4-r1-q1": {
+   "q": "［１］",
+   "choices": [
+    "わけにはいかない",
+    "ほどではない",
+    "ことのある",
+    "ようになった"
+   ],
+   "why": "A new regular activity began."
+  },
+  "n3-mock4-r1-q2": {
+   "q": "［２］",
+   "choices": [
+    "たところの",
+    "つもりだった",
+    "たてだった",
+    "つもりでの"
+   ],
+   "why": "This was an intention before the request."
+  },
+  "n3-mock4-r1-q3": {
+   "q": "［３］",
+   "choices": [
+    "まで",
+    "しか",
+    "にはの",
+    "ばかりの"
+   ],
+   "why": "Even needle skills were included."
+  },
+  "n3-mock4-r1-q4": {
+   "q": "［４］",
+   "choices": [
+    "にかぎるの",
+    "ままの",
+    "だけでなく",
+    "にたいしての"
+   ],
+   "why": "A second benefit is added."
+  },
+  "n3-mock4-r1-q5": {
+   "q": "［５］",
+   "choices": [
+    "の",
+    "が",
+    "と",
+    "を"
+   ],
+   "why": "と marks the companion."
+  },
+  "n3-mock4-r2-q1": {
+   "q": "かぞくにたのむばあい、どうするか。",
+   "choices": [
+    "ちゅうもんばんごうをおしえる",
+    "えきまえてんをしていする",
+    "らいしゅういかせる",
+    "ほんにんもどうこうする"
+   ],
+   "why": "A representative needs the number."
+  },
+  "n3-mock4-r3-q1": {
+   "q": "べつにはらうのはなんか。",
+   "choices": [
+    "りょこうのバスだい",
+    "はくぶつかんのにゅうじょうりょう",
+    "ちゅうしょくだい",
+    "しゅうごうばしょまでのうんちん"
+   ],
+   "why": "Only travel to the meeting place is extra."
+  },
+  "n3-mock4-r4-q1": {
+   "q": "どこからはいるか。",
+   "choices": [
+    "プールのしょうめん",
+    "たいいくかんのしょうめん",
+    "こうていのもん",
+    "プールのよこのドア"
+   ],
+   "why": "The front entrance is closed."
+  },
+  "n3-mock4-r5-q1": {
+   "q": "おしえたいひとはもうしこみのときになんをするか。",
+   "choices": [
+    "ざいりょうをかう",
+    "ひつようなざいりょうをかく",
+    "さんかしゃをあつめる",
+    "さくひんをうる"
+   ],
+   "why": "Organisers need a materials list."
+  },
+  "n3-mock4-r6-q1": {
+   "q": "ひっしゃはなぜいんさつしたか。",
+   "choices": [
+    "かみがよごれたため",
+    "まちじかんをへらすため",
+    "ねだんがかわったため",
+    "ちちにたのまれたため"
+   ],
+   "why": "The writer wanted to save time."
+  },
+  "n3-mock4-r6-q2": {
+   "q": "じょうれんきゃくはなんがすきか。",
+   "choices": [
+    "いんさつのしごと",
+    "ひとりでよむこと",
+    "いっしょにえらぶじかん",
+    "さきにちゅうもんすること"
+   ],
+   "why": "The conversation matters."
+  },
+  "n3-mock4-r6-q3": {
+   "q": "いまのひっしゃはどうするか。",
+   "choices": [
+    "ちちにきめてもらう",
+    "ようすをみてついかする",
+    "いちまいしかつかわない",
+    "ぜんいんにかならずくばる"
+   ],
+   "why": "The decision depends on the customers."
+  },
+  "n3-mock4-r7-q1": {
+   "q": "きょねんからなんがかわったか。",
+   "choices": [
+    "ふゆにうえる",
+    "せんせいだけがそだてる",
+    "こどもがやさいをえらぶ",
+    "がっこうのばしょがかわる"
+   ],
+   "why": "Selection shifted to children."
+  },
+  "n3-mock4-r7-q2": {
+   "q": "せんせいがしんぱいしたのはなんか。",
+   "choices": [
+    "やすみちゅうのみずやり",
+    "しゃしんのまいすう",
+    "あさのさんぽのじかん",
+    "やさいのねだん"
+   ],
+   "why": "Summer watering was uncertain."
+  },
+  "n3-mock4-r7-q3": {
+   "q": "かつどうのあと、こどもはどうなったか。",
+   "choices": [
+    "やさいをかいはじめた",
+    "ひっこした",
+    "さんぽをやめた",
+    "じぶんからきんじょのひとにあいさつする"
+   ],
+   "why": "The final sentence describes their initiative."
+  },
+  "n3-mock4-r8-q1": {
+   "q": "いっしょにあるいたのはなぜか。",
+   "choices": [
+    "なんどもまようとそうだんされたから",
+    "かわをはかるため",
+    "えきがいてんしたから",
+    "みせをさがすため"
+   ],
+   "why": "A newcomer repeatedly lost the way."
+  },
+  "n3-mock4-r8-q2": {
+   "q": "とけいのなんがもんだいだったか。",
+   "choices": [
+    "こわれていた",
+    "じこくがちがった",
+    "ちいさすぎた",
+    "ふたつのでぐちにおなじとけいがあった"
+   ],
+   "why": "The clocks could not distinguish exits."
+  },
+  "n3-mock4-r8-q3": {
+   "q": "てんめいをつかわなかったりゆうはなんか。",
+   "choices": [
+    "みせがとおい",
+    "みせがかわるかのうせいがある",
+    "みせがない",
+    "なまえがながい"
+   ],
+   "why": "Shops can change."
+  },
+  "n3-mock4-r8-q4": {
+   "q": "ひっしゃがいまたいせつにしていることはなんか。",
+   "choices": [
+    "はじめてつかうひとのしてん",
+    "じょうほうをふやすことだけ",
+    "とけいのあたらしさ",
+    "ちずのねだん"
+   ],
+   "why": "A newcomer can reveal hidden assumptions."
+  },
+  "n3-mock4-r9-q1": {
+   "q": "げつようごごにはちにんでにじかんつかうといくらか。",
+   "choices": [
+    "にせんえん",
+    "せんえん",
+    "はっぴゃくえん",
+    "せんろっぴゃくえん"
+   ],
+   "why": "Eight need the large room at 80 percent of 2,000."
+  },
+  "n3-mock4-r9-q2": {
+   "q": "りようできるのはどれか。すべてぜんじつによやくする。",
+   "choices": [
+    "にちようにふたりでこむろをいちじかん",
+    "どようにごにんでこむろをにじかん",
+    "どようにはちにんでこむろをにじかん",
+    "にちようににじゅういちにんでおおむろをさんじかん"
+   ],
+   "why": "Only the first meets both duration and capacity."
+  },
+  "n3-mock5-r1-q1": {
+   "q": "［１］",
+   "choices": [
+    "きっかけに",
+    "ままに",
+    "たびに",
+    "ことからの"
+   ],
+   "why": "Moving triggered the action."
+  },
+  "n3-mock5-r1-q2": {
+   "q": "［２］",
+   "choices": [
+    "いってくれた",
+    "いうための",
+    "いったのを",
+    "いいながらの"
+   ],
+   "why": "The suggestion is reported with と."
+  },
+  "n3-mock5-r1-q3": {
+   "q": "［３］",
+   "choices": [
+    "からの",
+    "ための",
+    "による",
+    "なら"
+   ],
+   "why": "The possible benefit is a condition."
+  },
+  "n3-mock5-r1-q4": {
+   "q": "［４］",
+   "choices": [
+    "ばかりの",
+    "とはいえの",
+    "だけでなく",
+    "ほどの"
+   ],
+   "why": "The writer could do two things."
+  },
+  "n3-mock5-r1-q5": {
+   "q": "［５］",
+   "choices": [
+    "ようにの",
+    "ものだ",
+    "いっぽうの",
+    "しだいで"
+   ],
+   "why": "The author draws a general conclusion."
+  },
+  "n3-mock5-r2-q1": {
+   "q": "さかなをたべたいひとはどうするか。",
+   "choices": [
+    "きょうかみにかく",
+    "あすメールする",
+    "あすかみにかく",
+    "こんにちさんじまでにメールする"
+   ],
+   "why": "Fish orders go by email today."
+  },
+  "n3-mock5-r3-q1": {
+   "q": "なんをつたえるひつようがあるか。",
+   "choices": [
+    "もちてのいろ",
+    "かいかんのじゅうしょ",
+    "こうにゅうしたみせ",
+    "かさのねだん"
+   ],
+   "why": "Only the handles distinguish the umbrellas."
+  },
+  "n3-mock5-r4-q1": {
+   "q": "けんがくしゃがじぶんでよういするのはなんか。",
+   "choices": [
+    "あるきやすいくつ",
+    "さつえいのきょかしょ",
+    "さぎょうようのぼうし",
+    "こうじょうようのうわぎ"
+   ],
+   "why": "Footwear is the visitor's responsibility."
+  },
+  "n3-mock5-r5-q1": {
+   "q": "じかいかならずもってくるのはなんか。",
+   "choices": [
+    "すきなぶんをかいたかみ",
+    "あたらしいほん",
+    "ぜんいんがよむほん",
+    "じぶんのしゃしん"
+   ],
+   "why": "Bring a written sentence."
+  },
+  "n3-mock5-r6-q1": {
+   "q": "じゅうにじのもんだいはなんだったか。",
+   "choices": [
+    "うけつけがしまっていた",
+    "パンがうりきれた",
+    "みちにまよった",
+    "うえのきざはしにいきにくかった"
+   ],
+   "why": "The lift was crowded."
+  },
+  "n3-mock5-r6-q2": {
+   "q": "おそくしたけっかはどうだったか。",
+   "choices": [
+    "べつのちゅうしょくをかったひとがいた",
+    "かいしゃがやすみだった",
+    "パンがあつすぎた",
+    "ぜんいんがまっていた"
+   ],
+   "why": "Customers had already bought something."
+  },
+  "n3-mock5-r6-q3": {
+   "q": "げんざいのほうほうのりてんはなんか。",
+   "choices": [
+    "まいにちやすめる",
+    "パンをはやくやける",
+    "あたらしいきゃくもふえた",
+    "はいたつがふようになった"
+   ],
+   "why": "Other floors brought new customers."
+  },
+  "n3-mock5-r7-q1": {
+   "q": "むすめはなんのためにおとをあつめたか。",
+   "choices": [
+    "いえのしゅうり",
+    "がっこうのかだい",
+    "りょうりのけんきゅう",
+    "てんきよほう"
+   ],
+   "why": "The first line identifies homework."
+  },
+  "n3-mock5-r7-q2": {
+   "q": "むすめがまっていたおとはなんか。",
+   "choices": [
+    "れいぞうこのおと",
+    "スープがにえるおと",
+    "あめがまどにあたるおと",
+    "かぞくのはなしごえ"
+   ],
+   "why": "The soup was her favourite."
+  },
+  "n3-mock5-r7-q3": {
+   "q": "ひっしゃはなんにきづいたか。",
+   "choices": [
+    "てんきとこんだてのかんけい",
+    "しゅくだいのむずかしさ",
+    "いえのそとのしずかさ",
+    "むすめがりょうりをきらうこと"
+   ],
+   "why": "The parent noticed a habit."
+  },
+  "n3-mock5-r8-q1": {
+   "q": "まいつきこのえいがかんにいくいちばんのりゆうはなんか。",
+   "choices": [
+    "えきにちかい",
+    "しんさくがはやい",
+    "しごとでひつようだ",
+    "えいがのあとのじかんをたのしめる"
+   ],
+   "why": "The opening gives the motivation."
+  },
+  "n3-mock5-r8-q2": {
+   "q": "はじめにいすをふやしたいとおもったのはなぜか。",
+   "choices": [
+    "つくえがおおきかった",
+    "まっているひとがいた",
+    "ともだちとしょくじをしたかった",
+    "えいががながかった"
+   ],
+   "why": "There was a queue."
+  },
+  "n3-mock5-r8-q3": {
+   "q": "わたくしもですとはどういういみか。",
+   "choices": [
+    "おなじしごとをしている",
+    "いすがたりない",
+    "おなじところでなみだがでた",
+    "おなじみせでたべた"
+   ],
+   "why": "The writer responded to the previous comment."
+  },
+  "n3-mock5-r8-q4": {
+   "q": "いまはなぜはなれてまつのか。",
+   "choices": [
+    "えいががみえないように",
+    "かくひとがひとめをきにしないように",
+    "はやくせきをとるため",
+    "かんちょうにあうため"
+   ],
+   "why": "The writer respects the privacy of the person writing."
+  },
+  "n3-mock5-r9-q1": {
+   "q": "がくせいがえきまえでふつうしゃをかり、こうえんにかえすといくらか。",
+   "choices": [
+    "ごひゃくえん",
+    "はっぴゃくえん",
+    "ろっぴゃくえん",
+    "ななひゃくえん"
+   ],
+   "why": "600 minus 100 plus 200."
+  },
+  "n3-mock5-r9-q2": {
+   "q": "ただしいりようほうほうはどれか。",
+   "choices": [
+    "ろくじにかえす",
+    "がくせいがでんどうしゃをきゅうひゃくえんでかりる",
+    "こうえんでかりてえきまえにかえす",
+    "えきまえででんどうしゃをかりよんじにこうえんにかえす"
+   ],
+   "why": "The station rental can be returned at the park before five."
+  },
+  "n3-cp11-l1": {
+   "choices": [
+    "ろうかをかたづける",
+    "ひっこしかいしゃにでんわする",
+    "にもつをうけとる",
+    "かんりにんにたのむ"
+   ],
+   "why": "きょうのうちに means today. She goes to arrange access before sorting her belongings."
+  },
+  "n3-cp11-l2": {
+   "choices": [
+    "どうぐをしまう",
+    "パンをふくろにいれる",
+    "かみにねだんをかく",
+    "ねだんのかみをならべる"
+   ],
+   "why": "The cards are already written. Putting them out comes before putting the tools away."
+  },
+  "n3-cp11-l3": {
+   "choices": [
+    "やちんがさがること",
+    "りょうりするばしょがひろいこと",
+    "えきがちかいこと",
+    "あさからへやがあかるいこと"
+   ],
+   "why": "He chose morning sunlight even though the station is farther away."
+  },
+  "n3-cp11-l4": {
+   "choices": [
+    "あじをはんだんすること",
+    "ざいりょうをかうこと",
+    "つらいものをたべること",
+    "ほうちょうをつかうこと"
+   ],
+   "why": "She could cut everything but could not judge whether to add salt."
+  },
+  "n3-cp11-l5": {
+   "choices": [
+    "まいあさおなじきょりをはしるべきだ",
+    "ちいさなことからはじめるとつづけやすい",
+    "あるくよりはしるほうがからだにいい",
+    "うんどうようのくつはたかいほうがいい"
+   ],
+   "why": "Putting on shoes made exercise easy to start. The distance was secondary."
+  },
+  "n3-cp11-l6": {
+   "choices": [
+    "こんにちちゅうにかえしてくれる？",
+    "あとふたかだけかりててもいい？",
+    "ふたかごにかしてあげるね。"
+   ],
+   "why": "かりててもいい asks to keep borrowing. The other lines reverse who owns the book."
+  },
+  "n3-cp11-l7": {
+   "choices": [
+    "どうぞおだいじに。",
+    "よかった、まにあったね。",
+    "じゃ、またでなおそうか。"
+   ],
+   "why": "せっかく signals disappointment at a wasted trip. Suggest coming back."
+  },
+  "n3-cp11-l8": {
+   "choices": [
+    "はい、すわってもいいですか。",
+    "では、おまちしてます。",
+    "いいえ、どうぞおかけください。"
+   ],
+   "why": "The visitor is checking whether the seat is free."
+  },
+  "n3-cp11-l9": {
+   "choices": [
+    "どう、うまくいった？",
+    "こんどこそためしてみて。",
+    "じゃ、これからおしえるね。"
+   ],
+   "why": "The speaker has already tried it. Ask how it went."
+  },
+  "n3-cp12-l1": {
+   "choices": [
+    "ひょうをいんさつしてせんせいにわたす",
+    "せつめいをくわえてメールでおくる",
+    "あたらしいちょうさをはじめる",
+    "けっかをぜんいんにくばる"
+   ],
+   "why": "The symbols need explanations today. Printing can wait."
+  },
+  "n3-cp12-l2": {
+   "choices": [
+    "みなみぐちのかいだんのうえ",
+    "いまいるまどぐちのおく",
+    "えきのそとのこうばん",
+    "きたぐちのじむしょ"
+   ],
+   "why": "The pass was moved to the north office. The stairs lead south."
+  },
+  "n3-cp12-l3": {
+   "choices": [
+    "きゃくのたちばをたいけんできたてん",
+    "しどうするがわになったてん",
+    "しりょうがすくなくてすんだてん",
+    "ほかのみせをけんがくできたてん"
+   ],
+   "why": "Switching roles helped her see the customer's perspective."
+  },
+  "n3-cp12-l4": {
+   "choices": [
+    "かえりのバスだい",
+    "しろのにゅうじょうりょう",
+    "びじゅつかんのにゅうじょうりょう",
+    "ちゅうしょくだい"
+   ],
+   "why": "そこだけ limits the extra charge to going inside the castle."
+  },
+  "n3-cp12-l5": {
+   "choices": [
+    "いつでもすぐにせつめいすること",
+    "せんぱいだけがせっきゃくすること",
+    "じしんがなければかくにんしてからこたえること",
+    "しつもんをみじかくしてもらうこと"
+   ],
+   "why": "A near mistake taught her to check uncertain information."
+  },
+  "n3-cp12-l6": {
+   "choices": [
+    "せんせい、ゆっくりしていってください。",
+    "せんせい、いますこしおじかんをいただいてもよろしいですか。",
+    "せんせい、もうじかんがありませんよ。"
+   ],
+   "why": "The first concern is whether the teacher has time to talk."
+  },
+  "n3-cp12-l7": {
+   "choices": [
+    "たすかるよ。おねがいしてもいい？",
+    "えきからあるいてきたそうだ。",
+    "きをつけていってきてね。"
+   ],
+   "why": "おくっていこうか is an offer of a lift."
+  },
+  "n3-cp12-l8": {
+   "choices": [
+    "うん、とちゅうからついていけなかったよ。",
+    "いいえ、まだはじまってないよ。",
+    "うん、もっとはやくつくよ。"
+   ],
+   "why": "ついていけない means being unable to keep up with the explanation."
+  },
+  "n3-cp12-l9": {
+   "choices": [
+    "では、あすのあさいちばんにおねがいします。",
+    "きのうならていしゅつできたそうです。",
+    "あすどこへいくんですか。"
+   ],
+   "why": "The speaker is politely asking for a deadline extension."
+  },
+  "n3-cp13-l1": {
+   "choices": [
+    "がっきをこうどうにはこぶ",
+    "ちずをあたらしくいんさつする",
+    "ほうそうしつでおしらせをよむ",
+    "まえのかいじょうできゃくをあんないする"
+   ],
+   "why": "She volunteers to redirect visitors who go to the original venue."
+  },
+  "n3-cp13-l2": {
+   "choices": [
+    "けつあつをはかる",
+    "にかいにあがる",
+    "うけつけでよやくをとる",
+    "もんしんひょうをきにゅうする"
+   ],
+   "why": "He filled out the form at home. He must check his blood pressure before going upstairs."
+  },
+  "n3-cp13-l3": {
+   "choices": [
+    "はなをいちぽんずつやすくする",
+    "コップをむりょうでくばる",
+    "みじかいはなをたばにする",
+    "うれのこったはなをすてる"
+   ],
+   "why": "いぜん marks a former practice. The current solution is a shorter bouquet."
+  },
+  "n3-cp13-l4": {
+   "choices": [
+    "みちをまちがえたから",
+    "きりがきえなかったから",
+    "くつがこわれかけたから",
+    "バスにおくれそうだったから"
+   ],
+   "why": "Fog cleared quickly. The sole coming loose made further climbing unsafe."
+  },
+  "n3-cp13-l5": {
+   "choices": [
+    "ぎんこうをひろいちゅうしゃじょうにたてなおす",
+    "ふるいぎんこうをちいきのかつどうにつかう",
+    "あたらしいぎんこうをえきまえにつくる",
+    "ぎんこうのまどぐちをふやす"
+   ],
+   "why": "The speaker accepts the parking problem but proposes a community venue."
+  },
+  "n3-cp13-l6": {
+   "choices": [
+    "こちら、おなじものをおもちしましょうか。",
+    "こちら、おなじものとこうかんしていただけませんか。",
+    "こちら、おとりかえしておきました。"
+   ],
+   "why": "The customer asks the clerk to make an exchange."
+  },
+  "n3-cp13-l7": {
+   "choices": [
+    "それでへんじしてくれた？",
+    "ごめん、イヤホンしててきづかなかった。",
+    "つぎからもっとちいさいこえでね。"
+   ],
+   "why": "An apology and a reason explain why the call went unanswered."
+  },
+  "n3-cp13-l8": {
+   "choices": [
+    "もちろん、だまっておくよ。",
+    "ほかのひとにもきいてみようよ。",
+    "ええ、みんなにつたえておくよ。"
+   ],
+   "why": "The speaker asks for confidentiality."
+  },
+  "n3-cp13-l9": {
+   "choices": [
+    "じゃ、きがえをもっていかなくちゃ。",
+    "そうか、つぎのしゅうにのびたのか。",
+    "よかった、ちゅうしになったんだね。"
+   ],
+   "why": "あめでも means the match will go ahead despite rain."
+  },
+  "n3-cp14-l1": {
+   "choices": [
+    "ちかくのぎょうじにさんかする",
+    "てんじかいのにっていをはっぴょうする",
+    "ぜんかいとおなじかいじょうをよやくする",
+    "こうほのかいじょうのりょうきんをまとめる"
+   ],
+   "why": "The manager requests a price comparison and explicitly postpones booking."
+  },
+  "n3-cp14-l2": {
+   "choices": [
+    "よやくをとりけす",
+    "じゅうしょをしょうめいする",
+    "なまえをきにゅうする",
+    "いえにかいいんしょうをとりにいく"
+   ],
+   "why": "Without ID he can extend the hold by signing his name."
+  },
+  "n3-cp14-l3": {
+   "choices": [
+    "どうぐをかくじでじさんする",
+    "しゅうごうじかんがおそくなる",
+    "かわでまちあわせる",
+    "はんによってそうじするばしょがちがう"
+   ],
+   "why": "The new arrangement assigns a different route to each team."
+  },
+  "n3-cp14-l4": {
+   "choices": [
+    "じぶんのあんがしょうひんになるから",
+    "きんむじかんがきまっているから",
+    "こうはいがにゅうしゃしたから",
+    "かいがいになんどもいけるから"
+   ],
+   "why": "Travel attracted her initially. Seeing her ideas on shelves keeps her there."
+  },
+  "n3-cp14-l5": {
+   "choices": [
+    "しょうてんがいのうりあげのへんか",
+    "やすいざいりょうでりょうりをつくるほうほう",
+    "しょくどうではたらくひとのきゅうりょう",
+    "きゃくがたがいにたすけあえるみせのしくみ"
+   ],
+   "why": "The speaker focuses on how diners can help each other over time."
+  },
+  "n3-cp14-l6": {
+   "choices": [
+    "さいごまでおききになりましたか。",
+    "さいしょからごせつめいいたしましょうか。",
+    "さいごのところだけ、もういちどおねがいできますか。"
+   ],
+   "why": "Specify the missed part and ask the other person to repeat it."
+  },
+  "n3-cp14-l7": {
+   "choices": [
+    "うん、まいにちでもならびたいね。",
+    "うん、つぎはすいてるときにしよう。",
+    "そうだね、いまからたべかたをきこう。"
+   ],
+   "why": "The food is not worth queuing for. Agree by preferring a quieter time."
+  },
+  "n3-cp14-l8": {
+   "choices": [
+    "では、おまちしております。",
+    "こちらこそ、ごちそうさまでした。",
+    "それでは、さきほどれんらくしました。"
+   ],
+   "why": "The caller promises to get in touch once arrangements are made."
+  },
+  "n3-cp14-l9": {
+   "choices": [
+    "まだけっかはでていないんだね。",
+    "ぼくもじぶんでびっくりしてるよ。",
+    "うん、つぎこそはごうかくしたいな。"
+   ],
+   "why": "まさか expresses surprise at a first-time pass."
+  },
+  "n3-cp15-l1": {
+   "choices": [
+    "きゃくせきのいりぐち",
+    "おくのはっけんまどぐち",
+    "みぎがわのあんないしょ",
+    "じぶんのいえ"
+   ],
+   "why": "Identity must be checked at the information desk before the ticket is reissued."
+  },
+  "n3-cp15-l2": {
+   "choices": [
+    "はっそうするひとがいるかきく",
+    "しょうひんのかずをへんこうする",
+    "とりひきさきをほうもんする",
+    "かいぎのひをきめなおす"
+   ],
+   "why": "Production finishes early but staffing for shipment is still uncertain."
+  },
+  "n3-cp15-l3": {
+   "choices": [
+    "しょうりょうをのぞむきゃくがいたから",
+    "ねだんをたかくできるから",
+    "ふくろにいれるのがらくだから",
+    "おおきくそだたなくなったから"
+   ],
+   "why": "People living alone wanted a portion they could finish."
+  },
+  "n3-cp15-l4": {
+   "choices": [
+    "ひつようなしかくがないから",
+    "けいけんしゃしかおうぼできないから",
+    "べつのちいきにうつるかもしれないから",
+    "きゅうりょうがひくすぎるから"
+   ],
+   "why": "A possible transfer is the obstacle because he needs to stay near his parents."
+  },
+  "n3-cp15-l5": {
+   "choices": [
+    "できるだけおおくのすうじをのせる",
+    "つたえたいことをきめてしりょうをえらぶ",
+    "けつろんをききてにきめてもらう",
+    "はっぴょうのあとでしりょうをあつめる"
+   ],
+   "why": "Choose evidence to support one memorable takeaway."
+  },
+  "n3-cp15-l6": {
+   "choices": [
+    "では、のちほどおこしください。",
+    "では、のちほどあらためてうかがいます。",
+    "では、おさきにおはいりください。"
+   ],
+   "why": "うかがいます is the humble form for your own visit."
+  },
+  "n3-cp15-l7": {
+   "choices": [
+    "まにあってよかったね。",
+    "ざんねん、のれなかったんだ。",
+    "つぎのでんしゃまでなんふんまったの？"
+   ],
+   "why": "ところだった indicates a narrow escape. They caught the train."
+  },
+  "n3-cp15-l8": {
+   "choices": [
+    "いいえ、いつくるかまだわかりません。",
+    "はい、どうぞおこしください。",
+    "いえ、こちらこそ、おまねきいただきありがとうございます。"
+   ],
+   "why": "A guest thanks the host for the invitation."
+  },
+  "n3-cp15-l9": {
+   "choices": [
+    "かってにきめてわるかったよ。",
+    "そうだんにのってくれてたすかったよ。",
+    "そんなにそうだんしたかったんだね。"
+   ],
+   "why": "The reproach calls for an apology for deciding alone."
+  },
+  "n3-mock1-l1": {
+   "choices": [
+    "まどをあける",
+    "つくえをならべる",
+    "しりょうをくばる",
+    "ゆかをそうじする"
+   ],
+   "why": "Her original plan is put off in favour of the suggestion."
+  },
+  "n3-mock1-l2": {
+   "choices": [
+    "ほんをさがす",
+    "よやくひょうをかく",
+    "かいいんしょうをつくる",
+    "ほんをかえす"
+   ],
+   "why": "そのまえに identifies her first task."
+  },
+  "n3-mock1-l3": {
+   "choices": [
+    "にもつをあずける",
+    "かぎをかえす",
+    "くるまをよぶ",
+    "ちょうしょくをとる"
+   ],
+   "why": "The order is reversed from yesterday."
+  },
+  "n3-mock1-l4": {
+   "choices": [
+    "なまえをかく",
+    "こたえをかくにんする",
+    "もんだいをよむ",
+    "しつもんする"
+   ],
+   "why": "The first request has already been handled."
+  },
+  "n3-mock1-l5": {
+   "choices": [
+    "ともだちにでんわする",
+    "ちゅうしょくをかう",
+    "きっぷをかう",
+    "じこくひょうをみる"
+   ],
+   "why": "She accepts the agreed first step."
+  },
+  "n3-mock1-l6": {
+   "choices": [
+    "はなをうえる",
+    "みずをやる",
+    "くさをとる",
+    "えだをきる"
+   ],
+   "why": "They will do the shared task last."
+  },
+  "n3-mock1-l7": {
+   "choices": [
+    "ひあたりがいい",
+    "ひろい",
+    "えきからちかい",
+    "やちんがやすい"
+   ],
+   "why": "Listen for the deciding factor after きめて."
+  },
+  "n3-mock1-l8": {
+   "choices": [
+    "きゅうりょうがたかい",
+    "じかんをえらべる",
+    "やすみがおおい",
+    "いえにちかい"
+   ],
+   "why": "He rejects the other option and names his priority."
+  },
+  "n3-mock1-l9": {
+   "choices": [
+    "じっしゅうがおおい",
+    "ゆうめいだ",
+    "がくひがやすい",
+    "こうしゃがあたらしい"
+   ],
+   "why": "なんより introduces what matters most."
+  },
+  "n3-mock1-l10": {
+   "choices": [
+    "ねだんがやすい",
+    "えきにちかい",
+    "てんいんがしんせつだ",
+    "しなかずがおおい"
+   ],
+   "why": "それもある acknowledges a secondary advantage."
+  },
+  "n3-mock1-l11": {
+   "choices": [
+    "やすい",
+    "かるい",
+    "いろがいい",
+    "じょうぶだ"
+   ],
+   "why": "ゆずれなかった marks the non-negotiable condition."
+  },
+  "n3-mock1-l12": {
+   "choices": [
+    "たべものがやすい",
+    "しぜんがゆたかだ",
+    "ちかい",
+    "かいものにべんりだ"
+   ],
+   "why": "けっきょく introduces the final reason."
+  },
+  "n3-mock1-l13": {
+   "choices": [
+    "かさのみずへのたいさく",
+    "ほんのほかんほうほう",
+    "あめのひのこうつう",
+    "としょかんのりようじかん"
+   ],
+   "why": "The main idea is かさのみずへのたいさく . The last sentence explains the outcome."
+  },
+  "n3-mock1-l14": {
+   "choices": [
+    "しごとをことわるほうほう",
+    "はやめにそうだんするこうか",
+    "てんしょくのりゆう",
+    "やすみのきめかた"
+   ],
+   "why": "The main idea is はやめにそうだんするこうか . The last sentence explains the outcome."
+  },
+  "n3-mock1-l15": {
+   "choices": [
+    "あたらしいパンのつくりかた",
+    "しせつのけんせつ",
+    "えいぎょうじかんのえんちょう",
+    "あまったパンのかつよう"
+   ],
+   "why": "The main idea is あまったパンのかつよう . The last sentence explains the outcome."
+  },
+  "n3-mock1-l16": {
+   "choices": [
+    "かさをかそうか。",
+    "かさをかしてくれない？",
+    "かさをかえしてね。"
+   ],
+   "why": "The speaker needs a phrase for this situation. ともだちにかさをかりたいです。 → かさをかしてくれない？"
+  },
+  "n3-mock1-l17": {
+   "choices": [
+    "ちいさいのでじゅうぶんです。",
+    "これをつつみましょうか。",
+    "もうすこしおおきいのはありますか。"
+   ],
+   "why": "The speaker needs a phrase for this situation. みせでおおきいサイズをさがしています。 → もうすこしおおきいのはありますか。"
+  },
+  "n3-mock1-l18": {
+   "choices": [
+    "せきをとっておいて。",
+    "よかったら、どうぞ。",
+    "すわってもいいですか。"
+   ],
+   "why": "The speaker needs a phrase for this situation. でんしゃでおとしよりにせきをゆずります。 → よかったら、どうぞ。"
+  },
+  "n3-mock1-l19": {
+   "choices": [
+    "もういちどおねがいできますか。",
+    "もういわないでください。",
+    "よくきこえました。"
+   ],
+   "why": "The speaker needs a phrase for this situation. せんせいのはなしがきこえませんでした。 → もういちどおねがいできますか。"
+  },
+  "n3-mock1-l20": {
+   "choices": [
+    "さんじかんかかったよ。",
+    "えきでおりるね。",
+    "きゅうじごろたのめる？"
+   ],
+   "why": "The reply that addresses 「あす、なんじにむかえにいけばいい？」 is 「きゅうじごろたのめる？」."
+  },
+  "n3-mock1-l21": {
+   "choices": [
+    "まだはんぶんしかよんでない。",
+    "めはいたくないよ。",
+    "まどをとおったよ。"
+   ],
+   "why": "The reply that addresses 「このしりょう、もうめをとおした？」 is 「まだはんぶんしかよんでない。」."
+  },
+  "n3-mock1-l22": {
+   "choices": [
+    "ついについたね。",
+    "いまかえってきてよかったね。",
+    "うん、ゆうびんきょくによるね。"
+   ],
+   "why": "The reply that addresses 「でかけるついでに、これだしてくれない？」 is 「うん、ゆうびんきょくによるね。」."
+  },
+  "n3-mock1-l23": {
+   "choices": [
+    "よやくできなかったね。",
+    "これからよやくしよう。",
+    "いけなくてざんねんだね。"
+   ],
+   "why": "The reply that addresses 「せっかくよやくしたのにね。」 is 「いけなくてざんねんだね。」."
+  },
+  "n3-mock1-l24": {
+   "choices": [
+    "せきをよやくしたいです。",
+    "まどがひらいています。",
+    "ええ、どうぞ。"
+   ],
+   "why": "The reply that addresses 「あの、このせきあいてますか。」 is 「ええ、どうぞ。」."
+  },
+  "n3-mock1-l25": {
+   "choices": [
+    "もうきいたことがあるよ。",
+    "いいよ。しりょうをおくって。",
+    "わたくしのかわりにいってね。"
+   ],
+   "why": "The reply that addresses 「らいしゅうのはっぴょう、かわってもらえる？」 is 「いいよ。しりょうをおくって。」."
+  },
+  "n3-mock1-l26": {
+   "choices": [
+    "いくらでうるの？",
+    "みつかってよかったね。",
+    "さいごにつかったのはいつ？"
+   ],
+   "why": "The reply that addresses 「さいふ、どこにもないんだ。」 is 「さいごにつかったのはいつ？」."
+  },
+  "n3-mock1-l27": {
+   "choices": [
+    "ごちゅうもんはなんですか。",
+    "では、おことばにあまえて。",
+    "おかねをかしてください。"
+   ],
+   "why": "The reply that addresses 「きょうはわたくしにはらわせてください。」 is 「では、おことばにあまえて。」."
+  },
+  "n3-mock1-l28": {
+   "choices": [
+    "ええ、なんでしょう。",
+    "はい、きのうでした。",
+    "とけいはもっていません。"
+   ],
+   "why": "The reply that addresses 「かちょう、いまよろしいですか。」 is 「ええ、なんでしょう。」."
+  },
+  "n3-mock2-l1": {
+   "choices": [
+    "しゃしんをとる",
+    "ねだんをかくにんする",
+    "しょうひんをならべる",
+    "ばこをあける"
+   ],
+   "why": "Her original plan is put off in favour of the suggestion."
+  },
+  "n3-mock2-l2": {
+   "choices": [
+    "ねつをはかる",
+    "りょうきんをはらう",
+    "うけつけにいく",
+    "くすりをうけとる"
+   ],
+   "why": "そのまえに identifies her first task."
+  },
+  "n3-mock2-l3": {
+   "choices": [
+    "いぬをあらう",
+    "にわをはく",
+    "せんたくぶつをとりこむ",
+    "かいものにいく"
+   ],
+   "why": "The order is reversed from yesterday."
+  },
+  "n3-mock2-l4": {
+   "choices": [
+    "ネットをはる",
+    "でんきをつける",
+    "くつをかえる",
+    "ボールをだす"
+   ],
+   "why": "The first request has already been handled."
+  },
+  "n3-mock2-l5": {
+   "choices": [
+    "かがみをみる",
+    "せりふをよむ",
+    "いしょうをきる",
+    "みずをのむ"
+   ],
+   "why": "She accepts the agreed first step."
+  },
+  "n3-mock2-l6": {
+   "choices": [
+    "じっけんをはじめる",
+    "きろくをのこす",
+    "どうぐをあらう",
+    "しゃしんをおくる"
+   ],
+   "why": "They will do the shared task last."
+  },
+  "n3-mock2-l7": {
+   "choices": [
+    "あたらしい",
+    "まちじかんがみじかい",
+    "ちかい",
+    "よるもみてもらえる"
+   ],
+   "why": "Listen for the deciding factor after きめて."
+  },
+  "n3-mock2-l8": {
+   "choices": [
+    "あめにつよい",
+    "かわでできている",
+    "おおきい",
+    "かるい"
+   ],
+   "why": "He rejects the other option and names his priority."
+  },
+  "n3-mock2-l9": {
+   "choices": [
+    "ねだんがやすい",
+    "さかみちでもらくだ",
+    "いろがいい",
+    "ちいさい"
+   ],
+   "why": "なんより introduces what matters most."
+  },
+  "n3-mock2-l10": {
+   "choices": [
+    "やすい",
+    "うすい",
+    "えがきれいだ",
+    "れいがおおい"
+   ],
+   "why": "それもある acknowledges a secondary advantage."
+  },
+  "n3-mock2-l11": {
+   "choices": [
+    "えきまえにある",
+    "へやがひろい",
+    "やすい",
+    "ちょうしょくがおいしい"
+   ],
+   "why": "ゆずれなかった marks the non-negotiable condition."
+  },
+  "n3-mock2-l12": {
+   "choices": [
+    "にんずうがすくない",
+    "じかんがみじかい",
+    "むりょうだ",
+    "ろくがをみられる"
+   ],
+   "why": "けっきょく introduces the final reason."
+  },
+  "n3-mock2-l13": {
+   "choices": [
+    "かえすばしょのへんこう",
+    "じてんしゃのしゅうり",
+    "りょうきんのねあげ",
+    "えきまえのちゅうしゃきんし"
+   ],
+   "why": "The main idea is かえすばしょのへんこう . The last sentence explains the outcome."
+  },
+  "n3-mock2-l14": {
+   "choices": [
+    "よるのしあいのけっか",
+    "あさにれんしゅうするりてん",
+    "しごとのよてい",
+    "ねるまえのしゅうかん"
+   ],
+   "why": "The main idea is あさにれんしゅうするりてん . The last sentence explains the outcome."
+  },
+  "n3-mock2-l15": {
+   "choices": [
+    "どうぐのねだん",
+    "たいけんからまなぶこと",
+    "たてもののれきし",
+    "ぶんしょうのかきかた"
+   ],
+   "why": "The main idea is たいけんからまなぶこと . The last sentence explains the outcome."
+  },
+  "n3-mock2-l16": {
+   "choices": [
+    "はやくなおるといいね。",
+    "おめでとう。がんばったね。",
+    "ざんねんだったね。"
+   ],
+   "why": "The speaker needs a phrase for this situation. ゆうじんがしけんにごうかくしました。 → おめでとう。がんばったね。"
+  },
+  "n3-mock2-l17": {
+   "choices": [
+    "はやくきてください。",
+    "おさきにしつれいします。",
+    "おそくなってもうしわけありません。"
+   ],
+   "why": "The speaker needs a phrase for this situation. かいぎにおくれてへやにはいります。 → おそくなってもうしわけありません。"
+  },
+  "n3-mock2-l18": {
+   "choices": [
+    "ひとつもちましょうか。",
+    "もってきてもらえますか。",
+    "ぜんぶもってください。"
+   ],
+   "why": "The speaker needs a phrase for this situation. にもつがおもそうなひとをてつだいたいです。 → ひとつもちましょうか。"
+  },
+  "n3-mock2-l19": {
+   "choices": [
+    "えきへはどういけばいいですか。",
+    "えきまであんないしましょうか。",
+    "えきでまっています。"
+   ],
+   "why": "The speaker needs a phrase for this situation. しらないひとにえきまでのみちをききます。 → えきへはどういけばいいですか。"
+  },
+  "n3-mock2-l20": {
+   "choices": [
+    "このいろがすきなんだ。",
+    "よくにあうね。",
+    "うん、ねふそくなんだ。"
+   ],
+   "why": "The reply that addresses 「さいきん、かおいろがよくないね。」 is 「うん、ねふそくなんだ。」."
+  },
+  "n3-mock2-l21": {
+   "choices": [
+    "ちいさいのをかったよ。",
+    "ごめん、うるさかった？",
+    "もっとおおきくするね。"
+   ],
+   "why": "The reply that addresses 「もうすこしおとをちいさくしてくれる？」 is 「ごめん、うるさかった？」."
+  },
+  "n3-mock2-l22": {
+   "choices": [
+    "さっきはいたつにでたそうだよ。",
+    "きのうおくりたいね。",
+    "ばこにいれてくれる？"
+   ],
+   "why": "The reply that addresses 「このにもつ、こんにちちゅうにとどきそう？」 is 「さっきはいたつにでたそうだよ。」."
+  },
+  "n3-mock2-l23": {
+   "choices": [
+    "これからかえるよ。",
+    "うん、バスがなくて。",
+    "あるくつもりだったのにね。"
+   ],
+   "why": "The reply that addresses 「まさかあるいてきたの？」 is 「うん、バスがなくて。」."
+  },
+  "n3-mock2-l24": {
+   "choices": [
+    "つごうをうかがいましょうか。",
+    "いいてんきですね。",
+    "もくようならあいています。"
+   ],
+   "why": "The reply that addresses 「ごつごうのいいひをおしえてください。」 is 「もくようならあいています。」."
+  },
+  "n3-mock2-l25": {
+   "choices": [
+    "おさらはまりいです。",
+    "おかわりありませんか。",
+    "もうおなかいっぱいです。"
+   ],
+   "why": "The reply that addresses 「おかわりはいかがですか。」 is 「もうおなかいっぱいです。」."
+  },
+  "n3-mock2-l26": {
+   "choices": [
+    "らいげついくよていだよ。",
+    "うん、きょねんのなつにね。",
+    "まえにすすんでね。"
+   ],
+   "why": "The reply that addresses 「このみせ、まえにもきたことあるよね。」 is 「うん、きょねんのなつにね。」."
+  },
+  "n3-mock2-l27": {
+   "choices": [
+    "ぎりぎりだったよ。",
+    "もうつくとおもうよ。",
+    "ひとつまえのえきだよ。"
+   ],
+   "why": "The reply that addresses 「でんしゃにまにあった？」 is 「ぎりぎりだったよ。」."
+  },
+  "n3-mock2-l28": {
+   "choices": [
+    "でんわをかわなくちゃ。",
+    "ばんごうはしらないよ。",
+    "てがはなせないからでてくれる？"
+   ],
+   "why": "The reply that addresses 「でんわ、なってるよ。」 is 「てがはなせないからでてくれる？」."
+  },
+  "n3-mock3-l1": {
+   "choices": [
+    "おみやげをえらぶ",
+    "のみものをかう",
+    "おかねをかえる",
+    "パスポートをだす"
+   ],
+   "why": "Her original plan is put off in favour of the suggestion."
+  },
+  "n3-mock3-l2": {
+   "choices": [
+    "へやをよやくする",
+    "ぶちょうにでんわする",
+    "しょるいをおくる",
+    "よていをかえる"
+   ],
+   "why": "そのまえに identifies her first task."
+  },
+  "n3-mock3-l3": {
+   "choices": [
+    "ベンチをはこぶ",
+    "かんばんをたてる",
+    "きをうえる",
+    "ごみをあつめる"
+   ],
+   "why": "The order is reversed from yesterday."
+  },
+  "n3-mock3-l4": {
+   "choices": [
+    "やさいをきる",
+    "なべをあらう",
+    "にくをやく",
+    "ごはんをたく"
+   ],
+   "why": "The first request has already been handled."
+  },
+  "n3-mock3-l5": {
+   "choices": [
+    "おちゃをいれる",
+    "ふとんをしく",
+    "ふろをそうじする",
+    "まどをしめる"
+   ],
+   "why": "She accepts the agreed first step."
+  },
+  "n3-mock3-l6": {
+   "choices": [
+    "さくひんをあつめる",
+    "えをえがく",
+    "かみをきる",
+    "しゃしんをはる"
+   ],
+   "why": "They will do the shared task last."
+  },
+  "n3-mock3-l7": {
+   "choices": [
+    "でんちがながもちする",
+    "がめんがおおきい",
+    "やすい",
+    "かるい"
+   ],
+   "why": "Listen for the deciding factor after きめて."
+  },
+  "n3-mock3-l8": {
+   "choices": [
+    "いけがある",
+    "ゆうぐがあたらしい",
+    "ちかい",
+    "こかげがおおい"
+   ],
+   "why": "He rejects the other option and names his priority."
+  },
+  "n3-mock3-l9": {
+   "choices": [
+    "やちんがやすい",
+    "こうつうがべんりだ",
+    "こそだてがしやすい",
+    "ひとがおおい"
+   ],
+   "why": "なんより introduces what matters most."
+  },
+  "n3-mock3-l10": {
+   "choices": [
+    "そうさがかんたんだ",
+    "ちいさい",
+    "くらいばしょでもとれる",
+    "かるい"
+   ],
+   "why": "それもある acknowledges a secondary advantage."
+  },
+  "n3-mock3-l11": {
+   "choices": [
+    "いえにちかい",
+    "りょうきんがやすい",
+    "おとがいい",
+    "ざせきがひろい"
+   ],
+   "why": "ゆずれなかった marks the non-negotiable condition."
+  },
+  "n3-mock3-l12": {
+   "choices": [
+    "やすい",
+    "ちかい",
+    "よやくがいらない",
+    "みせがひろい"
+   ],
+   "why": "けっきょく introduces the final reason."
+  },
+  "n3-mock3-l13": {
+   "choices": [
+    "ひっこしのじゅんび",
+    "はなをつうじたこうりゅう",
+    "みずのせつやく",
+    "はなやのしごと"
+   ],
+   "why": "The main idea is はなをつうじたこうりゅう . The last sentence explains the outcome."
+  },
+  "n3-mock3-l14": {
+   "choices": [
+    "まちのじんこう",
+    "しょくひのけいさん",
+    "べつこうどうのたのしさ",
+    "みちにまよったけいけん"
+   ],
+   "why": "The main idea is べつこうどうのたのしさ . The last sentence explains the outcome."
+  },
+  "n3-mock3-l15": {
+   "choices": [
+    "りょうりにんのきゅうりょう",
+    "しょくじのマナー",
+    "あたらしいみせのせんでん",
+    "かいものからかんがえるれんしゅう"
+   ],
+   "why": "The main idea is かいものからかんがえるれんしゅう . The last sentence explains the outcome."
+  },
+  "n3-mock3-l16": {
+   "choices": [
+    "なんじにいきましょうか。",
+    "あいにくせんやくがありまして。",
+    "ぜひごいっしょさせてください。"
+   ],
+   "why": "The speaker needs a phrase for this situation. しょくじのさそいをていねいにことわります。 → あいにくせんやくがありまして。"
+  },
+  "n3-mock3-l17": {
+   "choices": [
+    "きょうはおじゃましました。",
+    "ようこそいらっしゃいました。",
+    "ゆっくりしていってね。"
+   ],
+   "why": "The speaker needs a phrase for this situation. ともだちのいえからかえります。 → きょうはおじゃましました。"
+  },
+  "n3-mock3-l18": {
+   "choices": [
+    "まどをしめてください。",
+    "まどがひらいていますよ。",
+    "まどをあけてもかまいませんか。"
+   ],
+   "why": "The speaker needs a phrase for this situation. となりのひとにまどをあけてもいいかききます。 → まどをあけてもかまいませんか。"
+  },
+  "n3-mock3-l19": {
+   "choices": [
+    "いっしょにさがそうか。",
+    "かえてよかったね。",
+    "だいじにつかってね。"
+   ],
+   "why": "The speaker needs a phrase for this situation. ともだちがさいふをおとしてこまっています。 → いっしょにさがそうか。"
+  },
+  "n3-mock3-l20": {
+   "choices": [
+    "ふたりでいこうよ。",
+    "らいげつうけたいな。",
+    "きんちょうしてうまくはなせなかった。"
+   ],
+   "why": "The reply that addresses 「めんせつはどうだった？」 is 「きんちょうしてうまくはなせなかった。」."
+  },
+  "n3-mock3-l21": {
+   "choices": [
+    "こちらこそおねがいします。",
+    "すぐおもちします。",
+    "いちまいもいりません。"
+   ],
+   "why": "The reply that addresses 「もういちまいコピーをおねがいできますか。」 is 「すぐおもちします。」."
+  },
+  "n3-mock3-l22": {
+   "choices": [
+    "まがるのはつぎだよ。",
+    "まえははたけばかりだったのにね。",
+    "きがえたばかりだよ。"
+   ],
+   "why": "The reply that addresses 「このへん、ずいぶんかわったね。」 is 「まえははたけばかりだったのにね。」."
+  },
+  "n3-mock3-l23": {
+   "choices": [
+    "うしろにあります。",
+    "せんしゅうのことです。",
+    "ありがとうございます。"
+   ],
+   "why": "The reply that addresses 「すみません、おさきにどうぞ。」 is 「ありがとうございます。」."
+  },
+  "n3-mock3-l24": {
+   "choices": [
+    "うん、げつようからはたらくよ。",
+    "はやくきまるといいね。",
+    "だれにきこうか。"
+   ],
+   "why": "The reply that addresses 「バイト、きまったんだって？」 is 「うん、げつようからはたらくよ。」."
+  },
+  "n3-mock3-l25": {
+   "choices": [
+    "かりてくれてありがとう。",
+    "よくおぼえていたね。",
+    "いえにいれないの？"
+   ],
+   "why": "The reply that addresses 「うっかりかぎをわすれちゃった。」 is 「いえにいれないの？」."
+  },
+  "n3-mock3-l26": {
+   "choices": [
+    "そんなことないよ。にあってるよ。",
+    "きたことないよ。",
+    "もうあらったよ。"
+   ],
+   "why": "The reply that addresses 「このふく、はですぎない？」 is 「そんなことないよ。にあってるよ。」."
+  },
+  "n3-mock3-l27": {
+   "choices": [
+    "きってがたりないよ。",
+    "たすかるよ、ありがとう。",
+    "えきからおくっておいたよ。"
+   ],
+   "why": "The reply that addresses 「えきまでおくろうか。」 is 「たすかるよ、ありがとう。」."
+  },
+  "n3-mock3-l28": {
+   "choices": [
+    "せんせいはげんきそうだね。",
+    "れんらくありがとう。",
+    "そうだね、はやいほうがいいよ。"
+   ],
+   "why": "The reply that addresses 「せんせいにれんらくしておいたほうがいいかな。」 is 「そうだね、はやいほうがいいよ。」."
+  },
+  "n3-mock4-l1": {
+   "choices": [
+    "きかいをとめる",
+    "ばこをはこぶ",
+    "さぎょうぎをぬぐ",
+    "どうぐをもどす"
+   ],
+   "why": "Her original plan is put off in favour of the suggestion."
+  },
+  "n3-mock4-l2": {
+   "choices": [
+    "たなをかたづける",
+    "しょうひんをつつむ",
+    "おきゃくさんをあんないする",
+    "レジをしめる"
+   ],
+   "why": "そのまえに identifies her first task."
+  },
+  "n3-mock4-l3": {
+   "choices": [
+    "バスをさがす",
+    "ゆうじんをまつ",
+    "ちずをもらう",
+    "きっぷをみせる"
+   ],
+   "why": "The order is reversed from yesterday."
+  },
+  "n3-mock4-l4": {
+   "choices": [
+    "ふうとうをかう",
+    "きってをはる",
+    "じゅうしょをしらべる",
+    "てがみをかく"
+   ],
+   "why": "The first request has already been handled."
+  },
+  "n3-mock4-l5": {
+   "choices": [
+    "せんをひく",
+    "いすをはこぶ",
+    "れんしゅうをはじめる",
+    "テントをたてる"
+   ],
+   "why": "She accepts the agreed first step."
+  },
+  "n3-mock4-l6": {
+   "choices": [
+    "さかなをかぞえる",
+    "はたをたてる",
+    "あみをかたづける",
+    "ふねにのる"
+   ],
+   "why": "They will do the shared task last."
+  },
+  "n3-mock4-l7": {
+   "choices": [
+    "やすみがながい",
+    "ゆうめいだ",
+    "きゅうりょうがたかい",
+    "かいがいではたらける"
+   ],
+   "why": "Listen for the deciding factor after きめて."
+  },
+  "n3-mock4-l8": {
+   "choices": [
+    "やすい",
+    "サービスがはやい",
+    "やさいがおおい",
+    "りょうがおおい"
+   ],
+   "why": "He rejects the other option and names his priority."
+  },
+  "n3-mock4-l9": {
+   "choices": [
+    "はやい",
+    "かたちがいい",
+    "ひろい",
+    "ねんりょうだいがやすい"
+   ],
+   "why": "なんより introduces what matters most."
+  },
+  "n3-mock4-l10": {
+   "choices": [
+    "さいしんがただ",
+    "やすい",
+    "もじがよみやすい",
+    "がめんがひろい"
+   ],
+   "why": "それもある acknowledges a secondary advantage."
+  },
+  "n3-mock4-l11": {
+   "choices": [
+    "かいわのれんしゅうができる",
+    "じかんがながい",
+    "じゅぎょうりょうがやすい",
+    "えきにちかい"
+   ],
+   "why": "ゆずれなかった marks the non-negotiable condition."
+  },
+  "n3-mock4-l12": {
+   "choices": [
+    "やすい",
+    "にんきがある",
+    "つらくない",
+    "りょうがすくない"
+   ],
+   "why": "けっきょく introduces the final reason."
+  },
+  "n3-mock4-l13": {
+   "choices": [
+    "ちゅうしょくのえらびかた",
+    "こうつうひのせつやく",
+    "さんぽのいがいなこうか",
+    "かいしゃのひっこし"
+   ],
+   "why": "The main idea is さんぽのいがいなこうか . The last sentence explains the outcome."
+  },
+  "n3-mock4-l14": {
+   "choices": [
+    "こどものきょういく",
+    "カメラのつかいかた",
+    "しゃしんをうるほうほう",
+    "あつめたいしゃしんのないよう"
+   ],
+   "why": "The main idea is あつめたいしゃしんのないよう . The last sentence explains the outcome."
+  },
+  "n3-mock4-l15": {
+   "choices": [
+    "みせのさがしかた",
+    "ねだんのへんか",
+    "かたちのわるいやさいのりよう",
+    "やさいをそだてるばしょ"
+   ],
+   "why": "The main idea is かたちのわるいやさいのりよう . The last sentence explains the outcome."
+  },
+  "n3-mock4-l16": {
+   "choices": [
+    "いまからでもへんこうできますか。",
+    "ちゅうもんはいじょうです。",
+    "おまたせしました。"
+   ],
+   "why": "The speaker needs a phrase for this situation. レストランでちゅうもんをかえたいです。 → いまからでもへんこうできますか。"
+  },
+  "n3-mock4-l17": {
+   "choices": [
+    "もうごらんになりません。",
+    "こちらをごらんいただけますか。",
+    "はいけんしてもいいですか。"
+   ],
+   "why": "The speaker needs a phrase for this situation. ぶちょうにしりょうをみてもらいます。 → こちらをごらんいただけますか。"
+  },
+  "n3-mock4-l18": {
+   "choices": [
+    "またきます。",
+    "おじゃまします。",
+    "またおこしください。"
+   ],
+   "why": "The speaker needs a phrase for this situation. みせのでぐちできゃくをみおくります。 → またおこしください。"
+  },
+  "n3-mock4-l19": {
+   "choices": [
+    "このカメラでとってくれる？",
+    "とってあげようか。",
+    "しゃしんをおくるね。"
+   ],
+   "why": "The speaker needs a phrase for this situation. ともだちにしゃしんをとってもらいたいです。 → このカメラでとってくれる？"
+  },
+  "n3-mock4-l20": {
+   "choices": [
+    "あとひょうしをつくるだけだよ。",
+    "かんせいしていちねんだね。",
+    "まだはじめてないよ。"
+   ],
+   "why": "The reply that addresses 「もうすこしでかんせいだね。」 is 「あとひょうしをつくるだけだよ。」."
+  },
+  "n3-mock4-l21": {
+   "choices": [
+    "あめがやんでよかったね。",
+    "こさめならやるそうだよ。",
+    "きのうははれだったよ。"
+   ],
+   "why": "The reply that addresses 「あすのしあい、あめでもやるの？」 is 「こさめならやるそうだよ。」."
+  },
+  "n3-mock4-l22": {
+   "choices": [
+    "しゃしんをいただきました。",
+    "フラッシュはつかわないでください。",
+    "きれいにとれました。"
+   ],
+   "why": "The reply that addresses 「ここ、しゃしんをとってもいいですか。」 is 「フラッシュはつかわないでください。」."
+  },
+  "n3-mock4-l23": {
+   "choices": [
+    "おひさしぶりでした。",
+    "わたくしもいまきたところです。",
+    "おさきにおまちください。"
+   ],
+   "why": "The reply that addresses 「おまたせしてすみません。」 is 「わたくしもいまきたところです。」."
+  },
+  "n3-mock4-l24": {
+   "choices": [
+    "じゃ、べつのみちをとおろう。",
+    "こうじはもうおわったね。",
+    "みちをおしえてくれてありがとう。"
+   ],
+   "why": "The reply that addresses 「このみち、こうじちゅうだって。」 is 「じゃ、べつのみちをとおろう。」."
+  },
+  "n3-mock4-l25": {
+   "choices": [
+    "きたいいじょうだったよね。",
+    "よこくのほうがおもしろかったね。",
+    "まだはじまってないね。"
+   ],
+   "why": "The reply that addresses 「きのうのえいが、きたいしてたほどじゃなかったね。」 is 「よこくのほうがおもしろかったね。」."
+  },
+  "n3-mock4-l26": {
+   "choices": [
+    "はんたいがわをもとうか。",
+    "たなのうえだよ。",
+    "なんじにうごいたの？"
+   ],
+   "why": "The reply that addresses 「このたな、ひとりじゃうごかせないな。」 is 「はんたいがわをもとうか。」."
+  },
+  "n3-mock4-l27": {
+   "choices": [
+    "とりにきました。",
+    "おなまえをおねがいします。",
+    "なんめいでよやくしますか。"
+   ],
+   "why": "The reply that addresses 「よやくをとりけしたいんですが。」 is 「おなまえをおねがいします。」."
+  },
+  "n3-mock4-l28": {
+   "choices": [
+    "きゅうにすすまないで。",
+    "ひっこすんだね。",
+    "まだばこにつめてるところ。"
+   ],
+   "why": "The reply that addresses 「ひっこしのじゅんび、すすんでる？」 is 「まだばこにつめてるところ。」."
+  },
+  "n3-mock5-l1": {
+   "choices": [
+    "サイズをはかる",
+    "ねふだをつける",
+    "いろをえらぶ",
+    "ちゅうもんをとる"
+   ],
+   "why": "Her original plan is put off in favour of the suggestion."
+  },
+  "n3-mock5-l2": {
+   "choices": [
+    "とりをかぞえる",
+    "もんをあける",
+    "えさをよういする",
+    "みずをかえる"
+   ],
+   "why": "そのまえに identifies her first task."
+  },
+  "n3-mock5-l3": {
+   "choices": [
+    "こどもをよぶ",
+    "はいけいをかえる",
+    "カメラをうごかす",
+    "いすをおく"
+   ],
+   "why": "The order is reversed from yesterday."
+  },
+  "n3-mock5-l4": {
+   "choices": [
+    "おべんとうをかう",
+    "のりばをさがす",
+    "にもつをうけとる",
+    "えきいんにきく"
+   ],
+   "why": "The first request has already been handled."
+  },
+  "n3-mock5-l5": {
+   "choices": [
+    "チケットをかぞえる",
+    "かべをふく",
+    "いりぐちをあける",
+    "えをはこぶ"
+   ],
+   "why": "She accepts the agreed first step."
+  },
+  "n3-mock5-l6": {
+   "choices": [
+    "おんがくをながす",
+    "マイクをためす",
+    "うけつけをかたづける",
+    "きゃくをいれる"
+   ],
+   "why": "They will do the shared task last."
+  },
+  "n3-mock5-l7": {
+   "choices": [
+    "しずかだ",
+    "やちんがやすい",
+    "へやがひろい",
+    "がっきがつかえる"
+   ],
+   "why": "Listen for the deciding factor after きめて."
+  },
+  "n3-mock5-l8": {
+   "choices": [
+    "おんがくがいい",
+    "コーヒーがやすい",
+    "ざせきがおおい",
+    "おそくまでひらいている"
+   ],
+   "why": "He rejects the other option and names his priority."
+  },
+  "n3-mock5-l9": {
+   "choices": [
+    "すうじがおおきい",
+    "かるい",
+    "やすい",
+    "みずにつよい"
+   ],
+   "why": "なんより introduces what matters most."
+  },
+  "n3-mock5-l10": {
+   "choices": [
+    "はばがひろい",
+    "たかさをかえられる",
+    "いろがいい",
+    "きでできている"
+   ],
+   "why": "それもある acknowledges a secondary advantage."
+  },
+  "n3-mock5-l11": {
+   "choices": [
+    "えきにちかい",
+    "りょうきんがやすい",
+    "けしきがいい",
+    "おゆがあつい"
+   ],
+   "why": "ゆずれなかった marks the non-negotiable condition."
+  },
+  "n3-mock5-l12": {
+   "choices": [
+    "りょうきんがやすい",
+    "せつびがあたらしい",
+    "そうげいがある",
+    "きょうしがおおい"
+   ],
+   "why": "けっきょく introduces the final reason."
+  },
+  "n3-mock5-l13": {
+   "choices": [
+    "じしょのれきし",
+    "にっきをしゅっぱんするほうほう",
+    "じをうつくしくかくれんしゅう",
+    "ことばをおぼえるくふう"
+   ],
+   "why": "The main idea is ことばをおぼえるくふう . The last sentence explains the outcome."
+  },
+  "n3-mock5-l14": {
+   "choices": [
+    "バスのりょうきん",
+    "まつりのはじまり",
+    "こんざつをへらすけいかく",
+    "えきのかいちく"
+   ],
+   "why": "The main idea is こんざつをへらすけいかく . The last sentence explains the outcome."
+  },
+  "n3-mock5-l15": {
+   "choices": [
+    "こどもふくのねだん",
+    "ふくろのはんばい",
+    "せんたくのちゅういてん",
+    "ふるいふくのさいりよう"
+   ],
+   "why": "The main idea is ふるいふくのさいりよう . The last sentence explains the outcome."
+  },
+  "n3-mock5-l16": {
+   "choices": [
+    "もういちしゅうかんかりられますか。",
+    "そのほんをかしましょう。",
+    "いますぐかえします。"
+   ],
+   "why": "The speaker needs a phrase for this situation. としょかんでほんをえんちょうしたいです。 → もういちしゅうかんかりられますか。"
+  },
+  "n3-mock5-l17": {
+   "choices": [
+    "いってまいります。",
+    "いただきます。",
+    "おつかれさまでした。"
+   ],
+   "why": "The speaker needs a phrase for this situation. どうりょうがさきにかえるといいました。 → おつかれさまでした。"
+  },
+  "n3-mock5-l18": {
+   "choices": [
+    "はやくげんきになってね。",
+    "もっとむりしてね。",
+    "ごにゅうがくおめでとう。"
+   ],
+   "why": "The speaker needs a phrase for this situation. ともだちがびょうきでにゅういんしています。 → はやくげんきになってね。"
+  },
+  "n3-mock5-l19": {
+   "choices": [
+    "どうぞよろしく。",
+    "すみません、おけがはありませんか。",
+    "おかげさまでげんきです。"
+   ],
+   "why": "The speaker needs a phrase for this situation. みちでひとにぶつかりました。 → すみません、おけがはありませんか。"
+  },
+  "n3-mock5-l20": {
+   "choices": [
+    "わたくしもそうおもっていましたよね。",
+    "にっぽんにいってください。",
+    "いえ、まだまだです。"
+   ],
+   "why": "The reply that addresses 「ずいぶんにっぽんごがじょうずになりましたね。」 is 「いえ、まだまだです。」."
+  },
+  "n3-mock5-l21": {
+   "choices": [
+    "にしぐちにかわったよ。",
+    "いりぐちをしめてね。",
+    "あつめておいたよ。"
+   ],
+   "why": "The reply that addresses 「しゅうごうはひがしぐちでよかったっけ？」 is 「にしぐちにかわったよ。」."
+  },
+  "n3-mock5-l22": {
+   "choices": [
+    "つぎのバスにのるよ。",
+    "そうだんしてみたら？",
+    "いいよ、なんかあった？"
+   ],
+   "why": "The reply that addresses 「ちょっとそうだんにのってほしいんだけど。」 is 「いいよ、なんかあった？」."
+  },
+  "n3-mock5-l23": {
+   "choices": [
+    "げんきそうですね。",
+    "おだいじになさってください。",
+    "いちどでんげんをきってみましたか。"
+   ],
+   "why": "The reply that addresses 「このきかい、どうもちょうしがわるいんです。」 is 「いちどでんげんをきってみましたか。」."
+  },
+  "n3-mock5-l24": {
+   "choices": [
+    "じゅうにじにおわったよ。",
+    "きょうはそばにしようかな。",
+    "ごぜんちゅうにしよう。"
+   ],
+   "why": "The reply that addresses 「おひる、なんにする？」 is 「きょうはそばにしようかな。」."
+  },
+  "n3-mock5-l25": {
+   "choices": [
+    "いちじかんもあるね。",
+    "あとじゅうぶんまってたね。",
+    "いそげばまにあうよ。"
+   ],
+   "why": "The reply that addresses 「あとじゅうふんしかないよ。」 is 「いそげばまにあうよ。」."
+  },
+  "n3-mock5-l26": {
+   "choices": [
+    "あすこられる？",
+    "きゅうにしごとがはいって。",
+    "いってよかったよ。"
+   ],
+   "why": "The reply that addresses 「どうしてきのうこなかったの？」 is 「きゅうにしごとがはいって。」."
+  },
+  "n3-mock5-l27": {
+   "choices": [
+    "たなかさんのじゃない？",
+    "そこでかったよ。",
+    "あめがふりそうだね。"
+   ],
+   "why": "The reply that addresses 「このかさ、だれのかわかる？」 is 「たなかさんのじゃない？」."
+  },
+  "n3-mock5-l28": {
+   "choices": [
+    "にちようにくればよかったね。",
+    "えいぎょうちゅうでよかったね。",
+    "くるまえにしらべればよかったね。"
+   ],
+   "why": "The reply that addresses 「にちようひ、みせがやすみだなんて。」 is 「くるまえにしらべればよかったね。」."
+  }
+ }
+}
