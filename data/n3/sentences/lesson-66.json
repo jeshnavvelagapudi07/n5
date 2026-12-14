@@ -5,7 +5,7 @@
   {
    "id": "s-n3-l66-v1",
    "word": "n3-l66-v1",
-   "q": "むかしの（　）とあう。",
+   "q": "学生時代の（　）から結婚式の案内が届いた。",
    "choices": [
     "ゆうじん",
     "じょうほうげん",
@@ -13,12 +13,12 @@
     "えいよう"
    ],
    "answer": 0,
-   "en": "ゆうじん (yuujin) — friend"
+   "en": "A friend from school sent me a wedding invitation."
   },
   {
    "id": "s-n3-l66-v2",
    "word": "n3-l66-v2",
-   "q": "（　）のたんじょうひをわすれるわけがない。",
+   "q": "何でも相談できる（　）が一人いる。",
    "choices": [
     "しんゆう",
     "そなえ",
@@ -26,12 +26,12 @@
     "げんしょう"
    ],
    "answer": 0,
-   "en": "There's no way I'd forget my best friend's birthday."
+   "en": "I have one close friend I can talk to about anything."
   },
   {
    "id": "s-n3-l66-v3",
    "word": "n3-l66-v3",
-   "q": "えきで（　）にあう。",
+   "q": "駅前で偶然、父の（　）に会った。",
    "choices": [
     "しりあい",
     "やくわり",
@@ -39,12 +39,12 @@
     "しゅくはく"
    ],
    "answer": 0,
-   "en": "しりあい (shiriai) — acquaintance"
+   "en": "I ran into an acquaintance of my father's by the station."
   },
   {
    "id": "s-n3-l66-v4",
    "word": "n3-l66-v4",
-   "q": "がっこうの（　）とはなす。",
+   "q": "高校で同じクラスだった（　）と店を開いた。",
    "choices": [
     "どうきゅうせい",
     "そうぞう",
@@ -52,12 +52,12 @@
     "そくど"
    ],
    "answer": 0,
-   "en": "どうきゅうせい (doukyuusei) — classmate"
+   "en": "I opened a shop with a high school classmate."
   },
   {
    "id": "s-n3-l66-v5",
    "word": "n3-l66-v5",
-   "q": "ふたりは（　）なのか。なかがいいわけだ。",
+   "q": "彼は家が隣で、小さいころからの（　）だ。",
    "choices": [
     "おさななじみ",
     "めじるし",
@@ -65,12 +65,12 @@
     "でんごん"
    ],
    "answer": 0,
-   "en": "So they've known each other since childhood. No wonder they're close."
+   "en": "He grew up next door and is my childhood friend."
   },
   {
    "id": "s-n3-l66-v6",
    "word": "n3-l66-v6",
-   "q": "しょくばの（　）になやむ。",
+   "q": "職場の（　）に悩んで、上司に相談した。",
    "choices": [
     "にんげんかんけい",
     "しょとく",
@@ -78,12 +78,12 @@
     "じょうだん"
    ],
    "answer": 0,
-   "en": "にんげんかんけい (ningenkankei) — human relations; personal relationships"
+   "en": "I asked my boss for advice about difficult relationships at work."
   },
   {
    "id": "s-n3-l66-v7",
    "word": "n3-l66-v7",
-   "q": "ながい（　）をそだてる。",
+   "q": "離れて暮らしても、二人の（　）は変わらない。",
    "choices": [
     "ゆうじょう",
     "たいおう",
@@ -91,12 +91,12 @@
     "しんりょうじょ"
    ],
    "answer": 0,
-   "en": "ゆうじょう (yuujou) — friendship; fellowship; camaraderie"
+   "en": "Their friendship remains unchanged despite living apart."
   },
   {
    "id": "s-n3-l66-v8",
    "word": "n3-l66-v8",
-   "q": "ともだちを（　）する。",
+   "q": "約束を守ることで、仲間の（　）を得た。",
    "choices": [
     "しんらい",
     "けっしょうせん",
@@ -104,12 +104,12 @@
     "ひふ"
    ],
    "answer": 0,
-   "en": "しんらい (shinrai) — trust (in); confidence; faith"
+   "en": "I earned my teammates' trust by keeping my promises."
   },
   {
    "id": "s-n3-l66-v9",
    "word": "n3-l66-v9",
-   "q": "かれのはなしを（　）する。",
+   "q": "うそを重ねると、周りの人の（　）を失う。",
    "choices": [
     "しんよう",
     "はなみず",
@@ -117,12 +117,12 @@
     "せいちょう"
    ],
    "answer": 0,
-   "en": "しんよう (shinyou) — confidence; trust; faith"
+   "en": "Repeated lies cost you the trust of those around you."
   },
   {
    "id": "s-n3-l66-v10",
    "word": "n3-l66-v10",
-   "q": "こどもに（　）をそそぐ。",
+   "q": "母の手紙から、子供への深い（　）を感じた。",
    "choices": [
     "あいじょう",
     "ねんど",
@@ -130,12 +130,12 @@
     "しかい"
    ],
    "answer": 0,
-   "en": "あいじょう (aijou) — love; affection"
+   "en": "I sensed a mother's deep affection for her children in her letter."
   },
   {
    "id": "s-n3-l66-v11",
    "word": "n3-l66-v11",
-   "q": "かぞくへの（　）をかんじる。",
+   "q": "この小説は、家族の（　）を描いた作品だ。",
    "choices": [
     "あい",
     "さべつ",
@@ -143,12 +143,12 @@
     "とどけで"
    ],
    "answer": 0,
-   "en": "あい (ai) — love; affection; care"
+   "en": "This novel portrays the love within a family."
   },
   {
    "id": "s-n3-l66-v12",
    "word": "n3-l66-v12",
-   "q": "たべものの（　）がおおい。",
+   "q": "弟は食べ物の（　）が多く、野菜をほとんど食べない。",
    "choices": [
     "すききらい",
     "けいき",
@@ -156,12 +156,12 @@
     "がっき"
    ],
    "answer": 0,
-   "en": "すききらい (sukikirai) — likes and dislikes; tastes; preferences"
+   "en": "My brother is a picky eater and hardly eats vegetables."
   },
   {
    "id": "s-n3-l66-v13",
    "word": "n3-l66-v13",
-   "q": "まるでそらをとんでいるような（　）だ。",
+   "q": "今日はどこにも出かけたい（　）ではない。",
    "choices": [
     "きぶん",
     "にゅうじょう",
@@ -169,12 +169,12 @@
     "ちりょう"
    ],
    "answer": 0,
-   "en": "I feel as if I'm flying."
+   "en": "I don't feel like going anywhere today."
   },
   {
    "id": "s-n3-l66-v14",
    "word": "n3-l66-v14",
-   "q": "きょうは（　）がいい。",
+   "q": "息子は昼寝の後、いつも（　）がいい。",
    "choices": [
     "きげん",
     "じゅうみん",
@@ -182,12 +182,12 @@
     "じんじ"
    ],
    "answer": 0,
-   "en": "きげん (kigen) — humour; humor; temper"
+   "en": "My son is always in a good mood after his nap."
   },
   {
    "id": "s-n3-l66-v15",
    "word": "n3-l66-v15",
-   "q": "あたらしい（　）をたのしむ。",
+   "q": "旅先での先生との（　）が人生を変えた。",
    "choices": [
     "であい",
     "りそう",
@@ -195,12 +195,12 @@
     "むね"
    ],
    "answer": 0,
-   "en": "であい (deai) — meeting; rendezvous; encounter"
+   "en": "Meeting my teacher on a trip changed my life."
   },
   {
    "id": "s-n3-l66-v16",
    "word": "n3-l66-v16",
-   "q": "もうお（　）なんて、さびしいね。",
+   "q": "空港で家族に（　）を告げ、飛行機に乗った。",
    "choices": [
     "わかれ",
     "きょじゅうしゃ",
@@ -208,12 +208,12 @@
     "ちゅうもん"
    ],
    "answer": 0,
-   "en": "It's sad that we're already saying goodbye."
+   "en": "I said goodbye to my family at the airport and boarded the plane."
   },
   {
    "id": "s-n3-l66-v17",
    "word": "n3-l66-v17",
-   "q": "じゅうねんぶりに（　）する。",
+   "q": "十年ぶりの（　）を喜んで、二人は手を取り合った。",
    "choices": [
     "さいかい",
     "ぼうえき",
@@ -221,12 +221,12 @@
     "じょうたつ"
    ],
    "answer": 0,
-   "en": "さいかい (saikai) — meeting again; reunion"
+   "en": "Delighted to meet again after ten years, they clasped hands."
   },
   {
    "id": "s-n3-l66-v18",
    "word": "n3-l66-v18",
-   "q": "あいてへの（　）をもつ。",
+   "q": "弱い立場の人への（　）を忘れずにいたい。",
    "choices": [
     "おもいやり",
     "こどもじだい",
@@ -234,12 +234,12 @@
     "はんがく"
    ],
    "answer": 0,
-   "en": "おもいやり (omoiyari) — consideration; thoughtfulness; sympathy"
+   "en": "I want to stay considerate of vulnerable people."
   },
   {
    "id": "s-n3-l66-v19",
    "word": "n3-l66-v19",
-   "q": "けんかのあとで（　）する。",
+   "q": "けんかした弟と、謝り合って（　）した。",
    "choices": [
     "なかなおり",
     "えいぞう",
@@ -247,12 +247,12 @@
     "かんじょう"
    ],
    "answer": 0,
-   "en": "なかなおり (nakanaori) — reconciliation; making up (with); making peace (with)"
+   "en": "My brother and I apologized to each other and made up after our fight."
   },
   {
    "id": "s-n3-l66-v20",
    "word": "n3-l66-v20",
-   "q": "ひとりを（　）にしない。",
+   "q": "自分だけ遊びに誘われず、（　）にされた気がした。",
    "choices": [
     "なかまはずれ",
     "ひよう",
@@ -260,12 +260,12 @@
     "かんしん"
    ],
    "answer": 0,
-   "en": "なかまはずれ (nakamahazure) — being left out; being ostracized"
+   "en": "I felt left out because I was the only one they didn't invite to play."
   },
   {
    "id": "s-n3-l66-v21",
    "word": "n3-l66-v21",
-   "q": "いけんがちがって（　）する。",
+   "q": "小さな意見の違いから、激しい（　）になった。",
    "choices": [
     "こうろん",
     "けんぶつ",
@@ -273,12 +273,12 @@
     "そだちざかり"
    ],
    "answer": 0,
-   "en": "こうろん (kouron) — quarrel; argument; row"
+   "en": "A minor disagreement turned into a heated argument."
   },
   {
    "id": "s-n3-l66-v22",
    "word": "n3-l66-v22",
-   "q": "ほんとうの（　）をたしかめる。",
+   "q": "うわさを信じる前に、（　）かどうか確かめよう。",
    "choices": [
     "じじつ",
     "どうわ",
@@ -286,12 +286,12 @@
     "しんるい"
    ],
    "answer": 0,
-   "en": "じじつ (jijitsu) — fact; truth; reality"
+   "en": "Let's check whether the rumor is true before believing it."
   },
   {
    "id": "s-n3-l66-v23",
    "word": "n3-l66-v23",
-   "q": "むかしみたいにまた（　）にあそぼう。",
+   "q": "駅までの帰り道は、いつも友達と（　）だ。",
    "choices": [
     "いっしょ",
     "はんがく",
@@ -299,12 +299,12 @@
     "けっせき"
    ],
    "answer": 0,
-   "en": "Let's hang out again like we used to."
+   "en": "I always walk back to the station with friends."
   },
   {
    "id": "s-n3-l66-v24",
    "word": "n3-l66-v24",
-   "q": "きをうえればいいというものではない。そだてることも（　）だ。",
+   "q": "祖母にもらった時計を今も（　）にしている。",
    "choices": [
     "だいじ",
     "ふけいき",
@@ -312,12 +312,12 @@
     "むちゅう"
    ],
    "answer": 0,
-   "en": "Planting trees alone isn't enough. Looking after them matters too."
+   "en": "I still treasure the watch my grandmother gave me."
   },
   {
    "id": "s-n3-l66-v25",
    "word": "n3-l66-v25",
-   "q": "かれとはとても（　）。",
+   "q": "家族の話をするのは、ごく（　）友達だけだ。",
    "choices": [
     "したしい",
     "くるしい",
@@ -325,25 +325,25 @@
     "こころぼそい"
    ],
    "answer": 0,
-   "en": "したしい (shitashii) — close (e.g. friend); familiar; friendly"
+   "en": "I discuss my family only with very close friends."
   },
   {
    "id": "s-n3-l66-v26",
    "word": "n3-l66-v26",
-   "q": "ふたりは（　）。",
+   "q": "姉と私は毎週二人で出かけるほど（　）。",
    "choices": [
     "なかがいい",
-    "ちかいしょうらい",
-    "こうきょうのば",
-    "おさきにしつれいします"
+    "きがみじかい",
+    "ねむい",
+    "おそい"
    ],
    "answer": 0,
-   "en": "なかがいい (nakagaii) — close; intimate; on good terms"
+   "en": "My sister and I are so close we go out together every week."
   },
   {
    "id": "s-n3-l66-v27",
    "word": "n3-l66-v27",
-   "q": "あいてを（　）。",
+   "q": "相手を（　）気持ちが言葉に表れていた。",
    "choices": [
     "おもいやる",
     "あわてる",
@@ -351,12 +351,12 @@
     "しめす"
    ],
    "answer": 0,
-   "en": "おもいやる (omoiyaru) — to sympathize with; to sympathise with; to feel for"
+   "en": "The words showed consideration for the other person."
   },
   {
    "id": "s-n3-l66-v28",
    "word": "n3-l66-v28",
-   "q": "たびさきでともだちに（　）。",
+   "q": "旅では思いがけない人に（　）ことがある。",
    "choices": [
     "であう",
     "ぶつける",
@@ -364,12 +364,12 @@
     "くずれる"
    ],
    "answer": 0,
-   "en": "であう (deau) — to meet (by chance); to come across; to run across"
+   "en": "Sometimes you meet unexpected people while traveling."
   },
   {
    "id": "s-n3-l66-v29",
    "word": "n3-l66-v29",
-   "q": "えきで（　）をする。",
+   "q": "友達との（　）の場所は、駅の時計の下だ。",
    "choices": [
     "まちあわせ",
     "でんごん",
@@ -377,12 +377,12 @@
     "たね"
    ],
    "answer": 0,
-   "en": "まちあわせ (machiawase) — appointment"
+   "en": "I'm meeting my friend under the station clock."
   },
   {
    "id": "s-n3-l66-v30",
    "word": "n3-l66-v30",
-   "q": "えきまえで（　）。",
+   "q": "明日は映画館の前で彼と（　）予定だ。",
    "choices": [
     "まちあわせる",
     "へらす",
@@ -390,12 +390,12 @@
     "なのる"
    ],
    "answer": 0,
-   "en": "まちあわせる (machiawaseru) — to rendezvous; to meet at a prearranged place and time; to arrange to meet"
+   "en": "I'm planning to meet him outside the cinema tomorrow."
   },
   {
    "id": "s-n3-l66-v31",
    "word": "n3-l66-v31",
-   "q": "てつだってくれると（　）。",
+   "q": "荷物が多いので、手伝ってくれると（　）。",
    "choices": [
     "たすかる",
     "くりかえす",
@@ -403,12 +403,12 @@
     "くわえる"
    ],
    "answer": 0,
-   "en": "たすかる (tasukaru) — to be saved; to be rescued; to survive"
+   "en": "I have lots of luggage, so your help would be a relief."
   },
   {
    "id": "s-n3-l66-v32",
    "word": "n3-l66-v32",
-   "q": "おやを（　）。",
+   "q": "親に（　）ばかりでなく、自分でも考えよう。",
    "choices": [
     "たよる",
     "おとずれる",
@@ -416,12 +416,12 @@
     "やすらぐ"
    ],
    "answer": 0,
-   "en": "たよる (tayoru) — to rely on; to depend on; to count on"
+   "en": "Think for yourself instead of always relying on your parents."
   },
   {
    "id": "s-n3-l66-v33",
    "word": "n3-l66-v33",
-   "q": "うそだと（　）。",
+   "q": "彼の言葉を（　）理由は一つもない。",
    "choices": [
     "うたがう",
     "もやす",
@@ -429,12 +429,12 @@
     "のりこえる"
    ],
    "answer": 0,
-   "en": "うたがう (utagau) — to doubt; to distrust; to be suspicious of"
+   "en": "I have no reason to doubt his word."
   },
   {
    "id": "s-n3-l66-v34",
    "word": "n3-l66-v34",
-   "q": "ひとのめを（　）。",
+   "q": "小さな失敗をいつまでも（　）必要はない。",
    "choices": [
     "きにする",
     "そらのびん",
@@ -442,12 +442,12 @@
     "ちかいしょうらい"
    ],
    "answer": 0,
-   "en": "きにする (kinisuru) — to mind (negative nuance); to care about; to worry"
+   "en": "You needn't keep worrying about a little mistake."
   },
   {
    "id": "s-n3-l66-v35",
    "word": "n3-l66-v35",
-   "q": "ごうかくを（　）。",
+   "q": "母が（　）顔を見たくて、花を買った。",
    "choices": [
     "よろこぶ",
     "ゆるす",
@@ -455,12 +455,12 @@
     "あずける"
    ],
    "answer": 0,
-   "en": "よろこぶ (yorokobu) — to be delighted; to be glad; to be pleased"
+   "en": "I bought flowers to see my mother's happy face."
   },
   {
    "id": "s-n3-l66-v36",
    "word": "n3-l66-v36",
-   "q": "（　）ほどひとがあつまった。",
+   "q": "知らせを聞いたら、彼はきっと（　）だろう。",
    "choices": [
     "おどろく",
     "とける",
@@ -468,12 +468,12 @@
     "ゆめみる"
    ],
    "answer": 0,
-   "en": "A surprising number of people gathered."
+   "en": "He'll surely be surprised when he hears the news."
   },
   {
    "id": "s-n3-l66-v37",
    "word": "n3-l66-v37",
-   "q": "やくそくをやぶると（　）。",
+   "q": "弟は自分の物を勝手に使われると（　）。",
    "choices": [
     "おこる",
     "いいかえる",
@@ -481,12 +481,12 @@
     "よみこむ"
    ],
    "answer": 0,
-   "en": "おこる (okoru) — to get angry; to get mad; to lose one's temper"
+   "en": "My brother gets angry when people use his things without asking."
   },
   {
    "id": "s-n3-l66-v38",
    "word": "n3-l66-v38",
-   "q": "ともだちを（　）。",
+   "q": "試験に落ちた友達を（　）ため、手紙を書いた。",
    "choices": [
     "はげます",
     "もやす",
@@ -494,12 +494,12 @@
     "あらそう"
    ],
    "answer": 0,
-   "en": "はげます (hagemasu) — to encourage; to cheer on; to cheer (someone) up"
+   "en": "I wrote to encourage a friend who failed the exam."
   },
   {
    "id": "s-n3-l66-v39",
    "word": "n3-l66-v39",
-   "q": "なくこを（　）。",
+   "q": "泣いている子を（　）つもりで、そばに座った。",
    "choices": [
     "なぐさめる",
     "むく",
@@ -507,12 +507,12 @@
     "すむ"
    ],
    "answer": 0,
-   "en": "なぐさめる (nagusameru) — to comfort; to console; to amuse"
+   "en": "I sat beside the crying child to offer comfort."
   },
   {
    "id": "s-n3-l66-v40",
    "word": "n3-l66-v40",
-   "q": "しずかなばしょを（　）。",
+   "q": "父は人の多い場所より静かな所を（　）。",
    "choices": [
     "このむ",
     "ききとる",
@@ -520,12 +520,12 @@
     "としをとる"
    ],
    "answer": 0,
-   "en": "このむ (konomu) — to like; to prefer"
+   "en": "My father prefers quiet places to crowds."
   },
   {
    "id": "s-n3-l66-v41",
    "word": "n3-l66-v41",
-   "q": "あらそいを（　）。",
+   "q": "妹は待たされるのを何よりも（　）。",
    "choices": [
     "きらう",
     "はなしあう",
@@ -533,12 +533,12 @@
     "めだつ"
    ],
    "answer": 0,
-   "en": "きらう (kirau) — to hate; to dislike; to loathe"
+   "en": "My sister hates being kept waiting more than anything."
   },
   {
    "id": "s-n3-l66-v42",
    "word": "n3-l66-v42",
-   "q": "えいがの（　）をうける。",
+   "q": "友人からの食事の（　）を喜んで受けた。",
    "choices": [
     "さそい",
     "ほうそうきょく",
@@ -546,12 +546,12 @@
     "せわ"
    ],
    "answer": 0,
-   "en": "さそい (sasoi) — invitation; introduction"
+   "en": "I gladly accepted a friend's dinner invitation."
   },
   {
    "id": "s-n3-l66-v43",
    "word": "n3-l66-v43",
-   "q": "こきょうを（　）。",
+   "q": "家族と（　）のは、これが初めてだ。",
    "choices": [
     "はなれる",
     "つとめる",
@@ -559,12 +559,12 @@
     "つたわる"
    ],
    "answer": 0,
-   "en": "はなれる (hanareru) — to be separated; to be apart; to be distant"
+   "en": "This is my first time away from my family."
   },
   {
    "id": "s-n3-l66-v44",
    "word": "n3-l66-v44",
-   "q": "かおがちちに（　）。",
+   "q": "年を取ると父にますます（　）気がする。",
    "choices": [
     "にる",
     "きずく",
@@ -572,12 +572,12 @@
     "こえをかける"
    ],
    "answer": 0,
-   "en": "にる (niru) — to resemble; to look like; to be like"
+   "en": "I feel I resemble my father more as I age."
   },
   {
    "id": "s-n3-l66-v45",
    "word": "n3-l66-v45",
-   "q": "でんわが（　）。",
+   "q": "毎日の小さな会話が深い理解に（　）。",
    "choices": [
     "つながる",
     "みなおす",
@@ -585,12 +585,12 @@
     "なやむ"
    ],
    "answer": 0,
-   "en": "つながる (tsunagaru) — to be connected (to); to be joined together; to be linked"
+   "en": "Small daily conversations lead to deeper understanding."
   },
   {
    "id": "s-n3-l66-v46",
    "word": "n3-l66-v46",
-   "q": "よろこびを（　）。",
+   "q": "優勝の喜びを仲間と（　）ことができた。",
    "choices": [
     "わかちあう",
     "ちかづく",
@@ -598,12 +598,12 @@
     "あわてる"
    ],
    "answer": 0,
-   "en": "わかちあう (wakachiau) — to share"
+   "en": "I could share the joy of winning with my teammates."
   },
   {
    "id": "s-n3-l66-v47",
    "word": "n3-l66-v47",
-   "q": "ひみつを（　）。",
+   "q": "悩みを親友に（　）まで、何日も迷った。",
    "choices": [
     "うちあける",
     "やりなおす",
@@ -611,12 +611,12 @@
     "ふくむ"
    ],
    "answer": 0,
-   "en": "うちあける (uchiakeru) — to confide; to reveal; to disclose"
+   "en": "I hesitated for days before confiding in my best friend."
   },
   {
    "id": "s-n3-l66-v48",
    "word": "n3-l66-v48",
-   "q": "じょうだんでともだちを（　）。",
+   "q": "人の名前を笑って（　）のはやめなさい。",
    "choices": [
     "からかう",
     "とりつける",
@@ -624,25 +624,25 @@
     "すませる"
    ],
    "answer": 0,
-   "en": "からかう (karakau) — to tease; to make fun of; to poke fun at"
+   "en": "Stop laughing at people's names and teasing them."
   },
   {
    "id": "s-n3-l66-v49",
    "word": "n3-l66-v49",
-   "q": "しんらいを（　）。",
+   "q": "私を信じてくれた人を（　）わけにはいかない。",
    "choices": [
     "うらぎる",
-    "よみこむ",
-    "すすめる",
-    "おいこす"
+    "ねむる",
+    "かれる",
+    "つもる"
    ],
    "answer": 0,
-   "en": "うらぎる (uragiru) — to betray; to turn traitor (to); to double-cross"
+   "en": "I can't betray someone who trusted me."
   },
   {
    "id": "s-n3-l66-v50",
    "word": "n3-l66-v50",
-   "q": "ゆうじんどうしで（　）。",
+   "q": "花見の季節には、友達同士で（　）ことが多い。",
    "choices": [
     "さそいあう",
     "やめる",
@@ -650,12 +650,12 @@
     "きざむ"
    ],
    "answer": 0,
-   "en": "さそいあう (sasoiau) — to ask each other"
+   "en": "We often invite each other out during cherry blossom season."
   },
   {
    "id": "s-n3-l66-v51",
    "word": "n3-l66-v51",
-   "q": "ちちはずっとかぞくを（　）てきた。",
+   "q": "つらい時、友達の言葉が心の（　）になった。",
    "choices": [
     "ささえ",
     "ちんもく",
@@ -663,12 +663,12 @@
     "しばい"
    ],
    "answer": 0,
-   "en": "My father has supported our family all these years."
+   "en": "My friend's words gave me emotional support in hard times."
   },
   {
    "id": "s-n3-l66-v52",
    "word": "n3-l66-v52",
-   "q": "はつたいめんで（　）する。",
+   "q": "初めて会った二人は、笑顔で（　）を交わした。",
    "choices": [
     "あくしゅ",
     "こうし",
@@ -676,12 +676,12 @@
     "かていよう"
    ],
    "answer": 0,
-   "en": "あくしゅ (akushu) — handshake"
+   "en": "The two strangers smiled and shook hands."
   },
   {
    "id": "s-n3-l66-v53",
    "word": "n3-l66-v53",
-   "q": "ふまんがあって（　）をゆう。",
+   "q": "弟は料理に（　）を言うくせに、自分では作らない。",
    "choices": [
     "もんく",
     "こうつうひ",
@@ -689,12 +689,12 @@
     "けはい"
    ],
    "answer": 0,
-   "en": "もんく (monku) — complaint; grumbling; objection"
+   "en": "My brother complains about the food but never cooks himself."
   },
   {
    "id": "s-n3-l66-v54",
    "word": "n3-l66-v54",
-   "q": "けっかに（　）がある。",
+   "q": "今の給料に（　）があるので、転職を考えている。",
    "choices": [
     "ふまん",
     "ひっし",
@@ -702,12 +702,12 @@
     "ていねい"
    ],
    "answer": 0,
-   "en": "ふまん (fuman) — dissatisfaction; discontent; displeasure"
+   "en": "I'm considering changing jobs because I'm unhappy with my pay."
   },
   {
    "id": "s-n3-l66-v55",
    "word": "n3-l66-v55",
-   "q": "グループに（　）する。",
+   "q": "今日から私もこのチームに（　）することになった。",
    "choices": [
     "なかまいり",
     "ふうけいが",
@@ -715,12 +715,12 @@
     "せいそう"
    ],
    "answer": 0,
-   "en": "なかまいり (nakamairi) — joining (a group); becoming a member (of); joining the ranks (of)"
+   "en": "I'm joining this team today."
   },
   {
    "id": "s-n3-l66-v56",
    "word": "n3-l66-v56",
-   "q": "なんでもはなせる（　）だ。",
+   "q": "彼とはお互いの家を行き来する（　）だ。",
    "choices": [
     "あいだがら",
     "りれきしょ",
@@ -728,12 +728,12 @@
     "こうじ"
    ],
    "answer": 0,
-   "en": "あいだがら (aidagara) — relationship; relation; terms (good, friendly, etc.)"
+   "en": "We're close enough to visit each other's homes."
   },
   {
    "id": "s-n3-l66-v57",
    "word": "n3-l66-v57",
-   "q": "わたしとかれは（　）だ。",
+   "q": "生まれた年が同じなので、私たちは（　）だ。",
    "choices": [
     "おないどし",
     "りょひ",
@@ -741,12 +741,12 @@
     "しょくよく"
    ],
    "answer": 0,
-   "en": "おないどし (onaidoshi) — the same age"
+   "en": "We're the same age because we were born in the same year."
   },
   {
    "id": "s-n3-l66-v58",
    "word": "n3-l66-v58",
-   "q": "ともだちとの（　）をまもる。",
+   "q": "共同生活を始める前に、二人で（　）を決めた。",
    "choices": [
     "やくそくごと",
     "うんちん",
@@ -754,12 +754,12 @@
     "いんさつ"
    ],
    "answer": 0,
-   "en": "やくそくごと (yakusokugoto) — promise; vow; engagement"
+   "en": "We agreed on ground rules before moving in together."
   },
   {
    "id": "s-n3-l66-v59",
    "word": "n3-l66-v59",
-   "q": "メールの（　）をする。",
+   "q": "留学中は家族とメールの（　）を続けた。",
    "choices": [
     "やりとり",
     "こんちゅう",
@@ -767,12 +767,12 @@
     "ぼうさい"
    ],
    "answer": 0,
-   "en": "やりとり (yaritori) — giving and taking; exchange (of letters); arguing back and forth"
+   "en": "I kept exchanging emails with my family while studying abroad."
   },
   {
    "id": "s-n3-l66-v60",
    "word": "n3-l66-v60",
-   "q": "ながい（　）がある。",
+   "q": "引っ越してからも、近所の人との（　）が続いている。",
    "choices": [
     "つきあい",
     "ししゅつ",
@@ -780,7 +780,7 @@
     "しょうみきげん"
    ],
    "answer": 0,
-   "en": "つきあい (tsukiai) — association; socializing; socialising"
+   "en": "I've stayed in touch with my former neighbors since moving."
   }
  ]
 }

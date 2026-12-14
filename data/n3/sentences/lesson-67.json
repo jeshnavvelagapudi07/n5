@@ -5,7 +5,7 @@
   {
    "id": "s-n3-l67-v1",
    "word": "n3-l67-v1",
-   "q": "じぶんの（　）をかんがえる。",
+   "q": "祖父は自分の（　）を一冊の本にまとめた。",
    "choices": [
     "じんせい",
     "きょうぎじょう",
@@ -13,12 +13,12 @@
     "しゃない"
    ],
    "answer": 0,
-   "en": "じんせい (jinsei) — (one's) life"
+   "en": "My grandfather wrote his life story in one book."
   },
   {
    "id": "s-n3-l67-v2",
    "word": "n3-l67-v2",
-   "q": "とうきょう（　）です。",
+   "q": "私は大阪（　）だが、東京で育った。",
    "choices": [
     "うまれ",
     "しゅくじつ",
@@ -26,12 +26,12 @@
     "だいひょうさく"
    ],
    "answer": 0,
-   "en": "うまれ (umare) — birth; birthplace"
+   "en": "I was born in Osaka but grew up in Tokyo."
   },
   {
    "id": "s-n3-l67-v3",
    "word": "n3-l67-v3",
-   "q": "しょるいに（　）をかく。",
+   "q": "書類の（　）のらんに、生まれた日付を書いた。",
    "choices": [
     "せいねんがっぴ",
     "じじつ",
@@ -39,12 +39,12 @@
     "かかくたい"
    ],
    "answer": 0,
-   "en": "せいねんがっぴ (seinengappi) — birth date; date of birth; DOB"
+   "en": "I entered my birth date in the date of birth field."
   },
   {
    "id": "s-n3-l67-v4",
    "word": "n3-l67-v4",
-   "q": "おやとこは（　）がちがう。",
+   "q": "親の（　）と私たちでは、仕事への考え方が違う。",
    "choices": [
     "せだい",
     "じつげん",
@@ -52,12 +52,12 @@
     "じたい"
    ],
    "answer": 0,
-   "en": "せだい (sedai) — generation"
+   "en": "Our parents' generation sees work differently from us."
   },
   {
    "id": "s-n3-l67-v5",
    "word": "n3-l67-v5",
-   "q": "（　）をおもいだす。",
+   "q": "田舎で過ごした（　）を今もよく思い出す。",
    "choices": [
     "こどもじだい",
     "きにゅう",
@@ -65,12 +65,12 @@
     "ソフトウェア"
    ],
    "answer": 0,
-   "en": "こどもじだい (kodomojidai) — childhood"
+   "en": "I still often recall my childhood in the countryside."
   },
   {
    "id": "s-n3-l67-v6",
    "word": "n3-l67-v6",
-   "q": "おとこのこを（　）とよぶ。",
+   "q": "この物語の主人公は十歳の（　）だ。",
    "choices": [
     "しょうねん",
     "ねあげ",
@@ -78,12 +78,12 @@
     "たいきん"
    ],
    "answer": 0,
-   "en": "しょうねん (shounen) — boy"
+   "en": "The main character in this story is a ten-year-old boy."
   },
   {
    "id": "s-n3-l67-v7",
    "word": "n3-l67-v7",
-   "q": "おんなのこを（　）とよぶ。",
+   "q": "写真の中の小さな（　）は、幼いころの母だ。",
    "choices": [
     "しょうじょ",
     "れっとう",
@@ -91,12 +91,12 @@
     "めいわくこうい"
    ],
    "answer": 0,
-   "en": "しょうじょ (shoujo) — girl (usu. between 7 and 17); young lady"
+   "en": "The little girl in the photo is my mother as a child."
   },
   {
    "id": "s-n3-l67-v8",
    "word": "n3-l67-v8",
-   "q": "（　）がおとなになる。",
+   "q": "駅で会った二十二歳の（　）が道を教えてくれた。",
    "choices": [
     "せいねん",
     "じゅしん",
@@ -104,12 +104,12 @@
     "わらいごえ"
    ],
    "answer": 0,
-   "en": "せいねん (seinen) — youth; young man"
+   "en": "A young man of twenty-two I met at the station gave me directions."
   },
   {
    "id": "s-n3-l67-v9",
    "word": "n3-l67-v9",
-   "q": "いまの（　）ににんきだ。",
+   "q": "この町では多くの（　）が高校卒業後に都会へ出る。",
    "choices": [
     "わかもの",
     "いちりゅう",
@@ -117,12 +117,12 @@
     "せつでん"
    ],
    "answer": 0,
-   "en": "わかもの (wakamono) — young person; youngster; young people"
+   "en": "Many young people here move to the city after high school."
   },
   {
    "id": "s-n3-l67-v10",
    "word": "n3-l67-v10",
-   "q": "（　）にせきをゆずる。",
+   "q": "公園で白いひげの（　）が犬と遊んでいた。",
    "choices": [
     "ろうじん",
     "いきさき",
@@ -130,12 +130,12 @@
     "けいき"
    ],
    "answer": 0,
-   "en": "ろうじん (roujin) — old person; senior citizen; the aged"
+   "en": "An old man with a white beard was playing with a dog in the park."
   },
   {
    "id": "s-n3-l67-v11",
    "word": "n3-l67-v11",
-   "q": "こどもの（　）にあう。",
+   "q": "迷子の女の子が、（　）を見つけて「ママ」と走り出した。",
    "choices": [
     "ははおや",
     "かんきょうもんだい",
@@ -143,12 +143,12 @@
     "へんしゅう"
    ],
    "answer": 0,
-   "en": "ははおや (hahaoya) — mother"
+   "en": "The lost girl spotted her mother and ran toward her shouting “Mom!”"
   },
   {
    "id": "s-n3-l67-v12",
    "word": "n3-l67-v12",
-   "q": "こどもの（　）にれんらくする。",
+   "q": "息子が生まれて、私もついに（　）になった。",
    "choices": [
     "ちちおや",
     "かんせい",
@@ -156,12 +156,12 @@
     "ぎょうしゅ"
    ],
    "answer": 0,
-   "en": "ちちおや (chichioya) — father"
+   "en": "With the birth of my son, I finally became a father."
   },
   {
    "id": "s-n3-l67-v13",
    "word": "n3-l67-v13",
-   "q": "（　）でてをつなぐ。",
+   "q": "母と娘が（　）で料理教室に通っている。",
    "choices": [
     "おやこ",
     "おやつ",
@@ -169,12 +169,12 @@
     "やるき"
    ],
    "answer": 0,
-   "en": "おやこ (oyako) — parent and child"
+   "en": "Mother and daughter attend a cooking class together."
   },
   {
    "id": "s-n3-l67-v14",
    "word": "n3-l67-v14",
-   "q": "（　）でかじをわける。",
+   "q": "結婚して三十年になる（　）がこの店を営んでいる。",
    "choices": [
     "ふうふ",
     "せいげん",
@@ -182,12 +182,12 @@
     "おじぎ"
    ],
    "answer": 0,
-   "en": "ふうふ (fuufu) — married couple; husband and wife; man and wife"
+   "en": "A couple married for thirty years runs this shop."
   },
   {
    "id": "s-n3-l67-v15",
    "word": "n3-l67-v15",
-   "q": "きょうだいのいない（　）だ。",
+   "q": "兄弟も姉妹もいない私は（　）だ。",
    "choices": [
     "ひとりっこ",
     "せっきゃく",
@@ -195,12 +195,12 @@
     "いずれ"
    ],
    "answer": 0,
-   "en": "ひとりっこ (hitorikko) — (an) only child"
+   "en": "I have no siblings, so I'm an only child."
   },
   {
    "id": "s-n3-l67-v16",
    "word": "n3-l67-v16",
-   "q": "いちばんうえのむすこは（　）だ。",
+   "q": "息子が三人いて、一番上の（　）は大学生だ。",
    "choices": [
     "ちょうなん",
     "しんこう",
@@ -208,12 +208,12 @@
     "つかれ"
    ],
    "answer": 0,
-   "en": "ちょうなん (chounan) — eldest son (may be the only son); first-born son"
+   "en": "We have three sons, and the eldest is a university student."
   },
   {
    "id": "s-n3-l67-v17",
    "word": "n3-l67-v17",
-   "q": "さいしょのむすめは（　）だ。",
+   "q": "娘二人のうち、先に生まれた（　）が家を出た。",
    "choices": [
     "ちょうじょ",
     "ペットボトル",
@@ -221,12 +221,12 @@
     "ゆうしょく"
    ],
    "answer": 0,
-   "en": "ちょうじょ (choujo) — eldest daughter; first-born daughter"
+   "en": "The elder of our two daughters moved out."
   },
   {
    "id": "s-n3-l67-v18",
    "word": "n3-l67-v18",
-   "q": "にばんめのむすこは（　）だ。",
+   "q": "二番目の息子である（　）は兄より背が高い。",
    "choices": [
     "じなん",
     "ほうそうきょく",
@@ -234,12 +234,12 @@
     "しょくひん"
    ],
    "answer": 0,
-   "en": "じなん (jinan) — second son"
+   "en": "Our second son is taller than his older brother."
   },
   {
    "id": "s-n3-l67-v19",
    "word": "n3-l67-v19",
-   "q": "にばんめのむすめは（　）だ。",
+   "q": "娘が三人いて、真ん中の（　）が今年結婚する。",
    "choices": [
     "じじょ",
     "てんじかい",
@@ -247,12 +247,12 @@
     "そくほう"
    ],
    "answer": 0,
-   "en": "じじょ (jijo) — second daughter"
+   "en": "We have three daughters, and the middle one is getting married this year."
   },
   {
    "id": "s-n3-l67-v20",
    "word": "n3-l67-v20",
-   "q": "いちばんしたのこは（　）だ。",
+   "q": "私は三人兄弟で、一番年下の（　）だ。",
    "choices": [
     "すえっこ",
     "こうみんかん",
@@ -260,12 +260,12 @@
     "けんじょうご"
    ],
    "answer": 0,
-   "en": "すえっこ (suekko) — youngest child"
+   "en": "I'm the youngest of three siblings."
   },
   {
    "id": "s-n3-l67-v21",
    "word": "n3-l67-v21",
-   "q": "りょうしんのおやは（　）だ。",
+   "q": "夏休みは父の両親、つまり（　）の家で過ごした。",
    "choices": [
     "そふぼ",
     "しんりん",
@@ -273,12 +273,12 @@
     "こくご"
    ],
    "answer": 0,
-   "en": "そふぼ (sofubo) — grandparents"
+   "en": "I spent summer vacation with my father's parents, my grandparents."
   },
   {
    "id": "s-n3-l67-v22",
    "word": "n3-l67-v22",
-   "q": "（　）のはかをおとずれる。",
+   "q": "家に残る記録から、何百年も前の（　）の名前が分かった。",
    "choices": [
     "そせん",
     "ぜいきん",
@@ -286,12 +286,12 @@
     "しょうひしゃ"
    ],
    "answer": 0,
-   "en": "そせん (sosen) — ancestor"
+   "en": "Family records revealed the names of our ancestors from centuries ago."
   },
   {
    "id": "s-n3-l67-v23",
    "word": "n3-l67-v23",
-   "q": "（　）のいえにとまる。",
+   "q": "結婚式には、おじやいとこなど多くの（　）が集まった。",
    "choices": [
     "しんるい",
     "ゆうきゅう",
@@ -299,12 +299,12 @@
     "きょうそう"
    ],
    "answer": 0,
-   "en": "しんるい (shinrui) — relative; relation; kin"
+   "en": "Many relatives, including uncles and cousins, gathered for the wedding."
   },
   {
    "id": "s-n3-l67-v24",
    "word": "n3-l67-v24",
-   "q": "せんぎょう（　）としてはたらく。",
+   "q": "母は長く専業（　）だったが、去年から外で働いている。",
    "choices": [
     "しゅふ",
     "そうしん",
@@ -312,12 +312,12 @@
     "アクセス"
    ],
    "answer": 0,
-   "en": "しゅふ (shufu) — housewife; mistress (of the house); homemaker"
+   "en": "My mother was a full-time homemaker for years but started working outside the home last year."
   },
   {
    "id": "s-n3-l67-v25",
    "word": "n3-l67-v25",
-   "q": "ふたりの（　）がはじまる。",
+   "q": "二人は海辺の町で新しい（　）を始めた。",
    "choices": [
     "けっこんせいかつ",
     "しょうひん",
@@ -325,12 +325,12 @@
     "あそび"
    ],
    "answer": 0,
-   "en": "けっこんせいかつ (kekkonseikatsu) — wedded life; married life"
+   "en": "They began married life in a seaside town."
   },
   {
    "id": "s-n3-l67-v26",
    "word": "n3-l67-v26",
-   "q": "あかちゃんを（　）する。",
+   "q": "姉は来月、初めての（　）を予定している。",
    "choices": [
     "しゅっさん",
     "しょうがくきん",
@@ -338,12 +338,12 @@
     "いっしょ"
    ],
    "answer": 0,
-   "en": "しゅっさん (shussan) — childbirth; (giving) birth; delivery"
+   "en": "My sister is due to give birth for the first time next month."
   },
   {
    "id": "s-n3-l67-v27",
    "word": "n3-l67-v27",
-   "q": "（　）なかはからだにきをつける。",
+   "q": "妻は今（　）中で、秋に赤ちゃんが生まれる予定だ。",
    "choices": [
     "にんしん",
     "やぬし",
@@ -351,12 +351,12 @@
     "めんせつかん"
    ],
    "answer": 0,
-   "en": "にんしん (ninshin) — pregnancy; conception; gestation"
+   "en": "My wife is pregnant and expecting a baby this fall."
   },
   {
    "id": "s-n3-l67-v28",
    "word": "n3-l67-v28",
-   "q": "しんゆうの（　）ひをわすれるわけがない。",
+   "q": "弟の（　）を祝って、祖母が小さな服を作ってくれた。",
    "choices": [
     "たんじょう",
     "しゅうにゅう",
@@ -364,12 +364,12 @@
     "ほうちょう"
    ],
    "answer": 0,
-   "en": "There's no way I'd forget my best friend's birthday."
+   "en": "Grandma made tiny clothes to celebrate my brother's birth."
   },
   {
    "id": "s-n3-l67-v29",
    "word": "n3-l67-v29",
-   "q": "ふうふで（　）をする。",
+   "q": "共働きの私たちは、家事も（　）も二人で分担している。",
    "choices": [
     "いくじ",
     "みとおし",
@@ -377,12 +377,12 @@
     "ながめ"
    ],
    "answer": 0,
-   "en": "いくじ (ikuji) — childcare; child-rearing; nursing"
+   "en": "We both work and share housework and childcare."
   },
   {
    "id": "s-n3-l67-v30",
    "word": "n3-l67-v30",
-   "q": "こどもを（　）にあずける。",
+   "q": "仕事に出る前に、二歳の娘を（　）に預ける。",
    "choices": [
     "ほいくえん",
     "けんさく",
@@ -390,12 +390,12 @@
     "しかく"
    ],
    "answer": 0,
-   "en": "ほいくえん (hoikuen) — nursery school; day nursery; day care center"
+   "en": "I drop my two-year-old daughter at nursery school before work."
   },
   {
    "id": "s-n3-l67-v31",
    "word": "n3-l67-v31",
-   "q": "せんしゅが（　）する。",
+   "q": "父は最後の試合で、選手生活からの（　）を発表した。",
    "choices": [
     "いんたい",
     "じょうけん",
@@ -403,12 +403,12 @@
     "みじたく"
    ],
    "answer": 0,
-   "en": "いんたい (intai) — retirement"
+   "en": "My father announced his retirement from competitive sports at his last match."
   },
   {
    "id": "s-n3-l67-v32",
    "word": "n3-l67-v32",
-   "q": "（　）でかいしゃをやめる。",
+   "q": "母は会社の（　）を迎え、六十五歳で仕事を辞めた。",
    "choices": [
     "ていねん",
     "れいぎ",
@@ -416,12 +416,12 @@
     "とどけさき"
    ],
    "answer": 0,
-   "en": "ていねん (teinen) — (compulsory) retirement age; age limit"
+   "en": "My mother left her job at the company's retirement age of sixty-five."
   },
   {
    "id": "s-n3-l67-v33",
    "word": "n3-l67-v33",
-   "q": "（　）のせいかつをかんがえる。",
+   "q": "仕事を辞めた後の（　）に備えて貯金している。",
    "choices": [
     "ろうご",
     "ちゅうもん",
@@ -429,12 +429,12 @@
     "じゅんびうんどう"
    ],
    "answer": 0,
-   "en": "ろうご (rougo) — old age"
+   "en": "I'm saving for my later years after I stop working."
   },
   {
    "id": "s-n3-l67-v34",
    "word": "n3-l67-v34",
-   "q": "しょうがつは（　）にかえる。",
+   "q": "正月は両親が暮らす（　）に帰るつもりだ。",
    "choices": [
     "じっか",
     "しはつ",
@@ -442,12 +442,12 @@
     "おんだんか"
    ],
    "answer": 0,
-   "en": "じっか (jikka) — (one's parents') home"
+   "en": "I plan to return to my parents' home for New Year's."
   },
   {
    "id": "s-n3-l67-v35",
    "word": "n3-l67-v35",
-   "q": "（　）がししゅつのなかでおおきなわりあいをしめている。",
+   "q": "外食を減らしたら、毎月の（　）が半分になった。",
    "choices": [
     "しょくひ",
     "システム",
@@ -455,12 +455,12 @@
     "ふで"
    ],
    "answer": 0,
-   "en": "Food accounts for a large share of expenses."
+   "en": "Cutting back on eating out halved my monthly food expenses."
   },
   {
    "id": "s-n3-l67-v36",
    "word": "n3-l67-v36",
-   "q": "しょくひが（　）のなかでおおきなわりあいをしめている。",
+   "q": "今月は収入より（　）が多く、貯金が減った。",
    "choices": [
     "ししゅつ",
     "たいわ",
@@ -468,12 +468,12 @@
     "ぼうさい"
    ],
    "answer": 0,
-   "en": "Food accounts for a large share of expenses."
+   "en": "I spent more than I earned this month, so my savings fell."
   },
   {
    "id": "s-n3-l67-v37",
    "word": "n3-l67-v37",
-   "q": "そふの（　）をする。",
+   "q": "足の弱った祖父の（　）を家族で分担している。",
    "choices": [
     "かいご",
     "かんりしょく",
@@ -481,12 +481,12 @@
     "ていか"
    ],
    "answer": 0,
-   "en": "かいご (kaigo) — nursing; care; caregiving"
+   "en": "Our family shares the care of my grandfather, whose legs have grown weak."
   },
   {
    "id": "s-n3-l67-v38",
    "word": "n3-l67-v38",
-   "q": "びょうきのいもうとを（　）する。",
+   "q": "熱を出した子供の（　）で、昨夜は眠れなかった。",
    "choices": [
     "かんびょう",
     "きねん",
@@ -494,12 +494,12 @@
     "しょうが"
    ],
    "answer": 0,
-   "en": "かんびょう (kanbyou) — nursing (a patient)"
+   "en": "I couldn't sleep last night because I was nursing my feverish child."
   },
   {
    "id": "s-n3-l67-v39",
    "word": "n3-l67-v39",
-   "q": "こどもの（　）をよろこぶ。",
+   "q": "毎月写真を撮って、子供の（　）を記録している。",
    "choices": [
     "せいちょう",
     "にせもの",
@@ -507,12 +507,12 @@
     "ホームページ"
    ],
    "answer": 0,
-   "en": "せいちょう (seichou) — growth; development; growing up"
+   "en": "We take monthly photos to record our child's growth."
   },
   {
    "id": "s-n3-l67-v40",
    "word": "n3-l67-v40",
-   "q": "せいかつが（　）する。",
+   "q": "子供が生まれ、夫の生活にも大きな（　）があった。",
    "choices": [
     "へんか",
     "ちく",
@@ -520,12 +520,12 @@
     "ぜいきん"
    ],
    "answer": 0,
-   "en": "へんか (henka) — change; variation; alteration"
+   "en": "Our baby's birth also brought a big change to my husband's life."
   },
   {
    "id": "s-n3-l67-v41",
    "word": "n3-l67-v41",
-   "q": "かぞくの（　）をねがう。",
+   "q": "家族と笑って過ごせることに（　）を感じる。",
    "choices": [
     "こうふく",
     "ふかのう",
@@ -533,12 +533,12 @@
     "ひろびろ"
    ],
    "answer": 0,
-   "en": "こうふく (koufuku) — happiness; well-being; joy"
+   "en": "Being able to laugh with my family makes me happy."
   },
   {
    "id": "s-n3-l67-v42",
    "word": "n3-l67-v42",
-   "q": "ながくげんきに（　）。",
+   "q": "これからは自分らしく（　）ことにした。",
    "choices": [
     "いきる",
     "かきなおす",
@@ -546,12 +546,12 @@
     "つく"
    ],
    "answer": 0,
-   "en": "いきる (ikiru) — to live; to exist"
+   "en": "I've decided to live on my own terms from now on."
   },
   {
    "id": "s-n3-l67-v43",
    "word": "n3-l67-v43",
-   "q": "こどもが（　）。",
+   "q": "子供が安心して（　）環境を作りたい。",
    "choices": [
     "そだつ",
     "かなしむ",
@@ -559,25 +559,25 @@
     "はれる"
    ],
    "answer": 0,
-   "en": "そだつ (sodatsu) — to be raised (e.g. child); to be brought up; to grow (up)"
+   "en": "I want to create a safe environment for children to grow up in."
   },
   {
    "id": "s-n3-l67-v44",
    "word": "n3-l67-v44",
-   "q": "ひとはまいとし（　）。",
+   "q": "私も（　）につれて、親の気持ちが分かってきた。",
    "choices": [
     "としをとる",
-    "すすめる",
-    "くるしむ",
-    "わかちあう"
+    "おくる",
+    "はこぶ",
+    "たたむ"
    ],
    "answer": 0,
-   "en": "としをとる (toshiwotoru) — to grow old; to age"
+   "en": "As I grow older, I'm starting to understand my parents' feelings."
   },
   {
    "id": "s-n3-l67-v45",
    "word": "n3-l67-v45",
-   "q": "（　）をふりかえる。",
+   "q": "これからのことを考えて、（　）の失敗は忘れよう。",
    "choices": [
     "かこ",
     "たった",
@@ -585,12 +585,12 @@
     "にっちゅう"
    ],
    "answer": 0,
-   "en": "かこ (kako) — the past; bygone days"
+   "en": "Let's look ahead and put past failures behind us."
   },
   {
    "id": "s-n3-l67-v46",
    "word": "n3-l67-v46",
-   "q": "けっこん（　）をいわう。",
+   "q": "今日は両親が結婚した日で、毎年祝う（　）だ。",
    "choices": [
     "きねんび",
     "かいが",
@@ -598,12 +598,12 @@
     "アドレス"
    ],
    "answer": 0,
-   "en": "きねんび (kinenbi) — memorial day; commemoration day; anniversary"
+   "en": "Today is my parents' wedding anniversary, which we celebrate every year."
   },
   {
    "id": "s-n3-l67-v47",
    "word": "n3-l67-v47",
-   "q": "（　）のおもいでだ。",
+   "q": "初めて子供を抱いた日のことは（　）忘れない。",
    "choices": [
     "いっしょう",
     "しだいに",
@@ -611,12 +611,12 @@
     "しょくご"
    ],
    "answer": 0,
-   "en": "いっしょう (isshou) — whole life; a lifetime; all through life"
+   "en": "I'll never forget the day I first held my child."
   },
   {
    "id": "s-n3-l67-v48",
    "word": "n3-l67-v48",
-   "q": "たいせつな（　）をまもる。",
+   "q": "医師のおかげで、父は（　）を取りとめた。",
    "choices": [
     "いのち",
     "じきゅう",
@@ -624,12 +624,12 @@
     "きょうりょくしゃ"
    ],
    "answer": 0,
-   "en": "いのち (inochi) — life; life force"
+   "en": "Thanks to the doctor, my father survived."
   },
   {
    "id": "s-n3-l67-v49",
    "word": "n3-l67-v49",
-   "q": "まちにひゃく（　）がすむ。",
+   "q": "この建物には全部で二十（　）が暮らしている。",
    "choices": [
     "せたい",
     "きゅうしょく",
@@ -637,12 +637,12 @@
     "りそう"
    ],
    "answer": 0,
-   "en": "せたい (setai) — household; family"
+   "en": "Twenty households live in this building altogether."
   },
   {
    "id": "s-n3-l67-v50",
    "word": "n3-l67-v50",
-   "q": "おおさか（　）です。",
+   "q": "私は東京生まれの大阪（　）で、関西の言葉を話す。",
    "choices": [
     "そだち",
     "こうろん",
@@ -650,12 +650,12 @@
     "ききて"
    ],
    "answer": 0,
-   "en": "そだち (sodachi) — growth; breeding"
+   "en": "I was born in Tokyo and raised in Osaka, so I speak the Kansai dialect."
   },
   {
    "id": "s-n3-l67-v51",
    "word": "n3-l67-v51",
-   "q": "（　）のこどもはよくたべる。",
+   "q": "今は（　）の息子がいて、毎日お米がよく減る。",
    "choices": [
     "そだちざかり",
     "ぶか",
@@ -663,12 +663,12 @@
     "ちんたい"
    ],
    "answer": 0,
-   "en": "そだちざかり (sodachizakari) — growth period (in children)"
+   "en": "My growing son goes through a lot of rice every day."
   },
   {
    "id": "s-n3-l67-v52",
    "word": "n3-l67-v52",
-   "q": "（　）にせがのびる。",
+   "q": "身長が急に伸びる（　）には、十分な睡眠が必要だ。",
    "choices": [
     "せいちょうき",
     "たんとうしゃ",
@@ -676,12 +676,12 @@
     "かいけん"
    ],
    "answer": 0,
-   "en": "せいちょうき (seichouki) — growth period; growing season"
+   "en": "You need enough sleep during a growth spurt."
   },
   {
    "id": "s-n3-l67-v53",
    "word": "n3-l67-v53",
-   "q": "このえいがは（　）のじけんをもとにしている。",
+   "q": "話には聞いていたが、（　）に会うのは今日が初めてだ。",
    "choices": [
     "じっさい",
     "やくざいし",
@@ -689,12 +689,12 @@
     "ひょうじ"
    ],
    "answer": 0,
-   "en": "This film is based on a real incident."
+   "en": "I'd heard about her, but today was our first actual meeting."
   },
   {
    "id": "s-n3-l67-v54",
    "word": "n3-l67-v54",
-   "q": "（　）にたすけあう。",
+   "q": "困った時は（　）に助け合うのが家族だ。",
    "choices": [
     "おたがい",
     "とちゅう",
@@ -702,12 +702,12 @@
     "いよいよ"
    ],
    "answer": 0,
-   "en": "おたがい (otagai) — each other; one another"
+   "en": "Family members help each other in difficult times."
   },
   {
    "id": "s-n3-l67-v55",
    "word": "n3-l67-v55",
-   "q": "かぞくの（　）をふかめる。",
+   "q": "苦しい時期を共に過ごし、家族の（　）が深まった。",
    "choices": [
     "きずな",
     "きゅうじん",
@@ -715,12 +715,12 @@
     "レシピ"
    ],
    "answer": 0,
-   "en": "きずな (kizuna) — bond (between people); (emotional) ties; bonds"
+   "en": "Going through hard times together strengthened our family bond."
   },
   {
    "id": "s-n3-l67-v56",
    "word": "n3-l67-v56",
-   "q": "（　）りょこうにいく。",
+   "q": "結婚したばかりの二人は、来週（　）旅行に出る。",
    "choices": [
     "しんこん",
     "がいこくご",
@@ -728,12 +728,12 @@
     "きんにく"
    ],
    "answer": 0,
-   "en": "しんこん (shinkon) — newly-wed; newly married"
+   "en": "The newlyweds are leaving for their honeymoon next week."
   },
   {
    "id": "s-n3-l67-v57",
    "word": "n3-l67-v57",
-   "q": "りょうしんと（　）する。",
+   "q": "去年から両親と同じ家で（　）している。",
    "choices": [
     "どうきょ",
     "かんこうきゃく",
@@ -741,12 +741,12 @@
     "うけとりにん"
    ],
    "answer": 0,
-   "en": "どうきょ (doukyo) — living together; coexistence"
+   "en": "I've been living with my parents since last year."
   },
   {
    "id": "s-n3-l67-v58",
    "word": "n3-l67-v58",
-   "q": "（　）だけであつまる。",
+   "q": "式には家族や親せきなど（　）だけを呼んだ。",
    "choices": [
     "みうち",
     "しあん",
@@ -754,12 +754,12 @@
     "けいご"
    ],
    "answer": 0,
-   "en": "みうち (miuchi) — relatives; one's family"
+   "en": "We invited only close family and relatives to the ceremony."
   },
   {
    "id": "s-n3-l67-v59",
    "word": "n3-l67-v59",
-   "q": "（　）しておとなになる。",
+   "q": "日本では十八歳になると法律上の（　）となる。",
    "choices": [
     "せいじん",
     "すうねん",
@@ -767,25 +767,25 @@
     "ソフトウェア"
    ],
    "answer": 0,
-   "en": "せいじん (seijin) — adult; grown-up"
+   "en": "In Japan you legally become an adult at eighteen."
   },
   {
    "id": "s-n3-l67-v60",
    "word": "n3-l67-v60",
-   "q": "（　）をささえる。",
+   "q": "毎月の収入と支出を記録して、（　）を管理する。",
    "choices": [
     "かけい",
-    "きょういくひ",
-    "こうれいか",
-    "たいじょう"
+    "しょくよく",
+    "てんき",
+    "きおん"
    ],
    "answer": 0,
-   "en": "かけい (kakei) — household economy; family finances"
+   "en": "I manage our household finances by recording monthly income and expenses."
   },
   {
    "id": "s-n3-l67-v61",
    "word": "n3-l67-v61",
-   "q": "（　）をそうだんする。",
+   "q": "最近、何か（　）があるようで、母は眠れずにいる。",
    "choices": [
     "しんぱいごと",
     "ゆうきゅう",
@@ -793,7 +793,7 @@
     "ゆうしょうしゃ"
    ],
    "answer": 0,
-   "en": "しんぱいごと (shinpaigoto) — worries; cares; troubles"
+   "en": "Something seems to be worrying my mother lately, and she can't sleep."
   }
  ]
 }

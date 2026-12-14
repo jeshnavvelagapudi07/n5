@@ -1,68 +1,68 @@
-n3-l70-v1|（　）にふれる。|げいじゅつ|きねんひん|アクセス|そんちょう|げいじゅつ (geijutsu) — art; the arts
-n3-l70-v2|にほんの（　）をまもる。|でんとう|かみぶくろ|うちあわせ|いそぎ|でんとう (dentou) — tradition; convention
-n3-l70-v3|えど（　）をまなぶ。|じだい|プログラム|せっきゃく|えらびかた|じだい (jidai) — period; epoch; era
-n3-l70-v4|（　）のしゃかいをかんがえる。|げんだい|いそぎ|かんじゃ|そんけい|げんだい (gendai) — present age; present day; contemporary
-n3-l70-v5|（　）のゆめをかたる。|みらい|こうじひ|せいさん|きょうぎじょう|みらい (mirai) — (distant) future
-n3-l70-v6|このえはゆうめいながかの（　）にちがいない。|さくひん|しんちょう|まめ|あさひ|This painting must be the work of a famous artist.
-n3-l70-v7|（　）でむかしのどうぐをみる。|はくぶつかん|きふ|さんかしゃ|ひあたり|はくぶつかん (hakubutsukan) — museum
-n3-l70-v8|びじゅつかんで（　）をかんしょうする。|かいが|けつろん|せきにん|かんごし|かいが (kaiga) — painting; picture
-n3-l70-v9|（　）はいろによってきせつをあらわした。|がか|しゅくはくひ|めんせつかん|げきじょう|The painter expressed the seasons through colour.
-n3-l70-v10|カメラで（　）をとる。|えいぞう|ねふだ|しゅっさん|いんりょうすい|えいぞう (eizou) — image (on a screen); picture (e.g. on a TV)
-n3-l70-v11|えいがの（　）になる。|かんとく|れいとう|まくら|じじょ|かんとく (kantoku) — supervision; control; superintendence
-n3-l70-v12|（　）はねたふりをした。|はいゆう|たいおう|きこく|ほうめん|The actor pretended to be asleep.
-n3-l70-v13|しゅやくの（　）にあう。|じょゆう|こくみん|ふうけい|みんしゅく|じょゆう (joyuu) — actress; female actor
-n3-l70-v14|きょくを（　）する。|さっきょく|さいしんがた|じゅうでんき|ちこく|さっきょく (sakkyoku) — composition (of music); setting; writing music
-n3-l70-v15|（　）をひく。|がっき|はいりょ|しききん|ひょうげんりょく|がっき (gakki) — musical instrument
-n3-l70-v16|ぶたいで（　）をみる。|えんげき|じむ|しょうひん|けんじょうご|えんげき (engeki) — drama; theatre; theater
-n3-l70-v17|はいゆうの（　）がじょうずだ。|えんぎ|ペットボトル|かんしん|しんしゅつ|えんぎ (engi) — acting; performance
-n3-l70-v18|がっこうで（　）をする。|げき|はんせい|スマートフォン|かんせい|げき (geki) — drama; play
-n3-l70-v19|しょうせつをよむのがすきで（　）になった。|さっか|こどもじだい|あいだがら|こうねつひ|さっか (sakka) — author; writer; novelist
-n3-l70-v20|さくひんの（　）にきく。|さくしゃ|おまけ|はかい|かんこうち|さくしゃ (sakusha) — creator (of a work); author; writer
-n3-l70-v21|むかしの（　）をかたる。|ものがたり|けっしょうせん|いっけんや|ゆうじん|ものがたり (monogatari) — story; tale; narrative
-n3-l70-v22|みじかい（　）をかく。|し|かいものぶくろ|ほうめん|しゅうちゅう|し (shi) — poem; poetry; verse
-n3-l70-v23|こどもに（　）をよむ。|どうわ|こうすいかくりつ|しつぼう|やっきょく|どうわ (douwa) — children's story; fairy tale
-n3-l70-v24|ふるい（　）をまなぶ。|けんちく|えがお|ちょくつう|じっか|けんちく (kenchiku) — construction; architecture (of buildings)
-n3-l70-v25|にほんの（　）をさんぽする。|ていえん|わらい|ちんぎん|ひろう|ていえん (teien) — garden; park
-n3-l70-v26|はなびたいかいで（　）をきる。|ゆかた|じじつ|こうかん|まどぐち|ゆかた (yukata) — yukata; light cotton kimono worn in the summer or used as a bathrobe
-n3-l70-v27|にほんの（　）をきる。|わふく|かいし|みとおし|しゃない|わふく (wafuku) — Japanese clothes
-n3-l70-v28|おちゃと（　）をたのしむ。|わがし|かんしょう|じっさい|はきけ|わがし (wagashi) — wagashi; traditional Japanese confectionery
-n3-l70-v29|はなをいける（　）をまなぶ。|かどう|そくほう|じすい|どうりょう|かどう (kadou) — flower arrangement; floral art; ikebana
-n3-l70-v30|ふででかく（　）をならう。|しょどう|せんたくし|ざせき|うかがい|しょどう (shodou) — calligraphy (esp. Asian calligraphy based on Chinese characters)
-n3-l70-v31|（　）でつるをつくる。|おりがみ|むね|あいじょう|うけとり|おりがみ (origami) — origami; art of paper folding
-n3-l70-v32|でんとうげいのうの（　）をみる。|のう|けんとう|だいず|こうがい|のう (nou) — talent; gift; function
-n3-l70-v33|（　）にかぞくがあつまる。|おしょうがつ|そうしん|そだちざかり|つゆ|おしょうがつ (oshougatsu) — New Year (esp. first three days)
-n3-l70-v34|がっこうの（　）ではっぴょうする。|ぶんかさい|かみぶくろ|アクセス|すえっこ|ぶんかさい (bunkasai) — school festival; cultural festival; annual open day school event showcasing student talent
-n3-l70-v35|じぶんの（　）をかく。|こくせき|ひろう|おうぼ|こうつうひ|こくせき (kokuseki) — nationality; citizenship
-n3-l70-v36|かいがいのがくせいと（　）をする。|こくさいこうりゅう|じゅうみん|かつどう|へんきん|こくさいこうりゅう (kokusaikouryuu) — international exchange
-n3-l70-v37|おんがくの（　）をうける。|えいきょう|べんりさ|ねんど|ひなんくんれん|えいきょう (eikyou) — influence; effect; impact
-n3-l70-v38|まちの（　）をつたえる。|みりょく|よそう|ちょうないかい|かんさつ|みりょく (miryoku) — charm; fascination; glamour
-n3-l70-v39|えいがの（　）がよい。|ひょうばん|さいよう|じょうたつ|いっけんや|ひょうばん (hyouban) — reputation; (public) estimation; popularity
-n3-l70-v40|ぬのの（　）がうつくしい。|もよう|ちりょう|ほうちょう|ぼうさい|もよう (moyou) — pattern; figure; design
-n3-l70-v41|えを（　）。|えがく|しゃべる|うりきれる|そなえる|えがく (egaku) — to draw; to paint; to sketch
-n3-l70-v42|きろくを（　）。|のこす|ゆれる|はなしかける|つたわる|のこす (nokosu) — to leave (behind)
-n3-l70-v43|きもちを（　）。|あらわす|ちかづく|みなおす|きざむ|あらわす (arawasu) — to represent; to signify; to stand for
-n3-l70-v44|しゅやくを（　）。|えんじる|ひえる|ちらかす|ひっこす|えんじる (enjiru) — to act (a part); to play (a role)
-n3-l70-v45|すみをつけた（　）でかく。|ふで|はいりょ|せんぱい|りょこうがいしゃ|ふで (fude) — writing brush; paintbrush; pen
-n3-l70-v46|ゆうめいな（　）のしゃしんをみる。|しゃしんか|しゅうしょく|のりかえ|うちあわせ|しゃしんか (shashinka) — photographer
-n3-l70-v47|むかしの（　）がのこる。|ふうしゅう|たとえ|へやだい|かんせい|ふうしゅう (fuushuu) — custom
-n3-l70-v48|ごふんたつと（　）がくらくなるようになっています。|がめん|いっしょ|こくご|ちょうなん|The screen is set to dim after five minutes.
-n3-l70-v49|ぶんがくの（　）をよむ。|めいさく|りかい|すききらい|くやくしょ|めいさく (meisaku) — masterpiece; masterwork
-n3-l70-v50|かんこうの（　）をきく。|みどころ|きゅうじょ|じょうだん|レジ|みどころ (midokoro) — point worthy of note; good point; part worth seeing
-n3-l70-v51|がかの（　）をみる。|だいひょうさく|いどう|めやす|しょうひぜい|だいひょうさく (daihyousaku) — most important work (of a writer, artist, etc.); representative work; masterpiece
-n3-l70-v52|むらの（　）をきく。|でんせつ|しょとく|シーツ|ひろう|でんせつ (densetsu) — legend; folklore; tradition
-n3-l70-v53|にほん（　）をたびする。|れっとう|でんわばんごう|たっせい|たいおん|れっとう (rettou) — archipelago; chain of islands
-n3-l70-v54|（　）からみれば、みだしがすこしながい。|どくしゃ|さいせい|たび|えいよう|From a reader's point of view, the headline is a little long.
-n3-l70-v55|ほんの（　）にあう。|ちょしゃ|こっせつ|てんぼう|しゅくはくひ|ちょしゃ (chosha) — author (usu. of a particular book); writer
-n3-l70-v56|（　）をかってはいる。|にゅうじょうけん|きょういくひ|ぎょぎょう|こうてい|にゅうじょうけん (nyuujouken) — admission ticket; entrance ticket
-n3-l70-v57|やまの（　）をえがく。|ふうけいが|こくさいせん|そくほう|けいり|ふうけいが (fuukeiga) — landscape painting
-n3-l70-v58|ぶたいの（　）をする。|えんしゅつ|そふぼ|とち|にってい|えんしゅつ (enshutsu) — direction (of a play, film, etc.); production
-n3-l70-v59|えいがを（　）する。|じょうえい|そせん|しょうきょ|みずぶそく|じょうえい (jouei) — screening (a movie); showing
-n3-l70-v60|げきを（　）する。|じょうえん|えいよう|うかがい|なまり|じょうえん (jouen) — performance (of a play, opera, etc.); staging; presentation
-n3-l70-v61|（　）がぶたいにたつ。|やくしゃ|ふごうかく|こくない|ねむけ|やくしゃ (yakusha) — actor; actress
-n3-l70-v62|（　）をみにげきじょうにいく。|しばい|うかがい|かいせん|にんしん|しばい (shibai) — play; drama
-n3-l70-v63|（　）のげいじゅつかだ。|いちりゅう|もり|きたい|とうじょうけん|いちりゅう (ichiryuu) — first-class; first-rate; top-flight
-n3-l70-v64|さくひんの（　）をひらく。|てんじかい|おどろき|きこう|よか|てんじかい (tenjikai) — exhibition
-n3-l70-v65|むかしの（　）をよむ。|こてん|かいさん|とざん|しりょく|こてん (koten) — classic (work, esp. book); the classics
-n3-l70-v66|（　）しょうせつをいちじかんでよむ。|たんぺん|さむさ|ぶんたん|にづくり|たんぺん (tanpen) — short story; short film; short poem
-n3-l70-v67|（　）しょうせつをいちねんかけてかく。|ちょうへん|えんだか|こうねつひ|ていでん|ちょうへん (chouhen) — long work; (full-length) novel; feature-length film
-n3-l70-v68|でんとう（　）のぎじゅつをまなぶ。|こうげい|よごれ|がぞう|マスク|こうげい (kougei) — industrial arts; craft
+n3-l70-v1|音楽や絵画など、さまざまな（　）にふれた。|げいじゅつ|きねんひん|アクセス|そんちょう|I experienced various arts, including music and painting.
+n3-l70-v2|祖父の代から続く店の（　）を守りたい。|でんとう|かみぶくろ|うちあわせ|いそぎ|I want to preserve our shop's traditions dating back to my grandfather.
+n3-l70-v3|車がなかった（　）には、旅に何日もかかった。|じだい|プログラム|せっきゃく|えらびかた|In the days before cars, journeys took days.
+n3-l70-v4|昔の物語を（　）の日本を舞台に書き直した。|げんだい|いそぎ|かんじゃ|そんけい|I rewrote an old story set in present-day Japan.
+n3-l70-v5|百年後の遠い（　）を想像してみよう。|みらい|こうじひ|せいさん|きょうぎじょう|Let's imagine the distant future a century from now.
+n3-l70-v6|展覧会には学生の（　）が百点並んだ。|さくひん|しんちょう|まめ|あさひ|A hundred student works were displayed at the exhibition.
+n3-l70-v7|古代の道具を見に、歴史（　）へ出かけた。|はくぶつかん|きふ|さんかしゃ|ひあたり|I visited a history museum to see ancient tools.
+n3-l70-v8|美術館で本物の油絵など多くの（　）を鑑賞した。|かいが|けつろん|せきにん|かんごし|I enjoyed many paintings at the museum, including original oils.
+n3-l70-v9|弟は絵を描いて暮らす（　）を目指している。|がか|しゅくはくひ|めんせつかん|げきじょう|My brother hopes to earn a living as a painter.
+n3-l70-v10|昔の町の様子が白黒の（　）に残っている。|えいぞう|ねふだ|しゅっさん|いんりょうすい|Black-and-white footage preserves how the town once looked.
+n3-l70-v11|映画の（　）が、撮影の前に俳優に指示を出した。|かんとく|れいとう|まくら|じじょ|The film director gave the actors instructions before filming.
+n3-l70-v12|映画で医師の役を演じた（　）に会った。|はいゆう|たいおう|きこく|ほうめん|I met the actor who played a doctor in the film.
+n3-l70-v13|母の役を演じた（　）は、今年の主演賞を受けた。|じょゆう|こくみん|ふうけい|みんしゅく|The actress who played the mother won this year's leading role award.
+n3-l70-v14|姉が歌の言葉を書き、私がその歌を（　）した。|さっきょく|さいしんがた|じゅうでんき|ちこく|My sister wrote the lyrics and I composed the music.
+n3-l70-v15|何か一つ（　）を弾けるようになりたい。|がっき|はいりょ|しききん|ひょうげんりょく|I'd like to learn to play an instrument.
+n3-l70-v16|大学の（　）部に入って、舞台で役を演じた。|えんげき|じむ|しょうひん|けんじょうご|I joined the university drama club and acted on stage.
+n3-l70-v17|彼の（　）は本当に泣いているように見えるほど自然だ。|えんぎ|ペットボトル|かんしん|しんしゅつ|His acting is so natural that he seems to be really crying.
+n3-l70-v18|文化祭でクラス全員が一つの（　）を演じた。|げき|はんせい|スマートフォン|かんせい|Our whole class performed a play at the school festival.
+n3-l70-v19|小説を書く（　）になるのが子供のころからの夢だ。|さっか|こどもじだい|あいだがら|こうねつひ|I've dreamed of becoming a novelist since childhood.
+n3-l70-v20|この絵の（　）が誰なのか、今も分かっていない。|さくしゃ|おまけ|はかい|かんこうち|Nobody knows who created this painting.
+n3-l70-v21|この本は、少年が世界を旅する（　）だ。|ものがたり|けっしょうせん|いっけんや|ゆうじん|This book tells the story of a boy traveling the world.
+n3-l70-v22|春の喜びを短い言葉で（　）に書いた。|し|かいものぶくろ|ほうめん|しゅうちゅう|I expressed the joy of spring in a brief poem.
+n3-l70-v23|寝る前に動物が話す（　）を子供に読んでやった。|どうわ|こうすいかくりつ|しつぼう|やっきょく|I read my child a fairy tale about talking animals before bed.
+n3-l70-v24|大学で（　）を学び、自分で家を設計した。|けんちく|えがお|ちょくつう|じっか|I studied architecture at university and designed my own house.
+n3-l70-v25|寺の美しい日本（　）を歩いて、池の魚を見た。|ていえん|わらい|ちんぎん|ひろう|I walked through the temple's beautiful Japanese garden and watched the fish in the pond.
+n3-l70-v26|夏祭りに、もめんの薄い（　）を着て出かけた。|ゆかた|じじつ|こうかん|まどぐち|I wore a light cotton yukata to the summer festival.
+n3-l70-v27|祖母は洋服より着物などの（　）が好きだ。|わふく|かいし|みとおし|しゃない|My grandmother prefers traditional Japanese clothing such as kimono to Western clothes.
+n3-l70-v28|お茶と一緒に、あんこの入った（　）を食べた。|わがし|かんしょう|じっさい|はきけ|I had a Japanese sweet filled with bean paste with my tea.
+n3-l70-v29|花を美しく生ける（　）を祖母に習った。|かどう|そくほう|じすい|どうりょう|My grandmother taught me the art of flower arranging.
+n3-l70-v30|筆とすみで字を書く（　）を毎週習っている。|しょどう|せんたくし|ざせき|うかがい|I take weekly calligraphy lessons using brush and ink.
+n3-l70-v31|正方形の紙を折る（　）で、鳥を作った。|おりがみ|むね|あいじょう|うけとり|I made a bird by folding a square sheet of paper using origami.
+n3-l70-v32|面をつけて静かに舞う日本の伝統芸能、（　）を見た。|のう|じゅうどう|さどう|しょどう|I watched Noh, a traditional Japanese art featuring slow masked dancing.
+n3-l70-v33|毎年、（　）には家族で初日の出を見に行く。|おしょうがつ|そうしん|そだちざかり|つゆ|Every New Year my family goes to watch the first sunrise.
+n3-l70-v34|秋の学校の（　）で、クラスごとに店を出した。|ぶんかさい|かみぶくろ|アクセス|すえっこ|Each class ran a stall at our autumn school festival.
+n3-l70-v35|パスポートには名前や生年月日、（　）が書いてある。|こくせき|ひろう|おうぼ|こうつうひ|A passport lists your name, birth date and nationality.
+n3-l70-v36|海外の学生を招き、（　）のための会を開いた。|こくさいこうりゅう|じゅうみん|かつどう|へんきん|We invited overseas students to an international exchange event.
+n3-l70-v37|子供のころに読んだ本から大きな（　）を受けた。|えいきょう|べんりさ|ねんど|ひなんくんれん|A book I read as a child strongly influenced me.
+n3-l70-v38|この町の（　）は、古さと新しさが同時に楽しめることだ。|みりょく|よそう|ちょうないかい|かんさつ|This town's charm lies in enjoying old and new together.
+n3-l70-v39|料理がおいしいと（　）の店を予約した。|ひょうばん|さいよう|じょうたつ|いっけんや|I booked a restaurant known for its delicious food.
+n3-l70-v40|この着物には美しい花の（　）が入っている。|もよう|ちりょう|ほうちょう|ぼうさい|This kimono has a beautiful floral pattern.
+n3-l70-v41|休日は公園で人の絵を（　）のが好きだ。|えがく|しゃべる|うりきれる|そなえる|I like drawing people in the park on days off.
+n3-l70-v42|昔の文化を次の世代に（　）ため、記録を作った。|のこす|ゆれる|はなしかける|つたわる|We made a record to preserve past culture for future generations.
+n3-l70-v43|この絵の青い色は、悲しみを（　）そうだ。|あらわす|ちかづく|みなおす|きざむ|The blue in this painting apparently represents sadness.
+n3-l70-v44|子供の役を大人が（　）のは難しい。|えんじる|ひえる|ちらかす|ひっこす|It's hard for an adult to play a child.
+n3-l70-v45|細い（　）にすみをつけて、名前を書いた。|ふで|はいりょ|せんぱい|りょこうがいしゃ|I dipped a thin brush in ink and wrote my name.
+n3-l70-v46|世界中の鳥を撮る（　）に旅の話を聞いた。|しゃしんか|しゅうしょく|のりかえ|うちあわせ|I asked a photographer who photographs birds worldwide about her travels.
+n3-l70-v47|この地方には、お祝いに魚を贈る（　）がある。|ふうしゅう|たとえ|へやだい|かんせい|This region has a custom of giving fish on festive occasions.
+n3-l70-v48|映画が始まると、大きな（　）に海が映った。|がめん|いっしょ|こくご|ちょうなん|As the film began, the sea appeared on the big screen.
+n3-l70-v49|百年たった今も読み続けられている（　）だ。|めいさく|りかい|すききらい|くやくしょ|It's a masterpiece still read a century later.
+n3-l70-v50|この映画の一番の（　）は最後の場面だ。|みどころ|きゅうじょ|じょうだん|レジ|The highlight of this movie is the final scene.
+n3-l70-v51|この曲は彼の作品の中で最も有名な（　）だ。|だいひょうさく|いどう|めやす|しょうひぜい|This piece is his best-known signature work.
+n3-l70-v52|この湖には、大きな魚が住むという（　）が伝わる。|でんせつ|しょとく|シーツ|ひろう|Legend has it that a huge fish lives in this lake.
+n3-l70-v53|日本（　）は多くの島からできている。|れっとう|でんわばんごう|たっせい|たいおん|The Japanese archipelago consists of many islands.
+n3-l70-v54|雑誌の（　）から、記事について手紙が届いた。|どくしゃ|さいせい|たび|えいよう|A magazine reader sent us a letter about the article.
+n3-l70-v55|この本の（　）に、書いた理由を直接聞いた。|ちょしゃ|こっせつ|てんぼう|しゅくはくひ|I asked the author directly why he wrote this book.
+n3-l70-v56|会場に入る時、入口で（　）を見せた。|にゅうじょうけん|きょういくひ|ぎょぎょう|こうてい|I showed my admission ticket at the entrance to the venue.
+n3-l70-v57|山や川を描いた（　）が部屋にかかっている。|ふうけいが|こくさいせん|そくほう|けいり|A landscape painting of mountains and rivers hangs in the room.
+n3-l70-v58|光と音を使った舞台の（　）がすばらしかった。|えんしゅつ|そふぼ|とち|にってい|The staging with lights and sound was wonderful.
+n3-l70-v59|この映画館では、昔の映画を毎週（　）している。|じょうえい|そせん|しょうきょ|みずぶそく|This cinema screens old movies every week.
+n3-l70-v60|劇団は新しい劇を来月から（　）する。|じょうえん|えいよう|うかがい|なまり|The theater company will perform its new play starting next month.
+n3-l70-v61|舞台に立つ（　）たちは毎日せりふを練習した。|やくしゃ|ふごうかく|こくない|ねむけ|The actors rehearsed their lines daily for the stage.
+n3-l70-v62|劇場で笑いの多い（　）を見て楽しんだ。|しばい|うかがい|かいせん|にんしん|I enjoyed a play full of laughs at the theater.
+n3-l70-v63|世界で活躍する（　）の音楽家に教わった。|いちりゅう|もり|きたい|とうじょうけん|A world-class musician active internationally taught me.
+n3-l70-v64|新製品を集めた（　）に多くの客が来た。|てんじかい|おどろき|きこう|よか|Many visitors came to the exhibition of new products.
+n3-l70-v65|高校の（　）の授業で千年前の文学を読んだ。|こてん|かいさん|とざん|しりょく|In high school classics class we read literature from a thousand years ago.
+n3-l70-v66|十ページほどの（　）小説を電車で読み終えた。|たんぺん|さむさ|ぶんたん|にづくり|I finished a short story of about ten pages on the train.
+n3-l70-v67|全部で五冊もある（　）小説を半年かけて読んだ。|ちょうへん|えんだか|こうねつひ|ていでん|I spent half a year reading a long novel spanning five volumes.
+n3-l70-v68|この地方は手作りの伝統（　）品で有名だ。|こうげい|よごれ|がぞう|マスク|This region is famous for its traditional handmade crafts.

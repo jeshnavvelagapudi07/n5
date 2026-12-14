@@ -1,65 +1,65 @@
-n3-l68-v1|（　）をあらわす。|かんじょう|はつばい|せいふ|おかわり|かんじょう (kanjou) — emotion; feeling; feelings
-n3-l68-v2|おんがくによってひとの（　）をうごかしたい。|こころ|こぜに|レジぶくろ|アドレス|I want to move people through music.
-n3-l68-v3|はっぴょうのまえは（　）でしょうがなかった。|ふあん|ていねい|しょうじき|にがて|I was incredibly nervous before my presentation.
-n3-l68-v4|ごうかくの（　）をわけあう。|よろこび|やせい|じゅうたい|とおまわり|よろこび (yorokobi) — joy; delight; rapture
-n3-l68-v5|わかれの（　）をかんじる。|かなしみ|ダウンロード|やるき|こうぶつ|かなしみ (kanashimi) — sadness; sorrow; grief
-n3-l68-v6|（　）をおさえる。|いかり|くんれん|きおん|こうろん|いかり (ikari) — anger; rage; fury
-n3-l68-v7|えいがの（　）をはなす。|かんそう|きろく|かんとく|ゆうせんせき|かんそう (kansou) — impressions; thoughts; feelings
-n3-l68-v8|せつめいをきいて（　）する。|なっとく|ひよう|もよう|こうかん|なっとく (nattoku) — consent; agreement; acceptance
-n3-l68-v9|はつたいめんの（　）がのこる。|いんしょう|かくさ|かいけつさく|ぎょかいるい|いんしょう (inshou) — impression
-n3-l68-v10|かんきょうに（　）をもつ。|かんしん|しんぞう|しょうひぜい|しょくひ|かんしん (kanshin) — concern; interest
-n3-l68-v11|（　）がおおきかっただけに、しつぼうもおおきかった。|きたい|がぞう|まけ|ちほうし|Precisely because expectations were high, the disappointment was great.
-n3-l68-v12|けっかに（　）する。|まんぞく|けいかくてき|ていきてき|かいてき|まんぞく (manzoku) — satisfaction; contentment; gratification
-n3-l68-v13|（　）にはなす。|きらく|いっぱんてき|こうへい|けいかくてき|きらく (kiraku) — carefree; comfortable; at ease
-n3-l68-v14|（　）なことに、しあいはちゅうしになった。|ざんねん|にがて|かのう|きょうつう|Unfortunately, the game was cancelled.
-n3-l68-v15|たいへんな（　）をする。|くろう|ぜいかん|けっこんせいかつ|かんどう|くろう (kurou) — trouble; hardship; difficulty
-n3-l68-v16|こころの（　）がきえる。|まよい|こっせつ|きょり|していせき|まよい (mayoi) — hesitation; bewilderment; perplexity
-n3-l68-v17|かぞくの（　）をかなしむ。|ふこう|はで|げひん|ていねい|ふこう (fukou) — unhappiness; sorrow; misfortune
-n3-l68-v18|きたいがおおきかっただけに、（　）もおおきかった。|しつぼう|かんせい|ひょうか|はつげん|Precisely because expectations were high, the disappointment was great.
-n3-l68-v19|（　）のこえをあげる。|おどろき|かいさん|せいめい|めいわくこうい|おどろき (odoroki) — surprise; astonishment; wonder
-n3-l68-v20|くらやみに（　）をかんじる。|きょうふ|すうねん|かんどう|おわび|きょうふ (kyoufu) — fear; dread; dismay
-n3-l68-v21|ひとりでも（　）だ。|へいき|とく|じどうてき|くうふく|へいき (heiki) — cool; calm; composed
-n3-l68-v22|（　）にはんだんする。|れいせい|かんけつ|いっぱんてき|せっきょくてき|れいせい (reisei) — calmness; composure; coolness
-n3-l68-v23|（　）にかんがえる。|しんけん|ふよう|すなお|まけずぎらい|しんけん (shinken) — serious; earnest
-n3-l68-v24|しあいまえの（　）がある。|きんちょうかん|おじぎ|しょうどく|さんぎょう|きんちょうかん (kinchoukan) — feeling of tension; air of tension; tension
-n3-l68-v25|まけて（　）。|くやしい|したしい|はげしい|ありがたい|くやしい (kuyashii) — frustrated (over a failure, humiliation or injustice); annoyed; chagrined
-n3-l68-v26|わかれが（　）。|つらい|もうしわけない|したしい|かゆい|つらい (tsurai) — painful; bitter; heart-breaking
-n3-l68-v27|いきが（　）。|くるしい|したしい|ありがたい|しおからい|くるしい (kurushii) — painful; difficult; tough
-n3-l68-v28|ともだちのさいのうが（　）。|うらやましい|したしい|むしあつい|すっぱい|うらやましい (urayamashii) — envious; jealous
-n3-l68-v29|じしんは（　）。|おそろしい|かゆい|したしい|しおからい|おそろしい (osoroshii) — terrible; dreadful; terrifying
-n3-l68-v30|むかしのうたが（　）。|なつかしい|かゆい|すっぱい|むしあつい|なつかしい (natsukashii) — dear (old); fondly remembered; beloved
-n3-l68-v31|けがをしたいぬが（　）だ。|かわいそう|だいじ|ていきてき|ぐたいてき|かわいそう (kawaisou) — poor; pitiable; pathetic
-n3-l68-v32|まちじかんが（　）だ。|たいくつ|かび|せっきょくてき|あらた|たいくつ (taikutsu) — tedious; boring; dull
-n3-l68-v33|ひとりでは（　）。|こころぼそい|まずしい|むしあつい|すっぱい|こころぼそい (kokorobosoi) — helpless; forlorn; hopeless
-n3-l68-v34|しっぱいして（　）。|なさけない|ありがたい|すっぱい|はげしい|なさけない (nasakenai) — miserable; pitiable; shameful
-n3-l68-v35|（　）けがはなかった。|さいわい|てきせつ|じどうてき|とくい|さいわい (saiwai) — happiness; blessedness; luck
-n3-l68-v36|わかれを（　）。|かなしむ|くるしむ|いたむ|ながれる|かなしむ (kanashimu) — to be sad; to mourn for; to regret
-n3-l68-v37|しあわせを（　）。|かんじる|いいかえる|おそわる|あわてる|かんじる (kanjiru) — to feel; to sense; to experience
-n3-l68-v38|またされて（　）する。|いらいら|とうじつ|やく|あいかわらず|いらいら (iraira) — to get irritated; to get annoyed; to be on the edge
-n3-l68-v39|りょこうがたのしみで（　）する。|わくわく|まひる|ぐっすり|いつのまにか|わくわく (wakuwaku) — to be excited; to be nervous; to be thrilled
-n3-l68-v40|むねが（　）する。|ドキドキ|にちじょう|さくばん|バタバタ|ドキドキ (dokidoki) — thump-thump; bang-bang; pit-a-pat
-n3-l68-v41|しずかなへやで（　）。|おちつく|あたまをさげる|いわう|もる|おちつく (ochitsuku) — to calm down; to compose oneself; to regain presence of mind
-n3-l68-v42|じかんがなくて（　）。|あせる|へらす|のべる|かれる|あせる (aseru) — to be in a hurry; to be impatient; to be anxious (to do)
-n3-l68-v43|しょうらいに（　）。|なやむ|ゆめみる|みまもる|うしなう|なやむ (nayamu) — to be worried; to be troubled
-n3-l68-v44|ゆめを（　）。|あきらめる|あずける|めざめる|こおる|あきらめる (akirameru) — to elucidate; to shed light on; to clarify
-n3-l68-v45|しっぱいを（　）する。|こうかい|きゃく|とどけさき|ちゅうせん|こうかい (koukai) — regret; repentance; remorse
-n3-l68-v46|こころが（　）。|やすらぐ|やりなおす|ひえる|きらう|やすらぐ (yasuragu) — to feel at ease
-n3-l68-v47|わるぐちで（　）。|きずつく|とりつける|めざめる|つもる|きずつく (kizutsuku) — to be wounded; to get injured
-n3-l68-v48|やさしく（　）。|ほほえむ|ひえる|あらわす|ゆるす|ほほえむ (hohoemu) — to smile
-n3-l68-v49|まちがいに（　）。|きづく|えんじる|のべる|すませる|きづく (kizuku) — to notice; to realize; to realise
-n3-l68-v50|（　）かれがくるとは。|まさか|きょうぎじょう|よぼう|みじたく|まさか (masaka) — by no means; never!; well, I never!
-n3-l68-v51|りゆうはないが（　）さびしい。|なんとなく|ぴったり|さっさと|ふたたび|なんとなく (nantonaku) — somehow; for some reason (or other); without knowing why
-n3-l68-v52|（　）ごうかくしたい。|どうしても|おたがい|よくねん|いよいよ|どうしても (doushitemo) — by all means; at any cost; no matter what
-n3-l68-v53|おどろいて（　）さけんだ。|おもわず|よなか|いつのまにか|さらに|おもわず (omowazu) — unconsciously; involuntarily; instinctively
-n3-l68-v54|（　）わすれていた。|すっかり|いつのまにか|ようやく|かこ|すっかり (sukkari) — all; completely; totally
-n3-l68-v55|けんこうが（　）たいせつだ。|なにより|ようやく|わざわざ|このころ|なにより (naniyori) — above anything else; above all; more than anything
-n3-l68-v56|きんちょうして（　）をかく。|ひやあせ|もくひょう|ざっししゃ|てつだい|ひやあせ (hiyaase) — cold sweat
-n3-l68-v57|おとうとの（　）をする。|じまん|げんち|わがし|けってん|じまん (jiman) — pride (in one's achievements, possessions, etc.); self-praise; boast
-n3-l68-v58|とうじつはあるきやすいくつでおこしください。こうじょうのなかでつかうぼうしとうわぎはこちらでかします。しゃしんはそとだけでお（　）します。|ねがい|にんげんかんけい|ながし|あくしゅ|Wear comfortable shoes. We lend hats and jackets inside. Photography is permitted outside only.
-n3-l68-v59|こどもが（　）する。|おおよろこび|じっか|せいとう|らんおう|おおよろこび (ooyorokobi) — great joy; delight; jubilation
-n3-l68-v60|きょうしつから（　）がきこえる。|わらいごえ|しょうひりょう|ひきわけ|きっかけ|わらいごえ (waraigoe) — (sound of) laughter; laughing voice
-n3-l68-v61|やる（　）がでない。|きりょく|とおまわり|しょうらいぞう|ぎょうむ|きりょく (kiryoku) — willpower; energy; vitality
-n3-l68-v62|ははは（　）だ。|しんぱいしょう|ひみつ|とくい|ふよう|しんぱいしょう (shinpaishou) — nervous temperament; worrier's disposition
-n3-l68-v63|だれかの（　）をかんじる。|けはい|あきち|ぜつめつ|おうだんほどう|けはい (kehai) — indication; sign; hint
-n3-l68-v64|さいごまで（　）しない。|ゆだん|しつぎょう|ねむけ|りょひ|ゆだん (yudan) — negligence; carelessness; inattention
-n3-l68-v65|ぶじだときいて（　）した。|ほっと|そつぎょうご|まもなく|すうねんご|ほっと (hotto) — with a feeling of relief; with a sigh of relief
+n3-l68-v1|うれしい時も悲しい時も、顔に（　）が出やすい。|かんじょう|はつばい|せいふ|おかわり|My emotions show easily whether I'm happy or sad.
+n3-l68-v2|友達の温かい言葉が、深く（　）に残った。|こころ|こぜに|レジぶくろ|アドレス|My friend's kind words stayed deep in my heart.
+n3-l68-v3|初めての海外生活に、少し（　）を感じている。|ふあん|ていねい|しょうじき|にがて|I'm a little anxious about living abroad for the first time.
+n3-l68-v4|合格の（　）を、家族みんなで分かち合った。|よろこび|やせい|じゅうたい|とおまわり|My whole family shared the joy of passing the exam.
+n3-l68-v5|大切な人を失った（　）は、今も消えない。|かなしみ|ダウンロード|やるき|こうぶつ|The grief of losing someone dear still lingers.
+n3-l68-v6|何度もうそをつかれ、（　）をおさえられなかった。|いかり|くんれん|きおん|こうろん|After being lied to repeatedly, I couldn't contain my anger.
+n3-l68-v7|映画を見た後で、友達と（　）を話し合った。|かんそう|きろく|かんとく|ゆうせんせき|My friend and I shared our impressions after the film.
+n3-l68-v8|先生の説明を聞いて、やっと（　）がいった。|なっとく|ひよう|もよう|こうかん|My teacher's explanation finally made sense to me.
+n3-l68-v9|初めて会った時、彼は明るい（　）を与えた。|いんしょう|かくさ|かいけつさく|ぎょかいるい|He struck me as cheerful when we first met.
+n3-l68-v10|子供のころから宇宙に強い（　）を持っている。|かんしん|しんぞう|しょうひぜい|しょくひ|I've had a keen interest in space since childhood.
+n3-l68-v11|新しい選手に、ファンは大きな（　）を寄せている。|きたい|がぞう|まけ|ちほうし|Fans have high hopes for the new player.
+n3-l68-v12|料理もサービスもよく、全員が（　）して帰った。|まんぞく|けいかくてき|ていきてき|かいてき|The food and service were good, so everyone went home satisfied.
+n3-l68-v13|一人旅は誰にも気を使わずに済むので（　）だ。|きらく|いっぱんてき|こうへい|けいかくてき|Traveling alone is relaxing because I needn't worry about anyone else.
+n3-l68-v14|楽しみにしていた遠足が中止になって（　）だ。|ざんねん|にがて|かのう|きょうつう|I'm disappointed that the outing I looked forward to was canceled.
+n3-l68-v15|言葉が通じず、家を探すのに（　）した。|くろう|ぜいかん|けっこんせいかつ|かんどう|The language barrier made finding a home difficult.
+n3-l68-v16|進む道が決まると、心の（　）が消えた。|まよい|こっせつ|きょり|していせき|Once I chose my path, my doubts vanished.
+n3-l68-v17|事故や病気などの（　）が続き、家族は疲れ切っていた。|ふこう|はで|げひん|ていねい|A string of misfortunes including accidents and illness exhausted the family.
+n3-l68-v18|期待していた分だけ、結果には大きく（　）した。|しつぼう|かんせい|ひょうか|はつげん|My high hopes made the result all the more disappointing.
+n3-l68-v19|突然の知らせに、みんな（　）の声を上げた。|おどろき|かいさん|せいめい|めいわくこうい|Everyone cried out in surprise at the sudden news.
+n3-l68-v20|真っ暗な森で足音が聞こえ、（　）で体が動かなかった。|きょうふ|すうねん|かんどう|おわび|Footsteps in the pitch-dark forest left me frozen with fear.
+n3-l68-v21|昔は苦手だったが、今は一人でも（　）だ。|へいき|とく|じどうてき|くうふく|I used to struggle with being alone, but now I'm fine.
+n3-l68-v22|急な事故にも、彼は（　）に対応した。|れいせい|かんけつ|いっぱんてき|せっきょくてき|He handled even the unexpected accident calmly.
+n3-l68-v23|将来のことを、初めて（　）に考えた。|しんけん|ふよう|すなお|まけずぎらい|I thought seriously about my future for the first time.
+n3-l68-v24|試験開始前の教室には、独特の（　）があった。|きんちょうかん|おじぎ|しょうどく|さんぎょう|A distinctive tension filled the classroom before the exam.
+n3-l68-v25|あと一点で負けたのが、今でも（　）。|くやしい|したしい|はげしい|ありがたい|Losing by just one point still frustrates me.
+n3-l68-v26|親しい人と別れるのは何度経験しても（　）。|つらい|もうしわけない|したしい|かゆい|Saying goodbye to someone close always hurts.
+n3-l68-v27|走った直後は、話せないほど息が（　）。|くるしい|したしい|ありがたい|しおからい|Right after running I'm too breathless to speak.
+n3-l68-v28|夏に長い休みが取れる友達が（　）。|うらやましい|したしい|むしあつい|すっぱい|I envy friends who can take long summer vacations.
+n3-l68-v29|昨夜見た夢は、眠るのがこわくなるほど（　）ものだった。|おそろしい|かゆい|したしい|しおからい|Last night's dream was frightening enough to make me afraid to sleep.
+n3-l68-v30|故郷の歌を聞くと、子供時代が（　）。|なつかしい|かゆい|すっぱい|むしあつい|A song from home makes me nostalgic for childhood.
+n3-l68-v31|雨の中でふるえる子犬が（　）で、家に連れて帰った。|かわいそう|だいじ|ていきてき|ぐたいてき|I felt sorry for the puppy shivering in the rain and took it home.
+n3-l68-v32|同じ話を何度も聞かされ、すっかり（　）した。|たいくつ|かび|せっきょくてき|あらた|Hearing the same story repeatedly bored me completely.
+n3-l68-v33|知らない町に一人でいると、なんだか（　）。|こころぼそい|まずしい|むしあつい|すっぱい|I feel a little lost alone in an unfamiliar town.
+n3-l68-v34|友達との約束さえ守れない自分が（　）。|なさけない|すずしい|かわいい|からい|I'm ashamed that I can't even keep a promise to a friend.
+n3-l68-v35|自転車で転んだが、（　）、けがはなかった。|さいわい|てきせつ|じどうてき|とくい|I fell off my bicycle but fortunately wasn't hurt.
+n3-l68-v36|友達が（　）顔を見たくなくて、本当のことを言えなかった。|かなしむ|くるしむ|いたむ|ながれる|I couldn't tell my friend the truth because I didn't want to see them sad.
+n3-l68-v37|この写真を見るたびに、家族の愛を（　）。|かんじる|いいかえる|おそわる|あわてる|Every time I see this photo I feel my family's love.
+n3-l68-v38|待ってもバスが来ないので、だんだん（　）してきた。|いらいら|とうじつ|やく|あいかわらず|I grew increasingly irritated waiting for a bus that never came.
+n3-l68-v39|旅行の前の晩は、楽しみで（　）して眠れない。|わくわく|まひる|ぐっすり|いつのまにか|I'm too excited to sleep the night before a trip.
+n3-l68-v40|名前を呼ばれると、緊張で胸が（　）した。|ドキドキ|にちじょう|さくばん|バタバタ|My heart pounded with nerves when my name was called.
+n3-l68-v41|静かな音楽を聞くと、気持ちが（　）。|おちつく|あたまをさげる|いわう|もる|Quiet music calms me down.
+n3-l68-v42|時間がない時ほど、（　）と間違いが増える。|あせる|へらす|のべる|かれる|Rushing leads to more mistakes, especially when time is short.
+n3-l68-v43|どちらを選ぶか、一人で（　）のはやめた。|なやむ|ゆめみる|みまもる|うしなう|I stopped agonizing alone over which to choose.
+n3-l68-v44|一度失敗しただけで、夢を（　）のは早い。|あきらめる|あずける|めざめる|こおる|It's too soon to give up your dream after one failure.
+n3-l68-v45|あんなことを言わなければよかったと（　）している。|こうかい|きゃく|とどけさき|ちゅうせん|I regret saying what I did.
+n3-l68-v46|猫の寝顔を見ると、心が（　）のを感じる。|やすらぐ|やりなおす|ひえる|きらう|Seeing my sleeping cat brings me peace.
+n3-l68-v47|何気ない一言でも、人の心が（　）ことがある。|きずつく|とりつける|めざめる|つもる|Even a casual remark can hurt someone's feelings.
+n3-l68-v48|赤ちゃんは母の顔を見ると、にっこり（　）。|ほほえむ|ひえる|あらわす|ゆるす|The baby smiles sweetly at the sight of its mother.
+n3-l68-v49|財布がないことに（　）まで、一時間かかった。|きづく|えんじる|のべる|すませる|It took me an hour to notice my wallet was missing.
+n3-l68-v50|（　）こんな遠い町で先生に会うとは思わなかった。|まさか|きょうぎじょう|よぼう|みじたく|I never expected to meet my teacher in such a distant town.
+n3-l68-v51|理由は分からないが、今日は（　）気分が重い。|なんとなく|ぴったり|さっさと|ふたたび|I don't know why, but I feel down today.
+n3-l68-v52|何度考えても、彼の名前が（　）思い出せない。|どうしても|おたがい|よくねん|いよいよ|Try as I might, I just can't recall his name.
+n3-l68-v53|話があまりにも面白くて、（　）笑ってしまった。|おもわず|よなか|いつのまにか|さらに|The story was so funny I laughed without thinking.
+n3-l68-v54|久しぶりに来たら、町の様子が（　）変わっていた。|すっかり|いつのまにか|ようやく|かこ|When I returned after a long absence, the town had changed completely.
+n3-l68-v55|家族が元気でいてくれるのが（　）うれしい。|なにより|ようやく|わざわざ|このころ|My family's good health makes me happier than anything else.
+n3-l68-v56|大切な書類をなくしたかと思い、（　）をかいた。|ひやあせ|もくひょう|ざっししゃ|てつだい|I broke into a cold sweat thinking I'd lost important papers.
+n3-l68-v57|料理の上手な父は、私の（　）です。|じまん|げんち|わがし|けってん|I'm proud of my father, who's a great cook.
+n3-l68-v58|世界中を旅したいという長年の（　）がかなった。|ねがい|にんげんかんけい|ながし|あくしゅ|My longtime wish to travel the world came true.
+n3-l68-v59|欲しかった自転車をもらい、弟は（　）だった。|おおよろこび|じっか|せいとう|らんおう|My brother was overjoyed to get the bicycle he wanted.
+n3-l68-v60|隣の部屋から子供たちの楽しそうな（　）が聞こえる。|わらいごえ|しょうひりょう|ひきわけ|きっかけ|I hear children's happy laughter from the next room.
+n3-l68-v61|疲れ切って、夕食を作る（　）も残っていなかった。|きりょく|とおまわり|しょうらいぞう|ぎょうむ|I was too exhausted to muster the energy to make dinner.
+n3-l68-v62|母は（　）で、少し帰りが遅いだけで電話してくる。|しんぱいしょう|ひみつ|とくい|ふよう|My mother worries easily and calls even if I'm only slightly late.
+n3-l68-v63|静かな家の中には、人のいる（　）がなかった。|けはい|あきち|ぜつめつ|おうだんほどう|There was no sign of anyone in the quiet house.
+n3-l68-v64|勝ったと思って（　）したら、最後に負けた。|ゆだん|しつぎょう|ねむけ|りょひ|I thought we'd won and let my guard down, but we lost at the end.
+n3-l68-v65|全員が無事だと聞いて、ようやく（　）した。|ほっと|そつぎょうご|まもなく|すうねんご|I finally felt relieved when I heard everyone was safe.

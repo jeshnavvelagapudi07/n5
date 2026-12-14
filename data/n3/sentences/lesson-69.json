@@ -5,7 +5,7 @@
   {
    "id": "s-n3-l69-v1",
    "word": "n3-l69-v1",
-   "q": "よんつの（　）からえらぶ。",
+   "q": "進学以外にも、就職という（　）がある。",
    "choices": [
     "せんたくし",
     "けっせき",
@@ -13,12 +13,12 @@
     "ぼうさい"
    ],
    "answer": 0,
-   "en": "せんたくし (sentakushi) — choices; alternatives; options"
+   "en": "Getting a job is another option besides further study."
   },
   {
    "id": "s-n3-l69-v2",
    "word": "n3-l69-v2",
-   "q": "さいごの（　）をする。",
+   "q": "会議での最終（　）を全員に知らせた。",
    "choices": [
     "けってい",
     "てんしょく",
@@ -26,12 +26,12 @@
     "おんだんか"
    ],
    "answer": 0,
-   "en": "けってい (kettei) — decision; determination"
+   "en": "I informed everyone of the meeting's final decision."
   },
   {
    "id": "s-n3-l69-v3",
    "word": "n3-l69-v3",
-   "q": "かたい（　）をする。",
+   "q": "長く迷った末、留学する（　）がついた。",
    "choices": [
     "けっしん",
     "こうれいしゃ",
@@ -39,12 +39,12 @@
     "なまり"
    ],
    "answer": 0,
-   "en": "けっしん (kesshin) — determination; resolution"
+   "en": "After much hesitation, I made up my mind to study abroad."
   },
   {
    "id": "s-n3-l69-v4",
    "word": "n3-l69-v4",
-   "q": "しっぱいも（　）する。",
+   "q": "どんな結果でも受け入れる（　）はできている。",
    "choices": [
     "かくご",
     "しょうこ",
@@ -52,12 +52,12 @@
     "しはらい"
    ],
    "answer": 0,
-   "en": "かくご (kakugo) — readiness; (mental) preparedness"
+   "en": "I'm prepared to accept any outcome."
   },
   {
    "id": "s-n3-l69-v5",
    "word": "n3-l69-v5",
-   "q": "じぶんで（　）する。",
+   "q": "正しい（　）を下すには、十分な情報が必要だ。",
    "choices": [
     "はんだん",
     "こうそくどうろ",
@@ -65,12 +65,12 @@
     "けんさく"
    ],
    "answer": 0,
-   "en": "はんだん (handan) — judgment; judgement; decision"
+   "en": "Sound judgment requires enough information."
   },
   {
    "id": "s-n3-l69-v6",
    "word": "n3-l69-v6",
-   "q": "せいこうの（　）がある。",
+   "q": "今から走れば、まだ間に合う（　）がある。",
    "choices": [
     "かのうせい",
     "にゅうじょう",
@@ -78,12 +78,12 @@
     "いちば"
    ],
    "answer": 0,
-   "en": "かのうせい (kanousei) — possibility; chance; likelihood"
+   "en": "If we run now, there's still a chance we'll make it."
   },
   {
    "id": "s-n3-l69-v7",
    "word": "n3-l69-v7",
-   "q": "もういちど（　）させてほしい。",
+   "q": "初めてのマラソンへの（　）が始まった。",
    "choices": [
     "ちょうせん",
     "ぶしょ",
@@ -91,12 +91,12 @@
     "そんけいご"
    ],
    "answer": 0,
-   "en": "I want another chance to try."
+   "en": "My first marathon challenge has begun."
   },
   {
    "id": "s-n3-l69-v8",
    "word": "n3-l69-v8",
-   "q": "かんせいまでの（　）をきろくする。",
+   "q": "結果だけでなく、そこにいたる（　）も大切だ。",
    "choices": [
     "かてい",
     "せつでん",
@@ -104,12 +104,12 @@
     "おつかれさま"
    ],
    "answer": 0,
-   "en": "かてい (katei) — process; course; mechanism"
+   "en": "The process leading to a result matters too."
   },
   {
    "id": "s-n3-l69-v9",
    "word": "n3-l69-v9",
-   "q": "まつりを（　）にともだちができた。",
+   "q": "日本語を習い始めた（　）は何ですか。",
    "choices": [
     "きっかけ",
     "ひろう",
@@ -117,12 +117,12 @@
     "しょくよく"
    ],
    "answer": 0,
-   "en": "I made friends thanks to the festival."
+   "en": "What prompted you to start learning Japanese?"
   },
   {
    "id": "s-n3-l69-v10",
    "word": "n3-l69-v10",
-   "q": "（　）をだしてはなす。",
+   "q": "自分の間違いを認めるには（　）がいる。",
    "choices": [
     "ゆうき",
     "ごらく",
@@ -130,12 +130,12 @@
     "しゅうしゅう"
    ],
    "answer": 0,
-   "en": "ゆうき (yuuki) — courage; bravery; valour"
+   "en": "It takes courage to admit your mistakes."
   },
   {
    "id": "s-n3-l69-v11",
    "word": "n3-l69-v11",
-   "q": "（　）とげんじつはちがう。",
+   "q": "海の見える家で暮らすのが私の（　）だ。",
    "choices": [
     "りそう",
     "じゅんびうんどう",
@@ -143,12 +143,12 @@
     "こうりつ"
    ],
    "answer": 0,
-   "en": "りそう (risou) — ideal; ideals"
+   "en": "My ideal is to live in a house overlooking the sea."
   },
   {
    "id": "s-n3-l69-v12",
    "word": "n3-l69-v12",
-   "q": "りそうと（　）はちがう。",
+   "q": "夢ばかり見ていないで、（　）に目を向けよう。",
    "choices": [
     "げんじつ",
     "ろうどうしゃ",
@@ -156,12 +156,12 @@
     "まくら"
    ],
    "answer": 0,
-   "en": "げんじつ (genjitsu) — reality; actuality; hard fact"
+   "en": "Let's stop dreaming all the time and face reality."
   },
   {
    "id": "s-n3-l69-v13",
    "word": "n3-l69-v13",
-   "q": "（　）とけってんをくらべる。",
+   "q": "駅の近くに住む最大の（　）は通勤が楽なことだ。",
    "choices": [
     "りてん",
     "いずれ",
@@ -169,12 +169,12 @@
     "けいき"
    ],
    "answer": 0,
-   "en": "りてん (riten) — advantage; point in favor; point in favour"
+   "en": "An easy commute is the biggest advantage of living near a station."
   },
   {
    "id": "s-n3-l69-v14",
    "word": "n3-l69-v14",
-   "q": "りてんと（　）をくらべる。",
+   "q": "この製品のたった一つの（　）は、重すぎることだ。",
    "choices": [
     "けってん",
     "じどう",
@@ -182,12 +182,12 @@
     "ものおき"
    ],
    "answer": 0,
-   "en": "けってん (ketten) — fault; defect; flaw"
+   "en": "This product's only drawback is its weight."
   },
   {
    "id": "s-n3-l69-v15",
    "word": "n3-l69-v15",
-   "q": "（　）にえらぶ。",
+   "q": "休みの日は、自分の時間を（　）に使いたい。",
    "choices": [
     "じゆう",
     "ねぶそく",
@@ -195,12 +195,12 @@
     "せいじょう"
    ],
    "answer": 0,
-   "en": "じゆう (jiyuu) — freedom; liberty"
+   "en": "I want to spend my time freely on days off."
   },
   {
    "id": "s-n3-l69-v16",
    "word": "n3-l69-v16",
-   "q": "まなぶ（　）がある。",
+   "q": "初めて試合に勝ち、練習への（　）が高まった。",
    "choices": [
     "いよく",
     "ほうそうきょく",
@@ -208,12 +208,12 @@
     "ひび"
    ],
    "answer": 0,
-   "en": "いよく (iyoku) — will; desire; eagerness"
+   "en": "My first win increased my desire to practice."
   },
   {
    "id": "s-n3-l69-v17",
    "word": "n3-l69-v17",
-   "q": "つめたいままでおくる（　）はいちこにつき300えんついか。ごうけい80センチいかのにもつにかぎります。",
+   "q": "雨が降った（　）は、試合を来週に延ばします。",
    "choices": [
     "ばあい",
     "きょうじゅ",
@@ -221,12 +221,12 @@
     "きねんひん"
    ],
    "answer": 0,
-   "en": "Chilled delivery costs ¥300 extra per parcel and is only available for totals up to 80 cm."
+   "en": "If it rains, we'll postpone the match until next week."
   },
   {
    "id": "s-n3-l69-v18",
    "word": "n3-l69-v18",
-   "q": "だいじな（　）でかつやくする。",
+   "q": "映画の最後に二人が別れる（　）で泣いた。",
    "choices": [
     "ばめん",
     "きぶん",
@@ -234,12 +234,12 @@
     "ひしょち"
    ],
    "answer": 0,
-   "en": "ばめん (bamen) — scene; setting; place (where something happens)"
+   "en": "I cried during the farewell scene at the end of the film."
   },
   {
    "id": "s-n3-l69-v19",
    "word": "n3-l69-v19",
-   "q": "おんがくの（　）がある。",
+   "q": "妹は幼いころから音楽の（　）を見せていた。",
    "choices": [
     "さいのう",
     "ファン",
@@ -247,12 +247,12 @@
     "ゆだん"
    ],
    "answer": 0,
-   "en": "さいのう (sainou) — talent; ability"
+   "en": "My sister showed musical talent from an early age."
   },
   {
    "id": "s-n3-l69-v20",
    "word": "n3-l69-v20",
-   "q": "（　）をしんじる。",
+   "q": "誰かの意見ではなく、（　）の考えで決めたい。",
    "choices": [
     "じぶんじしん",
     "ようき",
@@ -260,12 +260,12 @@
     "せっきゃく"
    ],
    "answer": 0,
-   "en": "じぶんじしん (jibunjishin) — oneself; myself"
+   "en": "I want to decide based on my own thinking instead of someone else's opinion."
   },
   {
    "id": "s-n3-l69-v21",
    "word": "n3-l69-v21",
-   "q": "ちょうせんする（　）がある。",
+   "q": "この本は何度も読み返す（　）がある。",
    "choices": [
     "かち",
     "おやつ",
@@ -273,12 +273,12 @@
     "はくぶつかん"
    ],
    "answer": 0,
-   "en": "かち (kachi) — value; worth; merit"
+   "en": "This book is worth reading many times."
   },
   {
    "id": "s-n3-l69-v22",
    "word": "n3-l69-v22",
-   "q": "（　）にたちむかう。",
+   "q": "どんな（　）に出会っても、二人で乗り越えよう。",
    "choices": [
     "こんなん",
     "ふよう",
@@ -286,12 +286,12 @@
     "ひろびろ"
    ],
    "answer": 0,
-   "en": "こんなん (konnan) — difficulty; hardship; trouble"
+   "en": "Whatever difficulties we face, let's overcome them together."
   },
   {
    "id": "s-n3-l69-v23",
    "word": "n3-l69-v23",
-   "q": "かこのしっぱいを（　）する。",
+   "q": "昨日の失敗を（　）し、今日は方法を変えた。",
    "choices": [
     "はんせい",
     "アプリ",
@@ -299,12 +299,12 @@
     "だんたい"
    ],
    "answer": 0,
-   "en": "はんせい (hansei) — reflection; reconsideration; introspection"
+   "en": "I reflected on yesterday's mistake and changed my approach today."
   },
   {
    "id": "s-n3-l69-v24",
    "word": "n3-l69-v24",
-   "q": "かがくが（　）する。",
+   "q": "毎週少しずつでも、確かな（　）が見られる。",
    "choices": [
     "しんぽ",
     "るすばんでんわ",
@@ -312,12 +312,12 @@
     "しゅうしょくかつどう"
    ],
    "answer": 0,
-   "en": "しんぽ (shinpo) — progress; advance; improvement"
+   "en": "We can see steady progress each week, however small."
   },
   {
    "id": "s-n3-l69-v25",
    "word": "n3-l69-v25",
-   "q": "おやから（　）する。",
+   "q": "親の助けを借りず、経済的に（　）したい。",
    "choices": [
     "じりつ",
     "てんしょく",
@@ -325,12 +325,12 @@
     "うんどうじょう"
    ],
    "answer": 0,
-   "en": "じりつ (jiritsu) — independence; self-reliance"
+   "en": "I want to be financially independent of my parents."
   },
   {
    "id": "s-n3-l69-v26",
    "word": "n3-l69-v26",
-   "q": "さんかに（　）だ。",
+   "q": "彼は人前で意見を言うことに（　）だ。",
    "choices": [
     "しょうきょくてき",
     "しょうじき",
@@ -338,12 +338,12 @@
     "ひんこん"
    ],
    "answer": 0,
-   "en": "しょうきょくてき (shoukyokuteki) — negative; passive; half-hearted"
+   "en": "He's reluctant to express opinions in public."
   },
   {
    "id": "s-n3-l69-v27",
    "word": "n3-l69-v27",
-   "q": "（　）にはしる。",
+   "q": "電車に乗り遅れないよう、（　）に走った。",
    "choices": [
     "ひっし",
     "とくい",
@@ -351,12 +351,12 @@
     "はで"
    ],
    "answer": 0,
-   "en": "ひっし (hisshi) — frantic; frenetic; desperate"
+   "en": "I ran desperately to catch the train."
   },
   {
    "id": "s-n3-l69-v28",
    "word": "n3-l69-v28",
-   "q": "じつげんは（　）だ。",
+   "q": "技術の進歩で、海外との会議が自宅でも（　）になった。",
    "choices": [
     "かのう",
     "しょうじき",
@@ -364,12 +364,12 @@
     "びょうどう"
    ],
    "answer": 0,
-   "en": "かのう (kanou) — possible; potential; practicable"
+   "en": "Advances in technology made international meetings possible from home."
   },
   {
    "id": "s-n3-l69-v29",
    "word": "n3-l69-v29",
-   "q": "いまは（　）だ。",
+   "q": "今の技術で時間を戻すのは（　）だ。",
    "choices": [
     "ふかのう",
     "とつぜん",
@@ -377,12 +377,12 @@
     "ていきてき"
    ],
    "answer": 0,
-   "en": "ふかのう (fukanou) — impossible"
+   "en": "Turning back time is impossible with current technology."
   },
   {
    "id": "s-n3-l69-v30",
    "word": "n3-l69-v30",
-   "q": "（　）にとどける。",
+   "q": "当選が（　）になるまで、結果を発表しなかった。",
    "choices": [
     "かくじつ",
     "はで",
@@ -390,12 +390,12 @@
     "ふこう"
    ],
    "answer": 0,
-   "en": "かくじつ (kakujitsu) — certain; sure; definite"
+   "en": "We waited until victory was certain to announce the election results."
   },
   {
    "id": "s-n3-l69-v31",
    "word": "n3-l69-v31",
-   "q": "（　）なもんだいだ。",
+   "q": "一つの小さなミスが（　）な事故につながった。",
    "choices": [
     "じゅうだい",
     "せいけつ",
@@ -403,12 +403,12 @@
     "ひろびろ"
    ],
    "answer": 0,
-   "en": "じゅうだい (juudai) — serious; important; significant"
+   "en": "One small mistake led to a serious accident."
   },
   {
    "id": "s-n3-l69-v32",
    "word": "n3-l69-v32",
-   "q": "（　）にえらぶ。",
+   "q": "大きな買い物なので、（　）に考えてから決めたい。",
    "choices": [
     "しんちょう",
     "しょうじき",
@@ -416,12 +416,12 @@
     "かび"
    ],
    "answer": 0,
-   "en": "しんちょう (shinchou) — careful; cautious; prudent"
+   "en": "It's a major purchase, so I want to think carefully before deciding."
   },
   {
    "id": "s-n3-l69-v33",
    "word": "n3-l69-v33",
-   "q": "しんきろくに（　）。",
+   "q": "来週は全国大会で、去年の優勝者に（　）。",
    "choices": [
     "いどむ",
     "あたためる",
@@ -429,12 +429,12 @@
     "さそいあう"
    ],
    "answer": 0,
-   "en": "いどむ (idomu) — to challenge to (a fight, game, etc.); to throw down the gauntlet; to contend for"
+   "en": "Next week I'll challenge last year's champion at the nationals."
   },
   {
    "id": "s-n3-l69-v34",
    "word": "n3-l69-v34",
-   "q": "こんなにを（　）。",
+   "q": "この困難を（　）には、全員の協力が必要だ。",
    "choices": [
     "のりこえる",
     "にる",
@@ -442,12 +442,12 @@
     "たちよる"
    ],
    "answer": 0,
-   "en": "のりこえる (norikoeru) — to climb over; to get over; to cross (a mountain)"
+   "en": "Overcoming this difficulty requires everyone's cooperation."
   },
   {
    "id": "s-n3-l69-v35",
    "word": "n3-l69-v35",
-   "q": "ぜんりょくを（　）。",
+   "q": "結果はどうあれ、最後まで全力を（　）つもりだ。",
    "choices": [
     "つくす",
     "たたむ",
@@ -455,12 +455,12 @@
     "ささえる"
    ],
    "answer": 0,
-   "en": "つくす (tsukusu) — to use up; to exhaust; to run out of"
+   "en": "Whatever the outcome, I'll give my all to the end."
   },
   {
    "id": "s-n3-l69-v36",
    "word": "n3-l69-v36",
-   "q": "さいごまできぼうを（　）ことなくすすんだ。",
+   "q": "約束を破ると、友達の信頼を（　）ことになる。",
    "choices": [
     "うしなう",
     "ながれる",
@@ -468,12 +468,12 @@
     "くるしむ"
    ],
    "answer": 0,
-   "en": "We went forward without losing hope until the end."
+   "en": "Breaking a promise will cost you your friend's trust."
   },
   {
    "id": "s-n3-l69-v37",
    "word": "n3-l69-v37",
-   "q": "けいけんを（　）。",
+   "q": "家族の理解を（　）ため、何度も話し合った。",
    "choices": [
     "うる",
     "ダウンロード",
@@ -481,12 +481,12 @@
     "こきゅう"
    ],
    "answer": 0,
-   "en": "うる (uru) — to be able to ...; can ..."
+   "en": "We talked repeatedly to gain my family's understanding."
   },
   {
    "id": "s-n3-l69-v38",
    "word": "n3-l69-v38",
-   "q": "あたらしいほうほうを（　）。",
+   "q": "買う前に、実際に使って性能を（　）ことができる。",
    "choices": [
     "ためす",
     "ひろげる",
@@ -494,12 +494,12 @@
     "おそわる"
    ],
    "answer": 0,
-   "en": "ためす (tamesu) — to try (out); to have a try (at); to test"
+   "en": "You can test its performance yourself before buying it."
   },
   {
    "id": "s-n3-l69-v39",
    "word": "n3-l69-v39",
-   "q": "かいぜんに（　）。",
+   "q": "同じ失敗を防ぐため、原因の調査に（　）。",
    "choices": [
     "つとめる",
     "やとう",
@@ -507,12 +507,12 @@
     "くらべる"
    ],
    "answer": 0,
-   "en": "つとめる (tsutomeru) — to endeavor (to do); to endeavour; to try hard"
+   "en": "I'll work to investigate the cause to prevent a repeat."
   },
   {
    "id": "s-n3-l69-v40",
    "word": "n3-l69-v40",
-   "q": "さいしょから（　）。",
+   "q": "計算が合わず、最初から全部（　）ことにした。",
    "choices": [
     "やりなおす",
     "きずつく",
@@ -520,25 +520,25 @@
     "なさる"
    ],
    "answer": 0,
-   "en": "やりなおす (yarinaosu) — to do over again; to redo; to start over"
+   "en": "The figures didn't add up, so I decided to redo everything."
   },
   {
    "id": "s-n3-l69-v41",
    "word": "n3-l69-v41",
-   "q": "（　）はやくきてください。",
+   "q": "時間がないので、（　）短くまとめてください。",
    "choices": [
     "なるべく",
-    "なにより",
-    "あらためて",
-    "とうじつ"
+    "めったに",
+    "けっして",
+    "ぐっすり"
    ],
    "answer": 0,
-   "en": "なるべく (narubeku) — as (much) as possible; as (much) as one can; wherever practicable"
+   "en": "We're short on time, so keep it as brief as possible."
   },
   {
    "id": "s-n3-l69-v42",
    "word": "n3-l69-v42",
-   "q": "（　）ひとりでも、たびにでたい。",
+   "q": "（　）失敗しても、またやってみればいい。",
    "choices": [
     "たとえ",
     "どりょく",
@@ -546,12 +546,12 @@
     "きにゅう"
    ],
    "answer": 0,
-   "en": "Even if I have to go alone, I want to take the trip."
+   "en": "Even if you fail, you can try again."
   },
   {
    "id": "s-n3-l69-v43",
    "word": "n3-l69-v43",
-   "q": "（　）あめならちゅうしだ。",
+   "q": "（　）私が社長だったら、休みを増やすだろう。",
    "choices": [
     "もしも",
     "しだいに",
@@ -559,25 +559,25 @@
     "あいかわらず"
    ],
    "answer": 0,
-   "en": "もしも (moshimo) — if; in case; supposing"
+   "en": "If I were president, I'd give people more days off."
   },
   {
    "id": "s-n3-l69-v44",
    "word": "n3-l69-v44",
-   "q": "（　）しごとをかえる。",
+   "q": "何年も迷った末、（　）店を開くことにした。",
    "choices": [
     "おもいきって",
-    "とうじ",
-    "おもわず",
-    "あっというまに"
+    "めったに",
+    "せいぜい",
+    "ぐっすり"
    ],
    "answer": 0,
-   "en": "おもいきって (omoikitte) — resolutely; boldly; decisively"
+   "en": "After years of hesitation, I took the plunge and decided to open a shop."
   },
   {
    "id": "s-n3-l69-v45",
    "word": "n3-l69-v45",
-   "q": "どりょくして（　）せいこうした。",
+   "q": "十年かけて、（　）自分の夢をかなえた。",
    "choices": [
     "ついに",
     "めったに",
@@ -585,12 +585,12 @@
     "まよなか"
    ],
    "answer": 0,
-   "en": "ついに (tsuini) — finally; in the end; at last"
+   "en": "After ten years I finally realized my dream."
   },
   {
    "id": "s-n3-l69-v46",
    "word": "n3-l69-v46",
-   "q": "ながいたびのあと（　）ついた。",
+   "q": "何度も説明を聞いて、（　）意味が分かった。",
    "choices": [
     "ようやく",
     "まえもって",
@@ -598,12 +598,12 @@
     "ついで"
    ],
    "answer": 0,
-   "en": "ようやく (youyaku) — finally; at last"
+   "en": "After repeated explanations I finally understood the meaning."
   },
   {
    "id": "s-n3-l69-v47",
    "word": "n3-l69-v47",
-   "q": "まっていたひが（　）きた。",
+   "q": "いくら待っても、彼は（　）来なかった。",
    "choices": [
     "とうとう",
     "まひる",
@@ -611,25 +611,25 @@
     "わくわく"
    ],
    "answer": 0,
-   "en": "とうとう (toutou) — finally; at last; in the end"
+   "en": "No matter how long we waited, he never came."
   },
   {
    "id": "s-n3-l69-v48",
    "word": "n3-l69-v48",
-   "q": "（　）にんきがでる。",
+   "q": "練習を重ねるほど、（　）自信がついてきた。",
    "choices": [
     "ますます",
-    "さくばん",
-    "そろそろ",
-    "なにより"
+    "けっして",
+    "せいぜい",
+    "ぐっすり"
    ],
    "answer": 0,
-   "en": "ますます (masumasu) — increasingly; more and more"
+   "en": "The more I practiced, the more confident I became."
   },
   {
    "id": "s-n3-l69-v49",
    "word": "n3-l69-v49",
-   "q": "（　）ほんばんだ。",
+   "q": "長い準備も終わり、（　）明日が本番だ。",
    "choices": [
     "いよいよ",
     "いつまでも",
@@ -637,12 +637,12 @@
     "さきほど"
    ],
    "answer": 0,
-   "en": "いよいよ (iyoiyo) — more and more; all the more; increasingly"
+   "en": "The long preparations are over, and tomorrow is finally the big day."
   },
   {
    "id": "s-n3-l69-v50",
    "word": "n3-l69-v50",
-   "q": "しっぱいしても（　）する。",
+   "q": "去年落ちた試験に、今年もう一度（　）する。",
    "choices": [
     "さいちょうせん",
     "ふだん",
@@ -650,12 +650,12 @@
     "しつど"
    ],
    "answer": 0,
-   "en": "さいちょうせん (saichousen) — retry; another try; another go"
+   "en": "This year I'll try again at the exam I failed last year."
   },
   {
    "id": "s-n3-l69-v51",
    "word": "n3-l69-v51",
-   "q": "つよい（　）をしめす。",
+   "q": "新年を迎え、今年こそ合格しようと（　）した。",
    "choices": [
     "けつい",
     "なつまつり",
@@ -663,12 +663,12 @@
     "きげん"
    ],
    "answer": 0,
-   "en": "けつい (ketsui) — decision; determination; resolution"
+   "en": "As the new year began, I resolved to pass this year."
   },
   {
    "id": "s-n3-l69-v52",
    "word": "n3-l69-v52",
-   "q": "（　）にかんがえる。",
+   "q": "失敗しても（　）な気持ちで次に進もう。",
    "choices": [
     "まえむき",
     "しんせん",
@@ -676,12 +676,12 @@
     "ひろびろ"
    ],
    "answer": 0,
-   "en": "まえむき (maemuki) — front-facing"
+   "en": "Even after failure, let's move forward with a positive attitude."
   },
   {
    "id": "s-n3-l69-v53",
    "word": "n3-l69-v53",
-   "q": "もんだいの（　）をさがす。",
+   "q": "この問題の（　）をみんなで考えよう。",
    "choices": [
     "かいけつさく",
     "たいじょう",
@@ -689,12 +689,12 @@
     "ひょうばん"
    ],
    "answer": 0,
-   "en": "かいけつさく (kaiketsusaku) — solution; solution strategy"
+   "en": "Let's find a solution to this problem together."
   },
   {
    "id": "s-n3-l69-v54",
    "word": "n3-l69-v54",
-   "q": "（　）でしあいにでる。",
+   "q": "彼は絶対に勝てると（　）で試合に出た。",
    "choices": [
     "じしんまんまん",
     "くうふく",
@@ -702,12 +702,12 @@
     "せっきょくてき"
    ],
    "answer": 0,
-   "en": "じしんまんまん (jishinmanman) — full of confidence; brimming with (self-)confidence; having great faith in oneself"
+   "en": "He entered the match brimming with confidence that he'd win."
   },
   {
    "id": "s-n3-l69-v55",
    "word": "n3-l69-v55",
-   "q": "かれは（　）だ。",
+   "q": "妹は（　）で、負けると必ずもう一度勝負したがる。",
    "choices": [
     "まけずぎらい",
     "ゆたか",
@@ -715,12 +715,12 @@
     "かび"
    ],
    "answer": 0,
-   "en": "まけずぎらい (makezugirai) — hating to lose; unyielding; unbending"
+   "en": "My sister hates losing and always wants a rematch after a loss."
   },
   {
    "id": "s-n3-l69-v56",
    "word": "n3-l69-v56",
-   "q": "むかしの（　）をはなす。",
+   "q": "先輩が初めての仕事での（　）を笑いながら話した。",
    "choices": [
     "しっぱいだん",
     "でんわばんごう",
@@ -728,12 +728,12 @@
     "きゅうよ"
    ],
    "answer": 0,
-   "en": "しっぱいだん (shippaidan) — failure story; horror story"
+   "en": "My senior colleague laughed while recounting a mistake on his first job."
   },
   {
    "id": "s-n3-l69-v57",
    "word": "n3-l69-v57",
-   "q": "あたらしい（　）があらわれる。",
+   "q": "王者に勝負を申しこんだ（　）はまだ十代だ。",
    "choices": [
     "ちょうせんしゃ",
     "ちこく",
@@ -741,12 +741,12 @@
     "せいかつひ"
    ],
    "answer": 0,
-   "en": "ちょうせんしゃ (chousensha) — challenger"
+   "en": "The challenger who took on the champion is still a teenager."
   },
   {
    "id": "s-n3-l69-v58",
    "word": "n3-l69-v58",
-   "q": "どりょくの（　）がでる。",
+   "q": "毎日の練習の（　）が、今日の試合に表れた。",
    "choices": [
     "せいか",
     "たいさく",
@@ -754,12 +754,12 @@
     "せいちょうき"
    ],
    "answer": 0,
-   "en": "せいか (seika) — (good) result; outcome; fruits (of one's labors)"
+   "en": "Today's match showed the results of daily practice."
   },
   {
    "id": "s-n3-l69-v59",
    "word": "n3-l69-v59",
-   "q": "しごとの（　）をならう。",
+   "q": "一度でうまくいかなければ、別の（　）を試そう。",
    "choices": [
     "やりかた",
     "す",
@@ -767,12 +767,12 @@
     "こんちゅう"
    ],
    "answer": 0,
-   "en": "やりかた (yarikata) — way (of doing); manner; method"
+   "en": "If it doesn't work the first time, let's try a different method."
   },
   {
    "id": "s-n3-l69-v60",
    "word": "n3-l69-v60",
-   "q": "じぶんの（　）をかんがえる。",
+   "q": "周りに合わせず、自分らしい（　）を選びたい。",
    "choices": [
     "いきかた",
     "こきゅう",
@@ -780,12 +780,12 @@
     "もうふ"
    ],
    "answer": 0,
-   "en": "いきかた (ikikata) — way of life; how to live"
+   "en": "I want to choose my own way of life without conforming."
   },
   {
    "id": "s-n3-l69-v61",
    "word": "n3-l69-v61",
-   "q": "さむさに（　）。",
+   "q": "冬の厳しい寒さに（　）ため、厚い服を着た。",
    "choices": [
     "たえる",
     "おいこす",
@@ -793,12 +793,12 @@
     "はげます"
    ],
    "answer": 0,
-   "en": "たえる (taeru) — to bear; to stand; to endure"
+   "en": "I wore thick clothes to endure the harsh winter cold."
   },
   {
    "id": "s-n3-l69-v62",
    "word": "n3-l69-v62",
-   "q": "さいごまで（　）。",
+   "q": "最後まで仕事を（　）と、心から満足できる。",
    "choices": [
     "やりとげる",
     "なのる",
@@ -806,12 +806,12 @@
     "うけとる"
    ],
    "answer": 0,
-   "en": "やりとげる (yaritogeru) — to accomplish; to finish; to carry through"
+   "en": "Seeing a job through brings real satisfaction."
   },
   {
    "id": "s-n3-l69-v63",
    "word": "n3-l69-v63",
-   "q": "ほんの（　）をまなぶ。",
+   "q": "店の人に、おいしい果物の（　）を教わった。",
    "choices": [
     "えらびかた",
     "シーツ",
@@ -819,12 +819,12 @@
     "ひさいち"
    ],
    "answer": 0,
-   "en": "えらびかた (erabikata) — choice"
+   "en": "The shopkeeper taught me how to choose delicious fruit."
   },
   {
    "id": "s-n3-l69-v64",
    "word": "n3-l69-v64",
-   "q": "じぶんのちからでゆめを（　）してみせます。",
+   "q": "長年の計画がようやく（　）し、町に図書館ができた。",
    "choices": [
     "じつげん",
     "かんせん",
@@ -832,12 +832,12 @@
     "じゅうでんき"
    ],
    "answer": 0,
-   "en": "I'll make my dream come true through my own efforts."
+   "en": "A longstanding plan finally came true when our town got a library."
   },
   {
    "id": "s-n3-l69-v65",
    "word": "n3-l69-v65",
-   "q": "（　）でちょうせんする。",
+   "q": "冗談ではなく、彼は（　）でプロを目指している。",
    "choices": [
     "ほんき",
     "てきせつ",
@@ -845,12 +845,12 @@
     "いっぱんてき"
    ],
    "answer": 0,
-   "en": "ほんき (honki) — seriousness; earnestness; sincerity"
+   "en": "He's serious about going professional, no joke."
   },
   {
    "id": "s-n3-l69-v66",
    "word": "n3-l69-v66",
-   "q": "まよったすえに（　）。",
+   "q": "長く迷ったが、今こそ（　）時だと思った。",
    "choices": [
     "おもいきる",
     "みにつける",
@@ -858,12 +858,12 @@
     "さそいあう"
    ],
    "answer": 0,
-   "en": "おもいきる (omoikiru) — to give up (all thoughts of); to abandon; to despair of"
+   "en": "After much hesitation I thought it was time to take the plunge."
   },
   {
    "id": "s-n3-l69-v67",
    "word": "n3-l69-v67",
-   "q": "じぶんの（　）をかえる。",
+   "q": "二人は偶然の出会いを（　）だと信じた。",
    "choices": [
     "うんめい",
     "いずれ",
@@ -871,12 +871,12 @@
     "めんせつかん"
    ],
    "answer": 0,
-   "en": "うんめい (unmei) — fate; destiny; lot"
+   "en": "They believed their chance encounter was fate."
   },
   {
    "id": "s-n3-l69-v68",
    "word": "n3-l69-v68",
-   "q": "かこを（　）。",
+   "q": "後で自分の決断を（　）ことのないようにしたい。",
    "choices": [
     "くやむ",
     "ねがう",
@@ -884,12 +884,12 @@
     "いらっしゃる"
    ],
    "answer": 0,
-   "en": "くやむ (kuyamu) — to mourn; to lament"
+   "en": "I want to make sure I won't regret my decision later."
   },
   {
    "id": "s-n3-l69-v69",
    "word": "n3-l69-v69",
-   "q": "ほうほうを（　）する。",
+   "q": "どちらの道を選ぶべきか、今も（　）している。",
    "choices": [
     "しあん",
     "がめん",
@@ -897,7 +897,7 @@
     "がいしょく"
    ],
    "answer": 0,
-   "en": "しあん (shian) — careful thought; consideration; deliberation"
+   "en": "I'm still pondering which path to take."
   }
  ]
 }

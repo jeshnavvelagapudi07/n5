@@ -5,7 +5,7 @@
   {
    "id": "s-n3-l70-v1",
    "word": "n3-l70-v1",
-   "q": "（　）にふれる。",
+   "q": "音楽や絵画など、さまざまな（　）にふれた。",
    "choices": [
     "げいじゅつ",
     "きねんひん",
@@ -13,12 +13,12 @@
     "そんちょう"
    ],
    "answer": 0,
-   "en": "げいじゅつ (geijutsu) — art; the arts"
+   "en": "I experienced various arts, including music and painting."
   },
   {
    "id": "s-n3-l70-v2",
    "word": "n3-l70-v2",
-   "q": "にほんの（　）をまもる。",
+   "q": "祖父の代から続く店の（　）を守りたい。",
    "choices": [
     "でんとう",
     "かみぶくろ",
@@ -26,12 +26,12 @@
     "いそぎ"
    ],
    "answer": 0,
-   "en": "でんとう (dentou) — tradition; convention"
+   "en": "I want to preserve our shop's traditions dating back to my grandfather."
   },
   {
    "id": "s-n3-l70-v3",
    "word": "n3-l70-v3",
-   "q": "えど（　）をまなぶ。",
+   "q": "車がなかった（　）には、旅に何日もかかった。",
    "choices": [
     "じだい",
     "プログラム",
@@ -39,12 +39,12 @@
     "えらびかた"
    ],
    "answer": 0,
-   "en": "じだい (jidai) — period; epoch; era"
+   "en": "In the days before cars, journeys took days."
   },
   {
    "id": "s-n3-l70-v4",
    "word": "n3-l70-v4",
-   "q": "（　）のしゃかいをかんがえる。",
+   "q": "昔の物語を（　）の日本を舞台に書き直した。",
    "choices": [
     "げんだい",
     "いそぎ",
@@ -52,12 +52,12 @@
     "そんけい"
    ],
    "answer": 0,
-   "en": "げんだい (gendai) — present age; present day; contemporary"
+   "en": "I rewrote an old story set in present-day Japan."
   },
   {
    "id": "s-n3-l70-v5",
    "word": "n3-l70-v5",
-   "q": "（　）のゆめをかたる。",
+   "q": "百年後の遠い（　）を想像してみよう。",
    "choices": [
     "みらい",
     "こうじひ",
@@ -65,12 +65,12 @@
     "きょうぎじょう"
    ],
    "answer": 0,
-   "en": "みらい (mirai) — (distant) future"
+   "en": "Let's imagine the distant future a century from now."
   },
   {
    "id": "s-n3-l70-v6",
    "word": "n3-l70-v6",
-   "q": "このえはゆうめいながかの（　）にちがいない。",
+   "q": "展覧会には学生の（　）が百点並んだ。",
    "choices": [
     "さくひん",
     "しんちょう",
@@ -78,12 +78,12 @@
     "あさひ"
    ],
    "answer": 0,
-   "en": "This painting must be the work of a famous artist."
+   "en": "A hundred student works were displayed at the exhibition."
   },
   {
    "id": "s-n3-l70-v7",
    "word": "n3-l70-v7",
-   "q": "（　）でむかしのどうぐをみる。",
+   "q": "古代の道具を見に、歴史（　）へ出かけた。",
    "choices": [
     "はくぶつかん",
     "きふ",
@@ -91,12 +91,12 @@
     "ひあたり"
    ],
    "answer": 0,
-   "en": "はくぶつかん (hakubutsukan) — museum"
+   "en": "I visited a history museum to see ancient tools."
   },
   {
    "id": "s-n3-l70-v8",
    "word": "n3-l70-v8",
-   "q": "びじゅつかんで（　）をかんしょうする。",
+   "q": "美術館で本物の油絵など多くの（　）を鑑賞した。",
    "choices": [
     "かいが",
     "けつろん",
@@ -104,12 +104,12 @@
     "かんごし"
    ],
    "answer": 0,
-   "en": "かいが (kaiga) — painting; picture"
+   "en": "I enjoyed many paintings at the museum, including original oils."
   },
   {
    "id": "s-n3-l70-v9",
    "word": "n3-l70-v9",
-   "q": "（　）はいろによってきせつをあらわした。",
+   "q": "弟は絵を描いて暮らす（　）を目指している。",
    "choices": [
     "がか",
     "しゅくはくひ",
@@ -117,12 +117,12 @@
     "げきじょう"
    ],
    "answer": 0,
-   "en": "The painter expressed the seasons through colour."
+   "en": "My brother hopes to earn a living as a painter."
   },
   {
    "id": "s-n3-l70-v10",
    "word": "n3-l70-v10",
-   "q": "カメラで（　）をとる。",
+   "q": "昔の町の様子が白黒の（　）に残っている。",
    "choices": [
     "えいぞう",
     "ねふだ",
@@ -130,12 +130,12 @@
     "いんりょうすい"
    ],
    "answer": 0,
-   "en": "えいぞう (eizou) — image (on a screen); picture (e.g. on a TV)"
+   "en": "Black-and-white footage preserves how the town once looked."
   },
   {
    "id": "s-n3-l70-v11",
    "word": "n3-l70-v11",
-   "q": "えいがの（　）になる。",
+   "q": "映画の（　）が、撮影の前に俳優に指示を出した。",
    "choices": [
     "かんとく",
     "れいとう",
@@ -143,12 +143,12 @@
     "じじょ"
    ],
    "answer": 0,
-   "en": "かんとく (kantoku) — supervision; control; superintendence"
+   "en": "The film director gave the actors instructions before filming."
   },
   {
    "id": "s-n3-l70-v12",
    "word": "n3-l70-v12",
-   "q": "（　）はねたふりをした。",
+   "q": "映画で医師の役を演じた（　）に会った。",
    "choices": [
     "はいゆう",
     "たいおう",
@@ -156,12 +156,12 @@
     "ほうめん"
    ],
    "answer": 0,
-   "en": "The actor pretended to be asleep."
+   "en": "I met the actor who played a doctor in the film."
   },
   {
    "id": "s-n3-l70-v13",
    "word": "n3-l70-v13",
-   "q": "しゅやくの（　）にあう。",
+   "q": "母の役を演じた（　）は、今年の主演賞を受けた。",
    "choices": [
     "じょゆう",
     "こくみん",
@@ -169,12 +169,12 @@
     "みんしゅく"
    ],
    "answer": 0,
-   "en": "じょゆう (joyuu) — actress; female actor"
+   "en": "The actress who played the mother won this year's leading role award."
   },
   {
    "id": "s-n3-l70-v14",
    "word": "n3-l70-v14",
-   "q": "きょくを（　）する。",
+   "q": "姉が歌の言葉を書き、私がその歌を（　）した。",
    "choices": [
     "さっきょく",
     "さいしんがた",
@@ -182,12 +182,12 @@
     "ちこく"
    ],
    "answer": 0,
-   "en": "さっきょく (sakkyoku) — composition (of music); setting; writing music"
+   "en": "My sister wrote the lyrics and I composed the music."
   },
   {
    "id": "s-n3-l70-v15",
    "word": "n3-l70-v15",
-   "q": "（　）をひく。",
+   "q": "何か一つ（　）を弾けるようになりたい。",
    "choices": [
     "がっき",
     "はいりょ",
@@ -195,12 +195,12 @@
     "ひょうげんりょく"
    ],
    "answer": 0,
-   "en": "がっき (gakki) — musical instrument"
+   "en": "I'd like to learn to play an instrument."
   },
   {
    "id": "s-n3-l70-v16",
    "word": "n3-l70-v16",
-   "q": "ぶたいで（　）をみる。",
+   "q": "大学の（　）部に入って、舞台で役を演じた。",
    "choices": [
     "えんげき",
     "じむ",
@@ -208,12 +208,12 @@
     "けんじょうご"
    ],
    "answer": 0,
-   "en": "えんげき (engeki) — drama; theatre; theater"
+   "en": "I joined the university drama club and acted on stage."
   },
   {
    "id": "s-n3-l70-v17",
    "word": "n3-l70-v17",
-   "q": "はいゆうの（　）がじょうずだ。",
+   "q": "彼の（　）は本当に泣いているように見えるほど自然だ。",
    "choices": [
     "えんぎ",
     "ペットボトル",
@@ -221,12 +221,12 @@
     "しんしゅつ"
    ],
    "answer": 0,
-   "en": "えんぎ (engi) — acting; performance"
+   "en": "His acting is so natural that he seems to be really crying."
   },
   {
    "id": "s-n3-l70-v18",
    "word": "n3-l70-v18",
-   "q": "がっこうで（　）をする。",
+   "q": "文化祭でクラス全員が一つの（　）を演じた。",
    "choices": [
     "げき",
     "はんせい",
@@ -234,12 +234,12 @@
     "かんせい"
    ],
    "answer": 0,
-   "en": "げき (geki) — drama; play"
+   "en": "Our whole class performed a play at the school festival."
   },
   {
    "id": "s-n3-l70-v19",
    "word": "n3-l70-v19",
-   "q": "しょうせつをよむのがすきで（　）になった。",
+   "q": "小説を書く（　）になるのが子供のころからの夢だ。",
    "choices": [
     "さっか",
     "こどもじだい",
@@ -247,12 +247,12 @@
     "こうねつひ"
    ],
    "answer": 0,
-   "en": "さっか (sakka) — author; writer; novelist"
+   "en": "I've dreamed of becoming a novelist since childhood."
   },
   {
    "id": "s-n3-l70-v20",
    "word": "n3-l70-v20",
-   "q": "さくひんの（　）にきく。",
+   "q": "この絵の（　）が誰なのか、今も分かっていない。",
    "choices": [
     "さくしゃ",
     "おまけ",
@@ -260,12 +260,12 @@
     "かんこうち"
    ],
    "answer": 0,
-   "en": "さくしゃ (sakusha) — creator (of a work); author; writer"
+   "en": "Nobody knows who created this painting."
   },
   {
    "id": "s-n3-l70-v21",
    "word": "n3-l70-v21",
-   "q": "むかしの（　）をかたる。",
+   "q": "この本は、少年が世界を旅する（　）だ。",
    "choices": [
     "ものがたり",
     "けっしょうせん",
@@ -273,12 +273,12 @@
     "ゆうじん"
    ],
    "answer": 0,
-   "en": "ものがたり (monogatari) — story; tale; narrative"
+   "en": "This book tells the story of a boy traveling the world."
   },
   {
    "id": "s-n3-l70-v22",
    "word": "n3-l70-v22",
-   "q": "みじかい（　）をかく。",
+   "q": "春の喜びを短い言葉で（　）に書いた。",
    "choices": [
     "し",
     "かいものぶくろ",
@@ -286,12 +286,12 @@
     "しゅうちゅう"
    ],
    "answer": 0,
-   "en": "し (shi) — poem; poetry; verse"
+   "en": "I expressed the joy of spring in a brief poem."
   },
   {
    "id": "s-n3-l70-v23",
    "word": "n3-l70-v23",
-   "q": "こどもに（　）をよむ。",
+   "q": "寝る前に動物が話す（　）を子供に読んでやった。",
    "choices": [
     "どうわ",
     "こうすいかくりつ",
@@ -299,12 +299,12 @@
     "やっきょく"
    ],
    "answer": 0,
-   "en": "どうわ (douwa) — children's story; fairy tale"
+   "en": "I read my child a fairy tale about talking animals before bed."
   },
   {
    "id": "s-n3-l70-v24",
    "word": "n3-l70-v24",
-   "q": "ふるい（　）をまなぶ。",
+   "q": "大学で（　）を学び、自分で家を設計した。",
    "choices": [
     "けんちく",
     "えがお",
@@ -312,12 +312,12 @@
     "じっか"
    ],
    "answer": 0,
-   "en": "けんちく (kenchiku) — construction; architecture (of buildings)"
+   "en": "I studied architecture at university and designed my own house."
   },
   {
    "id": "s-n3-l70-v25",
    "word": "n3-l70-v25",
-   "q": "にほんの（　）をさんぽする。",
+   "q": "寺の美しい日本（　）を歩いて、池の魚を見た。",
    "choices": [
     "ていえん",
     "わらい",
@@ -325,12 +325,12 @@
     "ひろう"
    ],
    "answer": 0,
-   "en": "ていえん (teien) — garden; park"
+   "en": "I walked through the temple's beautiful Japanese garden and watched the fish in the pond."
   },
   {
    "id": "s-n3-l70-v26",
    "word": "n3-l70-v26",
-   "q": "はなびたいかいで（　）をきる。",
+   "q": "夏祭りに、もめんの薄い（　）を着て出かけた。",
    "choices": [
     "ゆかた",
     "じじつ",
@@ -338,12 +338,12 @@
     "まどぐち"
    ],
    "answer": 0,
-   "en": "ゆかた (yukata) — yukata; light cotton kimono worn in the summer or used as a bathrobe"
+   "en": "I wore a light cotton yukata to the summer festival."
   },
   {
    "id": "s-n3-l70-v27",
    "word": "n3-l70-v27",
-   "q": "にほんの（　）をきる。",
+   "q": "祖母は洋服より着物などの（　）が好きだ。",
    "choices": [
     "わふく",
     "かいし",
@@ -351,12 +351,12 @@
     "しゃない"
    ],
    "answer": 0,
-   "en": "わふく (wafuku) — Japanese clothes"
+   "en": "My grandmother prefers traditional Japanese clothing such as kimono to Western clothes."
   },
   {
    "id": "s-n3-l70-v28",
    "word": "n3-l70-v28",
-   "q": "おちゃと（　）をたのしむ。",
+   "q": "お茶と一緒に、あんこの入った（　）を食べた。",
    "choices": [
     "わがし",
     "かんしょう",
@@ -364,12 +364,12 @@
     "はきけ"
    ],
    "answer": 0,
-   "en": "わがし (wagashi) — wagashi; traditional Japanese confectionery"
+   "en": "I had a Japanese sweet filled with bean paste with my tea."
   },
   {
    "id": "s-n3-l70-v29",
    "word": "n3-l70-v29",
-   "q": "はなをいける（　）をまなぶ。",
+   "q": "花を美しく生ける（　）を祖母に習った。",
    "choices": [
     "かどう",
     "そくほう",
@@ -377,12 +377,12 @@
     "どうりょう"
    ],
    "answer": 0,
-   "en": "かどう (kadou) — flower arrangement; floral art; ikebana"
+   "en": "My grandmother taught me the art of flower arranging."
   },
   {
    "id": "s-n3-l70-v30",
    "word": "n3-l70-v30",
-   "q": "ふででかく（　）をならう。",
+   "q": "筆とすみで字を書く（　）を毎週習っている。",
    "choices": [
     "しょどう",
     "せんたくし",
@@ -390,12 +390,12 @@
     "うかがい"
    ],
    "answer": 0,
-   "en": "しょどう (shodou) — calligraphy (esp. Asian calligraphy based on Chinese characters)"
+   "en": "I take weekly calligraphy lessons using brush and ink."
   },
   {
    "id": "s-n3-l70-v31",
    "word": "n3-l70-v31",
-   "q": "（　）でつるをつくる。",
+   "q": "正方形の紙を折る（　）で、鳥を作った。",
    "choices": [
     "おりがみ",
     "むね",
@@ -403,25 +403,25 @@
     "うけとり"
    ],
    "answer": 0,
-   "en": "おりがみ (origami) — origami; art of paper folding"
+   "en": "I made a bird by folding a square sheet of paper using origami."
   },
   {
    "id": "s-n3-l70-v32",
    "word": "n3-l70-v32",
-   "q": "でんとうげいのうの（　）をみる。",
+   "q": "面をつけて静かに舞う日本の伝統芸能、（　）を見た。",
    "choices": [
     "のう",
-    "けんとう",
-    "だいず",
-    "こうがい"
+    "じゅうどう",
+    "さどう",
+    "しょどう"
    ],
    "answer": 0,
-   "en": "のう (nou) — talent; gift; function"
+   "en": "I watched Noh, a traditional Japanese art featuring slow masked dancing."
   },
   {
    "id": "s-n3-l70-v33",
    "word": "n3-l70-v33",
-   "q": "（　）にかぞくがあつまる。",
+   "q": "毎年、（　）には家族で初日の出を見に行く。",
    "choices": [
     "おしょうがつ",
     "そうしん",
@@ -429,12 +429,12 @@
     "つゆ"
    ],
    "answer": 0,
-   "en": "おしょうがつ (oshougatsu) — New Year (esp. first three days)"
+   "en": "Every New Year my family goes to watch the first sunrise."
   },
   {
    "id": "s-n3-l70-v34",
    "word": "n3-l70-v34",
-   "q": "がっこうの（　）ではっぴょうする。",
+   "q": "秋の学校の（　）で、クラスごとに店を出した。",
    "choices": [
     "ぶんかさい",
     "かみぶくろ",
@@ -442,12 +442,12 @@
     "すえっこ"
    ],
    "answer": 0,
-   "en": "ぶんかさい (bunkasai) — school festival; cultural festival; annual open day school event showcasing student talent"
+   "en": "Each class ran a stall at our autumn school festival."
   },
   {
    "id": "s-n3-l70-v35",
    "word": "n3-l70-v35",
-   "q": "じぶんの（　）をかく。",
+   "q": "パスポートには名前や生年月日、（　）が書いてある。",
    "choices": [
     "こくせき",
     "ひろう",
@@ -455,12 +455,12 @@
     "こうつうひ"
    ],
    "answer": 0,
-   "en": "こくせき (kokuseki) — nationality; citizenship"
+   "en": "A passport lists your name, birth date and nationality."
   },
   {
    "id": "s-n3-l70-v36",
    "word": "n3-l70-v36",
-   "q": "かいがいのがくせいと（　）をする。",
+   "q": "海外の学生を招き、（　）のための会を開いた。",
    "choices": [
     "こくさいこうりゅう",
     "じゅうみん",
@@ -468,12 +468,12 @@
     "へんきん"
    ],
    "answer": 0,
-   "en": "こくさいこうりゅう (kokusaikouryuu) — international exchange"
+   "en": "We invited overseas students to an international exchange event."
   },
   {
    "id": "s-n3-l70-v37",
    "word": "n3-l70-v37",
-   "q": "おんがくの（　）をうける。",
+   "q": "子供のころに読んだ本から大きな（　）を受けた。",
    "choices": [
     "えいきょう",
     "べんりさ",
@@ -481,12 +481,12 @@
     "ひなんくんれん"
    ],
    "answer": 0,
-   "en": "えいきょう (eikyou) — influence; effect; impact"
+   "en": "A book I read as a child strongly influenced me."
   },
   {
    "id": "s-n3-l70-v38",
    "word": "n3-l70-v38",
-   "q": "まちの（　）をつたえる。",
+   "q": "この町の（　）は、古さと新しさが同時に楽しめることだ。",
    "choices": [
     "みりょく",
     "よそう",
@@ -494,12 +494,12 @@
     "かんさつ"
    ],
    "answer": 0,
-   "en": "みりょく (miryoku) — charm; fascination; glamour"
+   "en": "This town's charm lies in enjoying old and new together."
   },
   {
    "id": "s-n3-l70-v39",
    "word": "n3-l70-v39",
-   "q": "えいがの（　）がよい。",
+   "q": "料理がおいしいと（　）の店を予約した。",
    "choices": [
     "ひょうばん",
     "さいよう",
@@ -507,12 +507,12 @@
     "いっけんや"
    ],
    "answer": 0,
-   "en": "ひょうばん (hyouban) — reputation; (public) estimation; popularity"
+   "en": "I booked a restaurant known for its delicious food."
   },
   {
    "id": "s-n3-l70-v40",
    "word": "n3-l70-v40",
-   "q": "ぬのの（　）がうつくしい。",
+   "q": "この着物には美しい花の（　）が入っている。",
    "choices": [
     "もよう",
     "ちりょう",
@@ -520,12 +520,12 @@
     "ぼうさい"
    ],
    "answer": 0,
-   "en": "もよう (moyou) — pattern; figure; design"
+   "en": "This kimono has a beautiful floral pattern."
   },
   {
    "id": "s-n3-l70-v41",
    "word": "n3-l70-v41",
-   "q": "えを（　）。",
+   "q": "休日は公園で人の絵を（　）のが好きだ。",
    "choices": [
     "えがく",
     "しゃべる",
@@ -533,12 +533,12 @@
     "そなえる"
    ],
    "answer": 0,
-   "en": "えがく (egaku) — to draw; to paint; to sketch"
+   "en": "I like drawing people in the park on days off."
   },
   {
    "id": "s-n3-l70-v42",
    "word": "n3-l70-v42",
-   "q": "きろくを（　）。",
+   "q": "昔の文化を次の世代に（　）ため、記録を作った。",
    "choices": [
     "のこす",
     "ゆれる",
@@ -546,12 +546,12 @@
     "つたわる"
    ],
    "answer": 0,
-   "en": "のこす (nokosu) — to leave (behind)"
+   "en": "We made a record to preserve past culture for future generations."
   },
   {
    "id": "s-n3-l70-v43",
    "word": "n3-l70-v43",
-   "q": "きもちを（　）。",
+   "q": "この絵の青い色は、悲しみを（　）そうだ。",
    "choices": [
     "あらわす",
     "ちかづく",
@@ -559,12 +559,12 @@
     "きざむ"
    ],
    "answer": 0,
-   "en": "あらわす (arawasu) — to represent; to signify; to stand for"
+   "en": "The blue in this painting apparently represents sadness."
   },
   {
    "id": "s-n3-l70-v44",
    "word": "n3-l70-v44",
-   "q": "しゅやくを（　）。",
+   "q": "子供の役を大人が（　）のは難しい。",
    "choices": [
     "えんじる",
     "ひえる",
@@ -572,12 +572,12 @@
     "ひっこす"
    ],
    "answer": 0,
-   "en": "えんじる (enjiru) — to act (a part); to play (a role)"
+   "en": "It's hard for an adult to play a child."
   },
   {
    "id": "s-n3-l70-v45",
    "word": "n3-l70-v45",
-   "q": "すみをつけた（　）でかく。",
+   "q": "細い（　）にすみをつけて、名前を書いた。",
    "choices": [
     "ふで",
     "はいりょ",
@@ -585,12 +585,12 @@
     "りょこうがいしゃ"
    ],
    "answer": 0,
-   "en": "ふで (fude) — writing brush; paintbrush; pen"
+   "en": "I dipped a thin brush in ink and wrote my name."
   },
   {
    "id": "s-n3-l70-v46",
    "word": "n3-l70-v46",
-   "q": "ゆうめいな（　）のしゃしんをみる。",
+   "q": "世界中の鳥を撮る（　）に旅の話を聞いた。",
    "choices": [
     "しゃしんか",
     "しゅうしょく",
@@ -598,12 +598,12 @@
     "うちあわせ"
    ],
    "answer": 0,
-   "en": "しゃしんか (shashinka) — photographer"
+   "en": "I asked a photographer who photographs birds worldwide about her travels."
   },
   {
    "id": "s-n3-l70-v47",
    "word": "n3-l70-v47",
-   "q": "むかしの（　）がのこる。",
+   "q": "この地方には、お祝いに魚を贈る（　）がある。",
    "choices": [
     "ふうしゅう",
     "たとえ",
@@ -611,12 +611,12 @@
     "かんせい"
    ],
    "answer": 0,
-   "en": "ふうしゅう (fuushuu) — custom"
+   "en": "This region has a custom of giving fish on festive occasions."
   },
   {
    "id": "s-n3-l70-v48",
    "word": "n3-l70-v48",
-   "q": "ごふんたつと（　）がくらくなるようになっています。",
+   "q": "映画が始まると、大きな（　）に海が映った。",
    "choices": [
     "がめん",
     "いっしょ",
@@ -624,12 +624,12 @@
     "ちょうなん"
    ],
    "answer": 0,
-   "en": "The screen is set to dim after five minutes."
+   "en": "As the film began, the sea appeared on the big screen."
   },
   {
    "id": "s-n3-l70-v49",
    "word": "n3-l70-v49",
-   "q": "ぶんがくの（　）をよむ。",
+   "q": "百年たった今も読み続けられている（　）だ。",
    "choices": [
     "めいさく",
     "りかい",
@@ -637,12 +637,12 @@
     "くやくしょ"
    ],
    "answer": 0,
-   "en": "めいさく (meisaku) — masterpiece; masterwork"
+   "en": "It's a masterpiece still read a century later."
   },
   {
    "id": "s-n3-l70-v50",
    "word": "n3-l70-v50",
-   "q": "かんこうの（　）をきく。",
+   "q": "この映画の一番の（　）は最後の場面だ。",
    "choices": [
     "みどころ",
     "きゅうじょ",
@@ -650,12 +650,12 @@
     "レジ"
    ],
    "answer": 0,
-   "en": "みどころ (midokoro) — point worthy of note; good point; part worth seeing"
+   "en": "The highlight of this movie is the final scene."
   },
   {
    "id": "s-n3-l70-v51",
    "word": "n3-l70-v51",
-   "q": "がかの（　）をみる。",
+   "q": "この曲は彼の作品の中で最も有名な（　）だ。",
    "choices": [
     "だいひょうさく",
     "いどう",
@@ -663,12 +663,12 @@
     "しょうひぜい"
    ],
    "answer": 0,
-   "en": "だいひょうさく (daihyousaku) — most important work (of a writer, artist, etc.); representative work; masterpiece"
+   "en": "This piece is his best-known signature work."
   },
   {
    "id": "s-n3-l70-v52",
    "word": "n3-l70-v52",
-   "q": "むらの（　）をきく。",
+   "q": "この湖には、大きな魚が住むという（　）が伝わる。",
    "choices": [
     "でんせつ",
     "しょとく",
@@ -676,12 +676,12 @@
     "ひろう"
    ],
    "answer": 0,
-   "en": "でんせつ (densetsu) — legend; folklore; tradition"
+   "en": "Legend has it that a huge fish lives in this lake."
   },
   {
    "id": "s-n3-l70-v53",
    "word": "n3-l70-v53",
-   "q": "にほん（　）をたびする。",
+   "q": "日本（　）は多くの島からできている。",
    "choices": [
     "れっとう",
     "でんわばんごう",
@@ -689,12 +689,12 @@
     "たいおん"
    ],
    "answer": 0,
-   "en": "れっとう (rettou) — archipelago; chain of islands"
+   "en": "The Japanese archipelago consists of many islands."
   },
   {
    "id": "s-n3-l70-v54",
    "word": "n3-l70-v54",
-   "q": "（　）からみれば、みだしがすこしながい。",
+   "q": "雑誌の（　）から、記事について手紙が届いた。",
    "choices": [
     "どくしゃ",
     "さいせい",
@@ -702,12 +702,12 @@
     "えいよう"
    ],
    "answer": 0,
-   "en": "From a reader's point of view, the headline is a little long."
+   "en": "A magazine reader sent us a letter about the article."
   },
   {
    "id": "s-n3-l70-v55",
    "word": "n3-l70-v55",
-   "q": "ほんの（　）にあう。",
+   "q": "この本の（　）に、書いた理由を直接聞いた。",
    "choices": [
     "ちょしゃ",
     "こっせつ",
@@ -715,12 +715,12 @@
     "しゅくはくひ"
    ],
    "answer": 0,
-   "en": "ちょしゃ (chosha) — author (usu. of a particular book); writer"
+   "en": "I asked the author directly why he wrote this book."
   },
   {
    "id": "s-n3-l70-v56",
    "word": "n3-l70-v56",
-   "q": "（　）をかってはいる。",
+   "q": "会場に入る時、入口で（　）を見せた。",
    "choices": [
     "にゅうじょうけん",
     "きょういくひ",
@@ -728,12 +728,12 @@
     "こうてい"
    ],
    "answer": 0,
-   "en": "にゅうじょうけん (nyuujouken) — admission ticket; entrance ticket"
+   "en": "I showed my admission ticket at the entrance to the venue."
   },
   {
    "id": "s-n3-l70-v57",
    "word": "n3-l70-v57",
-   "q": "やまの（　）をえがく。",
+   "q": "山や川を描いた（　）が部屋にかかっている。",
    "choices": [
     "ふうけいが",
     "こくさいせん",
@@ -741,12 +741,12 @@
     "けいり"
    ],
    "answer": 0,
-   "en": "ふうけいが (fuukeiga) — landscape painting"
+   "en": "A landscape painting of mountains and rivers hangs in the room."
   },
   {
    "id": "s-n3-l70-v58",
    "word": "n3-l70-v58",
-   "q": "ぶたいの（　）をする。",
+   "q": "光と音を使った舞台の（　）がすばらしかった。",
    "choices": [
     "えんしゅつ",
     "そふぼ",
@@ -754,12 +754,12 @@
     "にってい"
    ],
    "answer": 0,
-   "en": "えんしゅつ (enshutsu) — direction (of a play, film, etc.); production"
+   "en": "The staging with lights and sound was wonderful."
   },
   {
    "id": "s-n3-l70-v59",
    "word": "n3-l70-v59",
-   "q": "えいがを（　）する。",
+   "q": "この映画館では、昔の映画を毎週（　）している。",
    "choices": [
     "じょうえい",
     "そせん",
@@ -767,12 +767,12 @@
     "みずぶそく"
    ],
    "answer": 0,
-   "en": "じょうえい (jouei) — screening (a movie); showing"
+   "en": "This cinema screens old movies every week."
   },
   {
    "id": "s-n3-l70-v60",
    "word": "n3-l70-v60",
-   "q": "げきを（　）する。",
+   "q": "劇団は新しい劇を来月から（　）する。",
    "choices": [
     "じょうえん",
     "えいよう",
@@ -780,12 +780,12 @@
     "なまり"
    ],
    "answer": 0,
-   "en": "じょうえん (jouen) — performance (of a play, opera, etc.); staging; presentation"
+   "en": "The theater company will perform its new play starting next month."
   },
   {
    "id": "s-n3-l70-v61",
    "word": "n3-l70-v61",
-   "q": "（　）がぶたいにたつ。",
+   "q": "舞台に立つ（　）たちは毎日せりふを練習した。",
    "choices": [
     "やくしゃ",
     "ふごうかく",
@@ -793,12 +793,12 @@
     "ねむけ"
    ],
    "answer": 0,
-   "en": "やくしゃ (yakusha) — actor; actress"
+   "en": "The actors rehearsed their lines daily for the stage."
   },
   {
    "id": "s-n3-l70-v62",
    "word": "n3-l70-v62",
-   "q": "（　）をみにげきじょうにいく。",
+   "q": "劇場で笑いの多い（　）を見て楽しんだ。",
    "choices": [
     "しばい",
     "うかがい",
@@ -806,12 +806,12 @@
     "にんしん"
    ],
    "answer": 0,
-   "en": "しばい (shibai) — play; drama"
+   "en": "I enjoyed a play full of laughs at the theater."
   },
   {
    "id": "s-n3-l70-v63",
    "word": "n3-l70-v63",
-   "q": "（　）のげいじゅつかだ。",
+   "q": "世界で活躍する（　）の音楽家に教わった。",
    "choices": [
     "いちりゅう",
     "もり",
@@ -819,12 +819,12 @@
     "とうじょうけん"
    ],
    "answer": 0,
-   "en": "いちりゅう (ichiryuu) — first-class; first-rate; top-flight"
+   "en": "A world-class musician active internationally taught me."
   },
   {
    "id": "s-n3-l70-v64",
    "word": "n3-l70-v64",
-   "q": "さくひんの（　）をひらく。",
+   "q": "新製品を集めた（　）に多くの客が来た。",
    "choices": [
     "てんじかい",
     "おどろき",
@@ -832,12 +832,12 @@
     "よか"
    ],
    "answer": 0,
-   "en": "てんじかい (tenjikai) — exhibition"
+   "en": "Many visitors came to the exhibition of new products."
   },
   {
    "id": "s-n3-l70-v65",
    "word": "n3-l70-v65",
-   "q": "むかしの（　）をよむ。",
+   "q": "高校の（　）の授業で千年前の文学を読んだ。",
    "choices": [
     "こてん",
     "かいさん",
@@ -845,12 +845,12 @@
     "しりょく"
    ],
    "answer": 0,
-   "en": "こてん (koten) — classic (work, esp. book); the classics"
+   "en": "In high school classics class we read literature from a thousand years ago."
   },
   {
    "id": "s-n3-l70-v66",
    "word": "n3-l70-v66",
-   "q": "（　）しょうせつをいちじかんでよむ。",
+   "q": "十ページほどの（　）小説を電車で読み終えた。",
    "choices": [
     "たんぺん",
     "さむさ",
@@ -858,12 +858,12 @@
     "にづくり"
    ],
    "answer": 0,
-   "en": "たんぺん (tanpen) — short story; short film; short poem"
+   "en": "I finished a short story of about ten pages on the train."
   },
   {
    "id": "s-n3-l70-v67",
    "word": "n3-l70-v67",
-   "q": "（　）しょうせつをいちねんかけてかく。",
+   "q": "全部で五冊もある（　）小説を半年かけて読んだ。",
    "choices": [
     "ちょうへん",
     "えんだか",
@@ -871,12 +871,12 @@
     "ていでん"
    ],
    "answer": 0,
-   "en": "ちょうへん (chouhen) — long work; (full-length) novel; feature-length film"
+   "en": "I spent half a year reading a long novel spanning five volumes."
   },
   {
    "id": "s-n3-l70-v68",
    "word": "n3-l70-v68",
-   "q": "でんとう（　）のぎじゅつをまなぶ。",
+   "q": "この地方は手作りの伝統（　）品で有名だ。",
    "choices": [
     "こうげい",
     "よごれ",
@@ -884,7 +884,7 @@
     "マスク"
    ],
    "answer": 0,
-   "en": "こうげい (kougei) — industrial arts; craft"
+   "en": "This region is famous for its traditional handmade crafts."
   }
  ]
 }

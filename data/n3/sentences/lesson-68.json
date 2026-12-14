@@ -5,7 +5,7 @@
   {
    "id": "s-n3-l68-v1",
    "word": "n3-l68-v1",
-   "q": "（　）をあらわす。",
+   "q": "うれしい時も悲しい時も、顔に（　）が出やすい。",
    "choices": [
     "かんじょう",
     "はつばい",
@@ -13,12 +13,12 @@
     "おかわり"
    ],
    "answer": 0,
-   "en": "かんじょう (kanjou) — emotion; feeling; feelings"
+   "en": "My emotions show easily whether I'm happy or sad."
   },
   {
    "id": "s-n3-l68-v2",
    "word": "n3-l68-v2",
-   "q": "おんがくによってひとの（　）をうごかしたい。",
+   "q": "友達の温かい言葉が、深く（　）に残った。",
    "choices": [
     "こころ",
     "こぜに",
@@ -26,12 +26,12 @@
     "アドレス"
    ],
    "answer": 0,
-   "en": "I want to move people through music."
+   "en": "My friend's kind words stayed deep in my heart."
   },
   {
    "id": "s-n3-l68-v3",
    "word": "n3-l68-v3",
-   "q": "はっぴょうのまえは（　）でしょうがなかった。",
+   "q": "初めての海外生活に、少し（　）を感じている。",
    "choices": [
     "ふあん",
     "ていねい",
@@ -39,12 +39,12 @@
     "にがて"
    ],
    "answer": 0,
-   "en": "I was incredibly nervous before my presentation."
+   "en": "I'm a little anxious about living abroad for the first time."
   },
   {
    "id": "s-n3-l68-v4",
    "word": "n3-l68-v4",
-   "q": "ごうかくの（　）をわけあう。",
+   "q": "合格の（　）を、家族みんなで分かち合った。",
    "choices": [
     "よろこび",
     "やせい",
@@ -52,12 +52,12 @@
     "とおまわり"
    ],
    "answer": 0,
-   "en": "よろこび (yorokobi) — joy; delight; rapture"
+   "en": "My whole family shared the joy of passing the exam."
   },
   {
    "id": "s-n3-l68-v5",
    "word": "n3-l68-v5",
-   "q": "わかれの（　）をかんじる。",
+   "q": "大切な人を失った（　）は、今も消えない。",
    "choices": [
     "かなしみ",
     "ダウンロード",
@@ -65,12 +65,12 @@
     "こうぶつ"
    ],
    "answer": 0,
-   "en": "かなしみ (kanashimi) — sadness; sorrow; grief"
+   "en": "The grief of losing someone dear still lingers."
   },
   {
    "id": "s-n3-l68-v6",
    "word": "n3-l68-v6",
-   "q": "（　）をおさえる。",
+   "q": "何度もうそをつかれ、（　）をおさえられなかった。",
    "choices": [
     "いかり",
     "くんれん",
@@ -78,12 +78,12 @@
     "こうろん"
    ],
    "answer": 0,
-   "en": "いかり (ikari) — anger; rage; fury"
+   "en": "After being lied to repeatedly, I couldn't contain my anger."
   },
   {
    "id": "s-n3-l68-v7",
    "word": "n3-l68-v7",
-   "q": "えいがの（　）をはなす。",
+   "q": "映画を見た後で、友達と（　）を話し合った。",
    "choices": [
     "かんそう",
     "きろく",
@@ -91,12 +91,12 @@
     "ゆうせんせき"
    ],
    "answer": 0,
-   "en": "かんそう (kansou) — impressions; thoughts; feelings"
+   "en": "My friend and I shared our impressions after the film."
   },
   {
    "id": "s-n3-l68-v8",
    "word": "n3-l68-v8",
-   "q": "せつめいをきいて（　）する。",
+   "q": "先生の説明を聞いて、やっと（　）がいった。",
    "choices": [
     "なっとく",
     "ひよう",
@@ -104,12 +104,12 @@
     "こうかん"
    ],
    "answer": 0,
-   "en": "なっとく (nattoku) — consent; agreement; acceptance"
+   "en": "My teacher's explanation finally made sense to me."
   },
   {
    "id": "s-n3-l68-v9",
    "word": "n3-l68-v9",
-   "q": "はつたいめんの（　）がのこる。",
+   "q": "初めて会った時、彼は明るい（　）を与えた。",
    "choices": [
     "いんしょう",
     "かくさ",
@@ -117,12 +117,12 @@
     "ぎょかいるい"
    ],
    "answer": 0,
-   "en": "いんしょう (inshou) — impression"
+   "en": "He struck me as cheerful when we first met."
   },
   {
    "id": "s-n3-l68-v10",
    "word": "n3-l68-v10",
-   "q": "かんきょうに（　）をもつ。",
+   "q": "子供のころから宇宙に強い（　）を持っている。",
    "choices": [
     "かんしん",
     "しんぞう",
@@ -130,12 +130,12 @@
     "しょくひ"
    ],
    "answer": 0,
-   "en": "かんしん (kanshin) — concern; interest"
+   "en": "I've had a keen interest in space since childhood."
   },
   {
    "id": "s-n3-l68-v11",
    "word": "n3-l68-v11",
-   "q": "（　）がおおきかっただけに、しつぼうもおおきかった。",
+   "q": "新しい選手に、ファンは大きな（　）を寄せている。",
    "choices": [
     "きたい",
     "がぞう",
@@ -143,12 +143,12 @@
     "ちほうし"
    ],
    "answer": 0,
-   "en": "Precisely because expectations were high, the disappointment was great."
+   "en": "Fans have high hopes for the new player."
   },
   {
    "id": "s-n3-l68-v12",
    "word": "n3-l68-v12",
-   "q": "けっかに（　）する。",
+   "q": "料理もサービスもよく、全員が（　）して帰った。",
    "choices": [
     "まんぞく",
     "けいかくてき",
@@ -156,12 +156,12 @@
     "かいてき"
    ],
    "answer": 0,
-   "en": "まんぞく (manzoku) — satisfaction; contentment; gratification"
+   "en": "The food and service were good, so everyone went home satisfied."
   },
   {
    "id": "s-n3-l68-v13",
    "word": "n3-l68-v13",
-   "q": "（　）にはなす。",
+   "q": "一人旅は誰にも気を使わずに済むので（　）だ。",
    "choices": [
     "きらく",
     "いっぱんてき",
@@ -169,12 +169,12 @@
     "けいかくてき"
    ],
    "answer": 0,
-   "en": "きらく (kiraku) — carefree; comfortable; at ease"
+   "en": "Traveling alone is relaxing because I needn't worry about anyone else."
   },
   {
    "id": "s-n3-l68-v14",
    "word": "n3-l68-v14",
-   "q": "（　）なことに、しあいはちゅうしになった。",
+   "q": "楽しみにしていた遠足が中止になって（　）だ。",
    "choices": [
     "ざんねん",
     "にがて",
@@ -182,12 +182,12 @@
     "きょうつう"
    ],
    "answer": 0,
-   "en": "Unfortunately, the game was cancelled."
+   "en": "I'm disappointed that the outing I looked forward to was canceled."
   },
   {
    "id": "s-n3-l68-v15",
    "word": "n3-l68-v15",
-   "q": "たいへんな（　）をする。",
+   "q": "言葉が通じず、家を探すのに（　）した。",
    "choices": [
     "くろう",
     "ぜいかん",
@@ -195,12 +195,12 @@
     "かんどう"
    ],
    "answer": 0,
-   "en": "くろう (kurou) — trouble; hardship; difficulty"
+   "en": "The language barrier made finding a home difficult."
   },
   {
    "id": "s-n3-l68-v16",
    "word": "n3-l68-v16",
-   "q": "こころの（　）がきえる。",
+   "q": "進む道が決まると、心の（　）が消えた。",
    "choices": [
     "まよい",
     "こっせつ",
@@ -208,12 +208,12 @@
     "していせき"
    ],
    "answer": 0,
-   "en": "まよい (mayoi) — hesitation; bewilderment; perplexity"
+   "en": "Once I chose my path, my doubts vanished."
   },
   {
    "id": "s-n3-l68-v17",
    "word": "n3-l68-v17",
-   "q": "かぞくの（　）をかなしむ。",
+   "q": "事故や病気などの（　）が続き、家族は疲れ切っていた。",
    "choices": [
     "ふこう",
     "はで",
@@ -221,12 +221,12 @@
     "ていねい"
    ],
    "answer": 0,
-   "en": "ふこう (fukou) — unhappiness; sorrow; misfortune"
+   "en": "A string of misfortunes including accidents and illness exhausted the family."
   },
   {
    "id": "s-n3-l68-v18",
    "word": "n3-l68-v18",
-   "q": "きたいがおおきかっただけに、（　）もおおきかった。",
+   "q": "期待していた分だけ、結果には大きく（　）した。",
    "choices": [
     "しつぼう",
     "かんせい",
@@ -234,12 +234,12 @@
     "はつげん"
    ],
    "answer": 0,
-   "en": "Precisely because expectations were high, the disappointment was great."
+   "en": "My high hopes made the result all the more disappointing."
   },
   {
    "id": "s-n3-l68-v19",
    "word": "n3-l68-v19",
-   "q": "（　）のこえをあげる。",
+   "q": "突然の知らせに、みんな（　）の声を上げた。",
    "choices": [
     "おどろき",
     "かいさん",
@@ -247,12 +247,12 @@
     "めいわくこうい"
    ],
    "answer": 0,
-   "en": "おどろき (odoroki) — surprise; astonishment; wonder"
+   "en": "Everyone cried out in surprise at the sudden news."
   },
   {
    "id": "s-n3-l68-v20",
    "word": "n3-l68-v20",
-   "q": "くらやみに（　）をかんじる。",
+   "q": "真っ暗な森で足音が聞こえ、（　）で体が動かなかった。",
    "choices": [
     "きょうふ",
     "すうねん",
@@ -260,12 +260,12 @@
     "おわび"
    ],
    "answer": 0,
-   "en": "きょうふ (kyoufu) — fear; dread; dismay"
+   "en": "Footsteps in the pitch-dark forest left me frozen with fear."
   },
   {
    "id": "s-n3-l68-v21",
    "word": "n3-l68-v21",
-   "q": "ひとりでも（　）だ。",
+   "q": "昔は苦手だったが、今は一人でも（　）だ。",
    "choices": [
     "へいき",
     "とく",
@@ -273,12 +273,12 @@
     "くうふく"
    ],
    "answer": 0,
-   "en": "へいき (heiki) — cool; calm; composed"
+   "en": "I used to struggle with being alone, but now I'm fine."
   },
   {
    "id": "s-n3-l68-v22",
    "word": "n3-l68-v22",
-   "q": "（　）にはんだんする。",
+   "q": "急な事故にも、彼は（　）に対応した。",
    "choices": [
     "れいせい",
     "かんけつ",
@@ -286,12 +286,12 @@
     "せっきょくてき"
    ],
    "answer": 0,
-   "en": "れいせい (reisei) — calmness; composure; coolness"
+   "en": "He handled even the unexpected accident calmly."
   },
   {
    "id": "s-n3-l68-v23",
    "word": "n3-l68-v23",
-   "q": "（　）にかんがえる。",
+   "q": "将来のことを、初めて（　）に考えた。",
    "choices": [
     "しんけん",
     "ふよう",
@@ -299,12 +299,12 @@
     "まけずぎらい"
    ],
    "answer": 0,
-   "en": "しんけん (shinken) — serious; earnest"
+   "en": "I thought seriously about my future for the first time."
   },
   {
    "id": "s-n3-l68-v24",
    "word": "n3-l68-v24",
-   "q": "しあいまえの（　）がある。",
+   "q": "試験開始前の教室には、独特の（　）があった。",
    "choices": [
     "きんちょうかん",
     "おじぎ",
@@ -312,12 +312,12 @@
     "さんぎょう"
    ],
    "answer": 0,
-   "en": "きんちょうかん (kinchoukan) — feeling of tension; air of tension; tension"
+   "en": "A distinctive tension filled the classroom before the exam."
   },
   {
    "id": "s-n3-l68-v25",
    "word": "n3-l68-v25",
-   "q": "まけて（　）。",
+   "q": "あと一点で負けたのが、今でも（　）。",
    "choices": [
     "くやしい",
     "したしい",
@@ -325,12 +325,12 @@
     "ありがたい"
    ],
    "answer": 0,
-   "en": "くやしい (kuyashii) — frustrated (over a failure, humiliation or injustice); annoyed; chagrined"
+   "en": "Losing by just one point still frustrates me."
   },
   {
    "id": "s-n3-l68-v26",
    "word": "n3-l68-v26",
-   "q": "わかれが（　）。",
+   "q": "親しい人と別れるのは何度経験しても（　）。",
    "choices": [
     "つらい",
     "もうしわけない",
@@ -338,12 +338,12 @@
     "かゆい"
    ],
    "answer": 0,
-   "en": "つらい (tsurai) — painful; bitter; heart-breaking"
+   "en": "Saying goodbye to someone close always hurts."
   },
   {
    "id": "s-n3-l68-v27",
    "word": "n3-l68-v27",
-   "q": "いきが（　）。",
+   "q": "走った直後は、話せないほど息が（　）。",
    "choices": [
     "くるしい",
     "したしい",
@@ -351,12 +351,12 @@
     "しおからい"
    ],
    "answer": 0,
-   "en": "くるしい (kurushii) — painful; difficult; tough"
+   "en": "Right after running I'm too breathless to speak."
   },
   {
    "id": "s-n3-l68-v28",
    "word": "n3-l68-v28",
-   "q": "ともだちのさいのうが（　）。",
+   "q": "夏に長い休みが取れる友達が（　）。",
    "choices": [
     "うらやましい",
     "したしい",
@@ -364,12 +364,12 @@
     "すっぱい"
    ],
    "answer": 0,
-   "en": "うらやましい (urayamashii) — envious; jealous"
+   "en": "I envy friends who can take long summer vacations."
   },
   {
    "id": "s-n3-l68-v29",
    "word": "n3-l68-v29",
-   "q": "じしんは（　）。",
+   "q": "昨夜見た夢は、眠るのがこわくなるほど（　）ものだった。",
    "choices": [
     "おそろしい",
     "かゆい",
@@ -377,12 +377,12 @@
     "しおからい"
    ],
    "answer": 0,
-   "en": "おそろしい (osoroshii) — terrible; dreadful; terrifying"
+   "en": "Last night's dream was frightening enough to make me afraid to sleep."
   },
   {
    "id": "s-n3-l68-v30",
    "word": "n3-l68-v30",
-   "q": "むかしのうたが（　）。",
+   "q": "故郷の歌を聞くと、子供時代が（　）。",
    "choices": [
     "なつかしい",
     "かゆい",
@@ -390,12 +390,12 @@
     "むしあつい"
    ],
    "answer": 0,
-   "en": "なつかしい (natsukashii) — dear (old); fondly remembered; beloved"
+   "en": "A song from home makes me nostalgic for childhood."
   },
   {
    "id": "s-n3-l68-v31",
    "word": "n3-l68-v31",
-   "q": "けがをしたいぬが（　）だ。",
+   "q": "雨の中でふるえる子犬が（　）で、家に連れて帰った。",
    "choices": [
     "かわいそう",
     "だいじ",
@@ -403,12 +403,12 @@
     "ぐたいてき"
    ],
    "answer": 0,
-   "en": "かわいそう (kawaisou) — poor; pitiable; pathetic"
+   "en": "I felt sorry for the puppy shivering in the rain and took it home."
   },
   {
    "id": "s-n3-l68-v32",
    "word": "n3-l68-v32",
-   "q": "まちじかんが（　）だ。",
+   "q": "同じ話を何度も聞かされ、すっかり（　）した。",
    "choices": [
     "たいくつ",
     "かび",
@@ -416,12 +416,12 @@
     "あらた"
    ],
    "answer": 0,
-   "en": "たいくつ (taikutsu) — tedious; boring; dull"
+   "en": "Hearing the same story repeatedly bored me completely."
   },
   {
    "id": "s-n3-l68-v33",
    "word": "n3-l68-v33",
-   "q": "ひとりでは（　）。",
+   "q": "知らない町に一人でいると、なんだか（　）。",
    "choices": [
     "こころぼそい",
     "まずしい",
@@ -429,25 +429,25 @@
     "すっぱい"
    ],
    "answer": 0,
-   "en": "こころぼそい (kokorobosoi) — helpless; forlorn; hopeless"
+   "en": "I feel a little lost alone in an unfamiliar town."
   },
   {
    "id": "s-n3-l68-v34",
    "word": "n3-l68-v34",
-   "q": "しっぱいして（　）。",
+   "q": "友達との約束さえ守れない自分が（　）。",
    "choices": [
     "なさけない",
-    "ありがたい",
-    "すっぱい",
-    "はげしい"
+    "すずしい",
+    "かわいい",
+    "からい"
    ],
    "answer": 0,
-   "en": "なさけない (nasakenai) — miserable; pitiable; shameful"
+   "en": "I'm ashamed that I can't even keep a promise to a friend."
   },
   {
    "id": "s-n3-l68-v35",
    "word": "n3-l68-v35",
-   "q": "（　）けがはなかった。",
+   "q": "自転車で転んだが、（　）、けがはなかった。",
    "choices": [
     "さいわい",
     "てきせつ",
@@ -455,12 +455,12 @@
     "とくい"
    ],
    "answer": 0,
-   "en": "さいわい (saiwai) — happiness; blessedness; luck"
+   "en": "I fell off my bicycle but fortunately wasn't hurt."
   },
   {
    "id": "s-n3-l68-v36",
    "word": "n3-l68-v36",
-   "q": "わかれを（　）。",
+   "q": "友達が（　）顔を見たくなくて、本当のことを言えなかった。",
    "choices": [
     "かなしむ",
     "くるしむ",
@@ -468,12 +468,12 @@
     "ながれる"
    ],
    "answer": 0,
-   "en": "かなしむ (kanashimu) — to be sad; to mourn for; to regret"
+   "en": "I couldn't tell my friend the truth because I didn't want to see them sad."
   },
   {
    "id": "s-n3-l68-v37",
    "word": "n3-l68-v37",
-   "q": "しあわせを（　）。",
+   "q": "この写真を見るたびに、家族の愛を（　）。",
    "choices": [
     "かんじる",
     "いいかえる",
@@ -481,12 +481,12 @@
     "あわてる"
    ],
    "answer": 0,
-   "en": "かんじる (kanjiru) — to feel; to sense; to experience"
+   "en": "Every time I see this photo I feel my family's love."
   },
   {
    "id": "s-n3-l68-v38",
    "word": "n3-l68-v38",
-   "q": "またされて（　）する。",
+   "q": "待ってもバスが来ないので、だんだん（　）してきた。",
    "choices": [
     "いらいら",
     "とうじつ",
@@ -494,12 +494,12 @@
     "あいかわらず"
    ],
    "answer": 0,
-   "en": "いらいら (iraira) — to get irritated; to get annoyed; to be on the edge"
+   "en": "I grew increasingly irritated waiting for a bus that never came."
   },
   {
    "id": "s-n3-l68-v39",
    "word": "n3-l68-v39",
-   "q": "りょこうがたのしみで（　）する。",
+   "q": "旅行の前の晩は、楽しみで（　）して眠れない。",
    "choices": [
     "わくわく",
     "まひる",
@@ -507,12 +507,12 @@
     "いつのまにか"
    ],
    "answer": 0,
-   "en": "わくわく (wakuwaku) — to be excited; to be nervous; to be thrilled"
+   "en": "I'm too excited to sleep the night before a trip."
   },
   {
    "id": "s-n3-l68-v40",
    "word": "n3-l68-v40",
-   "q": "むねが（　）する。",
+   "q": "名前を呼ばれると、緊張で胸が（　）した。",
    "choices": [
     "ドキドキ",
     "にちじょう",
@@ -520,12 +520,12 @@
     "バタバタ"
    ],
    "answer": 0,
-   "en": "ドキドキ (dokidoki) — thump-thump; bang-bang; pit-a-pat"
+   "en": "My heart pounded with nerves when my name was called."
   },
   {
    "id": "s-n3-l68-v41",
    "word": "n3-l68-v41",
-   "q": "しずかなへやで（　）。",
+   "q": "静かな音楽を聞くと、気持ちが（　）。",
    "choices": [
     "おちつく",
     "あたまをさげる",
@@ -533,12 +533,12 @@
     "もる"
    ],
    "answer": 0,
-   "en": "おちつく (ochitsuku) — to calm down; to compose oneself; to regain presence of mind"
+   "en": "Quiet music calms me down."
   },
   {
    "id": "s-n3-l68-v42",
    "word": "n3-l68-v42",
-   "q": "じかんがなくて（　）。",
+   "q": "時間がない時ほど、（　）と間違いが増える。",
    "choices": [
     "あせる",
     "へらす",
@@ -546,12 +546,12 @@
     "かれる"
    ],
    "answer": 0,
-   "en": "あせる (aseru) — to be in a hurry; to be impatient; to be anxious (to do)"
+   "en": "Rushing leads to more mistakes, especially when time is short."
   },
   {
    "id": "s-n3-l68-v43",
    "word": "n3-l68-v43",
-   "q": "しょうらいに（　）。",
+   "q": "どちらを選ぶか、一人で（　）のはやめた。",
    "choices": [
     "なやむ",
     "ゆめみる",
@@ -559,12 +559,12 @@
     "うしなう"
    ],
    "answer": 0,
-   "en": "なやむ (nayamu) — to be worried; to be troubled"
+   "en": "I stopped agonizing alone over which to choose."
   },
   {
    "id": "s-n3-l68-v44",
    "word": "n3-l68-v44",
-   "q": "ゆめを（　）。",
+   "q": "一度失敗しただけで、夢を（　）のは早い。",
    "choices": [
     "あきらめる",
     "あずける",
@@ -572,12 +572,12 @@
     "こおる"
    ],
    "answer": 0,
-   "en": "あきらめる (akirameru) — to elucidate; to shed light on; to clarify"
+   "en": "It's too soon to give up your dream after one failure."
   },
   {
    "id": "s-n3-l68-v45",
    "word": "n3-l68-v45",
-   "q": "しっぱいを（　）する。",
+   "q": "あんなことを言わなければよかったと（　）している。",
    "choices": [
     "こうかい",
     "きゃく",
@@ -585,12 +585,12 @@
     "ちゅうせん"
    ],
    "answer": 0,
-   "en": "こうかい (koukai) — regret; repentance; remorse"
+   "en": "I regret saying what I did."
   },
   {
    "id": "s-n3-l68-v46",
    "word": "n3-l68-v46",
-   "q": "こころが（　）。",
+   "q": "猫の寝顔を見ると、心が（　）のを感じる。",
    "choices": [
     "やすらぐ",
     "やりなおす",
@@ -598,12 +598,12 @@
     "きらう"
    ],
    "answer": 0,
-   "en": "やすらぐ (yasuragu) — to feel at ease"
+   "en": "Seeing my sleeping cat brings me peace."
   },
   {
    "id": "s-n3-l68-v47",
    "word": "n3-l68-v47",
-   "q": "わるぐちで（　）。",
+   "q": "何気ない一言でも、人の心が（　）ことがある。",
    "choices": [
     "きずつく",
     "とりつける",
@@ -611,12 +611,12 @@
     "つもる"
    ],
    "answer": 0,
-   "en": "きずつく (kizutsuku) — to be wounded; to get injured"
+   "en": "Even a casual remark can hurt someone's feelings."
   },
   {
    "id": "s-n3-l68-v48",
    "word": "n3-l68-v48",
-   "q": "やさしく（　）。",
+   "q": "赤ちゃんは母の顔を見ると、にっこり（　）。",
    "choices": [
     "ほほえむ",
     "ひえる",
@@ -624,12 +624,12 @@
     "ゆるす"
    ],
    "answer": 0,
-   "en": "ほほえむ (hohoemu) — to smile"
+   "en": "The baby smiles sweetly at the sight of its mother."
   },
   {
    "id": "s-n3-l68-v49",
    "word": "n3-l68-v49",
-   "q": "まちがいに（　）。",
+   "q": "財布がないことに（　）まで、一時間かかった。",
    "choices": [
     "きづく",
     "えんじる",
@@ -637,12 +637,12 @@
     "すませる"
    ],
    "answer": 0,
-   "en": "きづく (kizuku) — to notice; to realize; to realise"
+   "en": "It took me an hour to notice my wallet was missing."
   },
   {
    "id": "s-n3-l68-v50",
    "word": "n3-l68-v50",
-   "q": "（　）かれがくるとは。",
+   "q": "（　）こんな遠い町で先生に会うとは思わなかった。",
    "choices": [
     "まさか",
     "きょうぎじょう",
@@ -650,12 +650,12 @@
     "みじたく"
    ],
    "answer": 0,
-   "en": "まさか (masaka) — by no means; never!; well, I never!"
+   "en": "I never expected to meet my teacher in such a distant town."
   },
   {
    "id": "s-n3-l68-v51",
    "word": "n3-l68-v51",
-   "q": "りゆうはないが（　）さびしい。",
+   "q": "理由は分からないが、今日は（　）気分が重い。",
    "choices": [
     "なんとなく",
     "ぴったり",
@@ -663,12 +663,12 @@
     "ふたたび"
    ],
    "answer": 0,
-   "en": "なんとなく (nantonaku) — somehow; for some reason (or other); without knowing why"
+   "en": "I don't know why, but I feel down today."
   },
   {
    "id": "s-n3-l68-v52",
    "word": "n3-l68-v52",
-   "q": "（　）ごうかくしたい。",
+   "q": "何度考えても、彼の名前が（　）思い出せない。",
    "choices": [
     "どうしても",
     "おたがい",
@@ -676,12 +676,12 @@
     "いよいよ"
    ],
    "answer": 0,
-   "en": "どうしても (doushitemo) — by all means; at any cost; no matter what"
+   "en": "Try as I might, I just can't recall his name."
   },
   {
    "id": "s-n3-l68-v53",
    "word": "n3-l68-v53",
-   "q": "おどろいて（　）さけんだ。",
+   "q": "話があまりにも面白くて、（　）笑ってしまった。",
    "choices": [
     "おもわず",
     "よなか",
@@ -689,12 +689,12 @@
     "さらに"
    ],
    "answer": 0,
-   "en": "おもわず (omowazu) — unconsciously; involuntarily; instinctively"
+   "en": "The story was so funny I laughed without thinking."
   },
   {
    "id": "s-n3-l68-v54",
    "word": "n3-l68-v54",
-   "q": "（　）わすれていた。",
+   "q": "久しぶりに来たら、町の様子が（　）変わっていた。",
    "choices": [
     "すっかり",
     "いつのまにか",
@@ -702,12 +702,12 @@
     "かこ"
    ],
    "answer": 0,
-   "en": "すっかり (sukkari) — all; completely; totally"
+   "en": "When I returned after a long absence, the town had changed completely."
   },
   {
    "id": "s-n3-l68-v55",
    "word": "n3-l68-v55",
-   "q": "けんこうが（　）たいせつだ。",
+   "q": "家族が元気でいてくれるのが（　）うれしい。",
    "choices": [
     "なにより",
     "ようやく",
@@ -715,12 +715,12 @@
     "このころ"
    ],
    "answer": 0,
-   "en": "なにより (naniyori) — above anything else; above all; more than anything"
+   "en": "My family's good health makes me happier than anything else."
   },
   {
    "id": "s-n3-l68-v56",
    "word": "n3-l68-v56",
-   "q": "きんちょうして（　）をかく。",
+   "q": "大切な書類をなくしたかと思い、（　）をかいた。",
    "choices": [
     "ひやあせ",
     "もくひょう",
@@ -728,12 +728,12 @@
     "てつだい"
    ],
    "answer": 0,
-   "en": "ひやあせ (hiyaase) — cold sweat"
+   "en": "I broke into a cold sweat thinking I'd lost important papers."
   },
   {
    "id": "s-n3-l68-v57",
    "word": "n3-l68-v57",
-   "q": "おとうとの（　）をする。",
+   "q": "料理の上手な父は、私の（　）です。",
    "choices": [
     "じまん",
     "げんち",
@@ -741,12 +741,12 @@
     "けってん"
    ],
    "answer": 0,
-   "en": "じまん (jiman) — pride (in one's achievements, possessions, etc.); self-praise; boast"
+   "en": "I'm proud of my father, who's a great cook."
   },
   {
    "id": "s-n3-l68-v58",
    "word": "n3-l68-v58",
-   "q": "とうじつはあるきやすいくつでおこしください。こうじょうのなかでつかうぼうしとうわぎはこちらでかします。しゃしんはそとだけでお（　）します。",
+   "q": "世界中を旅したいという長年の（　）がかなった。",
    "choices": [
     "ねがい",
     "にんげんかんけい",
@@ -754,12 +754,12 @@
     "あくしゅ"
    ],
    "answer": 0,
-   "en": "Wear comfortable shoes. We lend hats and jackets inside. Photography is permitted outside only."
+   "en": "My longtime wish to travel the world came true."
   },
   {
    "id": "s-n3-l68-v59",
    "word": "n3-l68-v59",
-   "q": "こどもが（　）する。",
+   "q": "欲しかった自転車をもらい、弟は（　）だった。",
    "choices": [
     "おおよろこび",
     "じっか",
@@ -767,12 +767,12 @@
     "らんおう"
    ],
    "answer": 0,
-   "en": "おおよろこび (ooyorokobi) — great joy; delight; jubilation"
+   "en": "My brother was overjoyed to get the bicycle he wanted."
   },
   {
    "id": "s-n3-l68-v60",
    "word": "n3-l68-v60",
-   "q": "きょうしつから（　）がきこえる。",
+   "q": "隣の部屋から子供たちの楽しそうな（　）が聞こえる。",
    "choices": [
     "わらいごえ",
     "しょうひりょう",
@@ -780,12 +780,12 @@
     "きっかけ"
    ],
    "answer": 0,
-   "en": "わらいごえ (waraigoe) — (sound of) laughter; laughing voice"
+   "en": "I hear children's happy laughter from the next room."
   },
   {
    "id": "s-n3-l68-v61",
    "word": "n3-l68-v61",
-   "q": "やる（　）がでない。",
+   "q": "疲れ切って、夕食を作る（　）も残っていなかった。",
    "choices": [
     "きりょく",
     "とおまわり",
@@ -793,12 +793,12 @@
     "ぎょうむ"
    ],
    "answer": 0,
-   "en": "きりょく (kiryoku) — willpower; energy; vitality"
+   "en": "I was too exhausted to muster the energy to make dinner."
   },
   {
    "id": "s-n3-l68-v62",
    "word": "n3-l68-v62",
-   "q": "ははは（　）だ。",
+   "q": "母は（　）で、少し帰りが遅いだけで電話してくる。",
    "choices": [
     "しんぱいしょう",
     "ひみつ",
@@ -806,12 +806,12 @@
     "ふよう"
    ],
    "answer": 0,
-   "en": "しんぱいしょう (shinpaishou) — nervous temperament; worrier's disposition"
+   "en": "My mother worries easily and calls even if I'm only slightly late."
   },
   {
    "id": "s-n3-l68-v63",
    "word": "n3-l68-v63",
-   "q": "だれかの（　）をかんじる。",
+   "q": "静かな家の中には、人のいる（　）がなかった。",
    "choices": [
     "けはい",
     "あきち",
@@ -819,12 +819,12 @@
     "おうだんほどう"
    ],
    "answer": 0,
-   "en": "けはい (kehai) — indication; sign; hint"
+   "en": "There was no sign of anyone in the quiet house."
   },
   {
    "id": "s-n3-l68-v64",
    "word": "n3-l68-v64",
-   "q": "さいごまで（　）しない。",
+   "q": "勝ったと思って（　）したら、最後に負けた。",
    "choices": [
     "ゆだん",
     "しつぎょう",
@@ -832,12 +832,12 @@
     "りょひ"
    ],
    "answer": 0,
-   "en": "ゆだん (yudan) — negligence; carelessness; inattention"
+   "en": "I thought we'd won and let my guard down, but we lost at the end."
   },
   {
    "id": "s-n3-l68-v65",
    "word": "n3-l68-v65",
-   "q": "ぶじだときいて（　）した。",
+   "q": "全員が無事だと聞いて、ようやく（　）した。",
    "choices": [
     "ほっと",
     "そつぎょうご",
@@ -845,7 +845,7 @@
     "すうねんご"
    ],
    "answer": 0,
-   "en": "ほっと (hotto) — with a feeling of relief; with a sigh of relief"
+   "en": "I finally felt relieved when I heard everyone was safe."
   }
  ]
 }

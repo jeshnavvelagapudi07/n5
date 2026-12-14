@@ -1,69 +1,69 @@
-n3-l69-v1|よんつの（　）からえらぶ。|せんたくし|けっせき|げいじゅつ|ぼうさい|せんたくし (sentakushi) — choices; alternatives; options
-n3-l69-v2|さいごの（　）をする。|けってい|てんしょく|にづくり|おんだんか|けってい (kettei) — decision; determination
-n3-l69-v3|かたい（　）をする。|けっしん|こうれいしゃ|しげん|なまり|けっしん (kesshin) — determination; resolution
-n3-l69-v4|しっぱいも（　）する。|かくご|しょうこ|ひよう|しはらい|かくご (kakugo) — readiness; (mental) preparedness
-n3-l69-v5|じぶんで（　）する。|はんだん|こうそくどうろ|アドレス|けんさく|はんだん (handan) — judgment; judgement; decision
-n3-l69-v6|せいこうの（　）がある。|かのうせい|にゅうじょう|こむぎ|いちば|かのうせい (kanousei) — possibility; chance; likelihood
-n3-l69-v7|もういちど（　）させてほしい。|ちょうせん|ぶしょ|じっし|そんけいご|I want another chance to try.
-n3-l69-v8|かんせいまでの（　）をきろくする。|かてい|せつでん|かんとく|おつかれさま|かてい (katei) — process; course; mechanism
-n3-l69-v9|まつりを（　）にともだちができた。|きっかけ|ひろう|きこく|しょくよく|I made friends thanks to the festival.
-n3-l69-v10|（　）をだしてはなす。|ゆうき|ごらく|レジぶくろ|しゅうしゅう|ゆうき (yuuki) — courage; bravery; valour
-n3-l69-v11|（　）とげんじつはちがう。|りそう|じゅんびうんどう|こうみんかん|こうりつ|りそう (risou) — ideal; ideals
-n3-l69-v12|りそうと（　）はちがう。|げんじつ|ろうどうしゃ|うりきれ|まくら|げんじつ (genjitsu) — reality; actuality; hard fact
-n3-l69-v13|（　）とけってんをくらべる。|りてん|いずれ|あつまり|けいき|りてん (riten) — advantage; point in favor; point in favour
-n3-l69-v14|りてんと（　）をくらべる。|けってん|じどう|しゅっこく|ものおき|けってん (ketten) — fault; defect; flaw
-n3-l69-v15|（　）にえらぶ。|じゆう|ねぶそく|めいわく|せいじょう|じゆう (jiyuu) — freedom; liberty
-n3-l69-v16|まなぶ（　）がある。|いよく|ほうそうきょく|げんだい|ひび|いよく (iyoku) — will; desire; eagerness
-n3-l69-v17|つめたいままでおくる（　）はいちこにつき300えんついか。ごうけい80センチいかのにもつにかぎります。|ばあい|きょうじゅ|ぶんたん|きねんひん|Chilled delivery costs ¥300 extra per parcel and is only available for totals up to 80 cm.
-n3-l69-v18|だいじな（　）でかつやくする。|ばめん|きぶん|あいじょう|ひしょち|ばめん (bamen) — scene; setting; place (where something happens)
-n3-l69-v19|おんがくの（　）がある。|さいのう|ファン|もうしこみ|ゆだん|さいのう (sainou) — talent; ability
-n3-l69-v20|（　）をしんじる。|じぶんじしん|ようき|まんいんでんしゃ|せっきゃく|じぶんじしん (jibunjishin) — oneself; myself
-n3-l69-v21|ちょうせんする（　）がある。|かち|おやつ|ひっしゃ|はくぶつかん|かち (kachi) — value; worth; merit
-n3-l69-v22|（　）にたちむかう。|こんなん|ふよう|きょうつう|ひろびろ|こんなん (konnan) — difficulty; hardship; trouble
-n3-l69-v23|かこのしっぱいを（　）する。|はんせい|アプリ|ちほう|だんたい|はんせい (hansei) — reflection; reconsideration; introspection
-n3-l69-v24|かがくが（　）する。|しんぽ|るすばんでんわ|じょうし|しゅうしょくかつどう|しんぽ (shinpo) — progress; advance; improvement
-n3-l69-v25|おやから（　）する。|じりつ|てんしょく|たいざい|うんどうじょう|じりつ (jiritsu) — independence; self-reliance
-n3-l69-v26|さんかに（　）だ。|しょうきょくてき|しょうじき|こうへい|ひんこん|しょうきょくてき (shoukyokuteki) — negative; passive; half-hearted
-n3-l69-v27|（　）にはしる。|ひっし|とくい|ふこう|はで|ひっし (hisshi) — frantic; frenetic; desperate
-n3-l69-v28|じつげんは（　）だ。|かのう|しょうじき|だいじ|びょうどう|かのう (kanou) — possible; potential; practicable
-n3-l69-v29|いまは（　）だ。|ふかのう|とつぜん|ねぶそく|ていきてき|ふかのう (fukanou) — impossible
-n3-l69-v30|（　）にとどける。|かくじつ|はで|てきせつ|ふこう|かくじつ (kakujitsu) — certain; sure; definite
-n3-l69-v31|（　）なもんだいだ。|じゅうだい|せいけつ|かんけつ|ひろびろ|じゅうだい (juudai) — serious; important; significant
-n3-l69-v32|（　）にえらぶ。|しんちょう|しょうじき|きろくてき|かび|しんちょう (shinchou) — careful; cautious; prudent
-n3-l69-v33|しんきろくに（　）。|いどむ|あたためる|あたたまる|さそいあう|いどむ (idomu) — to challenge to (a fight, game, etc.); to throw down the gauntlet; to contend for
-n3-l69-v34|こんなにを（　）。|のりこえる|にる|ゆめみる|たちよる|のりこえる (norikoeru) — to climb over; to get over; to cross (a mountain)
-n3-l69-v35|ぜんりょくを（　）。|つくす|たたむ|すむ|ささえる|つくす (tsukusu) — to use up; to exhaust; to run out of
-n3-l69-v36|さいごまできぼうを（　）ことなくすすんだ。|うしなう|ながれる|あらたまる|くるしむ|We went forward without losing hope until the end.
-n3-l69-v37|けいけんを（　）。|うる|ダウンロード|じたい|こきゅう|うる (uru) — to be able to ...; can ...
-n3-l69-v38|あたらしいほうほうを（　）。|ためす|ひろげる|まかせる|おそわる|ためす (tamesu) — to try (out); to have a try (at); to test
-n3-l69-v39|かいぜんに（　）。|つとめる|やとう|えがく|くらべる|つとめる (tsutomeru) — to endeavor (to do); to endeavour; to try hard
-n3-l69-v40|さいしょから（　）。|やりなおす|きずつく|ながされる|なさる|やりなおす (yarinaosu) — to do over again; to redo; to start over
-n3-l69-v41|（　）はやくきてください。|なるべく|なにより|あらためて|とうじつ|なるべく (narubeku) — as (much) as possible; as (much) as one can; wherever practicable
-n3-l69-v42|（　）ひとりでも、たびにでたい。|たとえ|どりょく|かざむき|きにゅう|Even if I have to go alone, I want to take the trip.
-n3-l69-v43|（　）あめならちゅうしだ。|もしも|しだいに|さくばん|あいかわらず|もしも (moshimo) — if; in case; supposing
-n3-l69-v44|（　）しごとをかえる。|おもいきって|とうじ|おもわず|あっというまに|おもいきって (omoikitte) — resolutely; boldly; decisively
-n3-l69-v45|どりょくして（　）せいこうした。|ついに|めったに|しっかり|まよなか|ついに (tsuini) — finally; in the end; at last
-n3-l69-v46|ながいたびのあと（　）ついた。|ようやく|まえもって|およそ|ついで|ようやく (youyaku) — finally; at last
-n3-l69-v47|まっていたひが（　）きた。|とうとう|まひる|そろそろ|わくわく|とうとう (toutou) — finally; at last; in the end
-n3-l69-v48|（　）にんきがでる。|ますます|さくばん|そろそろ|なにより|ますます (masumasu) — increasingly; more and more
-n3-l69-v49|（　）ほんばんだ。|いよいよ|いつまでも|たえず|さきほど|いよいよ (iyoiyo) — more and more; all the more; increasingly
-n3-l69-v50|しっぱいしても（　）する。|さいちょうせん|ふだん|かいけん|しつど|さいちょうせん (saichousen) — retry; another try; another go
-n3-l69-v51|つよい（　）をしめす。|けつい|なつまつり|とうあん|きげん|けつい (ketsui) — decision; determination; resolution
-n3-l69-v52|（　）にかんがえる。|まえむき|しんせん|ふけいき|ひろびろ|まえむき (maemuki) — front-facing
-n3-l69-v53|もんだいの（　）をさがす。|かいけつさく|たいじょう|しょうしか|ひょうばん|かいけつさく (kaiketsusaku) — solution; solution strategy
-n3-l69-v54|（　）でしあいにでる。|じしんまんまん|くうふく|にがて|せっきょくてき|じしんまんまん (jishinmanman) — full of confidence; brimming with (self-)confidence; having great faith in oneself
-n3-l69-v55|かれは（　）だ。|まけずぎらい|ゆたか|きんきゅう|かび|まけずぎらい (makezugirai) — hating to lose; unyielding; unbending
-n3-l69-v56|むかしの（　）をはなす。|しっぱいだん|でんわばんごう|おくがい|きゅうよ|しっぱいだん (shippaidan) — failure story; horror story
-n3-l69-v57|あたらしい（　）があらわれる。|ちょうせんしゃ|ちこく|よほう|せいかつひ|ちょうせんしゃ (chousensha) — challenger
-n3-l69-v58|どりょくの（　）がでる。|せいか|たいさく|しんせき|せいちょうき|せいか (seika) — (good) result; outcome; fruits (of one's labors)
-n3-l69-v59|しごとの（　）をならう。|やりかた|す|もうしこみ|こんちゅう|やりかた (yarikata) — way (of doing); manner; method
-n3-l69-v60|じぶんの（　）をかんがえる。|いきかた|こきゅう|つうきんじかん|もうふ|いきかた (ikikata) — way of life; how to live
-n3-l69-v61|さむさに（　）。|たえる|おいこす|むす|はげます|たえる (taeru) — to bear; to stand; to endure
-n3-l69-v62|さいごまで（　）。|やりとげる|なのる|うつる|うけとる|やりとげる (yaritogeru) — to accomplish; to finish; to carry through
-n3-l69-v63|ほんの（　）をまなぶ。|えらびかた|シーツ|でんせつ|ひさいち|えらびかた (erabikata) — choice
-n3-l69-v64|じぶんのちからでゆめを（　）してみせます。|じつげん|かんせん|たいちょう|じゅうでんき|I'll make my dream come true through my own efforts.
-n3-l69-v65|（　）でちょうせんする。|ほんき|てきせつ|くうふく|いっぱんてき|ほんき (honki) — seriousness; earnestness; sincerity
-n3-l69-v66|まよったすえに（　）。|おもいきる|みにつける|みまもる|さそいあう|おもいきる (omoikiru) — to give up (all thoughts of); to abandon; to despair of
-n3-l69-v67|じぶんの（　）をかえる。|うんめい|いずれ|しょうきょ|めんせつかん|うんめい (unmei) — fate; destiny; lot
-n3-l69-v68|かこを（　）。|くやむ|ねがう|つく|いらっしゃる|くやむ (kuyamu) — to mourn; to lament
-n3-l69-v69|ほうほうを（　）する。|しあん|がめん|でんごん|がいしょく|しあん (shian) — careful thought; consideration; deliberation
+n3-l69-v1|進学以外にも、就職という（　）がある。|せんたくし|けっせき|げいじゅつ|ぼうさい|Getting a job is another option besides further study.
+n3-l69-v2|会議での最終（　）を全員に知らせた。|けってい|てんしょく|にづくり|おんだんか|I informed everyone of the meeting's final decision.
+n3-l69-v3|長く迷った末、留学する（　）がついた。|けっしん|こうれいしゃ|しげん|なまり|After much hesitation, I made up my mind to study abroad.
+n3-l69-v4|どんな結果でも受け入れる（　）はできている。|かくご|しょうこ|ひよう|しはらい|I'm prepared to accept any outcome.
+n3-l69-v5|正しい（　）を下すには、十分な情報が必要だ。|はんだん|こうそくどうろ|アドレス|けんさく|Sound judgment requires enough information.
+n3-l69-v6|今から走れば、まだ間に合う（　）がある。|かのうせい|にゅうじょう|こむぎ|いちば|If we run now, there's still a chance we'll make it.
+n3-l69-v7|初めてのマラソンへの（　）が始まった。|ちょうせん|ぶしょ|じっし|そんけいご|My first marathon challenge has begun.
+n3-l69-v8|結果だけでなく、そこにいたる（　）も大切だ。|かてい|せつでん|かんとく|おつかれさま|The process leading to a result matters too.
+n3-l69-v9|日本語を習い始めた（　）は何ですか。|きっかけ|ひろう|きこく|しょくよく|What prompted you to start learning Japanese?
+n3-l69-v10|自分の間違いを認めるには（　）がいる。|ゆうき|ごらく|レジぶくろ|しゅうしゅう|It takes courage to admit your mistakes.
+n3-l69-v11|海の見える家で暮らすのが私の（　）だ。|りそう|じゅんびうんどう|こうみんかん|こうりつ|My ideal is to live in a house overlooking the sea.
+n3-l69-v12|夢ばかり見ていないで、（　）に目を向けよう。|げんじつ|ろうどうしゃ|うりきれ|まくら|Let's stop dreaming all the time and face reality.
+n3-l69-v13|駅の近くに住む最大の（　）は通勤が楽なことだ。|りてん|いずれ|あつまり|けいき|An easy commute is the biggest advantage of living near a station.
+n3-l69-v14|この製品のたった一つの（　）は、重すぎることだ。|けってん|じどう|しゅっこく|ものおき|This product's only drawback is its weight.
+n3-l69-v15|休みの日は、自分の時間を（　）に使いたい。|じゆう|ねぶそく|めいわく|せいじょう|I want to spend my time freely on days off.
+n3-l69-v16|初めて試合に勝ち、練習への（　）が高まった。|いよく|ほうそうきょく|げんだい|ひび|My first win increased my desire to practice.
+n3-l69-v17|雨が降った（　）は、試合を来週に延ばします。|ばあい|きょうじゅ|ぶんたん|きねんひん|If it rains, we'll postpone the match until next week.
+n3-l69-v18|映画の最後に二人が別れる（　）で泣いた。|ばめん|きぶん|あいじょう|ひしょち|I cried during the farewell scene at the end of the film.
+n3-l69-v19|妹は幼いころから音楽の（　）を見せていた。|さいのう|ファン|もうしこみ|ゆだん|My sister showed musical talent from an early age.
+n3-l69-v20|誰かの意見ではなく、（　）の考えで決めたい。|じぶんじしん|ようき|まんいんでんしゃ|せっきゃく|I want to decide based on my own thinking instead of someone else's opinion.
+n3-l69-v21|この本は何度も読み返す（　）がある。|かち|おやつ|ひっしゃ|はくぶつかん|This book is worth reading many times.
+n3-l69-v22|どんな（　）に出会っても、二人で乗り越えよう。|こんなん|ふよう|きょうつう|ひろびろ|Whatever difficulties we face, let's overcome them together.
+n3-l69-v23|昨日の失敗を（　）し、今日は方法を変えた。|はんせい|アプリ|ちほう|だんたい|I reflected on yesterday's mistake and changed my approach today.
+n3-l69-v24|毎週少しずつでも、確かな（　）が見られる。|しんぽ|るすばんでんわ|じょうし|しゅうしょくかつどう|We can see steady progress each week, however small.
+n3-l69-v25|親の助けを借りず、経済的に（　）したい。|じりつ|てんしょく|たいざい|うんどうじょう|I want to be financially independent of my parents.
+n3-l69-v26|彼は人前で意見を言うことに（　）だ。|しょうきょくてき|しょうじき|こうへい|ひんこん|He's reluctant to express opinions in public.
+n3-l69-v27|電車に乗り遅れないよう、（　）に走った。|ひっし|とくい|ふこう|はで|I ran desperately to catch the train.
+n3-l69-v28|技術の進歩で、海外との会議が自宅でも（　）になった。|かのう|しょうじき|だいじ|びょうどう|Advances in technology made international meetings possible from home.
+n3-l69-v29|今の技術で時間を戻すのは（　）だ。|ふかのう|とつぜん|ねぶそく|ていきてき|Turning back time is impossible with current technology.
+n3-l69-v30|当選が（　）になるまで、結果を発表しなかった。|かくじつ|はで|てきせつ|ふこう|We waited until victory was certain to announce the election results.
+n3-l69-v31|一つの小さなミスが（　）な事故につながった。|じゅうだい|せいけつ|かんけつ|ひろびろ|One small mistake led to a serious accident.
+n3-l69-v32|大きな買い物なので、（　）に考えてから決めたい。|しんちょう|しょうじき|きろくてき|かび|It's a major purchase, so I want to think carefully before deciding.
+n3-l69-v33|来週は全国大会で、去年の優勝者に（　）。|いどむ|あたためる|あたたまる|さそいあう|Next week I'll challenge last year's champion at the nationals.
+n3-l69-v34|この困難を（　）には、全員の協力が必要だ。|のりこえる|にる|ゆめみる|たちよる|Overcoming this difficulty requires everyone's cooperation.
+n3-l69-v35|結果はどうあれ、最後まで全力を（　）つもりだ。|つくす|たたむ|すむ|ささえる|Whatever the outcome, I'll give my all to the end.
+n3-l69-v36|約束を破ると、友達の信頼を（　）ことになる。|うしなう|ながれる|あらたまる|くるしむ|Breaking a promise will cost you your friend's trust.
+n3-l69-v37|家族の理解を（　）ため、何度も話し合った。|うる|ダウンロード|じたい|こきゅう|We talked repeatedly to gain my family's understanding.
+n3-l69-v38|買う前に、実際に使って性能を（　）ことができる。|ためす|ひろげる|まかせる|おそわる|You can test its performance yourself before buying it.
+n3-l69-v39|同じ失敗を防ぐため、原因の調査に（　）。|つとめる|やとう|えがく|くらべる|I'll work to investigate the cause to prevent a repeat.
+n3-l69-v40|計算が合わず、最初から全部（　）ことにした。|やりなおす|きずつく|ながされる|なさる|The figures didn't add up, so I decided to redo everything.
+n3-l69-v41|時間がないので、（　）短くまとめてください。|なるべく|めったに|けっして|ぐっすり|We're short on time, so keep it as brief as possible.
+n3-l69-v42|（　）失敗しても、またやってみればいい。|たとえ|どりょく|かざむき|きにゅう|Even if you fail, you can try again.
+n3-l69-v43|（　）私が社長だったら、休みを増やすだろう。|もしも|しだいに|さくばん|あいかわらず|If I were president, I'd give people more days off.
+n3-l69-v44|何年も迷った末、（　）店を開くことにした。|おもいきって|めったに|せいぜい|ぐっすり|After years of hesitation, I took the plunge and decided to open a shop.
+n3-l69-v45|十年かけて、（　）自分の夢をかなえた。|ついに|めったに|しっかり|まよなか|After ten years I finally realized my dream.
+n3-l69-v46|何度も説明を聞いて、（　）意味が分かった。|ようやく|まえもって|およそ|ついで|After repeated explanations I finally understood the meaning.
+n3-l69-v47|いくら待っても、彼は（　）来なかった。|とうとう|まひる|そろそろ|わくわく|No matter how long we waited, he never came.
+n3-l69-v48|練習を重ねるほど、（　）自信がついてきた。|ますます|けっして|せいぜい|ぐっすり|The more I practiced, the more confident I became.
+n3-l69-v49|長い準備も終わり、（　）明日が本番だ。|いよいよ|いつまでも|たえず|さきほど|The long preparations are over, and tomorrow is finally the big day.
+n3-l69-v50|去年落ちた試験に、今年もう一度（　）する。|さいちょうせん|ふだん|かいけん|しつど|This year I'll try again at the exam I failed last year.
+n3-l69-v51|新年を迎え、今年こそ合格しようと（　）した。|けつい|なつまつり|とうあん|きげん|As the new year began, I resolved to pass this year.
+n3-l69-v52|失敗しても（　）な気持ちで次に進もう。|まえむき|しんせん|ふけいき|ひろびろ|Even after failure, let's move forward with a positive attitude.
+n3-l69-v53|この問題の（　）をみんなで考えよう。|かいけつさく|たいじょう|しょうしか|ひょうばん|Let's find a solution to this problem together.
+n3-l69-v54|彼は絶対に勝てると（　）で試合に出た。|じしんまんまん|くうふく|にがて|せっきょくてき|He entered the match brimming with confidence that he'd win.
+n3-l69-v55|妹は（　）で、負けると必ずもう一度勝負したがる。|まけずぎらい|ゆたか|きんきゅう|かび|My sister hates losing and always wants a rematch after a loss.
+n3-l69-v56|先輩が初めての仕事での（　）を笑いながら話した。|しっぱいだん|でんわばんごう|おくがい|きゅうよ|My senior colleague laughed while recounting a mistake on his first job.
+n3-l69-v57|王者に勝負を申しこんだ（　）はまだ十代だ。|ちょうせんしゃ|ちこく|よほう|せいかつひ|The challenger who took on the champion is still a teenager.
+n3-l69-v58|毎日の練習の（　）が、今日の試合に表れた。|せいか|たいさく|しんせき|せいちょうき|Today's match showed the results of daily practice.
+n3-l69-v59|一度でうまくいかなければ、別の（　）を試そう。|やりかた|す|もうしこみ|こんちゅう|If it doesn't work the first time, let's try a different method.
+n3-l69-v60|周りに合わせず、自分らしい（　）を選びたい。|いきかた|こきゅう|つうきんじかん|もうふ|I want to choose my own way of life without conforming.
+n3-l69-v61|冬の厳しい寒さに（　）ため、厚い服を着た。|たえる|おいこす|むす|はげます|I wore thick clothes to endure the harsh winter cold.
+n3-l69-v62|最後まで仕事を（　）と、心から満足できる。|やりとげる|なのる|うつる|うけとる|Seeing a job through brings real satisfaction.
+n3-l69-v63|店の人に、おいしい果物の（　）を教わった。|えらびかた|シーツ|でんせつ|ひさいち|The shopkeeper taught me how to choose delicious fruit.
+n3-l69-v64|長年の計画がようやく（　）し、町に図書館ができた。|じつげん|かんせん|たいちょう|じゅうでんき|A longstanding plan finally came true when our town got a library.
+n3-l69-v65|冗談ではなく、彼は（　）でプロを目指している。|ほんき|てきせつ|くうふく|いっぱんてき|He's serious about going professional, no joke.
+n3-l69-v66|長く迷ったが、今こそ（　）時だと思った。|おもいきる|みにつける|みまもる|さそいあう|After much hesitation I thought it was time to take the plunge.
+n3-l69-v67|二人は偶然の出会いを（　）だと信じた。|うんめい|いずれ|しょうきょ|めんせつかん|They believed their chance encounter was fate.
+n3-l69-v68|後で自分の決断を（　）ことのないようにしたい。|くやむ|ねがう|つく|いらっしゃる|I want to make sure I won't regret my decision later.
+n3-l69-v69|どちらの道を選ぶべきか、今も（　）している。|しあん|がめん|でんごん|がいしょく|I'm still pondering which path to take.

@@ -6,9 +6,10 @@
    "pattern": "～にしては",
    "title": "surprising for someone in that category",
    "formation": "N / plain V + にしては",
-   "explanation": "Point out a result that goes against your expectations for that person's age, experience or situation.",
+   "explanation": "Use this when something surprises you given a person's age, role or experience. A child may be tall for a primary school pupil. A direct comparison with another child need not suggest surprise.",
    "notes": [
-    "Give the basis for your expectation first, then the surprising detail."
+    "Give the basis for your expectation first, then the surprising detail.",
+    "Attach ni shite wa directly to the reference noun. Avoid adding da after the noun."
    ],
    "examples": [
     {
@@ -33,9 +34,10 @@
    "pattern": "～らしい",
    "title": "typical of someone",
    "formation": "N + らしい",
-   "explanation": "Say that someone shows qualities you associate with them, or that something feels just right for a season or occasion.",
+   "explanation": "Here rashii means someone or something shows a typical quality. A kind letter might be just like your sister. In another use, rashii reports information you heard from someone else.",
    "notes": [
-    "This use follows a noun and works like an i-adjective. らしく modifies an action."
+    "This use follows a noun and works like an i-adjective. らしく modifies an action.",
+    "Use rashiku before an action verb. Keep rashii when describing a noun directly."
    ],
    "examples": [
     {
@@ -60,9 +62,10 @@
    "pattern": "～っぽい",
    "title": "has a tendency or a hint of something",
    "formation": "N / V-ます stem + っぽい",
-   "explanation": "Describe a strong tendency or a quality that stands out. This ending is common in conversation and sometimes sounds critical.",
+   "explanation": "Use this for a noticeable tendency or a quality that reminds you of something. It can sound critical, as when calling someone childish. Rashii often suggests a quality that fits naturally.",
    "notes": [
-    "It changes like an i-adjective, as in っぽくなった. Only certain words commonly take this ending."
+    "It changes like an i-adjective, as in っぽくなった. Only certain words commonly take this ending.",
+    "Use the verb stem in wasureppoi. Do not attach ppoi directly to the dictionary form of “forget.”"
    ],
    "examples": [
     {
@@ -87,9 +90,10 @@
    "pattern": "～たものだ",
    "title": "used to, with a feeling of nostalgia",
    "formation": "V-た + ものだ",
-   "explanation": "Look back on a repeated action from an earlier time. The speaker is remembering how life used to be.",
+   "explanation": "Use this to look back on something you often did. It adds a sense of remembering what life was like then. A plain past statement can report the habit more neutrally.",
    "notes": [
-    "よく often signals a past habit. Use a simple past form for a single event."
+    "よく often signals a past habit. Use a simple past form for a single event.",
+    "Keep the verb in the past form before mono. A present form could turn your memory into a general observation."
    ],
    "examples": [
     {
@@ -114,9 +118,10 @@
    "pattern": "～てきた",
    "title": "a change up to now",
    "formation": "V-て + きた",
-   "explanation": "Trace a change or continuing effort from some point in the past to the present.",
+   "explanation": "Use this when a change has developed over time up to the point you are describing. You can look back on how your family has grown. Te iku looks ahead to how the change continues from here.",
    "notes": [
-    "A time phrase like この数年 or a word like だんだん makes the direction of change clear."
+    "A time phrase like この数年 or a word like だんだん makes the direction of change clear.",
+    "For a change leading up to now, use kita at the end. Kuru can shift the reference point forward."
    ],
    "examples": [
     {
@@ -141,9 +146,10 @@
    "pattern": "～ものだ",
    "title": "a general truth or social expectation",
    "formation": "V-dict / V-ない / i-adj / na-adj + な + ものだ",
-   "explanation": "Present something as the usual way people behave, or the way they are expected to behave.",
+   "explanation": "Use this to describe what you consider natural or generally true. A parent might say that worrying about children is part of being a parent. A plain statement about one parent makes a narrower claim.",
    "notes": [
-    "This can sound like a lecture when directed at another person's behaviour."
+    "This can sound like a lecture when directed at another person's behaviour.",
+    "For a general tendency, avoid the past form before mono. It can sound like a memory of an old habit."
    ],
    "examples": [
     {
