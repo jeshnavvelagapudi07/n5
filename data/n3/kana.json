@@ -3993,304 +3993,304 @@
    "why": "わたしはのりばをまちがえたせいでちこくした。 V-plain / i-adj / na-adj + な / N + の + せいで."
   },
   "n3-l56-q11": {
-   "q": "でんしゃをおり（　）あめがふりだした。\n“It started raining the instant I got off the train.”",
+   "q": "きのう、まどをあけた（　）、とつぜんとりがはいってきた。",
    "choices": [
-    "ので",
-    "たとたんに",
-    "けれど",
-    "なら"
+    "うちに",
+    "ついでに",
+    "とたんに",
+    "たびに"
    ],
-   "why": "たとたんに expresses the instant something happens. でんしゃをおりたとたんにあめがふりだした。"
+   "why": "The unexpected event happened the instant the first action ended. Yesterday, the instant I opened the window, a bird flew in suddenly."
   },
   "n3-l56-q12": {
-   "q": "せき（　）すわったとたんにねむくなった。\n“I felt sleepy the moment I sat down.”",
+   "q": "きのう、そとにでた（　）、とつぜんあめがふりだした。",
    "choices": [
-    "が",
-    "に",
-    "と",
-    "を"
+    "うちに",
+    "とたんに",
+    "ついでに",
+    "たびに"
    ],
-   "why": "に marks the time, target or result of the action. せきにすわったとたんにねむくなった。"
+   "why": "The unexpected event happened the instant the first action ended. Yesterday, the instant I stepped outside, it began raining suddenly."
   },
   "n3-l56-q13": {
-   "q": "えき（　）でたとたんにともだちにあった。\n“Just as I left the station I ran into a friend.”",
+   "q": "きのう、せきについた（　）、とつぜんでんきがきえた。",
    "choices": [
-    "へ",
-    "を",
-    "か",
-    "の"
+    "ついでに",
+    "とたんに",
+    "たびに",
+    "うちに"
    ],
-   "why": "を marks the direct object or the route of motion. えきをでたとたんにともだちにあった。"
+   "why": "The unexpected event happened the instant the first action ended. Yesterday, the instant I sat down, the lights went out suddenly."
   },
   "n3-l56-q14": {
-   "q": "しんごうがかわる（　）くるまがうごいた。\n“The cars moved the moment the light changed.”",
+   "q": "かいてん（　）、さいしょのきゃくがきた。とけいをみたらまったくおなじじこくだった。",
    "choices": [
-    "だけ",
-    "まで",
-    "とどうじに",
-    "から"
+    "につれて",
+    "にかわって",
+    "にくらべて",
+    "とどうじに"
    ],
-   "why": "とどうじに expresses at exactly the same time. しんごうがかわるとどうじにくるまがうごいた。"
+   "why": "Both events happened at precisely the same time. The first customer came at the exact moment of opening. I checked the clock and the times matched."
   },
   "n3-l56-q15": {
-   "q": "とうちゃく（　）どうじにあめがやんだ。\n“The rain stopped just as we arrived.”",
+   "q": "しゅっぱつ（　）、あめがやんだ。とけいをみたらまったくおなじじこくだった。",
    "choices": [
-    "が",
-    "を",
-    "の",
-    "と"
+    "にかわって",
+    "につれて",
+    "とどうじに",
+    "にくらべて"
    ],
-   "why": "と joins two items or identifies a companion. とうちゃくとどうじにあめがやんだ。"
+   "why": "Both events happened at precisely the same time. The rain stopped at the exact moment of departure. I checked the clock and the times matched."
   },
   "n3-l56-q16": {
-   "q": "（　）がひらくとどうじにきゃくがおりた。\n“The passengers got off the moment the doors opened.”",
+   "q": "へいてん（　）、でんわがなった。とけいをみたらまったくおなじじこくだった。",
    "choices": [
-    "にわ",
-    "まど",
-    "へや",
-    "ドア"
+    "とどうじに",
+    "にかわって",
+    "につれて",
+    "にくらべて"
    ],
-   "why": "ドア means “door” here. ドアがひらくとどうじにきゃくがおりた。"
+   "why": "Both events happened at precisely the same time. The phone rang at the exact moment of closing. I checked the clock and the times matched."
   },
   "n3-l56-q17": {
-   "q": "（　）をよぶところにバスがきた。\n“A bus came just as I was about to call a taxi.”",
+   "q": "ちょうどねようとした（　）、きゃくがきた。",
    "choices": [
-    "ひこうき",
-    "でんしゃ",
-    "タクシー",
-    "ちかてつ"
+    "ために",
+    "うちに",
+    "ところに",
+    "ことに"
    ],
-   "why": "タクシー means “taxi” here. タクシーをよぶところにバスがきた。"
+   "why": "An interruption occurs just as someone is about to act. A guest arrived just as I was about to go to bed."
   },
   "n3-l56-q18": {
-   "q": "みちにまよっ（　）いるところにけいかんがきた。\n“A police officer came along while I was lost.”",
+   "q": "ちょうどでようとした（　）、ゆうじんがきた。",
    "choices": [
-    "て",
-    "た",
-    "と",
-    "に"
+    "ことに",
+    "うちに",
+    "ところに",
+    "ために"
    ],
-   "why": "て connects the verb to the next part of the sentence. みちにまよっているところにけいかんがきた。"
+   "why": "An interruption occurs just as someone is about to act. A friend arrived just as I was about to leave."
   },
   "n3-l56-q19": {
-   "q": "いえについたところにでんわ（　）きた。\n“A call came just after I got home.”",
+   "q": "ちょうどかえろうとした（　）、せんせいがきた。",
    "choices": [
-    "へ",
-    "を",
-    "の",
-    "が"
+    "ことに",
+    "ために",
+    "うちに",
+    "ところに"
    ],
-   "why": "が identifies the subject or focus in this clause. いえについたところにでんわがきた。"
+   "why": "An interruption occurs just as someone is about to act. My teacher arrived just as I was about to go home."
   },
   "n3-l56-q20": {
-   "q": "＿＿ ＿＿ ★ ＿＿でんわがなった。\n“The phone rang while I was driving.”",
-   "pieces": [
-    "に",
-    "うんてん",
-    "の",
-    "さいちゅう"
+   "q": "きのうのしあいの（　）、とつぜんベルがなり、とちゅうでちゅうしになった。",
+   "choices": [
+    "さいちゅうに",
+    "かわりに",
+    "おかげで",
+    "たびに"
    ],
-   "why": "うんてん の さいちゅう にでんわがなった。 — の connects the modifier on the left to the noun that follows."
+   "why": "The interruption came right in the middle. A bell suddenly rang in the middle of yesterday’s game and it was called off halfway through."
   },
   "n3-l56-q21": {
-   "q": "きっぷ（　）かっているさいちゅうにきかいがとまった。\n“The machine stopped while I was buying a ticket.”",
+   "q": "きのうのえんそうの（　）、とつぜんベルがなり、とちゅうでちゅうしになった。",
    "choices": [
-    "を",
-    "へ",
-    "か",
-    "の"
+    "さいちゅうに",
+    "かわりに",
+    "おかげで",
+    "たびに"
    ],
-   "why": "を marks the direct object or the route of motion. きっぷをかっているさいちゅうにきかいがとまった。"
+   "why": "The interruption came right in the middle. A bell suddenly rang in the middle of yesterday’s performance and it was called off halfway through."
   },
   "n3-l56-q22": {
-   "q": "じてんしゃをなおし（　）いるさいちゅうにあめがふった。\n“It rained while I was fixing my bike.”",
+   "q": "きのうのじゅぎょうの（　）、とつぜんベルがなり、とちゅうでちゅうしになった。",
    "choices": [
-    "に",
-    "た",
-    "て",
-    "と"
+    "たびに",
+    "さいちゅうに",
+    "おかげで",
+    "かわりに"
    ],
-   "why": "て connects the verb to the next part of the sentence. じてんしゃをなおしているさいちゅうにあめがふった。"
+   "why": "The interruption came right in the middle. A bell suddenly rang in the middle of yesterday’s class and it was called off halfway through."
   },
   "n3-l56-q23": {
-   "q": "えきいんさんのおかげ（　）まにあった。\n“Thanks to the station attendant I made it in time.”",
+   "q": "あなたがてつだってくれた（　）、まにあった。ほんとうにありがとう。",
    "choices": [
-    "で",
-    "が",
-    "を",
-    "へ"
+    "かわりに",
+    "せいで",
+    "わりに",
+    "おかげで"
    ],
-   "why": "で marks the setting, method or means of the action. えきいんさんのおかげでまにあった。"
+   "why": "Gratitude signals a beneficial cause. Thanks to you helping me, I made it in time. Thank you so much."
   },
   "n3-l56-q24": {
-   "q": "みち（　）ひろいおかげではしりやすい。\n“The wide road makes driving easy.”",
+   "q": "あなたがおしえてくれた（　）、みちにまよわなかった。ほんとうにありがとう。",
    "choices": [
-    "へ",
-    "の",
-    "を",
-    "が"
+    "かわりに",
+    "おかげで",
+    "わりに",
+    "せいで"
    ],
-   "why": "が identifies the subject or focus in this clause. みちがひろいおかげではしりやすい。"
+   "why": "Gratitude signals a beneficial cause. Thanks to you telling me, I didn’t get lost. Thank you so much."
   },
   "n3-l56-q25": {
-   "q": "はやくでたおかげ（　）すわれた。\n“Leaving early got me a seat.”",
+   "q": "あなたがおうえんしてくれた（　）、さいごまではしれた。ほんとうにありがとう。",
    "choices": [
-    "が",
-    "へ",
-    "で",
-    "を"
+    "わりに",
+    "せいで",
+    "おかげで",
+    "かわりに"
    ],
-   "why": "で marks the setting, method or means of the action. はやくでたおかげですわれた。"
+   "why": "Gratitude signals a beneficial cause. Thanks to you cheering me on, I could run to the end. Thank you so much."
   },
   "n3-l56-q26": {
-   "q": "じゅうたい（　）せいでおくれた。\n“I was late because of traffic.”",
+   "q": "わたしがおくれた（　）、ぜんいんがでんしゃにのれなかった。わたしのせきにんです。",
    "choices": [
-    "に",
-    "を",
-    "か",
-    "の"
+    "おかげで",
+    "せいで",
+    "うちに",
+    "ついでに"
    ],
-   "why": "の connects the modifier on the left to the noun that follows. じゅうたいのせいでおくれた。"
+   "why": "The speaker blames a cause for a bad result. Because I was late, everyone missed the train. It’s my fault."
   },
   "n3-l56-q27": {
-   "q": "（　）がふるいせいでまよった。\n“I got lost because the map was old.”",
+   "q": "わたしがまちがえた（　）、やりなおしになった。わたしのせきにんです。",
    "choices": [
-    "てがみ",
-    "はがき",
-    "ちず",
-    "かみ"
+    "うちに",
+    "おかげで",
+    "せいで",
+    "ついでに"
    ],
-   "why": "ちず means “map” here. ちずがふるいせいでまよった。"
+   "why": "The speaker blames a cause for a bad result. Because I made a mistake, we had to start over. It’s my fault."
   },
   "n3-l56-q28": {
-   "q": "ねぼうしたせいで（　）をのがした。\n“I missed the bus because I overslept.”",
+   "q": "わたしがかぎをなくした（　）、いえにいれなかった。わたしのせきにんです。",
    "choices": [
-    "タクシー",
-    "ちかてつ",
-    "バス",
-    "ふね"
+    "おかげで",
+    "ついでに",
+    "うちに",
+    "せいで"
    ],
-   "why": "バス means “bus” here. ねぼうしたせいでバスをのがした。"
+   "why": "The speaker blames a cause for a bad result. Because I lost the key, we couldn’t get inside. It’s my fault."
   },
   "n3-l56-q29": {
-   "q": "このしまに（　）バスいがいにこうきょうのこうつうきかんがない。\n“Buses are the only public transportation on this island.”",
+   "q": "こうえんやとしょかんなど、（　）のばしょではマナーをまもろう。",
    "choices": [
-    "は",
-    "へ",
-    "を",
-    "か"
+    "こよう",
+    "ちゅうしゃ",
+    "じたい",
+    "こうきょう"
    ],
-   "why": "は sets the topic or contrasts it with another possibility. このしまにはバスいがいにこうきょうのこうつうきかんがない。"
+   "why": "こうきょう — Let's be considerate in public places like parks and libraries."
   },
   "n3-l56-q30": {
-   "q": "こうえんやとしょかんなど、こうきょうの（　）ではマナーをまもろう。\n“Let's be considerate in public places like parks and libraries.”",
+   "q": "このみちはくるまがおおいから、かならず（　）をあるいてね。",
    "choices": [
-    "さいふ",
-    "びん",
-    "おきば",
-    "ばしょ"
+    "たんじょう",
+    "ツアー",
+    "ほどう",
+    "かしだし"
    ],
-   "why": "ばしょ means “place” here. こうえんやとしょかんなど、こうきょうのばしょではマナーをまもろう。"
+   "why": "ほどう — There's a lot of traffic on this road, so be sure to walk on the sidewalk."
   },
   "n3-l56-q31": {
-   "q": "しゅっちょうにかかった（　）だいは、かいしゃにこうつうひとしてせいきゅうした。\n“I claimed my train fare for the business trip as a travel expense from my company.”",
+   "q": "ボールをおいかけて、こどもがきゅうに（　）にとびだした。",
    "choices": [
-    "でんしゃ",
-    "タクシー",
-    "ちかてつ",
-    "ひこうき"
+    "しゃどう",
+    "かくご",
+    "しょくいん",
+    "ねんど"
    ],
-   "why": "でんしゃ means “train” here. しゅっちょうにかかったでんしゃだいは、かいしゃにこうつうひとしてせいきゅうした。"
+   "why": "しゃどう — A child suddenly ran into the roadway after a ball."
   },
   "n3-l56-q32": {
-   "q": "この（　）はのったときにうんちんをさきにはらうしくみだ。\n“On this bus you pay the fare when you board.”",
+   "q": "えきのひがしぐちとにしぐちは、せんろのしたをとおる（　）でつながっている。",
    "choices": [
-    "でんしゃ",
-    "ふね",
-    "タクシー",
-    "バス"
+    "しんじん",
+    "なるほど",
+    "ちかどう",
+    "のこりもの"
    ],
-   "why": "バス means “bus” here. このバスはのったときにうんちんをさきにはらうしくみだ。"
+   "why": "ちかどう — An underground passage beneath the tracks connects the station's east and west exits."
   },
   "n3-l56-q33": {
-   "q": "（　）によるじゅうたいで、くるまがいちじかんもうごかなかった。\n“Our car didn't move for an hour because of a traffic jam caused by an accident.”",
+   "q": "じかんをみじかくするため、りょうきんをはらって（　）をはしった。",
    "choices": [
-    "じこ",
-    "かじ",
-    "つなみ",
-    "じしん"
+    "のうぎょう",
+    "かいぬし",
+    "こうそくどうろ",
+    "かいせん"
    ],
-   "why": "じこ means “accident” here. じこによるじゅうたいで、くるまがいちじかんもうごかなかった。"
+   "why": "こうそくどうろ — We paid to take the expressway to save time."
   },
   "n3-l56-q34": {
-   "q": "みちをわたるときは、しろいせんのあるおうだんほどうをつかい（　）。\n“Use the crosswalk marked with white lines when crossing the road.”",
+   "q": "えきとははんたいの（　）にあるいていたことにきづいた。",
    "choices": [
-    "ません",
-    "ます",
-    "ましょう",
-    "ました"
+    "れいきん",
+    "にんにく",
+    "しょうめいしょ",
+    "ほうこう"
    ],
-   "why": "ましょう invites someone to act together. みちをわたるときは、しろいせんのあるおうだんほどうをつかいましょう。"
+   "why": "ほうこう — I realized I was walking in the opposite direction from the station."
   },
   "n3-l56-q35": {
-   "q": "このみちはくるまがおおい（　）、かならずほどうをあるいてね。\n“There's a lot of traffic on this road, so be sure to walk on the sidewalk.”",
+   "q": "えきからかいじょうまでの（　）を、ちずにやじるしでかきこんだ。",
    "choices": [
-    "から",
-    "には",
-    "だけ",
-    "まで"
+    "こづかい",
+    "ふうみ",
+    "しょうみきげん",
+    "みちじゅん"
    ],
-   "why": "から marks where something starts or introduces a reason. このみちはくるまがおおいから、かならずほどうをあるいてね。"
+   "why": "みちじゅん — I marked the route from the station to the venue with arrows on a map."
   },
   "n3-l56-q36": {
-   "q": "（　）をおいかけて、こどもがきゅうにしゃどうにとびだした。\n“A child suddenly ran into the roadway after a ball.”",
+   "q": "このみちではじそくさんじゅうキロいかの（　）ではしってください。",
    "choices": [
-    "でぐち",
-    "ボール",
-    "マーク",
-    "きそく"
+    "こうがい",
+    "きそ",
+    "いっぽう",
+    "そくど"
    ],
-   "why": "ボール means “ball” here. ボールをおいかけて、こどもがきゅうにしゃどうにとびだした。"
+   "why": "そくど — Please drive at a speed of thirty kilometers per hour or less on this road."
   },
   "n3-l56-q37": {
-   "q": "えきのひがしぐち（　）にしぐちは、せんろのしたをとおるちかどうでつながっている。\n“An underground passage beneath the tracks connects the station's east and west exits.”",
+   "q": "このはしをわたれるくるまのおもさには（　）がある。",
    "choices": [
-    "を",
-    "が",
-    "の",
-    "と"
+    "せいげん",
+    "しんよう",
+    "ちょうへん",
+    "じんせい"
    ],
-   "why": "と joins two items or identifies a companion. えきのひがしぐちとにしぐちは、せんろのしたをとおるちかどうでつながっている。"
+   "why": "せいげん — There's a limit on the weight of vehicles that can cross this bridge."
   },
   "n3-l56-q38": {
-   "q": "（　）をみじかくするため、りょうきんをはらってこうそくどうろをはしった。\n“We paid to take the expressway to save time.”",
+   "q": "こうじちゅうは、ほこうしゃもこのみちの（　）をきんしされている。",
    "choices": [
-    "かぶき",
-    "かんじ",
-    "じかん",
-    "ダンス"
+    "けんせつ",
+    "つうこう",
+    "やくわり",
+    "こうずい"
    ],
-   "why": "じかん means “time” here. じかんをみじかくするため、りょうきんをはらってこうそくどうろをはしった。"
+   "why": "つうこう — Even pedestrians are prohibited from using this road during construction."
   },
   "n3-l56-q39": {
-   "q": "さんどうのきゅうなカーブで（　）、くるまのスピードをおとしてください。\n“Please slow down on sharp bends along the mountain road.”",
+   "q": "このこうえんをとおるとごふんはやくつくので、よくこの（　）をつかう。",
    "choices": [
-    "へ",
-    "か",
-    "は",
-    "を"
+    "たいほ",
+    "ちょうさ",
+    "ゆうぐれ",
+    "ちかみち"
    ],
-   "why": "は sets the topic or contrasts it with another possibility. さんどうのきゅうなカーブでは、くるまのスピードをおとしてください。"
+   "why": "ちかみち — I often take this shortcut through the park because it saves five minutes."
   },
   "n3-l56-q40": {
-   "q": "えき（　）ずっとのぼりのさかがつづくので、あるくとつかれる。\n“It's uphill all the way to the station, so walking there is tiring.”",
+   "q": "しやくしょへいくかたは、つぎのていりゅうしょで（　）してください。",
    "choices": [
-    "より",
-    "だけ",
-    "から",
-    "まで"
+    "うちあわせ",
+    "そうしん",
+    "さんちょう",
+    "げしゃ"
    ],
-   "why": "まで sets the limit or end point. えきまでずっとのぼりのさかがつづくので、あるくとつかれる。"
+   "why": "げしゃ — Passengers going to city hall should get off at the next stop."
   },
   "n3-l57-q1": {
    "q": "このほんははじめてにほんにくるひと（　）かかれた。",
@@ -4393,304 +4393,304 @@
    "why": "このまちでははるでもゆきがふることもある。 V-dict / V-ない + こともある."
   },
   "n3-l57-q11": {
-   "q": "がいこくにん（　）のちずをもらった。\n“I got a map designed for foreign visitors.”",
+   "q": "こどものためにつくった、こども（　）のちずです。",
    "choices": [
+    "しだい",
     "むけ",
-    "ばかり",
-    "くらい",
-    "ごろ"
+    "だらけ",
+    "いらい"
    ],
-   "why": "むけ expresses designed for. がいこくにんむけのちずをもらった。"
+   "why": "The product was designed for a target audience. This is a map designed specifically for children."
   },
   "n3-l57-q12": {
-   "q": "このあんない（　）こどもむけだ。\n“This guide is intended for children.”",
+   "q": "かんこうきゃくのためにつくった、かんこうきゃく（　）のあんないしょです。",
    "choices": [
-    "へ",
-    "は",
-    "か",
-    "を"
+    "だらけ",
+    "しだい",
+    "いらい",
+    "むけ"
    ],
-   "why": "は sets the topic or contrasts it with another possibility. このあんないはこどもむけだ。"
+   "why": "The product was designed for a target audience. This is a guidebook designed specifically for tourists."
   },
   "n3-l57-q13": {
-   "q": "りょこうしゃむけ（　）えきのちかくでにもつをあずかる。\n“We store luggage near the station for travellers.”",
+   "q": "しょしんしゃのためにつくった、しょしんしゃ（　）のきょうざいです。",
    "choices": [
-    "を",
-    "と",
-    "に",
-    "が"
+    "だらけ",
+    "むけ",
+    "しだい",
+    "いらい"
    ],
-   "why": "に marks the time, target or result of the action. りょこうしゃむけにえきのちかくでにもつをあずかる。"
+   "why": "The product was designed for a target audience. This is a teaching resource designed specifically for beginners."
   },
   "n3-l57-q14": {
-   "q": "このみちはさんぽ（　）だ。\n“This road is good for a walk.”",
+   "q": "りょこうにぴったりだ。このかばんはりょこう（　）だ。",
    "choices": [
-    "だけ",
     "むき",
-    "ごろ",
-    "ばかり"
+    "ばかり",
+    "しだい",
+    "いらい"
    ],
-   "why": "むき expresses suitable for. このみちはさんぽむきだ。"
+   "why": "This describes suitability for a particular use. It’s perfect for travel. This bag is well suited to travel."
   },
   "n3-l57-q15": {
-   "q": "あのやまはしょしんものむき（　）はない。\n“That mountain isn't suitable for beginners.”",
+   "q": "なつにぴったりだ。このふくはなつ（　）だ。",
    "choices": [
-    "へ",
-    "で",
-    "を",
-    "が"
+    "ばかり",
+    "しだい",
+    "むき",
+    "いらい"
    ],
-   "why": "で marks the setting, method or means of the action. あのやまはしょしんものむきではない。"
+   "why": "This describes suitability for a particular use. It’s perfect for summer. This outfit is well suited to summer."
   },
   "n3-l57-q16": {
-   "q": "なつむき（　）ふくをもっていこう。\n“Let's bring clothes suited to summer.”",
+   "q": "かぞくにぴったりだ。このへやはかぞく（　）だ。",
    "choices": [
-    "か",
-    "を",
-    "に",
-    "の"
+    "むき",
+    "いらい",
+    "しだい",
+    "ばかり"
    ],
-   "why": "の connects the modifier on the left to the noun that follows. なつむきのふくをもっていこう。"
+   "why": "This describes suitability for a particular use. It’s perfect for families. This room is well suited to families."
   },
   "n3-l57-q17": {
-   "q": "やどのねだんはきせつ（　）。\n“Room rates differ by season.”",
+   "q": "どこでもおなじではない。くに（　）、しょくじのじかんがちがう。",
    "choices": [
-    "さえ",
-    "だけ",
-    "から",
-    "によってちがう"
-   ],
-   "why": "によってちがう expresses vary depending on. やどのねだんはきせつによってちがう。"
-  },
-  "n3-l57-q18": {
-   "q": "（　）のじかんはホテルによってちがう。\n“Breakfast times vary from hotel to hotel.”",
-   "choices": [
-    "ちゅうしょく",
-    "ちょうしょく",
-    "きゅうそく",
-    "しゅくじつ"
-   ],
-   "why": "ちょうしょく means “breakfast” here. ちょうしょくのじかんはホテルによってちがう。"
-  },
-  "n3-l57-q19": {
-   "q": "いきたいばしょはひとによっ（　）かわる。\n“Where people want to go varies by person.”",
-   "choices": [
-    "た",
-    "に",
-    "と",
-    "て"
-   ],
-   "why": "て connects the verb to the next part of the sentence. いきたいばしょはひとによってかわる。"
-  },
-  "n3-l57-q20": {
-   "q": "みっかかん（　）しまをあるいた。\n“We explored the island on foot over three days.”",
-   "choices": [
-    "から",
-    "にわたって",
-    "にくらべて",
+    "につれて",
+    "をとおして",
+    "によって",
     "にたいして"
    ],
-   "why": "にわたって expresses over a span. みっかかんにわたってしまをあるいた。"
+   "why": "The answer varies from one group to another. It isn’t the same everywhere. Mealtime varies by country."
+  },
+  "n3-l57-q18": {
+   "q": "どこでもおなじではない。ちいき（　）、ことばがちがう。",
+   "choices": [
+    "によって",
+    "をとおして",
+    "にたいして",
+    "につれて"
+   ],
+   "why": "The answer varies from one group to another. It isn’t the same everywhere. Language varies by region."
+  },
+  "n3-l57-q19": {
+   "q": "どこでもおなじではない。みせ（　）、ねだんがちがう。",
+   "choices": [
+    "にたいして",
+    "をとおして",
+    "によって",
+    "につれて"
+   ],
+   "why": "The answer varies from one group to another. It isn’t the same everywhere. The price varies by store."
+  },
+  "n3-l57-q20": {
+   "q": "こうじはさんかげつ（　）いちにちもやすまずつづいた。",
+   "choices": [
+    "にとって",
+    "にたいして",
+    "にわたって",
+    "にかわって"
+   ],
+   "why": "A continuous span gives the duration. Construction went on for three months without a single day off."
   },
   "n3-l57-q21": {
-   "q": "ひろいはんいにわたってゆき（　）つもった。\n“Snow covered a wide area.”",
+   "q": "ちょうさはにしゅうかん（　）いちにちもやすまずつづいた。",
    "choices": [
-    "の",
-    "を",
-    "が",
-    "へ"
+    "にわたって",
+    "にかわって",
+    "にたいして",
+    "にとって"
    ],
-   "why": "が identifies the subject or focus in this clause. ひろいはんいにわたってゆきがつもった。"
+   "why": "A continuous span gives the duration. The survey went on for two weeks without a single day off."
   },
   "n3-l57-q22": {
-   "q": "にしゅうかん（　）わたるたびがおわった。\n“Our two-week journey came to an end.”",
+   "q": "まつりはとおかかん（　）いちにちもやすまずつづいた。",
    "choices": [
-    "と",
-    "を",
-    "が",
-    "に"
+    "にとって",
+    "にたいして",
+    "にかわって",
+    "にわたって"
    ],
-   "why": "に marks when the following action takes place. にしゅうかんにわたるたびがおわった。"
+   "why": "A continuous span gives the duration. The festival went on for ten days without a single day off."
   },
   "n3-l57-q23": {
-   "q": "このしまはいちねん（　）あたたかい。\n“This island is warm all year round.”",
+   "q": "ここではいちねん（　）、まいつきはながさく。れいがいはない。",
    "choices": [
+    "にかぎって",
+    "をのぞいて",
     "をとおして",
-    "より",
-    "だけ",
-    "まで"
+    "にくらべて"
    ],
-   "why": "をとおして expresses throughout a period. このしまはいちねんをとおしてあたたかい。"
+   "why": "The condition holds throughout the entire period. Here, flowers bloom every month throughout the year, without exception."
   },
   "n3-l57-q24": {
-   "q": "たび（　）とおしててんきがよかった。\n“The weather was good throughout the trip.”",
+   "q": "ここではいちねん（　）、まいつきゆきがみえる。れいがいはない。",
    "choices": [
-    "の",
-    "を",
-    "か",
-    "へ"
+    "をとおして",
+    "にかぎって",
+    "にくらべて",
+    "をのぞいて"
    ],
-   "why": "を marks the direct object or the route of motion. たびをとおしててんきがよかった。"
+   "why": "The condition holds throughout the entire period. Here, snow is visible every month throughout the year, without exception."
   },
   "n3-l57-q25": {
-   "q": "なつ（　）かんこうきゃくがおおい。\n“There are many visitors all summer long.”",
+   "q": "ここではいちねん（　）、まいつきくだものがとれる。れいがいはない。",
    "choices": [
     "にくらべて",
-    "から",
     "をとおして",
-    "まで"
+    "にかぎって",
+    "をのぞいて"
    ],
-   "why": "をとおして expresses throughout a period. なつをとおしてかんこうきゃくがおおい。"
+   "why": "The condition holds throughout the entire period. Here, fruit can be harvested every month throughout the year, without exception."
   },
   "n3-l57-q26": {
-   "q": "たびさきでじぶんでりょうりすること（　）ある。\n“Sometimes I cook for myself when travelling.”",
+   "q": "まいにちではないが、たまにきりがでる（　）。",
    "choices": [
-    "の",
-    "か",
-    "を",
-    "も"
+    "こともある",
+    "いっぽうだ",
+    "ことはない",
+    "べきだ"
    ],
-   "why": "も adds another case or emphasizes the amount. たびさきでじぶんでりょうりすることもある。"
+   "why": "An exception happens occasionally. It’s not every day, but occasionally it gets foggy."
   },
   "n3-l57-q27": {
-   "q": "ふゆ（　）ふねがでないこともある。\n“In winter the ferry sometimes doesn't run.”",
+   "q": "まいにちではないが、たまにふねがおくれる（　）。",
    "choices": [
-    "は",
-    "か",
-    "へ",
-    "を"
+    "べきだ",
+    "いっぽうだ",
+    "ことはない",
+    "こともある"
    ],
-   "why": "は sets the topic or contrasts it with another possibility. ふゆはふねがでないこともある。"
+   "why": "An exception happens occasionally. It’s not every day, but occasionally the boat runs late."
   },
   "n3-l57-q28": {
-   "q": "よていをかえることもあり（　）。\n“Sometimes we change the itinerary.”",
+   "q": "まいにちではないが、たまにみちがこむ（　）。",
    "choices": [
-    "ません",
-    "ます",
-    "ませんでした",
-    "ました"
+    "べきだ",
+    "ことはない",
+    "いっぽうだ",
+    "こともある"
    ],
-   "why": "ます expresses a habit or future action politely. よていをかえることもあります。"
+   "why": "An exception happens occasionally. It’s not every day, but occasionally the road gets congested."
   },
   "n3-l57-q29": {
-   "q": "（　）をそつぎょうしたら、ひとりでながいたびにでたい。\n“After graduating from university, I want to set off on a long journey alone.”",
+   "q": "しごとできょうとをおとずれたので、（　）するじかんがなかった。",
    "choices": [
-    "びょういん",
-    "かいしゃ",
-    "きょうしつ",
-    "だいがく"
+    "ちゅうもく",
+    "ちい",
+    "かんこう",
+    "みらい"
    ],
-   "why": "だいがく means “university” here. だいがくをそつぎょうしたら、ひとりでながいたびにでたい。"
+   "why": "かんこう — I went to Kyoto for work, so I had no time for sightseeing."
   },
   "n3-l57-q30": {
-   "q": "しごとできょうとをおとずれたので、かんこうする（　）がなかった。\n“I went to Kyoto for work, so I had no time for sightseeing.”",
+   "q": "むかしはちいさなむらだったが、いまではにんきの（　）になった。",
    "choices": [
-    "ダンス",
-    "ジャズ",
-    "じかん",
-    "ようじ"
+    "かんこうち",
+    "しゅうしょくかつどう",
+    "きゅうきゅう",
+    "きのこ"
    ],
-   "why": "じかん means “time” here. しごとできょうとをおとずれたので、かんこうするじかんがなかった。"
+   "why": "かんこうち — Once a small village, it has become a popular tourist destination."
   },
   "n3-l57-q31": {
-   "q": "むかしはちいさなむらだったが、いま（　）はにんきのかんこうちになった。\n“Once a small village, it has become a popular tourist destination.”",
+   "q": "このこうえんははるになるとはなみの（　）としてにぎわう。",
    "choices": [
-    "で",
-    "へ",
-    "が",
-    "を"
+    "じこく",
+    "きせつ",
+    "いりぐち",
+    "めいしょ"
    ],
-   "why": "で marks the setting, method or means of the action. むかしはちいさなむらだったが、いまではにんきのかんこうちになった。"
+   "why": "めいしょ — This park draws crowds in spring as a famous spot for viewing cherry blossoms."
   },
   "n3-l57-q32": {
-   "q": "このこうえんははるになるとはなみのめいしょ（　）してにぎわう。\n“This park draws crowds in spring as a famous spot for viewing cherry blossoms.”",
+   "q": "きょうとのおてらを（　）してから、えきにむかった。",
    "choices": [
-    "と",
-    "の",
-    "を",
-    "が"
+    "でんごん",
+    "ていねいご",
+    "しゅつりょく",
+    "けんぶつ"
    ],
-   "why": "と joins two items or identifies a companion. このこうえんははるになるとはなみのめいしょとしてにぎわう。"
+   "why": "けんぶつ — After looking around the temples of Kyoto, we headed to the station."
   },
   "n3-l57-q33": {
-   "q": "きょうとのおてらをけんぶつして（　）、えきにむかった。\n“After looking around the temples of Kyoto, we headed to the station.”",
+   "q": "このまちにすむ（　）のために、えいごでごみのだしかたをせつめいした。",
    "choices": [
-    "には",
-    "まで",
-    "から",
-    "だけ"
+    "しゅざい",
+    "こうない",
+    "ちゅうしょく",
+    "がいこくじん"
    ],
-   "why": "から marks where something starts or introduces a reason. きょうとのおてらをけんぶつしてから、えきにむかった。"
+   "why": "がいこくじん — I explained in English how to put out the trash for foreign residents of this town."
   },
   "n3-l57-q34": {
-   "q": "（　）をみながらあるいて、ようやくもくてきちについた。\n“We finally reached our destination by following the map on foot.”",
+   "q": "はるになると、さくらをみにおおくの（　）がこのまちをおとずれる。",
    "choices": [
-    "かみ",
-    "はがき",
-    "ちず",
-    "てがみ"
+    "いっしょ",
+    "けんり",
+    "すいどうすい",
+    "かんこうきゃく"
    ],
-   "why": "ちず means “map” here. ちずをみながらあるいて、ようやくもくてきちについた。"
+   "why": "かんこうきゃく — Many tourists visit this town in spring to see the cherry blossoms."
   },
   "n3-l57-q35": {
-   "q": "どこでおりるかまよったので、うんてんしゅにいきさき（　）つたえた。\n“I wasn't sure where to get off, so I told the driver where I was going.”",
+   "q": "りょこうの（　）がきまったら、しゅっぱつひとかえるひをおしえてね。",
    "choices": [
-    "へ",
-    "を",
-    "の",
-    "か"
+    "かいがん",
+    "しょうゆ",
+    "しょくひ",
+    "にってい"
    ],
-   "why": "を marks the direct object or the route of motion. どこでおりるかまよったので、うんてんしゅにいきさきをつたえた。"
+   "why": "にってい — Once your travel dates are set, let me know when you leave and return."
   },
   "n3-l57-q36": {
-   "q": "ことしはかいがい（　）いかず、にほんこくないをりょこうするつもりだ。\n“This year I plan to travel within Japan instead of going abroad.”",
+   "q": "なつやすみにじてんしゃでにほんをまわる（　）をたてた。",
    "choices": [
-    "が",
-    "の",
-    "を",
-    "へ"
+    "けいかく",
+    "さっきょく",
+    "ぼうえき",
+    "はつげん"
    ],
-   "why": "へ points toward the destination. ことしはかいがいへいかず、にほんこくないをりょこうするつもりだ。"
+   "why": "けいかく — I made a plan to cycle around Japan during summer vacation."
   },
   "n3-l57-q37": {
-   "q": "このまちにすむがいこくじん（　）ために、えいごでごみのだしかたをせつめいした。\n“I explained in English how to put out the trash for foreign residents of this town.”",
+   "q": "こうくうけんとホテルのよやくを、えきまえの（　）にたのんだ。",
    "choices": [
-    "の",
-    "か",
-    "を",
-    "に"
+    "けんこうしんだん",
+    "やくしょ",
+    "りょこうがいしゃ",
+    "じかんたい"
    ],
-   "why": "の connects the modifier on the left to the noun that follows. このまちにすむがいこくじんのために、えいごでごみのだしかたをせつめいした。"
+   "why": "りょこうがいしゃ — I asked the travel agency by the station to book my flight and hotel."
   },
   "n3-l57-q38": {
-   "q": "はるになると、さくらをみにおおくのかんこうきゃく（　）このまちをおとずれる。\n“Many tourists visit this town in spring to see the cherry blossoms.”",
+   "q": "このホテルに（　）するひとは、むりょうでちょうしょくがたべられる。",
    "choices": [
-    "へ",
-    "を",
-    "の",
-    "が"
+    "うんてんめんきょ",
+    "そんけいご",
+    "きんりん",
+    "しゅくはく"
    ],
-   "why": "が identifies the subject or focus in this clause. はるになると、さくらをみにおおくのかんこうきゃくがこのまちをおとずれる。"
+   "why": "しゅくはく — Guests staying at this hotel can have breakfast for free."
   },
   "n3-l57-q39": {
-   "q": "（　）のにっていがきまったら、しゅっぱつひとかえるひをおしえてね。\n“Once your travel dates are set, let me know when you leave and return.”",
+   "q": "みなとのちかくでかぞくがいとなむちいさな（　）にとまった。",
    "choices": [
-    "しゅくだい",
-    "りょこう",
-    "しけん",
-    "かいぎ"
+    "かいけい",
+    "けっていけん",
+    "みんしゅく",
+    "やくそくごと"
    ],
-   "why": "りょこう means “travel” here. りょこうのにっていがきまったら、しゅっぱつひとかえるひをおしえてね。"
+   "why": "みんしゅく — We stayed at a small family-run guesthouse near the harbor."
   },
   "n3-l57-q40": {
-   "q": "なつやすみ（　）じてんしゃでにほんをまわるけいかくをたてた。\n“I made a plan to cycle around Japan during summer vacation.”",
+   "q": "このホテルの（　）には、しょくじのりょうきんはふくまれていない。",
    "choices": [
-    "に",
-    "が",
-    "を",
-    "と"
+    "はつでん",
+    "へやだい",
+    "こきゃく",
+    "ちちおや"
    ],
-   "why": "に marks the time, target or result of the action. なつやすみにじてんしゃでにほんをまわるけいかくをたてた。"
+   "why": "へやだい — The room rate at this hotel does not include meals."
   },
   "n3-l58-q1": {
    "q": "たいふうが（　）につれてなみがたかくなった。",
@@ -4793,304 +4793,304 @@
    "why": "ゆうがたからよるにかけてかぜがつよまる。 N + から + N + にかけて."
   },
   "n3-l58-q11": {
-   "q": "よるになる（　）かぜがつよまった。\n“The wind grew stronger as night fell.”",
+   "q": "すこしずつひがながくなる（　）、きおんもだんだんあがる。",
    "choices": [
-    "にくらべて",
+    "ところに",
     "にたいして",
     "につれて",
-    "から"
+    "にむけて"
    ],
-   "why": "につれて expresses as a change progresses. よるになるにつれてかぜがつよまった。"
+   "why": "Two gradual changes progress together. As the days lengthen gradually, the temperature also gradually rises."
   },
   "n3-l58-q12": {
-   "q": "やま（　）のぼるにつれてさむくなった。\n“It grew colder as we climbed the mountain.”",
-   "choices": [
-    "か",
-    "を",
-    "の",
-    "へ"
-   ],
-   "why": "を marks the direct object or the route of motion. やまをのぼるにつれてさむくなった。"
-  },
-  "n3-l58-q13": {
-   "q": "（　）がたつにつれてあめがよわくなった。\n“The rain eased as time passed.”",
-   "choices": [
-    "こども",
-    "ジャズ",
-    "かぶき",
-    "じかん"
-   ],
-   "why": "じかん means “time” here. じかんがたつにつれてあめがよわくなった。"
-  },
-  "n3-l58-q14": {
-   "q": "かかりいんのしじ（　）そとにでた。\n“We went outside following the staff's instructions.”",
-   "choices": [
-    "にしたがって",
-    "でも",
-    "にくらべて",
-    "さえ"
-   ],
-   "why": "にしたがって expresses follow a rule or instruction. かかりいんのしじにしたがってそとにでた。"
-  },
-  "n3-l58-q15": {
-   "q": "（　）にしたがってたかいところへにげる。\n“We follow the map to evacuate to higher ground.”",
-   "choices": [
-    "はがき",
-    "てがみ",
-    "ちず",
-    "かみ"
-   ],
-   "why": "ちず means “map” here. ちずにしたがってたかいところへにげる。"
-  },
-  "n3-l58-q16": {
-   "q": "きまり（　）したがってみずをわけた。\n“We shared the water according to the rules.”",
-   "choices": [
-    "が",
-    "に",
-    "と",
-    "を"
-   ],
-   "why": "に marks the time, target or result of the action. きまりにしたがってみずをわけた。"
-  },
-  "n3-l58-q17": {
-   "q": "かわ（　）みずはふえるいっぽうだ。\n“The river keeps rising.”",
-   "choices": [
-    "の",
-    "を",
-    "に",
-    "か"
-   ],
-   "why": "の connects the modifier on the left to the noun that follows. かわのみずはふえるいっぽうだ。"
-  },
-  "n3-l58-q18": {
-   "q": "あめ（　）つよくなるいっぽうだった。\n“The rain just kept getting heavier.”",
-   "choices": [
-    "か",
-    "へ",
-    "を",
-    "は"
-   ],
-   "why": "は sets the topic or contrasts it with another possibility. あめはつよくなるいっぽうだった。"
-  },
-  "n3-l58-q19": {
-   "q": "ゆき（　）つもるいっぽうだ。\n“The snow keeps piling up.”",
-   "choices": [
-    "を",
-    "は",
-    "へ",
-    "か"
-   ],
-   "why": "は sets the topic or contrasts it with another possibility. ゆきはつもるいっぽうだ。"
-  },
-  "n3-l58-q20": {
-   "q": "こおりのうえ（　）ころびそうになった。\n“I nearly fell on the ice.”",
-   "choices": [
-    "へ",
-    "が",
-    "で",
-    "を"
-   ],
-   "why": "で marks the setting, method or means of the action. こおりのうえでころびそうになった。"
-  },
-  "n3-l58-q21": {
-   "q": "つよいかぜでかさ（　）とびそうになった。\n“The strong wind almost blew my umbrella away.”",
-   "choices": [
-    "の",
-    "が",
-    "へ",
-    "を"
-   ],
-   "why": "が identifies the subject or focus in this clause. つよいかぜでかさがとびそうになった。"
-  },
-  "n3-l58-q22": {
-   "q": "あつく（　）たおれそうになった。\n“I nearly collapsed in the heat.”",
-   "choices": [
-    "と",
-    "て",
-    "た",
-    "に"
-   ],
-   "why": "て connects the verb to the next part of the sentence. あつくてたおれそうになった。"
-  },
-  "n3-l58-q23": {
-   "q": "あさ（　）ひるにかけてあめがふる。\n“It will rain from morning through midday.”",
-   "choices": [
-    "だけ",
-    "まで",
-    "から",
-    "には"
-   ],
-   "why": "から marks where something starts or introduces a reason. あさからひるにかけてあめがふる。"
-  },
-  "n3-l58-q24": {
-   "q": "きた（　）ひがしにかけてくもがひろがった。\n“Clouds spread from the north to the east.”",
-   "choices": [
-    "から",
-    "だけ",
-    "には",
-    "まで"
-   ],
-   "why": "から marks where something starts or introduces a reason. きたからひがしにかけてくもがひろがった。"
-  },
-  "n3-l58-q25": {
-   "q": "はるからなつ（　）かけてきりがおおい。\n“Fog is common from spring into summer.”",
-   "choices": [
-    "が",
-    "を",
-    "に",
-    "と"
-   ],
-   "why": "に marks the time, target or result of the action. はるからなつにかけてきりがおおい。"
-  },
-  "n3-l58-q26": {
-   "q": "かいがん（　）かぜがつよい。\n“The wind is strongest along the coast.”",
-   "choices": [
-    "さえ",
-    "にくらべて",
-    "をちゅうしんに",
-    "だけ"
-   ],
-   "why": "をちゅうしんに expresses mainly in or around. かいがんをちゅうしんにかぜがつよい。"
-  },
-  "n3-l58-q27": {
-   "q": "ほくぶ（　）ゆきがふった。\n“Snow fell mainly in the north.”",
+   "q": "すこしずつよるがふかまる（　）、ひとどおりもだんだんへる。",
    "choices": [
     "にたいして",
-    "まで",
-    "をちゅうしんに",
-    "にくらべて"
+    "ところに",
+    "にむけて",
+    "につれて"
    ],
-   "why": "をちゅうしんに expresses mainly in or around. ほくぶをちゅうしんにゆきがふった。"
+   "why": "Two gradual changes progress together. As night deepens gradually, foot traffic also gradually decreases."
+  },
+  "n3-l58-q13": {
+   "q": "すこしずつやまをのぼる（　）、くうきもだんだんうすくなる。",
+   "choices": [
+    "にたいして",
+    "ところに",
+    "につれて",
+    "にむけて"
+   ],
+   "why": "Two gradual changes progress together. As we climb gradually, the air also gradually gets thinner."
+  },
+  "n3-l58-q14": {
+   "q": "きせつがうつる（　）、それにあわせてふくそうもすこしずつかわる。",
+   "choices": [
+    "にしたがって",
+    "にくらべて",
+    "ちょくごに",
+    "によると"
+   ],
+   "why": "The second change tracks the first. As the seasons pass, clothing gradually changes accordingly."
+  },
+  "n3-l58-q15": {
+   "q": "としをとる（　）、それにあわせてこのみもすこしずつかわる。",
+   "choices": [
+    "にくらべて",
+    "にしたがって",
+    "ちょくごに",
+    "によると"
+   ],
+   "why": "The second change tracks the first. As we age, taste gradually changes accordingly."
+  },
+  "n3-l58-q16": {
+   "q": "みなみへすすむ（　）、それにあわせてけしきもすこしずつかわる。",
+   "choices": [
+    "にくらべて",
+    "ちょくごに",
+    "にしたがって",
+    "によると"
+   ],
+   "why": "The second change tracks the first. As we head south, the scenery gradually changes accordingly."
+  },
+  "n3-l58-q17": {
+   "q": "いまもあめがつよくなっている。とまるけはいがなく、つよくなる（　）。",
+   "choices": [
+    "はずがない",
+    "はずもない",
+    "ことはない",
+    "いっぽうだ"
+   ],
+   "why": "The change continues in one direction. The rain is intensifying even now. There’s no sign of stopping. It just keeps getting stronger."
+  },
+  "n3-l58-q18": {
+   "q": "いまもゆきがつもっている。とまるけはいがなく、つもる（　）。",
+   "choices": [
+    "ことはない",
+    "いっぽうだ",
+    "はずがない",
+    "はずもない"
+   ],
+   "why": "The change continues in one direction. Snow is accumulating even now. There’s no sign of stopping. It just keeps piling up."
+  },
+  "n3-l58-q19": {
+   "q": "いまもきおんがさがっている。とまるけはいがなく、さがる（　）。",
+   "choices": [
+    "はずがない",
+    "ことはない",
+    "はずもない",
+    "いっぽうだ"
+   ],
+   "why": "The change continues in one direction. The temperature is falling even now. There’s no sign of stopping. It just keeps dropping."
+  },
+  "n3-l58-q20": {
+   "q": "あぶなかった。もうすこしでころび（　）なったが、ぶじだった。",
+   "choices": [
+    "うちに",
+    "ことに",
+    "そうに",
+    "ために"
+   ],
+   "why": "The accident almost happened. That was close. I nearly fell, but I was fine."
+  },
+  "n3-l58-q21": {
+   "q": "あぶなかった。もうすこしですべり（　）なったが、ぶじだった。",
+   "choices": [
+    "そうに",
+    "ことに",
+    "ために",
+    "うちに"
+   ],
+   "why": "The accident almost happened. That was close. I nearly slipped, but I was fine."
+  },
+  "n3-l58-q22": {
+   "q": "あぶなかった。もうすこしでおち（　）なったが、ぶじだった。",
+   "choices": [
+    "ことに",
+    "ために",
+    "うちに",
+    "そうに"
+   ],
+   "why": "The accident almost happened. That was close. I nearly fell off, but I was fine."
+  },
+  "n3-l58-q23": {
+   "q": "こんやからあけがた（　）、ひろいちいきであめがふるでしょう。",
+   "choices": [
+    "によって",
+    "にとって",
+    "にかけて",
+    "にむいて"
+   ],
+   "why": "The forecast gives an approximate time range. Rain is likely over a wide area from tonight through dawn."
+  },
+  "n3-l58-q24": {
+   "q": "ひるすぎからゆうがた（　）、ひろいちいきであめがふるでしょう。",
+   "choices": [
+    "にとって",
+    "によって",
+    "にかけて",
+    "にむいて"
+   ],
+   "why": "The forecast gives an approximate time range. Rain is likely over a wide area from early afternoon through evening."
+  },
+  "n3-l58-q25": {
+   "q": "げつようからすいよう（　）、ひろいちいきであめがふるでしょう。",
+   "choices": [
+    "にかけて",
+    "によって",
+    "にむいて",
+    "にとって"
+   ],
+   "why": "The forecast gives an approximate time range. Rain is likely over a wide area from Monday through Wednesday."
+  },
+  "n3-l58-q26": {
+   "q": "えきまえ（　）、そのしゅうへんにもみせがおおい。もっともおおいのはえきまえだ。",
+   "choices": [
+    "にかわって",
+    "をちゅうしんに",
+    "をのぞいて",
+    "にたいして"
+   ],
+   "why": "The highest concentration identifies the center. There are many shops in and around the station area, with the most in the station area itself."
+  },
+  "n3-l58-q27": {
+   "q": "しない（　）、そのしゅうへんにもびょういんがおおい。もっともおおいのはしないだ。",
+   "choices": [
+    "にかわって",
+    "にたいして",
+    "をのぞいて",
+    "をちゅうしんに"
+   ],
+   "why": "The highest concentration identifies the center. There are many hospitals in and around the city, with the most in the city itself."
   },
   "n3-l58-q28": {
-   "q": "（　）をちゅうしんにひなんのれんしゅうをした。\n“The evacuation drill centred on the school.”",
+   "q": "みなと（　）、そのしゅうへんにもそうこがおおい。もっともおおいのはみなとだ。",
    "choices": [
-    "がっこう",
-    "ぎんこう",
-    "スーパー",
-    "えき"
+    "をのぞいて",
+    "にたいして",
+    "にかわって",
+    "をちゅうしんに"
    ],
-   "why": "がっこう means “school” here. がっこうをちゅうしんにひなんのれんしゅうをした。"
+   "why": "The highest concentration identifies the center. There are many warehouses in and around the port, with the most in the port itself."
   },
   "n3-l58-q29": {
-   "q": "このしまのきこうはいちねんをとおしてあたたかく、ふゆで（　）はながさく。\n“The island's climate is warm year-round, and flowers bloom even in winter.”",
+   "q": "このしまの（　）はいちねんをとおしてあたたかく、ふゆでもはながさく。",
    "choices": [
-    "を",
-    "か",
-    "も",
-    "の"
+    "きこう",
+    "でんせつ",
+    "べんりさ",
+    "しょっき"
    ],
-   "why": "も adds another case or emphasizes the amount. このしまのきこうはいちねんをとおしてあたたかく、ふゆでもはながさく。"
+   "why": "きこう — The island's climate is warm year-round, and flowers bloom even in winter."
   },
   "n3-l58-q30": {
-   "q": "あすのてんこうしだいで、（　）をそとでおこなうかきめます。\n“Tomorrow's weather will determine whether we play the match outdoors.”",
+   "q": "あすの（　）しだいで、しあいをそとでおこなうかきめます。",
    "choices": [
-    "じゅぎょう",
-    "りょこう",
-    "れんしゅう",
-    "しあい"
+    "みうち",
+    "てんこう",
+    "デジタル",
+    "ようき"
    ],
-   "why": "しあい means “match” here. あすのてんこうしだいで、しあいをそとでおこなうかきめます。"
+   "why": "てんこう — Tomorrow's weather will determine whether we play the match outdoors."
   },
   "n3-l58-q31": {
-   "q": "ひる（　）よるのきおんのさがじゅうごどもあるまちにすんでいる。\n“I live in a town where the air temperature varies by fifteen degrees between day and night.”",
+   "q": "ひるとよるの（　）のさがじゅうごどもあるまちにすんでいる。",
    "choices": [
-    "を",
-    "の",
-    "が",
-    "と"
+    "ほぞん",
+    "きおん",
+    "ぶんたん",
+    "がいしゅつ"
    ],
-   "why": "と joins two items or identifies a companion. ひるとよるのきおんのさがじゅうごどもあるまちにすんでいる。"
+   "why": "きおん — I live in a town where the air temperature varies by fifteen degrees between day and night."
   },
   "n3-l58-q32": {
-   "q": "あめのひは（　）のしつどがはちじゅうパーセントをこえることもある。\n“On rainy days the humidity in the room sometimes exceeds eighty percent.”",
+   "q": "かわのみずがふえるほどの（　）がみっかもつづいた。",
    "choices": [
-    "うち",
-    "かいだん",
-    "いす",
-    "へや"
+    "うけとり",
+    "ふうけい",
+    "ほうそうきょく",
+    "おおあめ"
    ],
-   "why": "へや means “room” here. あめのひはへやのしつどがはちじゅうパーセントをこえることもある。"
+   "why": "おおあめ — Heavy rain continued for three days, causing the river to rise."
   },
   "n3-l58-q33": {
-   "q": "（　）よほうによると、あすのごごからゆきになるそうだ。\n“According to the weather forecast, it will start snowing tomorrow afternoon.”",
+   "q": "かさがいらないほどの（　）だったので、そのままあるいた。",
    "choices": [
-    "あめ",
-    "くもり",
-    "てんき",
-    "かぜ"
+    "ちゅうりんじょう",
+    "くじ",
+    "きにゅう",
+    "こさめ"
    ],
-   "why": "てんき means “weather” here. てんきよほうによると、あすのごごからゆきになるそうだ。"
+   "why": "こさめ — It was such a light drizzle that I kept walking without an umbrella."
   },
   "n3-l58-q34": {
-   "q": "ごごのこうすいかくりつはきゅうじゅうパーセントなので、（　）をもっていく。\n“There's a ninety percent chance of rain this afternoon, so I'm taking an umbrella.”",
+   "q": "よるのあいだにゆきがいちメートルもつもる（　）で、でんしゃがとまった。",
    "choices": [
-    "かぎ",
-    "かばん",
-    "くつ",
-    "かさ"
+    "みじたく",
+    "きぼう",
+    "ひろう",
+    "おおゆき"
    ],
-   "why": "かさ means “umbrella” here. ごごのこうすいかくりつはきゅうじゅうパーセントなので、かさをもっていく。"
+   "why": "おおゆき — Heavy snow left a meter of snow overnight and brought trains to a halt."
   },
   "n3-l58-q35": {
-   "q": "きのう（　）あめがうそのように、きょうはあさからはれだ。\n“It's been sunny since morning, as if yesterday's rain never happened.”",
+   "q": "いちねんでいちばんあつい（　）には、まいにち、うみでおよいだ。",
    "choices": [
-    "に",
-    "か",
-    "の",
-    "を"
+    "こうはい",
+    "ごぶさた",
+    "まなつ",
+    "たび"
    ],
-   "why": "の connects the modifier on the left to the noun that follows. きのうのあめがうそのように、きょうはあさからはれだ。"
+   "why": "まなつ — I swam in the sea every day in midsummer, the hottest time of year."
   },
   "n3-l58-q36": {
-   "q": "かわのみず（　）ふえるほどのおおあめがみっかもつづいた。\n“Heavy rain continued for three days, causing the river to rise.”",
+   "q": "いちねんでいちばんさむい（　）でも、おとうとははんズボンですごす。",
    "choices": [
-    "を",
-    "へ",
-    "の",
-    "が"
+    "みそしる",
+    "せいふく",
+    "まふゆ",
+    "つきあい"
    ],
-   "why": "が identifies the subject or focus in this clause. かわのみずがふえるほどのおおあめがみっかもつづいた。"
+   "why": "まふゆ — My brother wears shorts even in midwinter, the coldest time of year."
   },
   "n3-l58-q37": {
-   "q": "たん（　）にたいりょうのあめがふるしゅうちゅうごううで、どうろがみずにつかった。\n“A localized downpour dumped so much rain in a short time that the road flooded.”",
+   "q": "てんきよほうでは、にほんをいくつかの（　）にわけてせつめいする。",
    "choices": [
-    "ジャズ",
-    "じかん",
-    "ダンス",
-    "かんじ"
+    "たいおう",
+    "かんきょう",
+    "ちきゅうおんだんか",
+    "ちほう"
    ],
-   "why": "じかん means “time” here. たんじかんにたいりょうのあめがふるしゅうちゅうごううで、どうろがみずにつかった。"
+   "why": "ちほう — Weather forecasts divide Japan into several regions."
   },
   "n3-l58-q38": {
-   "q": "（　）がいらないほどのこさめだったので、そのままあるいた。\n“It was such a light drizzle that I kept walking without an umbrella.”",
+   "q": "じしんなどの（　）がおきたときのために、みずをよういしている。",
    "choices": [
-    "かさ",
-    "くつ",
-    "かばん",
-    "かぎ"
+    "えいようし",
+    "さいがい",
+    "じどう",
+    "ぼうはん"
    ],
-   "why": "かさ means “umbrella” here. かさがいらないほどのこさめだったので、そのままあるいた。"
+   "why": "さいがい — I keep water on hand in case of a disaster such as an earthquake."
   },
   "n3-l58-q39": {
-   "q": "よるのあいだにゆきがいちメートルもつもるおおゆきで、（　）がとまった。\n“Heavy snow left a meter of snow overnight and brought trains to a halt.”",
+   "q": "じしんやたいふうなど、しぜんのちからでおきる（　）についてまなんだ。",
    "choices": [
-    "でんしゃ",
-    "ひこうき",
-    "ちかてつ",
-    "タクシー"
+    "こきゅう",
+    "しぜんさいがい",
+    "く",
+    "せいかつひ"
    ],
-   "why": "でんしゃ means “train” here. よるのあいだにゆきがいちメートルもつもるおおゆきで、でんしゃがとまった。"
+   "why": "しぜんさいがい — We learned about natural disasters caused by forces of nature, such as earthquakes and typhoons."
   },
   "n3-l58-q40": {
-   "q": "ふかいきりでまえがよくみえず、くるまのそくど（　）おとした。\n“I slowed the car because I couldn't see ahead in the thick fog.”",
+   "q": "こうじょうで（　）がはっせいし、ひをけすのにさんじかんかかった。",
    "choices": [
-    "の",
-    "か",
-    "へ",
-    "を"
+    "やくざいし",
+    "かさい",
+    "しゅうへん",
+    "あいず"
    ],
-   "why": "を marks the direct object or the route of motion. ふかいきりでまえがよくみえず、くるまのそくどをおとした。"
+   "why": "かさい — A fire broke out at the factory and took three hours to put out."
   },
   "n3-l59-q1": {
    "q": "かいじょうはたつばしょもない（　）こんでいた。",
@@ -5193,304 +5193,304 @@
    "why": "これはしゅみというよりしごとだ。 plain clause / N + というより."
   },
   "n3-l59-q11": {
-   "q": "こえがでない（　）わらった。\n“I laughed so hard I lost my voice.”",
+   "q": "よめばよむ（　）、おもしろくなる。",
    "choices": [
     "ほど",
-    "まで",
+    "しか",
     "さえ",
-    "より"
+    "ずつ"
    ],
-   "why": "ほど expresses to the point of. こえがでないほどわらった。"
+   "why": "Repeating the verb after a conditional expresses proportional change. The more I read, the more interesting it gets."
   },
   "n3-l59-q12": {
-   "q": "おどろくほどひと（　）あつまった。\n“A surprising number of people gathered.”",
+   "q": "かんがえればかんがえる（　）、わからなくなる。",
    "choices": [
-    "を",
-    "が",
-    "の",
-    "へ"
+    "ずつ",
+    "しか",
+    "ほど",
+    "さえ"
    ],
-   "why": "が identifies the subject or focus in this clause. おどろくほどひとがあつまった。"
+   "why": "Repeating the verb after a conditional expresses proportional change. The more I think, the more confused I get."
   },
   "n3-l59-q13": {
-   "q": "わすれられない（　）たのしいよるだった。\n“It was an unforgettably enjoyable evening.”",
+   "q": "つかえばつかう（　）、べんりにかんじる。",
    "choices": [
-    "まで",
-    "から",
-    "だけ",
-    "ほど"
+    "ずつ",
+    "ほど",
+    "さえ",
+    "しか"
    ],
-   "why": "ほど expresses to the point of. わすれられないほどたのしいよるだった。"
+   "why": "Repeating the verb after a conditional expresses proportional change. The more I use it, the more convenient it seems."
   },
   "n3-l59-q14": {
-   "q": "まんせきだからつぎのかいをまつ（　）。\n“It's full, so we'll have to wait for the next showing.”",
+   "q": "もうほかにほうほうがない。あるいてかえる（　）。",
    "choices": [
-    "ようだ",
-    "つもりだ",
+    "ことはない",
+    "わけがない",
     "しかない",
-    "はずだ"
+    "べきではない"
    ],
-   "why": "しかない expresses have no other choice. まんせきだからつぎのかいをまつしかない。"
+   "why": "Only one course of action remains. There’s no other way. We have no choice but to walk home."
   },
   "n3-l59-q15": {
-   "q": "あめならちゅうしする（　）。\n“If it rains, we'll have to cancel.”",
+   "q": "もうほかにほうほうがない。さいしょからやりなおす（　）。",
    "choices": [
+    "わけがない",
     "しかない",
-    "ようだ",
-    "ことにした",
-    "つもりだ"
+    "ことはない",
+    "べきではない"
    ],
-   "why": "しかない expresses have no other choice. あめならちゅうしするしかない。"
+   "why": "Only one course of action remains. There’s no other way. We have no choice but to start over."
   },
   "n3-l59-q16": {
-   "q": "きっぷ（　）なくしたのでかいなおすしかなかった。\n“I lost my ticket and had to buy another.”",
+   "q": "もうほかにほうほうがない。あさまでまつ（　）。",
    "choices": [
-    "の",
-    "を",
-    "へ",
-    "か"
+    "ことはない",
+    "わけがない",
+    "べきではない",
+    "しかない"
    ],
-   "why": "を marks the direct object or the route of motion. きっぷをなくしたのでかいなおすしかなかった。"
+   "why": "Only one course of action remains. There’s no other way. We have no choice but to wait until morning."
   },
   "n3-l59-q17": {
-   "q": "ことし（　）まつりにいこう。\n“This year let's finally go to the festival.”",
+   "q": "まえはだめだったが、こんど（　）かならずかつぞ。",
    "choices": [
+    "ずつ",
     "こそ",
-    "にくらべて",
-    "より",
-    "でも"
+    "ほど",
+    "しか"
    ],
-   "why": "こそ expresses this very one. ことしこそまつりにいこう。"
+   "why": "The speaker singles out this occasion with determination. I failed before, but this time I’ll definitely win!"
   },
   "n3-l59-q18": {
-   "q": "こちら（　）ありがとう。\n“I'm the one who should thank you.”",
+   "q": "まえはだめだったが、ことし（　）かならずごうかくするぞ。",
    "choices": [
+    "しか",
     "こそ",
-    "まで",
-    "から",
-    "だけ"
+    "ほど",
+    "ずつ"
    ],
-   "why": "こそ expresses this very one. こちらこそありがとう。"
+   "why": "The speaker singles out this occasion with determination. I failed before, but this year I’ll definitely pass!"
   },
   "n3-l59-q19": {
-   "q": "きょう（　）かちたい。\n“Today of all days I want to win.”",
+   "q": "まえはだめだったが、つぎ（　）かならずせいこうするぞ。",
    "choices": [
+    "しか",
+    "ずつ",
     "こそ",
-    "より",
-    "から",
-    "にくらべて"
+    "ほど"
    ],
-   "why": "こそ expresses this very one. きょうこそかちたい。"
+   "why": "The speaker singles out this occasion with determination. I failed before, but next time I’ll definitely succeed!"
   },
   "n3-l59-q20": {
-   "q": "おとうとはゲームをし（　）。\n“My brother does little but play games.”",
+   "q": "おとうとはいちにちじゅうあそんで（　）いて、ほかのことはなにもしない。",
    "choices": [
-    "てばかりいる",
-    "てしまう",
-    "てほしい",
-    "ている"
+    "ほど",
+    "しか",
+    "ばかり",
+    "さえ"
    ],
-   "why": "てばかりいる expresses do little else. おとうとはゲームをしてばかりいる。"
+   "why": "The complaint is that one activity takes up all the time. My brother does nothing but play all day."
   },
   "n3-l59-q21": {
-   "q": "やすみ（　）ひはねてばかりいた。\n“I spent my days off sleeping.”",
+   "q": "おとうとはいちにちじゅうねて（　）いて、ほかのことはなにもしない。",
    "choices": [
-    "に",
-    "を",
-    "の",
-    "か"
+    "しか",
+    "ばかり",
+    "さえ",
+    "ほど"
    ],
-   "why": "の connects the modifier on the left to the noun that follows. やすみのひはねてばかりいた。"
+   "why": "The complaint is that one activity takes up all the time. My brother does nothing but sleep all day."
   },
   "n3-l59-q22": {
-   "q": "しゃしんをとっ（　）ばかりいて、おどらなかった。\n“I was so busy taking photos that I didn't dance.”",
+   "q": "おとうとはいちにちじゅうどうがをみて（　）いて、ほかのことはなにもしない。",
    "choices": [
-    "と",
-    "た",
-    "て",
-    "に"
+    "しか",
+    "さえ",
+    "ほど",
+    "ばかり"
    ],
-   "why": "て connects the verb to the next part of the sentence. しゃしんをとってばかりいて、おどらなかった。"
+   "why": "The complaint is that one activity takes up all the time. My brother does nothing but watch videos all day."
   },
   "n3-l59-q23": {
-   "q": "しゅうまつはえいが（　）どうですか。\n“How about a film this weekend.”",
+   "q": "「はやおきはどう？」「はやおき（　）、ぜったいにいやだよ！」",
    "choices": [
-    "だけ",
-    "にたいして",
+    "ずつ",
+    "にわたって",
     "なんか",
-    "まで"
+    "いらい"
    ],
-   "why": "なんか expresses downplay an example. しゅうまつはえいがなんかどうですか。"
+   "why": "The speaker dismisses a suggestion casually. “How about getting up early?” “getting up early? Absolutely not!”"
   },
   "n3-l59-q24": {
-   "q": "わたし（　）まだしょしんしゃです。\n“Someone like me is still a beginner.”",
+   "q": "「ざんぎょうはどう？」「ざんぎょう（　）、ぜったいにいやだよ！」",
    "choices": [
-    "より",
-    "さえ",
-    "なんか",
-    "にくらべて"
-   ],
-   "why": "なんか expresses downplay an example. わたしなんかまだしょしんしゃです。"
-  },
-  "n3-l59-q25": {
-   "q": "しょうひん（　）いらないよ。\n“I don't need a prize or anything.”",
-   "choices": [
-    "でも",
-    "にたいして",
-    "にくらべて",
+    "いらい",
+    "にわたって",
+    "ずつ",
     "なんか"
    ],
-   "why": "なんか expresses downplay an example. しょうひんなんかいらないよ。"
+   "why": "The speaker dismisses a suggestion casually. “How about overtime?” “overtime? Absolutely not!”"
+  },
+  "n3-l59-q25": {
+   "q": "「ひとりたびはどう？」「ひとりたび（　）、ぜったいにいやだよ！」",
+   "choices": [
+    "ずつ",
+    "いらい",
+    "にわたって",
+    "なんか"
+   ],
+   "why": "The speaker dismisses a suggestion casually. “How about traveling alone?” “traveling alone? Absolutely not!”"
   },
   "n3-l59-q26": {
-   "q": "これはしあい（　）れんしゅうだ。\n“This feels more like practice than a match.”",
+   "q": "さんぽ（　）、むしろうんどうだ。さんぽとはいえない。",
    "choices": [
-    "とき",
-    "ので",
-    "というより",
-    "のに"
+    "とどうじに",
+    "にしたがって",
+    "にわたって",
+    "というより"
    ],
-   "why": "というより expresses more like. これはしあいというよりれんしゅうだ。"
+   "why": "The second label corrects the first. It’s more exercise than a walk. You couldn’t really call it a walk."
   },
   "n3-l59-q27": {
-   "q": "うたう（　）いうよりさけんでいた。\n“It sounded more like shouting than singing.”",
+   "q": "りょこう（　）、むしろしゅっちょうだ。りょこうとはいえない。",
    "choices": [
-    "と",
-    "を",
-    "が",
-    "の"
+    "にわたって",
+    "というより",
+    "にしたがって",
+    "とどうじに"
    ],
-   "why": "と joins two items or identifies a companion. うたうというよりさけんでいた。"
+   "why": "The second label corrects the first. It’s more a business trip than a vacation. You couldn’t really call it a vacation."
   },
   "n3-l59-q28": {
-   "q": "かいじょう（　）ひろいというよりながい。\n“The venue is long more than it is wide.”",
+   "q": "そうだん（　）、むしろめいれいだ。そうだんとはいえない。",
    "choices": [
-    "か",
-    "を",
-    "は",
-    "へ"
+    "にしたがって",
+    "とどうじに",
+    "というより",
+    "にわたって"
    ],
-   "why": "は sets the topic or contrasts it with another possibility. かいじょうはひろいというよりながい。"
+   "why": "The second label corrects the first. It’s more an order than a consultation. You couldn’t really call it a consultation."
   },
   "n3-l59-q29": {
-   "q": "うんどうかいは、（　）のねんかんぎょうじのなかでいちばんたのしみだ。\n“Sports day is the annual school event I look forward to most.”",
+   "q": "うんどうかいは、がっこうのねんかん（　）のなかでいちばんたのしみだ。",
    "choices": [
-    "がっこう",
-    "ぎんこう",
-    "スーパー",
-    "えき"
+    "ぎょうじ",
+    "きゅうか",
+    "かいひ",
+    "せいせき"
    ],
-   "why": "がっこう means “school” here. うんどうかいは、がっこうのねんかんぎょうじのなかでいちばんたのしみだ。"
+   "why": "ぎょうじ — Sports day is the annual school event I look forward to most."
   },
   "n3-l59-q30": {
-   "q": "しみんかいかん（　）はこどもむけのもよおしがまいしゅうひらかれる。\n“The community center holds events for children every week.”",
+   "q": "かわでひらかれる（　）では、いちまんはつものはなびがよぞらにあがる。",
    "choices": [
-    "を",
-    "へ",
-    "で",
-    "が"
+    "しぼう",
+    "てつだい",
+    "はなびたいかい",
+    "のりかえ"
    ],
-   "why": "で marks the setting, method or means of the action. しみんかいかんではこどもむけのもよおしがまいしゅうひらかれる。"
+   "why": "はなびたいかい — At the fireworks festival by the river, ten thousand fireworks light up the night sky."
   },
   "n3-l59-q31": {
-   "q": "はちがつ（　）なつまつりでは、まちのひとがゆかたをきておどる。\n“At the summer festival in August, townspeople dance in yukata.”",
+   "q": "かいじょうについた（　）は、ぜんいんうけつけでなふだをもらった。",
    "choices": [
-    "の",
-    "に",
-    "か",
-    "を"
+    "かいさつぐち",
+    "さんかしゃ",
+    "せいざ",
+    "もくてきち"
    ],
-   "why": "の connects the modifier on the left to the noun that follows. はちがつのなつまつりでは、まちのひとがゆかたをきておどる。"
+   "why": "さんかしゃ — All the participants received name tags at reception when they arrived at the venue."
   },
   "n3-l59-q32": {
-   "q": "かわでひらかれるはなびたいかいでは、いちまんはつ（　）のはなびがよぞらにあがる。\n“At the fireworks festival by the river, ten thousand fireworks light up the night sky.”",
+   "q": "かいじょうへの（　）は、ごごいちじからとなっております。",
    "choices": [
-    "も",
-    "を",
-    "の",
-    "か"
+    "にゅうじょう",
+    "けいやく",
+    "ほうめん",
+    "きんにく"
    ],
-   "why": "も adds another case or emphasizes the amount. かわでひらかれるはなびたいかいでは、いちまんはつものはなびがよぞらにあがる。"
+   "why": "にゅうじょう — Admission to the venue begins at one in the afternoon."
   },
   "n3-l59-q33": {
-   "q": "つぎのたいかいはどのくにでかいさいされるかしっています（　）。\n“Do you know which country will host the next tournament?”",
+   "q": "このびじゅつかんの（　）はおとなせんえんで、こどもはむりょうだ。",
    "choices": [
-    "を",
-    "か",
-    "は",
-    "に"
+    "にゅうじょうりょう",
+    "たとえ",
+    "けんせつ",
+    "すいみん"
    ],
-   "why": "か marks a question. つぎのたいかいはどのくにでかいさいされるかしっていますか。"
+   "why": "にゅうじょうりょう — Admission to this art museum costs 1,000 yen for adults and is free for children."
   },
   "n3-l59-q34": {
-   "q": "かいじょう（　）ついたさんかしゃは、ぜんいんうけつけでなふだをもらった。\n“All the participants received name tags at reception when they arrived at the venue.”",
+   "q": "えんそくのひは、ごぜんはちじにこうもんまえに（　）してください。",
    "choices": [
-    "が",
-    "と",
-    "に",
-    "を"
+    "ふうけい",
+    "しゅうごう",
+    "けっしん",
+    "にゅうじょうけん"
    ],
-   "why": "に marks the time, target or result of the action. かいじょうについたさんかしゃは、ぜんいんうけつけでなふだをもらった。"
+   "why": "しゅうごう — On the day of the excursion, please gather at the school gate at eight in the morning."
   },
   "n3-l59-q35": {
-   "q": "まちの（　）チームは、あたらしいメンバーのぼしゅうをはじめた。\n“The town soccer team has started recruiting new members.”",
+   "q": "はははいま（　）なかで、ゆうがたまでいえにもどりません。",
    "choices": [
-    "ジュース",
-    "こうちゃ",
-    "サッカー",
-    "メキシコ"
+    "まさか",
+    "はっそう",
+    "しょどう",
+    "がいしゅつ"
    ],
-   "why": "サッカー means “soccer” here. まちのサッカーチームは、あたらしいメンバーのぼしゅうをはじめた。"
+   "why": "がいしゅつ — My mother is out right now and won't be home until evening."
   },
   "n3-l59-q36": {
-   "q": "きぼうしゃがおおいばあいは、ちゅうせんでさんかしゃをきめ（　）。\n“If too many people apply, we'll select participants by lottery.”",
+   "q": "にちようは（　）でジェットコースターにさんかいものった。",
    "choices": [
-    "ました",
-    "ません",
-    "ます",
-    "ませんでした"
+    "しちょうしゃ",
+    "ゆうえんち",
+    "にんげんかんけい",
+    "じんじ"
    ],
-   "why": "ます expresses a habit or future action politely. きぼうしゃがおおいばあいは、ちゅうせんでさんかしゃをきめます。"
+   "why": "ゆうえんち — On Sunday I rode the roller coaster three times at the amusement park."
   },
   "n3-l59-q37": {
-   "q": "かいじょう（　）のにゅうじょうは、ごごいちじからとなっております。\n“Admission to the venue begins at one in the afternoon.”",
+   "q": "うみのいきものをみに、かぞくで（　）へでかけた。",
    "choices": [
-    "の",
-    "を",
-    "へ",
-    "が"
+    "けつろん",
+    "すいぞくかん",
+    "どうか",
+    "わりかん"
    ],
-   "why": "へ points toward the destination. かいじょうへのにゅうじょうは、ごごいちじからとなっております。"
+   "why": "すいぞくかん — My family went to the aquarium to see marine life."
   },
   "n3-l59-q38": {
-   "q": "この（　）やかたのにゅうじょうりょうはおとなせんえんで、こどもはむりょうだ。\n“Admission to this art museum costs 1,000 yen for adults and is free for children.”",
+   "q": "まくがあがると、（　）のうえにひとりのやくしゃがたっていた。",
    "choices": [
-    "ぎゅうどん",
-    "びじゅつ",
-    "ていしょく",
-    "スキー"
+    "しょくせいかつ",
+    "なま",
+    "ぶたい",
+    "とどけさき"
    ],
-   "why": "びじゅつ means “art” here. このびじゅつかんのにゅうじょうりょうはおとなせんえんで、こどもはむりょうだ。"
+   "why": "ぶたい — When the curtain rose, a single actor was standing on stage."
   },
   "n3-l59-q39": {
-   "q": "とうじつけんよりやすいので、まえうりのけん（　）かっておいた。\n“I bought an advance ticket because it was cheaper than buying one on the day.”",
+   "q": "しあいをみにきたさんまんにんの（　）が、せんしゅにこえをかけた。",
    "choices": [
-    "へ",
-    "の",
-    "を",
-    "か"
+    "てんぽ",
+    "かんきゃく",
+    "くらし",
+    "こうみんかん"
    ],
-   "why": "を marks the direct object or the route of motion. とうじつけんよりやすいので、まえうりのけんをかっておいた。"
+   "why": "かんきゃく — Thirty thousand spectators who came to watch the match called out to the players."
   },
   "n3-l59-q40": {
-   "q": "（　）のとうじつは、かいしいちじかんまえにかいじょうにきてください。\n“On the day of the match, please arrive at the venue an hour before it starts.”",
+   "q": "にほんだいひょうの（　）として、せかいたいかいでおよぐのがゆめだ。",
    "choices": [
-    "じゅぎょう",
-    "りょこう",
-    "れんしゅう",
-    "しあい"
+    "そだちざかり",
+    "せんしゅ",
+    "わりかん",
+    "うる"
    ],
-   "why": "しあい means “match” here. しあいのとうじつは、かいしいちじかんまえにかいじょうにきてください。"
+   "why": "せんしゅ — My dream is to swim at the world championships as an athlete representing Japan."
   },
   "n3-l60-q1": {
    "q": "わたしはボランティア（　）まつりをてつだった。",
@@ -5593,304 +5593,304 @@
    "why": "あのじこをきっかけにきそくがかわった。 N + をきっかけに."
   },
   "n3-l60-q11": {
-   "q": "だいひょう（　）かいぎにでた。\n“I attended the meeting as a representative.”",
+   "q": "わたしはつうやく（　）このかいにさんかした。それがわたしのやくわりだった。",
    "choices": [
-    "として",
-    "より",
-    "まで",
-    "にとって"
+    "につれて",
+    "にとって",
+    "によると",
+    "として"
    ],
-   "why": "として expresses in the role of. だいひょうとしてかいぎにでた。"
+   "why": "The noun names the role in which someone acts. I joined this meeting as an interpreter. That was my role."
   },
   "n3-l60-q12": {
-   "q": "こうえん（　）あそびばとしてつかう。\n“We use the park as a play area.”",
+   "q": "わたしはだいひょう（　）このかいにさんかした。それがわたしのやくわりだった。",
    "choices": [
-    "の",
-    "か",
-    "を",
-    "へ"
+    "として",
+    "につれて",
+    "によると",
+    "にとって"
    ],
-   "why": "を marks the direct object or the route of motion. こうえんをあそびばとしてつかう。"
+   "why": "The noun names the role in which someone acts. I joined this meeting as a representative. That was my role."
   },
   "n3-l60-q13": {
-   "q": "まち（　）いちいんとしてきょうりょくしたい。\n“I want to help as a member of this town.”",
+   "q": "わたしはきしゃ（　）このかいにさんかした。それがわたしのやくわりだった。",
    "choices": [
-    "の",
-    "を",
-    "に",
-    "か"
+    "につれて",
+    "にとって",
+    "として",
+    "によると"
    ],
-   "why": "の connects the modifier on the left to the noun that follows. まちのいちいんとしてきょうりょくしたい。"
+   "why": "The noun names the role in which someone acts. I joined this meeting as a reporter. That was my role."
   },
   "n3-l60-q14": {
-   "q": "ごみ（　）しつもんがあります。\n“I have a question about rubbish.”",
+   "q": "じんこう（　）しりょうをあつめている。しらべたいのはじんこうだ。",
    "choices": [
-    "にかんして",
-    "として",
-    "まで",
-    "にたいして"
+    "にかんする",
+    "につれて",
+    "によって",
+    "にとって"
    ],
-   "why": "にかんして expresses concerning a matter. ごみにかんしてしつもんがあります。"
+   "why": "A topic phrase modifying a noun needs the attributive form. I’m gathering materials on population. That’s what I want to investigate."
   },
   "n3-l60-q15": {
-   "q": "こうじ（　）かんしてせつめいがあった。\n“There was an explanation concerning the construction.”",
+   "q": "かんこう（　）しりょうをあつめている。しらべたいのはかんこうだ。",
    "choices": [
-    "を",
-    "と",
-    "が",
-    "に"
+    "につれて",
+    "によって",
+    "にとって",
+    "にかんする"
    ],
-   "why": "に marks the time, target or result of the action. こうじにかんしてせつめいがあった。"
+   "why": "A topic phrase modifying a noun needs the attributive form. I’m gathering materials on tourism. That’s what I want to investigate."
   },
   "n3-l60-q16": {
-   "q": "ぼうさい（　）かんするほんをかりた。\n“I borrowed a book on disaster prevention.”",
+   "q": "こうつう（　）しりょうをあつめている。しらべたいのはこうつうだ。",
    "choices": [
-    "が",
-    "に",
-    "と",
-    "を"
+    "にかんする",
+    "にとって",
+    "によって",
+    "につれて"
    ],
-   "why": "に marks the time, target or result of the action. ぼうさいにかんするほんをかりた。"
+   "why": "A topic phrase modifying a noun needs the attributive form. I’m gathering materials on transport. That’s what I want to investigate."
   },
   "n3-l60-q17": {
-   "q": "こうえんのつかいかた（　）はなしあった。\n“We discussed how to use the park.”",
+   "q": "きょうのテーマはぜいきんです。ぜいきん（　）くわしくおはなしします。",
    "choices": [
-    "にたいして",
-    "だけ",
+    "にくらべて",
+    "について",
+    "にむかって",
+    "にかわって"
+   ],
+   "why": "The topic is what the speaker discusses. Today’s topic is taxes. I’ll discuss it in detail."
+  },
+  "n3-l60-q18": {
+   "q": "きょうのテーマはきょういくです。きょういく（　）くわしくおはなしします。",
+   "choices": [
+    "にかわって",
+    "にくらべて",
+    "にむかって",
+    "について"
+   ],
+   "why": "The topic is what the speaker discusses. Today’s topic is education. I’ll discuss it in detail."
+  },
+  "n3-l60-q19": {
+   "q": "きょうのテーマはいりょうです。いりょう（　）くわしくおはなしします。",
+   "choices": [
+    "にむかって",
+    "にかわって",
     "について",
     "にくらべて"
    ],
-   "why": "について expresses on the subject of. こうえんのつかいかたについてはなしあった。"
-  },
-  "n3-l60-q18": {
-   "q": "まちの（　）についてしらべた。\n“I researched the town's history.”",
-   "choices": [
-    "せつび",
-    "きかい",
-    "れきし",
-    "レバー"
-   ],
-   "why": "れきし means “history” here. まちのれきしについてしらべた。"
-  },
-  "n3-l60-q19": {
-   "q": "まつりについ（　）のしつもんをうけた。\n“I received a question about the festival.”",
-   "choices": [
-    "に",
-    "と",
-    "て",
-    "た"
-   ],
-   "why": "て connects the verb to the next part of the sentence. まつりについてのしつもんをうけた。"
+   "why": "The topic is what the speaker discusses. Today’s topic is healthcare. I’ll discuss it in detail."
   },
   "n3-l60-q20": {
-   "q": "わたし（　）ここはだいにのいえだ。\n“For me this place is a second home.”",
+   "q": "わたし（　）、このしゃしんはとてもたいせつなものです。",
    "choices": [
-    "にたいして",
-    "だけ",
-    "まで",
-    "にとって"
+    "をとおして",
+    "にとって",
+    "にわたって",
+    "にかけて"
    ],
-   "why": "にとって expresses from someone's perspective. わたしにとってここはだいにのいえだ。"
+   "why": "The evaluation is from a particular person’s perspective. This photograph matters a great deal to me."
   },
   "n3-l60-q21": {
-   "q": "こどもにとって（　）はたいせつだ。\n“Play matters to children.”",
+   "q": "ちち（　）、このとけいはとてもたいせつなものです。",
    "choices": [
-    "あそび",
-    "かかり",
-    "クラブ",
-    "ぶたい"
+    "にかけて",
+    "にとって",
+    "をとおして",
+    "にわたって"
    ],
-   "why": "あそび means “play” here. こどもにとってあそびはたいせつだ。"
+   "why": "The evaluation is from a particular person’s perspective. This watch matters a great deal to my father."
   },
   "n3-l60-q22": {
-   "q": "じゅうみん（　）べんりなえきだ。\n“It's a convenient station for residents.”",
+   "q": "いもうと（　）、このてがみはとてもたいせつなものです。",
    "choices": [
-    "にとって",
-    "にくらべて",
-    "として",
-    "にたいして"
+    "にかけて",
+    "にわたって",
+    "をとおして",
+    "にとって"
    ],
-   "why": "にとって expresses from someone's perspective. じゅうみんにとってべんりなえきだ。"
+   "why": "The evaluation is from a particular person’s perspective. This letter matters a great deal to my sister."
   },
   "n3-l60-q23": {
-   "q": "しちょう（　）おおぜいのひとがあつまった。\n“Many people gathered, including the mayor.”",
+   "q": "ぶちょう（　）、しゃいんぜんいんがしゅっせきした。もちろんぶちょうもいた。",
    "choices": [
-    "について",
-    "にたいして",
-    "をはじめ",
-    "まで"
+    "にわたって",
+    "をのぞいて",
+    "にかわって",
+    "をはじめ"
    ],
-   "why": "をはじめ expresses starting with a leading example. しちょうをはじめたいせいのひとがあつまった。"
+   "why": "The first example is included in a larger group. All employees attended, including the manager, who was of course there."
   },
   "n3-l60-q24": {
-   "q": "べい（　）いろいろなものをとどけた。\n“We delivered rice and other supplies.”",
+   "q": "せんせい（　）、かんけいしゃぜんいんがしゅっせきした。もちろんせんせいもいた。",
    "choices": [
-    "より",
-    "として",
     "をはじめ",
-    "について"
+    "をのぞいて",
+    "にかわって",
+    "にわたって"
    ],
-   "why": "をはじめ expresses starting with a leading example. べいをはじめいろいろなものをとどけた。"
+   "why": "The first example is included in a larger group. All the people involved attended, including the teacher, who was of course there."
   },
   "n3-l60-q25": {
-   "q": "えき（　）はじめまちのかくちにはなをうえた。\n“We planted flowers around town, starting at the station.”",
+   "q": "かいちょう（　）、かいいんぜんいんがしゅっせきした。もちろんかいちょうもいた。",
    "choices": [
-    "を",
-    "へ",
-    "か",
-    "の"
+    "をのぞいて",
+    "にかわって",
+    "にわたって",
+    "をはじめ"
    ],
-   "why": "を marks the direct object or the route of motion. えきをはじめまちのかくちにはなをうえた。"
+   "why": "The first example is included in a larger group. All members attended, including the chair, who was of course there."
   },
   "n3-l60-q26": {
-   "q": "ひっこし（　）まちのかいにはいった。\n“Moving prompted me to join the neighbourhood association.”",
+   "q": "りゅうがく（　）、はじめてじぶんでりょうりするようになった。それがはじまりだ。",
    "choices": [
-    "から",
     "をきっかけに",
-    "について",
-    "だけ"
+    "をのぞいて",
+    "にはんして",
+    "をちゅうしんに"
    ],
-   "why": "をきっかけに expresses prompted by. ひっこしをきっかけにまちのかいにはいった。"
+   "why": "The event triggered a lasting change. Studying abroad first led me to start cooking for myself. That’s how it began."
   },
   "n3-l60-q27": {
-   "q": "まつりをきっかけに（　）ができた。\n“I made friends thanks to the festival.”",
+   "q": "けっこん（　）、はじめてかけいぼをつけるようになった。それがはじまりだ。",
    "choices": [
-    "ともだち",
-    "しゃいん",
-    "がくせい",
-    "きょうし"
+    "をきっかけに",
+    "をちゅうしんに",
+    "をのぞいて",
+    "にはんして"
    ],
-   "why": "ともだち means “friend” here. まつりをきっかけにともだちができた。"
+   "why": "The event triggered a lasting change. Getting married first led me to start tracking family expenses. That’s how it began."
   },
   "n3-l60-q28": {
-   "q": "そうじをてつだったことをきっかけにこうりゅう（　）はじまった。\n“We got to know each other after I helped clean up.”",
+   "q": "ひっこし（　）、はじめてでんしゃでかようようになった。それがはじまりだ。",
    "choices": [
-    "の",
-    "が",
-    "へ",
-    "を"
+    "をちゅうしんに",
+    "をきっかけに",
+    "をのぞいて",
+    "にはんして"
    ],
-   "why": "が identifies the subject or focus in this clause. そうじをてつだったことをきっかけにこうりゅうがはじまった。"
+   "why": "The event triggered a lasting change. Moving first led me to start commuting by train. That’s how it began."
   },
   "n3-l60-q29": {
-   "q": "こうじ（　）まえに、きんりんのじゅうみんにおとがでるじかんをしらせた。\n“Before construction began, we told nearby residents when to expect noise.”",
+   "q": "このだんちのじゅうみんは、じぶんたちで（　）をつくってはなしあいをはじめた。",
    "choices": [
-    "の",
-    "に",
-    "を",
-    "か"
+    "ほぞん",
+    "じちかい",
+    "めした",
+    "きしゃかいけん"
    ],
-   "why": "の connects the modifier on the left to the noun that follows. こうじのまえに、きんりんのじゅうみんにおとがでるじかんをしらせた。"
+   "why": "じちかい — Residents of this housing complex formed their own residents' association and began meeting."
   },
   "n3-l60-q30": {
-   "q": "となりのいえ（　）やさいをわけあうなど、きんじょづきあいをたいせつにしている。\n“I value good relations with my neighbors and share vegetables with the family next door.”",
+   "q": "しちょうは（　）のいけんをちょくせつきくかいをひらいた。",
    "choices": [
-    "の",
-    "と",
-    "を",
-    "が"
+    "しなぎれ",
+    "スーツケース",
+    "しみん",
+    "しんぶんしゃ"
    ],
-   "why": "と joins two items or identifies a companion. となりのいえとやさいをわけあうなど、きんじょづきあいをたいせつにしている。"
+   "why": "しみん — The mayor held a meeting to hear directly from the city's residents."
   },
   "n3-l60-q31": {
-   "q": "こんどのにちように、ちょうないのいえをいっけんずつまわっ（　）おしらせをくばる。\n“This Sunday we'll deliver notices to every house in the neighborhood.”",
+   "q": "くちょうにあうため、わたしのすむくの（　）をたずねた。",
    "choices": [
-    "て",
-    "に",
-    "と",
-    "た"
+    "ほうめん",
+    "じっさい",
+    "くやくしょ",
+    "こうろん"
    ],
-   "why": "て connects the verb to the next part of the sentence. こんどのにちように、ちょうないのいえをいっけんずつまわっておしらせをくばる。"
+   "why": "くやくしょ — I visited my local ward office to meet the ward mayor."
   },
   "n3-l60-q32": {
-   "q": "このまちにひっこしてすぐ、ちょうないかいのかいちょう（　）あいさつにきた。\n“Shortly after I moved here, the head of the neighborhood association came to introduce herself.”",
+   "q": "ひっこしのあと、じもとの（　）でじゅうしょのへんこうをとどけでた。",
    "choices": [
-    "を",
-    "の",
-    "へ",
-    "が"
+    "せつやく",
+    "やくしょ",
+    "ゆうしょうしゃ",
+    "かいけつさく"
    ],
-   "why": "が identifies the subject or focus in this clause. このまちにひっこしてすぐ、ちょうないかいのかいちょうがあいさつにきた。"
+   "why": "やくしょ — After moving, I registered my change of address at the local government office."
   },
   "n3-l60-q33": {
-   "q": "このだんちのじゅうみん（　）、じぶんたちでじちかいをつくってはなしあいをはじめた。\n“Residents of this housing complex formed their own residents' association and began meeting.”",
+   "q": "ぎんこうの（　）で、ガラスのむこうのかかりのひとにしょるいをわたした。",
    "choices": [
-    "を",
-    "は",
-    "か",
-    "へ"
+    "いどう",
+    "つうがく",
+    "まどぐち",
+    "インタビュー"
    ],
-   "why": "は sets the topic or contrasts it with another possibility. このだんちのじゅうみんは、じぶんたちでじちかいをつくってはなしあいをはじめた。"
+   "why": "まどぐち — At the bank counter, I handed the documents to the clerk behind the glass."
   },
   "n3-l60-q34": {
-   "q": "しちょう（　）しみんのいけんをちょくせつきくかいをひらいた。\n“The mayor held a meeting to hear directly from the city's residents.”",
+   "q": "かいしゃの（　）をしらべるため、こうしきサイトでじゅうしょをかくにんした。",
    "choices": [
-    "を",
-    "か",
-    "は",
-    "へ"
+    "しょざいち",
+    "じゃぐち",
+    "しゃしんき",
+    "ひょうじ"
    ],
-   "why": "は sets the topic or contrasts it with another possibility. しちょうはしみんのいけんをちょくせつきくかいをひらいた。"
+   "why": "しょざいち — I checked the address on the official website to find out where the company was located."
   },
   "n3-l60-q35": {
-   "q": "じゅうしょをしょうめいするため、しやくしょ（　）じゅうみんひょうのうつしをもらった。\n“I got a copy of my resident record at city hall to prove my address.”",
+   "q": "とうきょうのようにじんこうのおおいおおきな（　）ではたらきたい。",
    "choices": [
-    "が",
-    "を",
-    "で",
-    "へ"
+    "タイヤ",
+    "とし",
+    "さか",
+    "すいぞくかん"
    ],
-   "why": "で marks the setting, method or means of the action. じゅうしょをしょうめいするため、しやくしょでじゅうみんひょうのうつしをもらった。"
+   "why": "とし — I want to work in a large, densely populated city like Tokyo."
   },
   "n3-l60-q36": {
-   "q": "（　）をだすまえに、じゅうしょのうえにななけたのゆうびんばんごうをかいた。\n“Before mailing the letter, I wrote the seven-digit postal code above the address.”",
+   "q": "しをとうざいふたつの（　）にわけて、ごみをあつめている。",
    "choices": [
-    "ざっし",
-    "めいし",
-    "てがみ",
-    "しゃしん"
+    "ちく",
+    "げんご",
+    "けんり",
+    "ゆれ"
    ],
-   "why": "てがみ means “letter” here. てがみをだすまえに、じゅうしょのうえにななけたのゆうびんばんごうをかいた。"
+   "why": "ちく — The city is divided into eastern and western districts for garbage collection."
   },
   "n3-l60-q37": {
-   "q": "くちょう（　）あうため、わたしのすむくのくやくしょをたずねた。\n“I visited my local ward office to meet the ward mayor.”",
+   "q": "むかしからこのまちにあるちいさな（　）で、まいあさやさいをかっている。",
    "choices": [
-    "が",
-    "を",
-    "と",
-    "に"
+    "たんとう",
+    "かつどう",
+    "やまみち",
+    "しょうてん"
    ],
-   "why": "に marks the time, target or result of the action. くちょうにあうため、わたしのすむくのくやくしょをたずねた。"
+   "why": "しょうてん — Every morning I buy vegetables at a small shop that's been in town for years."
   },
   "n3-l60-q38": {
-   "q": "ひっこしのあと、じもとのやくしょ（　）じゅうしょのへんこうをとどけでた。\n“After moving, I registered my change of address at the local government office.”",
+   "q": "まちの（　）では、じゅうみんむけのりょうりきょうしつがひらかれている。",
    "choices": [
-    "で",
-    "が",
-    "を",
-    "へ"
+    "しょうが",
+    "ひしょち",
+    "きたい",
+    "こうみんかん"
    ],
-   "why": "で marks the setting, method or means of the action. ひっこしのあと、じもとのやくしょでじゅうしょのへんこうをとどけでた。"
+   "why": "こうみんかん — The town community center offers cooking classes for residents."
   },
   "n3-l60-q39": {
-   "q": "（　）のまどぐちで、ガラスのむこうのかかりのひとにしょるいをわたした。\n“At the bank counter, I handed the documents to the clerk behind the glass.”",
+   "q": "あたらしい（　）がかいつうして、くるまでとなりまちへいきやすくなった。",
    "choices": [
-    "ぎんこう",
-    "ゆうびんきょく",
-    "びじゅつかん",
-    "としょかん"
+    "こきゅう",
+    "かいけい",
+    "きねん",
+    "どうろ"
    ],
-   "why": "ぎんこう means “bank” here. ぎんこうのまどぐちで、ガラスのむこうのかかりのひとにしょるいをわたした。"
+   "why": "どうろ — A new road opened, making it easier to drive to the next town."
   },
   "n3-l60-q40": {
-   "q": "（　）のしんせいには、かおしゃしんがいちまいひつようです。\n“You need one photo of your face to apply for a passport.”",
+   "q": "ふるいみずどうかんをあたらしくする（　）がらいげつはじまる。",
    "choices": [
-    "じゅうしょ",
-    "エアコン",
-    "パスポート",
-    "もんだい"
+    "ふうけいが",
+    "こうじ",
+    "かんそう",
+    "すうじつ"
    ],
-   "why": "パスポート means “passport” here. パスポートのしんせいには、かおしゃしんがいちまいひつようです。"
+   "why": "こうじ — Work to replace the old water pipes starts next month."
   },
   "n3-l61-q1": {
    "q": "はっぴょうのとちゅうでこどもがきゅうに（　）だした。",
