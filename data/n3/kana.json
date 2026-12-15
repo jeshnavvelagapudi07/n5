@@ -5993,304 +5993,304 @@
    "why": "このがっこうではまいあさほんをよむことになっている。 V-dict / V-ない + ことになっている."
   },
   "n3-l61-q11": {
-   "q": "とつぜん（　）がわらいだした。\n“The pupils suddenly burst out laughing.”",
+   "q": "しずかだったのに、とつぜんあかちゃんがなき（　）。",
    "choices": [
-    "せいと",
-    "じゅく",
-    "おや",
-    "しゅうじ"
+    "つづけた",
+    "なおした",
+    "おえた",
+    "だした"
    ],
-   "why": "せいと means “pupil” here. とつぜんせいとがわらいだした。"
+   "why": "A sudden onset breaks the silence. It was quiet when the baby suddenly started crying."
   },
   "n3-l61-q12": {
-   "q": "しけんちゅう（　）とけいがなりだした。\n“A clock started ringing during the exam.”",
+   "q": "しずかだったのに、とつぜんいぬがほえ（　）。",
    "choices": [
-    "が",
-    "と",
-    "に",
-    "を"
+    "おえた",
+    "なおした",
+    "だした",
+    "つづけた"
    ],
-   "why": "に marks the time, target or result of the action. しけんちゅうにとけいがなりだした。"
+   "why": "A sudden onset breaks the silence. It was quiet when the dog suddenly started barking."
   },
   "n3-l61-q13": {
-   "q": "せんせい（　）きゅうにこくばんにえをえがきだした。\n“The teacher suddenly started drawing on the board.”",
+   "q": "しずかだったのに、とつぜんがくせいたちがわらい（　）。",
    "choices": [
-    "は",
-    "へ",
-    "か",
-    "を"
+    "おえた",
+    "だした",
+    "なおした",
+    "つづけた"
    ],
-   "why": "は sets the topic or contrasts it with another possibility. せんせいはきゅうにこくばんにえをえがきだした。"
+   "why": "A sudden onset breaks the silence. It was quiet when the students suddenly started laughing."
   },
   "n3-l61-q14": {
-   "q": "そつぎょうし（　）もにほんごをまなびつづける。\n“I'll keep studying Japanese after graduation.”",
+   "q": "いちどもやすまず、さんじかんずっとあるき（　）。",
    "choices": [
-    "て",
-    "と",
-    "に",
-    "た"
+    "つづけた",
+    "はじめた",
+    "かけた",
+    "だした"
    ],
-   "why": "て connects the verb to the next part of the sentence. そつぎょうしてもにほんごをまなびつづける。"
+   "why": "The action lasted without interruption. I kept walking for three hours without a break."
   },
   "n3-l61-q15": {
-   "q": "（　）がでるまでかんがえつづけた。\n“I kept thinking until I had an answer.”",
+   "q": "いちどもやすまず、さんじかんずっとほんをよみ（　）。",
    "choices": [
-    "こたえ",
-    "さとう",
-    "おつり",
-    "なまえ"
+    "つづけた",
+    "だした",
+    "はじめた",
+    "かけた"
    ],
-   "why": "こたえ means “answer” here. こたえがでるまでかんがえつづけた。"
+   "why": "The action lasted without interruption. I kept reading for three hours without a break."
   },
   "n3-l61-q16": {
-   "q": "さくぶん（　）さいしょからかきなおした。\n“I rewrote the essay from scratch.”",
+   "q": "いちどもやすまず、さんじかんずっとピアノをひき（　）。",
    "choices": [
-    "の",
-    "か",
-    "へ",
-    "を"
+    "だした",
+    "はじめた",
+    "かけた",
+    "つづけた"
    ],
-   "why": "を marks the direct object or the route of motion. さくぶんをさいしょからかきなおした。"
+   "why": "The action lasted without interruption. I kept playing the piano for three hours without a break."
   },
   "n3-l61-q17": {
-   "q": "もんだい（　）よみなおしてください。\n“Please reread the question.”",
+   "q": "いちどかんせいしたさくぶんだが、まちがいがあるのではじめからかき（　）。",
    "choices": [
-    "か",
-    "の",
-    "を",
-    "へ"
+    "かける",
+    "つづける",
+    "きる",
+    "なおす"
    ],
-   "why": "を marks the direct object or the route of motion. もんだいをよみなおしてください。"
+   "why": "The previous attempt must be redone. I finished the essay once, but it has mistakes, so I’ll redo it from scratch."
   },
   "n3-l61-q18": {
-   "q": "けいさんしなおし（　）まちがいにきづいた。\n“I spotted the mistake when I recalculated.”",
+   "q": "いちどかんせいしたもけいだが、まちがいがあるのではじめからつくり（　）。",
    "choices": [
-    "て",
-    "た",
-    "に",
-    "と"
+    "なおす",
+    "つづける",
+    "きる",
+    "かける"
    ],
-   "why": "て connects the verb to the next part of the sentence. けいさんしなおしてまちがいにきづいた。"
+   "why": "The previous attempt must be redone. I finished the model once, but it has mistakes, so I’ll redo it from scratch."
   },
   "n3-l61-q19": {
-   "q": "むずかしいしつもん（　）みんなかんがえこんだ。\n“The hard question left everyone deep in thought.”",
+   "q": "いちどかんせいしたけいさんだが、まちがいがあるのではじめからやり（　）。",
    "choices": [
-    "が",
-    "を",
-    "に",
-    "と"
+    "なおす",
+    "つづける",
+    "かける",
+    "きる"
    ],
-   "why": "に marks the time, target or result of the action. むずかしいしつもんにみんなかんがえこんだ。"
+   "why": "The previous attempt must be redone. I finished the calculation once, but it has mistakes, so I’ll redo it from scratch."
   },
   "n3-l61-q20": {
-   "q": "かれはほんをよみこん（　）いる。\n“He's studying the book closely.”",
+   "q": "そとからへやのなかへむしがいきおいよくとび（　）。",
    "choices": [
-    "が",
-    "を",
-    "へ",
-    "で"
+    "あった",
+    "なおした",
+    "かけた",
+    "こんだ"
    ],
-   "why": "で is the voiced linking ending after this verb stem. かれはほんをよみこんでいる。"
+   "why": "Movement from outside to inside calls for komu. An insect came flying into the room from outside."
   },
   "n3-l61-q21": {
-   "q": "ぜったいにただしい（　）おもいこんでいた。\n“I had convinced myself I was definitely right.”",
+   "q": "そとからへやのなかへかぜがいきおいよくふき（　）。",
    "choices": [
-    "の",
-    "が",
-    "と",
-    "を"
+    "かけた",
+    "あった",
+    "なおした",
+    "こんだ"
    ],
-   "why": "と introduces quoted words or a thought. ぜったいにただしいとおもいこんでいた。"
+   "why": "Movement from outside to inside calls for komu. The wind came blowing into the room from outside."
   },
   "n3-l61-q22": {
-   "q": "おしえ（　）じぶんのじゃくてんがわかった。\n“Only after teaching did I understand my weaknesses.”",
+   "q": "そとからへやのなかへみずがいきおいよくながれ（　）。",
    "choices": [
-    "てから",
-    "ているあいだに",
-    "てはじめて",
-    "ても"
+    "あった",
+    "こんだ",
+    "かけた",
+    "なおした"
    ],
-   "why": "てはじめて expresses only after experiencing. おしえてはじめてじぶんのじゃくてんがわかった。"
+   "why": "Movement from outside to inside calls for komu. Water came flowing into the room from outside."
   },
   "n3-l61-q23": {
-   "q": "りゅうがくしてはじめて（　）のたいせつさにきづいた。\n“Studying abroad made me appreciate my family.”",
+   "q": "おやになって（　）、ようやくおやのくろうがわかった。それまではしらなかった。",
    "choices": [
-    "はは",
-    "ちち",
-    "かぞく",
-    "こども"
+    "ばかり",
+    "はじめて",
+    "さいちゅうに",
+    "いらい"
    ],
-   "why": "かぞく means “family” here. りゅうがくしてはじめてかぞくのたいせつさにきづいた。"
+   "why": "The experience made something clear for the first time. Only after becoming a parent did I finally understand what parents go through. I hadn’t known before."
   },
   "n3-l61-q24": {
-   "q": "じしょでしらべてはじめて（　）がわかった。\n“I understood the meaning only after looking it up.”",
+   "q": "すんでみて（　）、ようやくまちのよさがわかった。それまではしらなかった。",
    "choices": [
-    "こと",
-    "ひま",
-    "いなか",
-    "いみ"
+    "ばかり",
+    "いらい",
+    "さいちゅうに",
+    "はじめて"
    ],
-   "why": "いみ means “meaning” here. じしょでしらべてはじめていみがわかった。"
+   "why": "The experience made something clear for the first time. Only after living here did I finally understand the appeal of this town. I hadn’t known before."
   },
   "n3-l61-q25": {
-   "q": "としょしつ（　）ははなさないことになっている。\n“There's a rule against talking in the school library.”",
+   "q": "あって（　）、ようやくかのじょのきもちがわかった。それまではしらなかった。",
    "choices": [
-    "を",
-    "が",
-    "で",
-    "へ"
+    "さいちゅうに",
+    "いらい",
+    "ばかり",
+    "はじめて"
    ],
-   "why": "で marks the setting, method or means of the action. としょしつでははなさないことになっている。"
+   "why": "The experience made something clear for the first time. Only after meeting her did I finally understand how she felt. I hadn’t known before."
   },
   "n3-l61-q26": {
-   "q": "さくぶん（　）きんようひにだすことになっている。\n“Essays are due on Fridays.”",
+   "q": "こうそくで、ぜんいんがせいふくをきる（　）。いまもそのきまりはかわらない。",
    "choices": [
-    "は",
-    "か",
-    "を",
-    "へ"
+    "つもりだった",
+    "わけがない",
+    "ことになっている",
+    "ことにしてみた"
    ],
-   "why": "は sets the topic or contrasts it with another possibility. さくぶんはきんようひにだすことになっている。"
+   "why": "An existing rule applies to everyone. School rules require everyone to wear a uniform. The rule still stands."
   },
   "n3-l61-q27": {
-   "q": "しけん（　）はがくせいしょうをもっていくことになっている。\n“We're required to bring student ID to exams.”",
+   "q": "こうそくで、ぜんいんがなふだをつける（　）。いまもそのきまりはかわらない。",
    "choices": [
-    "を",
-    "に",
-    "と",
-    "が"
+    "わけがない",
+    "つもりだった",
+    "ことになっている",
+    "ことにしてみた"
    ],
-   "why": "に marks the time, target or result of the action. しけんにはがくせいしょうをもっていくことになっている。"
+   "why": "An existing rule applies to everyone. School rules require everyone to wear a name tag. The rule still stands."
   },
   "n3-l61-q28": {
-   "q": "まいあさ、（　）のなかでにほんごのがくしゅうをつづけている。\n“I keep up my Japanese studies on the train every morning.”",
+   "q": "こうそくで、ぜんいんがきゅうじまでにとうこうする（　）。いまもそのきまりはかわらない。",
    "choices": [
-    "でんしゃ",
-    "タクシー",
-    "ひこうき",
-    "ちかてつ"
+    "ことにしてみた",
+    "つもりだった",
+    "わけがない",
+    "ことになっている"
    ],
-   "why": "でんしゃ means “train” here. まいあさ、でんしゃのなかでにほんごのがくしゅうをつづけている。"
+   "why": "An existing rule applies to everyone. School rules require everyone to arrive by nine. The rule still stands."
   },
   "n3-l61-q29": {
-   "q": "にんげん（　）こころのはたらきをけんきゅうするがくもんをしんりがくという。\n“The discipline that studies how the human mind works is called psychology.”",
+   "q": "まいあさ、でんしゃのなかでにほんごの（　）をつづけている。",
    "choices": [
-    "か",
-    "を",
-    "に",
-    "の"
+    "がくしゅう",
+    "ねだん",
+    "かざむき",
+    "こうずい"
    ],
-   "why": "の connects the modifier on the left to the noun that follows. にんげんのこころのはたらきをけんきゅうするがくもんをしんりがくという。"
+   "why": "がくしゅう — I keep up my Japanese studies on the train every morning."
   },
   "n3-l61-q30": {
-   "q": "しょう（　）でいちばんすきだったきょうかはおんがくだ。\n“Music was my favorite subject in elementary school.”",
+   "q": "にんげんのこころのはたらきをけんきゅうする（　）をしんりがくという。",
    "choices": [
-    "スーパー",
-    "えき",
-    "がっこう",
-    "ぎんこう"
+    "よきん",
+    "がくもん",
+    "やりとり",
+    "ろくが"
    ],
-   "why": "がっこう means “school” here. しょうがっこうでいちばんすきだったきょうかはおんがくだ。"
+   "why": "がくもん — The discipline that studies how the human mind works is called psychology."
   },
   "n3-l61-q31": {
-   "q": "せんせいにいわれて、えいご（　）きょうかしょのさんじゅうページをひらいた。\n“At my teacher's request, I opened my English textbook to page thirty.”",
+   "q": "しょうがっこうでいちばんすきだった（　）はおんがくだ。",
    "choices": [
-    "に",
-    "の",
-    "か",
-    "を"
+    "ひしょち",
+    "たすう",
+    "きょうか",
+    "へんきん"
    ],
-   "why": "の connects the modifier on the left to the noun that follows. せんせいにいわれて、えいごのきょうかしょのさんじゅうページをひらいた。"
+   "why": "きょうか — Music was my favorite subject in elementary school."
   },
   "n3-l61-q32": {
-   "q": "（　）ではすきなかもくをえらんでじかんわりをつくれる。\n“At university you can build your schedule by choosing subjects you like.”",
+   "q": "せんせいにいわれて、えいごの（　）のさんじゅうページをひらいた。",
    "choices": [
-    "びょういん",
-    "きょうしつ",
-    "だいがく",
-    "かいしゃ"
+    "よごれ",
+    "じまん",
+    "きょうかしょ",
+    "いはん"
    ],
-   "why": "だいがく means “university” here. だいがくではすきなかもくをえらんでじかんわりをつくれる。"
+   "why": "きょうかしょ — At my teacher's request, I opened my English textbook to page thirty."
   },
   "n3-l61-q33": {
-   "q": "なつやすみ（　）おわると、あたらしいがっきがはじまる。\n“A new school term starts when summer vacation ends.”",
+   "q": "だいがくではすきな（　）をえらんでじかんわりをつくれる。",
    "choices": [
-    "へ",
-    "を",
-    "の",
-    "が"
+    "やくざいし",
+    "かたがた",
+    "かもく",
+    "はいたつ"
    ],
-   "why": "が identifies the subject or focus in this clause. なつやすみがおわると、あたらしいがっきがはじまる。"
+   "why": "かもく — At university you can build your schedule by choosing subjects you like."
   },
   "n3-l61-q34": {
-   "q": "おとうと（　）は、がっこうのがくねんがふたつちがう。\n“My younger brother and I are two grades apart at school.”",
+   "q": "おとうととは、がっこうの（　）がふたつちがう。",
    "choices": [
-    "の",
-    "を",
-    "と",
-    "が"
+    "あいず",
+    "がくねん",
+    "はっしゃ",
+    "こっせつ"
    ],
-   "why": "と joins two items or identifies a companion. おとうととは、がっこうのがくねんがふたつちがう。"
+   "why": "がくねん — My younger brother and I are two grades apart at school."
   },
   "n3-l61-q35": {
-   "q": "（　）のきょうじゅにけんきゅうのすすめかたについてそうだんした。\n“I asked a university professor for advice on conducting my research.”",
+   "q": "こうこうをそつぎょうしたら、とうきょうのだいがくに（　）するつもりだ。",
    "choices": [
-    "かいしゃ",
-    "だいがく",
-    "びょういん",
-    "きょうしつ"
+    "こうかん",
+    "しんがく",
+    "もんく",
+    "はつでん"
    ],
-   "why": "だいがく means “university” here. だいがくのきょうじゅにけんきゅうのすすめかたについてそうだんした。"
+   "why": "しんがく — I plan to go on to a university in Tokyo after high school."
   },
   "n3-l61-q36": {
-   "q": "えい（　）きょうしつでしゅうにさんかい、こうしとしてえいごをおしえている。\n“I teach English as an instructor at a conversation school three times a week.”",
+   "q": "しぼうこうの（　）にむけて、きょねんのしけんもんだいをといた。",
    "choices": [
-    "けしき",
-    "かしゅ",
-    "かいわ",
-    "ゲーム"
+    "にゅうし",
+    "ほけん",
+    "きょり",
+    "ながし"
    ],
-   "why": "かいわ means “conversation” here. えいかいわきょうしつでしゅうにさんかい、こうしとしてえいごをおしえている。"
+   "why": "にゅうし — I worked through last year's exam questions to prepare for my chosen school's entrance exam."
   },
   "n3-l61-q37": {
-   "q": "だいがくでのせんこうはにほん（　）で、とくにむかしのしょうせつをけんきゅうしている。\n“I major in Japanese literature at university and focus on older novels.”",
+   "q": "テストの（　）がまえよりじゅうてんあがってうれしい。",
    "choices": [
-    "かんけい",
-    "こいびと",
-    "だんせい",
-    "ぶんがく"
+    "きたい",
+    "こうつうひ",
+    "てんすう",
+    "じゅぎょう"
    ],
-   "why": "ぶんがく means “literature” here. だいがくでのせんこうはにほんぶんがくで、とくにむかしのしょうせつをけんきゅうしている。"
+   "why": "てんすう — I'm happy my test score went up ten points."
   },
   "n3-l61-q38": {
-   "q": "こうこう（　）そつぎょうしたら、とうきょうのだいがくにしんがくするつもりだ。\n“I plan to go on to a university in Tokyo after high school.”",
+   "q": "ごうかくにあといちてんたりず、ざんねんながら（　）になった。",
    "choices": [
-    "を",
-    "の",
-    "へ",
-    "か"
+    "ひざし",
+    "クラブ",
+    "かんきょうもんだい",
+    "ふごうかく"
    ],
-   "why": "を marks the direct object or the route of motion. こうこうをそつぎょうしたら、とうきょうのだいがくにしんがくするつもりだ。"
+   "why": "ふごうかく — Unfortunately, I failed by just one point."
   },
   "n3-l61-q39": {
-   "q": "しぼうこう（　）にゅうしにむけて、きょねんのしけんもんだいをといた。\n“I worked through last year's exam questions to prepare for my chosen school's entrance exam.”",
+   "q": "ことしはにほんごのしけんをにかい（　）するよていだ。",
    "choices": [
-    "の",
-    "を",
-    "か",
-    "に"
+    "とうふ",
+    "ねんど",
+    "じゅけん",
+    "そだち"
    ],
-   "why": "の connects the modifier on the left to the noun that follows. しぼうこうのにゅうしにむけて、きょねんのしけんもんだいをといた。"
+   "why": "じゅけん — I plan to take the Japanese exam twice this year."
   },
   "n3-l61-q40": {
-   "q": "テストのてんすう（　）まえよりじゅうてんあがってうれしい。\n“I'm happy my test score went up ten points.”",
+   "q": "このしごとをするには、かんごしの（　）がひつようだ。",
    "choices": [
-    "の",
-    "を",
-    "へ",
-    "が"
+    "はっしゃ",
+    "まくら",
+    "しかく",
+    "いんかん"
    ],
-   "why": "が identifies the subject or focus in this clause. テストのてんすうがまえよりじゅうてんあがってうれしい。"
+   "why": "しかく — You need a nursing qualification to do this job."
   },
   "n3-l62-q1": {
    "q": "いそいでいたのに、わたしはてんちょうにいちじかんも（　）。",
@@ -6393,304 +6393,304 @@
    "why": "うちのかいしゃはどにちいがいはまいにちえいぎょうしている。 N + いがい."
   },
   "n3-l62-q11": {
-   "q": "じょうし（　）ほうこくしょをかきなおさせられた。\n“My supervisor made me rewrite the report.”",
+   "q": "わたしはいやだったのに、じょうしにむりやりざんぎょうを（　）。",
    "choices": [
-    "を",
-    "が",
-    "と",
-    "に"
+    "してくれた",
+    "させてくれた",
+    "させた",
+    "させられた"
    ],
-   "why": "に marks the time, target or result of the action. じょうしにほうこくしょをかきなおさせられた。"
+   "why": "The speaker was forced to act against their will. My boss forced me to do overtime against my will."
   },
   "n3-l62-q12": {
-   "q": "めんせつ（　）ながくまたされた。\n“I was kept waiting a long time at the interview.”",
+   "q": "わたしはいやだったのに、じょうしにむりやりきゅうじつしゅっきんを（　）。",
    "choices": [
-    "を",
-    "で",
-    "へ",
-    "が"
+    "させてくれた",
+    "させられた",
+    "してくれた",
+    "させた"
    ],
-   "why": "で marks the setting, method or means of the action. めんせつでながくまたされた。"
+   "why": "The speaker was forced to act against their will. My boss forced me to do work on my day off against my will."
   },
   "n3-l62-q13": {
-   "q": "せんぱいにかいじょう（　）かたづけさせられた。\n“A senior colleague made me tidy the hall.”",
+   "q": "わたしはいやだったのに、じょうしにむりやりへやのそうじを（　）。",
    "choices": [
-    "を",
-    "の",
-    "へ",
-    "か"
+    "させた",
+    "してくれた",
+    "させてくれた",
+    "させられた"
    ],
-   "why": "を marks the direct object or the route of motion. せんぱいにかいじょうをかたづけさせられた。"
+   "why": "The speaker was forced to act against their will. My boss forced me to do the room cleaning against my will."
   },
   "n3-l62-q14": {
-   "q": "このしごとをわたしにまかせ（　）ほしい。\n“I want you to leave this job to me.”",
+   "q": "じぶんでやりたいんです。ぜひわたしにはっぴょうを（　）んです。",
    "choices": [
-    "と",
-    "に",
-    "た",
-    "て"
+    "させてあげたい",
+    "させてほしい",
+    "してほしい",
+    "してもらいたい"
    ],
-   "why": "て connects the verb to the next part of the sentence. このしごとをわたしにまかせてほしい。"
+   "why": "The speaker asks permission to do the task personally. I’d like to do it myself. I really want you to let me do the presentation."
   },
   "n3-l62-q15": {
-   "q": "もういちどちょうせんさせ（　）ほしい。\n“I want another chance to try.”",
+   "q": "じぶんでやりたいんです。ぜひわたしにせつめいを（　）んです。",
    "choices": [
-    "と",
-    "て",
-    "に",
-    "た"
+    "させてあげたい",
+    "してほしい",
+    "させてほしい",
+    "してもらいたい"
    ],
-   "why": "て connects the verb to the next part of the sentence. もういちどちょうせんさせてほしい。"
+   "why": "The speaker asks permission to do the task personally. I’d like to do it myself. I really want you to let me do the explaining."
   },
   "n3-l62-q16": {
-   "q": "いちにちかんがえ（　）です。\n“Please give me a day to think.”",
+   "q": "じぶんでやりたいんです。ぜひわたしにしかいを（　）んです。",
    "choices": [
     "させてほしい",
-    "そう",
-    "やすい",
-    "たい"
+    "してもらいたい",
+    "させてあげたい",
+    "してほしい"
    ],
-   "why": "させてほしい expresses ask to be allowed to act. ついたちかんがえさせてほしいです。"
+   "why": "The speaker asks permission to do the task personally. I’d like to do it myself. I really want you to let me do the hosting."
   },
   "n3-l62-q17": {
-   "q": "ほんしゃ（　）めんせつをおこないます。\n“Interviews will be held at head office.”",
+   "q": "しきはあす、しみんかいかん（　）おこなわれます。かいじょうはそこです。",
    "choices": [
-    "において",
-    "でも",
-    "にたいして",
-    "にとって"
+    "にむかって",
+    "によると",
+    "にとって",
+    "において"
    ],
-   "why": "において expresses at a formal setting. ほんしゃにおいてめんせつをおこないます。"
+   "why": "The noun identifies the formal venue. The ceremony will take place at the civic hall tomorrow. That’s the venue."
   },
   "n3-l62-q18": {
-   "q": "かいがいにおいて（　）にんきがある。\n“It's also popular overseas.”",
+   "q": "しきはあす、ほんしゃ（　）おこなわれます。かいじょうはそこです。",
    "choices": [
-    "の",
-    "を",
-    "か",
-    "も"
-   ],
-   "why": "も adds another case or emphasizes the amount. かいがいにおいてもにんきがある。"
-  },
-  "n3-l62-q19": {
-   "q": "しょくばにおける（　）をれんしゅうした。\n“We practised workplace conversations.”",
-   "choices": [
-    "ちから",
-    "かいわ",
-    "ゲーム",
-    "にんき"
-   ],
-   "why": "かいわ means “conversation” here. しょくばにおけるかいわをれんしゅうした。"
-  },
-  "n3-l62-q20": {
-   "q": "たんとうしゃ（　）やすみのため、へんじがおくれた。\n“Our reply was delayed because the person in charge was off.”",
-   "choices": [
-    "の",
-    "を",
-    "へ",
-    "が"
-   ],
-   "why": "が identifies the subject or focus in this clause. たんとうしゃがやすみのため、へんじがおくれた。"
-  },
-  "n3-l62-q21": {
-   "q": "おうぼしゃ（　）おおいため、しけんをおこなう。\n“We'll hold a test because there are many applicants.”",
-   "choices": [
-    "へ",
-    "の",
-    "を",
-    "が"
-   ],
-   "why": "が identifies the subject or focus in this clause. おうぼしゃがおおいため、しけんをおこなう。"
-  },
-  "n3-l62-q22": {
-   "q": "（　）がおくれたため、めんせつにちこくした。\n“I was late for the interview because the train was delayed.”",
-   "choices": [
-    "ひこうき",
-    "でんしゃ",
-    "ちかてつ",
-    "タクシー"
-   ],
-   "why": "でんしゃ means “train” here. でんしゃがおくれたため、めんせつにちこくした。"
-  },
-  "n3-l62-q23": {
-   "q": "きゅうりょうがあがった（　）やすみもふえた。\n“I got a raise and even more time off.”",
-   "choices": [
-    "として",
-    "ばかりか",
-    "にたいして",
-    "にくらべて"
-   ],
-   "why": "ばかりか expresses even more than that. きゅうりょうがあがったばかりかやすみもふえた。"
-  },
-  "n3-l62-q24": {
-   "q": "しごとをうしなった（　）いえもうしなった。\n“I lost my job and even my home.”",
-   "choices": [
-    "ばかりか",
-    "まで",
-    "から",
+    "にむかって",
+    "によると",
+    "において",
     "にとって"
    ],
-   "why": "ばかりか expresses even more than that. しごとをうしなったばかりかいえもうしなった。"
+   "why": "The noun identifies the formal venue. The ceremony will take place at head office tomorrow. That’s the venue."
+  },
+  "n3-l62-q19": {
+   "q": "しきはあす、ちゅうおうこうえん（　）おこなわれます。かいじょうはそこです。",
+   "choices": [
+    "において",
+    "によると",
+    "にとって",
+    "にむかって"
+   ],
+   "why": "The noun identifies the formal venue. The ceremony will take place at Central Park tomorrow. That’s the venue."
+  },
+  "n3-l62-q20": {
+   "q": "こうじの（　）、ほんじつはきゅうぎょうします。これがきゅうぎょうのりゆうです。",
+   "choices": [
+    "まま",
+    "たび",
+    "ため",
+    "ついで"
+   ],
+   "why": "The announcement gives the reason for a closure. We are closed today due to construction. That’s the reason for the closure."
+  },
+  "n3-l62-q21": {
+   "q": "おおゆきの（　）、ほんじつはきゅうぎょうします。これがきゅうぎょうのりゆうです。",
+   "choices": [
+    "ため",
+    "たび",
+    "まま",
+    "ついで"
+   ],
+   "why": "The announcement gives the reason for a closure. We are closed today due to heavy snow. That’s the reason for the closure."
+  },
+  "n3-l62-q22": {
+   "q": "せつびのてんけんの（　）、ほんじつはきゅうぎょうします。これがきゅうぎょうのりゆうです。",
+   "choices": [
+    "まま",
+    "ため",
+    "たび",
+    "ついで"
+   ],
+   "why": "The announcement gives the reason for a closure. We are closed today due to an equipment inspection. That’s the reason for the closure."
+  },
+  "n3-l62-q23": {
+   "q": "かれはえいごができる（　）、さらにちゅうごくごもできる。りょうほうともとくいだ。",
+   "choices": [
+    "につれて",
+    "ばかりか",
+    "にはんして",
+    "はずがなく"
+   ],
+   "why": "Both skills are present, and the second adds to the first. He can use Chinese as well as speak English. He’s good at both."
+  },
+  "n3-l62-q24": {
+   "q": "かれはりょうりができる（　）、さらにさいほうもできる。りょうほうともとくいだ。",
+   "choices": [
+    "につれて",
+    "にはんして",
+    "はずがなく",
+    "ばかりか"
+   ],
+   "why": "Both skills are present, and the second adds to the first. He can sew as well as cook. He’s good at both."
   },
   "n3-l62-q25": {
-   "q": "かれ（　）えいごばかりかちゅうごくごもはなせる。\n“He speaks Chinese as well as English.”",
+   "q": "かれはうんてんができる（　）、さらにしゅうりもできる。りょうほうともとくいだ。",
    "choices": [
-    "を",
-    "か",
-    "は",
-    "へ"
+    "ばかりか",
+    "にはんして",
+    "につれて",
+    "はずがなく"
    ],
-   "why": "は sets the topic or contrasts it with another possibility. かれはえいごばかりかちゅうごくごもはなせる。"
+   "why": "Both skills are present, and the second adds to the first. He can make repairs as well as drive. He’s good at both."
   },
   "n3-l62-q26": {
-   "q": "にちようびいがいははたらいてい（　）。\n“I work every day except Sunday.”",
+   "q": "しゃいんだけがいれます。しゃいん（　）のほうはいれません。",
    "choices": [
-    "ました",
-    "ません",
-    "ます",
-    "ませんでした"
+    "だけ",
+    "ばかり",
+    "まで",
+    "いがい"
    ],
-   "why": "ます completes the ongoing action or state with the required tense and polarity. にちようびいがいははたらいています。"
+   "why": "The named group alone has permission. Only employees may enter. Anyone other than employees may not come in."
   },
   "n3-l62-q27": {
-   "q": "りれきしょいがいになにがひつようです（　）。\n“What do I need besides a CV?”",
+   "q": "かいいんだけがいれます。かいいん（　）のほうはいれません。",
    "choices": [
-    "を",
-    "か",
-    "は",
-    "に"
+    "だけ",
+    "ばかり",
+    "いがい",
+    "まで"
    ],
-   "why": "か marks a question. りれきしょいがいになにがひつようですか。"
+   "why": "The named group alone has permission. Only members may enter. Anyone other than members may not come in."
   },
   "n3-l62-q28": {
-   "q": "わたしいがいはぜんいん（　）ものだった。\n“Everyone except me had experience.”",
+   "q": "かんけいしゃだけがいれます。かんけいしゃ（　）のほうはいれません。",
    "choices": [
-    "イベント",
-    "ボーナス",
-    "ばんぐみ",
-    "けいけん"
+    "ばかり",
+    "いがい",
+    "だけ",
+    "まで"
    ],
-   "why": "けいけん means “experience” here. わたしいがいはぜんいんけいけんしゃだった。"
+   "why": "The named group alone has permission. Only authorized personnel may enter. Anyone other than authorized personnel may not come in."
   },
   "n3-l62-q29": {
-   "q": "しょるい（　）しょくぎょうのらんに「かいしゃいん」とかいた。\n“I wrote “office worker” in the occupation field on the form.”",
+   "q": "しょるいの（　）のらんに「かいしゃいん」とかいた。",
    "choices": [
-    "に",
-    "を",
-    "か",
-    "の"
+    "りょうがえ",
+    "じゃぐち",
+    "しょくぎょう",
+    "もじにゅうりょく"
    ],
-   "why": "の connects the modifier on the left to the noun that follows. しょるいのしょくぎょうのらんに「かいしゃいん」とかいた。"
+   "why": "しょくぎょう — I wrote “office worker” in the occupation field on the form."
   },
   "n3-l62-q30": {
-   "q": "（　）をそつぎょうして、じもとのぎんこうにしゅうしょくした。\n“After graduating from university, I got a job at a local bank.”",
+   "q": "てんいんをさがしているみせが、しんぶんに（　）こうこくをだした。",
    "choices": [
-    "かいしゃ",
-    "びょういん",
-    "だいがく",
-    "きょうしつ"
+    "きゅうじん",
+    "ファン",
+    "ほぞん",
+    "せいせきひょう"
    ],
-   "why": "だいがく means “university” here. だいがくをそつぎょうして、じもとのぎんこうにしゅうしょくした。"
+   "why": "きゅうじん — A shop looking for staff placed a job advertisement in the newspaper."
   },
   "n3-l62-q31": {
-   "q": "てんいんをさがしているみせが、（　）にきゅうじんこうこくをだした。\n“A shop looking for staff placed a job advertisement in the newspaper.”",
+   "q": "しごとをさがしはじめたので、しょくぎょうしょうかいしょで（　）のもうしこみをした。",
    "choices": [
-    "ノート",
-    "めいし",
-    "ざっし",
-    "しんぶん"
+    "きゅうしょく",
+    "しょうめいしょ",
+    "こうほ",
+    "しょどう"
    ],
-   "why": "しんぶん means “newspaper” here. てんいんをさがしているみせが、しんぶんにきゅうじんこうこくをだした。"
+   "why": "きゅうしょく — I started looking for work and registered as a job seeker at the employment office."
   },
   "n3-l62-q32": {
-   "q": "しごと（　）さがしはじめたので、しょくぎょうしょうかいしょできゅうしょくのもうしこみをした。\n“I started looking for work and registered as a job seeker at the employment office.”",
+   "q": "いまのかいしゃをやめて、べつのかいしゃに（　）しようとおもう。",
    "choices": [
-    "の",
-    "か",
-    "を",
-    "へ"
+    "くんれん",
+    "こうしん",
+    "てんしょく",
+    "しゅっこく"
    ],
-   "why": "を marks the direct object or the route of motion. しごとをさがしはじめたので、しょくぎょうしょうかいしょできゅうしょくのもうしこみをした。"
+   "why": "てんしょく — I'm thinking of leaving my current company for a job at another one."
   },
   "n3-l62-q33": {
-   "q": "いまのかいしゃをやめて、べつのかいしゃにてんしょくしよう（　）おもう。\n“I'm thinking of leaving my current company for a job at another one.”",
+   "q": "ちちはながねんつとめたかいしゃをせんげつ（　）した。",
    "choices": [
-    "を",
-    "が",
-    "の",
-    "と"
+    "さいのう",
+    "たいしょく",
+    "ちらし",
+    "しょうどく"
    ],
-   "why": "と introduces quoted words or a thought. いまのかいしゃをやめて、べつのかいしゃにてんしょくしようとおもう。"
+   "why": "たいしょく — My father retired last month from the company where he had worked for years."
   },
   "n3-l62-q34": {
-   "q": "ちちはながねんつとめた（　）をせんげつたいしょくした。\n“My father retired last month from the company where he had worked for years.”",
+   "q": "めんせつのへやにはいると、さんにんの（　）がわたしにしつもんをはじめた。",
    "choices": [
-    "きょうしつ",
-    "ぎんこう",
-    "かいしゃ",
-    "としょかん"
-   ],
-   "why": "かいしゃ means “company” here. ちちはながねんつとめたかいしゃをせんげつたいしょくした。"
-  },
-  "n3-l62-q35": {
-   "q": "あたらしい（　）ができて、まちにおおくのこようがうまれた。\n“The new factory created many jobs in town.”",
-   "choices": [
-    "こうじょう",
-    "こうばん",
-    "えいがかん",
+    "いちりゅう",
+    "めんせつかん",
+    "かんきょうもんだい",
     "かいじょう"
    ],
-   "why": "こうじょう means “factory” here. あたらしいこうじょうができて、まちにおおくのこようがうまれた。"
+   "why": "めんせつかん — When I entered the interview room, three interviewers began asking me questions."
+  },
+  "n3-l62-q35": {
+   "q": "このしごとには、みじかいじかんではんだんする（　）がひつようだ。",
+   "choices": [
+    "あきち",
+    "のうりょく",
+    "てつだい",
+    "フォルダ"
+   ],
+   "why": "のうりょく — This job requires the ability to make quick decisions."
   },
   "n3-l62-q36": {
-   "q": "めんせつ（　）、どのぶしょではたらきたいかきぼうをきかれた。\n“At the interview I was asked which department I would prefer to work in.”",
+   "q": "しょくにんのたかい（　）がなければ、こんなこまかいさいくはできない。",
    "choices": [
-    "が",
-    "を",
-    "へ",
-    "で"
+    "きゅうじつ",
+    "えいようし",
+    "ぎじゅつ",
+    "いきかた"
    ],
-   "why": "で marks the setting, method or means of the action. めんせつで、どのぶしょではたらきたいかきぼうをきかれた。"
+   "why": "ぎじゅつ — Such delicate work requires a craftsperson's advanced skills."
   },
   "n3-l62-q37": {
-   "q": "（　）でみたてんいんのぼしゅうに、メールでおうぼした。\n“I applied by email for a shop assistant position I saw in the newspaper.”",
+   "q": "さいごまであきらめないところが、わたしのいちばんの（　）です。",
    "choices": [
-    "しんぶん",
-    "めいし",
-    "ざっし",
-    "ノート"
+    "ちょうしょ",
+    "こむぎ",
+    "ふたん",
+    "ふうけい"
    ],
-   "why": "しんぶん means “newspaper” here. しんぶんでみたてんいんのぼしゅうに、メールでおうぼした。"
+   "why": "ちょうしょ — My greatest strength is that I never give up halfway."
   },
   "n3-l62-q38": {
-   "q": "がくれきやこれ（　）のしごとをりれきしょにかいて、しゃしんをはった。\n“I listed my education and work history on my résumé and attached a photo.”",
+   "q": "がくせいせいかつがおわり、よんがつからいよいよ（　）になる。",
    "choices": [
-    "より",
-    "まで",
-    "だけ",
-    "から"
+    "せいきゅう",
+    "おせん",
+    "しつ",
+    "しゃかいじん"
    ],
-   "why": "まで sets the limit or end point. がくれきやこれまでのしごとをりれきしょにかいて、しゃしんをはった。"
+   "why": "しゃかいじん — My student days are over, and I'll finally join the workforce in April."
   },
   "n3-l62-q39": {
-   "q": "めんせつの（　）にはいると、さんにんのめんせつかんがわたしにしつもんをはじめた。\n“When I entered the interview room, three interviewers began asking me questions.”",
+   "q": "アルバイトから（　）になり、まいつききまったきゅうりょうをもらうようになった。",
    "choices": [
-    "へや",
-    "かいだん",
-    "いす",
-    "うち"
+    "うかがい",
+    "ちゅうしゃ",
+    "ていねいご",
+    "せいしゃいん"
    ],
-   "why": "へや means “room” here. めんせつのへやにはいると、さんにんのめんせつかんがわたしにしつもんをはじめた。"
+   "why": "せいしゃいん — I became a permanent employee after working part-time and started earning a fixed monthly salary."
   },
   "n3-l62-q40": {
-   "q": "にかい（　）めんせつをへて、せいしゃいんとしてさいようされた。\n“After two interviews, I was hired as a permanent employee.”",
+   "q": "あたらしい（　）は、しゃいんどうしがきがるにはなせるあかるいかいしゃだ。",
    "choices": [
-    "か",
-    "を",
-    "に",
-    "の"
+    "きょうどう",
+    "しょくば",
+    "じすい",
+    "せいせきひょう"
    ],
-   "why": "の connects the modifier on the left to the noun that follows. にかいのめんせつをへて、せいしゃいんとしてさいようされた。"
+   "why": "しょくば — My new workplace is a cheerful company where employees can talk freely."
   },
   "n3-l63-q1": {
    "q": "しりょうを（　）ことにはいけんがいえない。",
@@ -6793,304 +6793,304 @@
    "why": "けっかがわかりしだいメールでおしらせします。 V-stem + しだい."
   },
   "n3-l63-q11": {
-   "q": "よさんがきまら（　）はじめられない。\n“We can't start until the budget is set.”",
+   "q": "まずとうろくし（　）、りようすることはできない。ぜったいにひつようだ。",
    "choices": [
-    "ないことには",
-    "なくても",
-    "ないうちに",
-    "ながら"
+    "ても",
+    "たら",
+    "たので",
+    "ないことには"
    ],
-   "why": "ないことには expresses unless a condition is met. よさんがきまらないことにははじめられない。"
+   "why": "The negative condition marks a prerequisite. Unless you register first, you can’t use it. It’s essential."
   },
   "n3-l63-q12": {
-   "q": "きい（　）みないことにはわからない。\n“We won't know unless we ask.”",
+   "q": "まずよやくし（　）、はいることはできない。ぜったいにひつようだ。",
    "choices": [
-    "に",
-    "て",
-    "と",
-    "た"
+    "ても",
+    "たので",
+    "ないことには",
+    "たら"
    ],
-   "why": "て connects the verb to the next part of the sentence. きいてみないことにはわからない。"
+   "why": "The negative condition marks a prerequisite. Unless you book first, you can’t enter. It’s essential."
   },
   "n3-l63-q13": {
-   "q": "あわないこと（　）ははなしがすすまない。\n“The discussion can't move forward unless we meet.”",
+   "q": "まずごうかくし（　）、にゅうがくすることはできない。ぜったいにひつようだ。",
    "choices": [
-    "に",
-    "と",
-    "が",
-    "を"
+    "ないことには",
+    "たら",
+    "たので",
+    "ても"
    ],
-   "why": "に marks the time, target or result of the action. あわないことにははなしがすすまない。"
+   "why": "The negative condition marks a prerequisite. Unless you pass first, you can’t enroll. It’s essential."
   },
   "n3-l63-q14": {
-   "q": "（　）をかくにんしたうえでへんじをします。\n“I'll reply after checking the schedule.”",
+   "q": "いちどだけめんせつした（　）、そのけっかをみてごうひをきめる。",
    "choices": [
-    "てつづき",
-    "みずうみ",
-    "めいぶつ",
-    "にってい"
+    "まま",
+    "うえで",
+    "たびに",
+    "ついでに"
    ],
-   "why": "にってい means “schedule” here. にっていをかくにんしたうえでへんじをします。"
+   "why": "A completed preliminary step informs the decision. After conducting an interview once, I’ll use the result to decide whether to accept the applicant."
   },
   "n3-l63-q15": {
-   "q": "そうだん（　）うえできめましょう。\n“Let's decide after discussion.”",
+   "q": "いちどだけためした（　）、そのけっかをみてこうにゅうするかどうかをきめる。",
    "choices": [
-    "の",
-    "に",
-    "を",
-    "か"
+    "たびに",
+    "ついでに",
+    "まま",
+    "うえで"
    ],
-   "why": "の connects the modifier on the left to the noun that follows. そうだんのうえできめましょう。"
+   "why": "A completed preliminary step informs the decision. After trying it once, I’ll use the result to decide whether to buy it."
   },
   "n3-l63-q16": {
-   "q": "りょうほうのいけん（　）きいたうえでえらんだ。\n“I chose after hearing both views.”",
+   "q": "いちどだけけんさした（　）、そのけっかをみてちりょうほうほうをきめる。",
    "choices": [
-    "を",
-    "か",
-    "の",
-    "へ"
+    "うえで",
+    "ついでに",
+    "たびに",
+    "まま"
    ],
-   "why": "を marks the direct object or the route of motion. りょうほうのいけんをきいたうえでえらんだ。"
+   "why": "A completed preliminary step informs the decision. After running a test once, I’ll use the result to decide the treatment."
   },
   "n3-l63-q17": {
-   "q": "ひきうけた（　）さいごまでやる。\n“Now that I've taken it on, I'll see it through.”",
+   "q": "さんかするときめた。そうきめた（　）、せきにんをもってさいごまでやるべきだ。",
    "choices": [
-    "ので",
-    "けれど",
-    "のに",
-    "からには"
+    "からには",
+    "ついでに",
+    "さいちゅうに",
+    "かわりに"
    ],
-   "why": "からには expresses now that you have committed. ひきうけたからにはさいごまでやる。"
+   "why": "Accepting a commitment brings an obligation. You decided to participate. Having made that decision, you should take responsibility and see it through."
   },
   "n3-l63-q18": {
-   "q": "さんかする（　）にはいけんをだしたい。\n“Since I'm taking part, I want to contribute ideas.”",
+   "q": "ひきうけるときめた。そうきめた（　）、せきにんをもってさいごまでやるべきだ。",
    "choices": [
-    "まで",
-    "から",
-    "だけ",
-    "には"
+    "ついでに",
+    "かわりに",
+    "さいちゅうに",
+    "からには"
    ],
-   "why": "から marks where something starts or introduces a reason. さんかするからにはいけんをだしたい。"
+   "why": "Accepting a commitment brings an obligation. You agreed to take it on. Having made that decision, you should take responsibility and see it through."
   },
   "n3-l63-q19": {
-   "q": "（　）したからにはまもるべきだ。\n“Once you've made a promise, you should keep it.”",
+   "q": "つづけるときめた。そうきめた（　）、せきにんをもってさいごまでやるべきだ。",
    "choices": [
-    "やくそく",
-    "おんがく",
-    "りょこう",
-    "チケット"
+    "さいちゅうに",
+    "かわりに",
+    "ついでに",
+    "からには"
    ],
-   "why": "やくそく means “promise” here. やくそくしたからにはまもるべきだ。"
+   "why": "Accepting a commitment brings an obligation. You decided to continue. Having made that decision, you should take responsibility and see it through."
   },
   "n3-l63-q20": {
-   "q": "（　）があるかぎりはなしあおう。\n“Let's discuss it as long as we have time.”",
+   "q": "わたしがしる（　）では、ぜんいんくる。ほかのじょうほうはない。",
    "choices": [
-    "ジャズ",
-    "じかん",
-    "ようじ",
-    "かぶき"
+    "たびに",
+    "かぎり",
+    "うちに",
+    "ついでに"
    ],
-   "why": "じかん means “time” here. じかんがあるかぎりはなしあおう。"
+   "why": "The statement is limited to available evidence. As far as I know, everyone is coming. I have no other information."
   },
   "n3-l63-q21": {
-   "q": "（　）がでないかぎりすすめられない。\n“We can't proceed unless permission is granted.”",
+   "q": "わたしがしらべた（　）では、もんだいはない。ほかのじょうほうはない。",
    "choices": [
-    "きかい",
-    "せつび",
-    "きょか",
-    "むこう"
+    "ついでに",
+    "うちに",
+    "たびに",
+    "かぎり"
    ],
-   "why": "きょか means “permission” here. きょかがでないかぎりすすめられない。"
+   "why": "The statement is limited to available evidence. As far as I could establish, there’s no problem. I have no other information."
   },
   "n3-l63-q22": {
-   "q": "ここにいるかぎりきょうりょくし（　）。\n“I'll help as long as I'm here.”",
+   "q": "わたしがきいた（　）では、よていとおりだ。ほかのじょうほうはない。",
    "choices": [
-    "ました",
-    "ません",
-    "ませんでした",
-    "ます"
+    "うちに",
+    "たびに",
+    "かぎり",
+    "ついでに"
    ],
-   "why": "ます expresses a habit or future action politely. ここにいるかぎりきょうりょくします。"
+   "why": "The statement is limited to available evidence. As far as I heard, everything is on schedule. I have no other information."
   },
   "n3-l63-q23": {
-   "q": "しりょう（　）とどきしだい、れんらくします。\n“I'll contact you as soon as the documents arrive.”",
+   "q": "にっていがきまり（　）、すぐにおしらせします。またせません。",
    "choices": [
-    "を",
-    "が",
-    "の",
-    "へ"
+    "さいちゅう",
+    "しだい",
+    "いらい",
+    "とちゅう"
    ],
-   "why": "が identifies the subject or focus in this clause. しりょうがとどきしだい、れんらくします。"
+   "why": "The stem signals immediate action on completion. I’ll let you know as soon as the date is set. I won’t keep you waiting."
   },
   "n3-l63-q24": {
-   "q": "じゅんび（　）できしだい、はじめます。\n“We'll start as soon as we're ready.”",
+   "q": "けっかがわかり（　）、すぐにおしらせします。またせません。",
    "choices": [
-    "へ",
-    "が",
-    "の",
-    "を"
+    "いらい",
+    "しだい",
+    "さいちゅう",
+    "とちゅう"
    ],
-   "why": "が identifies the subject or focus in this clause. じゅんびができしだい、はじめます。"
+   "why": "The stem signals immediate action on completion. I’ll let you know as soon as the results are known. I won’t keep you waiting."
   },
   "n3-l63-q25": {
-   "q": "（　）のまえにしつもんをひとつよういすることにしている。\n“I make a point of preparing one question before meetings.”",
+   "q": "にもつがとどき（　）、すぐにおしらせします。またせません。",
    "choices": [
-    "りょこう",
-    "かいぎ",
-    "しけん",
-    "しゅくだい"
+    "いらい",
+    "しだい",
+    "さいちゅう",
+    "とちゅう"
    ],
-   "why": "かいぎ means “meeting” here. かいぎのまえにしつもんをひとつよういすることにしている。"
+   "why": "The stem signals immediate action on completion. I’ll let you know as soon as the parcel arrives. I won’t keep you waiting."
   },
   "n3-l63-q26": {
-   "q": "やすみのひ（　）しごとをしないことにしている。\n“I make it a rule to avoid work on days off.”",
+   "q": "なんねんもまえから、じぶんできめてまいにちよていをかくにんする（　）。いまもつづけている。",
    "choices": [
-    "か",
-    "へ",
-    "は",
-    "を"
+    "わけがない",
+    "ことになったばかりだ",
+    "つもりだった",
+    "ことにしている"
    ],
-   "why": "は sets the topic or contrasts it with another possibility. やすみのひはしごとをしないことにしている。"
+   "why": "A long-standing self-imposed rule describes a routine. For years I’ve made it a personal rule to check my schedule daily. I still do."
   },
   "n3-l63-q27": {
-   "q": "まいしゅう（　）をみなおすことにしている。\n“I review my plans every week as a rule.”",
+   "q": "なんねんもまえから、じぶんできめてまいにちしんぶんをよむ（　）。いまもつづけている。",
    "choices": [
-    "かんこう",
-    "かたみち",
-    "みずうみ",
-    "けいかく"
+    "つもりだった",
+    "わけがない",
+    "ことになったばかりだ",
+    "ことにしている"
    ],
-   "why": "けいかく means “plan” here. まいしゅうけいかくをみなおすことにしている。"
+   "why": "A long-standing self-imposed rule describes a routine. For years I’ve made it a personal rule to read the paper daily. I still do."
   },
   "n3-l63-q28": {
-   "q": "まちのだいひょうがあつまるかいごうは、まいつきここ（　）ひらかれる。\n“The monthly meeting of town representatives takes place here.”",
+   "q": "なんねんもまえから、じぶんできめてまいにちきろくをのこす（　）。いまもつづけている。",
    "choices": [
-    "が",
-    "を",
-    "で",
-    "へ"
+    "わけがない",
+    "ことにしている",
+    "ことになったばかりだ",
+    "つもりだった"
    ],
-   "why": "で marks the setting, method or means of the action. まちのだいひょうがあつまるかいごうは、まいつきここでひらかれる。"
+   "why": "A long-standing self-imposed rule describes a routine. For years I’ve made it a personal rule to keep a record daily. I still do."
   },
   "n3-l63-q29": {
-   "q": "ほんばんのまえに、しかいもの（　）しんこうのうちあわせをした。\n“I met with the host before the show to discuss how it would run.”",
+   "q": "まちのだいひょうがあつまる（　）は、まいつきここでひらかれる。",
    "choices": [
-    "が",
-    "と",
-    "を",
-    "の"
+    "あしくび",
+    "しゅくはくひ",
+    "かいごう",
+    "しんじん"
    ],
-   "why": "と joins two items or identifies a companion. ほんばんのまえに、しかいものとしんこうのうちあわせをした。"
+   "why": "かいごう — The monthly meeting of town representatives takes place here."
   },
   "n3-l63-q30": {
-   "q": "しゅっちょうからもどり、じょうしにしごとの（　）をほうこくした。\n“After my business trip, I reported the results of my work to my supervisor.”",
+   "q": "しゅっちょうからもどり、じょうしにしごとのけっかを（　）した。",
    "choices": [
-    "けっか",
-    "ファン",
-    "あそび",
-    "ひろう"
+    "じょうしゃ",
+    "ほうこく",
+    "しゅっぱんしゃ",
+    "にゅうじょう"
    ],
-   "why": "けっか means “result” here. しゅっちょうからもどり、じょうしにしごとのけっかをほうこくした。"
+   "why": "ほうこく — After my business trip, I reported the results of my work to my supervisor."
   },
   "n3-l63-q31": {
-   "q": "（　）をみじかくしようというわたしのていあんに、ぜんいんがさんせいした。\n“Everyone agreed with my proposal to shorten meetings.”",
+   "q": "かいぎをみじかくしようというわたしの（　）に、ぜんいんがさんせいした。",
    "choices": [
-    "かいぎ",
-    "しけん",
-    "しゅくだい",
-    "りょこう"
+    "ていあん",
+    "きょり",
+    "しょうぼうしょ",
+    "じゅんびうんどう"
    ],
-   "why": "かいぎ means “meeting” here. かいぎをみじかくしようというわたしのていあんに、ぜんいんがさんせいした。"
+   "why": "ていあん — Everyone agreed with my proposal to shorten meetings."
   },
   "n3-l63-q32": {
-   "q": "きのうおくったメール（　）、まだへんしんがこない。\n“I still haven't received a reply to the email I sent yesterday.”",
+   "q": "きのうおくったメールに、まだ（　）がこない。",
    "choices": [
-    "に",
-    "が",
-    "と",
-    "を"
+    "しんぽ",
+    "いぜん",
+    "りえき",
+    "へんしん"
    ],
-   "why": "に marks the time, target or result of the action. きのうおくったメールに、まだへんしんがこない。"
+   "why": "へんしん — I still haven't received a reply to the email I sent yesterday."
   },
   "n3-l63-q33": {
-   "q": "このあん（　）じっこうできるかどうか、じゅうぶんにけんとうしてからきめよう。\n“Let's decide after carefully considering whether we can carry out this plan.”",
+   "q": "さんせいのひととはんたいのひとのあいだで、はげしい（　）がつづいた。",
    "choices": [
-    "へ",
-    "を",
-    "の",
-    "か"
+    "しんぽ",
+    "ぎろん",
+    "かでん",
+    "ちゅうもく"
    ],
-   "why": "を marks the direct object or the route of motion. このあんをじっこうできるかどうか、じゅうぶんにけんとうしてからきめよう。"
+   "why": "ぎろん — A heated debate continued between supporters and opponents."
   },
   "n3-l63-q34": {
-   "q": "さんせい（　）ひととはんたいのひとのあいだで、はげしいぎろんがつづいた。\n“A heated debate continued between supporters and opponents.”",
+   "q": "かいぎではじめて（　）したとき、きんちょうでこえがふるえた。",
    "choices": [
-    "の",
-    "を",
-    "か",
-    "に"
+    "ひやあせ",
+    "はつげん",
+    "せつでん",
+    "なっとく"
    ],
-   "why": "の connects the modifier on the left to the noun that follows. さんせいのひととはんたいのひとのあいだで、はげしいぎろんがつづいた。"
+   "why": "はつげん — My voice shook with nerves the first time I spoke at a meeting."
   },
   "n3-l63-q35": {
-   "q": "かいぎ（　）はじめてはつげんしたとき、きんちょうでこえがふるえた。\n“My voice shook with nerves the first time I spoke at a meeting.”",
+   "q": "ひるやすみには、きのうのしあいが（　）になった。",
    "choices": [
-    "へ",
-    "で",
-    "を",
-    "が"
+    "かんじょう",
+    "おりがみ",
+    "セール",
+    "わだい"
    ],
-   "why": "で marks the setting, method or means of the action. かいぎではじめてはつげんしたとき、きんちょうでこえがふるえた。"
+   "why": "わだい — Yesterday's game became a topic of conversation during lunch break."
   },
   "n3-l63-q36": {
-   "q": "はっぴょうの（　）に、はなしのようてんをみじかくまとめとしてのべた。\n“I briefly restated the main points as a summary at the end of my presentation.”",
+   "q": "かいぎではなしあう（　）を、じぜんにみっつきめておいた。",
    "choices": [
-    "きもの",
-    "ビザ",
-    "おわり",
-    "ことば"
+    "てんき",
+    "ぎだい",
+    "あいず",
+    "くさ"
    ],
-   "why": "おわり means “end” here. はっぴょうのおわりに、はなしのようてんをみじかくまとめとしてのべた。"
+   "why": "ぎだい — We chose three agenda items in advance for the meeting."
   },
   "n3-l63-q37": {
-   "q": "だいめいだけでは、きじのないよう（　）はわからない。\n“The title alone doesn't tell you what's in the article.”",
+   "q": "こどもむけのばんぐみの（　）をかんがえるのがわたしのしごとだ。",
    "choices": [
-    "まで",
-    "だけ",
-    "から",
-    "より"
+    "きかく",
+    "さくしゃ",
+    "さいしんがた",
+    "じょうざい"
    ],
-   "why": "まで sets the limit or end point. だいめいだけでは、きじのないようまではわからない。"
+   "why": "きかく — My job is to develop ideas for children's programs."
   },
   "n3-l63-q38": {
-   "q": "ひるやすみに（　）、きのうのしあいがわだいになった。\n“Yesterday's game became a topic of conversation during lunch break.”",
+   "q": "ばこにしょうひんをつめる（　）が、まだはんぶんのこっている。",
    "choices": [
-    "を",
-    "か",
-    "へ",
-    "は"
+    "かいが",
+    "しゅくはくひ",
+    "せっすい",
+    "さぎょう"
    ],
-   "why": "は sets the topic or contrasts it with another possibility. ひるやすみには、きのうのしあいがわだいになった。"
+   "why": "さぎょう — Half the work of packing the products into boxes remains."
   },
   "n3-l63-q39": {
-   "q": "かいぎではなしあうぎだいを、じぜんにみっつきめ（　）おいた。\n“We chose three agenda items in advance for the meeting.”",
+   "q": "こうじょうで、かみがほんになるまでのぜん（　）をけんがくした。",
    "choices": [
-    "に",
-    "た",
-    "て",
-    "と"
+    "よそおい",
+    "ひょうじ",
+    "ふだん",
+    "こうてい"
    ],
-   "why": "て connects the verb to the next part of the sentence. かいぎではなしあうぎだいを、じぜんにみっつきめておいた。"
+   "why": "こうてい — At the factory we saw every step in the process of turning paper into books."
   },
   "n3-l63-q40": {
-   "q": "ことしはうりあげをにばいにする（　）いうもくひょうをたてた。\n“We set a goal of doubling sales this year.”",
+   "q": "きょうのかいぎの（　）は、しかいのたなかさんにまかせよう。",
    "choices": [
-    "を",
-    "が",
-    "の",
-    "と"
+    "しんこう",
+    "けんぶつ",
+    "けんじょうご",
+    "こきゅう"
    ],
-   "why": "と joins two items or identifies a companion. ことしはうりあげをにばいにするというもくひょうをたてた。"
+   "why": "しんこう — Let's leave the running of today's meeting to our chair, Tanaka."
   },
   "n3-l64-q1": {
    "q": "おとうとはきょうはいかない（　）いっていた。",
@@ -7193,304 +7193,304 @@
    "why": "そのこえはやさしいというかあたたかいというか、あんしんする。 A + というか + B + というか."
   },
   "n3-l64-q11": {
-   "q": "あすはやすみだ（　）きいたよ。\n“I heard tomorrow is a day off.”",
+   "q": "「あすはやすみだ」（　）いってたよ。そのままつたえるね。",
    "choices": [
+    "ほど",
+    "なら",
     "って",
-    "から",
-    "をはじめ",
-    "まで"
+    "ずつ"
    ],
-   "why": "って expresses quote in casual speech. あすはやすみだってきいたよ。"
+   "why": "Casual quotation introduces a message. They said “Tomorrow is a holiday.” I’m passing it on exactly."
   },
   "n3-l64-q12": {
-   "q": "あと（　）でんわするっていってたよ。\n“They said they'd call later.”",
+   "q": "「さきにかえる」（　）いってたよ。そのままつたえるね。",
    "choices": [
-    "を",
-    "へ",
-    "が",
-    "で"
+    "ずつ",
+    "ほど",
+    "って",
+    "なら"
    ],
-   "why": "で marks the setting, method or means of the action. あとででんわするっていってたよ。"
+   "why": "Casual quotation introduces a message. They said “I’ll head home first.” I’m passing it on exactly."
   },
   "n3-l64-q13": {
-   "q": "たなかさん（　）くるんだって。\n“I hear Tanaka is coming too.”",
+   "q": "「えきでまつ」（　）いってたよ。そのままつたえるね。",
    "choices": [
-    "か",
-    "も",
-    "の",
-    "を"
+    "ずつ",
+    "って",
+    "ほど",
+    "なら"
    ],
-   "why": "も adds another case or emphasizes the amount. たなかさんもくるんだって。"
+   "why": "Casual quotation introduces a message. They said “I’ll wait at the station.” I’m passing it on exactly."
   },
   "n3-l64-q14": {
-   "q": "えきまえのみせ（　）、あのほんやですか。\n“By the shop near the station, do you mean that bookshop?”",
+   "q": "「うえのにいったよ」「うえの（　）、どうぶつえんがあるところですか」",
    "choices": [
-    "けれど",
-    "なら",
+    "につれて",
+    "において",
     "というと",
-    "ので"
+    "によって"
    ],
-   "why": "というと expresses clarify a reference. えきまえのみせというと、あのほんやですか。"
+   "why": "Repeating a name invites confirmation. “I went to Ueno.” “By Ueno, do you mean the place with the zoo?”"
   },
   "n3-l64-q15": {
-   "q": "らいしゅう（　）いうと、げつようひですか。\n“When you say next week, do you mean Monday?”",
+   "q": "「ならにいったよ」「なら（　）、だいぶつがあるところですか」",
    "choices": [
-    "を",
-    "の",
-    "が",
-    "と"
+    "において",
+    "につれて",
+    "というと",
+    "によって"
    ],
-   "why": "と joins two items or identifies a companion. らいしゅうというと、げつようひですか。"
+   "why": "Repeating a name invites confirmation. “I went to Nara.” “By Nara, do you mean the place with the Great Buddha?”"
   },
   "n3-l64-q16": {
-   "q": "やまださんというと、となり（　）へやのほうですか。\n“By Yamada, do you mean the person next door?”",
+   "q": "「あさくさにいったよ」「あさくさ（　）、かみなりもんがあるところですか」",
    "choices": [
-    "か",
-    "の",
-    "に",
-    "を"
+    "において",
+    "によって",
+    "につれて",
+    "というと"
    ],
-   "why": "の connects the modifier on the left to the noun that follows. やまださんというと、となりのへやのほうですか。"
+   "why": "Repeating a name invites confirmation. “I went to Asakusa.” “By Asakusa, do you mean the place with Kaminarimon?”"
   },
   "n3-l64-q17": {
-   "q": "はる（　）さくらですね。\n“Speaking of spring, I think of cherry blossoms.”",
+   "q": "はる（　）、まっさきにおもいうかぶのはさくらだ。",
    "choices": [
-    "のに",
-    "といえば",
-    "なら",
-    "ので"
+    "いがいに",
+    "にたいして",
+    "ばかりか",
+    "といえば"
    ],
-   "why": "といえば expresses speaking of. はるといえばさくらですね。"
+   "why": "The topic prompts a familiar association. Speaking of spring, the first thing that comes to mind is cherry blossoms."
   },
   "n3-l64-q18": {
-   "q": "でんわといえば、はは（　）れんらくがあった。\n“Speaking of phone calls, Mum got in touch.”",
+   "q": "なつ（　）、まっさきにおもいうかぶのははなびだ。",
    "choices": [
-    "から",
-    "まで",
-    "には",
-    "だけ"
+    "いがいに",
+    "といえば",
+    "にたいして",
+    "ばかりか"
    ],
-   "why": "から marks where something starts or introduces a reason. でんわといえば、ははかられんらくがあった。"
+   "why": "The topic prompts a familiar association. Speaking of summer, the first thing that comes to mind is fireworks."
   },
   "n3-l64-q19": {
-   "q": "りょこうといえば、しゃしん（　）みせてよ。\n“Speaking of your trip, show me the photos.”",
+   "q": "ふゆ（　）、まっさきにおもいうかぶのはゆきだ。",
    "choices": [
-    "か",
-    "の",
-    "へ",
-    "を"
+    "いがいに",
+    "といえば",
+    "にたいして",
+    "ばかりか"
    ],
-   "why": "を marks the direct object or the route of motion. りょこうといえば、しゃしんをみせてよ。"
+   "why": "The topic prompts a familiar association. Speaking of winter, the first thing that comes to mind is snow."
   },
   "n3-l64-q20": {
-   "q": "したがき（　）かくまえのじゅんびのぶんです。\n“A draft is a preliminary version of a text.”",
+   "q": "「むりょう」（　）、おかねがいらないといういみです。",
    "choices": [
-    "なら",
-    "というのは",
-    "ので",
-    "のに"
+    "にたいしては",
+    "というより",
+    "によっては",
+    "というのは"
    ],
-   "why": "というのは expresses introduce a definition. したがきというのはかくまえのじゅんびのぶんです。"
+   "why": "A definition explains the term. The term muryō means no payment is needed."
   },
   "n3-l64-q21": {
-   "q": "けいごというの（　）あいてをうやまうことばです。\n“Keigo is language that shows respect for others.”",
+   "q": "「みてい」（　）、まだきまっていないといういみです。",
    "choices": [
-    "へ",
-    "を",
-    "か",
-    "は"
+    "というのは",
+    "というより",
+    "によっては",
+    "にたいしては"
    ],
-   "why": "は sets the topic or contrasts it with another possibility. けいごというのはあいてをうやまうことばです。"
+   "why": "A definition explains the term. The term mitei means still undecided."
   },
   "n3-l64-q22": {
-   "q": "へんしんというのは（　）のことです。\n“A reply means an answer.”",
+   "q": "「たちいりきんし」（　）、はいってはいけないといういみです。",
    "choices": [
-    "へんじ",
-    "ガラス",
-    "ふくろ",
-    "コップ"
+    "によっては",
+    "にたいしては",
+    "というのは",
+    "というより"
    ],
-   "why": "へんじ means “reply” here. へんしんというのはへんじのことです。"
+   "why": "A definition explains the term. The term tachiiri kinshi means entry is prohibited."
   },
   "n3-l64-q23": {
-   "q": "はなせる（　）あいさつだけだ。\n“I say I can speak it, but only greetings.”",
+   "q": "りょこう（　）、じつはとなりまちにいくだけなんです。",
    "choices": [
-    "ので",
-    "とき",
+    "とどうじに",
     "といっても",
-    "のに"
+    "において",
+    "にわたって"
    ],
-   "why": "といっても expresses qualify a description. はなせるといってもあいさつだけだ。"
+   "why": "The speaker qualifies a potentially impressive description. I call it a trip, but it’s really just going to the next town."
   },
   "n3-l64-q24": {
-   "q": "（　）といってもにぎょうだけだ。\n“I call it a letter, but it's only two lines.”",
+   "q": "りょうり（　）、じつはたまごをやくだけなんです。",
    "choices": [
-    "しゃしん",
-    "じしょ",
-    "めいし",
-    "てがみ"
+    "にわたって",
+    "といっても",
+    "において",
+    "とどうじに"
    ],
-   "why": "てがみ means “letter” here. てがみといってもにぎょうだけだ。"
+   "why": "The speaker qualifies a potentially impressive description. I call it cooking, but it’s really just frying an egg."
   },
   "n3-l64-q25": {
-   "q": "ちかいといっ（　）もあるいてさんじゅうふんかかる。\n“It's close, though still a thirty-minute walk.”",
+   "q": "うんどう（　）、じつはすこしあるくだけなんです。",
    "choices": [
-    "て",
-    "た",
-    "と",
-    "に"
+    "において",
+    "にわたって",
+    "とどうじに",
+    "といっても"
    ],
-   "why": "て connects the verb to the next part of the sentence. ちかいといってもあるいてさんじゅうふんかかる。"
+   "why": "The speaker qualifies a potentially impressive description. I call it exercise, but it’s really just walking a little."
   },
   "n3-l64-q26": {
-   "q": "おどろいた（　）、こまったというか、へんじができなかった。\n“Surprised or perhaps troubled, I couldn't answer.”",
+   "q": "ふあん（　）、しんぱいというか、うまくいえないきもちだ。",
    "choices": [
-    "けれど",
-    "なら",
-    "のに",
+    "について",
+    "にくらべて",
+    "にしたがって",
     "というか"
    ],
-   "why": "というか expresses search for a better word. おどろいたというか、こまったというか、へんじができなかった。"
+   "why": "A repeated phrase searches for the right description. I feel anxious, or perhaps worried. It’s hard to put into words."
   },
   "n3-l64-q27": {
-   "q": "しずかというか、さびしいというか、ふしぎな（　）だ。\n“Quiet, perhaps lonely, it's a strange place.”",
+   "q": "ざんねん（　）、くやしいというか、うまくいえないきもちだ。",
    "choices": [
-    "ばしょ",
-    "びん",
-    "おきば",
-    "さいふ"
+    "にくらべて",
+    "というか",
+    "にしたがって",
+    "について"
    ],
-   "why": "ばしょ means “place” here. しずかというか、さびしいというか、ふしぎなばしょだ。"
+   "why": "A repeated phrase searches for the right description. I feel disappointed, or perhaps frustrated. It’s hard to put into words."
   },
   "n3-l64-q28": {
-   "q": "しんせつ（　）、すこししんぱいしすぎだね。\n“Kind, or perhaps a little too worried.”",
+   "q": "うれしい（　）、はずかしいというか、うまくいえないきもちだ。",
    "choices": [
-    "なら",
-    "ので",
+    "にくらべて",
     "というか",
-    "とき"
+    "について",
+    "にしたがって"
    ],
-   "why": "というか expresses search for a better word. しんせつというか、すこししんぱいしすぎだね。"
+   "why": "A repeated phrase searches for the right description. I feel happy, or perhaps embarrassed. It’s hard to put into words."
   },
   "n3-l64-q29": {
-   "q": "このくにでは、ちいき（　）よってつかわれるげんごがちがう。\n“The language spoken in this country varies by region.”",
+   "q": "このくにでは、ちいきによってつかわれる（　）がちがう。",
    "choices": [
-    "を",
-    "に",
-    "と",
-    "が"
+    "せんきょ",
+    "あしくび",
+    "たんじょう",
+    "げんご"
    ],
-   "why": "に marks the time, target or result of the action. このくにでは、ちいきによってつかわれるげんごがちがう。"
+   "why": "げんご — The language spoken in this country varies by region."
   },
   "n3-l64-q30": {
-   "q": "たなかさん（　）もどったら、わたしからのでんごんをつたえてください。\n“Please pass on my message when Tanaka returns.”",
+   "q": "たなかさんがもどったら、わたしからの（　）をつたえてください。",
    "choices": [
-    "が",
-    "を",
-    "へ",
-    "の"
+    "はいたつ",
+    "オンライン",
+    "でんごん",
+    "せんこう"
    ],
-   "why": "が identifies the subject or focus in this clause. たなかさんがもどったら、わたしからのでんごんをつたえてください。"
+   "why": "でんごん — Please pass on my message when Tanaka returns."
   },
   "n3-l64-q31": {
-   "q": "いま（　）いそがしいので、でんわのようけんだけさきにおしえてください。\n“I'm busy right now, so please just tell me what you're calling about first.”",
+   "q": "いまはいそがしいので、でんわの（　）だけさきにおしえてください。",
    "choices": [
-    "か",
-    "を",
-    "へ",
-    "は"
+    "ようけん",
+    "し",
+    "ぎょうじ",
+    "じっさい"
    ],
-   "why": "は sets the topic or contrasts it with another possibility. いまはいそがしいので、でんわのようけんだけさきにおしえてください。"
+   "why": "ようけん — I'm busy right now, so please just tell me what you're calling about first."
   },
   "n3-l64-q32": {
-   "q": "＿＿ ★ ＿＿ ＿＿たいするへんとうが、きょうやっととどいた。\n“The reply to last week's question finally arrived today.”",
-   "pieces": [
-    "の",
-    "に",
-    "しつもん",
-    "せんしゅう"
+   "q": "せんしゅうのしつもんにたいする（　）が、きょうやっととどいた。",
+   "choices": [
+    "にんげんかんけい",
+    "へんとう",
+    "じすい",
+    "こうかい"
    ],
-   "why": "せんしゅう の しつもん にたいするへんとうが、きょうやっととどいた。 — の connects the modifier on the left to the noun that follows."
+   "why": "へんとう — The reply to last week's question finally arrived today."
   },
   "n3-l64-q33": {
-   "q": "あのみせ（　）しまるといううわさは、ほんとうではなかった。\n“The rumor that the shop was closing turned out to be false.”",
+   "q": "せつめいがたりず、あいてに（　）をあたえてしまった。",
    "choices": [
-    "を",
-    "が",
-    "へ",
-    "の"
+    "ごかい",
+    "あそび",
+    "かいぬし",
+    "きんりん"
    ],
-   "why": "が identifies the subject or focus in this clause. あのみせがしまるといううわさは、ほんとうではなかった。"
+   "why": "ごかい — My incomplete explanation caused a misunderstanding."
   },
   "n3-l64-q34": {
-   "q": "せつめいがたりず、あいて（　）ごかいをあたえてしまった。\n“My incomplete explanation caused a misunderstanding.”",
+   "q": "じぶんのしっぱいをかくさず、じょうしに（　）にはなした。",
    "choices": [
-    "と",
-    "を",
-    "が",
-    "に"
+    "しんぱいしょう",
+    "しょうじき",
+    "しんせん",
+    "こんなん"
    ],
-   "why": "に marks the time, target or result of the action. せつめいがたりず、あいてにごかいをあたえてしまった。"
+   "why": "しょうじき — I spoke honestly to my boss about my mistake without hiding it."
   },
   "n3-l64-q35": {
-   "q": "（　）とのはなしあいのすえ、りゅうがくすることにきめた。\n“After discussing it with my parents, I decided to study abroad.”",
+   "q": "くちではへいきだといったが、（　）をいえばとてもふあんだった。",
    "choices": [
-    "いもうと",
-    "りょうしん",
-    "あに",
-    "おとうと"
+    "ふうしゅう",
+    "しょうじょ",
+    "ほんね",
+    "ほしょう"
    ],
-   "why": "りょうしん means “parents” here. りょうしんとのはなしあいのすえ、りゅうがくすることにきめた。"
+   "why": "ほんね — I said I was fine, but to be honest I was very anxious."
   },
   "n3-l64-q36": {
-   "q": "でんわ（　）も、ゆっくりおちついたはなしかたをこころがけている。\n“Even on the phone, I try to speak slowly and calmly.”",
+   "q": "いけんのちがうふたりが（　）をかさね、すこしずつりかいしあった。",
    "choices": [
-    "を",
-    "へ",
-    "が",
-    "で"
+    "ぶた",
+    "たいわ",
+    "めじるし",
+    "あんないじょ"
    ],
-   "why": "で marks the setting, method or means of the action. でんわでも、ゆっくりおちついたはなしかたをこころがけている。"
+   "why": "たいわ — Through repeated dialogue, the two people with differing views gradually came to understand each other."
   },
   "n3-l64-q37": {
-   "q": "わらわせるつもりでいったじょうだん（　）、ほんきにされてしまった。\n“Someone took a joke I told to make them laugh seriously.”",
+   "q": "ごうかくのしらせをきいたいもうとのかおから、ふあんな（　）がきえた。",
    "choices": [
-    "へ",
-    "の",
-    "か",
-    "を"
+    "ひょうじょう",
+    "かんげい",
+    "ほうそうきょく",
+    "ちきゅうおんだんか"
    ],
-   "why": "を marks the direct object or the route of motion. わらわせるつもりでいったじょうだんを、ほんきにされてしまった。"
+   "why": "ひょうじょう — The anxious expression left my sister's face when she learned she'd passed."
   },
   "n3-l64-q38": {
-   "q": "だれに（　）いわず、ふたりだけのひみつにしておこう。\n“Let's tell no one and keep it a secret between us.”",
+   "q": "うけつけのひとがあかるい（　）でわたしたちをむかえてくれた。",
    "choices": [
-    "の",
-    "も",
-    "か",
-    "を"
+    "こくみん",
+    "しはらい",
+    "えがお",
+    "しゃない"
    ],
-   "why": "も adds another case or emphasizes the amount. だれにもいわず、ふたりだけのひみつにしておこう。"
+   "why": "えがお — The receptionist greeted us with a bright smile."
   },
   "n3-l64-q39": {
-   "q": "＿＿ ＿＿ ★ ＿＿かくさず、じょうしにしょうじきにはなした。\n“I spoke honestly to my boss about my mistake without hiding it.”",
-   "pieces": [
-    "を",
-    "しっぱい",
-    "じぶん",
-    "の"
+   "q": "せいふははなしあいのけっかについて、こうしきの（　）をはっぴょうした。",
+   "choices": [
+    "こきゃく",
+    "くらし",
+    "しゅうのう",
+    "せいめい"
    ],
-   "why": "じぶん の しっぱい をかくさず、じょうしにしょうじきにはなした。 — の connects the modifier on the left to the noun that follows."
+   "why": "せいめい — The government issued an official statement on the outcome of the talks."
   },
   "n3-l64-q40": {
-   "q": "＿＿ ★ ＿＿ ＿＿、すなおにあやまることがたいせつだ。\n“When you realize you've made a mistake, it's important to apologize sincerely.”",
-   "pieces": [
-    "きづい",
-    "たら",
-    "に",
-    "まちがい"
+   "q": "このアプリは、ひとの（　）をもじにかえてがめんにひょうじする。",
+   "choices": [
+    "さいよう",
+    "おんせい",
+    "けはい",
+    "てんすう"
    ],
-   "why": "まちがい に きづい たら、すなおにあやまることがたいせつだ。 — に links the verb to a time, target, result or location."
+   "why": "おんせい — This app turns human speech into text and displays it on screen."
   },
   "n3-l65-q1": {
    "q": "もういちど（　）いただけないでしょうか。",
@@ -7593,304 +7593,304 @@
    "why": "わたしどもはまいしゅうすいようひにえいぎょうしております。 V-て + おります."
   },
   "n3-l65-q11": {
-   "q": "すこしまっ（　）。\n“Could I possibly ask you to wait a moment?”",
+   "q": "おねがいがあります。いまからすこしまって（　）。よろしいですか。",
    "choices": [
-    "ていただきました",
-    "ていらっしゃいます",
-    "ております",
-    "ていただけないでしょうか"
+    "いただいております",
+    "いただけないでしょうか",
+    "いただきましょう",
+    "いただいたところです"
    ],
-   "why": "ていただけないでしょうか expresses ask very politely. すこしまっていただけないでしょうか。"
+   "why": "The question politely asks someone else for help. I have a favor to ask. Could you please wait a moment now? Would that be all right?"
   },
   "n3-l65-q12": {
-   "q": "（　）をおしえていただけないでしょうか。\n“May I ask your name?”",
+   "q": "おねがいがあります。いまからここにかいて（　）。よろしいですか。",
    "choices": [
-    "おつり",
-    "さとう",
-    "でんき",
-    "なまえ"
+    "いただきましょう",
+    "いただけないでしょうか",
+    "いただいたところです",
+    "いただいております"
    ],
-   "why": "なまえ means “name” here. なまえをおしえていただけないでしょうか。"
+   "why": "The question politely asks someone else for help. I have a favor to ask. Could you please write here now? Would that be all right?"
   },
   "n3-l65-q13": {
-   "q": "こちら（　）かいていただけないでしょうか。\n“Would you mind writing it here?”",
+   "q": "おねがいがあります。いまからかくにんして（　）。よろしいですか。",
    "choices": [
-    "を",
-    "が",
-    "と",
-    "に"
+    "いただきましょう",
+    "いただけないでしょうか",
+    "いただいたところです",
+    "いただいております"
    ],
-   "why": "に marks the time, target or result of the action. こちらにかいていただけないでしょうか。"
+   "why": "The question politely asks someone else for help. I have a favor to ask. Could you please check now? Would that be all right?"
   },
   "n3-l65-q14": {
-   "q": "おことばにあまえ（　）やすませていただきます。\n“Thank you for allowing me to take a break.”",
+   "q": "きょかをいただいたので、わたしがせつめい（　）。",
    "choices": [
-    "と",
-    "た",
-    "に",
-    "て"
+    "させていただきます",
+    "してくださいます",
+    "なさいます",
+    "されます"
    ],
-   "why": "て connects the verb to the next part of the sentence. おことばにあまえてやすませていただきます。"
+   "why": "The speaker accepts permission to act humbly. With your permission, I will explain."
   },
   "n3-l65-q15": {
-   "q": "（　）をつかわせていただきました。\n“I used the materials with your permission.”",
+   "q": "きょかをいただいたので、わたしがはっぴょう（　）。",
    "choices": [
-    "はいしゃ",
-    "けいざい",
-    "しりょう",
-    "みなさん"
+    "なさいます",
+    "させていただきます",
+    "してくださいます",
+    "されます"
    ],
-   "why": "しりょう means “material” here. しりょうをつかわせていただきました。"
+   "why": "The speaker accepts permission to act humbly. With your permission, I will present."
   },
   "n3-l65-q16": {
-   "q": "ほんじつ（　）はやくかえらせていただきます。\n“With your permission I'll leave early today.”",
+   "q": "きょかをいただいたので、わたしがあんない（　）。",
    "choices": [
-    "を",
-    "か",
-    "へ",
-    "は"
+    "なさいます",
+    "させていただきます",
+    "されます",
+    "してくださいます"
    ],
-   "why": "は sets the topic or contrasts it with another possibility. ほんじつははやくかえらせていただきます。"
+   "why": "The speaker accepts permission to act humbly. With your permission, I will show you around."
   },
   "n3-l65-q17": {
-   "q": "（　）をおもちいたします。\n“I'll carry your luggage.”",
+   "q": "おきゃくさま、わたしがおもち（　）。",
    "choices": [
-    "メール",
-    "にもつ",
-    "はさみ",
-    "パンチ"
+    "いたします",
+    "くださいます",
+    "になります",
+    "なさいます"
    ],
-   "why": "にもつ means “luggage” here. にもつをおもちいたします。"
+   "why": "The speaker humbly offers their own service. I’ll carry it for you."
   },
   "n3-l65-q18": {
-   "q": "せき（　）ごあんないいたします。\n“I'll show you to your seat.”",
+   "q": "おきゃくさま、わたしがおとどけ（　）。",
    "choices": [
-    "だけ",
-    "から",
-    "より",
-    "まで"
+    "なさいます",
+    "になります",
+    "いたします",
+    "くださいます"
    ],
-   "why": "まで sets the limit or end point. せきまでごあんないいたします。"
+   "why": "The speaker humbly offers their own service. I’ll deliver it for you."
   },
   "n3-l65-q19": {
-   "q": "あすおとどけいたし（　）。\n“We'll deliver it tomorrow.”",
+   "q": "おきゃくさま、わたしがおしらべ（　）。",
    "choices": [
-    "ません",
-    "ませんでした",
-    "ました",
-    "ます"
+    "いたします",
+    "くださいます",
+    "なさいます",
+    "になります"
    ],
-   "why": "ます expresses a habit or future action politely. あすおとどけいたします。"
+   "why": "The speaker humbly offers their own service. I’ll look into it for you."
   },
   "n3-l65-q20": {
-   "q": "すこしおまちねがえます（　）。\n“Could you wait a moment?”",
+   "q": "おきゃくさまごじしんで、ここにおかき（　）。わたしではかけません。",
    "choices": [
-    "を",
-    "に",
-    "か",
-    "は"
+    "しましょうか",
+    "ねがえますか",
+    "いたしましょうか",
+    "になりますか"
    ],
-   "why": "か marks a question. すこしおまちねがえますか。"
+   "why": "The speaker asks the listener to act. Could you personally write it here? I can’t write it for you."
   },
   "n3-l65-q21": {
-   "q": "こちら（　）ごきにゅうねがえますか。\n“Could you fill this in here?”",
+   "q": "おきゃくさまごじしんで、ここにごきにゅう（　）。わたしではかけません。",
    "choices": [
-    "を",
-    "に",
-    "と",
-    "が"
+    "になりますか",
+    "いたしましょうか",
+    "しましょうか",
+    "ねがえますか"
    ],
-   "why": "に marks the time, target or result of the action. こちらにごきにゅうねがえますか。"
+   "why": "The speaker asks the listener to act. Could you personally fill it out here? I can’t write it for you."
   },
   "n3-l65-q22": {
-   "q": "おなまえ（　）おきかせねがえますか。\n“May I have your name?”",
+   "q": "おきゃくさまごじしんで、ここにごしょめい（　）。わたしではかけません。",
    "choices": [
-    "を",
-    "の",
-    "へ",
-    "か"
+    "しましょうか",
+    "ねがえますか",
+    "になりますか",
+    "いたしましょうか"
    ],
-   "why": "を marks the direct object or the route of motion. おなまえをおきかせねがえますか。"
+   "why": "The speaker asks the listener to act. Could you personally sign here? I can’t write it for you."
   },
   "n3-l65-q23": {
-   "q": "おきゃくさま（　）かいいんでいらっしゃいますか。\n“Are you a member?”",
+   "q": "おきゃくさまごじしんで、ここにごきめい（　）。わたしではかけません。",
    "choices": [
-    "へ",
-    "は",
-    "か",
-    "を"
+    "いたしましょうか",
+    "ねがえますか",
+    "しましょうか",
+    "になりますか"
    ],
-   "why": "は sets the topic or contrasts it with another possibility. おきゃくさまはかいいんでいらっしゃいますか。"
+   "why": "The speaker asks the listener to act. Could you personally write your name here? I can’t write it for you."
   },
   "n3-l65-q24": {
-   "q": "せんせいはおげんきでいらっしゃい（　）。\n“The teacher is well.”",
+   "q": "こちらのほうがこうちょうせんせい（　）。ごほんにんです。",
    "choices": [
-    "ます",
-    "ません",
-    "ませんでした",
-    "ました"
+    "とぞんじます",
+    "でおります",
+    "ともうします",
+    "でいらっしゃいます"
    ],
-   "why": "ます expresses a habit or future action politely. せんせいはおげんきでいらっしゃいます。"
+   "why": "Use the respectful copula when identifying a guest. This person is the principal in person."
   },
   "n3-l65-q25": {
-   "q": "しつれいですが、やまもとさまでいらっしゃいます（　）。\n“Excuse me, are you Mr or Ms Yamamoto?”",
+   "q": "こちらのほうがやまだせんせい（　）。ごほんにんです。",
    "choices": [
-    "に",
-    "を",
-    "は",
-    "か"
+    "とぞんじます",
+    "でいらっしゃいます",
+    "でおります",
+    "ともうします"
    ],
-   "why": "か marks a question. しつれいですが、やまもとさまでいらっしゃいますか。"
+   "why": "Use the respectful copula when identifying a guest. This person is Professor Yamada in person."
   },
   "n3-l65-q26": {
-   "q": "いりぐちでおまちし（　）。\n“I'll be waiting at the entrance.”",
+   "q": "こちらのほうがかいちょう（　）。ごほんにんです。",
    "choices": [
-    "ております",
-    "てくださいます",
-    "ていらっしゃいます",
-    "ていただきます"
+    "でおります",
+    "でいらっしゃいます",
+    "ともうします",
+    "とぞんじます"
    ],
-   "why": "ております expresses describe your actions humbly. いりぐちでおまちしております。"
+   "why": "Use the respectful copula when identifying a guest. This person is the chair in person."
   },
   "n3-l65-q27": {
-   "q": "わたし（　）たんとうしております。\n“I'm responsible for this.”",
+   "q": "わたしはげんざいうけつけではたらいて（　）。",
    "choices": [
-    "の",
-    "へ",
-    "を",
-    "が"
+    "くださいます",
+    "なさいます",
+    "いらっしゃいます",
+    "おります"
    ],
-   "why": "が identifies the subject or focus in this clause. わたしがたんとうしております。"
+   "why": "The speaker describes their own continuing activity humbly. I’m currently working at reception."
   },
   "n3-l65-q28": {
-   "q": "いつ（　）おせわになっております。\n“Thank you for your continued support.”",
+   "q": "わたしはげんざいとうきょうでくらして（　）。",
    "choices": [
-    "の",
-    "を",
-    "も",
-    "か"
+    "いらっしゃいます",
+    "おります",
+    "なさいます",
+    "くださいます"
    ],
-   "why": "も adds another case or emphasizes the amount. いつもおせわになっております。"
+   "why": "The speaker describes their own continuing activity humbly. I’m currently living in Tokyo."
   },
   "n3-l65-q29": {
-   "q": "したしい（　）にもれいぎをわすれずにせっしたい。\n“I want to remember my manners even with close friends.”",
+   "q": "わたしはげんざいえいぎょうをたんとうして（　）。",
    "choices": [
-    "がくせい",
-    "きょうし",
-    "しゃいん",
-    "ともだち"
+    "いらっしゃいます",
+    "おります",
+    "なさいます",
+    "くださいます"
    ],
-   "why": "ともだち means “friend” here. したしいともだちにもれいぎをわすれずにせっしたい。"
+   "why": "The speaker describes their own continuing activity humbly. I’m currently handling sales."
   },
   "n3-l65-q30": {
-   "q": "おちゃ（　）きょうしつで、ちゃわんのもちかたなどのさほうをならった。\n“At tea ceremony class I learned etiquette such as how to hold the tea bowl.”",
+   "q": "おちゃのきょうしつで、ちゃわんのもちかたなどの（　）をならった。",
    "choices": [
-    "の",
-    "を",
-    "に",
-    "か"
+    "さほう",
+    "きょうりょく",
+    "にゅうじょうりょう",
+    "かず"
    ],
-   "why": "の connects the modifier on the left to the noun that follows. おちゃのきょうしつで、ちゃわんのもちかたなどのさほうをならった。"
+   "why": "さほう — At tea ceremony class I learned etiquette such as how to hold the tea bowl."
   },
   "n3-l65-q31": {
-   "q": "（　）のなかでのけいたいでんわのマナーについてはなしあった。\n“We discussed mobile phone etiquette on trains.”",
+   "q": "じぶんのくにの（　）ががいこくでもつうじるとはかぎらない。",
    "choices": [
-    "でんしゃ",
-    "ちかてつ",
-    "タクシー",
-    "ひこうき"
+    "けんせつ",
+    "じょうしき",
+    "しょうじょう",
+    "ひび"
    ],
-   "why": "でんしゃ means “train” here. でんしゃのなかでのけいたいでんわのマナーについてはなしあった。"
+   "why": "じょうしき — What counts as common sense at home may not apply abroad."
   },
   "n3-l65-q32": {
-   "q": "じぶんのくにのじょうしきががいこく（　）もつうじるとはかぎらない。\n“What counts as common sense at home may not apply abroad.”",
+   "q": "じょうしなど、じぶんより（　）のひとにはけいごではなす。",
    "choices": [
-    "で",
-    "へ",
-    "が",
-    "を"
+    "めうえ",
+    "いかり",
+    "せいふ",
+    "へんしゅう"
    ],
-   "why": "で marks the setting, method or means of the action. じぶんのくにのじょうしきががいこくでもつうじるとはかぎらない。"
+   "why": "めうえ — I use honorifics when speaking to my superiors, such as my boss."
   },
   "n3-l65-q33": {
-   "q": "わたしはひとのためにはたらきつづける（　）をそんけいしている。\n“I respect my grandmother for continuing to work for others.”",
+   "q": "じぶんよりたちばがしたの（　）のひとにも、れいぎただしくせっする。",
    "choices": [
-    "むすこ",
-    "そぼ",
-    "おや",
-    "そふ"
+    "がしつ",
+    "しゅちょう",
+    "めした",
+    "じゅうたん"
    ],
-   "why": "そぼ means “grandmother” here. わたしはひとのためにはたらきつづけるそぼをそんけいしている。"
+   "why": "めした — I treat people junior to me in rank courteously too."
   },
   "n3-l65-q34": {
-   "q": "こどもでも、じぶんできめたい（　）いうきもちをそんちょうしたい。\n“Even with children, I want to respect their wish to decide for themselves.”",
+   "q": "あねはわたしよりさんねんはやくうまれたので、みっつ（　）だ。",
    "choices": [
-    "の",
-    "が",
-    "と",
-    "を"
+    "てきしょく",
+    "げんち",
+    "えんき",
+    "としうえ"
    ],
-   "why": "と joins two items or identifies a companion. こどもでも、じぶんできめたいというきもちをそんちょうしたい。"
+   "why": "としうえ — My sister was born three years before me, so she's three years older."
   },
   "n3-l65-q35": {
-   "q": "てんちょうは ＿＿ ★ ＿＿ ＿＿みとめ、おきゃくさんにしゃざいした。\n“The manager acknowledged the mistake in the order and apologized to the customer.”",
-   "pieces": [
-    "まちがい",
-    "ちゅうもん",
-    "の",
-    "を"
+   "q": "おとうとはわたしよりいつつ（　）で、まだこうこうせいだ。",
+   "choices": [
+    "むかえ",
+    "ほうたい",
+    "としした",
+    "ちきゅうおんだんか"
    ],
-   "why": "てんちょうは ちゅうもん の まちがい をみとめ、おきゃくさんにしゃざいした。 — の connects the modifier on the left to the noun that follows."
+   "why": "としした — My brother is five years younger than me and is still in high school."
   },
   "n3-l65-q36": {
-   "q": "おまたせしたことを、こころ（　）おわびいたします。\n“I sincerely apologize for keeping you waiting.”",
+   "q": "かいぎのにっていは、とりひきのあいてである（　）のつごうにあわせた。",
    "choices": [
-    "から",
-    "まで",
-    "には",
-    "だけ"
+    "しゅつりょく",
+    "みりょく",
+    "せんぽう",
+    "はっそう"
    ],
-   "why": "から marks where something starts or introduces a reason. おまたせしたことを、こころからおわびいたします。"
+   "why": "せんぽう — We scheduled the meeting to suit the other party in the deal."
   },
   "n3-l65-q37": {
-   "q": "ぶたいにあがると、（　）はきゃくせきにむかってふかくおじぎをした。\n“Upon taking the stage, the singer bowed deeply to the audience.”",
+   "q": "しごとでおきゃくさまのいえを（　）するまえに、でんわでじかんをたしかめた。",
    "choices": [
-    "ちから",
-    "ひにち",
-    "かしゅ",
-    "ねだん"
+    "ごうけい",
+    "きんちょうかん",
+    "てんき",
+    "ほうもん"
    ],
-   "why": "かしゅ means “singer” here. ぶたいにあがると、かしゅはきゃくせきにむかってふかくおじぎをした。"
+   "why": "ほうもん — Before visiting a customer's home for work, I confirmed the time by phone."
   },
   "n3-l65-q38": {
-   "q": "ろうか（　）せんせいとすれちがい、かるくあたまをさげてえしゃくした。\n“I gave a slight nod as I passed my teacher in the hall.”",
+   "q": "たたみのうえでながいじかん（　）すると、あしがしびれる。",
    "choices": [
-    "へ",
-    "で",
-    "が",
-    "を"
+    "はつでんしょ",
+    "せいざ",
+    "まんいんでんしゃ",
+    "しゅうしゅう"
    ],
-   "why": "で marks the setting, method or means of the action. ろうかでせんせいとすれちがい、かるくあたまをさげてえしゃくした。"
+   "why": "せいざ — My legs go numb when I sit on my heels on tatami for a long time."
   },
   "n3-l65-q39": {
-   "q": "もっとたべたかったが、さいご（　）ひとつはえんりょした。\n“I wanted more, but I held back from taking the last one.”",
+   "q": "あいてへの（　）をあらわすため、ことばづかいにきをつけた。",
    "choices": [
-    "に",
-    "の",
-    "か",
-    "を"
+    "しえん",
+    "じちかい",
+    "けいい",
+    "しらせ"
    ],
-   "why": "の connects the modifier on the left to the noun that follows. もっとたべたかったが、さいごのひとつはえんりょした。"
+   "why": "けいい — I chose my words carefully to show respect for the other person."
   },
   "n3-l65-q40": {
-   "q": "ちいさなこども（　）のはいりょから、えでみちをあんないしている。\n“Out of consideration for young children, we use pictures to show the way.”",
+   "q": "こどもがじぶんからせきをゆずったことに（　）した。",
    "choices": [
-    "の",
-    "へ",
-    "を",
-    "が"
+    "えんやす",
+    "かんしん",
+    "てんじょう",
+    "おくがい"
    ],
-   "why": "へ points toward the destination. ちいさなこどもへのはいりょから、えでみちをあんないしている。"
+   "why": "かんしん — I was impressed that the child offered their seat without being asked."
   },
   "n3-l66-q1": {
    "q": "きょうだいだったんですね。なるほど、かおがにている（　）。",
