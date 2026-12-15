@@ -2,6 +2,12 @@
 
 Updated incrementally. Newest entry first.
 
+## 2026-12-15 — Lesson practice revisions
+
+- Rewrote 2,256 practice questions across lessons 1–75. Retained question IDs, fixed questions and 40 questions per lesson. English translations follow the explanations.
+- Rebuilt kana tables. N3 reading prompts use the corresponding course sentence in kana mode to avoid displaying the answer.
+- Added prompt quote, particle answer and earlier-level grammar checks to the data validator. Bumped the offline cache to v65.
+
 ## 2026-12-14 — N3 audio with AivisSpeech; review of Codex's question banks
 
 - All 190 N3 listening clips were made again with AivisSpeech (morioki, まお, fumifumi), like N5 and N4. Every file decodes, and none is under 2 s.

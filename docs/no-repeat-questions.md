@@ -1,9 +1,9 @@
 # Idea: no repeated questions (N5–N3)
 
-## Status on 2026-12-14
+## Status on 2026-12-15
 
 - Done — learner history, cloud merging, unseen-first selection and format rotation. The history is bounded. Once a pool is exhausted, the oldest items can return.
-- Done — 40 stored questions in each of the 75 lessons. Each attempt draws ten from the lesson bank and adds ten generated vocabulary questions. Some new questions use the course's own example sentences with a different task and a meaning cue. A scene or word can therefore be familiar.
+- Done — 40 stored questions in each of the 75 lessons. Each attempt draws ten from the lesson bank and adds ten generated vocabulary questions. The 2,256 practice prompts were rewritten after the Stage 2 review. In kana mode, reading questions use the course’s existing context sentences, so those sentences can recur.
 - Done — two extra short passages per checkpoint. The checkpoint draws two of four. Longer passages and recordings can still repeat when every item of a required type is needed.
 - Done — drills pool eligible material across the level. After all five numbered exams, the random paper is labelled Fresh practice exam. It uses the same section sizes and timing. Numbered papers exclude the additions marked `practice`.
 - Pending — two new listening items per checkpoint. AivisHub denied the engine's startup downloads with HTTP 403. Use the required voices in [the audio guide](audio-howto-codex.md) before publishing these items.
@@ -68,6 +68,8 @@ Report: number of questions per level and section before and after, the tests yo
 Ask Claude to "check now". The review should cover ids, the no-repeat behaviour, a sample of the new questions for correctness and level, kana mode, fonts and the tests.
 
 ## Review of Stage 2 (2026-12-14) and fix prompt
+
+The following figures describe the earlier bank, before the 2026-12-15 rewrite. The new validator counts questions whose correct option is a standalone particle, including mixed distractor sets. Across the 3,000 questions, 105 match that rule and no lesson exceeds six. Earlier-level grammar tags and translation quotes in prompts are both at zero.
 
 Codex added 2,256 questions marked `"practice": true` (N5 734, N4 772, N3 750). Problems found:
 - 2,069 have the English translation inside the question. For vocabulary this gives the answer away ("I made holes in **paper**" → かみ).
