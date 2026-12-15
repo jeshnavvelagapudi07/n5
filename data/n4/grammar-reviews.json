@@ -1,0 +1,1244 @@
+[
+ {
+  "id": "n4-l27-g3-review1",
+  "type": "grammar",
+  "grammar": [
+   "n4-l27-g3"
+  ],
+  "q": "駅の前に新しい橋が（　）。",
+  "choices": [
+   "できました",
+   "できるでした",
+   "できでした",
+   "できてでした"
+  ],
+  "answer": 0,
+  "why": "something gets built or made. Besides \"can\", できます also means that something comes into being: a building is completed, a new shop opens, a meal is ready, a friend or a plan is made.",
+  "shuffled": true,
+  "cue": "something gets built or made",
+  "kana": {
+   "q": "えきのまえにあたらしいはしが（　）。",
+   "choices": [
+    "できました",
+    "できるでした",
+    "できでした",
+    "できてでした"
+   ]
+  }
+ },
+ {
+  "id": "n4-l27-g5-review1",
+  "type": "grammar",
+  "grammar": [
+   "n4-l27-g5"
+  ],
+  "q": "肉は食べますが、魚（　）食べません。",
+  "choices": [
+   "と",
+   "は",
+   "に",
+   "へ"
+  ],
+  "answer": 1,
+  "why": "contrasting two things. は can mark contrast: \"as for this one… (but as for that one…)\".",
+  "shuffled": true,
+  "cue": "contrasting two things",
+  "kana": {
+   "q": "にくはたべますが、さかな（　）たべません。",
+   "choices": [
+    "と",
+    "は",
+    "に",
+    "へ"
+   ]
+  }
+ },
+ {
+  "id": "n4-l27-g5-review2",
+  "type": "grammar",
+  "grammar": [
+   "n4-l27-g5"
+  ],
+  "q": "兄は来ますが、妹（　）来ません。",
+  "choices": [
+   "へ",
+   "と",
+   "に",
+   "は"
+  ],
+  "answer": 3,
+  "why": "contrasting two things. は can mark contrast: \"as for this one… (but as for that one…)\".",
+  "shuffled": true,
+  "cue": "contrasting two things",
+  "kana": {
+   "q": "あにはきますが、いもうと（　）きません。",
+   "choices": [
+    "へ",
+    "と",
+    "に",
+    "は"
+   ]
+  }
+ },
+ {
+  "id": "n4-l27-g5-review3",
+  "type": "grammar",
+  "grammar": [
+   "n4-l27-g5"
+  ],
+  "q": "漢字は読めますが、英語（　）読めません。",
+  "choices": [
+   "と",
+   "に",
+   "は",
+   "へ"
+  ],
+  "answer": 2,
+  "why": "contrasting two things. は can mark contrast: \"as for this one… (but as for that one…)\".",
+  "shuffled": true,
+  "cue": "contrasting two things",
+  "kana": {
+   "q": "かんじはよめますが、えいご（　）よめません。",
+   "choices": [
+    "と",
+    "に",
+    "は",
+    "へ"
+   ]
+  }
+ },
+ {
+  "id": "n4-l27-g5-review4",
+  "type": "grammar",
+  "grammar": [
+   "n4-l27-g5"
+  ],
+  "q": "朝は忙しいですが、夜（　）暇です。",
+  "choices": [
+   "に",
+   "と",
+   "へ",
+   "は"
+  ],
+  "answer": 3,
+  "why": "contrasting two things. は can mark contrast: \"as for this one… (but as for that one…)\".",
+  "shuffled": true,
+  "cue": "contrasting two things",
+  "kana": {
+   "q": "あさはいそがしいですが、よる（　）ひまです。",
+   "choices": [
+    "に",
+    "と",
+    "へ",
+    "は"
+   ]
+  }
+ },
+ {
+  "id": "n4-l27-g5-review5",
+  "type": "grammar",
+  "grammar": [
+   "n4-l27-g5"
+  ],
+  "q": "水はありますが、お茶（　）ありません。",
+  "choices": [
+   "へ",
+   "に",
+   "は",
+   "と"
+  ],
+  "answer": 2,
+  "why": "contrasting two things. は can mark contrast: \"as for this one… (but as for that one…)\".",
+  "shuffled": true,
+  "cue": "contrasting two things",
+  "kana": {
+   "q": "みずはありますが、おちゃ（　）ありません。",
+   "choices": [
+    "へ",
+    "に",
+    "は",
+    "と"
+   ]
+  }
+ },
+ {
+  "id": "n4-l28-g4-review1",
+  "type": "grammar",
+  "grammar": [
+   "n4-l28-g4"
+  ],
+  "q": "雨が強かったです。（　）試合はありませんでした。",
+  "choices": [
+   "それなら",
+   "ところで",
+   "しかし",
+   "それで"
+  ],
+  "answer": 3,
+  "why": "and so / that's why. それで links a reason (sentence 1) to its result (sentence 2): \"and so\", \"that's why\".",
+  "shuffled": true,
+  "cue": "and so / that's why",
+  "kana": {
+   "q": "あめがつよかったです。（　）しあいはありませんでした。",
+   "choices": [
+    "それなら",
+    "ところで",
+    "しかし",
+    "それで"
+   ]
+  }
+ },
+ {
+  "id": "n4-l28-g4-review2",
+  "type": "grammar",
+  "grammar": [
+   "n4-l28-g4"
+  ],
+  "q": "バスが来ませんでした。（　）歩いて帰りました。",
+  "choices": [
+   "それなら",
+   "ところで",
+   "それで",
+   "しかし"
+  ],
+  "answer": 2,
+  "why": "and so / that's why. それで links a reason (sentence 1) to its result (sentence 2): \"and so\", \"that's why\".",
+  "shuffled": true,
+  "cue": "and so / that's why",
+  "kana": {
+   "q": "バスがきませんでした。（　）あるいてかえりました。",
+   "choices": [
+    "それなら",
+    "ところで",
+    "それで",
+    "しかし"
+   ]
+  }
+ },
+ {
+  "id": "n4-l28-g4-review3",
+  "type": "grammar",
+  "grammar": [
+   "n4-l28-g4"
+  ],
+  "q": "バスが来ませんでした。（　）遅れました。",
+  "choices": [
+   "それなら",
+   "ところで",
+   "それで",
+   "しかし"
+  ],
+  "answer": 2,
+  "why": "and so / that's why. それで links a reason (sentence 1) to its result (sentence 2): \"and so\", \"that's why\".",
+  "shuffled": true,
+  "cue": "and so / that's why",
+  "kana": {
+   "q": "バスがきませんでした。（　）おくれました。",
+   "choices": [
+    "それなら",
+    "ところで",
+    "それで",
+    "しかし"
+   ]
+  }
+ },
+ {
+  "id": "n4-l28-g4-review4",
+  "type": "grammar",
+  "grammar": [
+   "n4-l28-g4"
+  ],
+  "q": "財布を忘れました。（　）何も買いませんでした。",
+  "choices": [
+   "ところで",
+   "それなら",
+   "それで",
+   "しかし"
+  ],
+  "answer": 2,
+  "why": "and so / that's why. それで links a reason (sentence 1) to its result (sentence 2): \"and so\", \"that's why\".",
+  "shuffled": true,
+  "cue": "and so / that's why",
+  "kana": {
+   "q": "さいふをわすれました。（　）なにもかいませんでした。",
+   "choices": [
+    "ところで",
+    "それなら",
+    "それで",
+    "しかし"
+   ]
+  }
+ },
+ {
+  "id": "n4-l28-g4-review5",
+  "type": "grammar",
+  "grammar": [
+   "n4-l28-g4"
+  ],
+  "q": "昨日の夜、寝ませんでした。（　）今眠いです。",
+  "choices": [
+   "しかし",
+   "ところで",
+   "それなら",
+   "それで"
+  ],
+  "answer": 3,
+  "why": "and so / that's why. それで links a reason (sentence 1) to its result (sentence 2): \"and so\", \"that's why\".",
+  "shuffled": true,
+  "cue": "and so / that's why",
+  "kana": {
+   "q": "きのうのよる、ねませんでした。（　）いまねむいです。",
+   "choices": [
+    "しかし",
+    "ところで",
+    "それなら",
+    "それで"
+   ]
+  }
+ },
+ {
+  "id": "n4-l30-g4-review1",
+  "type": "grammar",
+  "grammar": [
+   "n4-l30-g4"
+  ],
+  "q": "母が元気になりました。…それは（　）ですね。",
+  "choices": [
+   "よくないだった",
+   "よくでした",
+   "よくなった",
+   "よかった"
+  ],
+  "answer": 3,
+  "why": "reacting to what someone said. それは ～ですね is a short reaction that shows you've understood how the other person feels: good news, bad news or surprise.",
+  "shuffled": true,
+  "cue": "reacting to what someone said",
+  "kana": {
+   "q": "ははがげんきになりました。…それは（　）ですね。",
+   "choices": [
+    "よくないだった",
+    "よくでした",
+    "よくなった",
+    "よかった"
+   ]
+  }
+ },
+ {
+  "id": "n4-l30-g4-review2",
+  "type": "grammar",
+  "grammar": [
+   "n4-l30-g4"
+  ],
+  "q": "元気になりました。…それは（　）ですね。",
+  "choices": [
+   "よかった",
+   "よくでした",
+   "よくなった",
+   "よくないだった"
+  ],
+  "answer": 0,
+  "why": "reacting to what someone said. それは ～ですね is a short reaction that shows you've understood how the other person feels: good news, bad news or surprise.",
+  "shuffled": true,
+  "cue": "reacting to what someone said",
+  "kana": {
+   "q": "げんきになりました。…それは（　）ですね。",
+   "choices": [
+    "よかった",
+    "よくでした",
+    "よくなった",
+    "よくないだった"
+   ]
+  }
+ },
+ {
+  "id": "n4-l30-g4-review3",
+  "type": "grammar",
+  "grammar": [
+   "n4-l30-g4"
+  ],
+  "q": "日本へ行くことができます。…それは（　）ですね。",
+  "choices": [
+   "よくないだった",
+   "よくなった",
+   "よくでした",
+   "よかった"
+  ],
+  "answer": 3,
+  "why": "reacting to what someone said. それは ～ですね is a short reaction that shows you've understood how the other person feels: good news, bad news or surprise.",
+  "shuffled": true,
+  "cue": "reacting to what someone said",
+  "kana": {
+   "q": "にほんへいくことができます。…それは（　）ですね。",
+   "choices": [
+    "よくないだった",
+    "よくなった",
+    "よくでした",
+    "よかった"
+   ]
+  }
+ },
+ {
+  "id": "n4-l30-g4-review4",
+  "type": "grammar",
+  "grammar": [
+   "n4-l30-g4"
+  ],
+  "q": "旅行に行けます。…それは（　）ですね。",
+  "choices": [
+   "よかった",
+   "よくなった",
+   "よくでした",
+   "よくないだった"
+  ],
+  "answer": 0,
+  "why": "reacting to what someone said. それは ～ですね is a short reaction that shows you've understood how the other person feels: good news, bad news or surprise.",
+  "shuffled": true,
+  "cue": "reacting to what someone said",
+  "kana": {
+   "q": "りょこうにいけます。…それは（　）ですね。",
+   "choices": [
+    "よかった",
+    "よくなった",
+    "よくでした",
+    "よくないだった"
+   ]
+  }
+ },
+ {
+  "id": "n4-l31-g1-review1",
+  "type": "grammar",
+  "grammar": [
+   "n4-l31-g1"
+  ],
+  "q": "もう時間だ。二人で駅へ（　）。",
+  "choices": [
+   "行こう",
+   "行けよう",
+   "行きよう",
+   "行かよう"
+  ],
+  "answer": 0,
+  "why": "let's… (casual). The volitional form is the plain (casual) version of ～ましょう.",
+  "shuffled": true,
+  "cue": "let's… (casual)",
+  "kana": {
+   "q": "もうじかんだ。ふたりでえきへ（　）。",
+   "choices": [
+    "いこう",
+    "いけよう",
+    "いきよう",
+    "いかよう"
+   ]
+  }
+ },
+ {
+  "id": "n4-l31-g1-review2",
+  "type": "grammar",
+  "grammar": [
+   "n4-l31-g1"
+  ],
+  "q": "いい天気だ。公園へ（　）。",
+  "choices": [
+   "行けよう",
+   "行こう",
+   "行きよう",
+   "行かよう"
+  ],
+  "answer": 1,
+  "why": "let's… (casual). The volitional form is the plain (casual) version of ～ましょう.",
+  "shuffled": true,
+  "cue": "let's… (casual)",
+  "kana": {
+   "q": "いいてんきだ。こうえんへ（　）。",
+   "choices": [
+    "いけよう",
+    "いこう",
+    "いきよう",
+    "いかよう"
+   ]
+  }
+ },
+ {
+  "id": "n4-l31-g1-review3",
+  "type": "grammar",
+  "grammar": [
+   "n4-l31-g1"
+  ],
+  "q": "夏休みに海へ（　）。",
+  "choices": [
+   "行こう",
+   "行きよう",
+   "行かよう",
+   "行けよう"
+  ],
+  "answer": 0,
+  "why": "let's… (casual). The volitional form is the plain (casual) version of ～ましょう.",
+  "shuffled": true,
+  "cue": "let's… (casual)",
+  "kana": {
+   "q": "なつやすみにうみへ（　）。",
+   "choices": [
+    "いこう",
+    "いきよう",
+    "いかよう",
+    "いけよう"
+   ]
+  }
+ },
+ {
+  "id": "n4-l31-g1-review4",
+  "type": "grammar",
+  "grammar": [
+   "n4-l31-g1"
+  ],
+  "q": "一緒に図書館へ（　）。",
+  "choices": [
+   "行きよう",
+   "行かよう",
+   "行けよう",
+   "行こう"
+  ],
+  "answer": 3,
+  "why": "let's… (casual). The volitional form is the plain (casual) version of ～ましょう.",
+  "shuffled": true,
+  "cue": "let's… (casual)",
+  "kana": {
+   "q": "いっしょにとしょかんへ（　）。",
+   "choices": [
+    "いきよう",
+    "いかよう",
+    "いけよう",
+    "いこう"
+   ]
+  }
+ },
+ {
+  "id": "n4-l32-g4-review1",
+  "type": "grammar",
+  "grammar": [
+   "n4-l32-g4"
+  ],
+  "q": "（　）雪が降るかもしれません。",
+  "choices": [
+   "もしかしたら",
+   "けっして",
+   "いつでも",
+   "ぜひ"
+  ],
+  "answer": 0,
+  "why": "how sure you are. These adverbs show how sure you are and usually pair with an ending: きっと (surely) and たぶん (probably) with でしょう, and もしかしたら (possibly) with かもしれません.",
+  "shuffled": true,
+  "cue": "how sure you are",
+  "kana": {
+   "q": "（　）ゆきがふるかもしれません。",
+   "choices": [
+    "もしかしたら",
+    "けっして",
+    "いつでも",
+    "ぜひ"
+   ]
+  }
+ },
+ {
+  "id": "n4-l32-g4-review2",
+  "type": "grammar",
+  "grammar": [
+   "n4-l32-g4"
+  ],
+  "q": "（　）電車が遅れるかもしれない。",
+  "choices": [
+   "けっして",
+   "いつでも",
+   "もしかしたら",
+   "ぜひ"
+  ],
+  "answer": 2,
+  "why": "how sure you are. These adverbs show how sure you are and usually pair with an ending: きっと (surely) and たぶん (probably) with でしょう, and もしかしたら (possibly) with かもしれません.",
+  "shuffled": true,
+  "cue": "how sure you are",
+  "kana": {
+   "q": "（　）でんしゃがおくれるかもしれない。",
+   "choices": [
+    "けっして",
+    "いつでも",
+    "もしかしたら",
+    "ぜひ"
+   ]
+  }
+ },
+ {
+  "id": "n4-l32-g4-review3",
+  "type": "grammar",
+  "grammar": [
+   "n4-l32-g4"
+  ],
+  "q": "（　）明日は休みかもしれません。",
+  "choices": [
+   "もしかしたら",
+   "いつでも",
+   "ぜひ",
+   "けっして"
+  ],
+  "answer": 0,
+  "why": "how sure you are. These adverbs show how sure you are and usually pair with an ending: きっと (surely) and たぶん (probably) with でしょう, and もしかしたら (possibly) with かもしれません.",
+  "shuffled": true,
+  "cue": "how sure you are",
+  "kana": {
+   "q": "（　）あしたはやすみかもしれません。",
+   "choices": [
+    "もしかしたら",
+    "いつでも",
+    "ぜひ",
+    "けっして"
+   ]
+  }
+ },
+ {
+  "id": "n4-l32-g4-review4",
+  "type": "grammar",
+  "grammar": [
+   "n4-l32-g4"
+  ],
+  "q": "（　）あの人は先生かもしれない。",
+  "choices": [
+   "けっして",
+   "いつでも",
+   "ぜひ",
+   "もしかしたら"
+  ],
+  "answer": 3,
+  "why": "how sure you are. These adverbs show how sure you are and usually pair with an ending: きっと (surely) and たぶん (probably) with でしょう, and もしかしたら (possibly) with かもしれません.",
+  "shuffled": true,
+  "cue": "how sure you are",
+  "kana": {
+   "q": "（　）あのひとはせんせいかもしれない。",
+   "choices": [
+    "けっして",
+    "いつでも",
+    "ぜひ",
+    "もしかしたら"
+   ]
+  }
+ },
+ {
+  "id": "n4-l33-g2-review1",
+  "type": "grammar",
+  "grammar": [
+   "n4-l33-g2"
+  ],
+  "q": "ここに「入口」（　）書いてあります。",
+  "choices": [
+   "が",
+   "と",
+   "で",
+   "も"
+  ],
+  "answer": 1,
+  "why": "it reads / it says. と marks exactly what is read or written.",
+  "shuffled": true,
+  "cue": "it reads / it says",
+  "kana": {
+   "q": "ここに「いりぐち」（　）かいてあります。",
+   "choices": [
+    "が",
+    "と",
+    "で",
+    "も"
+   ]
+  }
+ },
+ {
+  "id": "n4-l33-g2-review2",
+  "type": "grammar",
+  "grammar": [
+   "n4-l33-g2"
+  ],
+  "q": "「山」は「やま」（　）読みます。",
+  "choices": [
+   "が",
+   "で",
+   "と",
+   "も"
+  ],
+  "answer": 2,
+  "why": "it reads / it says. と marks exactly what is read or written.",
+  "shuffled": true,
+  "cue": "it reads / it says",
+  "kana": {
+   "q": "「やま」は「やま」（　）よみます。",
+   "choices": [
+    "が",
+    "で",
+    "と",
+    "も"
+   ]
+  }
+ },
+ {
+  "id": "n4-l33-g2-review3",
+  "type": "grammar",
+  "grammar": [
+   "n4-l33-g2"
+  ],
+  "q": "あそこに「出口」（　）書いてあります。",
+  "choices": [
+   "と",
+   "も",
+   "で",
+   "が"
+  ],
+  "answer": 0,
+  "why": "it reads / it says. と marks exactly what is read or written.",
+  "shuffled": true,
+  "cue": "it reads / it says",
+  "kana": {
+   "q": "あそこに「でぐち」（　）かいてあります。",
+   "choices": [
+    "と",
+    "も",
+    "で",
+    "が"
+   ]
+  }
+ },
+ {
+  "id": "n4-l33-g2-review4",
+  "type": "grammar",
+  "grammar": [
+   "n4-l33-g2"
+  ],
+  "q": "「川」は「かわ」（　）読みます。",
+  "choices": [
+   "で",
+   "が",
+   "も",
+   "と"
+  ],
+  "answer": 3,
+  "why": "it reads / it says. と marks exactly what is read or written.",
+  "shuffled": true,
+  "cue": "it reads / it says",
+  "kana": {
+   "q": "「かわ」は「かわ」（　）よみます。",
+   "choices": [
+    "で",
+    "が",
+    "も",
+    "と"
+   ]
+  }
+ },
+ {
+  "id": "n4-l38-g4-review1",
+  "type": "grammar",
+  "grammar": [
+   "n4-l38-g4"
+  ],
+  "q": "田中さんが結婚した（　）知っていますか。",
+  "choices": [
+   "のが",
+   "から",
+   "のに",
+   "のを"
+  ],
+  "answer": 3,
+  "why": "do you know that…. A whole sentence + の can be the object of 知って います: \"Do you know that…?\".",
+  "shuffled": true,
+  "cue": "do you know that…",
+  "kana": {
+   "q": "たなかさんがけっこんした（　）しっていますか。",
+   "choices": [
+    "のが",
+    "から",
+    "のに",
+    "のを"
+   ]
+  }
+ },
+ {
+  "id": "n4-l38-g4-review2",
+  "type": "grammar",
+  "grammar": [
+   "n4-l38-g4"
+  ],
+  "q": "駅が新しくなった（　）知っていますか。",
+  "choices": [
+   "のに",
+   "のが",
+   "から",
+   "のを"
+  ],
+  "answer": 3,
+  "why": "do you know that…. A whole sentence + の can be the object of 知って います: \"Do you know that…?\".",
+  "shuffled": true,
+  "cue": "do you know that…",
+  "kana": {
+   "q": "えきがあたらしくなった（　）しっていますか。",
+   "choices": [
+    "のに",
+    "のが",
+    "から",
+    "のを"
+   ]
+  }
+ },
+ {
+  "id": "n4-l38-g4-review3",
+  "type": "grammar",
+  "grammar": [
+   "n4-l38-g4"
+  ],
+  "q": "明日店が休みな（　）知っていますか。",
+  "choices": [
+   "のを",
+   "から",
+   "のが",
+   "のに"
+  ],
+  "answer": 0,
+  "why": "do you know that…. A whole sentence + の can be the object of 知って います: \"Do you know that…?\".",
+  "shuffled": true,
+  "cue": "do you know that…",
+  "kana": {
+   "q": "あしたみせがやすみな（　）しっていますか。",
+   "choices": [
+    "のを",
+    "から",
+    "のが",
+    "のに"
+   ]
+  }
+ },
+ {
+  "id": "n4-l38-g4-review4",
+  "type": "grammar",
+  "grammar": [
+   "n4-l38-g4"
+  ],
+  "q": "妹が働き始めた（　）知っていますか。",
+  "choices": [
+   "から",
+   "のが",
+   "のに",
+   "のを"
+  ],
+  "answer": 3,
+  "why": "do you know that…. A whole sentence + の can be the object of 知って います: \"Do you know that…?\".",
+  "shuffled": true,
+  "cue": "do you know that…",
+  "kana": {
+   "q": "いもうとがはたらきはじめた（　）しっていますか。",
+   "choices": [
+    "から",
+    "のが",
+    "のに",
+    "のを"
+   ]
+  }
+ },
+ {
+  "id": "n4-l39-g2-review1",
+  "type": "grammar",
+  "grammar": [
+   "n4-l39-g2"
+  ],
+  "q": "台風（　）学校が休みになりました。",
+  "choices": [
+   "を",
+   "と",
+   "へ",
+   "で"
+  ],
+  "answer": 3,
+  "why": "because of (accidents, illness, weather). で after a noun of an event — an accident, illness, earthquake, snow — gives the cause of what happened: \"because of\", \"due to\".",
+  "shuffled": true,
+  "cue": "because of (accidents, illness, weather)",
+  "kana": {
+   "q": "たいふう（　）がっこうがやすみになりました。",
+   "choices": [
+    "を",
+    "と",
+    "へ",
+    "で"
+   ]
+  }
+ },
+ {
+  "id": "n4-l39-g2-review2",
+  "type": "grammar",
+  "grammar": [
+   "n4-l39-g2"
+  ],
+  "q": "きのうの事故（　）電車が止まりました。",
+  "choices": [
+   "で",
+   "と",
+   "へ",
+   "を"
+  ],
+  "answer": 0,
+  "why": "because of (accidents, illness, weather). で after a noun of an event — an accident, illness, earthquake, snow — gives the cause of what happened: \"because of\", \"due to\".",
+  "shuffled": true,
+  "cue": "because of (accidents, illness, weather)",
+  "kana": {
+   "q": "きのうのじこ（　）でんしゃがとまりました。",
+   "choices": [
+    "で",
+    "と",
+    "へ",
+    "を"
+   ]
+  }
+ },
+ {
+  "id": "n4-l39-g2-review3",
+  "type": "grammar",
+  "grammar": [
+   "n4-l39-g2"
+  ],
+  "q": "雪（　）電車が止まりました。",
+  "choices": [
+   "を",
+   "へ",
+   "で",
+   "と"
+  ],
+  "answer": 2,
+  "why": "because of (accidents, illness, weather). で after a noun of an event — an accident, illness, earthquake, snow — gives the cause of what happened: \"because of\", \"due to\".",
+  "shuffled": true,
+  "cue": "because of (accidents, illness, weather)",
+  "kana": {
+   "q": "ゆき（　）でんしゃがとまりました。",
+   "choices": [
+    "を",
+    "へ",
+    "で",
+    "と"
+   ]
+  }
+ },
+ {
+  "id": "n4-l39-g2-review4",
+  "type": "grammar",
+  "grammar": [
+   "n4-l39-g2"
+  ],
+  "q": "病気（　）試験を受けられませんでした。",
+  "choices": [
+   "で",
+   "へ",
+   "を",
+   "と"
+  ],
+  "answer": 0,
+  "why": "because of (accidents, illness, weather). で after a noun of an event — an accident, illness, earthquake, snow — gives the cause of what happened: \"because of\", \"due to\".",
+  "shuffled": true,
+  "cue": "because of (accidents, illness, weather)",
+  "kana": {
+   "q": "びょうき（　）しけんをうけられませんでした。",
+   "choices": [
+    "で",
+    "へ",
+    "を",
+    "と"
+   ]
+  }
+ },
+ {
+  "id": "n4-l41-g5-review1",
+  "type": "grammar",
+  "grammar": [
+   "n4-l41-g5"
+  ],
+  "q": "先生（　）漢字を教えていただきました。",
+  "choices": [
+   "が",
+   "に",
+   "を",
+   "へ"
+  ],
+  "answer": 1,
+  "why": "for (a purpose: 結婚のお祝いに). に after a noun like お祝い (celebration), 記念 (memento) or お礼 (thanks) gives the occasion or purpose of giving or doing something: \"as a wedding present\", \"as a thank-you\".",
+  "shuffled": true,
+  "cue": "for (a purpose: 結婚のお祝いに)",
+  "kana": {
+   "q": "せんせい（　）かんじをおしえていただきました。",
+   "choices": [
+    "が",
+    "に",
+    "を",
+    "へ"
+   ]
+  }
+ },
+ {
+  "id": "n4-l41-g5-review2",
+  "type": "grammar",
+  "grammar": [
+   "n4-l41-g5"
+  ],
+  "q": "兄（　）時計を直してもらいました。",
+  "choices": [
+   "へ",
+   "が",
+   "を",
+   "に"
+  ],
+  "answer": 3,
+  "why": "for (a purpose: 結婚のお祝いに). に after a noun like お祝い (celebration), 記念 (memento) or お礼 (thanks) gives the occasion or purpose of giving or doing something: \"as a wedding present\", \"as a thank-you\".",
+  "shuffled": true,
+  "cue": "for (a purpose: 結婚のお祝いに)",
+  "kana": {
+   "q": "あに（　）とけいをなおしてもらいました。",
+   "choices": [
+    "へ",
+    "が",
+    "を",
+    "に"
+   ]
+  }
+ },
+ {
+  "id": "n4-l41-g5-review3",
+  "type": "grammar",
+  "grammar": [
+   "n4-l41-g5"
+  ],
+  "q": "友達（　）写真を見せてもらいました。",
+  "choices": [
+   "が",
+   "に",
+   "を",
+   "へ"
+  ],
+  "answer": 1,
+  "why": "for (a purpose: 結婚のお祝いに). に after a noun like お祝い (celebration), 記念 (memento) or お礼 (thanks) gives the occasion or purpose of giving or doing something: \"as a wedding present\", \"as a thank-you\".",
+  "shuffled": true,
+  "cue": "for (a purpose: 結婚のお祝いに)",
+  "kana": {
+   "q": "ともだち（　）しゃしんをみせてもらいました。",
+   "choices": [
+    "が",
+    "に",
+    "を",
+    "へ"
+   ]
+  }
+ },
+ {
+  "id": "n4-l41-g5-review4",
+  "type": "grammar",
+  "grammar": [
+   "n4-l41-g5"
+  ],
+  "q": "母（　）料理を作ってもらいました。",
+  "choices": [
+   "に",
+   "が",
+   "へ",
+   "を"
+  ],
+  "answer": 0,
+  "why": "for (a purpose: 結婚のお祝いに). に after a noun like お祝い (celebration), 記念 (memento) or お礼 (thanks) gives the occasion or purpose of giving or doing something: \"as a wedding present\", \"as a thank-you\".",
+  "shuffled": true,
+  "cue": "for (a purpose: 結婚のお祝いに)",
+  "kana": {
+   "q": "はは（　）りょうりをつくってもらいました。",
+   "choices": [
+    "に",
+    "が",
+    "へ",
+    "を"
+   ]
+  }
+ },
+ {
+  "id": "n4-l41-g5-review5",
+  "type": "grammar",
+  "grammar": [
+   "n4-l41-g5"
+  ],
+  "q": "父（　）荷物を運んでもらいました。",
+  "choices": [
+   "へ",
+   "を",
+   "に",
+   "が"
+  ],
+  "answer": 2,
+  "why": "for (a purpose: 結婚のお祝いに). に after a noun like お祝い (celebration), 記念 (memento) or お礼 (thanks) gives the occasion or purpose of giving or doing something: \"as a wedding present\", \"as a thank-you\".",
+  "shuffled": true,
+  "cue": "for (a purpose: 結婚のお祝いに)",
+  "kana": {
+   "q": "ちち（　）にもつをはこんでもらいました。",
+   "choices": [
+    "へ",
+    "を",
+    "に",
+    "が"
+   ]
+  }
+ },
+ {
+  "id": "n4-l47-g3-review1",
+  "type": "grammar",
+  "grammar": [
+   "n4-l47-g3"
+  ],
+  "q": "台所からいいにおい（　）。",
+  "choices": [
+   "がします",
+   "をします",
+   "とします",
+   "にします"
+  ],
+  "answer": 0,
+  "why": "I can hear / smell / taste. ～が します describes something you sense without trying: a voice or a sound you hear, a smell, a taste.",
+  "shuffled": true,
+  "cue": "I can hear / smell / taste",
+  "kana": {
+   "q": "だいどころからいいにおい（　）。",
+   "choices": [
+    "がします",
+    "をします",
+    "とします",
+    "にします"
+   ]
+  }
+ },
+ {
+  "id": "n4-l49-g3-review1",
+  "type": "grammar",
+  "grammar": [
+   "n4-l49-g3"
+  ],
+  "q": "先生は何時にこちらへ（　）か。",
+  "choices": [
+   "来れられます",
+   "来されます",
+   "来られます",
+   "来られります"
+  ],
+  "answer": 2,
+  "why": "respectful passive-looking form. The passive form can also be used as a lighter respectful form for others' actions.",
+  "shuffled": true,
+  "cue": "respectful passive-looking form",
+  "kana": {
+   "q": "せんせいはなんじにこちらへ（　）か。",
+   "choices": [
+    "これられます",
+    "きたされます",
+    "こられます",
+    "こられります"
+   ]
+  }
+ },
+ {
+  "id": "n4-l49-g3-review2",
+  "type": "grammar",
+  "grammar": [
+   "n4-l49-g3"
+  ],
+  "q": "社長は明日この店へ（　）か。",
+  "choices": [
+   "来られります",
+   "来れられます",
+   "来られます",
+   "来されます"
+  ],
+  "answer": 2,
+  "why": "respectful passive-looking form. The passive form can also be used as a lighter respectful form for others' actions.",
+  "shuffled": true,
+  "cue": "respectful passive-looking form",
+  "kana": {
+   "q": "しゃちょうはあしたこのみせへ（　）か。",
+   "choices": [
+    "こられります",
+    "これられます",
+    "こられます",
+    "きたされます"
+   ]
+  }
+ },
+ {
+  "id": "n4-l49-g3-review3",
+  "type": "grammar",
+  "grammar": [
+   "n4-l49-g3"
+  ],
+  "q": "部長は一人で大阪へ（　）か。",
+  "choices": [
+   "来されます",
+   "来られります",
+   "来れられます",
+   "来られます"
+  ],
+  "answer": 3,
+  "why": "respectful passive-looking form. The passive form can also be used as a lighter respectful form for others' actions.",
+  "shuffled": true,
+  "cue": "respectful passive-looking form",
+  "kana": {
+   "q": "ぶちょうはひとりでおおさかへ（　）か。",
+   "choices": [
+    "きたされます",
+    "こられります",
+    "これられます",
+    "こられます"
+   ]
+  }
+ },
+ {
+  "id": "n4-l49-g3-review4",
+  "type": "grammar",
+  "grammar": [
+   "n4-l49-g3"
+  ],
+  "q": "先生も会議に（　）か。",
+  "choices": [
+   "来されます",
+   "来れられます",
+   "来られます",
+   "来られります"
+  ],
+  "answer": 2,
+  "why": "respectful passive-looking form. The passive form can also be used as a lighter respectful form for others' actions.",
+  "shuffled": true,
+  "cue": "respectful passive-looking form",
+  "kana": {
+   "q": "せんせいもかいぎに（　）か。",
+   "choices": [
+    "きたされます",
+    "これられます",
+    "こられます",
+    "こられります"
+   ]
+  }
+ },
+ {
+  "id": "n4-l49-g3-review5",
+  "type": "grammar",
+  "grammar": [
+   "n4-l49-g3"
+  ],
+  "q": "お客様は何人で（　）か。",
+  "choices": [
+   "来されます",
+   "来られります",
+   "来れられます",
+   "来られます"
+  ],
+  "answer": 3,
+  "why": "respectful passive-looking form. The passive form can also be used as a lighter respectful form for others' actions.",
+  "shuffled": true,
+  "cue": "respectful passive-looking form",
+  "kana": {
+   "q": "おきゃくさまはなんにんで（　）か。",
+   "choices": [
+    "きたされます",
+    "こられります",
+    "これられます",
+    "こられます"
+   ]
+  }
+ }
+]

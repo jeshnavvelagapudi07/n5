@@ -1,0 +1,5861 @@
+[
+ {
+  "id": "n5-l1-g1-review1",
+  "type": "grammar",
+  "grammar": [
+   "n5-l1-g1"
+  ],
+  "q": "ミナさん（　）がくせいです。",
+  "choices": [
+   "か",
+   "は",
+   "で",
+   "を"
+  ],
+  "answer": 1,
+  "why": "N1 is N2. は marks the topic of the sentence (\"as for N1\"), and です ends a polite sentence, like \"is / am / are\".",
+  "shuffled": true,
+  "cue": "N1 is N2",
+  "kana": {
+   "q": "ミナさん（　）がくせいです。",
+   "choices": [
+    "か",
+    "は",
+    "で",
+    "を"
+   ]
+  }
+ },
+ {
+  "id": "n5-l1-g1-review2",
+  "type": "grammar",
+  "grammar": [
+   "n5-l1-g1"
+  ],
+  "q": "ケンさん（　）いしゃです。",
+  "choices": [
+   "か",
+   "で",
+   "を",
+   "は"
+  ],
+  "answer": 3,
+  "why": "N1 is N2. は marks the topic of the sentence (\"as for N1\"), and です ends a polite sentence, like \"is / am / are\".",
+  "shuffled": true,
+  "cue": "N1 is N2",
+  "kana": {
+   "q": "ケンさん（　）いしゃです。",
+   "choices": [
+    "か",
+    "で",
+    "を",
+    "は"
+   ]
+  }
+ },
+ {
+  "id": "n5-l1-g1-review3",
+  "type": "grammar",
+  "grammar": [
+   "n5-l1-g1"
+  ],
+  "q": "ユキさん（　）せんせいです。",
+  "choices": [
+   "は",
+   "を",
+   "か",
+   "で"
+  ],
+  "answer": 0,
+  "why": "N1 is N2. は marks the topic of the sentence (\"as for N1\"), and です ends a polite sentence, like \"is / am / are\".",
+  "shuffled": true,
+  "cue": "N1 is N2",
+  "kana": {
+   "q": "ユキさん（　）せんせいです。",
+   "choices": [
+    "は",
+    "を",
+    "か",
+    "で"
+   ]
+  }
+ },
+ {
+  "id": "n5-l1-g3-review1",
+  "type": "grammar",
+  "grammar": [
+   "n5-l1-g3"
+  ],
+  "q": "ミナさんはがくせいです（　）。…はい。",
+  "choices": [
+   "か",
+   "で",
+   "の",
+   "を"
+  ],
+  "answer": 0,
+  "why": "Making a question. Put か at the end of a sentence to make it a question.",
+  "shuffled": true,
+  "cue": "Making a question",
+  "kana": {
+   "q": "ミナさんはがくせいです（　）。…はい。",
+   "choices": [
+    "か",
+    "で",
+    "の",
+    "を"
+   ]
+  }
+ },
+ {
+  "id": "n5-l1-g3-review2",
+  "type": "grammar",
+  "grammar": [
+   "n5-l1-g3"
+  ],
+  "q": "ケンさんはせんせいです（　）。…いいえ。",
+  "choices": [
+   "で",
+   "の",
+   "を",
+   "か"
+  ],
+  "answer": 3,
+  "why": "Making a question. Put か at the end of a sentence to make it a question.",
+  "shuffled": true,
+  "cue": "Making a question",
+  "kana": {
+   "q": "ケンさんはせんせいです（　）。…いいえ。",
+   "choices": [
+    "で",
+    "の",
+    "を",
+    "か"
+   ]
+  }
+ },
+ {
+  "id": "n5-l1-g3-review3",
+  "type": "grammar",
+  "grammar": [
+   "n5-l1-g3"
+  ],
+  "q": "ユキさんはいしゃです（　）。…はい。",
+  "choices": [
+   "の",
+   "で",
+   "を",
+   "か"
+  ],
+  "answer": 3,
+  "why": "Making a question. Put か at the end of a sentence to make it a question.",
+  "shuffled": true,
+  "cue": "Making a question",
+  "kana": {
+   "q": "ユキさんはいしゃです（　）。…はい。",
+   "choices": [
+    "の",
+    "で",
+    "を",
+    "か"
+   ]
+  }
+ },
+ {
+  "id": "n5-l1-g4-review1",
+  "type": "grammar",
+  "grammar": [
+   "n5-l1-g4"
+  ],
+  "q": "ミナさんはがくせいです。ケンさん（　）がくせいです。",
+  "choices": [
+   "か",
+   "も",
+   "を",
+   "に"
+  ],
+  "answer": 1,
+  "why": "N also / too. も means \"also / too\".",
+  "shuffled": true,
+  "cue": "N also / too",
+  "kana": {
+   "q": "ミナさんはがくせいです。ケンさん（　）がくせいです。",
+   "choices": [
+    "か",
+    "も",
+    "を",
+    "に"
+   ]
+  }
+ },
+ {
+  "id": "n5-l1-g4-review2",
+  "type": "grammar",
+  "grammar": [
+   "n5-l1-g4"
+  ],
+  "q": "ユキさんはいしゃです。わたし（　）いしゃです。",
+  "choices": [
+   "を",
+   "に",
+   "も",
+   "か"
+  ],
+  "answer": 2,
+  "why": "N also / too. も means \"also / too\".",
+  "shuffled": true,
+  "cue": "N also / too",
+  "kana": {
+   "q": "ユキさんはいしゃです。わたし（　）いしゃです。",
+   "choices": [
+    "を",
+    "に",
+    "も",
+    "か"
+   ]
+  }
+ },
+ {
+  "id": "n5-l1-g4-review3",
+  "type": "grammar",
+  "grammar": [
+   "n5-l1-g4"
+  ],
+  "q": "わたしはせんせいです。あのひと（　）せんせいです。",
+  "choices": [
+   "を",
+   "も",
+   "か",
+   "に"
+  ],
+  "answer": 1,
+  "why": "N also / too. も means \"also / too\".",
+  "shuffled": true,
+  "cue": "N also / too",
+  "kana": {
+   "q": "わたしはせんせいです。あのひと（　）せんせいです。",
+   "choices": [
+    "を",
+    "も",
+    "か",
+    "に"
+   ]
+  }
+ },
+ {
+  "id": "n5-l1-g5-review1",
+  "type": "grammar",
+  "grammar": [
+   "n5-l1-g5"
+  ],
+  "q": "わたしはさくらだいがく（　）がくせいです。",
+  "choices": [
+   "を",
+   "も",
+   "の",
+   "で"
+  ],
+  "answer": 2,
+  "why": "N2 of / at N1. の joins two nouns; N1 describes N2.",
+  "shuffled": true,
+  "cue": "N2 of / at N1",
+  "kana": {
+   "q": "わたしはさくらだいがく（　）がくせいです。",
+   "choices": [
+    "を",
+    "も",
+    "の",
+    "で"
+   ]
+  }
+ },
+ {
+  "id": "n5-l1-g5-review2",
+  "type": "grammar",
+  "grammar": [
+   "n5-l1-g5"
+  ],
+  "q": "ミナさんはとうきょうだいがく（　）せんせいです。",
+  "choices": [
+   "の",
+   "を",
+   "で",
+   "も"
+  ],
+  "answer": 0,
+  "why": "N2 of / at N1. の joins two nouns; N1 describes N2.",
+  "shuffled": true,
+  "cue": "N2 of / at N1",
+  "kana": {
+   "q": "ミナさんはとうきょうだいがく（　）せんせいです。",
+   "choices": [
+    "の",
+    "を",
+    "で",
+    "も"
+   ]
+  }
+ },
+ {
+  "id": "n5-l1-g5-review3",
+  "type": "grammar",
+  "grammar": [
+   "n5-l1-g5"
+  ],
+  "q": "ケンさんはあおばびょういん（　）いしゃです。",
+  "choices": [
+   "も",
+   "を",
+   "の",
+   "で"
+  ],
+  "answer": 2,
+  "why": "N2 of / at N1. の joins two nouns; N1 describes N2.",
+  "shuffled": true,
+  "cue": "N2 of / at N1",
+  "kana": {
+   "q": "ケンさんはあおばびょういん（　）いしゃです。",
+   "choices": [
+    "も",
+    "を",
+    "の",
+    "で"
+   ]
+  }
+ },
+ {
+  "id": "n5-l1-g7-review1",
+  "type": "grammar",
+  "grammar": [
+   "n5-l1-g7"
+  ],
+  "q": "ユキちゃんは（　）ですか。…ろくさいです。",
+  "choices": [
+   "だれ",
+   "なんさい",
+   "どなた",
+   "なに"
+  ],
+  "answer": 1,
+  "why": "Asking someone's age. 何歳（なんさい） asks someone's age; おいくつ is more polite and used for adults.",
+  "shuffled": true,
+  "cue": "Asking someone's age",
+  "kana": {
+   "q": "ユキちゃんは（　）ですか。…ろくさいです。",
+   "choices": [
+    "だれ",
+    "なんさい",
+    "どなた",
+    "なに"
+   ]
+  }
+ },
+ {
+  "id": "n5-l1-g7-review2",
+  "type": "grammar",
+  "grammar": [
+   "n5-l1-g7"
+  ],
+  "q": "ケンちゃんは（　）ですか。…はっさいです。",
+  "choices": [
+   "なに",
+   "だれ",
+   "どなた",
+   "なんさい"
+  ],
+  "answer": 3,
+  "why": "Asking someone's age. 何歳（なんさい） asks someone's age; おいくつ is more polite and used for adults.",
+  "shuffled": true,
+  "cue": "Asking someone's age",
+  "kana": {
+   "q": "ケンちゃんは（　）ですか。…はっさいです。",
+   "choices": [
+    "なに",
+    "だれ",
+    "どなた",
+    "なんさい"
+   ]
+  }
+ },
+ {
+  "id": "n5-l2-g3-review1",
+  "type": "grammar",
+  "grammar": [
+   "n5-l2-g3"
+  ],
+  "q": "これはほんですか。…はい、（　）。",
+  "choices": [
+   "そうじゃありません",
+   "ちがいます",
+   "なんですか",
+   "そうです"
+  ],
+  "answer": 3,
+  "why": "Short yes / no answers. To answer a question that ends in N ですか, you can reply \"That's right\" with はい、そうです, or \"That's not right\" with いいえ、そうじゃ ありません or いいえ、ちがいます.",
+  "shuffled": true,
+  "cue": "Short yes / no answers",
+  "kana": {
+   "q": "これはほんですか。…はい、（　）。",
+   "choices": [
+    "そうじゃありません",
+    "ちがいます",
+    "なんですか",
+    "そうです"
+   ]
+  }
+ },
+ {
+  "id": "n5-l2-g3-review2",
+  "type": "grammar",
+  "grammar": [
+   "n5-l2-g3"
+  ],
+  "q": "それはかぎですか。…はい、（　）。",
+  "choices": [
+   "そうじゃありません",
+   "ちがいます",
+   "そうです",
+   "なんですか"
+  ],
+  "answer": 2,
+  "why": "Short yes / no answers. To answer a question that ends in N ですか, you can reply \"That's right\" with はい、そうです, or \"That's not right\" with いいえ、そうじゃ ありません or いいえ、ちがいます.",
+  "shuffled": true,
+  "cue": "Short yes / no answers",
+  "kana": {
+   "q": "それはかぎですか。…はい、（　）。",
+   "choices": [
+    "そうじゃありません",
+    "ちがいます",
+    "そうです",
+    "なんですか"
+   ]
+  }
+ },
+ {
+  "id": "n5-l2-g3-review3",
+  "type": "grammar",
+  "grammar": [
+   "n5-l2-g3"
+  ],
+  "q": "あれはとけいですか。…はい、（　）。",
+  "choices": [
+   "そうです",
+   "そうじゃありません",
+   "なんですか",
+   "ちがいます"
+  ],
+  "answer": 0,
+  "why": "Short yes / no answers. To answer a question that ends in N ですか, you can reply \"That's right\" with はい、そうです, or \"That's not right\" with いいえ、そうじゃ ありません or いいえ、ちがいます.",
+  "shuffled": true,
+  "cue": "Short yes / no answers",
+  "kana": {
+   "q": "あれはとけいですか。…はい、（　）。",
+   "choices": [
+    "そうです",
+    "そうじゃありません",
+    "なんですか",
+    "ちがいます"
+   ]
+  }
+ },
+ {
+  "id": "n5-l2-g6-review1",
+  "type": "grammar",
+  "grammar": [
+   "n5-l2-g6"
+  ],
+  "q": "ミナさんのほんですか。…はい、わたし（　）です。",
+  "choices": [
+   "の",
+   "か",
+   "へ",
+   "を"
+  ],
+  "answer": 0,
+  "why": "Mine, yours, Tanaka's. When the thing is already clear, drop the second noun: わたしの かばん → わたしの (mine).",
+  "shuffled": true,
+  "cue": "Mine, yours, Tanaka's",
+  "kana": {
+   "q": "ミナさんのほんですか。…はい、わたし（　）です。",
+   "choices": [
+    "の",
+    "か",
+    "へ",
+    "を"
+   ]
+  }
+ },
+ {
+  "id": "n5-l2-g6-review2",
+  "type": "grammar",
+  "grammar": [
+   "n5-l2-g6"
+  ],
+  "q": "これはケンさんのかぎですか。…いいえ、ユキさん（　）です。",
+  "choices": [
+   "の",
+   "を",
+   "へ",
+   "か"
+  ],
+  "answer": 0,
+  "why": "Mine, yours, Tanaka's. When the thing is already clear, drop the second noun: わたしの かばん → わたしの (mine).",
+  "shuffled": true,
+  "cue": "Mine, yours, Tanaka's",
+  "kana": {
+   "q": "これはケンさんのかぎですか。…いいえ、ユキさん（　）です。",
+   "choices": [
+    "の",
+    "を",
+    "へ",
+    "か"
+   ]
+  }
+ },
+ {
+  "id": "n5-l2-g6-review3",
+  "type": "grammar",
+  "grammar": [
+   "n5-l2-g6"
+  ],
+  "q": "だれのかばんですか。…せんせい（　）です。",
+  "choices": [
+   "を",
+   "へ",
+   "の",
+   "か"
+  ],
+  "answer": 2,
+  "why": "Mine, yours, Tanaka's. When the thing is already clear, drop the second noun: わたしの かばん → わたしの (mine).",
+  "shuffled": true,
+  "cue": "Mine, yours, Tanaka's",
+  "kana": {
+   "q": "だれのかばんですか。…せんせい（　）です。",
+   "choices": [
+    "を",
+    "へ",
+    "の",
+    "か"
+   ]
+  }
+ },
+ {
+  "id": "n5-l2-g7-review1",
+  "type": "grammar",
+  "grammar": [
+   "n5-l2-g7"
+  ],
+  "q": "これはせんせいのほんです。…あ、（　）。",
+  "choices": [
+   "これを",
+   "なんさい",
+   "そうですか",
+   "どなた"
+  ],
+  "answer": 2,
+  "why": "I see. Said with a falling tone, そうですか shows that you have heard and understood new information: \"Oh, I see / Is that so.\".",
+  "shuffled": true,
+  "cue": "I see",
+  "kana": {
+   "q": "これはせんせいのほんです。…あ、（　）。",
+   "choices": [
+    "これを",
+    "なんさい",
+    "そうですか",
+    "どなた"
+   ]
+  }
+ },
+ {
+  "id": "n5-l2-g7-review2",
+  "type": "grammar",
+  "grammar": [
+   "n5-l2-g7"
+  ],
+  "q": "それはミナさんのです。…あ、（　）。",
+  "choices": [
+   "そうですか",
+   "どなた",
+   "これを",
+   "なんさい"
+  ],
+  "answer": 0,
+  "why": "I see. Said with a falling tone, そうですか shows that you have heard and understood new information: \"Oh, I see / Is that so.\".",
+  "shuffled": true,
+  "cue": "I see",
+  "kana": {
+   "q": "それはミナさんのです。…あ、（　）。",
+   "choices": [
+    "そうですか",
+    "どなた",
+    "これを",
+    "なんさい"
+   ]
+  }
+ },
+ {
+  "id": "n5-l2-g7-review3",
+  "type": "grammar",
+  "grammar": [
+   "n5-l2-g7"
+  ],
+  "q": "あれはくるまのかぎです。…あ、（　）。",
+  "choices": [
+   "そうですか",
+   "どなた",
+   "なんさい",
+   "これを"
+  ],
+  "answer": 0,
+  "why": "I see. Said with a falling tone, そうですか shows that you have heard and understood new information: \"Oh, I see / Is that so.\".",
+  "shuffled": true,
+  "cue": "I see",
+  "kana": {
+   "q": "あれはくるまのかぎです。…あ、（　）。",
+   "choices": [
+    "そうですか",
+    "どなた",
+    "なんさい",
+    "これを"
+   ]
+  }
+ },
+ {
+  "id": "n5-l2-g7-review4",
+  "type": "grammar",
+  "grammar": [
+   "n5-l2-g7"
+  ],
+  "q": "ケンさんはがくせいです。…あ、（　）。",
+  "choices": [
+   "なんさい",
+   "そうですか",
+   "どなた",
+   "これを"
+  ],
+  "answer": 1,
+  "why": "I see. Said with a falling tone, そうですか shows that you have heard and understood new information: \"Oh, I see / Is that so.\".",
+  "shuffled": true,
+  "cue": "I see",
+  "kana": {
+   "q": "ケンさんはがくせいです。…あ、（　）。",
+   "choices": [
+    "なんさい",
+    "そうですか",
+    "どなた",
+    "これを"
+   ]
+  }
+ },
+ {
+  "id": "n5-l2-g7-review5",
+  "type": "grammar",
+  "grammar": [
+   "n5-l2-g7"
+  ],
+  "q": "このかさはわたしのです。…あ、（　）。",
+  "choices": [
+   "そうですか",
+   "これを",
+   "どなた",
+   "なんさい"
+  ],
+  "answer": 0,
+  "why": "I see. Said with a falling tone, そうですか shows that you have heard and understood new information: \"Oh, I see / Is that so.\".",
+  "shuffled": true,
+  "cue": "I see",
+  "kana": {
+   "q": "このかさはわたしのです。…あ、（　）。",
+   "choices": [
+    "そうですか",
+    "これを",
+    "どなた",
+    "なんさい"
+   ]
+  }
+ },
+ {
+  "id": "n5-l3-g1-review1",
+  "type": "grammar",
+  "grammar": [
+   "n5-l3-g1"
+  ],
+  "q": "トイレは（　）ですか。…あそこです。",
+  "choices": [
+   "いくら",
+   "だれ",
+   "どこ",
+   "なんさい"
+  ],
+  "answer": 2,
+  "why": "here / there / over there. ここ is where the speaker is, そこ is near the listener, and あそこ is away from both.",
+  "shuffled": true,
+  "cue": "here / there / over there",
+  "kana": {
+   "q": "トイレは（　）ですか。…あそこです。",
+   "choices": [
+    "いくら",
+    "だれ",
+    "どこ",
+    "なんさい"
+   ]
+  }
+ },
+ {
+  "id": "n5-l3-g1-review2",
+  "type": "grammar",
+  "grammar": [
+   "n5-l3-g1"
+  ],
+  "q": "うけつけは（　）ですか。…ここです。",
+  "choices": [
+   "なんさい",
+   "どこ",
+   "いくら",
+   "だれ"
+  ],
+  "answer": 1,
+  "why": "here / there / over there. ここ is where the speaker is, そこ is near the listener, and あそこ is away from both.",
+  "shuffled": true,
+  "cue": "here / there / over there",
+  "kana": {
+   "q": "うけつけは（　）ですか。…ここです。",
+   "choices": [
+    "なんさい",
+    "どこ",
+    "いくら",
+    "だれ"
+   ]
+  }
+ },
+ {
+  "id": "n5-l3-g1-review3",
+  "type": "grammar",
+  "grammar": [
+   "n5-l3-g1"
+  ],
+  "q": "しょくどうは（　）ですか。…そこです。",
+  "choices": [
+   "どこ",
+   "いくら",
+   "なんさい",
+   "だれ"
+  ],
+  "answer": 0,
+  "why": "here / there / over there. ここ is where the speaker is, そこ is near the listener, and あそこ is away from both.",
+  "shuffled": true,
+  "cue": "here / there / over there",
+  "kana": {
+   "q": "しょくどうは（　）ですか。…そこです。",
+   "choices": [
+    "どこ",
+    "いくら",
+    "なんさい",
+    "だれ"
+   ]
+  }
+ },
+ {
+  "id": "n5-l3-g4-review1",
+  "type": "grammar",
+  "grammar": [
+   "n5-l3-g4"
+  ],
+  "q": "これは（　）のくるまですか。…にほんのです。",
+  "choices": [
+   "どこ",
+   "いくら",
+   "いつ",
+   "だれ"
+  ],
+  "answer": 0,
+  "why": "Made in / made by. Here の shows where a product comes from or which company makes it.",
+  "shuffled": true,
+  "cue": "Made in / made by",
+  "kana": {
+   "q": "これは（　）のくるまですか。…にほんのです。",
+   "choices": [
+    "どこ",
+    "いくら",
+    "いつ",
+    "だれ"
+   ]
+  }
+ },
+ {
+  "id": "n5-l3-g5-review1",
+  "type": "grammar",
+  "grammar": [
+   "n5-l3-g5"
+  ],
+  "q": "このかばんは（　）ですか。…せんえんです。",
+  "choices": [
+   "どこ",
+   "いくら",
+   "どなた",
+   "なんさい"
+  ],
+  "answer": 1,
+  "why": "How much?. いくら asks the price.",
+  "shuffled": true,
+  "cue": "How much?",
+  "kana": {
+   "q": "このかばんは（　）ですか。…せんえんです。",
+   "choices": [
+    "どこ",
+    "いくら",
+    "どなた",
+    "なんさい"
+   ]
+  }
+ },
+ {
+  "id": "n5-l3-g6-review1",
+  "type": "grammar",
+  "grammar": [
+   "n5-l3-g6"
+  ],
+  "q": "ミナさんの（　）くにはどちらですか。",
+  "choices": [
+   "お",
+   "も",
+   "の",
+   "ご"
+  ],
+  "answer": 0,
+  "why": "Polite prefix お. お is added to some nouns to sound polite, especially when they belong to the listener or someone you respect.",
+  "shuffled": true,
+  "cue": "Polite prefix お",
+  "kana": {
+   "q": "ミナさんの（　）くにはどちらですか。",
+   "choices": [
+    "お",
+    "も",
+    "の",
+    "ご"
+   ]
+  }
+ },
+ {
+  "id": "n5-l3-g6-review2",
+  "type": "grammar",
+  "grammar": [
+   "n5-l3-g6"
+  ],
+  "q": "ケンさん、（　）くにはにほんですか。",
+  "choices": [
+   "お",
+   "ご",
+   "の",
+   "も"
+  ],
+  "answer": 0,
+  "why": "Polite prefix お. お is added to some nouns to sound polite, especially when they belong to the listener or someone you respect.",
+  "shuffled": true,
+  "cue": "Polite prefix お",
+  "kana": {
+   "q": "ケンさん、（　）くにはにほんですか。",
+   "choices": [
+    "お",
+    "ご",
+    "の",
+    "も"
+   ]
+  }
+ },
+ {
+  "id": "n5-l3-g6-review3",
+  "type": "grammar",
+  "grammar": [
+   "n5-l3-g6"
+  ],
+  "q": "せんせいの（　）くにはどこですか。",
+  "choices": [
+   "の",
+   "も",
+   "ご",
+   "お"
+  ],
+  "answer": 3,
+  "why": "Polite prefix お. お is added to some nouns to sound polite, especially when they belong to the listener or someone you respect.",
+  "shuffled": true,
+  "cue": "Polite prefix お",
+  "kana": {
+   "q": "せんせいの（　）くにはどこですか。",
+   "choices": [
+    "の",
+    "も",
+    "ご",
+    "お"
+   ]
+  }
+ },
+ {
+  "id": "n5-l3-g6-review4",
+  "type": "grammar",
+  "grammar": [
+   "n5-l3-g6"
+  ],
+  "q": "ユキさん、（　）くにはアメリカですか。",
+  "choices": [
+   "ご",
+   "の",
+   "お",
+   "も"
+  ],
+  "answer": 2,
+  "why": "Polite prefix お. お is added to some nouns to sound polite, especially when they belong to the listener or someone you respect.",
+  "shuffled": true,
+  "cue": "Polite prefix お",
+  "kana": {
+   "q": "ユキさん、（　）くにはアメリカですか。",
+   "choices": [
+    "ご",
+    "の",
+    "お",
+    "も"
+   ]
+  }
+ },
+ {
+  "id": "n5-l3-g6-review5",
+  "type": "grammar",
+  "grammar": [
+   "n5-l3-g6"
+  ],
+  "q": "あなたの（　）くにはどちらですか。",
+  "choices": [
+   "ご",
+   "の",
+   "お",
+   "も"
+  ],
+  "answer": 2,
+  "why": "Polite prefix お. お is added to some nouns to sound polite, especially when they belong to the listener or someone you respect.",
+  "shuffled": true,
+  "cue": "Polite prefix お",
+  "kana": {
+   "q": "あなたの（　）くにはどちらですか。",
+   "choices": [
+    "ご",
+    "の",
+    "お",
+    "も"
+   ]
+  }
+ },
+ {
+  "id": "n5-l4-g3-review1",
+  "type": "grammar",
+  "grammar": [
+   "n5-l4-g3"
+  ],
+  "q": "まいあさろくじ（　）おきます。",
+  "choices": [
+   "へ",
+   "が",
+   "に",
+   "を"
+  ],
+  "answer": 2,
+  "why": "at (a time). に marks the time when an action happens, with clock times, dates and years.",
+  "shuffled": true,
+  "cue": "at (a time)",
+  "kana": {
+   "q": "まいあさろくじ（　）おきます。",
+   "choices": [
+    "へ",
+    "が",
+    "に",
+    "を"
+   ]
+  }
+ },
+ {
+  "id": "n5-l4-g3-review2",
+  "type": "grammar",
+  "grammar": [
+   "n5-l4-g3"
+  ],
+  "q": "よるじゅうじ（　）ねます。",
+  "choices": [
+   "に",
+   "が",
+   "を",
+   "へ"
+  ],
+  "answer": 0,
+  "why": "at (a time). に marks the time when an action happens, with clock times, dates and years.",
+  "shuffled": true,
+  "cue": "at (a time)",
+  "kana": {
+   "q": "よるじゅうじ（　）ねます。",
+   "choices": [
+    "に",
+    "が",
+    "を",
+    "へ"
+   ]
+  }
+ },
+ {
+  "id": "n5-l4-g3-review3",
+  "type": "grammar",
+  "grammar": [
+   "n5-l4-g3"
+  ],
+  "q": "ごごごじ（　）おわります。",
+  "choices": [
+   "へ",
+   "に",
+   "を",
+   "が"
+  ],
+  "answer": 1,
+  "why": "at (a time). に marks the time when an action happens, with clock times, dates and years.",
+  "shuffled": true,
+  "cue": "at (a time)",
+  "kana": {
+   "q": "ごごごじ（　）おわります。",
+   "choices": [
+    "へ",
+    "に",
+    "を",
+    "が"
+   ]
+  }
+ },
+ {
+  "id": "n5-l4-g3-review4",
+  "type": "grammar",
+  "grammar": [
+   "n5-l4-g3"
+  ],
+  "q": "どようびははちじ（　）おきます。",
+  "choices": [
+   "へ",
+   "が",
+   "に",
+   "を"
+  ],
+  "answer": 2,
+  "why": "at (a time). に marks the time when an action happens, with clock times, dates and years.",
+  "shuffled": true,
+  "cue": "at (a time)",
+  "kana": {
+   "q": "どようびははちじ（　）おきます。",
+   "choices": [
+    "へ",
+    "が",
+    "に",
+    "を"
+   ]
+  }
+ },
+ {
+  "id": "n5-l4-g5-review1",
+  "type": "grammar",
+  "grammar": [
+   "n5-l4-g5"
+  ],
+  "q": "やすみはどようび（　）にちようびです。",
+  "choices": [
+   "へ",
+   "か",
+   "を",
+   "と"
+  ],
+  "answer": 3,
+  "why": "N1 and N2. と joins nouns to give a complete list: \"A and B\".",
+  "shuffled": true,
+  "cue": "N1 and N2",
+  "kana": {
+   "q": "やすみはどようび（　）にちようびです。",
+   "choices": [
+    "へ",
+    "か",
+    "を",
+    "と"
+   ]
+  }
+ },
+ {
+  "id": "n5-l4-g5-review2",
+  "type": "grammar",
+  "grammar": [
+   "n5-l4-g5"
+  ],
+  "q": "ぎんこう（　）ゆうびんきょくはやすみです。",
+  "choices": [
+   "へ",
+   "と",
+   "か",
+   "を"
+  ],
+  "answer": 1,
+  "why": "N1 and N2. と joins nouns to give a complete list: \"A and B\".",
+  "shuffled": true,
+  "cue": "N1 and N2",
+  "kana": {
+   "q": "ぎんこう（　）ゆうびんきょくはやすみです。",
+   "choices": [
+    "へ",
+    "と",
+    "か",
+    "を"
+   ]
+  }
+ },
+ {
+  "id": "n5-l4-g5-review3",
+  "type": "grammar",
+  "grammar": [
+   "n5-l4-g5"
+  ],
+  "q": "げつようび（　）かようびにはたらきます。",
+  "choices": [
+   "へ",
+   "か",
+   "と",
+   "を"
+  ],
+  "answer": 2,
+  "why": "N1 and N2. と joins nouns to give a complete list: \"A and B\".",
+  "shuffled": true,
+  "cue": "N1 and N2",
+  "kana": {
+   "q": "げつようび（　）かようびにはたらきます。",
+   "choices": [
+    "へ",
+    "か",
+    "と",
+    "を"
+   ]
+  }
+ },
+ {
+  "id": "n5-l4-g5-review4",
+  "type": "grammar",
+  "grammar": [
+   "n5-l4-g5"
+  ],
+  "q": "ミナさん（　）ケンさんはがくせいです。",
+  "choices": [
+   "を",
+   "か",
+   "と",
+   "へ"
+  ],
+  "answer": 2,
+  "why": "N1 and N2. と joins nouns to give a complete list: \"A and B\".",
+  "shuffled": true,
+  "cue": "N1 and N2",
+  "kana": {
+   "q": "ミナさん（　）ケンさんはがくせいです。",
+   "choices": [
+    "を",
+    "か",
+    "と",
+    "へ"
+   ]
+  }
+ },
+ {
+  "id": "n5-l4-g5-review5",
+  "type": "grammar",
+  "grammar": [
+   "n5-l4-g5"
+  ],
+  "q": "あさ（　）ばんにべんきょうします。",
+  "choices": [
+   "と",
+   "へ",
+   "を",
+   "か"
+  ],
+  "answer": 0,
+  "why": "N1 and N2. と joins nouns to give a complete list: \"A and B\".",
+  "shuffled": true,
+  "cue": "N1 and N2",
+  "kana": {
+   "q": "あさ（　）ばんにべんきょうします。",
+   "choices": [
+    "と",
+    "へ",
+    "を",
+    "か"
+   ]
+  }
+ },
+ {
+  "id": "n5-l4-g6-review1",
+  "type": "grammar",
+  "grammar": [
+   "n5-l4-g6"
+  ],
+  "q": "まいばんべんきょうします。…たいへんです（　）。",
+  "choices": [
+   "ね",
+   "で",
+   "に",
+   "を"
+  ],
+  "answer": 0,
+  "why": "…isn't it? / …right?. ね at the end of a sentence asks the listener to agree, shows sympathy, or checks something you think is true.",
+  "shuffled": true,
+  "cue": "…isn't it? / …right?",
+  "kana": {
+   "q": "まいばんべんきょうします。…たいへんです（　）。",
+   "choices": [
+    "ね",
+    "で",
+    "に",
+    "を"
+   ]
+  }
+ },
+ {
+  "id": "n5-l4-g6-review2",
+  "type": "grammar",
+  "grammar": [
+   "n5-l4-g6"
+  ],
+  "q": "まいあさよじにおきます。…たいへんです（　）。",
+  "choices": [
+   "で",
+   "に",
+   "ね",
+   "を"
+  ],
+  "answer": 2,
+  "why": "…isn't it? / …right?. ね at the end of a sentence asks the listener to agree, shows sympathy, or checks something you think is true.",
+  "shuffled": true,
+  "cue": "…isn't it? / …right?",
+  "kana": {
+   "q": "まいあさよじにおきます。…たいへんです（　）。",
+   "choices": [
+    "で",
+    "に",
+    "ね",
+    "を"
+   ]
+  }
+ },
+ {
+  "id": "n5-l4-g6-review3",
+  "type": "grammar",
+  "grammar": [
+   "n5-l4-g6"
+  ],
+  "q": "どようびもはたらきます。…たいへんです（　）。",
+  "choices": [
+   "を",
+   "ね",
+   "に",
+   "で"
+  ],
+  "answer": 1,
+  "why": "…isn't it? / …right?. ね at the end of a sentence asks the listener to agree, shows sympathy, or checks something you think is true.",
+  "shuffled": true,
+  "cue": "…isn't it? / …right?",
+  "kana": {
+   "q": "どようびもはたらきます。…たいへんです（　）。",
+   "choices": [
+    "を",
+    "ね",
+    "に",
+    "で"
+   ]
+  }
+ },
+ {
+  "id": "n5-l4-g6-review4",
+  "type": "grammar",
+  "grammar": [
+   "n5-l4-g6"
+  ],
+  "q": "やすみはにちようびです（　）。…はい、そうです。",
+  "choices": [
+   "ね",
+   "を",
+   "で",
+   "に"
+  ],
+  "answer": 0,
+  "why": "…isn't it? / …right?. ね at the end of a sentence asks the listener to agree, shows sympathy, or checks something you think is true.",
+  "shuffled": true,
+  "cue": "…isn't it? / …right?",
+  "kana": {
+   "q": "やすみはにちようびです（　）。…はい、そうです。",
+   "choices": [
+    "ね",
+    "を",
+    "で",
+    "に"
+   ]
+  }
+ },
+ {
+  "id": "n5-l4-g6-review5",
+  "type": "grammar",
+  "grammar": [
+   "n5-l4-g6"
+  ],
+  "q": "あしたはやすみです（　）。…ええ。",
+  "choices": [
+   "に",
+   "ね",
+   "で",
+   "を"
+  ],
+  "answer": 1,
+  "why": "…isn't it? / …right?. ね at the end of a sentence asks the listener to agree, shows sympathy, or checks something you think is true.",
+  "shuffled": true,
+  "cue": "…isn't it? / …right?",
+  "kana": {
+   "q": "あしたはやすみです（　）。…ええ。",
+   "choices": [
+    "に",
+    "ね",
+    "で",
+    "を"
+   ]
+  }
+ },
+ {
+  "id": "n5-l5-g1-review1",
+  "type": "grammar",
+  "grammar": [
+   "n5-l5-g1"
+  ],
+  "q": "あしたひとりできょうと（　）いきます。",
+  "choices": [
+   "で",
+   "を",
+   "へ",
+   "と"
+  ],
+  "answer": 2,
+  "why": "go / come / return to a place. へ marks the direction or destination of movement.",
+  "shuffled": true,
+  "cue": "go / come / return to a place",
+  "kana": {
+   "q": "あしたひとりできょうと（　）いきます。",
+   "choices": [
+    "で",
+    "を",
+    "へ",
+    "と"
+   ]
+  }
+ },
+ {
+  "id": "n5-l5-g2-review1",
+  "type": "grammar",
+  "grammar": [
+   "n5-l5-g2"
+  ],
+  "q": "きのうはどこ（　）いきませんでした。",
+  "choices": [
+   "へも",
+   "までもに",
+   "からに",
+   "へに"
+  ],
+  "answer": 0,
+  "why": "not … anywhere. A question word followed by も and a negative verb means \"nowhere / nothing / nobody\": どこへも 行きません = I don't go anywhere.",
+  "shuffled": true,
+  "cue": "not … anywhere",
+  "kana": {
+   "q": "きのうはどこ（　）いきませんでした。",
+   "choices": [
+    "へも",
+    "までもに",
+    "からに",
+    "へに"
+   ]
+  }
+ },
+ {
+  "id": "n5-l5-g2-review2",
+  "type": "grammar",
+  "grammar": [
+   "n5-l5-g2"
+  ],
+  "q": "にちようびはどこ（　）いきません。",
+  "choices": [
+   "からに",
+   "へも",
+   "までもに",
+   "へに"
+  ],
+  "answer": 1,
+  "why": "not … anywhere. A question word followed by も and a negative verb means \"nowhere / nothing / nobody\": どこへも 行きません = I don't go anywhere.",
+  "shuffled": true,
+  "cue": "not … anywhere",
+  "kana": {
+   "q": "にちようびはどこ（　）いきません。",
+   "choices": [
+    "からに",
+    "へも",
+    "までもに",
+    "へに"
+   ]
+  }
+ },
+ {
+  "id": "n5-l5-g4-review1",
+  "type": "grammar",
+  "grammar": [
+   "n5-l5-g4"
+  ],
+  "q": "ともだち（　）おおさかへいきます。",
+  "choices": [
+   "を",
+   "に",
+   "が",
+   "と"
+  ],
+  "answer": 3,
+  "why": "with (someone). と after a person means \"(together) with\".",
+  "shuffled": true,
+  "cue": "with (someone)",
+  "kana": {
+   "q": "ともだち（　）おおさかへいきます。",
+   "choices": [
+    "を",
+    "に",
+    "が",
+    "と"
+   ]
+  }
+ },
+ {
+  "id": "n5-l5-g5-review1",
+  "type": "grammar",
+  "grammar": [
+   "n5-l5-g5"
+  ],
+  "q": "（　）にほんへきましたか。…せんしゅうです。",
+  "choices": [
+   "いつ",
+   "だれ",
+   "いくら",
+   "どの"
+  ],
+  "answer": 0,
+  "why": "when?. いつ asks \"when\".",
+  "shuffled": true,
+  "cue": "when?",
+  "kana": {
+   "q": "（　）にほんへきましたか。…せんしゅうです。",
+   "choices": [
+    "いつ",
+    "だれ",
+    "いくら",
+    "どの"
+   ]
+  }
+ },
+ {
+  "id": "n5-l5-g6-review1",
+  "type": "grammar",
+  "grammar": [
+   "n5-l5-g6"
+  ],
+  "q": "このバスはきょうとへいきません（　）。",
+  "choices": [
+   "よ",
+   "で",
+   "に",
+   "を"
+  ],
+  "answer": 0,
+  "why": "telling someone something new. よ at the end of a sentence tells the listener something they don't know yet, or stresses your opinion: \"you know / I tell you\".",
+  "shuffled": true,
+  "cue": "telling someone something new",
+  "kana": {
+   "q": "このバスはきょうとへいきません（　）。",
+   "choices": [
+    "よ",
+    "で",
+    "に",
+    "を"
+   ]
+  }
+ },
+ {
+  "id": "n5-l5-g6-review2",
+  "type": "grammar",
+  "grammar": [
+   "n5-l5-g6"
+  ],
+  "q": "そのでんしゃはとうきょうへいきます（　）。",
+  "choices": [
+   "で",
+   "に",
+   "を",
+   "よ"
+  ],
+  "answer": 3,
+  "why": "telling someone something new. よ at the end of a sentence tells the listener something they don't know yet, or stresses your opinion: \"you know / I tell you\".",
+  "shuffled": true,
+  "cue": "telling someone something new",
+  "kana": {
+   "q": "そのでんしゃはとうきょうへいきます（　）。",
+   "choices": [
+    "で",
+    "に",
+    "を",
+    "よ"
+   ]
+  }
+ },
+ {
+  "id": "n5-l5-g6-review3",
+  "type": "grammar",
+  "grammar": [
+   "n5-l5-g6"
+  ],
+  "q": "あしたはぎんこうはやすみです（　）。",
+  "choices": [
+   "よ",
+   "で",
+   "に",
+   "を"
+  ],
+  "answer": 0,
+  "why": "telling someone something new. よ at the end of a sentence tells the listener something they don't know yet, or stresses your opinion: \"you know / I tell you\".",
+  "shuffled": true,
+  "cue": "telling someone something new",
+  "kana": {
+   "q": "あしたはぎんこうはやすみです（　）。",
+   "choices": [
+    "よ",
+    "で",
+    "に",
+    "を"
+   ]
+  }
+ },
+ {
+  "id": "n5-l5-g6-review4",
+  "type": "grammar",
+  "grammar": [
+   "n5-l5-g6"
+  ],
+  "q": "あのひとはミナさんです（　）。",
+  "choices": [
+   "を",
+   "で",
+   "よ",
+   "に"
+  ],
+  "answer": 2,
+  "why": "telling someone something new. よ at the end of a sentence tells the listener something they don't know yet, or stresses your opinion: \"you know / I tell you\".",
+  "shuffled": true,
+  "cue": "telling someone something new",
+  "kana": {
+   "q": "あのひとはミナさんです（　）。",
+   "choices": [
+    "を",
+    "で",
+    "よ",
+    "に"
+   ]
+  }
+ },
+ {
+  "id": "n5-l5-g6-review5",
+  "type": "grammar",
+  "grammar": [
+   "n5-l5-g6"
+  ],
+  "q": "ケンさんはかえりました（　）。",
+  "choices": [
+   "に",
+   "よ",
+   "で",
+   "を"
+  ],
+  "answer": 1,
+  "why": "telling someone something new. よ at the end of a sentence tells the listener something they don't know yet, or stresses your opinion: \"you know / I tell you\".",
+  "shuffled": true,
+  "cue": "telling someone something new",
+  "kana": {
+   "q": "ケンさんはかえりました（　）。",
+   "choices": [
+    "に",
+    "よ",
+    "で",
+    "を"
+   ]
+  }
+ },
+ {
+  "id": "n5-l6-g2-review1",
+  "type": "grammar",
+  "grammar": [
+   "n5-l6-g2"
+  ],
+  "q": "あしたテニス（　）します。",
+  "choices": [
+   "が",
+   "で",
+   "に",
+   "を"
+  ],
+  "answer": 3,
+  "why": "do (a sport, game, homework…). します means \"do\".",
+  "shuffled": true,
+  "cue": "do (a sport, game, homework…)",
+  "kana": {
+   "q": "あしたテニス（　）します。",
+   "choices": [
+    "が",
+    "で",
+    "に",
+    "を"
+   ]
+  }
+ },
+ {
+  "id": "n5-l6-g2-review2",
+  "type": "grammar",
+  "grammar": [
+   "n5-l6-g2"
+  ],
+  "q": "にちようびにサッカー（　）します。",
+  "choices": [
+   "に",
+   "を",
+   "で",
+   "が"
+  ],
+  "answer": 1,
+  "why": "do (a sport, game, homework…). します means \"do\".",
+  "shuffled": true,
+  "cue": "do (a sport, game, homework…)",
+  "kana": {
+   "q": "にちようびにサッカー（　）します。",
+   "choices": [
+    "に",
+    "を",
+    "で",
+    "が"
+   ]
+  }
+ },
+ {
+  "id": "n5-l6-g2-review3",
+  "type": "grammar",
+  "grammar": [
+   "n5-l6-g2"
+  ],
+  "q": "きょうなに（　）しますか。",
+  "choices": [
+   "を",
+   "に",
+   "で",
+   "が"
+  ],
+  "answer": 0,
+  "why": "do (a sport, game, homework…). します means \"do\".",
+  "shuffled": true,
+  "cue": "do (a sport, game, homework…)",
+  "kana": {
+   "q": "きょうなに（　）しますか。",
+   "choices": [
+    "を",
+    "に",
+    "で",
+    "が"
+   ]
+  }
+ },
+ {
+  "id": "n5-l6-g2-review4",
+  "type": "grammar",
+  "grammar": [
+   "n5-l6-g2"
+  ],
+  "q": "いっしょにしゅくだい（　）しましょう。",
+  "choices": [
+   "に",
+   "が",
+   "で",
+   "を"
+  ],
+  "answer": 3,
+  "why": "do (a sport, game, homework…). します means \"do\".",
+  "shuffled": true,
+  "cue": "do (a sport, game, homework…)",
+  "kana": {
+   "q": "いっしょにしゅくだい（　）しましょう。",
+   "choices": [
+    "に",
+    "が",
+    "で",
+    "を"
+   ]
+  }
+ },
+ {
+  "id": "n5-l6-g2-review5",
+  "type": "grammar",
+  "grammar": [
+   "n5-l6-g2"
+  ],
+  "q": "こんばんべんきょう（　）します。",
+  "choices": [
+   "が",
+   "に",
+   "を",
+   "で"
+  ],
+  "answer": 2,
+  "why": "do (a sport, game, homework…). します means \"do\".",
+  "shuffled": true,
+  "cue": "do (a sport, game, homework…)",
+  "kana": {
+   "q": "こんばんべんきょう（　）します。",
+   "choices": [
+    "が",
+    "に",
+    "を",
+    "で"
+   ]
+  }
+ },
+ {
+  "id": "n5-l7-g2-review1",
+  "type": "grammar",
+  "grammar": [
+   "n5-l7-g2"
+  ],
+  "q": "「ほん」はえいご（　）なんですか。",
+  "choices": [
+   "を",
+   "へ",
+   "と",
+   "で"
+  ],
+  "answer": 3,
+  "why": "How do you say … in (language)?. Use this to ask for a word in another language.",
+  "shuffled": true,
+  "cue": "How do you say … in (language)?",
+  "kana": {
+   "q": "「ほん」はえいご（　）なんですか。",
+   "choices": [
+    "を",
+    "へ",
+    "と",
+    "で"
+   ]
+  }
+ },
+ {
+  "id": "n5-l7-g2-review2",
+  "type": "grammar",
+  "grammar": [
+   "n5-l7-g2"
+  ],
+  "q": "「ありがとう」はえいご（　）なんですか。",
+  "choices": [
+   "で",
+   "と",
+   "を",
+   "へ"
+  ],
+  "answer": 0,
+  "why": "How do you say … in (language)?. Use this to ask for a word in another language.",
+  "shuffled": true,
+  "cue": "How do you say … in (language)?",
+  "kana": {
+   "q": "「ありがとう」はえいご（　）なんですか。",
+   "choices": [
+    "で",
+    "と",
+    "を",
+    "へ"
+   ]
+  }
+ },
+ {
+  "id": "n5-l7-g2-review3",
+  "type": "grammar",
+  "grammar": [
+   "n5-l7-g2"
+  ],
+  "q": "「ペン」はにほんご（　）なんですか。",
+  "choices": [
+   "へ",
+   "を",
+   "で",
+   "と"
+  ],
+  "answer": 2,
+  "why": "How do you say … in (language)?. Use this to ask for a word in another language.",
+  "shuffled": true,
+  "cue": "How do you say … in (language)?",
+  "kana": {
+   "q": "「ペン」はにほんご（　）なんですか。",
+   "choices": [
+    "へ",
+    "を",
+    "で",
+    "と"
+   ]
+  }
+ },
+ {
+  "id": "n5-l7-g2-review4",
+  "type": "grammar",
+  "grammar": [
+   "n5-l7-g2"
+  ],
+  "q": "「くるま」はえいご（　）なんですか。",
+  "choices": [
+   "と",
+   "で",
+   "へ",
+   "を"
+  ],
+  "answer": 1,
+  "why": "How do you say … in (language)?. Use this to ask for a word in another language.",
+  "shuffled": true,
+  "cue": "How do you say … in (language)?",
+  "kana": {
+   "q": "「くるま」はえいご（　）なんですか。",
+   "choices": [
+    "と",
+    "で",
+    "へ",
+    "を"
+   ]
+  }
+ },
+ {
+  "id": "n5-l7-g2-review5",
+  "type": "grammar",
+  "grammar": [
+   "n5-l7-g2"
+  ],
+  "q": "「みず」はえいご（　）なんですか。",
+  "choices": [
+   "を",
+   "へ",
+   "で",
+   "と"
+  ],
+  "answer": 2,
+  "why": "How do you say … in (language)?. Use this to ask for a word in another language.",
+  "shuffled": true,
+  "cue": "How do you say … in (language)?",
+  "kana": {
+   "q": "「みず」はえいご（　）なんですか。",
+   "choices": [
+    "を",
+    "へ",
+    "で",
+    "と"
+   ]
+  }
+ },
+ {
+  "id": "n5-l8-g1-review1",
+  "type": "grammar",
+  "grammar": [
+   "n5-l8-g1"
+  ],
+  "q": "このまちはしずか（　）。",
+  "choices": [
+   "なです",
+   "です",
+   "いです",
+   "くです"
+  ],
+  "answer": 1,
+  "why": "na-adjectives as the predicate. Japanese has two types of adjectives.",
+  "shuffled": true,
+  "cue": "na-adjectives as the predicate",
+  "kana": {
+   "q": "このまちはしずか（　）。",
+   "choices": [
+    "なです",
+    "です",
+    "いです",
+    "くです"
+   ]
+  }
+ },
+ {
+  "id": "n5-l8-g1-review2",
+  "type": "grammar",
+  "grammar": [
+   "n5-l8-g1"
+  ],
+  "q": "このへやはきれい（　）。",
+  "choices": [
+   "くです",
+   "です",
+   "いです",
+   "なです"
+  ],
+  "answer": 1,
+  "why": "na-adjectives as the predicate. Japanese has two types of adjectives.",
+  "shuffled": true,
+  "cue": "na-adjectives as the predicate",
+  "kana": {
+   "q": "このへやはきれい（　）。",
+   "choices": [
+    "くです",
+    "です",
+    "いです",
+    "なです"
+   ]
+  }
+ },
+ {
+  "id": "n5-l8-g1-review3",
+  "type": "grammar",
+  "grammar": [
+   "n5-l8-g1"
+  ],
+  "q": "ミナさんはしんせつ（　）。",
+  "choices": [
+   "なです",
+   "です",
+   "いです",
+   "くです"
+  ],
+  "answer": 1,
+  "why": "na-adjectives as the predicate. Japanese has two types of adjectives.",
+  "shuffled": true,
+  "cue": "na-adjectives as the predicate",
+  "kana": {
+   "q": "ミナさんはしんせつ（　）。",
+   "choices": [
+    "なです",
+    "です",
+    "いです",
+    "くです"
+   ]
+  }
+ },
+ {
+  "id": "n5-l8-g1-review4",
+  "type": "grammar",
+  "grammar": [
+   "n5-l8-g1"
+  ],
+  "q": "ここはにぎやか（　）。",
+  "choices": [
+   "です",
+   "くです",
+   "なです",
+   "いです"
+  ],
+  "answer": 0,
+  "why": "na-adjectives as the predicate. Japanese has two types of adjectives.",
+  "shuffled": true,
+  "cue": "na-adjectives as the predicate",
+  "kana": {
+   "q": "ここはにぎやか（　）。",
+   "choices": [
+    "です",
+    "くです",
+    "なです",
+    "いです"
+   ]
+  }
+ },
+ {
+  "id": "n5-l8-g1-review5",
+  "type": "grammar",
+  "grammar": [
+   "n5-l8-g1"
+  ],
+  "q": "ケンさんはげんき（　）。",
+  "choices": [
+   "なです",
+   "くです",
+   "です",
+   "いです"
+  ],
+  "answer": 2,
+  "why": "na-adjectives as the predicate. Japanese has two types of adjectives.",
+  "shuffled": true,
+  "cue": "na-adjectives as the predicate",
+  "kana": {
+   "q": "ケンさんはげんき（　）。",
+   "choices": [
+    "なです",
+    "くです",
+    "です",
+    "いです"
+   ]
+  }
+ },
+ {
+  "id": "n5-l8-g2-review1",
+  "type": "grammar",
+  "grammar": [
+   "n5-l8-g2"
+  ],
+  "q": "このほんはおもしろい（　）。",
+  "choices": [
+   "なです",
+   "です",
+   "くです",
+   "だです"
+  ],
+  "answer": 1,
+  "why": "i-adjectives as the predicate. い-adjectives (like 大きい, 高い, おもしろい) end in い.",
+  "shuffled": true,
+  "cue": "i-adjectives as the predicate",
+  "kana": {
+   "q": "このほんはおもしろい（　）。",
+   "choices": [
+    "なです",
+    "です",
+    "くです",
+    "だです"
+   ]
+  }
+ },
+ {
+  "id": "n5-l8-g2-review2",
+  "type": "grammar",
+  "grammar": [
+   "n5-l8-g2"
+  ],
+  "q": "このくるまはたかい（　）。",
+  "choices": [
+   "だです",
+   "くです",
+   "なです",
+   "です"
+  ],
+  "answer": 3,
+  "why": "i-adjectives as the predicate. い-adjectives (like 大きい, 高い, おもしろい) end in い.",
+  "shuffled": true,
+  "cue": "i-adjectives as the predicate",
+  "kana": {
+   "q": "このくるまはたかい（　）。",
+   "choices": [
+    "だです",
+    "くです",
+    "なです",
+    "です"
+   ]
+  }
+ },
+ {
+  "id": "n5-l8-g2-review3",
+  "type": "grammar",
+  "grammar": [
+   "n5-l8-g2"
+  ],
+  "q": "このへやはおおきい（　）。",
+  "choices": [
+   "だです",
+   "なです",
+   "くです",
+   "です"
+  ],
+  "answer": 3,
+  "why": "i-adjectives as the predicate. い-adjectives (like 大きい, 高い, おもしろい) end in い.",
+  "shuffled": true,
+  "cue": "i-adjectives as the predicate",
+  "kana": {
+   "q": "このへやはおおきい（　）。",
+   "choices": [
+    "だです",
+    "なです",
+    "くです",
+    "です"
+   ]
+  }
+ },
+ {
+  "id": "n5-l8-g2-review4",
+  "type": "grammar",
+  "grammar": [
+   "n5-l8-g2"
+  ],
+  "q": "このかばんはちいさい（　）。",
+  "choices": [
+   "です",
+   "くです",
+   "なです",
+   "だです"
+  ],
+  "answer": 0,
+  "why": "i-adjectives as the predicate. い-adjectives (like 大きい, 高い, おもしろい) end in い.",
+  "shuffled": true,
+  "cue": "i-adjectives as the predicate",
+  "kana": {
+   "q": "このかばんはちいさい（　）。",
+   "choices": [
+    "です",
+    "くです",
+    "なです",
+    "だです"
+   ]
+  }
+ },
+ {
+  "id": "n5-l8-g2-review5",
+  "type": "grammar",
+  "grammar": [
+   "n5-l8-g2"
+  ],
+  "q": "このおちゃはあつい（　）。",
+  "choices": [
+   "なです",
+   "です",
+   "だです",
+   "くです"
+  ],
+  "answer": 1,
+  "why": "i-adjectives as the predicate. い-adjectives (like 大きい, 高い, おもしろい) end in い.",
+  "shuffled": true,
+  "cue": "i-adjectives as the predicate",
+  "kana": {
+   "q": "このおちゃはあつい（　）。",
+   "choices": [
+    "なです",
+    "です",
+    "だです",
+    "くです"
+   ]
+  }
+ },
+ {
+  "id": "n5-l8-g5-review1",
+  "type": "grammar",
+  "grammar": [
+   "n5-l8-g5"
+  ],
+  "q": "このへやは（　）あつくないです。",
+  "choices": [
+   "たくさん",
+   "あまり",
+   "ぜひ",
+   "いちばん"
+  ],
+  "answer": 1,
+  "why": "very / not very. とても means \"very\" and is used with positive sentences.",
+  "shuffled": true,
+  "cue": "very / not very",
+  "kana": {
+   "q": "このへやは（　）あつくないです。",
+   "choices": [
+    "たくさん",
+    "あまり",
+    "ぜひ",
+    "いちばん"
+   ]
+  }
+ },
+ {
+  "id": "n5-l8-g5-review2",
+  "type": "grammar",
+  "grammar": [
+   "n5-l8-g5"
+  ],
+  "q": "このほんは（　）おもしろくないです。",
+  "choices": [
+   "たくさん",
+   "あまり",
+   "いちばん",
+   "ぜひ"
+  ],
+  "answer": 1,
+  "why": "very / not very. とても means \"very\" and is used with positive sentences.",
+  "shuffled": true,
+  "cue": "very / not very",
+  "kana": {
+   "q": "このほんは（　）おもしろくないです。",
+   "choices": [
+    "たくさん",
+    "あまり",
+    "いちばん",
+    "ぜひ"
+   ]
+  }
+ },
+ {
+  "id": "n5-l8-g5-review3",
+  "type": "grammar",
+  "grammar": [
+   "n5-l8-g5"
+  ],
+  "q": "このおちゃは（　）あつくないです。",
+  "choices": [
+   "ぜひ",
+   "あまり",
+   "たくさん",
+   "いちばん"
+  ],
+  "answer": 1,
+  "why": "very / not very. とても means \"very\" and is used with positive sentences.",
+  "shuffled": true,
+  "cue": "very / not very",
+  "kana": {
+   "q": "このおちゃは（　）あつくないです。",
+   "choices": [
+    "ぜひ",
+    "あまり",
+    "たくさん",
+    "いちばん"
+   ]
+  }
+ },
+ {
+  "id": "n5-l8-g5-review4",
+  "type": "grammar",
+  "grammar": [
+   "n5-l8-g5"
+  ],
+  "q": "このくるまは（　）たかくないです。",
+  "choices": [
+   "ぜひ",
+   "あまり",
+   "たくさん",
+   "いちばん"
+  ],
+  "answer": 1,
+  "why": "very / not very. とても means \"very\" and is used with positive sentences.",
+  "shuffled": true,
+  "cue": "very / not very",
+  "kana": {
+   "q": "このくるまは（　）たかくないです。",
+   "choices": [
+    "ぜひ",
+    "あまり",
+    "たくさん",
+    "いちばん"
+   ]
+  }
+ },
+ {
+  "id": "n5-l8-g5-review5",
+  "type": "grammar",
+  "grammar": [
+   "n5-l8-g5"
+  ],
+  "q": "このまちは（　）しずかじゃありません。",
+  "choices": [
+   "あまり",
+   "いちばん",
+   "ぜひ",
+   "たくさん"
+  ],
+  "answer": 0,
+  "why": "very / not very. とても means \"very\" and is used with positive sentences.",
+  "shuffled": true,
+  "cue": "very / not very",
+  "kana": {
+   "q": "このまちは（　）しずかじゃありません。",
+   "choices": [
+    "あまり",
+    "いちばん",
+    "ぜひ",
+    "たくさん"
+   ]
+  }
+ },
+ {
+  "id": "n5-l8-g6-review1",
+  "type": "grammar",
+  "grammar": [
+   "n5-l8-g6"
+  ],
+  "q": "（　）まちですか。…しずかなまちです。",
+  "choices": [
+   "なに",
+   "どれ",
+   "どう",
+   "どんな"
+  ],
+  "answer": 3,
+  "why": "How is…? / What kind of…?. どうですか asks for someone's impression of something.",
+  "shuffled": true,
+  "cue": "How is…? / What kind of…?",
+  "kana": {
+   "q": "（　）まちですか。…しずかなまちです。",
+   "choices": [
+    "なに",
+    "どれ",
+    "どう",
+    "どんな"
+   ]
+  }
+ },
+ {
+  "id": "n5-l8-g6-review2",
+  "type": "grammar",
+  "grammar": [
+   "n5-l8-g6"
+  ],
+  "q": "（　）ひとですか。…しんせつなひとです。",
+  "choices": [
+   "なに",
+   "どう",
+   "どれ",
+   "どんな"
+  ],
+  "answer": 3,
+  "why": "How is…? / What kind of…?. どうですか asks for someone's impression of something.",
+  "shuffled": true,
+  "cue": "How is…? / What kind of…?",
+  "kana": {
+   "q": "（　）ひとですか。…しんせつなひとです。",
+   "choices": [
+    "なに",
+    "どう",
+    "どれ",
+    "どんな"
+   ]
+  }
+ },
+ {
+  "id": "n5-l8-g6-review3",
+  "type": "grammar",
+  "grammar": [
+   "n5-l8-g6"
+  ],
+  "q": "（　）ほんですか。…おもしろいほんです。",
+  "choices": [
+   "どんな",
+   "なに",
+   "どう",
+   "どれ"
+  ],
+  "answer": 0,
+  "why": "How is…? / What kind of…?. どうですか asks for someone's impression of something.",
+  "shuffled": true,
+  "cue": "How is…? / What kind of…?",
+  "kana": {
+   "q": "（　）ほんですか。…おもしろいほんです。",
+   "choices": [
+    "どんな",
+    "なに",
+    "どう",
+    "どれ"
+   ]
+  }
+ },
+ {
+  "id": "n5-l8-g6-review4",
+  "type": "grammar",
+  "grammar": [
+   "n5-l8-g6"
+  ],
+  "q": "（　）くるまですか。…あかいくるまです。",
+  "choices": [
+   "どう",
+   "どれ",
+   "どんな",
+   "なに"
+  ],
+  "answer": 2,
+  "why": "How is…? / What kind of…?. どうですか asks for someone's impression of something.",
+  "shuffled": true,
+  "cue": "How is…? / What kind of…?",
+  "kana": {
+   "q": "（　）くるまですか。…あかいくるまです。",
+   "choices": [
+    "どう",
+    "どれ",
+    "どんな",
+    "なに"
+   ]
+  }
+ },
+ {
+  "id": "n5-l8-g7-review1",
+  "type": "grammar",
+  "grammar": [
+   "n5-l8-g7"
+  ],
+  "q": "このへやはちいさいです（　）、きれいです。",
+  "choices": [
+   "を",
+   "と",
+   "へ",
+   "が"
+  ],
+  "answer": 3,
+  "why": "…, but …. が between two sentences means \"but\": the second sentence contrasts with the first.",
+  "shuffled": true,
+  "cue": "…, but …",
+  "kana": {
+   "q": "このへやはちいさいです（　）、きれいです。",
+   "choices": [
+    "を",
+    "と",
+    "へ",
+    "が"
+   ]
+  }
+ },
+ {
+  "id": "n5-l8-g7-review2",
+  "type": "grammar",
+  "grammar": [
+   "n5-l8-g7"
+  ],
+  "q": "このほんはたかいです（　）、おもしろいです。",
+  "choices": [
+   "と",
+   "を",
+   "が",
+   "へ"
+  ],
+  "answer": 2,
+  "why": "…, but …. が between two sentences means \"but\": the second sentence contrasts with the first.",
+  "shuffled": true,
+  "cue": "…, but …",
+  "kana": {
+   "q": "このほんはたかいです（　）、おもしろいです。",
+   "choices": [
+    "と",
+    "を",
+    "が",
+    "へ"
+   ]
+  }
+ },
+ {
+  "id": "n5-l8-g7-review3",
+  "type": "grammar",
+  "grammar": [
+   "n5-l8-g7"
+  ],
+  "q": "このまちはにぎやかです（　）、べんりじゃありません。",
+  "choices": [
+   "へ",
+   "と",
+   "が",
+   "を"
+  ],
+  "answer": 2,
+  "why": "…, but …. が between two sentences means \"but\": the second sentence contrasts with the first.",
+  "shuffled": true,
+  "cue": "…, but …",
+  "kana": {
+   "q": "このまちはにぎやかです（　）、べんりじゃありません。",
+   "choices": [
+    "へ",
+    "と",
+    "が",
+    "を"
+   ]
+  }
+ },
+ {
+  "id": "n5-l8-g7-review4",
+  "type": "grammar",
+  "grammar": [
+   "n5-l8-g7"
+  ],
+  "q": "このかばんはおおきいです（　）、やすいです。",
+  "choices": [
+   "が",
+   "を",
+   "へ",
+   "と"
+  ],
+  "answer": 0,
+  "why": "…, but …. が between two sentences means \"but\": the second sentence contrasts with the first.",
+  "shuffled": true,
+  "cue": "…, but …",
+  "kana": {
+   "q": "このかばんはおおきいです（　）、やすいです。",
+   "choices": [
+    "が",
+    "を",
+    "へ",
+    "と"
+   ]
+  }
+ },
+ {
+  "id": "n5-l8-g7-review5",
+  "type": "grammar",
+  "grammar": [
+   "n5-l8-g7"
+  ],
+  "q": "にほんごはむずかしいです（　）、おもしろいです。",
+  "choices": [
+   "が",
+   "を",
+   "へ",
+   "と"
+  ],
+  "answer": 0,
+  "why": "…, but …. が between two sentences means \"but\": the second sentence contrasts with the first.",
+  "shuffled": true,
+  "cue": "…, but …",
+  "kana": {
+   "q": "にほんごはむずかしいです（　）、おもしろいです。",
+   "choices": [
+    "が",
+    "を",
+    "へ",
+    "と"
+   ]
+  }
+ },
+ {
+  "id": "n5-l8-g8-review1",
+  "type": "grammar",
+  "grammar": [
+   "n5-l8-g8"
+  ],
+  "q": "ミナさんのかさは（　）ですか。…あのあかいのです。",
+  "choices": [
+   "どんな",
+   "どの",
+   "だれ",
+   "どれ"
+  ],
+  "answer": 3,
+  "why": "which one?. どれ asks \"which one\" when choosing from three or more things.",
+  "shuffled": true,
+  "cue": "which one?",
+  "kana": {
+   "q": "ミナさんのかさは（　）ですか。…あのあかいのです。",
+   "choices": [
+    "どんな",
+    "どの",
+    "だれ",
+    "どれ"
+   ]
+  }
+ },
+ {
+  "id": "n5-l8-g8-review2",
+  "type": "grammar",
+  "grammar": [
+   "n5-l8-g8"
+  ],
+  "q": "ケンさんのほんは（　）ですか。…それです。",
+  "choices": [
+   "だれ",
+   "どんな",
+   "どの",
+   "どれ"
+  ],
+  "answer": 3,
+  "why": "which one?. どれ asks \"which one\" when choosing from three or more things.",
+  "shuffled": true,
+  "cue": "which one?",
+  "kana": {
+   "q": "ケンさんのほんは（　）ですか。…それです。",
+   "choices": [
+    "だれ",
+    "どんな",
+    "どの",
+    "どれ"
+   ]
+  }
+ },
+ {
+  "id": "n5-l8-g8-review3",
+  "type": "grammar",
+  "grammar": [
+   "n5-l8-g8"
+  ],
+  "q": "せんせいのかばんは（　）ですか。…これです。",
+  "choices": [
+   "だれ",
+   "どの",
+   "どんな",
+   "どれ"
+  ],
+  "answer": 3,
+  "why": "which one?. どれ asks \"which one\" when choosing from three or more things.",
+  "shuffled": true,
+  "cue": "which one?",
+  "kana": {
+   "q": "せんせいのかばんは（　）ですか。…これです。",
+   "choices": [
+    "だれ",
+    "どの",
+    "どんな",
+    "どれ"
+   ]
+  }
+ },
+ {
+  "id": "n5-l8-g8-review4",
+  "type": "grammar",
+  "grammar": [
+   "n5-l8-g8"
+  ],
+  "q": "あなたのくるまは（　）ですか。…あのしろいのです。",
+  "choices": [
+   "どんな",
+   "どれ",
+   "だれ",
+   "どの"
+  ],
+  "answer": 1,
+  "why": "which one?. どれ asks \"which one\" when choosing from three or more things.",
+  "shuffled": true,
+  "cue": "which one?",
+  "kana": {
+   "q": "あなたのくるまは（　）ですか。…あのしろいのです。",
+   "choices": [
+    "どんな",
+    "どれ",
+    "だれ",
+    "どの"
+   ]
+  }
+ },
+ {
+  "id": "n5-l8-g8-review5",
+  "type": "grammar",
+  "grammar": [
+   "n5-l8-g8"
+  ],
+  "q": "ユキさんのとけいは（　）ですか。…あれです。",
+  "choices": [
+   "だれ",
+   "どれ",
+   "どの",
+   "どんな"
+  ],
+  "answer": 1,
+  "why": "which one?. どれ asks \"which one\" when choosing from three or more things.",
+  "shuffled": true,
+  "cue": "which one?",
+  "kana": {
+   "q": "ユキさんのとけいは（　）ですか。…あれです。",
+   "choices": [
+    "だれ",
+    "どれ",
+    "どの",
+    "どんな"
+   ]
+  }
+ },
+ {
+  "id": "n5-l9-g4-review1",
+  "type": "grammar",
+  "grammar": [
+   "n5-l9-g4"
+  ],
+  "q": "じかんがありません（　）、いきません。",
+  "choices": [
+   "まで",
+   "だけ",
+   "から",
+   "より"
+  ],
+  "answer": 2,
+  "why": "because S1, S2. から after a sentence gives the reason.",
+  "shuffled": true,
+  "cue": "because S1, S2",
+  "kana": {
+   "q": "じかんがありません（　）、いきません。",
+   "choices": [
+    "まで",
+    "だけ",
+    "から",
+    "より"
+   ]
+  }
+ },
+ {
+  "id": "n5-l9-g4-review2",
+  "type": "grammar",
+  "grammar": [
+   "n5-l9-g4"
+  ],
+  "q": "おんがくがすきです（　）、まいにちききます。",
+  "choices": [
+   "より",
+   "から",
+   "まで",
+   "だけ"
+  ],
+  "answer": 1,
+  "why": "because S1, S2. から after a sentence gives the reason.",
+  "shuffled": true,
+  "cue": "because S1, S2",
+  "kana": {
+   "q": "おんがくがすきです（　）、まいにちききます。",
+   "choices": [
+    "より",
+    "から",
+    "まで",
+    "だけ"
+   ]
+  }
+ },
+ {
+  "id": "n5-l10-g5-review1",
+  "type": "grammar",
+  "grammar": [
+   "n5-l10-g5"
+  ],
+  "q": "つくえのうえにほん（　）ペンなどがあります。",
+  "choices": [
+   "を",
+   "へ",
+   "や",
+   "に"
+  ],
+  "answer": 2,
+  "why": "N1, N2 and so on. や lists some examples but not all of them, unlike と, which gives the complete list.",
+  "shuffled": true,
+  "cue": "N1, N2 and so on",
+  "kana": {
+   "q": "つくえのうえにほん（　）ペンなどがあります。",
+   "choices": [
+    "を",
+    "へ",
+    "や",
+    "に"
+   ]
+  }
+ },
+ {
+  "id": "n5-l10-g5-review2",
+  "type": "grammar",
+  "grammar": [
+   "n5-l10-g5"
+  ],
+  "q": "はこのなかにかぎ（　）とけいなどがあります。",
+  "choices": [
+   "を",
+   "に",
+   "や",
+   "へ"
+  ],
+  "answer": 2,
+  "why": "N1, N2 and so on. や lists some examples but not all of them, unlike と, which gives the complete list.",
+  "shuffled": true,
+  "cue": "N1, N2 and so on",
+  "kana": {
+   "q": "はこのなかにかぎ（　）とけいなどがあります。",
+   "choices": [
+    "を",
+    "に",
+    "や",
+    "へ"
+   ]
+  }
+ },
+ {
+  "id": "n5-l10-g5-review3",
+  "type": "grammar",
+  "grammar": [
+   "n5-l10-g5"
+  ],
+  "q": "へやにいす（　）つくえなどがあります。",
+  "choices": [
+   "へ",
+   "を",
+   "に",
+   "や"
+  ],
+  "answer": 3,
+  "why": "N1, N2 and so on. や lists some examples but not all of them, unlike と, which gives the complete list.",
+  "shuffled": true,
+  "cue": "N1, N2 and so on",
+  "kana": {
+   "q": "へやにいす（　）つくえなどがあります。",
+   "choices": [
+    "へ",
+    "を",
+    "に",
+    "や"
+   ]
+  }
+ },
+ {
+  "id": "n5-l10-g5-review4",
+  "type": "grammar",
+  "grammar": [
+   "n5-l10-g5"
+  ],
+  "q": "みせにパン（　）たまごなどがあります。",
+  "choices": [
+   "を",
+   "に",
+   "や",
+   "へ"
+  ],
+  "answer": 2,
+  "why": "N1, N2 and so on. や lists some examples but not all of them, unlike と, which gives the complete list.",
+  "shuffled": true,
+  "cue": "N1, N2 and so on",
+  "kana": {
+   "q": "みせにパン（　）たまごなどがあります。",
+   "choices": [
+    "を",
+    "に",
+    "や",
+    "へ"
+   ]
+  }
+ },
+ {
+  "id": "n5-l10-g5-review5",
+  "type": "grammar",
+  "grammar": [
+   "n5-l10-g5"
+  ],
+  "q": "かばんにノート（　）えんぴつなどがあります。",
+  "choices": [
+   "に",
+   "へ",
+   "を",
+   "や"
+  ],
+  "answer": 3,
+  "why": "N1, N2 and so on. や lists some examples but not all of them, unlike と, which gives the complete list.",
+  "shuffled": true,
+  "cue": "N1, N2 and so on",
+  "kana": {
+   "q": "かばんにノート（　）えんぴつなどがあります。",
+   "choices": [
+    "に",
+    "へ",
+    "を",
+    "や"
+   ]
+  }
+ },
+ {
+  "id": "n5-l11-g4-review1",
+  "type": "grammar",
+  "grammar": [
+   "n5-l11-g4"
+  ],
+  "q": "りんごはひとつ（　）です。",
+  "choices": [
+   "から",
+   "ごろ",
+   "まで",
+   "だけ"
+  ],
+  "answer": 3,
+  "why": "only. だけ means \"only / just\" and comes after the amount or the noun it limits.",
+  "shuffled": true,
+  "cue": "only",
+  "kana": {
+   "q": "りんごはひとつ（　）です。",
+   "choices": [
+    "から",
+    "ごろ",
+    "まで",
+    "だけ"
+   ]
+  }
+ },
+ {
+  "id": "n5-l11-g4-review2",
+  "type": "grammar",
+  "grammar": [
+   "n5-l11-g4"
+  ],
+  "q": "きょうはひとり（　）です。",
+  "choices": [
+   "だけ",
+   "ごろ",
+   "まで",
+   "から"
+  ],
+  "answer": 0,
+  "why": "only. だけ means \"only / just\" and comes after the amount or the noun it limits.",
+  "shuffled": true,
+  "cue": "only",
+  "kana": {
+   "q": "きょうはひとり（　）です。",
+   "choices": [
+    "だけ",
+    "ごろ",
+    "まで",
+    "から"
+   ]
+  }
+ },
+ {
+  "id": "n5-l11-g4-review3",
+  "type": "grammar",
+  "grammar": [
+   "n5-l11-g4"
+  ],
+  "q": "きってはにまい（　）です。",
+  "choices": [
+   "まで",
+   "ごろ",
+   "だけ",
+   "から"
+  ],
+  "answer": 2,
+  "why": "only. だけ means \"only / just\" and comes after the amount or the noun it limits.",
+  "shuffled": true,
+  "cue": "only",
+  "kana": {
+   "q": "きってはにまい（　）です。",
+   "choices": [
+    "まで",
+    "ごろ",
+    "だけ",
+    "から"
+   ]
+  }
+ },
+ {
+  "id": "n5-l11-g4-review4",
+  "type": "grammar",
+  "grammar": [
+   "n5-l11-g4"
+  ],
+  "q": "いすはみっつ（　）です。",
+  "choices": [
+   "まで",
+   "ごろ",
+   "だけ",
+   "から"
+  ],
+  "answer": 2,
+  "why": "only. だけ means \"only / just\" and comes after the amount or the noun it limits.",
+  "shuffled": true,
+  "cue": "only",
+  "kana": {
+   "q": "いすはみっつ（　）です。",
+   "choices": [
+    "まで",
+    "ごろ",
+    "だけ",
+    "から"
+   ]
+  }
+ },
+ {
+  "id": "n5-l11-g4-review5",
+  "type": "grammar",
+  "grammar": [
+   "n5-l11-g4"
+  ],
+  "q": "がくせいはふたり（　）です。",
+  "choices": [
+   "だけ",
+   "ごろ",
+   "から",
+   "まで"
+  ],
+  "answer": 0,
+  "why": "only. だけ means \"only / just\" and comes after the amount or the noun it limits.",
+  "shuffled": true,
+  "cue": "only",
+  "kana": {
+   "q": "がくせいはふたり（　）です。",
+   "choices": [
+    "だけ",
+    "ごろ",
+    "から",
+    "まで"
+   ]
+  }
+ },
+ {
+  "id": "n5-l12-g3-review1",
+  "type": "grammar",
+  "grammar": [
+   "n5-l12-g3"
+  ],
+  "q": "きょうはきのう（　）あついです。",
+  "choices": [
+   "ほう",
+   "より",
+   "だけ",
+   "まで"
+  ],
+  "answer": 1,
+  "why": "N1 is more … than N2. より means \"than\".",
+  "shuffled": true,
+  "cue": "N1 is more … than N2",
+  "kana": {
+   "q": "きょうはきのう（　）あついです。",
+   "choices": [
+    "ほう",
+    "より",
+    "だけ",
+    "まで"
+   ]
+  }
+ },
+ {
+  "id": "n5-l12-g3-review2",
+  "type": "grammar",
+  "grammar": [
+   "n5-l12-g3"
+  ],
+  "q": "このほんはあのほん（　）おもしろいです。",
+  "choices": [
+   "ほう",
+   "だけ",
+   "まで",
+   "より"
+  ],
+  "answer": 3,
+  "why": "N1 is more … than N2. より means \"than\".",
+  "shuffled": true,
+  "cue": "N1 is more … than N2",
+  "kana": {
+   "q": "このほんはあのほん（　）おもしろいです。",
+   "choices": [
+    "ほう",
+    "だけ",
+    "まで",
+    "より"
+   ]
+  }
+ },
+ {
+  "id": "n5-l12-g3-review3",
+  "type": "grammar",
+  "grammar": [
+   "n5-l12-g3"
+  ],
+  "q": "とうきょうはここ（　）にぎやかです。",
+  "choices": [
+   "まで",
+   "ほう",
+   "より",
+   "だけ"
+  ],
+  "answer": 2,
+  "why": "N1 is more … than N2. より means \"than\".",
+  "shuffled": true,
+  "cue": "N1 is more … than N2",
+  "kana": {
+   "q": "とうきょうはここ（　）にぎやかです。",
+   "choices": [
+    "まで",
+    "ほう",
+    "より",
+    "だけ"
+   ]
+  }
+ },
+ {
+  "id": "n5-l12-g3-review4",
+  "type": "grammar",
+  "grammar": [
+   "n5-l12-g3"
+  ],
+  "q": "バスはでんしゃ（　）おそいです。",
+  "choices": [
+   "より",
+   "だけ",
+   "まで",
+   "ほう"
+  ],
+  "answer": 0,
+  "why": "N1 is more … than N2. より means \"than\".",
+  "shuffled": true,
+  "cue": "N1 is more … than N2",
+  "kana": {
+   "q": "バスはでんしゃ（　）おそいです。",
+   "choices": [
+    "より",
+    "だけ",
+    "まで",
+    "ほう"
+   ]
+  }
+ },
+ {
+  "id": "n5-l12-g3-review5",
+  "type": "grammar",
+  "grammar": [
+   "n5-l12-g3"
+  ],
+  "q": "このりんごはあのりんご（　）おおきいです。",
+  "choices": [
+   "だけ",
+   "まで",
+   "より",
+   "ほう"
+  ],
+  "answer": 2,
+  "why": "N1 is more … than N2. より means \"than\".",
+  "shuffled": true,
+  "cue": "N1 is more … than N2",
+  "kana": {
+   "q": "このりんごはあのりんご（　）おおきいです。",
+   "choices": [
+    "だけ",
+    "まで",
+    "より",
+    "ほう"
+   ]
+  }
+ },
+ {
+  "id": "n5-l12-g5-review1",
+  "type": "grammar",
+  "grammar": [
+   "n5-l12-g5"
+  ],
+  "q": "かぞくでだれが（　）せがたかいですか。",
+  "choices": [
+   "あまり",
+   "ぜんぶ",
+   "いちばん",
+   "なかなか"
+  ],
+  "answer": 2,
+  "why": "The most … (three or more). いちばん means \"the most\".",
+  "shuffled": true,
+  "cue": "The most … (three or more)",
+  "kana": {
+   "q": "かぞくでだれが（　）せがたかいですか。",
+   "choices": [
+    "あまり",
+    "ぜんぶ",
+    "いちばん",
+    "なかなか"
+   ]
+  }
+ },
+ {
+  "id": "n5-l13-g5-review1",
+  "type": "grammar",
+  "grammar": [
+   "n5-l13-g5"
+  ],
+  "q": "（　）かぞくはなんにんですか。",
+  "choices": [
+   "を",
+   "ご",
+   "お",
+   "に"
+  ],
+  "answer": 1,
+  "why": "Polite prefix ご. Like お (lesson 3), ご makes a noun polite.",
+  "shuffled": true,
+  "cue": "Polite prefix ご",
+  "kana": {
+   "q": "（　）かぞくはなんにんですか。",
+   "choices": [
+    "を",
+    "ご",
+    "お",
+    "に"
+   ]
+  }
+ },
+ {
+  "id": "n5-l13-g5-review2",
+  "type": "grammar",
+  "grammar": [
+   "n5-l13-g5"
+  ],
+  "q": "ミナさんの（　）かぞくはどこですか。",
+  "choices": [
+   "を",
+   "ご",
+   "お",
+   "に"
+  ],
+  "answer": 1,
+  "why": "Polite prefix ご. Like お (lesson 3), ご makes a noun polite.",
+  "shuffled": true,
+  "cue": "Polite prefix ご",
+  "kana": {
+   "q": "ミナさんの（　）かぞくはどこですか。",
+   "choices": [
+    "を",
+    "ご",
+    "お",
+    "に"
+   ]
+  }
+ },
+ {
+  "id": "n5-l13-g5-review3",
+  "type": "grammar",
+  "grammar": [
+   "n5-l13-g5"
+  ],
+  "q": "（　）かぞくといっしょにいきますか。",
+  "choices": [
+   "に",
+   "ご",
+   "を",
+   "お"
+  ],
+  "answer": 1,
+  "why": "Polite prefix ご. Like お (lesson 3), ご makes a noun polite.",
+  "shuffled": true,
+  "cue": "Polite prefix ご",
+  "kana": {
+   "q": "（　）かぞくといっしょにいきますか。",
+   "choices": [
+    "に",
+    "ご",
+    "を",
+    "お"
+   ]
+  }
+ },
+ {
+  "id": "n5-l13-g5-review4",
+  "type": "grammar",
+  "grammar": [
+   "n5-l13-g5"
+  ],
+  "q": "ケンさんの（　）かぞくはげんきですか。",
+  "choices": [
+   "を",
+   "ご",
+   "に",
+   "お"
+  ],
+  "answer": 1,
+  "why": "Polite prefix ご. Like お (lesson 3), ご makes a noun polite.",
+  "shuffled": true,
+  "cue": "Polite prefix ご",
+  "kana": {
+   "q": "ケンさんの（　）かぞくはげんきですか。",
+   "choices": [
+    "を",
+    "ご",
+    "に",
+    "お"
+   ]
+  }
+ },
+ {
+  "id": "n5-l13-g5-review5",
+  "type": "grammar",
+  "grammar": [
+   "n5-l13-g5"
+  ],
+  "q": "（　）かぞくもきますか。",
+  "choices": [
+   "お",
+   "を",
+   "に",
+   "ご"
+  ],
+  "answer": 3,
+  "why": "Polite prefix ご. Like お (lesson 3), ご makes a noun polite.",
+  "shuffled": true,
+  "cue": "Polite prefix ご",
+  "kana": {
+   "q": "（　）かぞくもきますか。",
+   "choices": [
+    "お",
+    "を",
+    "に",
+    "ご"
+   ]
+  }
+ },
+ {
+  "id": "n5-l14-g1-review1",
+  "type": "grammar",
+  "grammar": [
+   "n5-l14-g1"
+  ],
+  "q": "あさ、パンを（　）。",
+  "choices": [
+   "かきます",
+   "いきます",
+   "のみます",
+   "たべます"
+  ],
+  "answer": 3,
+  "why": "The three verb groups. Every verb belongs to one of three groups, and the group decides how it changes form.",
+  "shuffled": true,
+  "cue": "The three verb groups",
+  "kana": {
+   "q": "あさ、パンを（　）。",
+   "choices": [
+    "かきます",
+    "いきます",
+    "のみます",
+    "たべます"
+   ]
+  }
+ },
+ {
+  "id": "n5-l14-g1-review2",
+  "type": "grammar",
+  "grammar": [
+   "n5-l14-g1"
+  ],
+  "q": "ひる、ごはんを（　）。",
+  "choices": [
+   "のみます",
+   "たべます",
+   "いきます",
+   "かきます"
+  ],
+  "answer": 1,
+  "why": "The three verb groups. Every verb belongs to one of three groups, and the group decides how it changes form.",
+  "shuffled": true,
+  "cue": "The three verb groups",
+  "kana": {
+   "q": "ひる、ごはんを（　）。",
+   "choices": [
+    "のみます",
+    "たべます",
+    "いきます",
+    "かきます"
+   ]
+  }
+ },
+ {
+  "id": "n5-l14-g1-review3",
+  "type": "grammar",
+  "grammar": [
+   "n5-l14-g1"
+  ],
+  "q": "パンを（　）。",
+  "choices": [
+   "のみます",
+   "かきます",
+   "たべます",
+   "いきます"
+  ],
+  "answer": 2,
+  "why": "The three verb groups. Every verb belongs to one of three groups, and the group decides how it changes form.",
+  "shuffled": true,
+  "cue": "The three verb groups",
+  "kana": {
+   "q": "パンを（　）。",
+   "choices": [
+    "のみます",
+    "かきます",
+    "たべます",
+    "いきます"
+   ]
+  }
+ },
+ {
+  "id": "n5-l14-g1-review4",
+  "type": "grammar",
+  "grammar": [
+   "n5-l14-g1"
+  ],
+  "q": "りんごを（　）。",
+  "choices": [
+   "のみます",
+   "いきます",
+   "かきます",
+   "たべます"
+  ],
+  "answer": 3,
+  "why": "The three verb groups. Every verb belongs to one of three groups, and the group decides how it changes form.",
+  "shuffled": true,
+  "cue": "The three verb groups",
+  "kana": {
+   "q": "りんごを（　）。",
+   "choices": [
+    "のみます",
+    "いきます",
+    "かきます",
+    "たべます"
+   ]
+  }
+ },
+ {
+  "id": "n5-l14-g1-review5",
+  "type": "grammar",
+  "grammar": [
+   "n5-l14-g1"
+  ],
+  "q": "ごはんを（　）。",
+  "choices": [
+   "のみます",
+   "いきます",
+   "かきます",
+   "たべます"
+  ],
+  "answer": 3,
+  "why": "The three verb groups. Every verb belongs to one of three groups, and the group decides how it changes form.",
+  "shuffled": true,
+  "cue": "The three verb groups",
+  "kana": {
+   "q": "ごはんを（　）。",
+   "choices": [
+    "のみます",
+    "いきます",
+    "かきます",
+    "たべます"
+   ]
+  }
+ },
+ {
+  "id": "n5-l14-g2-review1",
+  "type": "grammar",
+  "grammar": [
+   "n5-l14-g2"
+  ],
+  "q": "ここでちょっと（　）ください。",
+  "choices": [
+   "まちて",
+   "まんで",
+   "まって",
+   "まいて"
+  ],
+  "answer": 2,
+  "why": "Making the て-form. The て-form is used in many patterns (please do, is doing, may I…).",
+  "shuffled": true,
+  "cue": "Making the て-form",
+  "kana": {
+   "q": "ここでちょっと（　）ください。",
+   "choices": [
+    "まちて",
+    "まんで",
+    "まって",
+    "まいて"
+   ]
+  }
+ },
+ {
+  "id": "n5-l14-g2-review2",
+  "type": "grammar",
+  "grammar": [
+   "n5-l14-g2"
+  ],
+  "q": "えきのまえで（　）ください。",
+  "choices": [
+   "まいて",
+   "まんで",
+   "まちて",
+   "まって"
+  ],
+  "answer": 3,
+  "why": "Making the て-form. The て-form is used in many patterns (please do, is doing, may I…).",
+  "shuffled": true,
+  "cue": "Making the て-form",
+  "kana": {
+   "q": "えきのまえで（　）ください。",
+   "choices": [
+    "まいて",
+    "まんで",
+    "まちて",
+    "まって"
+   ]
+  }
+ },
+ {
+  "id": "n5-l14-g2-review3",
+  "type": "grammar",
+  "grammar": [
+   "n5-l14-g2"
+  ],
+  "q": "いすにすわって（　）ください。",
+  "choices": [
+   "まって",
+   "まいて",
+   "まんで",
+   "まちて"
+  ],
+  "answer": 0,
+  "why": "Making the て-form. The て-form is used in many patterns (please do, is doing, may I…).",
+  "shuffled": true,
+  "cue": "Making the て-form",
+  "kana": {
+   "q": "いすにすわって（　）ください。",
+   "choices": [
+    "まって",
+    "まいて",
+    "まんで",
+    "まちて"
+   ]
+  }
+ },
+ {
+  "id": "n5-l14-g6-review1",
+  "type": "grammar",
+  "grammar": [
+   "n5-l14-g6"
+  ],
+  "q": "そとであめ（　）ふっています。",
+  "choices": [
+   "が",
+   "に",
+   "で",
+   "を"
+  ],
+  "answer": 0,
+  "why": "Describing what you see or hear. When you simply describe something you notice — weather, something happening in front of you — the subject is marked with が, not は.",
+  "shuffled": true,
+  "cue": "Describing what you see or hear",
+  "kana": {
+   "q": "そとであめ（　）ふっています。",
+   "choices": [
+    "が",
+    "に",
+    "で",
+    "を"
+   ]
+  }
+ },
+ {
+  "id": "n5-l14-g6-review2",
+  "type": "grammar",
+  "grammar": [
+   "n5-l14-g6"
+  ],
+  "q": "きのうゆき（　）ふりました。",
+  "choices": [
+   "を",
+   "が",
+   "で",
+   "に"
+  ],
+  "answer": 1,
+  "why": "Describing what you see or hear. When you simply describe something you notice — weather, something happening in front of you — the subject is marked with が, not は.",
+  "shuffled": true,
+  "cue": "Describing what you see or hear",
+  "kana": {
+   "q": "きのうゆき（　）ふりました。",
+   "choices": [
+    "を",
+    "が",
+    "で",
+    "に"
+   ]
+  }
+ },
+ {
+  "id": "n5-l14-g6-review3",
+  "type": "grammar",
+  "grammar": [
+   "n5-l14-g6"
+  ],
+  "q": "あ、あめ（　）ふっていますね。",
+  "choices": [
+   "で",
+   "を",
+   "が",
+   "に"
+  ],
+  "answer": 2,
+  "why": "Describing what you see or hear. When you simply describe something you notice — weather, something happening in front of you — the subject is marked with が, not は.",
+  "shuffled": true,
+  "cue": "Describing what you see or hear",
+  "kana": {
+   "q": "あ、あめ（　）ふっていますね。",
+   "choices": [
+    "で",
+    "を",
+    "が",
+    "に"
+   ]
+  }
+ },
+ {
+  "id": "n5-l14-g6-review4",
+  "type": "grammar",
+  "grammar": [
+   "n5-l14-g6"
+  ],
+  "q": "まいにちゆき（　）ふります。",
+  "choices": [
+   "が",
+   "を",
+   "で",
+   "に"
+  ],
+  "answer": 0,
+  "why": "Describing what you see or hear. When you simply describe something you notice — weather, something happening in front of you — the subject is marked with が, not は.",
+  "shuffled": true,
+  "cue": "Describing what you see or hear",
+  "kana": {
+   "q": "まいにちゆき（　）ふります。",
+   "choices": [
+    "が",
+    "を",
+    "で",
+    "に"
+   ]
+  }
+ },
+ {
+  "id": "n5-l14-g6-review5",
+  "type": "grammar",
+  "grammar": [
+   "n5-l14-g6"
+  ],
+  "q": "あしたもあめ（　）ふりますか。",
+  "choices": [
+   "を",
+   "が",
+   "で",
+   "に"
+  ],
+  "answer": 1,
+  "why": "Describing what you see or hear. When you simply describe something you notice — weather, something happening in front of you — the subject is marked with が, not は.",
+  "shuffled": true,
+  "cue": "Describing what you see or hear",
+  "kana": {
+   "q": "あしたもあめ（　）ふりますか。",
+   "choices": [
+    "を",
+    "が",
+    "で",
+    "に"
+   ]
+  }
+ },
+ {
+  "id": "n5-l16-g3-review1",
+  "type": "grammar",
+  "grammar": [
+   "n5-l16-g3"
+  ],
+  "q": "ミナさんはがくせい（　）、ユキさんもがくせいです。",
+  "choices": [
+   "くて",
+   "で",
+   "な",
+   "に"
+  ],
+  "answer": 1,
+  "why": "Linking nouns and na-adjectives. For nouns and な-adjectives, use で to join them to the next description.",
+  "shuffled": true,
+  "cue": "Linking nouns and na-adjectives",
+  "kana": {
+   "q": "ミナさんはがくせい（　）、ユキさんもがくせいです。",
+   "choices": [
+    "くて",
+    "で",
+    "な",
+    "に"
+   ]
+  }
+ },
+ {
+  "id": "n5-l16-g3-review2",
+  "type": "grammar",
+  "grammar": [
+   "n5-l16-g3"
+  ],
+  "q": "ここはしずか（　）、きれいです。",
+  "choices": [
+   "に",
+   "な",
+   "くて",
+   "で"
+  ],
+  "answer": 3,
+  "why": "Linking nouns and na-adjectives. For nouns and な-adjectives, use で to join them to the next description.",
+  "shuffled": true,
+  "cue": "Linking nouns and na-adjectives",
+  "kana": {
+   "q": "ここはしずか（　）、きれいです。",
+   "choices": [
+    "に",
+    "な",
+    "くて",
+    "で"
+   ]
+  }
+ },
+ {
+  "id": "n5-l16-g3-review3",
+  "type": "grammar",
+  "grammar": [
+   "n5-l16-g3"
+  ],
+  "q": "あのひとはいしゃ（　）、しんせつです。",
+  "choices": [
+   "で",
+   "に",
+   "くて",
+   "な"
+  ],
+  "answer": 0,
+  "why": "Linking nouns and na-adjectives. For nouns and な-adjectives, use で to join them to the next description.",
+  "shuffled": true,
+  "cue": "Linking nouns and na-adjectives",
+  "kana": {
+   "q": "あのひとはいしゃ（　）、しんせつです。",
+   "choices": [
+    "で",
+    "に",
+    "くて",
+    "な"
+   ]
+  }
+ },
+ {
+  "id": "n5-l16-g3-review4",
+  "type": "grammar",
+  "grammar": [
+   "n5-l16-g3"
+  ],
+  "q": "このまちはべんり（　）、にぎやかです。",
+  "choices": [
+   "に",
+   "で",
+   "くて",
+   "な"
+  ],
+  "answer": 1,
+  "why": "Linking nouns and na-adjectives. For nouns and な-adjectives, use で to join them to the next description.",
+  "shuffled": true,
+  "cue": "Linking nouns and na-adjectives",
+  "kana": {
+   "q": "このまちはべんり（　）、にぎやかです。",
+   "choices": [
+    "に",
+    "で",
+    "くて",
+    "な"
+   ]
+  }
+ },
+ {
+  "id": "n5-l16-g3-review5",
+  "type": "grammar",
+  "grammar": [
+   "n5-l16-g3"
+  ],
+  "q": "あにはせんせい（　）、いもうとはがくせいです。",
+  "choices": [
+   "な",
+   "で",
+   "に",
+   "くて"
+  ],
+  "answer": 1,
+  "why": "Linking nouns and na-adjectives. For nouns and な-adjectives, use で to join them to the next description.",
+  "shuffled": true,
+  "cue": "Linking nouns and na-adjectives",
+  "kana": {
+   "q": "あにはせんせい（　）、いもうとはがくせいです。",
+   "choices": [
+    "な",
+    "で",
+    "に",
+    "くて"
+   ]
+  }
+ },
+ {
+  "id": "n5-l16-g5-review1",
+  "type": "grammar",
+  "grammar": [
+   "n5-l16-g5"
+  ],
+  "q": "このまちはみち（　）せまいです。",
+  "choices": [
+   "に",
+   "が",
+   "を",
+   "で"
+  ],
+  "answer": 1,
+  "why": "N1 has (adj) N2. Use this to describe a feature of a person or thing: \"Tokyo has many people\", \"Ana has long hair\".",
+  "shuffled": true,
+  "cue": "N1 has (adj) N2",
+  "kana": {
+   "q": "このまちはみち（　）せまいです。",
+   "choices": [
+    "に",
+    "が",
+    "を",
+    "で"
+   ]
+  }
+ },
+ {
+  "id": "n5-l16-g5-review2",
+  "type": "grammar",
+  "grammar": [
+   "n5-l16-g5"
+  ],
+  "q": "あにはせ（　）たかいです。",
+  "choices": [
+   "を",
+   "に",
+   "が",
+   "で"
+  ],
+  "answer": 2,
+  "why": "N1 has (adj) N2. Use this to describe a feature of a person or thing: \"Tokyo has many people\", \"Ana has long hair\".",
+  "shuffled": true,
+  "cue": "N1 has (adj) N2",
+  "kana": {
+   "q": "あにはせ（　）たかいです。",
+   "choices": [
+    "を",
+    "に",
+    "が",
+    "で"
+   ]
+  }
+ },
+ {
+  "id": "n5-l16-g5-review3",
+  "type": "grammar",
+  "grammar": [
+   "n5-l16-g5"
+  ],
+  "q": "ぞうははな（　）ながいです。",
+  "choices": [
+   "で",
+   "が",
+   "に",
+   "を"
+  ],
+  "answer": 1,
+  "why": "N1 has (adj) N2. Use this to describe a feature of a person or thing: \"Tokyo has many people\", \"Ana has long hair\".",
+  "shuffled": true,
+  "cue": "N1 has (adj) N2",
+  "kana": {
+   "q": "ぞうははな（　）ながいです。",
+   "choices": [
+    "で",
+    "が",
+    "に",
+    "を"
+   ]
+  }
+ },
+ {
+  "id": "n5-l16-g5-review4",
+  "type": "grammar",
+  "grammar": [
+   "n5-l16-g5"
+  ],
+  "q": "このみせはさかな（　）おいしいです。",
+  "choices": [
+   "を",
+   "に",
+   "が",
+   "で"
+  ],
+  "answer": 2,
+  "why": "N1 has (adj) N2. Use this to describe a feature of a person or thing: \"Tokyo has many people\", \"Ana has long hair\".",
+  "shuffled": true,
+  "cue": "N1 has (adj) N2",
+  "kana": {
+   "q": "このみせはさかな（　）おいしいです。",
+   "choices": [
+    "を",
+    "に",
+    "が",
+    "で"
+   ]
+  }
+ },
+ {
+  "id": "n5-l16-g5-review5",
+  "type": "grammar",
+  "grammar": [
+   "n5-l16-g5"
+  ],
+  "q": "ミナさんはかみ（　）ながいです。",
+  "choices": [
+   "に",
+   "が",
+   "で",
+   "を"
+  ],
+  "answer": 1,
+  "why": "N1 has (adj) N2. Use this to describe a feature of a person or thing: \"Tokyo has many people\", \"Ana has long hair\".",
+  "shuffled": true,
+  "cue": "N1 has (adj) N2",
+  "kana": {
+   "q": "ミナさんはかみ（　）ながいです。",
+   "choices": [
+    "に",
+    "が",
+    "で",
+    "を"
+   ]
+  }
+ },
+ {
+  "id": "n5-l17-g1-review1",
+  "type": "grammar",
+  "grammar": [
+   "n5-l17-g1"
+  ],
+  "q": "このみずを（　）でください。",
+  "choices": [
+   "のみない",
+   "のむない",
+   "のんない",
+   "のまない"
+  ],
+  "answer": 3,
+  "why": "Making the ない-form. The ない-form is the plain negative.",
+  "shuffled": true,
+  "cue": "Making the ない-form",
+  "kana": {
+   "q": "このみずを（　）でください。",
+   "choices": [
+    "のみない",
+    "のむない",
+    "のんない",
+    "のまない"
+   ]
+  }
+ },
+ {
+  "id": "n5-l17-g1-review2",
+  "type": "grammar",
+  "grammar": [
+   "n5-l17-g1"
+  ],
+  "q": "くすりを（　）でください。",
+  "choices": [
+   "のんない",
+   "のまない",
+   "のみない",
+   "のむない"
+  ],
+  "answer": 1,
+  "why": "Making the ない-form. The ない-form is the plain negative.",
+  "shuffled": true,
+  "cue": "Making the ない-form",
+  "kana": {
+   "q": "くすりを（　）でください。",
+   "choices": [
+    "のんない",
+    "のまない",
+    "のみない",
+    "のむない"
+   ]
+  }
+ },
+ {
+  "id": "n5-l17-g1-review3",
+  "type": "grammar",
+  "grammar": [
+   "n5-l17-g1"
+  ],
+  "q": "ここでおさけを（　）でください。",
+  "choices": [
+   "のみない",
+   "のまない",
+   "のむない",
+   "のんない"
+  ],
+  "answer": 1,
+  "why": "Making the ない-form. The ない-form is the plain negative.",
+  "shuffled": true,
+  "cue": "Making the ない-form",
+  "kana": {
+   "q": "ここでおさけを（　）でください。",
+   "choices": [
+    "のみない",
+    "のまない",
+    "のむない",
+    "のんない"
+   ]
+  }
+ },
+ {
+  "id": "n5-l17-g1-review4",
+  "type": "grammar",
+  "grammar": [
+   "n5-l17-g1"
+  ],
+  "q": "このおちゃを（　）でください。",
+  "choices": [
+   "のんない",
+   "のみない",
+   "のむない",
+   "のまない"
+  ],
+  "answer": 3,
+  "why": "Making the ない-form. The ない-form is the plain negative.",
+  "shuffled": true,
+  "cue": "Making the ない-form",
+  "kana": {
+   "q": "このおちゃを（　）でください。",
+   "choices": [
+    "のんない",
+    "のみない",
+    "のむない",
+    "のまない"
+   ]
+  }
+ },
+ {
+  "id": "n5-l17-g1-review5",
+  "type": "grammar",
+  "grammar": [
+   "n5-l17-g1"
+  ],
+  "q": "つめたいみずを（　）でください。",
+  "choices": [
+   "のまない",
+   "のみない",
+   "のんない",
+   "のむない"
+  ],
+  "answer": 0,
+  "why": "Making the ない-form. The ない-form is the plain negative.",
+  "shuffled": true,
+  "cue": "Making the ない-form",
+  "kana": {
+   "q": "つめたいみずを（　）でください。",
+   "choices": [
+    "のまない",
+    "のみない",
+    "のんない",
+    "のむない"
+   ]
+  }
+ },
+ {
+  "id": "n5-l17-g5-review1",
+  "type": "grammar",
+  "grammar": [
+   "n5-l17-g5"
+  ],
+  "q": "パンをたべます。ごはん（　）たべません。",
+  "choices": [
+   "と",
+   "で",
+   "へ",
+   "は"
+  ],
+  "answer": 3,
+  "why": "Making the object the topic. When you want to talk about the object as the topic, move it to the front and replace を with は.",
+  "shuffled": true,
+  "cue": "Making the object the topic",
+  "kana": {
+   "q": "パンをたべます。ごはん（　）たべません。",
+   "choices": [
+    "と",
+    "で",
+    "へ",
+    "は"
+   ]
+  }
+ },
+ {
+  "id": "n5-l17-g5-review2",
+  "type": "grammar",
+  "grammar": [
+   "n5-l17-g5"
+  ],
+  "q": "ほんをかいます。ノート（　）かいません。",
+  "choices": [
+   "と",
+   "は",
+   "で",
+   "へ"
+  ],
+  "answer": 1,
+  "why": "Making the object the topic. When you want to talk about the object as the topic, move it to the front and replace を with は.",
+  "shuffled": true,
+  "cue": "Making the object the topic",
+  "kana": {
+   "q": "ほんをかいます。ノート（　）かいません。",
+   "choices": [
+    "と",
+    "は",
+    "で",
+    "へ"
+   ]
+  }
+ },
+ {
+  "id": "n5-l17-g5-review3",
+  "type": "grammar",
+  "grammar": [
+   "n5-l17-g5"
+  ],
+  "q": "みずをのみます。おちゃ（　）のみません。",
+  "choices": [
+   "で",
+   "は",
+   "へ",
+   "と"
+  ],
+  "answer": 1,
+  "why": "Making the object the topic. When you want to talk about the object as the topic, move it to the front and replace を with は.",
+  "shuffled": true,
+  "cue": "Making the object the topic",
+  "kana": {
+   "q": "みずをのみます。おちゃ（　）のみません。",
+   "choices": [
+    "で",
+    "は",
+    "へ",
+    "と"
+   ]
+  }
+ },
+ {
+  "id": "n5-l17-g5-review4",
+  "type": "grammar",
+  "grammar": [
+   "n5-l17-g5"
+  ],
+  "q": "えいがをみます。テレビ（　）みません。",
+  "choices": [
+   "は",
+   "と",
+   "で",
+   "へ"
+  ],
+  "answer": 0,
+  "why": "Making the object the topic. When you want to talk about the object as the topic, move it to the front and replace を with は.",
+  "shuffled": true,
+  "cue": "Making the object the topic",
+  "kana": {
+   "q": "えいがをみます。テレビ（　）みません。",
+   "choices": [
+    "は",
+    "と",
+    "で",
+    "へ"
+   ]
+  }
+ },
+ {
+  "id": "n5-l17-g5-review5",
+  "type": "grammar",
+  "grammar": [
+   "n5-l17-g5"
+  ],
+  "q": "かぎをもちます。かさ（　）もちません。",
+  "choices": [
+   "と",
+   "で",
+   "へ",
+   "は"
+  ],
+  "answer": 3,
+  "why": "Making the object the topic. When you want to talk about the object as the topic, move it to the front and replace を with は.",
+  "shuffled": true,
+  "cue": "Making the object the topic",
+  "kana": {
+   "q": "かぎをもちます。かさ（　）もちません。",
+   "choices": [
+    "と",
+    "で",
+    "へ",
+    "は"
+   ]
+  }
+ },
+ {
+  "id": "n5-l17-g6-review1",
+  "type": "grammar",
+  "grammar": [
+   "n5-l17-g6"
+  ],
+  "q": "ごじ（　）かえってください。",
+  "choices": [
+   "までに",
+   "しか",
+   "だけ",
+   "より"
+  ],
+  "answer": 0,
+  "why": "by (a deadline). までに gives a deadline: the action happens before or at that time.",
+  "shuffled": true,
+  "cue": "by (a deadline)",
+  "kana": {
+   "q": "ごじ（　）かえってください。",
+   "choices": [
+    "までに",
+    "しか",
+    "だけ",
+    "より"
+   ]
+  }
+ },
+ {
+  "id": "n5-l17-g6-review2",
+  "type": "grammar",
+  "grammar": [
+   "n5-l17-g6"
+  ],
+  "q": "あした（　）ほんをかえさなければなりません。",
+  "choices": [
+   "より",
+   "しか",
+   "までに",
+   "だけ"
+  ],
+  "answer": 2,
+  "why": "by (a deadline). までに gives a deadline: the action happens before or at that time.",
+  "shuffled": true,
+  "cue": "by (a deadline)",
+  "kana": {
+   "q": "あした（　）ほんをかえさなければなりません。",
+   "choices": [
+    "より",
+    "しか",
+    "までに",
+    "だけ"
+   ]
+  }
+ },
+ {
+  "id": "n5-l17-g6-review3",
+  "type": "grammar",
+  "grammar": [
+   "n5-l17-g6"
+  ],
+  "q": "きんようび（　）おかねをはらってください。",
+  "choices": [
+   "までに",
+   "より",
+   "だけ",
+   "しか"
+  ],
+  "answer": 0,
+  "why": "by (a deadline). までに gives a deadline: the action happens before or at that time.",
+  "shuffled": true,
+  "cue": "by (a deadline)",
+  "kana": {
+   "q": "きんようび（　）おかねをはらってください。",
+   "choices": [
+    "までに",
+    "より",
+    "だけ",
+    "しか"
+   ]
+  }
+ },
+ {
+  "id": "n5-l17-g6-review4",
+  "type": "grammar",
+  "grammar": [
+   "n5-l17-g6"
+  ],
+  "q": "ひる（　）ここにきてください。",
+  "choices": [
+   "しか",
+   "より",
+   "だけ",
+   "までに"
+  ],
+  "answer": 3,
+  "why": "by (a deadline). までに gives a deadline: the action happens before or at that time.",
+  "shuffled": true,
+  "cue": "by (a deadline)",
+  "kana": {
+   "q": "ひる（　）ここにきてください。",
+   "choices": [
+    "しか",
+    "より",
+    "だけ",
+    "までに"
+   ]
+  }
+ },
+ {
+  "id": "n5-l17-g6-review5",
+  "type": "grammar",
+  "grammar": [
+   "n5-l17-g6"
+  ],
+  "q": "よるくじ（　）このくすりをのんでください。",
+  "choices": [
+   "より",
+   "しか",
+   "までに",
+   "だけ"
+  ],
+  "answer": 2,
+  "why": "by (a deadline). までに gives a deadline: the action happens before or at that time.",
+  "shuffled": true,
+  "cue": "by (a deadline)",
+  "kana": {
+   "q": "よるくじ（　）このくすりをのんでください。",
+   "choices": [
+    "より",
+    "しか",
+    "までに",
+    "だけ"
+   ]
+  }
+ },
+ {
+  "id": "n5-l18-g1-review1",
+  "type": "grammar",
+  "grammar": [
+   "n5-l18-g1"
+  ],
+  "q": "しゃしんを（　）ことができます。",
+  "choices": [
+   "とる",
+   "とり",
+   "とって",
+   "とります"
+  ],
+  "answer": 0,
+  "why": "Making the dictionary form. The dictionary form is the plain present form — the form you find in dictionaries.",
+  "shuffled": true,
+  "cue": "Making the dictionary form",
+  "kana": {
+   "q": "しゃしんを（　）ことができます。",
+   "choices": [
+    "とる",
+    "とり",
+    "とって",
+    "とります"
+   ]
+  }
+ },
+ {
+  "id": "n5-l18-g1-review2",
+  "type": "grammar",
+  "grammar": [
+   "n5-l18-g1"
+  ],
+  "q": "ここでしゃしんを（　）まえにきいてください。",
+  "choices": [
+   "とり",
+   "とります",
+   "とって",
+   "とる"
+  ],
+  "answer": 3,
+  "why": "Making the dictionary form. The dictionary form is the plain present form — the form you find in dictionaries.",
+  "shuffled": true,
+  "cue": "Making the dictionary form",
+  "kana": {
+   "q": "ここでしゃしんを（　）まえにきいてください。",
+   "choices": [
+    "とり",
+    "とります",
+    "とって",
+    "とる"
+   ]
+  }
+ },
+ {
+  "id": "n5-l18-g1-review3",
+  "type": "grammar",
+  "grammar": [
+   "n5-l18-g1"
+  ],
+  "q": "やまでしゃしんを（　）ことができます。",
+  "choices": [
+   "とる",
+   "とって",
+   "とります",
+   "とり"
+  ],
+  "answer": 0,
+  "why": "Making the dictionary form. The dictionary form is the plain present form — the form you find in dictionaries.",
+  "shuffled": true,
+  "cue": "Making the dictionary form",
+  "kana": {
+   "q": "やまでしゃしんを（　）ことができます。",
+   "choices": [
+    "とる",
+    "とって",
+    "とります",
+    "とり"
+   ]
+  }
+ },
+ {
+  "id": "n5-l18-g1-review4",
+  "type": "grammar",
+  "grammar": [
+   "n5-l18-g1"
+  ],
+  "q": "しゅみはしゃしんを（　）ことです。",
+  "choices": [
+   "とって",
+   "とる",
+   "とり",
+   "とります"
+  ],
+  "answer": 1,
+  "why": "Making the dictionary form. The dictionary form is the plain present form — the form you find in dictionaries.",
+  "shuffled": true,
+  "cue": "Making the dictionary form",
+  "kana": {
+   "q": "しゅみはしゃしんを（　）ことです。",
+   "choices": [
+    "とって",
+    "とる",
+    "とり",
+    "とります"
+   ]
+  }
+ },
+ {
+  "id": "n5-l18-g1-review5",
+  "type": "grammar",
+  "grammar": [
+   "n5-l18-g1"
+  ],
+  "q": "ともだちのしゃしんを（　）ことができます。",
+  "choices": [
+   "とり",
+   "とります",
+   "とって",
+   "とる"
+  ],
+  "answer": 3,
+  "why": "Making the dictionary form. The dictionary form is the plain present form — the form you find in dictionaries.",
+  "shuffled": true,
+  "cue": "Making the dictionary form",
+  "kana": {
+   "q": "ともだちのしゃしんを（　）ことができます。",
+   "choices": [
+    "とり",
+    "とります",
+    "とって",
+    "とる"
+   ]
+  }
+ },
+ {
+  "id": "n5-l18-g5-review1",
+  "type": "grammar",
+  "grammar": [
+   "n5-l18-g5"
+  ],
+  "q": "バスが（　）きません。",
+  "choices": [
+   "ぜひ",
+   "いちばん",
+   "とても",
+   "なかなか"
+  ],
+  "answer": 3,
+  "why": "not easily / hardly. With a negative verb, なかなか means something doesn't happen as easily or as soon as expected.",
+  "shuffled": true,
+  "cue": "not easily / hardly",
+  "kana": {
+   "q": "バスが（　）きません。",
+   "choices": [
+    "ぜひ",
+    "いちばん",
+    "とても",
+    "なかなか"
+   ]
+  }
+ },
+ {
+  "id": "n5-l18-g5-review2",
+  "type": "grammar",
+  "grammar": [
+   "n5-l18-g5"
+  ],
+  "q": "かんじを（　）おぼえることができません。",
+  "choices": [
+   "とても",
+   "なかなか",
+   "いちばん",
+   "ぜひ"
+  ],
+  "answer": 1,
+  "why": "not easily / hardly. With a negative verb, なかなか means something doesn't happen as easily or as soon as expected.",
+  "shuffled": true,
+  "cue": "not easily / hardly",
+  "kana": {
+   "q": "かんじを（　）おぼえることができません。",
+   "choices": [
+    "とても",
+    "なかなか",
+    "いちばん",
+    "ぜひ"
+   ]
+  }
+ },
+ {
+  "id": "n5-l18-g5-review3",
+  "type": "grammar",
+  "grammar": [
+   "n5-l18-g5"
+  ],
+  "q": "タクシーが（　）きません。",
+  "choices": [
+   "とても",
+   "なかなか",
+   "ぜひ",
+   "いちばん"
+  ],
+  "answer": 1,
+  "why": "not easily / hardly. With a negative verb, なかなか means something doesn't happen as easily or as soon as expected.",
+  "shuffled": true,
+  "cue": "not easily / hardly",
+  "kana": {
+   "q": "タクシーが（　）きません。",
+   "choices": [
+    "とても",
+    "なかなか",
+    "ぜひ",
+    "いちばん"
+   ]
+  }
+ },
+ {
+  "id": "n5-l18-g5-review4",
+  "type": "grammar",
+  "grammar": [
+   "n5-l18-g5"
+  ],
+  "q": "ともだちに（　）あうことができません。",
+  "choices": [
+   "とても",
+   "いちばん",
+   "なかなか",
+   "ぜひ"
+  ],
+  "answer": 2,
+  "why": "not easily / hardly. With a negative verb, なかなか means something doesn't happen as easily or as soon as expected.",
+  "shuffled": true,
+  "cue": "not easily / hardly",
+  "kana": {
+   "q": "ともだちに（　）あうことができません。",
+   "choices": [
+    "とても",
+    "いちばん",
+    "なかなか",
+    "ぜひ"
+   ]
+  }
+ },
+ {
+  "id": "n5-l18-g5-review5",
+  "type": "grammar",
+  "grammar": [
+   "n5-l18-g5"
+  ],
+  "q": "しごとが（　）おわりません。",
+  "choices": [
+   "とても",
+   "いちばん",
+   "ぜひ",
+   "なかなか"
+  ],
+  "answer": 3,
+  "why": "not easily / hardly. With a negative verb, なかなか means something doesn't happen as easily or as soon as expected.",
+  "shuffled": true,
+  "cue": "not easily / hardly",
+  "kana": {
+   "q": "しごとが（　）おわりません。",
+   "choices": [
+    "とても",
+    "いちばん",
+    "ぜひ",
+    "なかなか"
+   ]
+  }
+ },
+ {
+  "id": "n5-l18-g6-review1",
+  "type": "grammar",
+  "grammar": [
+   "n5-l18-g6"
+  ],
+  "q": "こんど（　）うちへきてください。",
+  "choices": [
+   "なかなか",
+   "ぜんぜん",
+   "あまり",
+   "ぜひ"
+  ],
+  "answer": 3,
+  "why": "by all means / really want to. ぜひ strengthens a wish or a request: \"I really want to…\" / \"Please do…\".",
+  "shuffled": true,
+  "cue": "by all means / really want to",
+  "kana": {
+   "q": "こんど（　）うちへきてください。",
+   "choices": [
+    "なかなか",
+    "ぜんぜん",
+    "あまり",
+    "ぜひ"
+   ]
+  }
+ },
+ {
+  "id": "n5-l18-g6-review2",
+  "type": "grammar",
+  "grammar": [
+   "n5-l18-g6"
+  ],
+  "q": "（　）そのえいがをみたいです。",
+  "choices": [
+   "ぜんぜん",
+   "あまり",
+   "なかなか",
+   "ぜひ"
+  ],
+  "answer": 3,
+  "why": "by all means / really want to. ぜひ strengthens a wish or a request: \"I really want to…\" / \"Please do…\".",
+  "shuffled": true,
+  "cue": "by all means / really want to",
+  "kana": {
+   "q": "（　）そのえいがをみたいです。",
+   "choices": [
+    "ぜんぜん",
+    "あまり",
+    "なかなか",
+    "ぜひ"
+   ]
+  }
+ },
+ {
+  "id": "n5-l18-g6-review3",
+  "type": "grammar",
+  "grammar": [
+   "n5-l18-g6"
+  ],
+  "q": "あした（　）あそびにきてください。",
+  "choices": [
+   "ぜひ",
+   "あまり",
+   "ぜんぜん",
+   "なかなか"
+  ],
+  "answer": 0,
+  "why": "by all means / really want to. ぜひ strengthens a wish or a request: \"I really want to…\" / \"Please do…\".",
+  "shuffled": true,
+  "cue": "by all means / really want to",
+  "kana": {
+   "q": "あした（　）あそびにきてください。",
+   "choices": [
+    "ぜひ",
+    "あまり",
+    "ぜんぜん",
+    "なかなか"
+   ]
+  }
+ },
+ {
+  "id": "n5-l18-g6-review4",
+  "type": "grammar",
+  "grammar": [
+   "n5-l18-g6"
+  ],
+  "q": "（　）このほんをよんでください。",
+  "choices": [
+   "なかなか",
+   "ぜひ",
+   "あまり",
+   "ぜんぜん"
+  ],
+  "answer": 1,
+  "why": "by all means / really want to. ぜひ strengthens a wish or a request: \"I really want to…\" / \"Please do…\".",
+  "shuffled": true,
+  "cue": "by all means / really want to",
+  "kana": {
+   "q": "（　）このほんをよんでください。",
+   "choices": [
+    "なかなか",
+    "ぜひ",
+    "あまり",
+    "ぜんぜん"
+   ]
+  }
+ },
+ {
+  "id": "n5-l18-g6-review5",
+  "type": "grammar",
+  "grammar": [
+   "n5-l18-g6"
+  ],
+  "q": "にほんへ（　）いきたいです。",
+  "choices": [
+   "あまり",
+   "なかなか",
+   "ぜんぜん",
+   "ぜひ"
+  ],
+  "answer": 3,
+  "why": "by all means / really want to. ぜひ strengthens a wish or a request: \"I really want to…\" / \"Please do…\".",
+  "shuffled": true,
+  "cue": "by all means / really want to",
+  "kana": {
+   "q": "にほんへ（　）いきたいです。",
+   "choices": [
+    "あまり",
+    "なかなか",
+    "ぜんぜん",
+    "ぜひ"
+   ]
+  }
+ },
+ {
+  "id": "n5-l19-g1-review1",
+  "type": "grammar",
+  "grammar": [
+   "n5-l19-g1"
+  ],
+  "q": "すしを（　）ことがあります。",
+  "choices": [
+   "たべいた",
+   "たべて",
+   "たべった",
+   "たべた"
+  ],
+  "answer": 3,
+  "why": "Making the た-form. The た-form is the plain past.",
+  "shuffled": true,
+  "cue": "Making the た-form",
+  "kana": {
+   "q": "すしを（　）ことがあります。",
+   "choices": [
+    "たべいた",
+    "たべて",
+    "たべった",
+    "たべた"
+   ]
+  }
+ },
+ {
+  "id": "n5-l19-g1-review2",
+  "type": "grammar",
+  "grammar": [
+   "n5-l19-g1"
+  ],
+  "q": "にほんでそばを（　）ことがありますか。",
+  "choices": [
+   "たべいた",
+   "たべた",
+   "たべった",
+   "たべて"
+  ],
+  "answer": 1,
+  "why": "Making the た-form. The た-form is the plain past.",
+  "shuffled": true,
+  "cue": "Making the た-form",
+  "kana": {
+   "q": "にほんでそばを（　）ことがありますか。",
+   "choices": [
+    "たべいた",
+    "たべた",
+    "たべった",
+    "たべて"
+   ]
+  }
+ },
+ {
+  "id": "n5-l19-g1-review3",
+  "type": "grammar",
+  "grammar": [
+   "n5-l19-g1"
+  ],
+  "q": "このさかなを（　）ことがありません。",
+  "choices": [
+   "たべて",
+   "たべった",
+   "たべいた",
+   "たべた"
+  ],
+  "answer": 3,
+  "why": "Making the た-form. The た-form is the plain past.",
+  "shuffled": true,
+  "cue": "Making the た-form",
+  "kana": {
+   "q": "このさかなを（　）ことがありません。",
+   "choices": [
+    "たべて",
+    "たべった",
+    "たべいた",
+    "たべた"
+   ]
+  }
+ },
+ {
+  "id": "n5-l19-g1-review4",
+  "type": "grammar",
+  "grammar": [
+   "n5-l19-g1"
+  ],
+  "q": "あのみせで（　）ことがあります。",
+  "choices": [
+   "たべった",
+   "たべいた",
+   "たべて",
+   "たべた"
+  ],
+  "answer": 3,
+  "why": "Making the た-form. The た-form is the plain past.",
+  "shuffled": true,
+  "cue": "Making the た-form",
+  "kana": {
+   "q": "あのみせで（　）ことがあります。",
+   "choices": [
+    "たべった",
+    "たべいた",
+    "たべて",
+    "たべた"
+   ]
+  }
+ },
+ {
+  "id": "n5-l19-g5-review1",
+  "type": "grammar",
+  "grammar": [
+   "n5-l19-g5"
+  ],
+  "q": "あつくなりましたね。…（　）。",
+  "choices": [
+   "そうですね",
+   "そうでして",
+   "そうだです",
+   "そうでしたら"
+  ],
+  "answer": 0,
+  "why": "Agreeing / taking a moment to think. そうですね shows you agree with what the other person said, or gives you a moment to think before answering: \"Yes, let me see…\".",
+  "shuffled": true,
+  "cue": "Agreeing / taking a moment to think",
+  "kana": {
+   "q": "あつくなりましたね。…（　）。",
+   "choices": [
+    "そうですね",
+    "そうでして",
+    "そうだです",
+    "そうでしたら"
+   ]
+  }
+ },
+ {
+  "id": "n5-l19-g5-review2",
+  "type": "grammar",
+  "grammar": [
+   "n5-l19-g5"
+  ],
+  "q": "きれいなまちですね。…（　）。",
+  "choices": [
+   "そうでしたら",
+   "そうだです",
+   "そうですね",
+   "そうでして"
+  ],
+  "answer": 2,
+  "why": "Agreeing / taking a moment to think. そうですね shows you agree with what the other person said, or gives you a moment to think before answering: \"Yes, let me see…\".",
+  "shuffled": true,
+  "cue": "Agreeing / taking a moment to think",
+  "kana": {
+   "q": "きれいなまちですね。…（　）。",
+   "choices": [
+    "そうでしたら",
+    "そうだです",
+    "そうですね",
+    "そうでして"
+   ]
+  }
+ },
+ {
+  "id": "n5-l19-g5-review3",
+  "type": "grammar",
+  "grammar": [
+   "n5-l19-g5"
+  ],
+  "q": "もうひるですね。…（　）。",
+  "choices": [
+   "そうでしたら",
+   "そうですね",
+   "そうだです",
+   "そうでして"
+  ],
+  "answer": 1,
+  "why": "Agreeing / taking a moment to think. そうですね shows you agree with what the other person said, or gives you a moment to think before answering: \"Yes, let me see…\".",
+  "shuffled": true,
+  "cue": "Agreeing / taking a moment to think",
+  "kana": {
+   "q": "もうひるですね。…（　）。",
+   "choices": [
+    "そうでしたら",
+    "そうですね",
+    "そうだです",
+    "そうでして"
+   ]
+  }
+ },
+ {
+  "id": "n5-l19-g5-review4",
+  "type": "grammar",
+  "grammar": [
+   "n5-l19-g5"
+  ],
+  "q": "にぎやかですね。…（　）。",
+  "choices": [
+   "そうでして",
+   "そうでしたら",
+   "そうだです",
+   "そうですね"
+  ],
+  "answer": 3,
+  "why": "Agreeing / taking a moment to think. そうですね shows you agree with what the other person said, or gives you a moment to think before answering: \"Yes, let me see…\".",
+  "shuffled": true,
+  "cue": "Agreeing / taking a moment to think",
+  "kana": {
+   "q": "にぎやかですね。…（　）。",
+   "choices": [
+    "そうでして",
+    "そうでしたら",
+    "そうだです",
+    "そうですね"
+   ]
+  }
+ },
+ {
+  "id": "n5-l19-g5-review5",
+  "type": "grammar",
+  "grammar": [
+   "n5-l19-g5"
+  ],
+  "q": "さむくなりましたね。…（　）。",
+  "choices": [
+   "そうですね",
+   "そうだです",
+   "そうでしたら",
+   "そうでして"
+  ],
+  "answer": 0,
+  "why": "Agreeing / taking a moment to think. そうですね shows you agree with what the other person said, or gives you a moment to think before answering: \"Yes, let me see…\".",
+  "shuffled": true,
+  "cue": "Agreeing / taking a moment to think",
+  "kana": {
+   "q": "さむくなりましたね。…（　）。",
+   "choices": [
+    "そうですね",
+    "そうだです",
+    "そうでしたら",
+    "そうでして"
+   ]
+  }
+ },
+ {
+  "id": "n5-l21-g4-review1",
+  "type": "grammar",
+  "grammar": [
+   "n5-l21-g4"
+  ],
+  "q": "こうえん（　）おまつりがあります。",
+  "choices": [
+   "を",
+   "で",
+   "へ",
+   "に"
+  ],
+  "answer": 1,
+  "why": "(an event) takes place at…. When あります is used for events (parties, meetings, festivals, accidents), it means \"take place / be held\", and the place takes で, not に.",
+  "shuffled": true,
+  "cue": "(an event) takes place at…",
+  "kana": {
+   "q": "こうえん（　）おまつりがあります。",
+   "choices": [
+    "を",
+    "で",
+    "へ",
+    "に"
+   ]
+  }
+ },
+ {
+  "id": "n5-l21-g4-review2",
+  "type": "grammar",
+  "grammar": [
+   "n5-l21-g4"
+  ],
+  "q": "がっこう（　）しあいがあります。",
+  "choices": [
+   "を",
+   "に",
+   "へ",
+   "で"
+  ],
+  "answer": 3,
+  "why": "(an event) takes place at…. When あります is used for events (parties, meetings, festivals, accidents), it means \"take place / be held\", and the place takes で, not に.",
+  "shuffled": true,
+  "cue": "(an event) takes place at…",
+  "kana": {
+   "q": "がっこう（　）しあいがあります。",
+   "choices": [
+    "を",
+    "に",
+    "へ",
+    "で"
+   ]
+  }
+ },
+ {
+  "id": "n5-l21-g4-review3",
+  "type": "grammar",
+  "grammar": [
+   "n5-l21-g4"
+  ],
+  "q": "とうきょう（　）かいぎがあります。",
+  "choices": [
+   "で",
+   "を",
+   "へ",
+   "に"
+  ],
+  "answer": 0,
+  "why": "(an event) takes place at…. When あります is used for events (parties, meetings, festivals, accidents), it means \"take place / be held\", and the place takes で, not に.",
+  "shuffled": true,
+  "cue": "(an event) takes place at…",
+  "kana": {
+   "q": "とうきょう（　）かいぎがあります。",
+   "choices": [
+    "で",
+    "を",
+    "へ",
+    "に"
+   ]
+  }
+ },
+ {
+  "id": "n5-l21-g4-review4",
+  "type": "grammar",
+  "grammar": [
+   "n5-l21-g4"
+  ],
+  "q": "このまち（　）おまつりがあります。",
+  "choices": [
+   "に",
+   "を",
+   "で",
+   "へ"
+  ],
+  "answer": 2,
+  "why": "(an event) takes place at…. When あります is used for events (parties, meetings, festivals, accidents), it means \"take place / be held\", and the place takes で, not に.",
+  "shuffled": true,
+  "cue": "(an event) takes place at…",
+  "kana": {
+   "q": "このまち（　）おまつりがあります。",
+   "choices": [
+    "に",
+    "を",
+    "で",
+    "へ"
+   ]
+  }
+ },
+ {
+  "id": "n5-l21-g4-review5",
+  "type": "grammar",
+  "grammar": [
+   "n5-l21-g4"
+  ],
+  "q": "だいがく（　）パーティーがあります。",
+  "choices": [
+   "へ",
+   "に",
+   "で",
+   "を"
+  ],
+  "answer": 2,
+  "why": "(an event) takes place at…. When あります is used for events (parties, meetings, festivals, accidents), it means \"take place / be held\", and the place takes で, not に.",
+  "shuffled": true,
+  "cue": "(an event) takes place at…",
+  "kana": {
+   "q": "だいがく（　）パーティーがあります。",
+   "choices": [
+    "へ",
+    "に",
+    "で",
+    "を"
+   ]
+  }
+ },
+ {
+  "id": "n5-l21-g5-review1",
+  "type": "grammar",
+  "grammar": [
+   "n5-l21-g5"
+  ],
+  "q": "かいぎ（　）いけんをいいました。",
+  "choices": [
+   "で",
+   "を",
+   "へ",
+   "も"
+  ],
+  "answer": 0,
+  "why": "at / during (an occasion). で after an event or occasion means \"at / during\" that occasion.",
+  "shuffled": true,
+  "cue": "at / during (an occasion)",
+  "kana": {
+   "q": "かいぎ（　）いけんをいいました。",
+   "choices": [
+    "で",
+    "を",
+    "へ",
+    "も"
+   ]
+  }
+ },
+ {
+  "id": "n5-l21-g5-review2",
+  "type": "grammar",
+  "grammar": [
+   "n5-l21-g5"
+  ],
+  "q": "しあい（　）かちました。",
+  "choices": [
+   "で",
+   "を",
+   "も",
+   "へ"
+  ],
+  "answer": 0,
+  "why": "at / during (an occasion). で after an event or occasion means \"at / during\" that occasion.",
+  "shuffled": true,
+  "cue": "at / during (an occasion)",
+  "kana": {
+   "q": "しあい（　）かちました。",
+   "choices": [
+    "で",
+    "を",
+    "も",
+    "へ"
+   ]
+  }
+ },
+ {
+  "id": "n5-l21-g5-review3",
+  "type": "grammar",
+  "grammar": [
+   "n5-l21-g5"
+  ],
+  "q": "パーティー（　）うたいました。",
+  "choices": [
+   "を",
+   "で",
+   "へ",
+   "も"
+  ],
+  "answer": 1,
+  "why": "at / during (an occasion). で after an event or occasion means \"at / during\" that occasion.",
+  "shuffled": true,
+  "cue": "at / during (an occasion)",
+  "kana": {
+   "q": "パーティー（　）うたいました。",
+   "choices": [
+    "を",
+    "で",
+    "へ",
+    "も"
+   ]
+  }
+ },
+ {
+  "id": "n5-l21-g5-review4",
+  "type": "grammar",
+  "grammar": [
+   "n5-l21-g5"
+  ],
+  "q": "かいぎ（　）しつもんしました。",
+  "choices": [
+   "で",
+   "も",
+   "へ",
+   "を"
+  ],
+  "answer": 0,
+  "why": "at / during (an occasion). で after an event or occasion means \"at / during\" that occasion.",
+  "shuffled": true,
+  "cue": "at / during (an occasion)",
+  "kana": {
+   "q": "かいぎ（　）しつもんしました。",
+   "choices": [
+    "で",
+    "も",
+    "へ",
+    "を"
+   ]
+  }
+ },
+ {
+  "id": "n5-l21-g5-review5",
+  "type": "grammar",
+  "grammar": [
+   "n5-l21-g5"
+  ],
+  "q": "しあい（　）まけました。",
+  "choices": [
+   "で",
+   "も",
+   "を",
+   "へ"
+  ],
+  "answer": 0,
+  "why": "at / during (an occasion). で after an event or occasion means \"at / during\" that occasion.",
+  "shuffled": true,
+  "cue": "at / during (an occasion)",
+  "kana": {
+   "q": "しあい（　）まけました。",
+   "choices": [
+    "で",
+    "も",
+    "を",
+    "へ"
+   ]
+  }
+ },
+ {
+  "id": "n5-l21-g6-review1",
+  "type": "grammar",
+  "grammar": [
+   "n5-l21-g6"
+  ],
+  "q": "おちゃ（　）のみませんか。",
+  "choices": [
+   "でも",
+   "までに",
+   "より",
+   "しか"
+  ],
+  "answer": 0,
+  "why": "…or something. でも after a noun softens a suggestion by giving it as one example: \"How about some tea or something?\".",
+  "shuffled": true,
+  "cue": "…or something",
+  "kana": {
+   "q": "おちゃ（　）のみませんか。",
+   "choices": [
+    "でも",
+    "までに",
+    "より",
+    "しか"
+   ]
+  }
+ },
+ {
+  "id": "n5-l21-g6-review2",
+  "type": "grammar",
+  "grammar": [
+   "n5-l21-g6"
+  ],
+  "q": "えいが（　）みませんか。",
+  "choices": [
+   "より",
+   "しか",
+   "でも",
+   "までに"
+  ],
+  "answer": 2,
+  "why": "…or something. でも after a noun softens a suggestion by giving it as one example: \"How about some tea or something?\".",
+  "shuffled": true,
+  "cue": "…or something",
+  "kana": {
+   "q": "えいが（　）みませんか。",
+   "choices": [
+    "より",
+    "しか",
+    "でも",
+    "までに"
+   ]
+  }
+ },
+ {
+  "id": "n5-l21-g6-review3",
+  "type": "grammar",
+  "grammar": [
+   "n5-l21-g6"
+  ],
+  "q": "コーヒー（　）いかがですか。",
+  "choices": [
+   "までに",
+   "でも",
+   "より",
+   "しか"
+  ],
+  "answer": 1,
+  "why": "…or something. でも after a noun softens a suggestion by giving it as one example: \"How about some tea or something?\".",
+  "shuffled": true,
+  "cue": "…or something",
+  "kana": {
+   "q": "コーヒー（　）いかがですか。",
+   "choices": [
+    "までに",
+    "でも",
+    "より",
+    "しか"
+   ]
+  }
+ },
+ {
+  "id": "n5-l21-g6-review4",
+  "type": "grammar",
+  "grammar": [
+   "n5-l21-g6"
+  ],
+  "q": "テニス（　）しませんか。",
+  "choices": [
+   "でも",
+   "しか",
+   "までに",
+   "より"
+  ],
+  "answer": 0,
+  "why": "…or something. でも after a noun softens a suggestion by giving it as one example: \"How about some tea or something?\".",
+  "shuffled": true,
+  "cue": "…or something",
+  "kana": {
+   "q": "テニス（　）しませんか。",
+   "choices": [
+    "でも",
+    "しか",
+    "までに",
+    "より"
+   ]
+  }
+ },
+ {
+  "id": "n5-l21-g6-review5",
+  "type": "grammar",
+  "grammar": [
+   "n5-l21-g6"
+  ],
+  "q": "こうえん（　）さんぽしませんか。",
+  "choices": [
+   "より",
+   "しか",
+   "までに",
+   "でも"
+  ],
+  "answer": 3,
+  "why": "…or something. でも after a noun softens a suggestion by giving it as one example: \"How about some tea or something?\".",
+  "shuffled": true,
+  "cue": "…or something",
+  "kana": {
+   "q": "こうえん（　）さんぽしませんか。",
+   "choices": [
+    "より",
+    "しか",
+    "までに",
+    "でも"
+   ]
+  }
+ },
+ {
+  "id": "n5-l23-g4-review1",
+  "type": "grammar",
+  "grammar": [
+   "n5-l23-g4"
+  ],
+  "q": "あめ（　）ふるとき、バスでいきます。",
+  "choices": [
+   "に",
+   "で",
+   "を",
+   "が"
+  ],
+  "answer": 3,
+  "why": "Subjects in とき and と clauses take が. Inside とき and と clauses the subject is marked with が, not は — the same rule as in clauses that describe nouns (lesson 22).",
+  "shuffled": true,
+  "cue": "Subjects in とき and と clauses take が",
+  "kana": {
+   "q": "あめ（　）ふるとき、バスでいきます。",
+   "choices": [
+    "に",
+    "で",
+    "を",
+    "が"
+   ]
+  }
+ },
+ {
+  "id": "n5-l23-g4-review2",
+  "type": "grammar",
+  "grammar": [
+   "n5-l23-g4"
+  ],
+  "q": "ゆき（　）ふるとき、そとへいきません。",
+  "choices": [
+   "を",
+   "が",
+   "で",
+   "に"
+  ],
+  "answer": 1,
+  "why": "Subjects in とき and と clauses take が. Inside とき and と clauses the subject is marked with が, not は — the same rule as in clauses that describe nouns (lesson 22).",
+  "shuffled": true,
+  "cue": "Subjects in とき and と clauses take が",
+  "kana": {
+   "q": "ゆき（　）ふるとき、そとへいきません。",
+   "choices": [
+    "を",
+    "が",
+    "で",
+    "に"
+   ]
+  }
+ },
+ {
+  "id": "n5-l23-g4-review3",
+  "type": "grammar",
+  "grammar": [
+   "n5-l23-g4"
+  ],
+  "q": "こども（　）ねるとき、ほんをよみます。",
+  "choices": [
+   "に",
+   "が",
+   "で",
+   "を"
+  ],
+  "answer": 1,
+  "why": "Subjects in とき and と clauses take が. Inside とき and と clauses the subject is marked with が, not は — the same rule as in clauses that describe nouns (lesson 22).",
+  "shuffled": true,
+  "cue": "Subjects in とき and と clauses take が",
+  "kana": {
+   "q": "こども（　）ねるとき、ほんをよみます。",
+   "choices": [
+    "に",
+    "が",
+    "で",
+    "を"
+   ]
+  }
+ },
+ {
+  "id": "n5-l23-g4-review4",
+  "type": "grammar",
+  "grammar": [
+   "n5-l23-g4"
+  ],
+  "q": "ともだち（　）くるとき、そうじします。",
+  "choices": [
+   "に",
+   "を",
+   "で",
+   "が"
+  ],
+  "answer": 3,
+  "why": "Subjects in とき and と clauses take が. Inside とき and と clauses the subject is marked with が, not は — the same rule as in clauses that describe nouns (lesson 22).",
+  "shuffled": true,
+  "cue": "Subjects in とき and と clauses take が",
+  "kana": {
+   "q": "ともだち（　）くるとき、そうじします。",
+   "choices": [
+    "に",
+    "を",
+    "で",
+    "が"
+   ]
+  }
+ },
+ {
+  "id": "n5-l23-g4-review5",
+  "type": "grammar",
+  "grammar": [
+   "n5-l23-g4"
+  ],
+  "q": "はる（　）くると、あたたかくなります。",
+  "choices": [
+   "が",
+   "で",
+   "を",
+   "に"
+  ],
+  "answer": 0,
+  "why": "Subjects in とき and と clauses take が. Inside とき and と clauses the subject is marked with が, not は — the same rule as in clauses that describe nouns (lesson 22).",
+  "shuffled": true,
+  "cue": "Subjects in とき and と clauses take が",
+  "kana": {
+   "q": "はる（　）くると、あたたかくなります。",
+   "choices": [
+    "が",
+    "で",
+    "を",
+    "に"
+   ]
+  }
+ },
+ {
+  "id": "n5-l23-g5-review1",
+  "type": "grammar",
+  "grammar": [
+   "n5-l23-g5"
+  ],
+  "q": "はし（　）わたります。",
+  "choices": [
+   "で",
+   "を",
+   "と",
+   "が"
+  ],
+  "answer": 1,
+  "why": "cross / walk along / pass through. With verbs of moving through a space, を marks the place you pass through, cross or move along.",
+  "shuffled": true,
+  "cue": "cross / walk along / pass through",
+  "kana": {
+   "q": "はし（　）わたります。",
+   "choices": [
+    "で",
+    "を",
+    "と",
+    "が"
+   ]
+  }
+ },
+ {
+  "id": "n5-l23-g5-review2",
+  "type": "grammar",
+  "grammar": [
+   "n5-l23-g5"
+  ],
+  "q": "このみち（　）まっすぐいってください。",
+  "choices": [
+   "と",
+   "が",
+   "で",
+   "を"
+  ],
+  "answer": 3,
+  "why": "cross / walk along / pass through. With verbs of moving through a space, を marks the place you pass through, cross or move along.",
+  "shuffled": true,
+  "cue": "cross / walk along / pass through",
+  "kana": {
+   "q": "このみち（　）まっすぐいってください。",
+   "choices": [
+    "と",
+    "が",
+    "で",
+    "を"
+   ]
+  }
+ },
+ {
+  "id": "n5-l23-g5-review3",
+  "type": "grammar",
+  "grammar": [
+   "n5-l23-g5"
+  ],
+  "q": "こうえん（　）さんぽします。",
+  "choices": [
+   "と",
+   "が",
+   "で",
+   "を"
+  ],
+  "answer": 3,
+  "why": "cross / walk along / pass through. With verbs of moving through a space, を marks the place you pass through, cross or move along.",
+  "shuffled": true,
+  "cue": "cross / walk along / pass through",
+  "kana": {
+   "q": "こうえん（　）さんぽします。",
+   "choices": [
+    "と",
+    "が",
+    "で",
+    "を"
+   ]
+  }
+ },
+ {
+  "id": "n5-l23-g5-review4",
+  "type": "grammar",
+  "grammar": [
+   "n5-l23-g5"
+  ],
+  "q": "まち（　）あるきます。",
+  "choices": [
+   "で",
+   "と",
+   "が",
+   "を"
+  ],
+  "answer": 3,
+  "why": "cross / walk along / pass through. With verbs of moving through a space, を marks the place you pass through, cross or move along.",
+  "shuffled": true,
+  "cue": "cross / walk along / pass through",
+  "kana": {
+   "q": "まち（　）あるきます。",
+   "choices": [
+    "で",
+    "と",
+    "が",
+    "を"
+   ]
+  }
+ },
+ {
+  "id": "n5-l23-g5-review5",
+  "type": "grammar",
+  "grammar": [
+   "n5-l23-g5"
+  ],
+  "q": "えきのまえ（　）あるきます。",
+  "choices": [
+   "が",
+   "を",
+   "で",
+   "と"
+  ],
+  "answer": 1,
+  "why": "cross / walk along / pass through. With verbs of moving through a space, を marks the place you pass through, cross or move along.",
+  "shuffled": true,
+  "cue": "cross / walk along / pass through",
+  "kana": {
+   "q": "えきのまえ（　）あるきます。",
+   "choices": [
+    "が",
+    "を",
+    "で",
+    "と"
+   ]
+  }
+ },
+ {
+  "id": "n5-l24-g3-review1",
+  "type": "grammar",
+  "grammar": [
+   "n5-l24-g3"
+  ],
+  "q": "だれ（　）てつだってくれましたか。",
+  "choices": [
+   "が",
+   "を",
+   "で",
+   "は"
+  ],
+  "answer": 0,
+  "why": "Who did it? (subject focus). When the question word is the subject (だれが), the answer also marks the person with が, because that person is the new information.",
+  "shuffled": true,
+  "cue": "Who did it? (subject focus)",
+  "kana": {
+   "q": "だれ（　）てつだってくれましたか。",
+   "choices": [
+    "が",
+    "を",
+    "で",
+    "は"
+   ]
+  }
+ },
+ {
+  "id": "n5-l24-g3-review2",
+  "type": "grammar",
+  "grammar": [
+   "n5-l24-g3"
+  ],
+  "q": "だれ（　）おしえてくれましたか。",
+  "choices": [
+   "が",
+   "で",
+   "を",
+   "は"
+  ],
+  "answer": 0,
+  "why": "Who did it? (subject focus). When the question word is the subject (だれが), the answer also marks the person with が, because that person is the new information.",
+  "shuffled": true,
+  "cue": "Who did it? (subject focus)",
+  "kana": {
+   "q": "だれ（　）おしえてくれましたか。",
+   "choices": [
+    "が",
+    "で",
+    "を",
+    "は"
+   ]
+  }
+ },
+ {
+  "id": "n5-l24-g3-review3",
+  "type": "grammar",
+  "grammar": [
+   "n5-l24-g3"
+  ],
+  "q": "だれ（　）つれてきてくれましたか。",
+  "choices": [
+   "を",
+   "が",
+   "で",
+   "は"
+  ],
+  "answer": 1,
+  "why": "Who did it? (subject focus). When the question word is the subject (だれが), the answer also marks the person with が, because that person is the new information.",
+  "shuffled": true,
+  "cue": "Who did it? (subject focus)",
+  "kana": {
+   "q": "だれ（　）つれてきてくれましたか。",
+   "choices": [
+    "を",
+    "が",
+    "で",
+    "は"
+   ]
+  }
+ },
+ {
+  "id": "n5-l24-g3-review4",
+  "type": "grammar",
+  "grammar": [
+   "n5-l24-g3"
+  ],
+  "q": "だれ（　）おくってくれましたか。",
+  "choices": [
+   "が",
+   "で",
+   "を",
+   "は"
+  ],
+  "answer": 0,
+  "why": "Who did it? (subject focus). When the question word is the subject (だれが), the answer also marks the person with が, because that person is the new information.",
+  "shuffled": true,
+  "cue": "Who did it? (subject focus)",
+  "kana": {
+   "q": "だれ（　）おくってくれましたか。",
+   "choices": [
+    "が",
+    "で",
+    "を",
+    "は"
+   ]
+  }
+ },
+ {
+  "id": "n5-l24-g3-review5",
+  "type": "grammar",
+  "grammar": [
+   "n5-l24-g3"
+  ],
+  "q": "だれ（　）あんないしてくれましたか。",
+  "choices": [
+   "は",
+   "で",
+   "が",
+   "を"
+  ],
+  "answer": 2,
+  "why": "Who did it? (subject focus). When the question word is the subject (だれが), the answer also marks the person with が, because that person is the new information.",
+  "shuffled": true,
+  "cue": "Who did it? (subject focus)",
+  "kana": {
+   "q": "だれ（　）あんないしてくれましたか。",
+   "choices": [
+    "は",
+    "で",
+    "が",
+    "を"
+   ]
+  }
+ },
+ {
+  "id": "n5-l25-g4-review1",
+  "type": "grammar",
+  "grammar": [
+   "n5-l25-g4"
+  ],
+  "q": "（　）あめがふったら、いきません。",
+  "choices": [
+   "しか",
+   "なかなか",
+   "もし",
+   "いくら"
+  ],
+  "answer": 2,
+  "why": "if (emphasis) / no matter how. もし comes at the start of a たら sentence to stress that it is a supposition: \"if by any chance\".",
+  "shuffled": true,
+  "cue": "if (emphasis) / no matter how",
+  "kana": {
+   "q": "（　）あめがふったら、いきません。",
+   "choices": [
+    "しか",
+    "なかなか",
+    "もし",
+    "いくら"
+   ]
+  }
+ },
+ {
+  "id": "n5-l25-g4-review2",
+  "type": "grammar",
+  "grammar": [
+   "n5-l25-g4"
+  ],
+  "q": "（　）おかねがあったら、りょこうします。",
+  "choices": [
+   "もし",
+   "なかなか",
+   "しか",
+   "いくら"
+  ],
+  "answer": 0,
+  "why": "if (emphasis) / no matter how. もし comes at the start of a たら sentence to stress that it is a supposition: \"if by any chance\".",
+  "shuffled": true,
+  "cue": "if (emphasis) / no matter how",
+  "kana": {
+   "q": "（　）おかねがあったら、りょこうします。",
+   "choices": [
+    "もし",
+    "なかなか",
+    "しか",
+    "いくら"
+   ]
+  }
+ },
+ {
+  "id": "n5-l25-g4-review3",
+  "type": "grammar",
+  "grammar": [
+   "n5-l25-g4"
+  ],
+  "q": "（　）あしたひまだったら、きてください。",
+  "choices": [
+   "いくら",
+   "しか",
+   "もし",
+   "なかなか"
+  ],
+  "answer": 2,
+  "why": "if (emphasis) / no matter how. もし comes at the start of a たら sentence to stress that it is a supposition: \"if by any chance\".",
+  "shuffled": true,
+  "cue": "if (emphasis) / no matter how",
+  "kana": {
+   "q": "（　）あしたひまだったら、きてください。",
+   "choices": [
+    "いくら",
+    "しか",
+    "もし",
+    "なかなか"
+   ]
+  }
+ },
+ {
+  "id": "n5-l25-g4-review4",
+  "type": "grammar",
+  "grammar": [
+   "n5-l25-g4"
+  ],
+  "q": "（　）じかんがあったら、でんわしてください。",
+  "choices": [
+   "しか",
+   "なかなか",
+   "いくら",
+   "もし"
+  ],
+  "answer": 3,
+  "why": "if (emphasis) / no matter how. もし comes at the start of a たら sentence to stress that it is a supposition: \"if by any chance\".",
+  "shuffled": true,
+  "cue": "if (emphasis) / no matter how",
+  "kana": {
+   "q": "（　）じかんがあったら、でんわしてください。",
+   "choices": [
+    "しか",
+    "なかなか",
+    "いくら",
+    "もし"
+   ]
+  }
+ }
+]

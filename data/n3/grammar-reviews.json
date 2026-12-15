@@ -1,0 +1,8075 @@
+[
+ {
+  "id": "n3-l51-g1-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l51-g1"
+  ],
+  "q": "自分で決めて、今月から朝ご飯を作る（　）。",
+  "choices": [
+   "ことができた",
+   "ことはない",
+   "ことがある",
+   "ことにした"
+  ],
+  "answer": 3,
+  "why": "make a decision. Use this when you make a choice yourself after thinking about your options.",
+  "shuffled": true,
+  "cue": "make a decision",
+  "kana": {
+   "q": "じぶんできめて、こんげつからあさごはんをつくる（　）。",
+   "choices": [
+    "ことができた",
+    "ことはない",
+    "ことがある",
+    "ことにした"
+   ]
+  }
+ },
+ {
+  "id": "n3-l51-g1-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l51-g1"
+  ],
+  "q": "迷ったが、今年は試験を受けない（　）。",
+  "choices": [
+   "ことができた",
+   "ことにした",
+   "ことがある",
+   "ことはない"
+  ],
+  "answer": 1,
+  "why": "make a decision. Use this when you make a choice yourself after thinking about your options.",
+  "shuffled": true,
+  "cue": "make a decision",
+  "kana": {
+   "q": "まよったが、ことしはしけんをうけない（　）。",
+   "choices": [
+    "ことができた",
+    "ことにした",
+    "ことがある",
+    "ことはない"
+   ]
+  }
+ },
+ {
+  "id": "n3-l51-g2-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l51-g2"
+  ],
+  "q": "会議で、来年から時間が変わる（　）。",
+  "choices": [
+   "こともない",
+   "ことはなかった",
+   "ことになった",
+   "ことがあった"
+  ],
+  "answer": 2,
+  "why": "a decision is made. Use this to report what has been arranged, such as a new work schedule or a duty assigned to you.",
+  "shuffled": true,
+  "cue": "a decision is made",
+  "kana": {
+   "q": "かいぎで、らいねんからじかんがかわる（　）。",
+   "choices": [
+    "こともない",
+    "ことはなかった",
+    "ことになった",
+    "ことがあった"
+   ]
+  }
+ },
+ {
+  "id": "n3-l51-g2-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l51-g2"
+  ],
+  "q": "会社の決定で、来月大阪に行く（　）。",
+  "choices": [
+   "ことはなかった",
+   "ことがあった",
+   "ことになった",
+   "こともない"
+  ],
+  "answer": 2,
+  "why": "a decision is made. Use this to report what has been arranged, such as a new work schedule or a duty assigned to you.",
+  "shuffled": true,
+  "cue": "a decision is made",
+  "kana": {
+   "q": "かいしゃのけっていで、らいげつおおさかにいく（　）。",
+   "choices": [
+    "ことはなかった",
+    "ことがあった",
+    "ことになった",
+    "こともない"
+   ]
+  }
+ },
+ {
+  "id": "n3-l51-g3-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l51-g3"
+  ],
+  "q": "お茶が熱い（　）飲もう。",
+  "choices": [
+   "かわりに",
+   "たびに",
+   "ついでに",
+   "うちに"
+  ],
+  "answer": 3,
+  "why": "while the chance lasts. Use this to do something while a condition still holds.",
+  "shuffled": true,
+  "cue": "while the chance lasts",
+  "kana": {
+   "q": "おちゃがあつい（　）のもう。",
+   "choices": [
+    "かわりに",
+    "たびに",
+    "ついでに",
+    "うちに"
+   ]
+  }
+ },
+ {
+  "id": "n3-l51-g3-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l51-g3"
+  ],
+  "q": "母が元気な（　）一緒に旅行したい。",
+  "choices": [
+   "うちに",
+   "かわりに",
+   "ついでに",
+   "たびに"
+  ],
+  "answer": 0,
+  "why": "while the chance lasts. Use this to do something while a condition still holds.",
+  "shuffled": true,
+  "cue": "while the chance lasts",
+  "kana": {
+   "q": "ははがげんきな（　）いっしょにりょこうしたい。",
+   "choices": [
+    "うちに",
+    "かわりに",
+    "ついでに",
+    "たびに"
+   ]
+  }
+ },
+ {
+  "id": "n3-l51-g4-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l51-g4"
+  ],
+  "q": "この橋を渡る（　）昔の家を思い出す。",
+  "choices": [
+   "かわりに",
+   "まえに",
+   "たびに",
+   "ついでに"
+  ],
+  "answer": 2,
+  "why": "every time. Use this when the same thing happens every time a particular event occurs.",
+  "shuffled": true,
+  "cue": "every time",
+  "kana": {
+   "q": "このはしをわたる（　）むかしのいえをおもいだす。",
+   "choices": [
+    "かわりに",
+    "まえに",
+    "たびに",
+    "ついでに"
+   ]
+  }
+ },
+ {
+  "id": "n3-l51-g4-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l51-g4"
+  ],
+  "q": "妹に会う（　）背が高くなっている。",
+  "choices": [
+   "ついでに",
+   "まえに",
+   "たびに",
+   "かわりに"
+  ],
+  "answer": 2,
+  "why": "every time. Use this when the same thing happens every time a particular event occurs.",
+  "shuffled": true,
+  "cue": "every time",
+  "kana": {
+   "q": "いもうとにあう（　）せがたかくなっている。",
+   "choices": [
+    "ついでに",
+    "まえに",
+    "たびに",
+    "かわりに"
+   ]
+  }
+ },
+ {
+  "id": "n3-l51-g5-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l51-g5"
+  ],
+  "q": "駅へ行く（　）手紙を出してきて。",
+  "choices": [
+   "かわりに",
+   "ほど",
+   "まま",
+   "ついでに"
+  ],
+  "answer": 3,
+  "why": "combine errands. Use this when a main errand gives you a convenient chance to do something extra.",
+  "shuffled": true,
+  "cue": "combine errands",
+  "kana": {
+   "q": "えきへいく（　）てがみをだしてきて。",
+   "choices": [
+    "かわりに",
+    "ほど",
+    "まま",
+    "ついでに"
+   ]
+  }
+ },
+ {
+  "id": "n3-l51-g5-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l51-g5"
+  ],
+  "q": "皿を洗う（　）このコップもお願い。",
+  "choices": [
+   "かわりに",
+   "まま",
+   "ついでに",
+   "ほど"
+  ],
+  "answer": 2,
+  "why": "combine errands. Use this when a main errand gives you a convenient chance to do something extra.",
+  "shuffled": true,
+  "cue": "combine errands",
+  "kana": {
+   "q": "さらをあらう（　）このコップもおねがい。",
+   "choices": [
+    "かわりに",
+    "まま",
+    "ついでに",
+    "ほど"
+   ]
+  }
+ },
+ {
+  "id": "n3-l51-g6-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l51-g6"
+  ],
+  "q": "冬は運動が不足し（　）だ。",
+  "choices": [
+   "ついで",
+   "まま",
+   "がち",
+   "たび"
+  ],
+  "answer": 2,
+  "why": "tend to. Use this for something that tends to happen repeatedly, often a habit you wish you could change.",
+  "shuffled": true,
+  "cue": "tend to",
+  "kana": {
+   "q": "ふゆはうんどうがふそくし（　）だ。",
+   "choices": [
+    "ついで",
+    "まま",
+    "がち",
+    "たび"
+   ]
+  }
+ },
+ {
+  "id": "n3-l51-g6-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l51-g6"
+  ],
+  "q": "一人だと食事を忘れ（　）になる。",
+  "choices": [
+   "ついで",
+   "がち",
+   "たび",
+   "まま"
+  ],
+  "answer": 1,
+  "why": "tend to. Use this for something that tends to happen repeatedly, often a habit you wish you could change.",
+  "shuffled": true,
+  "cue": "tend to",
+  "kana": {
+   "q": "ひとりだとしょくじをわすれ（　）になる。",
+   "choices": [
+    "ついで",
+    "がち",
+    "たび",
+    "まま"
+   ]
+  }
+ },
+ {
+  "id": "n3-l52-g1-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l52-g1"
+  ],
+  "q": "靴をはいた（　）部屋に入った。",
+  "choices": [
+   "っぱなし",
+   "まま",
+   "だらけ",
+   "かけ"
+  ],
+  "answer": 1,
+  "why": "leave a state unchanged. Use this when a state stays unchanged while something else happens.",
+  "shuffled": true,
+  "cue": "leave a state unchanged",
+  "kana": {
+   "q": "くつをはいた（　）へやにはいった。",
+   "choices": [
+    "っぱなし",
+    "まま",
+    "だらけ",
+    "かけ"
+   ]
+  }
+ },
+ {
+  "id": "n3-l52-g1-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l52-g1"
+  ],
+  "q": "窓を閉めた（　）一度も開けていない。",
+  "choices": [
+   "だらけ",
+   "かけ",
+   "っぱなし",
+   "まま"
+  ],
+  "answer": 3,
+  "why": "leave a state unchanged. Use this when a state stays unchanged while something else happens.",
+  "shuffled": true,
+  "cue": "leave a state unchanged",
+  "kana": {
+   "q": "まどをしめた（　）いちどもあけていない。",
+   "choices": [
+    "だらけ",
+    "かけ",
+    "っぱなし",
+    "まま"
+   ]
+  }
+ },
+ {
+  "id": "n3-l52-g2-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l52-g2"
+  ],
+  "q": "水を出し（　）で家を出た。",
+  "choices": [
+   "がたい",
+   "たまま",
+   "だらけ",
+   "っぱなし"
+  ],
+  "answer": 3,
+  "why": "leave something running. Use this when someone leaves something as it is after using it, often when they should have put it back or turned it off.",
+  "shuffled": true,
+  "cue": "leave something running",
+  "kana": {
+   "q": "みずをだし（　）でいえをでた。",
+   "choices": [
+    "がたい",
+    "たまま",
+    "だらけ",
+    "っぱなし"
+   ]
+  }
+ },
+ {
+  "id": "n3-l52-g2-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l52-g2"
+  ],
+  "q": "弟は本を借り（　）で返さない。",
+  "choices": [
+   "っぱなし",
+   "たまま",
+   "がたい",
+   "だらけ"
+  ],
+  "answer": 0,
+  "why": "leave something running. Use this when someone leaves something as it is after using it, often when they should have put it back or turned it off.",
+  "shuffled": true,
+  "cue": "leave something running",
+  "kana": {
+   "q": "おとうとはほんをかり（　）でかえさない。",
+   "choices": [
+    "っぱなし",
+    "たまま",
+    "がたい",
+    "だらけ"
+   ]
+  }
+ },
+ {
+  "id": "n3-l52-g3-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l52-g3"
+  ],
+  "q": "雨の中で走ったので、靴は泥（　）だ。",
+  "choices": [
+   "がち",
+   "っぱなし",
+   "だらけ",
+   "かけ"
+  ],
+  "answer": 2,
+  "why": "covered with. Use this to say something is covered in or full of things you usually dislike.",
+  "shuffled": true,
+  "cue": "covered with",
+  "kana": {
+   "q": "あめのなかではしったので、くつはどろ（　）だ。",
+   "choices": [
+    "がち",
+    "っぱなし",
+    "だらけ",
+    "かけ"
+   ]
+  }
+ },
+ {
+  "id": "n3-l52-g3-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l52-g3"
+  ],
+  "q": "古い机は傷（　）だった。",
+  "choices": [
+   "かけ",
+   "だらけ",
+   "っぱなし",
+   "がち"
+  ],
+  "answer": 1,
+  "why": "covered with. Use this to say something is covered in or full of things you usually dislike.",
+  "shuffled": true,
+  "cue": "covered with",
+  "kana": {
+   "q": "ふるいつくえはきず（　）だった。",
+   "choices": [
+    "かけ",
+    "だらけ",
+    "っぱなし",
+    "がち"
+   ]
+  }
+ },
+ {
+  "id": "n3-l52-g4-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l52-g4"
+  ],
+  "q": "まだ少し残った食べ（　）のパンがある。",
+  "choices": [
+   "たて",
+   "おわり",
+   "かけ",
+   "だらけ"
+  ],
+  "answer": 2,
+  "why": "partly done. Use this for something you started but have yet to finish.",
+  "shuffled": true,
+  "cue": "partly done",
+  "kana": {
+   "q": "まだすこしのこったたべ（　）のパンがある。",
+   "choices": [
+    "たて",
+    "おわり",
+    "かけ",
+    "だらけ"
+   ]
+  }
+ },
+ {
+  "id": "n3-l52-g4-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l52-g4"
+  ],
+  "q": "途中まで読んだ読み（　）の本を閉じた。",
+  "choices": [
+   "たて",
+   "おわり",
+   "かけ",
+   "だらけ"
+  ],
+  "answer": 2,
+  "why": "partly done. Use this for something you started but have yet to finish.",
+  "shuffled": true,
+  "cue": "partly done",
+  "kana": {
+   "q": "とちゅうまでよんだよみ（　）のほんをとじた。",
+   "choices": [
+    "たて",
+    "おわり",
+    "かけ",
+    "だらけ"
+   ]
+  }
+ },
+ {
+  "id": "n3-l52-g5-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l52-g5"
+  ],
+  "q": "春になって花が咲き（　）。",
+  "choices": [
+   "きった",
+   "はじめた",
+   "おえた",
+   "なおした"
+  ],
+  "answer": 1,
+  "why": "start doing. Use this to mark the start of an action or change.",
+  "shuffled": true,
+  "cue": "start doing",
+  "kana": {
+   "q": "はるになってはながさき（　）。",
+   "choices": [
+    "きった",
+    "はじめた",
+    "おえた",
+    "なおした"
+   ]
+  }
+ },
+ {
+  "id": "n3-l52-g5-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l52-g5"
+  ],
+  "q": "空が暗くなり、雪が降り（　）。",
+  "choices": [
+   "おえた",
+   "きった",
+   "はじめた",
+   "なおした"
+  ],
+  "answer": 2,
+  "why": "start doing. Use this to mark the start of an action or change.",
+  "shuffled": true,
+  "cue": "start doing",
+  "kana": {
+   "q": "そらがくらくなり、ゆきがふり（　）。",
+   "choices": [
+    "おえた",
+    "きった",
+    "はじめた",
+    "なおした"
+   ]
+  }
+ },
+ {
+  "id": "n3-l52-g6-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l52-g6"
+  ],
+  "q": "今、紙を全部数え（　）。",
+  "choices": [
+   "おわった",
+   "だした",
+   "はじめた",
+   "かけた"
+  ],
+  "answer": 0,
+  "why": "finish doing. Use this when someone reaches the end of a task, such as writing an address.",
+  "shuffled": true,
+  "cue": "finish doing",
+  "kana": {
+   "q": "いま、かみをぜんぶかぞえ（　）。",
+   "choices": [
+    "おわった",
+    "だした",
+    "はじめた",
+    "かけた"
+   ]
+  }
+ },
+ {
+  "id": "n3-l52-g6-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l52-g6"
+  ],
+  "q": "みんなが作文を書き（　）ので集めた。",
+  "choices": [
+   "だした",
+   "はじめた",
+   "かけた",
+   "おわった"
+  ],
+  "answer": 3,
+  "why": "finish doing. Use this when someone reaches the end of a task, such as writing an address.",
+  "shuffled": true,
+  "cue": "finish doing",
+  "kana": {
+   "q": "みんながさくぶんをかき（　）のであつめた。",
+   "choices": [
+    "だした",
+    "はじめた",
+    "かけた",
+    "おわった"
+   ]
+  }
+ },
+ {
+  "id": "n3-l53-g1-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l53-g1"
+  ],
+  "q": "長い道を最後まで走り（　）。",
+  "choices": [
+   "かけた",
+   "きった",
+   "はじめた",
+   "だした"
+  ],
+  "answer": 1,
+  "why": "do all of something. Use this to stress that you did something all the way or used up every last bit.",
+  "shuffled": true,
+  "cue": "do all of something",
+  "kana": {
+   "q": "ながいみちをさいごまではしり（　）。",
+   "choices": [
+    "かけた",
+    "きった",
+    "はじめた",
+    "だした"
+   ]
+  }
+ },
+ {
+  "id": "n3-l53-g1-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l53-g1"
+  ],
+  "q": "貯金を全部使い（　）。",
+  "choices": [
+   "かけた",
+   "きった",
+   "はじめた",
+   "だした"
+  ],
+  "answer": 1,
+  "why": "do all of something. Use this to stress that you did something all the way or used up every last bit.",
+  "shuffled": true,
+  "cue": "do all of something",
+  "kana": {
+   "q": "ちょきんをぜんぶつかい（　）。",
+   "choices": [
+    "かけた",
+    "きった",
+    "はじめた",
+    "だした"
+   ]
+  }
+ },
+ {
+  "id": "n3-l53-g2-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l53-g2"
+  ],
+  "q": "焼き（　）の熱いパンを食べよう。",
+  "choices": [
+   "がち",
+   "たて",
+   "だらけ",
+   "かけ"
+  ],
+  "answer": 1,
+  "why": "freshly made. Use this when something has just been made or done and the fresh result matters.",
+  "shuffled": true,
+  "cue": "freshly made",
+  "kana": {
+   "q": "やき（　）のあついパンをたべよう。",
+   "choices": [
+    "がち",
+    "たて",
+    "だらけ",
+    "かけ"
+   ]
+  }
+ },
+ {
+  "id": "n3-l53-g2-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l53-g2"
+  ],
+  "q": "朝、畑で取れ（　）の野菜が届いた。",
+  "choices": [
+   "だらけ",
+   "がち",
+   "かけ",
+   "たて"
+  ],
+  "answer": 3,
+  "why": "freshly made. Use this when something has just been made or done and the fresh result matters.",
+  "shuffled": true,
+  "cue": "freshly made",
+  "kana": {
+   "q": "あさ、はたけでとれ（　）のやさいがとどいた。",
+   "choices": [
+    "だらけ",
+    "がち",
+    "かけ",
+    "たて"
+   ]
+  }
+ },
+ {
+  "id": "n3-l53-g3-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l53-g3"
+  ],
+  "q": "ここに住んで（　）とても静かだった。",
+  "choices": [
+   "みると",
+   "あるのを",
+   "おくために",
+   "ほしいと"
+  ],
+  "answer": 0,
+  "why": "discover by trying. Use this to tell someone what you found out by trying an action.",
+  "shuffled": true,
+  "cue": "discover by trying",
+  "kana": {
+   "q": "ここにすんで（　）とてもしずかだった。",
+   "choices": [
+    "みると",
+    "あるのを",
+    "おくために",
+    "ほしいと"
+   ]
+  }
+ },
+ {
+  "id": "n3-l53-g3-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l53-g3"
+  ],
+  "q": "箱を開けて（　）中は空だった。",
+  "choices": [
+   "おくために",
+   "みると",
+   "あるのを",
+   "ほしいと"
+  ],
+  "answer": 1,
+  "why": "discover by trying. Use this to tell someone what you found out by trying an action.",
+  "shuffled": true,
+  "cue": "discover by trying",
+  "kana": {
+   "q": "ばこをあけて（　）ちゅうはそらだった。",
+   "choices": [
+    "おくために",
+    "みると",
+    "あるのを",
+    "ほしいと"
+   ]
+  }
+ },
+ {
+  "id": "n3-l53-g4-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l53-g4"
+  ],
+  "q": "今日は父の（　）私が店に出る。",
+  "choices": [
+   "たびに",
+   "うちに",
+   "かわりに",
+   "ついでに"
+  ],
+  "answer": 2,
+  "why": "use a substitute. Use this when one person, thing or action takes the place of another.",
+  "shuffled": true,
+  "cue": "use a substitute",
+  "kana": {
+   "q": "きょうはちちの（　）わたしがみせにでる。",
+   "choices": [
+    "たびに",
+    "うちに",
+    "かわりに",
+    "ついでに"
+   ]
+  }
+ },
+ {
+  "id": "n3-l53-g4-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l53-g4"
+  ],
+  "q": "車を使う（　）歩いて行こう。",
+  "choices": [
+   "うちに",
+   "ついでに",
+   "かわりに",
+   "たびに"
+  ],
+  "answer": 2,
+  "why": "use a substitute. Use this when one person, thing or action takes the place of another.",
+  "shuffled": true,
+  "cue": "use a substitute",
+  "kana": {
+   "q": "くるまをつかう（　）あるいていこう。",
+   "choices": [
+    "うちに",
+    "ついでに",
+    "かわりに",
+    "たびに"
+   ]
+  }
+ },
+ {
+  "id": "n3-l53-g5-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l53-g5"
+  ],
+  "q": "声が出ない（　）びっくりした。",
+  "choices": [
+   "ついでに",
+   "くらい",
+   "かわりに",
+   "ずに"
+  ],
+  "answer": 1,
+  "why": "enough to. Use this to show how strong a quality is by giving a concrete example or result.",
+  "shuffled": true,
+  "cue": "enough to",
+  "kana": {
+   "q": "こえがでない（　）びっくりした。",
+   "choices": [
+    "ついでに",
+    "くらい",
+    "かわりに",
+    "ずに"
+   ]
+  }
+ },
+ {
+  "id": "n3-l53-g5-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l53-g5"
+  ],
+  "q": "歩けない（　）足が痛い。",
+  "choices": [
+   "ついでに",
+   "かわりに",
+   "くらい",
+   "ずに"
+  ],
+  "answer": 2,
+  "why": "enough to. Use this to show how strong a quality is by giving a concrete example or result.",
+  "shuffled": true,
+  "cue": "enough to",
+  "kana": {
+   "q": "あるけない（　）あしがいたい。",
+   "choices": [
+    "ついでに",
+    "かわりに",
+    "くらい",
+    "ずに"
+   ]
+  }
+ },
+ {
+  "id": "n3-l53-g6-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l53-g6"
+  ],
+  "q": "朝ご飯を食べ（　）学校へ急いだ。",
+  "choices": [
+   "ないなら",
+   "なければ",
+   "ずに",
+   "ないほど"
+  ],
+  "answer": 2,
+  "why": "without doing. Use this when someone does one thing without doing another.",
+  "shuffled": true,
+  "cue": "without doing",
+  "kana": {
+   "q": "あさごはんをたべ（　）がっこうへいそいだ。",
+   "choices": [
+    "ないなら",
+    "なければ",
+    "ずに",
+    "ないほど"
+   ]
+  }
+ },
+ {
+  "id": "n3-l54-g1-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l54-g1"
+  ],
+  "q": "去年（　）今年は雨が少ない。",
+  "choices": [
+   "につれて",
+   "をつうじて",
+   "にくらべて",
+   "のついでに"
+  ],
+  "answer": 2,
+  "why": "compared with. Use this to set a reference point for a comparison, such as last year or another shop.",
+  "shuffled": true,
+  "cue": "compared with",
+  "kana": {
+   "q": "きょねん（　）ことしはあめがすくない。",
+   "choices": [
+    "につれて",
+    "をつうじて",
+    "にくらべて",
+    "のついでに"
+   ]
+  }
+ },
+ {
+  "id": "n3-l54-g1-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l54-g1"
+  ],
+  "q": "昼（　）夜はずっと寒い。",
+  "choices": [
+   "をつうじて",
+   "のついでに",
+   "につれて",
+   "にくらべて"
+  ],
+  "answer": 3,
+  "why": "compared with. Use this to set a reference point for a comparison, such as last year or another shop.",
+  "shuffled": true,
+  "cue": "compared with",
+  "kana": {
+   "q": "ひる（　）よるはずっとさむい。",
+   "choices": [
+    "をつうじて",
+    "のついでに",
+    "につれて",
+    "にくらべて"
+   ]
+  }
+ },
+ {
+  "id": "n3-l54-g2-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l54-g2"
+  ],
+  "q": "この部屋は広い（　）家賃が安い。",
+  "choices": [
+   "わりに",
+   "たびに",
+   "ついでに",
+   "まま"
+  ],
+  "answer": 0,
+  "why": "considering. Use this when a result surprises you given what you know about the price, size or effort involved.",
+  "shuffled": true,
+  "cue": "considering",
+  "kana": {
+   "q": "このへやはひろい（　）やちんがやすい。",
+   "choices": [
+    "わりに",
+    "たびに",
+    "ついでに",
+    "まま"
+   ]
+  }
+ },
+ {
+  "id": "n3-l54-g2-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l54-g2"
+  ],
+  "q": "兄はよく食べる（　）細い。",
+  "choices": [
+   "ついでに",
+   "たびに",
+   "わりに",
+   "まま"
+  ],
+  "answer": 2,
+  "why": "considering. Use this when a result surprises you given what you know about the price, size or effort involved.",
+  "shuffled": true,
+  "cue": "considering",
+  "kana": {
+   "q": "あにはよくたべる（　）ほそい。",
+   "choices": [
+    "ついでに",
+    "たびに",
+    "わりに",
+    "まま"
+   ]
+  }
+ },
+ {
+  "id": "n3-l54-g3-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l54-g3"
+  ],
+  "q": "今日は昨日（　）暑くない。",
+  "choices": [
+   "しか",
+   "までに",
+   "ほど",
+   "こそ"
+  ],
+  "answer": 2,
+  "why": "less than. Use this to say that one thing does not reach the same level as another.",
+  "shuffled": true,
+  "cue": "less than",
+  "kana": {
+   "q": "きょうはきのう（　）あつくない。",
+   "choices": [
+    "しか",
+    "までに",
+    "ほど",
+    "こそ"
+   ]
+  }
+ },
+ {
+  "id": "n3-l54-g3-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l54-g3"
+  ],
+  "q": "私は妹（　）速く走ることができない。",
+  "choices": [
+   "しか",
+   "こそ",
+   "までに",
+   "ほど"
+  ],
+  "answer": 3,
+  "why": "less than. Use this to say that one thing does not reach the same level as another.",
+  "shuffled": true,
+  "cue": "less than",
+  "kana": {
+   "q": "わたしはいもうと（　）はやくはしることができない。",
+   "choices": [
+    "しか",
+    "こそ",
+    "までに",
+    "ほど"
+   ]
+  }
+ },
+ {
+  "id": "n3-l54-g4-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l54-g4"
+  ],
+  "q": "忙しくて昼食を取る時間（　）ない。",
+  "choices": [
+   "ばかり",
+   "さえ",
+   "こそ",
+   "ずつ"
+  ],
+  "answer": 1,
+  "why": "even. Use this to single out an extreme case that makes your point stronger.",
+  "shuffled": true,
+  "cue": "even",
+  "kana": {
+   "q": "いそがしくてちゅうしょくをとるじかん（　）ない。",
+   "choices": [
+    "ばかり",
+    "さえ",
+    "こそ",
+    "ずつ"
+   ]
+  }
+ },
+ {
+  "id": "n3-l54-g4-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l54-g4"
+  ],
+  "q": "名前（　）書けば、ほかは何も要らない。",
+  "choices": [
+   "こそ",
+   "さえ",
+   "ずつ",
+   "ばかり"
+  ],
+  "answer": 1,
+  "why": "even. Use this to single out an extreme case that makes your point stronger.",
+  "shuffled": true,
+  "cue": "even",
+  "kana": {
+   "q": "なまえ（　）かけば、ほかはなにもいらない。",
+   "choices": [
+    "こそ",
+    "さえ",
+    "ずつ",
+    "ばかり"
+   ]
+  }
+ },
+ {
+  "id": "n3-l54-g5-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l54-g5"
+  ],
+  "q": "客（　）失礼なことを言った。",
+  "choices": [
+   "によると",
+   "にたいして",
+   "につれて",
+   "にわたって"
+  ],
+  "answer": 1,
+  "why": "towards someone. Use this to show who an action or attitude is directed toward, or what someone is responding to.",
+  "shuffled": true,
+  "cue": "towards someone",
+  "kana": {
+   "q": "きゃく（　）しつれいなことをいった。",
+   "choices": [
+    "によると",
+    "にたいして",
+    "につれて",
+    "にわたって"
+   ]
+  }
+ },
+ {
+  "id": "n3-l54-g5-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l54-g5"
+  ],
+  "q": "先生（　）感謝の気持ちを伝えた。",
+  "choices": [
+   "によると",
+   "につれて",
+   "にたいして",
+   "にわたって"
+  ],
+  "answer": 2,
+  "why": "towards someone. Use this to show who an action or attitude is directed toward, or what someone is responding to.",
+  "shuffled": true,
+  "cue": "towards someone",
+  "kana": {
+   "q": "せんせい（　）かんしゃのきもちをつたえた。",
+   "choices": [
+    "によると",
+    "につれて",
+    "にたいして",
+    "にわたって"
+   ]
+  }
+ },
+ {
+  "id": "n3-l54-g6-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l54-g6"
+  ],
+  "q": "父（　）母も運転できる。",
+  "choices": [
+   "に限って",
+   "だけでなく",
+   "しか",
+   "の代わりに"
+  ],
+  "answer": 1,
+  "why": "as well as. Use this to say that something is true of one item and also of another.",
+  "shuffled": true,
+  "cue": "as well as",
+  "kana": {
+   "q": "ちち（　）ははもうんてんできる。",
+   "choices": [
+    "にかぎって",
+    "だけでなく",
+    "しか",
+    "のかわりに"
+   ]
+  }
+ },
+ {
+  "id": "n3-l54-g6-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l54-g6"
+  ],
+  "q": "この店は安い（　）味もいい。",
+  "choices": [
+   "だけでなく",
+   "に限って",
+   "しか",
+   "の代わりに"
+  ],
+  "answer": 0,
+  "why": "as well as. Use this to say that something is true of one item and also of another.",
+  "shuffled": true,
+  "cue": "as well as",
+  "kana": {
+   "q": "このみせはやすい（　）あじもいい。",
+   "choices": [
+    "だけでなく",
+    "にかぎって",
+    "しか",
+    "のかわりに"
+   ]
+  }
+ },
+ {
+  "id": "n3-l55-g1-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l55-g1"
+  ],
+  "q": "最近少し風邪（　）なので休む。",
+  "choices": [
+   "だらけ",
+   "たて",
+   "かけ",
+   "ぎみ"
+  ],
+  "answer": 3,
+  "why": "slightly unwell or off balance. Use this for a mild condition or a small change you have noticed lately.",
+  "shuffled": true,
+  "cue": "slightly unwell or off balance",
+  "kana": {
+   "q": "さいきんすこしかぜ（　）なのでやすむ。",
+   "choices": [
+    "だらけ",
+    "たて",
+    "かけ",
+    "ぎみ"
+   ]
+  }
+ },
+ {
+  "id": "n3-l55-g1-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l55-g1"
+  ],
+  "q": "今日は寝不足（　）で力が出ない。",
+  "choices": [
+   "たて",
+   "ぎみ",
+   "かけ",
+   "だらけ"
+  ],
+  "answer": 1,
+  "why": "slightly unwell or off balance. Use this for a mild condition or a small change you have noticed lately.",
+  "shuffled": true,
+  "cue": "slightly unwell or off balance",
+  "kana": {
+   "q": "きょうはねふそく（　）でちからがでない。",
+   "choices": [
+    "たて",
+    "ぎみ",
+    "かけ",
+    "だらけ"
+   ]
+  }
+ },
+ {
+  "id": "n3-l55-g2-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l55-g2"
+  ],
+  "q": "家を出よう（　）とき電話が鳴った。",
+  "choices": [
+   "ことにした",
+   "とした",
+   "ところだ",
+   "つもりだ"
+  ],
+  "answer": 1,
+  "why": "try to act. Use this when someone makes an attempt or is just about to act.",
+  "shuffled": true,
+  "cue": "try to act",
+  "kana": {
+   "q": "いえをでよう（　）ときでんわがなった。",
+   "choices": [
+    "ことにした",
+    "とした",
+    "ところだ",
+    "つもりだ"
+   ]
+  }
+ },
+ {
+  "id": "n3-l55-g2-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l55-g2"
+  ],
+  "q": "席に座ろう（　）とき、名前を呼ばれた。",
+  "choices": [
+   "ことにした",
+   "つもりだ",
+   "ところだ",
+   "とした"
+  ],
+  "answer": 3,
+  "why": "try to act. Use this when someone makes an attempt or is just about to act.",
+  "shuffled": true,
+  "cue": "try to act",
+  "kana": {
+   "q": "せきにすわろう（　）とき、なまえをよばれた。",
+   "choices": [
+    "ことにした",
+    "つもりだ",
+    "ところだ",
+    "とした"
+   ]
+  }
+ },
+ {
+  "id": "n3-l55-g3-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l55-g3"
+  ],
+  "q": "強い風で木が倒れる（　）がある。",
+  "choices": [
+   "たび",
+   "ついで",
+   "おそれ",
+   "かけ"
+  ],
+  "answer": 2,
+  "why": "risk of harm. Use this to warn that something harmful may happen, such as an illness getting worse.",
+  "shuffled": true,
+  "cue": "risk of harm",
+  "kana": {
+   "q": "つよいかぜできがたおれる（　）がある。",
+   "choices": [
+    "たび",
+    "ついで",
+    "おそれ",
+    "かけ"
+   ]
+  }
+ },
+ {
+  "id": "n3-l55-g3-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l55-g3"
+  ],
+  "q": "大雨で川の水が増える（　）がある。",
+  "choices": [
+   "かけ",
+   "たび",
+   "ついで",
+   "おそれ"
+  ],
+  "answer": 3,
+  "why": "risk of harm. Use this to warn that something harmful may happen, such as an illness getting worse.",
+  "shuffled": true,
+  "cue": "risk of harm",
+  "kana": {
+   "q": "おおあめでかわのみずがふえる（　）がある。",
+   "choices": [
+    "かけ",
+    "たび",
+    "ついで",
+    "おそれ"
+   ]
+  }
+ },
+ {
+  "id": "n3-l55-g4-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l55-g4"
+  ],
+  "q": "上手になりたければ毎日声に出して読む（　）。",
+  "choices": [
+   "ことはない",
+   "ことがある",
+   "ことだ",
+   "ことになった"
+  ],
+  "answer": 2,
+  "why": "give practical advice. Use this to give practical advice about reaching a goal or dealing with a problem.",
+  "shuffled": true,
+  "cue": "give practical advice",
+  "kana": {
+   "q": "じょうずになりたければまいにちこえにだしてよむ（　）。",
+   "choices": [
+    "ことはない",
+    "ことがある",
+    "ことだ",
+    "ことになった"
+   ]
+  }
+ },
+ {
+  "id": "n3-l55-g4-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l55-g4"
+  ],
+  "q": "健康になりたいなら、よく寝る（　）。",
+  "choices": [
+   "ことはない",
+   "ことになった",
+   "ことだ",
+   "ことがある"
+  ],
+  "answer": 2,
+  "why": "give practical advice. Use this to give practical advice about reaching a goal or dealing with a problem.",
+  "shuffled": true,
+  "cue": "give practical advice",
+  "kana": {
+   "q": "けんこうになりたいなら、よくねる（　）。",
+   "choices": [
+    "ことはない",
+    "ことになった",
+    "ことだ",
+    "ことがある"
+   ]
+  }
+ },
+ {
+  "id": "n3-l55-g5-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l55-g5"
+  ],
+  "q": "借りた物はきちんと返す（　）だ。",
+  "choices": [
+   "かけ",
+   "べき",
+   "がち",
+   "だらけ"
+  ],
+  "answer": 1,
+  "why": "what one ought to do. Use this when you believe an action is right or necessary as a matter of duty or principle.",
+  "shuffled": true,
+  "cue": "what one ought to do",
+  "kana": {
+   "q": "かりたものはきちんとかえす（　）だ。",
+   "choices": [
+    "かけ",
+    "べき",
+    "がち",
+    "だらけ"
+   ]
+  }
+ },
+ {
+  "id": "n3-l55-g5-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l55-g5"
+  ],
+  "q": "人に迷惑をかけたらすぐ謝る（　）だ。",
+  "choices": [
+   "だらけ",
+   "がち",
+   "かけ",
+   "べき"
+  ],
+  "answer": 3,
+  "why": "what one ought to do. Use this when you believe an action is right or necessary as a matter of duty or principle.",
+  "shuffled": true,
+  "cue": "what one ought to do",
+  "kana": {
+   "q": "ひとにめいわくをかけたらすぐあやまる（　）だ。",
+   "choices": [
+    "だらけ",
+    "がち",
+    "かけ",
+    "べき"
+   ]
+  }
+ },
+ {
+  "id": "n3-l55-g6-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l55-g6"
+  ],
+  "q": "あの顔を見ると笑わ（　）。",
+  "choices": [
+   "ないことにした",
+   "なくていい",
+   "ずにはいられない",
+   "ないつもりだ"
+  ],
+  "answer": 2,
+  "why": "cannot help doing. Use this when a feeling or physical reaction is so strong that you cannot help doing something.",
+  "shuffled": true,
+  "cue": "cannot help doing",
+  "kana": {
+   "q": "あのかおをみるとわらわ（　）。",
+   "choices": [
+    "ないことにした",
+    "なくていい",
+    "ずにはいられない",
+    "ないつもりだ"
+   ]
+  }
+ },
+ {
+  "id": "n3-l55-g6-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l55-g6"
+  ],
+  "q": "悲しい話を聞くと泣か（　）。",
+  "choices": [
+   "なくていい",
+   "ずにはいられない",
+   "ないことにした",
+   "ないつもりだ"
+  ],
+  "answer": 1,
+  "why": "cannot help doing. Use this when a feeling or physical reaction is so strong that you cannot help doing something.",
+  "shuffled": true,
+  "cue": "cannot help doing",
+  "kana": {
+   "q": "かなしいはなしをきくとなか（　）。",
+   "choices": [
+    "なくていい",
+    "ずにはいられない",
+    "ないことにした",
+    "ないつもりだ"
+   ]
+  }
+ },
+ {
+  "id": "n3-l56-g1-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l56-g1"
+  ],
+  "q": "外に出た（　）雨が降り出した。",
+  "choices": [
+   "ついでに",
+   "たびに",
+   "とたんに",
+   "うちに"
+  ],
+  "answer": 2,
+  "why": "the instant something happens. Use this when something happens the instant another action ends.",
+  "shuffled": true,
+  "cue": "the instant something happens",
+  "kana": {
+   "q": "そとにでた（　）あめがふりだした。",
+   "choices": [
+    "ついでに",
+    "たびに",
+    "とたんに",
+    "うちに"
+   ]
+  }
+ },
+ {
+  "id": "n3-l56-g1-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l56-g1"
+  ],
+  "q": "名前を聞いた（　）顔が赤くなった。",
+  "choices": [
+   "うちに",
+   "ついでに",
+   "とたんに",
+   "たびに"
+  ],
+  "answer": 2,
+  "why": "the instant something happens. Use this when something happens the instant another action ends.",
+  "shuffled": true,
+  "cue": "the instant something happens",
+  "kana": {
+   "q": "なまえをきいた（　）かおがあかくなった。",
+   "choices": [
+    "うちに",
+    "ついでに",
+    "とたんに",
+    "たびに"
+   ]
+  }
+ },
+ {
+  "id": "n3-l56-g2-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l56-g2"
+  ],
+  "q": "卒業（　）働き始めた。",
+  "choices": [
+   "につれて",
+   "にくらべて",
+   "と同時に",
+   "に代わって"
+  ],
+  "answer": 2,
+  "why": "at exactly the same time. Use this for two events that happen at the same time.",
+  "shuffled": true,
+  "cue": "at exactly the same time",
+  "kana": {
+   "q": "そつぎょう（　）はたらきはじめた。",
+   "choices": [
+    "につれて",
+    "にくらべて",
+    "とどうじに",
+    "にかわって"
+   ]
+  }
+ },
+ {
+  "id": "n3-l56-g2-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l56-g2"
+  ],
+  "q": "音楽の始まり（　）全員が立った。",
+  "choices": [
+   "に代わって",
+   "と同時に",
+   "につれて",
+   "にくらべて"
+  ],
+  "answer": 1,
+  "why": "at exactly the same time. Use this for two events that happen at the same time.",
+  "shuffled": true,
+  "cue": "at exactly the same time",
+  "kana": {
+   "q": "おんがくのはじまり（　）ぜんいんがたった。",
+   "choices": [
+    "にかわって",
+    "とどうじに",
+    "につれて",
+    "にくらべて"
+   ]
+  }
+ },
+ {
+  "id": "n3-l56-g3-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l56-g3"
+  ],
+  "q": "ちょうど出かける（　）友達が来た。",
+  "choices": [
+   "ところに",
+   "うちに",
+   "ために",
+   "ことに"
+  ],
+  "answer": 0,
+  "why": "just at that moment. Use this to set the scene when someone arrives or something happens at just the right or wrong moment.",
+  "shuffled": true,
+  "cue": "just at that moment",
+  "kana": {
+   "q": "ちょうどでかける（　）ともだちがきた。",
+   "choices": [
+    "ところに",
+    "うちに",
+    "ために",
+    "ことに"
+   ]
+  }
+ },
+ {
+  "id": "n3-l56-g3-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l56-g3"
+  ],
+  "q": "寝ようとしていた（　）電話が来た。",
+  "choices": [
+   "ために",
+   "ことに",
+   "うちに",
+   "ところに"
+  ],
+  "answer": 3,
+  "why": "just at that moment. Use this to set the scene when someone arrives or something happens at just the right or wrong moment.",
+  "shuffled": true,
+  "cue": "just at that moment",
+  "kana": {
+   "q": "ねようとしていた（　）でんわがきた。",
+   "choices": [
+    "ために",
+    "ことに",
+    "うちに",
+    "ところに"
+   ]
+  }
+ },
+ {
+  "id": "n3-l56-g4-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l56-g4"
+  ],
+  "q": "会議の（　）大きな音がした。",
+  "choices": [
+   "たびに",
+   "おかげで",
+   "かわりに",
+   "さいちゅうに"
+  ],
+  "answer": 3,
+  "why": "right in the middle of. Use this when something happens right in the middle of an activity.",
+  "shuffled": true,
+  "cue": "right in the middle of",
+  "kana": {
+   "q": "かいぎの（　）おおきなおとがした。",
+   "choices": [
+    "たびに",
+    "おかげで",
+    "かわりに",
+    "さいちゅうに"
+   ]
+  }
+ },
+ {
+  "id": "n3-l56-g4-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l56-g4"
+  ],
+  "q": "食事の（　）席を立たないで。",
+  "choices": [
+   "さいちゅうに",
+   "かわりに",
+   "おかげで",
+   "たびに"
+  ],
+  "answer": 0,
+  "why": "right in the middle of. Use this when something happens right in the middle of an activity.",
+  "shuffled": true,
+  "cue": "right in the middle of",
+  "kana": {
+   "q": "しょくじの（　）せきをたたないで。",
+   "choices": [
+    "さいちゅうに",
+    "かわりに",
+    "おかげで",
+    "たびに"
+   ]
+  }
+ },
+ {
+  "id": "n3-l56-g5-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l56-g5"
+  ],
+  "q": "地図の（　）道に迷わなかった。",
+  "choices": [
+   "せいで",
+   "かわりに",
+   "わりに",
+   "おかげで"
+  ],
+  "answer": 3,
+  "why": "thanks to. Use this to give credit for a good result.",
+  "shuffled": true,
+  "cue": "thanks to",
+  "kana": {
+   "q": "ちずの（　）みちにまよわなかった。",
+   "choices": [
+    "せいで",
+    "かわりに",
+    "わりに",
+    "おかげで"
+   ]
+  }
+ },
+ {
+  "id": "n3-l56-g5-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l56-g5"
+  ],
+  "q": "友達が手伝ってくれた（　）早く終わった。",
+  "choices": [
+   "せいで",
+   "おかげで",
+   "かわりに",
+   "わりに"
+  ],
+  "answer": 1,
+  "why": "thanks to. Use this to give credit for a good result.",
+  "shuffled": true,
+  "cue": "thanks to",
+  "kana": {
+   "q": "ともだちがてつだってくれた（　）はやくおわった。",
+   "choices": [
+    "せいで",
+    "おかげで",
+    "かわりに",
+    "わりに"
+   ]
+  }
+ },
+ {
+  "id": "n3-l56-g6-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l56-g6"
+  ],
+  "q": "車が故障した（　）約束に遅れた。",
+  "choices": [
+   "ついでに",
+   "おかげで",
+   "せいで",
+   "うちに"
+  ],
+  "answer": 2,
+  "why": "because of a problem. Use this to blame someone or something for a bad result.",
+  "shuffled": true,
+  "cue": "because of a problem",
+  "kana": {
+   "q": "くるまがこしょうした（　）やくそくにおくれた。",
+   "choices": [
+    "ついでに",
+    "おかげで",
+    "せいで",
+    "うちに"
+   ]
+  }
+ },
+ {
+  "id": "n3-l56-g6-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l56-g6"
+  ],
+  "q": "雨の（　）試合が中止になった。",
+  "choices": [
+   "おかげで",
+   "せいで",
+   "ついでに",
+   "うちに"
+  ],
+  "answer": 1,
+  "why": "because of a problem. Use this to blame someone or something for a bad result.",
+  "shuffled": true,
+  "cue": "because of a problem",
+  "kana": {
+   "q": "あめの（　）しあいがちゅうしになった。",
+   "choices": [
+    "おかげで",
+    "せいで",
+    "ついでに",
+    "うちに"
+   ]
+  }
+ },
+ {
+  "id": "n3-l57-g1-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l57-g1"
+  ],
+  "q": "子ども（　）に作られた番組だ。",
+  "choices": [
+   "しだい",
+   "だらけ",
+   "向け",
+   "以来"
+  ],
+  "answer": 2,
+  "why": "designed for. Use this after the name of the people something was made for.",
+  "shuffled": true,
+  "cue": "designed for",
+  "kana": {
+   "q": "こども（　）につくられたばんぐみだ。",
+   "choices": [
+    "しだい",
+    "だらけ",
+    "むけ",
+    "いらい"
+   ]
+  }
+ },
+ {
+  "id": "n3-l57-g1-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l57-g1"
+  ],
+  "q": "外国人（　）に書いた説明だ。",
+  "choices": [
+   "以来",
+   "だらけ",
+   "向け",
+   "しだい"
+  ],
+  "answer": 2,
+  "why": "designed for. Use this after the name of the people something was made for.",
+  "shuffled": true,
+  "cue": "designed for",
+  "kana": {
+   "q": "がいこくにん（　）にかいたせつめいだ。",
+   "choices": [
+    "いらい",
+    "だらけ",
+    "むけ",
+    "しだい"
+   ]
+  }
+ },
+ {
+  "id": "n3-l57-g2-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l57-g2"
+  ],
+  "q": "軽いので旅行（　）のかばんだ。",
+  "choices": [
+   "しだい",
+   "以来",
+   "向き",
+   "ばかり"
+  ],
+  "answer": 2,
+  "why": "suitable for. Use this to say something is a good fit for a person or an activity.",
+  "shuffled": true,
+  "cue": "suitable for",
+  "kana": {
+   "q": "かるいのでりょこう（　）のかばんだ。",
+   "choices": [
+    "しだい",
+    "いらい",
+    "むき",
+    "ばかり"
+   ]
+  }
+ },
+ {
+  "id": "n3-l57-g2-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l57-g2"
+  ],
+  "q": "この仕事は静かな人（　）だ。",
+  "choices": [
+   "しだい",
+   "ばかり",
+   "以来",
+   "向き"
+  ],
+  "answer": 3,
+  "why": "suitable for. Use this to say something is a good fit for a person or an activity.",
+  "shuffled": true,
+  "cue": "suitable for",
+  "kana": {
+   "q": "このしごとはしずかなひと（　）だ。",
+   "choices": [
+    "しだい",
+    "ばかり",
+    "いらい",
+    "むき"
+   ]
+  }
+ },
+ {
+  "id": "n3-l57-g3-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l57-g3"
+  ],
+  "q": "あいさつの方法は国（　）違う。",
+  "choices": [
+   "をとおして",
+   "につれて",
+   "によって",
+   "にたいして"
+  ],
+  "answer": 2,
+  "why": "vary depending on. Use this to explain what makes a result vary from case to case.",
+  "shuffled": true,
+  "cue": "vary depending on",
+  "kana": {
+   "q": "あいさつのほうほうはくに（　）ちがう。",
+   "choices": [
+    "をとおして",
+    "につれて",
+    "によって",
+    "にたいして"
+   ]
+  }
+ },
+ {
+  "id": "n3-l57-g3-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l57-g3"
+  ],
+  "q": "必要な時間は人（　）違う。",
+  "choices": [
+   "につれて",
+   "にたいして",
+   "をとおして",
+   "によって"
+  ],
+  "answer": 3,
+  "why": "vary depending on. Use this to explain what makes a result vary from case to case.",
+  "shuffled": true,
+  "cue": "vary depending on",
+  "kana": {
+   "q": "ひつようなじかんはひと（　）ちがう。",
+   "choices": [
+    "につれて",
+    "にたいして",
+    "をとおして",
+    "によって"
+   ]
+  }
+ },
+ {
+  "id": "n3-l57-g4-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l57-g4"
+  ],
+  "q": "三日間（　）祭りが行われた。",
+  "choices": [
+   "にたいして",
+   "にわたって",
+   "にとって",
+   "にかわって"
+  ],
+  "answer": 1,
+  "why": "over a span. Use this to show that an activity covers a whole period or a wide area.",
+  "shuffled": true,
+  "cue": "over a span",
+  "kana": {
+   "q": "さんにちかん（　）まつりがおこなわれた。",
+   "choices": [
+    "にたいして",
+    "にわたって",
+    "にとって",
+    "にかわって"
+   ]
+  }
+ },
+ {
+  "id": "n3-l57-g4-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l57-g4"
+  ],
+  "q": "十年（　）町の様子を調べた。",
+  "choices": [
+   "にかわって",
+   "にとって",
+   "にわたって",
+   "にたいして"
+  ],
+  "answer": 2,
+  "why": "over a span. Use this to show that an activity covers a whole period or a wide area.",
+  "shuffled": true,
+  "cue": "over a span",
+  "kana": {
+   "q": "じゅうねん（　）まちのようすをしらべた。",
+   "choices": [
+    "にかわって",
+    "にとって",
+    "にわたって",
+    "にたいして"
+   ]
+  }
+ },
+ {
+  "id": "n3-l57-g5-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l57-g5"
+  ],
+  "q": "本（　）世界を知った。",
+  "choices": [
+   "をのぞいて",
+   "にくらべて",
+   "を通して",
+   "に限って"
+  ],
+  "answer": 2,
+  "why": "throughout a period. Use this when a condition holds or an activity recurs throughout a period.",
+  "shuffled": true,
+  "cue": "throughout a period",
+  "kana": {
+   "q": "ほん（　）せかいをしった。",
+   "choices": [
+    "をのぞいて",
+    "にくらべて",
+    "をとおして",
+    "にかぎって"
+   ]
+  }
+ },
+ {
+  "id": "n3-l57-g5-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l57-g5"
+  ],
+  "q": "友人（　）その方を紹介してもらった。",
+  "choices": [
+   "にくらべて",
+   "をのぞいて",
+   "を通して",
+   "に限って"
+  ],
+  "answer": 2,
+  "why": "throughout a period. Use this when a condition holds or an activity recurs throughout a period.",
+  "shuffled": true,
+  "cue": "throughout a period",
+  "kana": {
+   "q": "ゆうじん（　）そのほうをしょうかいしてもらった。",
+   "choices": [
+    "にくらべて",
+    "をのぞいて",
+    "をとおして",
+    "にかぎって"
+   ]
+  }
+ },
+ {
+  "id": "n3-l57-g6-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l57-g6"
+  ],
+  "q": "普段は歩くが、バスで行く（　）。",
+  "choices": [
+   "ことはない",
+   "べきだ",
+   "こともある",
+   "いっぽうだ"
+  ],
+  "answer": 2,
+  "why": "happen occasionally. Use this to say that something happens sometimes, even if it is unusual.",
+  "shuffled": true,
+  "cue": "happen occasionally",
+  "kana": {
+   "q": "ふだんはあるくが、バスでいく（　）。",
+   "choices": [
+    "ことはない",
+    "べきだ",
+    "こともある",
+    "いっぽうだ"
+   ]
+  }
+ },
+ {
+  "id": "n3-l57-g6-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l57-g6"
+  ],
+  "q": "いつもは静かだが、夜にぎやかになる（　）。",
+  "choices": [
+   "こともある",
+   "ことはない",
+   "いっぽうだ",
+   "べきだ"
+  ],
+  "answer": 0,
+  "why": "happen occasionally. Use this to say that something happens sometimes, even if it is unusual.",
+  "shuffled": true,
+  "cue": "happen occasionally",
+  "kana": {
+   "q": "いつもはしずかだが、よるにぎやかになる（　）。",
+   "choices": [
+    "こともある",
+    "ことはない",
+    "いっぽうだ",
+    "べきだ"
+   ]
+  }
+ },
+ {
+  "id": "n3-l58-g1-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l58-g1"
+  ],
+  "q": "駅に近づく（　）人が増えた。",
+  "choices": [
+   "に向けて",
+   "ところに",
+   "につれて",
+   "に対して"
+  ],
+  "answer": 2,
+  "why": "as a change progresses. Use this when one change develops along with another.",
+  "shuffled": true,
+  "cue": "as a change progresses",
+  "kana": {
+   "q": "えきにちかづく（　）ひとがふえた。",
+   "choices": [
+    "にむけて",
+    "ところに",
+    "につれて",
+    "にたいして"
+   ]
+  }
+ },
+ {
+  "id": "n3-l58-g1-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l58-g1"
+  ],
+  "q": "時間がたつ（　）痛みが弱くなった。",
+  "choices": [
+   "に向けて",
+   "に対して",
+   "ところに",
+   "につれて"
+  ],
+  "answer": 3,
+  "why": "as a change progresses. Use this when one change develops along with another.",
+  "shuffled": true,
+  "cue": "as a change progresses",
+  "kana": {
+   "q": "じかんがたつ（　）いたみがよわくなった。",
+   "choices": [
+    "にむけて",
+    "にたいして",
+    "ところに",
+    "につれて"
+   ]
+  }
+ },
+ {
+  "id": "n3-l58-g2-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l58-g2"
+  ],
+  "q": "北へ進む（　）気温が下がった。",
+  "choices": [
+   "にしたがって",
+   "にくらべて",
+   "によると",
+   "ちょくごに"
+  ],
+  "answer": 0,
+  "why": "follow a rule or instruction. Use this when you act according to instructions or a rule.",
+  "shuffled": true,
+  "cue": "follow a rule or instruction",
+  "kana": {
+   "q": "きたへすすむ（　）きおんがさがった。",
+   "choices": [
+    "にしたがって",
+    "にくらべて",
+    "によると",
+    "ちょくごに"
+   ]
+  }
+ },
+ {
+  "id": "n3-l58-g2-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l58-g2"
+  ],
+  "q": "年を取る（　）好みも変わる。",
+  "choices": [
+   "によると",
+   "ちょくごに",
+   "にしたがって",
+   "にくらべて"
+  ],
+  "answer": 2,
+  "why": "follow a rule or instruction. Use this when you act according to instructions or a rule.",
+  "shuffled": true,
+  "cue": "follow a rule or instruction",
+  "kana": {
+   "q": "としをとる（　）このみもかわる。",
+   "choices": [
+    "によると",
+    "ちょくごに",
+    "にしたがって",
+    "にくらべて"
+   ]
+  }
+ },
+ {
+  "id": "n3-l58-g3-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l58-g3"
+  ],
+  "q": "物の値段は上がる（　）。",
+  "choices": [
+   "はずがない",
+   "はずもない",
+   "ことはない",
+   "いっぽうだ"
+  ],
+  "answer": 3,
+  "why": "keep moving in one direction. Use this for a trend that keeps moving in one direction.",
+  "shuffled": true,
+  "cue": "keep moving in one direction",
+  "kana": {
+   "q": "もののねだんはあがる（　）。",
+   "choices": [
+    "はずがない",
+    "はずもない",
+    "ことはない",
+    "いっぽうだ"
+   ]
+  }
+ },
+ {
+  "id": "n3-l58-g3-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l58-g3"
+  ],
+  "q": "森の木は減る（　）。",
+  "choices": [
+   "はずもない",
+   "ことはない",
+   "いっぽうだ",
+   "はずがない"
+  ],
+  "answer": 2,
+  "why": "keep moving in one direction. Use this for a trend that keeps moving in one direction.",
+  "shuffled": true,
+  "cue": "keep moving in one direction",
+  "kana": {
+   "q": "もりのきはへる（　）。",
+   "choices": [
+    "はずもない",
+    "ことはない",
+    "いっぽうだ",
+    "はずがない"
+   ]
+  }
+ },
+ {
+  "id": "n3-l58-g4-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l58-g4"
+  ],
+  "q": "走っていて転び（　）なった。",
+  "choices": [
+   "そうに",
+   "ことに",
+   "ために",
+   "うちに"
+  ],
+  "answer": 0,
+  "why": "almost do something. Use this when an event comes close to happening, often just before you avoid it.",
+  "shuffled": true,
+  "cue": "almost do something",
+  "kana": {
+   "q": "はしっていてころび（　）なった。",
+   "choices": [
+    "そうに",
+    "ことに",
+    "ために",
+    "うちに"
+   ]
+  }
+ },
+ {
+  "id": "n3-l58-g4-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l58-g4"
+  ],
+  "q": "もう少しで電車に乗り遅れ（　）なった。",
+  "choices": [
+   "ために",
+   "ことに",
+   "そうに",
+   "うちに"
+  ],
+  "answer": 2,
+  "why": "almost do something. Use this when an event comes close to happening, often just before you avoid it.",
+  "shuffled": true,
+  "cue": "almost do something",
+  "kana": {
+   "q": "もうすこしででんしゃにのりおくれ（　）なった。",
+   "choices": [
+    "ために",
+    "ことに",
+    "そうに",
+    "うちに"
+   ]
+  }
+ },
+ {
+  "id": "n3-l58-g5-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l58-g5"
+  ],
+  "q": "今夜から明日の朝（　）雪になる。",
+  "choices": [
+   "にむいて",
+   "にかけて",
+   "によって",
+   "にとって"
+  ],
+  "answer": 1,
+  "why": "from around one point to another. Use this for a period or area stretching roughly from one point to another.",
+  "shuffled": true,
+  "cue": "from around one point to another",
+  "kana": {
+   "q": "こんやからあしたのあさ（　）ゆきになる。",
+   "choices": [
+    "にむいて",
+    "にかけて",
+    "によって",
+    "にとって"
+   ]
+  }
+ },
+ {
+  "id": "n3-l58-g5-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l58-g5"
+  ],
+  "q": "夏から秋（　）観光客が多い。",
+  "choices": [
+   "にかけて",
+   "にむいて",
+   "によって",
+   "にとって"
+  ],
+  "answer": 0,
+  "why": "from around one point to another. Use this for a period or area stretching roughly from one point to another.",
+  "shuffled": true,
+  "cue": "from around one point to another",
+  "kana": {
+   "q": "なつからあき（　）かんこうきゃくがおおい。",
+   "choices": [
+    "にかけて",
+    "にむいて",
+    "によって",
+    "にとって"
+   ]
+  }
+ },
+ {
+  "id": "n3-l58-g6-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l58-g6"
+  ],
+  "q": "駅（　）店が集まっている。",
+  "choices": [
+   "にかわって",
+   "をのぞいて",
+   "にたいして",
+   "をちゅうしんに"
+  ],
+  "answer": 3,
+  "why": "mainly in or around. Use this to identify the main area, group or topic involved.",
+  "shuffled": true,
+  "cue": "mainly in or around",
+  "kana": {
+   "q": "えき（　）てんがあつまっている。",
+   "choices": [
+    "にかわって",
+    "をのぞいて",
+    "にたいして",
+    "をちゅうしんに"
+   ]
+  }
+ },
+ {
+  "id": "n3-l58-g6-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l58-g6"
+  ],
+  "q": "部長（　）計画を立てる。",
+  "choices": [
+   "をのぞいて",
+   "をちゅうしんに",
+   "にたいして",
+   "にかわって"
+  ],
+  "answer": 1,
+  "why": "mainly in or around. Use this to identify the main area, group or topic involved.",
+  "shuffled": true,
+  "cue": "mainly in or around",
+  "kana": {
+   "q": "ぶちょう（　）けいかくをたてる。",
+   "choices": [
+    "をのぞいて",
+    "をちゅうしんに",
+    "にたいして",
+    "にかわって"
+   ]
+  }
+ },
+ {
+  "id": "n3-l59-g1-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l59-g1"
+  ],
+  "q": "読めば読む（　）楽しくなる。",
+  "choices": [
+   "ほど",
+   "しか",
+   "さえ",
+   "ずつ"
+  ],
+  "answer": 0,
+  "why": "to the point of. Use this to show how intense something is by describing a result or limit.",
+  "shuffled": true,
+  "cue": "to the point of",
+  "kana": {
+   "q": "よめばよむ（　）たのしくなる。",
+   "choices": [
+    "ほど",
+    "しか",
+    "さえ",
+    "ずつ"
+   ]
+  }
+ },
+ {
+  "id": "n3-l59-g1-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l59-g1"
+  ],
+  "q": "安ければ安い（　）うれしい。",
+  "choices": [
+   "しか",
+   "ずつ",
+   "さえ",
+   "ほど"
+  ],
+  "answer": 3,
+  "why": "to the point of. Use this to show how intense something is by describing a result or limit.",
+  "shuffled": true,
+  "cue": "to the point of",
+  "kana": {
+   "q": "やすければやすい（　）うれしい。",
+   "choices": [
+    "しか",
+    "ずつ",
+    "さえ",
+    "ほど"
+   ]
+  }
+ },
+ {
+  "id": "n3-l59-g2-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l59-g2"
+  ],
+  "q": "電車がないので歩く（　）。",
+  "choices": [
+   "べきではない",
+   "しかない",
+   "ことはない",
+   "わけがない"
+  ],
+  "answer": 1,
+  "why": "have no other choice. Use this when you see only one possible course of action.",
+  "shuffled": true,
+  "cue": "have no other choice",
+  "kana": {
+   "q": "でんしゃがないのであるく（　）。",
+   "choices": [
+    "べきではない",
+    "しかない",
+    "ことはない",
+    "わけがない"
+   ]
+  }
+ },
+ {
+  "id": "n3-l59-g2-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l59-g2"
+  ],
+  "q": "鍵をなくしたから、ここで待つ（　）。",
+  "choices": [
+   "しかない",
+   "わけがない",
+   "べきではない",
+   "ことはない"
+  ],
+  "answer": 0,
+  "why": "have no other choice. Use this when you see only one possible course of action.",
+  "shuffled": true,
+  "cue": "have no other choice",
+  "kana": {
+   "q": "かぎをなくしたから、ここでまつ（　）。",
+   "choices": [
+    "しかない",
+    "わけがない",
+    "べきではない",
+    "ことはない"
+   ]
+  }
+ },
+ {
+  "id": "n3-l59-g3-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l59-g3"
+  ],
+  "q": "去年は負けたが今年（　）勝ちたい。",
+  "choices": [
+   "しか",
+   "こそ",
+   "ほど",
+   "ずつ"
+  ],
+  "answer": 1,
+  "why": "this very one. Use this to emphasize exactly who, what or when you mean.",
+  "shuffled": true,
+  "cue": "this very one",
+  "kana": {
+   "q": "きょねんはまけたがことし（　）かちたい。",
+   "choices": [
+    "しか",
+    "こそ",
+    "ほど",
+    "ずつ"
+   ]
+  }
+ },
+ {
+  "id": "n3-l59-g3-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l59-g3"
+  ],
+  "q": "いつも失敗するが今度（　）成功したい。",
+  "choices": [
+   "こそ",
+   "ほど",
+   "しか",
+   "ずつ"
+  ],
+  "answer": 0,
+  "why": "this very one. Use this to emphasize exactly who, what or when you mean.",
+  "shuffled": true,
+  "cue": "this very one",
+  "kana": {
+   "q": "いつもしっぱいするがこんど（　）せいこうしたい。",
+   "choices": [
+    "こそ",
+    "ほど",
+    "しか",
+    "ずつ"
+   ]
+  }
+ },
+ {
+  "id": "n3-l59-g4-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l59-g4"
+  ],
+  "q": "弟は遊んで（　）いる。",
+  "choices": [
+   "しか",
+   "ほど",
+   "ばかり",
+   "さえ"
+  ],
+  "answer": 2,
+  "why": "do little else. Use this when someone spends too much time doing the same thing.",
+  "shuffled": true,
+  "cue": "do little else",
+  "kana": {
+   "q": "おとうとはあそんで（　）いる。",
+   "choices": [
+    "しか",
+    "ほど",
+    "ばかり",
+    "さえ"
+   ]
+  }
+ },
+ {
+  "id": "n3-l59-g4-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l59-g4"
+  ],
+  "q": "休みの日は寝て（　）いて外に出ない。",
+  "choices": [
+   "ばかり",
+   "しか",
+   "さえ",
+   "ほど"
+  ],
+  "answer": 0,
+  "why": "do little else. Use this when someone spends too much time doing the same thing.",
+  "shuffled": true,
+  "cue": "do little else",
+  "kana": {
+   "q": "やすみのひはねて（　）いてそとにでない。",
+   "choices": [
+    "ばかり",
+    "しか",
+    "さえ",
+    "ほど"
+   ]
+  }
+ },
+ {
+  "id": "n3-l59-g5-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l59-g5"
+  ],
+  "q": "私（　）にはとても無理です。",
+  "choices": [
+   "なんか",
+   "ずつ",
+   "にわたって",
+   "いらい"
+  ],
+  "answer": 0,
+  "why": "downplay an example. Use this in casual speech to suggest one example among several possibilities.",
+  "shuffled": true,
+  "cue": "downplay an example",
+  "kana": {
+   "q": "わたし（　）にはとてもむりです。",
+   "choices": [
+    "なんか",
+    "ずつ",
+    "にわたって",
+    "いらい"
+   ]
+  }
+ },
+ {
+  "id": "n3-l59-g5-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l59-g5"
+  ],
+  "q": "試験（　）怖くないよ。",
+  "choices": [
+   "なんか",
+   "ずつ",
+   "いらい",
+   "にわたって"
+  ],
+  "answer": 0,
+  "why": "downplay an example. Use this in casual speech to suggest one example among several possibilities.",
+  "shuffled": true,
+  "cue": "downplay an example",
+  "kana": {
+   "q": "しけん（　）こわくないよ。",
+   "choices": [
+    "なんか",
+    "ずつ",
+    "いらい",
+    "にわたって"
+   ]
+  }
+ },
+ {
+  "id": "n3-l59-g6-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l59-g6"
+  ],
+  "q": "これは家（　）小さなホテルだ。",
+  "choices": [
+   "というより",
+   "にしたがって",
+   "にわたって",
+   "とどうじに"
+  ],
+  "answer": 0,
+  "why": "more like. Use this when you want to replace a first description with one that fits better.",
+  "shuffled": true,
+  "cue": "more like",
+  "kana": {
+   "q": "これはいえ（　）ちいさなホテルだ。",
+   "choices": [
+    "というより",
+    "にしたがって",
+    "にわたって",
+    "とどうじに"
+   ]
+  }
+ },
+ {
+  "id": "n3-l59-g6-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l59-g6"
+  ],
+  "q": "彼は先生（　）兄のような人だ。",
+  "choices": [
+   "にしたがって",
+   "にわたって",
+   "とどうじに",
+   "というより"
+  ],
+  "answer": 3,
+  "why": "more like. Use this when you want to replace a first description with one that fits better.",
+  "shuffled": true,
+  "cue": "more like",
+  "kana": {
+   "q": "かれはせんせい（　）あにのようなひとだ。",
+   "choices": [
+    "にしたがって",
+    "にわたって",
+    "とどうじに",
+    "というより"
+   ]
+  }
+ },
+ {
+  "id": "n3-l60-g1-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l60-g1"
+  ],
+  "q": "父は医者（　）この町で働く。",
+  "choices": [
+   "につれて",
+   "によると",
+   "にとって",
+   "として"
+  ],
+  "answer": 3,
+  "why": "in the role of. Use this to name the role someone has when doing something.",
+  "shuffled": true,
+  "cue": "in the role of",
+  "kana": {
+   "q": "ちちはいしゃ（　）このまちではたらく。",
+   "choices": [
+    "につれて",
+    "によると",
+    "にとって",
+    "として"
+   ]
+  }
+ },
+ {
+  "id": "n3-l60-g1-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l60-g1"
+  ],
+  "q": "代表（　）会議に参加した。",
+  "choices": [
+   "にとって",
+   "によると",
+   "として",
+   "につれて"
+  ],
+  "answer": 2,
+  "why": "in the role of. Use this to name the role someone has when doing something.",
+  "shuffled": true,
+  "cue": "in the role of",
+  "kana": {
+   "q": "だいひょう（　）かいぎにさんかした。",
+   "choices": [
+    "にとって",
+    "によると",
+    "として",
+    "につれて"
+   ]
+  }
+ },
+ {
+  "id": "n3-l60-g2-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l60-g2"
+  ],
+  "q": "動物（　）本を借りた。",
+  "choices": [
+   "につれて",
+   "にとって",
+   "によって",
+   "にかんする"
+  ],
+  "answer": 3,
+  "why": "concerning a matter. Use this to introduce the subject of a question, statement or report.",
+  "shuffled": true,
+  "cue": "concerning a matter",
+  "kana": {
+   "q": "どうぶつ（　）ほんをかりた。",
+   "choices": [
+    "につれて",
+    "にとって",
+    "によって",
+    "にかんする"
+   ]
+  }
+ },
+ {
+  "id": "n3-l60-g2-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l60-g2"
+  ],
+  "q": "安全（　）質問を受けた。",
+  "choices": [
+   "によって",
+   "にとって",
+   "にかんする",
+   "につれて"
+  ],
+  "answer": 2,
+  "why": "concerning a matter. Use this to introduce the subject of a question, statement or report.",
+  "shuffled": true,
+  "cue": "concerning a matter",
+  "kana": {
+   "q": "あんぜん（　）しつもんをうけた。",
+   "choices": [
+    "によって",
+    "にとって",
+    "にかんする",
+    "につれて"
+   ]
+  }
+ },
+ {
+  "id": "n3-l60-g3-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l60-g3"
+  ],
+  "q": "日本の歴史（　）調べた。",
+  "choices": [
+   "にくらべて",
+   "に向かって",
+   "に代わって",
+   "について"
+  ],
+  "answer": 3,
+  "why": "on the subject of. Use this to say what you are discussing, studying or thinking about.",
+  "shuffled": true,
+  "cue": "on the subject of",
+  "kana": {
+   "q": "にほんのれきし（　）しらべた。",
+   "choices": [
+    "にくらべて",
+    "にむかって",
+    "にかわって",
+    "について"
+   ]
+  }
+ },
+ {
+  "id": "n3-l60-g3-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l60-g3"
+  ],
+  "q": "旅行の計画（　）話し合う。",
+  "choices": [
+   "に向かって",
+   "に代わって",
+   "にくらべて",
+   "について"
+  ],
+  "answer": 3,
+  "why": "on the subject of. Use this to say what you are discussing, studying or thinking about.",
+  "shuffled": true,
+  "cue": "on the subject of",
+  "kana": {
+   "q": "りょこうのけいかく（　）はなしあう。",
+   "choices": [
+    "にむかって",
+    "にかわって",
+    "にくらべて",
+    "について"
+   ]
+  }
+ },
+ {
+  "id": "n3-l60-g4-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l60-g4"
+  ],
+  "q": "私（　）家族が一番大切だ。",
+  "choices": [
+   "にかけて",
+   "にわたって",
+   "にとって",
+   "をとおして"
+  ],
+  "answer": 2,
+  "why": "from someone's perspective. Use this to show whose point of view matters in a judgment.",
+  "shuffled": true,
+  "cue": "from someone's perspective",
+  "kana": {
+   "q": "わたし（　）かぞくがいちばんたいせつだ。",
+   "choices": [
+    "にかけて",
+    "にわたって",
+    "にとって",
+    "をとおして"
+   ]
+  }
+ },
+ {
+  "id": "n3-l60-g4-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l60-g4"
+  ],
+  "q": "子ども（　）遊びも勉強だ。",
+  "choices": [
+   "をとおして",
+   "にわたって",
+   "にとって",
+   "にかけて"
+  ],
+  "answer": 2,
+  "why": "from someone's perspective. Use this to show whose point of view matters in a judgment.",
+  "shuffled": true,
+  "cue": "from someone's perspective",
+  "kana": {
+   "q": "こども（　）あそびもべんきょうだ。",
+   "choices": [
+    "をとおして",
+    "にわたって",
+    "にとって",
+    "にかけて"
+   ]
+  }
+ },
+ {
+  "id": "n3-l60-g5-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l60-g5"
+  ],
+  "q": "田中先生（　）先生方が集まった。",
+  "choices": [
+   "にかわって",
+   "にわたって",
+   "をのぞいて",
+   "をはじめ"
+  ],
+  "answer": 3,
+  "why": "starting with a leading example. Use this to introduce a group by naming one important example first.",
+  "shuffled": true,
+  "cue": "starting with a leading example",
+  "kana": {
+   "q": "たなかせんせい（　）せんせいほうがあつまった。",
+   "choices": [
+    "にかわって",
+    "にわたって",
+    "をのぞいて",
+    "をはじめ"
+   ]
+  }
+ },
+ {
+  "id": "n3-l60-g5-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l60-g5"
+  ],
+  "q": "東京（　）多くの町で開かれた。",
+  "choices": [
+   "にわたって",
+   "をはじめ",
+   "をのぞいて",
+   "にかわって"
+  ],
+  "answer": 1,
+  "why": "starting with a leading example. Use this to introduce a group by naming one important example first.",
+  "shuffled": true,
+  "cue": "starting with a leading example",
+  "kana": {
+   "q": "とうきょう（　）おおくのまちでひらかれた。",
+   "choices": [
+    "にわたって",
+    "をはじめ",
+    "をのぞいて",
+    "にかわって"
+   ]
+  }
+ },
+ {
+  "id": "n3-l60-g6-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l60-g6"
+  ],
+  "q": "病気（　）生活を変えた。",
+  "choices": [
+   "に反して",
+   "をきっかけに",
+   "を中心に",
+   "をのぞいて"
+  ],
+  "answer": 1,
+  "why": "prompted by. Use this for an event that starts a change or opens a new opportunity.",
+  "shuffled": true,
+  "cue": "prompted by",
+  "kana": {
+   "q": "びょうき（　）せいかつをかえた。",
+   "choices": [
+    "にはんして",
+    "をきっかけに",
+    "をちゅうしんに",
+    "をのぞいて"
+   ]
+  }
+ },
+ {
+  "id": "n3-l60-g6-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l60-g6"
+  ],
+  "q": "引っ越し（　）机を買った。",
+  "choices": [
+   "に反して",
+   "をきっかけに",
+   "をのぞいて",
+   "を中心に"
+  ],
+  "answer": 1,
+  "why": "prompted by. Use this for an event that starts a change or opens a new opportunity.",
+  "shuffled": true,
+  "cue": "prompted by",
+  "kana": {
+   "q": "ひっこし（　）つくえをかった。",
+   "choices": [
+    "にはんして",
+    "をきっかけに",
+    "をのぞいて",
+    "をちゅうしんに"
+   ]
+  }
+ },
+ {
+  "id": "n3-l61-g1-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l61-g1"
+  ],
+  "q": "急に赤ちゃんが泣き（　）。",
+  "choices": [
+   "出した",
+   "終えた",
+   "続けた",
+   "直した"
+  ],
+  "answer": 0,
+  "why": "start suddenly. Add dasu to show that an action starts suddenly.",
+  "shuffled": true,
+  "cue": "start suddenly",
+  "kana": {
+   "q": "きゅうにあかちゃんがなき（　）。",
+   "choices": [
+    "だした",
+    "おえた",
+    "つづけた",
+    "なおした"
+   ]
+  }
+ },
+ {
+  "id": "n3-l61-g1-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l61-g1"
+  ],
+  "q": "誰もいないのに時計が突然動き（　）。",
+  "choices": [
+   "続けた",
+   "直した",
+   "終えた",
+   "出した"
+  ],
+  "answer": 3,
+  "why": "start suddenly. Add dasu to show that an action starts suddenly.",
+  "shuffled": true,
+  "cue": "start suddenly",
+  "kana": {
+   "q": "だれもいないのにとけいがとつぜんうごき（　）。",
+   "choices": [
+    "つづけた",
+    "なおした",
+    "おえた",
+    "だした"
+   ]
+  }
+ },
+ {
+  "id": "n3-l61-g2-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l61-g2"
+  ],
+  "q": "雨の中を休まず歩き（　）。",
+  "choices": [
+   "はじめた",
+   "かけた",
+   "つづけた",
+   "だした"
+  ],
+  "answer": 2,
+  "why": "keep doing. Use this when someone keeps doing something over time or carries on despite a change.",
+  "shuffled": true,
+  "cue": "keep doing",
+  "kana": {
+   "q": "あめのなかをやすまずあるき（　）。",
+   "choices": [
+    "はじめた",
+    "かけた",
+    "つづけた",
+    "だした"
+   ]
+  }
+ },
+ {
+  "id": "n3-l61-g2-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l61-g2"
+  ],
+  "q": "十年間毎日日記を書き（　）。",
+  "choices": [
+   "はじめた",
+   "つづけた",
+   "だした",
+   "かけた"
+  ],
+  "answer": 1,
+  "why": "keep doing. Use this when someone keeps doing something over time or carries on despite a change.",
+  "shuffled": true,
+  "cue": "keep doing",
+  "kana": {
+   "q": "じゅうねんかんまいにちにっきをかき（　）。",
+   "choices": [
+    "はじめた",
+    "つづけた",
+    "だした",
+    "かけた"
+   ]
+  }
+ },
+ {
+  "id": "n3-l61-g3-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l61-g3"
+  ],
+  "q": "間違いが多いので、初めから書き（　）。",
+  "choices": [
+   "つづける",
+   "なおす",
+   "きる",
+   "かける"
+  ],
+  "answer": 1,
+  "why": "do again to improve. Use this to do something again because you want to check, correct or improve it.",
+  "shuffled": true,
+  "cue": "do again to improve",
+  "kana": {
+   "q": "まちがいがおおいので、はじめからかき（　）。",
+   "choices": [
+    "つづける",
+    "なおす",
+    "きる",
+    "かける"
+   ]
+  }
+ },
+ {
+  "id": "n3-l61-g3-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l61-g3"
+  ],
+  "q": "写真が暗いので、もう一度撮り（　）。",
+  "choices": [
+   "つづける",
+   "なおす",
+   "きる",
+   "かける"
+  ],
+  "answer": 1,
+  "why": "do again to improve. Use this to do something again because you want to check, correct or improve it.",
+  "shuffled": true,
+  "cue": "do again to improve",
+  "kana": {
+   "q": "しゃしんがくらいので、もういちどとり（　）。",
+   "choices": [
+    "つづける",
+    "なおす",
+    "きる",
+    "かける"
+   ]
+  }
+ },
+ {
+  "id": "n3-l61-g4-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l61-g4"
+  ],
+  "q": "魚が水の中に飛び（　）。",
+  "choices": [
+   "あった",
+   "なおした",
+   "かけた",
+   "こんだ"
+  ],
+  "answer": 3,
+  "why": "be absorbed in something. With some verbs, komu suggests going deeply into an activity or a state of mind.",
+  "shuffled": true,
+  "cue": "be absorbed in something",
+  "kana": {
+   "q": "さかながみずのなかにとび（　）。",
+   "choices": [
+    "あった",
+    "なおした",
+    "かけた",
+    "こんだ"
+   ]
+  }
+ },
+ {
+  "id": "n3-l61-g4-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l61-g4"
+  ],
+  "q": "心配なことを一人で考え（　）。",
+  "choices": [
+   "なおした",
+   "あった",
+   "こんだ",
+   "かけた"
+  ],
+  "answer": 2,
+  "why": "be absorbed in something. With some verbs, komu suggests going deeply into an activity or a state of mind.",
+  "shuffled": true,
+  "cue": "be absorbed in something",
+  "kana": {
+   "q": "しんぱいなことをひとりでかんがえ（　）。",
+   "choices": [
+    "なおした",
+    "あった",
+    "こんだ",
+    "かけた"
+   ]
+  }
+ },
+ {
+  "id": "n3-l61-g5-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l61-g5"
+  ],
+  "q": "自分で作って（　）大変さがわかった。",
+  "choices": [
+   "はじめて",
+   "ばかり",
+   "いらい",
+   "さいちゅうに"
+  ],
+  "answer": 0,
+  "why": "only after experiencing. Use this when something becomes clear only after a particular experience.",
+  "shuffled": true,
+  "cue": "only after experiencing",
+  "kana": {
+   "q": "じぶんでつくって（　）たいへんさがわかった。",
+   "choices": [
+    "はじめて",
+    "ばかり",
+    "いらい",
+    "さいちゅうに"
+   ]
+  }
+ },
+ {
+  "id": "n3-l61-g5-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l61-g5"
+  ],
+  "q": "親になって（　）父の気持ちがわかった。",
+  "choices": [
+   "さいちゅうに",
+   "ばかり",
+   "はじめて",
+   "いらい"
+  ],
+  "answer": 2,
+  "why": "only after experiencing. Use this when something becomes clear only after a particular experience.",
+  "shuffled": true,
+  "cue": "only after experiencing",
+  "kana": {
+   "q": "おやになって（　）ちちのきもちがわかった。",
+   "choices": [
+    "さいちゅうに",
+    "ばかり",
+    "はじめて",
+    "いらい"
+   ]
+  }
+ },
+ {
+  "id": "n3-l61-g6-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l61-g6"
+  ],
+  "q": "この学校では靴を脱ぐ（　）。",
+  "choices": [
+   "ことになっている",
+   "つもりだった",
+   "ことにしてみた",
+   "わけがない"
+  ],
+  "answer": 0,
+  "why": "established arrangements. Use this to explain a rule or arrangement already in place.",
+  "shuffled": true,
+  "cue": "established arrangements",
+  "kana": {
+   "q": "このがっこうではくつをぬぐ（　）。",
+   "choices": [
+    "ことになっている",
+    "つもりだった",
+    "ことにしてみた",
+    "わけがない"
+   ]
+  }
+ },
+ {
+  "id": "n3-l61-g6-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l61-g6"
+  ],
+  "q": "ここの規則では名前を書く（　）。",
+  "choices": [
+   "わけがない",
+   "ことになっている",
+   "ことにしてみた",
+   "つもりだった"
+  ],
+  "answer": 1,
+  "why": "established arrangements. Use this to explain a rule or arrangement already in place.",
+  "shuffled": true,
+  "cue": "established arrangements",
+  "kana": {
+   "q": "ここのきそくではなまえをかく（　）。",
+   "choices": [
+    "わけがない",
+    "ことになっている",
+    "ことにしてみた",
+    "つもりだった"
+   ]
+  }
+ },
+ {
+  "id": "n3-l62-g1-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l62-g1"
+  ],
+  "q": "先生に同じ漢字を百回書か（　）。",
+  "choices": [
+   "させられた",
+   "してくれた",
+   "させた",
+   "させてくれた"
+  ],
+  "answer": 0,
+  "why": "be made to do something. Use this when someone makes you do something, often against your wishes.",
+  "shuffled": true,
+  "cue": "be made to do something",
+  "kana": {
+   "q": "せんせいにおなじかんじをひゃくかいしょか（　）。",
+   "choices": [
+    "させられた",
+    "してくれた",
+    "させた",
+    "させてくれた"
+   ]
+  }
+ },
+ {
+  "id": "n3-l62-g1-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l62-g1"
+  ],
+  "q": "父に嫌いな野菜を食べ（　）。",
+  "choices": [
+   "させた",
+   "してくれた",
+   "させられた",
+   "させてくれた"
+  ],
+  "answer": 2,
+  "why": "be made to do something. Use this when someone makes you do something, often against your wishes.",
+  "shuffled": true,
+  "cue": "be made to do something",
+  "kana": {
+   "q": "ちちにきらいなやさいをたべ（　）。",
+   "choices": [
+    "させた",
+    "してくれた",
+    "させられた",
+    "させてくれた"
+   ]
+  }
+ },
+ {
+  "id": "n3-l62-g2-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l62-g2"
+  ],
+  "q": "一度だけ私にも挑戦（　）。",
+  "choices": [
+   "してもらいたい",
+   "してほしい",
+   "させてあげたい",
+   "させてほしい"
+  ],
+  "answer": 3,
+  "why": "ask to be allowed to act. Use this to ask someone to let you do something, such as try again or take a day to think.",
+  "shuffled": true,
+  "cue": "ask to be allowed to act",
+  "kana": {
+   "q": "いちどだけわたしにもちょうせん（　）。",
+   "choices": [
+    "してもらいたい",
+    "してほしい",
+    "させてあげたい",
+    "させてほしい"
+   ]
+  }
+ },
+ {
+  "id": "n3-l62-g2-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l62-g2"
+  ],
+  "q": "自分で決めたいので、もう少し考え（　）。",
+  "choices": [
+   "してほしい",
+   "させてほしい",
+   "してもらいたい",
+   "させてあげたい"
+  ],
+  "answer": 1,
+  "why": "ask to be allowed to act. Use this to ask someone to let you do something, such as try again or take a day to think.",
+  "shuffled": true,
+  "cue": "ask to be allowed to act",
+  "kana": {
+   "q": "じぶんできめたいので、もうすこしかんがえ（　）。",
+   "choices": [
+    "してほしい",
+    "させてほしい",
+    "してもらいたい",
+    "させてあげたい"
+   ]
+  }
+ },
+ {
+  "id": "n3-l62-g3-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l62-g3"
+  ],
+  "q": "会議は東京（　）行われた。",
+  "choices": [
+   "によると",
+   "にむかって",
+   "において",
+   "にとって"
+  ],
+  "answer": 2,
+  "why": "at a formal setting. Use this formal expression to name the place or setting of an event.",
+  "shuffled": true,
+  "cue": "at a formal setting",
+  "kana": {
+   "q": "かいぎはとうきょう（　）おこなわれた。",
+   "choices": [
+    "によると",
+    "にむかって",
+    "において",
+    "にとって"
+   ]
+  }
+ },
+ {
+  "id": "n3-l62-g3-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l62-g3"
+  ],
+  "q": "この地域（　）調査を行った。",
+  "choices": [
+   "において",
+   "にとって",
+   "にむかって",
+   "によると"
+  ],
+  "answer": 0,
+  "why": "at a formal setting. Use this formal expression to name the place or setting of an event.",
+  "shuffled": true,
+  "cue": "at a formal setting",
+  "kana": {
+   "q": "このちいき（　）ちょうさをおこなった。",
+   "choices": [
+    "において",
+    "にとって",
+    "にむかって",
+    "によると"
+   ]
+  }
+ },
+ {
+  "id": "n3-l62-g4-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l62-g4"
+  ],
+  "q": "工事の（　）この道は通れません。",
+  "choices": [
+   "まま",
+   "ついで",
+   "たび",
+   "ため"
+  ],
+  "answer": 3,
+  "why": "because of a cause. Use tame to give a reason in a report or formal explanation.",
+  "shuffled": true,
+  "cue": "because of a cause",
+  "kana": {
+   "q": "こうじの（　）このみちはとおれません。",
+   "choices": [
+    "まま",
+    "ついで",
+    "たび",
+    "ため"
+   ]
+  }
+ },
+ {
+  "id": "n3-l62-g4-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l62-g4"
+  ],
+  "q": "悪天候の（　）船は出ません。",
+  "choices": [
+   "ついで",
+   "まま",
+   "たび",
+   "ため"
+  ],
+  "answer": 3,
+  "why": "because of a cause. Use tame to give a reason in a report or formal explanation.",
+  "shuffled": true,
+  "cue": "because of a cause",
+  "kana": {
+   "q": "あくてんこうの（　）ふねはでません。",
+   "choices": [
+    "ついで",
+    "まま",
+    "たび",
+    "ため"
+   ]
+  }
+ },
+ {
+  "id": "n3-l62-g5-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l62-g5"
+  ],
+  "q": "彼は英語（　）中国語まで話せる。",
+  "choices": [
+   "ばかりか",
+   "につれて",
+   "はずがなく",
+   "にはんして"
+  ],
+  "answer": 0,
+  "why": "even more than that. Use this when you add a second fact that makes the first seem even more striking.",
+  "shuffled": true,
+  "cue": "even more than that",
+  "kana": {
+   "q": "かれはえいご（　）ちゅうごくごまではなせる。",
+   "choices": [
+    "ばかりか",
+    "につれて",
+    "はずがなく",
+    "にはんして"
+   ]
+  }
+ },
+ {
+  "id": "n3-l62-g5-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l62-g5"
+  ],
+  "q": "雨（　）雪まで降り出した。",
+  "choices": [
+   "ばかりか",
+   "はずがなく",
+   "にはんして",
+   "につれて"
+  ],
+  "answer": 0,
+  "why": "even more than that. Use this when you add a second fact that makes the first seem even more striking.",
+  "shuffled": true,
+  "cue": "even more than that",
+  "kana": {
+   "q": "あめ（　）ゆきまでふりだした。",
+   "choices": [
+    "ばかりか",
+    "はずがなく",
+    "にはんして",
+    "につれて"
+   ]
+  }
+ },
+ {
+  "id": "n3-l62-g6-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l62-g6"
+  ],
+  "q": "日曜日（　）は毎日営業します。",
+  "choices": [
+   "ばかり",
+   "まで",
+   "だけ",
+   "いがい"
+  ],
+  "answer": 3,
+  "why": "apart from. Use this to set one person or thing apart from a group.",
+  "shuffled": true,
+  "cue": "apart from",
+  "kana": {
+   "q": "にちようび（　）はまいにちえいぎょうします。",
+   "choices": [
+    "ばかり",
+    "まで",
+    "だけ",
+    "いがい"
+   ]
+  }
+ },
+ {
+  "id": "n3-l62-g6-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l62-g6"
+  ],
+  "q": "学生（　）は入れません。",
+  "choices": [
+   "だけ",
+   "ばかり",
+   "いがい",
+   "まで"
+  ],
+  "answer": 2,
+  "why": "apart from. Use this to set one person or thing apart from a group.",
+  "shuffled": true,
+  "cue": "apart from",
+  "kana": {
+   "q": "がくせい（　）はいれません。",
+   "choices": [
+    "だけ",
+    "ばかり",
+    "いがい",
+    "まで"
+   ]
+  }
+ },
+ {
+  "id": "n3-l63-g1-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l63-g1"
+  ],
+  "q": "自分で見（　）信じられない。",
+  "choices": [
+   "たので",
+   "たら",
+   "ても",
+   "ないことには"
+  ],
+  "answer": 3,
+  "why": "unless a condition is met. Use this to say that something must happen before you can make progress.",
+  "shuffled": true,
+  "cue": "unless a condition is met",
+  "kana": {
+   "q": "じぶんでみ（　）しんじられない。",
+   "choices": [
+    "たので",
+    "たら",
+    "ても",
+    "ないことには"
+   ]
+  }
+ },
+ {
+  "id": "n3-l63-g1-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l63-g1"
+  ],
+  "q": "話を聞か（　）判断できない。",
+  "choices": [
+   "たら",
+   "ても",
+   "たので",
+   "ないことには"
+  ],
+  "answer": 3,
+  "why": "unless a condition is met. Use this to say that something must happen before you can make progress.",
+  "shuffled": true,
+  "cue": "unless a condition is met",
+  "kana": {
+   "q": "はなしをきか（　）はんだんできない。",
+   "choices": [
+    "たら",
+    "ても",
+    "たので",
+    "ないことには"
+   ]
+  }
+ },
+ {
+  "id": "n3-l63-g2-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l63-g2"
+  ],
+  "q": "説明を聞いた（　）決めてください。",
+  "choices": [
+   "まま",
+   "ついでに",
+   "たびに",
+   "うえで"
+  ],
+  "answer": 3,
+  "why": "after taking a necessary step. Use this when you deliberately complete one step before taking the next.",
+  "shuffled": true,
+  "cue": "after taking a necessary step",
+  "kana": {
+   "q": "せつめいをきいた（　）きめてください。",
+   "choices": [
+    "まま",
+    "ついでに",
+    "たびに",
+    "うえで"
+   ]
+  }
+ },
+ {
+  "id": "n3-l63-g2-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l63-g2"
+  ],
+  "q": "内容を確認した（　）名前を書いた。",
+  "choices": [
+   "たびに",
+   "うえで",
+   "ついでに",
+   "まま"
+  ],
+  "answer": 1,
+  "why": "after taking a necessary step. Use this when you deliberately complete one step before taking the next.",
+  "shuffled": true,
+  "cue": "after taking a necessary step",
+  "kana": {
+   "q": "ないようをかくにんした（　）なまえをかいた。",
+   "choices": [
+    "たびに",
+    "うえで",
+    "ついでに",
+    "まま"
+   ]
+  }
+ },
+ {
+  "id": "n3-l63-g3-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l63-g3"
+  ],
+  "q": "約束した（　）最後まで守る。",
+  "choices": [
+   "さいちゅうに",
+   "かわりに",
+   "からには",
+   "ついでに"
+  ],
+  "answer": 2,
+  "why": "now that you have committed. Use this when a decision or promise brings a responsibility with it.",
+  "shuffled": true,
+  "cue": "now that you have committed",
+  "kana": {
+   "q": "やくそくした（　）さいごまでまもる。",
+   "choices": [
+    "さいちゅうに",
+    "かわりに",
+    "からには",
+    "ついでに"
+   ]
+  }
+ },
+ {
+  "id": "n3-l63-g3-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l63-g3"
+  ],
+  "q": "参加する（　）優勝を目指す。",
+  "choices": [
+   "ついでに",
+   "かわりに",
+   "からには",
+   "さいちゅうに"
+  ],
+  "answer": 2,
+  "why": "now that you have committed. Use this when a decision or promise brings a responsibility with it.",
+  "shuffled": true,
+  "cue": "now that you have committed",
+  "kana": {
+   "q": "さんかする（　）ゆうしょうをめざす。",
+   "choices": [
+    "ついでに",
+    "かわりに",
+    "からには",
+    "さいちゅうに"
+   ]
+  }
+ },
+ {
+  "id": "n3-l63-g4-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l63-g4"
+  ],
+  "q": "元気な（　）仕事を続けたい。",
+  "choices": [
+   "うちに",
+   "たびに",
+   "かぎり",
+   "ついでに"
+  ],
+  "answer": 2,
+  "why": "as long as. Use this for something that holds as long as a condition remains true.",
+  "shuffled": true,
+  "cue": "as long as",
+  "kana": {
+   "q": "げんきな（　）しごとをつづけたい。",
+   "choices": [
+    "うちに",
+    "たびに",
+    "かぎり",
+    "ついでに"
+   ]
+  }
+ },
+ {
+  "id": "n3-l63-g4-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l63-g4"
+  ],
+  "q": "雨が降らない（　）試合を行う。",
+  "choices": [
+   "うちに",
+   "たびに",
+   "ついでに",
+   "かぎり"
+  ],
+  "answer": 3,
+  "why": "as long as. Use this for something that holds as long as a condition remains true.",
+  "shuffled": true,
+  "cue": "as long as",
+  "kana": {
+   "q": "あめがふらない（　）しあいをおこなう。",
+   "choices": [
+    "うちに",
+    "たびに",
+    "ついでに",
+    "かぎり"
+   ]
+  }
+ },
+ {
+  "id": "n3-l63-g5-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l63-g5"
+  ],
+  "q": "準備ができ（　）お知らせします。",
+  "choices": [
+   "とちゅう",
+   "いらい",
+   "しだい",
+   "さいちゅう"
+  ],
+  "answer": 2,
+  "why": "as soon as preparations are complete. Use this to promise or request action as soon as a particular step is complete.",
+  "shuffled": true,
+  "cue": "as soon as preparations are complete",
+  "kana": {
+   "q": "じゅんびができ（　）おしらせします。",
+   "choices": [
+    "とちゅう",
+    "いらい",
+    "しだい",
+    "さいちゅう"
+   ]
+  }
+ },
+ {
+  "id": "n3-l63-g5-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l63-g5"
+  ],
+  "q": "駅に着き（　）電話します。",
+  "choices": [
+   "とちゅう",
+   "いらい",
+   "さいちゅう",
+   "しだい"
+  ],
+  "answer": 3,
+  "why": "as soon as preparations are complete. Use this to promise or request action as soon as a particular step is complete.",
+  "shuffled": true,
+  "cue": "as soon as preparations are complete",
+  "kana": {
+   "q": "えきにつき（　）でんわします。",
+   "choices": [
+    "とちゅう",
+    "いらい",
+    "さいちゅう",
+    "しだい"
+   ]
+  }
+ },
+ {
+  "id": "n3-l63-g6-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l63-g6"
+  ],
+  "q": "毎晩日記を書く（　）。",
+  "choices": [
+   "ことになったばかりだ",
+   "ことにしている",
+   "わけがない",
+   "つもりだった"
+  ],
+  "answer": 1,
+  "why": "keep a personal rule. Use this for a rule you have chosen to follow regularly.",
+  "shuffled": true,
+  "cue": "keep a personal rule",
+  "kana": {
+   "q": "まいばんにっきをかく（　）。",
+   "choices": [
+    "ことになったばかりだ",
+    "ことにしている",
+    "わけがない",
+    "つもりだった"
+   ]
+  }
+ },
+ {
+  "id": "n3-l63-g6-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l63-g6"
+  ],
+  "q": "健康のため階段を使う（　）。",
+  "choices": [
+   "わけがない",
+   "ことになったばかりだ",
+   "ことにしている",
+   "つもりだった"
+  ],
+  "answer": 2,
+  "why": "keep a personal rule. Use this for a rule you have chosen to follow regularly.",
+  "shuffled": true,
+  "cue": "keep a personal rule",
+  "kana": {
+   "q": "けんこうのためかいだんをつかう（　）。",
+   "choices": [
+    "わけがない",
+    "ことになったばかりだ",
+    "ことにしている",
+    "つもりだった"
+   ]
+  }
+ },
+ {
+  "id": "n3-l64-g1-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l64-g1"
+  ],
+  "q": "来週は休みだ（　）聞いたよ。",
+  "choices": [
+   "なら",
+   "ずつ",
+   "ほど",
+   "って"
+  ],
+  "answer": 3,
+  "why": "quote in casual speech. In casual conversation, use tte to pass on what someone said or what you heard.",
+  "shuffled": true,
+  "cue": "quote in casual speech",
+  "kana": {
+   "q": "らいしゅうはやすみだ（　）きいたよ。",
+   "choices": [
+    "なら",
+    "ずつ",
+    "ほど",
+    "って"
+   ]
+  }
+ },
+ {
+  "id": "n3-l64-g1-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l64-g1"
+  ],
+  "q": "あの店、おいしいんだ（　）。",
+  "choices": [
+   "なら",
+   "って",
+   "ずつ",
+   "ほど"
+  ],
+  "answer": 1,
+  "why": "quote in casual speech. In casual conversation, use tte to pass on what someone said or what you heard.",
+  "shuffled": true,
+  "cue": "quote in casual speech",
+  "kana": {
+   "q": "あのみせ、おいしいんだ（　）。",
+   "choices": [
+    "なら",
+    "って",
+    "ずつ",
+    "ほど"
+   ]
+  }
+ },
+ {
+  "id": "n3-l64-g2-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l64-g2"
+  ],
+  "q": "春（　）桜を思い出す。",
+  "choices": [
+   "において",
+   "というと",
+   "によって",
+   "につれて"
+  ],
+  "answer": 1,
+  "why": "clarify a reference. Use this to pick up a word someone just used and check what they mean.",
+  "shuffled": true,
+  "cue": "clarify a reference",
+  "kana": {
+   "q": "はる（　）さくらをおもいだす。",
+   "choices": [
+    "において",
+    "というと",
+    "によって",
+    "につれて"
+   ]
+  }
+ },
+ {
+  "id": "n3-l64-g2-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l64-g2"
+  ],
+  "q": "冬の食べ物（　）何を思い出しますか。",
+  "choices": [
+   "によって",
+   "につれて",
+   "というと",
+   "において"
+  ],
+  "answer": 2,
+  "why": "clarify a reference. Use this to pick up a word someone just used and check what they mean.",
+  "shuffled": true,
+  "cue": "clarify a reference",
+  "kana": {
+   "q": "ふゆのたべもの（　）なにをおもいだしますか。",
+   "choices": [
+    "によって",
+    "につれて",
+    "というと",
+    "において"
+   ]
+  }
+ },
+ {
+  "id": "n3-l64-g3-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l64-g3"
+  ],
+  "q": "京都（　）古いお寺ですね。",
+  "choices": [
+   "ばかりか",
+   "といえば",
+   "以外に",
+   "に対して"
+  ],
+  "answer": 1,
+  "why": "speaking of. Use this when a topic brings an image or a related thought to mind.",
+  "shuffled": true,
+  "cue": "speaking of",
+  "kana": {
+   "q": "きょうと（　）ふるいおてらですね。",
+   "choices": [
+    "ばかりか",
+    "といえば",
+    "いがいに",
+    "にたいして"
+   ]
+  }
+ },
+ {
+  "id": "n3-l64-g3-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l64-g3"
+  ],
+  "q": "夏（　）やっぱり海だ。",
+  "choices": [
+   "に対して",
+   "以外に",
+   "ばかりか",
+   "といえば"
+  ],
+  "answer": 3,
+  "why": "speaking of. Use this when a topic brings an image or a related thought to mind.",
+  "shuffled": true,
+  "cue": "speaking of",
+  "kana": {
+   "q": "なつ（　）やっぱりうみだ。",
+   "choices": [
+    "にたいして",
+    "いがいに",
+    "ばかりか",
+    "といえば"
+   ]
+  }
+ },
+ {
+  "id": "n3-l64-g4-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l64-g4"
+  ],
+  "q": "休日（　）仕事が休みの日のことだ。",
+  "choices": [
+   "によっては",
+   "というより",
+   "というのは",
+   "にたいしては"
+  ],
+  "answer": 2,
+  "why": "introduce a definition. Use this to introduce a word that you are about to explain.",
+  "shuffled": true,
+  "cue": "introduce a definition",
+  "kana": {
+   "q": "きゅうじつ（　）しごとがやすみのひのことだ。",
+   "choices": [
+    "によっては",
+    "というより",
+    "というのは",
+    "にたいしては"
+   ]
+  }
+ },
+ {
+  "id": "n3-l64-g4-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l64-g4"
+  ],
+  "q": "朝食（　）朝食べるご飯のことだ。",
+  "choices": [
+   "というのは",
+   "というより",
+   "によっては",
+   "にたいしては"
+  ],
+  "answer": 0,
+  "why": "introduce a definition. Use this to introduce a word that you are about to explain.",
+  "shuffled": true,
+  "cue": "introduce a definition",
+  "kana": {
+   "q": "ちょうしょく（　）あさたべるごはんのことだ。",
+   "choices": [
+    "というのは",
+    "というより",
+    "によっては",
+    "にたいしては"
+   ]
+  }
+ },
+ {
+  "id": "n3-l64-g5-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l64-g5"
+  ],
+  "q": "旅行（　）隣の町までです。",
+  "choices": [
+   "とどうじに",
+   "にわたって",
+   "において",
+   "といっても"
+  ],
+  "answer": 3,
+  "why": "qualify a description. Use this when your first statement might give someone too strong an impression.",
+  "shuffled": true,
+  "cue": "qualify a description",
+  "kana": {
+   "q": "りょこう（　）となりのまちまでです。",
+   "choices": [
+    "とどうじに",
+    "にわたって",
+    "において",
+    "といっても"
+   ]
+  }
+ },
+ {
+  "id": "n3-l64-g5-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l64-g5"
+  ],
+  "q": "庭（　）小さな木が一本あるだけだ。",
+  "choices": [
+   "において",
+   "とどうじに",
+   "といっても",
+   "にわたって"
+  ],
+  "answer": 2,
+  "why": "qualify a description. Use this when your first statement might give someone too strong an impression.",
+  "shuffled": true,
+  "cue": "qualify a description",
+  "kana": {
+   "q": "にわ（　）ちいさなきがいちぽんあるだけだ。",
+   "choices": [
+    "において",
+    "とどうじに",
+    "といっても",
+    "にわたって"
+   ]
+  }
+ },
+ {
+  "id": "n3-l64-g6-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l64-g6"
+  ],
+  "q": "静か（　）、人が全然いない。",
+  "choices": [
+   "にくらべて",
+   "について",
+   "にしたがって",
+   "というか"
+  ],
+  "answer": 3,
+  "why": "search for a better word. Use this when you are searching for the best way to describe something.",
+  "shuffled": true,
+  "cue": "search for a better word",
+  "kana": {
+   "q": "しずか（　）、ひとがぜんぜんいない。",
+   "choices": [
+    "にくらべて",
+    "について",
+    "にしたがって",
+    "というか"
+   ]
+  }
+ },
+ {
+  "id": "n3-l64-g6-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l64-g6"
+  ],
+  "q": "心配（　）、少し気になる。",
+  "choices": [
+   "について",
+   "にくらべて",
+   "というか",
+   "にしたがって"
+  ],
+  "answer": 2,
+  "why": "search for a better word. Use this when you are searching for the best way to describe something.",
+  "shuffled": true,
+  "cue": "search for a better word",
+  "kana": {
+   "q": "しんぱい（　）、すこしきになる。",
+   "choices": [
+    "について",
+    "にくらべて",
+    "というか",
+    "にしたがって"
+   ]
+  }
+ },
+ {
+  "id": "n3-l65-g1-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l65-g1"
+  ],
+  "q": "もう一度説明して（　）。",
+  "choices": [
+   "いただけないでしょうか",
+   "いただきましょう",
+   "いただいたところです",
+   "いただいております"
+  ],
+  "answer": 0,
+  "why": "ask very politely. Use this to ask someone very politely to do something for you.",
+  "shuffled": true,
+  "cue": "ask very politely",
+  "kana": {
+   "q": "もういちどせつめいして（　）。",
+   "choices": [
+    "いただけないでしょうか",
+    "いただきましょう",
+    "いただいたところです",
+    "いただいております"
+   ]
+  }
+ },
+ {
+  "id": "n3-l65-g1-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l65-g1"
+  ],
+  "q": "少し待って（　）。",
+  "choices": [
+   "いただきましょう",
+   "いただいております",
+   "いただけないでしょうか",
+   "いただいたところです"
+  ],
+  "answer": 2,
+  "why": "ask very politely. Use this to ask someone very politely to do something for you.",
+  "shuffled": true,
+  "cue": "ask very politely",
+  "kana": {
+   "q": "すこしまって（　）。",
+   "choices": [
+    "いただきましょう",
+    "いただいております",
+    "いただけないでしょうか",
+    "いただいたところです"
+   ]
+  }
+ },
+ {
+  "id": "n3-l65-g2-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l65-g2"
+  ],
+  "q": "それでは発表（　）。",
+  "choices": [
+   "なさいます",
+   "させていただきます",
+   "されます",
+   "してくださいます"
+  ],
+  "answer": 1,
+  "why": "humbly act with permission. Use this when you or your group do something with another person's permission or consideration.",
+  "shuffled": true,
+  "cue": "humbly act with permission",
+  "kana": {
+   "q": "それでははっぴょう（　）。",
+   "choices": [
+    "なさいます",
+    "させていただきます",
+    "されます",
+    "してくださいます"
+   ]
+  }
+ },
+ {
+  "id": "n3-l65-g2-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l65-g2"
+  ],
+  "q": "お先に失礼（　）。",
+  "choices": [
+   "されます",
+   "させていただきます",
+   "なさいます",
+   "してくださいます"
+  ],
+  "answer": 1,
+  "why": "humbly act with permission. Use this when you or your group do something with another person's permission or consideration.",
+  "shuffled": true,
+  "cue": "humbly act with permission",
+  "kana": {
+   "q": "おさきにしつれい（　）。",
+   "choices": [
+    "されます",
+    "させていただきます",
+    "なさいます",
+    "してくださいます"
+   ]
+  }
+ },
+ {
+  "id": "n3-l65-g3-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l65-g3"
+  ],
+  "q": "私が席までご案内（　）。",
+  "choices": [
+   "いたします",
+   "くださいます",
+   "になります",
+   "なさいます"
+  ],
+  "answer": 0,
+  "why": "offer a service humbly. Use this to speak humbly about something you do for a customer or another person you respect.",
+  "shuffled": true,
+  "cue": "offer a service humbly",
+  "kana": {
+   "q": "わたしがせきまでごあんない（　）。",
+   "choices": [
+    "いたします",
+    "くださいます",
+    "になります",
+    "なさいます"
+   ]
+  }
+ },
+ {
+  "id": "n3-l65-g3-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l65-g3"
+  ],
+  "q": "明日こちらからお電話（　）。",
+  "choices": [
+   "くださいます",
+   "なさいます",
+   "いたします",
+   "になります"
+  ],
+  "answer": 2,
+  "why": "offer a service humbly. Use this to speak humbly about something you do for a customer or another person you respect.",
+  "shuffled": true,
+  "cue": "offer a service humbly",
+  "kana": {
+   "q": "あしたこちらからおでんわ（　）。",
+   "choices": [
+    "くださいます",
+    "なさいます",
+    "いたします",
+    "になります"
+   ]
+  }
+ },
+ {
+  "id": "n3-l65-g4-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l65-g4"
+  ],
+  "q": "ここにお名前をお書き（　）。",
+  "choices": [
+   "いたしましょうか",
+   "しましょうか",
+   "になりますか",
+   "ねがえますか"
+  ],
+  "answer": 3,
+  "why": "request cooperation. Use this to make a polite request, especially when guiding a visitor through a routine step.",
+  "shuffled": true,
+  "cue": "request cooperation",
+  "kana": {
+   "q": "ここにおなまえをおかき（　）。",
+   "choices": [
+    "いたしましょうか",
+    "しましょうか",
+    "になりますか",
+    "ねがえますか"
+   ]
+  }
+ },
+ {
+  "id": "n3-l65-g4-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l65-g4"
+  ],
+  "q": "少々お待ち（　）。",
+  "choices": [
+   "ねがえますか",
+   "いたしましょうか",
+   "しましょうか",
+   "になりますか"
+  ],
+  "answer": 0,
+  "why": "request cooperation. Use this to make a polite request, especially when guiding a visitor through a routine step.",
+  "shuffled": true,
+  "cue": "request cooperation",
+  "kana": {
+   "q": "しょうしょうおまち（　）。",
+   "choices": [
+    "ねがえますか",
+    "いたしましょうか",
+    "しましょうか",
+    "になりますか"
+   ]
+  }
+ },
+ {
+  "id": "n3-l65-g5-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l65-g5"
+  ],
+  "q": "こちらが校長先生（　）。",
+  "choices": [
+   "と申します",
+   "でおります",
+   "でいらっしゃいます",
+   "と存じます"
+  ],
+  "answer": 2,
+  "why": "describe someone respectfully. Use this respectful form of “is” or “are” for a person you wish to honor.",
+  "shuffled": true,
+  "cue": "describe someone respectfully",
+  "kana": {
+   "q": "こちらがこうちょうせんせい（　）。",
+   "choices": [
+    "ともうします",
+    "でおります",
+    "でいらっしゃいます",
+    "とぞんじます"
+   ]
+  }
+ },
+ {
+  "id": "n3-l65-g5-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l65-g5"
+  ],
+  "q": "あの方が社長（　）。",
+  "choices": [
+   "でおります",
+   "と存じます",
+   "でいらっしゃいます",
+   "と申します"
+  ],
+  "answer": 2,
+  "why": "describe someone respectfully. Use this respectful form of “is” or “are” for a person you wish to honor.",
+  "shuffled": true,
+  "cue": "describe someone respectfully",
+  "kana": {
+   "q": "あのほうがしゃちょう（　）。",
+   "choices": [
+    "でおります",
+    "とぞんじます",
+    "でいらっしゃいます",
+    "ともうします"
+   ]
+  }
+ },
+ {
+  "id": "n3-l65-g6-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l65-g6"
+  ],
+  "q": "ただいま資料を準備して（　）。",
+  "choices": [
+   "おります",
+   "くださいます",
+   "いらっしゃいます",
+   "なさいます"
+  ],
+  "answer": 0,
+  "why": "describe your actions humbly. Use this as a modest, formal way to say what you or your organization are doing.",
+  "shuffled": true,
+  "cue": "describe your actions humbly",
+  "kana": {
+   "q": "ただいましりょうをじゅんびして（　）。",
+   "choices": [
+    "おります",
+    "くださいます",
+    "いらっしゃいます",
+    "なさいます"
+   ]
+  }
+ },
+ {
+  "id": "n3-l65-g6-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l65-g6"
+  ],
+  "q": "お返事をお待ちして（　）。",
+  "choices": [
+   "いらっしゃいます",
+   "なさいます",
+   "くださいます",
+   "おります"
+  ],
+  "answer": 3,
+  "why": "describe your actions humbly. Use this as a modest, formal way to say what you or your organization are doing.",
+  "shuffled": true,
+  "cue": "describe your actions humbly",
+  "kana": {
+   "q": "おへんじをおまちして（　）。",
+   "choices": [
+    "いらっしゃいます",
+    "なさいます",
+    "くださいます",
+    "おります"
+   ]
+  }
+ },
+ {
+  "id": "n3-l66-g1-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l66-g1"
+  ],
+  "q": "駅の前に引っ越したのか。便利な（　）。",
+  "choices": [
+   "わけがない",
+   "ことはない",
+   "わけだ",
+   "べきではない"
+  ],
+  "answer": 2,
+  "why": "now it makes sense. Use this when new information makes something clear.",
+  "shuffled": true,
+  "cue": "now it makes sense",
+  "kana": {
+   "q": "えきのまえにひっこしたのか。べんりな（　）。",
+   "choices": [
+    "わけがない",
+    "ことはない",
+    "わけだ",
+    "べきではない"
+   ]
+  }
+ },
+ {
+  "id": "n3-l66-g1-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l66-g1"
+  ],
+  "q": "昨日寝ていないのか。眠い（　）。",
+  "choices": [
+   "わけがない",
+   "べきではない",
+   "わけだ",
+   "ことはない"
+  ],
+  "answer": 2,
+  "why": "now it makes sense. Use this when new information makes something clear.",
+  "shuffled": true,
+  "cue": "now it makes sense",
+  "kana": {
+   "q": "きのうねていないのか。ねむい（　）。",
+   "choices": [
+    "わけがない",
+    "べきではない",
+    "わけだ",
+    "ことはない"
+   ]
+  }
+ },
+ {
+  "id": "n3-l66-g2-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l66-g2"
+  ],
+  "q": "まだ一歳の子が運転できる（　）。",
+  "choices": [
+   "わけがない",
+   "にちがいない",
+   "わけだ",
+   "はずだ"
+  ],
+  "answer": 0,
+  "why": "there is no way. Use this to reject a possibility with confidence.",
+  "shuffled": true,
+  "cue": "there is no way",
+  "kana": {
+   "q": "まだいちさいのこがうんてんできる（　）。",
+   "choices": [
+    "わけがない",
+    "にちがいない",
+    "わけだ",
+    "はずだ"
+   ]
+  }
+ },
+ {
+  "id": "n3-l66-g2-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l66-g2"
+  ],
+  "q": "鍵をかけたから開く（　）。",
+  "choices": [
+   "わけがない",
+   "わけだ",
+   "にちがいない",
+   "はずだ"
+  ],
+  "answer": 0,
+  "why": "there is no way. Use this to reject a possibility with confidence.",
+  "shuffled": true,
+  "cue": "there is no way",
+  "kana": {
+   "q": "かぎをかけたからひらく（　）。",
+   "choices": [
+    "わけがない",
+    "わけだ",
+    "にちがいない",
+    "はずだ"
+   ]
+  }
+ },
+ {
+  "id": "n3-l66-g3-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l66-g3"
+  ],
+  "q": "嫌いな（　）が、今日は食べたくない。",
+  "choices": [
+   "わけだ",
+   "わけではない",
+   "はずだ",
+   "にちがいない"
+  ],
+  "answer": 1,
+  "why": "that does not necessarily mean. Use this to correct an assumption or qualify a statement.",
+  "shuffled": true,
+  "cue": "that does not necessarily mean",
+  "kana": {
+   "q": "きらいな（　）が、きょうはたべたくない。",
+   "choices": [
+    "わけだ",
+    "わけではない",
+    "はずだ",
+    "にちがいない"
+   ]
+  }
+ },
+ {
+  "id": "n3-l66-g3-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l66-g3"
+  ],
+  "q": "全員が賛成した（　）。",
+  "choices": [
+   "にちがいない",
+   "わけだ",
+   "わけではない",
+   "はずだ"
+  ],
+  "answer": 2,
+  "why": "that does not necessarily mean. Use this to correct an assumption or qualify a statement.",
+  "shuffled": true,
+  "cue": "that does not necessarily mean",
+  "kana": {
+   "q": "ぜんいんがさんせいした（　）。",
+   "choices": [
+    "にちがいない",
+    "わけだ",
+    "わけではない",
+    "はずだ"
+   ]
+  }
+ },
+ {
+  "id": "n3-l66-g4-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l66-g4"
+  ],
+  "q": "約束があるので休む（　）。",
+  "choices": [
+   "ことにした",
+   "わけだ",
+   "わけにはいかない",
+   "べきだ"
+  ],
+  "answer": 2,
+  "why": "cannot do it in good conscience. Use this when duty, promises or social pressure stop you from acting.",
+  "shuffled": true,
+  "cue": "cannot do it in good conscience",
+  "kana": {
+   "q": "やくそくがあるのでやすむ（　）。",
+   "choices": [
+    "ことにした",
+    "わけだ",
+    "わけにはいかない",
+    "べきだ"
+   ]
+  }
+ },
+ {
+  "id": "n3-l66-g4-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l66-g4"
+  ],
+  "q": "預かったお金を使う（　）。",
+  "choices": [
+   "わけにはいかない",
+   "べきだ",
+   "ことにした",
+   "わけだ"
+  ],
+  "answer": 0,
+  "why": "cannot do it in good conscience. Use this when duty, promises or social pressure stop you from acting.",
+  "shuffled": true,
+  "cue": "cannot do it in good conscience",
+  "kana": {
+   "q": "あずかったおかねをつかう（　）。",
+   "choices": [
+    "わけにはいかない",
+    "べきだ",
+    "ことにした",
+    "わけだ"
+   ]
+  }
+ },
+ {
+  "id": "n3-l66-g5-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l66-g5"
+  ],
+  "q": "まだ時間があるから急ぐ（　）。",
+  "choices": [
+   "べきだ",
+   "ことはない",
+   "わけだ",
+   "しかない"
+  ],
+  "answer": 1,
+  "why": "there's no need. Use this to reassure someone that an action is unnecessary.",
+  "shuffled": true,
+  "cue": "there's no need",
+  "kana": {
+   "q": "まだじかんがあるからいそぐ（　）。",
+   "choices": [
+    "べきだ",
+    "ことはない",
+    "わけだ",
+    "しかない"
+   ]
+  }
+ },
+ {
+  "id": "n3-l66-g5-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l66-g5"
+  ],
+  "q": "小さな失敗だから気にする（　）。",
+  "choices": [
+   "わけだ",
+   "しかない",
+   "ことはない",
+   "べきだ"
+  ],
+  "answer": 2,
+  "why": "there's no need. Use this to reassure someone that an action is unnecessary.",
+  "shuffled": true,
+  "cue": "there's no need",
+  "kana": {
+   "q": "ちいさなしっぱいだからきにする（　）。",
+   "choices": [
+    "わけだ",
+    "しかない",
+    "ことはない",
+    "べきだ"
+   ]
+  }
+ },
+ {
+  "id": "n3-l66-g6-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l66-g6"
+  ],
+  "q": "この雲は大きな犬（　）。",
+  "choices": [
+   "わけがない",
+   "べきだ",
+   "ことにした",
+   "みたいだ"
+  ],
+  "answer": 3,
+  "why": "a casual impression or comparison. Use this to describe what something seems like based on clues.",
+  "shuffled": true,
+  "cue": "a casual impression or comparison",
+  "kana": {
+   "q": "このくもはおおきないぬ（　）。",
+   "choices": [
+    "わけがない",
+    "べきだ",
+    "ことにした",
+    "みたいだ"
+   ]
+  }
+ },
+ {
+  "id": "n3-l66-g6-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l66-g6"
+  ],
+  "q": "遠くから見るとあの家はホテル（　）。",
+  "choices": [
+   "わけがない",
+   "みたいだ",
+   "ことにした",
+   "べきだ"
+  ],
+  "answer": 1,
+  "why": "a casual impression or comparison. Use this to describe what something seems like based on clues.",
+  "shuffled": true,
+  "cue": "a casual impression or comparison",
+  "kana": {
+   "q": "とおくからみるとあのいえはホテル（　）。",
+   "choices": [
+    "わけがない",
+    "みたいだ",
+    "ことにした",
+    "べきだ"
+   ]
+  }
+ },
+ {
+  "id": "n3-l67-g1-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l67-g1"
+  ],
+  "q": "初めて作った（　）おいしい。",
+  "choices": [
+   "をとおして",
+   "のおかげで",
+   "にしては",
+   "にしたがって"
+  ],
+  "answer": 2,
+  "why": "surprising for someone in that category. Use this when something surprises you given a person's age, role or experience.",
+  "shuffled": true,
+  "cue": "surprising for someone in that category",
+  "kana": {
+   "q": "はじめてつくった（　）おいしい。",
+   "choices": [
+    "をとおして",
+    "のおかげで",
+    "にしては",
+    "にしたがって"
+   ]
+  }
+ },
+ {
+  "id": "n3-l67-g1-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l67-g1"
+  ],
+  "q": "冬（　）今日は暖かい。",
+  "choices": [
+   "をとおして",
+   "のおかげで",
+   "にしたがって",
+   "にしては"
+  ],
+  "answer": 3,
+  "why": "surprising for someone in that category. Use this when something surprises you given a person's age, role or experience.",
+  "shuffled": true,
+  "cue": "surprising for someone in that category",
+  "kana": {
+   "q": "ふゆ（　）きょうはあたたかい。",
+   "choices": [
+    "をとおして",
+    "のおかげで",
+    "にしたがって",
+    "にしては"
+   ]
+  }
+ },
+ {
+  "id": "n3-l67-g2-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l67-g2"
+  ],
+  "q": "今日は春（　）暖かさだ。",
+  "choices": [
+   "だらけの",
+   "ばかりの",
+   "しだいの",
+   "らしい"
+  ],
+  "answer": 3,
+  "why": "typical of someone. Here rashii means someone or something shows a typical quality.",
+  "shuffled": true,
+  "cue": "typical of someone",
+  "kana": {
+   "q": "きょうははる（　）あたたかさだ。",
+   "choices": [
+    "だらけの",
+    "ばかりの",
+    "しだいの",
+    "らしい"
+   ]
+  }
+ },
+ {
+  "id": "n3-l67-g2-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l67-g2"
+  ],
+  "q": "最後まで頑張るのが君（　）。",
+  "choices": [
+   "しだいの",
+   "ばかりの",
+   "だらけの",
+   "らしい"
+  ],
+  "answer": 3,
+  "why": "typical of someone. Here rashii means someone or something shows a typical quality.",
+  "shuffled": true,
+  "cue": "typical of someone",
+  "kana": {
+   "q": "さいごまでがんばるのがきみ（　）。",
+   "choices": [
+    "しだいの",
+    "ばかりの",
+    "だらけの",
+    "らしい"
+   ]
+  }
+ },
+ {
+  "id": "n3-l67-g3-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l67-g3"
+  ],
+  "q": "最近とても忘れ（　）。",
+  "choices": [
+   "っぽい",
+   "たてだ",
+   "がちだ",
+   "かけだ"
+  ],
+  "answer": 0,
+  "why": "has a tendency or a hint of something. Use this for a noticeable tendency or a quality that reminds you of something.",
+  "shuffled": true,
+  "cue": "has a tendency or a hint of something",
+  "kana": {
+   "q": "さいきんとてもわすれ（　）。",
+   "choices": [
+    "っぽい",
+    "たてだ",
+    "がちだ",
+    "かけだ"
+   ]
+  }
+ },
+ {
+  "id": "n3-l67-g3-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l67-g3"
+  ],
+  "q": "このカレーは水（　）。",
+  "choices": [
+   "かけだ",
+   "っぽい",
+   "がちだ",
+   "たてだ"
+  ],
+  "answer": 1,
+  "why": "has a tendency or a hint of something. Use this for a noticeable tendency or a quality that reminds you of something.",
+  "shuffled": true,
+  "cue": "has a tendency or a hint of something",
+  "kana": {
+   "q": "このカレーはみず（　）。",
+   "choices": [
+    "かけだ",
+    "っぽい",
+    "がちだ",
+    "たてだ"
+   ]
+  }
+ },
+ {
+  "id": "n3-l67-g4-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l67-g4"
+  ],
+  "q": "昔はこの川でよく泳いだ（　）。",
+  "choices": [
+   "ところだ",
+   "ばかりだ",
+   "ものだ",
+   "ことになる"
+  ],
+  "answer": 2,
+  "why": "used to, with a feeling of nostalgia. Use this to look back on something you often did.",
+  "shuffled": true,
+  "cue": "used to, with a feeling of nostalgia",
+  "kana": {
+   "q": "むかしはこのかわでよくおよいだ（　）。",
+   "choices": [
+    "ところだ",
+    "ばかりだ",
+    "ものだ",
+    "ことになる"
+   ]
+  }
+ },
+ {
+  "id": "n3-l67-g4-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l67-g4"
+  ],
+  "q": "子どものころよく木に登った（　）。",
+  "choices": [
+   "ものだ",
+   "ことになる",
+   "ばかりだ",
+   "ところだ"
+  ],
+  "answer": 0,
+  "why": "used to, with a feeling of nostalgia. Use this to look back on something you often did.",
+  "shuffled": true,
+  "cue": "used to, with a feeling of nostalgia",
+  "kana": {
+   "q": "こどものころよくきにのぼった（　）。",
+   "choices": [
+    "ものだ",
+    "ことになる",
+    "ばかりだ",
+    "ところだ"
+   ]
+  }
+ },
+ {
+  "id": "n3-l67-g5-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l67-g5"
+  ],
+  "q": "最近少しずつ暖かくなって（　）。",
+  "choices": [
+   "きた",
+   "いく",
+   "ほしい",
+   "みたいだ"
+  ],
+  "answer": 0,
+  "why": "a change up to now. Use this when a change has developed over time up to the point you are describing.",
+  "shuffled": true,
+  "cue": "a change up to now",
+  "kana": {
+   "q": "さいきんすこしずつあたたかくなって（　）。",
+   "choices": [
+    "きた",
+    "いく",
+    "ほしい",
+    "みたいだ"
+   ]
+  }
+ },
+ {
+  "id": "n3-l67-g5-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l67-g5"
+  ],
+  "q": "今まで一人で頑張って（　）。",
+  "choices": [
+   "いく",
+   "きた",
+   "みたいだ",
+   "ほしい"
+  ],
+  "answer": 1,
+  "why": "a change up to now. Use this when a change has developed over time up to the point you are describing.",
+  "shuffled": true,
+  "cue": "a change up to now",
+  "kana": {
+   "q": "いままでひとりでがんばって（　）。",
+   "choices": [
+    "いく",
+    "きた",
+    "みたいだ",
+    "ほしい"
+   ]
+  }
+ },
+ {
+  "id": "n3-l67-g6-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l67-g6"
+  ],
+  "q": "人はだれでも間違える（　）。",
+  "choices": [
+   "はずがない",
+   "ものだ",
+   "つもりだ",
+   "わけがない"
+  ],
+  "answer": 1,
+  "why": "a general truth or social expectation. Use this to describe what you consider natural or generally true.",
+  "shuffled": true,
+  "cue": "a general truth or social expectation",
+  "kana": {
+   "q": "ひとはだれでもまちがえる（　）。",
+   "choices": [
+    "はずがない",
+    "ものだ",
+    "つもりだ",
+    "わけがない"
+   ]
+  }
+ },
+ {
+  "id": "n3-l67-g6-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l67-g6"
+  ],
+  "q": "時間はすぐに過ぎる（　）。",
+  "choices": [
+   "つもりだ",
+   "ものだ",
+   "はずがない",
+   "わけがない"
+  ],
+  "answer": 1,
+  "why": "a general truth or social expectation. Use this to describe what you consider natural or generally true.",
+  "shuffled": true,
+  "cue": "a general truth or social expectation",
+  "kana": {
+   "q": "じかんはすぐにすぎる（　）。",
+   "choices": [
+    "つもりだ",
+    "ものだ",
+    "はずがない",
+    "わけがない"
+   ]
+  }
+ },
+ {
+  "id": "n3-l68-g1-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l68-g1"
+  ],
+  "q": "のどがかわいて（　）。",
+  "choices": [
+   "もだいじょうぶだ",
+   "たまらない",
+   "も構わない",
+   "も平気だ"
+  ],
+  "answer": 1,
+  "why": "an overwhelming feeling. Use this for a feeling or sensation so strong that it is hard to bear.",
+  "shuffled": true,
+  "cue": "an overwhelming feeling",
+  "kana": {
+   "q": "のどがかわいて（　）。",
+   "choices": [
+    "もだいじょうぶだ",
+    "たまらない",
+    "もかまわない",
+    "もへいきだ"
+   ]
+  }
+ },
+ {
+  "id": "n3-l68-g1-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l68-g1"
+  ],
+  "q": "家族に会いたくて（　）。",
+  "choices": [
+   "もだいじょうぶだ",
+   "も平気だ",
+   "たまらない",
+   "も構わない"
+  ],
+  "answer": 2,
+  "why": "an overwhelming feeling. Use this for a feeling or sensation so strong that it is hard to bear.",
+  "shuffled": true,
+  "cue": "an overwhelming feeling",
+  "kana": {
+   "q": "かぞくにあいたくて（　）。",
+   "choices": [
+    "もだいじょうぶだ",
+    "もへいきだ",
+    "たまらない",
+    "もかまわない"
+   ]
+  }
+ },
+ {
+  "id": "n3-l68-g2-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l68-g2"
+  ],
+  "q": "試験の結果が気になって（　）。",
+  "choices": [
+   "もいい",
+   "ください",
+   "しょうがない",
+   "みせる"
+  ],
+  "answer": 2,
+  "why": "can't help feeling. Use this when a feeling keeps coming back despite your efforts to control it.",
+  "shuffled": true,
+  "cue": "can't help feeling",
+  "kana": {
+   "q": "しけんのけっかがきになって（　）。",
+   "choices": [
+    "もいい",
+    "ください",
+    "しょうがない",
+    "みせる"
+   ]
+  }
+ },
+ {
+  "id": "n3-l68-g2-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l68-g2"
+  ],
+  "q": "今日は眠くて（　）。",
+  "choices": [
+   "ください",
+   "みせる",
+   "もいい",
+   "しょうがない"
+  ],
+  "answer": 3,
+  "why": "can't help feeling. Use this when a feeling keeps coming back despite your efforts to control it.",
+  "shuffled": true,
+  "cue": "can't help feeling",
+  "kana": {
+   "q": "きょうはねむくて（　）。",
+   "choices": [
+    "ください",
+    "みせる",
+    "もいい",
+    "しょうがない"
+   ]
+  }
+ },
+ {
+  "id": "n3-l68-g3-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l68-g3"
+  ],
+  "q": "弟は犬を怖（　）いる。",
+  "choices": [
+   "くて",
+   "がって",
+   "そうに",
+   "くなって"
+  ],
+  "answer": 1,
+  "why": "show signs of feeling. Use this to describe how another person shows a feeling through their behavior.",
+  "shuffled": true,
+  "cue": "show signs of feeling",
+  "kana": {
+   "q": "おとうとはいぬをこわ（　）いる。",
+   "choices": [
+    "くて",
+    "がって",
+    "そうに",
+    "くなって"
+   ]
+  }
+ },
+ {
+  "id": "n3-l68-g3-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l68-g3"
+  ],
+  "q": "妹は新しい服を欲し（　）いる。",
+  "choices": [
+   "がって",
+   "そうに",
+   "くて",
+   "くなって"
+  ],
+  "answer": 0,
+  "why": "show signs of feeling. Use this to describe how another person shows a feeling through their behavior.",
+  "shuffled": true,
+  "cue": "show signs of feeling",
+  "kana": {
+   "q": "いもうとはあたらしいふくをほっし（　）いる。",
+   "choices": [
+    "がって",
+    "そうに",
+    "くて",
+    "くなって"
+   ]
+  }
+ },
+ {
+  "id": "n3-l68-g4-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l68-g4"
+  ],
+  "q": "うれしい（　）、全員合格した。",
+  "choices": [
+   "たびに",
+   "ことに",
+   "ままに",
+   "だけで"
+  ],
+  "answer": 1,
+  "why": "to my surprise, joy or regret. Use this at the start of a sentence to give your reaction before reporting a fact.",
+  "shuffled": true,
+  "cue": "to my surprise, joy or regret",
+  "kana": {
+   "q": "うれしい（　）、ぜんいんごうかくした。",
+   "choices": [
+    "たびに",
+    "ことに",
+    "ままに",
+    "だけで"
+   ]
+  }
+ },
+ {
+  "id": "n3-l68-g4-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l68-g4"
+  ],
+  "q": "驚いた（　）、店はもう閉まっていた。",
+  "choices": [
+   "たびに",
+   "ままに",
+   "ことに",
+   "だけで"
+  ],
+  "answer": 2,
+  "why": "to my surprise, joy or regret. Use this at the start of a sentence to give your reaction before reporting a fact.",
+  "shuffled": true,
+  "cue": "to my surprise, joy or regret",
+  "kana": {
+   "q": "おどろいた（　）、みせはもうしまっていた。",
+   "choices": [
+    "たびに",
+    "ままに",
+    "ことに",
+    "だけで"
+   ]
+  }
+ },
+ {
+  "id": "n3-l68-g5-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l68-g5"
+  ],
+  "q": "彼が負ける（　）信じられない。",
+  "choices": [
+   "につれて",
+   "ばかりか",
+   "なんて",
+   "ついでに"
+  ],
+  "answer": 2,
+  "why": "express surprise or disbelief. Use this to highlight something you find surprising or hard to believe.",
+  "shuffled": true,
+  "cue": "express surprise or disbelief",
+  "kana": {
+   "q": "かれがまける（　）しんじられない。",
+   "choices": [
+    "につれて",
+    "ばかりか",
+    "なんて",
+    "ついでに"
+   ]
+  }
+ },
+ {
+  "id": "n3-l68-g5-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l68-g5"
+  ],
+  "q": "ここで君に会える（　）びっくりした。",
+  "choices": [
+   "ついでに",
+   "ばかりか",
+   "なんて",
+   "につれて"
+  ],
+  "answer": 2,
+  "why": "express surprise or disbelief. Use this to highlight something you find surprising or hard to believe.",
+  "shuffled": true,
+  "cue": "express surprise or disbelief",
+  "kana": {
+   "q": "ここできみにあえる（　）びっくりした。",
+   "choices": [
+    "ついでに",
+    "ばかりか",
+    "なんて",
+    "につれて"
+   ]
+  }
+ },
+ {
+  "id": "n3-l68-g6-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l68-g6"
+  ],
+  "q": "明日は晴れる（　）ね。",
+  "choices": [
+   "べきだ",
+   "つもりだ",
+   "ばかりだ",
+   "といい"
+  ],
+  "answer": 3,
+  "why": "express a hope. Use this to express a hope about how something will turn out.",
+  "shuffled": true,
+  "cue": "express a hope",
+  "kana": {
+   "q": "あしたははれる（　）ね。",
+   "choices": [
+    "べきだ",
+    "つもりだ",
+    "ばかりだ",
+    "といい"
+   ]
+  }
+ },
+ {
+  "id": "n3-l68-g6-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l68-g6"
+  ],
+  "q": "早く元気になる（　）ですね。",
+  "choices": [
+   "つもりだ",
+   "といい",
+   "べきだ",
+   "ばかりだ"
+  ],
+  "answer": 1,
+  "why": "express a hope. Use this to express a hope about how something will turn out.",
+  "shuffled": true,
+  "cue": "express a hope",
+  "kana": {
+   "q": "はやくげんきになる（　）ですね。",
+   "choices": [
+    "つもりだ",
+    "といい",
+    "べきだ",
+    "ばかりだ"
+   ]
+  }
+ },
+ {
+  "id": "n3-l69-g1-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l69-g1"
+  ],
+  "q": "たとえ失敗し（　）あきらめない。",
+  "choices": [
+   "るため",
+   "たので",
+   "るのに",
+   "ても"
+  ],
+  "answer": 3,
+  "why": "even if. Use this to emphasize that even an extreme situation will not change your decision.",
+  "shuffled": true,
+  "cue": "even if",
+  "kana": {
+   "q": "たとえしっぱいし（　）あきらめない。",
+   "choices": [
+    "るため",
+    "たので",
+    "るのに",
+    "ても"
+   ]
+  }
+ },
+ {
+  "id": "n3-l69-g1-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l69-g1"
+  ],
+  "q": "たとえ安く（　）買わない。",
+  "choices": [
+   "ても",
+   "たので",
+   "るため",
+   "るのに"
+  ],
+  "answer": 0,
+  "why": "even if. Use this to emphasize that even an extreme situation will not change your decision.",
+  "shuffled": true,
+  "cue": "even if",
+  "kana": {
+   "q": "たとえやすく（　）かわない。",
+   "choices": [
+    "ても",
+    "たので",
+    "るため",
+    "るのに"
+   ]
+  }
+ },
+ {
+  "id": "n3-l69-g2-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l69-g2"
+  ],
+  "q": "今すぐ出た（　）間に合わない。",
+  "choices": [
+   "うちに",
+   "ために",
+   "につれて",
+   "としても"
+  ],
+  "answer": 3,
+  "why": "even assuming that. Use this to accept an idea temporarily and consider what would still be true.",
+  "shuffled": true,
+  "cue": "even assuming that",
+  "kana": {
+   "q": "いますぐでた（　）まにあわない。",
+   "choices": [
+    "うちに",
+    "ために",
+    "につれて",
+    "としても"
+   ]
+  }
+ },
+ {
+  "id": "n3-l69-g2-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l69-g2"
+  ],
+  "q": "試験に落ちた（　）また受ける。",
+  "choices": [
+   "ために",
+   "うちに",
+   "としても",
+   "につれて"
+  ],
+  "answer": 2,
+  "why": "even assuming that. Use this to accept an idea temporarily and consider what would still be true.",
+  "shuffled": true,
+  "cue": "even assuming that",
+  "kana": {
+   "q": "しけんにおちた（　）またうける。",
+   "choices": [
+    "ために",
+    "うちに",
+    "としても",
+    "につれて"
+   ]
+  }
+ },
+ {
+  "id": "n3-l69-g3-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l69-g3"
+  ],
+  "q": "一時間待つ（　）歩いて帰る。",
+  "choices": [
+   "ついでに",
+   "たびに",
+   "につれて",
+   "くらいなら"
+  ],
+  "answer": 3,
+  "why": "rather than do that. Use this to reject an option by saying what you would prefer instead.",
+  "shuffled": true,
+  "cue": "rather than do that",
+  "kana": {
+   "q": "いちじかんまつ（　）あるいてかえる。",
+   "choices": [
+    "ついでに",
+    "たびに",
+    "につれて",
+    "くらいなら"
+   ]
+  }
+ },
+ {
+  "id": "n3-l69-g3-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l69-g3"
+  ],
+  "q": "古い車を直す（　）新しい車を買う。",
+  "choices": [
+   "くらいなら",
+   "たびに",
+   "につれて",
+   "ついでに"
+  ],
+  "answer": 0,
+  "why": "rather than do that. Use this to reject an option by saying what you would prefer instead.",
+  "shuffled": true,
+  "cue": "rather than do that",
+  "kana": {
+   "q": "ふるいくるまをなおす（　）あたらしいくるまをかう。",
+   "choices": [
+    "くらいなら",
+    "たびに",
+    "につれて",
+    "ついでに"
+   ]
+  }
+ },
+ {
+  "id": "n3-l69-g4-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l69-g4"
+  ],
+  "q": "食べられ（　）が、好きではない。",
+  "choices": [
+   "ないはずだ",
+   "ないわけだ",
+   "ないにちがいない",
+   "ないことはない"
+  ],
+  "answer": 3,
+  "why": "it is possible, with reservations. Use this to admit that something is possible while holding back a little.",
+  "shuffled": true,
+  "cue": "it is possible, with reservations",
+  "kana": {
+   "q": "たべられ（　）が、すきではない。",
+   "choices": [
+    "ないはずだ",
+    "ないわけだ",
+    "ないにちがいない",
+    "ないことはない"
+   ]
+  }
+ },
+ {
+  "id": "n3-l69-g4-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l69-g4"
+  ],
+  "q": "行け（　）が、少し遅れる。",
+  "choices": [
+   "ないことはない",
+   "ないにちがいない",
+   "ないはずだ",
+   "ないわけだ"
+  ],
+  "answer": 0,
+  "why": "it is possible, with reservations. Use this to admit that something is possible while holding back a little.",
+  "shuffled": true,
+  "cue": "it is possible, with reservations",
+  "kana": {
+   "q": "いけ（　）が、すこしおくれる。",
+   "choices": [
+    "ないことはない",
+    "ないにちがいない",
+    "ないはずだ",
+    "ないわけだ"
+   ]
+  }
+ },
+ {
+  "id": "n3-l69-g5-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l69-g5"
+  ],
+  "q": "一度も休む（　）走った。",
+  "choices": [
+   "ことなく",
+   "とどうじに",
+   "ついでに",
+   "たびに"
+  ],
+  "answer": 0,
+  "why": "without ever doing. Use this to describe an action that takes place without another action happening.",
+  "shuffled": true,
+  "cue": "without ever doing",
+  "kana": {
+   "q": "いちどもやすむ（　）はしった。",
+   "choices": [
+    "ことなく",
+    "とどうじに",
+    "ついでに",
+    "たびに"
+   ]
+  }
+ },
+ {
+  "id": "n3-l69-g5-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l69-g5"
+  ],
+  "q": "迷う（　）すぐに答えた。",
+  "choices": [
+   "たびに",
+   "ついでに",
+   "とどうじに",
+   "ことなく"
+  ],
+  "answer": 3,
+  "why": "without ever doing. Use this to describe an action that takes place without another action happening.",
+  "shuffled": true,
+  "cue": "without ever doing",
+  "kana": {
+   "q": "まよう（　）すぐにこたえた。",
+   "choices": [
+    "たびに",
+    "ついでに",
+    "とどうじに",
+    "ことなく"
+   ]
+  }
+ },
+ {
+  "id": "n3-l69-g6-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l69-g6"
+  ],
+  "q": "次は必ず勝って（　）。",
+  "choices": [
+   "ある",
+   "しまった",
+   "みせる",
+   "いた"
+  ],
+  "answer": 2,
+  "why": "show determination. Use this to promise yourself or others that you will succeed.",
+  "shuffled": true,
+  "cue": "show determination",
+  "kana": {
+   "q": "つぎはかならずかって（　）。",
+   "choices": [
+    "ある",
+    "しまった",
+    "みせる",
+    "いた"
+   ]
+  }
+ },
+ {
+  "id": "n3-l69-g6-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l69-g6"
+  ],
+  "q": "いつか自分の店を開いて（　）。",
+  "choices": [
+   "ある",
+   "みせる",
+   "しまった",
+   "いた"
+  ],
+  "answer": 1,
+  "why": "show determination. Use this to promise yourself or others that you will succeed.",
+  "shuffled": true,
+  "cue": "show determination",
+  "kana": {
+   "q": "いつかじぶんのみせをひらいて（　）。",
+   "choices": [
+    "ある",
+    "みせる",
+    "しまった",
+    "いた"
+   ]
+  }
+ },
+ {
+  "id": "n3-l70-g1-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l70-g1"
+  ],
+  "q": "まるで夢の（　）。",
+  "choices": [
+   "ためだ",
+   "ようだ",
+   "つもりだ",
+   "ことだ"
+  ],
+  "answer": 1,
+  "why": "just like. Use this for a vivid comparison, as when a garden looks just like a painting.",
+  "shuffled": true,
+  "cue": "just like",
+  "kana": {
+   "q": "まるでゆめの（　）。",
+   "choices": [
+    "ためだ",
+    "ようだ",
+    "つもりだ",
+    "ことだ"
+   ]
+  }
+ },
+ {
+  "id": "n3-l70-g1-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l70-g1"
+  ],
+  "q": "まるで夏が来た（　）。",
+  "choices": [
+   "つもりだ",
+   "ことだ",
+   "ようだ",
+   "ためだ"
+  ],
+  "answer": 2,
+  "why": "just like. Use this for a vivid comparison, as when a garden looks just like a painting.",
+  "shuffled": true,
+  "cue": "just like",
+  "kana": {
+   "q": "まるでなつがきた（　）。",
+   "choices": [
+    "つもりだ",
+    "ことだ",
+    "ようだ",
+    "ためだ"
+   ]
+  }
+ },
+ {
+  "id": "n3-l70-g2-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l70-g2"
+  ],
+  "q": "知っていたが、知らない（　）。",
+  "choices": [
+   "つもりだった",
+   "ふりをした",
+   "に違いない",
+   "ことが分かった"
+  ],
+  "answer": 1,
+  "why": "pretend to. Use this when someone deliberately acts as though something is true.",
+  "shuffled": true,
+  "cue": "pretend to",
+  "kana": {
+   "q": "しっていたが、しらない（　）。",
+   "choices": [
+    "つもりだった",
+    "ふりをした",
+    "にちがいない",
+    "ことがわかった"
+   ]
+  }
+ },
+ {
+  "id": "n3-l70-g2-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l70-g2"
+  ],
+  "q": "起きていたが、寝ている（　）。",
+  "choices": [
+   "に違いない",
+   "ことが分かった",
+   "ふりをした",
+   "つもりだった"
+  ],
+  "answer": 2,
+  "why": "pretend to. Use this when someone deliberately acts as though something is true.",
+  "shuffled": true,
+  "cue": "pretend to",
+  "kana": {
+   "q": "おきていたが、ねている（　）。",
+   "choices": [
+    "にちがいない",
+    "ことがわかった",
+    "ふりをした",
+    "つもりだった"
+   ]
+  }
+ },
+ {
+  "id": "n3-l70-g3-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l70-g3"
+  ],
+  "q": "話し合い（　）問題を解決した。",
+  "choices": [
+   "に向かって",
+   "に対して",
+   "にとって",
+   "によって"
+  ],
+  "answer": 3,
+  "why": "by means of. Use this to explain the method used to achieve a result.",
+  "shuffled": true,
+  "cue": "by means of",
+  "kana": {
+   "q": "はなしあい（　）もんだいをかいけつした。",
+   "choices": [
+    "にむかって",
+    "にたいして",
+    "にとって",
+    "によって"
+   ]
+  }
+ },
+ {
+  "id": "n3-l70-g3-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l70-g3"
+  ],
+  "q": "努力（　）夢を実現した。",
+  "choices": [
+   "によって",
+   "にとって",
+   "に向かって",
+   "に対して"
+  ],
+  "answer": 0,
+  "why": "by means of. Use this to explain the method used to achieve a result.",
+  "shuffled": true,
+  "cue": "by means of",
+  "kana": {
+   "q": "どりょく（　）ゆめをじつげんした。",
+   "choices": [
+    "によって",
+    "にとって",
+    "にむかって",
+    "にたいして"
+   ]
+  }
+ },
+ {
+  "id": "n3-l70-g4-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l70-g4"
+  ],
+  "q": "経験（　）小説を書いた。",
+  "choices": [
+   "をのぞいて",
+   "にくらべて",
+   "にかわって",
+   "をもとに"
+  ],
+  "answer": 3,
+  "why": "based on. Use this to identify source material for something new.",
+  "shuffled": true,
+  "cue": "based on",
+  "kana": {
+   "q": "けいけん（　）しょうせつをかいた。",
+   "choices": [
+    "をのぞいて",
+    "にくらべて",
+    "にかわって",
+    "をもとに"
+   ]
+  }
+ },
+ {
+  "id": "n3-l70-g4-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l70-g4"
+  ],
+  "q": "調査の結果（　）計画を作った。",
+  "choices": [
+   "にかわって",
+   "にくらべて",
+   "をもとに",
+   "をのぞいて"
+  ],
+  "answer": 2,
+  "why": "based on. Use this to identify source material for something new.",
+  "shuffled": true,
+  "cue": "based on",
+  "kana": {
+   "q": "ちょうさのけっか（　）けいかくをつくった。",
+   "choices": [
+    "にかわって",
+    "にくらべて",
+    "をもとに",
+    "をのぞいて"
+   ]
+  }
+ },
+ {
+  "id": "n3-l70-g5-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l70-g5"
+  ],
+  "q": "光（　）店を探している。",
+  "choices": [
+   "とどうじに",
+   "というなの",
+   "によって",
+   "をつうじて"
+  ],
+  "answer": 1,
+  "why": "by the name of. Use this to introduce something by its name or title.",
+  "shuffled": true,
+  "cue": "by the name of",
+  "kana": {
+   "q": "ひかり（　）てんをさがしている。",
+   "choices": [
+    "とどうじに",
+    "というなの",
+    "によって",
+    "をつうじて"
+   ]
+  }
+ },
+ {
+  "id": "n3-l70-g5-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l70-g5"
+  ],
+  "q": "空（　）犬を飼っている。",
+  "choices": [
+   "をつうじて",
+   "によって",
+   "というなの",
+   "とどうじに"
+  ],
+  "answer": 2,
+  "why": "by the name of. Use this to introduce something by its name or title.",
+  "shuffled": true,
+  "cue": "by the name of",
+  "kana": {
+   "q": "そら（　）いぬをかっている。",
+   "choices": [
+    "をつうじて",
+    "によって",
+    "というなの",
+    "とどうじに"
+   ]
+  }
+ },
+ {
+  "id": "n3-l70-g6-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l70-g6"
+  ],
+  "q": "電気がついている。中に人がいる（　）。",
+  "choices": [
+   "にちがいない",
+   "わけがない",
+   "かもしれない",
+   "はずがない"
+  ],
+  "answer": 0,
+  "why": "must be. Use this when you feel sure a conclusion is correct based on the clues you have.",
+  "shuffled": true,
+  "cue": "must be",
+  "kana": {
+   "q": "でんきがついている。なかにひとがいる（　）。",
+   "choices": [
+    "にちがいない",
+    "わけがない",
+    "かもしれない",
+    "はずがない"
+   ]
+  }
+ },
+ {
+  "id": "n3-l70-g6-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l70-g6"
+  ],
+  "q": "あの声は父（　）。",
+  "choices": [
+   "はずがない",
+   "にちがいない",
+   "わけがない",
+   "かもしれない"
+  ],
+  "answer": 1,
+  "why": "must be. Use this when you feel sure a conclusion is correct based on the clues you have.",
+  "shuffled": true,
+  "cue": "must be",
+  "kana": {
+   "q": "あのこえはちち（　）。",
+   "choices": [
+    "はずがない",
+    "にちがいない",
+    "わけがない",
+    "かもしれない"
+   ]
+  }
+ },
+ {
+  "id": "n3-l71-g1-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l71-g1"
+  ],
+  "q": "高い物が長持ちする（　）。",
+  "choices": [
+   "はずだ",
+   "に違いない",
+   "ものだ",
+   "とは限らない"
+  ],
+  "answer": 3,
+  "why": "not necessarily. This means something is not always true.",
+  "shuffled": true,
+  "cue": "not necessarily",
+  "kana": {
+   "q": "たかいものがながもちする（　）。",
+   "choices": [
+    "はずだ",
+    "にちがいない",
+    "ものだ",
+    "とはかぎらない"
+   ]
+  }
+ },
+ {
+  "id": "n3-l71-g1-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l71-g1"
+  ],
+  "q": "有名な店がおいしい（　）。",
+  "choices": [
+   "ものだ",
+   "とは限らない",
+   "はずだ",
+   "に違いない"
+  ],
+  "answer": 1,
+  "why": "not necessarily. This means something is not always true.",
+  "shuffled": true,
+  "cue": "not necessarily",
+  "kana": {
+   "q": "ゆうめいなみせがおいしい（　）。",
+   "choices": [
+    "ものだ",
+    "とはかぎらない",
+    "はずだ",
+    "にちがいない"
+   ]
+  }
+ },
+ {
+  "id": "n3-l71-g2-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l71-g2"
+  ],
+  "q": "友達のおかげで買わないで（　）。",
+  "choices": [
+   "すんだ",
+   "いられなかった",
+   "みせた",
+   "ほしい"
+  ],
+  "answer": 0,
+  "why": "manage without having to. This means you manage without doing something.",
+  "shuffled": true,
+  "cue": "manage without having to",
+  "kana": {
+   "q": "ともだちのおかげでかわないで（　）。",
+   "choices": [
+    "すんだ",
+    "いられなかった",
+    "みせた",
+    "ほしい"
+   ]
+  }
+ },
+ {
+  "id": "n3-l71-g2-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l71-g2"
+  ],
+  "q": "道が近いのでバスに乗らないで（　）。",
+  "choices": [
+   "すんだ",
+   "いられなかった",
+   "ほしい",
+   "みせた"
+  ],
+  "answer": 0,
+  "why": "manage without having to. This means you manage without doing something.",
+  "shuffled": true,
+  "cue": "manage without having to",
+  "kana": {
+   "q": "みちがちかいのでバスにのらないで（　）。",
+   "choices": [
+    "すんだ",
+    "いられなかった",
+    "ほしい",
+    "みせた"
+   ]
+  }
+ },
+ {
+  "id": "n3-l71-g3-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l71-g3"
+  ],
+  "q": "押すとドアが開く（　）。",
+  "choices": [
+   "べきです",
+   "ようになっています",
+   "ことにしています",
+   "つもりです"
+  ],
+  "answer": 1,
+  "why": "designed or set up to. This describes how a system is designed to work.",
+  "shuffled": true,
+  "cue": "designed or set up to",
+  "kana": {
+   "q": "おすとドアがひらく（　）。",
+   "choices": [
+    "べきです",
+    "ようになっています",
+    "ことにしています",
+    "つもりです"
+   ]
+  }
+ },
+ {
+  "id": "n3-l71-g3-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l71-g3"
+  ],
+  "q": "この時計は朝六時に鳴る（　）。",
+  "choices": [
+   "ようになっています",
+   "べきです",
+   "つもりです",
+   "ことにしています"
+  ],
+  "answer": 0,
+  "why": "designed or set up to. This describes how a system is designed to work.",
+  "shuffled": true,
+  "cue": "designed or set up to",
+  "kana": {
+   "q": "このとけいはあさろくじになる（　）。",
+   "choices": [
+    "ようになっています",
+    "べきです",
+    "つもりです",
+    "ことにしています"
+   ]
+  }
+ },
+ {
+  "id": "n3-l71-g4-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l71-g4"
+  ],
+  "q": "工事中（　）通行禁止です。",
+  "choices": [
+   "にとって",
+   "につき",
+   "におうじる",
+   "にわたって"
+  ],
+  "answer": 1,
+  "why": "per unit. This means per unit.",
+  "shuffled": true,
+  "cue": "per unit",
+  "kana": {
+   "q": "こうじちゅう（　）つうこうきんしです。",
+   "choices": [
+    "にとって",
+    "につき",
+    "におうじる",
+    "にわたって"
+   ]
+  }
+ },
+ {
+  "id": "n3-l71-g4-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l71-g4"
+  ],
+  "q": "準備中（　）しばらくお待ちください。",
+  "choices": [
+   "におうじる",
+   "にわたって",
+   "につき",
+   "にとって"
+  ],
+  "answer": 2,
+  "why": "per unit. This means per unit.",
+  "shuffled": true,
+  "cue": "per unit",
+  "kana": {
+   "q": "じゅんびちゅう（　）しばらくおまちください。",
+   "choices": [
+    "におうじる",
+    "にわたって",
+    "につき",
+    "にとって"
+   ]
+  }
+ },
+ {
+  "id": "n3-l71-g5-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l71-g5"
+  ],
+  "q": "三時間（　）薬を飲む。",
+  "choices": [
+   "ぶりに",
+   "までに",
+   "だけに",
+   "ごとに"
+  ],
+  "answer": 3,
+  "why": "at every interval. This means every time an interval passes.",
+  "shuffled": true,
+  "cue": "at every interval",
+  "kana": {
+   "q": "さんじかん（　）くすりをのむ。",
+   "choices": [
+    "ぶりに",
+    "までに",
+    "だけに",
+    "ごとに"
+   ]
+  }
+ },
+ {
+  "id": "n3-l71-g5-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l71-g5"
+  ],
+  "q": "五年（　）調査する。",
+  "choices": [
+   "だけに",
+   "ごとに",
+   "ぶりに",
+   "までに"
+  ],
+  "answer": 1,
+  "why": "at every interval. This means every time an interval passes.",
+  "shuffled": true,
+  "cue": "at every interval",
+  "kana": {
+   "q": "ごねん（　）ちょうさする。",
+   "choices": [
+    "だけに",
+    "ごとに",
+    "ぶりに",
+    "までに"
+   ]
+  }
+ },
+ {
+  "id": "n3-l71-g6-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l71-g6"
+  ],
+  "q": "ここに名前を書けばいい（　）。",
+  "choices": [
+   "わけがない",
+   "だけだ",
+   "ばかりだった",
+   "はずがない"
+  ],
+  "answer": 1,
+  "why": "all you have to do is. This means one step is all that is needed.",
+  "shuffled": true,
+  "cue": "all you have to do is",
+  "kana": {
+   "q": "ここになまえをかけばいい（　）。",
+   "choices": [
+    "わけがない",
+    "だけだ",
+    "ばかりだった",
+    "はずがない"
+   ]
+  }
+ },
+ {
+  "id": "n3-l71-g6-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l71-g6"
+  ],
+  "q": "後は待てばいい（　）。",
+  "choices": [
+   "わけがない",
+   "だけだ",
+   "ばかりだった",
+   "はずがない"
+  ],
+  "answer": 1,
+  "why": "all you have to do is. This means one step is all that is needed.",
+  "shuffled": true,
+  "cue": "all you have to do is",
+  "kana": {
+   "q": "あとはまてばいい（　）。",
+   "choices": [
+    "わけがない",
+    "だけだ",
+    "ばかりだった",
+    "はずがない"
+   ]
+  }
+ },
+ {
+  "id": "n3-l72-g1-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l72-g1"
+  ],
+  "q": "予報（　）今夜は雨だそうだ。",
+  "choices": [
+   "に対して",
+   "にくらべて",
+   "に代わって",
+   "によると"
+  ],
+  "answer": 3,
+  "why": "according to a source. This introduces the source of a report.",
+  "shuffled": true,
+  "cue": "according to a source",
+  "kana": {
+   "q": "よほう（　）こんやはあめだそうだ。",
+   "choices": [
+    "にたいして",
+    "にくらべて",
+    "にかわって",
+    "によると"
+   ]
+  }
+ },
+ {
+  "id": "n3-l72-g1-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l72-g1"
+  ],
+  "q": "新聞（　）来年橋ができるそうだ。",
+  "choices": [
+   "によると",
+   "にくらべて",
+   "に代わって",
+   "に対して"
+  ],
+  "answer": 0,
+  "why": "according to a source. This introduces the source of a report.",
+  "shuffled": true,
+  "cue": "according to a source",
+  "kana": {
+   "q": "しんぶん（　）らいねんはしができるそうだ。",
+   "choices": [
+    "によると",
+    "にくらべて",
+    "にかわって",
+    "にたいして"
+   ]
+  }
+ },
+ {
+  "id": "n3-l72-g2-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l72-g2"
+  ],
+  "q": "先生から連絡があり、明日は休み（　）。",
+  "choices": [
+   "べきです",
+   "ところでした",
+   "つもりです",
+   "とのことです"
+  ],
+  "answer": 3,
+  "why": "report a message. This politely passes on a message.",
+  "shuffled": true,
+  "cue": "report a message",
+  "kana": {
+   "q": "せんせいかられんらくがあり、あしたはやすみ（　）。",
+   "choices": [
+    "べきです",
+    "ところでした",
+    "つもりです",
+    "とのことです"
+   ]
+  }
+ },
+ {
+  "id": "n3-l72-g2-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l72-g2"
+  ],
+  "q": "店から電話で、商品が届いた（　）。",
+  "choices": [
+   "とのことです",
+   "べきです",
+   "つもりです",
+   "ところでした"
+  ],
+  "answer": 0,
+  "why": "report a message. This politely passes on a message.",
+  "shuffled": true,
+  "cue": "report a message",
+  "kana": {
+   "q": "みせからでんわで、しょうひんがとどいた（　）。",
+   "choices": [
+    "とのことです",
+    "べきです",
+    "つもりです",
+    "ところでした"
+   ]
+  }
+ },
+ {
+  "id": "n3-l72-g3-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l72-g3"
+  ],
+  "q": "無料とは、お金が必要ない（　）。",
+  "choices": [
+   "わけがない",
+   "かもしれない",
+   "つもりだ",
+   "ということだ"
+  ],
+  "answer": 3,
+  "why": "what that means is. This means that a certain conclusion follows.",
+  "shuffled": true,
+  "cue": "what that means is",
+  "kana": {
+   "q": "むりょうとは、おかねがひつようない（　）。",
+   "choices": [
+    "わけがない",
+    "かもしれない",
+    "つもりだ",
+    "ということだ"
+   ]
+  }
+ },
+ {
+  "id": "n3-l72-g3-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l72-g3"
+  ],
+  "q": "全員合格、つまりだれも落ちなかった（　）。",
+  "choices": [
+   "わけがない",
+   "かもしれない",
+   "つもりだ",
+   "ということだ"
+  ],
+  "answer": 3,
+  "why": "what that means is. This means that a certain conclusion follows.",
+  "shuffled": true,
+  "cue": "what that means is",
+  "kana": {
+   "q": "ぜんいんごうかく、つまりだれもおちなかった（　）。",
+   "choices": [
+    "わけがない",
+    "かもしれない",
+    "つもりだ",
+    "ということだ"
+   ]
+  }
+ },
+ {
+  "id": "n3-l72-g4-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l72-g4"
+  ],
+  "q": "この建物は町で最も古い（　）。",
+  "choices": [
+   "ようとしている",
+   "つもりでいる",
+   "てみせる",
+   "とされている"
+  ],
+  "answer": 3,
+  "why": "generally considered to be. This presents a generally accepted view.",
+  "shuffled": true,
+  "cue": "generally considered to be",
+  "kana": {
+   "q": "このたてものはまちでもっともふるい（　）。",
+   "choices": [
+    "ようとしている",
+    "つもりでいる",
+    "てみせる",
+    "とされている"
+   ]
+  }
+ },
+ {
+  "id": "n3-l72-g4-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l72-g4"
+  ],
+  "q": "睡眠は健康に大切だ（　）。",
+  "choices": [
+   "とされている",
+   "ようとしている",
+   "つもりでいる",
+   "てみせる"
+  ],
+  "answer": 0,
+  "why": "generally considered to be. This presents a generally accepted view.",
+  "shuffled": true,
+  "cue": "generally considered to be",
+  "kana": {
+   "q": "すいみんはけんこうにたいせつだ（　）。",
+   "choices": [
+    "とされている",
+    "ようとしている",
+    "つもりでいる",
+    "てみせる"
+   ]
+  }
+ },
+ {
+  "id": "n3-l72-g5-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l72-g5"
+  ],
+  "q": "事故の原因は雪だ（　）。",
+  "choices": [
+   "べきだ",
+   "とみられる",
+   "ようとする",
+   "ことにする"
+  ],
+  "answer": 1,
+  "why": "is thought likely. This gives an estimate based on available evidence.",
+  "shuffled": true,
+  "cue": "is thought likely",
+  "kana": {
+   "q": "じこのげんいんはゆきだ（　）。",
+   "choices": [
+    "べきだ",
+    "とみられる",
+    "ようとする",
+    "ことにする"
+   ]
+  }
+ },
+ {
+  "id": "n3-l72-g5-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l72-g5"
+  ],
+  "q": "来年は利用者が増える（　）。",
+  "choices": [
+   "ようとする",
+   "とみられる",
+   "ことにする",
+   "べきだ"
+  ],
+  "answer": 1,
+  "why": "is thought likely. This gives an estimate based on available evidence.",
+  "shuffled": true,
+  "cue": "is thought likely",
+  "kana": {
+   "q": "らいねんはりようしゃがふえる（　）。",
+   "choices": [
+    "ようとする",
+    "とみられる",
+    "ことにする",
+    "べきだ"
+   ]
+  }
+ },
+ {
+  "id": "n3-l72-g6-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l72-g6"
+  ],
+  "q": "親（　）子どもはいつまでも子どもだ。",
+  "choices": [
+   "に向かって",
+   "とともに",
+   "から見ると",
+   "にわたって"
+  ],
+  "answer": 2,
+  "why": "judging from a perspective or clue. This introduces a viewpoint or a clue.",
+  "shuffled": true,
+  "cue": "judging from a perspective or clue",
+  "kana": {
+   "q": "おや（　）こどもはいつまでもこどもだ。",
+   "choices": [
+    "にむかって",
+    "とともに",
+    "からみると",
+    "にわたって"
+   ]
+  }
+ },
+ {
+  "id": "n3-l72-g6-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l72-g6"
+  ],
+  "q": "外国人（　）この習慣は珍しい。",
+  "choices": [
+   "に向かって",
+   "とともに",
+   "にわたって",
+   "から見ると"
+  ],
+  "answer": 3,
+  "why": "judging from a perspective or clue. This introduces a viewpoint or a clue.",
+  "shuffled": true,
+  "cue": "judging from a perspective or clue",
+  "kana": {
+   "q": "がいこくにん（　）このしゅうかんはめずらしい。",
+   "choices": [
+    "にむかって",
+    "とともに",
+    "にわたって",
+    "からみると"
+   ]
+  }
+ },
+ {
+  "id": "n3-l73-g1-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l73-g1"
+  ],
+  "q": "長く働けばいい（　）。",
+  "choices": [
+   "にちがいない",
+   "ことになる",
+   "というものではない",
+   "はずだ"
+  ],
+  "answer": 2,
+  "why": "it takes more than that. This challenges the idea that one action is enough.",
+  "shuffled": true,
+  "cue": "it takes more than that",
+  "kana": {
+   "q": "ながくはたらけばいい（　）。",
+   "choices": [
+    "にちがいない",
+    "ことになる",
+    "というものではない",
+    "はずだ"
+   ]
+  }
+ },
+ {
+  "id": "n3-l73-g1-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l73-g1"
+  ],
+  "q": "量を増やせばいい（　）。",
+  "choices": [
+   "ことになる",
+   "というものではない",
+   "はずだ",
+   "にちがいない"
+  ],
+  "answer": 1,
+  "why": "it takes more than that. This challenges the idea that one action is enough.",
+  "shuffled": true,
+  "cue": "it takes more than that",
+  "kana": {
+   "q": "りょうをふやせばいい（　）。",
+   "choices": [
+    "ことになる",
+    "というものではない",
+    "はずだ",
+    "にちがいない"
+   ]
+  }
+ },
+ {
+  "id": "n3-l73-g2-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l73-g2"
+  ],
+  "q": "町の様子は変わり（　）。",
+  "choices": [
+   "そうにない",
+   "たところだ",
+   "つつある",
+   "たばかりだ"
+  ],
+  "answer": 2,
+  "why": "is gradually changing. This describes a change in progress.",
+  "shuffled": true,
+  "cue": "is gradually changing",
+  "kana": {
+   "q": "まちのようすはかわり（　）。",
+   "choices": [
+    "そうにない",
+    "たところだ",
+    "つつある",
+    "たばかりだ"
+   ]
+  }
+ },
+ {
+  "id": "n3-l73-g2-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l73-g2"
+  ],
+  "q": "海の水は少しずつきれいになり（　）。",
+  "choices": [
+   "そうにない",
+   "たところだ",
+   "つつある",
+   "たばかりだ"
+  ],
+  "answer": 2,
+  "why": "is gradually changing. This describes a change in progress.",
+  "shuffled": true,
+  "cue": "is gradually changing",
+  "kana": {
+   "q": "うみのみずはすこしずつきれいになり（　）。",
+   "choices": [
+    "そうにない",
+    "たところだ",
+    "つつある",
+    "たばかりだ"
+   ]
+  }
+ },
+ {
+  "id": "n3-l73-g3-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l73-g3"
+  ],
+  "q": "この仕事は大変な（　）、喜びも大きい。",
+  "choices": [
+   "ついでに",
+   "はんめん",
+   "おかげで",
+   "たびに"
+  ],
+  "answer": 1,
+  "why": "on the other hand. This brings out another side of the same thing.",
+  "shuffled": true,
+  "cue": "on the other hand",
+  "kana": {
+   "q": "このしごとはたいへんな（　）、よろこびもおおきい。",
+   "choices": [
+    "ついでに",
+    "はんめん",
+    "おかげで",
+    "たびに"
+   ]
+  }
+ },
+ {
+  "id": "n3-l73-g3-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l73-g3"
+  ],
+  "q": "車は便利な（　）、お金もかかる。",
+  "choices": [
+   "おかげで",
+   "ついでに",
+   "たびに",
+   "はんめん"
+  ],
+  "answer": 3,
+  "why": "on the other hand. This brings out another side of the same thing.",
+  "shuffled": true,
+  "cue": "on the other hand",
+  "kana": {
+   "q": "くるまはべんりな（　）、おかねもかかる。",
+   "choices": [
+    "おかげで",
+    "ついでに",
+    "たびに",
+    "はんめん"
+   ]
+  }
+ },
+ {
+  "id": "n3-l73-g4-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l73-g4"
+  ],
+  "q": "人数（　）部屋を決める。",
+  "choices": [
+   "に応じて",
+   "に代わって",
+   "を通じて",
+   "を除いて"
+  ],
+  "answer": 0,
+  "why": "in response to. This means something varies to suit a condition.",
+  "shuffled": true,
+  "cue": "in response to",
+  "kana": {
+   "q": "にんずう（　）へやをきめる。",
+   "choices": [
+    "におうじて",
+    "にかわって",
+    "をつうじて",
+    "をのぞいて"
+   ]
+  }
+ },
+ {
+  "id": "n3-l73-g4-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l73-g4"
+  ],
+  "q": "年齢（　）練習を変える。",
+  "choices": [
+   "を除いて",
+   "に応じて",
+   "に代わって",
+   "を通じて"
+  ],
+  "answer": 1,
+  "why": "in response to. This means something varies to suit a condition.",
+  "shuffled": true,
+  "cue": "in response to",
+  "kana": {
+   "q": "ねんれい（　）れんしゅうをかえる。",
+   "choices": [
+    "をのぞいて",
+    "におうじて",
+    "にかわって",
+    "をつうじて"
+   ]
+  }
+ },
+ {
+  "id": "n3-l73-g5-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l73-g5"
+  ],
+  "q": "時代（　）言葉も変わる。",
+  "choices": [
+   "をのぞいて",
+   "にたいして",
+   "とともに",
+   "にかぎって"
+  ],
+  "answer": 2,
+  "why": "along with. This links two developments that happen together.",
+  "shuffled": true,
+  "cue": "along with",
+  "kana": {
+   "q": "じだい（　）ことばもかわる。",
+   "choices": [
+    "をのぞいて",
+    "にたいして",
+    "とともに",
+    "にかぎって"
+   ]
+  }
+ },
+ {
+  "id": "n3-l73-g5-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l73-g5"
+  ],
+  "q": "家族（　）新しい生活を始めた。",
+  "choices": [
+   "にかぎって",
+   "とともに",
+   "をのぞいて",
+   "にたいして"
+  ],
+  "answer": 1,
+  "why": "along with. This links two developments that happen together.",
+  "shuffled": true,
+  "cue": "along with",
+  "kana": {
+   "q": "かぞく（　）あたらしいせいかつをはじめた。",
+   "choices": [
+    "にかぎって",
+    "とともに",
+    "をのぞいて",
+    "にたいして"
+   ]
+  }
+ },
+ {
+  "id": "n3-l73-g6-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l73-g6"
+  ],
+  "q": "兄は運動が好きな（　）、弟は本が好きだ。",
+  "choices": [
+   "ついでに",
+   "一方で",
+   "せいで",
+   "最中に"
+  ],
+  "answer": 1,
+  "why": "contrast two trends. This means on the other hand.",
+  "shuffled": true,
+  "cue": "contrast two trends",
+  "kana": {
+   "q": "あにはうんどうがすきな（　）、おとうとはほんがすきだ。",
+   "choices": [
+    "ついでに",
+    "いっぽうで",
+    "せいで",
+    "さいちゅうに"
+   ]
+  }
+ },
+ {
+  "id": "n3-l73-g6-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l73-g6"
+  ],
+  "q": "収入が増えた（　）、支出も増えた。",
+  "choices": [
+   "一方で",
+   "ついでに",
+   "せいで",
+   "最中に"
+  ],
+  "answer": 0,
+  "why": "contrast two trends. This means on the other hand.",
+  "shuffled": true,
+  "cue": "contrast two trends",
+  "kana": {
+   "q": "しゅうにゅうがふえた（　）、ししゅつもふえた。",
+   "choices": [
+    "いっぽうで",
+    "ついでに",
+    "せいで",
+    "さいちゅうに"
+   ]
+  }
+ },
+ {
+  "id": "n3-l74-g1-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l74-g1"
+  ],
+  "q": "時間（　）あれば行ける。",
+  "choices": [
+   "しか",
+   "ずつ",
+   "ほど",
+   "さえ"
+  ],
+  "answer": 3,
+  "why": "if only this condition is met. This means as long as one condition is met.",
+  "shuffled": true,
+  "cue": "if only this condition is met",
+  "kana": {
+   "q": "じかん（　）あればいける。",
+   "choices": [
+    "しか",
+    "ずつ",
+    "ほど",
+    "さえ"
+   ]
+  }
+ },
+ {
+  "id": "n3-l74-g1-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l74-g1"
+  ],
+  "q": "水（　）あれば育つ。",
+  "choices": [
+   "ずつ",
+   "しか",
+   "ほど",
+   "さえ"
+  ],
+  "answer": 3,
+  "why": "if only this condition is met. This means as long as one condition is met.",
+  "shuffled": true,
+  "cue": "if only this condition is met",
+  "kana": {
+   "q": "みず（　）あればそだつ。",
+   "choices": [
+    "ずつ",
+    "しか",
+    "ほど",
+    "さえ"
+   ]
+  }
+ },
+ {
+  "id": "n3-l74-g2-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l74-g2"
+  ],
+  "q": "子ども（　）大人も楽しめる。",
+  "choices": [
+   "を除いて",
+   "の代わりに",
+   "に限らず",
+   "に限って"
+  ],
+  "answer": 2,
+  "why": "also beyond this group. This extends a statement beyond one group.",
+  "shuffled": true,
+  "cue": "also beyond this group",
+  "kana": {
+   "q": "こども（　）おとなもたのしめる。",
+   "choices": [
+    "をのぞいて",
+    "のかわりに",
+    "にかぎらず",
+    "にかぎって"
+   ]
+  }
+ },
+ {
+  "id": "n3-l74-g2-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l74-g2"
+  ],
+  "q": "夏（　）冬も人が多い。",
+  "choices": [
+   "を除いて",
+   "の代わりに",
+   "に限って",
+   "に限らず"
+  ],
+  "answer": 3,
+  "why": "also beyond this group. This extends a statement beyond one group.",
+  "shuffled": true,
+  "cue": "also beyond this group",
+  "kana": {
+   "q": "なつ（　）ふゆもひとがおおい。",
+   "choices": [
+    "をのぞいて",
+    "のかわりに",
+    "にかぎって",
+    "にかぎらず"
+   ]
+  }
+ },
+ {
+  "id": "n3-l74-g3-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l74-g3"
+  ],
+  "q": "今日は母（　）私が料理する。",
+  "choices": [
+   "にくらべて",
+   "とともに",
+   "にかわって",
+   "によって"
+  ],
+  "answer": 2,
+  "why": "in place of. This means acting in someone else's place.",
+  "shuffled": true,
+  "cue": "in place of",
+  "kana": {
+   "q": "きょうははは（　）わたしがりょうりする。",
+   "choices": [
+    "にくらべて",
+    "とともに",
+    "にかわって",
+    "によって"
+   ]
+  }
+ },
+ {
+  "id": "n3-l74-g3-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l74-g3"
+  ],
+  "q": "病気の社長（　）部長が話した。",
+  "choices": [
+   "にくらべて",
+   "にかわって",
+   "とともに",
+   "によって"
+  ],
+  "answer": 1,
+  "why": "in place of. This means acting in someone else's place.",
+  "shuffled": true,
+  "cue": "in place of",
+  "kana": {
+   "q": "びょうきのしゃちょう（　）ぶちょうがはなした。",
+   "choices": [
+    "にくらべて",
+    "にかわって",
+    "とともに",
+    "によって"
+   ]
+  }
+ },
+ {
+  "id": "n3-l74-g4-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l74-g4"
+  ],
+  "q": "期待していた（　）残念だった。",
+  "choices": [
+   "にくらべて",
+   "に反して",
+   "だけに",
+   "を除いて"
+  ],
+  "answer": 2,
+  "why": "precisely because. This means precisely because.",
+  "shuffled": true,
+  "cue": "precisely because",
+  "kana": {
+   "q": "きたいしていた（　）ざんねんだった。",
+   "choices": [
+    "にくらべて",
+    "にはんして",
+    "だけに",
+    "をのぞいて"
+   ]
+  }
+ },
+ {
+  "id": "n3-l74-g4-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l74-g4"
+  ],
+  "q": "苦労した（　）喜びも大きい。",
+  "choices": [
+   "にくらべて",
+   "を除いて",
+   "に反して",
+   "だけに"
+  ],
+  "answer": 3,
+  "why": "precisely because. This means precisely because.",
+  "shuffled": true,
+  "cue": "precisely because",
+  "kana": {
+   "q": "くろうした（　）よろこびもおおきい。",
+   "choices": [
+    "にくらべて",
+    "をのぞいて",
+    "にはんして",
+    "だけに"
+   ]
+  }
+ },
+ {
+  "id": "n3-l74-g5-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l74-g5"
+  ],
+  "q": "花が白い（　）この名前がついた。",
+  "choices": [
+   "たびに",
+   "ついでに",
+   "さいちゅうに",
+   "ことから"
+  ],
+  "answer": 3,
+  "why": "because of a fact or clue. This gives the fact behind a name or judgment.",
+  "shuffled": true,
+  "cue": "because of a fact or clue",
+  "kana": {
+   "q": "はながしろい（　）このなまえがついた。",
+   "choices": [
+    "たびに",
+    "ついでに",
+    "さいちゅうに",
+    "ことから"
+   ]
+  }
+ },
+ {
+  "id": "n3-l74-g5-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l74-g5"
+  ],
+  "q": "駅に近い（　）人気がある。",
+  "choices": [
+   "ことから",
+   "ついでに",
+   "さいちゅうに",
+   "たびに"
+  ],
+  "answer": 0,
+  "why": "because of a fact or clue. This gives the fact behind a name or judgment.",
+  "shuffled": true,
+  "cue": "because of a fact or clue",
+  "kana": {
+   "q": "えきにちかい（　）にんきがある。",
+   "choices": [
+    "ことから",
+    "ついでに",
+    "さいちゅうに",
+    "たびに"
+   ]
+  }
+ },
+ {
+  "id": "n3-l74-g6-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l74-g6"
+  ],
+  "q": "学生が全体の半分を（　）。",
+  "choices": [
+   "しめる",
+   "除く",
+   "こえる",
+   "下回る"
+  ],
+  "answer": 0,
+  "why": "make up a proportion. This means to account for part of a total.",
+  "shuffled": true,
+  "cue": "make up a proportion",
+  "kana": {
+   "q": "がくせいがぜんたいのはんぶんを（　）。",
+   "choices": [
+    "しめる",
+    "のぞく",
+    "こえる",
+    "したまわる"
+   ]
+  }
+ },
+ {
+  "id": "n3-l74-g6-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l74-g6"
+  ],
+  "q": "家賃が支出の三割を（　）。",
+  "choices": [
+   "下回る",
+   "しめる",
+   "除く",
+   "こえる"
+  ],
+  "answer": 1,
+  "why": "make up a proportion. This means to account for part of a total.",
+  "shuffled": true,
+  "cue": "make up a proportion",
+  "kana": {
+   "q": "やちんがししゅつのさんわりを（　）。",
+   "choices": [
+    "したまわる",
+    "しめる",
+    "のぞく",
+    "こえる"
+   ]
+  }
+ },
+ {
+  "id": "n3-l75-g1-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l75-g1"
+  ],
+  "q": "これからも学んで（　）。",
+  "choices": [
+   "いた",
+   "きた",
+   "いく",
+   "あった"
+  ],
+  "answer": 2,
+  "why": "continue from now on. This describes an action continuing into the future.",
+  "shuffled": true,
+  "cue": "continue from now on",
+  "kana": {
+   "q": "これからもまなんで（　）。",
+   "choices": [
+    "いた",
+    "きた",
+    "いく",
+    "あった"
+   ]
+  }
+ },
+ {
+  "id": "n3-l75-g1-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l75-g1"
+  ],
+  "q": "今後も町は変わって（　）。",
+  "choices": [
+   "あった",
+   "きた",
+   "いた",
+   "いく"
+  ],
+  "answer": 3,
+  "why": "continue from now on. This describes an action continuing into the future.",
+  "shuffled": true,
+  "cue": "continue from now on",
+  "kana": {
+   "q": "こんごもまちはかわって（　）。",
+   "choices": [
+    "あった",
+    "きた",
+    "いた",
+    "いく"
+   ]
+  }
+ },
+ {
+  "id": "n3-l75-g2-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l75-g2"
+  ],
+  "q": "買う（　）が、お金を忘れた。",
+  "choices": [
+   "つもりだった",
+   "はずがない",
+   "ところではない",
+   "わけがない"
+  ],
+  "answer": 0,
+  "why": "an earlier intention. This describes a past intention.",
+  "shuffled": true,
+  "cue": "an earlier intention",
+  "kana": {
+   "q": "かう（　）が、おかねをわすれた。",
+   "choices": [
+    "つもりだった",
+    "はずがない",
+    "ところではない",
+    "わけがない"
+   ]
+  }
+ },
+ {
+  "id": "n3-l75-g2-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l75-g2"
+  ],
+  "q": "早く寝る（　）が、電話が来た。",
+  "choices": [
+   "ところではない",
+   "はずがない",
+   "つもりだった",
+   "わけがない"
+  ],
+  "answer": 2,
+  "why": "an earlier intention. This describes a past intention.",
+  "shuffled": true,
+  "cue": "an earlier intention",
+  "kana": {
+   "q": "はやくねる（　）が、でんわがきた。",
+   "choices": [
+    "ところではない",
+    "はずがない",
+    "つもりだった",
+    "わけがない"
+   ]
+  }
+ },
+ {
+  "id": "n3-l75-g3-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l75-g3"
+  ],
+  "q": "来年は留学しよう（　）。",
+  "choices": [
+   "ことがある",
+   "に違いない",
+   "べきだ",
+   "かと思う"
+  ],
+  "answer": 3,
+  "why": "considering a possibility. This means you are thinking of doing something.",
+  "shuffled": true,
+  "cue": "considering a possibility",
+  "kana": {
+   "q": "らいねんはりゅうがくしよう（　）。",
+   "choices": [
+    "ことがある",
+    "にちがいない",
+    "べきだ",
+    "かとおもう"
+   ]
+  }
+ },
+ {
+  "id": "n3-l75-g3-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l75-g3"
+  ],
+  "q": "今日は歩いて帰ろう（　）。",
+  "choices": [
+   "かと思う",
+   "に違いない",
+   "ことがある",
+   "べきだ"
+  ],
+  "answer": 0,
+  "why": "considering a possibility. This means you are thinking of doing something.",
+  "shuffled": true,
+  "cue": "considering a possibility",
+  "kana": {
+   "q": "きょうはあるいてかえろう（　）。",
+   "choices": [
+    "かとおもう",
+    "にちがいない",
+    "ことがある",
+    "べきだ"
+   ]
+  }
+ },
+ {
+  "id": "n3-l75-g4-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l75-g4"
+  ],
+  "q": "もっと早く起きれば（　）。",
+  "choices": [
+   "みせる",
+   "ならない",
+   "よかった",
+   "いけない"
+  ],
+  "answer": 2,
+  "why": "if only I had. This expresses regret about a past choice.",
+  "shuffled": true,
+  "cue": "if only I had",
+  "kana": {
+   "q": "もっとはやくおきれば（　）。",
+   "choices": [
+    "みせる",
+    "ならない",
+    "よかった",
+    "いけない"
+   ]
+  }
+ },
+ {
+  "id": "n3-l75-g4-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l75-g4"
+  ],
+  "q": "昨日聞いておけば（　）。",
+  "choices": [
+   "ならない",
+   "みせる",
+   "よかった",
+   "いけない"
+  ],
+  "answer": 2,
+  "why": "if only I had. This expresses regret about a past choice.",
+  "shuffled": true,
+  "cue": "if only I had",
+  "kana": {
+   "q": "きのうきいておけば（　）。",
+   "choices": [
+    "ならない",
+    "みせる",
+    "よかった",
+    "いけない"
+   ]
+  }
+ },
+ {
+  "id": "n3-l75-g5-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l75-g5"
+  ],
+  "q": "全員が無事に帰れる（　）願う。",
+  "choices": [
+   "ように",
+   "ところに",
+   "ままに",
+   "ついでに"
+  ],
+  "answer": 0,
+  "why": "hope for an outcome. This expresses a sincere hope for an outcome.",
+  "shuffled": true,
+  "cue": "hope for an outcome",
+  "kana": {
+   "q": "ぜんいんがぶじにかえれる（　）ねがう。",
+   "choices": [
+    "ように",
+    "ところに",
+    "ままに",
+    "ついでに"
+   ]
+  }
+ },
+ {
+  "id": "n3-l75-g5-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l75-g5"
+  ],
+  "q": "試験に受かる（　）願っています。",
+  "choices": [
+   "ままに",
+   "ついでに",
+   "ように",
+   "ところに"
+  ],
+  "answer": 2,
+  "why": "hope for an outcome. This expresses a sincere hope for an outcome.",
+  "shuffled": true,
+  "cue": "hope for an outcome",
+  "kana": {
+   "q": "しけんにうかる（　）ねがっています。",
+   "choices": [
+    "ままに",
+    "ついでに",
+    "ように",
+    "ところに"
+   ]
+  }
+ },
+ {
+  "id": "n3-l75-g6-review1",
+  "type": "grammar",
+  "grammar": [
+   "n3-l75-g6"
+  ],
+  "q": "もし一つだけ選べる（　）、どれにしますか。",
+  "choices": [
+   "の代わりに",
+   "としたら",
+   "にわたって",
+   "に対して"
+  ],
+  "answer": 1,
+  "why": "supposing that. This asks someone to suppose a situation is true.",
+  "shuffled": true,
+  "cue": "supposing that",
+  "kana": {
+   "q": "もしひとつだけえらべる（　）、どれにしますか。",
+   "choices": [
+    "のかわりに",
+    "としたら",
+    "にわたって",
+    "にたいして"
+   ]
+  }
+ },
+ {
+  "id": "n3-l75-g6-review2",
+  "type": "grammar",
+  "grammar": [
+   "n3-l75-g6"
+  ],
+  "q": "もし明日休みだ（　）、何をしますか。",
+  "choices": [
+   "としたら",
+   "の代わりに",
+   "に対して",
+   "にわたって"
+  ],
+  "answer": 0,
+  "why": "supposing that. This asks someone to suppose a situation is true.",
+  "shuffled": true,
+  "cue": "supposing that",
+  "kana": {
+   "q": "もしあしたやすみだ（　）、なにをしますか。",
+   "choices": [
+    "としたら",
+    "のかわりに",
+    "にたいして",
+    "にわたって"
+   ]
+  }
+ }
+]

@@ -8,7 +8,7 @@
     "test": "node --test tests/unit.test.mjs tests/n3-exams.test.mjs && node tests/e2e.mjs && node tests/n3-exam-browser.mjs",
     "test:unit": "node --test tests/unit.test.mjs tests/n3-exams.test.mjs",
     "test:e2e": "node tests/e2e.mjs && node tests/n3-exam-browser.mjs",
-    "check:data": "python3 tools/check_grammar.py && python3 tools/check_tests.py && python3 -I tools/check_sets.py && python3 -I tools/build_sentences.py && node tools/check_lookup.mjs && python3 -I tools/check_stories.py",
+    "check:data": "python3 tools/check_grammar.py && python3 tools/check_tests.py && python3 -I tools/check_sets.py && python3 -I tools/build_sentences.py && node tools/check_lookup.mjs && python3 -I tools/check_stories.py && python3 -I tools/check_grammar_reviews.py",
     "build:css": "tailwindcss -i app/css/src.css -o app/css/app.css --minify",
     "watch:css": "tailwindcss -i app/css/src.css -o app/css/app.css --watch",
     "vendor:motion": "esbuild tools/vendor/motion-entry.js --bundle --format=esm --minify --legal-comments=none --outfile=app/vendor/motion.js \"--banner:js=/*! Motion 12.43.0 (animate + spring, from \\\"motion/mini\\\" and \\\"motion\\\") — MIT License, (c) 2024 Motion B.V., https://motion.dev\n    Rebuild: npm run vendor:motion */\"",
