@@ -25,9 +25,7 @@
 .q-nav-m { display: grid; gap: 4px; }
 .q-nav-t { font-family: var(--font-jp); font-size: var(--fs-xs); font-weight: 700; color: var(--muted); }
 .q-nav-b { display: flex; flex-wrap: wrap; gap: 4px; }
-.q-nav-b button { width: 28px; height: 28px; border-radius: 6px; border: 1.5px solid var(--line-2); background: var(--paper); font: 700 12px/1 var(--font-sans); color: var(--ink); cursor: pointer; position: relative; }
-.q-nav-b button:hover { border-color: var(--ink); }
-.q-nav-b button.done { background: var(--ink); border-color: var(--ink); color: var(--paper); }
+.q-nav-b button.done { --b-bg:var(--ink); --b-line:var(--ink); --b-fg:var(--paper); }
 .q-nav-b button.flag::after { content: ""; position: absolute; top: -4px; right: -4px; width: 9px; height: 9px; border-radius: 50%; background: var(--shu); border: 2px solid var(--surface); }
 
 /* instruction box + one player per もんだい (listening) */
@@ -118,9 +116,7 @@
 .eq-no { flex: 0 0 auto; display: grid; place-items: center; min-width: 30px; height: 30px; border: 1.5px solid var(--ink); font-weight: 700; font-size: var(--fs-sm); font-family: var(--font-sans); }
 .eq-prompt { flex: 1; font-size: 1.25rem; line-height: 1.9; }
 .eq-prompt .ul { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 6px; }
-.flag-btn { border: 1px solid var(--line-2); background: transparent; border-radius: var(--r-xs); font-size: var(--fs-xs); padding: 3px 8px; cursor: pointer; color: var(--muted); font-family: var(--font-jp); transition: background var(--dur-2), color var(--dur-2); }
-.flag-btn:hover { color: var(--ink); }
-.flag-btn.on { background: var(--shu-soft); color: var(--shu-text); border-color: var(--shu); }
+.flag-btn.on { --b-bg:var(--shu-soft); --b-fg:var(--shu-text); --b-line:var(--shu); }
 .eq-opts { display: grid; gap: 4px var(--s-5); grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); margin-top: var(--s-3); padding-left: 42px; }
 .opt { text-align: left; border: 1.5px solid transparent; background: transparent; border-radius: var(--r-sm); padding: 6px 10px; font: inherit; font-size: 1.15rem; font-family: var(--font-mincho); cursor: pointer; color: var(--ink); transition: background var(--dur-2), border-color var(--dur-2); }
 .opt:hover { background: var(--paper); border-color: var(--line); }

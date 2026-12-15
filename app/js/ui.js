@@ -17,6 +17,13 @@ export function h(tag, props = {}, ...kids) {
     else if (k in el && !k.includes("-") && k !== "list") el[k] = v;
     else el.setAttribute(k, v === true ? "" : v);
   }
+  // Shared variants also cover buttons built directly by feature views.
+  const classes = el.classList;
+  if (tag === "button" || classes.contains("btn") || classes.contains("icon-btn")) {
+    const primary = el.matches(".primary,.btn-primary");
+    const quiet = el.matches(".quiet,.icon-btn,.btn-quiet,.btn-link,.linklike,.flag-btn,.w,.day,[role=tab]");
+    classes.add(primary ? "btn-primary" : quiet ? "btn-quiet" : "btn-secondary");
+  }
   append(el, kids);
   return el;
 }
@@ -57,7 +64,7 @@ export const link = (href, text, cls = "") => h("a", { href, class: cls }, text)
 /* ---------- buttons ---------- */
 
 // Short names → design-system classes (short names stay too, as test and CSS hooks).
-const BTN = { primary: "btn-primary", ghost: "btn-ghost", small: "btn-sm", danger: "btn-danger", wide: "btn-block", hidden: "invisible", soft: "btn-soft", lg: "btn-lg" };
+const BTN = { primary: "btn-primary", small: "btn-sm", wide: "btn-block", hidden: "invisible", lg: "btn-lg" };
 const btnCls = (cls) => ["btn", ...String(cls).split(/\s+/).filter(Boolean).flatMap((c) => [c, BTN[c]].filter(Boolean))].join(" ");
 /** Label with a trailing → or leading ← set apart, so it can nudge on hover. */
 function label(text, ico) {

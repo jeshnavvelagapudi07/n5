@@ -8,7 +8,7 @@ function report({ scores, overall, ref, mine, weak, parts }) {
     role: "img", "aria-label": "Aligned pitch in semitones relative to each speaker’s middle pitch. Solid blue reference and dashed red recording." });
   const g = canvas.getContext("2d");
   g.strokeStyle = "#bbb"; g.beginPath(); g.moveTo(0,105); g.lineTo(700,105); g.stroke();
-  for (const [line, color] of [[ref,"#1557a5"],[mine,"#ad2b38"]]) {
+  for (const [line, color] of [[ref,"#b93a1c"],[mine,"#ad2b38"]]) {
     g.beginPath(); g.strokeStyle = color; g.lineWidth = 4;
     if (line === mine) g.setLineDash([10,5]);
     let start = true;

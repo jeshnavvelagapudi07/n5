@@ -1,38 +1,29 @@
-/* ---------- buttons ---------- */
-.btn {
-  --b-bg: var(--surface); --b-fg: var(--ink); --b-line: var(--line-2); --b-lip: var(--line-2);
-  display: inline-flex; align-items: center; justify-content: center; gap: .5em; min-height: 46px; padding: 0 1.25em;
-  border-radius: var(--r-md); border: 1.5px solid var(--b-line); background: var(--b-bg); color: var(--b-fg) !important;
-  font-weight: 700; font-size: var(--fs-md); letter-spacing: -.005em; line-height: 1.1; text-decoration: none !important; cursor: pointer; user-select: none; white-space: nowrap;
-  box-shadow: 0 2px 0 var(--b-lip); transform: translateY(0);
-  transition: transform var(--dur-1) var(--ease-out), box-shadow var(--dur-1) var(--ease-out), background-color var(--dur-2), border-color var(--dur-2), color var(--dur-2);
-  -webkit-tap-highlight-color: transparent;
+/* Three variants. Semantic controls (answer options, calendars and inline words)
+   keep their content layout and selection feedback. */
+:root { --control-h:40px; }
+@media (pointer:coarse) { :root { --control-h:44px; } }
+:is(.btn-primary,.btn-secondary,.btn-quiet) {
+  --b-bg:var(--surface); --b-line:var(--line-2); --b-fg:var(--ink);
+  font-weight:700; cursor:pointer;
+  transition:background-color var(--dur-2),border-color var(--dur-2),transform var(--dur-1);
 }
-.btn:hover { --b-bg: var(--surface-2); --b-line: var(--line-2); }
-.btn:active:not(:disabled) { transform: translateY(2px); box-shadow: 0 0 0 var(--b-lip); }
-.btn:focus-visible { outline: none; box-shadow: 0 2px 0 var(--b-lip), var(--focus); }
-.btn:disabled, .btn[aria-disabled="true"] { opacity: .55; cursor: not-allowed; }
-.btn .arr { display: inline-block; font-family: system-ui, sans-serif; font-weight: 600; transition: transform var(--dur-2) var(--ease-out); }
-.btn:hover .arr:not(.back) { transform: translateX(3px); }
-.btn:hover .arr.back { transform: translateX(-3px); }
-.btn-primary { --b-bg: var(--shu); --b-fg: var(--on-shu); --b-line: var(--shu); --b-lip: var(--shu-deep); }
-.btn-primary:hover { --b-bg: var(--shu-hover); --b-line: var(--shu-hover); }
-.btn-soft { --b-bg: var(--shu-soft); --b-fg: var(--shu-text); --b-line: transparent; --b-lip: transparent; box-shadow: none; }
-.btn-danger { --b-fg: var(--danger); --b-line: color-mix(in oklab, var(--danger) 45%, var(--line)); --b-lip: color-mix(in oklab, var(--danger) 30%, var(--line)); }
-.btn-danger:hover { --b-bg: var(--danger-soft); }
-.btn-sm { min-height: 36px; padding: 0 .9em; font-size: var(--fs-sm); border-radius: var(--r-sm); }
-.btn-lg { min-height: 54px; padding: 0 1.6em; font-size: var(--fs-lg); border-radius: var(--r-lg); }
-.btn-block { width: 100%; }
-.invisible { visibility: hidden; }
-
-.icon-btn {
-  display: inline-grid; place-items: center; width: 40px; height: 40px; border-radius: var(--r-sm); border: 0; background: transparent; color: var(--muted) !important; cursor: pointer;
-  transition: background-color var(--dur-2), color var(--dur-2), transform var(--dur-1);
+:is(.btn,.icon-btn,button.btn-primary,button.btn-secondary,button.btn-quiet):not(.w,.choice,.node,.day,.opt,[role=tab],[hidden]) {
+  display:inline-flex; align-items:center; justify-content:center; gap:var(--s-2);
+  min-height:var(--control-h); padding:0 var(--s-3); font-size:var(--fs-sm);
+  border-radius:var(--r-md); border:1px solid var(--b-line);
+  background:var(--b-bg); color:var(--b-fg) !important; text-decoration:none !important;
+  line-height:1.2; text-align:center; vertical-align:middle;
 }
-.icon-btn:hover { background: color-mix(in oklab, var(--ink) 7%, transparent); color: var(--ink) !important; }
-.icon-btn:active { transform: scale(.92); }
-.icon-btn.speak { width: 34px; height: 34px; color: var(--ai) !important; background: var(--ai-soft); border-radius: 50%; vertical-align: middle; }
-.icon-btn.speak:hover { background: color-mix(in oklab, var(--ai) 22%, var(--surface)); }
+.btn-primary { --b-bg:var(--shu); --b-line:var(--shu); --b-fg:var(--on-shu); }
+.btn-quiet { --b-bg:transparent; --b-line:transparent; }
+.btn-quiet.icon-btn, .q-nav-b button.btn-secondary { width:var(--control-h); height:var(--control-h); padding:0 !important; flex:none; }
+:is(.btn-secondary,.btn-quiet):hover { --b-bg:var(--surface-2); --b-line:var(--line-2); }
+.btn-primary:hover { --b-bg:var(--shu-hover); --b-line:var(--shu-hover); }
+:is(.btn-primary,.btn-secondary,.btn-quiet):active:not(:disabled) { transform:translateY(1px); }
+:is(.btn-primary,.btn-secondary,.btn-quiet):is(:disabled,[aria-disabled=true]) { opacity:.6; cursor:not-allowed; }
+:is(.btn-primary,.btn-secondary,.btn-quiet)[aria-busy=true] { opacity:.7; cursor:progress; }
+.btn-block { width:100%; }
+.invisible { visibility:hidden; }
 .icon-btn.speak.speaking { animation: ping 1s var(--ease-out) infinite; }
 @keyframes ping { 0% { box-shadow: 0 0 0 0 color-mix(in oklab, var(--ai) 40%, transparent); } 100% { box-shadow: 0 0 0 10px transparent; } }
 

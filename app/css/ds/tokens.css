@@ -1,7 +1,7 @@
 /* ==========================================================================
    道 Michi design tokens.
    Paper & ink (和紙 washi, 墨 sumi), the vermilion of shrine gates (朱 shu),
-   indigo (藍 ai), matcha, gold (金 kin) and sakura. Light and dark are each
+   warm amber, matcha, gold (金 kin) and sakura. Light and dark are each
    chosen, not inverted. Data-viz ramps are validated (one hue, monotone,
    light end ≥ 2:1 against the card surface).
    ========================================================================== */
@@ -31,8 +31,8 @@
   --shu-text: #b93a1c;
   --shu-soft: #fbe6dd;
   --on-shu: #ffffff;
-  --ai: #2c4e91;
-  --ai-soft: #e7ecf7;
+  --ai: var(--ink);
+  --ai-soft: var(--surface-2);
   --matcha: #5d8a34;
   --matcha-text: #3e6125;
   --matcha-soft: #e8f0dc;
@@ -48,15 +48,15 @@
   /* lines on the route map */
   --line-kana: #e07a95;
   --line-n5: var(--shu);
-  --line-n4: #3b63b5;
+  --line-n4: #b6760b;
   --line-n3: #4f8a3a;
-  --line-n2: #c98a10;
-  --line-n1: #6b4aa8;
+  --line-n2: #87456c;
+  --line-n1: #65587c;
 
   /* data viz (validated ramps) */
   --heat-0: var(--paper-2);
   --heat-1: #eb9a7e; --heat-2: #da6d4b; --heat-3: #b84a2c; --heat-4: #82311d;
-  --stage-1: #9aaedb; --stage-2: #6f87c6; --stage-3: #4b66aa; --stage-4: #334c88; --stage-5: #1f3264;
+  --stage-1: #d5ac89; --stage-2: #b98153; --stage-3: #945d35; --stage-4: #764122; --stage-5: #512c1a;
   --st-new: var(--paper-2); --st-started: #94b56a; --st-passed: #638d38; --st-mastered: #3e6125;
   --series-1: var(--shu);
   --grid: #ebe4d8;
@@ -73,19 +73,19 @@
 
 [data-theme="dark"] {
   color-scheme: dark;
-  --paper: #0f1012;
-  --paper-2: #23252a;
-  --surface: #1a1b1f;
-  --surface-2: #202227;
-  --raised: #25272d;
+  --paper: #12110f;
+  --paper-2: #272521;
+  --surface: #1c1a17;
+  --surface-2: #24211e;
+  --raised: #292621;
   --overlay: rgb(0 0 0 / .6);
 
   --ink: #ede9e2;
   --ink-2: #d4cfc6;
   --muted: #a6a097;          /* 6.6:1 on surface */
   --faint: #7d786f;
-  --line: #2b2d33;
-  --line-2: #3a3d44;
+  --line: #36312b;
+  --line-2: #494239;
 
   --shu: #c9472a;            /* white text 4.75:1 */
   --shu-hover: #d4502f;
@@ -93,8 +93,8 @@
   --shu-text: #f28a6b;
   --shu-soft: #3a1d16;
   --on-shu: #ffffff;
-  --ai: #93aceb;
-  --ai-soft: #1f2a44;
+  --ai: var(--ink);
+  --ai-soft: var(--surface-2);
   --matcha: #8dbb5c;
   --matcha-text: #a3cf73;
   --matcha-soft: #1f2b17;
@@ -108,17 +108,17 @@
   --danger-soft: #3a1915;
 
   --line-kana: #e48aa0;
-  --line-n4: #7b96d6;
+  --line-n4: #f3b748;
   --line-n3: #8dbb5c;
-  --line-n2: #e0a93a;
-  --line-n1: #a68be0;
+  --line-n2: #dd96bf;
+  --line-n1: #c3b3dc;
 
-  --heat-0: #23252a;
+  --heat-0: #272521;
   --heat-1: #8a3a27; --heat-2: #b54a2e; --heat-3: #e0663f; --heat-4: #f79a78;
-  --stage-1: #3a5088; --stage-2: #5570b4; --stage-3: #7b96d6; --stage-4: #a6bceb; --stage-5: #d0dcf6;
-  --st-new: #23252a; --st-started: #4d6e30; --st-passed: #6f9c42; --st-mastered: #a3cf73;
+  --stage-1: #854529; --stage-2: #a55e38; --stage-3: #cb8857; --stage-4: #e6ad7d; --stage-5: #f8d9ad;
+  --st-new: #272521; --st-started: #4d6e30; --st-passed: #6f9c42; --st-mastered: #a3cf73;
   --series-1: #e0663f;
-  --grid: #26282d;
+  --grid: #302924;
 
   --shadow-1: 0 1px 0 rgb(0 0 0 / .3);
   --shadow-2: 0 1px 2px rgb(0 0 0 / .35), 0 8px 20px -8px rgb(0 0 0 / .5);
@@ -162,5 +162,5 @@
   --content-w: 1100px;
   --tabbar-h: 64px;
   --topbar-h: 56px;
-  --focus: 0 0 0 2px var(--paper), 0 0 0 4px var(--ai);
+  --focus: 0 0 0 2px var(--paper), 0 0 0 4px var(--shu-text);
 }

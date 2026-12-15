@@ -4,7 +4,7 @@ import { h, page, crumbs, btn, btnLink, chip, bar, ring, station, stat, notice, 
 import { burst } from "../fx.js";
 
 const COLORS = [
-  ["--shu", "朱 Shu (vermilion)", "Primary actions, focus of attention"], ["--ai", "藍 Ai (indigo)", "Links, listening, information"],
+  ["--shu", "朱 Shu (vermilion)", "Primary actions, focus of attention"], ["--ai", "Ink", "Links, listening, information"],
   ["--matcha", "抹茶 Matcha", "Correct, passed"], ["--kin", "金 Kin (gold)", "Mastered"], ["--danger", "Danger", "Wrong answers, errors"],
   ["--ink", "墨 Sumi (ink)", "Text"], ["--muted", "Muted", "Secondary text"], ["--paper", "和紙 Washi (paper)", "Page background"],
   ["--surface", "Surface", "Cards"], ["--line", "Line", "Borders"],
@@ -33,7 +33,7 @@ export function styleguide() {
         h("p", { lang: "ja", style: "font-size:1.6rem" }, "日本語を べんきょうして います。"),
         h("p", { lang: "ja", style: "font-family:var(--font-mincho);font-size:3rem;font-weight:800;line-height:1.2" }, "道 字 学"))),
     section("Buttons", null,
-      h("div", { class: "sg-row" }, btn("Primary", null, "primary"), btn("Continue →", null, "primary"), btn("Default"), btn("Soft", null, "soft"), btn("Ghost", null, "ghost"), btn("Delete", null, "danger"), btn("Small", null, "small"), btn("Large", null, "primary lg"), speakBtn("にほんご"))),
+      h("div", { class: "sg-row" }, btn("Primary", null, "primary"), btn("Secondary"), btn("Quiet", null, "quiet"), speakBtn("にほんご"))),
     section("Status", null,
       h("div", { class: "sg-row" }, chip("Not started", "new"), chip("In progress", "started"), chip("Passed", "passed"), chip("Mastered", "mastered"), chip("Locked", "locked"), chip("New", "shu"), kbd("1"), kbd("Enter"))),
     section("Progress", null,

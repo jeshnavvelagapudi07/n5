@@ -66,10 +66,13 @@ img.seal.logo { background: none; box-shadow: none; border-radius: 0; padding: 0
 
 /* desktop: sidebar rail */
 @media (min-width: 1024px) {
-  .app { grid-template-columns: var(--rail-w) minmax(0, 1fr); grid-template-rows: 1fr auto; }
-  .topbar { display: none; }
+  .app { grid-template-columns: var(--rail-w) minmax(0, 1fr); grid-template-rows: auto 1fr auto; }
+  .topbar { grid-column:2; grid-row:1; height:48px; position:static; background:none; border:0; }
+  .topbar > :not([href="#/search"],.top-spacer) { display:none !important; }
+  .topbar [href="#/search"] { margin-right:var(--s-4); }
+  .app main#main { padding-top:var(--s-2); }
   .rail {
-    grid-row: 1 / span 2; position: sticky; top: 0; height: 100dvh; display: flex; flex-direction: column; gap: var(--s-6);
+    grid-row: 1 / span 3; position: sticky; top: 0; height: 100dvh; display: flex; flex-direction: column; gap: var(--s-6);
     padding: var(--s-6) var(--s-4) var(--s-5); border-right: 1px solid var(--line); background: color-mix(in oklab, var(--surface) 55%, var(--paper));
   }
   .rail > .brand { display: inline-flex; padding: 0 var(--s-2); }

@@ -19,11 +19,11 @@ export function avatar(size = 40) {
   const ns = "http://www.w3.org/2000/svg";
   const el = (tag, attrs, ...kids) => { const e = document.createElementNS(ns, tag); for (const [k, v] of Object.entries(attrs)) e.setAttribute(k, v); e.append(...kids); return e; };
   return el("svg", { viewBox: "0 0 40 40", width: size, height: size, class: "sora-av", "aria-hidden": "true" },
-    el("defs", {}, el("linearGradient", { id: "sora-sky", x1: 0, y1: 0, x2: 0, y2: 1 }, el("stop", { offset: 0, "stop-color": "#6fa8ff" }), el("stop", { offset: 1, "stop-color": "#bcd8ff" }))),
+    el("defs", {}, el("linearGradient", { id: "sora-sky", x1: 0, y1: 0, x2: 0, y2: 1 }, el("stop", { offset: 0, "stop-color": "#e99571" }), el("stop", { offset: 1, "stop-color": "#ffe1cc" }))),
     el("circle", { cx: 20, cy: 20, r: 20, fill: "url(#sora-sky)" }),
     el("path", { d: "M9 26c-2.6 0-4.4-1.9-4.4-4.2S6.5 17.6 9 17.6c.6-3.6 3.6-6.2 7.3-6.2 3 0 5.6 1.7 6.7 4.3.6-.2 1.2-.3 1.8-.3 3.1 0 5.5 2.3 5.6 5.3 2.1.3 3.6 2 3.6 4 0 2.3-1.9 4.1-4.2 4.1z", fill: "#fff" }),
-    el("circle", { cx: 15.5, cy: 21, r: 1.3, fill: "#2c3e66" }), el("circle", { cx: 23.5, cy: 21, r: 1.3, fill: "#2c3e66" }),
-    el("path", { d: "M17 24.3c1.6 1.4 3.6 1.4 5.2 0", stroke: "#2c3e66", "stroke-width": 1.3, fill: "none", "stroke-linecap": "round" }),
+    el("circle", { cx: 15.5, cy: 21, r: 1.3, fill: "#48342d" }), el("circle", { cx: 23.5, cy: 21, r: 1.3, fill: "#48342d" }),
+    el("path", { d: "M17 24.3c1.6 1.4 3.6 1.4 5.2 0", stroke: "#48342d", "stroke-width": 1.3, fill: "none", "stroke-linecap": "round" }),
     el("circle", { cx: 13.2, cy: 23.6, r: 1.4, fill: "#ffb3c1", opacity: .8 }), el("circle", { cx: 25.8, cy: 23.6, r: 1.4, fill: "#ffb3c1", opacity: .8 }));
 }
 

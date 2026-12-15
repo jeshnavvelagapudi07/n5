@@ -74,7 +74,7 @@ export function weeklyCard() {
     const display = verified(current().ai,base);
     const notice = h("p", { role:"status", class:"sub" });
     const ask = btn("Personalize with AI", async () => {
-      ask.disabled = true; ask.querySelector(".lbl").textContent = "Personalizing…";
+      ask.setAttribute("aria-busy","true"); ask.disabled = true; ask.querySelector(".lbl").textContent = "Personalizing…";
       notice.textContent = "Preparing your plan…";
       try {
         const payload = JSON.stringify({ info,base });
@@ -84,7 +84,7 @@ export function weeklyCard() {
         const safe = verified(result,base);
         store.updateCoach(week,{ base,ai:safe });
         draw();
-      } catch (e) { notice.textContent = e.kind === "quota" ? "The free AI limit has been reached. Try again tomorrow." : "AI personalization is unavailable. Try again later."; ask.querySelector(".lbl").textContent = "Personalize with AI"; ask.disabled = false; }
+      } catch (e) { notice.textContent = e.kind === "quota" ? "The free AI limit has been reached. Try again tomorrow." : "AI personalization is unavailable. Try again later."; ask.querySelector(".lbl").textContent = "Personalize with AI"; ask.removeAttribute("aria-busy"); ask.disabled = false; }
     }, "small", "sparkles");
     const canAsk = ai.available() && !current().ai;
     const tasks = display.tasks.filter(t => validLink(t.href));
