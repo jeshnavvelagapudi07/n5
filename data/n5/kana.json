@@ -1522,76 +1522,6 @@
 "q": "あさ シャワーを（　）、かいしゃへ いきます。",
 "why": "Joining actions in order: て-form."
 },
-"n5-l16-q11": {
-"choices": [
-"ゆきまつり",
-"サービス",
-"ジョギング",
-"きんがく"
-],
-"q": "あさ （　）を して、シャワーを あびて、かいしゃへ いきます。\n“In the morning I go jogging, take a shower and go to work.”",
-"why": "ジョギング means “jogging” here. あさ ジョギングを して、シャワーを あびて、かいしゃへ いきます。"
-},
-"n5-l16-q12": {
-"choices": [
-"が",
-"へ",
-"の",
-"を"
-],
-"q": "きのう こうべ（　） いって、ともだちに あって、ごはんを たべました。\n“Yesterday I went to Kobe, met a friend and had dinner.”",
-"why": "へ points toward the destination. きのう こうべへ いって、ともだちに あって、ごはんを たべました。"
-},
-"n5-l16-q13": {
-"choices": [
-"へ",
-"を",
-"か",
-"は"
-],
-"q": "この みせ（　） やすくて、おいしいです。\n“This restaurant is cheap and tasty.”",
-"why": "は sets the topic or contrasts it with another possibility. この みせは やすくて、おいしいです。"
-},
-"n5-l16-q16": {
-"choices": [
-"だいがく",
-"きょうしつ",
-"びょういん",
-"かいしゃ"
-],
-"q": "キムさんは かんこくひとで、（　）の せんせいです。\n“Ms. Kim is Korean and a university teacher.”",
-"why": "だいがく means “university” here. キムさんは かんこくひとで、だいがくの せんせいです。"
-},
-"n5-l16-q17": {
-"choices": [
-"へ",
-"の",
-"が",
-"を"
-],
-"q": "しごと（　） おわって から、のみに いきます。\n“After work is over, I'll go for a drink.”",
-"why": "が identifies the subject or focus in this clause. しごとが おわって から、のみに いきます。"
-},
-"n5-l16-q18": {
-"choices": [
-"へ",
-"の",
-"か",
-"を"
-],
-"q": "おかね（　） いれて から、ボタンを おして ください。\n“Please press the button after putting in the money.”",
-"why": "を marks the direct object or the route of motion. おかねを いれて から、ボタンを おして ください。"
-},
-"n5-l16-q19": {
-"choices": [
-"せいかつ",
-"ふじさん",
-"たべもの",
-"レストラン"
-],
-"q": "おおさかは （　）が おいしいです。\n“Osaka has delicious food.”",
-"why": "たべもの means “food” here. おおさかは たべものが おいしいです。"
-},
 "n5-l16-q2": {
 "choices": [
 "やすいくて",
@@ -1601,16 +1531,6 @@
 ],
 "q": "この みせは（　）、おいしいです。",
 "why": "い-adjective: drop い + くて."
-},
-"n5-l16-q20": {
-"choices": [
-"の",
-"が",
-"を",
-"へ"
-],
-"q": "たなかさんは せ（　） たかいです。\n“Mr. Tanaka is tall.”",
-"why": "が identifies the subject or focus in this clause. たなかさんは せが たかいです。"
 },
 "n5-l16-q3": {
 "choices": [
@@ -1681,66 +1601,6 @@
 ],
 "q": "ここで しゃしんを とら（　）ください。",
 "why": "Please don't: ない-form + で ください."
-},
-"n5-l17-q13": {
-"choices": [
-"きょうしつ",
-"だいがく",
-"びょういん",
-"かいしゃ"
-],
-"q": "あした （　）へ いかなければ なりません。\n“I have to go to the hospital tomorrow.”",
-"why": "びょういん means “hospital” here. あした びょういんへ いかなければ なりません。"
-},
-"n5-l17-q14": {
-"choices": [
-"を",
-"へ",
-"の",
-"か"
-],
-"q": "まいにち くすり（　） のまなければ なりません。\n“I have to take medicine every day.”",
-"why": "を marks the direct object or the route of motion. まいにち くすりを のまなければ なりません。"
-},
-"n5-l17-q15": {
-"choices": [
-"を",
-"の",
-"か",
-"も"
-],
-"q": "あしたは こなくて（　） いいです。\n“You don't have to come tomorrow.”",
-"why": "も adds another case or emphasizes the amount. あしたは こなくても いいです。"
-},
-"n5-l17-q17": {
-"choices": [
-"ばんごはん",
-"あさごはん",
-"ひるごはん",
-"しゅくだい"
-],
-"q": "（　）は かいしゃの しょくどうで たべます。\n“Lunch, I eat in the company cafeteria.”",
-"why": "ひるごはん means “lunch” here. ひるごはんは かいしゃの しょくどうで たべます。"
-},
-"n5-l17-q18": {
-"choices": [
-"が",
-"と",
-"に",
-"を"
-],
-"q": "きんようびまで（　） レポートを ださなければ なりません。\n“I have to hand in my report by Friday.”",
-"why": "に marks the time, target or result of the action. きんようびまでに レポートを ださなければ なりません。"
-},
-"n5-l17-q19": {
-"choices": [
-"に",
-"て",
-"と",
-"た"
-],
-"q": "10じまでに かえっ（　） ください。\n“Please be home by ten.”",
-"why": "て connects the verb to the next part of the sentence. 10じまでに かえって ください。"
 },
 "n5-l17-q2": {
 "choices": [
@@ -1832,76 +1692,6 @@
 "q": "ホテルを（　）しました。らいしゅう とまります。",
 "why": "Book a hotel: よやくします."
 },
-"n5-l18-q12": {
-"choices": [
-"かんじ",
-"ジャズ",
-"こども",
-"じかん"
-],
-"q": "わたしは （　）を よむ ことが できます。\n“I can read kanji.”",
-"why": "かんじ means “kanji” here. わたしは かんじを よむ ことが できます。"
-},
-"n5-l18-q13": {
-"choices": [
-"へ",
-"を",
-"が",
-"の"
-],
-"q": "この みせで カードで はらう こと（　） できますか。\n“Can I pay by card at this shop?”",
-"why": "が identifies the subject or focus in this clause. この みせで カードで はらう ことが できますか。"
-},
-"n5-l18-q15": {
-"choices": [
-"に",
-"と",
-"を",
-"が"
-],
-"q": "ねる まえ（　）、ほんを よみます。\n“I read a book before going to bed.”",
-"why": "に marks the time, target or result of the action. ねる まえに、ほんを よみます。"
-},
-"n5-l18-q16": {
-"pieces": [
-"ます",
-"あらい",
-"を",
-"て"
-],
-"q": "しょくじの まえに、 ＿＿ ★ ＿＿ ＿＿。\n“I wash my hands before meals.”",
-"why": "しょくじの まえに、 て を あらい ます。 — を marks the direct object or the route of motion."
-},
-"n5-l18-q17": {
-"choices": [
-"が",
-"へ",
-"の",
-"を"
-],
-"q": "3ねん まえに、にほん（　） きました。\n“I came to Japan three years ago.”",
-"why": "へ points toward the destination. 3ねん まえに、にほんへ きました。"
-},
-"n5-l18-q18": {
-"choices": [
-"が",
-"で",
-"へ",
-"を"
-],
-"q": "にほん（　）は なかなか うまを みる ことが できません。\n“In Japan you hardly ever get to see horses.”",
-"why": "で marks the setting, method or means of the action. にほんでは なかなか うまを みる ことが できません。"
-},
-"n5-l18-q19": {
-"choices": [
-"ふね",
-"タクシー",
-"ちかてつ",
-"バス"
-],
-"q": "（　）が なかなか きません。\n“The bus just isn't coming.”",
-"why": "バス means “bus” here. バスが なかなか きません。"
-},
 "n5-l18-q2": {
 "choices": [
 "まえが",
@@ -1911,26 +1701,6 @@
 ],
 "q": "ねる（　）、ほんを よみます。",
 "why": "Before: dictionary form + まえに."
-},
-"n5-l18-q20": {
-"choices": [
-"へ",
-"の",
-"を",
-"が"
-],
-"q": "ぜひ ほっかいどう（　） いきたいです。\n“I'd really like to go to Hokkaido.”",
-"why": "へ points toward the destination. ぜひ ほっかいどうへ いきたいです。"
-},
-"n5-l18-q21": {
-"choices": [
-"に",
-"と",
-"た",
-"て"
-],
-"q": "ぜひ うちへ あそびに こ（　） ください。\n“Please do come and visit us.”",
-"why": "て connects the verb to the next part of the sentence. ぜひ うちへ あそびに きて ください。"
 },
 "n5-l18-q3": {
 "choices": [
@@ -2011,46 +1781,6 @@
 ],
 "q": "なにが たべたいですか。…（　）。すしが たべたいです。",
 "why": "そうですね = let me see (thinking before answering)."
-},
-"n5-l19-q12": {
-"choices": [
-"を",
-"が",
-"と",
-"に"
-],
-"q": "ふじやま（　） のぼった ことが あります。\n“I have climbed Mt. Fuji.”",
-"why": "に marks the time, target or result of the action. ふじやまに のぼった ことが あります。"
-},
-"n5-l19-q13": {
-"choices": [
-"を",
-"は",
-"へ",
-"か"
-],
-"q": "にちようび（　） テニスを したり、えいがを みたり します。\n“On Sundays I do things like play tennis and watch movies.”",
-"why": "は sets the topic or contrasts it with another possibility. にちようびは テニスを したり、えいがを みたり します。"
-},
-"n5-l19-q16": {
-"choices": [
-"を",
-"へ",
-"の",
-"が"
-],
-"q": "にほんご（　） じょうずに なりました。\n“My Japanese has got better.”",
-"why": "が identifies the subject or focus in this clause. にほんごが じょうずに なりました。"
-},
-"n5-l19-q17": {
-"choices": [
-"ません",
-"ます",
-"ませんでした",
-"ました"
-],
-"q": "いもうとは らいねん はたちに なり（　）。\n“My younger sister will turn 20 next year.”",
-"why": "ます expresses a habit or future action politely. いもうとは らいねん はたちに なります。"
 },
 "n5-l19-q2": {
 "choices": [
@@ -2241,36 +1971,6 @@
 ],
 "q": "きのうは（　）。（plain style）",
 "why": "い-adjective plain past: いそがしかった (no だ)."
-},
-"n5-l20-q21": {
-"choices": [
-"が",
-"へ",
-"の",
-"を"
-],
-"q": "あした とうきょう（　） いく。\n“I'm going to Tokyo tomorrow. (plain)”",
-"why": "へ points toward the destination. あした とうきょうへ いく。"
-},
-"n5-l20-q23": {
-"choices": [
-"は",
-"か",
-"を",
-"へ"
-],
-"q": "きょう（　） やすみだ。\n“Today is a day off. (plain)”",
-"why": "は sets the topic or contrasts it with another possibility. きょうは やすみだ。"
-},
-"n5-l20-q24": {
-"choices": [
-"かいぎ",
-"なんじ",
-"やすみ",
-"えいが"
-],
-"q": "あした （　）に いくけど、いっしょに いかない？\n“I'm going to a movie tomorrow — want to come?”",
-"why": "えいが means “movie” here. あした えいがに いくけど、いっしょに いかない？"
 },
 "n5-l20-q3": {
 "choices": [
