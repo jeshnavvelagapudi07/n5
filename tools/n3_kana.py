@@ -34,12 +34,31 @@ for lesson in read(base / "lessons.json"):
     filename = f"lesson-{lesson['id']}.json"
     for p in read(base / "grammar" / filename)["points"]:
         add(p["pattern"], p["title"], p["formation"], p["explanation"], *p["notes"])
-    for q in read(base / "tests" / filename)["questions"]:
-        question(q)
     sentences = base / "sentences" / filename
     if sentences.exists():  # fill-in sentences are written with kanji; kana mode shows these readings
         for q in read(sentences)["questions"]:
             add(q["q"])
+    # In kana mode a transliterated reading prompt would spell out its answer.
+    # Use the same word's context exercise, keeping the test's answer index.
+    words = {(w["kanji"], w["kana"]): w["id"] for w in read(base / "vocab" / filename)["words"]}
+    contexts = {item["word"]: item for item in read(sentences)["questions"]} if sentences.exists() else {}
+    for q in read(base / "tests" / filename)["questions"]:
+        question(q)
+        if not q.get("practice") or q["type"] != "vocab":
+            continue
+        match = re.fullmatch(r"「([^」]+)」(?:の読み方は（　）です|は（　）と読みます|の正しい読みは（　）だ)。", q["q"])
+        if not match:
+            continue
+        index = q["answer"]
+        answer = q["choices"][index]
+        context = contexts[words[match[1], answer]]
+        choices = context["choices"].copy()
+        original = context["answer"]
+        if choices[original] != answer:
+            raise ValueError(f"Reading mismatch for {q['id']}")
+        choices[index], choices[original] = choices[original], choices[index]
+        tests[q["id"]] = {"q": kana(context["q"]), "choices": choices,
+                          "why": f"{answer} — {context['en']}"}
 for path in sorted(base.glob("reading/*.json")):
     for passage in read(path)["passages"]:
         add(passage["title"])
