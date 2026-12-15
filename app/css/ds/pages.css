@@ -803,3 +803,10 @@ dialog.word-popup {
 .story-block .kana { font-size: 1rem; }
 .story-block summary { cursor: pointer; font-weight: 600; }
 .story-block.narrating { border-color: var(--shu-text); background: var(--shu-soft); }
+
+.practice-text { width: 100%; padding: var(--s-3); font: inherit; color: var(--ink); background: var(--paper); border: 1px solid var(--line-2); border-radius: 12px; resize: vertical; }
+.diary-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s-2); overflow-wrap: anywhere; }
+.diary-pair ins { color: var(--matcha-text); font-weight: 700; }
+.diary-pair del { color: var(--danger); }
+.diary-calendar { display: grid; grid-template-columns: repeat(7, minmax(0,1fr)); text-align: center; margin-block: var(--s-3); line-height: 2.8; }
+.diary-calendar button { background: var(--shu-soft); color: var(--shu-text); font-weight: 700; border-radius: 10px; }

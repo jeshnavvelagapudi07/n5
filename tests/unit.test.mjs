@@ -702,3 +702,20 @@ test("missions have complete samples and count only real goal numbers once", asy
   for (const lv of ["n5","n4","n3"]) assert.equal(all.filter(m => m.level === lv).length, 10);
   for (const m of all) assert.equal(m.opening_ja, m.dialogue[0]);
 });
+
+test("diary diff preserves repeated words, validates grammar and merges the newest 200 entries", async () => {
+  const { diff, validGrammar } = await import("../app/js/views/diary.js");
+  const { merge } = await import("../app/js/store.js");
+  const [a,b] = diff("猫と猫", "猫と犬");
+  assert.deepEqual(a.at(-1), ["猫",true]);
+  assert.deepEqual(b.at(-1), ["犬",true]);
+  const points = D("grammar/lesson-01.json").points;
+  assert.equal(validGrammar("n5-l1-g1",points), "n5-l1-g1");
+  assert.equal(validGrammar("n5-l1-g999",points), null);
+  const diary = Object.fromEntries(Array.from({length:200},(_,i)=>[String(1000+i),"a"]));
+  const result = merge({ v:1, diary }, { v:1, diary:{ 1200:"b" } }).diary;
+  assert.equal(Object.keys(result).length,200);
+  assert.equal(result[1200],"b");
+  assert.equal(result[1000],undefined);
+  for (const prompts of Object.values(D("../diary-prompts.json"))) assert.equal(new Set(prompts).size,20);
+});

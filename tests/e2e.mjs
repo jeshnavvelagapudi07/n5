@@ -2101,6 +2101,29 @@ await t("accounts: a device that couldn't read the cloud never overwrites newer 
   await q.close();
 });
 
+await t("diary: feedback, grammar, correction notebook and calendar", async () => {
+  const p = await newPage();
+  await p.addInitScript(() => {
+    globalThis.__N5_AI__ = ({ turns }) => ({ corrected_ja: turns[0].text.replace("だす","です"), praise_en: "Well done", score_0_100: 85,
+      sentences: [{ original: "ミナだす。", corrected: "ミナです。", ok: false, notes_en: "Polite form", grammar_id: "n5-l1-g1" },
+        { original: "ねます。", corrected: "ねます。", ok: true, notes_en: "Good", grammar_id: "invalid" }] });
+  });
+  await go(p, "#/diary");
+  await p.fill("textarea","ミナだす。おちゃをのみます。ねます。");
+  await p.click("text=Check and save");
+  await p.waitForSelector(".diary-pair ins");
+  await p.waitForSelector('.diary-calendar button');
+  assert.equal(await p.locator('main a[href*="/grammar/"]').count(),1);
+  await p.locator('main a[href$="/grammar/n5-l1-g1"]').waitFor();
+  await p.reload();
+  await p.waitForSelector(".diary-calendar button");
+  const s = await p.evaluate(() => JSON.parse(localStorage.getItem("n5-progress")));
+  assert.equal(Object.keys(s.diary).length,1);
+  assert.equal(Object.keys(s.mistakes).length,1);
+  assert.equal(Object.values(s.xp)[0],10);
+  await p.close();
+});
+
 await t("missions: sample offline, live goals, correction, notebook and completion", async () => {
   const p = await newPage();
   await go(p, "#/missions/m01");

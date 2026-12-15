@@ -1,7 +1,8 @@
 // Offline support. Network first (so updates show at once), cached copy when offline.
 // Bump VERSION when the list of app files changes so old caches are cleared.
-const VERSION = "n5-v73";
+const VERSION = "n5-v74";
 const SHELL = [
+  "app/js/views/diary.js", "data/diary-prompts.json",
   "app/js/views/missions.js", "app/js/feedback.js", "data/missions.json",
   "data/badges.json",
   "app/fonts/parts.woff2",

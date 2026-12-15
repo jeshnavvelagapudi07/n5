@@ -93,6 +93,7 @@ route("/kana/:s/:u/write", W.kanaWrite);
 route("/mistakes", MN.mistakes);
 route("/lesson/:n/speak", SP.speak);
 const missions = lazy(() => import("./views/missions.js"));
+route("/diary", lazy(() => import("./views/diary.js")).diary);
 route("/missions", missions.list);
 route("/missions/:id", missions.play);
 route("/chat", C.chatList);
