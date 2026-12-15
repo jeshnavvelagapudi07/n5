@@ -719,3 +719,16 @@ test("diary diff preserves repeated words, validates grammar and merges the newe
   assert.equal(result[1000],undefined);
   for (const prompts of Object.values(D("../diary-prompts.json"))) assert.equal(new Set(prompts).size,20);
 });
+
+test("DTW aligns repeated frames, YIN measures sine pitch and normalisation removes vocal range", async () => {
+  const { dtw, yin, normalise } = await import("../app/js/pronunciation.js");
+  assert.deepEqual(dtw([1,2,3], [1,2,2,3]), [[0,0],[1,1],[1,2],[2,3]]);
+  assert.deepEqual(dtw([], [1]), []);
+  for (const hz of [110,220,330]) {
+    const sine = Float32Array.from({ length: 320 }, (_,i) => Math.sin(2*Math.PI*hz*i/8000));
+    assert.ok(Math.abs(yin(sine,8000)-hz) < 1);
+  }
+  assert.equal(yin(new Float32Array(320),8000),null);
+  assert.deepEqual(normalise([100,200,null,400]),[-12,0,null,12]);
+  assert.deepEqual(normalise([200,400,800]),normalise([100,200,400]));
+});

@@ -92,6 +92,7 @@ route("/lesson/:n/write", W.lessonWrite);
 route("/kana/:s/:u/write", W.kanaWrite);
 route("/mistakes", MN.mistakes);
 route("/lesson/:n/speak", SP.speak);
+route("/lesson/:n/pronunciation", lazy(() => import("./views/score.js")).score);
 const missions = lazy(() => import("./views/missions.js"));
 route("/diary", lazy(() => import("./views/diary.js")).diary);
 route("/missions", missions.list);

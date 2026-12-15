@@ -1,7 +1,7 @@
 // Speaking practice (#/lesson/:n/speak): shadowing with the lesson's example sentences. Listen to the
 // sentence, say it into the microphone, and see how close it was (shadow.js). Works where the browser
 // has Japanese speech recognition (Chrome, Edge, Safari); elsewhere the page says so.
-import { h, page, crumbs, btn, notice, link } from "../ui.js";
+import { h, page, crumbs, btnLink, btn, notice, link } from "../ui.js";
 import * as D from "../data.js";
 import * as tts from "../tts.js";
 import * as voice from "../voice.js";
@@ -17,9 +17,10 @@ export async function speak({ n }) {
   const all = points.flatMap((g) => (g.examples || []).filter((e) => e.ja && e.kana).map((e) => ({ ...e, pattern: g.pattern })));
   const cr = crumbs(["#/", "Home"], [`#/lesson/${l.id}`, `Lesson ${l.id}`], "Speaking");
   const title = `Lesson ${l.id} · Speaking practice`;
-  if (!all.length) return page(title, cr, notice("info", "This lesson has no example sentences to practise yet."));
+  const pitch = btnLink("#/lesson/" + l.id + "/pronunciation", "Pronunciation score", "ghost");
+  if (!all.length) return page(title, cr, pitch, notice("info", "This lesson has no example sentences to practise yet."));
   if (!voice.supported()) {
-    return page(title, cr, notice("info", "Speaking practice needs speech recognition, which this browser doesn't have. Try Chrome or Edge on a computer or Android, or Safari on iPhone. ",
+    return page(title, cr, pitch, notice("info", "Speaking practice needs speech recognition, which this browser doesn't have. Try Chrome or Edge on a computer or Android, or Safari on iPhone. ",
       "You can still practise out loud: open the ", link(`#/lesson/${l.id}`, "lesson"), " and repeat the examples after the audio."));
   }
   const sentences = shuffle(all, rng()).slice(0, PER_SESSION);
@@ -77,5 +78,5 @@ export async function speak({ n }) {
     root.querySelector("h2").focus();
   };
   show(0);
-  return page(title, cr, h("p", {}, "Shadowing: listen to each sentence, then say it the same way. You'll see how close it was."), root);
+  return page(title, cr, pitch, h("p", {}, "Shadowing: listen to each sentence, then say it the same way. You'll see how close it was."), root);
 }

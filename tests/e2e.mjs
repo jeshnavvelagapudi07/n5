@@ -195,7 +195,12 @@ await t("tap words: grammar popup, keyboard, reviews, settings and exam isolatio
   await p.evaluate(axe);
   for (const theme of ["light", "dark"]) {
     await p.evaluate(value => { document.documentElement.dataset.theme = value; }, theme);
-    await dialog.evaluate(async d => Promise.all(d.getAnimations({ subtree: true }).map(a => a.finished)));
+    // Changing theme can cancel a transition and replace it with another one.
+    // Wait for the current animations, including replacements, before checking contrast.
+    await p.waitForFunction(() => {
+      const popup = document.querySelector(".word-popup[open]");
+      return popup && popup.getAnimations({ subtree: true }).every(a => !a.pending && a.playState !== "running");
+    });
     const issues = await p.evaluate(async () => (await globalThis.axe.run(document.querySelector(".word-popup")))
       .violations.filter(v => ["serious", "critical"].includes(v.impact)).map(v => v.id));
     assert.deepEqual(issues, []);
@@ -674,6 +679,28 @@ await t("mistake notebook: wrong answers are collected; two right answers clear 
   await go(p, "#/");
   await go(p, "#/mistakes");
   await p.locator("main:has-text('No mistakes to practise')").waitFor();
+  await p.close();
+});
+
+await t("pronunciation: compare injected buffers with and without recognition", async () => {
+  const p = await newPage();
+  await p.addInitScript(() => {
+    let count = 0;
+    globalThis.__N5_RECORDING__ = line => {
+      const tone = hz => ({ sampleRate: 8000, getChannelData: () =>
+        Float32Array.from({ length: 8000 }, (_,i) => 0.6*Math.sin(2*Math.PI*hz*i/8000)) });
+      return { sample: tone(220), reference: tone(110), heard: count++ ? "" : line.kana };
+    };
+  });
+  await go(p,"#/lesson/1/speak");
+  await p.click("text=Pronunciation score");
+  for (const count of [3,2]) {
+    await p.click("button:has-text('Record'):visible");
+    await p.waitForSelector(".pitch-result mark");
+    assert.equal(await p.locator(".pitch-result [role=progressbar]").count(),count);
+    assert.ok(await p.locator(".pitch-result canvas").isVisible());
+    assert.match(await p.locator(".pitch-result").innerText(),/Pitch.*%/);
+  }
   await p.close();
 });
 
