@@ -3596,7 +3596,7 @@
    "q": "さいきんすこしつかれ（　）なので、はやくねている。",
    "choices": [
     "だらけ",
-    "きみ",
+    "ぎみ",
     "たて",
     "かけ"
    ],
@@ -3605,7 +3605,7 @@
   "n3-l55-q12": {
    "q": "さいきんすこしかぜ（　）なので、きょうはやすむ。",
    "choices": [
-    "きみ",
+    "ぎみ",
     "たて",
     "かけ",
     "だらけ"
@@ -3617,7 +3617,7 @@
    "choices": [
     "かけ",
     "たて",
-    "きみ",
+    "ぎみ",
     "だらけ"
    ],
    "why": "The symptoms suggest a mild condition. I’ve been a little overweight lately, so I try to walk."

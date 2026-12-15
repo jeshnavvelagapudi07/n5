@@ -39,7 +39,7 @@
   {"id": "n4-l26-q36", "type": "grammar", "grammar": ["n4-l26-g1"], "q": "今日はがんじつ（　）。それで学校は休みです。", "choices": ["でんです", "なです", "なんです", "だんです"], "answer": 2, "why": "A noun before explanatory n desu needs na. Today is New Year’s Day. That’s why the school is closed.", "shuffled": true, "practice": true},
   {"id": "n4-l26-q37", "type": "vocab", "grammar": [], "q": "はしったり、みんなできょうそうしたりする学校の行事は（　）だ。", "choices": ["入学しき", "運動会", "かいぎ", "そつぎょうしき"], "answer": 1, "why": "Use the word that fits the situation. The school event where everyone runs and competes is sports day.", "shuffled": true, "practice": true},
   {"id": "n4-l26-q38", "type": "vocab", "grammar": [], "q": "朝からあたまがいたいし、（　）が悪いんです。", "choices": ["人口", "気分", "じゅうしょ", "よてい"], "answer": 1, "why": "Use the word that fits the situation. My head has hurt since morning and I feel unwell.", "shuffled": true, "practice": true},
-  {"id": "n4-l26-q39", "type": "vocab", "grammar": [], "q": "ごみを（　）日をわすれたので、もう一度カレンダーを見た。", "choices": ["あける", "出す", "のる", "ひく"], "answer": 1, "why": "Use the word that fits the situation. I forgot which day to put the rubbish out, so I checked the calendar again.", "shuffled": true, "practice": true},
+  {"id": "n4-l26-q39", "type": "vocab", "grammar": [], "q": "ごみを（　）日をわすれたので、もう一度カレンダーを見た。", "choices": ["あける", "だす", "のる", "ひく"], "answer": 1, "why": "Use the word that fits the situation. I forgot which day to put the rubbish out, so I checked the calendar again.", "shuffled": true, "practice": true},
   {"id": "n4-l26-q40", "type": "vocab", "grammar": [], "q": "きらいな食べ物は一つもありません。（　）食べます。", "choices": ["何も", "いつか", "だれも", "何でも"], "answer": 3, "why": "Use the word that fits the situation. There is no food I dislike. I eat anything.", "shuffled": true, "practice": true}
  ]
 }

@@ -39,7 +39,7 @@
   {"id": "n4-l33-q36", "type": "grammar", "grammar": ["n4-l33-g3"], "q": "「一時ていし」は「（　）」といういみです。", "choices": ["走れ", "いそげ", "止まれ", "すすめ"], "answer": 2, "why": "Read the sign as a complete instruction. The sign stop means “Stop briefly.”", "shuffled": true, "practice": true},
   {"id": "n4-l33-q37", "type": "vocab", "grammar": [], "q": "会場に入る人はこちらの（　）を使ってください。出口ははんたいがわです。", "choices": ["地下", "屋上", "入口", "出口"], "answer": 2, "why": "Use the word that fits the situation. Please use this entrance to enter the venue. The exit is opposite.", "shuffled": true, "practice": true},
   {"id": "n4-l33-q38", "type": "vocab", "grammar": [], "q": "映画館で自分のばんごうの（　）にすわった。", "choices": ["席", "入口", "ぶたい", "出口"], "answer": 0, "why": "Use the word that fits the situation. I sat in my numbered seat at the cinema.", "shuffled": true, "practice": true},
-  {"id": "n4-l33-q39", "type": "vocab", "grammar": [], "q": "この二まいのえはどこもちがいません。まったく（　）です。", "choices": ["同じ", "べつべつ", "とくべつ", "はんたい"], "answer": 0, "why": "Use the word that fits the situation. There is no difference between the pictures. They are identical.", "shuffled": true, "practice": true},
+  {"id": "n4-l33-q39", "type": "vocab", "grammar": [], "q": "この二まいのえはどこもちがいません。まったく（　）です。", "choices": ["おなじ", "べつべつ", "とくべつ", "はんたい"], "answer": 0, "why": "Use the word that fits the situation. There is no difference between the pictures. They are identical.", "shuffled": true, "practice": true},
   {"id": "n4-l33-q40", "type": "vocab", "grammar": [], "q": "今はかいぎ（　）です。もう始まっています。おわってから電話します。", "choices": ["中", "後", "いがい", "前"], "answer": 0, "why": "Use the word that fits the situation. I’m in a meeting. It has already started. I’ll call after it ends.", "shuffled": true, "practice": true}
  ]
 }

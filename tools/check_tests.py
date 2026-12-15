@@ -2,7 +2,10 @@
 
 usage: python3 -I tools/check_tests.py [repo dir]
 """
-import json, sys, pathlib
+import json, sys, pathlib, re
+
+kanji = re.compile(r"[㐀-䶿一-鿿々]")
+
 repo = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else ".")
 gids = {g["id"] for lv in ("n5", "n4", "n3") for l in json.load(open(repo / f"data/{lv}/lessons.json", encoding="utf-8")) for g in l["grammar"]}
 # Count a particle answer even if the distractors also include inflections.
@@ -32,6 +35,11 @@ for f in sorted(repo.glob("data/n[345]/tests/lesson-*.json")):
             if not 0 <= q["answer"] < 4: errors.append(f"{qid}: bad answer index")
             elif q["answer"] < len(q["choices"]) and q["choices"][q["answer"]].strip() in particles:
                 particle_count += 1
+            # A choice with okurigana still belongs to the kanji group.
+            if q.get("practice") and len(q["choices"]) == 4 and 0 <= q["answer"] < 4:
+                uses_kanji = [bool(kanji.search(choice)) for choice in q["choices"]]
+                if uses_kanji.count(uses_kanji[q["answer"]]) == 1:
+                    errors.append(f"{qid}: answer is the only choice in a different script")
         elif q["type"] == "order":
             if q["q"].count("＿＿") != 3 or q["q"].count("★") != 1: errors.append(f"{qid}: needs 3 ＿＿ and one ★")
             if len(q["pieces"]) != 4 or sorted(q["order"]) != [0, 1, 2, 3]: errors.append(f"{qid}: pieces/order must cover 4 pieces")
