@@ -10,6 +10,7 @@
 - **Fonts**: [Figtree](https://fonts.google.com/specimen/Figtree), [Zen Kaku Gothic New](https://fonts.google.com/specimen/Zen+Kaku+Gothic+New) and [Shippori Mincho B1](https://fonts.google.com/specimen/Shippori+Mincho+B1), all under the SIL Open Font License 1.1, served by Google Fonts.
 - **Listening audio** (`audio/listening/*.mp3`): synthesised from this project's own scripts. They use [AivisSpeech Engine](https://github.com/Aivis-Project/AivisSpeech-Engine) (LGPL-3.0) with voice models from [AivisHub](https://hub.aivis-project.com/) under the ACML 1.0 licence, via `tools/make-audio-aivis.py`. Voices: **AivisSpeech: morioki** (narrator; voice もりおき, model yuki), **AivisSpeech: まお** (women; 卯畑まお ©Oz Chat/Trippy, CV ねゆたろ), **AivisSpeech: fumifumi** (men; voice サガワフミヤ, model 黒神). `tools/gemini-batch.py` and `tools/gemini-split.py` can make the clips with Google Gemini TTS instead. The older VOICEVOX (`tools/make-audio-vv.py`) and Open JTalk (`tools/make-audio.py`) generators are kept for reference.
 - **Stroke order** (`data/strokes.json`): stroke paths from [KanjiVG](https://kanjivg.tagaini.net), © Ulrich Apel, used under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Extracted by `tools/make-strokes.mjs` (paths and stroke-number positions only); the extracted file is under the same licence.
+- **Components** (`data/kanji-parts.json`): component groupings adapted and simplified from KanjiVG by Ulrich Apel, CC BY-SA 3.0 as above. This file including its original English stories is shared under the same licence.
 
 ## Logo
 
@@ -29,3 +30,4 @@ N3 listening scripts are original. The recordings use Open JTalk via
 Mei (MMDAgent, Nagoya Institute of Technology) and
 [NIT Japanese male voice](https://open-jtalk.sourceforge.net/) by the Nagoya Institute of Technology.
 See [recording instructions](tools/sets/n3/listening/README.md).
+- **Component font** is a subset of Noto Sans CJK JP from the Debian fonts-noto-cjk package under the SIL Open Font License. See `app/fonts/OFL-NotoCJK.txt`.

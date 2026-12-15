@@ -1,0 +1,5023 @@
+{
+  "parts": [
+    "⺌",
+    "⺍",
+    "⺕",
+    "⺤",
+    "⺦",
+    "⺨",
+    "⺷",
+    "⻏",
+    "⻖",
+    "マ",
+    "㐬",
+    "㑒",
+    "㓁",
+    "㔾",
+    "㕣",
+    "㝵",
+    "䏍",
+    "一",
+    "丁",
+    "丂",
+    "七",
+    "丆",
+    "三",
+    "不",
+    "与",
+    "且",
+    "丗",
+    "丙",
+    "业",
+    "両",
+    "丨",
+    "中",
+    "丶",
+    "丷",
+    "主",
+    "丿",
+    "乂",
+    "乇",
+    "乍",
+    "乎",
+    "乙",
+    "九",
+    "也",
+    "亅",
+    "了",
+    "予",
+    "争",
+    "二",
+    "云",
+    "亜",
+    "亠",
+    "亡",
+    "交",
+    "亥",
+    "亦",
+    "京",
+    "人",
+    "亻",
+    "今",
+    "介",
+    "代",
+    "令",
+    "以",
+    "会",
+    "何",
+    "余",
+    "佰",
+    "侖",
+    "儿",
+    "兀",
+    "元",
+    "兆",
+    "先",
+    "兌",
+    "免",
+    "入",
+    "八",
+    "共",
+    "关",
+    "其",
+    "具",
+    "兼",
+    "冂",
+    "冉",
+    "冋",
+    "冏",
+    "冓",
+    "冖",
+    "冫",
+    "冬",
+    "几",
+    "凡",
+    "凵",
+    "刀",
+    "刂",
+    "分",
+    "列",
+    "到",
+    "則",
+    "力",
+    "劵",
+    "動",
+    "勹",
+    "勺",
+    "勿",
+    "包",
+    "匕",
+    "化",
+    "北",
+    "匸",
+    "十",
+    "千",
+    "升",
+    "午",
+    "半",
+    "単",
+    "卜",
+    "占",
+    "卦",
+    "卩",
+    "卬",
+    "卯",
+    "卸",
+    "厂",
+    "厄",
+    "原",
+    "厶",
+    "去",
+    "又",
+    "及",
+    "友",
+    "反",
+    "取",
+    "口",
+    "古",
+    "句",
+    "召",
+    "可",
+    "台",
+    "右",
+    "各",
+    "合",
+    "吉",
+    "吊",
+    "吏",
+    "吾",
+    "呆",
+    "呈",
+    "呉",
+    "周",
+    "咅",
+    "咸",
+    "咼",
+    "哥",
+    "啇",
+    "囗",
+    "土",
+    "圣",
+    "坐",
+    "垔",
+    "埶",
+    "士",
+    "壬",
+    "売",
+    "夂",
+    "夅",
+    "复",
+    "夕",
+    "大",
+    "夫",
+    "夬",
+    "夭",
+    "央",
+    "奇",
+    "奐",
+    "女",
+    "奴",
+    "妾",
+    "娄",
+    "子",
+    "孚",
+    "孝",
+    "宀",
+    "安",
+    "完",
+    "官",
+    "害",
+    "寅",
+    "寉",
+    "寸",
+    "寺",
+    "小",
+    "少",
+    "尚",
+    "尸",
+    "尹",
+    "尺",
+    "山",
+    "巛",
+    "川",
+    "工",
+    "己",
+    "巴",
+    "巷",
+    "巽",
+    "巾",
+    "市",
+    "布",
+    "帚",
+    "干",
+    "幸",
+    "幺",
+    "幾",
+    "广",
+    "度",
+    "廴",
+    "廷",
+    "廾",
+    "廿",
+    "开",
+    "弋",
+    "式",
+    "弓",
+    "弔",
+    "弗",
+    "彑",
+    "彔",
+    "彡",
+    "彦",
+    "彳",
+    "心",
+    "忄",
+    "忍",
+    "憂",
+    "戈",
+    "戉",
+    "戋",
+    "戌",
+    "戍",
+    "戠",
+    "戸",
+    "手",
+    "扌",
+    "才",
+    "支",
+    "攵",
+    "敬",
+    "文",
+    "斉",
+    "斗",
+    "斤",
+    "方",
+    "斿",
+    "日",
+    "旦",
+    "旨",
+    "早",
+    "昏",
+    "昔",
+    "昜",
+    "是",
+    "昷",
+    "更",
+    "曽",
+    "月",
+    "木",
+    "未",
+    "本",
+    "朮",
+    "束",
+    "枼",
+    "楽",
+    "欠",
+    "次",
+    "止",
+    "正",
+    "歹",
+    "殳",
+    "毋",
+    "毎",
+    "比",
+    "氏",
+    "民",
+    "气",
+    "水",
+    "氵",
+    "永",
+    "氺",
+    "求",
+    "泉",
+    "洛",
+    "火",
+    "灬",
+    "炎",
+    "父",
+    "牛",
+    "犬",
+    "玉",
+    "王",
+    "生",
+    "用",
+    "甫",
+    "甬",
+    "田",
+    "由",
+    "甲",
+    "申",
+    "畐",
+    "疋",
+    "疒",
+    "癶",
+    "白",
+    "皮",
+    "皿",
+    "目",
+    "直",
+    "相",
+    "矛",
+    "矢",
+    "石",
+    "示",
+    "礻",
+    "祭",
+    "禺",
+    "禾",
+    "穴",
+    "立",
+    "竹",
+    "米",
+    "糸",
+    "系",
+    "罒",
+    "羊",
+    "義",
+    "羽",
+    "翟",
+    "耂",
+    "者",
+    "耳",
+    "聿",
+    "肉",
+    "肖",
+    "自",
+    "至",
+    "舌",
+    "舛",
+    "舟",
+    "艮",
+    "良",
+    "色",
+    "艹",
+    "苗",
+    "苟",
+    "莫",
+    "菫",
+    "蒦",
+    "虫",
+    "行",
+    "衣",
+    "衤",
+    "袁",
+    "西",
+    "覀",
+    "見",
+    "角",
+    "言",
+    "谷",
+    "豆",
+    "豕",
+    "象",
+    "貝",
+    "貫",
+    "責",
+    "走",
+    "足",
+    "身",
+    "車",
+    "軍",
+    "辛",
+    "辟",
+    "辶",
+    "酉",
+    "釆",
+    "里",
+    "重",
+    "金",
+    "長",
+    "門",
+    "隹",
+    "雨",
+    "青",
+    "非",
+    "面",
+    "革",
+    "韋",
+    "音",
+    "頁",
+    "食",
+    "飠",
+    "首",
+    "馬",
+    "髟",
+    "鳥",
+    "黄",
+    "龰",
+    "龶",
+    "𠂇",
+    "𠂉",
+    "𠂊",
+    "𠂤",
+    "𠔉",
+    "𡗗"
+  ],
+  "entries": {
+    "日": {
+      "parts": [
+        "日"
+      ],
+      "story": "A sun slides past the middle bar of my window each day."
+    },
+    "本": {
+      "parts": [
+        "木"
+      ],
+      "story": "A mark near the roots shows which tree will become a book."
+    },
+    "人": {
+      "parts": [
+        "人"
+      ],
+      "story": "Two legs stride down the street carrying one person."
+    },
+    "学": {
+      "parts": [
+        "⺍",
+        "冖",
+        "子"
+      ],
+      "story": "A child under a cover catches three drops of knowledge during study."
+    },
+    "生": {
+      "parts": [
+        "生"
+      ],
+      "story": "A shoot pushes through three layers of earth into life."
+    },
+    "先": {
+      "parts": [
+        "儿"
+      ],
+      "story": "A pair of feet crossed the line before mine."
+    },
+    "何": {
+      "parts": [
+        "亻",
+        "可"
+      ],
+      "story": "A person bends toward a tiny opening to ask what is inside."
+    },
+    "名": {
+      "parts": [
+        "夕",
+        "口"
+      ],
+      "story": "At dusk a mouth calls out my name."
+    },
+    "一": {
+      "parts": [
+        "一"
+      ],
+      "story": "One stroke draws one horizon."
+    },
+    "二": {
+      "parts": [
+        "二"
+      ],
+      "story": "Two shelves hold two books."
+    },
+    "三": {
+      "parts": [
+        "一"
+      ],
+      "story": "Three strokes make a stack of three shelves."
+    },
+    "四": {
+      "parts": [
+        "囗",
+        "儿"
+      ],
+      "story": "Two little legs inside a box need four corners to hide."
+    },
+    "五": {
+      "parts": [
+        "二"
+      ],
+      "story": "A bent path between two rails takes five steps."
+    },
+    "六": {
+      "parts": [
+        "亠",
+        "八"
+      ],
+      "story": "Under the lid eight cookies lose two and leave six."
+    },
+    "七": {
+      "parts": [
+        "一",
+        "乙"
+      ],
+      "story": "One hook lifts seven shopping bags."
+    },
+    "八": {
+      "parts": [
+        "八"
+      ],
+      "story": "Two paths split around a figure eight."
+    },
+    "九": {
+      "parts": [
+        "丿",
+        "乙"
+      ],
+      "story": "A curved stroke hooks a balloon shaped like nine."
+    },
+    "十": {
+      "parts": [
+        "十"
+      ],
+      "story": "Two crossed hands show ten fingers."
+    },
+    "百": {
+      "parts": [
+        "一",
+        "白"
+      ],
+      "story": "One white cloud drops a hundred snowflakes."
+    },
+    "千": {
+      "parts": [
+        "丿",
+        "十"
+      ],
+      "story": "A slanting flag on a cross marks a thousand miles."
+    },
+    "万": {
+      "parts": [
+        "一"
+      ],
+      "story": "One flag waves over ten thousand people."
+    },
+    "円": {
+      "parts": [
+        "冂"
+      ],
+      "story": "A gate frames the top of a circle."
+    },
+    "時": {
+      "parts": [
+        "日",
+        "寺"
+      ],
+      "story": "The sun over a temple tells the time."
+    },
+    "分": {
+      "parts": [
+        "八",
+        "刀"
+      ],
+      "story": "A knife splits eight slices so each guest gets a part."
+    },
+    "半": {
+      "parts": [
+        "丶",
+        "二",
+        "十"
+      ],
+      "story": "Two dots balance on a cross cut in half."
+    },
+    "今": {
+      "parts": [
+        "人",
+        "一"
+      ],
+      "story": "A person standing over one line must jump now."
+    },
+    "朝": {
+      "parts": [
+        "十",
+        "日",
+        "月"
+      ],
+      "story": "The moon lingers beside the rising sun in the morning."
+    },
+    "昼": {
+      "parts": [
+        "尺",
+        "旦"
+      ],
+      "story": "A ruler measures the sun above the horizon during daytime."
+    },
+    "午": {
+      "parts": [
+        "丿",
+        "干"
+      ],
+      "story": "A slanting shadow crosses a pole at noon."
+    },
+    "前": {
+      "parts": [
+        "八",
+        "月",
+        "刂"
+      ],
+      "story": "A blade trims the moon in front of two watching eyes."
+    },
+    "後": {
+      "parts": [
+        "彳",
+        "幺",
+        "夂"
+      ],
+      "story": "Small steps follow a thread left behind."
+    },
+    "行": {
+      "parts": [
+        "彳"
+      ],
+      "story": "A crossroads offers a choice of where you are going."
+    },
+    "来": {
+      "parts": [
+        "米"
+      ],
+      "story": "Rice draws hungry birds to come closer."
+    },
+    "帰": {
+      "parts": [
+        "刂",
+        "帚"
+      ],
+      "story": "A blade and a broom clean the path for a homecoming."
+    },
+    "食": {
+      "parts": [
+        "食"
+      ],
+      "story": "Under a pointed lid lies something good to eat."
+    },
+    "飲": {
+      "parts": [
+        "飠",
+        "欠"
+      ],
+      "story": "An open mouth beside a meal asks for a drink."
+    },
+    "見": {
+      "parts": [
+        "目",
+        "儿"
+      ],
+      "story": "An eye grows legs to see around corners."
+    },
+    "聞": {
+      "parts": [
+        "門",
+        "耳"
+      ],
+      "story": "An ear at the gate can hear every visitor."
+    },
+    "読": {
+      "parts": [
+        "言",
+        "売"
+      ],
+      "story": "A seller calls out words for everyone to read."
+    },
+    "書": {
+      "parts": [
+        "聿",
+        "日"
+      ],
+      "story": "A brush follows the sun across the page as I write."
+    },
+    "月": {
+      "parts": [
+        "月"
+      ],
+      "story": "The moon changes its shape over a month."
+    },
+    "火": {
+      "parts": [
+        "火"
+      ],
+      "story": "Two sparks jump from the central flames of a fire."
+    },
+    "水": {
+      "parts": [
+        "水"
+      ],
+      "story": "A river splits around a rock and sprays water."
+    },
+    "木": {
+      "parts": [
+        "木"
+      ],
+      "story": "A trunk stretches branches up and roots down like a tree."
+    },
+    "金": {
+      "parts": [
+        "金"
+      ],
+      "story": "Two nuggets under a pointed mountain shine like gold."
+    },
+    "土": {
+      "parts": [
+        "土"
+      ],
+      "story": "A small plant stands on a wide bed of soil."
+    },
+    "曜": {
+      "parts": [
+        "日",
+        "翟"
+      ],
+      "story": "A bird tests its wings in the sun each weekday."
+    },
+    "大": {
+      "parts": [
+        "大"
+      ],
+      "story": "Arms spread wide show how large the catch was."
+    },
+    "小": {
+      "parts": [
+        "小"
+      ],
+      "story": "Two tiny drops make a little splash beside a pole."
+    },
+    "高": {
+      "parts": [
+        "亠",
+        "口",
+        "冋"
+      ],
+      "story": "A roof above two windows makes a tall tower."
+    },
+    "安": {
+      "parts": [
+        "宀",
+        "女"
+      ],
+      "story": "A woman comes under the roof to relax."
+    },
+    "新": {
+      "parts": [
+        "立",
+        "木",
+        "斤"
+      ],
+      "story": "An axe beside a standing tree promises new boards."
+    },
+    "古": {
+      "parts": [
+        "十",
+        "口"
+      ],
+      "story": "Ten mouths tell an old story."
+    },
+    "語": {
+      "parts": [
+        "言",
+        "吾"
+      ],
+      "story": "My five mouths each choose a word to say."
+    },
+    "話": {
+      "parts": [
+        "言",
+        "舌"
+      ],
+      "story": "A tongue spins words into a tale."
+    },
+    "字": {
+      "parts": [
+        "宀",
+        "子"
+      ],
+      "story": "A child under a roof draws a character."
+    },
+    "歌": {
+      "parts": [
+        "哥",
+        "欠"
+      ],
+      "story": "Two little mouths open wide for a song."
+    },
+    "上": {
+      "parts": [
+        "卜",
+        "一"
+      ],
+      "story": "A short pointer rises above a line."
+    },
+    "下": {
+      "parts": [
+        "一",
+        "卜"
+      ],
+      "story": "A pointer hangs below a shelf."
+    },
+    "中": {
+      "parts": [
+        "口",
+        "丨"
+      ],
+      "story": "A pole stands in the middle of a square."
+    },
+    "外": {
+      "parts": [
+        "夕",
+        "卜"
+      ],
+      "story": "At dusk a fortune teller waits outside."
+    },
+    "右": {
+      "parts": [
+        "丆",
+        "口"
+      ],
+      "story": "A hand raises food to the mouth on the right."
+    },
+    "左": {
+      "parts": [
+        "工"
+      ],
+      "story": "A carpenter keeps tools on the left."
+    },
+    "男": {
+      "parts": [
+        "田",
+        "力"
+      ],
+      "story": "A strong male lifts stones from a field."
+    },
+    "女": {
+      "parts": [
+        "女"
+      ],
+      "story": "A woman crosses her arms as she turns."
+    },
+    "子": {
+      "parts": [
+        "子"
+      ],
+      "story": "A child with outstretched arms balances on a curved leg."
+    },
+    "年": {
+      "parts": [
+        "丿",
+        "干"
+      ],
+      "story": "A slanting mark on a post counts another year."
+    },
+    "週": {
+      "parts": [
+        "周",
+        "辶"
+      ],
+      "story": "A path goes all the way around in a week."
+    },
+    "天": {
+      "parts": [
+        "一",
+        "大"
+      ],
+      "story": "One line above a large figure marks the heavens."
+    },
+    "気": {
+      "parts": [
+        "气",
+        "乂"
+      ],
+      "story": "Crossed ribbons ride the rising air like a spirit."
+    },
+    "雨": {
+      "parts": [
+        "雨"
+      ],
+      "story": "Four drops fall through a window in the rain."
+    },
+    "空": {
+      "parts": [
+        "穴",
+        "工"
+      ],
+      "story": "Workers dig a hole and leave it empty."
+    },
+    "多": {
+      "parts": [
+        "夕"
+      ],
+      "story": "Dusk follows dusk for many nights."
+    },
+    "少": {
+      "parts": [
+        "小",
+        "丿"
+      ],
+      "story": "A slash takes a little away until only a few remain."
+    },
+    "買": {
+      "parts": [
+        "罒",
+        "貝"
+      ],
+      "story": "A net catches shells to buy a meal."
+    },
+    "物": {
+      "parts": [
+        "牛",
+        "勿"
+      ],
+      "story": "A cow waves a striped tail at a strange thing."
+    },
+    "店": {
+      "parts": [
+        "广",
+        "占"
+      ],
+      "story": "A fortune teller sets up a store under a shelter."
+    },
+    "肉": {
+      "parts": [
+        "肉"
+      ],
+      "story": "Two ribs sit inside a cut of meat."
+    },
+    "魚": {
+      "parts": [
+        "𠂊",
+        "田",
+        "灬"
+      ],
+      "story": "A hooked fish swims above a field of four bubbles."
+    },
+    "入": {
+      "parts": [
+        "入"
+      ],
+      "story": "Two strokes lean together to form a doorway to enter."
+    },
+    "出": {
+      "parts": [
+        "山",
+        "凵"
+      ],
+      "story": "A mountain rises out of a valley at the exit."
+    },
+    "立": {
+      "parts": [
+        "亠"
+      ],
+      "story": "Under a little hat two feet spread to stand up."
+    },
+    "休": {
+      "parts": [
+        "亻",
+        "木"
+      ],
+      "story": "A traveler leans against a tree to rest."
+    },
+    "国": {
+      "parts": [
+        "囗",
+        "玉"
+      ],
+      "story": "A wall protects the jade of a country."
+    },
+    "東": {
+      "parts": [
+        "木",
+        "日"
+      ],
+      "story": "The sun comes through a tree in the east."
+    },
+    "西": {
+      "parts": [
+        "西"
+      ],
+      "story": "A bird folds its wings in a square nest facing west."
+    },
+    "南": {
+      "parts": [
+        "十",
+        "冂",
+        "干"
+      ],
+      "story": "A cross marks the gate where the warm wind blows from the south."
+    },
+    "北": {
+      "parts": [
+        "匕"
+      ],
+      "story": "Two figures turn their backs to the north wind."
+    },
+    "手": {
+      "parts": [
+        "手"
+      ],
+      "story": "A hooked wrist supports the fingers of a hand."
+    },
+    "足": {
+      "parts": [
+        "口",
+        "龰"
+      ],
+      "story": "A foot beneath a square knee completes a leg."
+    },
+    "目": {
+      "parts": [
+        "目"
+      ],
+      "story": "A tall window with two bars looks like an eye."
+    },
+    "口": {
+      "parts": [
+        "口"
+      ],
+      "story": "An open square is a hungry mouth."
+    },
+    "耳": {
+      "parts": [
+        "耳"
+      ],
+      "story": "Two lines inside a hanging frame catch sound like an ear."
+    },
+    "父": {
+      "parts": [
+        "父"
+      ],
+      "story": "Two tools cross over the workbench of my father."
+    },
+    "母": {
+      "parts": [
+        "毋"
+      ],
+      "story": "Two buttonholes mark the coat of my mother."
+    },
+    "友": {
+      "parts": [
+        "𠂇",
+        "又"
+      ],
+      "story": "One hand reaches for another to help a friend."
+    },
+    "家": {
+      "parts": [
+        "宀",
+        "豕"
+      ],
+      "story": "A pig sleeps under the roof of a house."
+    },
+    "電": {
+      "parts": [
+        "雨",
+        "日"
+      ],
+      "story": "Rain clouds hide the sun as electricity flashes."
+    },
+    "車": {
+      "parts": [
+        "車"
+      ],
+      "story": "An axle runs through the middle of a car."
+    },
+    "駅": {
+      "parts": [
+        "馬",
+        "尺"
+      ],
+      "story": "A horse waits by a measuring stick at the station."
+    },
+    "道": {
+      "parts": [
+        "首",
+        "辶"
+      ],
+      "story": "A traveler lifts her head to see the winding street."
+    },
+    "山": {
+      "parts": [
+        "山"
+      ],
+      "story": "Three peaks rise together on a mountain."
+    },
+    "川": {
+      "parts": [
+        "川"
+      ],
+      "story": "Three currents flow down a stream."
+    },
+    "長": {
+      "parts": [
+        "長"
+      ],
+      "story": "A long ribbon trails from a comb."
+    },
+    "間": {
+      "parts": [
+        "門",
+        "日"
+      ],
+      "story": "The sun fits through the gate for a short interval."
+    },
+    "会": {
+      "parts": [
+        "人",
+        "云"
+      ],
+      "story": "People talk under a cloud at a meeting."
+    },
+    "社": {
+      "parts": [
+        "礻",
+        "土"
+      ],
+      "story": "A small shrine marks the land of a company."
+    },
+    "白": {
+      "parts": [
+        "日"
+      ],
+      "story": "A ray above the sun turns the sky white."
+    },
+    "言": {
+      "parts": [
+        "口"
+      ],
+      "story": "Lines of sound rise from a mouth when I say hello."
+    },
+    "方": {
+      "parts": [
+        "亠"
+      ],
+      "story": "A little flag points in one direction."
+    },
+    "花": {
+      "parts": [
+        "艹",
+        "化"
+      ],
+      "story": "Grass changes into a flower."
+    },
+    "茶": {
+      "parts": [
+        "艹",
+        "人",
+        "木"
+      ],
+      "story": "A person picks leaves between grass and tree for tea."
+    },
+    "歩": {
+      "parts": [
+        "止",
+        "少"
+      ],
+      "story": "Stop for a few seconds during a walk."
+    },
+    "毎": {
+      "parts": [
+        "𠂉",
+        "毋"
+      ],
+      "story": "A cap protects a mother on every outing."
+    },
+    "校": {
+      "parts": [
+        "木",
+        "交"
+      ],
+      "story": "Two pencils cross on a wooden desk during an exam."
+    },
+    "教": {
+      "parts": [
+        "孝",
+        "攵"
+      ],
+      "story": "A child learns from an elder who uses a stick to teach."
+    },
+    "館": {
+      "parts": [
+        "飠",
+        "官"
+      ],
+      "story": "A food official opens a public building."
+    },
+    "屋": {
+      "parts": [
+        "尸",
+        "至"
+      ],
+      "story": "A sheltered figure reaches the roof."
+    },
+    "自": {
+      "parts": [
+        "目"
+      ],
+      "story": "A tiny stroke above an eye points back at oneself."
+    },
+    "事": {
+      "parts": [
+        "口",
+        "⺕",
+        "亅"
+      ],
+      "story": "A hand hooks a message out of a mouth to settle the matter."
+    },
+    "場": {
+      "parts": [
+        "土",
+        "昜"
+      ],
+      "story": "A sunny patch of earth marks the location."
+    },
+    "度": {
+      "parts": [
+        "广",
+        "廿",
+        "又"
+      ],
+      "story": "Under a shelter a hand counts twenty degrees."
+    },
+    "運": {
+      "parts": [
+        "軍",
+        "辶"
+      ],
+      "story": "An army takes the road to carry supplies."
+    },
+    "動": {
+      "parts": [
+        "重",
+        "力"
+      ],
+      "story": "Power can move a heavy stone."
+    },
+    "悪": {
+      "parts": [
+        "亜",
+        "心"
+      ],
+      "story": "A crooked frame gives the heart a bad feeling."
+    },
+    "堂": {
+      "parts": [
+        "尚",
+        "土"
+      ],
+      "story": "A fine hall on solid earth becomes a public chamber."
+    },
+    "連": {
+      "parts": [
+        "車",
+        "辶"
+      ],
+      "story": "A car on the road can take along a passenger."
+    },
+    "荷": {
+      "parts": [
+        "艹",
+        "何"
+      ],
+      "story": "A traveler asks what hides under the grass covering the baggage."
+    },
+    "公": {
+      "parts": [
+        "八",
+        "厶"
+      ],
+      "story": "Eight paths meet at a private gate now open to the public."
+    },
+    "主": {
+      "parts": [
+        "亠",
+        "王"
+      ],
+      "story": "A tiny crown makes a king the lord."
+    },
+    "不": {
+      "parts": [
+        "一",
+        "丿",
+        "丨"
+      ],
+      "story": "A single falling stroke crosses a post like a negative sign."
+    },
+    "走": {
+      "parts": [
+        "土",
+        "龰"
+      ],
+      "story": "Feet push against the earth to run."
+    },
+    "思": {
+      "parts": [
+        "田",
+        "心"
+      ],
+      "story": "My heart wanders through a field when I think."
+    },
+    "鳥": {
+      "parts": [
+        "灬"
+      ],
+      "story": "Four dots are crumbs beneath the tail of a bird."
+    },
+    "建": {
+      "parts": [
+        "聿",
+        "廴"
+      ],
+      "story": "A brush draws a path where we will build."
+    },
+    "具": {
+      "parts": [
+        "目",
+        "八"
+      ],
+      "story": "An eye checks both legs of a measuring tool."
+    },
+    "力": {
+      "parts": [
+        "力"
+      ],
+      "story": "A bent arm flexes to show its power."
+    },
+    "台": {
+      "parts": [
+        "厶",
+        "口"
+      ],
+      "story": "A small triangle sits above a square pedestal."
+    },
+    "体": {
+      "parts": [
+        "亻",
+        "本"
+      ],
+      "story": "A person stands like a rooted tree to balance the body."
+    },
+    "売": {
+      "parts": [
+        "士",
+        "冖",
+        "儿"
+      ],
+      "story": "A scholar covers the legs of a table to sell it."
+    },
+    "通": {
+      "parts": [
+        "甬",
+        "辶"
+      ],
+      "story": "A long box travels down the road in traffic."
+    },
+    "品": {
+      "parts": [
+        "口"
+      ],
+      "story": "Three mouths call out the price of goods."
+    },
+    "形": {
+      "parts": [
+        "开",
+        "彡"
+      ],
+      "story": "Three short lines give a frame its shape."
+    },
+    "説": {
+      "parts": [
+        "言",
+        "兌"
+      ],
+      "story": "A happy face puts an opinion into words."
+    },
+    "止": {
+      "parts": [
+        "卜"
+      ],
+      "story": "A toe touches a barrier and must stop."
+    },
+    "地": {
+      "parts": [
+        "土",
+        "也"
+      ],
+      "story": "A winding root spreads through the ground."
+    },
+    "紙": {
+      "parts": [
+        "糸",
+        "氏"
+      ],
+      "story": "A family name is sewn with thread onto paper."
+    },
+    "服": {
+      "parts": [
+        "月",
+        "卩",
+        "又"
+      ],
+      "story": "A hand folds clothing under the moon."
+    },
+    "開": {
+      "parts": [
+        "門",
+        "开"
+      ],
+      "story": "Two hands lift a bar to open the gate."
+    },
+    "員": {
+      "parts": [
+        "口",
+        "貝"
+      ],
+      "story": "A mouth asks for the shells owed to an employee."
+    },
+    "付": {
+      "parts": [
+        "亻",
+        "寸"
+      ],
+      "story": "A person uses an inch of glue to adhere two boards."
+    },
+    "覚": {
+      "parts": [
+        "⺍",
+        "冖",
+        "見"
+      ],
+      "story": "Under a cover I see three marks to memorize."
+    },
+    "元": {
+      "parts": [
+        "二",
+        "儿"
+      ],
+      "story": "Two legs step over two lines at the beginning."
+    },
+    "習": {
+      "parts": [
+        "羽",
+        "白"
+      ],
+      "story": "White feathers help a chick learn to fly."
+    },
+    "業": {
+      "parts": [
+        "业",
+        "羊",
+        "木"
+      ],
+      "story": "A sheep under tall branches starts a wool business."
+    },
+    "真": {
+      "parts": [
+        "十",
+        "具"
+      ],
+      "story": "Ten tools test whether a claim is true."
+    },
+    "所": {
+      "parts": [
+        "戸",
+        "斤"
+      ],
+      "story": "An axe beside the door marks my place."
+    },
+    "表": {
+      "parts": [
+        "二",
+        "丨",
+        "衣"
+      ],
+      "story": "Clothing covers the surface of two crossed lines."
+    },
+    "予": {
+      "parts": [
+        "マ",
+        "了"
+      ],
+      "story": "A hook catches a note sent beforehand."
+    },
+    "関": {
+      "parts": [
+        "門",
+        "关"
+      ],
+      "story": "Two paths inside a gate make a connection."
+    },
+    "作": {
+      "parts": [
+        "亻",
+        "乍"
+      ],
+      "story": "A person stacks short boards to make a shelf."
+    },
+    "画": {
+      "parts": [
+        "一",
+        "由",
+        "凵"
+      ],
+      "story": "A single brush-stroke frames a field in a tray."
+    },
+    "院": {
+      "parts": [
+        "⻖",
+        "完"
+      ],
+      "story": "A complete shelter on a hill becomes an institution."
+    },
+    "映": {
+      "parts": [
+        "日",
+        "央"
+      ],
+      "story": "The sun in the middle of a mirror can reflect light."
+    },
+    "試": {
+      "parts": [
+        "言",
+        "式"
+      ],
+      "story": "A formula written in words becomes a test."
+    },
+    "式": {
+      "parts": [
+        "弋",
+        "工"
+      ],
+      "story": "A carpenter adds a hooked stroke to show personal style."
+    },
+    "申": {
+      "parts": [
+        "日",
+        "丨"
+      ],
+      "story": "A line through the sun rises as I say I have the honor to speak."
+    },
+    "婚": {
+      "parts": [
+        "女",
+        "昏"
+      ],
+      "story": "A woman waits until dusk for her marriage."
+    },
+    "夕": {
+      "parts": [
+        "夕"
+      ],
+      "story": "A crescent appears in the evening."
+    },
+    "牛": {
+      "parts": [
+        "牛"
+      ],
+      "story": "A horn crosses the head of a cow."
+    },
+    "夜": {
+      "parts": [
+        "亠",
+        "亻",
+        "夕"
+      ],
+      "story": "A person under a lid watches dusk turn to night."
+    },
+    "風": {
+      "parts": [
+        "几",
+        "虫"
+      ],
+      "story": "An insect curls inside a shelter from the wind."
+    },
+    "験": {
+      "parts": [
+        "馬",
+        "㑒"
+      ],
+      "story": "A horse waits at a gate for verification."
+    },
+    "無": {
+      "parts": [
+        "丿",
+        "一",
+        "灬"
+      ],
+      "story": "Four sparks burn a row of sticks into nothingness."
+    },
+    "熱": {
+      "parts": [
+        "埶",
+        "灬"
+      ],
+      "story": "Four flames under a pile of earth give off heat."
+    },
+    "失": {
+      "parts": [
+        "丿",
+        "夫"
+      ],
+      "story": "A falling mark makes a man lose his balance."
+    },
+    "同": {
+      "parts": [
+        "冂",
+        "一",
+        "口"
+      ],
+      "story": "One mouth inside a frame repeats the same word."
+    },
+    "使": {
+      "parts": [
+        "亻",
+        "吏"
+      ],
+      "story": "A person helps an official use a tool."
+    },
+    "始": {
+      "parts": [
+        "女",
+        "台"
+      ],
+      "story": "A woman steps onto a platform to commence a speech."
+    },
+    "持": {
+      "parts": [
+        "扌",
+        "寺"
+      ],
+      "story": "A hand reaches toward the temple bell to hold its rope."
+    },
+    "集": {
+      "parts": [
+        "隹",
+        "木"
+      ],
+      "story": "Short tailed birds gather in a tree."
+    },
+    "注": {
+      "parts": [
+        "氵",
+        "主"
+      ],
+      "story": "A lord tips a jug to pour water."
+    },
+    "題": {
+      "parts": [
+        "是",
+        "頁"
+      ],
+      "story": "A head bends over a question to find the topic."
+    },
+    "席": {
+      "parts": [
+        "广",
+        "廿",
+        "巾"
+      ],
+      "story": "A cloth marks a seat under the shelter."
+    },
+    "赤": {
+      "parts": [
+        "土"
+      ],
+      "story": "The soil above the fire turns red."
+    },
+    "図": {
+      "parts": [
+        "囗",
+        "⺍",
+        "乂"
+      ],
+      "story": "A cross and three marks in a frame make a map."
+    },
+    "青": {
+      "parts": [
+        "龶",
+        "月"
+      ],
+      "story": "Young shoots frame a blue moon."
+    },
+    "明": {
+      "parts": [
+        "日",
+        "月"
+      ],
+      "story": "The sun and moon together are bright."
+    },
+    "黒": {
+      "parts": [
+        "里",
+        "灬"
+      ],
+      "story": "Fire leaves a village black with smoke."
+    },
+    "質": {
+      "parts": [
+        "斤",
+        "貝"
+      ],
+      "story": "Two axes reveal the substance inside a shell."
+    },
+    "組": {
+      "parts": [
+        "糸",
+        "且"
+      ],
+      "story": "Threads around a stack of boxes form an association."
+    },
+    "忘": {
+      "parts": [
+        "亡",
+        "心"
+      ],
+      "story": "When a thought leaves the heart I forget."
+    },
+    "正": {
+      "parts": [
+        "一",
+        "止"
+      ],
+      "story": "Stop at one line to check the correct position."
+    },
+    "近": {
+      "parts": [
+        "斤",
+        "辶"
+      ],
+      "story": "An axe beside the path means the forest is near."
+    },
+    "海": {
+      "parts": [
+        "氵",
+        "毎"
+      ],
+      "story": "Every drop of water joins the sea."
+    },
+    "終": {
+      "parts": [
+        "糸",
+        "冬"
+      ],
+      "story": "A thread reaches its end in winter."
+    },
+    "病": {
+      "parts": [
+        "疒",
+        "丙"
+      ],
+      "story": "A figure under a sloping blanket feels ill."
+    },
+    "旅": {
+      "parts": [
+        "方",
+        "𠂉",
+        "亻"
+      ],
+      "story": "A person follows a flag on a trip."
+    },
+    "飯": {
+      "parts": [
+        "飠",
+        "反"
+      ],
+      "story": "A bowl of food turns back for another meal."
+    },
+    "昔": {
+      "parts": [
+        "廾",
+        "日"
+      ],
+      "story": "Two hands lift the sun to begin a story from once upon a time."
+    },
+    "用": {
+      "parts": [
+        "用"
+      ],
+      "story": "A frame with shelves helps us utilize space."
+    },
+    "世": {
+      "parts": [
+        "廿"
+      ],
+      "story": "Twenty marks on a branch count one generation."
+    },
+    "仕": {
+      "parts": [
+        "亻",
+        "士"
+      ],
+      "story": "A person arrives to attend a scholar."
+    },
+    "別": {
+      "parts": [
+        "口",
+        "勹",
+        "刂"
+      ],
+      "story": "A blade can separate a hooked lid from a box."
+    },
+    "特": {
+      "parts": [
+        "牛",
+        "寺"
+      ],
+      "story": "A cow beside a temple is a special sight."
+    },
+    "様": {
+      "parts": [
+        "木",
+        "羊",
+        "氺"
+      ],
+      "story": "A sheep beside a tree watches water move in a curious manner."
+    },
+    "由": {
+      "parts": [
+        "日",
+        "丨"
+      ],
+      "story": "A line growing from a field shows a reason for a path."
+    },
+    "必": {
+      "parts": [
+        "心",
+        "丿"
+      ],
+      "story": "A dart through a heart invariably leaves a mark."
+    },
+    "代": {
+      "parts": [
+        "亻",
+        "弋"
+      ],
+      "story": "A person carries an extra arrow as a substitute."
+    },
+    "色": {
+      "parts": [
+        "𠂊",
+        "巴"
+      ],
+      "story": "A hook lifts a curled cloth out of a pot of color."
+    },
+    "待": {
+      "parts": [
+        "彳",
+        "寺"
+      ],
+      "story": "Footsteps outside the temple stop to wait."
+    },
+    "界": {
+      "parts": [
+        "田",
+        "介"
+      ],
+      "story": "A border divides the fields of the world."
+    },
+    "意": {
+      "parts": [
+        "音",
+        "心"
+      ],
+      "story": "A sound in the heart becomes an idea."
+    },
+    "料": {
+      "parts": [
+        "米",
+        "斗"
+      ],
+      "story": "A ladle of rice pays the fee."
+    },
+    "伝": {
+      "parts": [
+        "亻",
+        "云"
+      ],
+      "story": "A person sends words on a cloud to transmit news."
+    },
+    "命": {
+      "parts": [
+        "人",
+        "一",
+        "口",
+        "卩"
+      ],
+      "story": "A mouth under a roof whispers a secret about your fate."
+    },
+    "工": {
+      "parts": [
+        "工"
+      ],
+      "story": "Two boards joined by a post show a craft."
+    },
+    "妹": {
+      "parts": [
+        "女",
+        "未"
+      ],
+      "story": "The woman beside an unfinished tree is my younger sister."
+    },
+    "姉": {
+      "parts": [
+        "女",
+        "市"
+      ],
+      "story": "The woman at the market is my elder sister."
+    },
+    "室": {
+      "parts": [
+        "宀",
+        "至"
+      ],
+      "story": "Under a roof I reach my room."
+    },
+    "強": {
+      "parts": [
+        "弓",
+        "厶",
+        "虫"
+      ],
+      "story": "An insect pulls a bow to prove it is strong."
+    },
+    "究": {
+      "parts": [
+        "穴",
+        "九"
+      ],
+      "story": "Nine holes in a hillside invite research."
+    },
+    "研": {
+      "parts": [
+        "石",
+        "开"
+      ],
+      "story": "Two hands rub a stone to polish it."
+    },
+    "参": {
+      "parts": [
+        "厶",
+        "大",
+        "彡"
+      ],
+      "story": "Three rays follow a large figure going to a meeting."
+    },
+    "死": {
+      "parts": [
+        "歹",
+        "匕"
+      ],
+      "story": "A spoon beside bare bones warns of death."
+    },
+    "答": {
+      "parts": [
+        "竹",
+        "合"
+      ],
+      "story": "Two bamboo strips fit together to reveal a solution."
+    },
+    "洋": {
+      "parts": [
+        "氵",
+        "羊"
+      ],
+      "story": "A sheep watches water roll across the ocean."
+    },
+    "問": {
+      "parts": [
+        "門",
+        "口"
+      ],
+      "story": "A mouth at the gate asks a question."
+    },
+    "成": {
+      "parts": [
+        "𠂊",
+        "戈"
+      ],
+      "story": "A hook and a blade turn into a finished tool."
+    },
+    "太": {
+      "parts": [
+        "大",
+        "丶"
+      ],
+      "story": "One extra dot makes a big figure plump."
+    },
+    "相": {
+      "parts": [
+        "木",
+        "目"
+      ],
+      "story": "An eye and a tree exchange a mutual glance."
+    },
+    "化": {
+      "parts": [
+        "亻",
+        "匕"
+      ],
+      "story": "A person turns a spoon to change its direction."
+    },
+    "以": {
+      "parts": [
+        "丶",
+        "人"
+      ],
+      "story": "A person travels by means of a tiny boat."
+    },
+    "発": {
+      "parts": [
+        "癶",
+        "二",
+        "儿"
+      ],
+      "story": "Two feet press against two rails before departure."
+    },
+    "重": {
+      "parts": [
+        "千",
+        "里"
+      ],
+      "story": "A thousand villages would make a heavy load."
+    },
+    "転": {
+      "parts": [
+        "車",
+        "云"
+      ],
+      "story": "Clouds seem to revolve as the car turns."
+    },
+    "着": {
+      "parts": [
+        "羊",
+        "丿",
+        "目"
+      ],
+      "story": "A sheep watches me don a wool coat."
+    },
+    "急": {
+      "parts": [
+        "𠂊",
+        "⺕",
+        "心"
+      ],
+      "story": "A hooked hand pulls my heart into a hurry."
+    },
+    "合": {
+      "parts": [
+        "人",
+        "一",
+        "口"
+      ],
+      "story": "A lid and a mouth fit together."
+    },
+    "文": {
+      "parts": [
+        "亠",
+        "乂"
+      ],
+      "story": "Two crossed marks under a heading finish a sentence."
+    },
+    "兄": {
+      "parts": [
+        "口",
+        "儿"
+      ],
+      "story": "The mouth on legs belongs to my talkative elder brother."
+    },
+    "弟": {
+      "parts": [
+        "八",
+        "弔",
+        "丿"
+      ],
+      "story": "Two dots balance on the bow of my younger brother."
+    },
+    "音": {
+      "parts": [
+        "立",
+        "日"
+      ],
+      "story": "Stand in the sun and listen for a sound."
+    },
+    "親": {
+      "parts": [
+        "立",
+        "木",
+        "見"
+      ],
+      "story": "A parent stands beside a tree to see the children."
+    },
+    "味": {
+      "parts": [
+        "口",
+        "未"
+      ],
+      "story": "A mouth tries an unfinished fruit for flavor."
+    },
+    "族": {
+      "parts": [
+        "方",
+        "𠂉",
+        "矢"
+      ],
+      "story": "A flag and an arrow mark a tribe."
+    },
+    "温": {
+      "parts": [
+        "氵",
+        "昷"
+      ],
+      "story": "Water in a sunlit dish feels warm."
+    },
+    "切": {
+      "parts": [
+        "七",
+        "刀"
+      ],
+      "story": "A knife splits seven pieces with one cut."
+    },
+    "広": {
+      "parts": [
+        "广",
+        "厶"
+      ],
+      "story": "A little tent under a large shelter looks wide."
+    },
+    "楽": {
+      "parts": [
+        "白",
+        "冫",
+        "木"
+      ],
+      "story": "White birds shake a tree to make music."
+    },
+    "計": {
+      "parts": [
+        "言",
+        "十"
+      ],
+      "story": "Ten words describe a secret plot."
+    },
+    "育": {
+      "parts": [
+        "亠",
+        "厶",
+        "月"
+      ],
+      "story": "A small bundle under a cover takes months to bring up."
+    },
+    "調": {
+      "parts": [
+        "言",
+        "周"
+      ],
+      "story": "Words travel around a room in tune."
+    },
+    "考": {
+      "parts": [
+        "耂",
+        "丂"
+      ],
+      "story": "An elder bends a hook to consider the problem."
+    },
+    "知": {
+      "parts": [
+        "矢",
+        "口"
+      ],
+      "story": "An arrow points to the mouth that will know."
+    },
+    "理": {
+      "parts": [
+        "王",
+        "里"
+      ],
+      "story": "A king uses logic to organize a village."
+    },
+    "漢": {
+      "parts": [
+        "氵",
+        "艹",
+        "口",
+        "夫"
+      ],
+      "story": "A man speaks by a grassy river in China."
+    },
+    "心": {
+      "parts": [
+        "心"
+      ],
+      "story": "Three drops bounce around a curved heart."
+    },
+    "冬": {
+      "parts": [
+        "夂",
+        "冫"
+      ],
+      "story": "Two drops freeze under a passing foot in winter."
+    },
+    "夏": {
+      "parts": [
+        "一",
+        "自",
+        "夂"
+      ],
+      "story": "A person rests one foot in the shade during summer."
+    },
+    "起": {
+      "parts": [
+        "走",
+        "己"
+      ],
+      "story": "Running helps rouse the self."
+    },
+    "春": {
+      "parts": [
+        "𡗗",
+        "日"
+      ],
+      "story": "Three shoots reach toward the sun in springtime."
+    },
+    "秋": {
+      "parts": [
+        "禾",
+        "火"
+      ],
+      "story": "A field of grain turns the color of fire in autumn."
+    },
+    "借": {
+      "parts": [
+        "亻",
+        "昔"
+      ],
+      "story": "A person asks to borrow an old story."
+    },
+    "貸": {
+      "parts": [
+        "代",
+        "貝"
+      ],
+      "story": "A substitute shell is all I can lend."
+    },
+    "番": {
+      "parts": [
+        "釆",
+        "田"
+      ],
+      "story": "Seeds fall into the field in turn."
+    },
+    "係": {
+      "parts": [
+        "亻",
+        "系"
+      ],
+      "story": "A person holding all the threads is the person in charge."
+    },
+    "犬": {
+      "parts": [
+        "大",
+        "丶"
+      ],
+      "story": "A large figure has a dot for a dog collar."
+    },
+    "写": {
+      "parts": [
+        "冖",
+        "与"
+      ],
+      "story": "A cover lets me give someone a copy."
+    },
+    "有": {
+      "parts": [
+        "月"
+      ],
+      "story": "A hand holds the moon I wish to possess."
+    },
+    "勉": {
+      "parts": [
+        "免",
+        "力"
+      ],
+      "story": "Escaping by strength takes exertion."
+    },
+    "去": {
+      "parts": [
+        "土",
+        "厶"
+      ],
+      "story": "A little tent once on this soil is gone."
+    },
+    "京": {
+      "parts": [
+        "亠",
+        "口",
+        "小"
+      ],
+      "story": "A tall roof shelters a little square in the capital."
+    },
+    "医": {
+      "parts": [
+        "匸",
+        "矢"
+      ],
+      "story": "A box of arrows belongs to the doctor."
+    },
+    "野": {
+      "parts": [
+        "里",
+        "予"
+      ],
+      "story": "A village looks ahead across the plains."
+    },
+    "田": {
+      "parts": [
+        "田"
+      ],
+      "story": "Four squares divide a rice field."
+    },
+    "早": {
+      "parts": [
+        "日",
+        "十"
+      ],
+      "story": "The sun rises above a cross early."
+    },
+    "住": {
+      "parts": [
+        "亻",
+        "主"
+      ],
+      "story": "A person finds a lord with whom to dwell."
+    },
+    "銀": {
+      "parts": [
+        "金",
+        "艮"
+      ],
+      "story": "A stubborn lump beside gold turns out to be silver."
+    },
+    "者": {
+      "parts": [
+        "耂",
+        "日"
+      ],
+      "story": "An elder in the sun must be someone I know."
+    },
+    "英": {
+      "parts": [
+        "艹",
+        "央"
+      ],
+      "story": "Grass grows in the center of England."
+    },
+    "指": {
+      "parts": [
+        "扌",
+        "旨"
+      ],
+      "story": "A hand points at a tasty dish with one finger."
+    },
+    "礼": {
+      "parts": [
+        "礻",
+        "乙"
+      ],
+      "story": "A bent figure at a shrine gives a salute."
+    },
+    "町": {
+      "parts": [
+        "田",
+        "丁"
+      ],
+      "story": "A post by a field marks the town."
+    },
+    "送": {
+      "parts": [
+        "关",
+        "辶"
+      ],
+      "story": "A figure walks down the road to escort a guest."
+    },
+    "私": {
+      "parts": [
+        "禾",
+        "厶"
+      ],
+      "story": "A small pile of grain is my private supply."
+    },
+    "局": {
+      "parts": [
+        "尸",
+        "句"
+      ],
+      "story": "A bent figure speaks a phrase at the bureau."
+    },
+    "息": {
+      "parts": [
+        "自",
+        "心"
+      ],
+      "story": "Feel your own heart slow with each breath."
+    },
+    "深": {
+      "parts": [
+        "氵",
+        "㓁",
+        "木"
+      ],
+      "story": "A tree beside water hides a deep hole."
+    },
+    "変": {
+      "parts": [
+        "亦",
+        "夂"
+      ],
+      "story": "A foot under a bright pattern leaves an unusual print."
+    },
+    "昨": {
+      "parts": [
+        "日",
+        "乍"
+      ],
+      "story": "The sun marks a board with the date of yesterday."
+    },
+    "晩": {
+      "parts": [
+        "日",
+        "免"
+      ],
+      "story": "The sun escapes at nightfall."
+    },
+    "余": {
+      "parts": [
+        "人",
+        "小"
+      ],
+      "story": "A person carrying even a little more has too much."
+    },
+    "夢": {
+      "parts": [
+        "艹",
+        "罒",
+        "冖",
+        "夕"
+      ],
+      "story": "Grass and a net cover the evening in a dream."
+    },
+    "済": {
+      "parts": [
+        "氵",
+        "斉"
+      ],
+      "story": "Level water tells the swimmers to finish."
+    },
+    "寝": {
+      "parts": [
+        "宀",
+        "⺦",
+        "⺕",
+        "冖",
+        "又"
+      ],
+      "story": "Hands pull a cover under a roof before I lie down."
+    },
+    "段": {
+      "parts": [
+        "殳"
+      ],
+      "story": "A tool cuts steps for each grade."
+    },
+    "眠": {
+      "parts": [
+        "目",
+        "民"
+      ],
+      "story": "The people close their eyes to sleep."
+    },
+    "絶": {
+      "parts": [
+        "糸",
+        "色"
+      ],
+      "story": "A thread loses its color when makers discontinue the dye."
+    },
+    "更": {
+      "parts": [
+        "一",
+        "日",
+        "乂"
+      ],
+      "story": "The sun crosses one line as the hours grow late."
+    },
+    "雑": {
+      "parts": [
+        "九",
+        "木",
+        "隹"
+      ],
+      "story": "Nine birds in a tree collect miscellaneous treasures."
+    },
+    "暮": {
+      "parts": [
+        "莫",
+        "日"
+      ],
+      "story": "The sun sinks behind tall grass in the evening."
+    },
+    "疲": {
+      "parts": [
+        "疒",
+        "皮"
+      ],
+      "story": "Even my skin feels exhausted under a sickbed cover."
+    },
+    "光": {
+      "parts": [
+        "⺌",
+        "兀"
+      ],
+      "story": "A ray of light spreads over two legs."
+    },
+    "民": {
+      "parts": [
+        "氏"
+      ],
+      "story": "A family line grows into a people."
+    },
+    "庭": {
+      "parts": [
+        "广",
+        "廷"
+      ],
+      "story": "A sheltered path leads into a courtyard."
+    },
+    "約": {
+      "parts": [
+        "糸",
+        "勺"
+      ],
+      "story": "A thread tied to a spoon reminds me of a promise."
+    },
+    "洗": {
+      "parts": [
+        "氵",
+        "先"
+      ],
+      "story": "Water comes first when I wash."
+    },
+    "犯": {
+      "parts": [
+        "⺨",
+        "㔾"
+      ],
+      "story": "A dog tracks a curled footprint left at a crime."
+    },
+    "件": {
+      "parts": [
+        "亻",
+        "牛"
+      ],
+      "story": "A person and a cow settle a noisy affair."
+    },
+    "置": {
+      "parts": [
+        "罒",
+        "直"
+      ],
+      "story": "Check the placement of a net by holding it straight."
+    },
+    "収": {
+      "parts": [
+        "丨",
+        "又"
+      ],
+      "story": "A hand takes in each straight coin of income."
+    },
+    "宅": {
+      "parts": [
+        "宀",
+        "乇"
+      ],
+      "story": "A sprout under a roof makes a home."
+    },
+    "居": {
+      "parts": [
+        "尸",
+        "古"
+      ],
+      "story": "An old figure chooses a place to reside."
+    },
+    "適": {
+      "parts": [
+        "啇",
+        "辶"
+      ],
+      "story": "A traveler checks which road is suitable."
+    },
+    "越": {
+      "parts": [
+        "走",
+        "戉"
+      ],
+      "story": "Run past the raised axe to surpass the record."
+    },
+    "散": {
+      "parts": [
+        "月",
+        "攵"
+      ],
+      "story": "A tap on the moon makes stars scatter."
+    },
+    "防": {
+      "parts": [
+        "⻖",
+        "方"
+      ],
+      "story": "Face the hill to ward off falling stones."
+    },
+    "器": {
+      "parts": [
+        "口",
+        "大"
+      ],
+      "story": "Four mouths share one large utensil."
+    },
+    "暑": {
+      "parts": [
+        "日",
+        "者"
+      ],
+      "story": "A person under the sun feels sultry heat."
+    },
+    "米": {
+      "parts": [
+        "米"
+      ],
+      "story": "A stalk scatters grains of rice."
+    },
+    "好": {
+      "parts": [
+        "女",
+        "子"
+      ],
+      "story": "A woman and child are fond of each other."
+    },
+    "老": {
+      "parts": [
+        "耂",
+        "匕"
+      ],
+      "story": "An elder bends over a spoon like an old man."
+    },
+    "残": {
+      "parts": [
+        "歹",
+        "戋"
+      ],
+      "story": "A broken bone beside a blade marks the remainder."
+    },
+    "存": {
+      "parts": [
+        "亻",
+        "子"
+      ],
+      "story": "A child under a shelter asks why stars exist."
+    },
+    "種": {
+      "parts": [
+        "禾",
+        "重"
+      ],
+      "story": "A heavy head of grain marks a different species."
+    },
+    "類": {
+      "parts": [
+        "米",
+        "大",
+        "頁"
+      ],
+      "story": "A large head tries to sort rice."
+    },
+    "加": {
+      "parts": [
+        "力",
+        "口"
+      ],
+      "story": "A strong mouth asks to add another helping."
+    },
+    "限": {
+      "parts": [
+        "⻖",
+        "艮"
+      ],
+      "story": "A stubborn hill sets the limit."
+    },
+    "腹": {
+      "parts": [
+        "月",
+        "复"
+      ],
+      "story": "A returning wave of hunger reaches my abdomen."
+    },
+    "冷": {
+      "parts": [
+        "冫",
+        "令"
+      ],
+      "story": "Two icy drops command the soup to cool."
+    },
+    "欲": {
+      "parts": [
+        "谷",
+        "欠"
+      ],
+      "story": "An open mouth across a valley calls with longing."
+    },
+    "刻": {
+      "parts": [
+        "亥",
+        "刂"
+      ],
+      "story": "A blade follows a pattern to engrave a seal."
+    },
+    "保": {
+      "parts": [
+        "亻",
+        "呆"
+      ],
+      "story": "A person stands by a wooden box to protect it."
+    },
+    "減": {
+      "parts": [
+        "氵",
+        "咸"
+      ],
+      "story": "All the water begins to dwindle."
+    },
+    "賞": {
+      "parts": [
+        "尚",
+        "貝"
+      ],
+      "story": "A shell held high is the prize."
+    },
+    "板": {
+      "parts": [
+        "木",
+        "反"
+      ],
+      "story": "A tree turns back into a plank."
+    },
+    "受": {
+      "parts": [
+        "⺤",
+        "冖",
+        "又"
+      ],
+      "story": "Two hands reach across a cover to accept a gift."
+    },
+    "客": {
+      "parts": [
+        "宀",
+        "各"
+      ],
+      "story": "Each visitor under a roof is a guest."
+    },
+    "商": {
+      "parts": [
+        "立",
+        "冏"
+      ],
+      "story": "Two figures stand by a counter to make a deal."
+    },
+    "求": {
+      "parts": [
+        "氺",
+        "丶"
+      ],
+      "story": "A single drop splashes into water with a request."
+    },
+    "格": {
+      "parts": [
+        "木",
+        "各"
+      ],
+      "story": "Each tree has a tag showing its status."
+    },
+    "列": {
+      "parts": [
+        "歹",
+        "刂"
+      ],
+      "story": "Blades line up beside old bones in a single file."
+    },
+    "告": {
+      "parts": [
+        "牛",
+        "口"
+      ],
+      "story": "A cow opens its mouth with a revelation."
+    },
+    "達": {
+      "parts": [
+        "土",
+        "羊",
+        "辶"
+      ],
+      "story": "Sheep on the road reach their land with the journey accomplished."
+    },
+    "在": {
+      "parts": [
+        "亻",
+        "土"
+      ],
+      "story": "A person on the earth can exist."
+    },
+    "値": {
+      "parts": [
+        "亻",
+        "直"
+      ],
+      "story": "A person points straight at the price."
+    },
+    "似": {
+      "parts": [
+        "亻",
+        "以"
+      ],
+      "story": "A person tries a new look found becoming."
+    },
+    "込": {
+      "parts": [
+        "入",
+        "辶"
+      ],
+      "story": "More people enter the road until it is crowded."
+    },
+    "払": {
+      "parts": [
+        "扌",
+        "厶"
+      ],
+      "story": "A hand opens a private purse to pay."
+    },
+    "価": {
+      "parts": [
+        "亻",
+        "覀"
+      ],
+      "story": "A person checks the value of a covered box."
+    },
+    "接": {
+      "parts": [
+        "扌",
+        "妾"
+      ],
+      "story": "A hand reaches out to touch a sleeve."
+    },
+    "順": {
+      "parts": [
+        "川",
+        "頁"
+      ],
+      "story": "A head bows to obey the current of the river."
+    },
+    "札": {
+      "parts": [
+        "木",
+        "乙"
+      ],
+      "story": "A hook holds a wooden tag."
+    },
+    "曲": {
+      "parts": [
+        "日",
+        "廾"
+      ],
+      "story": "Two hands bend the bars of a window."
+    },
+    "首": {
+      "parts": [
+        "自"
+      ],
+      "story": "A small tuft rises from a neck."
+    },
+    "頭": {
+      "parts": [
+        "豆",
+        "頁"
+      ],
+      "story": "A bean sits on a giant head."
+    },
+    "寒": {
+      "parts": [
+        "宀",
+        "三",
+        "八",
+        "冫"
+      ],
+      "story": "Eight drops of ice under a roof make it cold."
+    },
+    "歯": {
+      "parts": [
+        "止",
+        "米",
+        "凵"
+      ],
+      "story": "A grain of rice stops at a tooth."
+    },
+    "折": {
+      "parts": [
+        "扌",
+        "斤"
+      ],
+      "story": "A hand moves an axe to mark a fold."
+    },
+    "治": {
+      "parts": [
+        "氵",
+        "台"
+      ],
+      "story": "Water surrounds a platform where kings reign."
+    },
+    "険": {
+      "parts": [
+        "⻖",
+        "㑒"
+      ],
+      "story": "A group huddles beside a precipitous hill."
+    },
+    "薬": {
+      "parts": [
+        "艹",
+        "楽"
+      ],
+      "story": "Grass and music are medicine for the tired."
+    },
+    "察": {
+      "parts": [
+        "宀",
+        "祭"
+      ],
+      "story": "An offering under a roof invites a guess."
+    },
+    "吸": {
+      "parts": [
+        "口",
+        "及"
+      ],
+      "story": "A mouth reaches to suck through a straw."
+    },
+    "状": {
+      "parts": [
+        "⺦",
+        "犬"
+      ],
+      "story": "A dog beside a fence guards the status quo."
+    },
+    "師": {
+      "parts": [
+        "丿",
+        "丨",
+        "巾"
+      ],
+      "story": "An expert hangs a cloth on a tall pole."
+    },
+    "備": {
+      "parts": [
+        "亻",
+        "艹",
+        "厂",
+        "用"
+      ],
+      "story": "A person gathers grass under a cliff to equip a shelter."
+    },
+    "痛": {
+      "parts": [
+        "疒",
+        "甬"
+      ],
+      "story": "A pipe under a sickbed cover carries pain."
+    },
+    "処": {
+      "parts": [
+        "夂",
+        "几"
+      ],
+      "story": "Feet approach a table to dispose of old food."
+    },
+    "背": {
+      "parts": [
+        "北",
+        "月"
+      ],
+      "story": "Turn your back to the north wind under the moon."
+    },
+    "両": {
+      "parts": [
+        "一",
+        "冂",
+        "山"
+      ],
+      "story": "One roof covers both mountain peaks."
+    },
+    "向": {
+      "parts": [
+        "丿",
+        "冂",
+        "口"
+      ],
+      "story": "A mouth calls out of a window facing the street."
+    },
+    "欠": {
+      "parts": [
+        "欠"
+      ],
+      "story": "An open mouth shows a lack of food."
+    },
+    "速": {
+      "parts": [
+        "束",
+        "辶"
+      ],
+      "story": "A bundle travels down a quick road."
+    },
+    "路": {
+      "parts": [
+        "足",
+        "各"
+      ],
+      "story": "Each foot leaves a mark on the path."
+    },
+    "横": {
+      "parts": [
+        "木",
+        "黄"
+      ],
+      "story": "A yellow tree falls sideways."
+    },
+    "共": {
+      "parts": [
+        "八"
+      ],
+      "story": "Eight hands lift one beam together."
+    },
+    "追": {
+      "parts": [
+        "𠂤",
+        "辶"
+      ],
+      "story": "Footprints on a road begin a chase."
+    },
+    "反": {
+      "parts": [
+        "厂",
+        "又"
+      ],
+      "story": "A hand under a cliff lifts an anti-slip mat."
+    },
+    "遠": {
+      "parts": [
+        "袁",
+        "辶"
+      ],
+      "story": "A long robe trails down a distant road."
+    },
+    "座": {
+      "parts": [
+        "广",
+        "坐"
+      ],
+      "story": "Two seated people squat under a shelter."
+    },
+    "許": {
+      "parts": [
+        "言",
+        "午"
+      ],
+      "story": "Words at noon grant a permit."
+    },
+    "制": {
+      "parts": [
+        "牛",
+        "巾",
+        "刂"
+      ],
+      "story": "A blade cuts cloth for a system of cattle marks."
+    },
+    "違": {
+      "parts": [
+        "韋",
+        "辶"
+      ],
+      "story": "Two shoes on a road reveal a difference in size."
+    },
+    "構": {
+      "parts": [
+        "木",
+        "冓"
+      ],
+      "story": "Wooden beams support a straight posture."
+    },
+    "迎": {
+      "parts": [
+        "卬",
+        "辶"
+      ],
+      "story": "A bow beside the road means welcome."
+    },
+    "遅": {
+      "parts": [
+        "尸",
+        "羊",
+        "辶"
+      ],
+      "story": "A sheep under a shelter takes the slow road."
+    },
+    "部": {
+      "parts": [
+        "咅",
+        "⻏"
+      ],
+      "story": "A town gives each section a sign."
+    },
+    "乗": {
+      "parts": [
+        "千",
+        "木"
+      ],
+      "story": "A thousand branches offer birds a ride."
+    },
+    "登": {
+      "parts": [
+        "癶",
+        "豆"
+      ],
+      "story": "Two feet ascend toward a bowl of beans."
+    },
+    "宿": {
+      "parts": [
+        "宀",
+        "佰"
+      ],
+      "story": "A hundred people under one roof fill an inn."
+    },
+    "感": {
+      "parts": [
+        "咸",
+        "心"
+      ],
+      "story": "A salty tear falls from a heart full of emotion."
+    },
+    "続": {
+      "parts": [
+        "糸",
+        "売"
+      ],
+      "story": "A seller unwinds thread to continue weaving."
+    },
+    "経": {
+      "parts": [
+        "糸",
+        "圣"
+      ],
+      "story": "A thread guides my hand along a sutra."
+    },
+    "観": {
+      "parts": [
+        "𠂉",
+        "隹",
+        "見"
+      ],
+      "story": "A bird rises to see a better outlook."
+    },
+    "割": {
+      "parts": [
+        "害",
+        "刂"
+      ],
+      "story": "A sharp knife divides the damaged portion in the right proportion."
+    },
+    "訪": {
+      "parts": [
+        "言",
+        "方"
+      ],
+      "story": "Words point toward the person I will call on."
+    },
+    "程": {
+      "parts": [
+        "禾",
+        "呈"
+      ],
+      "story": "Grain laid out for inspection shows the extent of the harvest."
+    },
+    "寄": {
+      "parts": [
+        "宀",
+        "奇"
+      ],
+      "story": "A strange roof makes travelers draw near."
+    },
+    "頂": {
+      "parts": [
+        "丁",
+        "頁"
+      ],
+      "story": "A flat cap on a post is ready to place on the head."
+    },
+    "券": {
+      "parts": [
+        "𠔉",
+        "刀"
+      ],
+      "story": "A knife cuts a rolled ticket."
+    },
+    "線": {
+      "parts": [
+        "糸",
+        "泉"
+      ],
+      "story": "A thread runs from a spring in a line."
+    },
+    "避": {
+      "parts": [
+        "辟",
+        "辶"
+      ],
+      "story": "A traveler turns down a side road to evade a wall."
+    },
+    "泊": {
+      "parts": [
+        "氵",
+        "白"
+      ],
+      "story": "A white boat on water offers an overnight stay."
+    },
+    "雪": {
+      "parts": [
+        "雨",
+        "⺕"
+      ],
+      "story": "A hand sweeps frozen rain away as snow."
+    },
+    "助": {
+      "parts": [
+        "且",
+        "力"
+      ],
+      "story": "Strength beside a stack of boxes means help."
+    },
+    "対": {
+      "parts": [
+        "文",
+        "寸"
+      ],
+      "story": "A short ruler lies opposite a sentence."
+    },
+    "然": {
+      "parts": [
+        "月",
+        "犬",
+        "灬"
+      ],
+      "story": "A dog watches the moon above a fire and wonders what sort of thing it is."
+    },
+    "晴": {
+      "parts": [
+        "日",
+        "青"
+      ],
+      "story": "A blue sky beside the sun means the weather will clear up."
+    },
+    "常": {
+      "parts": [
+        "尚",
+        "吊"
+      ],
+      "story": "A cloth hangs high in its usual place."
+    },
+    "非": {
+      "parts": [
+        "非"
+      ],
+      "story": "Two ladders face away from each other by mistake."
+    },
+    "警": {
+      "parts": [
+        "敬",
+        "言"
+      ],
+      "story": "Respectful words can admonish a friend."
+    },
+    "害": {
+      "parts": [
+        "宀",
+        "龶",
+        "口"
+      ],
+      "story": "A mouth beneath a crowded roof cries out for help against harm."
+    },
+    "難": {
+      "parts": [
+        "艹",
+        "口",
+        "夫",
+        "隹"
+      ],
+      "story": "A bird among thick grass makes a difficult catch."
+    },
+    "確": {
+      "parts": [
+        "石",
+        "寉"
+      ],
+      "story": "A bird on a rock gives assurance of solid ground."
+    },
+    "差": {
+      "parts": [
+        "羊",
+        "丿",
+        "工"
+      ],
+      "story": "A worker spots a distinction between two sheep."
+    },
+    "候": {
+      "parts": [
+        "亻",
+        "丨",
+        "矢"
+      ],
+      "story": "A person watches an arrow on a pole to learn about the climate."
+    },
+    "突": {
+      "parts": [
+        "穴",
+        "大"
+      ],
+      "story": "A large point can stab a hole through paper."
+    },
+    "積": {
+      "parts": [
+        "禾",
+        "責"
+      ],
+      "story": "A farmer counts the volume of grain owed."
+    },
+    "降": {
+      "parts": [
+        "⻖",
+        "夅"
+      ],
+      "story": "Feet step down a hill to descend."
+    },
+    "災": {
+      "parts": [
+        "巛",
+        "火"
+      ],
+      "story": "Fire beneath curling streams spells disaster."
+    },
+    "声": {
+      "parts": [
+        "士"
+      ],
+      "story": "A scholar raises a voice above a flag."
+    },
+    "点": {
+      "parts": [
+        "占",
+        "灬"
+      ],
+      "story": "A fortune teller finds a spot above the flames."
+    },
+    "決": {
+      "parts": [
+        "氵",
+        "夬"
+      ],
+      "story": "Water breaks through when we decide to open the gate."
+    },
+    "負": {
+      "parts": [
+        "𠂊",
+        "貝"
+      ],
+      "story": "A hook takes the last shell in defeat."
+    },
+    "勝": {
+      "parts": [
+        "月",
+        "劵"
+      ],
+      "story": "A strong arm raises the moon in victory."
+    },
+    "争": {
+      "parts": [
+        "𠂊",
+        "⺕",
+        "亅"
+      ],
+      "story": "Two hands contend for one hook."
+    },
+    "位": {
+      "parts": [
+        "亻",
+        "立"
+      ],
+      "story": "A person stands to show rank."
+    },
+    "戦": {
+      "parts": [
+        "単",
+        "戈"
+      ],
+      "story": "A single spear starts a war."
+    },
+    "良": {
+      "parts": [
+        "艮"
+      ],
+      "story": "One bright mark above a bowl means good food."
+    },
+    "選": {
+      "parts": [
+        "巽",
+        "辶"
+      ],
+      "story": "Travel down the road to elect two leaders."
+    },
+    "園": {
+      "parts": [
+        "囗",
+        "袁"
+      ],
+      "story": "A wall surrounds the long robes in a park."
+    },
+    "果": {
+      "parts": [
+        "田",
+        "木"
+      ],
+      "story": "A tree growing through a field bears fruit."
+    },
+    "演": {
+      "parts": [
+        "氵",
+        "寅"
+      ],
+      "story": "Water reflects a tiger's performance."
+    },
+    "優": {
+      "parts": [
+        "亻",
+        "憂"
+      ],
+      "story": "A person responds to worry with tenderness."
+    },
+    "遊": {
+      "parts": [
+        "斿",
+        "辶"
+      ],
+      "story": "A child follows a flag down the road to play."
+    },
+    "舞": {
+      "parts": [
+        "丿",
+        "一",
+        "舛"
+      ],
+      "story": "Two feet cross below waving arms in a dance."
+    },
+    "仲": {
+      "parts": [
+        "亻",
+        "中"
+      ],
+      "story": "A person in the middle acts as a go-between."
+    },
+    "市": {
+      "parts": [
+        "亠",
+        "巾"
+      ],
+      "story": "A cloth under a lid marks a market."
+    },
+    "号": {
+      "parts": [
+        "口",
+        "一"
+      ],
+      "story": "A mouth calls a short nickname across a line."
+    },
+    "回": {
+      "parts": [
+        "囗",
+        "口"
+      ],
+      "story": "One square goes round another."
+    },
+    "役": {
+      "parts": [
+        "彳",
+        "殳"
+      ],
+      "story": "Footsteps bring a tool to someone on duty."
+    },
+    "便": {
+      "parts": [
+        "亻",
+        "更"
+      ],
+      "story": "A person changes a rule for convenience."
+    },
+    "都": {
+      "parts": [
+        "者",
+        "⻏"
+      ],
+      "story": "Someone builds a town into a metropolis."
+    },
+    "猫": {
+      "parts": [
+        "⺨",
+        "苗"
+      ],
+      "story": "An animal slips through seedlings like a cat."
+    },
+    "守": {
+      "parts": [
+        "宀",
+        "寸"
+      ],
+      "story": "A tiny hand under the roof stands guard."
+    },
+    "資": {
+      "parts": [
+        "次",
+        "貝"
+      ],
+      "story": "The next shell joins our assets."
+    },
+    "任": {
+      "parts": [
+        "亻",
+        "壬"
+      ],
+      "story": "A person carrying a tall post takes responsibility."
+    },
+    "責": {
+      "parts": [
+        "龶",
+        "貝"
+      ],
+      "story": "A pile of shells under a thorn takes the blame."
+    },
+    "示": {
+      "parts": [
+        "示"
+      ],
+      "story": "Three rays show what lies beneath a shelf."
+    },
+    "迷": {
+      "parts": [
+        "米",
+        "辶"
+      ],
+      "story": "Rice scattered on a road leads travelers astray."
+    },
+    "窓": {
+      "parts": [
+        "穴",
+        "厶",
+        "心"
+      ],
+      "story": "A heart looks through a hole in the window."
+    },
+    "設": {
+      "parts": [
+        "言",
+        "殳"
+      ],
+      "story": "Words and a tool announce a new establishment."
+    },
+    "印": {
+      "parts": [
+        "丿",
+        "丨",
+        "卩"
+      ],
+      "story": "A bent figure presses a stamp against a post."
+    },
+    "区": {
+      "parts": [
+        "匸",
+        "乂"
+      ],
+      "story": "A cross in a corner marks a city ward."
+    },
+    "平": {
+      "parts": [
+        "干"
+      ],
+      "story": "Two dots on a pole keep the load even."
+    },
+    "直": {
+      "parts": [
+        "十",
+        "目"
+      ],
+      "story": "Ten eyes look straightaway at the finish line."
+    },
+    "活": {
+      "parts": [
+        "氵",
+        "舌"
+      ],
+      "story": "Water on the tongue makes a singer lively."
+    },
+    "科": {
+      "parts": [
+        "禾",
+        "斗"
+      ],
+      "story": "A ladle measures grain in the food department."
+    },
+    "数": {
+      "parts": [
+        "娄",
+        "攵"
+      ],
+      "story": "A stick counts the number of baskets."
+    },
+    "苦": {
+      "parts": [
+        "艹",
+        "古"
+      ],
+      "story": "Old grass brings suffering to the gardener."
+    },
+    "進": {
+      "parts": [
+        "隹",
+        "辶"
+      ],
+      "story": "A bird begins its advance along a path."
+    },
+    "努": {
+      "parts": [
+        "奴",
+        "力"
+      ],
+      "story": "A tired worker needs strength for another day of toil."
+    },
+    "返": {
+      "parts": [
+        "反",
+        "辶"
+      ],
+      "story": "Turn back on the road to return."
+    },
+    "暗": {
+      "parts": [
+        "日",
+        "音"
+      ],
+      "story": "The sound of the sun disappearing signals darkness."
+    },
+    "単": {
+      "parts": [
+        "⺍",
+        "甲"
+      ],
+      "story": "Three dots over a shield make a simple sign."
+    },
+    "面": {
+      "parts": [
+        "面"
+      ],
+      "story": "A face behind a square frame wears a mask."
+    },
+    "解": {
+      "parts": [
+        "角",
+        "刀",
+        "牛"
+      ],
+      "story": "A knife helps unravel a rope on a cow's horn."
+    },
+    "退": {
+      "parts": [
+        "艮",
+        "辶"
+      ],
+      "story": "Stubborn feet finally retreat down the road."
+    },
+    "案": {
+      "parts": [
+        "安",
+        "木"
+      ],
+      "story": "A peaceful spot by a tree inspires a plan."
+    },
+    "応": {
+      "parts": [
+        "广",
+        "心"
+      ],
+      "story": "A heart under shelter learns to apply kindness."
+    },
+    "提": {
+      "parts": [
+        "扌",
+        "是"
+      ],
+      "story": "A hand points to the right idea to propose."
+    },
+    "当": {
+      "parts": [
+        "⺌",
+        "⺕"
+      ],
+      "story": "Three sparks hit a sweeping hand."
+    },
+    "支": {
+      "parts": [
+        "十",
+        "又"
+      ],
+      "story": "A hand holds a cross shaped branch."
+    },
+    "望": {
+      "parts": [
+        "亡",
+        "月",
+        "王"
+      ],
+      "story": "A king watches the moon with lost ambition."
+    },
+    "能": {
+      "parts": [
+        "䏍",
+        "匕"
+      ],
+      "story": "Two spoons in a little pot test my cooking ability."
+    },
+    "術": {
+      "parts": [
+        "行",
+        "朮"
+      ],
+      "story": "A wooden mark at a crossroads becomes art."
+    },
+    "辞": {
+      "parts": [
+        "舌",
+        "辛"
+      ],
+      "story": "A bitter tongue announces a decision to resign."
+    },
+    "官": {
+      "parts": [
+        "宀",
+        "口"
+      ],
+      "story": "A mouth speaks from under the roof of a bureaucrat."
+    },
+    "倒": {
+      "parts": [
+        "亻",
+        "到"
+      ],
+      "story": "A person arrives to overthrow an old rule."
+    },
+    "務": {
+      "parts": [
+        "矛",
+        "攵",
+        "力"
+      ],
+      "story": "A spear and a tool need strength to complete a task."
+    },
+    "認": {
+      "parts": [
+        "言",
+        "忍"
+      ],
+      "story": "Patient words acknowledge a difficult truth."
+    },
+    "職": {
+      "parts": [
+        "耳",
+        "戠"
+      ],
+      "story": "An ear listens for music at a new post."
+    },
+    "与": {
+      "parts": [
+        "一"
+      ],
+      "story": "One hand reaches over a line to bestow a gift."
+    },
+    "給": {
+      "parts": [
+        "糸",
+        "合"
+      ],
+      "story": "Threads join to form a salary."
+    },
+    "勤": {
+      "parts": [
+        "菫",
+        "力"
+      ],
+      "story": "Strength keeps a flower upright through diligence."
+    },
+    "担": {
+      "parts": [
+        "扌",
+        "旦"
+      ],
+      "story": "A hand rises at dawn before shouldering a load."
+    },
+    "技": {
+      "parts": [
+        "扌",
+        "支"
+      ],
+      "story": "A hand balances a branch to show skill."
+    },
+    "企": {
+      "parts": [
+        "人",
+        "止"
+      ],
+      "story": "A person stops to choose a project to undertake."
+    },
+    "打": {
+      "parts": [
+        "扌",
+        "丁"
+      ],
+      "story": "A hand prepares to strike a nail."
+    },
+    "交": {
+      "parts": [
+        "亠",
+        "父"
+      ],
+      "story": "Two crossed figures mingle under one hat."
+    },
+    "要": {
+      "parts": [
+        "覀",
+        "女"
+      ],
+      "story": "A woman checks a covered basket for things we need."
+    },
+    "最": {
+      "parts": [
+        "日",
+        "取"
+      ],
+      "story": "Take the sun to its utmost height."
+    },
+    "初": {
+      "parts": [
+        "衤",
+        "刀"
+      ],
+      "story": "A knife cuts cloth for the first time."
+    },
+    "例": {
+      "parts": [
+        "亻",
+        "列"
+      ],
+      "story": "One person in a line gives an example."
+    },
+    "完": {
+      "parts": [
+        "宀",
+        "元"
+      ],
+      "story": "A fresh beginning under a roof feels perfect."
+    },
+    "性": {
+      "parts": [
+        "忄",
+        "生"
+      ],
+      "story": "A living heart reveals a person's nature."
+    },
+    "信": {
+      "parts": [
+        "亻",
+        "言"
+      ],
+      "story": "A person's words inspire faith."
+    },
+    "報": {
+      "parts": [
+        "幸",
+        "卩",
+        "又"
+      ],
+      "story": "A hand delivers a happy report to a seated listener."
+    },
+    "容": {
+      "parts": [
+        "宀",
+        "谷"
+      ],
+      "story": "A roof over a valley can contain clouds."
+    },
+    "議": {
+      "parts": [
+        "言",
+        "義"
+      ],
+      "story": "Words about justice require deliberation."
+    },
+    "論": {
+      "parts": [
+        "言",
+        "侖"
+      ],
+      "story": "Words in an orderly row build an argument."
+    },
+    "権": {
+      "parts": [
+        "木",
+        "𠂉",
+        "隹"
+      ],
+      "story": "A bird in a tree speaks with authority."
+    },
+    "途": {
+      "parts": [
+        "余",
+        "辶"
+      ],
+      "story": "A traveler takes the extra route."
+    },
+    "結": {
+      "parts": [
+        "糸",
+        "吉"
+      ],
+      "story": "Lucky threads tie the parcel."
+    },
+    "換": {
+      "parts": [
+        "扌",
+        "奐"
+      ],
+      "story": "A hand reaches across a gap for an interchange."
+    },
+    "定": {
+      "parts": [
+        "宀",
+        "疋"
+      ],
+      "story": "A foot under a roof helps determine who is home."
+    },
+    "談": {
+      "parts": [
+        "言",
+        "炎"
+      ],
+      "story": "Words flare like flames when we discuss an idea."
+    },
+    "顔": {
+      "parts": [
+        "彦",
+        "頁"
+      ],
+      "story": "Three marks below a cap decorate a face."
+    },
+    "情": {
+      "parts": [
+        "忄",
+        "青"
+      ],
+      "story": "A blue heart reveals feelings."
+    },
+    "念": {
+      "parts": [
+        "今",
+        "心"
+      ],
+      "story": "A heart holds a wish for right now."
+    },
+    "取": {
+      "parts": [
+        "耳",
+        "又"
+      ],
+      "story": "A hand reaches to the ear to take a call."
+    },
+    "笑": {
+      "parts": [
+        "竹",
+        "夭"
+      ],
+      "story": "Bamboo bends like a person starting to laugh."
+    },
+    "留": {
+      "parts": [
+        "卯",
+        "田"
+      ],
+      "story": "A gate beside a field can detain a traveler."
+    },
+    "得": {
+      "parts": [
+        "彳",
+        "㝵"
+      ],
+      "story": "A few steps in sunlight bring a small gain."
+    },
+    "現": {
+      "parts": [
+        "王",
+        "見"
+      ],
+      "story": "A king can see the present moment."
+    },
+    "呼": {
+      "parts": [
+        "口",
+        "乎"
+      ],
+      "story": "A mouth sends a call along a hook."
+    },
+    "否": {
+      "parts": [
+        "不",
+        "口"
+      ],
+      "story": "A negative sign above a mouth can negate a claim."
+    },
+    "誤": {
+      "parts": [
+        "言",
+        "呉"
+      ],
+      "story": "Words spill from a wide mouth by mistake."
+    },
+    "敬": {
+      "parts": [
+        "苟",
+        "攵"
+      ],
+      "story": "A respectful bow beside a stick shows awe."
+    },
+    "配": {
+      "parts": [
+        "酉",
+        "己"
+      ],
+      "story": "A person opens a jar to distribute drinks."
+    },
+    "法": {
+      "parts": [
+        "氵",
+        "去"
+      ],
+      "story": "Water leaving a field shows a drainage method."
+    },
+    "識": {
+      "parts": [
+        "言",
+        "戠"
+      ],
+      "story": "Words beside a musical sign need a discriminating ear."
+    },
+    "産": {
+      "parts": [
+        "立",
+        "厂",
+        "生"
+      ],
+      "story": "Life stands under a cliff making local products."
+    },
+    "罪": {
+      "parts": [
+        "罒",
+        "非"
+      ],
+      "story": "A net catches a mistake and leaves guilt."
+    },
+    "断": {
+      "parts": [
+        "米",
+        "斤"
+      ],
+      "story": "An axe dividing rice marks a severance."
+    },
+    "招": {
+      "parts": [
+        "扌",
+        "召"
+      ],
+      "story": "A raised hand and a calling mouth beckon a friend."
+    },
+    "恐": {
+      "parts": [
+        "工",
+        "凡",
+        "心"
+      ],
+      "story": "An ordinary tool strikes fear into a heart."
+    },
+    "富": {
+      "parts": [
+        "宀",
+        "畐"
+      ],
+      "story": "A full field and a mouth under one roof suggest wealth."
+    },
+    "御": {
+      "parts": [
+        "彳",
+        "卸"
+      ],
+      "story": "Footsteps stop before an honorable visitor."
+    },
+    "身": {
+      "parts": [
+        "身"
+      ],
+      "story": "A curved back and a leg belong to somebody."
+    },
+    "改": {
+      "parts": [
+        "己",
+        "攵"
+      ],
+      "story": "A person uses a stick to guide self reformation."
+    },
+    "実": {
+      "parts": [
+        "宀",
+        "𡗗"
+      ],
+      "story": "A spring shoot under the roof turns hope into reality."
+    },
+    "疑": {
+      "parts": [
+        "匕",
+        "矢",
+        "マ",
+        "疋"
+      ],
+      "story": "A spoon and an arrow point different ways in doubt."
+    },
+    "束": {
+      "parts": [
+        "木",
+        "口"
+      ],
+      "story": "A square band around wood makes a bundle."
+    },
+    "喜": {
+      "parts": [
+        "吉",
+        "口"
+      ],
+      "story": "A lucky mouth opens to rejoice."
+    },
+    "愛": {
+      "parts": [
+        "⺤",
+        "冖",
+        "心",
+        "夂"
+      ],
+      "story": "A hand covers a heart before feet carry love away."
+    },
+    "機": {
+      "parts": [
+        "木",
+        "幾"
+      ],
+      "story": "Fine threads cross a wooden loom."
+    },
+    "満": {
+      "parts": [
+        "氵",
+        "艹",
+        "両"
+      ],
+      "story": "Water reaches both banks of grass when the river is full."
+    },
+    "怒": {
+      "parts": [
+        "奴",
+        "心"
+      ],
+      "story": "A worker with a hot heart feels angry."
+    },
+    "頼": {
+      "parts": [
+        "束",
+        "頁"
+      ],
+      "story": "A bundle balanced on a head requires trust."
+    },
+    "緒": {
+      "parts": [
+        "糸",
+        "者"
+      ],
+      "story": "A thread in someone's hand marks the beginning of a scarf."
+    },
+    "再": {
+      "parts": [
+        "一",
+        "冉"
+      ],
+      "story": "One line covers the basket again."
+    },
+    "嫌": {
+      "parts": [
+        "女",
+        "兼"
+      ],
+      "story": "A woman holding two bundles shows her dislike."
+    },
+    "内": {
+      "parts": [
+        "冂",
+        "人"
+      ],
+      "story": "A person steps inside a frame."
+    },
+    "引": {
+      "parts": [
+        "弓",
+        "丨"
+      ],
+      "story": "A straight cord lets you pull a bow."
+    },
+    "次": {
+      "parts": [
+        "冫",
+        "欠"
+      ],
+      "story": "An open mouth waits for the next two drops."
+    },
+    "末": {
+      "parts": [
+        "木"
+      ],
+      "story": "The longest branch marks the end of a tree."
+    },
+    "記": {
+      "parts": [
+        "言",
+        "己"
+      ],
+      "story": "A scribe puts personal thoughts into words."
+    },
+    "期": {
+      "parts": [
+        "其",
+        "月"
+      ],
+      "story": "A basket beside the moon measures a period."
+    },
+    "福": {
+      "parts": [
+        "礻",
+        "畐"
+      ],
+      "story": "A full field near a shrine is a blessing."
+    },
+    "夫": {
+      "parts": [
+        "大"
+      ],
+      "story": "A tall figure wearing a pin is my husband."
+    },
+    "幸": {
+      "parts": [
+        "土",
+        "丷",
+        "干"
+      ],
+      "story": "A little sprout rising from the earth brings happiness."
+    },
+    "若": {
+      "parts": [
+        "艹",
+        "右"
+      ],
+      "story": "Grass on the right is still young."
+    },
+    "際": {
+      "parts": [
+        "⻖",
+        "祭"
+      ],
+      "story": "An offering on a hill marks a special occasion."
+    },
+    "過": {
+      "parts": [
+        "咼",
+        "辶"
+      ],
+      "story": "A winding road tempts walkers to overdo it."
+    },
+    "婦": {
+      "parts": [
+        "女",
+        "帚"
+      ],
+      "story": "A lady balances a broom."
+    },
+    "祖": {
+      "parts": [
+        "礻",
+        "且"
+      ],
+      "story": "A shelf in a shrine honors an ancestor."
+    },
+    "互": {
+      "parts": [
+        "二",
+        "彑"
+      ],
+      "story": "Two linked hooks support each other mutually."
+    },
+    "帯": {
+      "parts": [
+        "丗",
+        "冖",
+        "巾"
+      ],
+      "story": "A cloth under a narrow cover becomes a sash."
+    },
+    "護": {
+      "parts": [
+        "言",
+        "蒦"
+      ],
+      "story": "Words safeguard a bird hidden under grass."
+    },
+    "落": {
+      "parts": [
+        "艹",
+        "洛"
+      ],
+      "story": "Leaves fall into a river under the grass."
+    },
+    "労": {
+      "parts": [
+        "⺍",
+        "冖",
+        "力"
+      ],
+      "story": "Three drops above a strong arm show labor."
+    },
+    "悲": {
+      "parts": [
+        "非",
+        "心"
+      ],
+      "story": "A mistake makes the heart grieve."
+    },
+    "想": {
+      "parts": [
+        "相",
+        "心"
+      ],
+      "story": "What the eye sees in a tree becomes a concept in the heart."
+    },
+    "願": {
+      "parts": [
+        "原",
+        "頁"
+      ],
+      "story": "A head bends over the original petition."
+    },
+    "危": {
+      "parts": [
+        "𠂊",
+        "厄"
+      ],
+      "story": "A hook on a cliff looks dangerous."
+    },
+    "静": {
+      "parts": [
+        "青",
+        "争"
+      ],
+      "story": "A blue sky makes an argument go quiet."
+    },
+    "徒": {
+      "parts": [
+        "彳",
+        "走"
+      ],
+      "story": "A slow step and a run both happen on foot."
+    },
+    "靴": {
+      "parts": [
+        "革",
+        "化"
+      ],
+      "story": "Leather changes into shoes."
+    },
+    "怖": {
+      "parts": [
+        "忄",
+        "布"
+      ],
+      "story": "The heart sees a dreadful shape under a cloth."
+    },
+    "探": {
+      "parts": [
+        "扌",
+        "㓁",
+        "木"
+      ],
+      "story": "A hand must grope for a branch in the dark."
+    },
+    "吹": {
+      "parts": [
+        "口",
+        "欠"
+      ],
+      "story": "An open mouth takes a breath to blow."
+    },
+    "才": {
+      "parts": [
+        "扌"
+      ],
+      "story": "A tiny hooked hand draws like a genius."
+    },
+    "利": {
+      "parts": [
+        "禾",
+        "刂"
+      ],
+      "story": "A blade cutting grain brings a profit."
+    },
+    "消": {
+      "parts": [
+        "氵",
+        "肖"
+      ],
+      "story": "Water covers a small moon of light to extinguish it."
+    },
+    "敗": {
+      "parts": [
+        "貝",
+        "攵"
+      ],
+      "story": "A tool strikes a shell too hard and meets failure."
+    },
+    "困": {
+      "parts": [
+        "囗",
+        "木"
+      ],
+      "story": "A tree trapped inside a wall is in a quandary."
+    },
+    "飛": {
+      "parts": [
+        "升"
+      ],
+      "story": "Two wings rise above a ladder to fly."
+    },
+    "判": {
+      "parts": [
+        "半",
+        "刂"
+      ],
+      "story": "A blade cuts an apple in half after careful judgement."
+    },
+    "精": {
+      "parts": [
+        "米",
+        "青"
+      ],
+      "story": "Blue light shines on refined rice."
+    },
+    "賛": {
+      "parts": [
+        "夫",
+        "貝"
+      ],
+      "story": "Two men holding shells approve a trade."
+    },
+    "到": {
+      "parts": [
+        "至",
+        "刂"
+      ],
+      "story": "A blade reaches the line to signal arrival."
+    },
+    "的": {
+      "parts": [
+        "白",
+        "勺"
+      ],
+      "story": "A spoon throws a white bean at the bull's eye."
+    },
+    "挑": {
+      "parts": [
+        "扌",
+        "兆"
+      ],
+      "story": "A hand catches a sign of a coming challenge."
+    },
+    "未": {
+      "parts": [
+        "木"
+      ],
+      "story": "The tree with the short top branch has not yet grown."
+    },
+    "絵": {
+      "parts": [
+        "糸",
+        "会"
+      ],
+      "story": "Threads meet to form a picture."
+    },
+    "和": {
+      "parts": [
+        "禾",
+        "口"
+      ],
+      "story": "Grain in every mouth brings harmony."
+    },
+    "神": {
+      "parts": [
+        "礻",
+        "申"
+      ],
+      "story": "A line rises through a shrine sign toward the gods."
+    },
+    "流": {
+      "parts": [
+        "氵",
+        "㐬"
+      ],
+      "story": "Water carries three loose strands in the current."
+    },
+    "原": {
+      "parts": [
+        "厂",
+        "白",
+        "小"
+      ],
+      "story": "White water runs from a cliff into a meadow."
+    },
+    "妻": {
+      "parts": [
+        "⺕",
+        "女"
+      ],
+      "story": "A wife holds a broom like a microphone and sings."
+    },
+    "景": {
+      "parts": [
+        "日",
+        "京"
+      ],
+      "story": "The sun above the capital lights the scenery."
+    },
+    "杯": {
+      "parts": [
+        "木",
+        "不"
+      ],
+      "story": "A wooden cup beside a negative mark is a counter for cupfuls."
+    },
+    "閉": {
+      "parts": [
+        "門",
+        "才"
+      ],
+      "story": "A clever hand keeps the gate closed."
+    },
+    "髪": {
+      "parts": [
+        "髟",
+        "友"
+      ],
+      "story": "A friend combs the long hair of the head."
+    },
+    "像": {
+      "parts": [
+        "亻",
+        "象"
+      ],
+      "story": "A person carves an elephant statue."
+    },
+    "石": {
+      "parts": [
+        "口"
+      ],
+      "story": "A square under a cliff is a stone."
+    },
+    "全": {
+      "parts": [
+        "人",
+        "王"
+      ],
+      "story": "A person shelters the whole king."
+    },
+    "投": {
+      "parts": [
+        "扌",
+        "殳"
+      ],
+      "story": "A hand lifts a stick to throw."
+    },
+    "美": {
+      "parts": [
+        "⺷",
+        "大"
+      ],
+      "story": "A large sheep shows surprising beauty."
+    },
+    "港": {
+      "parts": [
+        "氵",
+        "巷"
+      ],
+      "story": "Water fills a street beside the harbor."
+    },
+    "側": {
+      "parts": [
+        "亻",
+        "則"
+      ],
+      "story": "A person holds a rule at one side."
+    },
+    "規": {
+      "parts": [
+        "夫",
+        "見"
+      ],
+      "story": "A man looks for a standard measure."
+    },
+    "娘": {
+      "parts": [
+        "女",
+        "良"
+      ],
+      "story": "A woman smiles at good news from her daughter."
+    },
+    "除": {
+      "parts": [
+        "⻖",
+        "余"
+      ],
+      "story": "Extra stones on the hill are what we exclude."
+    },
+    "彼": {
+      "parts": [
+        "彳",
+        "皮"
+      ],
+      "story": "Footsteps on a hide show where he went."
+    },
+    "歳": {
+      "parts": [
+        "止",
+        "戌",
+        "小"
+      ],
+      "story": "A small foot stops beside a guard at year-end."
+    },
+    "録": {
+      "parts": [
+        "金",
+        "彔"
+      ],
+      "story": "A metal needle follows a record."
+    },
+    "船": {
+      "parts": [
+        "舟",
+        "㕣"
+      ],
+      "story": "A mouth calls from a boat to a passing ship."
+    },
+    "馬": {
+      "parts": [
+        "灬"
+      ],
+      "story": "Four dots mark the hooves of a horse."
+    },
+    "酒": {
+      "parts": [
+        "氵",
+        "酉"
+      ],
+      "story": "Water goes into a jar of sake."
+    },
+    "放": {
+      "parts": [
+        "方",
+        "攵"
+      ],
+      "story": "A stick lifts a flag to set free a bird."
+    },
+    "亡": {
+      "parts": [
+        "亠",
+        "匸"
+      ],
+      "story": "An empty corner under a lid recalls the deceased."
+    },
+    "政": {
+      "parts": [
+        "正",
+        "攵"
+      ],
+      "story": "A stick points out what is correct in politics."
+    },
+    "因": {
+      "parts": [
+        "囗",
+        "大"
+      ],
+      "story": "A large shape inside a box reveals the cause."
+    },
+    "渡": {
+      "parts": [
+        "氵",
+        "度"
+      ],
+      "story": "Water crossing a marked degree signals transit."
+    },
+    "捕": {
+      "parts": [
+        "扌",
+        "甫"
+      ],
+      "story": "A hand reaches over a field to catch a ball."
+    },
+    "押": {
+      "parts": [
+        "扌",
+        "甲"
+      ],
+      "story": "A hand gives a shield a push."
+    },
+    "恥": {
+      "parts": [
+        "耳",
+        "心"
+      ],
+      "story": "A heart feels shame when an ear hears gossip."
+    },
+    "偶": {
+      "parts": [
+        "亻",
+        "禺"
+      ],
+      "story": "A person accidentally bumps a tall figure."
+    },
+    "草": {
+      "parts": [
+        "艹",
+        "早"
+      ],
+      "story": "Early shoots form grass."
+    },
+    "球": {
+      "parts": [
+        "王",
+        "求"
+      ],
+      "story": "A king requests a ball."
+    },
+    "陽": {
+      "parts": [
+        "⻖",
+        "昜"
+      ],
+      "story": "A hill catches the first sunshine."
+    },
+    "殺": {
+      "parts": [
+        "乂",
+        "木",
+        "殳"
+      ],
+      "story": "A crossed tree warns that frost can kill a seedling."
+    },
+    "煙": {
+      "parts": [
+        "火",
+        "垔"
+      ],
+      "story": "Fire under a lid makes smoke."
+    },
+    "増": {
+      "parts": [
+        "土",
+        "曽"
+      ],
+      "story": "More layers of earth increase the height."
+    },
+    "費": {
+      "parts": [
+        "弗",
+        "貝"
+      ],
+      "story": "Shells crossing two lines mark an expense."
+    },
+    "抜": {
+      "parts": [
+        "扌",
+        "友"
+      ],
+      "story": "A hand helps a friend slip out."
+    },
+    "浮": {
+      "parts": [
+        "氵",
+        "孚"
+      ],
+      "story": "A child reaches for a floating drop of water."
+    },
+    "破": {
+      "parts": [
+        "石",
+        "皮"
+      ],
+      "story": "A stone can rend a thin skin."
+    },
+    "戻": {
+      "parts": [
+        "戸",
+        "大"
+      ],
+      "story": "A large figure returns to a door ready to re-enter."
+    },
+    "偉": {
+      "parts": [
+        "亻",
+        "韋"
+      ],
+      "story": "A person walking in great shoes looks admirable."
+    },
+    "葉": {
+      "parts": [
+        "艹",
+        "枼"
+      ],
+      "story": "A generation of grass grows on wood as a leaf."
+    },
+    "働": {
+      "parts": [
+        "亻",
+        "動"
+      ],
+      "story": "A person moves to work."
+    },
+    "皆": {
+      "parts": [
+        "比",
+        "白"
+      ],
+      "story": "Compare the white stones to see if all match."
+    },
+    "等": {
+      "parts": [
+        "竹",
+        "寺"
+      ],
+      "story": "Temple workers compare bamboo poles to check their quality."
+    },
+    "易": {
+      "parts": [
+        "日",
+        "勿"
+      ],
+      "story": "Sun through a fluttering flag makes the wind easy to see."
+    },
+    "財": {
+      "parts": [
+        "貝",
+        "才"
+      ],
+      "story": "A talented hand turns shells into property."
+    },
+    "供": {
+      "parts": [
+        "亻",
+        "共"
+      ],
+      "story": "A person joins the group to submit a request."
+    },
+    "慣": {
+      "parts": [
+        "忄",
+        "貫"
+      ],
+      "story": "A string runs through a heart accustomed to practice."
+    },
+    "貧": {
+      "parts": [
+        "分",
+        "貝"
+      ],
+      "story": "Dividing a single shell between many people shows poverty."
+    },
+    "盗": {
+      "parts": [
+        "次",
+        "皿"
+      ],
+      "story": "The next person by the dish tries to steal it."
+    },
+    "抱": {
+      "parts": [
+        "扌",
+        "包"
+      ],
+      "story": "A hand wraps a parcel in an embrace."
+    },
+    "王": {
+      "parts": [
+        "王"
+      ],
+      "story": "Three levels of land unite under one king."
+    },
+    "他": {
+      "parts": [
+        "亻",
+        "也"
+      ],
+      "story": "A person follows the other winding path."
+    },
+    "君": {
+      "parts": [
+        "尹",
+        "口"
+      ],
+      "story": "A mister with a staff opens his mouth."
+    },
+    "泳": {
+      "parts": [
+        "氵",
+        "永"
+      ],
+      "story": "Water keeps moving forever when I swim."
+    },
+    "鳴": {
+      "parts": [
+        "口",
+        "鳥"
+      ],
+      "story": "A bird opens its mouth to chirp."
+    },
+    "箱": {
+      "parts": [
+        "竹",
+        "相"
+      ],
+      "story": "Bamboo above a tree and an eye makes a box."
+    },
+    "忙": {
+      "parts": [
+        "忄",
+        "亡"
+      ],
+      "story": "A heart that loses itself is busy."
+    },
+    "掛": {
+      "parts": [
+        "扌",
+        "卦"
+      ],
+      "story": "A hand uses two marks on a wall to hang a picture."
+    },
+    "幾": {
+      "parts": [
+        "幺",
+        "戍"
+      ],
+      "story": "Two threads cross a guard who asks how many."
+    },
+    "逃": {
+      "parts": [
+        "兆",
+        "辶"
+      ],
+      "story": "A sudden sign on the road suggests escape."
+    },
+    "将": {
+      "parts": [
+        "⺦",
+        "⺤",
+        "寸"
+      ],
+      "story": "A hand measures an inch beside the leader."
+    }
+  }
+}
