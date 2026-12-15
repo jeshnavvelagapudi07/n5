@@ -652,7 +652,7 @@ export function exam({ n, drill: dr = null }, lv = "n5") {
     for (const s of sections) for (const m of s.mondai) m.qs.forEach((q, i) => { const a = answers[`${s.key}-${m.no}-${i}`]; if (a != null) store.noteAnswer(q, a === q.answer); });
     if (dr || practice) return drillDone();
     const sc = scoreExam(sections, answers, lv);
-    store.recordTest(key, { score: sc.total, passed: sc.passed, lang: sc.lang, reading: sc.reading, listen: sc.listen, minutes: Math.round((Date.now() - startedAt) / 60000) });
+    store.recordTest(key, { mondai: sc.rows.map(r => [r.kind, r.ok, r.total]), score: sc.total, passed: sc.passed, lang: sc.lang, reading: sc.reading, listen: sc.listen, minutes: Math.round((Date.now() - startedAt) / 60000) });
     root.replaceChildren(report(sc));
     root.querySelector("h2")?.focus();
   }

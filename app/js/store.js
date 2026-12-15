@@ -23,7 +23,7 @@ export const DEFAULT_SETTINGS = {
 };
 
 function fresh() {
-  return { v: VERSION, created: Date.now(), settings: { ...DEFAULT_SETTINGS }, lessons: {}, diary: {}, xp: {}, xpDevices: {}, bestStreak: 0, reading: {}, srs: {}, tests: {}, drills: {}, talks: {}, streak: { last: null, count: 0 }, activity: {}, plan: null, mistakes: {}, seen: {} };
+  return { v: VERSION, created: Date.now(), settings: { ...DEFAULT_SETTINGS }, lessons: {}, coach: {}, diary: {}, xp: {}, xpDevices: {}, bestStreak: 0, reading: {}, srs: {}, tests: {}, drills: {}, talks: {}, streak: { last: null, count: 0 }, activity: {}, plan: null, mistakes: {}, seen: {} };
 }
 
 export function trimSeen(seen, limit = 20000) {
@@ -52,7 +52,7 @@ function migrate(d) {
   const settings = { ...f.settings, ...(d.settings || {}) };
   delete settings.kana; // replaced by "script"
   if (![20, 50, 100].includes(settings.goal)) settings.goal = 50;
-  return { ...f, ...d, ...mergeXP(d), diary: trimDiary(d.diary), bestStreak: Math.max(d.bestStreak || 0, d.streak?.count || 0), reading: d.reading || {}, seen: trimSeen(d.seen), settings, v: VERSION };
+  return { ...f, ...d, ...mergeXP(d), diary: trimDiary(d.diary), coach: d.coach || {}, bestStreak: Math.max(d.bestStreak || 0, d.streak?.count || 0), reading: d.reading || {}, seen: trimSeen(d.seen), settings, v: VERSION };
 }
 
 let state = fresh();
@@ -125,6 +125,7 @@ export function merge(a, b, newerHint) {
     out.settings.leagueChanged = consent.leagueChanged;
   }
   out.diary = trimDiary({ ...a.diary, ...b.diary });
+  out.coach = mergeCoach(a.coach,b.coach);
   out.seen = { ...a.seen };
   for (const [id, at] of Object.entries(b.seen)) out.seen[id] = Math.max(out.seen[id] || 0, at);
   out.seen = trimSeen(out.seen);
@@ -463,4 +464,21 @@ export function saveDiary(text) {
   const id = today() + "/" + Date.now() + "/" + hash(text);
   state.diary = trimDiary({ ...state.diary, [id]: text.slice(0, 400) });
   addXP("diary", 1, true);
+}
+
+function mergeCoach(a,b) {
+  if (a.week !== b.week) return (a.week || "") > (b.week || "") ? a : b;
+  if (!a.week) return {};
+  const newer = (a.at || 0) > (b.at || 0) ? a : b;
+  const checks = { ...a.checks };
+  for (const [key, v] of Object.entries(b.checks || {})) {
+    if (!checks[key] || checks[key].at < v.at) checks[key] = v;
+  }
+  return { ...newer, ai: newer.ai || a.ai || b.ai, checks };
+}
+
+export function updateCoach(week, changes) {
+  const previous = state.coach.week === week ? state.coach : {};
+  state.coach = { ...previous, week, at: Date.now(), ...changes };
+  save();
 }
