@@ -23,7 +23,7 @@ export const DEFAULT_SETTINGS = {
 };
 
 function fresh() {
-  return { v: VERSION, created: Date.now(), settings: { ...DEFAULT_SETTINGS }, lessons: {}, coach: {}, diary: {}, xp: {}, xpDevices: {}, bestStreak: 0, reading: {}, srs: {}, tests: {}, drills: {}, talks: {}, streak: { last: null, count: 0 }, activity: {}, plan: null, mistakes: {}, seen: {} };
+  return { v: VERSION, created: Date.now(), settings: { ...DEFAULT_SETTINGS }, lessons: {}, custom: {}, passages: {}, coach: {}, diary: {}, xp: {}, xpDevices: {}, bestStreak: 0, reading: {}, srs: {}, tests: {}, drills: {}, talks: {}, streak: { last: null, count: 0 }, activity: {}, plan: null, mistakes: {}, seen: {} };
 }
 
 export function trimSeen(seen, limit = 20000) {
@@ -52,7 +52,7 @@ function migrate(d) {
   const settings = { ...f.settings, ...(d.settings || {}) };
   delete settings.kana; // replaced by "script"
   if (![20, 50, 100].includes(settings.goal)) settings.goal = 50;
-  return { ...f, ...d, ...mergeXP(d), diary: trimDiary(d.diary), coach: d.coach || {}, bestStreak: Math.max(d.bestStreak || 0, d.streak?.count || 0), reading: d.reading || {}, seen: trimSeen(d.seen), settings, v: VERSION };
+  return { ...f, ...d, ...mergeXP(d), diary: trimDiary(d.diary), coach: d.coach || {}, custom: recent(d.custom,500), passages: recent(d.passages,10), bestStreak: Math.max(d.bestStreak || 0, d.streak?.count || 0), reading: d.reading || {}, seen: trimSeen(d.seen), settings, v: VERSION };
 }
 
 let state = fresh();
@@ -126,6 +126,8 @@ export function merge(a, b, newerHint) {
   }
   out.diary = trimDiary({ ...a.diary, ...b.diary });
   out.coach = mergeCoach(a.coach,b.coach);
+  out.custom = recent({ ...a.custom, ...b.custom },500);
+  out.passages = recent({ ...a.passages, ...b.passages },10);
   out.seen = { ...a.seen };
   for (const [id, at] of Object.entries(b.seen)) out.seen[id] = Math.max(out.seen[id] || 0, at);
   out.seen = trimSeen(out.seen);
@@ -157,6 +159,7 @@ export function merge(a, b, newerHint) {
   const latest = (a.streak.last || "") > (b.streak.last || "") ? a : a.streak.last === b.streak.last
     ? (a.streak.count > b.streak.count ? a : b.streak.count > a.streak.count ? b : newer) : b;
   out.streak = { ...latest.streak };
+  for (const key of Object.keys(out.srs)) if (key.startsWith("c:") && !out.custom[key.slice(2)]) delete out.srs[key];
   out.bestStreak = Math.max(a.bestStreak, b.bestStreak);
   Object.assign(out, mergeXP(a, b));
   reachGoal(out);
@@ -481,4 +484,28 @@ export function updateCoach(week, changes) {
   const previous = state.coach.week === week ? state.coach : {};
   state.coach = { ...previous, week, at: Date.now(), ...changes };
   save();
+}
+
+// Bounded, newest first. Device pairs may have learned different personal words.
+function recent(rows, cap) {
+  return Object.fromEntries(Object.entries(rows || {}).sort(([a,x],[b,y]) => y.at-x.at || a.localeCompare(b)).slice(0,cap));
+}
+
+export function savePassage(text) {
+  const excerpt = text.trim().slice(0,2000);
+  if (!excerpt) return;
+  state.passages[hash(excerpt)] = { text:excerpt, at:Date.now() };
+  state.passages = recent(state.passages,10);
+  save(true);
+}
+
+export function addCustom(word, reading, meaning) {
+  if (![word,reading,meaning].every(x => typeof x === "string" && x.trim())) return null;
+  const card = { word:word.trim().slice(0,50), reading:reading.trim().slice(0,60), meaning:meaning.trim().slice(0,100), at:Date.now() };
+  const id = hash(card.word + "/" + card.reading).toString(36);
+  if (!state.custom[id] && Object.keys(state.custom).length >= 500) return null;
+  state.custom[id] = card;
+  const key = "c:" + id;
+  if (!learnItems([key])) save();
+  return key;
 }

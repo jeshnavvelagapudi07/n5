@@ -60,7 +60,14 @@ async function session(root) {
   for (const key of keys) {
     const id = key.slice(2);
     let q = null;
-    if (key[0] === "v") {
+    if (key[0] === "c") {
+      const card = store.get().custom[id];
+      if (!card) continue;
+      const choices = shuffle([card.meaning, ...shuffle([...new Set(pool.map(w => w.meaning))].filter(m => m && m !== card.meaning), r).slice(0,3)], r);
+      q = { id:key, type:"meaning", section:"vocab", label:"Personal card · Choose the meaning",
+        prompt:kanaOnly() ? card.reading : card.word, choices, answer:choices.indexOf(card.meaning),
+        why:card.reading + " · " + card.meaning };
+    } else if (key[0] === "v") {
       const w = pool.find((x) => x.id === id);
       if (!w) continue;
       const kinds = ["meaning", "reverse"];
