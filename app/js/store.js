@@ -9,6 +9,7 @@ const VERSION = 1;
 
 export const DEFAULT_SETTINGS = {
   script: "kana",    // kana | both | kanji — how Japanese text is shown (kanji are taught in the kanji steps)
+  goal: 50, league: null,
   tapWords: true,
   romaji: true,      // show romaji on vocabulary cards
   rate: 0.9,         // speech rate
@@ -22,7 +23,7 @@ export const DEFAULT_SETTINGS = {
 };
 
 function fresh() {
-  return { v: VERSION, created: Date.now(), settings: { ...DEFAULT_SETTINGS }, lessons: {}, reading: {}, srs: {}, tests: {}, drills: {}, talks: {}, streak: { last: null, count: 0 }, activity: {}, plan: null, mistakes: {}, seen: {} };
+  return { v: VERSION, created: Date.now(), settings: { ...DEFAULT_SETTINGS }, lessons: {}, xp: {}, xpDevices: {}, bestStreak: 0, reading: {}, srs: {}, tests: {}, drills: {}, talks: {}, streak: { last: null, count: 0 }, activity: {}, plan: null, mistakes: {}, seen: {} };
 }
 
 export function trimSeen(seen, limit = 20000) {
@@ -50,7 +51,8 @@ function migrate(d) {
   const f = fresh();
   const settings = { ...f.settings, ...(d.settings || {}) };
   delete settings.kana; // replaced by "script"
-  return { ...f, ...d, reading: d.reading || {}, seen: trimSeen(d.seen), settings, v: VERSION };
+  if (![20, 50, 100].includes(settings.goal)) settings.goal = 50;
+  return { ...f, ...d, ...mergeXP(d), bestStreak: Math.max(d.bestStreak || 0, d.streak?.count || 0), reading: d.reading || {}, seen: trimSeen(d.seen), settings, v: VERSION };
 }
 
 let state = fresh();
@@ -116,6 +118,12 @@ export function merge(a, b, newerHint) {
   out.created = Math.min(a.created || Infinity, b.created || Infinity);
   out.updated = Math.max(a.updated || 0, b.updated || 0);
   out.settings = { ...newer.settings };
+  // An unrelated offline save must not undo an explicit league opt-out.
+  const consent = (a.settings.leagueChanged || 0) > (b.settings.leagueChanged || 0) ? a.settings : b.settings;
+  if (consent.leagueChanged) {
+    out.settings.league = consent.league;
+    out.settings.leagueChanged = consent.leagueChanged;
+  }
   out.seen = { ...a.seen };
   for (const [id, at] of Object.entries(b.seen)) out.seen[id] = Math.max(out.seen[id] || 0, at);
   out.seen = trimSeen(out.seen);
@@ -144,8 +152,12 @@ export function merge(a, b, newerHint) {
   }
   for (const [k, v] of [...Object.entries(a.talks || {}), ...Object.entries(b.talks || {})]) out.talks[k] = Math.max(out.talks[k] || 0, v);
   for (const [k, v] of [...Object.entries(a.drills || {}), ...Object.entries(b.drills || {})]) out.drills[k] = Math.max(out.drills[k] ?? 0, v);
-  out.streak = (a.streak.last || "") > (b.streak.last || "") ? a.streak : (b.streak.last || "") > (a.streak.last || "") ? b.streak
-    : { last: a.streak.last, count: Math.max(a.streak.count, b.streak.count) };
+  const latest = (a.streak.last || "") > (b.streak.last || "") ? a : a.streak.last === b.streak.last
+    ? (a.streak.count > b.streak.count ? a : b.streak.count > a.streak.count ? b : newer) : b;
+  out.streak = { ...latest.streak };
+  out.bestStreak = Math.max(a.bestStreak, b.bestStreak);
+  Object.assign(out, mergeXP(a, b));
+  reachGoal(out);
   for (const [d, n] of [...Object.entries(a.activity), ...Object.entries(b.activity)]) out.activity[d] = Math.max(out.activity[d] || 0, n);
   out.plan = (a.plan?.made || 0) >= (b.plan?.made || 0) ? a.plan || null : b.plan || null;
   for (const [k, v] of [...Object.entries(a.mistakes || {}), ...Object.entries(b.mistakes || {})]) if (!out.mistakes[k] || v.last > out.mistakes[k].last) out.mistakes[k] = v;
@@ -161,7 +173,9 @@ export const onChange = (f) => (listeners.add(f), () => listeners.delete(f));
 
 export function setSetting(k, v) {
   state.settings[k] = v;
-  save();
+  if (k === "league") state.settings.leagueChanged = Date.now();
+  if (k === "goal") reachGoal(state);
+  save(k === "league");
 }
 
 /* ---- lesson steps ---- */
@@ -178,8 +192,11 @@ export function stepDone(n, key) {
 export function completeStep(n, key, score = null, passed = true) {
   const l = lesson(n);
   if (score !== null) l.scores[key] = Math.max(l.scores[key] ?? 0, score);
-  if (passed) l.done[key] = true;
   activity(1);
+  if (passed && !l.done[key]) {
+    l.done[key] = true;
+    return addXP("step", 1, true);
+  }
   save(true);
 }
 
@@ -220,6 +237,7 @@ export function recordTest(id, result) {
   t.passed ||= result.passed;
   t.history = [...t.history, { date: Date.now(), ...result }].slice(-10);
   activity(1);
+  if (id.startsWith("jlpt-")) return addXP("mock", 1, true);
   save(true);
 }
 
@@ -295,8 +313,10 @@ export function storyUnlocked(story, done = lessonDone) {
 }
 
 export function finishStory(id, score) {
+  const first = !state.reading[id]?.done;
   state.reading[id] = { done: true, score, at: Date.now() };
   activity(1);
+  if (first) return addXP("story", 1, true);
   save();
 }
 
@@ -313,6 +333,7 @@ export function review(key, correct) {
   if (!it) return;
   state.srs[key] = SRS.answer(it, correct, Date.now());
   activity(1);
+  if (correct) return addXP("review");
   save();
 }
 
@@ -338,12 +359,61 @@ export const MAX_FREEZES = 2;
 function activity(n) {
   const d = today();
   state.activity[d] = (state.activity[d] || 0) + n;
-  const s = state.streak;
-  if (s.last !== d) {
+}
+
+const points = { review: 1, step: 10, story: 15, mock: 50, diary: 10 };
+
+// Merge monotone counters separately per installation. A repeat sync cannot
+// double credit a device, and two offline learners' sessions both count.
+function mergeXP(a, b = {}) {
+  const xp = {}, xpDevices = {};
+  const days = [...new Set([...Object.keys(a.xp || {}), ...Object.keys(b.xp || {})])]
+    .filter(d => /^\d{4}-\d\d-\d\d$/.test(d)).sort().slice(-400);
+  for (const day of days) {
+    const totals = xpDevices[day] = {};
+    for (const src of [a, b]) {
+      for (const [device, n] of Object.entries(src.xpDevices?.[day] || { legacy: src.xp?.[day] })) {
+        if (Number.isSafeInteger(n) && n > 0) totals[device] = Math.max(totals[device] || 0, n);
+      }
+    }
+    xp[day] = Object.values(totals).reduce((sum, v) => sum + v, 0);
+  }
+  return { xp, xpDevices };
+}
+
+let device;
+function installation() {
+  if (device) return device;
+  try { device = localStorage.getItem("n5-xp-device"); } catch { /* private mode */ }
+  if (!device) {
+    device = Array.from(crypto.getRandomValues(new Uint8Array(6)), b => b.toString(16).padStart(2, "0")).join("");
+    try { localStorage.setItem("n5-xp-device", device); } catch { /* session only */ }
+  }
+  return device;
+}
+
+export const dailyXP = () => state.xp[today()] || 0;
+export function addXP(kind, n = 1, milestone = false) {
+  if (!Object.hasOwn(points, kind) || !Number.isSafeInteger(n) || n < 1) return;
+  const d = today(), id = installation(), gain = points[kind] * n;
+  const totals = state.xpDevices[d] ||= {};
+  totals[id] = (totals[id] || 0) + gain;
+  state.xp[d] = (state.xp[d] || 0) + gain;
+  if (Object.keys(state.xp).length > 400) Object.assign(state, mergeXP(state));
+  reachGoal(state);
+  save(milestone);
+}
+
+function reachGoal(data) {
+  const d = today();
+  if ((data.xp[d] || 0) < data.settings.goal) return;
+  const s = data.streak;
+  if (!s.last || s.last < d) {
     const missed = daysSince(s.last) - 1;
     if (missed === 0) s.count += 1;
     else if (missed > 0 && missed <= (s.freezes || 0) && s.count) { s.freezes -= missed; s.saved = { day: d, used: missed }; s.count += 1; }
-    else s.count = 1;
+    else { s.count = 1; s.freezes = 0; }
+    data.bestStreak = Math.max(data.bestStreak, s.count);
     s.last = d;
     if (s.count % 7 === 0) s.freezes = Math.min(MAX_FREEZES, (s.freezes || 0) + 1);
   }

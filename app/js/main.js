@@ -5,7 +5,7 @@ import * as auth from "./auth.js";
 import * as sync from "./sync.js";
 import * as A from "./views/account.js";
 import * as remind from "./remind.js";
-import { h, page, btnLink, errorBox, skeleton, icon, empty } from "./ui.js";
+import { h, toast, page, btnLink, errorBox, skeleton, icon, empty } from "./ui.js";
 import * as store from "./store.js";
 import { applyTheme } from "./theme.js";
 import * as kana from "./kana.js";
@@ -80,6 +80,8 @@ for (const lv of ["n4", "n3"]) {
   route(`/${lv}/mock/:n`, (p) => J.exam(p, lv));
 }
 route("/progress", progress);
+route("/progress/badges", P.badges);
+route("/progress/league", P.league);
 route("/progress/:kind", P.learned);
 route("/admin", AD.admin);
 route("/admin/content", CE.contentHome);
@@ -131,6 +133,12 @@ function updateShell() {
   requestAnimationFrame(() => { shellQueued = false; updateBadge(); });
 }
 store.onChange(updateShell);
+let reached = store.dailyXP() >= store.settings().goal;
+store.onChange(() => {
+  const complete = store.dailyXP() >= store.settings().goal;
+  if (!reached && complete) toast("★ Daily goal reached!");
+  reached = complete;
+});
 setInterval(updateBadge, 60_000);
 
 /* ---------- routing ---------- */

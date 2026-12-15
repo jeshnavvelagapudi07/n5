@@ -296,7 +296,10 @@ test("streak freezes: earned every 7 days (2 at most) and used up on missed days
   globalThis.localStorage ??= { _: {}, getItem(k) { return this._[k] ?? null; }, setItem(k, v) { this._[k] = String(v); }, removeItem(k) { delete this._[k]; } };
   const store = await import("../app/js/store.js");
   const iso = (back) => { const d = new Date(); d.setDate(d.getDate() - back); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`; };
+  store.replace({ v: 1 });
+  store.addXP("review", 40); // One more lesson step reaches the default goal.
   const s = store.get();
+  assert.equal(store.streak(), 0);
   // a 6-day streak that ended yesterday: today makes 7 and earns a freeze
   s.streak = { last: iso(1), count: 6, freezes: 0 };
   store.completeStep(1, "vocab");
@@ -627,4 +630,67 @@ test("every course kanji has listed components and a memory story", () => {
     }
   }
   assert.deepEqual(entries["休"].parts, ["亻", "木"]);
+});
+
+test("XP rewards, daily threshold, missed days and first completions", async () => {
+  const store = await import("../app/js/store.js");
+  store.replace({ v: 1 });
+  assert.equal(store.settings().goal, 50);
+  assert.equal(store.settings().league, null);
+  store.completeStep(1, "goal", 0, false);
+  assert.equal(store.dailyXP(), 0);
+  store.completeStep(1, "goal");
+  store.completeStep(1, "goal");
+  store.finishStory("story", 60);
+  store.finishStory("story", 100);
+  store.learnItems(["k:木"]);
+  store.review("k:木", false);
+  assert.equal(store.dailyXP(), 25);
+  store.review("k:木", true);
+  store.addXP("diary");
+  assert.equal(store.dailyXP(), 36);
+  assert.equal(store.streak(), 0);
+  store.recordTest("jlpt-n5-1", { passed: false, score: 20 });
+  assert.equal(store.dailyXP(), 86);
+  assert.equal(store.streak(), 1);
+  store.addXP("review", 100);
+  assert.equal(store.streak(), 1);
+  store.replace({ v: 1 });
+});
+
+test("XP merge combines offline gains once and keeps 400 calendar dates", async () => {
+  const { merge } = await import("../app/js/store.js");
+  const { today } = await import("../app/js/util.js");
+  const day = today();
+  const a = { v: 1, xp: { [day]: 20 }, xpDevices: { [day]: { phone: 20 } } };
+  const b = { v: 1, xp: { [day]: 40 }, xpDevices: { [day]: { phone: 10, laptop: 30 } } };
+  const m = merge(a, b);
+  assert.equal(m.xp[day], 50);
+  assert.equal(m.streak.count, 1);
+  const stale = { v: 1, updated: 300, settings: { leagueChanged: 100, league: { name: "Learner-12345678" } } };
+  const left = { v: 1, updated: 200, settings: { leagueChanged: 200, league: null } };
+  assert.equal(merge(stale, left).settings.league, null);
+  assert.deepEqual(merge(m,b).xp, m.xp);
+  const xp = Object.fromEntries(Array.from({ length: 410 }, (_, i) => [today(new Date(2020, 0, i + 1)), 5]));
+  const result = merge({ v: 1, xp }, null);
+  assert.equal(Object.keys(result.xp).length, 400);
+  assert.equal(result.xp["2020-01-01"], undefined);
+});
+
+test("weekly XP uses local Monday even across DST and a year boundary", async () => {
+  const { weekScore, leagueName } = await import("../app/js/cloud.js");
+  const old = process.env.TZ;
+  try {
+    for (const zone of ["Asia/Tokyo", "America/New_York", "Pacific/Honolulu"]) {
+      process.env.TZ = zone;
+      const xp = { "2026-03-08": 15, "2026-03-09": 50 };
+      assert.deepEqual(weekScore(xp, new Date(2026, 2, 8, 23, 59)), { week: "2026-03-02", score: 15 });
+      assert.deepEqual(weekScore(xp, new Date(2026, 2, 9, 0, 1)), { week: "2026-03-09", score: 50 });
+      assert.equal(weekScore({}, new Date(2027, 0, 1)).week, "2026-12-28");
+    }
+    assert.match(leagueName("test-user"), /^Learner-[0-9]{8}$/);
+  } finally {
+    if (old === undefined) delete process.env.TZ;
+    else process.env.TZ = old;
+  }
 });

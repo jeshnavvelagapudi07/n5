@@ -2,9 +2,11 @@
 // Charts follow docs/design-system.md: one hue per chart (validated ramps), tooltips on
 // hover and focus, a legend, and a table view for every chart.
 import { h, page, stat, empty, btnLink, vizTip, STATUS_LABEL, crumbs, jp, notFound } from "../ui.js";
-import { STAGE_NAMES } from "../srs.js";
+import { DONE, STAGE_NAMES } from "../srs.js";
 import * as D from "../data.js";
 import * as store from "../store.js";
+import * as cloud from "../cloud.js";
+import * as auth from "../auth.js";
 import { today } from "../util.js";
 import { kanaProgress } from "./kana.js";
 import { bestMock } from "./jlpt.js";
@@ -35,9 +37,9 @@ export async function progress() {
   const recent = active.filter(([d]) => d >= today(month)).length;
   const head = { title: "Progress", eyebrow: "Your journey so far", lead: "Everything you've learned, how well you remember it, and when you studied." };
   if (!active.length && !Object.keys(s.srs).length && !Object.keys(s.tests).length && !passed) {
-    return page(head, empty({ title: "Nothing here yet", text: "Finish a kana unit or a lesson step and your progress will show up here.", action: btnLink("#/", "Start learning →", "primary") }));
+    return page(head, rewards(), empty({ title: "Nothing here yet", text: "Finish a kana unit or a lesson step and your progress will show up here.", action: btnLink("#/", "Start learning →", "primary") }));
   }
-  return page(head,
+  return page(head, rewards(),
     h("div", { class: "kpis" },
       tileLink("words", stat({ label: "Words", value: c.vocab, sub: `of ${totalWords.toLocaleString("en")} ${levels.length === 1 ? "N5 " : ""}words`, ico: "book-open", tone: "shu" })),
       tileLink("kanji", stat({ label: "Kanji", value: c.kanji, sub: `of ${totalKanji}`, ico: "pen-line", tone: "ai" })),
@@ -222,4 +224,58 @@ export async function learned({ kind }) {
   filter.addEventListener("input", draw);
   draw();
   return page(head, crumbs(["#/progress", "Progress"], k.title), h("div", { class: "row learned-tools" }, filter), list);
+}
+
+export function badgeCounts(s, n5) {
+  const items = Object.entries(s.srs);
+  const result = {
+    lessons: Object.values(s.lessons).filter(l => l.scores?.test >= 70 && l.scores.ktest >= 70).length,
+    words: items.filter(([key, it]) => key.startsWith("v:") && it.s >= DONE).length,
+    streak: s.bestStreak,
+    stories: Object.values(s.reading).filter(r => r.done).length,
+    reviews: items.reduce((sum, [, it]) => sum + (it.ok || 0), 0),
+    kanji: n5.filter(k => s.srs["k:" + k.char]).length,
+  };
+  for (const lv of ["n5", "n4", "n3"]) {
+    result[lv] = Number(Object.entries(s.tests).some(([id, t]) => id.startsWith("jlpt-" + lv + "-") && t.passed));
+  }
+  return result;
+}
+
+export async function badges() {
+  const [list, n5] = await Promise.all([D.json("badges.json", "."), D.json("kanji.json")]);
+  const totals = badgeCounts(store.get(), n5);
+  const earned = list.filter(b => totals[b.metric] >= b.target);
+  return page("Badges", crumbs(["#/progress", "Progress"], "Badges"),
+    h("p", { class: "sub" }, earned.length + " of " + list.length + " earned"),
+    h("ul", { class: "cards" }, list.map(b => {
+      const n = totals[b.metric], done = n >= b.target;
+      return h("li", { class: "card" },
+        h("p", { class: "eyebrow" }, done ? "★ Earned" : n + " of " + b.target),
+        h("strong", {}, b.title));
+    })));
+}
+
+export async function league() {
+  const uid = auth.user()?.uid;
+  const trail = crumbs(["#/progress", "Progress"], "Weekly league");
+  if (!uid || store.settings().league?.name !== cloud.leagueName(uid)) {
+    return page("Weekly league", trail, btnLink(uid ? "#/settings" : "#/login", uid ? "Join in Settings" : "Log in to join"));
+  }
+  try {
+    const board = await cloud.leaderboard(uid, store.get());
+    return page("Weekly league", trail,
+      h("p", { class: "sub" }, "Week of " + board.week + " · Top 30 · Equal scores share a rank"),
+      h("h2", {}, "Your rank #" + board.rank + " · " + board.score + " XP"),
+      h("ol", { class: "cards" }, board.players.map(p =>
+        h("li", { class: "card" }, "#" + (1 + board.players.filter(x => x.xp > p.xp).length) + " ",
+          h("strong", {}, p.name + (p.mine ? " (you)" : "")), " · " + p.xp + " XP"))));
+  } catch {
+    return page("Weekly league", trail, h("p", {}, "The leaderboard is unavailable. Your XP is still saved locally. Try again later."));
+  }
+}
+
+function rewards() {
+  return h("div", { class: "row" }, btnLink("#/progress/badges", "Badges", "ghost"),
+    store.settings().league ? btnLink("#/progress/league", "Weekly league", "ghost") : null);
 }

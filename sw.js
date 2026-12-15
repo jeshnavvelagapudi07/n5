@@ -1,7 +1,8 @@
 // Offline support. Network first (so updates show at once), cached copy when offline.
 // Bump VERSION when the list of app files changes so old caches are cleared.
-const VERSION = "n5-v71";
+const VERSION = "n5-v72";
 const SHELL = [
+  "data/badges.json",
   "app/fonts/parts.woff2",
   "data/kanji-parts.json",
   "data/n5/grammar-reviews.json", "data/n4/grammar-reviews.json", "data/n3/grammar-reviews.json",

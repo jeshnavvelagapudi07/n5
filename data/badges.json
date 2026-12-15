@@ -1,0 +1,107 @@
+[
+  {
+    "metric": "lessons",
+    "target": 1,
+    "title": "First lesson passed"
+  },
+  {
+    "metric": "lessons",
+    "target": 5,
+    "title": "5 lessons passed"
+  },
+  {
+    "metric": "lessons",
+    "target": 25,
+    "title": "25 lessons passed"
+  },
+  {
+    "metric": "lessons",
+    "target": 50,
+    "title": "50 lessons passed"
+  },
+  {
+    "metric": "lessons",
+    "target": 75,
+    "title": "75 lessons passed"
+  },
+  {
+    "metric": "words",
+    "target": 10,
+    "title": "10 words mastered"
+  },
+  {
+    "metric": "words",
+    "target": 100,
+    "title": "100 words mastered"
+  },
+  {
+    "metric": "words",
+    "target": 500,
+    "title": "500 words mastered"
+  },
+  {
+    "metric": "streak",
+    "target": 1,
+    "title": "First daily goal"
+  },
+  {
+    "metric": "streak",
+    "target": 7,
+    "title": "7 days in a goal streak"
+  },
+  {
+    "metric": "streak",
+    "target": 30,
+    "title": "30 days in a goal streak"
+  },
+  {
+    "metric": "streak",
+    "target": 100,
+    "title": "100 days in a goal streak"
+  },
+  {
+    "metric": "stories",
+    "target": 1,
+    "title": "First story read"
+  },
+  {
+    "metric": "stories",
+    "target": 10,
+    "title": "10 stories read"
+  },
+  {
+    "metric": "stories",
+    "target": 45,
+    "title": "45 stories read"
+  },
+  {
+    "metric": "reviews",
+    "target": 100,
+    "title": "100 correct reviews"
+  },
+  {
+    "metric": "reviews",
+    "target": 1000,
+    "title": "1000 correct reviews"
+  },
+  {
+    "metric": "n5",
+    "target": 1,
+    "title": "First N5 mock passed"
+  },
+  {
+    "metric": "n4",
+    "target": 1,
+    "title": "First N4 mock passed"
+  },
+  {
+    "metric": "n3",
+    "target": 1,
+    "title": "First N3 mock passed"
+  },
+  {
+    "metric": "kanji",
+    "target": 120,
+    "title": "All N5 kanji learned"
+  }
+]

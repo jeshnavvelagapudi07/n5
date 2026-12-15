@@ -1,3 +1,4 @@
+import * as cloud from "../cloud.js";
 import { h, page, crumbs, btn, toast, link, seg, switchEl } from "../ui.js";
 import * as store from "../store.js";
 import { LAST_LESSON, LEVELS } from "../data.js";
@@ -44,6 +45,10 @@ export async function settings() {
         h("select", { id: "script-sel", "aria-describedby": "script-help", onchange: (e) => store.setSetting("script", e.target.value) },
           [["kana", "Hiragana & katakana only (recommended)"], ["both", "Kanji with kana underneath"], ["kanji", "Kanji only"]]
             .map(([v, t]) => h("option", { value: v, selected: s.script === v }, t)))),
+      row("Daily goal", "Reach your XP goal to grow your streak. Earn 10 XP per new lesson step, 1 per correct review, 15 per new story and 50 per completed mock.",
+        seg("goal", [20, 50, 100].map(n => [String(n), n + " XP"]), String(s.goal), v => store.setSetting("goal", Number(v)), "Daily goal")),
+      auth.user() ? row("Weekly league", "Share a generated alias and weekly XP with signed-in learners. The week starts Monday. Leaving removes your scores.",
+        leagueSwitch(auth.user().uid), link("#/progress/league", "Standings")) : null,
       row("Tap words for meanings", "Open a word’s meaning and add it to reviews while studying.", sw("tapWords", "Tap words for meanings")),
       row("Romaji on word cards", "Show the Latin spelling under each word.", sw("romaji", "Show romaji on word cards")),
       row("Animations", "Page transitions, card motion and petals. “Reduced” keeps only what helps you follow along.",
@@ -174,4 +179,26 @@ function remindRows(row) {
       : !remind.pushReady() ? "Coming soon: notifications are being set up for this site." : "For phones and the installed app. Turn on in each device you use.", push),
     row("Email reminders", `To ${u.email} (a confirmed address only). Every email has a link to turn them off.`, email),
   ];
+}
+
+function leagueSwitch(uid) {
+  const name = cloud.leagueName(uid);
+  const toggle = switchEl(store.settings().league?.name === name, async enabled => {
+    toggle.disabled = true;
+    try {
+      if (enabled) {
+        const league = { name, since: cloud.weekScore({}).week };
+        await cloud.postScore(uid, { xp: store.get().xp, settings: { league } });
+        store.setSetting("league", league);
+      } else {
+        await cloud.leaveLeague(uid, store.settings().league);
+        store.setSetting("league", null);
+      }
+      toast(enabled ? "Joined as " + name : "You left the league.");
+    } catch {
+      toggle.checked = !enabled;
+      toast("Could not change league membership. Please try again.");
+    } finally { toggle.disabled = false; }
+  }, "Weekly league");
+  return toggle;
 }

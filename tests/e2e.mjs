@@ -88,7 +88,7 @@ await t("accessibility: no serious or critical axe problems on the main pages, l
   for (const theme of ["light", "dark"]) {
     await p.goto(BASE + "#/");
     await p.evaluate((t) => localStorage.setItem("n5-progress", JSON.stringify({ v: 1, settings: { theme: t } })), theme);
-    for (const hash of ["#/", "#/n5", "#/n4", "#/n3", "#/kana", "#/lesson/1", "#/lesson/1/vocab/1", "#/reviews", "#/mock", "#/mock/1", "#/progress", "#/settings", "#/search"]) {
+    for (const hash of ["#/", "#/n5", "#/n4", "#/n3", "#/kana", "#/lesson/1", "#/lesson/1/vocab/1", "#/reviews", "#/mock", "#/mock/1", "#/progress", "#/progress/badges", "#/read", "#/kanji/part/亻", "#/lesson/14/kanji", "#/settings", "#/search"]) {
       await p.goto(BASE + hash); await p.reload();
       await p.locator("main h1").first().waitFor();
       await p.evaluate(axeSrc); // evaluated through DevTools, so the page's CSP isn't involved
@@ -101,6 +101,24 @@ await t("accessibility: no serious or critical axe problems on the main pages, l
   assert.deepEqual(found, []);
   await p.close();
 });
+await t("daily goal: pass lesson steps, fill the ring and earn a badge", async () => {
+  const p = await newPage();
+  await p.setViewportSize({ width: 360, height: 780 });
+  await go(p, "#/settings");
+  await p.locator('label:has(input[name="goal"][value="20"])').click();
+  await go(p, "#/lesson/1/goal");
+  await p.click("text=Let's start");
+  await p.click("text=Take the quiz");
+  await answerAll(p, true);
+  await go(p, "#/");
+  await p.waitForSelector(".daily-goal .ring.full");
+  assert.match(await p.locator(".daily-goal").innerText(), /20 of 20 XP/);
+  await go(p, "#/progress");
+  await p.click("text=Badges");
+  await p.waitForSelector("li:has-text('First daily goal'):has-text('Earned')");
+  await p.close();
+});
+
 
 await t("lesson 1 flow: goal → vocab quiz → reviews queue", async () => {
   const p = await newPage();
@@ -1920,6 +1938,52 @@ await t("accounts: logging in asks before adding this device's guest progress to
   await p.close();
 });
 
+
+await t("weekly league: opt in, see top 30 and own rank, leave", async () => {
+  const fb = fakeFirebase();
+  const p = await fb.page();
+  let player = null, requests = 0;
+  await p.route("**/league/**", async route => {
+    const req = route.request();
+    const reply = (json, status = 200) => route.fulfill({ status, json, headers: { "Access-Control-Allow-Origin": "*" } });
+    requests++;
+    if (req.url().endsWith(":runQuery")) {
+      assert.equal(req.postDataJSON().structuredQuery.limit, 30);
+      return reply(Array.from({ length: 30 }, (_, i) => ({ document: { name: "players/o" + i,
+        fields: { name: { stringValue: "Learner-" + (20000000 + i) }, xp: { integerValue: String(200 - i) } } } })));
+    }
+    if (req.url().endsWith(":runAggregationQuery")) return reply([{ result: { aggregateFields: { ahead: { integerValue: "44" } } } }]);
+    assert.match(req.url(), /players\/u1$/);
+    if (req.method() === "DELETE") { player = null; return reply({}); }
+    if (req.method() === "PATCH") player = req.postDataJSON().fields;
+    return player ? reply({ fields: player }) : reply({ error: { status: "NOT_FOUND" } }, 404);
+  });
+  await p.goto(BASE + "#/signup");
+  await p.click("button:has-text('Continue with email')");
+  await p.fill("#f-email", "rae@example.com");
+  await p.fill("#f-password", "pass word 42");
+  await p.click("button:has-text('Sign up')");
+  await p.locator(".levels").waitFor();
+  await go(p, "#/settings");
+  const toggle = p.getByRole("switch", { name: "Weekly league" });
+  assert.equal(await toggle.isChecked(), false);
+  assert.equal(requests, 0);
+  await toggle.click();
+  await p.waitForSelector("text=Joined as");
+  assert.deepEqual(Object.keys(player).sort(), ["name", "xp"]);
+  assert.match(player.name.stringValue, /^Learner-[0-9]{8}$/);
+  await go(p, "#/progress/league");
+  await p.waitForSelector("text=Your rank #45");
+  assert.equal(await p.locator("main ol.cards > li").count(), 30);
+  await go(p, "#/settings");
+  await toggle.click();
+  await p.waitForSelector("text=You left the league");
+  assert.equal(player, null);
+  // The initial GETs of new progress and league records return 404.
+  assert.equal(errors.filter(e => /Failed to load resource.*status of 404/.test(e)).length, 2);
+  for (let i = errors.length - 1; i >= 0; i--) if (/Failed to load resource.*status of 404/.test(errors[i])) errors.splice(i, 1);
+  await p.close();
+});
 await t("accounts: streak reminders by email at a chosen time; studying updates the record; deleting the account removes it", async () => {
   const fb = fakeFirebase();
   const p = await fb.page();
@@ -1949,6 +2013,7 @@ await t("accounts: streak reminders by email at a chosen time; studying updates 
   assert.equal(r.push, false);
   assert.ok(r.tz && typeof r.streak === "number");
   // studying today updates the last study day the sender checks
+  await p.evaluate(async () => (await import("./app/js/store.js")).addXP("review", 40)); // 10 XP short of today’s goal
   await go(p, "#/lesson/1/vocab/1");
   await p.click("text=Take the quiz");
   await answerAll(p, true);
