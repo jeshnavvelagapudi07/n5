@@ -42,6 +42,7 @@ export function chatList() {
         h("p", {}, "Sora is your AI conversation partner: a university student in Tokyo who loves trains, ramen and drawing. Sora talks in easy Japanese, speaks aloud, listens when you use the mic, helps in English when you're stuck, and gives you feedback at the end."),
         h("p", { class: "sub" }, "Every lesson also has its own mission with Sora: open a lesson and choose “Talk with Sora”."))),
     ai.available() ? null : h("p", { class: "notice" }, icon("info", { size: 20 }), h("span", {}, "AI isn't set up on this site yet.")),
+    h("a", { class: "btn primary", href: "#/missions" }, "Practice missions"),
     h("h2", {}, "Role-play topics"),
     h("div", { class: "drills topics" }, TOPICS.map((t) => h("a", { class: "card drill topic", href: `#/chat/${t.id}` },
       h("span", { class: "m", lang: "ja" }, icon(t.ico, { size: 18 }), " ", t.jp),

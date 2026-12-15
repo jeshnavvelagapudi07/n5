@@ -694,3 +694,11 @@ test("weekly XP uses local Monday even across DST and a year boundary", async ()
     else process.env.TZ = old;
   }
 });
+
+test("missions have complete samples and count only real goal numbers once", async () => {
+  const { validGoals } = await import("../app/js/views/missions.js");
+  assert.deepEqual(validGoals([0,1,1,3,2,"1"],2),[1,2]);
+  const all = D("../missions.json");
+  for (const lv of ["n5","n4","n3"]) assert.equal(all.filter(m => m.level === lv).length, 10);
+  for (const m of all) assert.equal(m.opening_ja, m.dialogue[0]);
+});

@@ -361,7 +361,7 @@ function activity(n) {
   state.activity[d] = (state.activity[d] || 0) + n;
 }
 
-const points = { review: 1, step: 10, story: 15, mock: 50, diary: 10 };
+const points = { mission: 10, review: 1, step: 10, story: 15, mock: 50, diary: 10 };
 
 // Merge monotone counters separately per installation. A repeat sync cannot
 // double credit a device, and two offline learners' sessions both count.

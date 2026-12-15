@@ -2101,6 +2101,30 @@ await t("accounts: a device that couldn't read the cloud never overwrites newer 
   await q.close();
 });
 
+await t("missions: sample offline, live goals, correction, notebook and completion", async () => {
+  const p = await newPage();
+  await go(p, "#/missions/m01");
+  await p.locator("details[open] .bubble").first().waitFor();
+  assert.equal(await p.locator(".chat-form").count(), 0);
+  await p.evaluate(() => {
+    let turn = 0;
+    globalThis.__N5_AI__ = () => ({ reply_ja: "はい。", reply_kana: "はい。", goals_met: [++turn],
+      correction: turn === 1 ? { original: "ミナだす", better: "ミナです", why_en: "Use desu" } : null });
+  });
+  await go(p, "#/missions");
+  await p.click('a[href="#/missions/m01"]');
+  await p.fill(".chat-form input", "ミナだす");
+  await p.click("text=Send");
+  await p.waitForSelector(".bubble:has-text('Use desu')");
+  assert.equal(await p.locator("main li.done").count(), 1);
+  await p.fill(".chat-form input", "おくにはどちらですか。");
+  await p.click("text=Send");
+  await p.waitForSelector("text=Mission complete");
+  assert.match(await p.locator("main").innerText(), /2\/2 goals · \+10 XP/);
+  assert.equal(await p.evaluate(() => Object.keys(JSON.parse(localStorage.getItem("n5-progress")).mistakes).length), 1);
+  await p.close();
+});
+
 await t("AI: explain a wrong answer, ask about grammar, talk in Japanese, settings (fake model)", async () => {
   const p = await newPage();
   await p.context().addInitScript(() => {
