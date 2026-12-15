@@ -314,7 +314,17 @@ export function examList(_params, lv = "n5") {
       row("random", completed ? "Fresh practice exam" : "Random exam", "Practice paper drawn from all sections. Unseen questions first, then the oldest repeats. This is not a fixed mock.")),
     h("h2", {}, "Drills · 練習"),
     h("p", {}, "Practise one もんだい type at a time, in exam format with a timer. Unseen questions come first. Review answers and explanations afterwards."),
-    L.sections.map((s) => h("div", { class: "drill-group" },
+    drillGroups(lv));
+}
+
+export function drillList(lv, listening = false) {
+  const title = cfg(lv).LV + (listening ? " listening drills" : " Mondai drills");
+  return page(title, crumbs(["#/practice","Practice"],title), drillGroups(lv,listening));
+}
+
+function drillGroups(lv, listening = false) {
+  const L = cfg(lv);
+  return L.sections.filter(s=>!listening || s.mondai.some(m=>m.area==="listening")).map((s) => h("div", { class: "drill-group" },
       h("h3", { lang: "ja" }, s.jp, h("span", { class: "sub" }, ` ${s.en}`)),
       h("div", { class: "drills" }, drillKinds(lv).filter((d) => d.section.key === s.key).map((d) => {
         const best = store.get().drills?.[drillKey(lv, d.kind)];
@@ -323,7 +333,7 @@ export function examList(_params, lv = "n5") {
           h("span", { class: "t" }, d.en.replace(/ \(.*\)$/, "")),
           h("span", { class: "sub" }, `${d.drill.n ? `${d.drill.n} questions` : `${d.drill.p} passages`} · ${d.drill.min} min`),
           best != null ? chip(`Best ${best}%`, best >= 80 ? "passed" : "started") : chip("Not tried", "new"));
-      })))));
+      }))));
 }
 
 /** A drill: one もんだい type in exam format, new questions each time. */

@@ -64,11 +64,9 @@ export async function levels(full = false) {
   const name = accountsEnabled() && auth.user()?.name ? auth.user().name.trim().split(/\s+/)[0] : "";
   const nextKana = !hp.done || hp.done < hp.total ? "h" : "k";
 
-  const cont = startedN5 || startedN4 || startedN3
-    ? { eyebrow: `Continue on the ${recLine.toUpperCase()} line`, title: rec.lesson ? rec.sub : rec.title, sub: rec.lesson ? "Next step · " + rec.title.replace(/^Lesson \d+: /, "") : rec.sub, href: rec.href, plate: station(recLine, rec.no, "lg"), glyph: "道", cta: "Continue →" }
-    : kanaDone && kanaDone < kanaTotal
-      ? { eyebrow: "Continue the kana course", title: nextKana === "h" ? "Hiragana" : "Katakana", sub: `${kanaDone} of ${kanaTotal} units passed`, href: `#/kana/${nextKana}`, plate: station("kana", kanaDone + 1, "lg"), glyph: nextKana === "h" ? "あ" : "ア", cta: "Continue →" }
-      : { eyebrow: "Start here", title: kanaDone ? "Start the N5 course" : "Learn hiragana first", sub: kanaDone ? "Lesson 1 is waiting: greetings, names and jobs." : "The first Japanese alphabet, five sounds at a time, with audio and typing practice.", href: kanaDone ? "#/n5" : "#/kana/h", plate: station(kanaDone ? "n5" : "kana", 1, "lg"), glyph: kanaDone ? "道" : "あ", cta: "Let's go →" };
+  const cont = startedN5 || startedN4 || startedN3 || kanaDone === kanaTotal
+    ? { title:rec.lesson ? rec.sub : rec.title, sub:rec.lesson ? "Next step · " + rec.title.replace(/^Lesson \d+: /, "") : rec.sub, href:rec.href }
+    : { title:nextKana === "h" ? "Hiragana" : "Katakana", sub:kanaDone+" of "+kanaTotal+" units passed", href:"#/kana/"+nextKana };
 
   const active = startedN5 || startedN4 || startedN3 || kanaDone === kanaTotal ? recLine : "kana";
   const rows = [
@@ -91,7 +89,7 @@ export async function levels(full = false) {
             : h("button",{class:"btn btn-block",disabled:true},"Coming soon"),
           !href ? null : h("div",{class:"row shortcuts"},
             id==="kana" ? [btnLink("#/kana/h/final","Kana test","quiet"),btnLink("#/kana/read","Reading drills","quiet")]
-              : [btnLink(mock,"Mock exams","quiet"),btnLink(mock+"/drill/kreading","Drills","quiet")]));
+              : [btnLink(mock,"Mock exams","quiet"),btnLink(mock+"/drills","Drills","quiet")]));
       })),btnLink("#/placement","Find my level","small","gauge"));
   }
   const state = store.get();
@@ -112,7 +110,7 @@ export async function levels(full = false) {
   return page({cls:"dashboard",title:[h("span",{},h("span",{lang:"ja"},jaHi)," ",enHi,name ? ", "+name : "","."),
     h("span",{class:"chip streak-line",title:store.freezeSaved() ? "A freeze saved your streak" : store.freezes()+" streak freezes available"},
       icon("flame",{size:16}),n+" day"+(n===1?"":"s"))]},
-    h("article",{class:"card resume"},
+    h("article",{class:"card next-study"},
       h("div",{class:"row"},h("strong",{class:"eyebrow"},rec.lesson && active!=="kana" ? level+" · Lesson "+rec.lesson : level),
         btnLink("#/courses", level+" · Change level","quiet")),
       h("h2",{},cont.title),h("p",{class:"sub"},cont.sub),btnLink(cont.href,"Continue","primary","arrow-right")),
@@ -143,10 +141,10 @@ export function practice() {
   const group = (title,rows) => h("section",{},h("h2",{},title),
     h("div",{class:"tool-grid"},rows.map(([href,ico,name,desc]) =>
       h("a",{class:"card tool",href},icon(ico),h("div",{},h("strong",{},name),h("p",{class:"sub"},desc))))));
-  return page({title:"Practice",cls:"tools"},
+  return page({title:"Practice",cls:"practice-page"},
     group("Read & listen",[
       ["#/read","book-open","Reading library","Listen to stories and check your understanding."],
-      [mock+"/drill/task","audio-lines","Listening drills","Listen for the next action."]
+      [mock+"/listening","audio-lines","Listening drills","Choose a listening task."]
     ]),
     group("Speak & write",[
       ["#/chat","message-circle","Talk","Have a conversation with Sora."],
@@ -156,7 +154,7 @@ export function practice() {
       ["#/lesson/"+lesson+"/write","pen-line","Handwriting","Trace kanji from lesson "+lesson+"."]
     ]),
     group("Test yourself",[
-      [mock+"/drill/kreading","list-checks","Mondai drills","Practise "+level.toUpperCase()+" word readings."],
+      [mock+"/drills","list-checks","Mondai drills","Practise "+level.toUpperCase()+" question types."],
       ...["n5","n4","n3"].map(l=>[examPath(l),"scroll-text",l.toUpperCase()+" mock exams","Try a timed paper or choose a drill."]),
       ["#/mistakes","book-marked","Mistake notebook","Revisit missed questions."],
       ["#/import","type","Import your own text","Study words in a passage you choose."]
@@ -375,6 +373,6 @@ function goalRing() {
   const xp = store.dailyXP(), goal = store.settings().goal;
   const label = xp + " of " + goal + " XP";
   return h("div", { class: "row daily-goal" },
-    ring(xp / goal, { size: 48, label, center: xp >= goal ? "★" : null }),
-    h("div", {}, h("strong", {}, xp >= goal ? "Goal reached!" : "Daily goal"), h("p", { class: "sub" }, label)));
+    h("strong", {}, xp >= goal ? "Goal reached!" : "Daily goal"),
+    ring(xp / goal, { size: 48, label, center: xp >= goal ? "★" : null }), h("p", { class: "sub" }, label));
 }

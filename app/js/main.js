@@ -74,6 +74,11 @@ route("/read", reading.library);
 route("/read/:id", reading.story);
 route("/reviews", reviews);
 route("/checkpoint/:k", checkpoint);
+for (const lv of ["n5","n4","n3"]) {
+  const base = lv==="n5" ? "/mock" : "/"+lv+"/mock";
+  route(base+"/drills",()=>J.drillList(lv));
+  route(base+"/listening",()=>J.drillList(lv,true));
+}
 route("/mock", J.examList);
 route("/mock/drill/:kind", J.drill);
 route("/mock/:n", J.exam);
