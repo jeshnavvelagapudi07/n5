@@ -1062,86 +1062,6 @@
 "q": "りんごを（　）かいました。",
 "why": "Apples are counted with ～つ."
 },
-"n5-l11-q11": {
-"choices": [
-"へ",
-"か",
-"の",
-"を"
-],
-"q": "りんご（　） よっつ かいました。\n“I bought four apples.”",
-"why": "を marks the direct object or the route of motion. りんごを よっつ かいました。"
-},
-"n5-l11-q12": {
-"choices": [
-"が",
-"に",
-"と",
-"を"
-],
-"q": "クラス（　） がくせいが 15にん います。\n“There are 15 students in the class.”",
-"why": "に marks the time, target or result of the action. クラスに がくせいが 15にん います。"
-},
-"n5-l11-q13": {
-"choices": [
-"の",
-"を",
-"か",
-"に"
-],
-"q": "80えん（　） きってを 3まい ください。\n“Three 80-yen stamps, please.”",
-"why": "の connects the modifier on the left to the noun that follows. 80えんの きってを 3まい ください。"
-},
-"n5-l11-q14": {
-"choices": [
-"ます",
-"ません",
-"ませんでした",
-"ました"
-],
-"q": "たまごを ふたつ たべ（　）。\n“I ate two eggs.”",
-"why": "ました expresses a completed action politely. たまごを ふたつ たべました。"
-},
-"n5-l11-q16": {
-"pieces": [
-"ます",
-"いき",
-"へ",
-"プール"
-],
-"q": "1しゅうかんに 2かい ＿＿ ★ ＿＿ ＿＿。\n“I go to the pool twice a week.”",
-"why": "1しゅうかんに 2かい プール へ いき ます。 — へ points toward the destination."
-},
-"n5-l11-q17": {
-"choices": [
-"かいぎ",
-"えいが",
-"しけん",
-"なんじ"
-],
-"q": "1かげつに 1かい （　）を みます。\n“I see a movie once a month.”",
-"why": "えいが means “movie” here. 1かげつに 1かい えいがを みます。"
-},
-"n5-l11-q18": {
-"choices": [
-"か",
-"を",
-"へ",
-"は"
-],
-"q": "やすみ（　） にちようびだけです。\n“My only day off is Sunday.”",
-"why": "は sets the topic or contrasts it with another possibility. やすみは にちようびだけです。"
-},
-"n5-l11-q19": {
-"choices": [
-"がくせい",
-"ともだち",
-"せんせい",
-"きょうし"
-],
-"q": "にほんじんの （　）は ひとりだけ います。\n“I have only one Japanese friend.”",
-"why": "ともだち means “friend” here. にほんじんの ともだちは ひとりだけ います。"
-},
 "n5-l11-q2": {
 "choices": [
 "つ",
@@ -1151,16 +1071,6 @@
 ],
 "q": "クラスに がくせいが 15（　）います。",
 "why": "People are counted with ～にん."
-},
-"n5-l11-q20": {
-"choices": [
-"まで",
-"だけ",
-"には",
-"から"
-],
-"q": "うち（　） えきまで あるいて 10ぷん かかります。\n“It takes ten minutes to walk from my house to the station.”",
-"why": "から marks where something starts or introduces a reason. うちから えきまで あるいて 10ぷん かかります。"
 },
 "n5-l11-q3": {
 "choices": [
@@ -1231,46 +1141,6 @@
 ],
 "q": "きのうは とても（　）です。",
 "why": "い-adjective past: あつい → あつかったです. Never あついでした."
-},
-"n5-l12-q11": {
-"choices": [
-"へ",
-"は",
-"か",
-"を"
-],
-"q": "きのう（　） あめでした。\n“It was rainy yesterday.”",
-"why": "は sets the topic or contrasts it with another possibility. きのうは あめでした。"
-},
-"n5-l12-q16": {
-"choices": [
-"くもり",
-"てんき",
-"あめ",
-"ゆき"
-],
-"q": "（　）は あまり よくなかったです。\n“The weather wasn't very good.”",
-"why": "てんき means “weather” here. てんきは あまり よくなかったです。"
-},
-"n5-l12-q17": {
-"choices": [
-"を",
-"へ",
-"か",
-"は"
-],
-"q": "とうきょう（　） おおさかより おおきいです。\n“Tokyo is bigger than Osaka.”",
-"why": "は sets the topic or contrasts it with another possibility. とうきょうは おおさかより おおきいです。"
-},
-"n5-l12-q19": {
-"choices": [
-"こども",
-"はは",
-"ちち",
-"かぞく"
-],
-"q": "（　）で だれが いちばん せが たかいですか。\n“Who is the tallest in your family?”",
-"why": "かぞく means “family” here. かぞくで だれが いちばん せが たかいですか。"
 },
 "n5-l12-q2": {
 "choices": [
@@ -1372,76 +1242,6 @@
 "q": "（　）かぞくは なんにんですか。",
 "why": "かぞく takes the polite prefix ご."
 },
-"n5-l13-q12": {
-"choices": [
-"か",
-"を",
-"は",
-"へ"
-],
-"q": "こども（　） ほしくないです。\n“I don't want children.”",
-"why": "は sets the topic or contrasts it with another possibility. こどもは ほしくないです。"
-},
-"n5-l13-q13": {
-"choices": [
-"の",
-"を",
-"が",
-"へ"
-],
-"q": "おきなわ（　） いきたいです。\n“I want to go to Okinawa.”",
-"why": "へ points toward the destination. おきなわへ いきたいです。"
-},
-"n5-l13-q14": {
-"choices": [
-"てんぷら",
-"くうこう",
-"とりにく",
-"ホンコン"
-],
-"q": "（　）を たべたいです。\n“I want to eat tempura.”",
-"why": "てんぷら means “tempura” here. てんぷらを たべたいです。"
-},
-"n5-l13-q15": {
-"choices": [
-"には",
-"から",
-"まで",
-"だけ"
-],
-"q": "つかれました（　）、なにも したくないです。\n“I'm tired, so I don't want to do anything.”",
-"why": "から marks where something starts or introduces a reason. つかれましたから、なにも したくないです。"
-},
-"n5-l13-q16": {
-"choices": [
-"ばんごう",
-"ぎんこう",
-"なんぷん",
-"デパート"
-],
-"q": "（　）へ くつを かいに いきます。\n“I'm going to the department store to buy shoes.”",
-"why": "デパート means “department store” here. デパートへ くつを かいに いきます。"
-},
-"n5-l13-q17": {
-"pieces": [
-"の",
-"に",
-"べんきょう",
-"けいざい"
-],
-"q": "にほんへ ＿＿ ＿＿ ★ ＿＿ きました。\n“I came to Japan to study economics.”",
-"why": "にほんへ けいざい の べんきょう に きました。 — の connects the modifier on the left to the noun that follows."
-},
-"n5-l13-q19": {
-"choices": [
-"はは",
-"ちち",
-"こども",
-"かぞく"
-],
-"q": "ご（　）は なんにんですか。\n“How many people are in your family?”",
-"why": "かぞく means “family” here. ごかぞくは なんにんですか。"
-},
 "n5-l13-q2": {
 "choices": [
 "ほしい",
@@ -1542,76 +1342,6 @@
 "q": "グループII の どうしは（　）です。",
 "why": "たべます (え-sound before ます) is Group II. かきます and かえります are Group I; します is Group III."
 },
-"n5-l14-q12": {
-"choices": [
-"かんじ",
-"こども",
-"ようじ",
-"かぶき"
-],
-"q": "すみませんが、この （　）の よみかたを おしえて ください。\n“Excuse me, please tell me how to read this kanji.”",
-"why": "かんじ means “kanji” here. すみませんが、この かんじの よみかたを おしえて ください。"
-},
-"n5-l14-q13": {
-"choices": [
-"が",
-"に",
-"を",
-"と"
-],
-"q": "ここ（　） なまえを かいて ください。\n“Please write your name here.”",
-"why": "に marks the time, target or result of the action. ここに なまえを かいて ください。"
-},
-"n5-l14-q14": {
-"choices": [
-"と",
-"て",
-"た",
-"に"
-],
-"q": "どうぞ たくさん たべ（　） ください。\n“Please, eat as much as you like.”",
-"why": "て connects the verb to the next part of the sentence. どうぞ たくさん たべて ください。"
-},
-"n5-l14-q15": {
-"choices": [
-"を",
-"へ",
-"は",
-"か"
-],
-"q": "アナさん（　） いま でんわを かけて います。\n“Ana is making a phone call now.”",
-"why": "は sets the topic or contrasts it with another possibility. アナさんは いま でんわを かけて います。"
-},
-"n5-l14-q16": {
-"choices": [
-"を",
-"へ",
-"で",
-"が"
-],
-"q": "こどもたちは こうえんで あそん（　） います。\n“The children are playing in the park.”",
-"why": "で is the voiced linking ending after this verb stem. こどもたちは こうえんで あそんで います。"
-},
-"n5-l14-q17": {
-"choices": [
-"へ",
-"の",
-"が",
-"を"
-],
-"q": "あめ（　） ふって います。\n“It's raining.”",
-"why": "が identifies the subject or focus in this clause. あめが ふって います。"
-},
-"n5-l14-q18": {
-"choices": [
-"ませんでした",
-"ません",
-"ました",
-"ます"
-],
-"q": "あ、たなかさんが こ（　）よ。\n“Oh, here comes Mr. Tanaka.”",
-"why": "ました expresses a completed action politely. あ、たなかさんが きましたよ。"
-},
 "n5-l14-q2": {
 "choices": [
 "まんで",
@@ -1711,16 +1441,6 @@
 ],
 "q": "ここで たばこを すっては（　）。",
 "why": "Prohibition: ～ては いけません."
-},
-"n5-l15-q21": {
-"choices": [
-"だいがく",
-"びょういん",
-"かいしゃ",
-"きょうしつ"
-],
-"q": "いもうとは （　）で けいざいを べんきょうして います。\n“My younger sister studies economics at university.”",
-"why": "だいがく means “university” here. いもうとは だいがくで けいざいを べんきょうして います。"
 },
 "n5-l15-q3": {
 "choices": [
