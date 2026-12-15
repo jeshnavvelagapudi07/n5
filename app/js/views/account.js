@@ -279,6 +279,7 @@ export function account() {
         if (!confirm("Delete your account and all your progress? This can't be undone.")) return "Not deleted.";
         if (pw) await auth.logIn(u.email, value); // a fresh login: proves it's you, and the server needs it for deleting
         await sync.end({ keepLocal: true });
+        await cloud.leaveLeague(u.uid, store.settings().league);
         await cloud.remove(u.uid);
         await cloud.removeRemind(u.uid).catch(() => {});
         await auth.deleteAccount();

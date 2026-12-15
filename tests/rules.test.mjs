@@ -104,3 +104,25 @@ test("admin mode check (app/js/cloud.js isAdmin): REST batchGet of your own admi
   assert.ok((await learner.json()).some((x) => x.missing));
   assert.equal((await ask("A", "boss")).status, 403, "nobody can check someone else");
 });
+
+test("weekly league only accepts bounded increases from the owner and a generated alias", async () => {
+  const path = "league/2026-12-14/players/alice";
+  const own = doc(db("alice"), path), other = doc(db("bob"), path);
+  const player = { name: "Learner-01234567", xp: 50 };
+  await assertFails(setDoc(other, player));
+  await assertFails(setDoc(doc(db(null), path), player));
+  await assertFails(setDoc(doc(db("alice"), "league/invalid/players/alice"), player));
+  for (const invalid of [{ email: "a@example.com" }, { name: "Alice" }, { name: "Learner-" + "9".repeat(200) },
+    { xp: -1 }, { xp: 1.2 }, { xp: 2001 }, { xp: "42" }]) {
+    await assertFails(setDoc(own, { ...player, ...invalid }));
+  }
+  await assertSucceeds(setDoc(own, player));
+  await assertFails(getDoc(doc(db(null), path)));
+  await assertSucceeds(getDoc(other));
+  await assertFails(updateDoc(other, { xp: 51 }));
+  await assertFails(updateDoc(own, { xp: 51, name: "Learner-12345678" }));
+  for (const xp of [49, 50, 2051]) await assertFails(updateDoc(own, { xp }));
+  await assertSucceeds(updateDoc(own, { xp: 51 }));
+  await assertFails(deleteDoc(other));
+  await assertSucceeds(deleteDoc(own));
+});

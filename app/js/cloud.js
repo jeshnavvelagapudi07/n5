@@ -6,6 +6,7 @@
 import * as appcheck from "./appcheck.js";
 import { FIREBASE } from "./config.js";
 import * as auth from "./auth.js";
+import { today, hash } from "./util.js";
 
 const base = () => `https://firestore.googleapis.com/v1/projects/${encodeURIComponent(FIREBASE.projectId)}/databases/(default)/documents`;
 const docName = (uid) => `projects/${FIREBASE.projectId}/databases/(default)/documents/users/${uid}`;
@@ -80,6 +81,7 @@ export async function push(uid, state, keepalive = false, updateTime = null, sta
   };
   if (stamp) write.updateTransforms = [{ fieldPath: "at", setToServerValue: "REQUEST_TIME" }];
   const r = await call(`${base()}:commit`, { method: "POST", body: { writes: [write] }, keepalive });
+  if (state.settings?.league?.name === leagueName(uid)) postScore(uid, state).catch(() => {});
   return r?.writeResults?.[0]?.updateTime || r?.commitTime || null;
 }
 
@@ -105,3 +107,87 @@ export async function saveRemind(uid, rec, device = null) {
     updateTransforms: [{ fieldPath: "at", setToServerValue: "REQUEST_TIME" }] }] } });
 }
 export const removeRemind = (uid) => call(`${base()}/remind/${encodeURIComponent(uid)}`, { method: "DELETE" });
+
+// The weekly board is independent of progress saves. Its only public fields
+// are a generated alias and XP for Monday through Sunday, using local dates.
+export function weekScore(xp, date = new Date()) {
+  const monday = new Date(date);
+  monday.setDate(date.getDate() - (date.getDay() + 6) % 7);
+  const week = today(monday);
+  let score = 0;
+  for (let i = 0; i < 7; i++) {
+    score += xp[today(monday)] || 0;
+    monday.setDate(monday.getDate() + 1);
+  }
+  return { week, score: Math.min(14000, score) };
+}
+
+const playerURL = (week, uid) => base() + "/league/" + week + "/players/" + encodeURIComponent(uid);
+export const leagueName = uid => "Learner-" + String(hash("league/" + uid) % 100000000).padStart(8, "0");
+const posted = new Map();
+let queue = Promise.resolve();
+function enqueue(task) {
+  queue = queue.catch(() => {}).then(task);
+  return queue;
+}
+
+export function postScore(uid, state) {
+  const { week, score } = weekScore(state.xp);
+  const name = leagueName(uid), url = playerURL(week, uid);
+  return enqueue(async () => {
+    if (state.settings.league?.name !== name || posted.get(url) >= score) return;
+    let previous = posted.get(url);
+    if (previous == null) {
+      const record = await call(url);
+      if (record) previous = Number(record.fields.xp.integerValue);
+    }
+    if (previous == null || previous < score) {
+      // A learner can join late, after several days of offline study.
+      do {
+        previous = Math.min(score, (previous || 0) + 2000);
+        await call(url, { method: "PATCH", body: { fields: {
+          name: { stringValue: name }, xp: { integerValue: String(previous) },
+        } } });
+      } while (previous < score);
+    }
+    posted.set(url, previous);
+  });
+}
+
+export function leaveLeague(uid, league) {
+  return enqueue(async () => {
+    if (league?.name !== leagueName(uid) || !/^\d{4}-\d\d-\d\d$/.test(league.since)) return;
+    const start = new Date(league.since + "T12:00:00");
+    const end = new Date(weekScore({}).week + "T12:00:00");
+    for (const day = start; day <= end; day.setDate(day.getDate() + 7)) {
+      const url = playerURL(today(day), uid);
+      await call(url, { method: "DELETE" });
+      posted.delete(url);
+    }
+  });
+}
+
+export async function leaderboard(uid, state) {
+  await postScore(uid, state);
+  const { week } = weekScore(state.xp);
+  const parent = base() + "/league/" + week;
+  const from = [{ collectionId: "players" }], field = { fieldPath: "xp" };
+  const rows = await call(parent + ":runQuery", { method: "POST", body: {
+    structuredQuery: { from, orderBy: [{ field, direction: "DESCENDING" }], limit: 30 },
+  } });
+  const players = rows.filter(r => r.document).map(({ document: d }) => ({
+    mine: d.name.endsWith("/" + uid), name: d.fields.name.stringValue, xp: Number(d.fields.xp.integerValue),
+  }));
+  const score = posted.get(playerURL(week, uid));
+  let rank = 1 + players.filter(p => p.xp > score).length;
+  if (rank > 30) {
+    const counts = await call(parent + ":runAggregationQuery", { method: "POST", body: {
+      structuredAggregationQuery: {
+        structuredQuery: { from, where: { fieldFilter: { field, op: "GREATER_THAN", value: { integerValue: String(score) } } } },
+        aggregations: [{ alias: "ahead", count: {} }],
+      },
+    } });
+    rank = 1 + Number(counts.find(c => c.result).result.aggregateFields.ahead.integerValue);
+  }
+  return { players, rank, score, week };
+}
