@@ -7,3 +7,5 @@
 @font-face { font-family: "Shippori Mincho B1"; src: url("../fonts/shippori-mincho-b1-Medium.woff2") format("woff2"); font-weight: 400 500; font-display: swap; }
 @font-face { font-family: "Shippori Mincho B1"; src: url("../fonts/shippori-mincho-b1-Bold.woff2") format("woff2"); font-weight: 600 700; font-display: swap; }
 @font-face { font-family: "Shippori Mincho B1"; src: url("../fonts/shippori-mincho-b1-ExtraBold.woff2") format("woff2"); font-weight: 800 900; font-display: swap; }
+@font-face { font-family: "Noto Parts"; src: url("../fonts/parts.woff2") format("woff2"); font-display: swap; }
+.part-glyph, .kanji .part-link { font-family: "Noto Parts", var(--font-jp); font-size: 1.35em; }

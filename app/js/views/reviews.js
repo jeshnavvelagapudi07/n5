@@ -44,6 +44,7 @@ async function session(root) {
   const r = rng();
   const needLessons = new Set(keys.filter((k) => k[0] === "v" || k[0] === "g").map((k) => Number(/-l(\d+)-/.exec(k)[1])));
   const ks = await D.kanjiAll();
+  const memory = keys.some(k => k.startsWith("k:")) ? await D.json("kanji-parts.json", ".") : null;
   const kLesson = Object.fromEntries(ks.map((k) => [k.char, k.lesson]));
   // N5-only learners get N5 words as wrong answers; once N4 items are due, N4 words join the pool.
   const upto = Math.max(25, ...needLessons, ...keys.filter((k) => k[0] === "k").map((k) => kLesson[k.slice(2)] || 0));
@@ -75,6 +76,7 @@ async function session(root) {
       const k = ks.find((x) => x.char === id);
       if (!k) continue;
       q = r() < 0.5 ? G.kanjiMeaningQ(k, ks, r) : G.kanjiExampleQ(k, kanjiPool, r);
+      q.memoryStory = memory.entries[id].story;
     } else {
       const n = Number(/-l(\d+)-/.exec(id)[1]);
       q = G.grammarReview(id, testsByLesson[n], r);

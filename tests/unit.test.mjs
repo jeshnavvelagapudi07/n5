@@ -616,3 +616,15 @@ test("every grammar point has six distinct fill-ins and a fresh review with a st
   }
   assert.equal(count, 381);
 });
+
+test("every course kanji has listed components and a memory story", () => {
+  const { entries, parts } = D("../kanji-parts.json");
+  for (const lv of ["n5", "n4", "n3"]) {
+    for (const k of D("../" + lv + "/kanji.json")) {
+      const e = entries[k.char];
+      assert.ok(e.parts.length && e.parts.every(p => parts.includes(p)));
+      assert.ok(k.meanings.some(m => e.story.toLowerCase().includes(m.toLowerCase())), k.char);
+    }
+  }
+  assert.deepEqual(entries["休"].parts, ["亻", "木"]);
+});

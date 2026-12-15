@@ -60,6 +60,7 @@ route("/lesson/:n/goal", L.goal);
 route("/lesson/:n/vocab/:p", L.vocab);
 route("/lesson/:n/grammar/:id", L.grammar);
 route("/lesson/:n/kanji", L.kanji);
+route("/kanji/part/:p", L.kanjiPart);
 route("/lesson/:n/practice", L.practice);
 route("/lesson/:n/test", L.lessonTest);
 route("/lesson/:n/kanji-test", L.kanjiTest);

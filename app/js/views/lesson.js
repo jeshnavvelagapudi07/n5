@@ -250,13 +250,16 @@ function grammarSoon(l, id) {
 /** KANJIDIC kun notation → learner-friendly: "ひと.つ" → "ひと(つ)", "-び" → "～び". */
 export const kun = (r) => r.replace(/^-/, "～").replace(/-$/, "～").replace(/\.(.+)$/, "($1)");
 
-export function kanjiCard(k) {
+export function kanjiCard(k, memory) {
   let card;
   return card = h("li", { class: "card kanji" },
     h("div", { class: "kanji-head" }, h("span", { lang: "ja", class: "k" }, k.char),
       h("div", {}, h("p", { class: "meaning" }, k.meanings.join(", ")), h("p", { class: "sub" }, `${k.strokes} stroke${k.strokes > 1 ? "s" : ""} · lesson ${k.lesson}`),
         strokeButton(k.char, () => card.querySelector(".so-slot")))),
     h("div", { class: "so-slot" }),
+    h("div", { class: "row" }, "Parts", memory.parts.map(part =>
+      h("a", { class: "btn ghost part-link", lang: "ja", href: "#/kanji/part/" + encodeURIComponent(part) }, part))),
+    h("p", { class: "memory-story" }, h("strong", {}, "Memory story. "), memory.story),
     h("dl", {},
       h("dt", {}, "On"), h("dd", { lang: "ja" }, k.on.join("、") || "—"),
       h("dt", {}, "Kun"), h("dd", { lang: "ja" }, k.kun.map(kun).join("、") || "—")),
@@ -265,11 +268,11 @@ export function kanjiCard(k) {
 
 export async function kanji({ n }) {
   const l = await meta(n);
-  const all = await D.kanjiFor(l.id);
+  const [all, { entries }] = await Promise.all([D.kanjiFor(l.id), D.json("kanji-parts.json", ".")]);
   const ks = l.kanji.map((c) => all.find((k) => k.char === c)).filter(Boolean);
   const root = h("div", {},
     h("p", {}, "Learn each kanji's meaning and readings through example words, then test yourself."),
-    h("ul", { class: "cards kanji-grid" }, ks.map(kanjiCard)),
+    h("ul", { class: "cards kanji-grid" }, ks.map(k => kanjiCard(k, entries[k.char]))),
     h("div", { class: "row sticky-actions" }, btn(`Take the quiz (${ks.length * 2} questions) →`, () => quiz(), "primary"),
       ks.length ? btnLink(`#/lesson/${l.id}/write`, "Practise writing", "ghost", "pen-line") : null,
       store.stepDone(l.id, "kanji") ? nextButton(l, "kanji") : null));
@@ -398,4 +401,16 @@ export async function selfCheck({ n }) {
     h("div", { class: "row" },
       btn("Yes, I can ✓", () => choose("yes"), "primary"),
       btn("Not yet — I'll review", () => { store.lesson(l.id).self = "notyet"; store.completeStep(l.id, "self"); go(`/lesson/${l.id}`); })));
+}
+
+export async function kanjiPart({ p }) {
+  const [{ entries }, all] = await Promise.all([D.json("kanji-parts.json", "."), D.kanjiAll()]);
+  const hits = all.filter(k => entries[k.char].parts.includes(p));
+  if (!hits.length) throw notFound("No kanji use that part.");
+  return page({ title: ["Kanji with ", h("span", { lang: "ja", class: "part-glyph" }, p)] }, crumbs(["#/", "Home"], "Kanji parts"),
+    h("ul", { class: "cards kanji-grid" }, hits.map(k =>
+      h("li", { class: "card kanji" }, h("div", { class: "kanji-head" },
+        h("span", { class: "k", lang: "ja" }, k.char),
+        h("div", {}, h("p", { class: "meaning" }, k.meanings.join(", ")),
+          link("#/lesson/" + k.lesson + "/kanji", "Lesson " + k.lesson + " →")))))));
 }

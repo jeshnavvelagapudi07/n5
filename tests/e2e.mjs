@@ -275,6 +275,18 @@ await t("grammar point: explanation, examples, check quiz", async () => {
   await p.close();
 });
 
+await t("kanji parts: follow a component from a memory story", async () => {
+  const p = await newPage();
+  await go(p, "#/lesson/14/kanji");
+  const card = p.locator(".kanji-grid .card").filter({ hasText: "A traveler leans" });
+  await card.locator(".part-link", { hasText: "亻" }).click();
+  await p.waitForSelector("main h1:has-text('Kanji with 亻')");
+  await p.waitForSelector(".kanji-grid .meaning");
+  assert.ok(await p.locator(".kanji-grid .meaning").count() > 1);
+  assert.match(await p.locator(".kanji-grid").innerText(), /Rest/);
+  await p.close();
+});
+
 await t("kanji step and kanji quiz", async () => {
   const p = await newPage();
   await go(p, "#/lesson/1/kanji");

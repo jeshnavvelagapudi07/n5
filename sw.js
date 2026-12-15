@@ -1,7 +1,9 @@
 // Offline support. Network first (so updates show at once), cached copy when offline.
 // Bump VERSION when the list of app files changes so old caches are cleared.
-const VERSION = "n5-v70";
+const VERSION = "n5-v71";
 const SHELL = [
+  "app/fonts/parts.woff2",
+  "data/kanji-parts.json",
   "data/n5/grammar-reviews.json", "data/n4/grammar-reviews.json", "data/n3/grammar-reviews.json",
   "./", "index.html", "manifest.webmanifest", "app/icon.svg", "app/css/app.css", "app/js/boot.js", "app/fonts/figtree-var.woff2", "app/fonts/zen-kaku-gothic-new-Regular.woff2",
   "app/js/main.js", "app/js/router.js", "app/js/ui.js", "app/js/util.js", "app/js/store.js", "app/js/srs.js",
