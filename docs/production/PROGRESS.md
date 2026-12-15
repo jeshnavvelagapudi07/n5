@@ -2,6 +2,12 @@
 
 Updated incrementally. Newest entry first.
 
+## 2026-12-15 — Stage F, AI role-play missions
+
+Open Talk → Practice missions for 30 role-plays with goals, useful words and offline examples.
+
+Each level has ten original scenes with four-line sample dialogues, two goals and five linked course words. Practice with voice or text when AI is available. Validated goals update the checklist and corrections enter the notebook. A first completion earns 10 XP. Added a content checker and unit and browser coverage including offline mode.
+
 ## 2026-12-15 — Stage E, Daily goal, XP, badges, weekly league
 
 Choose a daily goal of 20, 50 or 100 XP in Settings. Find badges under Progress and optionally join the weekly league with an account.
