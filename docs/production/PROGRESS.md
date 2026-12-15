@@ -2,6 +2,12 @@
 
 Updated incrementally. Newest entry first.
 
+## 2026-12-15 — Stage C, Grammar reviews
+
+Grammar reviews draw fresh fill-in sentences and link back to the lesson explanation.
+
+All 381 points have six or more distinct fills, including 562 new supplemental questions. The checker validates lesson and surface-form coverage, IDs, answer choices and question counts. Tests exercise every pool, correct and incorrect rescheduling and study links. Fixed exams and the scheduler are unchanged.
+
 ## 2026-12-15 — Stage B, Graded reading library
 
 Reading opens 45 original stories as you complete lessons. Listen to each story, tap words, reveal English and answer three questions.
