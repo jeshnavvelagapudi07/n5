@@ -8082,324 +8082,324 @@
    "why": "にほんにきたばかりなのでまだにほんごがへたです。"
   },
   "n4-l46-q9": {
-   "q": "いま（　）ひるごはんをたべるところです。“I'mjustabouttohavelunch.”",
+   "q": "まだです。これからがっこうへ（　）ところです。",
    "choices": [
-    "には",
-    "から",
-    "だけ",
-    "まで"
+    "いく",
+    "いって",
+    "いった",
+    "いき"
    ],
-   "why": "からmarkswheresomethingstartsorintroducesareason.いまからひるごはんをたべるところです。"
+   "why": "Korekaraplacestheactionimmediatelyinthefuture.Notyet.I’mjustabouttogotoschool."
   },
   "n4-l46-q10": {
-   "q": "ちょうどでんわしよう（　）おもっていたところです。“Iwasjustabouttocallyou.”",
+   "q": "まだです。これからでんしゃに（　）ところです。",
    "choices": [
-    "の",
-    "を",
-    "と",
-    "が"
+    "のり",
+    "のった",
+    "のる",
+    "のって"
    ],
-   "why": "とintroducesquotedwordsorathought.ちょうどでんわしようとおもっていたところです。"
+   "why": "Korekaraplacestheactionimmediatelyinthefuture.Notyet.I’mjustabouttotakethetrain."
   },
   "n4-l46-q11": {
-   "q": "これから（　）がはじまるところです。“Themeetingisjustabouttostart.”",
+   "q": "まだです。これからいえへ（　）ところです。",
    "choices": [
-    "りょこう",
-    "かいぎ",
-    "しゅくだい",
-    "しけん"
+    "かえって",
+    "かえる",
+    "かえった",
+    "かえり"
    ],
-   "why": "かいぎmeans“meeting”here.これからかいぎがはじまるところです。"
+   "why": "Korekaraplacestheactionimmediatelyinthefuture.Notyet.I’mjustabouttogohome."
   },
   "n4-l46-q12": {
-   "q": "いま（　）をつくっているところです。“I'minthemiddleofmakingdinner.”",
+   "q": "まだです。これからおかねを（　）ところです。",
    "choices": [
-    "ばんごはん",
-    "ひるごはん",
-    "あさごはん",
-    "しゅくだい"
+    "はらい",
+    "はらった",
+    "はらって",
+    "はらう"
    ],
-   "why": "ばんごはんmeans“dinner”here.いまばんごはんをつくっているところです。"
+   "why": "Korekaraplacestheactionimmediatelyinthefuture.Notyet.I’mjustabouttopaythemoney."
   },
   "n4-l46-q13": {
-   "q": "（　）をしらべているところですから、すこしまってください。“We'relookingintothecausenow,sopleasewaitalittle.”",
+   "q": "まだです。これからでんわを（　）ところです。",
    "choices": [
-    "ガスレンジ",
-    "ぐあい",
-    "できごと",
-    "げんいん"
+    "かけて",
+    "かけ",
+    "かけた",
+    "かける"
    ],
-   "why": "げんいんmeans“cause”here.げんいんをしらべているところですから、すこしまってください。"
+   "why": "Korekaraplacestheactionimmediatelyinthefuture.Notyet.I’mjustabouttomakeaphonecall."
   },
   "n4-l46-q14": {
-   "q": "すみません、こんうんてんし（　）いるところなんです。“Sorry,I'mdrivingrightnow.”",
+   "q": "まだです。これからしゅくだいを（　）ところです。",
    "choices": [
-    "て",
-    "た",
-    "に",
-    "と"
+    "だし",
+    "だす",
+    "だして",
+    "だした"
    ],
-   "why": "てconnectstheverbtothenextpartofthesentence.すみません、こんうんてんしているところなんです。"
+   "why": "Korekaraplacestheactionimmediatelyinthefuture.Notyet.I’mjustabouttohandinhomework."
   },
   "n4-l46-q15": {
-   "q": "こんえき（　）ついたところです。“I'vejustarrivedatthestation.”",
+   "q": "まだです。これからりょうりを（　）ところです。",
    "choices": [
-    "を",
-    "に",
-    "と",
-    "が"
+    "した",
+    "し",
+    "する",
+    "して"
    ],
-   "why": "にmarksthetime,targetorresultoftheaction.こんえきについたところです。"
+   "why": "Korekaraplacestheactionimmediatelyinthefuture.Notyet.I’mjustabouttocook."
   },
   "n4-l46-q16": {
-   "q": "かいぎ（　）たったいまおわったところです。“Themeetinghasonlyjustended.”",
+   "q": "いまちょうどほんを（　）いるところです。あとではなしましょう。",
    "choices": [
-    "へ",
-    "か",
-    "は",
-    "を"
+    "よみ",
+    "よむ",
+    "よんで",
+    "よんだ"
    ],
-   "why": "はsetsthetopicorcontrastsitwithanotherpossibility.かいぎはたったいまおわったところです。"
+   "why": "Thelinkingformbeforeirudescribesworkinprogress.I’mrightinthemiddleofreadingabook.Let’stalklater."
   },
   "n4-l46-q17": {
-   "q": "ちょうどそうじ（　）おわったところです。“I'vejustfinishedcleaning.”",
+   "q": "いまちょうどてがみを（　）いるところです。あとではなしましょう。",
    "choices": [
-    "を",
-    "の",
-    "へ",
-    "が"
+    "かき",
+    "かく",
+    "かいて",
+    "かいた"
    ],
-   "why": "がidentifiesthesubjectorfocusinthisclause.ちょうどそうじがおわったところです。"
+   "why": "Thelinkingformbeforeirudescribesworkinprogress.I’mrightinthemiddleofwritingaletter.Let’stalklater."
   },
   "n4-l46-q18": {
-   "q": "せんげつにほん（　）きたばかりです。“IonlycametoJapanlastmonth.”",
+   "q": "いまちょうどにほんごを（　）いるところです。あとではなしましょう。",
    "choices": [
-    "が",
-    "の",
-    "を",
-    "へ"
+    "べんきょうして",
+    "べんきょうした",
+    "べんきょうし",
+    "べんきょうする"
    ],
-   "why": "へpointstowardthedestination.せんげつにほんへきたばかりです。"
+   "why": "Thelinkingformbeforeirudescribesworkinprogress.I’mrightinthemiddleofstudyingJapanese.Let’stalklater."
   },
   "n4-l46-q19": {
-   "q": "このパソコンはかったばかりなのに、もうこわれ（　）。“Ionlyjustboughtthiscomputer,andit'salreadybroken.”",
+   "q": "いまちょうどへやを（　）いるところです。あとではなしましょう。",
    "choices": [
-    "ます",
-    "ました",
-    "ませんでした",
-    "ません"
+    "そうじして",
+    "そうじした",
+    "そうじし",
+    "そうじする"
    ],
-   "why": "ましたexpressesacompletedactionpolitely.このパソコンはかったばかりなのに、もうこわれました。"
+   "why": "Thelinkingformbeforeirudescribesworkinprogress.I’mrightinthemiddleofcleaningtheroom.Let’stalklater."
   },
   "n4-l46-q20": {
-   "q": "さっきたべたばかりです（　）、まだおなかがいっぱいです。“I'veonlyjusteaten,soI'mstillfull.”",
+   "q": "いまちょうどかんじを（　）いるところです。あとではなしましょう。",
    "choices": [
-    "から",
-    "には",
-    "だけ",
-    "まで"
+    "おぼえて",
+    "おぼえる",
+    "おぼえ",
+    "おぼえた"
    ],
-   "why": "からmarkswheresomethingstartsorintroducesareason.さっきたべたばかりですから、まだおなかがいっぱいです。"
+   "why": "Thelinkingformbeforeirudescribesworkinprogress.I’mrightinthemiddleofmemorizingkanji.Let’stalklater."
   },
   "n4-l46-q21": {
-   "q": "にもつ（　）きょうとどくはずです。“Theparcelshouldarrivetoday.”",
+   "q": "いまちょうどやさいを（　）いるところです。あとではなしましょう。",
    "choices": [
-    "は",
-    "を",
-    "へ",
-    "か"
+    "たべた",
+    "たべる",
+    "たべ",
+    "たべて"
    ],
-   "why": "はsetsthetopicorcontrastsitwithanotherpossibility.にもつはきょうとどくはずです。"
+   "why": "Thelinkingformbeforeirudescribesworkinprogress.I’mrightinthemiddleofeatingvegetables.Let’stalklater."
   },
   "n4-l46-q22": {
-   "q": "まいにちれんしゅうしてい（　）から、じょうずなはずです。“Shepractiseseveryday,sosheshouldbegood.”",
+   "q": "いまちょうどかいぎに（　）いるところです。あとではなしましょう。",
    "choices": [
-    "ます",
-    "ません",
-    "ました",
-    "ませんでした"
+    "で",
+    "でた",
+    "でる",
+    "でて"
    ],
-   "why": "ますmatchesthetimeandpolarityofthispolitequestion.まいにちれんしゅうしていますから、じょうずなはずです。"
+   "why": "Thelinkingformbeforeirudescribesworkinprogress.I’mrightinthemiddleofattendingthemeeting.Let’stalklater."
   },
   "n4-l46-q23": {
-   "q": "みせは10じ（　）ひらくはずですが、まだしまっています。“Theshopissupposedtoopenatten,butit'sstillclosed.”",
+   "q": "もうおわりました。たったいまともだちに（　）ところです。",
    "choices": [
-    "に",
-    "と",
-    "を",
-    "が"
+    "あう",
+    "あい",
+    "あった",
+    "あって"
    ],
-   "why": "にmarkswhenthefollowingactiontakesplace.みせは10じにひらくはずですが、まだしまっています。"
+   "why": "Thespeakerhasjustcompletedtheaction.I’vefinished.Ijustmetafriend."
   },
   "n4-l46-q24": {
-   "q": "このしょるい（　）たなかさんにわたしてください。“PleasehandthesepaperstoMrTanaka.”",
+   "q": "もうおわりました。たったいまおちゃを（　）ところです。",
    "choices": [
-    "へ",
-    "か",
-    "を",
-    "の"
+    "のむ",
+    "のんで",
+    "のんだ",
+    "のみ"
    ],
-   "why": "をmarksthedirectobjectortherouteofmotion.このしょるいをたなかさんにわたしてください。"
+   "why": "Thespeakerhasjustcompletedtheaction.I’vefinished.Ijustdranktea."
   },
   "n4-l46-q25": {
-   "q": "ちち（　）もうすぐかえってきます。“Myfatherwillbebacksoon.”",
+   "q": "もうおわりました。たったこんえいがを（　）ところです。",
    "choices": [
-    "へ",
-    "は",
-    "か",
-    "を"
+    "みた",
+    "みて",
+    "み",
+    "みる"
    ],
-   "why": "はsetsthetopicorcontrastsitwithanotherpossibility.ちちはもうすぐかえってきます。"
+   "why": "Thespeakerhasjustcompletedtheaction.I’vefinished.Ijustwatchedamovie."
   },
   "n4-l46-q26": {
-   "q": "（　）はもうでてしまいました。“Thebushasalreadyleft.”",
+   "q": "もうおわりました。たったいまかおを（　）ところです。",
    "choices": [
-    "ひこうき",
-    "ふね",
-    "タクシー",
-    "バス"
+    "あらい",
+    "あらう",
+    "あらった",
+    "あらって"
    ],
-   "why": "バスmeans“bus”here.バスはもうでてしまいました。"
+   "why": "Thespeakerhasjustcompletedtheaction.I’vefinished.Ijustwashedmyface."
   },
   "n4-l46-q27": {
-   "q": "きのうおくったにもつはもうとどきました（　）。“HastheparcelIsentyesterdayarrivedyet?”",
+   "q": "もうおわりました。たったいまくるまを（　）ところです。",
    "choices": [
-    "か",
-    "を",
-    "に",
-    "は"
+    "とめた",
+    "とめて",
+    "とめる",
+    "とめ"
    ],
-   "why": "かmarksaquestion.きのうおくったにもつはもうとどきましたか。"
+   "why": "Thespeakerhasjustcompletedtheaction.I’vefinished.Ijuststoppedthecar."
   },
   "n4-l46-q28": {
-   "q": "らいねん（　）しがつにだいがくににゅうがくします。“I'llstartuniversitynextApril.”",
+   "q": "もうおわりました。たったいまパンを（　）ところです。",
    "choices": [
-    "か",
-    "に",
-    "の",
-    "を"
+    "かって",
+    "かった",
+    "かい",
+    "かう"
    ],
-   "why": "のconnectsthemodifieronthelefttothenounthatfollows.らいねんのしがつにだいがくににゅうがくします。"
+   "why": "Thespeakerhasjustcompletedtheaction.I’vefinished.Ijustboughtbread."
   },
   "n4-l46-q29": {
-   "q": "らいねんのさんがつに（　）をそつぎょうします。“I'llgraduatefromuniversitynextMarch.”",
+   "q": "きのう、かばんを（　）ばかりです。",
    "choices": [
-    "かいしゃ",
-    "びょういん",
-    "だいがく",
-    "きょうしつ"
+    "つくって",
+    "つくる",
+    "つくった",
+    "つくり"
    ],
-   "why": "だいがくmeans“university”here.らいねんのさんがつにだいがくをそつぎょうします。"
+   "why": "Bakariafterthepastformmarksarecentevent.Ionlymadeabagyesterday."
   },
   "n4-l46-q30": {
-   "q": "（　）でにくをやいてたべましょう。“Let'sgrillsomemeatinthegardenandeatit.”",
+   "q": "きのう、おちゃを（　）ばかりです。",
    "choices": [
-    "うち",
-    "かいだん",
-    "にわ",
-    "へや"
+    "のんで",
+    "のむ",
+    "のんだ",
+    "のみ"
    ],
-   "why": "にわmeans“garden”here.にわでにくをやいてたべましょう。"
+   "why": "Bakariafterthepastformmarksarecentevent.Ionlydrankteayesterday."
   },
   "n4-l46-q31": {
-   "q": "（　）がやけて、いいにおいがします。“Thebreadhasbakedanditsmellsgood.”",
+   "q": "きのう、じてんしゃに（　）ばかりです。",
    "choices": [
-    "にく",
-    "パン",
-    "やさい",
-    "ごはん"
+    "のる",
+    "のり",
+    "のって",
+    "のった"
    ],
-   "why": "パンmeans“bread”here.パンがやけて、いいにおいがします。"
+   "why": "Bakariafterthepastformmarksarecentevent.Ionlyrodeabikeyesterday."
   },
   "n4-l46-q32": {
-   "q": "（　）がよくやけましたから、たべてください。“Themeatiswelldone,sopleaseeat.”",
+   "q": "きのう、ほんを（　）ばかりです。",
    "choices": [
-    "たまご",
-    "にく",
-    "さかな",
-    "パン"
+    "かりた",
+    "かりて",
+    "かり",
+    "かりる"
    ],
-   "why": "にくmeans“meat”here.にくがよくやけましたから、たべてください。"
+   "why": "Bakariafterthepastformmarksarecentevent.Ionlyborrowedabookyesterday."
   },
   "n4-l46-q33": {
-   "q": "きのうたなかさんのうちにいきましたが、るす（　）。“IwenttoMrTanaka'shouseyesterday,butnobodywashome.”",
+   "q": "きのう、にもつを（　）ばかりです。",
    "choices": [
-    "でした",
-    "です",
-    "でしょう",
-    "ではありません"
+    "おくり",
+    "おくった",
+    "おくる",
+    "おくって"
    ],
-   "why": "でしたputsthepolitenounoradjectivesentenceinthepast.きのうたなかさんのうちにいきましたが、るすでした。"
+   "why": "Bakariafterthepastformmarksarecentevent.Ionlysenttheparcelyesterday."
   },
   "n4-l46-q34": {
-   "q": "にもつ（　）たくはいびんでおくりました。“Isenttheparcelbyhomedeliveryservice.”",
+   "q": "よていでは、あしたのごごにでんわを（　）はずです。",
    "choices": [
-    "か",
-    "へ",
-    "の",
-    "を"
+    "かけて",
+    "かける",
+    "かけよう",
+    "かけ"
    ],
-   "why": "をmarksthedirectobjectortherouteofmotion.にもつをたくはいびんでおくりました。"
+   "why": "Anexpectedfutureeventtakestheplainformbeforehazu.Accordingtotheplan,Ishouldmakeaphonecalltomorrowafternoon."
   },
   "n4-l46-q35": {
-   "q": "（　）のげんいんはまだわかりません。“Thecauseoftheaccidentisn'tknownyet.”",
+   "q": "よていでは、あしたのごごにともだちに（　）はずです。",
    "choices": [
-    "タオル",
-    "じこ",
-    "かじ",
-    "そうさ"
+    "あう",
+    "あい",
+    "あって",
+    "あおう"
    ],
-   "why": "じこmeans“accident”here.じこのげんいんはまだわかりません。"
+   "why": "Anexpectedfutureeventtakestheplainformbeforehazu.Accordingtotheplan,Ishouldmeetafriendtomorrowafternoon."
   },
   "n4-l46-q36": {
-   "q": "こちら（　）どうぞ。“Thisway,please.”",
+   "q": "よていでは、あしたのごごににほんごを（　）はずです。",
    "choices": [
-    "へ",
-    "の",
-    "を",
-    "が"
+    "べんきょうし",
+    "べんきょうする",
+    "べんきょうしよう",
+    "べんきょうして"
    ],
-   "why": "へpointstowardthedestination.こちらへどうぞ。"
+   "why": "Anexpectedfutureeventtakestheplainformbeforehazu.Accordingtotheplan,IshouldstudyJapanesetomorrowafternoon."
   },
   "n4-l46-q37": {
-   "q": "あしたわたしのところへあそびにき（　）か。“Wouldyouliketocomeovertomyplacetomorrow?”",
+   "q": "よていでは、あしたのごごにがっこうへ（　）はずです。",
    "choices": [
-    "ませんでした",
-    "ます",
-    "ません",
-    "ました"
+    "いく",
+    "いき",
+    "いって",
+    "いこう"
    ],
-   "why": "ませんmatchesthetimeandpolarityofthispolitequestion.あしたわたしのところへあそびにきませんか。"
+   "why": "Anexpectedfutureeventtakestheplainformbeforehazu.Accordingtotheplan,Ishouldgotoschooltomorrowafternoon."
   },
   "n4-l46-q38": {
-   "q": "にほんにき（　）はんとしになります。“It'sbeensixmonthssinceIcametoJapan.”",
+   "q": "よていでは、あしたのごごにパンを（　）はずです。",
    "choices": [
-    "た",
-    "て",
-    "と",
-    "に"
+    "かおう",
+    "かい",
+    "かう",
+    "かって"
    ],
-   "why": "てconnectstheverbtothenextpartofthesentence.にほんにきてはんとしになります。"
+   "why": "Anexpectedfutureeventtakestheplainformbeforehazu.Accordingtotheplan,Ishouldbuybreadtomorrowafternoon."
   },
   "n4-l46-q39": {
-   "q": "たなかさん（　）たったいまかえったところです。“MrTanakahasjustthisminutegonehome.”",
+   "q": "よていでは、あしたのごごにへやを（　）はずです。",
    "choices": [
-    "を",
-    "は",
-    "へ",
-    "か"
+    "そうじし",
+    "そうじしよう",
+    "そうじする",
+    "そうじして"
    ],
-   "why": "はsetsthetopicorcontrastsitwithanotherpossibility.たなかさんはたったいまかえったところです。"
+   "why": "Anexpectedfutureeventtakestheplainformbeforehazu.Accordingtotheplan,Ishouldcleantheroomtomorrowafternoon."
   },
   "n4-l46-q40": {
-   "q": "ガスレンジ（　）ひがつかないんです。“Thegascookerwon'tlight.”",
+   "q": "よていでは、あしたのごごにかいぎに（　）はずです。",
    "choices": [
-    "に",
-    "の",
-    "を",
-    "か"
+    "でる",
+    "で",
+    "でよう",
+    "でて"
    ],
-   "why": "のconnectsthemodifieronthelefttothenounthatfollows.ガスレンジのひがつかないんです。"
+   "why": "Anexpectedfutureeventtakestheplainformbeforehazu.Accordingtotheplan,Ishouldattendthemeetingtomorrowafternoon."
   },
   "n4-l47-q1": {
    "q": "てんきよほうによると、あしたはゆきが（　）そうです。",
@@ -8492,314 +8492,314 @@
    "why": "みちがぬれていますね。よなかにあめがふったようです。"
   },
   "n4-l47-q10": {
-   "q": "てんきよほう（　）よると、あしたはゆきがふるそうです。“Accordingtotheforecast,it'sgoingtosnowtomorrow.”",
+   "q": "ははのはなしでは、おとうとはあしたテニスを（　）そうです。",
    "choices": [
-    "を",
-    "に",
-    "が",
-    "と"
+    "し",
+    "しよう",
+    "して",
+    "する"
    ],
-   "why": "にmarksthetime,targetorresultoftheaction.てんきよほうによると、あしたはゆきがふるそうです。"
+   "why": "Reportafutureplanwiththeplainformbeforehearsaysou.Accordingtomymother,myyoungerbrotherwillplaytennistomorrow."
   },
   "n4-l47-q11": {
-   "q": "たなかさん（　）おこさんはせんしゅううまれたそうです。“IhearTanaka-san'sbabywasbornlastweek.”",
+   "q": "ははのはなしでは、おとうとはあしたじてんしゃに（　）そうです。",
    "choices": [
-    "を",
-    "に",
-    "か",
-    "の"
+    "のろう",
+    "のる",
+    "のって",
+    "のり"
    ],
-   "why": "のconnectsthemodifieronthelefttothenounthatfollows.たなかさんのおこさんはせんしゅううまれたそうです。"
+   "why": "Reportafutureplanwiththeplainformbeforehearsaysou.Accordingtomymother,myyoungerbrotherwillrideabiketomorrow."
   },
   "n4-l47-q12": {
-   "q": "あのレストラン（　）とてもゆうめいだそうです。“Theysaythatrestaurantisveryfamous.”",
+   "q": "ははのはなしでは、おとうとはあしたいえへ（　）そうです。",
    "choices": [
-    "は",
-    "か",
-    "を",
-    "へ"
+    "かえる",
+    "かえり",
+    "かえろう",
+    "かえって"
    ],
-   "why": "はsetsthetopicorcontrastsitwithanotherpossibility.あのレストランはとてもゆうめいだそうです。"
+   "why": "Reportafutureplanwiththeplainformbeforehearsaysou.Accordingtomymother,myyoungerbrotherwillgohometomorrow."
   },
   "n4-l47-q13": {
-   "q": "そとがさわがしいですね。なんかあった（　）。“It'snoisyoutside.Somethingseemstohavehappened.”",
+   "q": "ははのはなしでは、おとうとはあしたでんわを（　）そうです。",
    "choices": [
-    "ようです",
-    "ことにしました",
-    "つもりです",
-    "ところです"
+    "かけよう",
+    "かけ",
+    "かける",
+    "かけて"
    ],
-   "why": "ようですexpressesitseems(fromwhatIsee).そとがさわがしいですね。なんかあったようです。"
+   "why": "Reportafutureplanwiththeplainformbeforehearsaysou.Accordingtomymother,myyoungerbrotherwillmakeaphonecalltomorrow."
   },
   "n4-l47-q14": {
-   "q": "かお（　）あかいですよ。ねつがあるようですね。“Yourfaceisred.Youseemtohaveafever.”",
+   "q": "ははのはなしでは、おとうとはあしたほんを（　）そうです。",
    "choices": [
-    "が",
-    "へ",
-    "の",
-    "を"
+    "かりよう",
+    "かりて",
+    "かりる",
+    "かり"
    ],
-   "why": "がidentifiesthesubjectorfocusinthisclause.かおがあかいですよ。ねつがあるようですね。"
+   "why": "Reportafutureplanwiththeplainformbeforehearsaysou.Accordingtomymother,myyoungerbrotherwillborrowabooktomorrow."
   },
   "n4-l47-q15": {
-   "q": "（　）からいいにおいがします。“There'sanicesmellcomingfromthekitchen.”",
+   "q": "ははのはなしでは、おとうとはあしたかばんを（　）そうです。",
    "choices": [
-    "まど",
-    "だいどころ",
-    "いえ",
-    "げんかん"
+    "つくる",
+    "つくろう",
+    "つくり",
+    "つくって"
    ],
-   "why": "だいどころmeans“kitchen”here.だいどころからいいにおいがします。"
+   "why": "Reportafutureplanwiththeplainformbeforehearsaysou.Accordingtomymother,myyoungerbrotherwillmakeabagtomorrow."
   },
   "n4-l47-q16": {
-   "q": "くるま（　）へんなおとがします。“Thecar'smakingastrangenoise.”",
+   "q": "せんせいのはなしでは、たなかさんはきのう、えきまで（　）そうです。",
    "choices": [
-    "から",
-    "には",
-    "だけ",
-    "まで"
+    "はしろう",
+    "はしり",
+    "はしって",
+    "はしった"
    ],
-   "why": "からmarkswheresomethingstartsorintroducesareason.くるまからへんなおとがします。"
+   "why": "Usetheplainpastfornewsaboutacompletedevent.Accordingtotheteacher,Tanakarantothestationyesterday."
   },
   "n4-l47-q17": {
-   "q": "このスープはしょうがのあじがし（　）ね。“Thissouptastesofginger.”",
+   "q": "せんせいのはなしでは、たなかさんはきのう、ともだちに（　）そうです。",
    "choices": [
-    "ました",
-    "ませんでした",
-    "ます",
-    "ません"
+    "あって",
+    "あい",
+    "あった",
+    "あおう"
    ],
-   "why": "ますexpressesahabitorfutureactionpolitely.このスープはしょうがのあじがしますね。"
+   "why": "Usetheplainpastfornewsaboutacompletedevent.Accordingtotheteacher,Tanakametafriendyesterday."
   },
   "n4-l47-q18": {
-   "q": "きょうは（　）がつよくふいています。“Thewindisblowinghardtoday.”",
+   "q": "せんせいのはなしでは、たなかさんはきのう、にもつを（　）そうです。",
    "choices": [
-    "かぜ",
-    "ゆき",
-    "たいふう",
-    "そら"
+    "おくり",
+    "おくった",
+    "おくろう",
+    "おくって"
    ],
-   "why": "かぜmeans“wind”here.きょうはかぜがつよくふいています。"
+   "why": "Usetheplainpastfornewsaboutacompletedevent.Accordingtotheteacher,Tanakasenttheparcelyesterday."
   },
   "n4-l47-q19": {
-   "q": "これはもえる（　）ですから、かようびにだしてください。“Thisisburnablerubbish,sopleaseputitoutonTuesday.”",
+   "q": "せんせいのはなしでは、たなかさんはきのう、くすりを（　）そうです。",
    "choices": [
-    "よこ",
-    "ガス",
-    "ごみ",
-    "びん"
+    "のもう",
+    "のんだ",
+    "のんで",
+    "のみ"
    ],
-   "why": "ごみmeans“rubbish”here.これはもえるごみですから、かようびにだしてください。"
+   "why": "Usetheplainpastfornewsaboutacompletedevent.Accordingtotheteacher,Tanakatookthemedicineyesterday."
   },
   "n4-l47-q20": {
-   "q": "そふ（　）きょねんびょうきでなくなりました。“Mygrandfatherdiedofanillnesslastyear.”",
+   "q": "せんせいのはなしでは、たなかさんはきのう、でんしゃに（　）そうです。",
    "choices": [
-    "は",
-    "へ",
-    "を",
-    "か"
+    "のり",
+    "のろう",
+    "のった",
+    "のって"
    ],
-   "why": "はsetsthetopicorcontrastsitwithanotherpossibility.そふはきょねんびょうきでなくなりました。"
+   "why": "Usetheplainpastfornewsaboutacompletedevent.Accordingtotheteacher,Tanakatookthetrainyesterday."
   },
   "n4-l47-q21": {
-   "q": "ひろば（　）ひとがおおぜいあつまっています。“Alotofpeoplehavegatheredinthesquare.”",
+   "q": "せんせいのはなしでは、たなかさんはきのう、ピアノを（　）そうです。",
    "choices": [
-    "と",
-    "が",
-    "を",
-    "に"
+    "ひこう",
+    "ひいた",
+    "ひき",
+    "ひいて"
    ],
-   "why": "にmarksthetime,targetorresultoftheaction.ひろばにひとがおおぜいあつまっています。"
+   "why": "Usetheplainpastfornewsaboutacompletedevent.Accordingtotheteacher,Tanakaplayedthepianoyesterday."
   },
   "n4-l47-q22": {
-   "q": "えきのまえで（　）とわかれて、うちへかえりました。“Isaidgoodbyetomyfriendinfrontofthestationandwenthome.”",
+   "q": "よくみえませんが、あのひとはてがみを（　）いるようです。",
    "choices": [
-    "きょうし",
-    "ともだち",
-    "がくせい",
-    "しゃいん"
+    "かいた",
+    "かき",
+    "かいて",
+    "かく"
    ],
-   "why": "ともだちmeans“friend”here.えきのまえでともだちとわかれて、うちへかえりました。"
+   "why": "Theevidencesuggestsanactioninprogress.Useteirubeforeyoudesu.Ican’tseewell,butthatpersonseemstobewritingaletter."
   },
   "n4-l47-q23": {
-   "q": "となりの（　）からへんなおとがします。“There'sastrangenoisecomingfromthenextroom.”",
+   "q": "よくみえませんが、あのひとはほんを（　）いるようです。",
    "choices": [
-    "へや",
-    "かいだん",
-    "うち",
-    "いす"
+    "よむ",
+    "よみ",
+    "よんだ",
+    "よんで"
    ],
-   "why": "へやmeans“room”here.となりのへやからへんなおとがします。"
+   "why": "Theevidencesuggestsanactioninprogress.Useteirubeforeyoudesu.Ican’tseewell,butthatpersonseemstobereadingabook."
   },
   "n4-l47-q24": {
-   "q": "この（　）はレモンのあじがします。“Thiscaketastesoflemon.”",
+   "q": "よくみえませんが、あのひとはおちゃを（　）いるようです。",
    "choices": [
-    "みかん",
-    "りょうり",
-    "りんご",
-    "ケーキ"
+    "のむ",
+    "のんだ",
+    "のみ",
+    "のんで"
    ],
-   "why": "ケーキmeans“cake”here.このケーキはレモンのあじがします。"
+   "why": "Theevidencesuggestsanactioninprogress.Useteirubeforeyoudesu.Ican’tseewell,butthatpersonseemstobedrinkingtea."
   },
   "n4-l47-q25": {
-   "q": "あのせんせいは（　）にきびしいです。おくれるとしかられます。“Thatteacherisstrictabouttime.Ifyou'relate,yougettoldoff.”",
+   "q": "よくみえませんが、あのひとはかおを（　）いるようです。",
    "choices": [
-    "かぶき",
-    "かんじ",
-    "ダンス",
-    "じかん"
+    "あらって",
+    "あらい",
+    "あらう",
+    "あらった"
    ],
-   "why": "じかんmeans“time”here.あのせんせいはじかんにきびしいです。おくれるとしかられます。"
+   "why": "Theevidencesuggestsanactioninprogress.Useteirubeforeyoudesu.Ican’tseewell,butthatpersonseemstobewashingtheirface."
   },
   "n4-l47-q26": {
-   "q": "きのうはひどいあめで、どこに（　）いけませんでした。“Itrainedterriblyyesterday,soIcouldn'tgoanywhere.”",
+   "q": "よくみえませんが、あのひとはにほんごを（　）いるようです。",
    "choices": [
-    "も",
-    "か",
-    "を",
-    "の"
+    "べんきょうして",
+    "べんきょうし",
+    "べんきょうした",
+    "べんきょうする"
    ],
-   "why": "もaddsanothercaseoremphasizestheamount.きのうはひどいあめで、どこにもいけませんでした。"
+   "why": "Theevidencesuggestsanactioninprogress.Useteirubeforeyoudesu.Ican’tseewell,butthatpersonseemstobestudyingJapanese."
   },
   "n4-l47-q27": {
-   "q": "このえいがはとてもこわいそうですよ。おばけ（　）はなしですから。“Theysaythisfilmisreallyscary.It'saghoststory.”",
+   "q": "よくみえませんが、あのひとはしゃしんを（　）いるようです。",
    "choices": [
-    "を",
-    "に",
-    "の",
-    "か"
+    "とり",
+    "とって",
+    "とった",
+    "とる"
    ],
-   "why": "のconnectsthemodifieronthelefttothenounthatfollows.このえいがはとてもこわいそうですよ。おばけのはなしですから。"
+   "why": "Theevidencesuggestsanactioninprogress.Useteirubeforeyoudesu.Ican’tseewell,butthatpersonseemstobetakingaphoto."
   },
   "n4-l47-q28": {
-   "q": "（　）でかがくのじっけんをしています。“I'mdoingscienceexperimentsatuniversity.”",
+   "q": "よくみえませんが、あのひとはえいがを（　）いるようです。",
    "choices": [
-    "かいしゃ",
-    "びょういん",
-    "きょうしつ",
-    "だいがく"
+    "み",
+    "みた",
+    "みて",
+    "みる"
    ],
-   "why": "だいがくmeans“university”here.だいがくでかがくのじっけんをしています。"
+   "why": "Theevidencesuggestsanactioninprogress.Useteirubeforeyoudesu.Ican’tseewell,butthatpersonseemstobewatchingamovie."
   },
   "n4-l47-q29": {
-   "q": "（　）のデータをまとめてください。“Pleaseputtheexperimentdatatogether.”",
+   "q": "よくみえませんが、あのひとはへやを（　）いるようです。",
    "choices": [
-    "パトカー",
-    "ぶんがく",
-    "こいびと",
-    "じっけん"
+    "そうじする",
+    "そうじして",
+    "そうじし",
+    "そうじした"
    ],
-   "why": "じっけんmeans“experiment”here.じっけんのデータをまとめてください。"
+   "why": "Theevidencesuggestsanactioninprogress.Useteirubeforeyoudesu.Ican’tseewell,butthatpersonseemstobecleaningtheroom."
   },
   "n4-l47-q30": {
-   "q": "とうきょうのじんこうはふえ（　）います。“Tokyo'spopulationisgrowing.”",
+   "q": "だいどころでカレーをつくっています。いいにおいが（　）。",
    "choices": [
-    "た",
-    "て",
-    "に",
-    "と"
+    "かけます",
+    "みえます",
+    "よめます",
+    "します"
    ],
-   "why": "てconnectstheverbtothenextpartofthesentence.とうきょうのじんこうはふえています。"
+   "why": "Choosethesensethatmatchestheclue.Someoneismakingcurryinthekitchen.Inoticealovelysmell."
   },
   "n4-l47-q31": {
-   "q": "このはなはいいにおい（　）します。“Thisflowersmellsnice.”",
+   "q": "さとうをいれました。あまいあじが（　）。",
    "choices": [
-    "が",
-    "を",
-    "へ",
-    "の"
+    "よめます",
+    "します",
+    "いえます",
+    "みえます"
    ],
-   "why": "がidentifiesthesubjectorfocusinthisclause.このはなはいいにおいがします。"
+   "why": "Choosethesensethatmatchestheclue.Iaddedsugar.Inoticeasweettaste."
   },
   "n4-l47-q32": {
-   "q": "かがくがすすん（　）、くるまがじぶんではしるようになりました。“Sciencehasadvanced,andnowcarscandrivethemselves.”",
+   "q": "まどをあけました。なみのおとが（　）。",
    "choices": [
-    "で",
-    "へ",
-    "が",
-    "を"
+    "のれます",
+    "します",
+    "かけます",
+    "みえます"
    ],
-   "why": "でmarksthesetting,methodormeansoftheaction.かがくがすすんで、くるまがじぶんではしるようになりました。"
+   "why": "Choosethesensethatmatchestheclue.Iopenedthewindow.Inoticethesoundofwaves."
   },
   "n4-l47-q33": {
-   "q": "（　）になりたいので、だいがくでいがくをべんきょうしています。“Iwanttobeadoctor,soI'mstudyingmedicineatuniversity.”",
+   "q": "みちがぬれています。どうやらあめのあと（　）。",
    "choices": [
-    "かいしゃいん",
-    "いしゃ",
-    "がくせい",
-    "しゃいん"
+    "なようです",
+    "だようです",
+    "のようです",
+    "くようです"
    ],
-   "why": "いしゃmeans“doctor”here.いしゃになりたいので、だいがくでいがくをべんきょうしています。"
+   "why": "Anountakesnobeforeyoudesuforaninference.Theroadiswet.Itseemstobejustafterrain."
   },
   "n4-l47-q34": {
-   "q": "しょうせつがすきなので、だいがくでぶんがく（　）べんきょうしています。“Ilikenovels,soI'mstudyingliteratureatuniversity.”",
+   "q": "みせのなかがくらいです。どうやらやすみ（　）。",
    "choices": [
-    "か",
-    "へ",
-    "を",
-    "の"
+    "のようです",
+    "くようです",
+    "だようです",
+    "なようです"
    ],
-   "why": "をmarksthedirectobjectortherouteofmotion.しょうせつがすきなので、だいがくでぶんがくをべんきょうしています。"
+   "why": "Anountakesnobeforeyoudesuforaninference.Theshopisdark.Itseemstobeadayoff."
   },
   "n4-l47-q35": {
-   "q": "（　）のパトカーがはしっていきました。“Apolicecardrovepast.”",
+   "q": "せいふくをきています。どうやらがくせい（　）。",
    "choices": [
-    "じょこう",
-    "むりょう",
-    "けいさつ",
-    "いりぐち"
+    "なようです",
+    "だようです",
+    "くようです",
+    "のようです"
    ],
-   "why": "けいさつmeans“police”here.けいさつのパトカーがはしっていきました。"
+   "why": "Anountakesnobeforeyoudesuforaninference.They’rewearinguniforms.Itseemstobestudents."
   },
   "n4-l47-q36": {
-   "q": "けがをした（　）がきゅうきゅうしゃでびょういんへはこばれました。“Theinjuredpersonwastakentohospitalbyambulance.”",
+   "q": "ひとがたくさんあつまっています。どうやらおまつり（　）。",
    "choices": [
-    "えき",
-    "ひと",
-    "ふね",
-    "バス"
+    "なようです",
+    "だようです",
+    "くようです",
+    "のようです"
    ],
-   "why": "ひとmeans“person”here.けがをしたひとがきゅうきゅうしゃでびょういんへはこばれました。"
+   "why": "Anountakesnobeforeyoudesuforaninference.Lotsofpeoplehavegathered.Itseemstobeafestival."
   },
   "n4-l47-q37": {
-   "q": "そのけいかくにわたしはさんせいです。いいけいかくだ（　）おもいます。“Iagreewiththatplan.Ithinkit'sagoodplan.”",
+   "q": "このしにすむひとのかず、つまり（　）はじゅうまんにんです。",
    "choices": [
-    "が",
-    "の",
-    "を",
-    "と"
+    "おんど",
+    "じんこう",
+    "めんせき",
+    "きおん"
    ],
-   "why": "とintroducesquotedwordsorathought.そのけいかくにわたしはさんせいです。いいけいかくだとおもいます。"
+   "why": "Usethewordthatfitsthesituation.Thenumberofresidentsinthiscity,itspopulation,isahundredthousand."
   },
   "n4-l47-q38": {
-   "q": "そのけいかくにははんたいです。おかねがかかりすぎ（　）。“I'magainstthatplan.Itcoststoomuchmoney.”",
+   "q": "いしゃになるため、だいがくで（　）をまなぶつもりです。",
    "choices": [
-    "ません",
-    "ました",
-    "ませんでした",
-    "ます"
+    "おんがく",
+    "いがく",
+    "ぶんがく",
+    "びじゅつ"
    ],
-   "why": "ますexpressesahabitorfutureactionpolitely.そのけいかくにははんたいです。おかねがかかりすぎます。"
+   "why": "Usethewordthatfitsthesituation.Iplantostudymedicineatuniversitytobecomeadoctor."
   },
   "n4-l47-q39": {
-   "q": "アメリカのだいとうりょうがにほんにき（　）。“ThePresidentoftheUnitedStatescametoJapan.”",
+   "q": "しょうせつやしをちゅうしんににほんの（　）をけんきゅうしています。",
    "choices": [
-    "ます",
-    "ません",
-    "ました",
-    "ませんでした"
+    "すうがく",
+    "かがく",
+    "いがく",
+    "ぶんがく"
    ],
-   "why": "ましたexpressesacompletedactionpolitely.アメリカのだいとうりょうがにほんにきました。"
+   "why": "Usethewordthatfitsthesituation.IstudyJapaneseliterature,mainlynovelsandpoetry."
   },
   "n4-l47-q40": {
-   "q": "（　）よほうによると、あしたはゆきがふるそうです。“Accordingtotheweatherforecast,itwillsnowtomorrow.”",
+   "q": "テニスのしあいでわたしとたたかう（　）は、きょねんのゆうしょうしゃだ。",
    "choices": [
-    "あめ",
-    "てんき",
-    "かぜ",
-    "くもり"
+    "ばしょ",
+    "あいて",
+    "かいじょう",
+    "どうぐ"
    ],
-   "why": "てんきmeans“weather”here.てんきよほうによると、あしたはゆきがふるそうです。"
+   "why": "Usethewordthatfitsthesituation.Myopponentinthetennismatchislastyear’schampion."
   },
   "n4-l48-q1": {
    "q": "はははおとうとにやさいを（　）。",
@@ -8872,334 +8872,334 @@
    "why": "すみませんが、あしたかいしゃをやすませていただけませんか。"
   },
   "n4-l48-q8": {
-   "q": "せんせいはがくせいにさくぶんを（　）。がくせいはみんなかきました。",
+   "q": "はははおとうとをえきまで（　）ことにした。",
    "choices": [
-    "かかれました",
-    "かきました",
-    "かかせました",
-    "かけました"
+    "はしれ",
+    "はしろう",
+    "はしられる",
+    "はしらせる"
    ],
-   "why": "Thestudentsdothewritingattheteacher'sdirection."
+   "why": "Thesubjectmakessomebodyelseact.Usethecausative.Mymotherdecidedtomakemybrotherruntothestation."
   },
   "n4-l48-q9": {
-   "q": "はははおとうとをひとりでかいものに（　）。",
+   "q": "せんせいはがくせいをえきまで（　）ことにした。",
    "choices": [
-    "いきました",
-    "いけました",
-    "いかせました",
-    "いかれました"
+    "あるかれる",
+    "あるかせる",
+    "あるけ",
+    "あるこう"
    ],
-   "why": "Usethecausativewhensomeonesendsanotherpersonout."
+   "why": "Thesubjectmakessomebodyelseact.Usethecausative.Theteacherdecidedtomakethestudentswalktothestation."
   },
   "n4-l48-q10": {
-   "q": "ぶちょうはわたしにしりょうを（　）。わたしはすぐつくりました。",
+   "q": "はははおとうとをうみで（　）ことにした。",
    "choices": [
-    "つくらせました",
-    "つくりました",
-    "つくられました",
-    "つくれました"
+    "およがれる",
+    "およごう",
+    "およがせる",
+    "およげ"
    ],
-   "why": "Themanagerassignedtheworktothespeaker."
+   "why": "Thesubjectmakessomebodyelseact.Usethecausative.Mymotherdecidedtomakemybrotherswiminthesea."
   },
   "n4-l48-q11": {
-   "q": "すみませんが、きょうはすこしはやくかえらせて（　）。",
+   "q": "せんせいはがくせいをいえへ（　）ことにした。",
    "choices": [
-    "いただけませんか",
-    "くれました",
-    "さしあげますか",
-    "もらいました"
+    "かえれ",
+    "かえろう",
+    "かえられる",
+    "かえらせる"
    ],
-   "why": "Thespeakeraskspermissiontoleaveearly."
+   "why": "Thesubjectmakessomebodyelseact.Usethecausative.Theteacherdecidedtomakethestudentsgohome."
   },
   "n4-l48-q12": {
-   "q": "つぎのかいぎでわたしにもはっぴょう（　）いただけませんか。",
+   "q": "はははおとうとをここに（　）ことにした。",
    "choices": [
-    "しよう",
-    "されて",
-    "させる",
-    "させて"
+    "すわろう",
+    "すわれ",
+    "すわられる",
+    "すわらせる"
    ],
-   "why": "Usethecausativelinkingformtorequestachancetopresent."
+   "why": "Thesubjectmakessomebodyelseact.Usethecausative.Mymotherdecidedtomakemybrothersithere."
   },
   "n4-l48-q13": {
-   "q": "コーチはせんしゅをこうえんで（　）。",
+   "q": "せんせいはがくせいをがっこうへ（　）ことにした。",
    "choices": [
-    "はしられた",
-    "はしった",
-    "はしれた",
-    "はしらせた"
+    "いかれる",
+    "いこう",
+    "いけ",
+    "いかせる"
    ],
-   "why": "Theathletesrununderthecoach'sdirection."
+   "why": "Thesubjectmakessomebodyelseact.Usethecausative.Theteacherdecidedtomakethestudentsgotoschool."
   },
   "n4-l48-q14": {
-   "q": "このしゃしんをいちまいコピー（　）いただけませんか。",
+   "q": "はははおとうとを６じに（　）ことにした。",
    "choices": [
-    "させる",
-    "させた",
-    "される",
-    "させて"
+    "おきられる",
+    "おきよう",
+    "おきさせる",
+    "おきろ"
    ],
-   "why": "Askpermissiontomakeacopyyourself."
+   "why": "Thesubjectmakessomebodyelseact.Usethecausative.Mymotherdecidedtomakemybrothergetupatsix."
   },
   "n4-l48-q15": {
-   "q": "ちちはいもうとにやさいをぜんぶ（　）。",
+   "q": "せんせいはがくせいをはやく（　）ことにした。",
    "choices": [
-    "たべられた",
-    "たべさせた",
-    "たべた",
-    "たべよう"
+    "ねられる",
+    "ねさせる",
+    "ねよう",
+    "ねろ"
    ],
-   "why": "Thefathermakestheyoungersistereat."
+   "why": "Thesubjectmakessomebodyelseact.Usethecausative.Theteacherdecidedtomakethestudentsgotobedearly."
   },
   "n4-l48-q16": {
-   "q": "らいげつのりょこうにわたしもさんか（　）いただけませんか。",
+   "q": "ちちはこどもにほんを（　）ことにした。",
    "choices": [
-    "される",
-    "させる",
-    "させて",
-    "させた"
+    "よめる",
+    "よまれる",
+    "よませる",
+    "よもう"
    ],
-   "why": "Asktobeallowedtojointhetrip."
+   "why": "Thepersonmarkedwithniperformstheassignedtask.Thefatherdecidedtohavethechildreadabook."
   },
   "n4-l48-q17": {
-   "q": "はは（　）まいにちわたしにへやをそうじさせました。“Mymothermademecleanmyroomeveryday.”",
+   "q": "せんせいはわたしたちにやさいを（　）つもりだ。",
    "choices": [
-    "か",
-    "を",
-    "へ",
-    "は"
+    "たべろ",
+    "たべさせる",
+    "たべよう",
+    "たべられる"
    ],
-   "why": "はsetsthetopicorcontrastsitwithanotherpossibility.はははまいにちわたしにへやをそうじさせました。"
+   "why": "Thepersonmarkedwithniperformstheassignedtask.Theteacherintendstohaveuseatvegetables."
   },
   "n4-l48-q18": {
-   "q": "せんせいはがくせい（　）さくぶんをかかせます。“Theteacherhasthestudentswriteanessay.”",
+   "q": "ちちはこどもににほんごを（　）ことにした。",
    "choices": [
-    "と",
-    "に",
-    "を",
-    "が"
+    "べんきょうできる",
+    "べんきょうされる",
+    "べんきょうさせる",
+    "べんきょうしよう"
    ],
-   "why": "にmarksthetime,targetorresultoftheaction.せんせいはがくせいにさくぶんをかかせます。"
+   "why": "Thepersonmarkedwithniperformstheassignedtask.ThefatherdecidedtohavethechildstudyJapanese."
   },
   "n4-l48-q19": {
-   "q": "（　）がいきたいといったので、ともだちのいえへいかせました。“Mychildwantedtogo,soIlethimgotohisfriend'shouse.”",
+   "q": "せんせいはわたしたちにてがみを（　）つもりだ。",
    "choices": [
-    "こども",
-    "ちち",
-    "はは",
-    "おとうと"
+    "かこう",
+    "かかれる",
+    "かかせる",
+    "かける"
    ],
-   "why": "こどもmeans“child”here.こどもがいきたいといったので、ともだちのいえへいかせました。"
+   "why": "Thepersonmarkedwithniperformstheassignedtask.Theteacherintendstohaveuswritealetter."
   },
   "n4-l48-q20": {
-   "q": "ねつ（　）あるので、きょうははやくかえらせていただけませんか。“Ihaveafever.Couldyouletmegohomeearlytoday?”",
+   "q": "ちちはこどもにえを（　）ことにした。",
    "choices": [
-    "へ",
-    "の",
-    "が",
-    "を"
+    "かかせる",
+    "かかれる",
+    "かこう",
+    "かける"
    ],
-   "why": "がidentifiesthesubjectorfocusinthisclause.ねつがあるので、きょうははやくかえらせていただけませんか。"
+   "why": "Thepersonmarkedwithniperformstheassignedtask.Thefatherdecidedtohavethechilddrawapicture."
   },
   "n4-l48-q21": {
-   "q": "らいしゅういちにちやすませ（　）いただけませんか。“Wouldyouallowmetotakeadayoffnextweek?”",
+   "q": "せんせいはわたしたちにごはんのまえにてを（　）つもりだ。",
    "choices": [
-    "て",
-    "に",
-    "と",
-    "た"
+    "あらおう",
+    "あらわれる",
+    "あらえる",
+    "あらわせる"
    ],
-   "why": "てconnectstheverbtothenextpartofthesentence.らいしゅういちにちやすませていただけませんか。"
+   "why": "Thepersonmarkedwithniperformstheassignedtask.Theteacherintendstohaveuswashourhandsbeforeeating."
   },
   "n4-l48-q22": {
-   "q": "そのしごと、わたしにやらせていただけません（　）。“Wouldyouletmedothatjob?”",
+   "q": "ちちはこどもにくすりを（　）ことにした。",
    "choices": [
-    "は",
-    "か",
-    "に",
-    "を"
+    "のめる",
+    "のまれる",
+    "のませる",
+    "のもう"
    ],
-   "why": "かmarksaquestion.そのしごと、わたしにやらせていただけませんか。"
+   "why": "Thepersonmarkedwithniperformstheassignedtask.Thefatherdecidedtohavethechildtakethemedicine."
   },
   "n4-l48-q23": {
-   "q": "すみません、つぎ（　）かどでおろしてください。“Excuseme,pleaseletmeoffatthenextcorner.”",
+   "q": "せんせいはわたしたちにかんじを（　）つもりだ。",
    "choices": [
-    "か",
-    "の",
-    "を",
-    "に"
+    "おぼえよう",
+    "おぼえろ",
+    "おぼえさせる",
+    "おぼえられる"
    ],
-   "why": "のconnectsthemodifieronthelefttothenounthatfollows.すみません、つぎのかどでおろしてください。"
+   "why": "Thepersonmarkedwithniperformstheassignedtask.Theteacherintendstohaveusmemorizekanji."
   },
   "n4-l48-q24": {
-   "q": "ひろった（　）をこうばんにとどけました。“ItookthewalletIfoundtothepolicebox.”",
+   "q": "らいしゅう、わたしにうちへ（　）いただけませんか。",
    "choices": [
-    "めがね",
-    "ぼうし",
-    "さいふ",
-    "コート"
+    "かえらせて",
+    "かえらせる",
+    "かえろう",
+    "かえらせた"
    ],
-   "why": "さいふmeans“wallet”here.ひろったさいふをこうばんにとどけました。"
+   "why": "Usethelinkingformofthecausativetoaskpermissionforyourself.Nextweek,couldIgohome?"
   },
   "n4-l48-q25": {
-   "q": "（　）にいぬのせわをさせます。“Imakemysonlookafterthedog.”",
+   "q": "すみません、わたしにもりょうりを（　）いただけませんか。",
    "choices": [
-    "そぼ",
-    "むすめ",
-    "むすこ",
-    "そふ"
+    "しよう",
+    "させた",
+    "させる",
+    "させて"
    ],
-   "why": "むすこmeans“son”here.むすこにいぬのせわをさせます。"
+   "why": "Usethelinkingformofthecausativetoaskpermissionforyourself.Excuseme,couldIalsocook?"
   },
   "n4-l48-q26": {
-   "q": "せんせいのはなし（　）ろくおんしてもいいですか。“MayIrecordwhatyousay,sir?”",
+   "q": "らいしゅう、わたしにかいぎに（　）いただけませんか。",
    "choices": [
-    "か",
-    "を",
-    "の",
-    "へ"
+    "でさせる",
+    "でさせた",
+    "でよう",
+    "でさせて"
    ],
-   "why": "をmarksthedirectobjectortherouteofmotion.せんせいのはなしをろくおんしてもいいですか。"
+   "why": "Usethelinkingformofthecausativetoaskpermissionforyourself.Nextweek,couldIattendthemeeting?"
   },
   "n4-l48-q27": {
-   "q": "むすこはべんきょうするのをいやがり（　）。“Mysonhatesstudying.”",
+   "q": "すみません、わたしにもかんじを（　）いただけませんか。",
    "choices": [
-    "ませんでした",
-    "ます",
-    "ました",
-    "ません"
+    "おぼえさせた",
+    "おぼえよう",
+    "おぼえさせて",
+    "おぼえさせる"
    ],
-   "why": "ますexpressesahabitorfutureactionpolitely.むすこはべんきょうするのをいやがります。"
+   "why": "Usethelinkingformofthecausativetoaskpermissionforyourself.Excuseme,couldIalsomemorizekanji?"
   },
   "n4-l48-q28": {
-   "q": "（　）をえいごのじゅくにかよわせています。“IsendmysontoanEnglishcramschool.”",
+   "q": "らいしゅう、わたしになまえを（　）いただけませんか。",
    "choices": [
-    "そぼ",
-    "むすこ",
-    "そふ",
-    "むすめ"
+    "かこう",
+    "かかせた",
+    "かかせて",
+    "かかせる"
    ],
-   "why": "むすこmeans“son”here.むすこをえいごのじゅくにかよわせています。"
+   "why": "Usethelinkingformofthecausativetoaskpermissionforyourself.Nextweek,couldIwritemyname?"
   },
   "n4-l48-q29": {
-   "q": "この（　）のせいとはごひゃくにんです。“Thisschoolhas500pupils.”",
+   "q": "すみません、わたしにもでんわを（　）いただけませんか。",
    "choices": [
-    "スーパー",
-    "えき",
-    "がっこう",
-    "ぎんこう"
+    "かけさせた",
+    "かけさせて",
+    "かけさせる",
+    "かけよう"
    ],
-   "why": "がっこうmeans“school”here.このがっこうのせいとはごひゃくにんです。"
+   "why": "Usethelinkingformofthecausativetoaskpermissionforyourself.Excuseme,couldIalsomakeaphonecall?"
   },
   "n4-l48-q30": {
-   "q": "しょるい（　）ファイルにいれてください。“Pleaseputthepapersinafile.”",
+   "q": "らいしゅう、わたしにしゃしんを（　）いただけませんか。",
    "choices": [
-    "か",
-    "を",
-    "の",
-    "へ"
+    "とろう",
+    "とらせる",
+    "とらせた",
+    "とらせて"
    ],
-   "why": "をmarksthedirectobjectortherouteofmotion.しょるいをファイルにいれてください。"
+   "why": "Usethelinkingformofthecausativetoaskpermissionforyourself.Nextweek,couldItakeaphoto?"
   },
   "n4-l48-q31": {
-   "q": "やすみじかん（　）こどもたちをじゆうにあそばせます。“Duringbreakweletthechildrenplayfreely.”",
+   "q": "すみません、わたしにもえいがを（　）いただけませんか。",
    "choices": [
-    "へ",
-    "を",
-    "は",
-    "か"
+    "みさせた",
+    "みさせる",
+    "みよう",
+    "みさせて"
    ],
-   "why": "はsetsthetopicorcontrastsitwithanotherpossibility.やすみじかんはこどもたちをじゆうにあそばせます。"
+   "why": "Usethelinkingformofthecausativetoaskpermissionforyourself.Excuseme,couldIalsowatchamovie?"
   },
   "n4-l48-q32": {
-   "q": "いっしゅうかんにほんをりょこうし（　）。“ItravelledaroundJapanforaweek.”",
+   "q": "らいしゅう、わたしにてがみを（　）いただけませんか。",
    "choices": [
-    "ました",
-    "ます",
-    "ませんでした",
-    "ません"
+    "かかせて",
+    "かかせる",
+    "かかせた",
+    "かこう"
    ],
-   "why": "ましたexpressesacompletedactionpolitely.いっしゅうかんにほんをりょこうしました。"
+   "why": "Usethelinkingformofthecausativetoaskpermissionforyourself.Nextweek,couldIwritealetter?"
   },
   "n4-l48-q33": {
-   "q": "このみせのえいぎょうじかんはじゅうじ（　）はちじまでです。“Thisshopisopenfromtenuntileight.”",
+   "q": "すみません、わたしにもえきまで（　）いただけませんか。",
    "choices": [
-    "まで",
-    "から",
-    "だけ",
-    "には"
+    "あるかせる",
+    "あるかせて",
+    "あるかせた",
+    "あるこう"
    ],
-   "why": "からmarkswheresomethingstartsorintroducesareason.このみせのえいぎょうじかんはじゅうじからはちじまでです。"
+   "why": "Usethelinkingformofthecausativetoaskpermissionforyourself.Excuseme,couldIalsowalktothestation?"
   },
   "n4-l48-q34": {
-   "q": "（　）はさんじからです。それまでにしょるいをよんでおいてください。“Themeetingisfromthree.Pleasereadthepapersbeforethen.”",
+   "q": "らいしゅう、わたしにかばんを（　）いただけませんか。",
    "choices": [
-    "りょこう",
-    "しゅくだい",
-    "しけん",
-    "かいぎ"
+    "つくらせて",
+    "つくろう",
+    "つくらせた",
+    "つくらせる"
    ],
-   "why": "かいぎmeans“meeting”here.かいぎはさんじからです。それまでにしょるいをよんでおいてください。"
+   "why": "Usethelinkingformofthecausativetoaskpermissionforyourself.Nextweek,couldImakeabag?"
   },
   "n4-l48-q35": {
-   "q": "りょこう（　）たのしんでください。“Pleaseenjoyyourtrip.”",
+   "q": "すみません、わたしにもほんを（　）いただけませんか。",
    "choices": [
-    "か",
-    "へ",
-    "を",
-    "の"
+    "よませて",
+    "よませた",
+    "よませる",
+    "よもう"
    ],
-   "why": "をmarksthedirectobjectortherouteofmotion.りょこうをたのしんでください。"
+   "why": "Usethelinkingformofthecausativetoaskpermissionforyourself.Excuseme,couldIalsoreadabook?"
   },
   "n4-l48-q36": {
-   "q": "おやはいつ（　）こどものしょうらいをしんぱいします。“Parentsalwaysworryabouttheirchildren'sfuture.”",
+   "q": "らいしゅう、わたしにともだちに（　）いただけませんか。",
    "choices": [
-    "を",
-    "の",
-    "か",
-    "も"
+    "あわせて",
+    "あわせた",
+    "あわせる",
+    "あおう"
    ],
-   "why": "もaddsanothercaseoremphasizestheamount.おやはいつもこどものしょうらいをしんぱいします。"
+   "why": "Usethelinkingformofthecausativetoaskpermissionforyourself.Nextweek,couldImeetafriend?"
   },
   "n4-l48-q37": {
-   "q": "むすこはしょうがくせい（　）、まいにちげんきにがっこうへいきます。“Mysonisinprimaryschoolandgoestoschoolhappilyeveryday.”",
+   "q": "すみません、わたしにもがっこうへ（　）いただけませんか。",
    "choices": [
-    "へ",
-    "が",
-    "で",
-    "を"
+    "いかせて",
+    "いこう",
+    "いかせた",
+    "いかせる"
    ],
-   "why": "でmarksthesetting,methodormeansoftheaction.むすこはしょうがくせいで、まいにちげんきにがっこうへいきます。"
+   "why": "Usethelinkingformofthecausativetoaskpermissionforyourself.Excuseme,couldIalsogotoschool?"
   },
   "n4-l48-q38": {
-   "q": "にほん（　）ひとのにじゅうきゅうパーセントはろくじゅうごさいいじょうです。“Twenty-ninepercentofpeopleinJapanare65orover.”",
+   "q": "らいしゅう、わたしにほんを（　）いただけませんか。",
    "choices": [
-    "の",
-    "か",
-    "に",
-    "を"
+    "かりさせる",
+    "かりさせて",
+    "かりよう",
+    "かりさせた"
    ],
-   "why": "のconnectsthemodifieronthelefttothenounthatfollows.にほんのひとのにじゅうきゅうパーセントはろくじゅうごさいいじょうです。"
+   "why": "Usethelinkingformofthecausativetoaskpermissionforyourself.Nextweek,couldIborrowabook?"
   },
   "n4-l48-q39": {
-   "q": "＿＿＿＿★＿＿しんじゅくです。そのつぎはしんおおくぼです。“ThenextstationisShinjuku.TheoneafterthatisShin-Okubo.”",
-   "pieces": [
-    "は",
-    "えき",
-    "の",
-    "つぎ"
+   "q": "すみません、わたしにもへやを（　）いただけませんか。",
+   "choices": [
+    "そうじさせる",
+    "そうじさせて",
+    "そうじしよう",
+    "そうじさせた"
    ],
-   "why": "つぎのえきはしんじゅくです。そのつぎはしんおおくぼです。—のconnectsthemodifieronthelefttothenounthatfollows."
+   "why": "Usethelinkingformofthecausativetoaskpermissionforyourself.Excuseme,couldIalsocleantheroom?"
   },
   "n4-l48-q40": {
-   "q": "（　）にしゅうじをならわせています。ふででじをかきます。“Ihavemychildtakecalligraphylessons.Youwritewithabrush.”",
+   "q": "らいしゅう、わたしにピアノを（　）いただけませんか。",
    "choices": [
-    "ちち",
-    "いもうと",
-    "こども",
-    "あに"
+    "ひかせた",
+    "ひこう",
+    "ひかせて",
+    "ひかせる"
    ],
-   "why": "こどもmeans“child”here.こどもにしゅうじをならわせています。ふででじをかきます。"
+   "why": "Usethelinkingformofthecausativetoaskpermissionforyourself.Nextweek,couldIplaythepiano?"
   },
   "n4-l49-q1": {
    "q": "しゃちょうはなんじにかいしゃに（　）か。",
@@ -9302,304 +9302,304 @@
    "why": "せんせいはもうおかえりになりました。"
   },
   "n4-l49-q11": {
-   "q": "しゃちょう（　）いつごろいらっしゃいますか。“Aboutwhattimewillthepresidentcome?”",
+   "q": "せんせいはこんがっこうに（　）か。",
    "choices": [
-    "を",
-    "は",
-    "へ",
-    "か"
+    "うかがいます",
+    "おります",
+    "まいります",
+    "いらっしゃいます"
    ],
-   "why": "はsetsthetopicorcontrastsitwithanotherpossibility.しゃちょうはいつごろいらっしゃいますか。"
+   "why": "Usetherespectfulpresenceverbforasuperior.Istheteacheratschoolnow?"
   },
   "n4-l49-q12": {
-   "q": "どうぞあたたかいうち（　）めしあがってください。“Pleaseeatitwhileit'swarm.”",
+   "q": "せんせいはいまけんきゅうしつに（　）か。",
    "choices": [
-    "を",
-    "が",
-    "と",
-    "に"
+    "まいります",
+    "うかがいます",
+    "いらっしゃいます",
+    "おります"
    ],
-   "why": "にmarkswhenthefollowingactiontakesplace.どうぞあたたかいうちにめしあがってください。"
+   "why": "Usetherespectfulpresenceverbforasuperior.Istheteacherintheresearchroomnow?"
   },
   "n4-l49-q13": {
-   "q": "せんせい（　）おっしゃったことをメモしました。“Iwrotedownwhattheteachersaid.”",
+   "q": "せんせいはこんとしょかんに（　）か。",
    "choices": [
-    "を",
-    "が",
-    "の",
-    "へ"
+    "いらっしゃいます",
+    "おります",
+    "まいります",
+    "うかがいます"
    ],
-   "why": "がidentifiesthesubjectorfocusinthisclause.せんせいがおっしゃったことをメモしました。"
+   "why": "Usetherespectfulpresenceverbforasuperior.Istheteacheratthelibrarynow?"
   },
   "n4-l49-q14": {
-   "q": "ぶちょうはもうおかえりになり（　）。“Themanagerhasalreadygonehome.”",
+   "q": "せんせいはいまかいぎしつに（　）か。",
    "choices": [
-    "ませんでした",
-    "ません",
-    "ます",
-    "ました"
+    "おります",
+    "いらっしゃいます",
+    "まいります",
+    "うかがいます"
    ],
-   "why": "ましたexpressesacompletedactionpolitely.ぶちょうはもうおかえりになりました。"
+   "why": "Usetherespectfulpresenceverbforasuperior.Istheteacherinthemeetingroomnow?"
   },
   "n4-l49-q15": {
-   "q": "このほん（　）およみになりましたか。“Haveyoureadthisbook?”",
+   "q": "せんせいはこんかいしゃに（　）か。",
    "choices": [
-    "を",
-    "へ",
-    "か",
-    "の"
+    "いらっしゃいます",
+    "うかがいます",
+    "おります",
+    "まいります"
    ],
-   "why": "をmarksthedirectobjectortherouteofmotion.このほんをおよみになりましたか。"
+   "why": "Usetherespectfulpresenceverbforasuperior.Istheteacheratworknow?"
   },
   "n4-l49-q16": {
-   "q": "せんせいはなんじにおでかけになります（　）。“Whattimewillyoubegoingout,sensei?”",
+   "q": "おきゃくさま、おちゃを（　）か。",
    "choices": [
-    "か",
-    "に",
-    "を",
-    "は"
+    "はいけんします",
+    "もうします",
+    "いただきます",
+    "めしあがります"
    ],
-   "why": "かmarksaquestion.せんせいはなんじにおでかけになりますか。"
+   "why": "Theguestisthepersoneatingordrinking.Wouldyoucarefortea?"
   },
   "n4-l49-q17": {
-   "q": "しゃちょうはあしたアメリカ（　）いかれます。“ThepresidentisgoingtoAmericatomorrow.”",
+   "q": "おきゃくさま、コーヒーを（　）か。",
    "choices": [
-    "の",
-    "へ",
-    "が",
-    "を"
+    "もうします",
+    "はいけんします",
+    "めしあがります",
+    "いただきます"
    ],
-   "why": "へpointstowardthedestination.しゃちょうはあしたアメリカへいかれます。"
+   "why": "Theguestisthepersoneatingordrinking.Wouldyoucareforcoffee?"
   },
   "n4-l49-q18": {
-   "q": "せんせい（　）いつにほんへこられましたか。“WhendidyoucometoJapan,sensei?”",
+   "q": "おきゃくさま、おかしを（　）か。",
    "choices": [
-    "か",
-    "を",
-    "は",
-    "へ"
+    "はいけんします",
+    "めしあがります",
+    "もうします",
+    "いただきます"
    ],
-   "why": "はsetsthetopicorcontrastsitwithanotherpossibility.せんせいはいつにほんへこられましたか。"
+   "why": "Theguestisthepersoneatingordrinking.Wouldyoucareforsomethingsweet?"
   },
   "n4-l49-q19": {
-   "q": "ぶちょうはまいあさはやくかいしゃにこられ（　）。“Themanagercomestotheofficeearlyeverymorning.”",
+   "q": "おきゃくさま、くだものを（　）か。",
    "choices": [
-    "ました",
-    "ません",
-    "ませんでした",
-    "ます"
+    "めしあがります",
+    "いただきます",
+    "はいけんします",
+    "もうします"
    ],
-   "why": "ますexpressesahabitorfutureactionpolitely.ぶちょうはまいあさはやくかいしゃにこられます。"
+   "why": "Theguestisthepersoneatingordrinking.Wouldyoucareforfruit?"
   },
   "n4-l49-q20": {
-   "q": "こちらにお（　）をおかきください。“Pleasewriteyournamehere.”",
+   "q": "おきゃくさま、おべんとうを（　）か。",
    "choices": [
-    "こたえ",
-    "おつり",
-    "でんき",
-    "なまえ"
+    "いただきます",
+    "めしあがります",
+    "もうします",
+    "はいけんします"
    ],
-   "why": "なまえmeans“name”here.こちらにおなまえをおかきください。"
+   "why": "Theguestisthepersoneatingordrinking.Wouldyoucareforaboxedlunch?"
   },
   "n4-l49-q21": {
-   "q": "（　）がまいります。ごちゅういください。“Atrainisapproaching.Pleasetakecare.”",
+   "q": "しゃちょうはもうほんをお（　）になりましたか。",
    "choices": [
-    "でんしゃ",
-    "ひこうき",
-    "ちかてつ",
-    "タクシー"
+    "よんで",
+    "よむ",
+    "よんだ",
+    "よみ"
    ],
-   "why": "でんしゃmeans“train”here.でんしゃがまいります。ごちゅういください。"
+   "why": "Therespectfulconstructionplacesthepolitestembetweenoandninaru.Hasthecompanypresidentalreadymanagedtoreadabook?"
   },
   "n4-l49-q22": {
-   "q": "まいにち（　）をりようしています。“Iusethebuseveryday.”",
+   "q": "せんせいはさきほどにもつをお（　）になりました。",
    "choices": [
-    "バス",
-    "ふね",
-    "ひこうき",
-    "ちかてつ"
+    "もって",
+    "もった",
+    "もつ",
+    "もち"
    ],
-   "why": "バスmeans“bus”here.まいにちバスをりようしています。"
+   "why": "Therespectfulconstructionplacesthepolitestembetweenoandninaru.Theteachertookamomenttocarrytheluggageearlier."
   },
   "n4-l49-q23": {
-   "q": "ちちは（　）につとめています。“Myfatherworksatabank.”",
+   "q": "しゃちょうはもうてがみをお（　）になりましたか。",
    "choices": [
-    "ゆうびんきょく",
-    "びじゅつかん",
-    "ぎんこう",
-    "としょかん"
+    "かく",
+    "かき",
+    "かいた",
+    "かいて"
    ],
-   "why": "ぎんこうmeans“bank”here.ちちはぎんこうにつとめています。"
+   "why": "Therespectfulconstructionplacesthepolitestembetweenoandninaru.Hasthecompanypresidentalreadymanagedtowritealetter?"
   },
   "n4-l49-q24": {
-   "q": "どうぞいす（　）かけてください。“Pleasetakeaseat.”",
+   "q": "せんせいはさきほどいえへお（　）になりました。",
    "choices": [
-    "と",
-    "が",
-    "に",
-    "を"
+    "かえった",
+    "かえって",
+    "かえり",
+    "かえる"
    ],
-   "why": "にmarksthetime,targetorresultoftheaction.どうぞいすにかけてください。"
+   "why": "Therespectfulconstructionplacesthepolitestembetweenoandninaru.Theteachertookamomenttogohomeearlier."
   },
   "n4-l49-q25": {
-   "q": "せんせいはきょう（　）にいらっしゃいますか。“Willtheteacherbeatschooltoday?”",
+   "q": "しゃちょうはもうにもつをお（　）になりましたか。",
    "choices": [
-    "ぎんこう",
-    "えき",
-    "がっこう",
-    "スーパー"
+    "おくる",
+    "おくった",
+    "おくり",
+    "おくって"
    ],
-   "why": "がっこうmeans“school”here.せんせいはきょうがっこうにいらっしゃいますか。"
+   "why": "Therespectfulconstructionplacesthepolitestembetweenoandninaru.Hasthecompanypresidentalreadymanagedtosendtheparcel?"
   },
   "n4-l49-q26": {
-   "q": "しゃちょうはあしたやすむ（　）おっしゃいました。“Thecompanypresidentsaidthey'dbeofftomorrow.”",
+   "q": "せんせいはさきほどほんをお（　）になりました。",
    "choices": [
-    "を",
-    "と",
-    "が",
-    "の"
+    "かりた",
+    "かりて",
+    "かりる",
+    "かり"
    ],
-   "why": "とjoinstwoitemsoridentifiesacompanion.しゃちょうはあしたやすむとおっしゃいました。"
+   "why": "Therespectfulconstructionplacesthepolitestembetweenoandninaru.Theteachertookamomenttoborrowabookearlier."
   },
   "n4-l49-q27": {
-   "q": "しゅうまつは（　）をなさいますか。“Doyouplaygolfattheweekend?”",
+   "q": "しゃちょうはもうパンをお（　）になりましたか。",
    "choices": [
-    "ゴルフ",
-    "おちゃ",
-    "すもう",
-    "ちょうし"
+    "かった",
+    "かって",
+    "かう",
+    "かい"
    ],
-   "why": "ゴルフmeans“golf”here.しゅうまつはゴルフをなさいますか。"
+   "why": "Therespectfulconstructionplacesthepolitestembetweenoandninaru.Hasthecompanypresidentalreadymanagedtobuybread?"
   },
   "n4-l49-q28": {
-   "q": "もうこのえいが（　）ごらんになりましたか。“Haveyouseenthisfilmyet?”",
+   "q": "せんせいはさきほどおかねをお（　）になりました。",
    "choices": [
-    "の",
-    "か",
-    "へ",
-    "を"
+    "はらって",
+    "はらう",
+    "はらい",
+    "はらった"
    ],
-   "why": "をmarksthedirectobjectortherouteofmotion.もうこのえいがをごらんになりましたか。"
+   "why": "Therespectfulconstructionplacesthepolitestembetweenoandninaru.Theteachertookamomenttopaythemoneyearlier."
   },
   "n4-l49-q29": {
-   "q": "せんせい（　）でんわばんごうをごぞんじですか。“Doyouknowtheteacher'sphonenumber?”",
+   "q": "おそれいりますが、ドアをお（　）ください。",
    "choices": [
-    "の",
-    "に",
-    "を",
-    "か"
+    "しめた",
+    "しめ",
+    "しめる",
+    "しめて"
    ],
-   "why": "のconnectsthemodifieronthelefttothenounthatfollows.せんせいのでんわばんごうをごぞんじですか。"
+   "why": "Inthisrespectfulrequestusethestemaftero.Wouldyoupleaseclosethedoor?"
   },
   "n4-l49-q30": {
-   "q": "しゃちょう（　）あいさつをききました。“Ilistenedtothecompanypresident'sgreeting.”",
+   "q": "おそれいりますが、まどをお（　）ください。",
    "choices": [
-    "を",
-    "か",
-    "の",
-    "に"
+    "あけ",
+    "あける",
+    "あけて",
+    "あけた"
    ],
-   "why": "のconnectsthemodifieronthelefttothenounthatfollows.しゃちょうのあいさつをききました。"
+   "why": "Inthisrespectfulrequestusethestemaftero.Wouldyoupleaseopenthewindow?"
   },
   "n4-l49-q31": {
-   "q": "きょうとのりょかんにとまり（　）。“IstayedataJapaneseinninKyoto.”",
+   "q": "おそれいりますが、ここにお（　）ください。",
    "choices": [
-    "ました",
-    "ます",
-    "ませんでした",
-    "ません"
+    "すわり",
+    "すわった",
+    "すわって",
+    "すわる"
    ],
-   "why": "ましたexpressesacompletedactionpolitely.きょうとのりょかんにとまりました。"
+   "why": "Inthisrespectfulrequestusethestemaftero.Wouldyoupleasesithere?"
   },
   "n4-l49-q32": {
-   "q": "バスていでバスをまっ（　）います。“I'mwaitingforthebusatthebusstop.”",
+   "q": "おそれいりますが、にもつをお（　）ください。",
    "choices": [
-    "に",
-    "て",
-    "た",
-    "と"
+    "もつ",
+    "もった",
+    "もち",
+    "もって"
    ],
-   "why": "てconnectstheverbtothenextpartofthesentence.バスていでバスをまっています。"
+   "why": "Inthisrespectfulrequestusethestemaftero.Wouldyoupleasecarrytheluggage?"
   },
   "n4-l49-q33": {
-   "q": "しゃちょうのおくさまはピアノ（　）おじょうずです。“Thecompanypresident'swifeplaysthepianowell.”",
+   "q": "おそれいりますが、なまえをお（　）ください。",
    "choices": [
-    "の",
-    "を",
-    "へ",
-    "が"
+    "かく",
+    "かいた",
+    "かき",
+    "かいて"
    ],
-   "why": "がidentifiesthesubjectorfocusinthisclause.しゃちょうのおくさまはピアノがおじょうずです。"
+   "why": "Inthisrespectfulrequestusethestemaftero.Wouldyoupleasewriteyourname?"
   },
   "n4-l49-q34": {
-   "q": "やまださま、さんばんの（　）へどうぞ。“Mr/MsYamada,pleasegotoroom3.”",
+   "q": "おそれいりますが、てがみをお（　）ください。",
    "choices": [
-    "うち",
-    "かいだん",
-    "へや",
-    "いす"
+    "かいた",
+    "かき",
+    "かく",
+    "かいて"
    ],
-   "why": "へやmeans“room”here.やまださま、さんばんのへやへどうぞ。"
+   "why": "Inthisrespectfulrequestusethestemaftero.Wouldyoupleasewritealetter?"
   },
   "n4-l49-q35": {
-   "q": "いつもはうちにいますが、たまにえいがをみにいき（　）。“I'musuallyathome,butonceinawhileIgotoseeafilm.”",
+   "q": "おそれいりますが、しりょうをお（　）ください。",
    "choices": [
-    "ます",
-    "ませんでした",
-    "ました",
-    "ません"
+    "みせた",
+    "みせ",
+    "みせる",
+    "みせて"
    ],
-   "why": "ますexpressesahabitorfutureactionpolitely.いつもはうちにいますが、たまにえいがをみにいきます。"
+   "why": "Inthisrespectfulrequestusethestemaftero.Wouldyoupleaseshowthedocuments?"
   },
   "n4-l49-q36": {
-   "q": "このこうえんかい（　）どなたでもはいれます。“Anyonemayattendthislecture.”",
+   "q": "せんせいはもうあたらしいえいがを（　）か。",
    "choices": [
-    "は",
-    "へ",
-    "か",
-    "を"
+    "まいりました",
+    "はいけんしました",
+    "ごらんになりました",
+    "うかがいました"
    ],
-   "why": "はsetsthetopicorcontrastsitwithanotherpossibility.このこうえんかいはどなたでもはいれます。"
+   "why": "Usetherespectfulformofseeingfortheteacher.Hastheteacheralreadyseenthenewfilm?"
   },
   "n4-l49-q37": {
-   "q": "はじめまして。わたし（　）ミラーといいます。“Nicetomeetyou.MynameisMiller.”",
+   "q": "せんせいはもうこのしゃしんを（　）か。",
    "choices": [
-    "へ",
-    "か",
-    "は",
-    "を"
+    "ごらんになりました",
+    "はいけんしました",
+    "まいりました",
+    "うかがいました"
    ],
-   "why": "はsetsthetopicorcontrastsitwithanotherpossibility.はじめまして。わたしはミラーといいます。"
+   "why": "Usetherespectfulformofseeingfortheteacher.Hastheteacheralreadyseenthisphotograph?"
   },
   "n4-l49-q38": {
-   "q": "（　）はしょうがっこうのさんねんにくみです。“Mysonisinyear3,class2atprimaryschool.”",
+   "q": "せんせいはもうきのうのしんぶんを（　）か。",
    "choices": [
-    "そふ",
-    "むすめ",
-    "そぼ",
-    "むすこ"
+    "はいけんしました",
+    "まいりました",
+    "うかがいました",
+    "ごらんになりました"
    ],
-   "why": "むすこmeans“son”here.むすこはしょうがっこうのさんねんにくみです。"
+   "why": "Usetherespectfulformofseeingfortheteacher.Hastheteacheralreadyseenyesterday’snewspaper?"
   },
   "n4-l49-q39": {
-   "q": "（　）がねつをだして、がっこうをやすみました。“Mychildranafeverandstayedhomefromschool.”",
+   "q": "せんせいはもうしあいのビデオを（　）か。",
    "choices": [
-    "あに",
-    "こども",
-    "おとうと",
-    "はは"
+    "ごらんになりました",
+    "はいけんしました",
+    "まいりました",
+    "うかがいました"
    ],
-   "why": "こどもmeans“child”here.こどもがねつをだして、がっこうをやすみました。"
+   "why": "Usetherespectfulformofseeingfortheteacher.Hastheteacheralreadyseenthevideoofthematch?"
   },
   "n4-l49-q40": {
-   "q": "おくさまに（　）よろしくおつたえください。“Pleasegivemyregardstoyourwifetoo.”",
+   "q": "せんせいはもうあのえを（　）か。",
    "choices": [
-    "を",
-    "か",
-    "も",
-    "の"
+    "まいりました",
+    "ごらんになりました",
+    "うかがいました",
+    "はいけんしました"
    ],
-   "why": "もaddsanothercaseoremphasizestheamount.おくさまにもよろしくおつたえください。"
+   "why": "Usetherespectfulformofseeingfortheteacher.Hastheteacheralreadyseenthatpainting?"
   },
   "n4-l50-q1": {
    "q": "あしたわたしがそちらへ（　）。",
@@ -9692,314 +9692,314 @@
    "why": "けっかはのちほどメールでごれんらくいたします。"
   },
   "n4-l50-q10": {
-   "q": "はじめまして。＿＿＿＿★＿＿。“Howdoyoudo.MynameisMaria.”",
-   "pieces": [
-    "もうし",
-    "マリア",
-    "と",
-    "ます"
+   "q": "わたしがあしたほんしゃへ（　）。",
+   "choices": [
+    "おみえになります",
+    "いらっしゃいます",
+    "まいります",
+    "おこしになります"
    ],
-   "why": "はじめまして。マリアともうします。—とlinksapartner,alistorthecontentofathoughttowhatfollows."
+   "why": "Thespeakerhumblydescribestheirownjourney.Iwillgotoheadofficetomorrow."
   },
   "n4-l50-q11": {
-   "q": "あした3じ（　）そちらへまいります。“I'llcometoyourofficeatthreetomorrow.”",
+   "q": "わたしがあしたがっこうへ（　）。",
    "choices": [
-    "を",
-    "が",
-    "と",
-    "に"
+    "まいります",
+    "いらっしゃいます",
+    "おこしになります",
+    "おみえになります"
    ],
-   "why": "にmarkswhenthefollowingactiontakesplace.あした3じにそちらへまいります。"
+   "why": "Thespeakerhumblydescribestheirownjourney.Iwillgototheschooltomorrow."
   },
   "n4-l50-q12": {
-   "q": "（　）をはいけんしました。“I'velookedoverthematerials.”",
+   "q": "わたしがあしたかいじょうへ（　）。",
    "choices": [
-    "どくしん",
-    "しりょう",
-    "こうこう",
-    "はいしゃ"
+    "いらっしゃいます",
+    "おこしになります",
+    "おみえになります",
+    "まいります"
    ],
-   "why": "しりょうmeans“material”here.しりょうをはいけんしました。"
+   "why": "Thespeakerhumblydescribestheirownjourney.Iwillgotothevenuetomorrow."
   },
   "n4-l50-q13": {
-   "q": "じゅうそうですね。おもちしましょう（　）。“Thatlooksheavy.ShallIcarryitforyou?”",
+   "q": "わたしがあしたぎんこうへ（　）。",
    "choices": [
-    "を",
-    "は",
-    "に",
-    "か"
+    "いらっしゃいます",
+    "まいります",
+    "おみえになります",
+    "おこしになります"
    ],
-   "why": "かmarksaquestion.じゅうそうですね。おもちしましょうか。"
+   "why": "Thespeakerhumblydescribestheirownjourney.Iwillgotothebanktomorrow."
   },
   "n4-l50-q14": {
-   "q": "えき（　）おおくりします。“I'llseeyoutothestation.”",
+   "q": "わたしがあしたホテルへ（　）。",
    "choices": [
-    "だけ",
-    "まで",
-    "より",
-    "から"
+    "まいります",
+    "おこしになります",
+    "いらっしゃいます",
+    "おみえになります"
    ],
-   "why": "までsetsthelimitorendpoint.えきまでおおくりします。"
+   "why": "Thespeakerhumblydescribestheirownjourney.Iwillgotothehoteltomorrow."
   },
   "n4-l50-q15": {
-   "q": "で（　）、あしたおでんわいたします。“ThenI'llcallyoutomorrow.”",
+   "q": "せんせい、きのう、わたしもせんせいのしゃしんを（　）。",
    "choices": [
-    "を",
-    "か",
-    "は",
-    "へ"
+    "いらっしゃいました",
+    "はいけんしました",
+    "おっしゃいました",
+    "ごらんになりました"
    ],
-   "why": "はsetsthetopicorcontrastsitwithanotherpossibility.では、あしたおでんわいたします。"
+   "why": "Usehumblelanguageforyourownactoflooking.Ialsosawyourphotographyesterday,Professor."
   },
   "n4-l50-q16": {
-   "q": "（　）しつへごあんないします。“Letmeshowyoutothemeetingroom.”",
+   "q": "せんせい、きのう、わたしもそのしりょうを（　）。",
    "choices": [
-    "かいぎ",
-    "りょこう",
-    "しけん",
-    "しゅくだい"
+    "いらっしゃいました",
+    "はいけんしました",
+    "ごらんになりました",
+    "おっしゃいました"
    ],
-   "why": "かいぎmeans“meeting”here.かいぎしつへごあんないします。"
+   "why": "Usehumblelanguageforyourownactoflooking.Ialsosawthosedocumentsyesterday,Professor."
   },
   "n4-l50-q17": {
-   "q": "あたらしいけいかくについ（　）ごせつめいいたします。“I'llexplainthenewplan.”",
+   "q": "せんせい、きのう、わたしもあたらしいさくひんを（　）。",
    "choices": [
-    "と",
-    "た",
-    "て",
-    "に"
+    "いらっしゃいました",
+    "ごらんになりました",
+    "はいけんしました",
+    "おっしゃいました"
    ],
-   "why": "てconnectstheverbtothenextpartofthesentence.あたらしいけいかくについてごせつめいいたします。"
+   "why": "Usehumblelanguageforyourownactoflooking.Ialsosawthenewworkyesterday,Professor."
   },
   "n4-l50-q18": {
-   "q": "＿＿＿＿★＿＿、すぐごれんらくします。“I'llcontactyouassoonasweknowtheresults.”",
-   "pieces": [
-    "が",
-    "わかっ",
-    "たら",
-    "けっか"
+   "q": "せんせい、きのう、わたしもてんじかいのあんないを（　）。",
+   "choices": [
+    "おっしゃいました",
+    "はいけんしました",
+    "ごらんになりました",
+    "いらっしゃいました"
    ],
-   "why": "けっかがわかったら、すぐごれんらくします。—がmarksthesubjectorthethingbeingdescribed."
+   "why": "Usehumblelanguageforyourownactoflooking.Ialsosawtheexhibitionnoticeyesterday,Professor."
   },
   "n4-l50-q19": {
-   "q": "おてあらいは＿＿＿＿★＿＿。“Therestroomisoverthere.”",
-   "pieces": [
-    "で",
-    "ござい",
-    "ます",
-    "あちら"
+   "q": "せんせい、きのう、わたしもあのえいがを（　）。",
+   "choices": [
+    "はいけんしました",
+    "ごらんになりました",
+    "いらっしゃいました",
+    "おっしゃいました"
    ],
-   "why": "おてあらいはあちらでございます。—でmarksthesetting,methodormeansoftheaction."
+   "why": "Usehumblelanguageforyourownactoflooking.Ialsosawthatfilmyesterday,Professor."
   },
   "n4-l50-q20": {
-   "q": "はい、ひまわり（　）でございます。“Hello,thisistheHimawariHotel.”",
+   "q": "よろしければ、わたしがにもつをお（　）します。",
    "choices": [
-    "レモン",
-    "ホテル",
-    "てんき",
-    "もみじ"
+    "もって",
+    "もった",
+    "もつ",
+    "もち"
    ],
-   "why": "ホテルmeans“hotel”here.はい、ひまわりホテルでございます。"
+   "why": "Thehumbleconstructionusesthestemaftero.Ifyoulike,Iwillcarrytheluggage."
   },
   "n4-l50-q21": {
-   "q": "もうすこしおおきい（　）もございます。“Wealsohaveaslightlylargersize.”",
+   "q": "あしたはわたしがにもつをお（　）します。",
    "choices": [
-    "こしょう",
-    "おと",
-    "サイズ",
-    "みち"
+    "おくって",
+    "おくった",
+    "おくる",
+    "おくり"
    ],
-   "why": "サイズmeans“size”here.もうすこしおおきいサイズもございます。"
+   "why": "Thehumbleconstructionusesthestemaftero.TomorrowIwillsendtheparcel."
   },
   "n4-l50-q22": {
-   "q": "で（　）、あしたまたまいります。“Wellthen,I'llcomeagaintomorrow.”",
+   "q": "よろしければ、わたしがしりょうをお（　）します。",
    "choices": [
-    "は",
-    "か",
-    "へ",
-    "を"
+    "みせた",
+    "みせる",
+    "みせて",
+    "みせ"
    ],
-   "why": "はsetsthetopicorcontrastsitwithanotherpossibility.では、あしたまたまいります。"
+   "why": "Thehumbleconstructionusesthestemaftero.Ifyoulike,Iwillshowthedocuments."
   },
   "n4-l50-q23": {
-   "q": "わたしはずっとじむしょ（　）おりますので、なにかあったらよんでください。“I'llbeintheofficethewholetime,socallmeifanythingcomesup.”",
+   "q": "あしたはわたしがまどをお（　）します。",
    "choices": [
-    "と",
-    "に",
-    "を",
-    "が"
+    "あけた",
+    "あけ",
+    "あける",
+    "あけて"
    ],
-   "why": "にmarksthetime,targetorresultoftheaction.わたしはずっとじむしょにおりますので、なにかあったらよんでください。"
+   "why": "Thehumbleconstructionusesthestemaftero.TomorrowIwillopenthewindow."
   },
   "n4-l50-q24": {
-   "q": "で（　）、えんりょなくいただきます。“ThenI'llhelpmyself,thankyou.”",
+   "q": "よろしければ、わたしがドアをお（　）します。",
    "choices": [
-    "か",
-    "は",
-    "を",
-    "へ"
+    "しめた",
+    "しめる",
+    "しめて",
+    "しめ"
    ],
-   "why": "はsetsthetopicorcontrastsitwithanotherpossibility.では、えんりょなくいただきます。"
+   "why": "Thehumbleconstructionusesthestemaftero.Ifyoulike,Iwillclosethedoor."
   },
   "n4-l50-q25": {
-   "q": "はじめまして。ミラー（　）もうします。“Howdoyoudo?MynameisMiller.”",
+   "q": "あしたはわたしがほんをお（　）します。",
    "choices": [
-    "が",
-    "を",
-    "の",
-    "と"
+    "よんだ",
+    "よみ",
+    "よんで",
+    "よむ"
    ],
-   "why": "とjoinstwoitemsoridentifiesacompanion.はじめまして。ミラーともうします。"
+   "why": "Thehumbleconstructionusesthestemaftero.TomorrowIwillreadabook."
   },
   "n4-l50-q26": {
-   "q": "おもい（　）ですね。わたしがおもちいたします。“That'sheavyluggage.Letmecarryitforyou.”",
+   "q": "よろしければ、わたしがてがみをお（　）します。",
    "choices": [
-    "ナイフ",
-    "にもつ",
-    "シャツ",
-    "はさみ"
+    "かき",
+    "かく",
+    "かいた",
+    "かいて"
    ],
-   "why": "にもつmeans“luggage”here.おもいにもつですね。わたしがおもちいたします。"
+   "why": "Thehumbleconstructionusesthestemaftero.Ifyoulike,Iwillwritealetter."
   },
   "n4-l50-q27": {
-   "q": "では、（　）をはいけんします。“Now,mayIseeyourticket?”",
+   "q": "あしたはわたしがじゅうしょをお（　）します。",
    "choices": [
-    "かたかな",
-    "チケット",
-    "やくそく",
-    "カラオケ"
+    "おしえた",
+    "おしえて",
+    "おしえ",
+    "おしえる"
    ],
-   "why": "チケットmeans“ticket”here.では、チケットをはいけんします。"
+   "why": "Thehumbleconstructionusesthestemaftero.TomorrowIwillgivemyaddress."
   },
   "n4-l50-q28": {
-   "q": "その（　）のことはよくぞんじております。“Iknowthatpersonwell.”",
+   "q": "それでは、わたしがかいじょうを（　）あんないします。",
    "choices": [
-    "こえ",
-    "かた",
-    "かぐ",
-    "なみ"
+    "おん",
+    "いた",
+    "お",
+    "ご"
    ],
-   "why": "かたmeans“person”here.そのかたのことはよくぞんじております。"
+   "why": "UsetheprefixgowiththisChinese-originactionnoun.Iwillnowshowyouaroundthevenue."
   },
   "n4-l50-q29": {
-   "q": "あしたさんじにせんせい（　）おたくにうかがいます。“I'llcallatyourhouseatthreetomorrow.”",
+   "q": "それでは、わたしがつかいかたを（　）せつめいします。",
    "choices": [
-    "に",
-    "か",
-    "を",
-    "の"
+    "お",
+    "いた",
+    "ご",
+    "おん"
    ],
-   "why": "のconnectsthemodifieronthelefttothenounthatfollows.あしたさんじにせんせいのおたくにうかがいます。"
+   "why": "UsetheprefixgowiththisChinese-originactionnoun.Iwillnowexplainhowtouseit."
   },
   "n4-l50-q30": {
-   "q": "しゃちょう（　）いちどおめにかかりたいです。“I'dliketomeetthecompanypresidentonce.”",
+   "q": "それでは、わたしがぶちょうを（　）しょうかいします。",
    "choices": [
-    "が",
-    "に",
-    "と",
-    "を"
+    "おん",
+    "ご",
+    "お",
+    "いた"
    ],
-   "why": "にmarksthetime,targetorresultoftheaction.しゃちょうにいちどおめにかかりたいです。"
+   "why": "UsetheprefixgowiththisChinese-originactionnoun.Iwillnowintroducethemanager."
   },
   "n4-l50-q31": {
-   "q": "（　）をいれましょうか。“ShallImakesomecoffee?”",
+   "q": "それでは、わたしがよていを（　）れんらくします。",
    "choices": [
-    "ワイン",
-    "コーヒー",
-    "こうちゃ",
-    "ジュース"
+    "おん",
+    "いた",
+    "ご",
+    "お"
    ],
-   "why": "コーヒーmeans“coffee”here.コーヒーをいれましょうか。"
+   "why": "UsetheprefixgowiththisChinese-originactionnoun.Iwillnowtellyouabouttheschedule."
   },
   "n4-l50-q32": {
-   "q": "（　）のしょるいはもうよういしてあります。“Thepapersforthemeetinghavealreadybeenprepared.”",
+   "q": "それでは、わたしがばんごうを（　）かくにんします。",
    "choices": [
-    "しゅくだい",
-    "りょこう",
-    "かいぎ",
-    "しけん"
+    "おん",
+    "いた",
+    "お",
+    "ご"
    ],
-   "why": "かいぎmeans“meeting”here.かいぎのしょるいはもうよういしてあります。"
+   "why": "UsetheprefixgowiththisChinese-originactionnoun.Iwillnowcheckthenumber."
   },
   "n4-l50-q33": {
-   "q": "わたしがごあんないいたし（　）。“Iwillshowyouaround.”",
+   "q": "おきゃくさま、こちらがうけつけ（　）。",
    "choices": [
-    "ません",
-    "ました",
-    "ませんでした",
-    "ます"
+    "でございます",
+    "をございます",
+    "がございます",
+    "にございます"
    ],
-   "why": "ますexpressesahabitorfutureactionpolitely.わたしがごあんないいたします。"
+   "why": "Usedegozaimasuastheformalcopulaidentifyingsomething.Thisisreception."
   },
   "n4-l50-q34": {
-   "q": "ツアーのガイドがおてら（　）あんないしてくれました。“Thetourguideshowedusroundthetemple.”",
+   "q": "おきゃくさま、こちらがかいぎしつ（　）。",
    "choices": [
-    "を",
-    "へ",
-    "の",
-    "か"
+    "がございます",
+    "でございます",
+    "をございます",
+    "にございます"
    ],
-   "why": "をmarksthedirectobjectortherouteofmotion.ツアーのガイドがおてらをあんないしてくれました。"
+   "why": "Usedegozaimasuastheformalcopulaidentifyingsomething.Thisistheconferenceroom."
   },
   "n4-l50-q35": {
-   "q": "メールをおくりたいので、メールアドレスをおしえていただけ（　）か。“I'dliketosendyouanemail,socouldyoutellmeyouremailaddress?”",
+   "q": "おきゃくさま、こちらがおへや（　）。",
    "choices": [
-    "ません",
-    "ます",
-    "ませんでした",
-    "ました"
+    "をございます",
+    "にございます",
+    "がございます",
+    "でございます"
    ],
-   "why": "ませんmatchesthetimeandpolarityofthispolitequestion.メールをおくりたいので、メールアドレスをおしえていただけませんか。"
+   "why": "Usedegozaimasuastheformalcopulaidentifyingsomething.Thisisyourroom."
   },
   "n4-l50-q36": {
-   "q": "＿＿＿＿★＿＿おしらせします。“I'llletyouknownextweek'sschedule.”",
-   "pieces": [
-    "を",
-    "スケジュール",
-    "の",
-    "らいしゅう"
+   "q": "おきゃくさま、こちらがごちゅうもんのひん（　）。",
+   "choices": [
+    "をございます",
+    "にございます",
+    "でございます",
+    "がございます"
    ],
-   "why": "らいしゅうのスケジュールをおしらせします。—のconnectsthemodifieronthelefttothenounthatfollows."
+   "why": "Usedegozaimasuastheformalcopulaidentifyingsomething.Thisistheitemyouordered."
   },
   "n4-l50-q37": {
-   "q": "らいしゅうはいそがしいので、さらいしゅうにあい（　）。“I'mbusynextweek,solet'smeettheweekafter.”",
+   "q": "おきゃくさま、こちらがほんじつのよてい（　）。",
    "choices": [
-    "ません",
-    "ました",
-    "ましょう",
-    "ます"
+    "をございます",
+    "にございます",
+    "でございます",
+    "がございます"
    ],
-   "why": "ましょうinvitessomeonetoacttogether.らいしゅうはいそがしいので、さらいしゅうにあいましょう。"
+   "why": "Usedegozaimasuastheformalcopulaidentifyingsomething.Thisistoday’sschedule."
   },
   "n4-l50-q38": {
-   "q": "らいげつはいそがしいので、さらいげつに（　）します。“I'mbusynextmonth,soI'lltravelthemonthafter.”",
+   "q": "おきゃくさま、こちらがでぐち（　）。",
    "choices": [
-    "しけん",
-    "かいぎ",
-    "しゅくだい",
-    "りょこう"
+    "がございます",
+    "にございます",
+    "でございます",
+    "をございます"
    ],
-   "why": "りょこうmeans“travel”here.らいげつはいそがしいので、さらいげつにりょこうします。"
+   "why": "Usedegozaimasuastheformalcopulaidentifyingsomething.Thisistheexit."
   },
   "n4-l50-q39": {
-   "q": "らいねんだいがく（　）そつぎょうして、さらいねんはだいがくいんにすすむつもりです。“I'llgraduatenextyear,andtheyearafterIplantogotograduateschool.”",
+   "q": "おきゃくさま、こちらがおてあらい（　）。",
    "choices": [
-    "か",
-    "へ",
-    "を",
-    "の"
+    "をございます",
+    "がございます",
+    "にございます",
+    "でございます"
    ],
-   "why": "をmarksthedirectobjectortherouteofmotion.らいねんだいがくをそつぎょうして、さらいねんはだいがくいんにすすむつもりです。"
+   "why": "Usedegozaimasuastheformalcopulaidentifyingsomething.Thisistherestroom."
   },
   "n4-l50-q40": {
-   "q": "はじめに、しゃちょう（　）あいさつがあります。“Firstofall,there'llbeagreetingfromthecompanypresident.”",
+   "q": "おきゃくさま、こちらがおせき（　）。",
    "choices": [
-    "だけ",
-    "から",
-    "まで",
-    "には"
+    "をございます",
+    "でございます",
+    "がございます",
+    "にございます"
    ],
-   "why": "からmarkswheresomethingstartsorintroducesareason.はじめに、しゃちょうからあいさつがあります。"
+   "why": "Usedegozaimasuastheformalcopulaidentifyingsomething.Thisisyourseat."
   },
   "n4-cp10-r1-q1": {
    "q": "［１］",
