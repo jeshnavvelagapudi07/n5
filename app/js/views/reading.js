@@ -10,6 +10,7 @@ const title = s => kanaOnly() ? s.title.kana : s.title.ja;
 export async function library() {
   const stories = await index();
   return page({ title: "Reading", eyebrow: "Short stories", lead: "Follow Mina, Ken and Yuki through three levels of Japanese. Finish a lesson to open its stories." },
+    btnLink("#/import", "Practice with your own text", "ghost"),
     ...Object.keys(LEVELS).map(level => {
       const list = stories.filter(s => s.level === level).sort((a,b) => a.after - b.after);
       const read = list.filter(s => store.get().reading[s.id]?.done).length;

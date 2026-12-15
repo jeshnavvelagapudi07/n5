@@ -757,3 +757,20 @@ test("coach profiles, four XP weeks, anonymous weak items, route checks and cros
   const device = key => ({v:1,coach:{ week:info.week, checks:{ [key]:{done:true,at:1} } }});
   assert.equal(Object.keys(merge(device("a"),device("b")).coach.checks).length,2);
 });
+
+test("import groups unique site words and caps personal cards across devices", async () => {
+  const { groupWords } = await import("../app/js/views/import.js");
+  const store = await import("../app/js/store.js");
+  const a = { word:{ lesson:1,id:"a" } }, b = { word:{ lesson:26,id:"b" } };
+  assert.deepEqual(groupWords([a,a,{},b]), { n5:[a.word], n4:[b.word], n3:[] });
+  store.replace({v:1});
+  const key = store.addCustom("星雲","せいうん","nebula");
+  assert.ok(store.get().srs[key]);
+  assert.equal(store.addCustom("星雲","せいうん","nebula"), key);
+  const second = { v:1, custom:Object.fromEntries(Array.from({ length:500 }, (_,i)=>["w"+i,{at:i}])) };
+  const both = store.merge(store.get(),second);
+  assert.equal(Object.keys(both.custom).length,500);
+  assert.ok(both.custom[key.slice(2)]);
+  assert.deepEqual(store.merge(second,store.get()).custom,both.custom);
+  store.replace({v:1});
+});

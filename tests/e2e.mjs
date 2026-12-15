@@ -682,6 +682,43 @@ await t("mistake notebook: wrong answers are collected; two right answers clear 
   await p.close();
 });
 
+await t("import: local lookup, private quiz, saved text and personal reviews", async () => {
+  const p = await newPage();
+  await go(p,"#/import");
+  const text = "わたしは学校へ行きます。ミラポンです。";
+  await p.fill("textarea",text);
+  await p.click("text=Find course words");
+  await p.waitForSelector("main button.w");
+  await p.waitForSelector("main button:has-text('Add to reviews')");
+  assert.equal(await p.locator("text=Make AI practice").count(),0);
+  await p.addInitScript(() => {
+    globalThis.__N5_AI__ = () => ({ level_estimate:"N5",summary_en:"A new word",
+      words:[{ surface:"ミラポン",dictionary_form:"ミラポン",reading:"ミラポン",meaning_en:"a nickname" }],
+      questions:Array.from({length:5},(_,i)=>({q:"Question " + i,choices:["a","b","c","d"],answer:0,why:"From the passage"})) });
+  });
+  await p.reload();
+  await p.fill("textarea",text);
+  await p.click("button:has-text('Make AI practice')");
+  await p.click("text=Save personal card");
+  await answerAll(p);
+  assert.match(await p.locator(".results").innerText(),/100%/);
+  assert.ok(!await p.evaluate(t=>JSON.stringify(localStorage).includes(t),text));
+  await p.click("button:has-text('Save passage')");
+  await p.waitForSelector("text=Passage saved.");
+  await p.evaluate(async () => {
+    const s = await import("./app/js/store.js");
+    const key = Object.keys(s.get().srs).find(k => k.startsWith("c:"));
+    s.get().srs[key].due = 0; s.save();
+  });
+  await go(p,"#/reviews");
+  await p.click("text=Start reviews");
+  await p.waitForSelector(".q-card:has-text('ミラポン')");
+  await answerAll(p);
+  await go(p,"#/import");
+  await p.waitForSelector("text=Saved passages");
+  await p.close();
+});
+
 await t("weekly coach: anonymous AI plan once, checked tasks persist", async () => {
   const p = await newPage();
   await p.addInitScript(() => {

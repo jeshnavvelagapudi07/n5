@@ -67,6 +67,7 @@ route("/lesson/:n/kanji-test", L.kanjiTest);
 route("/lesson/:n/self", L.selfCheck);
 route("/lesson/:n/talk", C.lessonTalk);
 const reading = lazy(() => import("./views/reading.js"));
+route("/import", lazy(() => import("./views/import.js")).practice);
 route("/read", reading.library);
 route("/read/:id", reading.story);
 route("/reviews", reviews);
