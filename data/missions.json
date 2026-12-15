@@ -1,0 +1,782 @@
+[
+  {
+    "id": "m01",
+    "level": "n5",
+    "after": 25,
+    "title": "A new class",
+    "scene_en": "Meet a new classmate before class.",
+    "role_ai": "classmate",
+    "goals": [
+      "Give your name",
+      "Ask where your partner is from"
+    ],
+    "useful": [
+      "n5-l1-v1",
+      "n5-l1-v7",
+      "n5-l1-v9",
+      "n5-l1-v36",
+      "n5-l1-v17"
+    ],
+    "opening_ja": "はじめまして。おなまえは？",
+    "dialogue": [
+      "はじめまして。おなまえは？",
+      "ミナです。おくにはどちらですか。",
+      "にほんです。",
+      "どうぞよろしく。"
+    ]
+  },
+  {
+    "id": "m02",
+    "level": "n5",
+    "after": 25,
+    "title": "Lunch for two",
+    "scene_en": "Buy lunch at a café for a friend and yourself.",
+    "role_ai": "café clerk",
+    "goals": [
+      "Ask for two sandwiches",
+      "Order a drink"
+    ],
+    "useful": [
+      "n5-l11-v6",
+      "n5-l6-v23",
+      "n5-l6-v22",
+      "n5-l6-v16",
+      "n5-l6-v1"
+    ],
+    "opening_ja": "いらっしゃいませ。",
+    "dialogue": [
+      "いらっしゃいませ。",
+      "サンドイッチをふたつください。",
+      "のみものは？",
+      "おちゃをおねがいします。"
+    ]
+  },
+  {
+    "id": "m03",
+    "level": "n5",
+    "after": 25,
+    "title": "The last train",
+    "scene_en": "You need to get home tonight.",
+    "role_ai": "station worker",
+    "goals": [
+      "Ask what time the train leaves",
+      "Name your destination"
+    ],
+    "useful": [
+      "n5-l5-v9",
+      "n5-l5-v6",
+      "n5-l4-v16",
+      "n5-l5-v1",
+      "n5-l5-v3"
+    ],
+    "opening_ja": "どこまでですか。",
+    "dialogue": [
+      "どこまでですか。",
+      "おおさかまでです。",
+      "はい。",
+      "でんしゃはなんじにでますか。"
+    ]
+  },
+  {
+    "id": "m04",
+    "level": "n5",
+    "after": 25,
+    "title": "Find the park",
+    "scene_en": "Meet a friend near the park.",
+    "role_ai": "local resident",
+    "goals": [
+      "Ask where the park is",
+      "Check if it is near the station"
+    ],
+    "useful": [
+      "n5-l10-v27",
+      "n5-l4-v8",
+      "n5-l10-v35",
+      "n5-l5-v6",
+      "n5-l12-v2"
+    ],
+    "opening_ja": "こんにちは。",
+    "dialogue": [
+      "こんにちは。",
+      "すみません。こうえんはどこですか。",
+      "あのぎんこうのうしろです。",
+      "えきからちかいですか。"
+    ]
+  },
+  {
+    "id": "m05",
+    "level": "n5",
+    "after": 25,
+    "title": "Movie night",
+    "scene_en": "Invite a friend to the cinema.",
+    "role_ai": "friend",
+    "goals": [
+      "Suggest watching a film together",
+      "Propose a time"
+    ],
+    "useful": [
+      "n5-l4-v26",
+      "n5-l4-v34",
+      "n5-l6-v4",
+      "n5-l6-v11",
+      "n5-l8-v8"
+    ],
+    "opening_ja": "あしたはひまですか。",
+    "dialogue": [
+      "あしたはひまですか。",
+      "ええ。いっしょにえいがをみませんか。",
+      "いいですね。なんじにあいますか。",
+      "さんじはどうですか。"
+    ]
+  },
+  {
+    "id": "m06",
+    "level": "n5",
+    "after": 25,
+    "title": "A blue bag",
+    "scene_en": "Pick a birthday gift at a shop.",
+    "role_ai": "shop assistant",
+    "goals": [
+      "Ask the price of a blue bag",
+      "Say you will take it"
+    ],
+    "useful": [
+      "n5-l8-v32",
+      "n5-l2-v21",
+      "n5-l3-v33",
+      "n5-l8-v22",
+      "n5-l8-v23"
+    ],
+    "opening_ja": "どれがいいですか。",
+    "dialogue": [
+      "どれがいいですか。",
+      "このあおいかばんはいくらですか。",
+      "にせんえんです。",
+      "じゃ、これをください。"
+    ]
+  },
+  {
+    "id": "m07",
+    "level": "n5",
+    "after": 25,
+    "title": "Return a book",
+    "scene_en": "Borrow something to read over the weekend.",
+    "role_ai": "friend",
+    "goals": [
+      "Ask to borrow the book",
+      "Offer a return date"
+    ],
+    "useful": [
+      "n5-l2-v7",
+      "n5-l7-v6",
+      "n5-l17-v5",
+      "n5-l4-v38",
+      "n5-l6-v6"
+    ],
+    "opening_ja": "このほんはおもしろいですよ。",
+    "dialogue": [
+      "このほんはおもしろいですよ。",
+      "かりてもいいですか。",
+      "ええ、どうぞ。",
+      "げつようびにかえします。"
+    ]
+  },
+  {
+    "id": "m08",
+    "level": "n5",
+    "after": 25,
+    "title": "Meet my family",
+    "scene_en": "Introduce a sibling using a photo.",
+    "role_ai": "classmate",
+    "goals": [
+      "Identify your sibling",
+      "Say what they do"
+    ],
+    "useful": [
+      "n5-l11-v34",
+      "n5-l5-v16",
+      "n5-l1-v16",
+      "n5-l4-v3",
+      "n5-l5-v20"
+    ],
+    "opening_ja": "このひとはだれですか。",
+    "dialogue": [
+      "このひとはだれですか。",
+      "わたしのあねです。",
+      "おしごとは？",
+      "びょういんではたらいています。"
+    ]
+  },
+  {
+    "id": "m09",
+    "level": "n5",
+    "after": 25,
+    "title": "Weekend cooking",
+    "scene_en": "Decide what to make together.",
+    "role_ai": "housemate",
+    "goals": [
+      "Suggest a dish",
+      "Ask your partner to buy an ingredient"
+    ],
+    "useful": [
+      "n5-l6-v18",
+      "n5-l6-v8",
+      "n5-l15-v2",
+      "n5-l6-v15",
+      "n5-l6-v1"
+    ],
+    "opening_ja": "ばんごはんはなにがいいですか。",
+    "dialogue": [
+      "ばんごはんはなにがいいですか。",
+      "カレーをつくりましょう。",
+      "いいですね。",
+      "にくをかってください。"
+    ]
+  },
+  {
+    "id": "m10",
+    "level": "n5",
+    "after": 25,
+    "title": "A quieter room",
+    "scene_en": "You need to study tonight.",
+    "role_ai": "housemate",
+    "goals": [
+      "Explain that you have a test",
+      "Request quiet"
+    ],
+    "useful": [
+      "n5-l4-v32",
+      "n5-l9-v13",
+      "n5-l6-v5",
+      "n5-l8-v3",
+      "n5-l4-v26"
+    ],
+    "opening_ja": "いま、おんがくをきいてもいいですか。",
+    "dialogue": [
+      "いま、おんがくをきいてもいいですか。",
+      "あしたしけんがありますから、しずかにしてください。",
+      "わかりました。",
+      "ありがとう。"
+    ]
+  },
+  {
+    "id": "m11",
+    "level": "n4",
+    "after": 50,
+    "title": "A missed delivery",
+    "scene_en": "Arrange another delivery for a parcel.",
+    "role_ai": "delivery worker",
+    "goals": [
+      "Explain you were away",
+      "Request a new delivery time"
+    ],
+    "useful": [
+      "n5-l7-v28",
+      "n5-l4-v19",
+      "n5-l4-v26",
+      "n5-l5-v2",
+      "n5-l17-v6"
+    ],
+    "opening_ja": "にもつをもってきましたが。",
+    "dialogue": [
+      "にもつをもってきましたが。",
+      "すみません、でかけていたんです。",
+      "いつがいいですか。",
+      "あしたのごごにきていただけませんか。"
+    ]
+  },
+  {
+    "id": "m12",
+    "level": "n4",
+    "after": 50,
+    "title": "Rain on the day",
+    "scene_en": "Make a backup plan for a picnic.",
+    "role_ai": "friend",
+    "goals": [
+      "Ask what to do if it rains",
+      "Suggest an indoor activity"
+    ],
+    "useful": [
+      "n5-l12-v21",
+      "n5-l4-v44",
+      "n5-l4-v34",
+      "n5-l3-v24",
+      "n5-l6-v4"
+    ],
+    "opening_ja": "にちようびはあめがふりそうですね。",
+    "dialogue": [
+      "にちようびはあめがふりそうですね。",
+      "あめだったらどうしますか。",
+      "どうしましょう。",
+      "うちでえいがをみましょう。"
+    ]
+  },
+  {
+    "id": "m13",
+    "level": "n4",
+    "after": 50,
+    "title": "A missing wallet",
+    "scene_en": "Report a lost wallet.",
+    "role_ai": "police officer",
+    "goals": [
+      "Say where you lost it",
+      "Describe the wallet"
+    ],
+    "useful": [
+      "n5-l5-v9",
+      "n4-l26-v15",
+      "n5-l8-v30",
+      "n5-l8-v12",
+      "n5-l8-v43"
+    ],
+    "opening_ja": "どうしましたか。",
+    "dialogue": [
+      "どうしましたか。",
+      "でんしゃでさいふをなくしてしまいました。",
+      "どんなさいふですか。",
+      "くろくてちいさいさいふです。"
+    ]
+  },
+  {
+    "id": "m14",
+    "level": "n4",
+    "after": 50,
+    "title": "Change an appointment",
+    "scene_en": "Move a dental visit because of work.",
+    "role_ai": "dental receptionist",
+    "goals": [
+      "Explain the conflict",
+      "Ask for a different day"
+    ],
+    "useful": [
+      "n5-l18-v9",
+      "n5-l18-v7",
+      "n5-l4-v3",
+      "n5-l4-v42",
+      "n5-l4-v26"
+    ],
+    "opening_ja": "あしたのよやくですね。",
+    "dialogue": [
+      "あしたのよやくですね。",
+      "はい、しごとがはいってしまったんです。",
+      "そうですか。",
+      "きんようびにかえられますか。"
+    ]
+  },
+  {
+    "id": "m15",
+    "level": "n4",
+    "after": 50,
+    "title": "A broken window",
+    "scene_en": "Get help with a window at home.",
+    "role_ai": "building manager",
+    "goals": [
+      "Describe the problem",
+      "Ask for a visit"
+    ],
+    "useful": [
+      "n5-l10-v22",
+      "n5-l4-v24",
+      "n5-l6-v4",
+      "n5-l5-v2",
+      "n5-l5-v50"
+    ],
+    "opening_ja": "なにかありましたか。",
+    "dialogue": [
+      "なにかありましたか。",
+      "まどがしまらないんです。",
+      "いつからですか。",
+      "きのうからです。みにきていただけませんか。"
+    ]
+  },
+  {
+    "id": "m16",
+    "level": "n4",
+    "after": 50,
+    "title": "Train or bus",
+    "scene_en": "Help a visitor travel to the museum.",
+    "role_ai": "visitor",
+    "goals": [
+      "Compare travel times",
+      "Recommend a route"
+    ],
+    "useful": [
+      "n5-l5-v12",
+      "n5-l5-v9",
+      "n5-l5-v6",
+      "n5-l12-v4",
+      "n5-l23-v7"
+    ],
+    "opening_ja": "バスとでんしゃとどちらがはやいですか。",
+    "dialogue": [
+      "バスとでんしゃとどちらがはやいですか。",
+      "でんしゃのほうがはやいです。",
+      "そうですか。",
+      "えきまであるいて、でんしゃにのったほうがいいですよ。"
+    ]
+  },
+  {
+    "id": "m17",
+    "level": "n4",
+    "after": 50,
+    "title": "Help at the party",
+    "scene_en": "Coordinate a small party.",
+    "role_ai": "host",
+    "goals": [
+      "Offer to help",
+      "Confirm how many chairs to prepare"
+    ],
+    "useful": [
+      "n5-l2-v29",
+      "n5-l11-v15",
+      "n5-l12-v28",
+      "n5-l14-v9",
+      "n5-l24-v11"
+    ],
+    "opening_ja": "パーティーのじゅんびをしています。",
+    "dialogue": [
+      "パーティーのじゅんびをしています。",
+      "てつだいましょうか。",
+      "いすをならべてください。",
+      "いくつならべたらいいですか。"
+    ]
+  },
+  {
+    "id": "m18",
+    "level": "n4",
+    "after": 50,
+    "title": "Work from home",
+    "scene_en": "Ask for permission when feeling ill.",
+    "role_ai": "supervisor",
+    "goals": [
+      "Describe a symptom",
+      "Ask to work from home"
+    ],
+    "useful": [
+      "n5-l16-v21",
+      "n5-l17-v21",
+      "n5-l4-v20",
+      "n5-l4-v4",
+      "n5-l3-v24"
+    ],
+    "opening_ja": "きょうはどうしましたか。",
+    "dialogue": [
+      "きょうはどうしましたか。",
+      "あさからあたまがいたいんです。",
+      "だいじょうぶですか。",
+      "うちでしごとをしてもいいでしょうか。"
+    ]
+  },
+  {
+    "id": "m19",
+    "level": "n4",
+    "after": 50,
+    "title": "Language exchange",
+    "scene_en": "Set up regular Japanese practice.",
+    "role_ai": "exchange partner",
+    "goals": [
+      "State your speaking goal",
+      "Suggest a weekly meeting"
+    ],
+    "useful": [
+      "n5-l2-v34",
+      "n5-l14-v11",
+      "n5-l19-v9",
+      "n4-l36-v11",
+      "n5-l6-v11"
+    ],
+    "opening_ja": "どうしてにほんごをべんきょうしていますか。",
+    "dialogue": [
+      "どうしてにほんごをべんきょうしていますか。",
+      "にほんごではなせるようになりたいんです。",
+      "いっしょにれんしゅうしましょう。",
+      "まいしゅうあいませんか。"
+    ]
+  },
+  {
+    "id": "m20",
+    "level": "n4",
+    "after": 50,
+    "title": "A surprise dinner",
+    "scene_en": "Keep plans for a birthday secret.",
+    "role_ai": "friend",
+    "goals": [
+      "Explain the dinner plan",
+      "Ask your friend to keep it secret"
+    ],
+    "useful": [
+      "n5-l7-v33",
+      "n5-l5-v51",
+      "n5-l9-v8",
+      "n5-l15-v2",
+      "n5-l21-v2"
+    ],
+    "opening_ja": "なにをつくっているんですか。",
+    "dialogue": [
+      "なにをつくっているんですか。",
+      "ははのたんじょうびなので、りょうりをつくっています。",
+      "いいですね。",
+      "ははにはいわないでくださいね。"
+    ]
+  },
+  {
+    "id": "m21",
+    "level": "n3",
+    "after": 75,
+    "title": "Flexible hours",
+    "scene_en": "Discuss a schedule change with your manager.",
+    "role_ai": "manager",
+    "goals": [
+      "Give a reason for starting earlier",
+      "Propose a trial period"
+    ],
+    "useful": [
+      "n5-l9-v28",
+      "n5-l5-v9",
+      "n5-l16-v1",
+      "n5-l5-v24",
+      "n5-l5-v50"
+    ],
+    "opening_ja": "じかんをかえたいそうですね。",
+    "dialogue": [
+      "じかんをかえたいそうですね。",
+      "こむまえにでんしゃにのりたいんです。",
+      "いつからですか。",
+      "らいしゅうからいっしゅうかんためしてみてもいいでしょうか。"
+    ]
+  },
+  {
+    "id": "m22",
+    "level": "n3",
+    "after": 75,
+    "title": "The club budget",
+    "scene_en": "Choose where the club should meet.",
+    "role_ai": "club chair",
+    "goals": [
+      "Compare two options",
+      "Explain a cost advantage"
+    ],
+    "useful": [
+      "n5-l6-v34",
+      "n5-l5-v4",
+      "n5-l3-v15",
+      "n5-l7-v29",
+      "n5-l7-v6"
+    ],
+    "opening_ja": "どこであつまりましょうか。",
+    "dialogue": [
+      "どこであつまりましょうか。",
+      "みせよりがっこうのほうがいいとおもいます。",
+      "どうしてですか。",
+      "へやをかりてもおかねがかからないからです。"
+    ]
+  },
+  {
+    "id": "m23",
+    "level": "n3",
+    "after": 75,
+    "title": "A late report",
+    "scene_en": "Negotiate a deadline for a report.",
+    "role_ai": "project leader",
+    "goals": [
+      "Explain what is unfinished",
+      "Promise a specific delivery time"
+    ],
+    "useful": [
+      "n5-l6-v31",
+      "n5-l20-v2",
+      "n5-l16-v6",
+      "n5-l4-v26",
+      "n5-l4-v21"
+    ],
+    "opening_ja": "レポートはできましたか。",
+    "dialogue": [
+      "レポートはできましたか。",
+      "しらべていることがまだひとつのこっています。",
+      "いつまでにできますか。",
+      "あしたのひるまでにかならずだします。"
+    ]
+  },
+  {
+    "id": "m24",
+    "level": "n3",
+    "after": 75,
+    "title": "A noisy street",
+    "scene_en": "Discuss a traffic problem at a local meeting.",
+    "role_ai": "neighbor",
+    "goals": [
+      "Describe a recent change",
+      "Suggest a safer walking route"
+    ],
+    "useful": [
+      "n5-l23-v15",
+      "n5-l2-v27",
+      "n5-l17-v17",
+      "n5-l10-v27",
+      "n5-l9-v36"
+    ],
+    "opening_ja": "このみちについてどうおもいますか。",
+    "dialogue": [
+      "このみちについてどうおもいますか。",
+      "くるまがふえるいっぽうで、あぶないです。",
+      "どうしましょうか。",
+      "こどもはこうえんをとおったほうがいいとおもいます。"
+    ]
+  },
+  {
+    "id": "m25",
+    "level": "n3",
+    "after": 75,
+    "title": "An unusual return",
+    "scene_en": "Return a shirt bought yesterday.",
+    "role_ai": "store clerk",
+    "goals": [
+      "Explain what went wrong",
+      "Ask for an exchange"
+    ],
+    "useful": [
+      "n5-l7-v26",
+      "n5-l18-v2",
+      "n5-l8-v12",
+      "n5-l4-v24",
+      "n5-l6-v8"
+    ],
+    "opening_ja": "どうなさいましたか。",
+    "dialogue": [
+      "どうなさいましたか。",
+      "きのうかったシャツをあらったら、ちいさくなったんです。",
+      "それはすみません。",
+      "べつのものにかえていただけますか。"
+    ]
+  },
+  {
+    "id": "m26",
+    "level": "n3",
+    "after": 75,
+    "title": "Protect the river",
+    "scene_en": "Organize a neighborhood clean-up.",
+    "role_ai": "volunteer",
+    "goals": [
+      "Describe the problem",
+      "Propose an action with a date"
+    ],
+    "useful": [
+      "n5-l13-v14",
+      "n5-l6-v19",
+      "n5-l4-v44",
+      "n4-l26-v6",
+      "n4-l26-v16"
+    ],
+    "opening_ja": "かわにごみがおおいですね。",
+    "dialogue": [
+      "かわにごみがおおいですね。",
+      "このままではさかながすめなくなります。",
+      "なにができるでしょうか。",
+      "こんどのにちようびにみんなでひろいましょう。"
+    ]
+  },
+  {
+    "id": "m27",
+    "level": "n3",
+    "after": 75,
+    "title": "A first interview",
+    "scene_en": "Explain your interest in a position.",
+    "role_ai": "interviewer",
+    "goals": [
+      "Give your motivation",
+      "Describe relevant experience"
+    ],
+    "useful": [
+      "n5-l5-v16",
+      "n5-l14-v11",
+      "n5-l6-v34",
+      "n5-l4-v3",
+      "n5-l9-v3"
+    ],
+    "opening_ja": "なぜこのしごとをえらびましたか。",
+    "dialogue": [
+      "なぜこのしごとをえらびましたか。",
+      "ひととはなすのがすきだからです。",
+      "けいけんはありますか。",
+      "みせでさんねんはたらいたことがあります。"
+    ]
+  },
+  {
+    "id": "m28",
+    "level": "n3",
+    "after": 75,
+    "title": "Choose a speaker",
+    "scene_en": "Recommend a guest for a student event.",
+    "role_ai": "organizer",
+    "goals": [
+      "Recommend a person",
+      "Support your choice with an example"
+    ],
+    "useful": [
+      "n5-l1-v7",
+      "n5-l21-v28",
+      "n5-l8-v20",
+      "n5-l14-v12",
+      "n5-l9-v1"
+    ],
+    "opening_ja": "だれにはなしをたのみましょうか。",
+    "dialogue": [
+      "だれにはなしをたのみましょうか。",
+      "たなかせんせいはどうでしょうか。",
+      "どんなかたですか。",
+      "むずかしいことでも、れいをつかってわかりやすくはなすかたです。"
+    ]
+  },
+  {
+    "id": "m29",
+    "level": "n3",
+    "after": 75,
+    "title": "Teaching a skill",
+    "scene_en": "Help a friend learn to cook independently.",
+    "role_ai": "beginner cook",
+    "goals": [
+      "Explain a first step",
+      "Suggest how to practice alone"
+    ],
+    "useful": [
+      "n5-l11-v16",
+      "n5-l9-v8",
+      "n5-l12-v1",
+      "n5-l6-v7",
+      "n5-l15-v2"
+    ],
+    "opening_ja": "ひとりでりょうりができるようになりたいです。",
+    "dialogue": [
+      "ひとりでりょうりができるようになりたいです。",
+      "まず、かんたんなりょうりからはじめましょう。",
+      "そのあとは？",
+      "つくりかたをかいておいて、みないでつくってみてください。"
+    ]
+  },
+  {
+    "id": "m30",
+    "level": "n3",
+    "after": 75,
+    "title": "A quieter library",
+    "scene_en": "Suggest a policy for shared study spaces.",
+    "role_ai": "librarian",
+    "goals": [
+      "Explain competing needs",
+      "Propose a compromise"
+    ],
+    "useful": [
+      "n5-l4-v10",
+      "n5-l3-v15",
+      "n5-l6-v6",
+      "n5-l5-v16",
+      "n5-l8-v3"
+    ],
+    "opening_ja": "としょかんでのかいわについてどうおもいますか。",
+    "dialogue": [
+      "としょかんでのかいわについてどうおもいますか。",
+      "しずかによみたいひとも、はなしあいたいひともいます。",
+      "いいほうほうがありますか。",
+      "はなしてもいいへやをひとつつくってはどうでしょうか。"
+    ]
+  }
+]
