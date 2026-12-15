@@ -475,3 +475,5 @@ checks, commit and push. Mark the stage ✅ in a new `docs/n3-plan.md` (copy the
 See [no-repeat-questions.md](no-repeat-questions.md) for the idea, the current state and the one-shot Codex prompt.
 
 Audio process and Codex prompt: [audio-howto-codex.md](audio-howto-codex.md).
+
+Roadmap for ideas 1–10 (tap-a-word, reading library, grammar reviews, kanji parts, XP/goals, AI missions, diary, pronunciation, coach, import): [roadmap-ideas-1-10.md](roadmap-ideas-1-10.md).
