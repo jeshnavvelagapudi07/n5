@@ -1895,6 +1895,7 @@ await t("AI: explain a wrong answer, ask about grammar, talk in Japanese, settin
   await p.locator(".ai-panel .ai-a").waitFor();
   // Talk: a reply, a correction, ideas, and a friendly message when the free limit is reached
   await go(p, "#/chat");
+  await p.locator(".topic").nth(6).waitFor(); // the topics appear after the page loads
   assert.equal(await p.locator(".topic").count(), 7);
   await p.click(".topic:has-text('Your weekend')");
   await p.locator("main h1:has-text('Your weekend')").waitFor();
