@@ -363,3 +363,14 @@ export function kanjiTestQs(lessonId, kanjiList, allWords, r) {
     ...words.slice(h2).map((w) => ({ ...orthographyQ(w, [...learned], r), ref: kref(w) })),
   ];
 }
+
+/** Share the lesson's question history. Only fill-ins belong in grammar reviews. */
+export function grammarReview(id, bank, r) {
+  const pool = bank.filter(t => t.type === "grammar" && t.grammar.includes(id) && t.q.includes("（　）"));
+  const [t] = pickFresh(pool, 1, r);
+  if (!t) return null;
+  const question = fromTest(kanaOnly() && t.kana ? { ...t, ...t.kana } : t, r);
+  question.ref.grammar = [id];
+  if (t.cue) question.label = "Complete the sentence · " + t.cue;
+  return question;
+}

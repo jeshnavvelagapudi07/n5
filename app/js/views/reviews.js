@@ -48,7 +48,11 @@ async function session(root) {
   // N5-only learners get N5 words as wrong answers; once N4 items are due, N4 words join the pool.
   const upto = Math.max(25, ...needLessons, ...keys.filter((k) => k[0] === "k").map((k) => kLesson[k.slice(2)] || 0));
   const pool = await D.vocabRange(1, upto);
-  const testsByLesson = Object.fromEntries(await Promise.all([...needLessons].map(async (n) => [n, await D.tests(n)])));
+  const grammarLessons = new Set(keys.filter(k => k.startsWith("g:")).map(G.lessonOf));
+  const testsByLesson = Object.fromEntries(await Promise.all([...grammarLessons].map(async n => {
+    const [tests, extra] = await Promise.all([D.tests(n), D.json("grammar-reviews.json", D.levelOf(n))]);
+    return [n, [...tests, ...extra.filter(q => G.lessonOf(q.id) === n)]];
+  })));
   const sents = Object.assign({}, ...(await Promise.all([...needLessons].map((n) => D.sentences(n)))));
   const kanjiPool = pool.filter((w) => hasKanji(w.kanji));
   const qs = [];
@@ -73,9 +77,8 @@ async function session(root) {
       q = r() < 0.5 ? G.kanjiMeaningQ(k, ks, r) : G.kanjiExampleQ(k, kanjiPool, r);
     } else {
       const n = Number(/-l(\d+)-/.exec(id)[1]);
-      const ts = (testsByLesson[n] || []).filter((t) => t.grammar.includes(id));
-      if (!ts.length) continue;
-      q = G.fromTest(pick(ts, r), r);
+      q = G.grammarReview(id, testsByLesson[n], r);
+      if (!q) continue;
     }
     qs.push({ ...q, srsKey: key });
   }

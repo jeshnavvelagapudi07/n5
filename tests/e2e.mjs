@@ -395,6 +395,40 @@ await t("kana: fixed tests and reading speed", async () => {
   await p.close();
 });
 
+await t("grammar review: new sentence, study link, demotion and promotion", async () => {
+  const p = await newPage();
+  await go(p, "#/");
+  const key = "g:n5-l1-g1";
+  await p.evaluate(key => localStorage.setItem("n5-progress", JSON.stringify({ v: 1,
+    srs: { [key]: { s: 3, due: 0, ok: 2, bad: 0 } } })), key);
+  let previous;
+  for (const correct of [false, true]) {
+    await p.reload();
+    await go(p, "#/reviews");
+    await p.getByText("Start reviews", { exact: false }).first().click();
+    const card = p.locator(".q-card");
+    await card.waitFor();
+    const text = await card.innerText();
+    assert.ok(text.includes("（　）") && text !== previous);
+    previous = text;
+    await p.locator(correct ? ".choice[data-correct]" : ".choice:not([data-correct])").first().click();
+    await p.locator('.feedback a[href="#/lesson/1/grammar/n5-l1-g1"]').waitFor();
+    await p.locator(".feedback .why").waitFor();
+    await p.locator(".quiz-nav .next").click();
+    await p.locator(".results").waitFor();
+    const stage = await p.evaluate(key => {
+      const s = JSON.parse(localStorage.getItem("n5-progress"));
+      const item = s.srs[key];
+      if (item.due <= Date.now()) throw new Error("missing next review");
+      item.due = 0;
+      localStorage.setItem("n5-progress", JSON.stringify(s));
+      return item.s;
+    }, key);
+    assert.ok(correct ? stage > 1 : stage < 3);
+  }
+  await p.close();
+});
+
 await t("reviews: due items are asked and rescheduled", async () => {
   const p = await newPage();
   await go(p, "#/");

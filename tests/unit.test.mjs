@@ -588,3 +588,31 @@ test("story unlock follows lesson completion and reading history merges by story
   assert.deepEqual(merge(b,a).reading, merge(a,b).reading);
   assert.deepEqual(merge(null,{ v: 1 }).reading, {});
 });
+
+test("every grammar point has six distinct fill-ins and a fresh review with a study reference", async () => {
+  let count = 0;
+  const r = rng(731);
+  for (const [lv, first] of [["n5",1],["n4",26],["n3",51]]) {
+    const extra = D("../" + lv + "/grammar-reviews.json");
+    const ids = new Set();
+    for (let n = first; n < first + 25; n++) {
+      const path = part => "../" + lv + "/" + part + "/lesson-" + pad(n) + ".json";
+      const bank = [...D(path("tests")).questions, ...extra.filter(q => G.lessonOf(q.id) === n)];
+      for (const { id } of D(path("grammar")).points) {
+        ids.add(id);
+        const pool = bank.filter(q => q.type === "grammar" && q.grammar.includes(id));
+        assert.ok(new Set(pool.map(q => q.q.replace(/\s/g, ""))).size >= 6, id);
+        const q = G.grammarReview(id, bank, r);
+        assert.ok(q.prompt.includes("（　）") && q.why, id);
+        assert.equal(q.ref.grammar[0], id);
+        assert.equal(q.ref.lesson, n);
+        count++;
+      }
+    }
+    for (const q of extra) {
+      assert.ok(ids.has(q.grammar[0]) && q.answer >= 0 && q.answer < 4, q.id);
+      for (const row of [q, q.kana]) assert.equal(new Set(row.choices).size, 4, q.id);
+    }
+  }
+  assert.equal(count, 381);
+});
