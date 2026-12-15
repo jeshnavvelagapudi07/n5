@@ -1,0 +1,107 @@
+{
+  "id": "n5-story-08",
+  "level": "n5",
+  "after": 19,
+  "title": {
+    "ja": "山の上のホテル",
+    "kana": "やまのうえのホテル",
+    "en": "The hilltop hotel"
+  },
+  "summary_en": "A family trip takes an unexpected turn.",
+  "minutes": 2,
+  "length": 165,
+  "paragraphs": [
+    {
+      "ja": "夏休みに家族で山に登りました。山の上に小さいホテルが一つあります。父は学生の時、そこに泊まったことがあります。",
+      "kana": "なつやすみにかぞくでやまにのぼりました。やまのうえにちいさいホテルがひとつあります。ちちはがくせいのとき、そこにとまったことがあります。",
+      "en": "We climbed a mountain as a family over summer break. There's a little hotel at the top where Dad once stayed as a student."
+    },
+    {
+      "ja": "「ここはとても静かです。夜は町がきれいですよ。」でも、夜、ホテルの前で人が歌ったり、ダンスをしたりしました。十二時までにぎやかでした。",
+      "kana": "「ここはとてもしずかです。よるはまちがきれいですよ。」でも、よる、ホテルのまえでひとがうたったり、ダンスをしたりしました。じゅうにじまでにぎやかでした。",
+      "en": "“It's so quiet here. The lights of the town are beautiful at night.” But people sang and danced outside until midnight."
+    },
+    {
+      "ja": "父はどこですか。部屋にいません。窓を開けました。父はみんなといっしょに歌っていました。",
+      "kana": "ちちはどこですか。へやにいません。まどをあけました。ちちはみんなといっしょにうたっていました。",
+      "en": "Where was Dad? He wasn't in the room. I opened the window. There he was singing with everyone."
+    }
+  ],
+  "words": [
+    "n5-l19-v1",
+    "n5-l19-v20",
+    "n5-l14-v3",
+    "n5-l12-v17",
+    "n5-l12-v24",
+    "n5-l11-v4",
+    "n5-l11-v50",
+    "n5-l10-v1"
+  ],
+  "questions": [
+    {
+      "id": "n5-story-08-q1",
+      "q": "前にここに泊まった人はだれですか。",
+      "kana": "まえにここにとまったひとはだれですか。",
+      "choices": [
+        "兄",
+        "父",
+        "母",
+        "妹"
+      ],
+      "kanaChoices": [
+        "あに",
+        "ちち",
+        "はは",
+        "いもうと"
+      ],
+      "answer": 1,
+      "why": "We climbed a mountain as a family over summer break. There's a little hotel at the top where Dad once stayed as a student.",
+      "shuffled": true
+    },
+    {
+      "id": "n5-story-08-q2",
+      "q": "何時までにぎやかでしたか。",
+      "kana": "なんじまでにぎやかでしたか。",
+      "choices": [
+        "十時",
+        "八時",
+        "九時",
+        "十二時"
+      ],
+      "kanaChoices": [
+        "じゅうじ",
+        "はちじ",
+        "きゅうじ",
+        "じゅうにじ"
+      ],
+      "answer": 3,
+      "why": "“It's so quiet here. The lights of the town are beautiful at night.” But people sang and danced outside until midnight.",
+      "shuffled": true
+    },
+    {
+      "id": "n5-story-08-q3",
+      "q": "父は夜何をしましたか。",
+      "kana": "ちちはよるなにをしましたか。",
+      "choices": [
+        "寝ました",
+        "仕事をしました",
+        "勉強しました",
+        "歌いました"
+      ],
+      "kanaChoices": [
+        "ねました",
+        "しごとをしました",
+        "べんきょうしました",
+        "うたいました"
+      ],
+      "answer": 3,
+      "why": "Where was Dad? He wasn't in the room. I opened the window. There he was singing with everyone.",
+      "shuffled": true
+    }
+  ],
+  "starts": [
+    0.3,
+    11.639,
+    24.148
+  ]
+}

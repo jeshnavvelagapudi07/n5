@@ -1,0 +1,107 @@
+{
+  "id": "n4-story-09",
+  "level": "n4",
+  "after": 47,
+  "title": {
+    "ja": "駅の猫",
+    "kana": "えきのねこ",
+    "en": "The little stationmaster"
+  },
+  "summary_en": "A village gives a quiet job to a cat.",
+  "minutes": 4,
+  "length": 305,
+  "paragraphs": [
+    {
+      "ja": "海と山の間に小さな村があった。電車は一日に三回しか来なかった。駅で切符を売っていたおじいさんが仕事をやめたあと、駅にはだれもいなくなった。いや、一匹だけ、黒い猫がずっと駅に住んでいた。",
+      "kana": "うみとやまのあいだにちいさなむらがあった。でんしゃはいちにちにさんかいしかこなかった。えきできっぷをうっていたおじいさんがしごとをやめたあと、えきにはだれもいなくなった。いや、いっぴきだけ、くろいねこがずっとえきにすんでいた。",
+      "en": "A village between mountain and sea had just three trains a day. When the old ticket seller retired, nobody remained at the station. Well, one black cat still lived there."
+    },
+    {
+      "ja": "電車が来る五分前になると、猫はいつも駅の入口に座った。村の人は猫を見ると、そろそろ電車が来るとわかった。それで、みんなはこの猫を「駅の先生」と呼ぶようになった。",
+      "kana": "でんしゃがくるごふんまえになると、ねこはいつもえきのいりぐちにすわった。むらのひとはねこをみると、そろそろでんしゃがくるとわかった。それで、みんなはこのねこを「えきのせんせい」とよぶようになった。",
+      "en": "Five minutes before each train the cat sat at the entrance. People knew the train was coming and began to call it the station teacher."
+    },
+    {
+      "ja": "春も夏も秋も、猫は毎日同じ場所で電車を待っていた。夜の電車のあとは駅のいすの下で寝ていた。ある冬の朝、雪で電車が二時間遅れた。猫も二時間遅れて来た。どうしてわかったのだろう。よく見ると、駅の向こうからおじいさんが魚を持って歩いて来た。おじいさんも電車で来ていたのだ。",
+      "kana": "はるもなつもあきも、ねこはまいにちおなじばしょででんしゃをまっていた。よるのでんしゃのあとはえきのいすのしたでねていた。あるふゆのあさ、ゆきででんしゃがにじかんおくれた。ねこもにじかんおくれてきた。どうしてわかったのだろう。よくみると、えきのむこうからおじいさんがさかなをもってあるいてきた。おじいさんもでんしゃできていたのだ。",
+      "en": "All spring, summer and autumn it waited in the same spot, sleeping under a seat after the night train. One snowy morning the train was two hours late. So was the cat. How did it know? The old man was walking over from the other side of the station with fish. He'd come on the train."
+    }
+  ],
+  "words": [
+    "n4-l41-v33",
+    "n4-l38-v20",
+    "n4-l35-v10",
+    "n4-l34-v15",
+    "n4-l33-v15",
+    "n4-l33-v26",
+    "n4-l32-v19",
+    "n4-l31-v24"
+  ],
+  "questions": [
+    {
+      "id": "n4-story-09-q1",
+      "q": "電車は一日に何回来ましたか。",
+      "kana": "でんしゃはいちにちになんかいきましたか。",
+      "choices": [
+        "三回",
+        "四回",
+        "一回",
+        "二回"
+      ],
+      "kanaChoices": [
+        "さんかい",
+        "よんかい",
+        "いっかい",
+        "にかい"
+      ],
+      "answer": 0,
+      "why": "A village between mountain and sea had just three trains a day. When the old ticket seller retired, nobody remained at the station. Well, one black cat still lived there.",
+      "shuffled": true
+    },
+    {
+      "id": "n4-story-09-q2",
+      "q": "猫はどこに座りましたか。",
+      "kana": "ねこはどこにすわりましたか。",
+      "choices": [
+        "駅の入口",
+        "山の上",
+        "電車の中",
+        "店の前"
+      ],
+      "kanaChoices": [
+        "えきのいりぐち",
+        "やまのうえ",
+        "でんしゃのなか",
+        "みせのまえ"
+      ],
+      "answer": 0,
+      "why": "Five minutes before each train the cat sat at the entrance. People knew the train was coming and began to call it the station teacher.",
+      "shuffled": true
+    },
+    {
+      "id": "n4-story-09-q3",
+      "q": "おじいさんは何を持っていましたか。",
+      "kana": "おじいさんはなにをもっていましたか。",
+      "choices": [
+        "切符",
+        "魚",
+        "新聞",
+        "帽子"
+      ],
+      "kanaChoices": [
+        "きっぷ",
+        "さかな",
+        "しんぶん",
+        "ぼうし"
+      ],
+      "answer": 1,
+      "why": "All spring, summer and autumn it waited in the same spot, sleeping under a seat after the night train. One snowy morning the train was two hours late. So was the cat. How did it know? The old man was walking over from the other side of the station with fish. He'd come on the train.",
+      "shuffled": true
+    }
+  ],
+  "starts": [
+    0.3,
+    16.808,
+    31.353
+  ]
+}

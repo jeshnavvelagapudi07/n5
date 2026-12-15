@@ -1,0 +1,107 @@
+{
+  "id": "n5-story-13",
+  "level": "n5",
+  "after": 25,
+  "title": {
+    "ja": "山の猫",
+    "kana": "やまのねこ",
+    "en": "The mountain cat"
+  },
+  "summary_en": "A traveller meets a cat at a tiny mountain inn.",
+  "minutes": 2,
+  "length": 159,
+  "paragraphs": [
+    {
+      "ja": "山の中に小さいホテルがありました。人が来たら、白い猫が部屋まで案内しました。部屋の前で「ありがとう」と言ったら、猫は帰りました。",
+      "kana": "やまのなかにちいさいホテルがありました。ひとがきたら、しろいねこがへやまであんないしました。へやのまえで「ありがとう」といったら、ねこはかえりました。",
+      "en": "Long ago there was a little mountain inn. A white cat guided guests to their rooms. If they thanked it at the door, it went away."
+    },
+    {
+      "ja": "ある日、男の人が来ました。猫が案内しても、何も言いませんでした。猫は部屋に入って、ベッドの上で寝ました。",
+      "kana": "あるひ、おとこのひとがきました。ねこがあんないしても、なにもいいませんでした。ねこはへやにはいって、ベッドのうえでねました。",
+      "en": "One day a man came. He didn't say a word even after the cat showed him the way. The cat went inside and slept on the bed."
+    },
+    {
+      "ja": "男の人は朝までいすに座っていました。朝、猫が起きて、「どうもありがとう」と言いました。",
+      "kana": "おとこのひとはあさまでいすにすわっていました。あさ、ねこがおきて、「どうもありがとう」といいました。",
+      "en": "He sat in a chair until morning. When the cat woke up it said, “Thank you very much.”"
+    }
+  ],
+  "words": [
+    "n5-l24-v7",
+    "n5-l21-v2",
+    "n5-l21-v5",
+    "n5-l19-v13",
+    "n5-l12-v24",
+    "n5-l10-v9",
+    "n5-l10-v19",
+    "n5-l10-v32"
+  ],
+  "questions": [
+    {
+      "id": "n5-story-13-q1",
+      "q": "だれが部屋まで案内しますか。",
+      "kana": "だれがへやまであんないしますか。",
+      "choices": [
+        "子ども",
+        "女の人",
+        "猫",
+        "男の人"
+      ],
+      "kanaChoices": [
+        "こども",
+        "おんなのひと",
+        "ねこ",
+        "おとこのひと"
+      ],
+      "answer": 2,
+      "why": "Long ago there was a little mountain inn. A white cat guided guests to their rooms. If they thanked it at the door, it went away.",
+      "shuffled": true
+    },
+    {
+      "id": "n5-story-13-q2",
+      "q": "男の人はどこに座りましたか。",
+      "kana": "おとこのひとはどこにすわりましたか。",
+      "choices": [
+        "ベッド",
+        "庭",
+        "机",
+        "いす"
+      ],
+      "kanaChoices": [
+        "ベッド",
+        "にわ",
+        "つくえ",
+        "いす"
+      ],
+      "answer": 3,
+      "why": "One day a man came. He didn't say a word even after the cat showed him the way. The cat went inside and slept on the bed.",
+      "shuffled": true
+    },
+    {
+      "id": "n5-story-13-q3",
+      "q": "朝何と言いましたか。",
+      "kana": "あさなんといいましたか。",
+      "choices": [
+        "おやすみなさい",
+        "こんにちは",
+        "ありがとう",
+        "さようなら"
+      ],
+      "kanaChoices": [
+        "おやすみなさい",
+        "こんにちは",
+        "ありがとう",
+        "さようなら"
+      ],
+      "answer": 2,
+      "why": "He sat in a chair until morning. When the cat woke up it said, “Thank you very much.”",
+      "shuffled": true
+    }
+  ],
+  "starts": [
+    0.3,
+    12.056,
+    22.384
+  ]
+}

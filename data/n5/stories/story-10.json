@@ -1,0 +1,107 @@
+{
+  "id": "n5-story-10",
+  "level": "n5",
+  "after": 22,
+  "title": {
+    "ja": "赤い帽子",
+    "kana": "あかいぼうし",
+    "en": "The red hat"
+  },
+  "summary_en": "A photo from school raises a question.",
+  "minutes": 2,
+  "length": 161,
+  "paragraphs": [
+    {
+      "ja": "これは母が小学校で撮った写真です。赤い帽子をかぶっている女の子が三人います。一人は犬と遊んでいます。一人は本を読んでいます。もう一人は木の上にいます。",
+      "kana": "これはははがしょうがっこうでとったしゃしんです。あかいぼうしをかぶっているおんなのこがさんにんいます。ひとりはいぬとあそんでいます。ひとりはほんをよんでいます。もうひとりはきのうえにいます。",
+      "en": "This is a photo Mum took at primary school. Three girls wear red hats. One is playing with a dog, one is reading and one is up a tree."
+    },
+    {
+      "ja": "「お母さんは本を読んでいる人でしょう。」「いいえ。」妹は木の上の人だと思いました。でも、違いました。",
+      "kana": "「おかあさんはほんをよんでいるひとでしょう。」「いいえ。」いもうとはきのうえのひとだとおもいました。でも、ちがいました。",
+      "en": "“Mum, you're the reader, right?” “No.” My sister guessed the girl in the tree. Wrong again."
+    },
+    {
+      "ja": "「じゃ、犬の人？」「いいえ。よく聞いて。写真を撮った人がわたしですよ。」",
+      "kana": "「じゃ、いぬのひと？」「いいえ。よくきいて。しゃしんをとったひとがわたしですよ。」",
+      "en": "“The one with the dog?” “No. Listen carefully. I'm the one who took the picture!”"
+    }
+  ],
+  "words": [
+    "n5-l22-v11",
+    "n5-l22-v18",
+    "n5-l21-v1",
+    "n5-l19-v20",
+    "n5-l12-v14",
+    "n5-l11-v38",
+    "n5-l10-v8",
+    "n5-l10-v12"
+  ],
+  "questions": [
+    {
+      "id": "n5-story-10-q1",
+      "q": "赤い帽子の人は何人ですか。",
+      "kana": "あかいぼうしのひとはなんにんですか。",
+      "choices": [
+        "一人",
+        "三人",
+        "二人",
+        "四人"
+      ],
+      "kanaChoices": [
+        "ひとり",
+        "さんにん",
+        "ふたり",
+        "よんにん"
+      ],
+      "answer": 1,
+      "why": "This is a photo Mum took at primary school. Three girls wear red hats. One is playing with a dog, one is reading and one is up a tree.",
+      "shuffled": true
+    },
+    {
+      "id": "n5-story-10-q2",
+      "q": "妹は母がどこにいると思いましたか。",
+      "kana": "いもうとはははがどこにいるとおもいましたか。",
+      "choices": [
+        "犬の隣",
+        "木の上",
+        "家の中",
+        "木の下"
+      ],
+      "kanaChoices": [
+        "いぬのとなり",
+        "きのうえ",
+        "いえのなか",
+        "きのした"
+      ],
+      "answer": 1,
+      "why": "“Mum, you're the reader, right?” “No.” My sister guessed the girl in the tree. Wrong again.",
+      "shuffled": true
+    },
+    {
+      "id": "n5-story-10-q3",
+      "q": "母は何をしましたか。",
+      "kana": "はははなにをしましたか。",
+      "choices": [
+        "犬と遊びました",
+        "本を読みました",
+        "木に登りました",
+        "写真を撮りました"
+      ],
+      "kanaChoices": [
+        "いぬとあそびました",
+        "ほんをよみました",
+        "きにのぼりました",
+        "しゃしんをとりました"
+      ],
+      "answer": 3,
+      "why": "“The one with the dog?” “No. Listen carefully. I'm the one who took the picture!”",
+      "shuffled": true
+    }
+  ],
+  "starts": [
+    0.3,
+    14.146,
+    23.102
+  ]
+}

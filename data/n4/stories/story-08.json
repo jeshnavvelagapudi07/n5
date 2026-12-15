@@ -1,0 +1,107 @@
+{
+  "id": "n4-story-08",
+  "level": "n4",
+  "after": 46,
+  "title": {
+    "ja": "山の店の地図",
+    "kana": "やまのみせのちず",
+    "en": "The shopkeeper's map"
+  },
+  "summary_en": "A visitor asks how long it takes to walk to a sea.",
+  "minutes": 4,
+  "length": 313,
+  "paragraphs": [
+    {
+      "ja": "山の小さな店で道を聞いた。海まで歩いてどのくらいかかるか知りたかった。店の人はわたしの靴を見てから、「行きは二時間、帰りは三十分ぐらいですね」と答えた。同じ道なのに、どうしてそんなに違うのだろう。",
+      "kana": "やまのちいさなみせでみちをきいた。うみまであるいてどのくらいかかるかしりたかった。みせのひとはわたしのくつをみてから、「いきはにじかん、かえりはさんじゅっぷんぐらいですね」とこたえた。おなじみちなのに、どうしてそんなにちがうのだろう。",
+      "en": "I asked how long it took to walk to the sea. The shopkeeper looked at my shoes and said two hours there, half an hour back. Why such a difference on the same path?"
+    },
+    {
+      "ja": "わたしは水を一本買って、店の前で少し休んでから、教えてもらった道を歩き始めた。店の人がかいてくれた地図には、川のそばに赤い丸が三つあった。一つ目の所にはきれいな花がたくさんあった。二つ目では、木の上に白い鳥がいた。三つ目からは、山と海が一緒に見えた。",
+      "kana": "わたしはみずをいっぽんかって、みせのまえですこしやすんでから、おしえてもらったみちをあるきはじめた。みせのひとがかいてくれたちずには、かわのそばにあかいまるがみっつあった。ひとつめのところにはきれいなはながたくさんあった。ふたつめでは、きのうえにしろいとりがいた。みっつめからは、やまとうみがいっしょにみえた。",
+      "en": "I bought water, rested outside and set off. The map had three red circles beside the river. The first marked a bank of flowers, the second a white bird in a tree, the third a view of both mountain and sea."
+    },
+    {
+      "ja": "写真を撮っているうちに、本当に二時間たってしまった。帰りは雨になったので、急いで店に戻った。三十分だった。店の人はわたしの靴ではなく、手に持っていたカメラを見ていたのかもしれない。",
+      "kana": "しゃしんをとっているうちに、ほんとうににじかんたってしまった。かえりはあめになったので、いそいでみせにもどった。さんじゅっぷんだった。みせのひとはわたしのくつではなく、てにもっていたカメラをみていたのかもしれない。",
+      "en": "Taking pictures really did take two hours. Rain sent me hurrying back in thirty minutes. Perhaps the shopkeeper had noticed my camera rather than my shoes."
+    }
+  ],
+  "words": [
+    "n4-l42-v36",
+    "n4-l39-v1",
+    "n4-l35-v20",
+    "n4-l34-v12",
+    "n4-l34-v16",
+    "n4-l34-v17",
+    "n4-l33-v15",
+    "n4-l32-v16"
+  ],
+  "questions": [
+    {
+      "id": "n4-story-08-q1",
+      "q": "どこへ行きたかったのですか。",
+      "kana": "どこへいきたかったのですか。",
+      "choices": [
+        "駅",
+        "海",
+        "店",
+        "学校"
+      ],
+      "kanaChoices": [
+        "えき",
+        "うみ",
+        "みせ",
+        "がっこう"
+      ],
+      "answer": 1,
+      "why": "I asked how long it took to walk to the sea. The shopkeeper looked at my shoes and said two hours there, half an hour back. Why such a difference on the same path?",
+      "shuffled": true
+    },
+    {
+      "id": "n4-story-08-q2",
+      "q": "二つ目の丸の所に何がいましたか。",
+      "kana": "ふたつめのまるのところになにがいましたか。",
+      "choices": [
+        "鳥",
+        "魚",
+        "犬",
+        "猫"
+      ],
+      "kanaChoices": [
+        "とり",
+        "さかな",
+        "いぬ",
+        "ねこ"
+      ],
+      "answer": 0,
+      "why": "I bought water, rested outside and set off. The map had three red circles beside the river. The first marked a bank of flowers, the second a white bird in a tree, the third a view of both mountain and sea.",
+      "shuffled": true
+    },
+    {
+      "id": "n4-story-08-q3",
+      "q": "帰りはなぜ急ぎましたか。",
+      "kana": "かえりはなぜいそぎましたか。",
+      "choices": [
+        "店が閉まります",
+        "おなかがすきました",
+        "雨でした",
+        "夜でした"
+      ],
+      "kanaChoices": [
+        "みせがしまります",
+        "おなかがすきました",
+        "あめでした",
+        "よるでした"
+      ],
+      "answer": 2,
+      "why": "Taking pictures really did take two hours. Rain sent me hurrying back in thirty minutes. Perhaps the shopkeeper had noticed my camera rather than my shoes.",
+      "shuffled": true
+    }
+  ],
+  "starts": [
+    0.3,
+    17.247,
+    39.34
+  ]
+}

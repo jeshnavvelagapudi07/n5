@@ -1,0 +1,119 @@
+{
+  "id": "n3-story-02",
+  "level": "n3",
+  "after": 70,
+  "title": {
+    "ja": "なくなった一枚",
+    "kana": "なくなったいちまい",
+    "en": "The missing photograph"
+  },
+  "summary_en": "An old school photograph causes an argument.",
+  "minutes": 7,
+  "length": 633,
+  "paragraphs": [
+    {
+      "ja": "今年でなくなる小学校で、卒業した人たちが集まって昔の写真を見せる会が開かれることになった。ケンは自分が六年生だった年の写真を十枚、先生から預かった。運動会や遠足の写真に加えて、給食を食べているところを撮ったものもあった。先生は「どの写真にも全員がいるわけじゃないから、みんなの名前を下に書いてね」と言った。",
+      "kana": "ことしでなくなるしょうがっこうで、そつぎょうしたひとたちがあつまってむかしのしゃしんをみせるかいがひらかれることになった。ケンはじぶんがろくねんせいだったとしのしゃしんをじゅうまい、せんせいからあずかった。うんどうかいやえんそくのしゃしんにくわえて、きゅうしょくをたべているところをとったものもあった。せんせいは「どのしゃしんにもぜんいんがいるわけじゃないから、みんなのなまえをしたにかいてね」といった。",
+      "en": "Graduates planned a photo gathering before their old primary school closed. A teacher entrusted Ken with ten photos from his final year, from sports day to school lunch. Since not everyone was in each picture, she asked him to label everyone."
+    },
+    {
+      "ja": "名前を確かめるために、ケンは同じクラスだったユキに来てもらった。二人で机の上に写真を並べると、九枚しかなかった。朝、先生と一緒に数えたときには確かに十枚あった。学校から家まで一度もかばんを開けていない。机の下も、ノートの間も探してみた。ユキは写真が二枚同じ袋に入っているのではないかと言ったが、袋には一枚ずつしかなかった。",
+      "kana": "なまえをたしかめるために、ケンはおなじクラスだったユキにきてもらった。ふたりでつくえのうえにしゃしんをならべると、きゅうまいしかなかった。あさ、せんせいといっしょにかぞえたときにはたしかにじゅうまいあった。がっこうからいえまでいちどもかばんをあけていない。つくえのしたも、ノートのあいだもさがしてみた。ユキはしゃしんがにまいおなじふくろにはいっているのではないかといったが、ふくろにはいちまいずつしかなかった。",
+      "en": "His classmate Yuki came to help with names. They found only nine photos. There had been ten that morning. Ken hadn't opened his bag on the way home. They searched under the desk and between pages. There was only one picture in each sleeve."
+    },
+    {
+      "ja": "「なくなったのはどんな写真だった？」と聞かれて、ケンは困った。思い出せるのは、みんなが校庭で大きな木の前に立っていたことだけだ。しかし、その写真なら今、目の前にある。二人はもう一度、先生が写真を出してくれたときのことを考えてみた。",
+      "kana": "「なくなったのはどんなしゃしんだった？」ときかれて、ケンはこまった。おもいだせるのは、みんながこうていでおおきなきのまえにたっていたことだけだ。しかし、そのしゃしんならいま、めのまえにある。ふたりはもういちど、せんせいがしゃしんをだしてくれたときのことをかんがえてみた。",
+      "en": "What did the missing picture show? Ken could only remember everyone standing by a big tree. That picture was right there. They thought back to the teacher handing them over."
+    },
+    {
+      "ja": "そのとき、ユキが窓のそばに置いてあったかばんを見た。中が見える小さい窓がついていて、そこから木の写真が見えた。その写真を出すと、みんなが木の後ろから顔を出している。先生が「これが一番好き」と言ったので、折れないように別の場所に入れたのはケン自身だった。",
+      "kana": "そのとき、ユキがまどのそばにおいてあったかばんをみた。なかがみえるちいさいまどがついていて、そこからきのしゃしんがみえた。そのしゃしんをだすと、みんながきのうしろからかおをだしている。せんせいが「これがいちばんすき」といったので、おれないようにべつのばしょにいれたのはケンじしんだった。",
+      "en": "Yuki looked at the bag's clear pocket. A tree showed through it. Out of the pocket, the photo showed everyone peeking from behind the tree. Ken himself had put the teacher's favourite somewhere safe."
+    },
+    {
+      "ja": "ユキが笑いながら、木の前の写真と後ろの写真を並べた。同じ日に同じ場所で撮ったのに、後ろの写真の方がずっと楽しそうだった。会の日には二枚を隣に置くことにした。",
+      "kana": "ユキがわらいながら、きのまえのしゃしんとうしろのしゃしんをならべた。おなじひにおなじばしょでとったのに、うしろのしゃしんのほうがずっとたのしそうだった。かいのひにはにまいをとなりにおくことにした。",
+      "en": "Yuki laid the two pictures together, laughing. Everyone looked much happier behind the tree. They would display the two side by side."
+    }
+  ],
+  "words": [
+    "n3-l66-v23",
+    "n3-l64-v18",
+    "n3-l61-v26",
+    "n3-l53-v19",
+    "n3-l53-v34",
+    "n4-l50-v24",
+    "n4-l49-v20",
+    "n4-l46-v3"
+  ],
+  "questions": [
+    {
+      "id": "n3-story-02-q1",
+      "q": "ケンは何を頼まれましたか。",
+      "kana": "ケンはなにをたのまれましたか。",
+      "choices": [
+        "写真を撮る",
+        "食事を作る",
+        "木を植える",
+        "名前を書く"
+      ],
+      "kanaChoices": [
+        "しゃしんをとる",
+        "しょくじをつくる",
+        "きをうえる",
+        "なまえをかく"
+      ],
+      "answer": 3,
+      "why": "Graduates planned a photo gathering before their old primary school closed. A teacher entrusted Ken with ten photos from his final year, from sports day to school lunch. Since not everyone was in each picture, she asked him to label everyone.",
+      "shuffled": true
+    },
+    {
+      "id": "n3-story-02-q2",
+      "q": "机に並べた写真は何枚ですか。",
+      "kana": "つくえにならべたしゃしんはなんまいですか。",
+      "choices": [
+        "八枚",
+        "九枚",
+        "六枚",
+        "十枚"
+      ],
+      "kanaChoices": [
+        "はちまい",
+        "きゅうまい",
+        "ろくまい",
+        "じゅうまい"
+      ],
+      "answer": 1,
+      "why": "His classmate Yuki came to help with names. They found only nine photos. There had been ten that morning. Ken hadn't opened his bag on the way home. They searched under the desk and between pages. There was only one picture in each sleeve.",
+      "shuffled": true
+    },
+    {
+      "id": "n3-story-02-q3",
+      "q": "ケンが初めに思い出したのはどんな写真ですか。",
+      "kana": "ケンがはじめにおもいだしたのはどんなしゃしんですか。",
+      "choices": [
+        "駅の写真",
+        "食事の写真",
+        "教室の写真",
+        "木の前に立つ写真"
+      ],
+      "kanaChoices": [
+        "えきのしゃしん",
+        "しょくじのしゃしん",
+        "きょうしつのしゃしん",
+        "きのまえにたつしゃしん"
+      ],
+      "answer": 3,
+      "why": "What did the missing picture show? Ken could only remember everyone standing by a big tree. That picture was right there. They thought back to the teacher handing them over.",
+      "shuffled": true
+    }
+  ],
+  "starts": [
+    0.3,
+    26.038,
+    53.749,
+    72.207,
+    92.671
+  ]
+}

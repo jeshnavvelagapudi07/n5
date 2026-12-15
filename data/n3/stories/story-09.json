@@ -1,0 +1,125 @@
+{
+  "id": "n3-story-09",
+  "level": "n3",
+  "after": 74,
+  "title": {
+    "ja": "三つの皿",
+    "kana": "みっつのさら",
+    "en": "Three plates"
+  },
+  "summary_en": "A cook learns why her customers leave food.",
+  "minutes": 7,
+  "length": 652,
+  "paragraphs": [
+    {
+      "ja": "ユキが食堂で働き始めたころ、毎週金曜日になると、同じ時間に三人の学生がやって来た。三人は必ず同じ料理を頼み、窓に近い席に座って、一時間ぐらい話してから帰った。明るくて礼儀正しい人たちだったが、一つだけ不思議なことがあった。どんなにおいしい料理を出しても、三人とも必ず皿の上に一口ずつ残して帰るのだ。",
+      "kana": "ユキがしょくどうではたらきはじめたころ、まいしゅうきんようびになると、おなじじかんにさんにんのがくせいがやってきた。さんにんはかならずおなじりょうりをたのみ、まどにちかいせきにすわって、いちじかんぐらいはなしてからかえった。あかるくてれいぎただしいひとたちだったが、ひとつだけふしぎなことがあった。どんなにおいしいりょうりをだしても、さんにんともかならずさらのうえにひとくちずつのこしてかえるのだ。",
+      "en": "When Yuki began at the diner, three students came every Friday. They ordered the same dish, sat by the window and talked for an hour. Cheerful and polite, they always left just one bite each."
+    },
+    {
+      "ja": "初めは量が多すぎるのだろうと思った。そこで、ご飯を少し減らす代わりに、足りなければ無料でもう一度出すと伝えた。しかし、皿の上に残る量は変わらなかった。味に問題があるのかもしれない。ユキは自分でも同じ料理を食べてみた。店長にも相談したが、店長は「来週、片付ける前によく見てごらん」と言っただけだった。",
+      "kana": "はじめはりょうがおおすぎるのだろうとおもった。そこで、ごはんをすこしへらすかわりに、たりなければむりょうでもういちどだすとつたえた。しかし、さらのうえにのこるりょうはかわらなかった。あじにもんだいがあるのかもしれない。ユキはじぶんでもおなじりょうりをたべてみた。てんちょうにもそうだんしたが、てんちょうは「らいしゅう、かたづけるまえによくみてごらん」といっただけだった。",
+      "en": "She made portions smaller with free extra rice. The same amount remained. She tasted the dish and asked the manager, who said only, “Next week look closely before you clear the table.”"
+    },
+    {
+      "ja": "次の金曜日、三人が帰ったあとでテーブルを見ると、白い皿の上に小さな赤い物が一つずつ残っていた。昼の間はとても忙しかったので、今まで気づかなかったが、それは料理ではなかった。赤い紙を小さく折って作った花だった。その上、花の下には、小さな字で何か書いてあった。",
+      "kana": "つぎのきんようび、さんにんがかえったあとでテーブルをみると、しろいさらのうえにちいさなあかいものがひとつずつのこっていた。ひるのあいだはとてもいそがしかったので、いままできづかなかったが、それはりょうりではなかった。あかいかみをちいさくおってつくったはなだった。そのうえ、はなのしたには、ちいさなじでなにかかいてあった。",
+      "en": "Next Friday each white plate had a tiny red object on it. In the lunch rush she'd missed that they were folded paper flowers. Something was written underneath each."
+    },
+    {
+      "ja": "三つの花を開いて並べた。「今日も」「おいしかった」「ありがとう」。学生たちは、忙しくて話す時間のない店の人に、毎週違う言葉を残してくれていたのだ。次の金曜日、ユキは三人が座る席に、青い紙で作った花を一つ置いた。中には「また来てください」と書いた。",
+      "kana": "みっつのはなをひらいてならべた。「きょうも」「おいしかった」「ありがとう」。がくせいたちは、いそがしくてはなすじかんのないみせのひとに、まいしゅうちがうことばをのこしてくれていたのだ。つぎのきんようび、ユキはさんにんがすわるせきに、あおいかみでつくったはなをひとつおいた。なかには「またきてください」とかいた。",
+      "en": "Together they read “Delicious / again today / thank you.” Each week the students left a different message for the busy staff. The next Friday Yuki left a blue flower saying “Come again.”"
+    },
+    {
+      "ja": "三人がその花を大切そうに持って帰るのを見て、ユキはその日初めて、自分もこの店の一人になれたような気がした。",
+      "kana": "さんにんがそのはなをたいせつそうにもってかえるのをみて、ユキはそのひはじめて、じぶんもこのみせのひとりになれたようなきがした。",
+      "en": "As they carefully carried it away, Yuki felt part of the team for the first time."
+    },
+    {
+      "ja": "三人がその花を大切そうに持って帰るのを見て、ユキは初めて、自分もこの店の一人になれたような気がした。",
+      "kana": "さんにんがそのはなをたいせつそうにもってかえるのをみて、ユキははじめて、じぶんもこのみせのひとりになれたようなきがした。",
+      "en": "As they carefully carried it away, Yuki felt part of the team for the first time."
+    }
+  ],
+  "words": [
+    "n3-l73-v34",
+    "n3-l65-v1",
+    "n3-l62-v27",
+    "n3-l53-v34",
+    "n3-l53-v66",
+    "n3-l52-v47",
+    "n4-l50-v24",
+    "n4-l49-v20"
+  ],
+  "questions": [
+    {
+      "id": "n3-story-09-q1",
+      "q": "いつ三人は食堂に来ますか。",
+      "kana": "いつさんにんはしょくどうにきますか。",
+      "choices": [
+        "毎日",
+        "月曜日",
+        "日曜日",
+        "金曜日"
+      ],
+      "kanaChoices": [
+        "まいにち",
+        "げつようび",
+        "にちようび",
+        "きんようび"
+      ],
+      "answer": 3,
+      "why": "When Yuki began at the diner, three students came every Friday. They ordered the same dish, sat by the window and talked for an hour. Cheerful and polite, they always left just one bite each.",
+      "shuffled": true
+    },
+    {
+      "id": "n3-story-09-q2",
+      "q": "初めにユキは何を変えましたか。",
+      "kana": "はじめにユキはなにをかえましたか。",
+      "choices": [
+        "料理の味",
+        "店の時間",
+        "席の場所",
+        "ご飯の量"
+      ],
+      "kanaChoices": [
+        "りょうりのあじ",
+        "みせのじかん",
+        "せきのばしょ",
+        "ごはんのりょう"
+      ],
+      "answer": 3,
+      "why": "She made portions smaller with free extra rice. The same amount remained. She tasted the dish and asked the manager, who said only, “Next week look closely before you clear the table.”",
+      "shuffled": true
+    },
+    {
+      "id": "n3-story-09-q3",
+      "q": "赤い物は何でしたか。",
+      "kana": "あかいものはなんでしたか。",
+      "choices": [
+        "紙の花",
+        "野菜",
+        "小さい皿",
+        "果物"
+      ],
+      "kanaChoices": [
+        "かみのはな",
+        "やさい",
+        "ちいさいさら",
+        "くだもの"
+      ],
+      "answer": 0,
+      "why": "Next Friday each white plate had a tiny red object on it. In the lunch rush she'd missed that they were folded paper flowers. Something was written underneath each.",
+      "shuffled": true
+    }
+  ],
+  "starts": [
+    0.3,
+    26.989,
+    51.81,
+    74.169,
+    95.739,
+    105.211
+  ]
+}

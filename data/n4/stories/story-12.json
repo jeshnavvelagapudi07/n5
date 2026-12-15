@@ -1,0 +1,107 @@
+{
+  "id": "n4-story-12",
+  "level": "n4",
+  "after": 50,
+  "title": {
+    "ja": "母の料理教室",
+    "kana": "ははのりょうりきょうしつ",
+    "en": "Mum's cooking class"
+  },
+  "summary_en": "A retired teacher gets a surprise invitation.",
+  "minutes": 4,
+  "length": 303,
+  "paragraphs": [
+    {
+      "ja": "母は三十年働いた学校を去年やめた。毎日忙しかった人なので、家で何もしないで過ごすのは難しいようだ。春になって、町の料理教室に通いたいと言い出した。料理なら母の方が先生より上手かもしれないのに、どうしてだろう。",
+      "kana": "はははさんじゅうねんはたらいたがっこうをきょねんやめた。まいにちいそがしかったひとなので、いえでなにもしないですごすのはむずかしいようだ。はるになって、まちのりょうりきょうしつにかよいたいといいだした。りょうりならははのほうがせんせいよりじょうずかもしれないのに、どうしてだろう。",
+      "en": "Mum retired last year after thirty years at school. Always busy, she found it hard to do nothing. In spring she wanted to attend a cooking class. Why? She might be better than the teacher."
+    },
+    {
+      "ja": "初めの日、母は小さいノートを持ってうれしそうに出かけた。帰って来たら、何を習ったか教えてもらおうと思った。ところが、見せてもらったノートには、料理の名前は一つも書いてなかった。人の名前ばかりだった。",
+      "kana": "はじめのひ、はははちいさいノートをもってうれしそうにでかけた。かえってきたら、なにをならったかおしえてもらおうとおもった。ところが、みせてもらったノートには、りょうりのなまえはひとつもかいてなかった。ひとのなまえばかりだった。",
+      "en": "She went out happily with a notebook. I wanted to hear what she'd learned. But her notebook contained only people's names, no dishes."
+    },
+    {
+      "ja": "「今度の日曜日にみんながうちへ来るの。一人一つずつ自分の国の料理を作って来るのよ。」次の日曜日、わたしたちの台所では五つの国の言葉が聞こえた。母が一番習いたかったのは、世界の人と友達になる方法だった。",
+      "kana": "「こんどのにちようびにみんながうちへくるの。ひとりひとつずつじぶんのくにのりょうりをつくってくるのよ。」つぎのにちようび、わたしたちのだいどころではいつつのくにのことばがきこえた。ははがいちばんならいたかったのは、せかいのひととともだちになるほうほうだった。",
+      "en": "“Everyone's coming on Sunday with a dish from home.” We heard five languages in our kitchen. Mum most wanted to learn how to make friends from around the world."
+    }
+  ],
+  "words": [
+    "n4-l50-v24",
+    "n4-l49-v20",
+    "n4-l46-v3",
+    "n4-l38-v37",
+    "n4-l35-v28",
+    "n4-l34-v49",
+    "n4-l32-v19",
+    "n4-l28-v5"
+  ],
+  "questions": [
+    {
+      "id": "n4-story-12-q1",
+      "q": "母はどこで働いていましたか。",
+      "kana": "はははどこではたらいていましたか。",
+      "choices": [
+        "病院",
+        "銀行",
+        "店",
+        "学校"
+      ],
+      "kanaChoices": [
+        "びょういん",
+        "ぎんこう",
+        "みせ",
+        "がっこう"
+      ],
+      "answer": 3,
+      "why": "Mum retired last year after thirty years at school. Always busy, she found it hard to do nothing. In spring she wanted to attend a cooking class. Why? She might be better than the teacher.",
+      "shuffled": true
+    },
+    {
+      "id": "n4-story-12-q2",
+      "q": "ノートには何が書いてありましたか。",
+      "kana": "ノートにはなにがかいてありましたか。",
+      "choices": [
+        "国の名前",
+        "人の名前",
+        "料理の名前",
+        "住所"
+      ],
+      "kanaChoices": [
+        "くにのなまえ",
+        "ひとのなまえ",
+        "りょうりのなまえ",
+        "じゅうしょ"
+      ],
+      "answer": 1,
+      "why": "She went out happily with a notebook. I wanted to hear what she'd learned. But her notebook contained only people's names, no dishes.",
+      "shuffled": true
+    },
+    {
+      "id": "n4-story-12-q3",
+      "q": "日曜日にどこに集まりましたか。",
+      "kana": "にちようびにどこにあつまりましたか。",
+      "choices": [
+        "料理教室",
+        "公園",
+        "母の家",
+        "学校"
+      ],
+      "kanaChoices": [
+        "りょうりきょうしつ",
+        "こうえん",
+        "ははのいえ",
+        "がっこう"
+      ],
+      "answer": 2,
+      "why": "“Everyone's coming on Sunday with a dish from home.” We heard five languages in our kitchen. Mum most wanted to learn how to make friends from around the world.",
+      "shuffled": true
+    }
+  ],
+  "starts": [
+    0.3,
+    18.863,
+    34.639
+  ]
+}

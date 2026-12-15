@@ -1,0 +1,119 @@
+{
+  "id": "n3-story-03",
+  "level": "n3",
+  "after": 70,
+  "title": {
+    "ja": "水曜日の注文",
+    "kana": "すいようびのちゅうもん",
+    "en": "Wednesday's order"
+  },
+  "summary_en": "A baker decides to visit a regular customer.",
+  "minutes": 7,
+  "length": 622,
+  "paragraphs": [
+    {
+      "ja": "パン屋のケンは毎週水曜日の朝になると、小さなパンを十二個、同じ大きさに作った。毎日店に並べるパンの半分ぐらいの大きさだ。三年前、近くの病院で働く人から電話で頼まれて以来、一度も注文が変わったことはない。十二個のうち六個には何も入れず、あとの六個には少しだけ甘い物を入れる。そして、全部を一つの大きな袋に入れて届けていた。",
+      "kana": "パンやのケンはまいしゅうすいようびのあさになると、ちいさなパンをじゅうにこ、おなじおおきさにつくった。まいにちてんにならべるパンのはんぶんぐらいのおおきさだ。さんねんまえ、ちかくのびょういんではたらくひとからでんわでたのまれていらい、いちどもちゅうもんがかわったことはない。じゅうにこのうちろっこにはなにもいれず、あとのろっこにはすこしだけあまいものをいれる。そして、ぜんぶをひとつのおおきなふくろにいれてとどけていた。",
+      "en": "Every Wednesday Ken baked twelve rolls half the usual size. The hospital's order hadn't changed in three years. Six plain, six lightly sweetened, all delivered in one bag."
+    },
+    {
+      "ja": "ところが、先週初めて注文が変わった。「来週からは、一つずつ別の袋に入れてください。それから、袋に何も書かないでください。」中に何が入っているかわからなければ、食べる人が困るのではないか。ケンは心配になった。いつもは弟に届けてもらっているが、今週は事情を聞くために自分で行くことにした。",
+      "kana": "ところが、せんしゅうはじめてちゅうもんがかわった。「らいしゅうからは、ひとつずつべつのふくろにいれてください。それから、ふくろになにもかかないでください。」ちゅうになにがはいっているかわからなければ、たべるひとがこまるのではないか。ケンはしんぱいになった。いつもはおとうとにとどけてもらっているが、こんしゅうはじじょうをきくためにじぶんでいくことにした。",
+      "en": "Last week they asked for separate unmarked bags. How would people know what was inside? Ken went in person instead of sending his brother."
+    },
+    {
+      "ja": "病院の広い部屋に入ると、お年寄りが六人、二人ずつ顔を見ながら座っていた。テーブルには紙と色のついたペンが用意してあった。一人がパンを二つ選び、少しずつ食べてから、二つの袋に好きな絵をかいた。前の人はその絵を見て、どちらが甘いパンか当てるのだ。",
+      "kana": "びょういんのひろいへやにはいると、おとしよりがろくにん、ふたりずつかおをみながらすわっていた。テーブルにはかみといろのついたペンがよういしてあった。ひとりがパンをふたつえらび、すこしずつたべてから、ふたつのふくろにすきなえをかいた。まえのひとはそのえをみて、どちらがあまいパンかあてるのだ。",
+      "en": "Six older people sat in pairs with paper and coloured pens. One tasted two rolls and drew pictures on the bags. Their partner guessed which was sweet from the pictures."
+    },
+    {
+      "ja": "その日は甘いパンが二つになった人もいたが、かえって話が続いた。帰りに一人のおばあさんがケンに小さな紙を渡した。丸い太陽が二つかいてあった。「どちらも食べると元気になるからね。」ケンはその紙を店の入口にはった。",
+      "kana": "そのひはあまいパンがふたつになったひともいたが、かえってはなしがつづいた。かえりにひとりのおばあさんがケンにちいさなかみをわたした。まるいたいようがふたつかいてあった。「どちらもたべるとげんきになるからね。」ケンはそのかみをみせのいりぐちにはった。",
+      "en": "Some people got two sweet ones, which only made conversation livelier. A woman gave Ken a drawing of two suns. “Both give me energy.” Ken displayed it at the bakery."
+    },
+    {
+      "ja": "次の水曜日には、店の前で紙を見た小学生が、自分も絵をかきたいと言って来た。ケンは小さいパンを二つ用意して、一つは自分で選んだ。今度は自分が答える番だ。子どもの手には、すでに青いペンがあった。",
+      "kana": "つぎのすいようびには、みせのまえでかみをみたしょうがくせいが、じぶんもえをかきたいといってきた。ケンはちいさいパンをふたつよういして、ひとつはじぶんでえらんだ。こんどはじぶんがこたえるばんだ。こどものてには、すでにあおいペンがあった。",
+      "en": "The next Wednesday a schoolchild saw the picture and wanted to draw too. Ken chose one of two rolls. Now he would guess. The child already had a blue pen."
+    }
+  ],
+  "words": [
+    "n3-l68-v2",
+    "n3-l64-v28",
+    "n3-l54-v16",
+    "n3-l53-v34",
+    "n4-l50-v11",
+    "n4-l50-v24",
+    "n4-l50-v25",
+    "n4-l48-v2"
+  ],
+  "questions": [
+    {
+      "id": "n3-story-03-q1",
+      "q": "普通のパンと比べてどうですか。",
+      "kana": "ふつうのパンとくらべてどうですか。",
+      "choices": [
+        "半分ぐらい",
+        "三倍ぐらい",
+        "二倍ぐらい",
+        "同じ大きさ"
+      ],
+      "kanaChoices": [
+        "はんぶんぐらい",
+        "さんばいぐらい",
+        "にばいぐらい",
+        "おなじおおきさ"
+      ],
+      "answer": 0,
+      "why": "Every Wednesday Ken baked twelve rolls half the usual size. The hospital's order hadn't changed in three years. Six plain, six lightly sweetened, all delivered in one bag.",
+      "shuffled": true
+    },
+    {
+      "id": "n3-story-03-q2",
+      "q": "今回ケンが行った理由は何ですか。",
+      "kana": "こんかいケンがおこなったりゆうはなんですか。",
+      "choices": [
+        "店を探す",
+        "病気を治す",
+        "弟に会う",
+        "注文の理由を聞く"
+      ],
+      "kanaChoices": [
+        "みせをさがす",
+        "びょうきをなおす",
+        "おとうとにあう",
+        "ちゅうもんのりゆうをきく"
+      ],
+      "answer": 3,
+      "why": "Last week they asked for separate unmarked bags. How would people know what was inside? Ken went in person instead of sending his brother.",
+      "shuffled": true
+    },
+    {
+      "id": "n3-story-03-q3",
+      "q": "絵を見て何を当てますか。",
+      "kana": "えをみてなにをあてますか。",
+      "choices": [
+        "値段",
+        "作った人",
+        "焼いた時間",
+        "甘いパン"
+      ],
+      "kanaChoices": [
+        "ねだん",
+        "つくったひと",
+        "やいたじかん",
+        "あまいパン"
+      ],
+      "answer": 3,
+      "why": "Six older people sat in pairs with paper and coloured pens. One tasted two rolls and drew pictures on the bags. Their partner guessed which was sweet from the pictures.",
+      "shuffled": true
+    }
+  ],
+  "starts": [
+    0.3,
+    28.262,
+    51.881,
+    72.151,
+    89.796
+  ]
+}

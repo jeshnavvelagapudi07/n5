@@ -1,0 +1,119 @@
+{
+  "id": "n3-story-08",
+  "level": "n3",
+  "after": 73,
+  "title": {
+    "ja": "小さな映画館",
+    "kana": "ちいさなえいがかん",
+    "en": "A cinema for two"
+  },
+  "summary_en": "An inventor builds a cinema without a screen.",
+  "minutes": 7,
+  "length": 623,
+  "paragraphs": [
+    {
+      "ja": "村には長い間、映画館がなかった。町の映画館に行くためには、朝六時のバスに乗って、二つの山を通らなければならなかった。村の人たちは町へ買い物に行くついでに映画を見ることもあったが、帰りのバスが早いので、話の途中で席を立たなければならないことが多かった。子どもたちは、映画の最後を自分たちで考える遊びをするようになった。",
+      "kana": "むらにはながいあいだ、えいがかんがなかった。まちのえいがかんにいくためには、あさろくじのバスにのって、ふたつのやまをとおらなければならなかった。むらのひとたちはまちへかいものにいくついでにえいがをみることもあったが、かえりのバスがはやいので、はなしのとちゅうでせきをたたなければならないことがおおかった。こどもたちは、えいがのさいごをじぶんたちでかんがえるあそびをするようになった。",
+      "en": "The village had no cinema. To reach one you took the six o'clock bus across two mountains. Villagers sometimes saw films on shopping trips but often left halfway to catch the last bus. Children made a game of inventing endings."
+    },
+    {
+      "ja": "ある年の春、町から一人の若い女性が引っ越して来た。駅の近くで何年も映画を作る仕事をしていたという。村の子どもたちが遊んでいるのを見た女性は、使われなくなった店を借りて、小さな映画館を開くと発表した。みんなで店の中を掃除して、古いいすを二つだけ、壁の前に並べた。ところが、映画を見せるための機械がどこにもなかった。",
+      "kana": "あるとしのはる、まちからひとりのわかいじょせいがひっこしてきた。えきのちかくでなんねんもえいがをつくるしごとをしていたという。むらのこどもたちがあそんでいるのをみたじょせいは、つかわれなくなったみせをかりて、ちいさなえいがかんをひらくとはっぴょうした。みんなでみせのなかをそうじして、ふるいいすをふたつだけ、かべのまえにならべた。ところが、えいがをみせるためのきかいがどこにもなかった。",
+      "en": "One spring a woman who had worked in film moved in. Seeing the game, she rented an empty shop and announced a tiny cinema. They cleaned it and put just two chairs by a wall. There was no projector."
+    },
+    {
+      "ja": "初めの日に招かれたのは、一番年上の子と、一番小さな子だった。女性は二人に白い壁を見せて言った。「ここは海です。遠くから船が一つ近づいて来ます。中にいるのはだれでしょう。」小さな子が答えた。「海を一度も見たことがない山の猫です。」そこから先は、二人で順番に話しながら話を作っていった。",
+      "kana": "はじめのひにまねかれたのは、いちばんとしうえのこと、いちばんちいさなこだった。じょせいはふたりにしろいかべをみせていった。「ここはうみです。とおくからふねがひとつちかづいてきます。なかにいるのはだれでしょう。」ちいさなこがこたえた。「うみをいちどもみたことがないやまのねこです。」そこからさきは、ふたりでじゅんばんにはなしながらはなしをつくっていった。",
+      "en": "The oldest and youngest children came first. “This wall is the sea. A boat approaches. Who's on it?” “A mountain cat who's never seen the sea.” They took turns making up the rest."
+    },
+    {
+      "ja": "冬になったころ、村の広い教室で初めて本物の映画が上映された。画面には、白い壁を見ながら夢中で話している村の人たちの顔が順番に映った。最後の場面で、二人の子どもが並んで大きな声で笑った。だれ一人、途中で帰る必要はなかった。",
+      "kana": "ふゆになったころ、むらのひろいきょうしつではじめてほんもののえいががじょうえいされた。がめんには、しろいかべをみながらむちゅうではなしているむらのひとたちのかおがじゅんばんにうつった。さいごのばめんで、ふたりのこどもがならんでおおきなこえでわらった。だれひとり、とちゅうでかえるひつようはなかった。",
+      "en": "That winter the village classroom showed a real film. It showed the faces of villagers telling stories to the white wall. In the final scene the two children laughed together. Nobody had to leave early."
+    },
+    {
+      "ja": "帰りにあの小さな店の前を通ると、もう明日の予定が書いてあった。次にあのいすに座るのは、映画を作った女性自身だという。",
+      "kana": "かえりにあのちいさなみせのまえをとおると、もうあすのよていがかいてあった。つぎにあのいすにすわるのは、えいがをつくったじょせいじしんだという。",
+      "en": "On the way home they saw tomorrow's programme at the shop. The filmmaker herself would be in the chair."
+    }
+  ],
+  "words": [
+    "n3-l70-v48",
+    "n3-l70-v59",
+    "n3-l69-v18",
+    "n3-l69-v48",
+    "n3-l65-v21",
+    "n3-l63-v34",
+    "n3-l63-v35",
+    "n3-l59-v20"
+  ],
+  "questions": [
+    {
+      "id": "n3-story-08-q1",
+      "q": "なぜ映画の途中で帰りましたか。",
+      "kana": "なぜえいがのとちゅうでかえりましたか。",
+      "choices": [
+        "バスの時間のため",
+        "映画が長くないため",
+        "山で遊ぶため",
+        "買い物を忘れたため"
+      ],
+      "kanaChoices": [
+        "バスのじかんのため",
+        "えいががながくないため",
+        "やまであそぶため",
+        "かいものをわすれたため"
+      ],
+      "answer": 0,
+      "why": "The village had no cinema. To reach one you took the six o'clock bus across two mountains. Villagers sometimes saw films on shopping trips but often left halfway to catch the last bus. Children made a game of inventing endings.",
+      "shuffled": true
+    },
+    {
+      "id": "n3-story-08-q2",
+      "q": "店にいすをいくつ置きましたか。",
+      "kana": "みせにいすをいくつおきましたか。",
+      "choices": [
+        "四つ",
+        "三つ",
+        "二つ",
+        "一つ"
+      ],
+      "kanaChoices": [
+        "よっつ",
+        "みっつ",
+        "ふたつ",
+        "ひとつ"
+      ],
+      "answer": 2,
+      "why": "One spring a woman who had worked in film moved in. Seeing the game, she rented an empty shop and announced a tiny cinema. They cleaned it and put just two chairs by a wall. There was no projector.",
+      "shuffled": true
+    },
+    {
+      "id": "n3-story-08-q3",
+      "q": "船に乗っていると答えたのは何ですか。",
+      "kana": "ふねにのっているとこたえたのはなんですか。",
+      "choices": [
+        "猫",
+        "鳥",
+        "馬",
+        "犬"
+      ],
+      "kanaChoices": [
+        "ねこ",
+        "とり",
+        "うま",
+        "いぬ"
+      ],
+      "answer": 0,
+      "why": "The oldest and youngest children came first. “This wall is the sea. A boat approaches. Who's on it?” “A mountain cat who's never seen the sea.” They took turns making up the rest.",
+      "shuffled": true
+    }
+  ],
+  "starts": [
+    0.3,
+    26.444,
+    53.178,
+    77.941,
+    98.084
+  ]
+}

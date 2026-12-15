@@ -1,0 +1,119 @@
+{
+  "id": "n3-story-04",
+  "level": "n3",
+  "after": 70,
+  "title": {
+    "ja": "雨を待つ店",
+    "kana": "あめをまつみせ",
+    "en": "Waiting for rain"
+  },
+  "summary_en": "The umbrella shop offers a strange discount.",
+  "minutes": 7,
+  "length": 614,
+  "paragraphs": [
+    {
+      "ja": "駅前のかさの店に、ある朝こんな紙がはってあった。「雨が降らなかった日に買ったかさは、次の雨の日に半分のお金をお返しします。」晴れた日にはかさを買う人が少ないから、いい方法を考えたものだと感心した。しかし、その週は朝から晩まで毎日雨で、店の前を通るたびに、店の人は空を見て残念そうな顔をしていた。",
+      "kana": "えきまえのかさのみせに、あるあさこんなかみがはってあった。「あめがふらなかったひにかったかさは、つぎのあめのひにはんぶんのおかねをおかえしします。」はれたひにはかさをかうひとがすくないから、いいほうほうをかんがえたものだとかんしんした。しかし、そのしゅうはあさからばんまでまいにちあめで、みせのまえをとおるたびに、みせのひとはそらをみてざんねんそうなかおをしていた。",
+      "en": "The umbrella shop promised half your money back on the next rainy day if you bought on a dry day. I admired the idea of attracting customers in fine weather. But it rained all week and the shopkeeper looked disappointed."
+    },
+    {
+      "ja": "次の月曜日、久しぶりに太陽が出た。わたしは昼休みに店へ走って行った。店の中はお客さんでいっぱいだった。わたしは迷った末に、軽くて小さな黄色いかさを選んだ。お金を払うと、店の人は「次に来るときは必ずそのかさを使って来てください」と言って、小さい紙に日付を書いて渡してくれた。",
+      "kana": "つぎのげつようび、ひさしぶりにたいようがでた。わたしはひるやすみにみせへはしっていった。みせのなかはおきゃくさんでいっぱいだった。わたしはまよったすえに、かるくてちいさなきいろいかさをえらんだ。おかねをはらうと、みせのひとは「つぎにくるときはかならずそのかさをつかってきてください」といって、ちいさいかみにひづけをかいてわたしてくれた。",
+      "en": "When the sun came out on Monday, I ran over at lunch. In a crowd I chose a small yellow umbrella. The shopkeeper wrote the date on a slip and told me to use my umbrella on my next visit."
+    },
+    {
+      "ja": "それから二週間、雨は一度も降らなかった。毎朝新聞で天気予報を調べるのが楽しみになった。やっと雨が降った朝、店の前に着くと、道の両側に色の違うかさがきれいに並んでいた。店の二階から、若い人がその様子を写真に撮っていた。",
+      "kana": "それからにしゅうかん、あめはいちどもふらなかった。まいあさしんぶんでてんきよほうをしらべるのがたのしみになった。やっとあめがふったあさ、みせのまえにつくと、みちのりょうがわにいろのちがうかさがきれいにならんでいた。みせのにかいから、わかいひとがそのようすをしゃしんにとっていた。",
+      "en": "For two weeks I checked the forecast eagerly. On the first rainy morning colourful umbrellas lined both sides of the street. Someone upstairs took a photo."
+    },
+    {
+      "ja": "一か月後、駅の壁に大きな写真がかけられた。町を紹介する写真の中で、一番人気があったのはあの雨の日の写真だそうだ。店の人は前から、雨の日にも人が集まる町だということをみんなに知ってほしかったのだ。写真の中の黄色いかさを見つけるのに、少し時間がかかった。",
+      "kana": "いっかげつご、えきのかべにおおきなしゃしんがかけられた。まちをしょうかいするしゃしんのなかで、いちばんにんきがあったのはあのあめのひのしゃしんだそうだ。みせのひとはまえから、あめのひにもひとがあつまるまちだということをみんなにしってほしかったのだ。しゃしんのなかのきいろいかさをみつけるのに、すこしじかんがかかった。",
+      "en": "A month later that rainy view became the most popular town photograph at the station. The shopkeeper wanted people to know the town drew crowds even in rain. It took a while to spot my yellow umbrella."
+    },
+    {
+      "ja": "その写真を見た友達から、今度は雨の日に町を案内してほしいと頼まれた。何年もここに住んでいるが、そんなことを言われたのは初めてだった。今はわたしも、晴れた日にかさを買いに来る人の気持ちがよくわかる。",
+      "kana": "そのしゃしんをみたともだちから、こんどはあめのひにまちをあんないしてほしいとたのまれた。なんねんもここにすんでいるが、そんなことをいわれたのははじめてだった。いまはわたしも、はれたひにかさをかいにくるひとのきもちがよくわかる。",
+      "en": "A friend saw it and asked for a rainy-day tour. In all my years here nobody had asked that. Now I understand the people buying umbrellas in sunshine."
+    }
+  ],
+  "words": [
+    "n3-l69-v48",
+    "n3-l68-v2",
+    "n3-l68-v14",
+    "n3-l65-v62",
+    "n3-l58-v5",
+    "n3-l58-v7",
+    "n3-l54-v42",
+    "n4-l48-v16"
+  ],
+  "questions": [
+    {
+      "id": "n3-story-04-q1",
+      "q": "いつ買うとお金が戻りますか。",
+      "kana": "いつかうとおかねがもどりますか。",
+      "choices": [
+        "日曜日だけ",
+        "雨のない日",
+        "雪の日だけ",
+        "雨の日"
+      ],
+      "kanaChoices": [
+        "にちようびだけ",
+        "あめのないひ",
+        "ゆきのひだけ",
+        "あめのひ"
+      ],
+      "answer": 1,
+      "why": "The umbrella shop promised half your money back on the next rainy day if you bought on a dry day. I admired the idea of attracting customers in fine weather. But it rained all week and the shopkeeper looked disappointed.",
+      "shuffled": true
+    },
+    {
+      "id": "n3-story-04-q2",
+      "q": "どの色のかさを買いましたか。",
+      "kana": "どのいろのかさをかいましたか。",
+      "choices": [
+        "青",
+        "黄色",
+        "赤",
+        "白"
+      ],
+      "kanaChoices": [
+        "あお",
+        "きいろ",
+        "あか",
+        "しろ"
+      ],
+      "answer": 1,
+      "why": "When the sun came out on Monday, I ran over at lunch. In a crowd I chose a small yellow umbrella. The shopkeeper wrote the date on a slip and told me to use my umbrella on my next visit.",
+      "shuffled": true
+    },
+    {
+      "id": "n3-story-04-q3",
+      "q": "写真を撮ったのはどこからですか。",
+      "kana": "しゃしんをとったのはどこからですか。",
+      "choices": [
+        "駅の前",
+        "店の前",
+        "道の右側",
+        "店の二階"
+      ],
+      "kanaChoices": [
+        "えきのまえ",
+        "みせのまえ",
+        "みちのみぎがわ",
+        "みせのにかい"
+      ],
+      "answer": 3,
+      "why": "For two weeks I checked the forecast eagerly. On the first rainy morning colourful umbrellas lined both sides of the street. Someone upstairs took a photo.",
+      "shuffled": true
+    }
+  ],
+  "starts": [
+    0.3,
+    25.791,
+    49.695,
+    68.826,
+    90.802
+  ]
+}

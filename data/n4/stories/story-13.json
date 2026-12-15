@@ -1,0 +1,107 @@
+{
+  "id": "n4-story-13",
+  "level": "n4",
+  "after": 50,
+  "title": {
+    "ja": "白い紙の地図",
+    "kana": "しろいかみのちず",
+    "en": "The journey of a blank page"
+  },
+  "summary_en": "A traveller asks strangers for help making a map.",
+  "minutes": 4,
+  "length": 306,
+  "paragraphs": [
+    {
+      "ja": "旅行に出る前に、わたしは地図を買わなかった。代わりに白い紙を一枚、小さく折って財布に入れた。知らない町に着いたら、そこに住んでいる人に一番好きな場所を一つだけ聞いて、そこまでの道をかいてもらうつもりだった。",
+      "kana": "りょこうにでるまえに、わたしはちずをかわなかった。かわりにしろいかみをいちまい、ちいさくおってさいふにいれた。しらないまちについたら、そこにすんでいるひとにいちばんすきなばしょをひとつだけきいて、そこまでのみちをかいてもらうつもりだった。",
+      "en": "Instead of buying a map before my trip, I folded a blank sheet into my wallet. I planned to ask a local to draw the way to their favourite place."
+    },
+    {
+      "ja": "町に着いたのは朝の八時だった。駅の人は古い橋までの道をかいてくれた。橋で魚をとっていた人は、川の近くのおいしいそばの店を教えてくれた。昼ご飯のあと、店の人に紙を渡すと、今度は山の上の公園まで、赤い線を引いてくれた。",
+      "kana": "まちについたのはあさのはちじだった。えきのひとはふるいはしまでのみちをかいてくれた。はしでさかなをとっていたひとは、かわのちかくのおいしいそばのみせをおしえてくれた。ひるごはんのあと、みせのひとにかみをわたすと、こんどはやまのうえのこうえんまで、あかいせんをひいてくれた。",
+      "en": "I arrived at eight. The station worker drew a route to an old bridge. A person fishing there recommended a soba shop nearby. After lunch the owner drew a red line to a park on the hill."
+    },
+    {
+      "ja": "公園で会った子どもに同じことを聞いたら、わたしの紙を見て、うれしそうに笑った。「もうかいてあるよ。ぼくの好きな場所はここ。」子どもがわたしに教えてくれたのは、朝、初めてこの町に着いた駅だった。",
+      "kana": "こうえんであったこどもにおなじことをきいたら、わたしのかみをみて、うれしそうにわらった。「もうかいてあるよ。ぼくのすきなばしょはここ。」こどもがわたしにおしえてくれたのは、あさ、はじめてこのまちについたえきだった。",
+      "en": "A child in the park smiled at my map. “It's already there. I like this place.” The little finger stopped at the station where my day began."
+    }
+  ],
+  "words": [
+    "n4-l46-v3",
+    "n4-l38-v6",
+    "n4-l34-v12",
+    "n4-l34-v13",
+    "n4-l34-v16",
+    "n4-l34-v17",
+    "n4-l33-v15",
+    "n4-l33-v37"
+  ],
+  "questions": [
+    {
+      "id": "n4-story-13-q1",
+      "q": "紙を何に入れましたか。",
+      "kana": "かみをなんにいれましたか。",
+      "choices": [
+        "本",
+        "手紙",
+        "箱",
+        "財布"
+      ],
+      "kanaChoices": [
+        "ほん",
+        "てがみ",
+        "はこ",
+        "さいふ"
+      ],
+      "answer": 3,
+      "why": "Instead of buying a map before my trip, I folded a blank sheet into my wallet. I planned to ask a local to draw the way to their favourite place.",
+      "shuffled": true
+    },
+    {
+      "id": "n4-story-13-q2",
+      "q": "だれが公園を教えましたか。",
+      "kana": "だれがこうえんをおしえましたか。",
+      "choices": [
+        "子ども",
+        "店の人",
+        "駅の人",
+        "橋の人"
+      ],
+      "kanaChoices": [
+        "こども",
+        "みせのひと",
+        "えきのひと",
+        "はしのひと"
+      ],
+      "answer": 1,
+      "why": "I arrived at eight. The station worker drew a route to an old bridge. A person fishing there recommended a soba shop nearby. After lunch the owner drew a red line to a park on the hill.",
+      "shuffled": true
+    },
+    {
+      "id": "n4-story-13-q3",
+      "q": "子どもの好きな場所はどこですか。",
+      "kana": "こどものすきなばしょはどこですか。",
+      "choices": [
+        "橋",
+        "駅",
+        "公園",
+        "店"
+      ],
+      "kanaChoices": [
+        "はし",
+        "えき",
+        "こうえん",
+        "みせ"
+      ],
+      "answer": 1,
+      "why": "A child in the park smiled at my map. “It's already there. I like this place.” The little finger stopped at the station where my day began.",
+      "shuffled": true
+    }
+  ],
+  "starts": [
+    0.3,
+    17.69,
+    37.539
+  ]
+}

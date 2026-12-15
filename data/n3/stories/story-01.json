@@ -1,0 +1,119 @@
+{
+  "id": "n3-story-01",
+  "level": "n3",
+  "after": 74,
+  "title": {
+    "ja": "音の地図",
+    "kana": "おとのちず",
+    "en": "A map of sounds"
+  },
+  "summary_en": "Mina tests a surprising way of finding the library.",
+  "minutes": 7,
+  "length": 654,
+  "paragraphs": [
+    {
+      "ja": "町の図書館で働き始めたミナが最初に任された仕事は、駅から図書館までの地図をもう一度作ることだった。駅の前に大きなビルが建ったため、今まで目印にしていた赤い屋根が少しも見えなくなってしまったのだ。新しい道を覚えようと、ミナは毎朝少し早く家を出て、駅から歩くことにした。最初の日は店の名前を全部書き、その次の日は角を曲がるたびに写真を撮った。",
+      "kana": "まちのとしょかんではたらきはじめたミナがさいしょにまかされたしごとは、えきからとしょかんまでのちずをもういちどつくることだった。えきのまえにおおきなビルがたったため、いままでめじるしにしていたあかいやねがすこしもみえなくなってしまったのだ。あたらしいみちをおぼえようと、ミナはまいあさすこしはやくいえをでて、えきからあるくことにした。さいしょのひはみせのなまえをぜんぶかき、そのつぎのひはかどをまがるたびにしゃしんをとった。",
+      "en": "Mina's first assignment at the library was to redraw the route from the station. A new building hid the red roof people used as a landmark. She left home early to walk the route each morning, listing shops one day and photographing every turn the next."
+    },
+    {
+      "ja": "三日目、駅の前で目が見えない男の人に会った。図書館へ行くところだと聞いて、ミナは道を案内しようとした。ところが、先に歩き出したのはその人の方だった。「パン屋の前では自転車の音がたくさんするでしょう。次は水の音が聞こえる所まで行って、右に曲がるんです。」そこには小さな川が流れていた。写真を何枚も撮ったのに、ミナは川があることにさえ気づいていなかった。",
+      "kana": "みっかめ、えきのまえでめがみえないおとこのひとにあった。としょかんへいくところだときいて、ミナはみちをあんないしようとした。ところが、さきにあるきだしたのはそのひとのほうだった。「パンやのまえではじてんしゃのおとがたくさんするでしょう。つぎはみずのおとがきこえるところまでいって、みぎにまがるんです。」そこにはちいさなかわがながれていた。しゃしんをなんまいもとったのに、ミナはかわがあることにさえきづいていなかった。",
+      "en": "On day three she met a man who was blind who was going to the library. She offered to guide him, but he led. “Hear the bicycles outside the bakery? Go until you hear water and turn right.” A stream ran there. Despite all her photos, Mina had never noticed it."
+    },
+    {
+      "ja": "二人は図書館の入口で、今度は雨の日に一緒に歩いてみようと約束した。雨の日には聞こえにくくなる音もあれば、いつもよりはっきり聞こえる音もあるそうだ。ミナは紙の地図のほかに、道を説明する声と町の音を聞くことができる地図も作ることにした。",
+      "kana": "ふたりはとしょかんのいりぐちで、こんどはあめのひにいっしょにあるいてみようとやくそくした。あめのひにはきこえにくくなるおともあれば、いつもよりはっきりきこえるおともあるそうだ。ミナはかみのちずのほかに、みちをせつめいするこえとまちのおとをきくことができるちずもつくることにした。",
+      "en": "They agreed to walk again in the rain. Some sounds would be harder to hear and others clearer. Alongside a paper map, Mina decided to make one with spoken directions and local sounds."
+    },
+    {
+      "ja": "一週間後、できたばかりの地図を持って、子どもたちが駅を出発した。図書館に着いた一人が言った。「川の次に、もう一つ音を入れてください。図書館のすぐ前の木で、鳥が歌っています。」ミナの地図には、まだまだ書くことがありそうだ。",
+      "kana": "いっしゅうかんご、できたばかりのちずをもって、こどもたちがえきをしゅっぱつした。としょかんについたひとりがいった。「かわのつぎに、もうひとつおとをいれてください。としょかんのすぐまえのきで、とりがうたっています。」ミナのちずには、まだまだかくことがありそうだ。",
+      "en": "A week later children tested the maps. One suggested adding birdsong from a tree beside the library after the stream. Mina still had plenty to add."
+    },
+    {
+      "ja": "子どもたちの中には、紙の地図を一度も開かなかった子もいた。反対に、耳だけでは方向がわからないという子もいた。ミナは次から、使いたい方を自分で選べるようにしようと思った。",
+      "kana": "こどもたちのなかには、かみのちずをいちどもひらかなかったこもいた。はんたいに、みみだけではほうこうがわからないというこもいた。ミナはつぎから、つかいたいかたをじぶんでえらべるようにしようとおもった。",
+      "en": "Some children never opened the map. Others couldn't tell the direction by sound alone. Mina would let them choose."
+    }
+  ],
+  "words": [
+    "n3-l72-v43",
+    "n3-l69-v48",
+    "n3-l66-v23",
+    "n3-l63-v33",
+    "n3-l56-v15",
+    "n3-l56-v16",
+    "n3-l53-v20",
+    "n3-l52-v22"
+  ],
+  "questions": [
+    {
+      "id": "n3-story-01-q1",
+      "q": "地図が必要になった理由は何ですか。",
+      "kana": "ちずがひつようになったりゆうはなんですか。",
+      "choices": [
+        "屋根が見えなくなった",
+        "川がなくなった",
+        "店が閉まった",
+        "駅が移った"
+      ],
+      "kanaChoices": [
+        "やねがみえなくなった",
+        "かわがなくなった",
+        "みせがしまった",
+        "えきがうつった"
+      ],
+      "answer": 0,
+      "why": "Mina's first assignment at the library was to redraw the route from the station. A new building hid the red roof people used as a landmark. She left home early to walk the route each morning, listing shops one day and photographing every turn the next.",
+      "shuffled": true
+    },
+    {
+      "id": "n3-story-01-q2",
+      "q": "川の所でどうしますか。",
+      "kana": "かわのところでどうしますか。",
+      "choices": [
+        "駅に戻る",
+        "橋を渡る",
+        "左に曲がる",
+        "右に曲がる"
+      ],
+      "kanaChoices": [
+        "えきにもどる",
+        "はしをわたる",
+        "ひだりにまがる",
+        "みぎにまがる"
+      ],
+      "answer": 3,
+      "why": "On day three she met a man who was blind who was going to the library. She offered to guide him, but he led. “Hear the bicycles outside the bakery? Go until you hear water and turn right.” A stream ran there. Despite all her photos, Mina had never noticed it.",
+      "shuffled": true
+    },
+    {
+      "id": "n3-story-01-q3",
+      "q": "雨の日に歩く目的は何ですか。",
+      "kana": "あめのひにあるくもくてきはなんですか。",
+      "choices": [
+        "自転車を買う",
+        "写真を撮る",
+        "音の違いを知る",
+        "本を借りる"
+      ],
+      "kanaChoices": [
+        "じてんしゃをかう",
+        "しゃしんをとる",
+        "おとのちがいをしる",
+        "ほんをかりる"
+      ],
+      "answer": 2,
+      "why": "They agreed to walk again in the rain. Some sounds would be harder to hear and others clearer. Alongside a paper map, Mina decided to make one with spoken directions and local sounds.",
+      "shuffled": true
+    }
+  ],
+  "starts": [
+    0.3,
+    29.693,
+    57.692,
+    77.606,
+    95.73
+  ]
+}

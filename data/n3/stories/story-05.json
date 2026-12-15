@@ -1,0 +1,119 @@
+{
+  "id": "n3-story-05",
+  "level": "n3",
+  "after": 71,
+  "title": {
+    "ja": "手紙の返事",
+    "kana": "てがみのへんじ",
+    "en": "Reply to a letter"
+  },
+  "summary_en": "Two strangers exchange letters through a book.",
+  "minutes": 7,
+  "length": 615,
+  "paragraphs": [
+    {
+      "ja": "ある日、古い本を売る店で買った本の中に、一枚の手紙が入っているのを見つけた。「この本を読んだ方へ。わたしは三十ページまで読んで、一年間ここで止まっています。この先を読む勇気がありません。主人公が子どものころに住んでいた町へ帰るそうですが、家がもうなかったらどうしようと考えてしまうのです。」名前も住所も書いていなかった。",
+      "kana": "あるひ、ふるいほんをうるみせでかったほんのなかに、いちまいのてがみがはいっているのをみつけた。「このほんをよんだかたへ。わたしはさんじゅうページまでよんで、いちねんかんここでとまっています。このさきをよむゆうきがありません。しゅじんこうがこどものころにすんでいたまちへかえるそうですが、いえがもうなかったらどうしようとかんがえてしまうのです。」なまえもじゅうしょもかいていなかった。",
+      "en": "I found a letter in a second-hand book. “Dear reader, I've spent a year stuck at page thirty. I haven't the courage to read on. The main character is going back to their childhood town. What if the house is gone?” No name or address."
+    },
+    {
+      "ja": "わたしはその日の夜に本を最後まで読んだ。家がどうなったかを教えるのは簡単だ。でも、まだ読んでいない人に話の終わりを知らせてはいけないと思った。次の朝、本を買った店へ行って、前にこの本を持っていた人に連絡が取れないか相談してみた。店の人はしばらく考えてから、入口の近くの小さな机を見せてくれた。",
+      "kana": "わたしはそのひのよるにほんをさいごまでよんだ。いえがどうなったかをおしえるのはかんたんだ。でも、まだよんでいないひとにはなしのおわりをしらせてはいけないとおもった。つぎのあさ、ほんをかったみせへいって、まえにこのほんをもっていたひとにれんらくがとれないかそうだんしてみた。みせのひとはしばらくかんがえてから、いりぐちのちかくのちいさなつくえをみせてくれた。",
+      "en": "I finished the book that night. I could easily explain what happened to the house, but I didn't want to give away the ending. The next morning I asked the shop about contacting the previous owner. The shopkeeper showed me a desk."
+    },
+    {
+      "ja": "そこには、店で買った本について自由に感想を書くノートが置いてあった。わたしは本の名前を書いて、こう続けた。「三十ページで待っている方へ。心配なら、わたしと一緒に少しずつ読みませんか。毎週土曜日の午後、この店で一ページずつ。」",
+      "kana": "そこには、みせでかったほんについてじゆうにかんそうをかくノートがおいてあった。わたしはほんのなまえをかいて、こうつづけた。「さんじゅうページでまっているかたへ。しんぱいなら、わたしといっしょにすこしずつよみませんか。まいしゅうどようびのごご、このみせでいちページずつ。」",
+      "en": "There was a notebook for readers' comments. I wrote the title and added, “To the person waiting on page thirty, shall we read together? One page every Saturday afternoon here.”"
+    },
+    {
+      "ja": "初めの土曜日、約束の時間に来たのは、なんと店の人だった。「一年も待ったのに、だれも答えてくれなくてね。」二人で三十一ページを開いた。その日は結局、店を閉める時間まで読み続けた。外はもう真っ暗だったが、帰り道は少しも怖くなかった。",
+      "kana": "はじめのどようび、やくそくのじかんにきたのは、なんとみせのひとだった。「いちねんもまったのに、だれもこたえてくれなくてね。」ふたりでさんじゅういちページをひらいた。そのひはけっきょく、みせをしめるじかんまでよみつづけた。そとはもうまっくらだったが、かえりみちはすこしもこわくなかった。",
+      "en": "The shopkeeper turned up. “I waited a year for an answer.” We opened page thirty-one and read until closing. Outside it was dark, but the walk home didn't frighten me at all."
+    },
+    {
+      "ja": "来週も同じ時間に会おうと決めた。今度はわたしが家から本を持って行く。十年前から、そこに紙を一枚入れたままになっている本だ。わたしにも、長い間開けなかったページがある。",
+      "kana": "らいしゅうもおなじじかんにあおうときめた。こんどはわたしがいえからほんをもっていく。じゅうねんまえから、そこにかみをいちまいいれたままになっているほんだ。わたしにも、ながいあいだひらけなかったページがある。",
+      "en": "Next week I'll bring a book from home with a piece of paper in it for ten years. I too have a page I couldn't face."
+    }
+  ],
+  "words": [
+    "n3-l69-v10",
+    "n3-l69-v15",
+    "n3-l69-v48",
+    "n3-l68-v2",
+    "n3-l68-v7",
+    "n3-l66-v23",
+    "n3-l64-v27",
+    "n3-l63-v34"
+  ],
+  "questions": [
+    {
+      "id": "n3-story-05-q1",
+      "q": "なぜ読むのをやめましたか。",
+      "kana": "なぜよむのをやめましたか。",
+      "choices": [
+        "時間がないから",
+        "町を知らないから",
+        "家がないかもしれないから",
+        "本をなくしたから"
+      ],
+      "kanaChoices": [
+        "じかんがないから",
+        "まちをしらないから",
+        "いえがないかもしれないから",
+        "ほんをなくしたから"
+      ],
+      "answer": 2,
+      "why": "I found a letter in a second-hand book. “Dear reader, I've spent a year stuck at page thirty. I haven't the courage to read on. The main character is going back to their childhood town. What if the house is gone?” No name or address.",
+      "shuffled": true
+    },
+    {
+      "id": "n3-story-05-q2",
+      "q": "何を教えないことにしましたか。",
+      "kana": "なにをおしえないことにしましたか。",
+      "choices": [
+        "自分の感想",
+        "店の場所",
+        "本の名前",
+        "話の終わり"
+      ],
+      "kanaChoices": [
+        "じぶんのかんそう",
+        "みせのばしょ",
+        "ほんのなまえ",
+        "はなしのおわり"
+      ],
+      "answer": 3,
+      "why": "I finished the book that night. I could easily explain what happened to the house, but I didn't want to give away the ending. The next morning I asked the shop about contacting the previous owner. The shopkeeper showed me a desk.",
+      "shuffled": true
+    },
+    {
+      "id": "n3-story-05-q3",
+      "q": "何曜日に読むことを提案しましたか。",
+      "kana": "なんようひによむことをていあんしましたか。",
+      "choices": [
+        "日曜日",
+        "土曜日",
+        "水曜日",
+        "金曜日"
+      ],
+      "kanaChoices": [
+        "にちようび",
+        "どようび",
+        "すいようび",
+        "きんようび"
+      ],
+      "answer": 1,
+      "why": "There was a notebook for readers' comments. I wrote the title and added, “To the person waiting on page thirty, shall we read together? One page every Saturday afternoon here.”",
+      "shuffled": true
+    }
+  ],
+  "starts": [
+    0.3,
+    25.038,
+    49.359,
+    67.736,
+    88.586
+  ]
+}

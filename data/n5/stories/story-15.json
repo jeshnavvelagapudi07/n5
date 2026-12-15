@@ -1,0 +1,107 @@
+{
+  "id": "n5-story-15",
+  "level": "n5",
+  "after": 25,
+  "title": {
+    "ja": "海の手紙",
+    "kana": "うみのてがみ",
+    "en": "A letter from the sea"
+  },
+  "summary_en": "Ken sends a letter from his new town.",
+  "minutes": 2,
+  "length": 175,
+  "paragraphs": [
+    {
+      "ja": "ミナさんへ。新しい町に来てから、一か月になりました。駅もデパートもありません。買い物に行くとき、バスで一時間かかります。でも、ここが好きです。",
+      "kana": "ミナさんへ。あたらしいまちにきてから、いっかげつになりました。えきもデパートもありません。かいものにいくとき、バスでいちじかんかかります。でも、ここがすきです。",
+      "en": "Dear Mina, it's been a month since I moved. There's no station or department store. Shopping takes an hour by bus. But I like it here."
+    },
+    {
+      "ja": "朝起きて窓を開けたら、目の前は海です。うちから海まで歩いて一分です。仕事が終わったら、毎日泳ぎに行きます。",
+      "kana": "あさおきてまどをあけたら、めのまえはうみです。うちからうみまであるいていっぷんです。しごとがおわったら、まいにちおよぎにいきます。",
+      "en": "When I open the window in the morning I see the sea. It's one minute away on foot. I swim after work every day."
+    },
+    {
+      "ja": "今度の日曜日、遊びに来ませんか。青いバスでも白いバスでもいいですよ。どちらも海へ来ますから。ケンより。",
+      "kana": "こんどのにちようび、あそびにきませんか。あおいバスでもしろいバスでもいいですよ。どちらもうみへきますから。ケンより。",
+      "en": "Come over this Sunday! Take the blue bus or the white bus. Both come to the sea. Ken."
+    }
+  ],
+  "words": [
+    "n5-l21-v5",
+    "n5-l21-v30",
+    "n5-l19-v5",
+    "n5-l19-v13",
+    "n5-l19-v20",
+    "n5-l16-v24",
+    "n5-l14-v3",
+    "n5-l13-v1"
+  ],
+  "questions": [
+    {
+      "id": "n5-story-15-q1",
+      "q": "町に来てからどのくらいですか。",
+      "kana": "まちにきてからどのくらいですか。",
+      "choices": [
+        "一年",
+        "一週間",
+        "一日",
+        "一か月"
+      ],
+      "kanaChoices": [
+        "いちねん",
+        "いっしゅうかん",
+        "いちにち",
+        "いっかげつ"
+      ],
+      "answer": 3,
+      "why": "Dear Mina, it's been a month since I moved. There's no station or department store. Shopping takes an hour by bus. But I like it here.",
+      "shuffled": true
+    },
+    {
+      "id": "n5-story-15-q2",
+      "q": "海まで歩いて何分ですか。",
+      "kana": "うみまであるいてなんふんですか。",
+      "choices": [
+        "十分",
+        "三十分",
+        "一分",
+        "五分"
+      ],
+      "kanaChoices": [
+        "じゅっぷん",
+        "さんじゅっぷん",
+        "いっぷん",
+        "ごふん"
+      ],
+      "answer": 2,
+      "why": "When I open the window in the morning I see the sea. It's one minute away on foot. I swim after work every day.",
+      "shuffled": true
+    },
+    {
+      "id": "n5-story-15-q3",
+      "q": "どのバスで行きますか。",
+      "kana": "どのバスでいきますか。",
+      "choices": [
+        "青いバスだけです",
+        "バスはありません",
+        "白いバスだけです",
+        "どちらでもいいです"
+      ],
+      "kanaChoices": [
+        "あおいバスだけです",
+        "バスはありません",
+        "しろいバスだけです",
+        "どちらでもいいです"
+      ],
+      "answer": 3,
+      "why": "Come over this Sunday! Take the blue bus or the white bus. Both come to the sea. Ken.",
+      "shuffled": true
+    }
+  ],
+  "starts": [
+    0.3,
+    13.799,
+    24.22
+  ]
+}

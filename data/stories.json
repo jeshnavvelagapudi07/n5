@@ -1,0 +1,587 @@
+[
+  {
+    "id": "n5-story-01",
+    "level": "n5",
+    "after": 12,
+    "title": {
+      "ja": "三つの写真",
+      "kana": "みっつのしゃしん",
+      "en": "Three photos"
+    },
+    "summary_en": "Mina gets a letter from her brother.",
+    "minutes": 2,
+    "length": 169
+  },
+  {
+    "id": "n5-story-02",
+    "level": "n5",
+    "after": 13,
+    "title": {
+      "ja": "二人の昼ご飯",
+      "kana": "ふたりのひるごはん",
+      "en": "Lunch for two"
+    },
+    "summary_en": "A friend brings lunch to the park.",
+    "minutes": 2,
+    "length": 162
+  },
+  {
+    "id": "n5-story-03",
+    "level": "n5",
+    "after": 14,
+    "title": {
+      "ja": "雨の駅",
+      "kana": "あめのえき",
+      "en": "Rain at the station"
+    },
+    "summary_en": "Ken has to find someone he has never met.",
+    "minutes": 2,
+    "length": 167
+  },
+  {
+    "id": "n5-story-04",
+    "level": "n5",
+    "after": 16,
+    "title": {
+      "ja": "小さい店",
+      "kana": "ちいさいみせ",
+      "en": "A tiny shop"
+    },
+    "summary_en": "An unusual shop opens in a house.",
+    "minutes": 2,
+    "length": 159
+  },
+  {
+    "id": "n5-story-05",
+    "level": "n5",
+    "after": 16,
+    "title": {
+      "ja": "海まで",
+      "kana": "うみまで",
+      "en": "To the sea"
+    },
+    "summary_en": "Mina and Ken take the long way to the beach.",
+    "minutes": 2,
+    "length": 154
+  },
+  {
+    "id": "n5-story-06",
+    "level": "n5",
+    "after": 17,
+    "title": {
+      "ja": "母の手紙",
+      "kana": "ははのてがみ",
+      "en": "The key note"
+    },
+    "summary_en": "A note from Mum leaves Yuki with a puzzle.",
+    "minutes": 2,
+    "length": 165
+  },
+  {
+    "id": "n5-story-07",
+    "level": "n5",
+    "after": 18,
+    "title": {
+      "ja": "夜の音楽",
+      "kana": "よるのおんがく",
+      "en": "Music at night"
+    },
+    "summary_en": "A neighbour has a request for Mina.",
+    "minutes": 2,
+    "length": 171
+  },
+  {
+    "id": "n5-story-08",
+    "level": "n5",
+    "after": 19,
+    "title": {
+      "ja": "山の上のホテル",
+      "kana": "やまのうえのホテル",
+      "en": "The hilltop hotel"
+    },
+    "summary_en": "A family trip takes an unexpected turn.",
+    "minutes": 2,
+    "length": 165
+  },
+  {
+    "id": "n5-story-09",
+    "level": "n5",
+    "after": 20,
+    "title": {
+      "ja": "時計の店",
+      "kana": "とけいのみせ",
+      "en": "The clock shop"
+    },
+    "summary_en": "Ken and Yuki stop to look at a shop window.",
+    "minutes": 2,
+    "length": 164
+  },
+  {
+    "id": "n5-story-10",
+    "level": "n5",
+    "after": 22,
+    "title": {
+      "ja": "赤い帽子",
+      "kana": "あかいぼうし",
+      "en": "The red hat"
+    },
+    "summary_en": "A photo from school raises a question.",
+    "minutes": 2,
+    "length": 161
+  },
+  {
+    "id": "n5-story-11",
+    "level": "n5",
+    "after": 23,
+    "title": {
+      "ja": "二つの橋",
+      "kana": "ふたつのはし",
+      "en": "Two bridges"
+    },
+    "summary_en": "Two friends follow the same directions.",
+    "minutes": 2,
+    "length": 169
+  },
+  {
+    "id": "n5-story-12",
+    "level": "n5",
+    "after": 24,
+    "title": {
+      "ja": "母の誕生日",
+      "kana": "ははのたんじょうび",
+      "en": "Mum's birthday"
+    },
+    "summary_en": "Yuki and Mina plan a birthday surprise.",
+    "minutes": 2,
+    "length": 173
+  },
+  {
+    "id": "n5-story-13",
+    "level": "n5",
+    "after": 25,
+    "title": {
+      "ja": "山の猫",
+      "kana": "やまのねこ",
+      "en": "The mountain cat"
+    },
+    "summary_en": "A traveller meets a cat at a tiny mountain inn.",
+    "minutes": 2,
+    "length": 159
+  },
+  {
+    "id": "n5-story-14",
+    "level": "n5",
+    "after": 25,
+    "title": {
+      "ja": "重い箱",
+      "kana": "おもいはこ",
+      "en": "The empty box"
+    },
+    "summary_en": "A moving day mystery has four legs.",
+    "minutes": 2,
+    "length": 163
+  },
+  {
+    "id": "n5-story-15",
+    "level": "n5",
+    "after": 25,
+    "title": {
+      "ja": "海の手紙",
+      "kana": "うみのてがみ",
+      "en": "A letter from the sea"
+    },
+    "summary_en": "Ken sends a letter from his new town.",
+    "minutes": 2,
+    "length": 175
+  },
+  {
+    "id": "n4-story-01",
+    "level": "n4",
+    "after": 47,
+    "title": {
+      "ja": "海の図書館",
+      "kana": "うみのとしょかん",
+      "en": "The seaside library"
+    },
+    "summary_en": "Mina is looking for somewhere to return a book.",
+    "minutes": 4,
+    "length": 306
+  },
+  {
+    "id": "n4-story-02",
+    "level": "n4",
+    "after": 44,
+    "title": {
+      "ja": "夜のバス",
+      "kana": "よるのバス",
+      "en": "The night bus"
+    },
+    "summary_en": "The last bus stops even though nobody is waiting.",
+    "minutes": 3,
+    "length": 300
+  },
+  {
+    "id": "n4-story-03",
+    "level": "n4",
+    "after": 47,
+    "title": {
+      "ja": "赤い傘の約束",
+      "kana": "あかいかさのやくそく",
+      "en": "The red umbrella promise"
+    },
+    "summary_en": "A message for Yuki explains a change of plan.",
+    "minutes": 4,
+    "length": 304
+  },
+  {
+    "id": "n4-story-04",
+    "level": "n4",
+    "after": 42,
+    "title": {
+      "ja": "一番短い手紙",
+      "kana": "いちばんみじかいてがみ",
+      "en": "The shortest letter"
+    },
+    "summary_en": "A small contest at the library has an unusual winner.",
+    "minutes": 4,
+    "length": 302
+  },
+  {
+    "id": "n4-story-05",
+    "level": "n4",
+    "after": 48,
+    "title": {
+      "ja": "消えた音",
+      "kana": "きえたおと",
+      "en": "The missing sound"
+    },
+    "summary_en": "A familiar sound disappears from Ken's street.",
+    "minutes": 3,
+    "length": 300
+  },
+  {
+    "id": "n4-story-06",
+    "level": "n4",
+    "after": 50,
+    "title": {
+      "ja": "四つ目のいす",
+      "kana": "よっつめのいす",
+      "en": "The fourth chair"
+    },
+    "summary_en": "Mina makes room for an unexpected guest.",
+    "minutes": 4,
+    "length": 309
+  },
+  {
+    "id": "n4-story-07",
+    "level": "n4",
+    "after": 45,
+    "title": {
+      "ja": "雨の日の映画",
+      "kana": "あめのひのえいが",
+      "en": "A rainy day at the movies"
+    },
+    "summary_en": "Two siblings have different memories of a film.",
+    "minutes": 4,
+    "length": 308
+  },
+  {
+    "id": "n4-story-08",
+    "level": "n4",
+    "after": 46,
+    "title": {
+      "ja": "山の店の地図",
+      "kana": "やまのみせのちず",
+      "en": "The shopkeeper's map"
+    },
+    "summary_en": "A visitor asks how long it takes to walk to a sea.",
+    "minutes": 4,
+    "length": 313
+  },
+  {
+    "id": "n4-story-09",
+    "level": "n4",
+    "after": 47,
+    "title": {
+      "ja": "駅の猫",
+      "kana": "えきのねこ",
+      "en": "The little stationmaster"
+    },
+    "summary_en": "A village gives a quiet job to a cat.",
+    "minutes": 4,
+    "length": 305
+  },
+  {
+    "id": "n4-story-10",
+    "level": "n4",
+    "after": 48,
+    "title": {
+      "ja": "届かなかった絵",
+      "kana": "とどかなかったえ",
+      "en": "A drawing that never arrived"
+    },
+    "summary_en": "A postcard finally finds its way home.",
+    "minutes": 4,
+    "length": 302
+  },
+  {
+    "id": "n4-story-11",
+    "level": "n4",
+    "after": 49,
+    "title": {
+      "ja": "駅からの電話",
+      "kana": "えきからのでんわ",
+      "en": "A call from the station"
+    },
+    "summary_en": "A hotel receptionist solves a guest's puzzle.",
+    "minutes": 4,
+    "length": 304
+  },
+  {
+    "id": "n4-story-12",
+    "level": "n4",
+    "after": 50,
+    "title": {
+      "ja": "母の料理教室",
+      "kana": "ははのりょうりきょうしつ",
+      "en": "Mum's cooking class"
+    },
+    "summary_en": "A retired teacher gets a surprise invitation.",
+    "minutes": 4,
+    "length": 303
+  },
+  {
+    "id": "n4-story-13",
+    "level": "n4",
+    "after": 50,
+    "title": {
+      "ja": "白い紙の地図",
+      "kana": "しろいかみのちず",
+      "en": "The journey of a blank page"
+    },
+    "summary_en": "A traveller asks strangers for help making a map.",
+    "minutes": 4,
+    "length": 306
+  },
+  {
+    "id": "n4-story-14",
+    "level": "n4",
+    "after": 50,
+    "title": {
+      "ja": "次の春まで",
+      "kana": "つぎのはるまで",
+      "en": "Until next spring"
+    },
+    "summary_en": "A letter to next year's student.",
+    "minutes": 4,
+    "length": 304
+  },
+  {
+    "id": "n4-story-15",
+    "level": "n4",
+    "after": 50,
+    "title": {
+      "ja": "帰りの切符",
+      "kana": "かえりのきっぷ",
+      "en": "The return ticket"
+    },
+    "summary_en": "Ken has two tickets but only one suitcase.",
+    "minutes": 4,
+    "length": 304
+  },
+  {
+    "id": "n3-story-01",
+    "level": "n3",
+    "after": 74,
+    "title": {
+      "ja": "音の地図",
+      "kana": "おとのちず",
+      "en": "A map of sounds"
+    },
+    "summary_en": "Mina tests a surprising way of finding the library.",
+    "minutes": 7,
+    "length": 654
+  },
+  {
+    "id": "n3-story-02",
+    "level": "n3",
+    "after": 70,
+    "title": {
+      "ja": "なくなった一枚",
+      "kana": "なくなったいちまい",
+      "en": "The missing photograph"
+    },
+    "summary_en": "An old school photograph causes an argument.",
+    "minutes": 7,
+    "length": 633
+  },
+  {
+    "id": "n3-story-03",
+    "level": "n3",
+    "after": 70,
+    "title": {
+      "ja": "水曜日の注文",
+      "kana": "すいようびのちゅうもん",
+      "en": "Wednesday's order"
+    },
+    "summary_en": "A baker decides to visit a regular customer.",
+    "minutes": 7,
+    "length": 622
+  },
+  {
+    "id": "n3-story-04",
+    "level": "n3",
+    "after": 70,
+    "title": {
+      "ja": "雨を待つ店",
+      "kana": "あめをまつみせ",
+      "en": "Waiting for rain"
+    },
+    "summary_en": "The umbrella shop offers a strange discount.",
+    "minutes": 7,
+    "length": 614
+  },
+  {
+    "id": "n3-story-05",
+    "level": "n3",
+    "after": 71,
+    "title": {
+      "ja": "手紙の返事",
+      "kana": "てがみのへんじ",
+      "en": "Reply to a letter"
+    },
+    "summary_en": "Two strangers exchange letters through a book.",
+    "minutes": 7,
+    "length": 615
+  },
+  {
+    "id": "n3-story-06",
+    "level": "n3",
+    "after": 72,
+    "title": {
+      "ja": "空いた部屋",
+      "kana": "あいたへや",
+      "en": "The spare room"
+    },
+    "summary_en": "A family tries to decide what to do with a room.",
+    "minutes": 7,
+    "length": 611
+  },
+  {
+    "id": "n3-story-07",
+    "level": "n3",
+    "after": 73,
+    "title": {
+      "ja": "海の向こうの朝",
+      "kana": "うみのむこうのあさ",
+      "en": "Morning across the sea"
+    },
+    "summary_en": "Two sisters try to share breakfast across time zones.",
+    "minutes": 7,
+    "length": 621
+  },
+  {
+    "id": "n3-story-08",
+    "level": "n3",
+    "after": 73,
+    "title": {
+      "ja": "小さな映画館",
+      "kana": "ちいさなえいがかん",
+      "en": "A cinema for two"
+    },
+    "summary_en": "An inventor builds a cinema without a screen.",
+    "minutes": 7,
+    "length": 623
+  },
+  {
+    "id": "n3-story-09",
+    "level": "n3",
+    "after": 74,
+    "title": {
+      "ja": "三つの皿",
+      "kana": "みっつのさら",
+      "en": "Three plates"
+    },
+    "summary_en": "A cook learns why her customers leave food.",
+    "minutes": 7,
+    "length": 652
+  },
+  {
+    "id": "n3-story-10",
+    "level": "n3",
+    "after": 74,
+    "title": {
+      "ja": "島の時計",
+      "kana": "しまのとけい",
+      "en": "The island clock"
+    },
+    "summary_en": "An island keeps two different times.",
+    "minutes": 7,
+    "length": 604
+  },
+  {
+    "id": "n3-story-11",
+    "level": "n3",
+    "after": 75,
+    "title": {
+      "ja": "歩いて帰る日",
+      "kana": "あるいてかえるひ",
+      "en": "The walk home"
+    },
+    "summary_en": "A missed train changes a weekly routine.",
+    "minutes": 7,
+    "length": 611
+  },
+  {
+    "id": "n3-story-12",
+    "level": "n3",
+    "after": 75,
+    "title": {
+      "ja": "雪の朝の仕事",
+      "kana": "ゆきのあさのしごと",
+      "en": "A job on a snowy morning"
+    },
+    "summary_en": "A new resident discovers an unusual neighbourhood rule.",
+    "minutes": 7,
+    "length": 615
+  },
+  {
+    "id": "n3-story-13",
+    "level": "n3",
+    "after": 75,
+    "title": {
+      "ja": "二つの名前",
+      "kana": "ふたつのなまえ",
+      "en": "Two names for one place"
+    },
+    "summary_en": "An address that exists on no map leads to an old friend.",
+    "minutes": 7,
+    "length": 603
+  },
+  {
+    "id": "n3-story-14",
+    "level": "n3",
+    "after": 75,
+    "title": {
+      "ja": "山からの放送",
+      "kana": "やまからのほうそう",
+      "en": "A broadcast from the mountain"
+    },
+    "summary_en": "A school radio programme connects two villages.",
+    "minutes": 7,
+    "length": 603
+  },
+  {
+    "id": "n3-story-15",
+    "level": "n3",
+    "after": 75,
+    "title": {
+      "ja": "小さな箱の中の町",
+      "kana": "ちいさなはこのなかのまち",
+      "en": "The town in a box"
+    },
+    "summary_en": "The last delivery brings Mina and Ken back together.",
+    "minutes": 7,
+    "length": 602
+  }
+]

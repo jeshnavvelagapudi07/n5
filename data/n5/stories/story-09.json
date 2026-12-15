@@ -1,0 +1,107 @@
+{
+  "id": "n5-story-09",
+  "level": "n5",
+  "after": 20,
+  "title": {
+    "ja": "時計の店",
+    "kana": "とけいのみせ",
+    "en": "The clock shop"
+  },
+  "summary_en": "Ken and Yuki stop to look at a shop window.",
+  "minutes": 2,
+  "length": 164,
+  "paragraphs": [
+    {
+      "ja": "ケン「ユキ、この店、ちょっと見て。古い時計がいっぱいあるよ。」ユキ「ほんとうだ。大きいのも小さいのもあるね。あの赤い時計、いい。」",
+      "kana": "ケン「ユキ、このみせ、ちょっとみて。ふるいとけいがいっぱいあるよ。」ユキ「ほんとうだ。おおきいのもちいさいのもあるね。あのあかいとけい、いい。」",
+      "en": "Ken says, “Yuki, look at all the old clocks in that shop.” “Big ones and little ones. That red one's nice!”"
+    },
+    {
+      "ja": "ケン「でも、赤い時計は三時、青い時計は五時だよ。今、何時？」ユキ「わたしの時計は四時。あ、この店の人が来たよ。」",
+      "kana": "ケン「でも、あかいとけいはさんじ、あおいとけいはごじだよ。いま、なんじ？」ユキ「わたしのとけいはよじ。あ、このみせのひとがきたよ。」",
+      "en": "“But the red one says three and the blue one five. What time is it?” “My watch says four. Oh, here comes the shopkeeper.”"
+    },
+    {
+      "ja": "店の人「いらっしゃいませ。どの時計がいいですか。」二人「すみません。今、何時ですか。」",
+      "kana": "みせのひと「いらっしゃいませ。どのとけいがいいですか。」ふたり「すみません。いま、なんじですか。」",
+      "en": "“Welcome! Which clock would you like?” Together they ask, “Excuse us, what time is it?”"
+    }
+  ],
+  "words": [
+    "n5-l19-v20",
+    "n5-l15-v19",
+    "n5-l15-v22",
+    "n5-l12-v14",
+    "n5-l8-v11",
+    "n5-l8-v12",
+    "n5-l8-v14",
+    "n5-l8-v31"
+  ],
+  "questions": [
+    {
+      "id": "n5-story-09-q1",
+      "q": "ユキはどの時計が好きですか。",
+      "kana": "ユキはどのとけいがすきですか。",
+      "choices": [
+        "白い時計",
+        "黒い時計",
+        "赤い時計",
+        "青い時計"
+      ],
+      "kanaChoices": [
+        "しろいとけい",
+        "くろいとけい",
+        "あかいとけい",
+        "あおいとけい"
+      ],
+      "answer": 2,
+      "why": "Ken says, “Yuki, look at all the old clocks in that shop.” “Big ones and little ones. That red one's nice!”",
+      "shuffled": true
+    },
+    {
+      "id": "n5-story-09-q2",
+      "q": "青い時計は何時ですか。",
+      "kana": "あおいとけいはなんじですか。",
+      "choices": [
+        "二時",
+        "四時",
+        "五時",
+        "三時"
+      ],
+      "kanaChoices": [
+        "にじ",
+        "よじ",
+        "ごじ",
+        "さんじ"
+      ],
+      "answer": 2,
+      "why": "“But the red one says three and the blue one five. What time is it?” “My watch says four. Oh, here comes the shopkeeper.”",
+      "shuffled": true
+    },
+    {
+      "id": "n5-story-09-q3",
+      "q": "二人は何を聞きましたか。",
+      "kana": "ふたりはなにをききましたか。",
+      "choices": [
+        "店の休み",
+        "時計の国",
+        "店の名前",
+        "今の時間"
+      ],
+      "kanaChoices": [
+        "みせのやすみ",
+        "とけいのくに",
+        "みせのなまえ",
+        "いまのじかん"
+      ],
+      "answer": 3,
+      "why": "“Welcome! Which clock would you like?” Together they ask, “Excuse us, what time is it?”",
+      "shuffled": true
+    }
+  ],
+  "starts": [
+    0.3,
+    11.708,
+    22.953
+  ]
+}

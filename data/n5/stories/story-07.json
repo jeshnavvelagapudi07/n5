@@ -1,0 +1,107 @@
+{
+  "id": "n5-story-07",
+  "level": "n5",
+  "after": 18,
+  "title": {
+    "ja": "夜の音楽",
+    "kana": "よるのおんがく",
+    "en": "Music at night"
+  },
+  "summary_en": "A neighbour has a request for Mina.",
+  "minutes": 2,
+  "length": 171,
+  "paragraphs": [
+    {
+      "ja": "わたしの趣味はピアノです。毎日晩ご飯のあとで三十分ぐらい弾きます。きのう、隣の人が来ました。小さい子どもも二人来ました。",
+      "kana": "わたしのしゅみはピアノです。まいにちばんごはんのあとでさんじゅっぷんぐらいひきます。きのう、となりのひとがきました。ちいさいこどももふたりきました。",
+      "en": "My hobby is piano. I play for about half an hour after dinner every day. Yesterday our neighbour came over with two little children."
+    },
+    {
+      "ja": "「すみません。きょうから夜はピアノを弾きません。」「いいえ、毎晩弾いてください。もう一つ、お願いします。」",
+      "kana": "「すみません。きょうからよるはピアノをひきません。」「いいえ、まいばんひいてください。もうひとつ、おねがいします。」",
+      "en": "“Sorry, I won't play at night any more.” “No, please play every night. I have a favour to ask.”"
+    },
+    {
+      "ja": "「何ですか。」「三つ目の歌を二回お願いします。うちの子どもはあの歌がとても好きです。いっしょに歌うことができます。」",
+      "kana": "「なんですか。」「みっつめのうたをにかいおねがいします。うちのこどもはあのうたがとてもすきです。いっしょにうたうことができます。」",
+      "en": "“What is it?” “Please play the third song twice. My children love it. They can sing along.”"
+    }
+  ],
+  "words": [
+    "n5-l18-v1",
+    "n5-l18-v3",
+    "n5-l18-v10",
+    "n5-l18-v13",
+    "n5-l16-v24",
+    "n5-l15-v19",
+    "n5-l14-v38",
+    "n5-l12-v14"
+  ],
+  "questions": [
+    {
+      "id": "n5-story-07-q1",
+      "q": "いつピアノを弾きますか。",
+      "kana": "いつピアノをひきますか。",
+      "choices": [
+        "昼ご飯の前",
+        "晩ご飯のあと",
+        "朝ご飯の前",
+        "朝ご飯のあと"
+      ],
+      "kanaChoices": [
+        "ひるごはんのまえ",
+        "ばんごはんのあと",
+        "あさごはんのまえ",
+        "あさごはんのあと"
+      ],
+      "answer": 1,
+      "why": "My hobby is piano. I play for about half an hour after dinner every day. Yesterday our neighbour came over with two little children.",
+      "shuffled": true
+    },
+    {
+      "id": "n5-story-07-q2",
+      "q": "子どもは何人ですか。",
+      "kana": "こどもはなんにんですか。",
+      "choices": [
+        "四人",
+        "三人",
+        "二人",
+        "一人"
+      ],
+      "kanaChoices": [
+        "よんにん",
+        "さんにん",
+        "ふたり",
+        "ひとり"
+      ],
+      "answer": 2,
+      "why": "“Sorry, I won't play at night any more.” “No, please play every night. I have a favour to ask.”",
+      "shuffled": true
+    },
+    {
+      "id": "n5-story-07-q3",
+      "q": "三つ目の歌は何回ですか。",
+      "kana": "みっつめのうたはなんかいですか。",
+      "choices": [
+        "三回",
+        "一回",
+        "四回",
+        "二回"
+      ],
+      "kanaChoices": [
+        "さんかい",
+        "いっかい",
+        "よんかい",
+        "にかい"
+      ],
+      "answer": 3,
+      "why": "“What is it?” “Please play the third song twice. My children love it. They can sing along.”",
+      "shuffled": true
+    }
+  ],
+  "starts": [
+    0.3,
+    11.882,
+    20.62
+  ]
+}

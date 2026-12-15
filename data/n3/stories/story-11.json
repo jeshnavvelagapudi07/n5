@@ -1,0 +1,119 @@
+{
+  "id": "n3-story-11",
+  "level": "n3",
+  "after": 75,
+  "title": {
+    "ja": "歩いて帰る日",
+    "kana": "あるいてかえるひ",
+    "en": "The walk home"
+  },
+  "summary_en": "A missed train changes a weekly routine.",
+  "minutes": 7,
+  "length": 611,
+  "paragraphs": [
+    {
+      "ja": "東京で働き始めて半年が過ぎた。会社と家の間を毎日同じ電車で行ったり来たりしていると、月曜日から金曜日までの違いがほとんどわからなくなる。駅の近くに新しい店ができても、歩きながら携帯電話の画面を見ているわたしは、友達に教えてもらうまで気づかないことが多かった。そんな生活が変わったのは、一か月前の金曜日のことだ。",
+      "kana": "とうきょうではたらきはじめてはんとしがすぎた。かいしゃといえのあいだをまいにちおなじでんしゃでいったりきたりしていると、げつようびからきんようびまでのちがいがほとんどわからなくなる。えきのちかくにあたらしいみせができても、あるきながらけいたいでんわのがめんをみているわたしは、ともだちにおしえてもらうまできづかないことがおおかった。そんなせいかつがかわったのは、いっかげつまえのきんようびのことだ。",
+      "en": "After half a year working in Tokyo my weekdays blurred together. Looking at my phone, I missed new shops until friends pointed them out. That changed one Friday a month ago."
+    },
+    {
+      "ja": "いつもの電車に間に合わなかったので、次の駅まで歩いてみることにした。線路に沿って歩けば迷わないはずだ。十分ほど行くと、古い店の前に子どもが五人集まっていた。店の中からピアノの音が聞こえた。白い髪の男の人が一人で演奏していて、子どもたちはその音楽に合わせて、小さな声で歌っていた。わたしも足を止めて、しばらく聞いていた。",
+      "kana": "いつものでんしゃにまにあわなかったので、つぎのえきまであるいてみることにした。せんろにそってあるけばまよわないはずだ。じゅっぷんほどいくと、ふるいみせのまえにこどもがごにんあつまっていた。みせのなかからピアノのおとがきこえた。しろいかみのおとこのひとがひとりでえんそうしていて、こどもたちはそのおんがくにあわせて、ちいさなこえでうたっていた。わたしもあしをとめて、しばらくきいていた。",
+      "en": "I missed my train and followed the tracks towards the next station. Ten minutes along, five children were outside an old shop. A white-haired man played piano inside and they sang softly. I stopped to listen."
+    },
+    {
+      "ja": "曲が終わると、男の人は小さい紙を一枚ずつ子どもたちに渡した。紙には来週練習する歌の言葉が書いてあるらしい。わたしが帰ろうとすると、「一枚余っていますよ」と声をかけられた。もらった紙を見ると、小学校のころ母とよく歌っていた歌だった。もう何年も歌っていないのに、初めの一行を読むだけですぐに音楽が頭の中に戻って来た。",
+      "kana": "きょくがおわると、おとこのひとはちいさいかみをいちまいずつこどもたちにわたした。かみにはらいしゅうれんしゅうするうたのことばがかいてあるらしい。わたしがかえろうとすると、「いちまいあまっていますよ」とこえをかけられた。もらったかみをみると、しょうがっこうのころははとよくうたっていたうただった。もうなんねんもうたっていないのに、はじめのいちぎょうをよむだけですぐにおんがくがあたまのなかにもどってきた。",
+      "en": "He handed out next week's lyrics and offered me a spare sheet. It was a song Mum and I sang in primary school. After all these years the first line brought the tune straight back."
+    },
+    {
+      "ja": "今では金曜日だけ、仕事が終わると歩いて帰る。店の前には少し大きないすが一つ増えた。わたしが座るためのいすではない。仕事の帰りに一緒に歌ってくれるようになった母のために、男の人が出してくれたものだ。月曜日の朝、会社に着くと、もう次の金曜日が楽しみになっている。",
+      "kana": "いまではきんようびだけ、しごとがおわるとあるいてかえる。みせのまえにはすこしおおきないすがひとつふえた。わたしがすわるためのいすではない。しごとのかえりにいっしょにうたってくれるようになったははのために、おとこのひとがだしてくれたものだ。げつようびのあさ、かいしゃにつくと、もうつぎのきんようびがたのしみになっている。",
+      "en": "Now I walk home on Fridays. There's an extra chair outside the shop. It's for Mum, who sings with us after work. By Monday morning I can hardly wait for Friday."
+    },
+    {
+      "ja": "母も同じ気持ちだと言う。",
+      "kana": "ははもおなじきもちだという。",
+      "en": "Mum feels the same."
+    }
+  ],
+  "words": [
+    "n3-l71-v28",
+    "n3-l70-v48",
+    "n3-l69-v48",
+    "n3-l66-v23",
+    "n3-l59-v25",
+    "n3-l56-v47",
+    "n3-l53-v34",
+    "n4-l50-v24"
+  ],
+  "questions": [
+    {
+      "id": "n3-story-11-q1",
+      "q": "以前何を見ながら歩いていましたか。",
+      "kana": "いぜんなにをみながらあるいていましたか。",
+      "choices": [
+        "店の名前",
+        "地図",
+        "携帯電話",
+        "時計"
+      ],
+      "kanaChoices": [
+        "みせのなまえ",
+        "ちず",
+        "けいたいでんわ",
+        "とけい"
+      ],
+      "answer": 2,
+      "why": "After half a year working in Tokyo my weekdays blurred together. Looking at my phone, I missed new shops until friends pointed them out. That changed one Friday a month ago.",
+      "shuffled": true
+    },
+    {
+      "id": "n3-story-11-q2",
+      "q": "子どもたちは何をしていましたか。",
+      "kana": "こどもたちはなにをしていましたか。",
+      "choices": [
+        "歌っていた",
+        "写真を撮っていた",
+        "ピアノを買っていた",
+        "走っていた"
+      ],
+      "kanaChoices": [
+        "うたっていた",
+        "しゃしんをとっていた",
+        "ピアノをかっていた",
+        "はしっていた"
+      ],
+      "answer": 0,
+      "why": "I missed my train and followed the tracks towards the next station. Ten minutes along, five children were outside an old shop. A white-haired man played piano inside and they sang softly. I stopped to listen.",
+      "shuffled": true
+    },
+    {
+      "id": "n3-story-11-q3",
+      "q": "紙には何が書いてありましたか。",
+      "kana": "かみにはなにがかいてありましたか。",
+      "choices": [
+        "店の住所",
+        "会社の名前",
+        "電車の時間",
+        "歌の言葉"
+      ],
+      "kanaChoices": [
+        "みせのじゅうしょ",
+        "かいしゃのなまえ",
+        "でんしゃのじかん",
+        "うたのことば"
+      ],
+      "answer": 3,
+      "why": "He handed out next week's lyrics and offered me a spare sheet. It was a song Mum and I sang in primary school. After all these years the first line brought the tune straight back.",
+      "shuffled": true
+    }
+  ],
+  "starts": [
+    0.3,
+    26.618,
+    53.412,
+    79.916,
+    101.811
+  ]
+}

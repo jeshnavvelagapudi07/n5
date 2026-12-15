@@ -1,0 +1,107 @@
+{
+  "id": "n4-story-11",
+  "level": "n4",
+  "after": 49,
+  "title": {
+    "ja": "駅からの電話",
+    "kana": "えきからのでんわ",
+    "en": "A call from the station"
+  },
+  "summary_en": "A hotel receptionist solves a guest's puzzle.",
+  "minutes": 4,
+  "length": 304,
+  "paragraphs": [
+    {
+      "ja": "フロント「お電話ありがとうございます。山のホテルでございます。」客「今朝そちらを出た山田です。今、駅にいるんですが、部屋に眼鏡を忘れたようなんです。机の上を見ていただけませんか。部屋は二階の一番奥です。」",
+      "kana": "フロント「おでんわありがとうございます。やまのホテルでございます。」きゃく「けさそちらをでたやまだです。いま、えきにいるんですが、へやにめがねをわすれたようなんです。つくえのうえをみていただけませんか。へやはにかいのいちばんおくです。」",
+      "en": "“Mountain Hotel, how may I help?” “This is Yamada. I left this morning. I'm at the station and I think I left my glasses on the desk in the last room upstairs. Could you look?”"
+    },
+    {
+      "ja": "フロント「少々お待ちください。今、ホテルの者が見に行っております。……お客様、お待たせして申し訳ございません。ベッドの下も探しました。机の上には新聞しかございません。眼鏡はどんな色でしょうか。」客「黒いです。今朝は新聞を読むときに使いました。」",
+      "kana": "フロント「しょうしょうおまちください。いま、ホテルのものがみにいっております。……おきゃくさま、おまたせしてもうしわけございません。ベッドのしたもさがしました。つくえのうえにはしんぶんしかございません。めがねはどんないろでしょうか。」きゃく「くろいです。けさはしんぶんをよむときにつかいました。」",
+      "en": "“One moment, a colleague is checking. Sorry to keep you waiting. We also checked under the bed. There is only a newspaper. What colour are they?” “Black. I wore them to read the paper this morning.”"
+    },
+    {
+      "ja": "フロント「新聞の小さい字もお読みになれますか。」客「ええ。今も駅で読んでいますよ。あっ、ちょっと待ってください。すみません、眼鏡は今、わたしの顔にありました。」",
+      "kana": "フロント「しんぶんのちいさいじもおよみになれますか。」きゃく「ええ。いまもえきでよんでいますよ。あっ、ちょっとまってください。すみません、めがねはいま、わたしのかおにありました。」",
+      "en": "“Can you read the small print?” “Yes. I'm reading at the station now. Oh, wait. I'm sorry, I'm wearing the glasses!”"
+    }
+  ],
+  "words": [
+    "n4-l46-v3",
+    "n4-l41-v2",
+    "n4-l39-v33",
+    "n4-l36-v23",
+    "n4-l34-v15",
+    "n4-l34-v24",
+    "n4-l33-v12",
+    "n4-l30-v25"
+  ],
+  "questions": [
+    {
+      "id": "n4-story-11-q1",
+      "q": "山田さんは今どこにいますか。",
+      "kana": "やまださんはいまどこにいますか。",
+      "choices": [
+        "ホテル",
+        "部屋",
+        "駅",
+        "店"
+      ],
+      "kanaChoices": [
+        "ホテル",
+        "へや",
+        "えき",
+        "みせ"
+      ],
+      "answer": 2,
+      "why": "“Mountain Hotel, how may I help?” “This is Yamada. I left this morning. I'm at the station and I think I left my glasses on the desk in the last room upstairs. Could you look?”",
+      "shuffled": true
+    },
+    {
+      "id": "n4-story-11-q2",
+      "q": "机に何がありましたか。",
+      "kana": "つくえになにがありましたか。",
+      "choices": [
+        "本",
+        "眼鏡",
+        "新聞",
+        "時計"
+      ],
+      "kanaChoices": [
+        "ほん",
+        "めがね",
+        "しんぶん",
+        "とけい"
+      ],
+      "answer": 2,
+      "why": "“One moment, a colleague is checking. Sorry to keep you waiting. We also checked under the bed. There is only a newspaper. What colour are they?” “Black. I wore them to read the paper this morning.”",
+      "shuffled": true
+    },
+    {
+      "id": "n4-story-11-q3",
+      "q": "眼鏡はどこにありましたか。",
+      "kana": "めがねはどこにありましたか。",
+      "choices": [
+        "駅のいす",
+        "顔",
+        "かばん",
+        "机"
+      ],
+      "kanaChoices": [
+        "えきのいす",
+        "かお",
+        "かばん",
+        "つくえ"
+      ],
+      "answer": 1,
+      "why": "“Can you read the small print?” “Yes. I'm reading at the station now. Oh, wait. I'm sorry, I'm wearing the glasses!”",
+      "shuffled": true
+    }
+  ],
+  "starts": [
+    0.3,
+    16.61,
+    35.963
+  ]
+}

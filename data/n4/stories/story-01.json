@@ -1,0 +1,107 @@
+{
+  "id": "n4-story-01",
+  "level": "n4",
+  "after": 47,
+  "title": {
+    "ja": "海の図書館",
+    "kana": "うみのとしょかん",
+    "en": "The seaside library"
+  },
+  "summary_en": "Mina is looking for somewhere to return a book.",
+  "minutes": 4,
+  "length": 306,
+  "paragraphs": [
+    {
+      "ja": "ケンさんの町に着いたら、まず図書館へ行こうと思っていた。去年の夏に借りた本を返したかったからだ。ところが、駅から持って来た地図には図書館がない。ケンさんに電話してみたら、「今日は魚の店の前だよ」と言われた。",
+      "kana": "ケンさんのまちについたら、まずとしょかんへいこうとおもっていた。きょねんのなつにかりたほんをかえしたかったからだ。ところが、えきからもってきたちずにはとしょかんがない。ケンさんにでんわしてみたら、「きょうはさかなのみせのまえだよ」といわれた。",
+      "en": "I wanted to return last summer's book as soon as I arrived in Ken's town. The map from the station showed no library. Ken said it was outside the fish shop today."
+    },
+    {
+      "ja": "店の前では、おばあさんが二人、いすに座って本を読んでいた。店の人に本を渡すと、魚を入れる大きな青い箱を開けてくれた。中には旅行の本や子どもの本がきれいに並べてあった。",
+      "kana": "みせのまえでは、おばあさんがふたり、いすにすわってほんをよんでいた。みせのひとにほんをわたすと、さかなをいれるおおきなあおいはこをあけてくれた。なかにはりょこうのほんやこどものほんがきれいにならべてあった。",
+      "en": "Two older women sat reading outside. When I handed over my book, the shopkeeper opened a big blue fish box. Inside were neatly arranged travel and children's books."
+    },
+    {
+      "ja": "月曜日は花屋、火曜日はパン屋、水曜日は魚の店。毎日違う店の人が箱を運んでいるそうだ。本の後ろに小さい地図が一枚入っていた。図書館の一週間の予定が書いてある。わたしは新しい本を一冊借りた。今度は本を返す日より、返す場所を忘れないようにしよう。",
+      "kana": "げつようびははなや、かようびはパンや、すいようびはさかなのみせ。まいにちちがうみせのひとがはこをはこんでいるそうだ。ほんのうしろにちいさいちずがいちまいはいっていた。としょかんのいっしゅうかんのよていがかいてある。わたしはあたらしいほんをいっさつかりた。こんどはほんをかえすひより、かえすばしょをわすれないようにしよう。",
+      "en": "On Monday the box goes to the florist, Tuesday to the bakery and Wednesday to the fish shop. Different shopkeepers carry it. A little map at the back showed the weekly schedule. I borrowed a book. This time I'd better remember where to return it, even more than when!"
+    }
+  ],
+  "words": [
+    "n4-l43-v17",
+    "n4-l41-v35",
+    "n4-l41-v42",
+    "n4-l38-v6",
+    "n4-l34-v12",
+    "n4-l34-v18",
+    "n4-l30-v4",
+    "n4-l30-v16"
+  ],
+  "questions": [
+    {
+      "id": "n4-story-01-q1",
+      "q": "何を返しに来ましたか。",
+      "kana": "なにをかえしにきましたか。",
+      "choices": [
+        "地図",
+        "魚",
+        "箱",
+        "本"
+      ],
+      "kanaChoices": [
+        "ちず",
+        "さかな",
+        "はこ",
+        "ほん"
+      ],
+      "answer": 3,
+      "why": "I wanted to return last summer's book as soon as I arrived in Ken's town. The map from the station showed no library. Ken said it was outside the fish shop today.",
+      "shuffled": true
+    },
+    {
+      "id": "n4-story-01-q2",
+      "q": "青い箱に何がありましたか。",
+      "kana": "あおいはこになにがありましたか。",
+      "choices": [
+        "古い魚",
+        "白い花",
+        "写真",
+        "旅行の本"
+      ],
+      "kanaChoices": [
+        "ふるいさかな",
+        "しろいはな",
+        "しゃしん",
+        "りょこうのほん"
+      ],
+      "answer": 3,
+      "why": "Two older women sat reading outside. When I handed over my book, the shopkeeper opened a big blue fish box. Inside were neatly arranged travel and children's books.",
+      "shuffled": true
+    },
+    {
+      "id": "n4-story-01-q3",
+      "q": "火曜日はどこで本を借りますか。",
+      "kana": "かようびはどこでほんをかりますか。",
+      "choices": [
+        "魚の店",
+        "パン屋",
+        "駅",
+        "花屋"
+      ],
+      "kanaChoices": [
+        "さかなのみせ",
+        "パンや",
+        "えき",
+        "はなや"
+      ],
+      "answer": 1,
+      "why": "On Monday the box goes to the florist, Tuesday to the bakery and Wednesday to the fish shop. Different shopkeepers carry it. A little map at the back showed the weekly schedule. I borrowed a book. This time I'd better remember where to return it, even more than when!",
+      "shuffled": true
+    }
+  ],
+  "starts": [
+    0.3,
+    16.715,
+    31.725
+  ]
+}

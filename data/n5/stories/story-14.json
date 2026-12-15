@@ -1,0 +1,107 @@
+{
+  "id": "n5-story-14",
+  "level": "n5",
+  "after": 25,
+  "title": {
+    "ja": "重い箱",
+    "kana": "おもいはこ",
+    "en": "The empty box"
+  },
+  "summary_en": "A moving day mystery has four legs.",
+  "minutes": 2,
+  "length": 163,
+  "paragraphs": [
+    {
+      "ja": "引っ越しの日、ケンさんが手伝いに来てくれました。大きい箱に本を入れました。小さい箱に写真を入れました。もう一つの箱には何も入れませんでした。",
+      "kana": "ひっこしのひ、ケンさんがてつだいにきてくれました。おおきいはこにほんをいれました。ちいさいはこにしゃしんをいれました。もうひとつのはこにはなにもいれませんでした。",
+      "en": "Ken came to help on moving day. We packed books in a big box and photos in a small one. We left another box empty."
+    },
+    {
+      "ja": "その箱を持ったら、とても重かったです。「ケンさん、何を入れましたか。」「何も入れていませんよ。」",
+      "kana": "そのはこをもったら、とてもおもかったです。「ケンさん、なにをいれましたか。」「なにもいれていませんよ。」",
+      "en": "When I picked it up it was very heavy. “Ken, what did you put in here?” “Nothing.”"
+    },
+    {
+      "ja": "箱を開けたら、中から犬が出て来ました。犬は新しいうちに着いても、すぐにその箱に入りました。",
+      "kana": "はこをあけたら、なかからいぬがでてきました。いぬはあたらしいうちについても、すぐにそのはこにはいりました。",
+      "en": "I opened it and out came the dog. Even at our new house it climbed straight back into the box."
+    }
+  ],
+  "words": [
+    "n5-l24-v1",
+    "n5-l24-v12",
+    "n5-l23-v6",
+    "n5-l22-v1",
+    "n5-l19-v13",
+    "n5-l17-v14",
+    "n5-l16-v5",
+    "n5-l14-v3"
+  ],
+  "questions": [
+    {
+      "id": "n5-story-14-q1",
+      "q": "だれが手伝いましたか。",
+      "kana": "だれがてつだいましたか。",
+      "choices": [
+        "ケン",
+        "母",
+        "父",
+        "ユキ"
+      ],
+      "kanaChoices": [
+        "ケン",
+        "はは",
+        "ちち",
+        "ユキ"
+      ],
+      "answer": 0,
+      "why": "Ken came to help on moving day. We packed books in a big box and photos in a small one. We left another box empty.",
+      "shuffled": true
+    },
+    {
+      "id": "n5-story-14-q2",
+      "q": "写真はどこですか。",
+      "kana": "しゃしんはどこですか。",
+      "choices": [
+        "大きい箱",
+        "机",
+        "かばん",
+        "小さい箱"
+      ],
+      "kanaChoices": [
+        "おおきいはこ",
+        "つくえ",
+        "かばん",
+        "ちいさいはこ"
+      ],
+      "answer": 3,
+      "why": "When I picked it up it was very heavy. “Ken, what did you put in here?” “Nothing.”",
+      "shuffled": true
+    },
+    {
+      "id": "n5-story-14-q3",
+      "q": "箱はどうして重かったですか。",
+      "kana": "はこはどうしておもかったですか。",
+      "choices": [
+        "水がありました",
+        "本がありました",
+        "犬がいました",
+        "猫がいました"
+      ],
+      "kanaChoices": [
+        "みずがありました",
+        "ほんがありました",
+        "いぬがいました",
+        "ねこがいました"
+      ],
+      "answer": 2,
+      "why": "I opened it and out came the dog. Even at our new house it climbed straight back into the box.",
+      "shuffled": true
+    }
+  ],
+  "starts": [
+    0.3,
+    12.786,
+    21.161
+  ]
+}

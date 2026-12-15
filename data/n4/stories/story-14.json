@@ -1,0 +1,107 @@
+{
+  "id": "n4-story-14",
+  "level": "n4",
+  "after": 50,
+  "title": {
+    "ja": "次の春まで",
+    "kana": "つぎのはるまで",
+    "en": "Until next spring"
+  },
+  "summary_en": "A letter to next year's student.",
+  "minutes": 4,
+  "length": 304,
+  "paragraphs": [
+    {
+      "ja": "来年この部屋に住む人へ。机の一番下を開けてください。小さな袋が入っているでしょう。中にあるのは、去年の春、この窓の前できれいに咲いた花から取ったものです。暖かくなったら、庭に植えて、水をやってください。",
+      "kana": "らいねんこのへやにすむひとへ。つくえのいちばんしたをあけてください。ちいさなふくろがはいっているでしょう。なかにあるのは、きょねんのはる、このまどのまえできれいにさいたはなからとったものです。あたたかくなったら、にわにうえて、みずをやってください。",
+      "en": "To next year's resident, open the bottom of the desk. Inside a little bag is something from the flowers outside this window last spring. When it gets warm, scatter the seeds in the garden and water them."
+    },
+    {
+      "ja": "わたしが初めて日本に来たとき、日本語があまり話せませんでした。ある朝、庭で仕事をしていた隣のおばあさんに、花の名前を聞いてみました。答えは長くて、一度では覚えられませんでした。次の日もその次の日も同じことを聞きました。",
+      "kana": "わたしがはじめてにほんにきたとき、にほんごがあまりはなせませんでした。あるあさ、にわでしごとをしていたとなりのおばあさんに、はなのなまえをきいてみました。こたえはながくて、いちどではおぼえられませんでした。つぎのひもそのつぎのひもおなじことをききました。",
+      "en": "When I first came to Japan I spoke little Japanese. I asked my elderly neighbour the name of a flower. It was so long I kept forgetting and asked again every day."
+    },
+    {
+      "ja": "今ではおばあさんと何でも話せます。昨日、国へ帰る前に会いに行ったら、この袋をくれました。「次の人も花の名前を聞きに来てくれるといいね。」だから、ここには名前を書かないでおきます。ミナより。",
+      "kana": "いまではおばあさんとなんでもはなせます。きのう、くにへかえるまえにあいにいったら、このふくろをくれました。「つぎのひともはなのなまえをききにきてくれるといいね。」だから、ここにはなまえをかかないでおきます。ミナより。",
+      "en": "Now we talk about anything. Yesterday I visited before going home. She gave me the bag. “I hope the next person asks me the name too.” That's why I'll leave it out. Mina."
+    }
+  ],
+  "words": [
+    "n4-l50-v25",
+    "n4-l41-v2",
+    "n4-l41-v35",
+    "n4-l39-v1",
+    "n4-l39-v49",
+    "n4-l38-v21",
+    "n4-l33-v15",
+    "n4-l30-v5"
+  ],
+  "questions": [
+    {
+      "id": "n4-story-14-q1",
+      "q": "袋はどこですか。",
+      "kana": "ふくろはどこですか。",
+      "choices": [
+        "庭",
+        "窓の外",
+        "駅",
+        "机の中"
+      ],
+      "kanaChoices": [
+        "にわ",
+        "まどのそと",
+        "えき",
+        "つくえのなか"
+      ],
+      "answer": 3,
+      "why": "To next year's resident, open the bottom of the desk. Inside a little bag is something from the flowers outside this window last spring. When it gets warm, scatter the seeds in the garden and water them.",
+      "shuffled": true
+    },
+    {
+      "id": "n4-story-14-q2",
+      "q": "何度も何を聞きましたか。",
+      "kana": "なんどもなにをききましたか。",
+      "choices": [
+        "花の名前",
+        "国の名前",
+        "人の名前",
+        "町の名前"
+      ],
+      "kanaChoices": [
+        "はなのなまえ",
+        "くにのなまえ",
+        "ひとのなまえ",
+        "まちのなまえ"
+      ],
+      "answer": 0,
+      "why": "When I first came to Japan I spoke little Japanese. I asked my elderly neighbour the name of a flower. It was so long I kept forgetting and asked again every day.",
+      "shuffled": true
+    },
+    {
+      "id": "n4-story-14-q3",
+      "q": "だれが袋をくれましたか。",
+      "kana": "だれがふくろをくれましたか。",
+      "choices": [
+        "店の人",
+        "先生",
+        "隣の人",
+        "ミナの母"
+      ],
+      "kanaChoices": [
+        "みせのひと",
+        "せんせい",
+        "となりのひと",
+        "ミナのはは"
+      ],
+      "answer": 2,
+      "why": "Now we talk about anything. Yesterday I visited before going home. She gave me the bag. “I hope the next person asks me the name too.” That's why I'll leave it out. Mina.",
+      "shuffled": true
+    }
+  ],
+  "starts": [
+    0.3,
+    17.618,
+    36.076
+  ]
+}

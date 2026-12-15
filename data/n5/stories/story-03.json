@@ -1,0 +1,107 @@
+{
+  "id": "n5-story-03",
+  "level": "n5",
+  "after": 14,
+  "title": {
+    "ja": "雨の駅",
+    "kana": "あめのえき",
+    "en": "Rain at the station"
+  },
+  "summary_en": "Ken has to find someone he has never met.",
+  "minutes": 2,
+  "length": 167,
+  "paragraphs": [
+    {
+      "ja": "ミナ「ケンさん、今、どこですか。」ケン「駅です。雨が降っています。ミナさんのお兄さんはどこですか。」",
+      "kana": "ミナ「ケンさん、いま、どこですか。」ケン「えきです。あめがふっています。ミナさんのおにいさんはどこですか。」",
+      "en": "Mina asks where Ken is. He's at the station in the rain and asks where her brother is."
+    },
+    {
+      "ja": "ミナ「駅の前で待っています。大きい黒いかばんを持っています。」ケン「黒いかばんの人は五人いますよ。」",
+      "kana": "ミナ「えきのまえでまっています。おおきいくろいかばんをもっています。」ケン「くろいかばんのひとはごにんいますよ。」",
+      "en": "“He's waiting outside with a big black bag.” “Five people have black bags!”"
+    },
+    {
+      "ja": "ミナ「じゃ、兄に電話をかけます。ちょっと待ってください。」ケン「あ、わかりました。今、わたしの隣で『もしもし、ミナ』。この人ですね。」",
+      "kana": "ミナ「じゃ、あににでんわをかけます。ちょっとまってください。」ケン「あ、わかりました。いま、わたしのとなりで『もしもし、ミナ』。このひとですね。」",
+      "en": "“Then I'll call him. Wait a moment.” “Oh, I've got it. The man next to me is saying ‘Hello, Mina!’”"
+    }
+  ],
+  "words": [
+    "n5-l12-v21",
+    "n5-l11-v32",
+    "n5-l11-v33",
+    "n5-l10-v34",
+    "n5-l10-v40",
+    "n5-l9-v1",
+    "n5-l8-v11",
+    "n5-l8-v30"
+  ],
+  "questions": [
+    {
+      "id": "n5-story-03-q1",
+      "q": "今の天気はどうですか。",
+      "kana": "いまのてんきはどうですか。",
+      "choices": [
+        "雪",
+        "水",
+        "曇り",
+        "雨"
+      ],
+      "kanaChoices": [
+        "ゆき",
+        "みず",
+        "くもり",
+        "あめ"
+      ],
+      "answer": 3,
+      "why": "Mina asks where Ken is. He's at the station in the rain and asks where her brother is.",
+      "shuffled": true
+    },
+    {
+      "id": "n5-story-03-q2",
+      "q": "黒いかばんの人は何人ですか。",
+      "kana": "くろいかばんのひとはなんにんですか。",
+      "choices": [
+        "一人",
+        "三人",
+        "五人",
+        "二人"
+      ],
+      "kanaChoices": [
+        "ひとり",
+        "さんにん",
+        "ごにん",
+        "ふたり"
+      ],
+      "answer": 2,
+      "why": "“He's waiting outside with a big black bag.” “Five people have black bags!”",
+      "shuffled": true
+    },
+    {
+      "id": "n5-story-03-q3",
+      "q": "兄はどこですか。",
+      "kana": "あにはどこですか。",
+      "choices": [
+        "店の中",
+        "ケンの隣",
+        "公園",
+        "駅の中"
+      ],
+      "kanaChoices": [
+        "みせのなか",
+        "ケンのとなり",
+        "こうえん",
+        "えきのなか"
+      ],
+      "answer": 1,
+      "why": "“Then I'll call him. Wait a moment.” “Oh, I've got it. The man next to me is saying ‘Hello, Mina!’”",
+      "shuffled": true
+    }
+  ],
+  "starts": [
+    0.3,
+    9.222,
+    17.639
+  ]
+}

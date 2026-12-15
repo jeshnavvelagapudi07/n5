@@ -1,0 +1,119 @@
+{
+  "id": "n3-story-07",
+  "level": "n3",
+  "after": 73,
+  "title": {
+    "ja": "海の向こうの朝",
+    "kana": "うみのむこうのあさ",
+    "en": "Morning across the sea"
+  },
+  "summary_en": "Two sisters try to share breakfast across time zones.",
+  "minutes": 7,
+  "length": 621,
+  "paragraphs": [
+    {
+      "ja": "妹のユキが外国の大学に留学することになった。出発の前の日、わたしたちは近所の喫茶店で朝ご飯を食べた。高校生のころから、日曜日の朝になると二人でこの店に来て、一週間にあったことを何でも話していた。来週から一年間、この時間に妹がいないと思うと急に寂しくなった。すると妹が、向こうに行っても日曜日の朝ご飯だけは一緒に食べようと言い出した。",
+      "kana": "いもうとのユキががいこくのだいがくにりゅうがくすることになった。しゅっぱつのまえのひ、わたしたちはきんじょのきっさてんであさごはんをたべた。こうこうせいのころから、にちようびのあさになるとふたりでこのみせにきて、いっしゅうかんにあったことをなんでもはなしていた。らいしゅうからいちねんかん、このじかんにいもうとがいないとおもうときゅうにさびしくなった。するといもうとが、むこうにいってもにちようびのあさごはんだけはいっしょにたべようといいだした。",
+      "en": "Before Yuki left to study abroad we had breakfast at our local café. Since high school we'd shared our week's news there every Sunday. Imagining a year without her made me lonely. She proposed continuing our Sunday breakfasts."
+    },
+    {
+      "ja": "最初の日曜日、約束どおり朝八時に電話をかけると、画面に映った妹はもう寝る準備をしていた。日本と妹の町では、ちょうど十二時間の差がある。こちらが朝ご飯を食べているとき、向こうはまだ土曜日の夜なのだ。わたしがパンを一口食べる間に、妹は何度も大きな口を開けて眠そうに目を閉じた。結局、その日は五分も話せなかった。",
+      "kana": "さいしょのにちようび、やくそくどおりあさはちじにでんわをかけると、がめんにうつったいもうとはもうねるじゅんびをしていた。にほんといもうとのまちでは、ちょうどじゅうにじかんのさがある。こちらがあさごはんをたべているとき、むこうはまだどようびのよるなのだ。わたしがパンをひとくちたべるあいだに、いもうとはなんどもおおきなくちをあけてねむそうにめをとじた。けっきょく、そのひはごふんもはなせなかった。",
+      "en": "At eight the first Sunday Yuki was ready for bed. Twelve hours behind me, she was still in Saturday evening. She yawned several times before I finished one bite. We barely spoke for five minutes."
+    },
+    {
+      "ja": "次の日曜日は反対に、妹の朝に合わせてみた。ところが今度は、わたしが仕事で遅くなり、店に着いたときにはもう入口の電気が消えていた。二人が同時に朝ご飯を食べるためには、どちらかが無理をしなければならない。そんな約束なら続けるのは難しいと思った。",
+      "kana": "つぎのにちようびははんたいに、いもうとのあさにあわせてみた。ところがこんどは、わたしがしごとでおそくなり、みせについたときにはもういりぐちのでんきがきえていた。ふたりがどうじにあさごはんをたべるためには、どちらかがむりをしなければならない。そんなやくそくならつづけるのはむずかしいとおもった。",
+      "en": "We tried her morning next. I worked late and the café was dark by the time I got there. One of us always had to make an unreasonable effort."
+    },
+    {
+      "ja": "三回目の日曜日、テーブルの上に小さな紙を置いて、妹に話したいことを三つ書いた。パンと紙を一緒に写真に撮って送ると、その日の夜、妹から同じような写真が届いた。二枚を並べて初めて気づいた。海の向こうに行っても、妹はパンの耳を先に食べる。わたしと同じだ。今は日曜日が来るたびに、朝と夜、二回も楽しみがある。",
+      "kana": "さんかいめのにちようび、テーブルのうえにちいさなかみをおいて、いもうとにはなしたいことをみっつかいた。パンとかみをいっしょにしゃしんにとっておくると、そのひのよる、いもうとからおなじようなしゃしんがとどいた。にまいをならべてはじめてきづいた。うみのむこうにいっても、いもうとはパンのみみをさきにたべる。わたしとおなじだ。いまはにちようびがくるたびに、あさとよる、にかいもたのしみがある。",
+      "en": "On the third Sunday I photographed breakfast with three things I wanted to tell her. That night a similar photo arrived. Side by side I could see she still ate the crusts first, just like me. Now I look forward to two moments every Sunday."
+    },
+    {
+      "ja": "もちろん、パンを食べ終わってから、二人でゆっくり話せる日もある。",
+      "kana": "もちろん、パンをたべおわってから、ふたりでゆっくりはなせるひもある。",
+      "en": "Of course, some days we can still chat after breakfast."
+    }
+  ],
+  "words": [
+    "n3-l72-v43",
+    "n3-l70-v48",
+    "n3-l66-v23",
+    "n3-l63-v33",
+    "n3-l53-v34",
+    "n3-l53-v66",
+    "n3-l51-v45",
+    "n4-l50-v2"
+  ],
+  "questions": [
+    {
+      "id": "n3-story-07-q1",
+      "q": "高校生のころいつ会っていましたか。",
+      "kana": "こうこうせいのころいつあっていましたか。",
+      "choices": [
+        "毎朝",
+        "土曜日の夜",
+        "日曜日の朝",
+        "毎晩"
+      ],
+      "kanaChoices": [
+        "まいあさ",
+        "どようびのよる",
+        "にちようびのあさ",
+        "まいばん"
+      ],
+      "answer": 2,
+      "why": "Before Yuki left to study abroad we had breakfast at our local café. Since high school we'd shared our week's news there every Sunday. Imagining a year without her made me lonely. She proposed continuing our Sunday breakfasts.",
+      "shuffled": true
+    },
+    {
+      "id": "n3-story-07-q2",
+      "q": "日本の朝八時は向こうでは何時ですか。",
+      "kana": "にほんのあさはちじはむこうではなんじですか。",
+      "choices": [
+        "同じ日の朝八時",
+        "次の日の夜八時",
+        "同じ日の昼十二時",
+        "前の日の夜八時"
+      ],
+      "kanaChoices": [
+        "おなじひのあさはちじ",
+        "つぎのひのよるはちじ",
+        "おなじひのひるじゅうにじ",
+        "まえのひのよるはちじ"
+      ],
+      "answer": 3,
+      "why": "At eight the first Sunday Yuki was ready for bed. Twelve hours behind me, she was still in Saturday evening. She yawned several times before I finished one bite. We barely spoke for five minutes.",
+      "shuffled": true
+    },
+    {
+      "id": "n3-story-07-q3",
+      "q": "二回目に店に入れなかったのはなぜですか。",
+      "kana": "にかいめにみせにいれなかったのはなぜですか。",
+      "choices": [
+        "道を間違えた",
+        "電話を忘れた",
+        "仕事で遅くなった",
+        "店が休みだった"
+      ],
+      "kanaChoices": [
+        "みちをまちがえた",
+        "でんわをわすれた",
+        "しごとでおそくなった",
+        "みせがやすみだった"
+      ],
+      "answer": 2,
+      "why": "We tried her morning next. I worked late and the café was dark by the time I got there. One of us always had to make an unreasonable effort.",
+      "shuffled": true
+    }
+  ],
+  "starts": [
+    0.3,
+    29.507,
+    56.707,
+    77.302,
+    104.711
+  ]
+}

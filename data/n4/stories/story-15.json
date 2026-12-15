@@ -1,0 +1,107 @@
+{
+  "id": "n4-story-15",
+  "level": "n4",
+  "after": 50,
+  "title": {
+    "ja": "帰りの切符",
+    "kana": "かえりのきっぷ",
+    "en": "The return ticket"
+  },
+  "summary_en": "Ken has two tickets but only one suitcase.",
+  "minutes": 4,
+  "length": 304,
+  "paragraphs": [
+    {
+      "ja": "ケンは町を出て東京で働くことになった。出発の朝、駅に来た友達はみんな、ケンの小さなかばんを見てびっくりした。「冬の服はどうしたの。東京はここよりずっと寒いよ。」「大丈夫。もう家から送ってあるんだ。」",
+      "kana": "ケンはまちをでてとうきょうではたらくことになった。しゅっぱつのあさ、えきにきたともだちはみんな、ケンのちいさなかばんをみてびっくりした。「ふゆのふくはどうしたの。とうきょうはここよりずっとさむいよ。」「だいじょうぶ。もういえからおくってあるんだ。」",
+      "en": "Ken was moving to Tokyo for work. Friends at the station were surprised at his tiny bag. “What about winter clothes? It's much colder there.” “I've already sent them ahead.”"
+    },
+    {
+      "ja": "駅の時計を見ると、まだ三十分も時間があった。電車が来るまで、みんなで駅の喫茶店に入った。ケンがコーヒーのお金を払おうとしたとき、財布から切符が二枚落ちた。一枚は今日の東京までの切符で、もう一枚は来週の日曜日にこの町へ帰って来る切符だった。",
+      "kana": "えきのとけいをみると、まださんじゅっぷんもじかんがあった。でんしゃがくるまで、みんなでえきのきっさてんにはいった。ケンがコーヒーのおかねをはらおうとしたとき、さいふからきっぷがにまいおちた。いちまいはきょうのとうきょうまでのきっぷで、もういちまいはらいしゅうのにちようびにこのまちへかえってくるきっぷだった。",
+      "en": "With half an hour left, they went to the station café. Paying for coffee, Ken dropped two tickets. One was for Tokyo today. The other was for a trip back the following Sunday."
+    },
+    {
+      "ja": "「そんなに早く帰って来るのはどうして。」ケンは窓の外を見て言った。「今日来てくれた人はみんな、来週の町の運動会に出るでしょう。ぼくも出るよ。みんなと走る約束をしたからね。」",
+      "kana": "「そんなにはやくかえってくるのはどうして。」ケンはまどのそとをみていった。「きょうきてくれたひとはみんな、らいしゅうのまちのうんどうかいにでるでしょう。ぼくもでるよ。みんなとはしるやくそくをしたからね。」",
+      "en": "“Why come back so soon?” Ken looked outside. “You're all taking part in the town sports day next week. I promised I'd run with you.”"
+    }
+  ],
+  "words": [
+    "n4-l46-v3",
+    "n4-l43-v7",
+    "n4-l42-v6",
+    "n4-l39-v5",
+    "n4-l37-v46",
+    "n4-l33-v37",
+    "n4-l32-v16",
+    "n4-l32-v28"
+  ],
+  "questions": [
+    {
+      "id": "n4-story-15-q1",
+      "q": "冬の服はどうしましたか。",
+      "kana": "ふゆのふくはどうしましたか。",
+      "choices": [
+        "借りました",
+        "捨てました",
+        "売りました",
+        "送りました"
+      ],
+      "kanaChoices": [
+        "かりました",
+        "すてました",
+        "うりました",
+        "おくりました"
+      ],
+      "answer": 3,
+      "why": "Ken was moving to Tokyo for work. Friends at the station were surprised at his tiny bag. “What about winter clothes? It's much colder there.” “I've already sent them ahead.”",
+      "shuffled": true
+    },
+    {
+      "id": "n4-story-15-q2",
+      "q": "切符は何枚ありましたか。",
+      "kana": "きっぷはなんまいありましたか。",
+      "choices": [
+        "三枚",
+        "二枚",
+        "一枚",
+        "四枚"
+      ],
+      "kanaChoices": [
+        "さんまい",
+        "にまい",
+        "いちまい",
+        "よんまい"
+      ],
+      "answer": 1,
+      "why": "With half an hour left, they went to the station café. Paying for coffee, Ken dropped two tickets. One was for Tokyo today. The other was for a trip back the following Sunday.",
+      "shuffled": true
+    },
+    {
+      "id": "n4-story-15-q3",
+      "q": "帰って来る理由は何ですか。",
+      "kana": "かえってくるりゆうはなんですか。",
+      "choices": [
+        "仕事",
+        "勉強",
+        "買い物",
+        "運動会"
+      ],
+      "kanaChoices": [
+        "しごと",
+        "べんきょう",
+        "かいもの",
+        "うんどうかい"
+      ],
+      "answer": 3,
+      "why": "“Why come back so soon?” Ken looked outside. “You're all taking part in the town sports day next week. I promised I'd run with you.”",
+      "shuffled": true
+    }
+  ],
+  "starts": [
+    0.3,
+    17.467,
+    38.327
+  ]
+}

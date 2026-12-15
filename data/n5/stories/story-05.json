@@ -1,0 +1,107 @@
+{
+  "id": "n5-story-05",
+  "level": "n5",
+  "after": 16,
+  "title": {
+    "ja": "海まで",
+    "kana": "うみまで",
+    "en": "To the sea"
+  },
+  "summary_en": "Mina and Ken take the long way to the beach.",
+  "minutes": 2,
+  "length": 154,
+  "paragraphs": [
+    {
+      "ja": "わたしのうちから海までバスで三十分です。土曜日にケンさんと海へ行きました。駅で青いバスに乗って、学校の前で降りて、白いバスに乗りました。",
+      "kana": "わたしのうちからうみまでバスでさんじゅっぷんです。どようびにケンさんとうみへいきました。えきであおいバスにのって、がっこうのまえでおりて、しろいバスにのりました。",
+      "en": "The sea is thirty minutes from my house by bus. On Saturday Ken and I took a blue bus at the station, got off by the school and took a white one."
+    },
+    {
+      "ja": "一時間かかりました。でも、海はありません。窓の外にわたしのうちがあります。母が庭で花に水をあげています。",
+      "kana": "いちじかんかかりました。でも、うみはありません。まどのそとにわたしのうちがあります。ははがにわではなにみずをあげています。",
+      "en": "An hour passed. No sea. Outside the window was my house, with Mother watering the flowers."
+    },
+    {
+      "ja": "うちの前で降りて、母と話しました。「海ですか。あの青いバスですよ。」",
+      "kana": "うちのまえでおりて、ははとはなしました。「うみですか。あのあおいバスですよ。」",
+      "en": "We got off at home and asked Mother. “The sea? Take that blue bus.”"
+    }
+  ],
+  "words": [
+    "n5-l16-v1",
+    "n5-l16-v2",
+    "n5-l14-v11",
+    "n5-l12-v26",
+    "n5-l11-v3",
+    "n5-l10-v1",
+    "n5-l10-v22",
+    "n5-l10-v34"
+  ],
+  "questions": [
+    {
+      "id": "n5-story-05-q1",
+      "q": "いつ海へ行きましたか。",
+      "kana": "いつうみへいきましたか。",
+      "choices": [
+        "土曜日",
+        "月曜日",
+        "日曜日",
+        "火曜日"
+      ],
+      "kanaChoices": [
+        "どようび",
+        "げつようび",
+        "にちようび",
+        "かようび"
+      ],
+      "answer": 0,
+      "why": "The sea is thirty minutes from my house by bus. On Saturday Ken and I took a blue bus at the station, got off by the school and took a white one.",
+      "shuffled": true
+    },
+    {
+      "id": "n5-story-05-q2",
+      "q": "どこで白いバスに乗りましたか。",
+      "kana": "どこでしろいバスにのりましたか。",
+      "choices": [
+        "学校の前",
+        "駅",
+        "家の前",
+        "海"
+      ],
+      "kanaChoices": [
+        "がっこうのまえ",
+        "えき",
+        "いえのまえ",
+        "うみ"
+      ],
+      "answer": 0,
+      "why": "An hour passed. No sea. Outside the window was my house, with Mother watering the flowers.",
+      "shuffled": true
+    },
+    {
+      "id": "n5-story-05-q3",
+      "q": "母はどこにいましたか。",
+      "kana": "はははどこにいましたか。",
+      "choices": [
+        "庭",
+        "部屋",
+        "学校",
+        "バスの中"
+      ],
+      "kanaChoices": [
+        "にわ",
+        "へや",
+        "がっこう",
+        "バスのなか"
+      ],
+      "answer": 0,
+      "why": "We got off at home and asked Mother. “The sea? Take that blue bus.”",
+      "shuffled": true
+    }
+  ],
+  "starts": [
+    0.3,
+    12.86,
+    23.255
+  ]
+}

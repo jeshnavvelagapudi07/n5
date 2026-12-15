@@ -1,0 +1,107 @@
+{
+  "id": "n5-story-01",
+  "level": "n5",
+  "after": 12,
+  "title": {
+    "ja": "三つの写真",
+    "kana": "みっつのしゃしん",
+    "en": "Three photos"
+  },
+  "summary_en": "Mina gets a letter from her brother.",
+  "minutes": 2,
+  "length": 169,
+  "paragraphs": [
+    {
+      "ja": "わたしはミナです。今、東京の大学で日本語を勉強します。兄は京都の病院で働きます。きのう、兄から手紙と写真をもらいました。",
+      "kana": "わたしはミナです。いま、とうきょうのだいがくでにほんごをべんきょうします。あにはきょうとのびょういんではたらきます。きのう、あにからてがみとしゃしんをもらいました。",
+      "en": "I'm Mina. I study Japanese at a university in Tokyo now. My brother works at a hospital in Kyoto. Yesterday he sent me a letter and some photos."
+    },
+    {
+      "ja": "写真は三枚です。一枚目は山です。二枚目も山です。三枚目も山です。でも、一枚目は白いです。二枚目は赤いです。三枚目は黒いです。",
+      "kana": "しゃしんはさんまいです。いちまいめはやまです。にまいめもやまです。さんまいめもやまです。でも、いちまいめはしろいです。にまいめはあかいです。さんまいめはくろいです。",
+      "en": "There were three pictures, all of mountains. But the mountain in the first is white, the second red and the third black."
+    },
+    {
+      "ja": "手紙です。「うちの窓の前に山が一つあります。朝と昼と夜の写真です。いつがいちばん好きですか。」",
+      "kana": "てがみです。「うちのまどのまえにやまがひとつあります。あさとひるとよるのしゃしんです。いつがいちばんすきですか。」",
+      "en": "Here's his letter. “There's one mountain outside my window. These are morning, noon and night photos. Which time do you like best?”"
+    }
+  ],
+  "words": [
+    "n5-l12-v42",
+    "n5-l11-v32",
+    "n5-l10-v1",
+    "n5-l10-v22",
+    "n5-l10-v34",
+    "n5-l9-v3",
+    "n5-l8-v29",
+    "n5-l8-v30"
+  ],
+  "questions": [
+    {
+      "id": "n5-story-01-q1",
+      "q": "兄はどこで働きますか。",
+      "kana": "あにはどこではたらきますか。",
+      "choices": [
+        "京都の大学",
+        "東京の大学",
+        "京都の病院",
+        "東京の病院"
+      ],
+      "kanaChoices": [
+        "きょうとのだいがく",
+        "とうきょうのだいがく",
+        "きょうとのびょういん",
+        "とうきょうのびょういん"
+      ],
+      "answer": 2,
+      "why": "I'm Mina. I study Japanese at a university in Tokyo now. My brother works at a hospital in Kyoto. Yesterday he sent me a letter and some photos.",
+      "shuffled": true
+    },
+    {
+      "id": "n5-story-01-q2",
+      "q": "二枚目の山はどうですか。",
+      "kana": "にまいめのやまはどうですか。",
+      "choices": [
+        "白い",
+        "赤い",
+        "青い",
+        "黒い"
+      ],
+      "kanaChoices": [
+        "しろい",
+        "あかい",
+        "あおい",
+        "くろい"
+      ],
+      "answer": 1,
+      "why": "There were three pictures, all of mountains. But the mountain in the first is white, the second red and the third black.",
+      "shuffled": true
+    },
+    {
+      "id": "n5-story-01-q3",
+      "q": "山はいくつありますか。",
+      "kana": "やまはいくつありますか。",
+      "choices": [
+        "三つ",
+        "四つ",
+        "二つ",
+        "一つ"
+      ],
+      "kanaChoices": [
+        "みっつ",
+        "よっつ",
+        "ふたつ",
+        "ひとつ"
+      ],
+      "answer": 3,
+      "why": "Here's his letter. “There's one mountain outside my window. These are morning, noon and night photos. Which time do you like best?”",
+      "shuffled": true
+    }
+  ],
+  "starts": [
+    0.3,
+    12.869,
+    26.799
+  ]
+}

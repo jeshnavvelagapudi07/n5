@@ -1,0 +1,107 @@
+{
+  "id": "n5-story-02",
+  "level": "n5",
+  "after": 13,
+  "title": {
+    "ja": "二人の昼ご飯",
+    "kana": "ふたりのひるごはん",
+    "en": "Lunch for two"
+  },
+  "summary_en": "A friend brings lunch to the park.",
+  "minutes": 2,
+  "length": 162,
+  "paragraphs": [
+    {
+      "ja": "今日はいい天気です。友達のケンさんと公園へ行きました。公園の近くに新しい店があります。わたしはそこでパンを二つと牛乳を二本買いました。",
+      "kana": "きょうはいいてんきです。ともだちのケンさんとこうえんへいきました。こうえんのちかくにあたらしいみせがあります。わたしはそこでパンをふたつとぎゅうにゅうをにほんかいました。",
+      "en": "It's a beautiful day. I went to the park with my friend Ken. I bought two rolls and two bottles of milk at a new shop near the park."
+    },
+    {
+      "ja": "ケンさんは駅の近くの店で買い物しました。ケンさんのかばんの中にもパンが二つと牛乳が二本ありました。",
+      "kana": "ケンさんはえきのちかくのみせでかいものしました。ケンさんのかばんのなかにもパンがふたつとぎゅうにゅうがにほんありました。",
+      "en": "Ken shopped near the station. There were two rolls and two bottles of milk in his bag too."
+    },
+    {
+      "ja": "「ミナさん、パンが好きですね。」「ええ。でも、今日はご飯が食べたいです。」「わたしもです。」",
+      "kana": "「ミナさん、パンがすきですね。」「ええ。でも、きょうはごはんがたべたいです。」「わたしもです。」",
+      "en": "“Mina, you like bread, right?” “Yes, but today I'd like rice.” “Me too.”"
+    }
+  ],
+  "words": [
+    "n5-l13-v6",
+    "n5-l12-v14",
+    "n5-l12-v20",
+    "n5-l10-v1",
+    "n5-l10-v13",
+    "n5-l10-v27",
+    "n5-l10-v38",
+    "n5-l10-v41"
+  ],
+  "questions": [
+    {
+      "id": "n5-story-02-q1",
+      "q": "二人はどこへ行きましたか。",
+      "kana": "ふたりはどこへいきましたか。",
+      "choices": [
+        "学校",
+        "駅",
+        "銀行",
+        "公園"
+      ],
+      "kanaChoices": [
+        "がっこう",
+        "えき",
+        "ぎんこう",
+        "こうえん"
+      ],
+      "answer": 3,
+      "why": "It's a beautiful day. I went to the park with my friend Ken. I bought two rolls and two bottles of milk at a new shop near the park.",
+      "shuffled": true
+    },
+    {
+      "id": "n5-story-02-q2",
+      "q": "パンは全部でいくつですか。",
+      "kana": "パンはぜんぶでいくつですか。",
+      "choices": [
+        "二つ",
+        "三つ",
+        "四つ",
+        "六つ"
+      ],
+      "kanaChoices": [
+        "ふたつ",
+        "みっつ",
+        "よっつ",
+        "むいつ"
+      ],
+      "answer": 2,
+      "why": "Ken shopped near the station. There were two rolls and two bottles of milk in his bag too.",
+      "shuffled": true
+    },
+    {
+      "id": "n5-story-02-q3",
+      "q": "二人は何が食べたいですか。",
+      "kana": "ふたりはなにがたべたいですか。",
+      "choices": [
+        "ご飯",
+        "魚",
+        "肉",
+        "パン"
+      ],
+      "kanaChoices": [
+        "ごはん",
+        "さかな",
+        "にく",
+        "パン"
+      ],
+      "answer": 0,
+      "why": "“Mina, you like bread, right?” “Yes, but today I'd like rice.” “Me too.”",
+      "shuffled": true
+    }
+  ],
+  "starts": [
+    0.3,
+    13.217,
+    22.823
+  ]
+}

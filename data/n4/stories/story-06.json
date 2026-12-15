@@ -1,0 +1,107 @@
+{
+  "id": "n4-story-06",
+  "level": "n4",
+  "after": 50,
+  "title": {
+    "ja": "四つ目のいす",
+    "kana": "よっつめのいす",
+    "en": "The fourth chair"
+  },
+  "summary_en": "Mina makes room for an unexpected guest.",
+  "minutes": 4,
+  "length": 309,
+  "paragraphs": [
+    {
+      "ja": "レストランで働いているミナは、毎月十日に来る三人の女の人のことが気になっていた。三人はいつも窓の近くのテーブルを予約する。そして、いすを四つ用意してほしいと頼む。でも、食事を注文するのは三人だけだった。",
+      "kana": "レストランではたらいているミナは、まいつきとおかにくるさんにんのおんなのひとのことがきになっていた。さんにんはいつもまどのちかくのテーブルをよやくする。そして、いすをよっつよういしてほしいとたのむ。でも、しょくじをちゅうもんするのはさんにんだけだった。",
+      "en": "Mina works at a restaurant. Three women come on the tenth of every month. They always reserve a table near the window and ask for four chairs, but order for three. Mina wondered why."
+    },
+    {
+      "ja": "ある日、店がとても込んでいたので、ミナはそのいすを借りてもいいか聞いた。「ちょっと待ってください。もうすぐ来ますから。」ミナは、四人目のお客さんには水だけでも持って来ようと思って、台所へ戻った。三人は時計を見ながら、楽しそうに笑っていた。",
+      "kana": "あるひ、みせがとてもこんでいたので、ミナはそのいすをかりてもいいかきいた。「ちょっとまってください。もうすぐきますから。」ミナは、よんにんめのおきゃくさんにはみずだけでももってこようとおもって、だいどころへもどった。さんにんはとけいをみながら、たのしそうにわらっていた。",
+      "en": "One crowded day Mina asked to borrow the chair. “Wait just a moment. Someone will be here soon.” Mina went back to the kitchen for water for the fourth guest. They watched the clock with happy smiles."
+    },
+    {
+      "ja": "そのとき、店の電話が鳴った。外国に住んでいる三人の友達からだった。ミナが電話を持って行くと、みんなはいすの上に電話を置いた。海の向こうの友達も、今から一緒に昼ご飯を食べるそうだ。",
+      "kana": "そのとき、みせのでんわがなった。がいこくにすんでいるさんにんのともだちからだった。ミナがでんわをもっていくと、みんなはいすのうえにでんわをおいた。うみのむこうのともだちも、いまからいっしょにひるごはんをたべるそうだ。",
+      "en": "The phone rang. Their friend abroad was calling. Mina brought the phone and they set it on the chair. Their friend across the sea was joining them for lunch."
+    }
+  ],
+  "words": [
+    "n4-l50-v11",
+    "n4-l43-v11",
+    "n4-l41-v2",
+    "n4-l36-v12",
+    "n4-l35-v10",
+    "n4-l34-v24",
+    "n4-l33-v37",
+    "n4-l28-v13"
+  ],
+  "questions": [
+    {
+      "id": "n4-story-06-q1",
+      "q": "何人で食事を注文しますか。",
+      "kana": "なんにんでしょくじをちゅうもんしますか。",
+      "choices": [
+        "四人",
+        "五人",
+        "二人",
+        "三人"
+      ],
+      "kanaChoices": [
+        "よんにん",
+        "ごにん",
+        "ふたり",
+        "さんにん"
+      ],
+      "answer": 3,
+      "why": "Mina works at a restaurant. Three women come on the tenth of every month. They always reserve a table near the window and ask for four chairs, but order for three. Mina wondered why.",
+      "shuffled": true
+    },
+    {
+      "id": "n4-story-06-q2",
+      "q": "なぜいすを借りたかったのですか。",
+      "kana": "なぜいすをかりたかったのですか。",
+      "choices": [
+        "予約がありません",
+        "いすが古いです",
+        "店を閉めます",
+        "店が込んでいました"
+      ],
+      "kanaChoices": [
+        "よやくがありません",
+        "いすがふるいです",
+        "みせをしめます",
+        "みせがこんでいました"
+      ],
+      "answer": 3,
+      "why": "One crowded day Mina asked to borrow the chair. “Wait just a moment. Someone will be here soon.” Mina went back to the kitchen for water for the fourth guest. They watched the clock with happy smiles.",
+      "shuffled": true
+    },
+    {
+      "id": "n4-story-06-q3",
+      "q": "いすの上に何を置きましたか。",
+      "kana": "いすのうえになにをおきましたか。",
+      "choices": [
+        "時計",
+        "皿",
+        "かばん",
+        "電話"
+      ],
+      "kanaChoices": [
+        "とけい",
+        "さら",
+        "かばん",
+        "でんわ"
+      ],
+      "answer": 3,
+      "why": "The phone rang. Their friend abroad was calling. Mina brought the phone and they set it on the chair. Their friend across the sea was joining them for lunch.",
+      "shuffled": true
+    }
+  ],
+  "starts": [
+    0.3,
+    17.781,
+    35.914
+  ]
+}

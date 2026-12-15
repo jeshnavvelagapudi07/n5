@@ -10,6 +10,7 @@ Setup (once): run AivisSpeech Engine (github.com/Aivis-Project/AivisSpeech-Engin
 (POST /aivm_models/install with url=https://hub.aivis-project.com/aivm-models/<uuid>).
 Run:
   python3 -I tools/make-audio-aivis.py [ids...]          (AIVIS=http://127.0.0.1:10101)
+  python3 -I tools/make-audio-aivis.py --stories [story ids...]
   python3 -I tools/make-audio-aivis.py --n3             (N3 only)
   python3 -I tools/make-audio-aivis.py --n3-openjtalk   (offline N3 recordings, see tools/sets/n3/listening/README.md)
 Needs ffmpeg with libmp3lame.
@@ -34,6 +35,8 @@ def call(path, body=None, **params):
         return r.read()
 
 OFFLINE = "--n3-openjtalk" in sys.argv
+if OFFLINE and "--stories" in sys.argv:
+    raise SystemExit("Stories require AivisSpeech")
 if OFFLINE:
     import numpy as np
     import pyopenjtalk
@@ -50,7 +53,7 @@ if OFFLINE:
 else:
     speakers = json.loads(call("/speakers"))
     STYLE = {k: next(st["id"] for sp in speakers if sp["name"] == name for st in sp["styles"] if st["name"] == style)
-             for k, (name, style) in VOICES.items()}
+             for k, (name, style) in VOICES.items() if k == "N" or "--stories" not in sys.argv}
 
 def kata(s):
     return "".join(chr(ord(c) + 0x60) if "ぁ" <= c <= "ゖ" else c for c in s)
@@ -114,13 +117,15 @@ def synth(ja, kana, who):
 def silence(sec, ch=1):
     return b"\0\0" * int(sec * SR) * ch
 
-def render(parts, path):
+def render(parts, path, starts=None):
     """parts: [(ja, kana, speaker) | (None, seconds, None)] → mp3."""
     pcm, ch = [silence(0.3)], 1
     for ja, kana, who in parts:
         if ja is None:
             pcm.append(silence(kana))
             continue
+        if starts is not None:
+            starts.append(round(sum(map(len, pcm)) / (2 * SR), 3))
         x, ch = synth(ja, kana, who)
         pcm.append(x)
     pcm.append(silence(0.4))
@@ -164,8 +169,38 @@ N3_MONDAI = {
     "response": "絵も文字もありません。相手の言葉にどう答えますか。続けて聞こえる三つの返事の中から、一番いいものを一つ選んでください。",
 }
 
+def stories(only):
+    global level_speed
+    folder = os.path.join(ROOT, "audio", "stories")
+    os.makedirs(folder, exist_ok=True)
+    for path in sorted(glob.glob(os.path.join(ROOT, "data", "n[345]", "stories", "story-*.json")), reverse=True):
+        with open(path, encoding="utf-8") as src:
+            story = json.load(src)
+        name = story["id"]
+        if only and name not in only:
+            continue
+        level_speed = 1.0 if story["level"] == "n5" else N4_SPEED / SPEED["N"]
+        print(name, flush=True)
+        parts = []
+        for p in story["paragraphs"]:
+            if parts:
+                parts.append(GAP)
+            parts.append((p["ja"], p["kana"], "N"))
+        starts = []
+        render(parts, os.path.join(folder, name + ".mp3"), starts)
+        story["starts"] = starts
+        with open(path, "w", encoding="utf-8") as dest:
+            json.dump(story, dest, ensure_ascii=False, indent=2)
+            dest.write("\n")
+        for ja, got, want in misread:
+            print(f"read from kana: {ja}  ({got} ≠ {want})", flush=True)
+        misread.clear()
+
+
 def main():
     only = [a for a in sys.argv[1:] if not a.startswith("-")]
+    if "--stories" in sys.argv:
+        return stories(only)
     os.makedirs(OUT, exist_ok=True)
     kana = json.load(open(os.path.join(ROOT, "data", "n5", "kana.json"), encoding="utf-8"))["tests"]
     jobs = []

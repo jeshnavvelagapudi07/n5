@@ -1,0 +1,119 @@
+{
+  "id": "n3-story-13",
+  "level": "n3",
+  "after": 75,
+  "title": {
+    "ja": "二つの名前",
+    "kana": "ふたつのなまえ",
+    "en": "Two names for one place"
+  },
+  "summary_en": "An address that exists on no map leads to an old friend.",
+  "minutes": 7,
+  "length": 603,
+  "paragraphs": [
+    {
+      "ja": "母の誕生日に、知らない人から小さな荷物が届いた。中には古い写真が五枚と、手紙が一枚入っていた。写真の二人は、若いころの母と、同じ年ぐらいの女の人だった。手紙には「今年の夏、また月の橋で会いませんか」とだけ書いてあった。母は写真を見るとすぐに相手の名前を思い出したが、橋の場所がどうしても思い出せないようだった。",
+      "kana": "ははのたんじょうびに、しらないひとからちいさなにもつがとどいた。なかにはふるいしゃしんがごまいと、てがみがいちまいはいっていた。しゃしんのふたりは、わかいころのははと、おなじとしぐらいのおんなのひとだった。てがみには「ことしのなつ、またつきのはしであいませんか」とだけかいてあった。はははしゃしんをみるとすぐにあいてのなまえをおもいだしたが、はしのばしょがどうしてもおもいだせないようだった。",
+      "en": "On Mum's birthday a parcel arrived with five photos of young Mum and another woman. “Shall we meet again at Moon Bridge this summer?” Mum remembered the woman but couldn't place the bridge."
+    },
+    {
+      "ja": "わたしはインターネットで町の橋を全部調べてみた。川は三本あり、橋は全部で十五あった。しかし、その中に月という字がつく橋は一つもない。市役所に電話をかけてみると、昔の地図なら図書館にあると教えてくれた。次の土曜日に母と二人で出かけ、五十年前の地図を広げてみたが、やっぱり同じ名前は見つからなかった。",
+      "kana": "わたしはインターネットでまちのはしをぜんぶしらべてみた。かわはさんぼんあり、はしはぜんぶでじゅうごあった。しかし、そのなかにつきというじがつくはしはひとつもない。しやくしょにでんわをかけてみると、むかしのちずならとしょかんにあるとおしえてくれた。つぎのどようびにははとふたりででかけ、ごじゅうねんまえのちずをひろげてみたが、やっぱりおなじなまえはみつからなかった。",
+      "en": "I looked up all fifteen bridges on our three rivers. None had “moon” in the name. City hall directed us to the library. Even a fifty-year-old map yielded nothing."
+    },
+    {
+      "ja": "帰り道、母が急に足を止めた。目の前に、小学校の入口があった。「ここを出て、右へ走ったのよ。毎週金曜日、授業が終わると、二人で走って帰ったわ。」母はわたしの手を取って、今度はゆっくり歩き始めた。十分ぐらいで、石でできた小さな橋に着いた。橋の名前は、地図に書いてあったとおり、山の名前だった。",
+      "kana": "かえりみち、ははがきゅうにあしをとめた。めのまえに、しょうがっこうのいりぐちがあった。「ここをでて、みぎへはしったのよ。まいしゅうきんようび、じゅぎょうがおわると、ふたりではしってかえったわ。」はははわたしのてをとって、こんどはゆっくりあるきはじめた。じゅっぷんぐらいで、いしでできたちいさなはしについた。はしのなまえは、ちずにかいてあったとおり、やまのなまえだった。",
+      "en": "On our way home Mum stopped by her old school gate. “We'd run to the right after school every Friday.” She took my hand and walked the route slowly. Ten minutes later we reached a little stone bridge named after a mountain."
+    },
+    {
+      "ja": "川のそばへ降りると、橋の下の丸い形が水に映って、ちょうど一つの月のように見えた。「わたしたちがつけた名前だったのね。」夏、同じ場所で二人の写真を撮った。今度は写真の裏に、二つの名前を両方とも書いておいた。次の約束をするとき、すぐに場所がわかるように。",
+      "kana": "かわのそばへおりると、はしのしたのまるいかたちがみずにうつって、ちょうどひとつのつきのようにみえた。「わたしたちがつけたなまえだったのね。」なつ、おなじばしょでふたりのしゃしんをとった。こんどはしゃしんのうらに、ふたつのなまえをりょうほうともかいておいた。つぎのやくそくをするとき、すぐにばしょがわかるように。",
+      "en": "The arch and its reflection formed a full moon. “We named it ourselves!” That summer I photographed the two friends and wrote both names on the back for their next meeting."
+    },
+    {
+      "ja": "母の友達は写真を見ると、「地図の方が間違っているね」と笑った。",
+      "kana": "ははのともだちはしゃしんをみると、「ちずのほうがまちがっているね」とわらった。",
+      "en": "Mum's friend laughed. “It's the map that's wrong.”"
+    }
+  ],
+  "words": [
+    "n3-l72-v43",
+    "n3-l71-v29",
+    "n3-l68-v52",
+    "n3-l67-v28",
+    "n3-l60-v10",
+    "n3-l60-v19",
+    "n3-l53-v34",
+    "n4-l50-v2"
+  ],
+  "questions": [
+    {
+      "id": "n3-story-13-q1",
+      "q": "荷物が届いたのはいつですか。",
+      "kana": "にもつがとどいたのはいつですか。",
+      "choices": [
+        "母の誕生日",
+        "夏休み",
+        "金曜日の朝",
+        "卒業の日"
+      ],
+      "kanaChoices": [
+        "ははのたんじょうび",
+        "なつやすみ",
+        "きんようびのあさ",
+        "そつぎょうのひ"
+      ],
+      "answer": 0,
+      "why": "On Mum's birthday a parcel arrived with five photos of young Mum and another woman. “Shall we meet again at Moon Bridge this summer?” Mum remembered the woman but couldn't place the bridge.",
+      "shuffled": true
+    },
+    {
+      "id": "n3-story-13-q2",
+      "q": "図書館で何を調べましたか。",
+      "kana": "としょかんでなにをしらべましたか。",
+      "choices": [
+        "川の魚",
+        "母の写真",
+        "山の高さ",
+        "昔の地図"
+      ],
+      "kanaChoices": [
+        "かわのさかな",
+        "ははのしゃしん",
+        "やまのたかさ",
+        "むかしのちず"
+      ],
+      "answer": 3,
+      "why": "I looked up all fifteen bridges on our three rivers. None had “moon” in the name. City hall directed us to the library. Even a fifty-year-old map yielded nothing.",
+      "shuffled": true
+    },
+    {
+      "id": "n3-story-13-q3",
+      "q": "橋を見つける前に何を見ましたか。",
+      "kana": "はしをみつけるまえになにをみましたか。",
+      "choices": [
+        "友達の家",
+        "学校の入口",
+        "市役所",
+        "月の写真"
+      ],
+      "kanaChoices": [
+        "ともだちのいえ",
+        "がっこうのいりぐち",
+        "しやくしょ",
+        "つきのしゃしん"
+      ],
+      "answer": 1,
+      "why": "On our way home Mum stopped by her old school gate. “We'd run to the right after school every Friday.” She took my hand and walked the route slowly. Ten minutes later we reached a little stone bridge named after a mountain.",
+      "shuffled": true
+    }
+  ],
+  "starts": [
+    0.3,
+    27.303,
+    53.004,
+    78.626,
+    100.242
+  ]
+}

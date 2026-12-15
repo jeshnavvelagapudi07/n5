@@ -1,0 +1,107 @@
+{
+  "id": "n4-story-04",
+  "level": "n4",
+  "after": 42,
+  "title": {
+    "ja": "一番短い手紙",
+    "kana": "いちばんみじかいてがみ",
+    "en": "The shortest letter"
+  },
+  "summary_en": "A small contest at the library has an unusual winner.",
+  "minutes": 4,
+  "length": 302,
+  "paragraphs": [
+    {
+      "ja": "町の図書館で、手紙を書く会が開かれた。だれに書いてもいいが、紙は小さい紙を一枚しか使ってはいけない。一番短くて、気持ちがよくわかる手紙を書いた人に、好きな本を一冊くれるという。",
+      "kana": "まちのとしょかんで、てがみをかくかいがひらかれた。だれにかいてもいいが、かみはちいさいかみをいちまいしかつかってはいけない。いちばんみじかくて、きもちがよくわかるてがみをかいたひとに、すきなほんをいっさつくれるという。",
+      "en": "The library held a letter contest. Write to anyone, on just one tiny sheet. The shortest letter that best expressed a feeling would win a book of the writer's choice."
+    },
+    {
+      "ja": "わたしは父に手紙を書くことにした。大学に入ったときのことや、一緒に山に登った日のことを書いてみたが、小さい字で書いたり、短い言葉に変えたりしてみた。でも、何度書いても紙が足りなかった。隣に座っていた男の子は、一分もしないうちに書き終わった。",
+      "kana": "わたしはちちにてがみをかくことにした。だいがくにはいったときのことや、いっしょにやまにのぼったひのことをかいてみたが、ちいさいじでかいたり、みじかいことばにかえたりしてみた。でも、なんどかいてもかみがたりなかった。となりにすわっていたおとこのこは、いっぷんもしないうちにかきおわった。",
+      "en": "I wrote to Dad about starting university and climbing the mountain together. I tried smaller writing and shorter words. No matter how often I tried, I ran out of paper. A boy beside me finished in less than a minute."
+    },
+    {
+      "ja": "その子の手紙が一番になった。「お母さんへ。今日はぼくが洗います。」会が終わってから何を洗うのか聞いてみた。「毎日お母さんが洗ってくれるもの全部です。」わたしも家に帰ってすぐ、台所へ行った。",
+      "kana": "そのこのてがみがいちばんになった。「おかあさんへ。きょうはぼくがあらいます。」かいがおわってからなにをあらうのかきいてみた。「まいにちおかあさんがあらってくれるものぜんぶです。」わたしもいえにかえってすぐ、だいどころへいった。",
+      "en": "His letter won. “Mum, I'll do the washing today.” What would he wash? “Everything Mum washes for me every day.” I headed straight to the kitchen when I got home."
+    }
+  ],
+  "words": [
+    "n4-l41-v47",
+    "n4-l36-v30",
+    "n4-l35-v28",
+    "n4-l34-v12",
+    "n4-l28-v13",
+    "n4-l27-v15",
+    "n5-l25-v4",
+    "n5-l25-v8"
+  ],
+  "questions": [
+    {
+      "id": "n4-story-04-q1",
+      "q": "何枚使えますか。",
+      "kana": "なんまいつかえますか。",
+      "choices": [
+        "二枚",
+        "三枚",
+        "四枚",
+        "一枚"
+      ],
+      "kanaChoices": [
+        "にまい",
+        "さんまい",
+        "よんまい",
+        "いちまい"
+      ],
+      "answer": 3,
+      "why": "The library held a letter contest. Write to anyone, on just one tiny sheet. The shortest letter that best expressed a feeling would win a book of the writer's choice.",
+      "shuffled": true
+    },
+    {
+      "id": "n4-story-04-q2",
+      "q": "わたしはだれに書きましたか。",
+      "kana": "わたしはだれにかきましたか。",
+      "choices": [
+        "子ども",
+        "先生",
+        "母",
+        "父"
+      ],
+      "kanaChoices": [
+        "こども",
+        "せんせい",
+        "はは",
+        "ちち"
+      ],
+      "answer": 3,
+      "why": "I wrote to Dad about starting university and climbing the mountain together. I tried smaller writing and shorter words. No matter how often I tried, I ran out of paper. A boy beside me finished in less than a minute.",
+      "shuffled": true
+    },
+    {
+      "id": "n4-story-04-q3",
+      "q": "男の子は何を洗いますか。",
+      "kana": "おとこのこはなにをあらいますか。",
+      "choices": [
+        "母が洗うもの全部",
+        "車だけ",
+        "靴だけ",
+        "服だけ"
+      ],
+      "kanaChoices": [
+        "ははがあらうものぜんぶ",
+        "くるまだけ",
+        "くつだけ",
+        "ふくだけ"
+      ],
+      "answer": 0,
+      "why": "His letter won. “Mum, I'll do the washing today.” What would he wash? “Everything Mum washes for me every day.” I headed straight to the kitchen when I got home.",
+      "shuffled": true
+    }
+  ],
+  "starts": [
+    0.3,
+    16.193,
+    36.578
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "id": "n4-story-03",
+  "level": "n4",
+  "after": 47,
+  "title": {
+    "ja": "赤い傘の約束",
+    "kana": "あかいかさのやくそく",
+    "en": "The red umbrella promise"
+  },
+  "summary_en": "A message for Yuki explains a change of plan.",
+  "minutes": 4,
+  "length": 304,
+  "paragraphs": [
+    {
+      "ja": "ユキへ。明日、駅まで迎えに行けなくなりました。朝から店で会議があるんです。代わりに友達のミナさんにお願いしておきました。会ったことがないでしょう。ミナさんの写真を送りたいんですが、新しい電話の使い方がまだよくわかりません。",
+      "kana": "ユキへ。あす、えきまでむかえにいけなくなりました。あさからみせでかいぎがあるんです。かわりにともだちのミナさんにおねがいしておきました。あったことがないでしょう。ミナさんのしゃしんをおくりたいんですが、あたらしいでんわのつかいかたがまだよくわかりません。",
+      "en": "Yuki, I can't meet you at the station tomorrow. I have a morning meeting at the shop. I've asked my friend Mina instead. You haven't met. I'd send a photo, but I haven't mastered this new phone."
+    },
+    {
+      "ja": "ミナさんには赤い傘を持って行くように言いました。天気予報では明日は晴れるそうですから、傘の人は一人だけだと思います。駅の出口は東と西に二つあります。駅を出ないで、切符を買う所で待っていてください。",
+      "kana": "ミナさんにはあかいかさをもっていくようにいいました。てんきよほうではあすははれるそうですから、かさのひとはひとりだけだとおもいます。えきのでぐちはひがしとにしにふたつあります。えきをでないで、きっぷをかうところでまっていてください。",
+      "en": "I asked Mina to carry a red umbrella. The forecast is sunny, so she should be the only one with an umbrella. There are east and west exits. Wait inside by the ticket machines."
+    },
+    {
+      "ja": "今、ミナさんから電話がありました。赤い傘が見つからないそうです。それで、あなたが赤い傘を持って来てください。ミナさんはあなたを探します。二人とも傘を忘れたら、わたしの店に電話してくださいね。",
+      "kana": "いま、ミナさんからでんわがありました。あかいかさがみつからないそうです。それで、あなたがあかいかさをもってきてください。ミナさんはあなたをさがします。ふたりともかさをわすれたら、わたしのみせにでんわしてくださいね。",
+      "en": "Mina just called. She can't find her red umbrella. Please bring yours and she'll look for you. If you both forget, call my shop."
+    }
+  ],
+  "words": [
+    "n4-l46-v3",
+    "n4-l43-v8",
+    "n4-l41-v2",
+    "n4-l41-v42",
+    "n4-l40-v12",
+    "n4-l34-v17",
+    "n4-l33-v12",
+    "n4-l33-v27"
+  ],
+  "questions": [
+    {
+      "id": "n4-story-03-q1",
+      "q": "どうして迎えに行けませんか。",
+      "kana": "どうしてむかえにいけませんか。",
+      "choices": [
+        "会議があります",
+        "雨です",
+        "病気です",
+        "旅行します"
+      ],
+      "kanaChoices": [
+        "かいぎがあります",
+        "あめです",
+        "びょうきです",
+        "りょこうします"
+      ],
+      "answer": 0,
+      "why": "Yuki, I can't meet you at the station tomorrow. I have a morning meeting at the shop. I've asked my friend Mina instead. You haven't met. I'd send a photo, but I haven't mastered this new phone.",
+      "shuffled": true
+    },
+    {
+      "id": "n4-story-03-q2",
+      "q": "どこで待ちますか。",
+      "kana": "どこでまちますか。",
+      "choices": [
+        "店の前",
+        "会議の部屋",
+        "駅の外",
+        "切符を買う所"
+      ],
+      "kanaChoices": [
+        "みせのまえ",
+        "かいぎのへや",
+        "えきのそと",
+        "きっぷをかうところ"
+      ],
+      "answer": 3,
+      "why": "I asked Mina to carry a red umbrella. The forecast is sunny, so she should be the only one with an umbrella. There are east and west exits. Wait inside by the ticket machines.",
+      "shuffled": true
+    },
+    {
+      "id": "n4-story-03-q3",
+      "q": "今、だれが傘を持って行くことになりましたか。",
+      "kana": "いま、だれがかさをもっていくことになりましたか。",
+      "choices": [
+        "二人とも",
+        "店の人",
+        "ミナ",
+        "ユキ"
+      ],
+      "kanaChoices": [
+        "ふたりとも",
+        "みせのひと",
+        "ミナ",
+        "ユキ"
+      ],
+      "answer": 3,
+      "why": "Mina just called. She can't find her red umbrella. Please bring yours and she'll look for you. If you both forget, call my shop.",
+      "shuffled": true
+    }
+  ],
+  "starts": [
+    0.3,
+    18.085,
+    34.281
+  ]
+}

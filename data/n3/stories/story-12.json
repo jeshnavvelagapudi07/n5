@@ -1,0 +1,119 @@
+{
+  "id": "n3-story-12",
+  "level": "n3",
+  "after": 75,
+  "title": {
+    "ja": "雪の朝の仕事",
+    "kana": "ゆきのあさのしごと",
+    "en": "A job on a snowy morning"
+  },
+  "summary_en": "A new resident discovers an unusual neighbourhood rule.",
+  "minutes": 7,
+  "length": 615,
+  "paragraphs": [
+    {
+      "ja": "わたしが今の町に引っ越して来たのは、ちょうど雪が降り始める季節だった。南の暖かい町で生まれて大きくなったので、雪の中を歩くことさえ初めてだった。近所の人にあいさつに行くと、隣のおじいさんが「明日の朝は六時に玄関の前に出て来てください。手袋を忘れないでね」と言った。何をするのか聞く前に、おじいさんは次の家へ行ってしまった。",
+      "kana": "わたしがいまのまちにひっこしてきたのは、ちょうどゆきがふりはじめるきせつだった。みなみのあたたかいまちでうまれておおきくなったので、ゆきのなかをあるくことさえはじめてだった。きんじょのひとにあいさつにいくと、となりのおじいさんが「あすのあさはろくじにげんかんのまえにでてきてください。てぶくろをわすれないでね」といった。なにをするのかきくまえに、おじいさんはつぎのいえへいってしまった。",
+      "en": "I moved here at the start of the snowy season. Raised in the warm south, I'd never walked in snow. An elderly neighbour told me to be outside at six with gloves. Before I could ask why, he'd moved on."
+    },
+    {
+      "ja": "朝、窓を開けると、町はすっかり白くなっていた。急いで着替えて外に出ると、近所の人がみんな大きな道具を持って集まっていた。雪を片付けるのだとわかって、自分の家の前から始めようとした。ところが、おじいさんに止められた。「自分の家は後でいいんです。まず、あの角の家まで行きましょう。」",
+      "kana": "あさ、まどをあけると、まちはすっかりしろくなっていた。いそいできがえてそとにでると、きんじょのひとがみんなおおきなどうぐをもってあつまっていた。ゆきをかたづけるのだとわかって、じぶんのいえのまえからはじめようとした。ところが、おじいさんにとめられた。「じぶんのいえはあとでいいんです。まず、あのかどのいえまでいきましょう。」",
+      "en": "Everything was white. Outside, neighbours gathered with large tools. I started clearing my own doorway but the old man stopped me. “Your house can wait. Let's go to the corner first.”"
+    },
+    {
+      "ja": "角の家から大きな道まで、二人が並んで歩けるぐらいの道を作った。次は、その先のバス停までだった。仕事が終わったとき、家の中から小さな女の子が出て来た。後ろから、お母さんが赤ちゃんが乗っている小さい車を押して来た。女の子は道の真ん中で何度も後ろを見ながら、わたしたちに手を振ってくれた。",
+      "kana": "かどのいえからおおきなみちまで、ふたりがならんであるけるぐらいのみちをつくった。つぎは、そのさきのバスていまでだった。しごとがおわったとき、いえのなかからちいさなおんなのこがでてきた。うしろから、おかあさんがあかちゃんがのっているちいさいくるまをおしてきた。おんなのこはみちのまんなかでなんどもうしろをみながら、わたしたちにてをふってくれた。",
+      "en": "We cleared a path wide enough for two from the corner house to the main road and on to the bus stop. A little girl came out followed by her mother pushing a baby in a buggy. The girl kept turning to wave."
+    },
+    {
+      "ja": "家に帰ると、玄関の前の雪はもうなくなっていた。わたしたちが仕事をしている間に、ほかの人が片付けてくれたのだ。この町では、朝一番早く出かける人の家から始めることになっている。来週はわたしが朝五時の電車に乗る。昨日、おじいさんが少し困った顔で、目覚まし時計を二つ貸してほしいと言いに来た。",
+      "kana": "いえにかえると、げんかんのまえのゆきはもうなくなっていた。わたしたちがしごとをしているあいだに、ほかのひとがかたづけてくれたのだ。このまちでは、あさいちばんはやくでかけるひとのいえからはじめることになっている。らいしゅうはわたしがあさごじのでんしゃにのる。きのう、おじいさんがすこしこまったかおで、めざましどけいをふたつかしてほしいといいにきた。",
+      "en": "My own doorway was clear too. People start with whoever leaves earliest. Next week I'm taking the five o'clock train. Yesterday my neighbour came over looking worried. Could he borrow two alarm clocks?"
+    },
+    {
+      "ja": "わたしは時計と一緒に、新しい手袋も一組、隣の家まで持って行った。",
+      "kana": "わたしはとけいといっしょに、あたらしいてぶくろもひとくみ、となりのいえまでもっていった。",
+      "en": "I took him a new pair of gloves along with the clocks."
+    }
+  ],
+  "words": [
+    "n3-l75-v20",
+    "n3-l68-v54",
+    "n3-l67-v2",
+    "n3-l66-v23",
+    "n3-l53-v34",
+    "n3-l52-v47",
+    "n4-l50-v24",
+    "n4-l49-v11"
+  ],
+  "questions": [
+    {
+      "id": "n3-story-12-q1",
+      "q": "持って来るように言われた物は何ですか。",
+      "kana": "もってくるようにいわれたものはなんですか。",
+      "choices": [
+        "手袋",
+        "時計",
+        "帽子",
+        "かさ"
+      ],
+      "kanaChoices": [
+        "てぶくろ",
+        "とけい",
+        "ぼうし",
+        "かさ"
+      ],
+      "answer": 0,
+      "why": "I moved here at the start of the snowy season. Raised in the warm south, I'd never walked in snow. An elderly neighbour told me to be outside at six with gloves. Before I could ask why, he'd moved on.",
+      "shuffled": true
+    },
+    {
+      "id": "n3-story-12-q2",
+      "q": "どの家から始めましたか。",
+      "kana": "どのいえからはじめましたか。",
+      "choices": [
+        "自分の家",
+        "駅前の家",
+        "角の家",
+        "隣の家"
+      ],
+      "kanaChoices": [
+        "じぶんのいえ",
+        "えきまえのいえ",
+        "かどのいえ",
+        "となりのいえ"
+      ],
+      "answer": 2,
+      "why": "Everything was white. Outside, neighbours gathered with large tools. I started clearing my own doorway but the old man stopped me. “Your house can wait. Let's go to the corner first.”",
+      "shuffled": true
+    },
+    {
+      "id": "n3-story-12-q3",
+      "q": "どこまで道を作りましたか。",
+      "kana": "どこまでみちをつくりましたか。",
+      "choices": [
+        "駅",
+        "公園",
+        "バス停",
+        "学校"
+      ],
+      "kanaChoices": [
+        "えき",
+        "こうえん",
+        "バスてい",
+        "がっこう"
+      ],
+      "answer": 2,
+      "why": "We cleared a path wide enough for two from the corner house to the main road and on to the bus stop. A little girl came out followed by her mother pushing a baby in a buggy. The girl kept turning to wave.",
+      "shuffled": true
+    }
+  ],
+  "starts": [
+    0.3,
+    26.548,
+    48.859,
+    72.854,
+    96.387
+  ]
+}

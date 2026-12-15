@@ -1,0 +1,107 @@
+{
+  "id": "n5-story-04",
+  "level": "n5",
+  "after": 16,
+  "title": {
+    "ja": "小さい店",
+    "kana": "ちいさいみせ",
+    "en": "A tiny shop"
+  },
+  "summary_en": "An unusual shop opens in a house.",
+  "minutes": 2,
+  "length": 159,
+  "paragraphs": [
+    {
+      "ja": "日曜日の朝です。妹のユキは部屋のドアに紙を一枚置きました。紙の上に「花の店」の字があります。小さい机の上に赤い花と白い花がたくさんあります。",
+      "kana": "にちようびのあさです。いもうとのユキはへやのドアにかみをいちまいおきました。かみのうえに「はなのみせ」のじがあります。ちいさいつくえのうえにあかいはなとしろいはながたくさんあります。",
+      "en": "On Sunday morning my sister Yuki put a sheet of paper on her door saying “Flower shop.” Her little desk was covered with red and white flowers."
+    },
+    {
+      "ja": "「この花は一本いくらですか。」「お金ですか。いいえ。古い新聞を一枚ください。」わたしは新聞を三枚あげました。",
+      "kana": "「このはなはいっぽんいくらですか。」「おかねですか。いいえ。ふるいしんぶんをいちまいください。」わたしはしんぶんをさんまいあげました。",
+      "en": "“How much for a flower?” “No money. Give me an old newspaper page.” I gave her three."
+    },
+    {
+      "ja": "妹は新聞を切っています。「何を作っていますか。」「あしたの花ですよ。」",
+      "kana": "いもうとはしんぶんをきっています。「なにをつくっていますか。」「あしたのはなですよ。」",
+      "en": "She was cutting the newspaper. “What are you making?” “Tomorrow's flowers!”"
+    }
+  ],
+  "words": [
+    "n5-l15-v1",
+    "n5-l12-v14",
+    "n5-l11-v38",
+    "n5-l10-v1",
+    "n5-l10-v21",
+    "n5-l10-v32",
+    "n5-l9-v21",
+    "n5-l9-v39"
+  ],
+  "questions": [
+    {
+      "id": "n5-story-04-q1",
+      "q": "店はだれの部屋ですか。",
+      "kana": "みせはだれのへやですか。",
+      "choices": [
+        "母",
+        "ユキ",
+        "ケン",
+        "兄"
+      ],
+      "kanaChoices": [
+        "はは",
+        "ユキ",
+        "ケン",
+        "あに"
+      ],
+      "answer": 1,
+      "why": "On Sunday morning my sister Yuki put a sheet of paper on her door saying “Flower shop.” Her little desk was covered with red and white flowers.",
+      "shuffled": true
+    },
+    {
+      "id": "n5-story-04-q2",
+      "q": "花はどこにありますか。",
+      "kana": "はなはどこにありますか。",
+      "choices": [
+        "机の下",
+        "箱の中",
+        "ドアの前",
+        "机の上"
+      ],
+      "kanaChoices": [
+        "つくえのした",
+        "はこのなか",
+        "ドアのまえ",
+        "つくえのうえ"
+      ],
+      "answer": 3,
+      "why": "“How much for a flower?” “No money. Give me an old newspaper page.” I gave her three.",
+      "shuffled": true
+    },
+    {
+      "id": "n5-story-04-q3",
+      "q": "妹は何で花を作りますか。",
+      "kana": "いもうとはなんではなをつくりますか。",
+      "choices": [
+        "写真",
+        "新聞",
+        "本",
+        "お金"
+      ],
+      "kanaChoices": [
+        "しゃしん",
+        "しんぶん",
+        "ほん",
+        "おかね"
+      ],
+      "answer": 1,
+      "why": "She was cutting the newspaper. “What are you making?” “Tomorrow's flowers!”",
+      "shuffled": true
+    }
+  ],
+  "starts": [
+    0.3,
+    15.121,
+    25.426
+  ]
+}

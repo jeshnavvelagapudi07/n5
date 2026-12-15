@@ -1,0 +1,119 @@
+{
+  "id": "n3-story-14",
+  "level": "n3",
+  "after": 75,
+  "title": {
+    "ja": "山からの放送",
+    "kana": "やまからのほうそう",
+    "en": "A broadcast from the mountain"
+  },
+  "summary_en": "A school radio programme connects two villages.",
+  "minutes": 7,
+  "length": 603,
+  "paragraphs": [
+    {
+      "ja": "山の上の小学校には、生徒が七人しかいない。去年までは八人だったが、春に一人が川の向こうの村へ引っ越した。歩いて行けば大人でも二時間以上かかる。前のように毎日会うことができなくなった友達のために、七人は昼休みに学校で短い番組を作って、インターネットで送ることにした。先生から借りた古いパソコンとマイクが一つずつあるだけだった。",
+      "kana": "やまのうえのしょうがっこうには、せいとがななにんしかいない。きょねんまでははちにんだったが、はるにひとりがかわのむこうのむらへひっこした。あるいていけばおとなでもにじかんいじょうかかる。まえのようにまいにちあうことができなくなったともだちのために、しちにんはひるやすみにがっこうでみじかいばんぐみをつくって、インターネットでおくることにした。せんせいからかりたふるいパソコンとマイクがひとつずつあるだけだった。",
+      "en": "A mountaintop school had seven pupils after one moved more than two hours' walk away. For their friend they began sending lunchtime programmes online using one borrowed computer and a microphone."
+    },
+    {
+      "ja": "月曜日は学校のニュース、火曜日は歌、水曜日は村の人に聞いた昔の話を紹介した。木曜日には、その週に習った数学の問題を出した。金曜日だけは、何をするか決まらなかった。みんながやりたいことを一つずつ出してみたが、どれも一度ほかの曜日にやったことがあるものばかりだった。そろそろ番組を始める時間になっても、まだ話し合いが続いていた。",
+      "kana": "げつようびはがっこうのニュース、かようびはうた、すいようびはむらのひとにきいたむかしのはなしをしょうかいした。もくようびには、そのしゅうにならったすうがくのもんだいをだした。きんようびだけは、なにをするかきまらなかった。みんながやりたいことをひとつずつだしてみたが、どれもいちどほかのようびにやったことがあるものばかりだった。そろそろばんぐみをはじめるじかんになっても、まだはなしあいがつづいていた。",
+      "en": "Monday brought news, Tuesday songs, Wednesday village tales and Thursday maths questions. All Friday's suggestions had already been used. They were still discussing it at broadcast time."
+    },
+    {
+      "ja": "そのとき、向こうの村から初めて返事が届いた。「今日は、窓を開けて、何も話さないでください。」変なお願いだと思ったが、七人は言われたとおりにした。風で木の上の葉が動く音、校庭で先生が走る音、遠くで犬が二回だけ鳴く声。五分の間に、思ったよりずっと多くの音が聞こえた。",
+      "kana": "そのとき、むこうのむらからはじめてへんじがとどいた。「きょうは、まどをあけて、なにもはなさないでください。」へんなおねがいだとおもったが、しちにんはいわれたとおりにした。かぜできのうえのはがうごくおと、こうていでせんせいがはしるおと、とおくでいぬがにかいだけなくこえ。ごふんのあいだに、おもったよりずっとおおくのおとがきこえた。",
+      "en": "A first reply arrived. “Open the window and don't speak.” In five minutes they heard leaves in the wind, a teacher running and a distant dog barking twice. There was far more to hear than expected."
+    },
+    {
+      "ja": "夕方、もう一つ返事が来た。「目を閉じたら、前の席に座っているような気がしたよ。来週はこっちの窓を開けるね。」次の金曜日、七人は初めて、友達の新しい村を耳で訪ねた。二つの学校の窓は、それから毎週金曜日の昼休みに五分ずつ開くようになった。",
+      "kana": "ゆうがた、もうひとつへんじがきた。「めをとじたら、まえのせきにすわっているようなきがしたよ。らいしゅうはこっちのまどをあけるね。」つぎのきんようび、しちにんははじめて、ともだちのあたらしいむらをみみでたずねた。ふたつのがっこうのまどは、それからまいしゅうきんようびのひるやすみにごふんずつあくようになった。",
+      "en": "“With my eyes closed I felt I was back in my old seat. Next week I'll open my window.” On Friday they visited their friend's new village by ear. Both schools now open their windows for five minutes every Friday lunch."
+    },
+    {
+      "ja": "次は雪の日の音を送ろうと、七人は今から冬が来るのを待っている。",
+      "kana": "つぎはゆきのひのおとをおくろうと、しちにんはいまからふゆがくるのをまっている。",
+      "en": "The seven are already waiting for winter to send the sound of snow."
+    }
+  ],
+  "words": [
+    "n3-l75-v17",
+    "n3-l72-v15",
+    "n3-l71-v29",
+    "n3-l68-v58",
+    "n3-l64-v7",
+    "n3-l61-v26",
+    "n3-l61-v32",
+    "n3-l53-v34"
+  ],
+  "questions": [
+    {
+      "id": "n3-story-14-q1",
+      "q": "何人が番組を作りましたか。",
+      "kana": "なんにんがばんぐみをつくりましたか。",
+      "choices": [
+        "一人",
+        "八人",
+        "二人",
+        "七人"
+      ],
+      "kanaChoices": [
+        "ひとり",
+        "はちにん",
+        "ふたり",
+        "しちにん"
+      ],
+      "answer": 3,
+      "why": "A mountaintop school had seven pupils after one moved more than two hours' walk away. For their friend they began sending lunchtime programmes online using one borrowed computer and a microphone.",
+      "shuffled": true
+    },
+    {
+      "id": "n3-story-14-q2",
+      "q": "木曜日の内容は何ですか。",
+      "kana": "もくようびのないようはなんですか。",
+      "choices": [
+        "昔の話",
+        "数学の問題",
+        "学校のニュース",
+        "歌"
+      ],
+      "kanaChoices": [
+        "むかしのはなし",
+        "すうがくのもんだい",
+        "がっこうのニュース",
+        "うた"
+      ],
+      "answer": 1,
+      "why": "Monday brought news, Tuesday songs, Wednesday village tales and Thursday maths questions. All Friday's suggestions had already been used. They were still discussing it at broadcast time.",
+      "shuffled": true
+    },
+    {
+      "id": "n3-story-14-q3",
+      "q": "最初の返事で何を頼まれましたか。",
+      "kana": "さいしょのへんじでなにをたのまれましたか。",
+      "choices": [
+        "犬を呼ぶ",
+        "窓を開ける",
+        "走る",
+        "歌を歌う"
+      ],
+      "kanaChoices": [
+        "いぬをよぶ",
+        "まどをあける",
+        "はしる",
+        "うたをうたう"
+      ],
+      "answer": 1,
+      "why": "A first reply arrived. “Open the window and don't speak.” In five minutes they heard leaves in the wind, a teacher running and a distant dog barking twice. There was far more to hear than expected.",
+      "shuffled": true
+    }
+  ],
+  "starts": [
+    0.3,
+    27.638,
+    54.69,
+    77.553,
+    98.856
+  ]
+}

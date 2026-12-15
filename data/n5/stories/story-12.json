@@ -1,0 +1,107 @@
+{
+  "id": "n5-story-12",
+  "level": "n5",
+  "after": 24,
+  "title": {
+    "ja": "母の誕生日",
+    "kana": "ははのたんじょうび",
+    "en": "Mum's birthday"
+  },
+  "summary_en": "Yuki and Mina plan a birthday surprise.",
+  "minutes": 2,
+  "length": 173,
+  "paragraphs": [
+    {
+      "ja": "母の誕生日に、妹と二人で母に何かしてあげたいと思いました。妹は母の好きなケーキを作りました。わたしは部屋を掃除して、テーブルの上に花を置きました。",
+      "kana": "ははのたんじょうびに、いもうととふたりでははになにかしてあげたいとおもいました。いもうとはははのすきなケーキをつくりました。わたしはへやをそうじして、テーブルのうえにはなをおきました。",
+      "en": "My sister and I wanted to do something for Mum's birthday. She made Mum's favourite cake. I cleaned the room and put flowers on the table."
+    },
+    {
+      "ja": "父が母を駅まで迎えに行ってくれました。母は大きい箱を持って帰りました。箱の中にもケーキがありました。",
+      "kana": "ちちがははをえきまでむかえにいってくれました。はははおおきいはこをもってかえりました。はこのなかにもケーキがありました。",
+      "en": "Dad went to the station to meet Mum. She came home with a big box. Inside was another cake."
+    },
+    {
+      "ja": "「今日はお母さんの誕生日ですよ。」「ええ。わたしの好きな人に、わたしの好きなケーキをあげたいです。」",
+      "kana": "「きょうはおかあさんのたんじょうびですよ。」「ええ。わたしのすきなひとに、わたしのすきなケーキをあげたいです。」",
+      "en": "“But it's your birthday, Mum!” “Yes. I want to give my favourite cake to my favourite people.”"
+    }
+  ],
+  "words": [
+    "n5-l24-v1",
+    "n5-l22-v13",
+    "n5-l21-v1",
+    "n5-l21-v5",
+    "n5-l19-v3",
+    "n5-l19-v13",
+    "n5-l15-v1",
+    "n5-l15-v2"
+  ],
+  "questions": [
+    {
+      "id": "n5-story-12-q1",
+      "q": "妹は何を作りましたか。",
+      "kana": "いもうとはなにをつくりましたか。",
+      "choices": [
+        "箱",
+        "ケーキ",
+        "花",
+        "テーブル"
+      ],
+      "kanaChoices": [
+        "はこ",
+        "ケーキ",
+        "はな",
+        "テーブル"
+      ],
+      "answer": 1,
+      "why": "My sister and I wanted to do something for Mum's birthday. She made Mum's favourite cake. I cleaned the room and put flowers on the table.",
+      "shuffled": true
+    },
+    {
+      "id": "n5-story-12-q2",
+      "q": "だれが駅へ行きましたか。",
+      "kana": "だれがえきへいきましたか。",
+      "choices": [
+        "妹",
+        "父",
+        "兄",
+        "ミナ"
+      ],
+      "kanaChoices": [
+        "いもうと",
+        "ちち",
+        "あに",
+        "ミナ"
+      ],
+      "answer": 1,
+      "why": "Dad went to the station to meet Mum. She came home with a big box. Inside was another cake.",
+      "shuffled": true
+    },
+    {
+      "id": "n5-story-12-q3",
+      "q": "母の箱に何がありましたか。",
+      "kana": "ははのはこになにがありましたか。",
+      "choices": [
+        "花",
+        "時計",
+        "写真",
+        "ケーキ"
+      ],
+      "kanaChoices": [
+        "はな",
+        "とけい",
+        "しゃしん",
+        "ケーキ"
+      ],
+      "answer": 3,
+      "why": "“But it's your birthday, Mum!” “Yes. I want to give my favourite cake to my favourite people.”",
+      "shuffled": true
+    }
+  ],
+  "starts": [
+    0.3,
+    14.692,
+    24.518
+  ]
+}

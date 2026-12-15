@@ -1,0 +1,107 @@
+{
+  "id": "n4-story-07",
+  "level": "n4",
+  "after": 45,
+  "title": {
+    "ja": "雨の日の映画",
+    "kana": "あめのひのえいが",
+    "en": "A rainy day at the movies"
+  },
+  "summary_en": "Two siblings have different memories of a film.",
+  "minutes": 4,
+  "length": 308,
+  "paragraphs": [
+    {
+      "ja": "兄とわたしが子どもだったころ、雨の日によく二人で映画を見に行った。駅のそばにあった小さい映画館では、日曜日の午後、子どもは百円で二つの映画を見ることができた。家から歩いて十分ぐらいだった。",
+      "kana": "あにとわたしがこどもだったころ、あめのひによくふたりでえいがをみにいった。えきのそばにあったちいさいえいがかんでは、にちようびのごご、こどもはひゃくえんでふたつのえいがをみることができた。いえからあるいてじゅっぷんぐらいだった。",
+      "en": "When my brother and I were little, we went to the cinema on rainy days. At a small cinema by the station children could see two films for a hundred yen on Sunday afternoons. It was a ten-minute walk."
+    },
+    {
+      "ja": "映画のあとは、駅の前の店で一つだけパンを買って、二人で半分ずつ食べてから家に帰った。この間、兄が家に遊びに来たので、昔見た映画の話をした。わたしが覚えているのは、犬が家を探す話だ。兄は猫が船に乗って海を渡る話だったと言う。二人で写真を探したが、一枚もなかった。",
+      "kana": "えいがのあとは、えきのまえのみせでひとつだけパンをかって、ふたりではんぶんずつたべてからいえにかえった。このあいだ、あにがいえにあそびにきたので、むかしみたえいがのはなしをした。わたしがおぼえているのは、いぬがいえをさがすはなしだ。あにはねこがふねにのってうみをわたるはなしだったという。ふたりでしゃしんをさがしたが、いちまいもなかった。",
+      "en": "Afterwards we split a roll from the shop by the station before walking home. Recently we talked about those films. I remembered a dog looking for a home. He remembered a cat crossing the sea by boat. We couldn't find any photos."
+    },
+    {
+      "ja": "母は台所でわたしたちの話を聞いていた。「二人とも正しいですよ。お兄ちゃんは初めの映画の間ずっと寝ていたし、次の映画が始まると、今度はあなたがすぐ寝てしまったんですよ。」",
+      "kana": "はははだいどころでわたしたちのはなしをきいていた。「ふたりともただしいですよ。おにいちゃんははじめのえいがのあいだずっとねていたし、つぎのえいががはじまると、こんどはあなたがすぐねてしまったんですよ。」",
+      "en": "Mum had been listening from the kitchen. “You're both right. Your brother slept through the first film. When the second began, you fell asleep right away.”"
+    }
+  ],
+  "words": [
+    "n4-l42-v41",
+    "n4-l41-v39",
+    "n4-l41-v42",
+    "n4-l35-v9",
+    "n4-l35-v29",
+    "n4-l34-v49",
+    "n4-l32-v16",
+    "n4-l31-v24"
+  ],
+  "questions": [
+    {
+      "id": "n4-story-07-q1",
+      "q": "子どもはいくら払いましたか。",
+      "kana": "こどもはいくらはらいましたか。",
+      "choices": [
+        "二百円",
+        "三百円",
+        "百円",
+        "千円"
+      ],
+      "kanaChoices": [
+        "にひゃくえん",
+        "さんびゃくえん",
+        "ひゃくえん",
+        "せんえん"
+      ],
+      "answer": 2,
+      "why": "When my brother and I were little, we went to the cinema on rainy days. At a small cinema by the station children could see two films for a hundred yen on Sunday afternoons. It was a ten-minute walk.",
+      "shuffled": true
+    },
+    {
+      "id": "n4-story-07-q2",
+      "q": "わたしが覚えている動物は何ですか。",
+      "kana": "わたしがおぼえているどうぶつはなんですか。",
+      "choices": [
+        "犬",
+        "猫",
+        "馬",
+        "鳥"
+      ],
+      "kanaChoices": [
+        "いぬ",
+        "ねこ",
+        "うま",
+        "とり"
+      ],
+      "answer": 0,
+      "why": "Afterwards we split a roll from the shop by the station before walking home. Recently we talked about those films. I remembered a dog looking for a home. He remembered a cat crossing the sea by boat. We couldn't find any photos.",
+      "shuffled": true
+    },
+    {
+      "id": "n4-story-07-q3",
+      "q": "初めの映画の間、兄は何をしていましたか。",
+      "kana": "はじめのえいがのあいだ、あにはなにをしていましたか。",
+      "choices": [
+        "船に乗りました",
+        "寝ていました",
+        "料理していました",
+        "写真を撮りました"
+      ],
+      "kanaChoices": [
+        "ふねにのりました",
+        "ねていました",
+        "りょうりしていました",
+        "しゃしんをとりました"
+      ],
+      "answer": 1,
+      "why": "Mum had been listening from the kitchen. “You're both right. Your brother slept through the first film. When the second began, you fell asleep right away.”",
+      "shuffled": true
+    }
+  ],
+  "starts": [
+    0.3,
+    16.575,
+    40.27
+  ]
+}

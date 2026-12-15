@@ -1,0 +1,107 @@
+{
+  "id": "n5-story-11",
+  "level": "n5",
+  "after": 23,
+  "title": {
+    "ja": "二つの橋",
+    "kana": "ふたつのはし",
+    "en": "Two bridges"
+  },
+  "summary_en": "Two friends follow the same directions.",
+  "minutes": 2,
+  "length": 169,
+  "paragraphs": [
+    {
+      "ja": "ケンさんの新しいうちへ行くとき、駅から電話をかけました。「駅の前の道をまっすぐ行って、橋を渡ってから、右へ曲がってください。白いうちです。」",
+      "kana": "ケンさんのあたらしいうちへいくとき、えきからでんわをかけました。「えきのまえのみちをまっすぐいって、はしをわたってから、みぎへまがってください。しろいうちです。」",
+      "en": "I called from the station on my way to Ken's new house. “Go straight down the street outside the station. Cross the bridge and turn right. It's a white house.”"
+    },
+    {
+      "ja": "白いうちの前でケンさんを呼びました。でも、出て来た人は先生でした。「ミナさんもですか。ユキさんもここにいますよ。」",
+      "kana": "しろいうちのまえでケンさんをよびました。でも、でてきたひとはせんせいでした。「ミナさんもですか。ユキさんもここにいますよ。」",
+      "en": "I called Ken outside a white house. Our teacher came out. “You too, Mina? Yuki's here too.”"
+    },
+    {
+      "ja": "先生は地図を見せました。橋は二つありました。わたしたちはもう一つの橋まで歩きました。",
+      "kana": "せんせいはちずをみせました。はしはふたつありました。わたしたちはもうひとつのはしまであるきました。",
+      "en": "Our teacher showed us a map. There were two bridges. We walked to the other one."
+    }
+  ],
+  "words": [
+    "n5-l23-v6",
+    "n5-l23-v7",
+    "n5-l23-v15",
+    "n5-l23-v19",
+    "n5-l22-v4",
+    "n5-l22-v7",
+    "n5-l21-v5",
+    "n5-l21-v28"
+  ],
+  "questions": [
+    {
+      "id": "n5-story-11-q1",
+      "q": "どこから電話をかけましたか。",
+      "kana": "どこからでんわをかけましたか。",
+      "choices": [
+        "駅",
+        "学校",
+        "橋",
+        "店"
+      ],
+      "kanaChoices": [
+        "えき",
+        "がっこう",
+        "はし",
+        "みせ"
+      ],
+      "answer": 0,
+      "why": "I called from the station on my way to Ken's new house. “Go straight down the street outside the station. Cross the bridge and turn right. It's a white house.”",
+      "shuffled": true
+    },
+    {
+      "id": "n5-story-11-q2",
+      "q": "ユキがいた白いうちはだれのうちですか。",
+      "kana": "ユキがいたしろいうちはだれのうちですか。",
+      "choices": [
+        "ケン",
+        "先生",
+        "ユキ",
+        "ミナ"
+      ],
+      "kanaChoices": [
+        "ケン",
+        "せんせい",
+        "ユキ",
+        "ミナ"
+      ],
+      "answer": 1,
+      "why": "I called Ken outside a white house. Our teacher came out. “You too, Mina? Yuki's here too.”",
+      "shuffled": true
+    },
+    {
+      "id": "n5-story-11-q3",
+      "q": "橋はいくつありましたか。",
+      "kana": "はしはいくつありましたか。",
+      "choices": [
+        "四つ",
+        "二つ",
+        "三つ",
+        "一つ"
+      ],
+      "kanaChoices": [
+        "よっつ",
+        "ふたつ",
+        "みっつ",
+        "ひとつ"
+      ],
+      "answer": 1,
+      "why": "Our teacher showed us a map. There were two bridges. We walked to the other one.",
+      "shuffled": true
+    }
+  ],
+  "starts": [
+    0.3,
+    12.602,
+    23.012
+  ]
+}

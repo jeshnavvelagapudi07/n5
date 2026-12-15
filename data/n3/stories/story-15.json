@@ -1,0 +1,119 @@
+{
+  "id": "n3-story-15",
+  "level": "n3",
+  "after": 75,
+  "title": {
+    "ja": "小さな箱の中の町",
+    "kana": "ちいさなはこのなかのまち",
+    "en": "The town in a box"
+  },
+  "summary_en": "The last delivery brings Mina and Ken back together.",
+  "minutes": 7,
+  "length": 602,
+  "paragraphs": [
+    {
+      "ja": "町の図書館が新しい建物に移ることになり、ミナは毎日、古い本を大きな箱に入れる仕事をしていた。引っ越しの前の日、本が全部なくなった棚の一番上に、白い小さな箱が残っているのを見つけた。ふたには「ここに住んでいた人へ」と書いてあった。中には本の代わりに、古い切符や、赤い紙の花や、小さな地図が入っていた。どこかで見たことのあるものばかりだった。",
+      "kana": "まちのとしょかんがあたらしいたてものにうつることになり、ミナはまいにち、ふるいほんをおおきなはこにいれるしごとをしていた。ひっこしのまえのひ、ほんがぜんぶなくなったたなのいちばんうえに、しろいちいさなはこがのこっているのをみつけた。ふたには「ここにすんでいたひとへ」とかいてあった。なかにはほんのかわりに、ふるいきっぷや、あかいかみのはなや、ちいさなちずがはいっていた。どこかでみたことのあるものばかりだった。",
+      "en": "Packing the library for a move, Mina found a white box marked “For those who lived here.” Instead of books it held old tickets, a red paper flower and a little map. Everything looked familiar."
+    },
+    {
+      "ja": "箱の下の方に、写真が一枚あった。学校の前で、子どもたちが大きな箱を持って笑っている。真ん中に立っている男の子は、どう見てもケンだった。ミナはすぐに電話をかけた。「あの箱、まだあったのか。二十年前、学校の最後の日に、みんながこの町で一番好きな物を一つずつ入れたんだよ。」ケンの声は、急に子どものころに戻ったようだった。",
+      "kana": "はこのしたのほうに、しゃしんがいちまいあった。がっこうのまえで、こどもたちがおおきなはこをもってわらっている。まんなかにたっているおとこのこは、どうみてもケンだった。ミナはすぐにでんわをかけた。「あのはこ、まだあったのか。にじゅうねんまえ、がっこうのさいごのひに、みんながこのまちでいちばんすきなものをひとつずついれたんだよ。」ケンのこえは、きゅうにこどものころにもどったようだった。",
+      "en": "Near the bottom a photo showed children with a box outside school. The boy in the middle was Ken. “It's still there?” he said when Mina called. “Twenty years ago on our last day we each put in a favourite thing from town.” He sounded like a child again."
+    },
+    {
+      "ja": "「でも、わたしが入れた物がないわ。」ミナは何度も箱の中を調べた。たしか、図書館で初めて借りた本の名前を書いた紙を入れたはずだった。しばらくして、自転車でやって来たケンは、箱を手に取って、ふたの裏を見せた。そこに、すっかり黄色くなった紙が一枚ついていた。",
+      "kana": "「でも、わたしがいれたものがないわ。」ミナはなんどもはこのなかをしらべた。たしか、としょかんではじめてかりたほんのなまえをかいたかみをいれたはずだった。しばらくして、じてんしゃでやってきたケンは、はこをてにとって、ふたのうらをみせた。そこに、すっかりきいろくなったかみがいちまいついていた。",
+      "en": "“But mine is missing.” Mina remembered adding the title of her first library book. Ken came by bicycle and turned over the lid. A yellowing slip was stuck underneath."
+    },
+    {
+      "ja": "次の日、新しい図書館で一番初めに棚に並べたのは、その本だった。隣には、白い箱と、まだ何も入っていない青い箱を置いた。午後、学校から帰る子どもたちが一人ずつ入って来た。青い箱の前で、最初の子がかばんを開けた。二十年後の町の話が、もう始まっていた。",
+      "kana": "つぎのひ、あたらしいとしょかんでいちばんはじめにたなにならべたのは、そのほんだった。となりには、しろいはこと、まだなにもはいっていないあおいはこをおいた。ごご、がっこうからかえるこどもたちがひとりずつはいってきた。あおいはこのまえで、さいしょのこがかばんをあけた。にじゅうねんごのまちのはなしが、もうはじまっていた。",
+      "en": "That book went on the new library's shelf first. Beside it stood the white box and an empty blue one. After school the first child opened a bag beside the blue box. The story of the town twenty years from now had already begun."
+    },
+    {
+      "ja": "白い箱のふたは、だれでも裏が見えるように立てておいた。",
+      "kana": "しろいはこのふたは、だれでもうらがみえるようにたてておいた。",
+      "en": "The white lid stood upright so everyone could see the back."
+    }
+  ],
+  "words": [
+    "n3-l75-v20",
+    "n3-l68-v54",
+    "n3-l63-v33",
+    "n3-l63-v34",
+    "n3-l52-v56",
+    "n4-l50-v19",
+    "n4-l50-v24",
+    "n4-l45-v12"
+  ],
+  "questions": [
+    {
+      "id": "n3-story-15-q1",
+      "q": "箱はどこにありましたか。",
+      "kana": "はこはどこにありましたか。",
+      "choices": [
+        "机の下",
+        "棚の上",
+        "駅の前",
+        "学校の庭"
+      ],
+      "kanaChoices": [
+        "つくえのした",
+        "たなのうえ",
+        "えきのまえ",
+        "がっこうのにわ"
+      ],
+      "answer": 1,
+      "why": "Packing the library for a move, Mina found a white box marked “For those who lived here.” Instead of books it held old tickets, a red paper flower and a little map. Everything looked familiar.",
+      "shuffled": true
+    },
+    {
+      "id": "n3-story-15-q2",
+      "q": "何年前に箱を作りましたか。",
+      "kana": "なんねんまえにはこをつくりましたか。",
+      "choices": [
+        "一年前",
+        "十年前",
+        "二十年前",
+        "五年前"
+      ],
+      "kanaChoices": [
+        "いちねんまえ",
+        "じゅうねんまえ",
+        "にじゅうねんまえ",
+        "ごねんまえ"
+      ],
+      "answer": 2,
+      "why": "Near the bottom a photo showed children with a box outside school. The boy in the middle was Ken. “It's still there?” he said when Mina called. “Twenty years ago on our last day we each put in a favourite thing from town.” He sounded like a child again.",
+      "shuffled": true
+    },
+    {
+      "id": "n3-story-15-q3",
+      "q": "ミナの紙はどこにありましたか。",
+      "kana": "ミナのかみはどこにありましたか。",
+      "choices": [
+        "ふたの裏",
+        "自転車の上",
+        "かばんの中",
+        "本の間"
+      ],
+      "kanaChoices": [
+        "ふたのうら",
+        "じてんしゃのうえ",
+        "かばんのなか",
+        "ほんのあいだ"
+      ],
+      "answer": 0,
+      "why": "“But mine is missing.” Mina remembered adding the title of her first library book. Ken came by bicycle and turned over the lid. A yellowing slip was stuck underneath.",
+      "shuffled": true
+    }
+  ],
+  "starts": [
+    0.3,
+    29.252,
+    55.487,
+    76.441,
+    98.626
+  ]
+}

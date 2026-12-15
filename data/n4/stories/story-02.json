@@ -1,0 +1,107 @@
+{
+  "id": "n4-story-02",
+  "level": "n4",
+  "after": 44,
+  "title": {
+    "ja": "夜のバス",
+    "kana": "よるのバス",
+    "en": "The night bus"
+  },
+  "summary_en": "The last bus stops even though nobody is waiting.",
+  "minutes": 3,
+  "length": 300,
+  "paragraphs": [
+    {
+      "ja": "海の近くのホテルで働き始めてから、毎晩その日の終わりのバスで帰るようになった。町へ帰るお客さんはいつもわたし一人だ。それなのに、山の下の小さな家の前で、バスは必ず一分ぐらい止まる。そこにはバス停もないし、乗る人もいない。",
+      "kana": "うみのちかくのホテルではたらきはじめてから、まいばんそのひのおわりのバスでかえるようになった。まちへかえるおきゃくさんはいつもわたしひとりだ。それなのに、やまのしたのちいさないえのまえで、バスはかならずいっぷんぐらいとまる。そこにはバスていもないし、のるひともいない。",
+      "en": "Since I started working at the seaside hotel, I take the last bus home. I'm the only passenger, yet we always stop for a minute by a little house below the mountain. There's no bus stop and nobody boards."
+    },
+    {
+      "ja": "きのうは雨が強くて、外がよく見えなかった。家の前に着くと、運転手さんは窓を開けて、家の方を見ていた。しばらくして、二階の窓の明かりが二度ついたり消えたりした。",
+      "kana": "きのうはあめがつよくて、そとがよくみえなかった。いえのまえにつくと、うんてんしゅさんはまどをあけて、いえのほうをみていた。しばらくして、にかいのまどのあかりがにどついたりきえたりした。",
+      "en": "Yesterday the rain made it hard to see. The driver opened his window and watched the house. After a while the light upstairs flashed twice."
+    },
+    {
+      "ja": "「母が一人で住んでいるんです。あれは今日も元気だったという意味ですよ。」運転手さんは笑って窓を閉めた。それからバスの中の電気も二度つけたり消したりした。お母さんへの返事だ。わたしも今晩から、あの窓を見るのが楽しみになった。",
+      "kana": "「ははがひとりですんでいるんです。あれはきょうもげんきだったといういみですよ。」うんてんしゅさんはわらってまどをしめた。それからバスのなかのでんきもにどつけたりけしたりした。おかあさんへのへんじだ。わたしもこんばんから、あのまどをみるのがたのしみになった。",
+      "en": "“My mother lives alone. That's her way of saying she's fine.” He smiled and closed the window. Then he flashed the lights inside the bus twice in reply. Now I look forward to seeing that window too."
+    }
+  ],
+  "words": [
+    "n4-l43-v11",
+    "n4-l43-v21",
+    "n4-l42-v21",
+    "n4-l40-v53",
+    "n4-l36-v17",
+    "n4-l34-v5",
+    "n4-l34-v24",
+    "n4-l32-v44"
+  ],
+  "questions": [
+    {
+      "id": "n4-story-02-q1",
+      "q": "いつ家へ帰りますか。",
+      "kana": "いつやへかえりますか。",
+      "choices": [
+        "夜",
+        "昼",
+        "夕方",
+        "朝"
+      ],
+      "kanaChoices": [
+        "よる",
+        "ひる",
+        "ゆうがた",
+        "あさ"
+      ],
+      "answer": 0,
+      "why": "Since I started working at the seaside hotel, I take the last bus home. I'm the only passenger, yet we always stop for a minute by a little house below the mountain. There's no bus stop and nobody boards.",
+      "shuffled": true
+    },
+    {
+      "id": "n4-story-02-q2",
+      "q": "何が二度つきましたか。",
+      "kana": "なにがにどつきましたか。",
+      "choices": [
+        "家の明かり",
+        "バスの明かり",
+        "ラジオ",
+        "テレビ"
+      ],
+      "kanaChoices": [
+        "いえのあかり",
+        "バスのあかり",
+        "ラジオ",
+        "テレビ"
+      ],
+      "answer": 0,
+      "why": "Yesterday the rain made it hard to see. The driver opened his window and watched the house. After a while the light upstairs flashed twice.",
+      "shuffled": true
+    },
+    {
+      "id": "n4-story-02-q3",
+      "q": "家にいるのはだれですか。",
+      "kana": "いえにいるのはだれですか。",
+      "choices": [
+        "わたしの母",
+        "子ども",
+        "運転手の母",
+        "ホテルの人"
+      ],
+      "kanaChoices": [
+        "わたしのはは",
+        "こども",
+        "うんてんしゅのはは",
+        "ホテルのひと"
+      ],
+      "answer": 2,
+      "why": "“My mother lives alone. That's her way of saying she's fine.” He smiled and closed the window. Then he flashed the lights inside the bus twice in reply. Now I look forward to seeing that window too.",
+      "shuffled": true
+    }
+  ],
+  "starts": [
+    0.3,
+    19.71,
+    33.188
+  ]
+}

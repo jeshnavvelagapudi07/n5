@@ -1,0 +1,107 @@
+{
+  "id": "n4-story-05",
+  "level": "n4",
+  "after": 48,
+  "title": {
+    "ja": "消えた音",
+    "kana": "きえたおと",
+    "en": "The missing sound"
+  },
+  "summary_en": "A familiar sound disappears from Ken's street.",
+  "minutes": 3,
+  "length": 300,
+  "paragraphs": [
+    {
+      "ja": "ケンの部屋の下には古いパン屋がある。朝の六時半になると、店のおじいさんが自転車でパンを届けに出かける。角を曲がる前に必ずベルの音が二回する。ケンはその音で毎朝起きていた。時計を使わなくても、仕事に遅れたことは一度もなかった。",
+      "kana": "ケンのへやのしたにはふるいパンやがある。あさのろくじはんになると、みせのおじいさんがじてんしゃでパンをとどけにでかける。かどをまがるまえにかならずベルのおとがにかいする。ケンはそのおとでまいあさおきていた。とけいをつかわなくても、しごとにおくれたことはいちどもなかった。",
+      "en": "An old bakery sits below Ken's room. At half past six its elderly owner cycles out on deliveries. He always rings twice before the corner. That sound used to wake Ken. Even without an alarm he had never been late for work."
+    },
+    {
+      "ja": "ところが今週は月曜日から音がしない。病気なのだろうか。朝から店は開いているし、いつものようにパンのいいにおいもする。心配になったケンは、金曜日の朝、時計を六時にかけて、窓から外を見ていた。",
+      "kana": "ところがこんしゅうはげつようびからおとがしない。びょうきなのだろうか。あさからみせはあいているし、いつものようにパンのいいにおいもする。しんぱいになったケンは、きんようびのあさ、とけいをろくじにかけて、まどからそとをみていた。",
+      "en": "Since Monday it had been silent. Was the baker sick? The shop was open and smelled as good as ever. Worried, Ken set an alarm for six on Friday and watched from the window."
+    },
+    {
+      "ja": "六時半におじいさんが自転車を押して出て来た。角まで歩いてから、自転車に乗った。「隣の家に赤ちゃんが生まれたんだよ。朝は静かにしてあげたいからね。」その日、ケンは自分の時計の音も小さくした。",
+      "kana": "ろくじはんにおじいさんがじてんしゃをおしてでてきた。かどまであるいてから、じてんしゃにのった。「となりのいえにあかちゃんがうまれたんだよ。あさはしずかにしてあげたいからね。」そのひ、ケンはじぶんのとけいのおともちいさくした。",
+      "en": "At six thirty the baker walked his bicycle to the corner before riding. “A baby was born next door. I'd like to keep the mornings quiet.” Ken turned his alarm down too."
+    }
+  ],
+  "words": [
+    "n4-l48-v2",
+    "n4-l47-v15",
+    "n4-l46-v3",
+    "n4-l46-v28",
+    "n4-l44-v7",
+    "n4-l41-v33",
+    "n4-l38-v14",
+    "n4-l38-v41"
+  ],
+  "questions": [
+    {
+      "id": "n4-story-05-q1",
+      "q": "何の音で起きていましたか。",
+      "kana": "なんのおとでおきていましたか。",
+      "choices": [
+        "店の電話",
+        "犬の声",
+        "自転車のベル",
+        "車の音"
+      ],
+      "kanaChoices": [
+        "みせのでんわ",
+        "いぬのこえ",
+        "じてんしゃのベル",
+        "くるまのおと"
+      ],
+      "answer": 2,
+      "why": "An old bakery sits below Ken's room. At half past six its elderly owner cycles out on deliveries. He always rings twice before the corner. That sound used to wake Ken. Even without an alarm he had never been late for work.",
+      "shuffled": true
+    },
+    {
+      "id": "n4-story-05-q2",
+      "q": "いつ窓から見ましたか。",
+      "kana": "いつまどからみましたか。",
+      "choices": [
+        "金曜日",
+        "火曜日",
+        "水曜日",
+        "月曜日"
+      ],
+      "kanaChoices": [
+        "きんようび",
+        "かようび",
+        "すいようび",
+        "げつようび"
+      ],
+      "answer": 0,
+      "why": "Since Monday it had been silent. Was the baker sick? The shop was open and smelled as good as ever. Worried, Ken set an alarm for six on Friday and watched from the window.",
+      "shuffled": true
+    },
+    {
+      "id": "n4-story-05-q3",
+      "q": "だれのために静かにしましたか。",
+      "kana": "だれのためにしずかにしましたか。",
+      "choices": [
+        "赤ちゃん",
+        "店の人",
+        "運転手",
+        "ケン"
+      ],
+      "kanaChoices": [
+        "あかちゃん",
+        "みせのひと",
+        "うんてんしゅ",
+        "ケン"
+      ],
+      "answer": 0,
+      "why": "At six thirty the baker walked his bicycle to the corner before riding. “A baby was born next door. I'd like to keep the mornings quiet.” Ken turned his alarm down too.",
+      "shuffled": true
+    }
+  ],
+  "starts": [
+    0.3,
+    19.618,
+    35.738
+  ]
+}

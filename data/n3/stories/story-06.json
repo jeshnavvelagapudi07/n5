@@ -1,0 +1,119 @@
+{
+  "id": "n3-story-06",
+  "level": "n3",
+  "after": 72,
+  "title": {
+    "ja": "空いた部屋",
+    "kana": "あいたへや",
+    "en": "The spare room"
+  },
+  "summary_en": "A family tries to decide what to do with a room.",
+  "minutes": 7,
+  "length": 611,
+  "paragraphs": [
+    {
+      "ja": "兄が結婚して家を出てから、二階の小さな部屋が空いた。父はそこで静かに本を読みたいと言い、母は大きな机を置いて服を作りたいと言った。弟は外国語を勉強するために使いたいらしい。わたしは、遠くに住む友達が来たときに泊まることができるようにしたいと思っていた。一週間話し合ったが、だれも自分の意見を変えようとしなかった。",
+      "kana": "あにがけっこんしていえをでてから、にかいのちいさなへやがあいた。ちちはそこでしずかにほんをよみたいといい、はははおおきなつくえをおいてふくをつくりたいといった。おとうとはがいこくごをべんきょうするためにつかいたいらしい。わたしは、とおくにすむともだちがきたときにとまることができるようにしたいとおもっていた。いっしゅうかんはなしあったが、だれもじぶんのいけんをかえようとしなかった。",
+      "en": "When my brother married, his room became free. Dad wanted a reading room, Mum a big desk for sewing, my younger brother a language study and I a guest room. A week of discussion changed nobody's mind."
+    },
+    {
+      "ja": "日曜日、家族で部屋を掃除することになった。古い机を動かすと、後ろから大学ノートが出て来た。開いてみると、兄が小学生のころにかいた家の絵が何枚もあった。今の家とは全然違って、どの部屋にも入口が二つずつあり、庭からも直接入れるようになっていた。一番広い部屋の真ん中には、大きな丸いテーブルが一つかいてあった。",
+      "kana": "にちようび、かぞくでへやをそうじすることになった。ふるいつくえをうごかすと、うしろからだいがくノートがでてきた。ひらいてみると、あにがしょうがくせいのころにかいたいえのえがなんまいもあった。いまのいえとはぜんぜんちがって、どのへやにもいりぐちがふたつずつあり、にわからもちょくせついれるようになっていた。いちばんひろいへやのまんなかには、おおきなまるいテーブルがひとつかいてあった。",
+      "en": "Cleaning on Sunday, we found a notebook behind a desk. My brother's childhood designs gave each room two entrances, including one from the garden. A round table filled the largest room."
+    },
+    {
+      "ja": "絵の下には、まだ覚えたばかりの字で「ここはみんなが好きなことをするところ」と書いてあった。それを読んで、母が急に立った。「古いテーブルなら、まだ庭の向こうの小屋にあるはずよ。」午後はみんなでそのテーブルを洗ったり、足を直したりして過ごした。",
+      "kana": "えのしたには、まだおぼえたばかりのじで「ここはみんながすきなことをするところ」とかいてあった。それをよんで、ははがきゅうにたった。「ふるいテーブルなら、まだにわのむこうのこやにあるはずよ。」ごごはみんなでそのテーブルをあらったり、あしをなおしたりしてすごした。",
+      "en": "Underneath, in a new writer's hand, he had written “A place for everyone to do what they like.” Mum remembered an old table in the shed. We washed it and fixed the legs."
+    },
+    {
+      "ja": "今、父は新聞を読み、母は服を作り、弟は英語の発音を練習している。わたしの友達が泊まる日には、テーブルの足を折って壁に立てる。部屋が前よりずっと広くなったように感じるのは、どうしてだろう。",
+      "kana": "いま、ちちはしんぶんをよみ、はははふくをつくり、おとうとはえいごのはつおんをれんしゅうしている。わたしのともだちがとまるひには、テーブルのあしをおってかべにたてる。へやがまえよりずっとひろくなったようにかんじるのは、どうしてだろう。",
+      "en": "Now Dad reads, Mum sews and my brother practises English. For overnight guests we fold the legs and stand the table against the wall. Why does the room feel so much larger?"
+    },
+    {
+      "ja": "先週、兄が久しぶりに家に来た。ノートを見せると、絵のことはもう忘れていたらしい。ところが、部屋に入るとすぐにテーブルの前に座り、持って来た紙を広げた。新しい家の絵をかくためだった。",
+      "kana": "せんしゅう、あにがひさしぶりにいえにきた。ノートをみせると、えのことはもうわすれていたらしい。ところが、へやにはいるとすぐにテーブルのまえにすわり、もってきたかみをひろげた。あたらしいいえのえをかくためだった。",
+      "en": "Last week my brother didn't remember the notebook. Yet he sat at the table right away and spread out paper to draw another house."
+    }
+  ],
+  "words": [
+    "n3-l68-v37",
+    "n3-l61-v33",
+    "n3-l61-v35",
+    "n3-l53-v34",
+    "n4-l50-v24",
+    "n4-l49-v4",
+    "n4-l48-v18",
+    "n4-l46-v3"
+  ],
+  "questions": [
+    {
+      "id": "n3-story-06-q1",
+      "q": "だれが外国語を勉強したいですか。",
+      "kana": "だれががいこくごをべんきょうしたいですか。",
+      "choices": [
+        "父",
+        "兄",
+        "母",
+        "弟"
+      ],
+      "kanaChoices": [
+        "ちち",
+        "あに",
+        "はは",
+        "おとうと"
+      ],
+      "answer": 3,
+      "why": "When my brother married, his room became free. Dad wanted a reading room, Mum a big desk for sewing, my younger brother a language study and I a guest room. A week of discussion changed nobody's mind.",
+      "shuffled": true
+    },
+    {
+      "id": "n3-story-06-q2",
+      "q": "ノートはどこにありましたか。",
+      "kana": "ノートはどこにありましたか。",
+      "choices": [
+        "机の後ろ",
+        "本の間",
+        "壁の上",
+        "庭"
+      ],
+      "kanaChoices": [
+        "つくえのうしろ",
+        "ほんのあいだ",
+        "かべのうえ",
+        "にわ"
+      ],
+      "answer": 0,
+      "why": "Cleaning on Sunday, we found a notebook behind a desk. My brother's childhood designs gave each room two entrances, including one from the garden. A round table filled the largest room.",
+      "shuffled": true
+    },
+    {
+      "id": "n3-story-06-q3",
+      "q": "午後は何をしましたか。",
+      "kana": "ごごはなにをしましたか。",
+      "choices": [
+        "服を買った",
+        "家を建てた",
+        "絵をかいた",
+        "テーブルを直した"
+      ],
+      "kanaChoices": [
+        "ふくをかった",
+        "いえをたてた",
+        "えをかいた",
+        "テーブルをなおした"
+      ],
+      "answer": 3,
+      "why": "Underneath, in a new writer's hand, he had written “A place for everyone to do what they like.” Mum remembered an old table in the shed. We washed it and fixed the legs.",
+      "shuffled": true
+    }
+  ],
+  "starts": [
+    0.3,
+    26.237,
+    52.821,
+    71.07,
+    86.997
+  ]
+}

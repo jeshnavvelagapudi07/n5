@@ -1,0 +1,119 @@
+{
+  "id": "n3-story-10",
+  "level": "n3",
+  "after": 74,
+  "title": {
+    "ja": "島の時計",
+    "kana": "しまのとけい",
+    "en": "The island clock"
+  },
+  "summary_en": "An island keeps two different times.",
+  "minutes": 7,
+  "length": 604,
+  "paragraphs": [
+    {
+      "ja": "仕事で初めて小さな島に渡ったとき、船を降りてすぐに変なことに気づいた。港の大きな時計が、わたしの腕時計より十分も進んでいたのだ。船の中では携帯電話が使えなかったので、自分の時計が遅れてしまったのだろうと思った。ところが、港の前にある食堂に入ると、壁の時計はわたしの時計とちょうど同じだった。",
+      "kana": "しごとではじめてちいさなしまにわたったとき、ふねをおりてすぐにへんなことにきづいた。みなとのおおきなとけいが、わたしのうでどけいよりじゅっぷんもすすんでいたのだ。ふねのなかではけいたいでんわがつかえなかったので、じぶんのとけいがおくれてしまったのだろうとおもった。ところが、みなとのまえにあるしょくどうにはいると、かべのとけいはわたしのとけいとちょうどおなじだった。",
+      "en": "On my first work trip to an island the harbour clock was ten minutes ahead of my watch. Without phone service on the boat I suspected my watch. But the café opposite showed exactly my time."
+    },
+    {
+      "ja": "島の学校を訪ねる約束は午後一時だった。まだ一時間以上あったので、昼ご飯を食べながら、店の人にどちらが正しいのか聞いてみた。「学校へ行くなら、うちの時計を見てください。船に乗るときだけは、向こうの時計を見た方がいいですよ。」わたしはますますわからなくなった。島から出る船は一日に一本しかない。もし乗れなかったらどうしよう。",
+      "kana": "しまのがっこうをたずねるやくそくはごごいちじだった。まだいちじかんいじょうあったので、ひるごはんをたべながら、みせのひとにどちらがただしいのかきいてみた。「がっこうへいくなら、うちのとけいをみてください。ふねにのるときだけは、むこうのとけいをみたほうがいいですよ。」わたしはますますわからなくなった。しまからでるふねはいちにちにいっぽんしかない。もしのれなかったらどうしよう。",
+      "en": "I had over an hour until my one o'clock school visit. Over lunch I asked which clock was right. “For school use ours. For the boat use the other one.” That confused me more. What if I missed the only boat out?"
+    },
+    {
+      "ja": "学校で子どもたちにその話をすると、みんなが笑った。十年前までは、港の時計も正しい時間を知らせていたそうだ。しかし、帰る人を一緒に港まで来た人たちが、出発の直前まで話し続けるので、船が時間どおりに出られないことが何度もあった。そこで島の人たちは、時計の方を少し早くすることにしたという。",
+      "kana": "がっこうでこどもたちにそのはなしをすると、みんながわらった。じゅうねんまえまでは、みなとのとけいもただしいじかんをしらせていたそうだ。しかし、かえるひとをいっしょにみなとまできたひとたちが、しゅっぱつのちょくぜんまではなしつづけるので、ふねがじかんどおりにでられないことがなんどもあった。そこでしまのひとたちは、とけいのほうをすこしはやくすることにしたという。",
+      "en": "The pupils laughed. Ten years ago both clocks told the right time. But people seeing passengers off talked until the last second and often delayed departures. So the islanders moved the harbour clock forward."
+    },
+    {
+      "ja": "帰りに港へ行くと、もう出発の時間だった。急いで船に乗ろうとしたわたしを、後ろから子どもたちが呼んだ。「まだ十分ありますよ。」一人ずつ手を出して、わたしと握手をした。時計が進んでいたおかげで、わたしも最後までゆっくり別れの言葉を伝えることができた。",
+      "kana": "かえりにみなとへいくと、もうしゅっぱつのじかんだった。いそいでふねにのろうとしたわたしを、うしろからこどもたちがよんだ。「まだじゅうぶんありますよ。」ひとりずつてをだして、わたしとあくしゅをした。とけいがすすんでいたおかげで、わたしもさいごまでゆっくりわかれのことばをつたえることができた。",
+      "en": "At the harbour I hurried to board. “Ten minutes left!” called the children behind me. We shook hands one by one. Thanks to the fast clock, I could take my time saying goodbye."
+    },
+    {
+      "ja": "船の窓から外を見ると、港の時計はもう次の船を待っているように見えた。",
+      "kana": "ふねのまどからそとをみると、みなとのとけいはもうつぎのふねをまっているようにみえた。",
+      "en": "From the boat the clock already seemed to be waiting for the next departure."
+    }
+  ],
+  "words": [
+    "n3-l72-v43",
+    "n3-l71-v28",
+    "n3-l69-v48",
+    "n3-l66-v16",
+    "n3-l66-v23",
+    "n3-l66-v52",
+    "n3-l64-v27",
+    "n3-l63-v34"
+  ],
+  "questions": [
+    {
+      "id": "n3-story-10-q1",
+      "q": "どの時計が進んでいましたか。",
+      "kana": "どのとけいがすすんでいましたか。",
+      "choices": [
+        "腕時計",
+        "食堂の時計",
+        "学校の時計",
+        "港の時計"
+      ],
+      "kanaChoices": [
+        "うでどけい",
+        "しょくどうのとけい",
+        "がっこうのとけい",
+        "みなとのとけい"
+      ],
+      "answer": 3,
+      "why": "On my first work trip to an island the harbour clock was ten minutes ahead of my watch. Without phone service on the boat I suspected my watch. But the café opposite showed exactly my time.",
+      "shuffled": true
+    },
+    {
+      "id": "n3-story-10-q2",
+      "q": "学校へ行くのは何時ですか。",
+      "kana": "がっこうへいくのはなんじですか。",
+      "choices": [
+        "午後二時",
+        "午後一時",
+        "正午",
+        "午前十時"
+      ],
+      "kanaChoices": [
+        "ごごにじ",
+        "ごごいちじ",
+        "しょうご",
+        "ごぜんじゅうじ"
+      ],
+      "answer": 1,
+      "why": "I had over an hour until my one o'clock school visit. Over lunch I asked which clock was right. “For school use ours. For the boat use the other one.” That confused me more. What if I missed the only boat out?",
+      "shuffled": true
+    },
+    {
+      "id": "n3-story-10-q3",
+      "q": "前はどうして船が遅れましたか。",
+      "kana": "まえはどうしてふねがおくれましたか。",
+      "choices": [
+        "話が長くなった",
+        "時計が止まった",
+        "波が高かった",
+        "荷物が多かった"
+      ],
+      "kanaChoices": [
+        "はなしがながくなった",
+        "とけいがとまった",
+        "なみがたかかった",
+        "にもつがおおかった"
+      ],
+      "answer": 0,
+      "why": "The pupils laughed. Ten years ago both clocks told the right time. But people seeing passengers off talked until the last second and often delayed departures. So the islanders moved the harbour clock forward.",
+      "shuffled": true
+    }
+  ],
+  "starts": [
+    0.3,
+    25.109,
+    51.404,
+    75.607,
+    95.519
+  ]
+}

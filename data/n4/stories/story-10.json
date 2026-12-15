@@ -1,0 +1,107 @@
+{
+  "id": "n4-story-10",
+  "level": "n4",
+  "after": 48,
+  "title": {
+    "ja": "届かなかった絵",
+    "kana": "とどかなかったえ",
+    "en": "A drawing that never arrived"
+  },
+  "summary_en": "A postcard finally finds its way home.",
+  "minutes": 4,
+  "length": 302,
+  "paragraphs": [
+    {
+      "ja": "祖父の家を掃除していたら、古い本の間から絵はがきが一枚出て来た。表にはわたしの名前と、子どものころ住んでいた家の住所が書いてあった。でも、切手はどこにもはってなかった。",
+      "kana": "そふのいえをそうじしていたら、ふるいほんのあいだからえはがきがいちまいでてきた。おもてにはわたしのなまえと、こどものころすんでいたいえのじゅうしょがかいてあった。でも、きってはどこにもはってなかった。",
+      "en": "While cleaning Grandpa's house I found a picture postcard in an old book. It had my name and childhood address on the front. There was no stamp."
+    },
+    {
+      "ja": "裏には海の絵がかいてあった。青い海に小さい船が一つあって、その上に赤い帽子の女の子がいた。絵の下には「ミナへ。来年の夏は一緒に海へ行こう」と書いてあった。わたしはその赤い帽子を今でも持っている。祖父が町の店で買ってくれたものだ。絵を見ていると、あの日の海の音まで聞こえるような気がした。",
+      "kana": "うらにはうみのえがかいてあった。あおいうみにちいさいふねがひとつあって、そのうえにあかいぼうしのおんなのこがいた。えのしたには「ミナへ。らいねんのなつはいっしょにうみへいこう」とかいてあった。わたしはそのあかいぼうしをいまでももっている。そふがまちのみせでかってくれたものだ。えをみていると、あのひのうみのおとまできこえるようなきがした。",
+      "en": "On the back a girl in a red hat was on a little boat at sea. “Mina, let's go to the sea next summer.” I still have that red hat Grandpa bought me in town. Looking at the drawing I could almost hear the sea again."
+    },
+    {
+      "ja": "「どうして出さなかったの」と聞いたら、祖父は笑った。「切手を買いに出かけたら、駅で君に会ったんだよ。夏まで待たないで、その日のうちに海に行ったんだ。」",
+      "kana": "「どうしてださなかったの」ときいたら、そふはわらった。「きってをかいにでかけたら、えきできみにあったんだよ。なつまでまたないで、そのひのうちにうみにいったんだ。」",
+      "en": "Why hadn't he sent it? He laughed. “I went out to buy a stamp and met you at the station. Instead of waiting for summer, we went to the sea that very day.”"
+    }
+  ],
+  "words": [
+    "n4-l46-v3",
+    "n4-l41-v20",
+    "n4-l41-v29",
+    "n4-l40-v20",
+    "n4-l40-v21",
+    "n4-l40-v61",
+    "n4-l34-v17",
+    "n4-l34-v18"
+  ],
+  "questions": [
+    {
+      "id": "n4-story-10-q1",
+      "q": "どこではがきを見つけましたか。",
+      "kana": "どこではがきをみつけましたか。",
+      "choices": [
+        "本の間",
+        "海",
+        "駅",
+        "船の中"
+      ],
+      "kanaChoices": [
+        "ほんのあいだ",
+        "うみ",
+        "えき",
+        "ふねのなか"
+      ],
+      "answer": 0,
+      "why": "While cleaning Grandpa's house I found a picture postcard in an old book. It had my name and childhood address on the front. There was no stamp.",
+      "shuffled": true
+    },
+    {
+      "id": "n4-story-10-q2",
+      "q": "絵の女の子は何をかぶっていますか。",
+      "kana": "えのおんなのこはなにをかぶっていますか。",
+      "choices": [
+        "赤い帽子",
+        "青い帽子",
+        "白い帽子",
+        "黒い帽子"
+      ],
+      "kanaChoices": [
+        "あかいぼうし",
+        "あおいぼうし",
+        "しろいぼうし",
+        "くろいぼうし"
+      ],
+      "answer": 0,
+      "why": "On the back a girl in a red hat was on a little boat at sea. “Mina, let's go to the sea next summer.” I still have that red hat Grandpa bought me in town. Looking at the drawing I could almost hear the sea again.",
+      "shuffled": true
+    },
+    {
+      "id": "n4-story-10-q3",
+      "q": "切手を買いに行った日に何をしましたか。",
+      "kana": "きってをかいにいったひになにをしましたか。",
+      "choices": [
+        "掃除しました",
+        "海へ行きました",
+        "本を買いました",
+        "泳ぎました"
+      ],
+      "kanaChoices": [
+        "そうじしました",
+        "うみへいきました",
+        "ほんをかいました",
+        "およぎました"
+      ],
+      "answer": 1,
+      "why": "Why hadn't he sent it? He laughed. “I went out to buy a stamp and met you at the station. Instead of waiting for summer, we went to the sea that very day.”",
+      "shuffled": true
+    }
+  ],
+  "starts": [
+    0.3,
+    14.449,
+    38.594
+  ]
+}

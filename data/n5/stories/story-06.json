@@ -1,0 +1,107 @@
+{
+  "id": "n5-story-06",
+  "level": "n5",
+  "after": 17,
+  "title": {
+    "ja": "母の手紙",
+    "kana": "ははのてがみ",
+    "en": "The key note"
+  },
+  "summary_en": "A note from Mum leaves Yuki with a puzzle.",
+  "minutes": 2,
+  "length": 165,
+  "paragraphs": [
+    {
+      "ja": "ユキへ。今日は会社で残業します。晩ご飯は冷蔵庫の中です。六時に犬にご飯をあげてください。それから、窓を閉めてください。",
+      "kana": "ユキへ。きょうはかいしゃでざんぎょうします。ばんごはんはれいぞうこのなかです。ろくじにいぬにごはんをあげてください。それから、まどをしめてください。",
+      "en": "Yuki, I'm working late. Dinner is in the fridge. Feed the dog at six, then close the windows."
+    },
+    {
+      "ja": "わたしはうちのかぎを忘れました。うちのドアを閉めないでください。七時に帰ります。母より。",
+      "kana": "わたしはうちのかぎをわすれました。うちのドアをしめないでください。しちじにかえります。ははより。",
+      "en": "I forgot my key. Please leave the front door open. I'll be home at seven. Mum."
+    },
+    {
+      "ja": "ユキは学校から帰りました。うちの前に犬がいます。犬の前に母の手紙があります。ドアのかぎはユキの机の上です。机はうちの中です。",
+      "kana": "ユキはがっこうからかえりました。うちのまえにいぬがいます。いぬのまえにははのてがみがあります。ドアのかぎはユキのつくえのうえです。つくえはうちのなかです。",
+      "en": "Yuki came home from school. The dog was by the front door with Mum's note in front of it. Yuki's key was on her desk. Her desk was inside."
+    }
+  ],
+  "words": [
+    "n5-l17-v2",
+    "n5-l17-v11",
+    "n5-l17-v34",
+    "n5-l14-v4",
+    "n5-l10-v1",
+    "n5-l10-v8",
+    "n5-l10-v17",
+    "n5-l10-v21"
+  ],
+  "questions": [
+    {
+      "id": "n5-story-06-q1",
+      "q": "母はどこで残業しますか。",
+      "kana": "はははどこでざんぎょうしますか。",
+      "choices": [
+        "学校",
+        "銀行",
+        "病院",
+        "会社"
+      ],
+      "kanaChoices": [
+        "がっこう",
+        "ぎんこう",
+        "びょういん",
+        "かいしゃ"
+      ],
+      "answer": 3,
+      "why": "Yuki, I'm working late. Dinner is in the fridge. Feed the dog at six, then close the windows.",
+      "shuffled": true
+    },
+    {
+      "id": "n5-story-06-q2",
+      "q": "犬のご飯は何時ですか。",
+      "kana": "いぬのごはんはなんじですか。",
+      "choices": [
+        "八時",
+        "六時",
+        "七時",
+        "五時"
+      ],
+      "kanaChoices": [
+        "はちじ",
+        "ろくじ",
+        "しちじ",
+        "ごじ"
+      ],
+      "answer": 1,
+      "why": "I forgot my key. Please leave the front door open. I'll be home at seven. Mum.",
+      "shuffled": true
+    },
+    {
+      "id": "n5-story-06-q3",
+      "q": "ユキのかぎはどこですか。",
+      "kana": "ユキのかぎはどこですか。",
+      "choices": [
+        "うちの前",
+        "学校",
+        "冷蔵庫",
+        "机の上"
+      ],
+      "kanaChoices": [
+        "うちのまえ",
+        "がっこう",
+        "れいぞうこ",
+        "つくえのうえ"
+      ],
+      "answer": 3,
+      "why": "Yuki came home from school. The dog was by the front door with Mum's note in front of it. Yuki's key was on her desk. Her desk was inside.",
+      "shuffled": true
+    }
+  ],
+  "starts": [
+    0.3,
+    11.963,
+    20.225
+  ]
+}
