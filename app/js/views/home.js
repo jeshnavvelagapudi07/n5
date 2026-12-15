@@ -1,3 +1,4 @@
+import { weeklyCard } from "../coach.js";
 import { h, fill, page, btnLink, link, chip, bar, ring, station, icon, crumbs, STATUS_LABEL } from "../ui.js";
 import * as D from "../data.js";
 import * as store from "../store.js";
@@ -104,6 +105,7 @@ export async function levels() {
     !startedN5 && !startedN3 && !store.settings().placed ? h("a", { class: "card placement-cta", href: "#/placement" },
       icon("gauge", { size: 22 }), h("span", {}, h("strong", {}, "Studied Japanese before? "), "Take the placement test to skip what you know."), h("span", { class: "arr", "aria-hidden": "true" }, "→")) : null,
     planCard(),
+    weeklyCard(),
     h("div", { class: "section-title" }, h("h2", {}, "Your route"), h("p", { class: "sub" }, "Start with kana, then ride the N5 line lesson by lesson.")),
     h("div", { class: "levels stagger" },
       h("a", { class: "card level-card kana", href: "#/kana", style: "--i:0" },

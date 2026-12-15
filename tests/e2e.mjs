@@ -682,6 +682,26 @@ await t("mistake notebook: wrong answers are collected; two right answers clear 
   await p.close();
 });
 
+await t("weekly coach: anonymous AI plan once, checked tasks persist", async () => {
+  const p = await newPage();
+  await p.addInitScript(() => {
+    globalThis.__N5_AI__ = ({ turns }) => {
+      const { base } = JSON.parse(turns[0].text);
+      localStorage.setItem("coach-calls", String(Number(localStorage.getItem("coach-calls"))+1));
+      return { message:"Keep a gentle pace", tasks:base.tasks };
+    };
+  });
+  await go(p,"#/");
+  await p.click("text=Personalize with AI");
+  await p.waitForSelector("text=Keep a gentle pace");
+  await p.locator(".weekly-coach input").first().check();
+  await p.reload();
+  await p.waitForSelector("text=Keep a gentle pace");
+  assert.ok(await p.locator(".weekly-coach input").first().isChecked());
+  assert.equal(await p.evaluate(()=>localStorage.getItem("coach-calls")),"1");
+  await p.close();
+});
+
 await t("pronunciation: compare injected buffers with and without recognition", async () => {
   const p = await newPage();
   await p.addInitScript(() => {

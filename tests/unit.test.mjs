@@ -732,3 +732,28 @@ test("DTW aligns repeated frames, YIN measures sine pitch and normalisation remo
   assert.deepEqual(normalise([100,200,null,400]),[-12,0,null,12]);
   assert.deepEqual(normalise([200,400,800]),normalise([100,200,400]));
 });
+
+test("coach profiles, four XP weeks, anonymous weak items, route checks and cross-device checks", async () => {
+  const { summary, plan, verified } = await import("../app/js/coach.js");
+  const { merge } = await import("../app/js/store.js");
+  const s = merge(null,{ v:1, xp:{"2026-12-14":42,"2026-12-07":33}, settings:{goal:20} });
+  const now = new Date(2026,11,15);
+  const base = summary(s,now);
+  assert.deepEqual(base.xp,[0,0,33,42]);
+  assert.equal(plan(base).tasks[0].href,"#/lesson/1");
+  s.srs["v:first"] = { s:2,due:0 };
+  s.mistakes.x = { q:{ section:"grammar", prompt:"PRIVATE" },wrong:3 };
+  s.tests["jlpt-n3-1"] = { history:[{lang:58,reading:22,listen:49,mondai:[["short",1,5]]}] };
+  s.settings.known = 32;
+  const info = summary(s,now), p = plan(info);
+  assert.equal(info.srs.v[2],1);
+  assert.ok(!JSON.stringify(info).includes("PRIVATE"));
+  assert.equal(p.tasks[0].href,"#/reviews");
+  assert.equal(p.tasks[1].href,"#/lesson/33");
+  assert.match(p.tasks.at(-1).text,/reading/);
+  assert.equal(verified({message:"bad",tasks:[...p.tasks.slice(0,2),{text:"Go",href:"https://example.com"}]},p),p);
+  s.settings.known = 75;
+  assert.ok(plan(summary(s,now)).tasks.every(t=>!t.href.includes("lesson")));
+  const device = key => ({v:1,coach:{ week:info.week, checks:{ [key]:{done:true,at:1} } }});
+  assert.equal(Object.keys(merge(device("a"),device("b")).coach.checks).length,2);
+});
