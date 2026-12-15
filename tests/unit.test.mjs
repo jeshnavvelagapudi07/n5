@@ -532,6 +532,8 @@ test("word lookup resolves polite, plain and inflected course forms at all level
     ["泳ぐ", "泳いで 泳いだ"], ["話す", "話した 話さない"], ["勉強する", "勉強した 勉強しない"],
     ["静か", "静かな 静かだった"], ["走る", "走った 走らない"], ["広げる", "広げた 広げて"],
     ["枯れる", "枯れました 枯れない"], ["裏切る", "裏切って"], ["生きる", "生きた"],
+    ["置く", "置いた 置いて"], ["動かす", "動かして"], ["渡す", "渡さない"],
+    ["くださる", "くださった"], ["おっしゃる", "おっしゃいました"],
   ];
   for (const [dictionary, examples] of cases) for (const sample of examples.split(" ")) {
     const tokens = await wordsIn(sample, "n3");
@@ -550,4 +552,14 @@ test("word lookup preserves unknown text and respects earlier levels after index
   assert.ok(!(await wordsIn(line, "n4")).some(p => p.word?.lesson > 50));
   assert.ok(!(await wordsIn("食べました", 5)).some(p => p.word?.id === "n5-l6-v1"));
   assert.equal((await wordsIn("食べました", 6))[0].word.id, "n5-l6-v1");
+});
+
+test("word lookup keeps particles and copulas separate from homophonic nouns", async t => {
+  t.mock.method(globalThis, "fetch", async url => new Response(readFileSync(url)));
+  const { wordsIn } = await import("../app/js/lookup.js");
+  const matches = async text => (await wordsIn(text, "n3")).filter(p => p.word).map(p => p.text);
+  assert.deepEqual(await matches("わたしは がくせいです。"), ["わたし", "がくせい"]);
+  assert.deepEqual(await matches("昨日、学校へ行きました。"), ["昨日", "学校", "行きました"]);
+  assert.deepEqual(await matches("このかばんは高くて買えませんでした。"), ["この", "かばん", "高くて", "買えませんでした"]);
+  assert.equal((await wordsIn("よかった", "n5"))[0].word.dictionary, "いい");
 });
