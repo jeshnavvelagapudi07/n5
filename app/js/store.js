@@ -9,6 +9,7 @@ const VERSION = 1;
 
 export const DEFAULT_SETTINGS = {
   script: "kana",    // kana | both | kanji — how Japanese text is shown (kanji are taught in the kanji steps)
+  tapWords: true,
   romaji: true,      // show romaji on vocabulary cards
   rate: 0.9,         // speech rate
   theme: "auto",     // auto | light | dark

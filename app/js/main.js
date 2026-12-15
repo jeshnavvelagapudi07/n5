@@ -1,3 +1,4 @@
+import { watchLearning, stopLookup } from "./lookup.js";
 import { route, start, go } from "./router.js";
 import { accountsEnabled } from "./config.js";
 import * as auth from "./auth.js";
@@ -131,6 +132,7 @@ setInterval(updateBadge, 60_000);
 /* ---------- routing ---------- */
 
 async function render(handler, params, path) {
+  stopLookup();
   // Leaving an exam by any link (Home, the logo, the back button): show the sidebar again and stop any sound.
   // Pages that need exam mode turn it back on themselves.
   if (document.body.classList.contains("in-exam")) { document.body.classList.remove("in-exam"); tts.stop(); audio.stop(); }
@@ -171,7 +173,7 @@ async function render(handler, params, path) {
   const slow = setTimeout(() => my === seq && main.replaceChildren(skeleton(kind)), 120);
   try {
     const el = await handler(params);
-    if (my === seq) show(el);
+    if (my === seq) show(el, path);
   } catch (err) {
     if (my !== seq) return;
     if (err.notFound) { show(page({ title: "Page not found", eyebrow: "404" }, empty({ title: err.message, action: btnLink("#/", "Go home", "primary") }))); return; }
@@ -182,9 +184,10 @@ async function render(handler, params, path) {
   }
 }
 
-function show(el) {
+function show(el, path = "") {
   const swap = () => {
     main.replaceChildren(el);
+    watchLearning(el, path);
     const title = el.querySelector("h1")?.textContent;
     document.title = title ? `${title} · Nihongo Michi` : "Nihongo Michi";
     window.scrollTo(0, 0);

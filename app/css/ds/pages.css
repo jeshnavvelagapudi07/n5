@@ -767,3 +767,27 @@ a.stat-link:hover .stat, a.stat-link:focus-visible .stat { transform: translateY
 .learned-en { color: var(--ink-2); overflow-wrap: anywhere; }
 .learned-st { font-size: var(--fs-sm); color: var(--ink-3, var(--ink-2)); white-space: nowrap; }
 @media (max-width: 540px) { .learned-row { grid-template-columns: 1fr auto; } .learned-en { grid-column: 1 / -1; grid-row: 2; } }
+
+/* Inline dictionary controls follow the surrounding Japanese typography. */
+button.w[data-id], .word button.w[data-id] {
+  display: inline; font: inherit; letter-spacing: inherit; color: inherit; cursor: pointer;
+  padding: 0; border: 0; background: transparent; text-align: inherit; white-space: inherit;
+  text-decoration: underline dotted color-mix(in srgb, var(--ai) 50%, transparent);
+  text-underline-offset: .2em; overflow-wrap: anywhere;
+}
+button.w[data-id]:is(:hover, :focus-visible) {
+  background: var(--paper-2); color: var(--ai); text-decoration-style: solid;
+}
+dialog.word-popup {
+  margin: auto; padding: 0; width: min(24rem, 92vw); max-height: 85dvh;
+  background: var(--surface); color: var(--ink); border: 1px solid var(--line);
+  border-radius: 1.25rem; box-shadow: 0 1rem 4rem #0003;
+}
+.word-popup::backdrop { background: #10152278; }
+.lookup-content { padding: 1.25rem; overflow-wrap: anywhere; }
+.lookup-meta, .lookup-head { display: flex; align-items: center; gap: .75rem; }
+.lookup-meta .btn { margin-left: auto; }
+.lookup-head h2 { margin: 0; font-size: 1.75rem; line-height: 1.4; }
+.lookup-head { margin-top: 1rem; }
+.lookup-gloss { margin: .75rem 0 1.25rem; }
+.lookup-content .btn-primary { width: 100%; }

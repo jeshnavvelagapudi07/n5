@@ -136,6 +136,109 @@ await t("failing a quiz does not complete the step and shows study links", async
   await p.close();
 });
 
+await t("tap words: grammar popup, keyboard, reviews, settings and exam isolation", async () => {
+  const p = await newPage({ viewport: { width: 360, height: 740 }, hasTouch: true });
+  const grammar = "#/lesson/1/grammar/n5-l1-g1";
+  await go(p, grammar);
+  const word = p.locator('.examples button.w[data-id="n5-l1-v1"]').first();
+  await word.tap();
+  const dialog = p.getByRole("dialog", { name: "わたし" });
+  await dialog.waitFor();
+  assert.match(await dialog.innerText(), /I; me/);
+  assert.match(await dialog.innerText(), /N5/);
+  assert.equal(await dialog.getByRole("link", { name: "Lesson 1" }).getAttribute("href"), "#/lesson/1");
+  assert.ok(await dialog.evaluate(d => d.scrollWidth <= d.clientWidth));
+  const axe = readFileSync(createRequire(import.meta.url).resolve("axe-core/axe.min.js"), "utf8");
+  await p.evaluate(axe);
+  for (const theme of ["light", "dark"]) {
+    await p.evaluate(value => { document.documentElement.dataset.theme = value; }, theme);
+    await dialog.evaluate(async d => Promise.all(d.getAnimations({ subtree: true }).map(a => a.finished)));
+    const issues = await p.evaluate(async () => (await globalThis.axe.run(document.querySelector(".word-popup")))
+      .violations.filter(v => ["serious", "critical"].includes(v.impact)).map(v => v.id));
+    assert.deepEqual(issues, []);
+  }
+  await dialog.getByRole("button", { name: "Add to my reviews" }).click();
+  assert.ok(await dialog.getByText("In your reviews").isDisabled());
+  await p.keyboard.press("Escape");
+  await dialog.waitFor({ state: "hidden" });
+  assert.ok(await word.evaluate(b => b === document.activeElement));
+  await word.press("Enter");
+  await dialog.getByText("In your reviews").waitFor();
+  await p.touchscreen.tap(5, 5);
+  await dialog.waitFor({ state: "hidden" });
+  await p.reload();
+  await word.click();
+  await dialog.getByText("In your reviews").waitFor();
+  assert.ok(await p.evaluate(() => JSON.parse(localStorage.getItem("n5-progress")).srs["v:n5-l1-v1"]));
+  await p.keyboard.press("Escape");
+  await p.getByText("Check yourself", { exact: false }).click();
+  await p.locator(".q-card .choice").first().waitFor();
+  assert.equal(await p.locator(".quiz button.w").count(), 0);
+  await go(p, "#/lesson/4/test");
+  await p.click("text=Start the test");
+  await p.locator(".q-card .choice").first().waitFor();
+  await p.evaluate(async () => (await import("./app/js/lookup.js")).enhance(document.querySelector("main")));
+  assert.equal(await p.locator("main button.w").count(), 0);
+  await go(p, "#/settings");
+  await p.getByRole("switch", { name: "Tap words for meanings" }).click();
+  await go(p, grammar);
+  await p.locator(".examples li").first().waitFor();
+  assert.equal(await p.locator("main button.w").count(), 0);
+  await p.close();
+});
+
+await t("tap words: vocabulary card, reading, notebook and late chat replies", async () => {
+  const p = await newPage();
+  await p.addInitScript(() => {
+    Object.defineProperty(window, "speechSynthesis", { value: {
+      getVoices: () => [{ lang: "ja-JP" }], cancel() {},
+      speak(u) { window.lastReading = u.text; u.onend(); },
+    } });
+    window.SpeechSynthesisUtterance = class { constructor(text) { this.text = text; } };
+  });
+  await go(p, "#/settings");
+  await p.locator("#script-sel").selectOption("both");
+  await go(p, "#/lesson/6/vocab/1");
+  await p.locator('.word-head button.w[data-id="n5-l6-v1"]').click();
+  const popup = p.locator("dialog.word-popup");
+  await popup.getByText("食べる", { exact: true }).waitFor();
+  await popup.getByText("たべる", { exact: true }).waitFor();
+  await popup.locator("button.speak").click();
+  assert.equal(await p.evaluate(() => window.lastReading), "たべる");
+  await p.keyboard.press("Escape");
+  await p.getByLabel("Hide meanings", { exact: false }).check();
+  await p.locator(".word.hidden-meaning").first().waitFor();
+  assert.equal(await p.locator(".word button.w").count(), 0);
+  await p.getByLabel("Hide meanings", { exact: false }).uncheck();
+  await p.locator('.word-head button.w[data-id="n5-l6-v1"]').click();
+  await popup.getByText("Lesson 6").click();
+  await p.waitForURL("**/#/lesson/6");
+  await go(p, "#/kana/read/b1");
+  await p.click("text=Start reading");
+  await p.locator(".read-text button.w").first().click();
+  await popup.waitFor();
+  await p.keyboard.press("Escape");
+  await p.evaluate(async () => {
+    const store = await import("./app/js/store.js");
+    store.noteAnswer({ type: "context", section: "vocab", prompt: "食べました", choices: ["A","B","C","D"],
+      answer: 0, ref: { lesson: 6 } }, false);
+  });
+  await go(p, "#/mistakes");
+  await p.locator('.m-prompt button.w[data-id="n5-l6-v1"]').click();
+  await popup.getByText("食べる", { exact: true }).waitFor();
+  await p.keyboard.press("Escape");
+  await go(p, "#/chat/intro");
+  await p.locator(".bubble.ai button.w").first().waitFor();
+  await p.evaluate(() => {
+    const line = document.createElement("p");
+    document.querySelector(".chat-log").append(line);
+  });
+  await p.evaluate(() => { document.querySelector(".chat-log > p:last-child").textContent = "行かない"; });
+  await p.locator('.chat-log button.w[data-id="n5-l5-v1"]').click();
+  await popup.getByText("行く", { exact: true }).waitFor();
+  await p.close();
+});
+
 await t("grammar point: explanation, examples, check quiz", async () => {
   const p = await newPage();
   await go(p, "#/lesson/1/grammar/n5-l1-g1");
@@ -703,6 +806,8 @@ await t("leaving an exam by Home or Back brings the sidebar back", async () => {
     await p.click("text=I'm ready");
     await p.locator(".eq").first().waitFor();
     assert.ok(await p.evaluate(() => document.body.classList.contains("in-exam")), "exam mode hides the sidebar");
+    await p.evaluate(async () => (await import("./app/js/lookup.js")).enhance(document.querySelector("main")));
+    assert.equal(await p.locator("body.in-exam button.w").count(), 0, "no dictionary controls during a mock");
     if (how === "home") await p.evaluate(() => { location.hash = "#/"; });
     else await p.goBack();
     await p.locator("main h1").first().waitFor();

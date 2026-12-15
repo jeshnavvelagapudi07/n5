@@ -44,6 +44,7 @@ export async function settings() {
         h("select", { id: "script-sel", "aria-describedby": "script-help", onchange: (e) => store.setSetting("script", e.target.value) },
           [["kana", "Hiragana & katakana only (recommended)"], ["both", "Kanji with kana underneath"], ["kanji", "Kanji only"]]
             .map(([v, t]) => h("option", { value: v, selected: s.script === v }, t)))),
+      row("Tap words for meanings", "Open a word’s meaning and add it to reviews while studying.", sw("tapWords", "Tap words for meanings")),
       row("Romaji on word cards", "Show the Latin spelling under each word.", sw("romaji", "Show romaji on word cards")),
       row("Animations", "Page transitions, card motion and petals. “Reduced” keeps only what helps you follow along.",
         seg("motion", [["auto", "Full"], ["reduce", "Reduced"]], s.motion, (v) => { store.setSetting("motion", v); applyTheme(); }, "Animations"))),

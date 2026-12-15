@@ -563,3 +563,13 @@ test("word lookup keeps particles and copulas separate from homophonic nouns", a
   assert.deepEqual(await matches("このかばんは高くて買えませんでした。"), ["この", "かばん", "高くて", "買えませんでした"]);
   assert.equal((await wordsIn("よかった", "n5"))[0].word.dictionary, "いい");
 });
+
+test("word lookup is enabled for older saves and the preference and reviews merge", async () => {
+  const { merge } = await import("../app/js/store.js");
+  const older = { v: 1, updated: 1, settings: {}, srs: { "v:n5-l1-v1": S.learn(10) } };
+  const newer = { v: 1, updated: 2, settings: { tapWords: false }, srs: { "v:n3-l51-v1": S.learn(20) } };
+  assert.equal(merge(null, older).settings.tapWords, true);
+  const result = merge(older, newer);
+  assert.equal(result.settings.tapWords, false);
+  assert.deepEqual(result.srs, { ...older.srs, ...newer.srs });
+});

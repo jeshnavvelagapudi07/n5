@@ -173,8 +173,8 @@ export function wordCard(w, hide = false) {
     onclick: hide ? () => card.classList.toggle("hidden-meaning") : null,
     onkeydown: hide ? (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); card.classList.toggle("hidden-meaning"); } } : null },
     h("div", { class: "word-head" },
-      h("span", { lang: "ja", class: `w${wlen(G.display(w))}` }, G.display(w)), speakBtn(w.kana)),
-    w.kanji && getMode() !== "kana" ? h("p", { lang: "ja", class: "kana" }, w.kana) : null,
+      h("span", { lang: "ja", "data-lookup-word": w.id, class: `w${wlen(G.display(w))}` }, G.display(w)), speakBtn(w.kana)),
+    w.kanji && getMode() !== "kana" ? h("p", { lang: "ja", "data-lookup-word": w.id, class: "kana" }, w.kana) : null,
     store.settings().romaji ? h("p", { class: "romaji" }, w.romaji) : null,
     meaning,
     h("p", { class: "type" }, w.type));

@@ -26,7 +26,7 @@ export function mistakes() {
         h("p", { class: "sub" }, `Practise up to ${SESSION} at a time, the most-missed first. Answer one right twice and it leaves the notebook.`),
         h("div", { class: "row" }, btn(`Practise ${Math.min(SESSION, list.length)} ${kind === "all" ? "" : KINDS.find(([k]) => k === kind)[1].toLowerCase() + " "}now →`, () => practise(list), "primary lg"))),
       seg("kind", KINDS.filter(([k]) => counts[k]).map(([k, t]) => [k, `${t} ${counts[k]}`]), kind, (v) => { kind = v; draw(); }, "Show"),
-      h("ul", { class: "mistake-list" }, list.map((m) => h("li", { class: "card mistake" },
+      h("ul", { class: "mistake-list" }, list.map((m) => h("li", { class: "card mistake", "data-lookup-lesson": m.q.ref?.lesson },
         h("p", { class: "sub" }, `${m.q.label || "Choose the best answer."} · missed ${m.wrong}×${m.right ? `, right ${m.right}× since` : ""} · ${fmt.format(m.last)}`),
         h("p", { class: "m-prompt", lang: "ja" }, m.q.prompt, m.q.sub ? h("span", { class: "sub" }, ` (${m.q.sub})`) : null),
         h("p", { class: "m-answer" }, "Answer: ", h("strong", { lang: "ja" }, m.q.choices[m.q.answer])),

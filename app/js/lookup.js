@@ -1,4 +1,8 @@
 // Keep each inflected surface tied to its course entry, including the permanent SRS id.
+import { h, btn, speakBtn } from "./ui.js";
+import * as tts from "./tts.js";
+import * as store from "./store.js";
+import { kanaOnly } from "./kana.js";
 import * as D from "./data.js";
 
 const endings = "うくぐすつぬぶむる";
@@ -15,6 +19,7 @@ const spellings = new Map(Object.entries({
   ほんとうに: "本当に", あとで: "後で", いっしょに: "一緒に", ごはん: "ご飯",
 }));
 
+const entries = new Map();
 function forms(w) {
   const clean = s => s.replace(/［[^］]*］/g, "").replace(/（([^）]+)）/g, "／$1").replace(/[。！]$/, "").replace(/^～|～$/g, "").trim();
   const reading = clean(w.kana).split(/[、／]/)[0];
@@ -78,6 +83,7 @@ function forms(w) {
       add(s, "な に で だった ではない じゃない じゃなかった", entry);
     }
   }
+  entries.set(w.id, entry);
   return variants;
 }
 
@@ -135,4 +141,114 @@ export async function wordsIn(text, level = "n3") {
   }
   if (start < text.length) parts.push({ text: text.slice(start) });
   return parts;
+}
+
+// Keep interactive elements, answer areas and hidden-meaning cards untouched.
+const excluded = [
+  "a,button,dialog,input,select,textarea,script,style,svg,rt",
+  "[role=button],[aria-hidden=true],[contenteditable],[role=option],[role=radio]",
+  ".exam-root,.quiz,.q-card,.choice,.choices,.word[tabindex],.kanji-head,.kanji dd",
+].join(",");
+const enabled = () => store.settings().tapWords !== false && !document.body.classList.contains("in-exam");
+
+function popup(word) {
+  if (!enabled()) return;
+  const key = "v:" + word.id;
+  document.querySelector("dialog.word-popup[open]")?.close();
+  const name = kanaOnly() ? word.reading : word.dictionary;
+  const dialog = h("dialog", { class: "word-popup", "aria-labelledby": "lookup-name" });
+  const close = () => dialog.close();
+  const review = btn("Add to my reviews", () => {
+    store.learnItems([key]);
+    markAdded();
+  }, "primary");
+  function markAdded() {
+    review.textContent = "In your reviews";
+    review.disabled = true;
+  }
+  if (store.get().srs[key]) markAdded();
+  const sound = h("span");
+  const listen = () => sound.replaceChildren(speakBtn(word.reading));
+  if (word.audio) {
+    const audio = h("audio", { src: word.audio });
+    sound.append(btn("Play audio", async () => {
+      try { await audio.play(); }
+      catch { sound.replaceChildren("Audio unavailable"); }
+    }, "small"));
+    dialog.addEventListener("close", () => audio.pause());
+  } else if (tts.available()) listen();
+  else tts.ready().then(ok => { if (ok && dialog.open) listen(); });
+
+  dialog.append(h("div", { class: "lookup-content" },
+    h("div", { class: "lookup-meta" },
+      h("span", { class: "chip" }, D.levelOf(word.lesson).toUpperCase()),
+      h("a", { href: "#/lesson/" + word.lesson, onclick: close }, "Lesson " + word.lesson),
+      btn("Close", close, "ghost small")),
+    h("div", { class: "lookup-head" },
+      h("h2", { id: "lookup-name", lang: "ja" }, name), sound),
+    name !== word.reading ? h("p", { class: "sub", lang: "ja" }, word.reading) : null,
+    h("p", { class: "lookup-gloss" }, word.meaning),
+    h("div", { "aria-live": "polite" }, review)));
+  dialog.addEventListener("click", e => { if (e.target === dialog) close(); });
+  dialog.addEventListener("close", () => { tts.stop(); dialog.remove(); }, { once: true });
+  document.body.append(dialog);
+  dialog.showModal();
+}
+
+// Split text nodes only. Leave the view's controls, listeners and formatting intact.
+export async function enhance(root, level = "n3") {
+  if (!enabled() || root.closest(excluded)) return;
+  const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+  const jobs = [];
+  for (let node = walker.nextNode(); node; node = walker.nextNode()) {
+    const parent = node.parentElement;
+    if (!/[ぁ-ヺ一-鿿]/.test(node.data) || parent.closest(excluded)) continue;
+    const limit = Number(parent.closest("[data-lookup-lesson]")?.dataset.lookupLesson) || level;
+    jobs.push(wrap(node, limit));
+  }
+  await Promise.all(jobs);
+}
+
+async function wrap(node, level) {
+  const text = node.data;
+  const parts = await wordsIn(text, level);
+  if (!node.parentElement || !enabled() || node.data !== text || node.parentElement.closest(excluded)) return;
+  const id = node.parentElement.closest("[data-lookup-word]")?.dataset.lookupWord;
+  const entry = entries.get(id);
+  if (entry && entry.lesson <= (typeof level === "number" ? level : D.LEVELS[level].last)) {
+    parts.splice(0, parts.length, { text, word: entry });
+  }
+  if (!parts.some(p => p.word)) return;
+  node.replaceWith(...parts.map(p => p.word ? h("button", {
+    type: "button", class: "w", "data-id": p.word.id, lang: "ja",
+    "aria-haspopup": "dialog", title: "Show meaning", onclick: () => popup(p.word),
+  }, p.text) : p.text));
+}
+
+let observer;
+export function stopLookup() {
+  observer?.disconnect();
+  document.querySelector("dialog.word-popup[open]")?.close();
+}
+
+// Only learning routes opt in. Observe new replies, notebook filters and redrawn cards.
+export function watchLearning(root, path) {
+  const lesson = path.match(/^\/lesson\/(\d+)(?:\/(?:goal|vocab|grammar|kanji|self|speak|talk)(?:\/.*)?)?$/);
+  if (!enabled() || (!lesson && !/^\/(?:chat|mistakes|read|kana\/read)(?:\/|$)/.test(path))) return;
+  const level = lesson ? Number(lesson[1]) : path.startsWith("/kana/") ? "n5" : "n3";
+  const scan = el => {
+    // A first visit offline may lack some vocabulary files. Keep the page readable.
+    enhance(el, level).catch(() => {});
+  };
+  observer = new MutationObserver(changes => {
+    for (const change of changes) for (const node of change.addedNodes) {
+      if (!node.isConnected) continue;
+      if (node.nodeType === Node.ELEMENT_NODE) scan(node);
+      // Chat views can also replace a message via textContent.
+      else if (node.nodeType === Node.TEXT_NODE && change.target.closest(".chat-log") &&
+               !change.target.closest(excluded) && !change.target.querySelector("button.w")) scan(change.target);
+    }
+  });
+  observer.observe(root, { childList: true, subtree: true });
+  scan(root);
 }
