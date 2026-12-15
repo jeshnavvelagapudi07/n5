@@ -12,7 +12,7 @@ stages reuse earlier ones. Mark each stage **Done (commit)** here when it is fin
 | E | Daily goal, XP, badges, weekly league — **Done** (`09c8dcd`) | 5 |
 | F | AI role-play missions — **Done** (`ef24865`) | 6 |
 | G | AI diary corrections — **Done** (`1d2a98b`) | 7 |
-| H | Pronunciation score | 8 |
+| H | Pronunciation score — **Done** (`3d42cbe`) | 8 |
 | I | AI weekly study coach | 9 |
 | J | Make practice from your own text | 10 |
 

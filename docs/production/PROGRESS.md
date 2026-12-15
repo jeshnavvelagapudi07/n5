@@ -2,6 +2,12 @@
 
 Updated incrementally. Newest entry first.
 
+## 2026-12-15 — Stage H, Pronunciation score
+
+Choose Pronunciation score in lesson speaking practice to compare a recording with an AivisSpeech example.
+
+Added 75 reference clips and a --shadow option to the audio tool. Rhythm uses 10 ms energy frames and dynamic time warping. Pitch uses voiced frames relative to the speaker median. Word similarity uses recognition where supported. The highlighted word is an estimate. Unit tests use tones and browser tests inject buffers with and without transcripts.
+
 ## 2026-12-15 — Stage G, AI diary corrections
 
 Diary rotates 60 prompts across three levels and lets you save writing with or without AI feedback.

@@ -28,6 +28,7 @@ Last updated: 2026-12-14 (after the admin mode + content editor, commit `e681fbb
   Brevo free tier. No credit card anywhere. Never click "Start free trial", "Upgrade" or "Blaze".
 
 ### What a learner gets
+- Choose Pronunciation score in lesson speaking practice to compare a recording with an AivisSpeech example.
 - Diary rotates 60 prompts across three levels and lets you save writing with or without AI feedback.
 - Open Talk → Practice missions for 30 role-plays with goals, useful words and offline examples.
 - Choose a daily goal of 20, 50 or 100 XP in Settings. Find badges under Progress and optionally join the weekly league with an account.
