@@ -13,7 +13,7 @@ stages reuse earlier ones. Mark each stage **Done (commit)** here when it is fin
 | F | AI role-play missions — **Done** (`ef24865`) | 6 |
 | G | AI diary corrections — **Done** (`1d2a98b`) | 7 |
 | H | Pronunciation score — **Done** (`3d42cbe`) | 8 |
-| I | AI weekly study coach | 9 |
+| I | AI weekly study coach — **Done** (`8e2b5d6`) | 9 |
 | J | Make practice from your own text | 10 |
 
 ---

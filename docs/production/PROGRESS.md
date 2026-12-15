@@ -2,6 +2,12 @@
 
 Updated incrementally. Newest entry first.
 
+## 2026-12-15 — Stage I, AI weekly study coach
+
+Home shows a weekly checklist based on study history. Optional AI personalization uses anonymous study statistics.
+
+The rules cover reviews, lesson progress, missed items, mock performance and daily goals. New mock attempts retain scores by question type. The weekly summary excludes learner text. The optional rewrite is cached and limited to the supplied routes. Tests cover different study profiles, link validation, saved checks and repeat visits.
+
 ## 2026-12-15 — Stage H, Pronunciation score
 
 Choose Pronunciation score in lesson speaking practice to compare a recording with an AivisSpeech example.
