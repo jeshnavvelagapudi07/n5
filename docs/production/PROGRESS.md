@@ -2,6 +2,12 @@
 
 Updated incrementally. Newest entry first.
 
+## 2026-12-15 — Stage G, AI diary corrections
+
+Diary rotates 60 prompts across three levels and lets you save writing with or without AI feedback.
+
+Write 3–5 sentences (up to 400 characters). Optional feedback shows a word-level comparison, notes and validated grammar links. The calendar retains the latest 200 text entries. Saving earns 10 XP. Tests cover diffs, links, merged entries, feedback and the notebook.
+
 ## 2026-12-15 — Stage F, AI role-play missions
 
 Open Talk → Practice missions for 30 role-plays with goals, useful words and offline examples.
