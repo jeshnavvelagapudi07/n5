@@ -62,34 +62,93 @@ async function t(name, fn) {
   }
 }
 
-await t("owner UX: Home spacing across themes and sizes, courses and diary", async () => {
+async function checkControls(p) {
+  const issues = await p.locator("button,.btn").evaluateAll(els=>{
+    const ctx = document.createElement("canvas").getContext("2d",{willReadFrequently:true});
+    const issues = [];
+    for (const el of els) {
+      if (["btn-primary","btn-secondary","btn-quiet"].filter(c=>el.classList.contains(c)).length!==1) issues.push(el.outerHTML.slice(0,120));
+      const style = getComputedStyle(el);
+      for (const key of ["color","backgroundColor","borderTopColor","outlineColor"]) {
+        ctx.clearRect(0,0,1,1);
+        ctx.fillStyle=style[key];
+        ctx.fillRect(0,0,1,1);
+        const [r,g,b,a]=ctx.getImageData(0,0,1,1).data;
+        const max=Math.max(r,g,b), d=max-Math.min(r,g,b);
+        if (!d || !a) continue;
+        const hue=(360+60*(max===r ? (g-b)/d : max===g ? 2+(b-r)/d : 4+(r-g)/d))%360;
+        if (hue>=190 && hue<=250) issues.push([el.className,key,style[key]]);
+      }
+    }
+    return issues;
+  });
+  assert.deepEqual(issues,[],p.url()+" "+JSON.stringify(issues));
+}
+
+await t("owner UX: dashboard fit, navigation, palette, courses and diary", async () => {
   const p = await newPage();
   await go(p,"#/");
   for (const theme of ["light","dark"]) {
-    for (const width of [1920,1280,360]) {
-      await p.setViewportSize({width,height:width===360 ? 800 : 1080});
-      await p.evaluate(t=>localStorage.setItem("n5-progress",JSON.stringify({v:1,settings:{theme:t,known:7}})),theme);
-      await p.reload();
-      await p.waitForSelector(".level-card.current.n5");
-      await p.evaluate(()=>document.fonts.ready);
-      assert.match(await p.locator(".continue").innerText(),/Lesson 8: Describing people and things/);
+    for (const width of [1920,1366,1280,360]) {
+      await p.setViewportSize({width,height:width===360 ? 740 : width===1366 ? 768 : 1080});
+      const shot = async name=>{
+        await p.evaluate(()=>document.fonts.ready);
+        await checkControls(p);
+        assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),name+" overflows at "+width);
+        if (process.env.SHOT && [1920,360].includes(width)) await p.screenshot({path:process.env.SHOT+"/"+name+"-"+width+"-"+theme+".png",fullPage:true});
+      };
+      const home = async known=>{
+        await p.evaluate(({theme,known})=>localStorage.setItem("n5-progress",JSON.stringify({v:1,settings:{theme,known}})),{theme,known});
+        await p.goto(BASE+"#/");
+        await p.reload();
+      };
+      await home(0);
+      await p.waitForSelector(".welcome-card");
+      assert.equal(await p.locator("main .card").count(),1);
+      assert.equal(await p.locator(".welcome-card .btn").count(),2);
+      await shot("home-new");
+      await home(7);
+      await p.waitForSelector(".suggest a");
+      await shot("home-returning");
+      assert.match(await p.locator(".next-study").innerText(),/Describing people and things/);
+      assert.equal(await p.locator(".today-tile").count(),3);
+      assert.equal(await p.locator(".learn-nav a:visible").count(),width===360 ? 5 : 6);
+      assert.ok(await p.locator(".topbar a[href='#/search']").isVisible());
+      assert.ok(await p.evaluate(()=>document.querySelector(".today-grid").getBoundingClientRect().bottom<=
+        (innerWidth<1024 ? document.querySelector(".rail").getBoundingClientRect().top : innerHeight)),"Today clipped at "+width);
       const boxes = await p.locator("main .card").evaluateAll(els=>els.map(e=>e.getBoundingClientRect().toJSON()));
-      assert.ok(boxes.length>=10);
+      assert.equal(boxes.length,4);
       for (const [i,a] of boxes.entries()) for (const b of boxes.slice(i+1)) {
         assert.ok(Math.max(a.left-b.right,b.left-a.right,a.top-b.bottom,b.top-a.bottom)>=12,JSON.stringify({width,theme,a,b}));
       }
-      assert.equal(await p.locator(".level-card").evaluateAll(els=>new Set(els.map(e=>e.offsetTop)).size),1);
-      if (process.env.SHOT && width!==1280) await p.screenshot({path:process.env.SHOT+"/home-"+width+"-"+theme+".png",fullPage:true});
+      await p.click(".next-study a[href='#/courses']");
+      await p.waitForSelector(".level-card.current.n5");
+      assert.deepEqual(await p.locator(".level-card h2").allTextContents(),["Kana","N5","N4","N3","N2","N1"]);
+      await shot("courses");
+      await p.click(".learn-nav a[href='#/practice']");
+      await p.waitForSelector(".tool-grid a");
+      assert.equal(await p.locator(".tool-grid a").count(),13);
+      await shot("practice");
+      await p.click(".learn-nav a[href='#/progress']");
+      await p.waitForSelector(".weekly-coach + .plan");
+      await shot("progress");
     }
   }
-  await p.click('a[href="#/courses"]:has-text("Courses")');
-  await p.waitForSelector(".course-grid.expanded");
-  assert.equal(await p.locator(".level-card").count(),6);
-  await go(p,"#/diary");
+  await p.click(".learn-nav a[href='#/practice']");
+  await p.click(".tool[href='#/mock/listening']");
+  await p.waitForSelector(".drill-group .drill");
+  assert.equal(await p.locator(".drill-group").count(),1);
+  await go(p,"#/n4/mock/drills");
+  await p.waitForSelector(".drill-group .drill");
+  assert.equal(await p.locator(".drill-group").count(),3);
+  await p.click(".learn-nav a[href='#/practice']");
+  await p.click(".tool[href='#/diary']");
+  await p.waitForSelector(".learn-nav a[href='#/practice'][aria-current]");
+  await p.waitForSelector(".entry-error");
+  await checkControls(p);
   const save = p.getByRole("button",{name:"Save entry"});
   await p.locator(".entry-error").waitFor();
   assert.ok(await save.isDisabled());
-  if (process.env.SHOT) await p.screenshot({path:process.env.SHOT+"/diary-error.png",fullPage:true});
   await p.getByLabel("Type romaji").uncheck();
   await p.fill("textarea","hello");
   assert.ok(await save.isDisabled());
@@ -105,12 +164,33 @@ await t("owner UX: Home spacing across themes and sizes, courses and diary", asy
   await p.close();
 });
 
+await t("Home suggestions follow notebook, story, mission and drill priority", async () => {
+  const p = await newPage();
+  await go(p,"#/");
+  const state = {v:1,settings:{known:12},mistakes:{sample:{last:Date.now()-90000000}}};
+  async function check(href) {
+    await p.evaluate(data=>localStorage.setItem("n5-progress",JSON.stringify(data)),state);
+    await p.reload();
+    await p.waitForSelector(".suggest a");
+    assert.equal(await p.locator(".suggest a").getAttribute("href"),href);
+  }
+  await check("#/mistakes");
+  state.mistakes = {};
+  await check("#/read/n5-story-01");
+  state.settings.known = 7;
+  await check("#/missions/m01");
+  state.talks = Object.fromEntries(JSON.parse(readFileSync("data/missions.json","utf8")).map(m=>[m.id,3]));
+  await check("#/mock/drill/kreading");
+  await p.close();
+});
+
 await t("home: level picker, then the N5 path: 25 lessons, 5 checkpoints, mock", async () => {
   const p = await newPage();
-  await go(p, "#/");
+  await go(p, "#/courses");
+  await p.waitForSelector(".level-card");
   assert.equal(await p.locator(".level-card").count(), 6, "kana, N5, N4 and N3–N1");
   assert.equal(await p.locator(".level-card.soon").count(), 2);
-  await p.click(".level-card.n5");
+  await p.click(".level-card.n5 > .btn");
   await p.locator(".path").waitFor();
   assert.equal(await p.locator(".path .node").count(), 31);
   assert.match(await p.locator(".card.next").innerText(), /Lesson 1/);
@@ -771,7 +851,7 @@ await t("weekly coach: anonymous AI plan once, checked tasks persist", async () 
       return { message:"Keep a gentle pace", tasks:base.tasks };
     };
   });
-  await go(p,"#/");
+  await go(p,"#/progress");
   assert.equal(await p.locator(".weekly-coach input").count(),3);
   await p.click("text=Show all (5)");
   assert.equal(await p.locator(".weekly-coach input").count(),5);
@@ -1130,7 +1210,7 @@ await t("mock exam: a refresh resumes where you left off; missing audio is annou
 
 await t("exam goal: pick a JLPT date, see the countdown and pace; install row in settings", async () => {
   const p = await newPage();
-  await go(p, "#/");
+  await go(p, "#/progress");
   const card = p.locator(".card.plan");
   await card.locator("button:has-text('JLPT N5')").click();
   await card.locator("text=When is your JLPT N5?").waitFor();
@@ -1155,7 +1235,7 @@ await t("exam goal: pick a JLPT date, see the countdown and pace; install row in
   await p.fill("input[aria-label='JLPT exam date']", "");
   await p.locator("input[aria-label='JLPT exam date']").dispatchEvent("change");
   assert.ok(await p.locator(".set-row:has-text('Install the app')").isVisible());
-  await go(p, "#/");
+  await go(p, "#/progress");
   await p.locator(".card.plan .plan-ico").waitFor();
   await p.close();
 });
@@ -1176,7 +1256,7 @@ await t("exam goal: N4 with 12 lessons studied before; the AI plans once and the
   // lessons studied elsewhere are set in Settings (the goal card asks only for the level and the date)
   await go(p, "#/settings");
   await p.locator("select[aria-label='Lessons studied before']").selectOption("12");
-  await go(p, "#/");
+  await go(p, "#/progress");
   const card = p.locator(".card.plan");
   assert.equal(await card.locator("select").count(), 0, "no 'studied before' question on the goal card");
   await card.locator("button:has-text('JLPT N4')").click();
@@ -1202,7 +1282,7 @@ await t("exam goal: N4 with 12 lessons studied before; the AI plans once and the
   assert.match(await p.locator(".node.skipped").first().innerText(), /Studied before/);
   assert.match(await p.locator(".card.next").innerText(), /Lesson 13/);
   // a reload keeps the plan without asking the AI again
-  await go(p, "#/");
+  await go(p, "#/progress");
   await p.reload();
   await p.locator("main h1").first().waitFor();
   await card.locator(".goal-strip button[aria-expanded=false]").click();
@@ -1430,11 +1510,11 @@ function fakeFirebase({ autoVerify = true } = {}) {
   };
 }
 
-await t("progress: the Words, Kanji and Grammar tiles open lists of what you've learned; sidebar has a Dictionary and no Mock tab", async () => {
+await t("progress: the Words, Kanji and Grammar tiles open lists of what you've learned; top bar has a Dictionary and no Mock tab", async () => {
   const p = await newPage();
   await go(p, "#/");
   assert.equal(await p.locator(".site-nav a[data-mock]").count(), 0);
-  assert.equal((await p.locator(".learn-nav a[href='#/search'] .t").first().innerText()).trim(), "Dictionary");
+  assert.ok(await p.locator(".topbar a[aria-label=Dictionary]").isVisible());
   await p.evaluate(async () => { const s = await import("./app/js/store.js"); s.learnItems(["v:n5-l1-v1", "v:n5-l2-v1", "k:人", "g:n5-l1-g1"]); });
   await go(p, "#/progress");
   await p.click("a.stat-link[href='#/progress/words']");
@@ -1529,7 +1609,7 @@ await t("admin: only the admin sees the dashboard; totals, charts with table vie
   await p.fill("#f-email", "owner@example.com");
   await p.fill("#f-password", "pass word 42");
   await p.click("button:has-text('Sign up')");
-  await p.locator(".levels").waitFor();
+  await p.locator(".dashboard").waitFor();
   await go(p, "#/admin");
   await p.locator("main .notice:has-text('for the site owner')").waitFor();
   fb.admin.uid = "u1";
@@ -1618,7 +1698,7 @@ await t("admin mode: the admin account sees only admin pages, also after a reloa
   assert.equal(await p.locator(".learn-nav a[href='#/reviews']").first().isVisible(), false);
   // Preview the site as a learner (this tab only), then back.
   await p.locator(".admin-nav a[href='#/admin/preview']").first().click();
-  await p.locator(".levels").waitFor();
+  await p.locator(".dashboard").waitFor();
   await p.locator("main .admin-banner").waitFor();
   assert.ok(await p.locator(".learn-nav a[href='#/reviews']").first().isVisible());
   await p.click("main .admin-banner a:has-text('Back to admin')");
@@ -1635,7 +1715,7 @@ await t("admin mode: the admin account sees only admin pages, also after a reloa
   await p.fill("#f-email", "learner@example.com");
   await p.fill("#f-password", "pass word 43");
   await p.click("button:has-text('Sign up')");
-  await p.locator(".levels").waitFor();
+  await p.locator(".dashboard").waitFor();
   assert.equal(await p.locator(".admin-nav").first().isVisible(), false);
   assert.ok(await p.locator(".learn-nav a[href='#/reviews']").first().isVisible());
   for (let i = errors.length - 1; i >= 0; i--) if (/status of (403|404)/.test(errors[i])) errors.splice(i, 1);
@@ -1717,14 +1797,14 @@ await t("accounts: App Check: cloud saves carry a token from reCAPTCHA, loaded o
   await p.fill("#f-email", "ace@example.com");
   await p.fill("#f-password", "pass word 42");
   await p.click("button:has-text('Sign up')");
-  await p.locator(".levels").waitFor();
+  await p.locator(".dashboard").waitFor();
   await until(() => fb.docs.u1, 20_000, "a cloud save");
   assert.equal(loads, 1);
   assert.deepEqual(fb.appcheck.exchanges, ["rc-site-key-appcheck"], "one exchange, then the token is reused");
   assert.equal(fb.appcheck.urls[0], "exchangeRecaptchaV3Token");
   // the token is kept in the browser: a new page load doesn't cost another check
   await p.reload();
-  await p.locator(".levels").waitFor();
+  await p.locator(".dashboard").waitFor();
   await until(() => fb.appcheck.firestore.length >= 3, 20_000, "a cloud read after reload");
   assert.equal(fb.appcheck.exchanges.length, 1, "no second exchange after a reload");
   assert.ok(fb.appcheck.firestore.length >= 2 && fb.appcheck.firestore.every((h) => h === "ac-token-1"), `every Firestore request has the token: ${fb.appcheck.firestore}`);
@@ -1743,7 +1823,7 @@ await t("accounts: App Check with a Fraud Defense (reCAPTCHA Enterprise) key", a
   await p.fill("#f-email", "eve@example.com");
   await p.fill("#f-password", "pass word 42");
   await p.click("button:has-text('Sign up')");
-  await p.locator(".levels").waitFor();
+  await p.locator(".dashboard").waitFor();
   await until(() => fb.docs.u1, 20_000, "a cloud save");
   assert.deepEqual([fb.appcheck.urls[0], fb.appcheck.exchanges[0]], ["exchangeRecaptchaEnterpriseToken", "ent-ent-key"]);
   assert.ok(fb.appcheck.firestore.every((h) => h === "ac-token-1"));
@@ -1767,7 +1847,7 @@ await t("accounts: App Check not set up in Firebase yet: saves still work, and i
   await p.fill("#f-email", "ann@example.com");
   await p.fill("#f-password", "pass word 42");
   await p.click("button:has-text('Sign up')");
-  await p.locator(".levels").waitFor();
+  await p.locator(".dashboard").waitFor();
   await until(() => fb.docs.u1, 20_000, "a cloud save");
   assert.equal(fb.appcheck.exchanges.length, 1, "one try, then a 10-minute pause");
   assert.ok(fb.appcheck.firestore.every((h) => h === null), "requests go without a token");
@@ -1791,7 +1871,7 @@ await t("startup: a pending upload does not hold up Home on login or reload", as
   await p.click("button:has-text('Log in')");
   for (const reload of [false,true]) {
     if (reload) await p.reload();
-    await p.locator(".card.continue").waitFor({timeout:5000});
+    await p.locator(".dashboard .card").waitFor({timeout:5000});
     assert.equal(await p.locator("#sync-dot").getAttribute("data-status"), "saving");
   }
   await p.close();
@@ -1847,7 +1927,7 @@ await t("accounts: login required, sign up keeps guest progress, saves to the cl
   await q.fill("#f-email", "aki@example.com");
   await q.fill("#f-password", "correct horse");
   await q.click("main button:has-text('Log in')");
-  await q.locator(".levels").waitFor();
+  await q.locator(".dashboard").waitFor();
   assert.equal(await q.evaluate(() => Object.keys(JSON.parse(localStorage.getItem("n5-progress:u1")).srs).length), cloudWords);
   await go(q, "#/lesson/2");
   assert.match(await q.locator("main .chip").first().innerText(), /In progress/);
@@ -1861,7 +1941,7 @@ await t("accounts: login required, sign up keeps guest progress, saves to the cl
   await q.fill("#f-email", "ben@example.com");
   await q.fill("#f-password", "another pass");
   await q.click("button:has-text('Sign up')");
-  await q.locator(".levels").waitFor();
+  await q.locator(".dashboard").waitFor();
   assert.equal(await q.evaluate(() => Object.keys(JSON.parse(localStorage.getItem("n5-progress:u2") || '{"srs":{}}').srs).length), 0);
   // a brand-new user's empty cloud copy (404) and the wrong password (400) are expected network errors
   for (let i = errors.length - 1; i >= 0; i--) if (/Failed to load resource.*status of (400|404)/.test(errors[i])) errors.splice(i, 1);
@@ -1884,7 +1964,7 @@ await t("accounts: logging out or deleting the account leaves nothing personal f
     await p.fill("#f-email", email);
     await p.fill("#f-password", "pass word 42");
     await p.click("button:has-text('Sign up')");
-    await p.locator(".levels").waitFor();
+    await p.locator(".dashboard").waitFor();
     // what a learner leaves behind while using the site: their own Gemini key, cached answers, a Talk conversation
     await p.evaluate(() => {
       localStorage.setItem("n5-ai-key", JSON.stringify("AIzaPersonalKeyOfThisLearner1234567"));
@@ -1931,7 +2011,7 @@ await t("accounts: review answers are batched into at most one cloud save a minu
   await p.fill("#f-email", "eve@example.com");
   await p.fill("#f-password", "pass word 42");
   await p.click("button:has-text('Sign up')");
-  await p.locator(".levels").waitFor();
+  await p.locator(".dashboard").waitFor();
   await p.waitForFunction(() => document.getElementById("sync-dot").dataset.status === "saved");
   // a finished step is a milestone: in the cloud within seconds
   await go(p, "#/lesson/1/vocab/1");
@@ -1962,7 +2042,7 @@ await t("accounts: continue with Google; an existing password account is never t
   await p.goto(BASE + "#/login");
   await p.locator("main h1:has-text('Log in')").waitFor();
   await p.click("button:has-text('Continue with Google')");
-  await p.locator(".levels").waitFor();
+  await p.locator(".dashboard").waitFor();
   assert.match(await p.locator("main h1").innerText(), /Gina/, "signed up with the Google name");
   assert.equal(fb.users["gina@example.com"].google, true);
   assert.ok(!(await p.evaluate(() => location.hash.includes("id_token"))), "the token is cleaned from the address");
@@ -1976,7 +2056,7 @@ await t("accounts: continue with Google; an existing password account is never t
   await p.fill("#f-email", "kim@example.com");
   await p.fill("#f-password", "pass word 42");
   await p.click("button:has-text('Sign up')");
-  await p.locator(".levels").waitFor();
+  await p.locator(".dashboard").waitFor();
   await go(p, "#/account");
   await p.click("main button:has-text('Log out')");
   await p.locator("main h1:has-text('Log in')").waitFor();
@@ -1988,7 +2068,7 @@ await t("accounts: continue with Google; an existing password account is never t
   await p.fill("#f-email", "kim@example.com");
   await p.fill("#f-password", "pass word 42");
   await p.click("main button:has-text('Log in')");
-  await p.locator(".levels").waitFor({ timeout: 8000 }).catch(async (e) => { throw new Error(`${e.message}\n${await p.locator("main").innerText()}\n${p.url()}`); });
+  await p.locator(".dashboard").waitFor({ timeout: 8000 }).catch(async (e) => { throw new Error(`${e.message}\n${await p.locator("main").innerText()}\n${p.url()}`); });
   await go(p, "#/account");
   await p.click("button:has-text('Connect Google')");
   await p.locator("text=You can log in with Google").waitFor();
@@ -2027,7 +2107,7 @@ await t("accounts: confirm email, reset password by link, change name, email and
   await p.click("button:has-text('Use this link')");
   await p.locator("main h1:has-text('Email confirmed')").waitFor();
   await p.click("button:has-text('Continue')");
-  await p.locator(".levels").waitFor();
+  await p.locator(".dashboard").waitFor();
   // the same link opened again (a second click, or a mail scanner got there first): no scary error
   await p.goto(`${BASE}?mode=verifyEmail&oobCode=${verify}`);
   await p.locator("main h1:has-text('Email confirmed')").waitFor();
@@ -2084,7 +2164,7 @@ await t("accounts: logging in asks before adding this device's guest progress to
   await p.fill("#f-email", "max@example.com");
   await p.fill("#f-password", "pass word 42");
   await p.click("main button:has-text('Log in')");
-  await p.locator(".levels").waitFor();
+  await p.locator(".dashboard").waitFor();
   assert.match(asked, /Add the progress made on this device without an account to max@example\.com\?/);
   assert.ok(!(await p.evaluate(() => JSON.parse(localStorage.getItem("n5-progress:u9")).lessons[3])), "declined: not added");
   assert.ok(await p.evaluate(() => JSON.parse(localStorage.getItem("n5-progress")).lessons[3]), "and the guest copy is kept on the device");
@@ -2117,7 +2197,7 @@ await t("weekly league: opt in, see top 30 and own rank, leave", async () => {
   await p.fill("#f-email", "rae@example.com");
   await p.fill("#f-password", "pass word 42");
   await p.click("button:has-text('Sign up')");
-  await p.locator(".levels").waitFor();
+  await p.locator(".dashboard").waitFor();
   await go(p, "#/settings");
   const toggle = p.getByRole("switch", { name: "Weekly league" });
   assert.equal(await toggle.isChecked(), false);
@@ -2148,7 +2228,7 @@ await t("accounts: streak reminders by email at a chosen time; studying updates 
   await p.fill("#f-email", "rae@example.com");
   await p.fill("#f-password", "pass word 42");
   await p.click("button:has-text('Sign up')");
-  await p.locator(".levels").waitFor();
+  await p.locator(".dashboard").waitFor();
   await go(p, "#/settings");
   await p.locator("#reminders").waitFor();
   assert.ok(await p.locator("input[aria-label='Notifications on this device']").isDisabled(), "push needs the site's key first");
@@ -2191,7 +2271,7 @@ await t("accounts: two devices open at once keep both devices' progress", async 
   await p.fill("#f-email", "gus@example.com");
   await p.fill("#f-password", "pass word 42");
   await p.click("button:has-text('Sign up')");
-  await p.locator(".levels").waitFor();
+  await p.locator(".dashboard").waitFor();
   await p.waitForFunction(() => document.getElementById("sync-dot").dataset.status === "saved");
   // a second device logs in while the first stays open
   const q = await fb.page();
@@ -2200,7 +2280,7 @@ await t("accounts: two devices open at once keep both devices' progress", async 
   await q.fill("#f-email", "gus@example.com");
   await q.fill("#f-password", "pass word 42");
   await q.click("main button:has-text('Log in')");
-  await q.locator(".levels").waitFor();
+  await q.locator(".dashboard").waitFor();
   await q.waitForFunction(() => document.getElementById("sync-dot").dataset.status === "saved");
   // each device finishes a different lesson step; neither has seen the other's
   for (const [dev, n] of [[p, 1], [q, 2]]) {
@@ -2214,7 +2294,7 @@ await t("accounts: two devices open at once keep both devices' progress", async 
   for (const dev of [p, q]) {
     await go(dev, "#/");
     await dev.reload();
-    await dev.locator(".levels").waitFor();
+    await dev.locator(".dashboard").waitFor();
     await dev.waitForFunction(() => { const s = JSON.parse(localStorage.getItem("n5-progress:u1")); return s.lessons[1] && s.lessons[2]; }, null, { timeout: 15_000 });
   }
   // the losing device's refused saves (403 within 10 s of the other's, 400 conflict) show as console errors
@@ -2231,7 +2311,7 @@ await t("accounts: a device that couldn't read the cloud never overwrites newer 
   await p.fill("#f-email", "fay@example.com");
   await p.fill("#f-password", "pass word 42");
   await p.click("button:has-text('Sign up')");
-  await p.locator(".levels").waitFor();
+  await p.locator(".dashboard").waitFor();
   await go(p, "#/lesson/1/vocab/1");
   await p.click("text=Take the quiz");
   await answerAll(p, true);
@@ -2402,8 +2482,9 @@ await t("AI: no buttons when no AI is set up", async () => {
 
 await t("N4: the line, a lesson, its words and grammar", async () => {
   const p = await newPage();
-  await go(p, "#/");
-  await p.click(".level-card.n4");
+  await go(p, "#/courses");
+  await p.waitForSelector(".level-card");
+  await p.click(".level-card.n4 > .btn");
   await p.locator("main h1:has-text('JLPT N4')").waitFor();
   const n4cps = readdirSync("data/n4/reading").filter((f) => f.startsWith("checkpoint-")).length;
   assert.equal(await p.locator(".path .node").count(), 25 + n4cps + 1, "25 N4 lessons, the checkpoints and the mock exam");
@@ -2438,8 +2519,9 @@ await t("N4: the line, a lesson, its words and grammar", async () => {
 
 await t("N3: all 25 lessons, grammar, writing, review and mock navigation", async () => {
   const p = await newPage();
-  await go(p, "#/");
-  await p.click(".level-card.n3");
+  await go(p, "#/courses");
+  await p.waitForSelector(".level-card");
+  await p.click(".level-card.n3 > .btn");
   await p.locator("main h1:has-text('JLPT N3')").waitFor();
   assert.equal(await p.locator(".path .node:not(.test)").count(), 25);
   for (let n = 51; n <= 75; n++) {
