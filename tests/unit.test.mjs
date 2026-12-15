@@ -521,3 +521,33 @@ test("expanded lesson banks have unique practice prompts, taught kanji and disti
     }
   }
 });
+
+test("word lookup resolves polite, plain and inflected course forms at all levels", async t => {
+  t.mock.method(globalThis, "fetch", async url => new Response(readFileSync(url)));
+  const { wordsIn } = await import("../app/js/lookup.js");
+  const cases = [
+    ["食べる", "食べました 食べません 食べませんでした 食べない 食べて 食べたい 食べたくない たべた"],
+    ["行く", "行かない 行った 行って いきます"], ["高い", "高くて 高かった 高くない 高くなかった"],
+    ["読む", "読んだ 読んでいます よみました"], ["来る", "来ない 来た きました"],
+    ["泳ぐ", "泳いで 泳いだ"], ["話す", "話した 話さない"], ["勉強する", "勉強した 勉強しない"],
+    ["静か", "静かな 静かだった"], ["走る", "走った 走らない"], ["広げる", "広げた 広げて"],
+    ["枯れる", "枯れました 枯れない"], ["裏切る", "裏切って"], ["生きる", "生きた"],
+  ];
+  for (const [dictionary, examples] of cases) for (const sample of examples.split(" ")) {
+    const tokens = await wordsIn(sample, "n3");
+    assert.equal(tokens.length, 1, sample);
+    assert.equal(tokens[0].word?.dictionary, dictionary, sample);
+  }
+});
+
+test("word lookup preserves unknown text and respects earlier levels after indexing N3", async t => {
+  t.mock.method(globalThis, "fetch", async url => new Response(readFileSync(url)));
+  const { wordsIn } = await import("../app/js/lookup.js");
+  const line = "XYZ 🐾 食べました。広げて！";
+  const tokens = await wordsIn(line, "n3");
+  assert.equal(tokens.map(p => p.text).join(""), line);
+  assert.deepEqual(tokens.filter(p => p.word).map(p => p.text), ["食べました", "広げて"]);
+  assert.ok(!(await wordsIn(line, "n4")).some(p => p.word?.lesson > 50));
+  assert.ok(!(await wordsIn("食べました", 5)).some(p => p.word?.id === "n5-l6-v1"));
+  assert.equal((await wordsIn("食べました", 6))[0].word.id, "n5-l6-v1");
+});
