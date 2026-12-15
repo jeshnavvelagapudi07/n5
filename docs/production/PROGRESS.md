@@ -2,6 +2,12 @@
 
 Updated incrementally. Newest entry first.
 
+## 2026-12-15 — Stage E, Daily goal, XP, badges, weekly league
+
+Choose a daily goal of 20, 50 or 100 XP in Settings. Find badges under Progress and optionally join the weekly league with an account.
+
+The home ring tracks daily XP. First step passes and first story completions earn XP alongside correct reviews and completed mocks. The diary award is available for Stage G. Daily counters merge per installation and retain 400 dates. Goal days extend the streak with up to two freezes. Added 21 badges and an optional weekly leaderboard with generated aliases and shared ranks. League scores are limited to 14,000 per week and 2,000 per write. Run npm run test:rules against the emulator and deploy firestore.rules before enabling league access in production.
+
 ## 2026-12-15 — Stage D, Kanji building blocks and memory stories
 
 Kanji cards show components and a memory story. Select a part to see related kanji and their meanings.

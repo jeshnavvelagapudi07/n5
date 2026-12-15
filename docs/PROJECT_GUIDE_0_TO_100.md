@@ -28,6 +28,7 @@ Last updated: 2026-12-14 (after the admin mode + content editor, commit `e681fbb
   Brevo free tier. No credit card anywhere. Never click "Start free trial", "Upgrade" or "Blaze".
 
 ### What a learner gets
+- Choose a daily goal of 20, 50 or 100 XP in Settings. Find badges under Progress and optionally join the weekly league with an account.
 - Kanji cards show components and a memory story. Select a part to see related kanji and their meanings.
 - Grammar reviews draw fresh fill-in sentences and link back to the lesson explanation.
 - Reading opens 45 original stories as you complete lessons. Listen to each story, tap words, reveal English and answer three questions.

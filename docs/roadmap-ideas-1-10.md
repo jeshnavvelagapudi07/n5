@@ -9,7 +9,7 @@ stages reuse earlier ones. Mark each stage **Done (commit)** here when it is fin
 | B | Graded reading library — **Done** (`19c4fb6`) | 1 |
 | C | Grammar reviews — **Done** (`f57ba8b`) | 3 |
 | D | Kanji building blocks and memory stories — **Done** (`a3125cc`) | 4 |
-| E | Daily goal, XP, badges, weekly league | 5 |
+| E | Daily goal, XP, badges, weekly league — **Done** (`09c8dcd`) | 5 |
 | F | AI role-play missions | 6 |
 | G | AI diary corrections | 7 |
 | H | Pronunciation score | 8 |
