@@ -59,7 +59,7 @@ function greeting() {
 }
 
 /** Landing page: what to do now, and every level as a line on the route map. */
-export async function levels() {
+export async function levels(full = false) {
   const [lessons, n4, n3] = await Promise.all([D.lessons(), D.lessons("n4"), D.lessons("n3")]);
   const n3Passed = n3.filter((l) => store.lessonDone(l.id)).length;
   const startedN3 = n3.some((l) => store.get().lessons[l.id]) || (store.settings().known || 0) > 50;
@@ -71,19 +71,40 @@ export async function levels() {
   const startedN5 = lessons.some((l) => store.get().lessons[l.id]) || (store.settings().known || 0) > 0;
   const due = store.dueKeys().length;
   const nd = nextDue(store.get().srs, Date.now());
-  const current = startedN3 ? n3 : startedN4 && passedLessons === lessons.length ? n4 : lessons;
+  const current = startedN3 || n4Passed === 25 ? n3 : startedN4 || passedLessons === lessons.length ? n4 : lessons;
   const rec = recommend(current);
   const recLine = D.levelOf(current[0].id);
   const [jaHi, enHi] = greeting();
   const name = accountsEnabled() && auth.user()?.name ? auth.user().name.trim().split(/\s+/)[0] : "";
   const nextKana = !hp.done || hp.done < hp.total ? "h" : "k";
 
-  const cont = startedN5 || startedN3
-    ? { eyebrow: `Continue on the ${recLine.toUpperCase()} line`, title: rec.title, sub: rec.sub, href: rec.href, plate: station(recLine, rec.no, "lg"), glyph: "道", cta: "Continue →" }
+  const cont = startedN5 || startedN4 || startedN3
+    ? { eyebrow: `Continue on the ${recLine.toUpperCase()} line`, title: rec.lesson ? "Lesson " + rec.lesson + ": " + rec.sub : rec.title, sub: rec.lesson ? "Next step · " + rec.title.replace(/^Lesson \d+: /, "") : rec.sub, href: rec.href, plate: station(recLine, rec.no, "lg"), glyph: "道", cta: "Continue →" }
     : kanaDone && kanaDone < kanaTotal
       ? { eyebrow: "Continue the kana course", title: nextKana === "h" ? "Hiragana" : "Katakana", sub: `${kanaDone} of ${kanaTotal} units passed`, href: `#/kana/${nextKana}`, plate: station("kana", kanaDone + 1, "lg"), glyph: nextKana === "h" ? "あ" : "ア", cta: "Continue →" }
       : { eyebrow: "Start here", title: kanaDone ? "Start the N5 course" : "Learn hiragana first", sub: kanaDone ? "Lesson 1 is waiting: greetings, names and jobs." : "The first Japanese alphabet, five sounds at a time, with audio and typing practice.", href: kanaDone ? "#/n5" : "#/kana/h", plate: station(kanaDone ? "n5" : "kana", 1, "lg"), glyph: kanaDone ? "道" : "あ", cta: "Let's go →" };
 
+  const active = startedN5 || startedN4 || startedN3 || kanaDone === kanaTotal ? recLine : "kana";
+  const rows = [
+    ["kana", "Kana", kanaDone, kanaTotal, "#/kana", "Learn hiragana and katakana"],
+    ["n5", "N5", passedLessons, 25, "#/n5", "25 lessons in a clear order"],
+    ["n4", "N4", n4Passed, 25, "#/n4", "Lessons 26–50 with checkpoints and mock exams"],
+    ["n3", "N3", n3Passed, 25, "#/n3", "Lessons 51–75 with intermediate reading and listening"],
+    ...UPCOMING.map(l => [l.id,l.name,0,25,null,l.desc]),
+  ];
+  const grid = h("div", { class: "levels course-grid" + (full === true ? " expanded" : "") },
+    rows.sort((a,b) => Number(b[0] === active) - Number(a[0] === active)).map(([id,name,count,total,href,desc]) =>
+      h(href ? "a" : "div", { href, "data-line":id, class:"card level-card " + id + (href ? "" : " soon") + (id === active ? " current" : ""), "aria-disabled":href ? null : "true" },
+        h("strong", { class:"course-name" }, icon(href ? "book-open" : "lock", {size:17}), name,
+          id === active ? h("span",{class:"visually-hidden"},"Current course") : null),
+        ring(count/total,{size:42,label:count+" of "+total+" completed"}),
+        h("span",{class:"sub"}, count+"/"+total),
+        full === true ? h("p",{},desc) : null,
+        h("strong",{}, !href ? "Coming soon" : count === total ? "Review" : count || (id === active && startedN5) ? "Continue" : "Start"))));
+  if (full === true) return page("Courses", crumbs(["#/", "Home"], "Courses"), grid,
+    h("h2", {}, "Practice and tools"),
+    h("nav",{class:"row","aria-label":"Practice and tools"},
+      [["placement","Find my level"],["read","Reading library"],["missions","Role-play missions"],["diary","Diary"],["import","Practice from text"],["mistakes","Mistake notebook"],["mock","N5 exams"],["n4/mock","N4 exams"],["n3/mock","N3 exams"]].map(([path,label])=>btnLink("#/"+path,label,"small"))));
   return page({ title: [h("span", { class: "jpg", lang: "ja" }, jaHi), " ", `${enHi}${name ? `, ${name}` : ""}.`], eyebrow: new Date().toLocaleDateString("en", { weekday: "long", day: "numeric", month: "long" }), cls: "hello" },
     h("div", { class: "hero-grid" },
       h("a", { class: "card continue", href: cont.href, "data-glyph": cont.glyph },
@@ -102,57 +123,10 @@ export async function levels() {
         goalRing(),
         streakLine(),
         h("a", { class: "btn btn-block progress-btn", href: "#/progress" }, icon("chart-column", { size: 18 }), h("span", { class: "lbl" }, "See your progress"), h("span", { class: "arr", "aria-hidden": "true" }, "→")))),
+    h("div", { class:"row course-heading" }, h("h2", {}, "Your courses"), link("#/courses","View all")),
+    grid, weeklyCard(), planCard(),
     !startedN5 && !startedN3 && !store.settings().placed ? h("a", { class: "card placement-cta", href: "#/placement" },
-      icon("gauge", { size: 22 }), h("span", {}, h("strong", {}, "Studied Japanese before? "), "Take the placement test to skip what you know."), h("span", { class: "arr", "aria-hidden": "true" }, "→")) : null,
-    planCard(),
-    weeklyCard(),
-    h("div", { class: "section-title" }, h("h2", {}, "Your route"), h("p", { class: "sub" }, "Start with kana, then ride the N5 line lesson by lesson.")),
-    h("div", { class: "levels stagger" },
-      h("a", { class: "card level-card kana", href: "#/kana", style: "--i:0" },
-        h("div", { class: "lc-top" }, h("span", { class: "line-badge", lang: "ja" }, "あ"), h("span", { class: "lc-rail" })),
-        h("span", { class: "art", lang: "ja", "aria-hidden": "true" }, "あア"),
-        h("p", { class: "eyebrow" }, "Step 0 · Beginner"),
-        h("p", { class: "big-title" }, "Hiragana & Katakana"),
-        h("p", { class: "sub" }, "The two Japanese alphabets. 25 short units with reading, listening and typing practice."),
-        h("div", { class: "lc-foot" },
-          ring(kanaDone / kanaTotal, { size: 44, stroke: 9, label: `${kanaDone} of ${kanaTotal} kana units passed` }),
-          h("span", { class: "lc-n" }, h("strong", {}, `${kanaDone}/${kanaTotal}`), "units passed"),
-          h("span", { class: "go" }, kanaDone ? (kanaDone === kanaTotal ? "Review" : "Continue") : "Start here", icon("arrow-right", { size: 16 })))),
-      h("a", { class: "card level-card n5", href: "#/n5", style: "--i:1" },
-        h("div", { class: "lc-top" }, h("span", { class: "line-badge" }, "N5"), h("span", { class: "lc-rail" })),
-        h("span", { class: "art", lang: "ja", "aria-hidden": "true" }, "五"),
-        h("p", { class: "eyebrow" }, "Line 1 · JLPT N5"),
-        h("p", { class: "big-title" }, "Basic Japanese"),
-        h("p", { class: "sub" }, "25 lessons in Minna no Nihongo order: 1,027 words, 134 grammar points, 120 kanji, JLPT-style tests and full mock exams."),
-        h("div", { class: "lc-foot" },
-          ring(passedLessons / 25, { size: 44, stroke: 9, label: `${passedLessons} of 25 lessons done` }),
-          h("span", { class: "lc-n" }, h("strong", {}, `${passedLessons}/25`), "lessons done"),
-          h("span", { class: "go" }, startedN5 ? "Continue" : "Start N5", icon("arrow-right", { size: 16 })))),
-      h("a", { class: "card level-card n4", "data-line": "n4", href: "#/n4", style: "--i:2" },
-        h("div", { class: "lc-top" }, h("span", { class: "line-badge" }, "N4"), h("span", { class: "lc-rail" }), chip("New", "started")),
-        h("span", { class: "art", lang: "ja", "aria-hidden": "true" }, "四"),
-        h("p", { class: "eyebrow" }, "Line 2 · JLPT N4"),
-        h("p", { class: "big-title" }, "Elementary Japanese"),
-        h("p", { class: "sub" }, `Lessons 26–50 in Minna no Nihongo order: ${n4.reduce((a, l) => a + l.vocab.count, 0).toLocaleString("en")} words and ${n4.reduce((a, l) => a + l.grammar.length, 0)} grammar points and ${n4.reduce((a, l) => a + l.kanji.length, 0)} kanji. Checkpoints and mock exams are being added.`),
-        h("div", { class: "lc-foot" },
-          ring(n4Passed / n4.length, { size: 44, stroke: 9, label: `${n4Passed} of ${n4.length} lessons done` }),
-          h("span", { class: "lc-n" }, h("strong", {}, `${n4Passed}/${n4.length}`), "lessons done"),
-          h("span", { class: "go" }, startedN4 ? "Continue" : "Start N4", icon("arrow-right", { size: 16 })))),
-      h("a", { class: "card level-card n3", "data-line": "n3", href: "#/n3", style: "--i:3" },
-        h("div", { class: "lc-top" }, h("span", { class: "line-badge" }, "N3"), h("span", { class: "lc-rail" }), chip("New", "started")),
-        h("span", { class: "art", lang: "ja", "aria-hidden": "true" }, "三"),
-        h("p", { class: "eyebrow" }, "Line 3 · JLPT N3"),
-        h("p", { class: "big-title" }, "Intermediate Japanese"),
-        h("p", { class: "sub" }, "Lessons 51–75 take you from everyday conversations to workplace discussions, news reports and longer reading passages."),
-        h("div", { class: "lc-foot" },
-          ring(n3Passed / n3.length, { size: 44, stroke: 9, label: `${n3Passed} of ${n3.length} lessons done` }),
-          h("span", { class: "lc-n" }, h("strong", {}, `${n3Passed}/${n3.length}`), "lessons done"),
-          h("span", { class: "go" }, startedN3 ? "Continue" : "Start N3", icon("arrow-right", { size: 16 })))),
-      UPCOMING.map((lv, i) => h("div", { class: "card level-card soon", "data-line": lv.id, "aria-disabled": "true", style: `--i:${i + 4}` },
-        h("div", { class: "lc-top" }, h("span", { class: "line-badge" }, lv.name), h("span", { class: "lc-rail" }), chip("Coming soon", "locked")),
-        h("p", { class: "eyebrow" }, `JLPT ${lv.name}`),
-        h("p", { class: "big-title" }, lv.title),
-        h("p", { class: "sub" }, lv.desc)))));
+      icon("gauge", { size: 22 }), h("span", {}, h("strong", {}, "Studied Japanese before? "), "Take the placement test to skip what you know."), h("span", { class: "arr", "aria-hidden": "true" }, "→")) : null);
 }
 
 /* ---------- exam goal: level, date, lessons studied before; countdown, pace and the study plan ---------- */
@@ -168,8 +142,9 @@ let making = false;
 
 export function planCard() {
   const card = h("section", { class: "card plan", "aria-label": "Exam goal" });
+  let expanded = false;
   let aiErr = null;
-  const set = (k, v) => { store.setSetting(k, v); draw(); };
+  const set = (k, v) => { expanded = false; store.setSetting(k, v); draw(); };
   const remake = async () => {
     if (making) return;
     making = true; draw();
@@ -184,6 +159,7 @@ export function planCard() {
     const total = SP.lastLesson(level);
     const left = level ? SP.lessonsLeft(level) : [];
     const p = level && date ? makePlan(date, left.length, new Date(), total) : null;
+    card.classList.toggle("compact-goal", !!p);
     const setup = (eyebrow, title, sub, ...body) => fill(card,
       h("div", { class: "plan-ico", "aria-hidden": "true" }, icon("calendar-days", { size: 26 })),
       h("div", { class: "plan-body" }, h("p", { class: "eyebrow" }, eyebrow), h("p", { class: "big-title" }, title), h("p", { class: "sub" }, sub), ...body));
@@ -213,8 +189,13 @@ export function planCard() {
         ? `Pace: ${paceWords(p)} to finish the ${left.length} left by ${shortDate(p.finishBy)}, then mock exams until the day.`
         : `Pace: ${paceWords(p)} to finish the ${left.length} left before the exam.`;
     return fill(card,
-      h("div", { class: "plan-count" }, h("span", { class: "n" }, String(p.days)), h("span", { class: "u" }, p.days === 1 ? "day" : "days")),
-      h("div", { class: "plan-body" },
+      h("div",{class:"goal-strip"},
+        h("button",{type:"button",class:"btn small","aria-expanded":String(expanded),onclick:()=>{ expanded=!expanded; draw(); card.querySelector("button").focus(); }},
+          "JLPT " + LV + " · " + date.toLocaleDateString("en-US",{weekday:"short",month:"long",day:"numeric",year:"numeric"}) + " · ",
+          h("span", { class: "plan-count" }, h("span", { class: "n" }, String(p.days)), h("span", { class: "u" }, p.days === 1 ? "day" : "days")),
+          expanded ? " ▴" : " ▾"),
+        h("button",{type:"button", class:"btn small",onclick:()=>{expanded=false;set("examDate",null);}}, "Change")),
+      h("div", { class: "plan-body", hidden:!expanded },
         h("p", { class: "eyebrow" }, `to JLPT ${LV} · ${longDate(date)}`),
         h("p", { class: "plan-msg" }, msg),
         p.tight && left.length ? h("p", { class: "sub" }, icon("triangle-alert", { size: 16 }), " That's a fast pace. Do a little every day, and keep reviews short.") : null,
@@ -260,8 +241,8 @@ function planView(plan, left) {
 
 const LINE = {
   n3: { title: "JLPT N3", eyebrow: "The N3 line · Intermediate Japanese", lead: "Build on N4 in 25 themed lessons. Learn to compare options, explain a change of plan and follow a news report. Check your progress every five lessons, then try the five timed mock exams." },
-  n5: { title: "JLPT N5", eyebrow: "The N5 line · Basic Japanese", lead: "25 short lessons that follow the Minna no Nihongo order: words, then grammar, then kanji. After each lesson there's a JLPT-style test, plus spaced reviews so you don't forget." },
-  n4: { title: "JLPT N4", eyebrow: "The N4 line · Elementary Japanese", lead: "Lessons 26–50 follow on from N5 in the Minna no Nihongo order: plain form, giving and receiving, conditionals, passive, causative and polite speech. Words, grammar and kanji are ready; grammar questions, checkpoints and the N4 mock exam are being added." },
+  n5: { title: "JLPT N5", eyebrow: "The N5 line · Basic Japanese", lead: "25 lessons in a clear order: words, then grammar, then kanji. After each lesson there's a JLPT-style test, plus spaced reviews so you don't forget." },
+  n4: { title: "JLPT N4", eyebrow: "The N4 line · Elementary Japanese", lead: "25 lessons in a clear order: plain form, giving and receiving, conditionals, passive, causative and polite speech." },
 };
 
 /** Counts of learned items that belong to a level: words and grammar by id, kanji by lesson. */

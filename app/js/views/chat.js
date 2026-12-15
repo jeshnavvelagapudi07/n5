@@ -67,7 +67,7 @@ export async function lessonTalk({ n }) {
   const words = await D.vocab(l.id).catch(() => []);
   const known = lessons.filter((x) => x.id <= l.id).flatMap((x) => x.grammar.map((g) => g.pattern));
   const goals = [l.canDo, ...l.grammar.slice(0, 2).map((g) => `Use ${g.pattern} (${g.function})`)];
-  const scene = `You are chatting as yourself with a learner who has just studied lesson ${l.id} of ${l.id > 50 ? "Nihongo Michi N3" : "Minna no Nihongo"} ("${l.theme}").
+  const scene = `You are chatting as yourself with a learner who has just studied lesson ${l.id} of ${l.id > 50 ? "Nihongo Michi N3" : "our course"} ("${l.theme}").
 Lesson goal: ${l.canDo}
 Grammar of this lesson: ${l.grammar.map((g) => `${g.pattern} (${g.function})`).join("; ")}.
 The learner only knows the grammar of lessons 1–${l.id}${l.id > 50 ? " (N5, N4 and N3 up to this lesson)" : l.id > 25 ? " (all of JLPT N5, and N4 up to this lesson)" : ""}: ${known.join(" / ")}. Never use grammar from later lessons.

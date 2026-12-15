@@ -17,8 +17,6 @@
 .btn:hover .arr.back { transform: translateX(-3px); }
 .btn-primary { --b-bg: var(--shu); --b-fg: var(--on-shu); --b-line: var(--shu); --b-lip: var(--shu-deep); }
 .btn-primary:hover { --b-bg: var(--shu-hover); --b-line: var(--shu-hover); }
-.btn-ghost { --b-bg: transparent; --b-line: transparent; --b-lip: transparent; box-shadow: none; }
-.btn-ghost:hover { --b-bg: color-mix(in oklab, var(--ink) 6%, transparent); --b-line: transparent; }
 .btn-soft { --b-bg: var(--shu-soft); --b-fg: var(--shu-text); --b-line: transparent; --b-lip: transparent; box-shadow: none; }
 .btn-danger { --b-fg: var(--danger); --b-line: color-mix(in oklab, var(--danger) 45%, var(--line)); --b-lip: color-mix(in oklab, var(--danger) 30%, var(--line)); }
 .btn-danger:hover { --b-bg: var(--danger-soft); }

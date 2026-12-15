@@ -810,3 +810,31 @@ dialog.word-popup {
 .diary-pair del { color: var(--danger); }
 .diary-calendar { display: grid; grid-template-columns: repeat(7, minmax(0,1fr)); text-align: center; margin-block: var(--s-3); line-height: 2.8; }
 .diary-calendar button { background: var(--shu-soft); color: var(--shu-text); font-weight: 700; border-radius: 10px; }
+
+.hello { display: grid; gap: var(--s-4); grid-template-columns: minmax(0,1fr); }
+.hello > :is(.card,.page-head,.course-grid), .course-heading h2, .weekly-coach :is(h2,p) { margin: 0; }
+.course-heading, .coach-title { justify-content: space-between; }
+.course-grid:not(.expanded) { grid-template-columns: repeat(6,minmax(0,1fr)); }
+.course-grid .level-card { align-items:center; justify-content:center; text-align:center; padding:var(--s-4) var(--s-1); gap:var(--s-2); font-size:var(--fs-sm); }
+.course-grid .current { border-color:var(--shu); background:var(--shu-soft); box-shadow:inset 0 0 0 1px var(--shu); }
+.course-name { display:flex; gap:var(--s-2); align-items:center; font-size:var(--fs-md); }
+.course-grid .course-name svg { color:var(--c); }
+.course-grid.expanded .level-card { padding:var(--s-6); font-size:var(--fs-md); }
+.weekly-coach { display:grid; gap:var(--s-3); }
+.weekly-coach [role=status]:empty,.entry-error:empty { display:none; }
+.coach-task.row { flex-wrap:nowrap; align-items:baseline; }
+.coach-task input { flex:none; width:20px; height:20px; accent-color:var(--shu); }
+.entry-error { color:var(--danger); font-size:var(--fs-sm); }
+.card.plan.compact-goal { display:grid; grid-template-columns:minmax(0,1fr); gap:var(--s-3); padding:var(--s-2) var(--s-3); }
+.goal-strip { display:flex; align-items:center; justify-content:space-between; gap:var(--s-2); }
+.goal-strip .btn:first-child { white-space:normal; flex-wrap:wrap; }
+.goal-strip .plan-count { display:inline-flex; gap:4px; align-items:center; min-width:0; padding:0; background:none; }
+.goal-strip .plan-count .n { font-size:inherit; }
+button:not(.btn,.w,.choice,.icon-btn,.day,.node):where(:not([role=tab])) { border:1px solid var(--line-2); border-radius:var(--r-sm); }
+button.icon-btn { border:1px solid var(--line-2); background:var(--surface); }
+@media (max-width: 840px) {
+  .course-grid:not(.expanded) { display:flex; overflow-x:auto; scroll-snap-type:x mandatory; padding-block:3px; }
+  .course-grid:not(.expanded) .level-card { flex:0 0 128px; scroll-snap-align:start; }
+  .hello .weekly-coach { min-width:0; }
+  .site-nav a[href="#/courses"] { font-size:10px; }
+}

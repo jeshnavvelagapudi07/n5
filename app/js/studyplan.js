@@ -98,7 +98,7 @@ const SCHEMA = {
   required: ["prediction", "summary", "weeks", "mocks", "tips"],
 };
 
-const SYSTEM = `You plan study for a learner of Japanese. Lessons 1–25 cover JLPT N5 and 26–50 cover N4 in Minna no Nihongo order.
+const SYSTEM = `You plan study for a learner of Japanese. Lessons 1–25 cover JLPT N5 and 26–50 cover N4 in our course order.
 Lessons 51–75 cover N3 in thematic units. Each lesson has words, grammar, kanji, a lesson test and a kanji test,
 and takes about 1–2 hours. There is a checkpoint test after every 5 lessons, and mock exams in the real JLPT format.
 First predict, from the learner's own pace on the site so far, whether they will finish the lessons and be ready by the exam,

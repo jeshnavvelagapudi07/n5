@@ -106,7 +106,7 @@ export async function settings() {
     h("h2", {}, "About"),
     h("p", {}, link("privacy.html", "Privacy policy"), " — what is stored about you, and how to delete it. ", link("terms.html", "Terms of use"), ". When you're logged in, this site is protected by reCAPTCHA and the Google ", h("a", { href: "https://policies.google.com/privacy", target: "_blank", rel: "noopener" }, "Privacy Policy"), " and ", h("a", { href: "https://policies.google.com/terms", target: "_blank", rel: "noopener" }, "Terms of Service"), " apply."),
     h("p", {}, link("#/styleguide", "Design system"), " — the colours, type and components this site is built from."),
-    h("p", {}, "Lessons 1–50 follow the order of Minna no Nihongo Shokyu I and II. Lessons 51–75 follow our own N3 syllabus. All explanations, example sentences, tests, reading passages and listening scripts are original, and this site is not affiliated with 3A Corporation or the JLPT."),
+    h("p", {}, "N5 and N4 each have 25 lessons in a clear order. Lessons 51–75 follow our own N3 syllabus. All explanations, example sentences, tests, reading passages and listening scripts are original, and this site is not affiliated with 3A Corporation or the JLPT."),
     h("p", {}, "Word meanings come from JMdict and kanji data from KANJIDIC (both © EDRDG, CC BY-SA 4.0). ",
       link("https://github.com/jeshnavvelagapudi07/n5/blob/main/ATTRIBUTION.md", "Full attribution"), "."));
 }

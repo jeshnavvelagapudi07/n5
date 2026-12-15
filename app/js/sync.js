@@ -29,7 +29,8 @@ export async function begin(id, { askGuest = false, email = "" } = {}) {
   dirty = true;
   try {
     set("saving");
-    await flush(); // pulls and merges the cloud copy first
+    // Render after merging. A rate-limited upload can take another 10.5 seconds.
+    await new Promise(resolve => flush(false, resolve).then(resolve, resolve));
   } catch {
     // flush() already set the status and scheduled a retry
   }
@@ -84,7 +85,7 @@ function schedule(ms) {
 }
 
 /** Push now. Resolves when saved; on failure keeps retrying in the background. */
-export async function flush(keepalive = false) {
+export async function flush(keepalive = false, onMerged = null) {
   if (!uid) return;
   clearTimeout(timer); timer = null; due = Infinity;
   if (pushing && !keepalive) return pushing;
@@ -92,6 +93,7 @@ export async function flush(keepalive = false) {
   let sent = null;
   const p = (async () => {
     if (!pulled && (await pullMerge())) { sent = store.get().updated; return; }
+    onMerged?.();
     // The rules allow one save every 10 s: wait out the gap rather than be refused (a closing tab can't wait).
     const gap = lastPush + MIN_GAP_MS - Date.now();
     if (gap > 0 && !keepalive) await new Promise((r) => setTimeout(r, gap));

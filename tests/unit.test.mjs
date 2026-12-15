@@ -774,3 +774,13 @@ test("import groups unique site words and caps personal cards across devices", a
   assert.deepEqual(store.merge(second,store.get()).custom,both.custom);
   store.replace({v:1});
 });
+
+test("romaji syllables, partial typing, gemination, nasal and katakana", async () => {
+  const { convert } = await import("../app/js/romaji.js");
+  const cases = "a:あ i:い u:う e:え o:お ka:か ki:き ku:く ke:け ko:こ sa:さ shi:し su:す se:せ so:そ ta:た chi:ち tsu:つ te:て to:と na:な ni:に nu:ぬ ne:ね no:の ha:は hi:ひ fu:ふ he:へ ho:ほ kya:きゃ gyu:ぎゅ sho:しょ cha:ちゃ nyo:にょ ja:じゃ nn:ん n':ん n: nni:んに shinbun:しんぶn kitte:きって gakkou:がっこう matcha:まっちゃ konnichiha:こんにちは sh:sh xtsu:っ za:ざ wo:を sushi:すし".split(" ");
+  for (const pair of cases) {
+    const [input,expected] = pair.split(":");
+    assert.equal(convert(input),expected || "n",input);
+  }
+  assert.equal(convert("ko-hi-",true),"コーヒー");
+});

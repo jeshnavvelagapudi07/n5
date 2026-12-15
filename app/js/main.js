@@ -43,6 +43,7 @@ kana.setMode(store.settings().script);
 store.onChange((s) => kana.setMode(s.settings.script));
 
 route("/", levels);
+route("/courses", () => levels(true));
 route("/n5", home);
 route("/n4", homeN4);
 route("/n3", homeN3);
@@ -179,9 +180,7 @@ async function render(handler, params, path) {
   const my = ++seq;
   tts.stop();
   const section = path === "/" ? "/" : `/${path.split("/")[1]}`;
-  // Courses are opened from Home, so their pages light up Home in the nav.
-  // Mock exams are opened from each course page (N5, N4, N3), so their pages light up Home.
-  const navFor = path.startsWith("/admin/content") ? "/admin/content" : ["/lesson", "/checkpoint", "/n5", "/n4", "/n3", "/kana", "/mock"].includes(section) ? "/" : section;
+  const navFor = path.startsWith("/admin/content") ? "/admin/content" : ["/lesson", "/checkpoint", "/n5", "/n4", "/n3", "/kana", "/mock"].includes(section) ? "/courses" : section;
   document.querySelectorAll(".site-nav a").forEach((a) => a.toggleAttribute("aria-current", a.getAttribute("href") === `#${navFor}`));
   if (!handler) {
     show(page({ title: "Page not found", eyebrow: "404" }, empty({ title: "This station doesn't exist", text: "The page you were looking for isn't on the line.", action: btnLink("#/", "Go home", "primary") })));

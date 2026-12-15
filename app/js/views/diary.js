@@ -1,4 +1,5 @@
-import { h, page, btn, link, crumbs } from "../ui.js";
+import { attachTyping } from "../romaji.js";
+import { h, page, toast, btn, link, crumbs } from "../ui.js";
 import * as store from "../store.js";
 import * as ai from "../ai.js";
 import * as D from "../data.js";
@@ -64,12 +65,26 @@ export async function diary() {
   const status = h("p", { role: "status" }), result = h("div"), history = h("div", {}, calendar());
   const save = btn("Save entry", () => submit(false), "ghost");
   const check = ai.available() ? btn("Check and save", () => submit(true), "primary") : null;
+  const typing = h("input",{type:"checkbox",checked:true});
+  const kata = h("input",{type:"checkbox"});
+  typing.onchange = () => { kata.disabled = !typing.checked; };
+  attachTyping(input,typing,kata);
+  const error = h("p",{role:"alert",class:"entry-error"});
+  function validate() {
+    const value = input.value;
+    const count = value.split(/[。！？\n]+/u).filter(s=>s.trim()).length;
+    error.textContent = !/[ぁ-ゖァ-ヺ一-鿿]/u.test(value)
+      ? "Write in Japanese (hiragana, katakana or kanji). Turn on romaji typing to type with English letters."
+      : count > 5 ? "Up to 5 sentences, please." : "";
+    save.disabled = !!error.textContent;
+    if (check) check.disabled = save.disabled;
+    return !save.disabled;
+  }
+  input.addEventListener("input", () => { status.textContent = ""; validate(); });
+  validate();
   async function submit(useAI) {
     const text = input.value.trim();
-    const count = text.split(/[。！？.!?\n]+/u).filter(s => s.trim()).length;
-    if (count < 3 || count > 5 || !/[ぁ-ヿ一-鿿]/u.test(text)) {
-      status.textContent = "Write 3–5 Japanese sentences, separated by punctuation or new lines."; return;
-    }
+    if (!validate()) return;
     input.disabled = save.disabled = true;
     if (check) check.disabled = true;
     result.replaceChildren();
@@ -96,13 +111,14 @@ export async function diary() {
       }
       store.saveDiary(text);
       history.replaceChildren(calendar()); input.value = "";
-      status.textContent = "Saved · +10 XP";
+      status.textContent = "Saved · +10 XP"; toast("Diary entry saved · +10 XP");
     } catch (err) { status.textContent = err.message; }
-    finally { input.disabled = save.disabled = false; if (check) check.disabled = false; }
+    finally { input.disabled = false; validate(); }
   }
   return page("Diary", crumbs(["#/", "Home"], "Diary"),
     h("div", { class: "card" }, h("p", { class: "eyebrow" }, level.toUpperCase() + " · Today"), h("h2", {}, prompt),
-      h("p", {}, "Write 3–5 sentences in Japanese. Up to 400 characters. Your latest 200 entries are saved."),
-      input, check ? h("p", { class: "sub" }, "Your text is sent to Google's Gemini to be checked.") : null,
+      h("p", {}, "Write 1–5 sentences in Japanese. Up to 400 characters. Your latest 200 entries are saved."),
+      h("div",{class:"row"},h("label",{},typing," Type romaji → kana"),h("label",{},kata," Katakana")),
+      input, error, check ? h("p", { class: "sub" }, "Your text is sent to Google's Gemini to be checked.") : null,
       h("div", { class: "row" }, save, check), status), result, history);
 }

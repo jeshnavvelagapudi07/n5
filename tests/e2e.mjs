@@ -62,6 +62,49 @@ async function t(name, fn) {
   }
 }
 
+await t("owner UX: Home spacing across themes and sizes, courses and diary", async () => {
+  const p = await newPage();
+  await go(p,"#/");
+  for (const theme of ["light","dark"]) {
+    for (const width of [1920,1280,360]) {
+      await p.setViewportSize({width,height:width===360 ? 800 : 1080});
+      await p.evaluate(t=>localStorage.setItem("n5-progress",JSON.stringify({v:1,settings:{theme:t,known:7}})),theme);
+      await p.reload();
+      await p.waitForSelector(".level-card.current.n5");
+      await p.evaluate(()=>document.fonts.ready);
+      assert.match(await p.locator(".continue").innerText(),/Lesson 8: Describing people and things/);
+      const boxes = await p.locator("main .card").evaluateAll(els=>els.map(e=>e.getBoundingClientRect().toJSON()));
+      assert.ok(boxes.length>=10);
+      for (const [i,a] of boxes.entries()) for (const b of boxes.slice(i+1)) {
+        assert.ok(Math.max(a.left-b.right,b.left-a.right,a.top-b.bottom,b.top-a.bottom)>=12,JSON.stringify({width,theme,a,b}));
+      }
+      assert.equal(await p.locator(".level-card").evaluateAll(els=>new Set(els.map(e=>e.offsetTop)).size),1);
+      if (process.env.SHOT && width!==1280) await p.screenshot({path:process.env.SHOT+"/home-"+width+"-"+theme+".png",fullPage:true});
+    }
+  }
+  await p.click('a[href="#/courses"]:has-text("Courses")');
+  await p.waitForSelector(".course-grid.expanded");
+  assert.equal(await p.locator(".level-card").count(),6);
+  await go(p,"#/diary");
+  const save = p.getByRole("button",{name:"Save entry"});
+  await p.locator(".entry-error").waitFor();
+  assert.ok(await save.isDisabled());
+  if (process.env.SHOT) await p.screenshot({path:process.env.SHOT+"/diary-error.png",fullPage:true});
+  await p.getByLabel("Type romaji").uncheck();
+  await p.fill("textarea","hello");
+  assert.ok(await save.isDisabled());
+  await p.fill("textarea","あ。い！う？え\nお。か");
+  assert.match(await p.locator(".entry-error").innerText(),/5 sentences/);
+  await p.fill("textarea","");
+  await p.getByLabel("Type romaji").check();
+  await p.locator("textarea").pressSequentially("konnichiha");
+  assert.equal(await p.inputValue("textarea"),"こんにちは");
+  await save.click();
+  await p.waitForSelector(".diary-calendar button");
+  await p.waitForSelector("main .card p:has-text('こんにちは')");
+  await p.close();
+});
+
 await t("home: level picker, then the N5 path: 25 lessons, 5 checkpoints, mock", async () => {
   const p = await newPage();
   await go(p, "#/");
@@ -729,6 +772,10 @@ await t("weekly coach: anonymous AI plan once, checked tasks persist", async () 
     };
   });
   await go(p,"#/");
+  assert.equal(await p.locator(".weekly-coach input").count(),3);
+  await p.click("text=Show all (5)");
+  assert.equal(await p.locator(".weekly-coach input").count(),5);
+  await p.click("text=Show less");
   await p.click("text=Personalize with AI");
   await p.waitForSelector("text=Keep a gentle pace");
   await p.locator(".weekly-coach input").first().check();
@@ -1091,6 +1138,8 @@ await t("exam goal: pick a JLPT date, see the countdown and pace; install row in
   await card.locator(".plan-count").waitFor();
   const days = Number(await card.locator(".plan-count .n").innerText());
   assert.ok(days > 0 && days < 400, `days left: ${days}`);
+  assert.equal(await card.locator(".plan-body").isVisible(), false);
+  await card.locator(".goal-strip button[aria-expanded=false]").click();
   assert.match(await card.innerText(), /Pace: (about \d+ lessons a day|1 lesson a day|1 lesson every \d+ days) \((\d+|less than 1) a week\)/);
   assert.match(await card.innerText(), /to JLPT N5 ·/i);
   // without the AI the plan is an even pace through the 25 lessons
@@ -1132,6 +1181,7 @@ await t("exam goal: N4 with 12 lessons studied before; the AI plans once and the
   assert.equal(await card.locator("select").count(), 0, "no 'studied before' question on the goal card");
   await card.locator("button:has-text('JLPT N4')").click();
   await card.locator(".row button").first().click();
+  await card.locator(".goal-strip button[aria-expanded=false]").click();
   await card.locator(".study-plan").waitFor();
   const txt = await card.innerText();
   assert.match(txt, /to JLPT N4 ·/i);
@@ -1155,6 +1205,7 @@ await t("exam goal: N4 with 12 lessons studied before; the AI plans once and the
   await go(p, "#/");
   await p.reload();
   await p.locator("main h1").first().waitFor();
+  await card.locator(".goal-strip button[aria-expanded=false]").click();
   await card.locator(".study-plan").waitFor();
   assert.equal(await p.evaluate(() => globalThis.__aiCalls.length), 0, "the plan is reused (calls counted since reload)");
   // asking for a new plan asks again; so does changing the goal
@@ -1163,6 +1214,7 @@ await t("exam goal: N4 with 12 lessons studied before; the AI plans once and the
   await card.locator("button:has-text('Make a new plan')").waitFor();
   await card.locator("button:has-text('Change goal')").click();
   await card.locator(".row button").nth(1).click();
+  await card.locator(".goal-strip button[aria-expanded=false]").click();
   await card.locator(".study-plan").waitFor();
   await p.waitForFunction(() => globalThis.__aiCalls.length === 2);
   // an answer that drops a lesson isn't used: the even pace is
@@ -1724,6 +1776,24 @@ await t("accounts: App Check not set up in Firebase yet: saves still work, and i
   await p.locator(".appcheck-state:has-text('App not registered')").waitFor();
   assert.equal(fb.appcheck.exchanges.length, 2, "Check skips the 10-minute pause");
   for (let i = errors.length - 1; i >= 0; i--) if (/status of (400|404)/.test(errors[i])) errors.splice(i, 1);
+  await p.close();
+});
+
+await t("startup: a pending upload does not hold up Home on login or reload", async () => {
+  const fb = fakeFirebase();
+  const p = await fb.page();
+  fb.users["aki@example.com"] = {uid:"u1",email:"aki@example.com",password:"correct horse",name:"Aki",verified:true};
+  fb.docs.u1 = {fields:{}};
+  await p.goto(BASE + "#/login");
+  await p.fill("#f-email", "aki@example.com");
+  await p.fill("#f-password", "correct horse");
+  await p.evaluate(() => localStorage.setItem("n5-lastpush:u1", String(Date.now())));
+  await p.click("button:has-text('Log in')");
+  for (const reload of [false,true]) {
+    if (reload) await p.reload();
+    await p.locator(".card.continue").waitFor({timeout:5000});
+    assert.equal(await p.locator("#sync-dot").getAttribute("data-status"), "saving");
+  }
   await p.close();
 });
 

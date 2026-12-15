@@ -1,7 +1,8 @@
-// Offline support. Network first (so updates show at once), cached copy when offline.
+// Offline support. Reuse versioned assets on refresh. Keep documents and editable data network-first.
 // Bump VERSION when the list of app files changes so old caches are cleared.
-const VERSION = "n5-v77";
+const VERSION = "n5-v78";
 const SHELL = [
+  "app/js/romaji.js",
   "app/js/views/import.js",
   "app/js/coach.js",
   "app/js/views/score.js", "app/js/views/speak.js", "app/js/shadow.js", "app/js/pronunciation.js", "data/shadow.json",
@@ -34,6 +35,10 @@ self.addEventListener("fetch", (e) => {
   // Only our own files; login and cloud saves always go straight to the network.
   if (e.request.method !== "GET" || url.origin !== location.origin) return;
   e.respondWith(caches.open(VERSION).then(async (cache) => {
+    if (!url.search && /\/app\/(?:js|css|fonts|vendor)\//.test(url.pathname) && !url.pathname.endsWith("/config.js")) {
+      const asset = await cache.match(e.request);
+      if (asset) return asset;
+    }
     try {
       const res = await fetch(e.request, { cache: "no-cache" });
       if (res.status === 200) cache.put(e.request, res.clone()); // not 206 (partial audio)

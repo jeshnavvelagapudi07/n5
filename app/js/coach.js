@@ -48,6 +48,9 @@ export function plan(s) {
     : { text:"Read a story or work toward its unlock lesson", href:"#/read" });
   if (tasks.length < 3) tasks.push({ text:"Write three sentences", href:"#/diary" });
   if (tasks.length < 3) tasks.push({ text:"Try a conversation", href:"#/missions" });
+  for (const [href,text] of [["#/diary","Write a diary entry"],["#/missions","Try a conversation"],["#/read","Read a short story"],["#/reviews","Review due items"]]) {
+    if (tasks.length < 5 && !tasks.some(t => t.href === href)) tasks.push({ href,text });
+  }
   return { message: "Aim for " + s.goal + " XP a day. Study new material on Monday and Tuesday, practise on Wednesday and Thursday, then review and catch up over the weekend.", tasks };
 }
 
@@ -66,11 +69,12 @@ export function weeklyCard() {
   const card = h("section", { class:"card weekly-coach" });
   const current = () => store.get().coach.week === week ? store.get().coach : {};
   const base = current().base || plan(info);
+  let expanded = false;
   function draw() {
     const display = verified(current().ai,base);
     const notice = h("p", { role:"status", class:"sub" });
     const ask = btn("Personalize with AI", async () => {
-      ask.disabled = true;
+      ask.disabled = true; ask.querySelector(".lbl").textContent = "Personalizing…";
       notice.textContent = "Preparing your plan…";
       try {
         const payload = JSON.stringify({ info,base });
@@ -80,17 +84,26 @@ export function weeklyCard() {
         const safe = verified(result,base);
         store.updateCoach(week,{ base,ai:safe });
         draw();
-      } catch (e) { notice.textContent = e.message; ask.disabled = false; }
-    }, "ghost small");
+      } catch (e) { notice.textContent = e.kind === "quota" ? "The free AI limit has been reached. Try again tomorrow." : "AI personalization is unavailable. Try again later."; ask.querySelector(".lbl").textContent = "Personalize with AI"; ask.disabled = false; }
+    }, "small", "sparkles");
     const canAsk = ai.available() && !current().ai;
-    card.replaceChildren(h("p", { class:"eyebrow" }, "Week of " + week),
-      h("h2", {}, "This week's plan"), h("p", {}, display.message),
-      ...display.tasks.filter(t => validLink(t.href)).map(t => h("div", { class:"row" },
+    const tasks = display.tasks.filter(t => validLink(t.href));
+    const progress = h("strong",{role:"status"});
+    const update = () => { progress.textContent = tasks.filter(t=>current().checks?.[t.href]?.done).length + " of " + tasks.length + " done"; };
+    update();
+    const toggle = btn(expanded ? "Show less" : "Show all (" + tasks.length + ")", () => {
+      expanded = !expanded; draw(); card.querySelector("[aria-expanded]").focus();
+    },"small");
+    toggle.setAttribute("aria-expanded",String(expanded));
+    card.replaceChildren(h("div",{class:"row coach-title"},h("h2", {}, "This week's plan"), progress),
+      h("p",{class:"sub"}, display === base ? "Aim for " + info.goal + " XP a day this week." : display.message.split(/(?<=[.!?]) /)[0]),
+      ...tasks.slice(0,expanded ? tasks.length : 3).map(t => h("div", { class:"row coach-task" },
         h("input", { type:"checkbox", "aria-label":"Done · " + t.text, checked:!!current().checks?.[t.href]?.done,
-          onchange:e => store.updateCoach(week,{ base, checks:{ ...current().checks,[t.href]:{ done:e.target.checked, at:Date.now() } } }) }),
+          onchange:e => { store.updateCoach(week,{ base, checks:{ ...current().checks,[t.href]:{ done:e.target.checked, at:Date.now() } } }); update(); } }),
         link(t.href,t.text))),
-      canAsk ? h("p", { class:"sub" }, "Personalizing sends study counts, scores, missed topics and your exam date to Google Gemini. No written answers are included.") : null,
-      canAsk ? ask : null, notice);
+      h("div",{class:"row"},tasks.length > 3 ? toggle : null,canAsk ? ask : null),
+      canAsk ? h("small", { class:"sub" }, "Personalizing sends study counts, scores, missed topics and your exam date to Google Gemini. No written answers are included.") : "", notice);
+    if (!ai.available() && !current().ai) notice.textContent = "AI personalization is unavailable. Your weekly tasks still work.";
   }
   draw();
   return card;

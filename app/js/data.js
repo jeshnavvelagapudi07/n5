@@ -34,9 +34,8 @@ export const kanjiFor = (n) => Promise.all(levels
   .map((lv) => json("kanji.json", lv))).then((lists) => lists.flat());
 export const kanjiAll = () => kanjiFor(LAST_LESSON);
 export const kanaTable = async () => {
-  const base = await json("kana.json");
   // Keep the beginner readings intact even if the optional intermediate table is offline.
-  const [elementary, extra] = await Promise.all(["n4", "n3"].map((level) => json("kana.json", level).catch(() => ({}))));
+  const [base, elementary, extra] = await Promise.all([json("kana.json"), ...["n4", "n3"].map(level => json("kana.json", level).catch(() => ({})))]);
   return { strings: { ...extra.strings, ...base.strings }, tests: { ...extra.tests, ...elementary.tests, ...base.tests } };
 };
 export const vocab = (n) => json(`vocab/lesson-${pad(n)}.json`, levelOf(n)).then((d) => d.words.map((w) => ({ ...w, lesson: n })));

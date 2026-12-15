@@ -2,6 +2,10 @@
 
 Updated incrementally. Newest entry first.
 
+## 2026-12-15 — Home, Courses, Diary and startup
+
+Reordered Home, compacted course cards and exam dates, added a Courses directory and weekly task controls, and clarified button styles. Diary now supports romaji, katakana and one to five sentences with accessible feedback. Added lesson title validation, converter cases and browser coverage across themes and widths. Version 78 reuses cached assets and lets the app open after the progress merge while uploads finish in the background. Screenshots are in `screenshots/ux/`.
+
 ## 2026-12-15 — Stage J, Make practice from your own text
 
 Reading → Practice with your own text finds course words locally and optionally adds a five-question AI quiz.

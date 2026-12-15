@@ -235,7 +235,7 @@ function grammarSoon(l, id) {
     h("p", { class: "pattern", lang: "ja" }, T(g.pattern)),
     h("p", { class: "lead" }, T(g.function)),
     h("p", { class: "notice" }, icon("pen-line", { size: 20 }), h("span", {}, "The full explanation, examples and questions for this point are being written. Until then, ask the AI below for an explanation and examples.")),
-    askBox(`${l.level} grammar point from lesson ${l.id} (${l.theme}): ${g.pattern} — ${g.function}. The learner has finished N5 (Minna no Nihongo 1–25).`,
+    askBox(`${l.level} grammar point from lesson ${l.id} (${l.theme}): ${g.pattern} — ${g.function}. The learner has finished N5 (our course 1–25).`,
       { label: "Ask the AI about this grammar", placeholder: "For example: explain this with 3 easy examples" }),
     h("div", { class: "row sticky-actions" },
       btn("Mark as understood ✓", () => { store.completeStep(l.id, key); go(after(l, key).href.slice(1)); }, "primary"),
