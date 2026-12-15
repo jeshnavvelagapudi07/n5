@@ -2,6 +2,13 @@
 
 Updated incrementally. Newest entry first.
 
+## 2026-12-15 — Stage A, tap words for meanings
+
+- Expanded the N5–N3 lookup index with common spellings, potential forms and verb exceptions. Kept particles and polite endings separate from similar-sounding nouns. Lesson pages limit matches to vocabulary through that lesson.
+- Added an accessible dialog to lessons, kana readings, chat and the mistake notebook. It links to the source lesson, plays available audio or a Japanese device voice and adds the existing vocabulary ID to Reviews. The default-on preference uses the existing settings sync.
+- Disabled lookup in exams, quizzes, answer choices and hidden-meaning cards. Added sentence, sync, touch, keyboard, theme and exam regression tests. Updated the offline cache to v68.
+- Lookup uses longest matches from the course. Unrecognized text remains plain. When readings coincide, vocabulary cards use the exact ID and ordinary text prefers the earliest lesson.
+
 ## 2026-12-15 — Lesson practice revisions
 
 - Rewrote 2,256 practice questions across lessons 1–75. Retained question IDs, fixed questions and 40 questions per lesson. English translations follow the explanations.

@@ -5,7 +5,7 @@ stages reuse earlier ones. Mark each stage **Done (commit)** here when it is fin
 
 | Order | Stage | Idea |
 |---|---|---|
-| A | Tap any word (popup dictionary) | 2 |
+| A | Tap any word (popup dictionary) — **Done** (`cfdd563`, `9f96559`, `8948cc0`) | 2 |
 | B | Graded reading library | 1 |
 | C | Grammar reviews | 3 |
 | D | Kanji building blocks and memory stories | 4 |
