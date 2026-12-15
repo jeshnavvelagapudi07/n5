@@ -2,6 +2,12 @@
 
 Updated incrementally. Newest entry first.
 
+## 2026-12-15 — Stage D, Kanji building blocks and memory stories
+
+Kanji cards show components and a memory story. Select a part to see related kanji and their meanings.
+
+Added 656 original memory stories, a component index, a dedicated font subset and a checker for coverage and meanings. Missed kanji reviews show the story. Tests cover the data and the path from a card to the shared-component list.
+
 ## 2026-12-15 — Stage C, Grammar reviews
 
 Grammar reviews draw fresh fill-in sentences and link back to the lesson explanation.
