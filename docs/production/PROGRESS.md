@@ -2,6 +2,12 @@
 
 Updated incrementally. Newest entry first.
 
+## 2026-12-15 — Stage B, Graded reading library
+
+Reading opens 45 original stories as you complete lessons. Listen to each story, tap words, reveal English and answer three questions.
+
+The library includes 15 stories per level, 135 questions and 45 paragraph-timed AivisSpeech tracks (47 minutes 20 seconds). Each story has eight key words. The index, story files and lesson vocabulary checks run in check:data. The browser test covers gating, lookup, translations, playback position, completion and reopening. Read status merges by story.
+
 ## 2026-12-15 — Stage A, tap words for meanings
 
 - Expanded the N5–N3 lookup index with common spellings, potential forms and verb exceptions. Kept particles and polite endings separate from similar-sounding nouns. Lesson pages limit matches to vocabulary through that lesson.
