@@ -5,7 +5,7 @@
   {"id": "n5-l6-q2", "type": "grammar", "grammar": ["n5-l6-g4"], "q": "図書館（　）本を 読みます。", "choices": ["へ", "で", "を", "と"], "answer": 1, "why": "で marks where an action happens.", "shuffled": true},
   {"id": "n5-l6-q3", "type": "grammar", "grammar": ["n5-l6-g5"], "q": "いっしょに 映画を 見（　）か。…ええ、いいですね。", "choices": ["ません", "ました", "ます", "ましょう"], "answer": 0, "why": "Invitation: ～ませんか (won't you…?).", "shuffled": true},
   {"id": "n5-l6-q4", "type": "grammar", "grammar": ["n5-l6-g6"], "q": "ちょっと 疲れましたね。休み（　）。", "choices": ["ませんでした", "ません", "ました", "ましょう"], "answer": 3, "why": "～ましょう = let's…", "shuffled": true},
-  {"id": "n5-l6-q5", "type": "grammar", "grammar": ["n5-l6-g3"], "q": "日曜日（　）を しますか。…テニスを します。", "choices": ["いつ", "どこ", "何", "だれ"], "answer": 2, "why": "何を します = what do you do?", "shuffled": true},
+  {"id": "n5-l6-q5", "type": "grammar", "grammar": ["n5-l6-g3"], "q": "日曜日（　）を しますか。…テニスを します。", "choices": ["いつ", "どこ", "なに", "だれ"], "answer": 2, "why": "何を します = what do you do?", "shuffled": true},
   {"id": "n5-l6-q6", "type": "grammar", "grammar": ["n5-l6-g4", "n5-l6-g1"], "q": "どこ（　）その かばんを 買いましたか。", "choices": ["を", "と", "へ", "で"], "answer": 3, "why": "The place where you bought something takes で.", "shuffled": true},
   {"id": "n5-l6-q7", "type": "order", "grammar": ["n5-l6-g4", "n5-l6-g1"], "q": "わたしは スーパー ＿＿ ＿＿ ★ ＿＿。", "pieces": ["を", "買います", "パン", "で"], "order": [3, 2, 0, 1], "star": 2, "why": "わたしは スーパー で パン を 買います。", "shuffled": true},
   {"id": "n5-l6-q8", "type": "order", "grammar": ["n5-l6-g5"], "q": "あした テニス ＿＿ ＿＿ ★ ＿＿。", "pieces": ["しません", "いっしょに", "か", "を"], "order": [3, 1, 0, 2], "star": 2, "why": "あした テニス を いっしょに しません か。 — Shall we play tennis together tomorrow?", "shuffled": true},

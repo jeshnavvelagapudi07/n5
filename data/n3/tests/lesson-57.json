@@ -1,8 +1,8 @@
 {
  "lesson": 57,
  "questions": [
-  {"id": "n3-l57-q1", "grammar": ["n3-l57-g1"], "type": "grammar", "q": "この本は初めて日本に来る人（　）書かれた。", "choices": ["向けに", "ばかりに", "についての", "ごとで"], "why": "向けに → この本は初めて日本に来る人向けに書かれた。 Identify the group a service or product was deliberately designed for.", "answer": 0, "shuffled": true},
-  {"id": "n3-l57-q2", "grammar": ["n3-l57-g2"], "type": "grammar", "q": "この坂は急で、小さな子ども（　）ではない。", "choices": ["向き", "だらけ", "っぽく", "がち"], "why": "向き → この坂は急で、小さな子ども向きではない。 Give your judgement about who or what something suits.", "answer": 0, "shuffled": true},
+  {"id": "n3-l57-q1", "grammar": ["n3-l57-g1"], "type": "grammar", "q": "この本は初めて日本に来る人（　）書かれた。", "choices": ["むけに", "ばかりに", "についての", "ごとで"], "why": "向けに → この本は初めて日本に来る人向けに書かれた。 Identify the group a service or product was deliberately designed for.", "answer": 0, "shuffled": true},
+  {"id": "n3-l57-q2", "grammar": ["n3-l57-g2"], "type": "grammar", "q": "この坂は急で、小さな子ども（　）ではない。", "choices": ["むき", "だらけ", "っぽく", "がち"], "why": "向き → この坂は急で、小さな子ども向きではない。 Give your judgement about who or what something suits.", "answer": 0, "shuffled": true},
   {"id": "n3-l57-q3", "grammar": ["n3-l57-g3"], "type": "grammar", "q": "船の出る時間は曜日（　）違います。", "choices": ["を中心に", "を通して", "のおかげに", "によって"], "why": "によって → 船の出る時間は曜日によって違います。 Name the factor that explains variation between cases.", "answer": 3, "shuffled": true},
   {"id": "n3-l57-q4", "grammar": ["n3-l57-g4"], "type": "grammar", "q": "一か月（　）旅の写真を見せた。", "choices": ["がわたって", "をわたる", "にわたる", "にわたって"], "why": "にわたる → 一か月にわたる旅の写真を見せた。 Emphasise the whole extent of a long period or broad area.", "answer": 2, "shuffled": true},
   {"id": "n3-l57-q5", "grammar": ["n3-l57-g5"], "type": "grammar", "q": "この公園は一年（　）花が楽しめる。", "choices": ["のたびに", "を通して", "に比べて", "に向けて"], "why": "を通して → この公園は一年を通して花が楽しめる。 A condition continues or recurs across the whole period.", "answer": 1, "shuffled": true},

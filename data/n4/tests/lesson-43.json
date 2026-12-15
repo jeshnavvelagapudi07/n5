@@ -5,7 +5,7 @@
   {"id": "n4-l43-q2", "type": "grammar", "grammar": ["n4-l43-g1"], "q": "この ケーキ、おいし（　）ですね。", "choices": ["いそう", "そう", "さそう", "くそう"], "answer": 1, "why": "い-adjective: drop い + そう.", "shuffled": true},
   {"id": "n4-l43-q3", "type": "grammar", "grammar": ["n4-l43-g1"], "q": "田中さんは 今日は 元気（　）ですね。", "choices": ["そう", "なそう", "にそう", "のそう"], "answer": 0, "why": "な-adjective + そう.", "shuffled": true},
   {"id": "n4-l43-q4", "type": "grammar", "grammar": ["n4-l43-g1"], "q": "この 雑誌は あまり おもしろ（　）です。", "choices": ["くなそう", "くなさそう", "なさそう", "いなさそう"], "answer": 1, "why": "ない → なさそう: おもしろくなさそう.", "shuffled": true},
-  {"id": "n4-l43-q5", "type": "grammar", "grammar": ["n4-l43-g2"], "q": "すみません、ちょっと 席を 外します。トイレに 行って（　）。", "choices": ["あります", "ください", "来ます", "あげます"], "answer": 2, "why": "Go and come back: ～て 来ます.", "shuffled": true},
+  {"id": "n4-l43-q5", "type": "grammar", "grammar": ["n4-l43-g2"], "q": "すみません、ちょっと 席を 外します。トイレに 行って（　）。", "choices": ["あります", "ください", "きます", "あげます"], "answer": 2, "why": "Go and come back: ～て 来ます.", "shuffled": true},
   {"id": "n4-l43-q6", "type": "grammar", "grammar": ["n4-l43-g3"], "q": "ごめん、窓を 開けて（　）？", "choices": ["いただかない", "くれない", "くれなく", "くださない"], "answer": 1, "why": "Casual request: ～て くれない？", "shuffled": true},
   {"id": "n4-l43-q7", "type": "order", "grammar": ["n4-l43-g1"], "q": "棚の 上の 箱が ＿＿ ★ ＿＿ ＿＿。", "pieces": ["落ち", "今にも", "そう", "です"], "order": [1, 0, 2, 3], "star": 1, "why": "棚の 上の 箱が 今にも 落ち そう です。", "shuffled": true},
   {"id": "n4-l43-q8", "type": "order", "grammar": ["n4-l43-g3"], "q": "悪いけど、 ＿＿ ＿＿ ★ ＿＿？", "pieces": ["荷物を", "くれない", "この", "持って"], "order": [2, 0, 3, 1], "star": 2, "why": "悪いけど、この 荷物を 持って くれない？", "shuffled": true},

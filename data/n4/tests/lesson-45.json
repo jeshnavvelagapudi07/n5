@@ -1,8 +1,8 @@
 {
  "lesson": 45,
  "questions": [
-  {"id": "n4-l45-q1", "type": "grammar", "grammar": ["n4-l45-g1"], "q": "火事の（　）は、エレベーターを 使わないで ください。", "choices": ["場合", "ため", "ほど", "ところ"], "answer": 0, "why": "In case of: N の 場合は.", "shuffled": true},
-  {"id": "n4-l45-q2", "type": "grammar", "grammar": ["n4-l45-g1"], "q": "会議に 間に 合わない（　）は、連絡して ください。", "choices": ["ために", "場合", "ので", "ところ"], "answer": 1, "why": "If it happens: V-ない 場合は.", "shuffled": true},
+  {"id": "n4-l45-q1", "type": "grammar", "grammar": ["n4-l45-g1"], "q": "火事の（　）は、エレベーターを 使わないで ください。", "choices": ["ばあい", "ため", "ほど", "ところ"], "answer": 0, "why": "In case of: N の 場合は.", "shuffled": true},
+  {"id": "n4-l45-q2", "type": "grammar", "grammar": ["n4-l45-g1"], "q": "会議に 間に 合わない（　）は、連絡して ください。", "choices": ["ために", "ばあい", "ので", "ところ"], "answer": 1, "why": "If it happens: V-ない 場合は.", "shuffled": true},
   {"id": "n4-l45-q3", "type": "grammar", "grammar": ["n4-l45-g1"], "q": "雨（　）場合は、中止です。", "choices": ["な", "の", "だ", "で"], "answer": 1, "why": "Noun + の + 場合.", "shuffled": true},
   {"id": "n4-l45-q4", "type": "grammar", "grammar": ["n4-l45-g2"], "q": "約束した（　）、彼は 来ませんでした。", "choices": ["ので", "ために", "から", "のに"], "answer": 3, "why": "Even though (complaint): ～のに.", "shuffled": true},
   {"id": "n4-l45-q5", "type": "grammar", "grammar": ["n4-l45-g2"], "q": "日曜日（　）のに、会社へ 行かなければ なりません。", "choices": ["だ", "の", "で", "な"], "answer": 3, "why": "Nouns before のに take な.", "shuffled": true},

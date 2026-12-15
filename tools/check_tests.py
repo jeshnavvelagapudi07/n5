@@ -36,7 +36,7 @@ for f in sorted(repo.glob("data/n[345]/tests/lesson-*.json")):
             elif q["answer"] < len(q["choices"]) and q["choices"][q["answer"]].strip() in particles:
                 particle_count += 1
             # A choice with okurigana still belongs to the kanji group.
-            if q.get("practice") and len(q["choices"]) == 4 and 0 <= q["answer"] < 4:
+            if len(q["choices"]) == 4 and 0 <= q["answer"] < 4:
                 uses_kanji = [bool(kanji.search(choice)) for choice in q["choices"]]
                 if uses_kanji.count(uses_kanji[q["answer"]]) == 1:
                     errors.append(f"{qid}: answer is the only choice in a different script")

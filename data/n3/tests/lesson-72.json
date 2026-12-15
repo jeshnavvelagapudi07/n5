@@ -1,7 +1,7 @@
 {
  "lesson": 72,
  "questions": [
-  {"id": "n3-l72-q1", "grammar": ["n3-l72-g1"], "type": "grammar", "q": "今朝のニュース（　）、電車はもう動いているそうだ。", "choices": ["によると", "を通ると", "に代わって", "に向かって"], "why": "によると → 今朝のニュースによると、電車はもう動いているそうだ。 Name the source of a report before telling someone what it said.", "answer": 0, "shuffled": true},
+  {"id": "n3-l72-q1", "grammar": ["n3-l72-g1"], "type": "grammar", "q": "今朝のニュース（　）、電車はもう動いているそうだ。", "choices": ["によると", "をとおると", "にかわって", "にむかって"], "why": "によると → 今朝のニュースによると、電車はもう動いているそうだ。 Name the source of a report before telling someone what it said.", "answer": 0, "shuffled": true},
   {"id": "n3-l72-q2", "grammar": ["n3-l72-g2"], "type": "grammar", "q": "担当者から電話があり、放送は九時に始まる（　）。", "choices": ["とのことです", "とのためです", "とのものです", "とのわけに"], "why": "とのことです → 担当者から電話があり、放送は九時に始まるとのことです。 Pass on a message or announcement. It often sounds polite or formal, especially in a workplace.", "answer": 0, "shuffled": true},
   {"id": "n3-l72-q3", "grammar": ["n3-l72-g3"], "type": "grammar", "q": "記者は一人も来なかった。つまり、取材する人がいなかった（　）。", "choices": ["ということだ", "といったのだろうか", "としてのことだ", "についてことだ"], "why": "ということだ → 記者は一人も来なかった。つまり、取材する人がいなかったということだ。 Restate the consequence or meaning of a fact in your own words. つまり often introduces this explanation.", "answer": 0, "shuffled": true},
   {"id": "n3-l72-q4", "grammar": ["n3-l72-g4"], "type": "grammar", "q": "この資料は当時の生活を知る上で重要だ（　）。", "choices": ["のされている", "とされている", "をされている", "としたがっている"], "why": "とされている → この資料は当時の生活を知る上で重要だとされている。 Report an accepted view, classification or convention without naming a particular speaker.", "answer": 1, "shuffled": true},
