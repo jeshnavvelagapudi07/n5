@@ -11,6 +11,7 @@ Setup (once): run AivisSpeech Engine (github.com/Aivis-Project/AivisSpeech-Engin
 Run:
   python3 -I tools/make-audio-aivis.py [ids...]          (AIVIS=http://127.0.0.1:10101)
   python3 -I tools/make-audio-aivis.py --stories [story ids...]
+  python3 -I tools/make-audio-aivis.py --shadow [lesson numbers...]
   python3 -I tools/make-audio-aivis.py --n3             (N3 only)
   python3 -I tools/make-audio-aivis.py --n3-openjtalk   (offline N3 recordings, see tools/sets/n3/listening/README.md)
 Needs ffmpeg with libmp3lame.
@@ -35,7 +36,7 @@ def call(path, body=None, **params):
         return r.read()
 
 OFFLINE = "--n3-openjtalk" in sys.argv
-if OFFLINE and "--stories" in sys.argv:
+if OFFLINE and ("--stories" in sys.argv or "--shadow" in sys.argv):
     raise SystemExit("Stories require AivisSpeech")
 if OFFLINE:
     import numpy as np
@@ -53,7 +54,7 @@ if OFFLINE:
 else:
     speakers = json.loads(call("/speakers"))
     STYLE = {k: next(st["id"] for sp in speakers if sp["name"] == name for st in sp["styles"] if st["name"] == style)
-             for k, (name, style) in VOICES.items() if k == "N" or "--stories" not in sys.argv}
+             for k, (name, style) in VOICES.items() if k == "N" or ("--stories" not in sys.argv and "--shadow" not in sys.argv)}
 
 def kata(s):
     return "".join(chr(ord(c) + 0x60) if "ぁ" <= c <= "ゖ" else c for c in s)
@@ -199,6 +200,17 @@ def stories(only):
 
 def main():
     only = [a for a in sys.argv[1:] if not a.startswith("-")]
+    global level_speed
+    if "--shadow" in sys.argv:
+        folder = os.path.join(ROOT, "audio", "shadow")
+        os.makedirs(folder, exist_ok=True)
+        with open(os.path.join(ROOT, "data", "shadow.json"), encoding="utf-8") as src:
+            for number, line in json.load(src).items():
+                if only and number not in only:
+                    continue
+                level_speed = 0.92 if int(number) <= 25 else 1.0
+                render([(line["ja"], line["kana"], "N")], os.path.join(folder, number + ".mp3"))
+        return
     if "--stories" in sys.argv:
         return stories(only)
     os.makedirs(OUT, exist_ok=True)
@@ -220,7 +232,6 @@ def main():
         skip = set(open(sys.argv[sys.argv.index("--skip") + 1]).read().split())
         only = [o for o in only if o != sys.argv[sys.argv.index("--skip") + 1]]
     made = 0
-    global level_speed
     for name, parts in jobs:
         if (only and name not in only) or name in skip:
             continue
