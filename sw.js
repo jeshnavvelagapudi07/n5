@@ -1,6 +1,6 @@
 // Offline support. Reuse versioned assets on refresh. Keep documents and editable data network-first.
 // Bump VERSION when the list of app files changes so old caches are cleared.
-const VERSION = "n5-v79";
+const VERSION = "n5-v80";
 const SHELL = [
   "app/js/romaji.js",
   "app/js/views/import.js",

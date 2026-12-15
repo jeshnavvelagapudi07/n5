@@ -1,4 +1,3 @@
-import { weeklyCard } from "../coach.js";
 import { h, fill, page, btnLink, link, chip, bar, ring, station, icon, crumbs, STATUS_LABEL } from "../ui.js";
 import * as D from "../data.js";
 import * as store from "../store.js";
@@ -35,19 +34,7 @@ export function recommend(lessons) {
 
 /* ---------- streak and streak freezes ---------- */
 
-const streakText = (n) => {
-  const f = store.freezes();
-  return `${n}-day streak${f ? ` · ${f} streak freeze${f > 1 ? "s" : ""}` : ""}`;
-};
-function streakLine() {
-  const n = store.streak(), saved = store.freezeSaved();
-  return h("p", { class: "sub streak-line" + (n ? " lit" : ""), title: "Every 7 days in a row earns a streak freeze (2 at most). A freeze keeps your streak going over a missed day." },
-    icon("flame", { size: 16 }), " ",
-    saved ? `A streak freeze saved your streak: ${n} days!` : n ? streakText(n) : "Meet your goal to start a streak. Every 7 days earns a streak freeze.");
-}
-
-/* ---------- home: dashboard + the route of levels ---------- */
-
+const streakText = (n) => n + "-day streak · " + store.freezes() + " freezes";
 const UPCOMING = [
   { id: "n2", name: "N2", title: "Upper intermediate", desc: "Work and university level. About 6,000 words and 1,000 kanji." },
   { id: "n1", name: "N1", title: "Advanced", desc: "Complex texts and fast speech. About 10,000 words and 2,000 kanji." },
@@ -70,7 +57,6 @@ export async function levels(full = false) {
   const passedLessons = lessons.filter((l) => store.lessonDone(l.id)).length;
   const startedN5 = lessons.some((l) => store.get().lessons[l.id]) || (store.settings().known || 0) > 0;
   const due = store.dueKeys().length;
-  const nd = nextDue(store.get().srs, Date.now());
   const current = startedN3 || n4Passed === 25 ? n3 : startedN4 || passedLessons === lessons.length ? n4 : lessons;
   const rec = recommend(current);
   const recLine = D.levelOf(current[0].id);
@@ -79,7 +65,7 @@ export async function levels(full = false) {
   const nextKana = !hp.done || hp.done < hp.total ? "h" : "k";
 
   const cont = startedN5 || startedN4 || startedN3
-    ? { eyebrow: `Continue on the ${recLine.toUpperCase()} line`, title: rec.lesson ? "Lesson " + rec.lesson + ": " + rec.sub : rec.title, sub: rec.lesson ? "Next step · " + rec.title.replace(/^Lesson \d+: /, "") : rec.sub, href: rec.href, plate: station(recLine, rec.no, "lg"), glyph: "道", cta: "Continue →" }
+    ? { eyebrow: `Continue on the ${recLine.toUpperCase()} line`, title: rec.lesson ? rec.sub : rec.title, sub: rec.lesson ? "Next step · " + rec.title.replace(/^Lesson \d+: /, "") : rec.sub, href: rec.href, plate: station(recLine, rec.no, "lg"), glyph: "道", cta: "Continue →" }
     : kanaDone && kanaDone < kanaTotal
       ? { eyebrow: "Continue the kana course", title: nextKana === "h" ? "Hiragana" : "Katakana", sub: `${kanaDone} of ${kanaTotal} units passed`, href: `#/kana/${nextKana}`, plate: station("kana", kanaDone + 1, "lg"), glyph: nextKana === "h" ? "あ" : "ア", cta: "Continue →" }
       : { eyebrow: "Start here", title: kanaDone ? "Start the N5 course" : "Learn hiragana first", sub: kanaDone ? "Lesson 1 is waiting: greetings, names and jobs." : "The first Japanese alphabet, five sounds at a time, with audio and typing practice.", href: kanaDone ? "#/n5" : "#/kana/h", plate: station(kanaDone ? "n5" : "kana", 1, "lg"), glyph: kanaDone ? "道" : "あ", cta: "Let's go →" };
@@ -92,41 +78,89 @@ export async function levels(full = false) {
     ["n3", "N3", n3Passed, 25, "#/n3", "Lessons 51–75 with intermediate reading and listening"],
     ...UPCOMING.map(l => [l.id,l.name,0,25,null,l.desc]),
   ];
-  const grid = h("div", { class: "levels course-grid" + (full === true ? " expanded" : "") },
-    rows.sort((a,b) => Number(b[0] === active) - Number(a[0] === active)).map(([id,name,count,total,href,desc]) =>
-      h(href ? "a" : "div", { href, "data-line":id, class:"card level-card " + id + (href ? "" : " soon") + (id === active ? " current" : ""), "aria-disabled":href ? null : "true" },
-        h("strong", { class:"course-name" }, icon(href ? "book-open" : "lock", {size:17}), name,
-          id === active ? h("span",{class:"visually-hidden"},"Current course") : null),
-        ring(count/total,{size:42,label:count+" of "+total+" completed"}),
-        h("span",{class:"sub"}, count+"/"+total),
-        full === true ? h("p",{},desc) : null,
-        h("strong",{}, !href ? "Coming soon" : count === total ? "Review" : count || (id === active && startedN5) ? "Continue" : "Start"))));
-  if (full === true) return page("Courses", crumbs(["#/", "Home"], "Courses"), grid,
-    h("h2", {}, "Practice and tools"),
-    h("nav",{class:"row","aria-label":"Practice and tools"},
-      [["placement","Find my level"],["read","Reading library"],["missions","Role-play missions"],["diary","Diary"],["import","Practice from text"],["mistakes","Mistake notebook"],["mock","N5 exams"],["n4/mock","N4 exams"],["n3/mock","N3 exams"]].map(([path,label])=>btnLink("#/"+path,label,"small"))));
-  return page({ title: [h("span", { class: "jpg", lang: "ja" }, jaHi), " ", `${enHi}${name ? `, ${name}` : ""}.`], eyebrow: new Date().toLocaleDateString("en", { weekday: "long", day: "numeric", month: "long" }), cls: "hello" },
-    h("div", { class: "hero-grid" },
-      h("a", { class: "card continue", href: cont.href, "data-glyph": cont.glyph },
-        cont.plate,
-        h("div", {},
-          h("p", { class: "eyebrow" }, cont.eyebrow),
-          h("p", { class: "big-title" }, cont.title),
-          h("p", { class: "sub" }, cont.sub),
-          h("span", { class: "btn btn-primary primary" }, h("span", { class: "lbl" }, cont.cta.replace(" →", "")), " ", h("span", { class: "arr" }, "→")))),
-      h("div", { class: "card today" },
-        h("div", {},
-          h("p", { class: "eyebrow" }, "Reviews"),
-          h("p", { class: "big" }, due ? String(due) : icon("circle-check", { size: 40, label: "All caught up" })),
-          h("p", { class: "sub" }, due ? `${due === 1 ? "item is" : "items are"} due. A few minutes keeps them fresh.` : nd ? `All caught up. Next review in ${fmtDuration(nd - Date.now())}.` : "Finish a lesson step or kana unit to start your reviews."),
-          due ? h("div", { class: "row" }, btnLink("#/reviews", "Review now →", "primary small")) : null),
-        goalRing(),
-        streakLine(),
-        h("a", { class: "btn btn-block progress-btn", href: "#/progress" }, icon("chart-column", { size: 18 }), h("span", { class: "lbl" }, "See your progress"), h("span", { class: "arr", "aria-hidden": "true" }, "→")))),
-    h("div", { class:"row course-heading" }, h("h2", {}, "Your courses"), link("#/courses","View all")),
-    grid, weeklyCard(), planCard(),
-    !startedN5 && !startedN3 && !store.settings().placed ? h("a", { class: "card placement-cta", href: "#/placement" },
-      icon("gauge", { size: 22 }), h("span", {}, h("strong", {}, "Studied Japanese before? "), "Take the placement test to skip what you know."), h("span", { class: "arr", "aria-hidden": "true" }, "→")) : null);
+  if (full === true) {
+    return page({ title:"Courses", cls:"catalog" },
+      h("div", { class:"levels course-grid expanded" }, rows.map(([id,name,count,total,href,desc]) => {
+        const here = active === id, mock = examPath(id);
+        return h("article", { class:"card level-card " + id + (!href ? " soon" : here ? " current" : ""), "data-line":id },
+          h("div",{class:"row"}, icon(href ? "book-open" : "lock"), h("h2", {}, name),
+            here ? chip("You're here") : null),
+          h("p",{class:"sub"},desc),
+          h("div",{class:"row"},ring(count/total,{size:48,label:count+" of "+total+" completed"}),h("strong",{},count+"/"+total)),
+          href ? btnLink(href,count===total ? "Review" : count || here && startedN5 ? "Continue" : "Start",here ? "primary wide" : "wide")
+            : h("button",{class:"btn btn-block",disabled:true},"Coming soon"),
+          !href ? null : h("div",{class:"row shortcuts"},
+            id==="kana" ? [btnLink("#/kana/h/final","Kana test","quiet"),btnLink("#/kana/read","Reading drills","quiet")]
+              : [btnLink(mock,"Mock exams","quiet"),btnLink(mock+"/drill/kreading","Drills","quiet")]));
+      })),btnLink("#/placement","Find my level","small","gauge"));
+  }
+  const state = store.get();
+  if (active==="kana" && !kanaDone && !state.settings.placed &&
+      ![state.xp,state.activity,state.tests,state.srs,state.diary,state.reading,state.talks,state.mistakes].some(x=>Object.keys(x).length)) {
+    return page({ title:"Welcome to Nihongo Michi", cls:"dashboard welcome" },
+      h("div",{class:"card welcome-card"},station("kana",1,"lg"),
+        h("h2",{},"Your first five sounds"),h("p",{class:"sub"},"Learn to read, hear and write hiragana at your own pace."),
+        btnLink("#/kana/h","Start with kana","primary"),
+        btnLink("#/placement","I already know kana → placement test","placement-cta")));
+  }
+  const level = active==="kana" ? "Kana" : active.toUpperCase();
+  const n = store.streak(), date = parseIso(state.settings.examDate);
+  const days = date ? makePlan(date,0).days : -1;
+  const suggestion = h("article",{class:"card today-tile suggest","aria-live":"polite"});
+  // Optional library data must never delay Continue or block offline study.
+  suggest(recLine).then(([href,text,action])=>fill(suggestion,h("h3",{},"Try next"),h("strong",{},text),btnLink(href,action)));
+  return page({cls:"dashboard",title:[h("span",{},h("span",{lang:"ja"},jaHi)," ",enHi,name ? ", "+name : "","."),
+    h("span",{class:"chip streak-line",title:store.freezeSaved() ? "A freeze saved your streak" : store.freezes()+" streak freezes available"},
+      icon("flame",{size:16}),n+" day"+(n===1?"":"s"))]},
+    h("article",{class:"card resume"},
+      h("div",{class:"row"},h("strong",{class:"eyebrow"},rec.lesson && active!=="kana" ? level+" · Lesson "+rec.lesson : level),
+        btnLink("#/courses", level+" · Change level","quiet")),
+      h("h2",{},cont.title),h("p",{class:"sub"},cont.sub),btnLink(cont.href,"Continue","primary","arrow-right")),
+    h("h2",{},"Today"),
+    h("div",{class:"today-grid"},
+      h("article",{class:"card today-tile"},h("h3",{},"Reviews due"),h("strong",{class:"due-number"},String(due)),btnLink("#/reviews","Start")),
+      h("article",{class:"card today-tile"},goalRing(),btnLink("#/progress","Progress")),suggestion),
+    days>=0 ? link("#/progress","JLPT "+(state.settings.examLevel||recLine).toUpperCase()+" in "+days+" day"+(days===1?"":"s")+" · plan") : null);
+}
+
+function examPath(level) {
+  return level==="n5" ? "#/mock" : "#/"+level+"/mock";
+}
+
+async function suggest(level) {
+  if (store.mistakes().some(m=>Date.now()-m.last>=86400000)) return ["#/mistakes","Past mistakes","Fix"];
+  const stories = await D.json("stories.json",".").catch(()=>[]);
+  const story = stories.find(s=>store.storyUnlocked(s) && !store.get().reading[s.id]?.done);
+  if (story) return ["#/read/"+story.id,"New story","Read"];
+  const missions = await D.json("missions.json",".").catch(()=>[]);
+  const mission = missions.find(m=>m.level===level && store.talkStars(m.id)<3);
+  return mission ? ["#/missions/"+mission.id,"Role-play","Speak"] : [examPath(level)+"/drill/kreading","Word drill","Try"];
+}
+
+export function practice() {
+  const lesson = Array.from({length:75},(_,i)=>i+1).find(n=>!store.lessonDone(n)) || 75;
+  const level = D.levelOf(lesson), mock = examPath(level);
+  const group = (title,rows) => h("section",{},h("h2",{},title),
+    h("div",{class:"tool-grid"},rows.map(([href,ico,name,desc]) =>
+      h("a",{class:"card tool",href},icon(ico),h("div",{},h("strong",{},name),h("p",{class:"sub"},desc))))));
+  return page({title:"Practice",cls:"tools"},
+    group("Read & listen",[
+      ["#/read","book-open","Reading library","Listen to stories and check your understanding."],
+      [mock+"/drill/task","audio-lines","Listening drills","Listen for the next action."]
+    ]),
+    group("Speak & write",[
+      ["#/chat","message-circle","Talk","Have a conversation with Sora."],
+      ["#/missions","milestone","Missions","Role-play everyday situations."],
+      ["#/diary","notebook-pen","Diary","Write about your day."],
+      ["#/lesson/"+lesson+"/speak","mic","Speaking and shadowing","Repeat lines from lesson "+lesson+"."],
+      ["#/lesson/"+lesson+"/write","pen-line","Handwriting","Trace kanji from lesson "+lesson+"."]
+    ]),
+    group("Test yourself",[
+      [mock+"/drill/kreading","list-checks","Mondai drills","Practise "+level.toUpperCase()+" word readings."],
+      ...["n5","n4","n3"].map(l=>[examPath(l),"scroll-text",l.toUpperCase()+" mock exams","Try a timed paper or choose a drill."]),
+      ["#/mistakes","book-marked","Mistake notebook","Revisit missed questions."],
+      ["#/import","type","Import your own text","Study words in a passage you choose."]
+    ]));
 }
 
 /* ---------- exam goal: level, date, lessons studied before; countdown, pace and the study plan ---------- */

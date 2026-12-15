@@ -1,3 +1,5 @@
+import { weeklyCard } from "../coach.js";
+import { planCard } from "./home.js";
 // Progress dashboard: what you've learned, how well you remember it, and when you studied.
 // Charts follow docs/design-system.md: one hue per chart (validated ramps), tooltips on
 // hover and focus, a legend, and a table view for every chart.
@@ -37,9 +39,9 @@ export async function progress() {
   const recent = active.filter(([d]) => d >= today(month)).length;
   const head = { title: "Progress", eyebrow: "Your journey so far", lead: "Everything you've learned, how well you remember it, and when you studied." };
   if (!active.length && !Object.keys(s.srs).length && !Object.keys(s.tests).length && !passed) {
-    return page(head, rewards(), empty({ title: "Nothing here yet", text: "Finish a kana unit or a lesson step and your progress will show up here.", action: btnLink("#/", "Start learning →", "primary") }));
+    return page(head, weeklyCard(), planCard(), rewards(), empty({ title: "Nothing here yet", text: "Finish a kana unit or a lesson step and your progress will show up here.", action: btnLink("#/", "Start learning →", "primary") }));
   }
-  return page(head, rewards(),
+  return page(head, weeklyCard(), planCard(), rewards(),
     h("div", { class: "kpis" },
       tileLink("words", stat({ label: "Words", value: c.vocab, sub: `of ${totalWords.toLocaleString("en")} ${levels.length === 1 ? "N5 " : ""}words`, ico: "book-open", tone: "shu" })),
       tileLink("kanji", stat({ label: "Kanji", value: c.kanji, sub: `of ${totalKanji}`, ico: "pen-line", tone: "ai" })),
