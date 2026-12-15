@@ -2062,66 +2062,6 @@
 "q": "もう 9じだ。はやく かえら（　）…。",
 "why": "ないと = I have to (casual)."
 },
-"n5-l21-q13": {
-"choices": [
-"か",
-"を",
-"へ",
-"は"
-],
-"q": "あした（　） あめが ふると おもいます。\n“I think it will rain tomorrow.”",
-"why": "は sets the topic or contrasts it with another possibility. あしたは あめが ふると おもいます。"
-},
-"n5-l21-q14": {
-"choices": [
-"が",
-"と",
-"の",
-"を"
-],
-"q": "たなかさんは もう かえった（　） おもいます。\n“I think Mr. Tanaka has already gone home.”",
-"why": "と introduces quoted words or a thought. たなかさんは もう かえったと おもいます。"
-},
-"n5-l21-q15": {
-"choices": [
-"が",
-"と",
-"に",
-"を"
-],
-"q": "ねる まえ（　）、「おやすみなさい」と いいます。\n“Before going to bed, we say \"oyasuminasai\".”",
-"why": "に marks the time, target or result of the action. ねる まえに、「おやすみなさい」と いいます。"
-},
-"n5-l21-q16": {
-"choices": [
-"ませんでした",
-"ます",
-"ました",
-"ません"
-],
-"q": "アナさんは あした やすむと いい（　）。\n“Ana said she'll take tomorrow off.”",
-"why": "ました expresses a completed action politely. アナさんは あした やすむと いいました。"
-},
-"n5-l21-q18": {
-"choices": [
-"まで",
-"だけ",
-"から",
-"には"
-],
-"q": "あした 3じ（　） かいぎしつで かいぎが あります。\n“There's a meeting in the meeting room from 3 tomorrow.”",
-"why": "から marks where something starts or introduces a reason. あした 3じから かいぎしつで かいぎが あります。"
-},
-"n5-l21-q19": {
-"choices": [
-"しけん",
-"りょこう",
-"かいぎ",
-"しゅくだい"
-],
-"q": "（　）で なにか いけんを いいましたか。\n“Did you say anything (give an opinion) at the meeting?”",
-"why": "かいぎ means “meeting” here. かいぎで なにか いけんを いいましたか。"
-},
 "n5-l21-q2": {
 "choices": [
 "です",
@@ -2131,36 +2071,6 @@
 ],
 "q": "にほんの せいかつは べんり（　）と おもいます。",
 "why": "な-adjective + だ + と おもいます."
-},
-"n5-l21-q20": {
-"choices": [
-"しゃいん",
-"ともだち",
-"きょうし",
-"がくせい"
-],
-"q": "パーティーで ふるい （　）に あいました。\n“I met an old friend at the party.”",
-"why": "ともだち means “friend” here. パーティーで ふるい ともだちに あいました。"
-},
-"n5-l21-q21": {
-"choices": [
-"みず",
-"ジュース",
-"こうちゃ",
-"ビール"
-],
-"q": "ちょっと （　）でも のみませんか。\n“How about a beer or something?”",
-"why": "ビール means “beer” here. ちょっと ビールでも のみませんか。"
-},
-"n5-l21-q22": {
-"choices": [
-"しけん",
-"ペキン",
-"えいが",
-"やすみ"
-],
-"q": "にちようび （　）でも みに いきましょう。\n“Let's go and see a movie or something on Sunday.”",
-"why": "えいが means “movie” here. にちようび えいがでも みに いきましょう。"
 },
 "n5-l21-q3": {
 "choices": [
@@ -2242,56 +2152,6 @@
 "q": "めがねを（　）いる ひとは だれですか。",
 "why": "Glasses: めがねを かけます."
 },
-"n5-l22-q12": {
-"choices": [
-"ぼうし",
-"めがね",
-"コート",
-"ふく"
-],
-"q": "（　）を かけて いる ひとは だれですか。\n“Who is the person wearing glasses?”",
-"why": "めがね means “glasses” here. めがねを かけて いる ひとは だれですか。"
-},
-"n5-l22-q13": {
-"choices": [
-"の",
-"が",
-"を",
-"へ"
-],
-"q": "わたし（　） つくった ケーキを たべて ください。\n“Please eat the cake I made.”",
-"why": "が identifies the subject or focus in this clause. わたしが つくった ケーキを たべて ください。"
-},
-"n5-l22-q14": {
-"choices": [
-"ひるごはん",
-"ばんごはん",
-"あさごはん",
-"しゅくだい"
-],
-"q": "わたしは （　）を たべる じかんが ありません。\n“I don't have time to eat breakfast.”",
-"why": "あさごはん means “breakfast” here. わたしは あさごはんを たべる じかんが ありません。"
-},
-"n5-l22-q15": {
-"choices": [
-"しゃいん",
-"ともだち",
-"きょうし",
-"がくせい"
-],
-"q": "きょうは （　）と えいがを みる やくそくが あります。\n“Today I have plans to see a movie with a friend.”",
-"why": "ともだち means “friend” here. きょうは ともだちと えいがを みる やくそくが あります。"
-},
-"n5-l22-q16": {
-"choices": [
-"へ",
-"か",
-"は",
-"を"
-],
-"q": "これ（　） ははが つくった りょうりです。\n“This is food my mother made.”",
-"why": "は sets the topic or contrasts it with another possibility. これは ははが つくった りょうりです。"
-},
 "n5-l22-q2": {
 "choices": [
 "が",
@@ -2372,86 +2232,6 @@
 "q": "ひま（　）とき、なにを しますか。",
 "why": "な-adjective + な + とき."
 },
-"n5-l23-q11": {
-"choices": [
-"へ",
-"が",
-"で",
-"を"
-],
-"q": "としょかん（　） ほんを かりる とき、カードが いります。\n“When you borrow books from the library, you need a card.”",
-"why": "で marks the setting, method or means of the action. としょかんで ほんを かりる とき、カードが いります。"
-},
-"n5-l23-q12": {
-"choices": [
-"か",
-"を",
-"へ",
-"の"
-],
-"q": "ひまな とき、なに（　） しますか。\n“What do you do when you're free?”",
-"why": "を marks the direct object or the route of motion. ひまな とき、なにを しますか。"
-},
-"n5-l23-q13": {
-"choices": [
-"ちち",
-"いもうと",
-"こども",
-"はは"
-],
-"q": "（　）の とき、よく かわで およぎました。\n“When I was a child, I often swam in the river.”",
-"why": "こども means “child” here. こどもの とき、よく かわで およぎました。"
-},
-"n5-l23-q14": {
-"choices": [
-"と",
-"に",
-"て",
-"た"
-],
-"q": "うちを でる とき、「いっ（　） きます」と いいます。\n“When you leave home, you say \"Itte kimasu\".”",
-"why": "て connects the verb to the next part of the sentence. うちを でる とき、「いって きます」と いいます。"
-},
-"n5-l23-q15": {
-"choices": [
-"が",
-"へ",
-"の",
-"を"
-],
-"q": "うち（　） かえった とき、「ただいま」と いいます。\n“When you get home, you say \"Tadaima\".”",
-"why": "へ points toward the destination. うちへ かえった とき、「ただいま」と いいます。"
-},
-"n5-l23-q16": {
-"choices": [
-"の",
-"を",
-"が",
-"へ"
-],
-"q": "この ボタンを おすと、おつり（　） でます。\n“If you press this button, your change comes out.”",
-"why": "が identifies the subject or focus in this clause. この ボタンを おすと、おつりが でます。"
-},
-"n5-l23-q17": {
-"choices": [
-"を",
-"と",
-"が",
-"に"
-],
-"q": "まっすぐ いくと、ひだり（　） えきが あります。\n“If you go straight, the station is on the left.”",
-"why": "に marks the time, target or result of the action. まっすぐ いくと、ひだりに えきが あります。"
-},
-"n5-l23-q19": {
-"choices": [
-"ませんでした",
-"ません",
-"ました",
-"ます"
-],
-"q": "おとが ちいさいと、きこえ（　）。\n“If the sound is low, you can't hear it.”",
-"why": "ません gives the polite nonpast negative. おとが ちいさいと、きこえません。"
-},
 "n5-l23-q2": {
 "choices": [
 "だ",
@@ -2461,26 +2241,6 @@
 ],
 "q": "こども（　）とき、よく かわで およぎました。",
 "why": "Noun + の + とき."
-},
-"n5-l23-q20": {
-"choices": [
-"あめ",
-"てんき",
-"くもり",
-"ゆき"
-],
-"q": "（　）が いい とき、ここから ふじやまが みえます。\n“When the weather is good, you can see Mt. Fuji from here.”",
-"why": "てんき means “weather” here. てんきが いい とき、ここから ふじやまが みえます。"
-},
-"n5-l23-q21": {
-"choices": [
-"へ",
-"を",
-"の",
-"か"
-],
-"q": "まいあさ こうえん（　） さんぽします。\n“I take a walk in the park every morning.”",
-"why": "を marks the direct object or the route of motion. まいあさ こうえんを さんぽします。"
 },
 "n5-l23-q3": {
 "choices": [
@@ -2571,36 +2331,6 @@
 ],
 "q": "わたしは たなかさん（　）えきまで おくって もらいました。",
 "why": "て もらいます: the person who does the favor takes に."
-},
-"n5-l24-q23": {
-"choices": [
-"へ",
-"を",
-"が",
-"の"
-],
-"q": "はは（　） とけいを くれました。\n“My mother gave me a watch.”",
-"why": "が identifies the subject or focus in this clause. ははが とけいを くれました。"
-},
-"n5-l24-q24": {
-"choices": [
-"しゃいん",
-"ともだち",
-"きょうし",
-"せんせい"
-],
-"q": "わたしは （　）に にほんりょうりを つくって あげました。\n“I cooked Japanese food for my friend.”",
-"why": "ともだち means “friend” here. わたしは ともだちに にほんりょうりを つくって あげました。"
-},
-"n5-l24-q25": {
-"choices": [
-"へ",
-"か",
-"を",
-"の"
-],
-"q": "アナさんが みち（　） おしえて くれました。\n“Ana kindly showed me the way.”",
-"why": "を marks the direct object or the route of motion. アナさんが みちを おしえて くれました。"
 },
 "n5-l24-q3": {
 "choices": [
@@ -2702,16 +2432,6 @@
 "q": "10じに（　）、でかけましょう。",
 "why": "When it gets to 10: なったら. と can't be used before an invitation like ～ましょう."
 },
-"n5-l25-q18": {
-"pieces": [
-"あめ",
-"ふっ",
-"たら",
-"が"
-],
-"q": "＿＿ ★ ＿＿ ＿＿、でかけません。\n“If it rains, I won't go out.”",
-"why": "あめ が ふっ たら、でかけません。 — が marks the subject or the thing being described."
-},
 "n5-l25-q2": {
 "choices": [
 "かったら",
@@ -2721,56 +2441,6 @@
 ],
 "q": "ひま（　）、てつだって ください。",
 "why": "な-adjective + だったら."
-},
-"n5-l25-q20": {
-"choices": [
-"に",
-"を",
-"が",
-"と"
-],
-"q": "10じ（　） なったら、でかけましょう。\n“Let's go out when it gets to ten o'clock.”",
-"why": "に marks when the following action takes place. 10じに なったら、でかけましょう。"
-},
-"n5-l25-q21": {
-"pieces": [
-"たら",
-"うち",
-"かえっ",
-"へ"
-],
-"q": "＿＿ ★ ＿＿ ＿＿、すぐ シャワーを あびます。\n“As soon as I get home, I'll take a shower.”",
-"why": "うち へ かえっ たら、すぐ シャワーを あびます。 — へ points toward the destination."
-},
-"n5-l25-q22": {
-"choices": [
-"も",
-"か",
-"の",
-"を"
-],
-"q": "たかくて（　）、この じしょを かいたいです。\n“Even if it's expensive, I want to buy this dictionary.”",
-"why": "も adds another case or emphasizes the amount. たかくても、この じしょを かいたいです。"
-},
-"n5-l25-q23": {
-"choices": [
-"ませんでした",
-"ます",
-"ました",
-"ません"
-],
-"q": "にちようびでも、はたらかなければ なり（　）。\n“I have to work, even on Sunday.”",
-"why": "ません gives the polite nonpast negative. にちようびでも、はたらかなければ なりません。"
-},
-"n5-l25-q24": {
-"choices": [
-"きせつ",
-"ホテル",
-"せかい",
-"さしみ"
-],
-"q": "もし 1おくえん あったら、（　）を りょこうしたいです。\n“If I had 100 million yen, I'd like to travel the world.”",
-"why": "せかい means “the world” here. もし 1おくえん あったら、せかいを りょこうしたいです。"
 },
 "n5-l25-q3": {
 "choices": [
