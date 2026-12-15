@@ -22,7 +22,7 @@ export const DEFAULT_SETTINGS = {
 };
 
 function fresh() {
-  return { v: VERSION, created: Date.now(), settings: { ...DEFAULT_SETTINGS }, lessons: {}, srs: {}, tests: {}, drills: {}, talks: {}, streak: { last: null, count: 0 }, activity: {}, plan: null, mistakes: {}, seen: {} };
+  return { v: VERSION, created: Date.now(), settings: { ...DEFAULT_SETTINGS }, lessons: {}, reading: {}, srs: {}, tests: {}, drills: {}, talks: {}, streak: { last: null, count: 0 }, activity: {}, plan: null, mistakes: {}, seen: {} };
 }
 
 export function trimSeen(seen, limit = 20000) {
@@ -50,7 +50,7 @@ function migrate(d) {
   const f = fresh();
   const settings = { ...f.settings, ...(d.settings || {}) };
   delete settings.kana; // replaced by "script"
-  return { ...f, ...d, seen: trimSeen(d.seen), settings, v: VERSION };
+  return { ...f, ...d, reading: d.reading || {}, seen: trimSeen(d.seen), settings, v: VERSION };
 }
 
 let state = fresh();
@@ -126,6 +126,9 @@ export function merge(a, b, newerHint) {
     out.lessons[n] = { done: { ...x.done, ...y.done }, scores };
     const self = (newer === b ? y.self ?? x.self : x.self ?? y.self);
     if (self) out.lessons[n].self = self;
+  }
+  for (const [id, result] of [...Object.entries(a.reading), ...Object.entries(b.reading)]) {
+    if (!out.reading[id] || result.at > out.reading[id].at) out.reading[id] = result;
   }
   for (const k of new Set([...Object.keys(a.srs), ...Object.keys(b.srs)])) {
     const x = a.srs[k], y = b.srs[k];
@@ -286,6 +289,16 @@ export function dropMistake(id) {
 }
 
 /* ---- spaced repetition ---- */
+
+export function storyUnlocked(story, done = lessonDone) {
+  return done(story.after) || !!state.reading[story.id]?.done;
+}
+
+export function finishStory(id, score) {
+  state.reading[id] = { done: true, score, at: Date.now() };
+  activity(1);
+  save();
+}
 
 export function learnItems(keys) {
   const now = Date.now();

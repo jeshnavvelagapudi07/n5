@@ -573,3 +573,18 @@ test("word lookup is enabled for older saves and the preference and reviews merg
   assert.equal(result.settings.tapWords, false);
   assert.deepEqual(result.srs, { ...older.srs, ...newer.srs });
 });
+
+test("story unlock follows lesson completion and reading history merges by story", async () => {
+  const { storyUnlocked, merge } = await import("../app/js/store.js");
+  const stories = D("../stories.json");
+  assert.equal(stories.length, 45);
+  for (const story of stories) {
+    assert.equal(storyUnlocked(story, n => n < story.after), false);
+    assert.equal(storyUnlocked(story, n => n <= story.after), true);
+  }
+  const a = { v: 1, reading: { a: { done: true, score: 50, at: 1 } } };
+  const b = { v: 1, reading: { b: { done: true, score: 100, at: 2 } } };
+  assert.deepEqual(merge(a,b).reading, { ...a.reading, ...b.reading });
+  assert.deepEqual(merge(b,a).reading, merge(a,b).reading);
+  assert.deepEqual(merge(null,{ v: 1 }).reading, {});
+});

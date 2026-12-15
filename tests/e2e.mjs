@@ -136,6 +136,31 @@ await t("failing a quiz does not complete the step and shows study links", async
   await p.close();
 });
 
+await t("reading: locks, paragraph translations, tap a word, finish and resume", async () => {
+  const p = await newPage({ viewport: { width: 360, height: 760 } });
+  await go(p, "#/read/n5-story-01");
+  await p.getByText("Finish lesson 12 to unlock").waitFor();
+  await p.evaluate(async () => (await import("./app/js/store.js")).setKnown(12));
+  await go(p, "#/read");
+  const story = p.locator('a[href="#/read/n5-story-01"]');
+  await story.click();
+  await p.locator(".story-block .w").first().click();
+  await p.locator(".word-popup").waitFor();
+  await p.keyboard.press("Escape");
+  await p.locator(".reader summary").first().click();
+  await p.locator(".reader details[open] p").waitFor();
+  await p.locator(".reader audio").evaluate(a => { a.currentTime = 1; a.dispatchEvent(new Event("timeupdate")); });
+  await p.locator(".narrating").first().waitFor();
+  assert.ok(await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
+  await p.getByText("Check your understanding").click();
+  await answerAll(p);
+  await p.getByText("Story read · 100%").waitFor();
+  await p.getByText("Back to Reading").click();
+  await p.reload();
+  await story.getByText("Read · 100%").waitFor();
+  await p.close();
+});
+
 await t("tap words: grammar popup, keyboard, reviews, settings and exam isolation", async () => {
   const p = await newPage({ viewport: { width: 360, height: 740 }, hasTouch: true });
   const grammar = "#/lesson/1/grammar/n5-l1-g1";

@@ -791,3 +791,15 @@ dialog.word-popup {
 .lookup-head { margin-top: 1rem; }
 .lookup-gloss { margin: .75rem 0 1.25rem; }
 .lookup-content .btn-primary { width: 100%; }
+
+.story-shelf { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem),1fr)); gap: 1rem; }
+.story-link { display: flex; flex-direction: column; align-items: flex-start; color: var(--ink); text-decoration: none; }
+.story-link h3 { margin-block: .6rem .2rem; }
+.story-link .chip { margin-top: auto; }
+.reader { max-width: 42rem; margin-inline: auto; }
+.reader audio { max-width: 100%; }
+.story-block { border-inline-start: .25rem solid transparent; padding: .8rem 1rem; margin-block: .75rem; border-radius: .6rem; }
+.story-block [lang=ja] { font-size: 1.15rem; line-height: 2; margin: 0 0 .5rem; }
+.story-block .kana { font-size: 1rem; }
+.story-block summary { cursor: pointer; font-weight: 600; }
+.story-block.narrating { border-color: var(--shu-text); background: var(--shu-soft); }
