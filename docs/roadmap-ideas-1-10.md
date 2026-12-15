@@ -14,7 +14,7 @@ stages reuse earlier ones. Mark each stage **Done (commit)** here when it is fin
 | G | AI diary corrections — **Done** (`1d2a98b`) | 7 |
 | H | Pronunciation score — **Done** (`3d42cbe`) | 8 |
 | I | AI weekly study coach — **Done** (`8e2b5d6`) | 9 |
-| J | Make practice from your own text | 10 |
+| J | Make practice from your own text — **Done** (`9892e11`) | 10 |
 
 ---
 

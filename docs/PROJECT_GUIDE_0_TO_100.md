@@ -28,6 +28,7 @@ Last updated: 2026-12-14 (after the admin mode + content editor, commit `e681fbb
   Brevo free tier. No credit card anywhere. Never click "Start free trial", "Upgrade" or "Blaze".
 
 ### What a learner gets
+- Reading → Practice with your own text finds course words locally and optionally adds a five-question AI quiz.
 - Home shows a weekly checklist based on study history. Optional AI personalization uses anonymous study statistics.
 - Choose Pronunciation score in lesson speaking practice to compare a recording with an AivisSpeech example.
 - Diary rotates 60 prompts across three levels and lets you save writing with or without AI feedback.

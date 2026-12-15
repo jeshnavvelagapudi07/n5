@@ -2,6 +2,12 @@
 
 Updated incrementally. Newest entry first.
 
+## 2026-12-15 — Stage J, Make practice from your own text
+
+Reading → Practice with your own text finds course words locally and optionally adds a five-question AI quiz.
+
+The local reader accepts up to 2,000 characters. Only explicit saves keep passages (latest 10) or personal cards (up to 500). Personal cards use the existing review queue. Tests cover grouping, device merges, lookup, AI questions, storage boundaries and a review session.
+
 ## 2026-12-15 — Stage I, AI weekly study coach
 
 Home shows a weekly checklist based on study history. Optional AI personalization uses anonymous study statistics.
