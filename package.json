@@ -26,7 +26,7 @@
     "firebase-admin": "^14.6.0",
     "firebase-tools": "^15.39.0",
     "globals": "^17.15.0",
-    "motion": "12.43.0",
+    "motion": "15.0.2",
     "tailwindcss": "^4.3.5",
     "web-push": "^4.0.0"
   }
