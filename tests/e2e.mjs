@@ -2224,6 +2224,7 @@ await t("N4: the line, a lesson, its words and grammar", async () => {
   await p.click("text=Start the test");
   await p.locator(".q-card").waitFor();
   await go(p, "#/lesson/26/kanji");
+  await p.locator(".kanji-grid .card").first().waitFor(); // the page loads kanji parts first
   assert.equal(await p.locator(".kanji-grid .card").count(), 8);
   await go(p, "#/lesson/26/kanji-test");
   await p.click("text=Start the kanji test");
