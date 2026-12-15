@@ -972,36 +972,6 @@
 "q": "こうえんに こどもが（　）。",
 "why": "People and animals: います."
 },
-"n5-l10-q14": {
-"choices": [
-"に",
-"か",
-"を",
-"の"
-],
-"q": "ばこ（　） なかに なにも ありません。\n“There is nothing in the box.”",
-"why": "の connects the modifier on the left to the noun that follows. ばこの なかに なにも ありません。"
-},
-"n5-l10-q16": {
-"choices": [
-"ます",
-"ません",
-"ました",
-"ませんでした"
-],
-"q": "つくえの うえに ほんが あり（　）。\n“There is a book on the desk.”",
-"why": "ます expresses a habit or future action politely. つくえの うえに ほんが あります。"
-},
-"n5-l10-q19": {
-"choices": [
-"てがみ",
-"じしょ",
-"しゃしん",
-"かみ"
-],
-"q": "ばこの なかに （　）や しゃしんが あります。\n“In the box there are letters, photos and so on.”",
-"why": "てがみ means “letter” here. ばこの なかに てがみや しゃしんが あります。"
-},
 "n5-l10-q2": {
 "choices": [
 "します",
@@ -3772,66 +3742,6 @@
 "q": "にちようび テニス（　）します。",
 "why": "N を します: play tennis."
 },
-"n5-l6-q12": {
-"choices": [
-"パン",
-"にく",
-"たまご",
-"やさい"
-],
-"q": "まいあさ （　）を たべます。\n“I eat bread every morning.”",
-"why": "パン means “bread” here. まいあさ パンを たべます。"
-},
-"n5-l6-q13": {
-"choices": [
-"ワイン",
-"コーヒー",
-"ジュース",
-"こうちゃ"
-],
-"q": "（　）を のみます。\n“I drink coffee.”",
-"why": "コーヒー means “coffee” here. コーヒーを のみます。"
-},
-"n5-l6-q14": {
-"choices": [
-"めいし",
-"てがみ",
-"ノート",
-"しゃしん"
-],
-"q": "きのう （　）を かきました。\n“I wrote a letter yesterday.”",
-"why": "てがみ means “letter” here. きのう てがみを かきました。"
-},
-"n5-l6-q15": {
-"choices": [
-"たばこ",
-"おちゃ",
-"やさい",
-"テニス"
-],
-"q": "にちようひ （　）を します。\n“I play tennis on Sundays.”",
-"why": "テニス means “tennis” here. にちようひ テニスを します。"
-},
-"n5-l6-q17": {
-"choices": [
-"と",
-"を",
-"が",
-"に"
-],
-"q": "どようひ（　） パーティーを します。\n“We'll have a party on Saturday.”",
-"why": "に marks the time, target or result of the action. どようひに パーティーを します。"
-},
-"n5-l6-q19": {
-"choices": [
-"へ",
-"を",
-"が",
-"で"
-],
-"q": "としょかん（　） ほんを よみました。\n“I read a book at the library.”",
-"why": "で marks the setting, method or means of the action. としょかんで ほんを よみました。"
-},
 "n5-l6-q2": {
 "choices": [
 "へ",
@@ -3841,16 +3751,6 @@
 ],
 "q": "としょかん（　）ほんを よみます。",
 "why": "で marks where an action happens."
-},
-"n5-l6-q21": {
-"choices": [
-"えいが",
-"かいぎ",
-"しけん",
-"ペキン"
-],
-"q": "にちようひ いっしょに （　）を みませんか。\n“Would you like to see a movie together on Sunday?”",
-"why": "えいが means “movie” here. にちようひ いっしょに えいがを みませんか。"
 },
 "n5-l6-q3": {
 "choices": [
@@ -3911,46 +3811,6 @@
 ],
 "q": "はし（　）ごはんを たべます。",
 "why": "で marks the tool you use."
-},
-"n5-l7-q11": {
-"choices": [
-"はな",
-"ちち",
-"はし",
-"はは"
-],
-"q": "（　）で ごはんを たべます。\n“I eat rice with chopsticks.”",
-"why": "はし means “chopsticks” here. はしで ごはんを たべます。"
-},
-"n5-l7-q13": {
-"choices": [
-"レポート",
-"くだもの",
-"しゃしん",
-"メキシコ"
-],
-"q": "にほんごで （　）を かきました。\n“I wrote the report in Japanese.”",
-"why": "レポート means “report” here. にほんごで レポートを かきました。"
-},
-"n5-l7-q15": {
-"choices": [
-"と",
-"を",
-"が",
-"に"
-],
-"q": "アナさん（　） ほんを かしました。\n“I lent a book to Ana.”",
-"why": "に marks the time, target or result of the action. アナさんに ほんを かしました。"
-},
-"n5-l7-q19": {
-"choices": [
-"ませんでした",
-"ます",
-"ません",
-"ました"
-],
-"q": "たなかさんに にほんごを ならい（　）。\n“I learn Japanese from Mr. Tanaka.”",
-"why": "ます expresses a habit or future action politely. たなかさんに にほんごを ならいます。"
 },
 "n5-l7-q2": {
 "choices": [
@@ -4062,46 +3922,6 @@
 "q": "アナさんの かさは（　）ですか。…あの あかい かさです。",
 "why": "Which one (alone, no noun after): どれ."
 },
-"n5-l8-q15": {
-"choices": [
-"しゃいん",
-"いしゃ",
-"がくせい",
-"せんせい"
-],
-"q": "たなか（　）は しんせつです。\n“Mr. Tanaka (our teacher) is kind.”",
-"why": "せんせい means “teacher” here. たなかせんせいは しんせつです。"
-},
-"n5-l8-q17": {
-"choices": [
-"は",
-"か",
-"へ",
-"を"
-],
-"q": "この ほん（　） おもしろいです。\n“This book is interesting.”",
-"why": "は sets the topic or contrasts it with another possibility. この ほんは おもしろいです。"
-},
-"n5-l8-q18": {
-"choices": [
-"を",
-"へ",
-"か",
-"は"
-],
-"q": "ふじやま（　） たかいです。\n“Mt. Fuji is high.”",
-"why": "は sets the topic or contrasts it with another possibility. ふじやまは たかいです。"
-},
-"n5-l8-q19": {
-"choices": [
-"か",
-"を",
-"へ",
-"は"
-],
-"q": "きょう（　） さむいです。\n“It's cold today.”",
-"why": "は sets the topic or contrasts it with another possibility. きょうは さむいです。"
-},
 "n5-l8-q2": {
 "choices": [
 "たかくない",
@@ -4111,46 +3931,6 @@
 ],
 "q": "この カメラは（　）です。",
 "why": "い-adjective negative: drop い + くないです."
-},
-"n5-l8-q21": {
-"choices": [
-"カメラ",
-"ラジオ",
-"テレビ",
-"とけい"
-],
-"q": "この （　）は たかくないです。\n“This camera isn't expensive.”",
-"why": "カメラ means “camera” here. この カメラは たかくないです。"
-},
-"n5-l8-q24": {
-"choices": [
-"を",
-"へ",
-"は",
-"か"
-],
-"q": "これ（　） あたらしい くるまです。\n“This is a new car.”",
-"why": "は sets the topic or contrasts it with another possibility. これは あたらしい くるまです。"
-},
-"n5-l8-q25": {
-"choices": [
-"がくせい",
-"しゃいん",
-"せんせい",
-"いしゃ"
-],
-"q": "たなかさんは ゆうめいな （　）です。\n“Mr. Tanaka is a famous teacher.”",
-"why": "せんせい means “teacher” here. たなかさんは ゆうめいな せんせいです。"
-},
-"n5-l8-q29": {
-"choices": [
-"せいかつ",
-"たべもの",
-"ところ",
-"ふじさん"
-],
-"q": "にほんの （　）は おいしいですが、たかいです。\n“Japanese food is tasty, but expensive.”",
-"why": "たべもの means “food” here. にほんの たべものは おいしいですが、たかいです。"
 },
 "n5-l8-q3": {
 "choices": [
@@ -4221,56 +4001,6 @@
 ],
 "q": "わたしは にほんりょうり（　）すきです。",
 "why": "すきです takes が for what you like."
-},
-"n5-l9-q13": {
-"choices": [
-"の",
-"へ",
-"が",
-"を"
-],
-"q": "キムさんは うた（　） じょうずです。\n“Ms. Kim is good at singing.”",
-"why": "が identifies the subject or focus in this clause. キムさんは うたが じょうずです。"
-},
-"n5-l9-q16": {
-"choices": [
-"を",
-"が",
-"の",
-"へ"
-],
-"q": "にほんご（　） すこし わかります。\n“I understand a little Japanese.”",
-"why": "が identifies the subject or focus in this clause. にほんごが すこし わかります。"
-},
-"n5-l9-q17": {
-"choices": [
-"ました",
-"ます",
-"ませんでした",
-"ません"
-],
-"q": "フランスごが ぜんぜん わかり（　）。\n“I don't understand French at all.”",
-"why": "ません gives the polite nonpast negative. フランスごが ぜんぜん わかりません。"
-},
-"n5-l9-q18": {
-"choices": [
-"ません",
-"ませんでした",
-"ます",
-"ました"
-],
-"q": "おかねが たくさん あり（　）。\n“I have a lot of money.”",
-"why": "ます expresses a habit or future action politely. おかねが たくさん あります。"
-},
-"n5-l9-q19": {
-"choices": [
-"はは",
-"かぞく",
-"こども",
-"ちち"
-],
-"q": "あした （　）の たんじょうひですから、はやく かえります。\n“Tomorrow is my child's birthday, so I'll go home early.”",
-"why": "こども means “child” here. あした こどもの たんじょうひですから、はやく かえります。"
 },
 "n5-l9-q2": {
 "choices": [
