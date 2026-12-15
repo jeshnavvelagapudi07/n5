@@ -95,7 +95,7 @@ export async function levels(full = false) {
   const state = store.get();
   if (active==="kana" && !kanaDone && !state.settings.placed &&
       ![state.xp,state.activity,state.tests,state.srs,state.diary,state.reading,state.talks,state.mistakes].some(x=>Object.keys(x).length)) {
-    return page({ title:"Welcome to Nihongo Michi", cls:"dashboard welcome" },
+    return page({ title:name ? "Welcome, "+name+"!" : "Welcome to Nihongo Michi", cls:"dashboard welcome" },
       h("div",{class:"card welcome-card"},station("kana",1,"lg"),
         h("h2",{},"Your first five sounds"),h("p",{class:"sub"},"Learn to read, hear and write hiragana at your own pace."),
         btnLink("#/kana/h","Start with kana","primary"),
