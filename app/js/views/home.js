@@ -109,7 +109,7 @@ export async function levels(full = false) {
   suggest(recLine).then(([href,text,action])=>fill(suggestion,h("h3",{},"Try next"),h("strong",{},text),btnLink(href,action)));
   return page({cls:"dashboard",title:[h("span",{},h("span",{lang:"ja"},jaHi)," ",enHi,name ? ", "+name : "","."),
     h("span",{class:"chip streak-line",title:store.freezeSaved() ? "A freeze saved your streak" : store.freezes()+" streak freezes available"},
-      icon("flame",{size:16}),n+" day"+(n===1?"":"s"))]},
+      icon("flame",{size:16}),n ? n+" day"+(n===1?"":"s") : "Start a streak today")]},
     h("article",{class:"card next-study"},
       h("div",{class:"row"},h("strong",{class:"eyebrow"},rec.lesson && active!=="kana" ? level+" · Lesson "+rec.lesson : level),
         btnLink("#/courses", level+" · Change level","quiet")),
@@ -132,7 +132,7 @@ async function suggest(level) {
   if (story) return ["#/read/"+story.id,"New story","Read"];
   const missions = await D.json("missions.json",".").catch(()=>[]);
   const mission = missions.find(m=>m.level===level && store.talkStars(m.id)<3);
-  return mission ? ["#/missions/"+mission.id,"Role-play","Speak"] : [examPath(level)+"/drill/kreading","Word drill","Try"];
+  return mission ? ["#/missions/"+mission.id,mission.title+" · "+mission.level.toUpperCase(),"Speak"] : [examPath(level)+"/drill/kreading","Word drill","Try"];
 }
 
 export function practice() {
@@ -372,7 +372,7 @@ function mockNode(n, lv = "n5") {
 function goalRing() {
   const xp = store.dailyXP(), goal = store.settings().goal;
   const label = xp + " of " + goal + " XP";
-  return h("div", { class: "row daily-goal" },
-    h("strong", {}, xp >= goal ? "Goal reached!" : "Daily goal"),
-    ring(xp / goal, { size: 48, label, center: xp >= goal ? "★" : null }), h("p", { class: "sub" }, label));
+  return [h("h3", {}, xp >= goal ? "Goal reached!" : "Daily goal"),
+    h("div", { class: "daily-goal" },
+    ring(xp / goal, { size: 48, label, center: xp >= goal ? "★" : null }), h("p", { class: "sub" }, label))];
 }

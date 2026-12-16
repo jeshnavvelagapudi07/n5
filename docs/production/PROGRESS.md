@@ -2,6 +2,10 @@
 
 Updated incrementally. Newest entry first.
 
+## 2026-12-16 — Home and Practice polish
+
+Version 81 aligns all three Today headings, shows the suggested mission title and level, and encourages learners to start a streak. Practice keeps two compact columns on phones. Browser tests check alignment, labels and the two-screen layout.
+
 ## 2026-12-15 — Simpler navigation and study dashboard
 
 Version 80 gives beginners a welcome card and returning learners a next step, daily progress and one suggestion. Courses has a fixed order. Practice groups study activities, and Progress holds the weekly plan and exam goal. Shared controls use three variants and a warm palette. Browser coverage checks both themes, card spacing, viewport fit, navigation and computed colours. See `screenshots/ux2/`.

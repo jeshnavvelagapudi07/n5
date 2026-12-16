@@ -110,6 +110,11 @@ await t("owner UX: dashboard fit, navigation, palette, courses and diary", async
       await home(7);
       await p.waitForSelector(".suggest a");
       await shot("home-returning");
+      const tops = await p.locator(".today-tile > h3").evaluateAll(nodes=>nodes.map(n=>n.getBoundingClientRect().top));
+      assert.equal(tops.length,3);
+      assert.ok(Math.max(...tops)-Math.min(...tops)<1);
+      assert.match(await p.locator(".suggest strong").innerText(),/A new class · N5/);
+      assert.equal(await p.locator(".streak-line").innerText(),"Start a streak today");
       assert.match(await p.locator(".next-study").innerText(),/Describing people and things/);
       assert.equal(await p.locator(".today-tile").count(),3);
       assert.equal(await p.locator(".learn-nav a:visible").count(),width===360 ? 5 : 6);
@@ -129,6 +134,11 @@ await t("owner UX: dashboard fit, navigation, palette, courses and diary", async
       await p.waitForSelector(".tool-grid a");
       assert.equal(await p.locator(".tool-grid a").count(),13);
       await shot("practice");
+      if (width===360) {
+        const tools = p.locator(".tool-grid a");
+        assert.equal(await tools.nth(0).evaluate(e=>e.offsetTop),await tools.nth(1).evaluate(e=>e.offsetTop));
+        assert.ok(await tools.last().evaluate(e=>e.getBoundingClientRect().bottom<=innerHeight*2));
+      }
       await p.click(".learn-nav a[href='#/progress']");
       await p.waitForSelector(".weekly-coach + .plan");
       await shot("progress");
