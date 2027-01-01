@@ -19,7 +19,7 @@ export async function reviews() {
     const has = Object.keys(s).length;
     add(root,
       empty({ title: has ? "Nothing to review right now." : "Your review queue is empty.",
-        text: has ? (nd ? `All caught up. Next review in ${fmtDuration(nd - Date.now())}.` : "Everything you've learned is mastered.") : "Words, grammar and kanji join your reviews when you pass their quiz in a lesson.",
+        text: has ? (nd ? `All caught up. Next review in ${fmtDuration(nd - Date.now())}.` : "Your queue is clear. Study today to review tomorrow.") : "Words, grammar and kanji join your reviews when you pass their quiz in a lesson.",
         action: btnLink(has ? "#/progress" : "#/", has ? "See your progress →" : "Back home", has ? "" : "primary") }),
       Object.keys(byStage).length ? h("ul", { class: "legend stages", "aria-label": "Items by stage" }, Object.entries(byStage).map(([k, v]) => h("li", {}, `${k}: ${v}`))) : null);
     return page("Reviews", crumbs(["#/", "Home"], "Reviews"), root, notebookLink());
@@ -27,7 +27,7 @@ export async function reviews() {
   add(root,
     h("div", { class: "card review-hero" },
       h("p", { class: "big-count" }, String(due.length), h("span", {}, `item${due.length > 1 ? "s" : ""} due`)),
-      h("p", { class: "sub" }, `A session has up to ${store.settings().batch} items. A right answer moves an item to a longer wait (4 hours → 4 months); a wrong one brings it back sooner.`),
+      h("p", { class: "sub" }, `A session has up to ${store.settings().batch} items. Review yesterday’s study by 11:59 p.m. Unfinished items leave the queue at midnight.`),
       btn("Start reviews →", () => session(root), "primary lg")));
   return page("Reviews", crumbs(["#/", "Home"], "Reviews"), root, notebookLink());
 }
@@ -100,7 +100,7 @@ async function session(root) {
       return h("div", { class: "results" },
         h("h2", { tabindex: "-1" }, "Session done"),
         h("p", { class: "score" }, `${res.ok} / ${res.total} right`), bar(res.score, "Score"),
-        res.items.some((x) => !x.right) ? h("p", {}, "Missed items come back in a few hours.") : h("p", {}, "Perfect session!"),
+        res.items.some((x) => !x.right) ? h("p", {}, "Study missed items again to review them tomorrow.") : h("p", {}, "Perfect session!"),
         h("div", { class: "row" }, left ? btn(`Next ${Math.min(left, store.settings().batch)} reviews →`, () => session(root), "primary") : null, btnLink("#/", "Back home")));
     },
   });

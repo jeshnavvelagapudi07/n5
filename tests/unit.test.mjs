@@ -116,13 +116,20 @@ test("lesson test generation works for every lesson", () => {
   }
 });
 
-test("srs stages and intervals", () => {
-  const t0 = 1_000_000;
+test("review stages and local calendar windows", () => {
+  const t0 = new Date(2027,2,13,23,59,58).getTime();
+  const tomorrow = new Date(2027,2,14).getTime(), expiry = new Date(2027,2,15).getTime();
   let it = S.learn(t0);
   assert.equal(it.s, 1);
-  assert.equal(it.due, t0 + 4 * 3600e3);
+  assert.equal(it.due, tomorrow);
+  assert.equal(S.nextDue({it}, t0), tomorrow);
+  assert.ok(S.isDue(it, tomorrow));
+  assert.ok(S.isDue(it, expiry - 1));
+  assert.ok(!S.isDue(it, expiry));
+  assert.equal(S.nextDue({it}, expiry), null);
+  assert.ok(S.isDue({s:1, due:t0+4*3600e3, ok:0, bad:0},tomorrow));
   assert.ok(!S.isDue(it, t0));
-  it = S.answer(it, true, t0); assert.equal(it.s, 2); assert.equal(it.due, t0 + 8 * 3600e3);
+  it = S.answer(it, true, tomorrow); assert.equal(it.s, 2); assert.equal(it.due, null); assert.ok(!S.isDue(it, tomorrow));
   for (let i = 0; i < 3; i++) it = S.answer(it, true, t0);
   assert.equal(it.s, 5);
   it = S.answer(it, false, t0); assert.equal(it.s, 3, "drops two stages past a week");
@@ -131,9 +138,10 @@ test("srs stages and intervals", () => {
   let done = { s: 8, due: 0, ok: 0, bad: 0 };
   done = S.answer(done, true, t0);
   assert.equal(done.s, S.DONE); assert.equal(done.due, null); assert.ok(!S.isDue(done, Infinity));
-  const srs = { a: { s: 1, due: 5 }, b: { s: 2, due: 3 }, c: { s: 2, due: 50 }, d: { s: 9, due: null } };
-  assert.deepEqual(S.dueKeys(srs, 10), ["b", "a"]);
-  assert.equal(S.nextDue(srs, 10), 50);
+  const srs = { a:S.learn(t0), b:S.learn(t0-100), c:S.learn(tomorrow), d:done };
+  assert.deepEqual(S.dueKeys(srs, tomorrow), ["b", "a"]);
+  assert.equal(S.nextDue(srs, tomorrow), expiry);
+  assert.deepEqual(S.dueKeys(srs, expiry), ["c"]);
 });
 
 test("kana mode: vocabulary quizzes, lesson tests and stored questions contain no kanji", () => inKana(() => {
@@ -644,8 +652,10 @@ test("XP rewards, daily threshold, missed days and first completions", async () 
   store.finishStory("story", 60);
   store.finishStory("story", 100);
   store.learnItems(["k:木"]);
+  store.get().srs["k:木"].due = S.midnight(Date.now());
   store.review("k:木", false);
   assert.equal(store.dailyXP(), 25);
+  store.get().srs["k:木"].due = S.midnight(Date.now());
   store.review("k:木", true);
   store.addXP("diary");
   assert.equal(store.dailyXP(), 36);
@@ -741,7 +751,7 @@ test("coach profiles, four XP weeks, anonymous weak items, route checks and cros
   const base = summary(s,now);
   assert.deepEqual(base.xp,[0,0,33,42]);
   assert.equal(plan(base).tasks[0].href,"#/lesson/1");
-  s.srs["v:first"] = { s:2,due:0 };
+  s.srs["v:first"] = { s:2, at:now.getTime()-86400000, due:S.midnight(now) };
   s.mistakes.x = { q:{ section:"grammar", prompt:"PRIVATE" },wrong:3 };
   s.tests["jlpt-n3-1"] = { history:[{lang:58,reading:22,listen:49,mondai:[["short",1,5]]}] };
   s.settings.known = 32;
@@ -784,3 +794,14 @@ test("romaji syllables, partial typing, gemination, nasal and katakana", async (
   }
   assert.equal(convert("ko-hi-",true),"コーヒー");
 });
+
+test("Lesson 27 kana feedback retains the original English spacing", () => inKana(() => {
+  const bank = D("../n4/tests/lesson-27.json").questions;
+  const question = bank.find(q=>q.why.includes("walk to the station on my own"));
+  KANA.setTable(D("../n4/kana.json"));
+  try {
+    const q = G.fromTest(question, rng(1));
+    assert.equal(q.why, question.why);
+    assert.ok(!hasKanji(q.prompt));
+  } finally { KANA.setTable(D("kana.json")); }
+}));

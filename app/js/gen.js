@@ -209,9 +209,25 @@ export function kanjiExampleQ(k, pool, r) {
 
 /* ---------- stored (hand-written) questions ---------- */
 
+// Some kana tables stripped English spaces when converting Japanese text.
+// Keep Japanese readings, restoring English runs from the original question.
+function withKana(original, variant) {
+  if (!variant) return original;
+  const result = { ...original, ...variant };
+  const source = original.why;
+  if (!source || !variant.why) return result;
+  if (!/\p{Script=Han}/u.test(source)) result.why = source;
+  else {
+    for (const run of source.match(/[A-Za-z0-9][A-Za-z0-9.,!?'"():;/-]*(?: +[A-Za-z0-9][A-Za-z0-9.,!?'"():;/-]*)+/g) || []) {
+      result.why = result.why.replace(run.replaceAll(" ", ""), run);
+    }
+  }
+  return result;
+}
+
 export function fromTest(t0, r) {
   const k = forQuestion(t0.id);
-  const t = k ? { ...t0, ...k } : t0;
+  const t = withKana(t0, k);
   const lesson = lessonOf(t.id);
   if (t.type === "order") {
     const correct = t.pieces[t.order[t.star]];
@@ -234,7 +250,7 @@ export function fillOrder(t) {
 
 export function fromReading(set, p, q0, r) {
   const k = forQuestion(q0.id);
-  const q = k ? { ...q0, ...k } : q0;
+  const q = withKana(q0, k);
   const choices = shuffle(q.choices, r);
   return { id: q.id, section: "reading", type: p.type, label: p.type === "text-grammar" ? "Choose what goes in the blank." : "Read and answer.",
     prompt: q.q, choices, answer: choices.indexOf(q.choices[q.answer]), why: q.why, passage: p, ref: { lesson: set.uptoLesson } };
@@ -242,7 +258,7 @@ export function fromReading(set, p, q0, r) {
 
 export function fromListening(set, it0) {
   const k = forQuestion(it0.id);
-  const it = k ? { ...it0, choices: k.choices, why: k.why } : it0;
+  const it = withKana(it0, k);
   // Keep listening choices in stored order: they are referred to by number when spoken.
   return { id: it.id, section: "listening", type: it.type, label: LISTEN_LABEL[it.type], prompt: (kanaOnly() ? it.question?.kana ?? it.situation?.kana : it.question?.ja ?? it.situation?.ja) ?? "",
     choices: it.choices, answer: it.answer, why: it.why, listening: it0, ref: { lesson: set.uptoLesson } };
@@ -369,7 +385,7 @@ export function grammarReview(id, bank, r) {
   const pool = bank.filter(t => t.type === "grammar" && t.grammar.includes(id) && t.q.includes("（　）"));
   const [t] = pickFresh(pool, 1, r);
   if (!t) return null;
-  const question = fromTest(kanaOnly() && t.kana ? { ...t, ...t.kana } : t, r);
+  const question = fromTest(kanaOnly() && t.kana ? withKana(t, t.kana) : t, r);
   question.ref.grammar = [id];
   if (t.cue) question.label = "Complete the sentence · " + t.cue;
   return question;

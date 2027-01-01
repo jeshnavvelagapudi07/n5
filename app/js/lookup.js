@@ -1,3 +1,4 @@
+import { queued } from "./srs.js";
 // Keep each inflected surface tied to its course entry, including the permanent SRS id.
 import { h, btn, speakBtn } from "./ui.js";
 import * as tts from "./tts.js";
@@ -166,7 +167,7 @@ function popup(word) {
     review.textContent = "In your reviews";
     review.disabled = true;
   }
-  if (store.get().srs[key]) markAdded();
+  if (store.get().srs[key] && queued(store.get().srs[key], Date.now())) markAdded();
   const sound = h("span");
   const listen = () => sound.replaceChildren(speakBtn(word.reading));
   if (word.audio) {

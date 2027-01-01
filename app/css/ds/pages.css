@@ -252,7 +252,7 @@ a.level-card:hover .lc-rail { animation: rail-run 900ms var(--ease-out); }
 .feedback.bad .verdict { color: var(--danger); }
 .verdict .ico { flex: none; }
 .feedback .ja-line { font-size: var(--fs-lg); }
-.why { color: var(--ink-2); font-size: var(--fs-sm); }
+.why { overflow-wrap: anywhere; color: var(--ink-2); font-size: var(--fs-sm); }
 .feedback a { font-weight: 650; font-size: var(--fs-sm); }
 .hint { color: var(--muted); font-size: var(--fs-xs); display: inline-flex; align-items: center; gap: 6px; }
 .quiz-nav:not(.revealed) .hint { margin-left: auto; }

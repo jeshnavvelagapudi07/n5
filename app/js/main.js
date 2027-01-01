@@ -1,5 +1,5 @@
 import { watchLearning, stopLookup } from "./lookup.js";
-import { route, start, go } from "./router.js";
+import { route, start, go, dispatch } from "./router.js";
 import { accountsEnabled } from "./config.js";
 import * as auth from "./auth.js";
 import * as sync from "./sync.js";
@@ -152,7 +152,23 @@ store.onChange(() => {
   if (!reached && complete) toast("★ Daily goal reached!");
   reached = complete;
 });
-setInterval(updateBadge, 60_000);
+// Refresh the open queue at local midnight, including tabs waking from sleep.
+function watchReviewDay() {
+  let day = new Date().toDateString(), timer;
+  function check() {
+    const now = new Date();
+    if (day !== now.toDateString()) {
+      day = now.toDateString();
+      updateBadge();
+      if (/^(#\/(reviews|progress|n[345])?\/?|#|)$/.test(location.hash)) dispatch();
+    }
+    clearTimeout(timer);
+    timer = setTimeout(check, new Date(now.getFullYear(), now.getMonth(), now.getDate()+1) - now + 50);
+  }
+  document.addEventListener("visibilitychange", check);
+  window.addEventListener("pageshow", check);
+  check();
+}
 
 /* ---------- routing ---------- */
 
@@ -283,6 +299,7 @@ else if (accountsEnabled() && auth.user()) ready.push(sync.begin(auth.user().uid
 Promise.all(ready).finally(() => {
   updateShell();
   start(render);
+  watchReviewDay();
   // Check again in the background: the admin mark can be given or taken away on the server.
   const u = accountsEnabled() && auth.user();
   if (u && !auth.needsVerify()) {

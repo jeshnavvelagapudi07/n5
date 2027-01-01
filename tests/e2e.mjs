@@ -563,12 +563,28 @@ await t("kana: fixed tests and reading speed", async () => {
   await p.close();
 });
 
+await t("kana feedback wraps before Next at phone and desktop widths", async () => {
+  const p = await newPage();
+  await go(p, "#/lesson/27/grammar/n4-l27-g1");
+  await p.click("text=Check yourself");
+  await p.locator(".choice[data-correct]").first().click();
+  const why = p.locator(".feedback .why");
+  await why.waitFor();
+  for (const width of [360,1920]) {
+    await p.setViewportSize({width,height:800});
+    assert.ok(await why.evaluate(e=>e.scrollWidth<=e.clientWidth));
+    const a = await why.boundingBox(), b = await p.locator(".quiz-nav .next").boundingBox();
+    assert.ok(a.x+a.width<=b.x+1 || a.y+a.height<=b.y+1);
+  }
+  await p.close();
+});
+
 await t("grammar review: new sentence, study link, demotion and promotion", async () => {
   const p = await newPage();
   await go(p, "#/");
   const key = "g:n5-l1-g1";
   await p.evaluate(key => localStorage.setItem("n5-progress", JSON.stringify({ v: 1,
-    srs: { [key]: { s: 3, due: 0, ok: 2, bad: 0 } } })), key);
+    srs: { [key]: { s: 3, at: Date.now()-86400000, due: new Date().setHours(0,0,0,0), ok: 2, bad: 0 } } })), key);
   let previous;
   for (const correct of [false, true]) {
     await p.reload();
@@ -587,8 +603,8 @@ await t("grammar review: new sentence, study link, demotion and promotion", asyn
     const stage = await p.evaluate(key => {
       const s = JSON.parse(localStorage.getItem("n5-progress"));
       const item = s.srs[key];
-      if (item.due <= Date.now()) throw new Error("missing next review");
-      item.due = 0;
+      if (item.due !== null) throw new Error("completed review still scheduled");
+      item.due = new Date().setHours(0,0,0,0);
       localStorage.setItem("n5-progress", JSON.stringify(s));
       return item.s;
     }, key);
@@ -597,12 +613,12 @@ await t("grammar review: new sentence, study link, demotion and promotion", asyn
   await p.close();
 });
 
-await t("reviews: due items are asked and rescheduled", async () => {
+await t("reviews: answers leave the queue and preserve stages", async () => {
   const p = await newPage();
   await go(p, "#/");
   await p.evaluate(() => {
     const s = { v: 1, settings: {}, lessons: {}, tests: {}, srs: {
-      "v:n5-l1-v1": { s: 1, due: 0, ok: 0, bad: 0 }, "k:日": { s: 3, due: 0, ok: 2, bad: 0 }, "g:n5-l1-g1": { s: 5, due: 0, ok: 4, bad: 0 },
+      "v:n5-l1-v1": { s: 1, at: Date.now()-86400000, due: new Date().setHours(0,0,0,0), ok: 0, bad: 0 }, "k:日": { s: 3, at: Date.now()-86400000, due: new Date().setHours(0,0,0,0), ok: 2, bad: 0 }, "g:n5-l1-g1": { s: 5, at: Date.now()-86400000, due: new Date().setHours(0,0,0,0), ok: 4, bad: 0 },
       "v:n5-l2-v3": { s: 2, due: Date.now() + 1e9, ok: 1, bad: 0 } } };
     localStorage.setItem("n5-progress", JSON.stringify(s));
   });
@@ -615,7 +631,8 @@ await t("reviews: due items are asked and rescheduled", async () => {
   const st = await p.evaluate(() => JSON.parse(localStorage.getItem("n5-progress")).srs);
   const stages = ["v:n5-l1-v1", "k:日", "g:n5-l1-g1"].map((k) => st[k].s);
   assert.equal(stages.filter((s, i) => s > [1, 3, 5][i]).length, 2, `two promoted: ${stages}`);
-  assert.ok(Object.values(st).every((x) => x.due > Date.now()));
+  assert.equal(Object.values(st).filter(x=>x.due===null).length,3);
+  assert.ok(st["v:n5-l2-v3"].due>Date.now());
   await p.close();
 });
 
@@ -841,7 +858,7 @@ await t("import: local lookup, private quiz, saved text and personal reviews", a
   await p.evaluate(async () => {
     const s = await import("./app/js/store.js");
     const key = Object.keys(s.get().srs).find(k => k.startsWith("c:"));
-    s.get().srs[key].due = 0; s.save();
+    s.get().srs[key].due = new Date().setHours(0,0,0,0); s.save();
   });
   await go(p,"#/reviews");
   await p.click("text=Start reviews");
@@ -1027,7 +1044,7 @@ await t("progress dashboard: empty state, then charts with tooltips and table vi
     const d = new Date(); const day = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
     localStorage.setItem("n5-progress", JSON.stringify({ v: 1, settings: {}, tests: { cp1: { best: 84, passed: true, history: [] } },
       lessons: { 1: { done: { goal: true, test: true, ktest: true }, scores: { test: 95, ktest: 92 } }, 2: { done: { goal: true }, scores: {} } },
-      srs: { "v:n5-l1-v1": { s: 1, due: 0, ok: 0, bad: 0 }, "v:n5-l1-v2": { s: 9, due: null, ok: 8, bad: 0 } }, activity: { [day]: 12 } }));
+      srs: { "v:n5-l1-v1": { s: 1, at: Date.now()-86400000, due: new Date().setHours(0,0,0,0), ok: 0, bad: 0 }, "v:n5-l1-v2": { s: 9, due: null, ok: 8, bad: 0 } }, activity: { [day]: 12 } }));
   });
   await p.reload();
   await p.locator(".heat").waitFor();
@@ -1892,7 +1909,7 @@ await t("accounts: login required, sign up keeps guest progress, saves to the cl
   const p = await fb.page();
   await p.goto(BASE + "#/");
   // progress made before accounts existed on this device
-  await p.evaluate(() => localStorage.setItem("n5-progress", JSON.stringify({ v: 1, settings: {}, lessons: { 1: { done: { goal: 1 }, scores: {} } }, tests: {}, srs: { "v:n5-l1-v1": { s: 1, due: 0, ok: 1, bad: 0 } } })));
+  await p.evaluate(() => localStorage.setItem("n5-progress", JSON.stringify({ v: 1, settings: {}, lessons: { 1: { done: { goal: 1 }, scores: {} } }, tests: {}, srs: { "v:n5-l1-v1": { s: 1, at: Date.now()-86400000, due: new Date().setHours(0,0,0,0), ok: 1, bad: 0 } } })));
   await go(p, "#/lesson/2");
   assert.equal(await p.locator("main h1").innerText(), "Log in");
   assert.ok(!(await p.locator(".site-nav.learn-nav").isVisible()), "nav hidden when logged out");

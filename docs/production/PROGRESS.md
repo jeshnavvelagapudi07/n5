@@ -2,6 +2,10 @@
 
 Updated incrementally. Newest entry first.
 
+## Version 82 — Quiz explanations and next-day reviews
+
+Keep English spacing during kana conversion. Wrap long feedback before Next. Study items appear for the next local calendar day only, through 11:59 p.m. Answers leave the queue immediately. Expiration preserves learning records and recall statistics.
+
 ## 2026-12-16 — Home and Practice polish
 
 Version 81 aligns all three Today headings, shows the suggested mission title and level, and encourages learners to start a streak. Practice keeps two compact columns on phones. Browser tests check alignment, labels and the two-screen layout.

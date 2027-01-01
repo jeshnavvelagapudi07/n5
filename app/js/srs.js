@@ -1,12 +1,22 @@
-// Spaced repetition (WaniKani-style stages). Pure functions; times in ms.
-const H = 3600e3, D = 24 * H;
-/** Wait after reaching stage i+1 (stage 1 = just learned). */
-export const INTERVALS = [4 * H, 8 * H, 1 * D, 2 * D, 7 * D, 14 * D, 30 * D, 120 * D];
-export const DONE = INTERVALS.length + 1; // 9 = retired ("burned")
+// One review window per study day. Keep recall history after the queue closes.
+export const DONE = 9;
 export const STAGE_NAMES = ["", "New", "New", "Learning", "Learning", "Familiar", "Familiar", "Strong", "Strong", "Mastered"];
 
-export function learn(now) {
-  return { s: 1, due: now + INTERVALS[0], ok: 0, bad: 0 };
+export function midnight(time, offset = 0) {
+  const d = new Date(time);
+  return new Date(d.getFullYear(), d.getMonth(), d.getDate() + offset).getTime();
+}
+
+export function learn(now, previous = {}) {
+  return { s: 1, ok: 0, bad: 0, ...previous, at: now, due: midnight(now, 1) };
+}
+
+// Before v82 a first review was scheduled four hours after study. Recover
+// the original study day. Retire old repeating schedules without losing stats.
+function dueTime(item) {
+  if (item.due == null) return null;
+  if (item.at != null) return item.due;
+  return item.s === 1 && !item.ok && !item.bad ? midnight(item.due - 4 * 3600e3, 1) : null;
 }
 
 export function answer(item, correct, now) {
@@ -16,28 +26,34 @@ export function answer(item, correct, now) {
     it.s = Math.min(it.s + 1, DONE);
   } else {
     it.bad++;
-    // Past the one-week stage, a miss drops two stages; otherwise one.
+    // At higher stages, a miss drops two stages; otherwise one.
     it.s = Math.max(1, it.s - (it.s >= 5 ? 2 : 1));
   }
-  it.due = it.s >= DONE ? null : now + INTERVALS[it.s - 1];
+  it.at = now;
+  it.due = null;
   return it;
 }
 
 export function isDue(item, now) {
-  return item.s < DONE && item.due <= now;
+  const due = dueTime(item);
+  return due != null && due <= now && now < midnight(due, 1);
 }
 
-/** Keys of due items, oldest due first. */
+export function queued(item, now) {
+  const due = dueTime(item);
+  return due != null && now < midnight(due, 1);
+}
+
 export function dueKeys(srs, now) {
-  return Object.entries(srs)
-    .filter(([, it]) => isDue(it, now))
-    .sort((a, b) => a[1].due - b[1].due)
-    .map(([k]) => k);
+  return Object.keys(srs).filter(k => isDue(srs[k], now))
+    .sort((a,b) => (srs[a].at ?? srs[a].due) - (srs[b].at ?? srs[b].due));
 }
 
-/** When the next item becomes due (ms timestamp) or null. */
 export function nextDue(srs, now) {
-  let n = Infinity;
-  for (const it of Object.values(srs)) if (it.s < DONE && it.due > now && it.due < n) n = it.due;
-  return n === Infinity ? null : n;
+  let next = Infinity;
+  for (const item of Object.values(srs)) {
+    const due = dueTime(item);
+    if (due != null && due > now && due < next) next = due;
+  }
+  return next === Infinity ? null : next;
 }

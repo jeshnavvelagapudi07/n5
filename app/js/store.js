@@ -145,6 +145,10 @@ export function merge(a, b, newerHint) {
   for (const k of new Set([...Object.keys(a.srs), ...Object.keys(b.srs)])) {
     const x = a.srs[k], y = b.srs[k];
     if (!x || !y) { out.srs[k] = x || y; continue; }
+    if ((x.at ?? 0) !== (y.at ?? 0)) {
+      out.srs[k] = (x.at ?? 0) > (y.at ?? 0) ? x : y;
+      continue;
+    }
     const nx = x.ok + x.bad, ny = y.ok + y.bad;
     out.srs[k] = nx > ny ? x : ny > nx ? y : (x.due ?? Infinity) >= (y.due ?? Infinity) ? x : y;
   }
@@ -328,14 +332,17 @@ export function finishStory(id, score) {
 export function learnItems(keys) {
   const now = Date.now();
   let added = 0;
-  for (const k of keys) if (!state.srs[k]) { state.srs[k] = SRS.learn(now); added++; }
+  for (const k of keys) if (!state.srs[k] || !SRS.queued(state.srs[k], now)) {
+    state.srs[k] = SRS.learn(now, state.srs[k]);
+    added++;
+  }
   if (added) save();
   return added;
 }
 
 export function review(key, correct) {
   const it = state.srs[key];
-  if (!it) return;
+  if (!it || !SRS.isDue(it, Date.now())) return;
   state.srs[key] = SRS.answer(it, correct, Date.now());
   activity(1);
   if (correct) return addXP("review");

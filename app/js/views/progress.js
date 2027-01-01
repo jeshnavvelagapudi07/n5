@@ -97,20 +97,20 @@ function heatCard(activity) {
 
 /* ---------- how well you remember: spaced-review stages ---------- */
 
-const GROUPS = [["New", [1, 2], "a few hours to a day"], ["Learning", [3, 4], "1–2 days"], ["Familiar", [5, 6], "1–2 weeks"], ["Strong", [7, 8], "1–4 months"], ["Mastered", [9], "no more reviews"]];
+const GROUPS = [["New", [1, 2]], ["Learning", [3, 4]], ["Familiar", [5, 6]], ["Strong", [7, 8]], ["Mastered", [9]]];
 
 function memoryCard(srs) {
   const items = Object.values(srs);
   const counts = GROUPS.map(([name, st]) => items.filter((it) => st.includes(it.s)).length);
   const due = store.dueKeys().length;
   const segs = counts.map((n, i) => n ? vizTip(h("span", { class: `s${i + 1}`, style: `flex:${n} 1 0;--n:${i}`, tabindex: "0", role: "img", "aria-label": `${GROUPS[i][0]}: ${plural(n, "item")}` }),
-    () => [plural(n, "item"), `${GROUPS[i][0]} · next review in ${GROUPS[i][2]}`]) : null);
+    () => [plural(n, "item"), GROUPS[i][0]]) : null);
   return h("section", { class: "card viz-card" },
     h("h2", {}, "How well you remember"),
-    h("p", { class: "sub" }, items.length ? `${plural(items.length, "item")} in your reviews · ${due ? `${due} due now` : "none due now"}.` : "Items join your reviews when you finish a lesson step or kana unit."),
+    h("p", { class: "sub" }, items.length ? `${plural(items.length, "item")} studied · ${due ? `${due} due now` : "none due now"}.` : "Items join your reviews when you finish a lesson step or kana unit."),
     items.length ? h("div", { class: "seg-bar" }, segs) : h("div", { class: "seg-bar" }, h("span", { style: "flex:1;background:var(--paper-2)" })),
     h("ul", { class: "legend", "aria-label": "Legend" }, GROUPS.map(([name], i) => h("li", {}, h("span", { class: `sw s${i + 1}`, "aria-hidden": "true" }), `${name} ${counts[i]}`))),
-    tableView(["Stage", "Items", "Next review"], GROUPS.map(([name, , wait], i) => [name, counts[i], wait])),
+    tableView(["Stage", "Items"], GROUPS.map(([name], i) => [name, counts[i]])),
     due ? h("div", { class: "row" }, btnLink("#/reviews", `Review ${due} now →`, "primary small")) : null);
 }
 

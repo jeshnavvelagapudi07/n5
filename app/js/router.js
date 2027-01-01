@@ -43,7 +43,7 @@ export function start(onRender) {
   dispatch();
 }
 
-function dispatch() {
+export function dispatch() {
   let path;
   try { path = decodeURIComponent(location.hash.replace(/^#/, "").split("?")[0]) || "/"; }
   catch { path = "/not-found"; } // a broken link like #/%E0: "Page not found", not a crash
