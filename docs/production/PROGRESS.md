@@ -2,6 +2,10 @@
 
 Updated incrementally. Newest entry first.
 
+## Version 83 — Yesterday's reviews on installed devices
+
+Compute the queue from local study dates, show yesterday's date, and keep historical totals in Progress. Reload the idle review screen when an updated worker takes control. Fetch fresh files when installing a release. Regression coverage includes 838 old reviews and a stale due date.
+
 ## Version 82 — Quiz explanations and next-day reviews
 
 Keep English spacing during kana conversion. Wrap long feedback before Next. Study items appear for the next local calendar day only, through 11:59 p.m. Answers leave the queue immediately. Expiration preserves learning records and recall statistics.

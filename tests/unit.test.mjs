@@ -652,10 +652,10 @@ test("XP rewards, daily threshold, missed days and first completions", async () 
   store.finishStory("story", 60);
   store.finishStory("story", 100);
   store.learnItems(["k:木"]);
-  store.get().srs["k:木"].due = S.midnight(Date.now());
+  Object.assign(store.get().srs["k:木"], { at:S.midnight(Date.now(),-1), due:S.midnight(Date.now()) });
   store.review("k:木", false);
   assert.equal(store.dailyXP(), 25);
-  store.get().srs["k:木"].due = S.midnight(Date.now());
+  Object.assign(store.get().srs["k:木"], { at:S.midnight(Date.now(),-1), due:S.midnight(Date.now()) });
   store.review("k:木", true);
   store.addXP("diary");
   assert.equal(store.dailyXP(), 36);
@@ -806,3 +806,13 @@ test("Lesson 27 kana feedback retains the original English spacing", () => inKan
     assert.ok(!hasKanji(q.prompt));
   } finally { KANA.setTable(D("kana.json")); }
 }));
+
+test("the review window follows yesterday's study even after a stale due date syncs", () => {
+  const now = new Date(2027, 0, 10, 10).getTime();
+  const due = S.midnight(now);
+  const older = { ...S.learn(S.midnight(now,-2)), due };
+  const today = { ...S.learn(now), due };
+  const yesterday = { ...S.learn(due-1), due:due-3600000 };
+  assert.deepEqual(S.dueKeys({older, today, yesterday},now), ["yesterday"]);
+  assert.equal(S.nextDue({older, today, yesterday},now),S.midnight(now,1));
+});

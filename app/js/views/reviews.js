@@ -4,38 +4,36 @@ import * as G from "../gen.js";
 import * as store from "../store.js";
 import { runQuiz } from "../quiz.js";
 import { rng, shuffle, pick, hasKanji, fmtDuration } from "../util.js";
-import { nextDue, STAGE_NAMES, DONE } from "../srs.js";
+import { nextDue, midnight } from "../srs.js";
 import { kanaOnly } from "../kana.js";
 import { reviewQ } from "../kanacourse.js";
 
 export async function reviews() {
   const root = h("div");
   const due = store.dueKeys();
+  const yesterday = new Date(midnight(Date.now(), -1)).toLocaleDateString("en", { weekday:"long", month:"short", day:"numeric" });
+  const head = { title:"Reviews", lead:"Only what you studied yesterday · " + yesterday };
   if (!due.length) {
     const s = store.get().srs;
     const nd = nextDue(s, Date.now());
-    const byStage = {};
-    for (const it of Object.values(s)) { const n = STAGE_NAMES[Math.min(it.s, DONE)]; byStage[n] = (byStage[n] || 0) + 1; }
     const has = Object.keys(s).length;
     add(root,
       empty({ title: has ? "Nothing to review right now." : "Your review queue is empty.",
         text: has ? (nd ? `All caught up. Next review in ${fmtDuration(nd - Date.now())}.` : "Your queue is clear. Study today to review tomorrow.") : "Words, grammar and kanji join your reviews when you pass their quiz in a lesson.",
-        action: btnLink(has ? "#/progress" : "#/", has ? "See your progress →" : "Back home", has ? "" : "primary") }),
-      Object.keys(byStage).length ? h("ul", { class: "legend stages", "aria-label": "Items by stage" }, Object.entries(byStage).map(([k, v]) => h("li", {}, `${k}: ${v}`))) : null);
-    return page("Reviews", crumbs(["#/", "Home"], "Reviews"), root, notebookLink());
+        action: btnLink(has ? "#/progress" : "#/", has ? "See your progress →" : "Back home", has ? "" : "primary") }));
+    return page(head, crumbs(["#/", "Home"], "Reviews"), root, notebookLink());
   }
   add(root,
     h("div", { class: "card review-hero" },
       h("p", { class: "big-count" }, String(due.length), h("span", {}, `item${due.length > 1 ? "s" : ""} due`)),
-      h("p", { class: "sub" }, `A session has up to ${store.settings().batch} items. Review yesterday’s study by 11:59 p.m. Unfinished items leave the queue at midnight.`),
+      h("p", { class: "sub" }, `Review up to ${store.settings().batch} items at a time. Unfinished items clear after 11:59 p.m. today.`),
       btn("Start reviews →", () => session(root), "primary lg")));
-  return page("Reviews", crumbs(["#/", "Home"], "Reviews"), root, notebookLink());
+  return page(head, crumbs(["#/", "Home"], "Reviews"), root, notebookLink());
 }
 
 /** The mistake notebook, when it has something in it. */
 function notebookLink() {
-  const n = store.mistakes().length;
-  return n ? h("a", { class: "card placement-cta notebook-cta", href: "#/mistakes" }, h("span", {}, h("strong", {}, "Mistake notebook: "), `${n} question${n > 1 ? "s" : ""} you got wrong in lessons, tests and mock exams.`), h("span", { class: "arr", "aria-hidden": "true" }, "→")) : null;
+  return store.mistakes().length ? btnLink("#/mistakes", "Open mistake notebook", "notebook-cta") : null;
 }
 
 async function session(root) {

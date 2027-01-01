@@ -15,7 +15,8 @@ export function learn(now, previous = {}) {
 // the original study day. Retire old repeating schedules without losing stats.
 function dueTime(item) {
   if (item.due == null) return null;
-  if (item.at != null) return item.due;
+  // A stale schedule must never override the actual local day of study.
+  if (item.at != null) return midnight(item.at, 1);
   return item.s === 1 && !item.ok && !item.bad ? midnight(item.due - 4 * 3600e3, 1) : null;
 }
 

@@ -1,6 +1,6 @@
 // Offline support. Reuse versioned assets on refresh. Keep documents and editable data network-first.
 // Bump VERSION when the list of app files changes so old caches are cleared.
-const VERSION = "n5-v82";
+const VERSION = "n5-v83";
 const SHELL = [
   "app/js/romaji.js",
   "app/js/views/import.js",
@@ -23,7 +23,7 @@ const SHELL = [
 ];
 
 self.addEventListener("install", (e) => {
-  e.waitUntil(caches.open(VERSION).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));
+  e.waitUntil(caches.open(VERSION).then((c) => c.addAll(SHELL.map(path => new Request(path, { cache: "reload" })))).then(() => self.skipWaiting()));
 });
 
 self.addEventListener("activate", (e) => {

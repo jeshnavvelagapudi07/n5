@@ -567,7 +567,12 @@ await t("reviews open tomorrow and expire at midnight without losing progress", 
   const p = await newPage({timezoneId:"Asia/Kolkata"});
   await p.clock.setFixedTime(new Date("2027-01-08T23:59:50+05:30"));
   await go(p,"#/");
-  await p.evaluate(async () => (await import("./app/js/store.js")).learnItems(["v:n5-l1-v1"]));
+  await p.evaluate(async () => {
+    const store = await import("./app/js/store.js");
+    const old = Date.now()-30*86400000;
+    for (let i=0;i<838;i++) store.get().srs["v:old-"+i] = {s:1,due:old,ok:0,bad:0};
+    store.learnItems(["v:n5-l1-v1"]);
+  });
   await go(p,"#/reviews");
   await p.getByText("Nothing to review right now.",{exact:true}).waitFor();
   for (const time of ["2027-01-09T00:00:00","2027-01-09T23:59:59"]) {
@@ -576,6 +581,8 @@ await t("reviews open tomorrow and expire at midnight without losing progress", 
     await p.locator(".review-hero").waitFor();
     assert.equal(await p.locator("#due-badge").innerText(),"1");
   }
+  assert.match(await p.locator(".page-head").innerText(), /Only what you studied yesterday/);
+  assert.equal(await p.locator(".review-hero .big-count").textContent(),"1item due");
   await p.clock.setFixedTime(new Date("2027-01-10T00:00:00+05:30"));
   await p.evaluate(()=>document.dispatchEvent(new Event("visibilitychange")));
   await p.getByText("Nothing to review right now.",{exact:true}).waitFor();
@@ -625,6 +632,7 @@ await t("grammar review: new sentence, study link, demotion and promotion", asyn
       const s = JSON.parse(localStorage.getItem("n5-progress"));
       const item = s.srs[key];
       if (item.due !== null) throw new Error("completed review still scheduled");
+      item.at = Date.now()-86400000;
       item.due = new Date().setHours(0,0,0,0);
       localStorage.setItem("n5-progress", JSON.stringify(s));
       return item.s;
@@ -879,6 +887,7 @@ await t("import: local lookup, private quiz, saved text and personal reviews", a
   await p.evaluate(async () => {
     const s = await import("./app/js/store.js");
     const key = Object.keys(s.get().srs).find(k => k.startsWith("c:"));
+    s.get().srs[key].at = Date.now()-86400000;
     s.get().srs[key].due = new Date().setHours(0,0,0,0); s.save();
   });
   await go(p,"#/reviews");
@@ -2068,7 +2077,15 @@ await t("accounts: review answers are batched into at most one cloud save a minu
   await p.waitForFunction(() => document.getElementById("sync-dot").dataset.status === "saved");
   await until(() => fb.progress("u1")?.lessons[1], 15_000, "finished step saved at once");
   // reviews at a normal pace: no cloud write per answer
-  await p.evaluate(() => { const k = "n5-progress:u1", s = JSON.parse(localStorage.getItem(k)); for (const id of Object.keys(s.srs)) { s.srs[id].due = Date.now() - 1000; s.srs[id].ok += 1; } localStorage.setItem(k, JSON.stringify(s)); });
+  // Both synced copies must describe yesterday's lesson. A newer cloud
+  // timestamp would correctly supersede a backdated local record.
+  const studied = fb.progress("u1");
+  for (const item of Object.values(studied.srs)) {
+    item.at = Date.now() - 86400000;
+    item.due = new Date().setHours(0,0,0,0);
+  }
+  fb.docs.u1.fields.progress.stringValue = JSON.stringify(studied);
+  await p.evaluate(data=>localStorage.setItem("n5-progress:u1", JSON.stringify(data)),studied);
   await p.reload();
   await go(p, "#/reviews");
   await p.click("text=Start reviews");
