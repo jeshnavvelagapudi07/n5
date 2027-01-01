@@ -802,6 +802,7 @@ test("Lesson 27 kana feedback retains the original English spacing", () => inKan
   try {
     const q = G.fromTest(question, rng(1));
     assert.equal(q.why, question.why);
+    assert.equal(G.fromTest(bank[0],rng(1)).why, "Can read: the potential よめる → よめます (with が).");
     assert.ok(!hasKanji(q.prompt));
   } finally { KANA.setTable(D("kana.json")); }
 }));

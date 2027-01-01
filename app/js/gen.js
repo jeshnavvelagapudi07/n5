@@ -216,12 +216,15 @@ function withKana(original, variant) {
   const result = { ...original, ...variant };
   const source = original.why;
   if (!source || !variant.why) return result;
-  if (!/\p{Script=Han}/u.test(source)) result.why = source;
-  else {
-    for (const run of source.match(/[A-Za-z0-9][A-Za-z0-9.,!?'"():;/-]*(?: +[A-Za-z0-9][A-Za-z0-9.,!?'"():;/-]*)+/g) || []) {
-      result.why = result.why.replace(run.replaceAll(" ", ""), run);
-    }
-  }
+  // Substitute just the Japanese runs in the original sentence, preserving
+  // English word breaks, punctuation and spacing around Japanese examples.
+  const japanese = /[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}ー々]+(?: +[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}ー々]+)*/gu;
+  const readings = variant.why.match(japanese) || [];
+  let index = 0;
+  const restored = source.replace(japanese, part => readings[index++] ?? part);
+  const compact = s => s.replace(/\s/g, "");
+  if (compact(restored) === compact(variant.why)) result.why = restored;
+  else if (!/\p{Script=Han}/u.test(source)) result.why = source;
   return result;
 }
 

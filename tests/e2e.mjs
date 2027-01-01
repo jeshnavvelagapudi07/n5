@@ -563,6 +563,27 @@ await t("kana: fixed tests and reading speed", async () => {
   await p.close();
 });
 
+await t("reviews open tomorrow and expire at midnight without losing progress", async () => {
+  const p = await newPage({timezoneId:"Asia/Kolkata"});
+  await p.clock.setFixedTime(new Date("2027-01-08T23:59:50+05:30"));
+  await go(p,"#/");
+  await p.evaluate(async () => (await import("./app/js/store.js")).learnItems(["v:n5-l1-v1"]));
+  await go(p,"#/reviews");
+  await p.getByText("Nothing to review right now.",{exact:true}).waitFor();
+  for (const time of ["2027-01-09T00:00:00","2027-01-09T23:59:59"]) {
+    await p.clock.setFixedTime(new Date(time+"+05:30"));
+    await p.evaluate(()=>document.dispatchEvent(new Event("visibilitychange")));
+    await p.locator(".review-hero").waitFor();
+    assert.equal(await p.locator("#due-badge").innerText(),"1");
+  }
+  await p.clock.setFixedTime(new Date("2027-01-10T00:00:00+05:30"));
+  await p.evaluate(()=>document.dispatchEvent(new Event("visibilitychange")));
+  await p.getByText("Nothing to review right now.",{exact:true}).waitFor();
+  assert.ok(await p.locator("#due-badge").isHidden());
+  assert.ok(await p.evaluate(async ()=>(await import("./app/js/store.js")).get().srs["v:n5-l1-v1"]));
+  await p.close();
+});
+
 await t("kana feedback wraps before Next at phone and desktop widths", async () => {
   const p = await newPage();
   await go(p, "#/lesson/27/grammar/n4-l27-g1");
